@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<title>Bevezető feliratréteg</title>
+<style>
+  /* Átlátszó réteg a tanár kamerás videója fölé: a feliratok a kép jobb oldalán jelennek meg. */
+  @font-face { font-family: 'Kezi'; src: url('fonts/Caveat.ttf') format('truetype'); font-weight: 400 700; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; background: transparent; }
+  body { font-family: 'Segoe UI', 'Segoe UI Variable', system-ui, sans-serif; color: #0f1b3d; }
+  body.bg { background: #000; }
+  #stage { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+  /* előnézet: a kamera helye */
+  #ph { position: absolute; inset: 0; display: none; background: linear-gradient(160deg, #cfd8e8, #aebbd3); }
+  #ph .who { position: absolute; left: 330px; top: 230px; width: 560px; height: 850px; }
+  #ph .head { position: absolute; left: 165px; top: 0; width: 230px; height: 280px; border-radius: 50%; background: #8d9bb8; }
+  #ph .body { position: absolute; left: 0; top: 300px; width: 560px; height: 600px; border-radius: 260px 260px 0 0; background: #8d9bb8; }
+  #ph .lbl { position: absolute; left: 330px; top: 120px; width: 560px; text-align: center; font-size: 34px; font-weight: 700; color: #5c6b8a; }
+  body.ph #ph { display: block; }
+  /* jobb oldali oszlop: lépésenként egy csoport */
+  .col { position: absolute; right: 70px; top: 0; height: 1080px; width: 760px; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 34px; }
+  .row { display: flex; align-items: center; justify-content: center; gap: 46px; }
+  .el { will-change: transform, opacity; opacity: 0; }
+  .card { background: rgba(255, 255, 255, .95); border-radius: 30px; box-shadow: 0 24px 50px -18px rgba(10, 25, 70, .55); }
+  .cim { font-size: 46px; font-weight: 700; color: #2b5ce6; background: #eaf0ff; padding: 14px 36px; border-radius: 999px;
+    box-shadow: 0 18px 40px -16px rgba(10, 25, 70, .5); }
+  .cim b { color: #1e3a8a; }
+  .iras { padding: 26px 40px 30px; display: flex; align-items: center; gap: 18px; }
+  .iras .e { font-size: 70px; line-height: 1; }
+  .jel { font-family: 'Kezi', sans-serif; font-weight: 700; font-size: 190px; line-height: .9; color: #e8532b;
+    text-shadow: 0 6px 0 #fff, 0 -6px 0 #fff, 6px 0 0 #fff, -6px 0 0 #fff, 0 14px 30px rgba(10, 25, 70, .35); }
+  .emoji { font-size: 150px; line-height: 1; filter: drop-shadow(0 14px 18px rgba(10, 25, 70, .35)); }
+  .cimke { font-size: 48px; font-weight: 800; white-space: nowrap; padding: 22px 44px; border-radius: 999px; color: #fff;
+    background: linear-gradient(90deg, #f39c12, #e8532b); box-shadow: 0 22px 44px -16px rgba(150, 50, 10, .6); }
+  .cimke.c2 { background: linear-gradient(90deg, #2b5ce6, #7c4dff); box-shadow: 0 22px 44px -16px rgba(30, 50, 160, .6); }
+  .csill { font-size: 92px; font-weight: 800; color: #fff; padding: 26px 60px; border-radius: 40px;
+    background: linear-gradient(90deg, #10b981, #2b5ce6); box-shadow: 0 26px 60px -20px rgba(10, 60, 90, .7); }
+  .temak { padding: 30px 40px 34px; width: 740px; }
+  .temak .fej { font-size: 40px; font-weight: 800; color: #2b5ce6; margin-bottom: 16px; }
+  .temak .sor { display: flex; align-items: center; gap: 20px; font-size: 38px; font-weight: 600; line-height: 1.25; padding: 9px 0; opacity: 0; }
+  .temak .sz { flex: none; width: 54px; height: 54px; border-radius: 50%; background: #2b5ce6; color: #fff; font-weight: 800; font-size: 32px;
+    display: flex; align-items: center; justify-content: center; }
+  .temak .sor:nth-child(3n) .sz { background: #10b981; } .temak .sor:nth-child(3n+1) .sz { background: #7c4dff; }
+  .spark { position: absolute; left: 0; top: 0; font-size: 44px; line-height: 1; opacity: 0; }
+  /* névkártya bal lent */
+  #nev { position: absolute; left: 70px; bottom: 80px; display: flex; align-items: center; gap: 22px; padding: 22px 40px 22px 28px; opacity: 0; }
+  #nev .w { font-size: 74px; line-height: 1; }
+  #nev .n { font-size: 50px; font-weight: 800; color: #0f1b3d; line-height: 1.1; }
+  #nev .t { font-size: 32px; font-weight: 600; color: #2b5ce6; }
+  #nev .bar { position: absolute; left: 0; top: 18px; bottom: 18px; width: 9px; border-radius: 5px; background: linear-gradient(#2b5ce6, #10b981); }
+  .pen { position: absolute; left: 0; top: 0; pointer-events: none; z-index: 50; opacity: 0; filter: drop-shadow(0 8px 8px rgba(20, 40, 100, .25)); }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="ph"><div class="lbl">🎥 itt leszel te</div><div class="who"><div class="head"></div><div class="body"></div></div></div>
+  <div id="cols"></div>
+  <div id="nev" class="card"><div class="bar"></div><div class="w">👋</div><div><div class="n" id="nevN"></div><div class="t" id="nevT"></div></div></div>
+  <div id="sparks"></div>
+</div>
+<script>
+const clamp = (x) => Math.max(0, Math.min(1, x));
+const lerp = (a, b, u) => a + (b - a) * u;
+const easeOut = (x) => 1 - Math.pow(1 - clamp(x), 3);
+const easeInOut = (x) => { x = clamp(x); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const easeOutBack = (x, s = 1.70158) => { x = clamp(x); return 1 + (s + 1) * Math.pow(x - 1, 3) + s * Math.pow(x - 1, 2); };
+const $ = (id) => document.getElementById(id);
+const cv = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; };
+const SMALL = { jel: 1, emoji: 1, emojik: 1 };
+// zoknik színe: f: 'black' | 'white' (mint a lecke ábráin)
+const FILTERS = {
+  black: 'grayscale(1) brightness(0.32) contrast(1.4)',
+  white: 'grayscale(1) brightness(1.55) drop-shadow(0 0 1.5px #7d8bb3) drop-shadow(0 0 1px #7d8bb3)',
+};
+
+// kézírásos szöveg vászonra + a tinta középvonala (ide kerül a ceruza hegye)
+function textCanvas(text, size, color) {
+  const FONT = `700 ${size}px Kezi`;
+  const g0 = cv(10, 10).getContext('2d'); g0.font = FONT;
+  const m = g0.measureText(text), pad = Math.ceil(size * 0.12);
+  const asc = Math.ceil(m.actualBoundingBoxAscent), desc = Math.ceil(m.actualBoundingBoxDescent);
+  const w = Math.ceil(m.width + 2 * pad), h = asc + desc + 2 * pad;
+  const c = cv(w, h), g = c.getContext('2d'); g.font = FONT; g.fillStyle = color; g.fillText(text, pad, pad + asc);
+  const D = g.getImageData(0, 0, w, h).data, ys = new Array(w).fill(NaN); let x0 = -1, x1 = -1;
+  for (let x = 0; x < w; x++) { let s = 0, sy = 0; for (let y = 0; y < h; y++) { const a = D[(y * w + x) * 4 + 3]; if (a > 90) { s += a; sy += a * y; } } if (s) { ys[x] = sy / s; if (x0 < 0) x0 = x; x1 = x; } }
+  let last = h / 2; for (let x = 0; x < w; x++) { if (isNaN(ys[x])) ys[x] = last; else last = ys[x]; }
+  const sm = ys.map((_, x) => { let s = 0, n = 0; for (let d = -10; d <= 10; d++) if (ys[x + d] != null) { s += ys[x + d]; n++; } return s / n; });
+  return { node: c, w, h, ys: sm, x0: Math.max(0, x0), x1: Math.max(0, x1) };
+}
+function makePen() {
+  const SZ = 240, c = cv(SZ, SZ), g = c.getContext('2d');
+  g.font = '124px "Segoe UI Emoji"'; g.textBaseline = 'middle'; g.fillText('✏️', 40, SZ / 2);
+  const px = g.getImageData(0, 0, SZ, SZ).data;
+  let best = -1e9, tx = 0, ty = 0;
+  for (let y = 0; y < SZ; y++) for (let x = 0; x < SZ; x++) if (px[(y * SZ + x) * 4 + 3] > 140 && y - x > best) { best = y - x; tx = x; ty = y; }
+  const img = document.createElement('img'); img.className = 'pen'; img.src = c.toDataURL();
+  return { node: img, tx, ty };
+}
+
+let S = null, cimkeN = 0;
+// cfg: { steps: [{ show }], times: [lépések kezdete mp-ben], end, nev, titulus, placeholder }
+window.setup = async function (cfg) {
+  await document.fonts.load('700 80px Kezi'); await document.fonts.ready;
+  if (cfg.placeholder) document.body.classList.add('ph');
+  S = { els: [], ranges: [], pen: makePen(), end: cfg.end };
+  $('stage').appendChild(S.pen.node);
+  $('nevN').textContent = cfg.nev; $('nevT').textContent = cfg.titulus;
+  cfg.steps.forEach((st, k) => {
+    const t0 = cfg.times[k], t1 = k + 1 < cfg.steps.length ? cfg.times[k + 1] : cfg.end;
+    const col = document.createElement('div'); col.className = 'col'; $('cols').appendChild(col);
+    let row = null;
+    (Array.isArray(st.show) ? st.show : st.show ? [st.show] : []).forEach((e) => {
+      const ta = t0 + 0.15 + (e.at || 0) * (t1 - t0);
+      const el = { e, ta, tout: t1 - 0.05, kind: e.t };
+      if (e.t === 'nev') {
+        el.node = $('nev'); el.tout = Math.min(t1 - 0.05, ta + 5.5);
+      } else {
+        const d = document.createElement('div'); d.className = 'el';
+        if (e.t === 'cim') { d.className += ' cim'; d.innerHTML = e.html; }
+        if (e.t === 'iras') {
+          d.className += ' card iras';
+          el.tc = textCanvas(e.text, 80, '#0f1b3d'); d.appendChild(el.tc.node);
+          { const k = Math.min(1, (e.e ? 540 : 640) / el.tc.w); el.tc.node.style.width = el.tc.w * k + 'px'; el.tc.node.style.height = el.tc.h * k + 'px'; }
+          if (e.e) { el.em = document.createElement('span'); el.em.className = 'e'; el.em.textContent = e.e; el.em.style.opacity = 0; d.appendChild(el.em); }
+          el.ws = ta + 0.35; el.we = el.ws + Math.max(0.9, e.text.length / 16);
+        }
+        if (e.t === 'jel') { d.className += ' jel'; d.textContent = e.text; }
+        if (e.t === 'emoji') { d.className += ' emoji'; d.textContent = e.e; if (e.f) d.style.filter = FILTERS[e.f] || e.f; }
+        if (e.t === 'emojik') { d.className += ' emoji'; d.style.display = 'flex'; d.style.gap = '30px';
+          el.parts = e.e.map((x) => { const o = typeof x === 'string' ? { e: x } : x; const s = document.createElement('span'); s.innerHTML = o.e; s.style.display = 'inline-block';
+            if (o.f) s.style.filter = FILTERS[o.f] || o.f; d.appendChild(s); return s; }); }
+        // témalista: egy sor akkor jelenik meg, amikor a tanár a hozzá tartozó szóhoz (szo) ér; ha nincs ilyen, egyenletesen
+        if (e.t === 'temak') {
+          d.className += ' card temak';
+          if (e.cim) { const h = document.createElement('div'); h.className = 'fej'; h.innerHTML = e.cim; d.appendChild(h); }
+          const say = (st.say || '').toLowerCase();
+          el.rows = e.items.map((it, i) => {
+            const o = typeof it === 'string' ? { html: it } : it;
+            const r = document.createElement('div'); r.className = 'sor';
+            r.innerHTML = '<div class="sz">' + (i + 1) + '</div><div>' + o.html + '</div>'; d.appendChild(r);
+            const pos = o.szo ? say.indexOf(o.szo.toLowerCase()) : -1;
+            const u = o.at != null ? o.at : pos >= 0 ? pos / Math.max(1, say.length) : (e.at || 0) + (i + 0.5) / e.items.length * (0.9 - (e.at || 0));
+            return { node: r, ta: Math.max(ta + 0.3, t0 + 0.15 + u * (t1 - t0)) };
+          });
+          el.rows.forEach((r) => S.ranges.push([r.ta - 0.05, r.ta + 0.6]));
+        }
+        if (e.t === 'cimke') { d.className += ' cimke' + (cimkeN++ % 2 ? ' c2' : ''); d.innerHTML = e.html; }
+        if (e.t === 'csillogas') {
+          d.className += ' csill'; d.textContent = e.text;
+          el.sparks = Array.from({ length: 22 }, (_, i) => {
+            const s = document.createElement('div'); s.className = 'spark'; s.textContent = '✦';
+            s.style.color = ['#f7b500', '#2b5ce6', '#10b981', '#e8532b', '#7c4dff'][i % 5]; s.style.fontSize = 30 + (i * 37 % 34) + 'px';
+            $('sparks').appendChild(s);
+            return { node: s, a: (i / 22) * Math.PI * 2 + (i % 3) * 0.2, v: 240 + (i * 53 % 200) };
+          });
+          el.tout = cfg.end + 1;
+        }
+        if (e.size) d.style.fontSize = e.size + 'px';      // emoji / emojik mérete (alap: 150)
+        if (SMALL[e.t]) { if (!row) { row = document.createElement('div'); row.className = 'row'; col.appendChild(row); } row.appendChild(d); }
+        else { row = null; col.appendChild(d); }
+        el.node = d;
+      }
+      S.els.push(el);
+      S.ranges.push([ta - 0.05, (el.we || ta) + 0.9], [el.tout - 0.05, el.tout + 0.5]);
+      if (e.t === 'jel' || e.t === 'emoji') S.ranges.push([ta, el.tout]);      // ezek finoman mozognak, amíg látszanak
+    });
+  });
+  return { ranges: S.ranges };
+};
+
+window.renderAt = function (t) {
+  let pen = null;
+  S.els.forEach((el) => {
+    const a = (t - el.ta) / 0.45, o = clamp((t - el.tout) / 0.35), n = el.node;
+    const vis = t < el.ta ? 0 : clamp(a * 4) * (1 - o);
+    n.style.opacity = vis;
+    if (el.kind === 'nev') {
+      n.style.transform = `translateX(${(1 - easeOut(a * 1.3)) * -120 - o * 60}px)`;
+      return;
+    }
+    let sc = 0.4 + 0.6 * easeOutBack(a, 2.2), rot = 0, dy = o * -30;
+    if (el.kind === 'jel') { rot = (1 - easeOutBack(a, 2)) * -40 + Math.sin(Math.max(0, t - el.ta) * 3) * 4; }
+    if (el.kind === 'emoji') { dy += Math.sin(Math.max(0, t - el.ta) * 2.6) * 8; }
+    if (el.kind === 'csillogas') { sc = 0.2 + 0.8 * easeOutBack(a * 0.9, 2.6); }
+    n.style.transform = `translateY(${dy}px) rotate(${rot}deg) scale(${sc * (1 - 0.1 * o)})`;
+    if (el.rows) el.rows.forEach((r) => { const u = (t - r.ta) / 0.45; r.node.style.opacity = clamp(u * 3); r.node.style.transform = `translateX(${(1 - easeOutBack(u, 1.8)) * 80}px)`; });
+    if (el.parts) el.parts.forEach((p, i) => { const u = (t - el.ta - i * 0.25) / 0.45; p.style.opacity = clamp(u * 4); p.style.transform = `translateY(${(1 - easeOutBack(u, 2.4)) * 60}px) rotate(${(1 - easeOut(u)) * (i ? 25 : -25)}deg)`; });
+    if (el.tc) {
+      const tc = el.tc, p = clamp((t - el.ws) / (el.we - el.ws)), X = lerp(tc.x0 - 14, tc.x1 + 14, p);
+      const mk = `linear-gradient(90deg, #000 ${X - 12}px, transparent ${X + 8}px)`;
+      tc.node.style.maskImage = mk; tc.node.style.webkitMaskImage = mk;
+      if (el.em) { const u = (t - el.we - 0.05) / 0.4; el.em.style.opacity = clamp(u * 4); el.em.style.transform = `scale(${0.3 + 0.7 * easeOutBack(u, 2.5)})`; el.em.style.display = 'inline-block'; }
+      if (t > el.ws - 0.15 && t < el.we + 0.2 && vis > 0.5) {
+        const rc = tc.node.getBoundingClientRect(), k = rc.width / tc.w, xi = Math.max(0, Math.min(tc.w - 1, Math.round(X)));
+        pen = { x: rc.left + X * k, y: rc.top + tc.ys[xi] * k + 6 * k - 4 * Math.abs(Math.sin(t * 11)), op: clamp((t - el.ws + 0.15) / 0.15) * clamp((el.we + 0.2 - t) / 0.2) };
+      }
+    }
+    if (el.sparks) {
+      const rc = n.getBoundingClientRect(), cx = rc.left + rc.width / 2, cy = rc.top + rc.height / 2, dt = t - el.ta - 0.15;
+      el.sparks.forEach((s) => {
+        const d = s.v * easeOut(dt / 0.9);
+        s.node.style.opacity = dt < 0 ? 0 : 1 - clamp((dt - 0.3) / 0.8);
+        s.node.style.transform = `translate(-50%, -50%) translate(${cx + Math.cos(s.a) * (d + rc.width * 0.35)}px, ${cy + Math.sin(s.a) * (d * 0.8 + rc.height * 0.3)}px) rotate(${dt * 220}deg)`;
+      });
+    }
+  });
+  if (pen) { S.pen.node.style.transform = `translate(${pen.x - S.pen.tx}px, ${pen.y - S.pen.ty}px)`; S.pen.node.style.opacity = pen.op; }
+  else S.pen.node.style.opacity = 0;
+};
+</script>
+</body>
+</html>

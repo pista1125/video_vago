@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<title>DiákZóna intro render</title>
+<style>
+  @font-face { font-family: 'Kezi'; src: url('fonts/Caveat.ttf') format('truetype'); font-weight: 400 700; }
+  @font-face { font-family: 'Brand'; src: url('fonts/Pacifico.ttf') format('truetype'); }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; background: #f4f7ff; }
+  body { font-family: 'Segoe UI', 'Segoe UI Variable', system-ui, sans-serif; color: #0f1b3d; }
+  /* ugyanaz a háttér, mint a leckéken, így az átmenet észrevétlen */
+  #stage { position: relative; width: 1920px; height: 1080px; overflow: hidden;
+    background: radial-gradient(1200px 800px at 85% -10%, #dfe8ff 0%, transparent 60%),
+                radial-gradient(900px 700px at -5% 110%, #efe6ff 0%, transparent 55%),
+                linear-gradient(160deg, #f4f7ff, #e6eeff); }
+  .blob { position: absolute; border-radius: 50%; filter: blur(2px); opacity: .55; }
+  .blob.a { width: 520px; height: 520px; right: -160px; top: -180px; background: radial-gradient(circle at 30% 30%, #b9cbff, #8aa6ff00 70%); }
+  .blob.b { width: 420px; height: 420px; left: -140px; bottom: -160px; background: radial-gradient(circle at 60% 40%, #d7c6ff, #c4b0ff00 70%); }
+  #fg { position: absolute; inset: 0; }
+  #logo { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+  #logo canvas { position: absolute; left: 0; top: 0; }
+  .fx { position: absolute; left: 0; top: 0; will-change: transform, opacity; }
+  .formula { font-family: 'Kezi', 'Segoe Print', sans-serif; font-weight: 700; white-space: nowrap; transform-origin: 50% 50%; }
+  /* gyökjel: a vízszintes szára az egész gyök alatti kifejezés fölött végigér */
+  .formula .rad { position: relative; display: inline-block; padding: 0 .08em 0 .02em; }
+  .formula .rad::before { content: ''; position: absolute; left: -.03em; right: 0; top: .2em; height: .075em; background: currentColor; border-radius: .04em; }
+  .part { border-radius: 50%; }
+  #ring { position: absolute; border-radius: 50%; border: 10px solid #f7b500; opacity: 0; }
+  #flash { position: absolute; inset: 0; opacity: 0; background: radial-gradient(circle at 50% 50%, #ffffff 0%, #fffffff0 25%, #ffffff00 65%); }
+  #header { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+  #card { position: absolute; left: 260px; width: 1400px; top: 548px; padding: 38px 60px 44px; background: #fff; border-radius: 40px;
+    box-shadow: 0 30px 70px -30px rgba(20, 40, 100, .45); display: flex; flex-direction: column; align-items: center; gap: 14px; opacity: 0; }
+  #card .kicker { font-size: 29px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; color: #2b5ce6;
+    background: #eaf0ff; padding: 10px 26px; border-radius: 999px; }
+  #card .tw { position: relative; }
+  #uline { height: 10px; border-radius: 5px; background: linear-gradient(90deg, #2b5ce6, #7c4dff); width: 0; margin-top: -6px; }
+  .pen { position: absolute; left: 0; top: 0; pointer-events: none; z-index: 50; opacity: 0;
+    filter: drop-shadow(0 8px 8px rgba(20, 40, 100, .25)); }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="blob a"></div><div class="blob b"></div>
+  <div id="fg">
+    <div id="fxBack"></div>
+    <div id="logo"></div>
+    <div id="header"></div>
+    <div id="ring"></div>
+    <div id="fxFront"></div>
+    <div id="card"><div class="kicker" id="kicker"></div><div class="tw" id="tw"></div><div id="uline"></div></div>
+  </div>
+  <div id="flash"></div>
+</div>
+<script>
+// ------------------------------------------------------------------ segédek
+const clamp = (x) => Math.max(0, Math.min(1, x));
+const lerp = (a, b, u) => a + (b - a) * u;
+const easeOut = (x) => 1 - Math.pow(1 - clamp(x), 3);
+const easeIn = (x) => Math.pow(clamp(x), 2.2);
+const easeInOut = (x) => { x = clamp(x); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const easeOutBack = (x, s = 1.70158) => { x = clamp(x); return 1 + (s + 1) * Math.pow(x - 1, 3) + s * Math.pow(x - 1, 2); };
+function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+const $ = (id) => document.getElementById(id);
+const cv = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; };
+const PAL = ['#1f4ea3', '#f39c12', '#3a9b3a', '#f7b500', '#e8532b', '#2b5ce6', '#7c4dff'];
+
+// ------------------------------------------------------------------ a logó darabjai
+// A logo.png (1024×1024) kivágása; a koordináták a logo.png pixelei.
+const OX = 120, OY = 205, W = 785, H = 610;
+const DEFS = [                      // z-sorrend: alul a könyv
+  ['base',     [[150, 330], [905, 330], [905, 597], [150, 597]]],
+  ['st1',      [[422, 280], [452, 280], [452, 320], [422, 320]]],
+  ['sqrtx',    [[270, 224], [422, 224], [422, 356], [270, 356]]],
+  ['pi',       [[448, 210], [590, 210], [590, 338], [448, 338]]],
+  ['arrow',    [[592, 224], [772, 224], [772, 362], [690, 362], [605, 378], [566, 376], [566, 330], [592, 300]]],
+  ['triangle', [[214, 302], [248, 304], [416, 512], [408, 530], [276, 570], [256, 566]]],
+  ['calc',     [[596, 350], [774, 366], [746, 470], [730, 588], [556, 575]]],
+  ['pencil',   [[772, 348], [842, 352], [846, 405], [768, 594], [720, 594], [722, 520], [744, 470]]],
+].map(([name, poly]) => ({ name, poly: poly.map(([x, y]) => [x - OX, y - OY]) }));
+const BAND = { y0: 597 - OY, y1: 731 - OY };                 // diakzona.hu
+const LINE = { y0: 731 - OY, y1: 752 - OY };
+const SLOGAN = { y0: 752 - OY, y1: 816 - OY };
+
+function polyPath(g, poly) { g.beginPath(); poly.forEach(([x, y], i) => (i ? g.lineTo(x, y) : g.moveTo(x, y))); g.closePath(); }
+function alphaOf(draw) { const c = cv(W, H), g = c.getContext('2d'); g.fillStyle = '#000'; draw(g); return g.getImageData(0, 0, W, H).data; }
+const rectPoly = (x0, y0, x1, y1) => [[x0, y0], [x1, y0], [x1, y1], [x0, y1]];
+
+// Minden darab: a saját sokszöge, mínusz a fölötte lévők; a kitakart lyukat soronként kitöltjük (amíg a darab "repül", ne látszódjon lyuk)
+function buildPieces(full, defs) {
+  const F = full.getContext('2d').getImageData(0, 0, W, H).data;
+  return defs.map((d, i) => {
+    const own = alphaOf((g) => { polyPath(g, d.poly); g.fill(); });
+    const hole = alphaOf((g) => { defs.slice(i + 1).forEach((o) => { polyPath(g, o.poly); g.fill(); }); });
+    let x0 = W, y0 = H, x1 = 0, y1 = 0;
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) if (own[(y * W + x) * 4 + 3] > 0) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+    const w = x1 - x0 + 1, h = y1 - y0 + 1;
+    const out = new ImageData(w, h), O = out.data;
+    const P = (x, y) => { const k = (y * W + x) * 4, a = F[k + 3] / 255; return [F[k] * a, F[k + 1] * a, F[k + 2] * a, F[k + 3]]; };
+    const valid = (x, y) => x >= 0 && x < W && own[(y * W + x) * 4 + 3] > 127 && hole[(y * W + x) * 4 + 3] < 128;
+    for (let y = y0; y <= y1; y++) {
+      let x = x0;
+      while (x <= x1) {
+        const k = (y * W + x) * 4;
+        if (hole[k + 3] >= 128 && own[k + 3] > 0) {
+          let e = x; while (e + 1 <= x1 && hole[(y * W + e + 1) * 4 + 3] >= 128) e++;
+          const L = valid(x - 1, y) ? P(x - 1, y) : [0, 0, 0, 0], R = valid(e + 1, y) ? P(e + 1, y) : [0, 0, 0, 0];
+          for (let q = x; q <= e; q++) {
+            const u = (q - x + 1) / (e - x + 2), kk = (y * W + q) * 4, ao = own[kk + 3] / 255, ah = hole[kk + 3] / 255;
+            const p = P(q, y), I = [0, 1, 2, 3].map((c) => lerp(L[c], R[c], u));
+            write(q, y, [0, 1, 2, 3].map((c) => (p[c] * (1 - ah) + I[c] * ah) * ao));
+          }
+          x = e + 1;
+        } else {
+          const ao = own[k + 3] / 255, ah = hole[k + 3] / 255;
+          write(x, y, P(x, y).map((v) => v * ao * (1 - ah)));
+          x++;
+        }
+      }
+    }
+    function write(x, y, pm) {
+      const o = ((y - y0) * w + (x - x0)) * 4, a = pm[3];
+      if (a <= 0) return;
+      O[o] = Math.min(255, pm[0] * 255 / a); O[o + 1] = Math.min(255, pm[1] * 255 / a); O[o + 2] = Math.min(255, pm[2] * 255 / a); O[o + 3] = a;
+    }
+    const c = cv(w, h); c.getContext('2d').putImageData(out, 0, 0);
+    c.style.left = x0 + 'px'; c.style.top = y0 + 'px';
+    return { name: d.name, node: c, x: x0, y: y0, w, h, cx: x0 + w / 2, cy: y0 + h / 2, poly: d.poly };
+  });
+}
+
+// a "diakzona.hu" felirat betűi: az üres oszlopok mentén vágjuk szét
+function letterDefs(full) {
+  const F = full.getContext('2d').getImageData(0, 0, W, H).data;
+  const col = []; for (let x = 0; x < W; x++) { let s = 0; for (let y = BAND.y0; y < BAND.y1; y++) s += F[(y * W + x) * 4 + 3]; col.push(s); }
+  const runs = []; let cur = null;
+  col.forEach((s, x) => { if (s > 600) { if (!cur) cur = [x, x]; cur[1] = x; } else if (cur) { runs.push(cur); cur = null; } });
+  if (cur) runs.push(cur);
+  const merged = []; runs.forEach((r) => { const m = merged[merged.length - 1]; if (m && r[0] - m[1] < 3) m[1] = r[1]; else merged.push([...r]); });
+  const cuts = merged.map((r, i) => [i ? (merged[i - 1][1] + r[0]) / 2 : r[0] - 6, i < merged.length - 1 ? (r[1] + merged[i + 1][0]) / 2 : r[1] + 6]);
+  return cuts.map(([a, b], i) => ({ name: 'L' + i, poly: rectPoly(a, BAND.y0, b, BAND.y1) }));
+}
+
+// oszloponkénti tinta-középvonal (ide kerül a ceruza hegye íráskor)
+function inkProfile(data, w, y0, y1, h) {
+  const ys = new Array(w).fill(NaN); let x0 = -1, x1 = -1;
+  for (let x = 0; x < w; x++) {
+    let s = 0, sy = 0;
+    for (let y = y0; y < y1; y++) { const a = data[(y * w + x) * 4 + 3]; if (a > 90) { s += a; sy += a * y; } }
+    if (s > 0) { ys[x] = sy / s; if (x0 < 0) x0 = x; x1 = x; }
+  }
+  let last = NaN; for (let x = 0; x < w; x++) { if (!isNaN(ys[x])) last = ys[x]; else ys[x] = last; }
+  last = NaN; for (let x = w - 1; x >= 0; x--) { if (!isNaN(ys[x])) last = ys[x]; else ys[x] = isNaN(ys[x]) ? last : ys[x]; }
+  const sm = ys.map((_, x) => { let s = 0, n = 0; for (let d = -10; d <= 10; d++) { const v = ys[x + d]; if (v != null && !isNaN(v)) { s += v; n++; } } return n ? s / n : (h || 0) / 2; });
+  return { ys: sm, x0: Math.max(0, x0), x1: Math.max(0, x1) };
+}
+
+// kézzel írt szöveg vászonra (részenként színezve) + a ceruza útvonala
+function textCanvas(parts, font, size, maxW, weight = '') {
+  const FONT = `${weight} ${size}px ${font}`.trim();
+  const g0 = cv(10, 10).getContext('2d'); g0.font = FONT;
+  const full = parts.map((p) => p.text).join('');
+  const m = g0.measureText(full);
+  const pad = Math.ceil(size * 0.12);
+  const asc = Math.ceil(m.actualBoundingBoxAscent), desc = Math.ceil(m.actualBoundingBoxDescent);
+  const w = Math.ceil(m.width + 2 * pad), h = asc + desc + 2 * pad;
+  const c = cv(w, h), g = c.getContext('2d'); g.font = FONT; g.textBaseline = 'alphabetic';
+  let x = pad; parts.forEach((p) => { g.fillStyle = p.color; g.fillText(p.text, x, pad + asc); x += g.measureText(p.text).width; });
+  const prof = inkProfile(g.getImageData(0, 0, w, h).data, w, 0, h, h);
+  const k = maxW && w > maxW ? maxW / w : 1;
+  c.style.width = w * k + 'px'; c.style.height = h * k + 'px';
+  return { node: c, w, h, ...prof };
+}
+
+// íróművelet: balról jobbra tűnik elő a szöveg, a ceruza a tinta közepén halad
+function renderWriter(wr, t) {
+  const p = clamp((t - wr.ws) / (wr.we - wr.ws));
+  const X = lerp(wr.x0 - 14, wr.x1 + 14, p);
+  const mk = `linear-gradient(90deg, #000 ${X - 12}px, transparent ${X + 8}px)`;
+  wr.node.style.maskImage = mk; wr.node.style.webkitMaskImage = mk;
+  if (t < wr.ws - 0.15 || t > wr.we + 0.2) return null;
+  const rc = wr.node.getBoundingClientRect(), k = rc.width / wr.w;
+  const xi = Math.max(0, Math.min(wr.w - 1, Math.round(X)));
+  const op = clamp((t - wr.ws + 0.15) / 0.15) * clamp((wr.we + 0.2 - t) / 0.2);
+  return { x: rc.left + X * k, y: rc.top + wr.ys[xi] * k + 6 * k - 4 * Math.abs(Math.sin(t * 11)), op };
+}
+
+// ceruza (ugyanaz, mint a leckékben): emoji vászonra, a hegye a bal alsó csúcs
+function makePen() {
+  const SZ = 240, c = cv(SZ, SZ), g = c.getContext('2d');
+  g.font = '124px "Segoe UI Emoji"'; g.textBaseline = 'middle'; g.fillText('✏️', 40, SZ / 2);
+  const px = g.getImageData(0, 0, SZ, SZ).data;
+  let best = -1e9, tx = 0, ty = 0;
+  for (let y = 0; y < SZ; y++) for (let x = 0; x < SZ; x++) if (px[(y * SZ + x) * 4 + 3] > 140 && y - x > best) { best = y - x; tx = x; ty = y; }
+  const img = document.createElement('img'); img.className = 'pen'; img.src = c.toDataURL();
+  return { node: img, tx, ty };
+}
+
+// ------------------------------------------------------------------ állapot
+let S = null;
+const loadImg = (src) => new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = src; });
+
+function placeLogo(cx, cy, s) {
+  S.L = { cx, cy, s };
+  $('logo').style.transform = `translate(${cx - (W * s) / 2}px, ${cy - (H * s) / 2}px) scale(${s})`;
+}
+const toScreen = (x, y) => [S.L.cx + (x - W / 2) * S.L.s, S.L.cy + (y - H / 2) * S.L.s];
+function setPen(p) {
+  if (!p) return false;
+  S.pen.node.style.transform = `translate(${p.x - S.pen.tx}px, ${p.y - S.pen.ty}px)`;
+  S.pen.node.style.opacity = p.op;
+  return true;
+}
+function pieceTf(pc, dx, dy, rot, sc, op) {
+  pc.node.style.transformOrigin = `${pc.w / 2}px ${pc.h / 2}px`;
+  pc.node.style.transform = `translate(${dx}px, ${dy}px) rotate(${rot}deg) scale(${sc})`;
+  pc.node.style.opacity = op;
+}
+
+window.setup = async function (cfg) {
+  await document.fonts.load('130px Kezi'); await document.fonts.load('700 130px Kezi'); await document.fonts.load('190px Brand');
+  await document.fonts.ready;
+  const img = await loadImg(cfg.logo);
+  const full = cv(W, H); full.getContext('2d').drawImage(img, -OX, -OY);
+  S = { v: cfg.variant, sfx: [], pen: makePen(), rnd: mulberry32(20261129) };
+  document.getElementById('stage').appendChild(S.pen.node);
+  $('logo').style.width = W + 'px'; $('logo').style.height = H + 'px';
+
+  if (S.v === 2) setupV2(full); else setupPieces(full);
+  ({ 1: setupV1, 2: () => {}, 3: setupV3 })[S.v]();
+  setupCard(cfg);
+  return { total: S.total, sfx: S.sfx };
+};
+
+function setupPieces(full) {
+  const defs = [...DEFS, ...letterDefs(full),
+    { name: 'line', poly: rectPoly(0, LINE.y0, W, LINE.y1) }, { name: 'slogan', poly: rectPoly(0, SLOGAN.y0, W, SLOGAN.y1) }];
+  S.pieces = buildPieces(full, defs);
+  S.by = {}; S.pieces.forEach((p) => { S.by[p.name] = p; $('logo').appendChild(p.node); p.node.style.opacity = 0; });
+  S.letters = S.pieces.filter((p) => /^L\d+$/.test(p.name));
+}
+
+// ------------------------------------------------------------------ 1. változat: kinyíló könyv
+const BOOK = { x: 530 - OX, y: 470 - OY };
+const FLY = [['triangle', 0.72], ['calc', 0.84], ['pencil', 0.97], ['sqrtx', 1.12], ['pi', 1.26], ['st1', 1.36], ['arrow', 1.42]];
+function setupV1() {
+  S.logo0 = { cx: 960, cy: 545, s: 1.25 };
+  S.C = 4.3;
+  S.sfx.push({ k: 'whoosh', t: 0.15, d: 0.7, a: 0.35, up: 1 });
+  const notes = [392, 440, 523.25, 587.33, 659.25, 783.99, 880];
+  FLY.forEach(([n, t0], i) => S.sfx.push({ k: 'pop', t: t0 + 0.5, f: notes[i], a: 0.2 }));
+  S.letters.forEach((_, i) => S.sfx.push({ k: 'tick', t: 2.05 + i * 0.055 + 0.22, f: 1500 + i * 90, a: 0.05 }));
+  S.sfx.push({ k: 'motif', t: 3.0, a: 0.26 });
+  S.rot = {}; FLY.forEach(([n], i) => { S.rot[n] = (i % 2 ? 1 : -1) * (140 + 120 * S.rnd()); });
+}
+function renderV1(t) {
+  const b = S.by.base;
+  const p = (t - 0.2) / 0.75;
+  b.node.style.transformOrigin = `${BOOK.x - b.x}px ${BOOK.y - b.y}px`;
+  b.node.style.transform = `scale(${0.02 + 0.98 * easeOutBack(p, 1.3)}, ${0.7 + 0.3 * easeOut(p)})`;
+  b.node.style.opacity = clamp(p * 5);
+  FLY.forEach(([n, t0]) => {
+    const pc = S.by[n], u = clamp((t - t0) / 0.75), e = easeOut(u);
+    const sx = BOOK.x - pc.cx, sy = BOOK.y - pc.cy;
+    const c1x = sx * 0.35, c1y = Math.min(sy, 0) - 240;
+    const x = (1 - e) * (1 - e) * sx + 2 * (1 - e) * e * c1x, y = (1 - e) * (1 - e) * sy + 2 * (1 - e) * e * c1y;
+    pieceTf(pc, x, y, S.rot[n] * (1 - easeOut(u * 1.1)), 0.2 + 0.8 * easeOutBack(u, 1.6), t < t0 ? 0 : clamp(u * 7));
+  });
+  S.letters.forEach((pc, i) => {
+    const u = clamp((t - (2.05 + i * 0.055)) / 0.5);
+    pieceTf(pc, 0, (1 - easeOutBack(u, 2.2)) * 70, 0, 0.3 + 0.7 * easeOutBack(u, 2.2), t < 2.05 + i * 0.055 ? 0 : clamp(u * 5));
+  });
+  wipeLineSlogan(t, 2.75, 2.9);
+}
+function wipeLineSlogan(t, tl, ts) {
+  const l = easeInOut((t - tl) / 0.4), s = easeInOut((t - ts) / 0.65);
+  S.by.line.node.style.opacity = l > 0 ? 1 : 0; S.by.line.node.style.clipPath = `inset(0 ${(1 - l) * 50}% 0 ${(1 - l) * 50}%)`;
+  S.by.slogan.node.style.opacity = s > 0 ? 1 : 0; S.by.slogan.node.style.clipPath = `inset(0 ${(1 - s) * 100}% 0 0)`;
+}
+
+// ------------------------------------------------------------------ 3. változat: képletzápor
+const FORMULAS = ['a² + b² = c²', 'π ≈ 3,14', '√<span class="rad">x</span>', 'α + β = 180°', '2ⁿ', '25%', 'y = 2x + 1', 'T = a · b', '½ + ¼ = ¾', '∆', 'V = a³', '(a + b)²', '∞', '3 · 4 = 12', 'x + 5 = 12', 'x²', 'π', 'K = 2rπ'];
+const BURST = 2.3;
+function setupV3() {
+  S.logo0 = { cx: 960, cy: 545, s: 1.25 };
+  S.C = 4.45;
+  const back = $('fxBack'), front = $('fxFront');
+  S.forms = FORMULAS.map((txt, i) => {
+    const d = document.createElement('div'); d.className = 'fx formula'; d.innerHTML = txt;
+    const size = 64 + Math.round(S.rnd() * 46);
+    d.style.fontSize = size + 'px'; d.style.color = PAL[i % PAL.length];
+    front.appendChild(d);
+    // két gyűrűn, egyenletesen elosztva (a belső gyűrű elforgatva), hogy ne takarják egymást
+    const inner = i % 2 === 1, k = Math.floor(i / 2), n2 = FORMULAS.length / 2;
+    const ang = ((k + (inner ? 0.5 : 0)) / n2) * Math.PI * 2 - Math.PI / 2 + (S.rnd() - 0.5) * 0.12;
+    const r = inner ? 0.5 : 0.92;
+    d.style.fontSize = (inner ? 62 : 70) + Math.round(S.rnd() * 22) + 'px';
+    const f = { node: d, ang, r, t0: 0.1 + i * 0.075, rot: (S.rnd() - 0.5) * 22, ph: S.rnd() * 6 };
+    S.sfx.push({ k: 'pluck', t: f.t0 + 0.05, f: [523.25, 587.33, 659.25, 783.99, 880, 1046.5][i % 6] * (i % 2 ? 1 : 0.5), a: 0.09 });
+    return f;
+  });
+  S.parts = Array.from({ length: 56 }, (_, i) => {
+    const star = i % 3 === 0;
+    const d = document.createElement('div'); d.className = 'fx' + (star ? '' : ' part');
+    const sz = star ? 30 + S.rnd() * 26 : 10 + S.rnd() * 16, col = PAL[i % PAL.length];
+    if (star) { d.textContent = '✦'; d.style.cssText += `font-size:${sz}px;color:${col};line-height:1`; }
+    else d.style.cssText += `width:${sz}px;height:${sz}px;background:${col}`;
+    back.appendChild(d);
+    return { node: d, a: S.rnd() * Math.PI * 2, v: 700 + S.rnd() * 1300, sz, spin: (S.rnd() - 0.5) * 720, life: 0.9 + S.rnd() * 0.8 };
+  });
+  S.rot = {}; S.pieces.forEach((p) => { S.rot[p.name] = (S.rnd() - 0.5) * 120; });
+  S.sfx.push({ k: 'whoosh', t: 1.45, d: 0.9, a: 0.45, up: 1 });
+  S.sfx.push({ k: 'boom', t: BURST, a: 0.5 });
+  S.sfx.push({ k: 'shimmer', t: BURST + 0.05, d: 1.4, a: 0.12 });
+  S.sfx.push({ k: 'motif', t: BURST + 0.15, a: 0.26 });
+}
+function renderV3(t) {
+  const CX = 960, CY = 520;
+  S.forms.forEach((f) => {
+    const a = easeOutBack((t - f.t0) / 0.45, 2);
+    const u = easeIn((t - 1.5) / (BURST - 1.5));
+    const ang = f.ang + u * 2.4, r = f.r * (1 - u);
+    const x = CX + Math.cos(ang) * r * 840, y = CY + Math.sin(ang) * r * 430 + Math.sin(t * 2.2 + f.ph) * 8 * (1 - u);
+    const hw = f.node.offsetWidth / 2 + 60, xc = Math.max(hw, Math.min(1920 - hw, x));
+    f.node.style.transform = `translate(-50%, -50%) translate(${xc}px, ${y}px) rotate(${f.rot * (1 - u) + u * 200}deg) scale(${Math.max(0.001, a * (1 - 0.85 * u))})`;
+    f.node.style.opacity = t < f.t0 ? 0 : clamp((t - f.t0) * 8) * (1 - clamp((u - 0.75) / 0.25));
+  });
+  const dt = t - BURST;
+  $('flash').style.opacity = dt < 0 ? clamp((t - (BURST - 0.25)) / 0.25) * 0.55 : 0.95 * Math.exp(-dt * 5);
+  const ring = $('ring'), R = 30 + 1500 * easeOut(dt / 1.0);
+  ring.style.cssText = `left:${CX - R}px;top:${CY - R}px;width:${2 * R}px;height:${2 * R}px;opacity:${dt < 0 ? 0 : 0.85 * (1 - clamp(dt / 1.0))};border-width:${Math.max(2, 16 * (1 - clamp(dt)))}px`;
+  S.parts.forEach((p) => {
+    if (dt < 0) { p.node.style.opacity = 0; return; }
+    const k = 2.6, d = p.v * (1 - Math.exp(-k * dt)) / k;
+    const x = CX + Math.cos(p.a) * d, y = CY + Math.sin(p.a) * d * 0.75 + 60 * dt * dt;
+    p.node.style.transform = `translate(-50%, -50%) translate(${x}px, ${y}px) rotate(${p.spin * dt}deg)`;
+    p.node.style.opacity = 1 - clamp(dt / p.life);
+  });
+  // a logó darabjai a középpontból robbannak ki, kicsit túllőnek, majd a helyükre állnak
+  const C0 = { x: W / 2, y: 300 };
+  S.pieces.forEach((pc) => {
+    let t0 = BURST, dur = 0.85;
+    const li = S.letters.indexOf(pc);
+    if (li >= 0) { t0 = BURST + 0.1 + li * 0.03; dur = 0.75; }
+    if (pc.name === 'line' || pc.name === 'slogan') return;
+    const u = clamp((t - t0) / dur), e = easeOutBack(u, 2.3);
+    pieceTf(pc, (C0.x - pc.cx) * (1 - e), (C0.y - pc.cy) * (1 - e), S.rot[pc.name] * (1 - easeOut(u)), 0.1 + 0.9 * easeOutBack(u, 1.8), t < t0 ? 0 : clamp(u * 8));
+  });
+  wipeLineSlogan(t, BURST + 0.7, BURST + 0.85);
+}
+
+// ------------------------------------------------------------------ 2. változat: a ceruza megrajzolja
+function setupV2(full) {
+  S.logo0 = { cx: 960, cy: 655, s: 0.92 };
+  S.full = full; full.style.left = full.style.top = '0px';
+  // vázlat: élkeresés (Sobel) a logón, sötétkék ceruzavonalakkal
+  const F = full.getContext('2d').getImageData(0, 0, W, H).data;
+  const L = new Float32Array(W * H);
+  for (let i = 0; i < W * H; i++) { const a = F[i * 4 + 3] / 255; L[i] = (F[i * 4] * 0.299 + F[i * 4 + 1] * 0.587 + F[i * 4 + 2] * 0.114) * a + 255 * (1 - a); }
+  const sk = cv(W, H), sg = sk.getContext('2d'), SD = sg.createImageData(W, H), D = SD.data;
+  for (let y = 1; y < H - 1; y++) for (let x = 1; x < W - 1; x++) {
+    const i = y * W + x, g = (dx, dy) => L[i + dy * W + dx];
+    const gx = -g(-1, -1) - 2 * g(-1, 0) - g(-1, 1) + g(1, -1) + 2 * g(1, 0) + g(1, 1);
+    const gy = -g(-1, -1) - 2 * g(0, -1) - g(1, -1) + g(-1, 1) + 2 * g(0, 1) + g(1, 1);
+    const m = Math.hypot(gx, gy), a = clamp((m - 60) / 220);
+    D[i * 4] = 35; D[i * 4 + 1] = 52; D[i * 4 + 2] = 100; D[i * 4 + 3] = a * 235 + (F[i * 4 + 3] > 40 ? 14 : 0);
+  }
+  sg.putImageData(SD, 0, 0);
+  S.sketch = sk;
+  S.vis = cv(W, H);                          // a látható vázlat (vázlat ∩ eddig megrajzolt rész)
+  $('logo').appendChild(S.vis); $('logo').appendChild(full);
+  // rajzolási sorrend: darabonként körbe, a felirat balról jobbra
+  const order = ['base', 'triangle', 'sqrtx', 'st1', 'pi', 'arrow', 'calc', 'pencil'];
+  const durs = { base: 0.42, triangle: 0.24, sqrtx: 0.2, st1: 0.08, pi: 0.2, arrow: 0.22, calc: 0.22, pencil: 0.2 };
+  let t = 2.25;
+  S.strokes = order.map((n) => {
+    const d = DEFS.find((x) => x.name === n);
+    const xs = d.poly.map((p) => p[0]), ys = d.poly.map((p) => p[1]);
+    const bb = { x0: Math.min(...xs), y0: Math.min(...ys), x1: Math.max(...xs), y1: Math.max(...ys) };
+    const s = { kind: 'piece', poly: d.poly, cx: (bb.x0 + bb.x1) / 2, cy: (bb.y0 + bb.y1) / 2, rx: (bb.x1 - bb.x0) * 0.42, ry: (bb.y1 - bb.y0) * 0.42, ws: t, we: t + durs[n] };
+    t += durs[n] + 0.04;
+    return s;
+  });
+  const bandProf = inkProfile(F, W, BAND.y0, BAND.y1, H);
+  S.strokes.push({ kind: 'wipe', y0: BAND.y0 - 4, y1: BAND.y1, prof: bandProf, ws: t, we: t + 0.55 }); t += 0.6;
+  const sloProf = inkProfile(F, W, LINE.y0, SLOGAN.y1, H);
+  S.strokes.push({ kind: 'wipe', y0: LINE.y0, y1: SLOGAN.y1, prof: sloProf, ws: t, we: t + 0.35 }); t += 0.35;
+  S.drawEnd = t;
+  S.flood = t + 0.05;
+  S.C = S.flood + 0.95;
+  // fejléc: a ceruza felírja, hogy "DiákZóna"
+  S.head = textCanvas([{ text: 'Diák', color: '#1e293b' }, { text: 'Zóna', color: '#10b981' }], 'Brand', 190);
+  $('header').appendChild(S.head.node);
+  S.head.ws = 0.3; S.head.we = 1.55;
+  S.sfx.push({ k: 'scratch', t: 0.3, d: 1.25, a: 0.07 });
+  S.sfx.push({ k: 'pop', t: 1.6, f: 783.99, a: 0.12 });
+  S.sfx.push({ k: 'whoosh', t: 1.7, d: 0.55, a: 0.2, up: 0 });
+  S.sfx.push({ k: 'scratch', t: 2.25, d: S.drawEnd - 2.25, a: 0.07 });
+  S.sfx.push({ k: 'shimmer', t: S.flood, d: 1.0, a: 0.1 });
+  S.sfx.push({ k: 'motif', t: S.flood + 0.05, a: 0.26 });
+}
+function renderV2(t) {
+  // fejléc: középen íródik, aztán felúszik
+  const hd = S.head, m = easeInOut((t - 1.7) / 0.55);
+  const hs = lerp(1, 0.5, m), hcx = 960, hcy = lerp(520, 150, m);
+  $('header').style.transform = `translate(${hcx - (hd.w * hs) / 2}px, ${hcy - (hd.h * hs) / 2}px) scale(${hs})`;
+  $('header').style.opacity = 1 - clamp((t - S.C) / 0.4);
+  let pen = setPen(renderWriter(hd, t));
+  // vázlat
+  const g = S.vis.getContext('2d');
+  g.globalCompositeOperation = 'source-over'; g.clearRect(0, 0, W, H); g.fillStyle = '#000';
+  S.strokes.forEach((s) => {
+    if (t < s.ws) return;
+    const p = clamp((t - s.ws) / (s.we - s.ws));
+    if (s.kind === 'piece') {
+      g.save(); polyPath(g, s.poly); g.clip();
+      if (p >= 1) g.fillRect(0, 0, W, H);
+      else { g.beginPath(); g.moveTo(s.cx, s.cy); g.arc(s.cx, s.cy, 2000, -Math.PI / 2, -Math.PI / 2 + p * Math.PI * 2); g.closePath(); g.fill(); }
+      g.restore();
+      if (!pen && p < 1) {
+        const a = -Math.PI / 2 + easeInOut(p) * Math.PI * 2;
+        const [x, y] = toScreen(s.cx + Math.cos(a) * s.rx, s.cy + Math.sin(a) * s.ry);
+        pen = setPen({ x, y: y - 3 * Math.abs(Math.sin(t * 13)), op: 1 });
+      }
+    } else {
+      const X = lerp(s.prof.x0 - 4, s.prof.x1 + 6, p);
+      const gr = g.createLinearGradient(X - 14, 0, X + 14, 0); gr.addColorStop(0, '#000'); gr.addColorStop(1, 'rgba(0,0,0,0)');
+      g.fillStyle = gr; g.fillRect(0, s.y0, X + 14, s.y1 - s.y0); g.fillStyle = '#000';
+      if (!pen && p < 1) {
+        const [x, y] = toScreen(X, s.prof.ys[Math.max(0, Math.min(W - 1, Math.round(X)))] + 10);
+        pen = setPen({ x, y: y - 4 * Math.abs(Math.sin(t * 11)), op: 1 });
+      }
+    }
+  });
+  g.globalCompositeOperation = 'source-in'; g.drawImage(S.sketch, 0, 0); g.globalCompositeOperation = 'source-over';
+  // színes kitöltés a közepéből
+  const f = easeInOut((t - S.flood) / 0.7), R = f * 700;
+  const mk = `radial-gradient(circle at ${W / 2}px ${H * 0.45}px, #000 ${R}px, transparent ${R + 140}px)`;
+  S.full.style.maskImage = mk; S.full.style.webkitMaskImage = mk;
+  S.full.style.opacity = t < S.flood ? 0 : 1;
+  S.vis.style.opacity = 1 - clamp((t - S.flood - 0.5) / 0.4);
+  return pen;
+}
+
+// ------------------------------------------------------------------ közös: címkártya
+function setupCard(cfg) {
+  $('kicker').textContent = cfg.kicker;
+  S.title = textCanvas([{ text: cfg.title, color: '#0f1b3d' }], 'Kezi', 132, 1260, '700');
+  $('tw').appendChild(S.title.node);
+  const C = S.C;
+  S.title.ws = C + 1.05; S.title.we = S.title.ws + Math.max(0.9, Math.min(2.2, cfg.title.length / 13));
+  S.ul = { ws: S.title.we + 0.05, we: S.title.we + 0.45 };
+  S.fadeAt = S.ul.we + 1.4;
+  S.total = S.fadeAt + 0.55;
+  S.sfx.push({ k: 'whoosh', t: C, d: 0.8, a: 0.16, up: 0 });
+  S.sfx.push({ k: 'pop', t: C + 0.55, f: 659.25, a: 0.12 });
+  S.sfx.push({ k: 'scratch', t: S.title.ws, d: S.title.we - S.title.ws, a: 0.065 });
+  S.sfx.push({ k: 'pop', t: S.ul.we - 0.1, f: 1046.5, a: 0.1 });
+}
+function renderCard(t, pen) {
+  const C = S.C, q = easeInOut((t - C) / 0.9), L0 = S.logo0;
+  placeLogo(lerp(L0.cx, 960, q), lerp(L0.cy, 292, q), lerp(L0.s, 0.6, q));
+  const c = easeOut((t - C - 0.5) / 0.5);
+  $('card').style.opacity = c;
+  $('card').style.transform = `translateY(${(1 - c) * 40}px) scale(${0.96 + 0.04 * c})`;
+  const w = renderWriter(S.title, t);
+  if (!pen && w && c > 0.5) pen = setPen(w);
+  $('uline').style.width = `${easeInOut((t - S.ul.ws) / (S.ul.we - S.ul.ws)) * 300}px`;
+  $('fg').style.opacity = 1 - easeInOut((t - S.fadeAt) / 0.5);
+  return pen;
+}
+
+window.renderAt = function (t) {
+  let pen = false;
+  if (S.v === 1) renderV1(t); else if (S.v === 3) renderV3(t); else pen = renderV2(t);
+  pen = renderCard(t, pen);
+  if (!pen) S.pen.node.style.opacity = 0;
+};
+</script>
+</body>
+</html>

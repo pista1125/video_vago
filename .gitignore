@@ -1,0 +1,13 @@
+# Videók, hangok és köztes build-fájlok ne kerüljenek GitHubra
+*.mp4
+*.mov
+*.mp3
+*.m4a
+*.wav
+.build/
+feltoltes/
+
+# Karácsonyi manók: generált köztes képek (node prep.js kepek build újra előállítja)
+karacsonyi_manok/build/
+# Fotók: nyilvános tárolóba nem töltjük fel, kézzel kell átvinni
+karacsonyi_manok/kepek/

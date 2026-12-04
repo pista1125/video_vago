@@ -1,0 +1,104 @@
+<!-- Csúszkás előnézet: ezt a build.js (csuszka mód) a render.html végére fűzi. -->
+<!--HANG-->
+<style>
+  html, body { width: 100% !important; height: 100% !important; background: #151a2b !important; overflow: hidden; }
+  #stage { position: absolute !important; left: 0; top: 0; transform-origin: 0 0; box-shadow: 0 20px 60px rgba(0, 0, 0, .5); border-radius: 6px; }
+  #ui { position: fixed; left: 0; right: 0; bottom: 0; padding: 10px 18px 14px; background: #0e1220; color: #dfe6ff;
+    font: 14px 'Segoe UI', system-ui, sans-serif; display: flex; flex-direction: column; gap: 8px; user-select: none; }
+  #ui .sor { display: flex; align-items: center; gap: 12px; }
+  #ui button, #ui select { background: #243056; color: #fff; border: 0; border-radius: 8px; padding: 6px 12px; font: inherit; cursor: pointer; }
+  #ui button:hover { background: #2f3f72; }
+  #ui #lej { width: 46px; font-size: 18px; padding: 4px 0; background: #2b5ce6; }
+  #ui .ido { font-variant-numeric: tabular-nums; min-width: 120px; color: #aab6dd; }
+  #ui .dia { flex: 1; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #ui .info { color: #7f8bb3; font-size: 12px; }
+  #savbox { position: relative; height: 26px; }
+  #sav { position: absolute; inset: 6px 0 0; width: 100%; margin: 0; accent-color: #f7b500; cursor: pointer; }
+  #jelek { position: absolute; left: 0; right: 0; top: 0; height: 6px; }
+  #jelek span { position: absolute; top: 0; width: 2px; height: 8px; background: #5b6aa0; }
+  #diak { display: flex; flex-wrap: wrap; gap: 4px; }
+  #diak button { padding: 3px 8px; font-size: 12px; background: #1c2542; }
+  #diak button.akt { background: #f7b500; color: #1b1b1b; font-weight: 700; }
+</style>
+<div id="ui">
+  <div id="savbox"><div id="jelek"></div><input id="sav" type="range" min="0" step="0.01" value="0"></div>
+  <div class="sor">
+    <button id="lej" title="Lejátszás / szünet (szóköz)">▶</button>
+    <span class="ido" id="ido">0:00 / 0:00</span>
+    <span class="dia" id="dia"></span>
+    <select id="seb" title="Sebesség"><option value="0.5">0,5×</option><option value="1" selected>1×</option><option value="1.5">1,5×</option><option value="2">2×</option></select>
+  </div>
+  <div id="diak"></div>
+  <div class="info" id="info"></div>
+</div>
+<script>
+/*ADATOK*/
+(function () {
+  const info = window.setup(DATA, TIMING, DATA.lesson);
+  const TOTAL = info.total;
+  const stage = document.getElementById('stage');
+  const ui = document.getElementById('ui'), sav = document.getElementById('sav'), lej = document.getElementById('lej');
+  const idoEl = document.getElementById('ido'), diaEl = document.getElementById('dia'), seb = document.getElementById('seb');
+  const hang = document.getElementById('hang');
+  document.getElementById('info').textContent = (HANG ? 'Valódi hanggal és időzítéssel. ' : 'Becsült időzítés, hang nélkül (a hangfelvételek után újragenerálva a valódi időzítést mutatja). ')
+    + 'A kamerás bevezető és az intro nincs benne. Billentyűk: szóköz = lejátszás/szünet, ←/→ = 5 mp, ↑/↓ = előző/következő dia.';
+  sav.max = TOTAL;
+  const fmt = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+  // dia-jelek a sávon és dia-gombok
+  const jelek = document.getElementById('jelek'), diak = document.getElementById('diak');
+  const btns = SLIDES.map((s) => {
+    const j = document.createElement('span'); j.style.left = (s.start / TOTAL * 100) + '%'; jelek.appendChild(j);
+    const b = document.createElement('button'); b.textContent = s.nn; b.title = s.title;
+    b.onclick = () => ugras(s.start + 0.01); diak.appendChild(b);
+    return b;
+  });
+  function meretez() {
+    const W = innerWidth - 24, H = innerHeight - ui.offsetHeight - 24;
+    const k = Math.min(W / 1920, H / 1080);
+    stage.style.transform = `translate(${(innerWidth - 1920 * k) / 2}px, ${12 + (H - 1080 * k) / 2}px) scale(${k})`;
+    rajz();
+  }
+  let t = 0, megy = false, utolso = 0;
+  function rajz() {
+    window.renderAt(t);
+    sav.value = t;
+    idoEl.textContent = `${fmt(t)} / ${fmt(TOTAL)}`;
+    let i = 0; SLIDES.forEach((s, k) => { if (t >= s.start) i = k; });
+    diaEl.textContent = `${SLIDES[i].nn}. dia – ${SLIDES[i].title}`;
+    btns.forEach((b, k) => b.classList.toggle('akt', k === i));
+  }
+  function ugras(x) {
+    t = Math.max(0, Math.min(TOTAL, x));
+    if (hang) hang.currentTime = t;
+    rajz();
+  }
+  function lejatszas(be) {
+    megy = be; lej.textContent = be ? '⏸' : '▶';
+    if (hang) { if (be) { hang.currentTime = t; hang.playbackRate = +seb.value; hang.play(); } else hang.pause(); }
+    utolso = performance.now();
+    if (be) requestAnimationFrame(lepes);
+  }
+  function lepes(now) {
+    if (!megy) return;
+    if (hang && !hang.paused) t = hang.currentTime;
+    else t += (now - utolso) / 1000 * +seb.value;
+    utolso = now;
+    if (t >= TOTAL) { t = TOTAL; rajz(); lejatszas(false); return; }
+    rajz();
+    requestAnimationFrame(lepes);
+  }
+  lej.onclick = () => lejatszas(!megy);
+  sav.oninput = () => ugras(+sav.value);
+  seb.onchange = () => { if (hang) hang.playbackRate = +seb.value; };
+  addEventListener('keydown', (e) => {
+    const k = SLIDES.reduce((a, s, j) => (t >= s.start - 0.05 ? j : a), 0);
+    if (e.key === ' ') { e.preventDefault(); lejatszas(!megy); }
+    else if (e.key === 'ArrowRight') ugras(t + 5);
+    else if (e.key === 'ArrowLeft') ugras(t - 5);
+    else if (e.key === 'ArrowDown') { e.preventDefault(); if (SLIDES[k + 1]) ugras(SLIDES[k + 1].start + 0.01); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); ugras((t - SLIDES[k].start < 1.5 && k > 0 ? SLIDES[k - 1] : SLIDES[k]).start + 0.01); }
+  });
+  addEventListener('resize', meretez);
+  meretez();
+})();
+</script>

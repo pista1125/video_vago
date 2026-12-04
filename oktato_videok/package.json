@@ -1,0 +1,12 @@
+{
+  "name": "oktato-videok",
+  "private": true,
+  "description": "Animált oktató videók gyártása tanári alámondással",
+  "scripts": {
+    "script": "node engine/build.js",
+    "build": "node engine/build.js"
+  },
+  "dependencies": {
+    "puppeteer-core": "^23.11.1"
+  }
+}

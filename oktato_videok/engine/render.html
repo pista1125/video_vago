@@ -1,0 +1,1021 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<title>Oktató videó render</title>
+<style>
+  :root {
+    --bg1: #f4f7ff; --bg2: #e6eeff; --ink: #0f1b3d; --muted: #5a6788; --card: #ffffff;
+    --accent: #2b5ce6; --accent2: #7c4dff;
+    --blue: #2b5ce6;   --blue-bg: #eaf0ff;
+    --green: #0f9d63;  --green-bg: #e6f7ef;
+    --red: #d6334a;    --red-bg: #fdecef;
+    --amber: #c77700;  --amber-bg: #fff4e0;
+    --purple: #7c4dff; --purple-bg: #f1ebff;
+    --indigo: #4c4fd6; --indigo-bg: #ecedff;
+    --cyan: #0a8fb0;   --cyan-bg: #e3f6fb;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--bg1); }
+  body { font-family: 'Segoe UI', 'Segoe UI Variable', system-ui, sans-serif; color: var(--ink); }
+  #stage { position: relative; width: 1920px; height: 1080px; overflow: hidden;
+    background: radial-gradient(1200px 800px at 85% -10%, #dfe8ff 0%, transparent 60%),
+                radial-gradient(900px 700px at -5% 110%, #efe6ff 0%, transparent 55%),
+                linear-gradient(160deg, var(--bg1), var(--bg2)); }
+  .blob { position: absolute; border-radius: 50%; filter: blur(2px); opacity: .55; }
+  .blob.a { width: 520px; height: 520px; right: -160px; top: -180px; background: radial-gradient(circle at 30% 30%, #b9cbff, #8aa6ff00 70%); }
+  .blob.b { width: 420px; height: 420px; left: -140px; bottom: -160px; background: radial-gradient(circle at 60% 40%, #d7c6ff, #c4b0ff00 70%); }
+  .brand { position: absolute; right: 64px; bottom: 34px; font-size: 22px; font-weight: 600; color: #8a96b8; letter-spacing: .5px; }
+  .progress { position: absolute; left: 0; bottom: 0; height: 8px; background: linear-gradient(90deg, var(--accent), var(--accent2)); }
+
+  .slide { position: absolute; inset: 0; padding: 70px 120px 90px; opacity: 0; }
+  .head { display: flex; flex-direction: column; gap: 10px; margin-bottom: 44px; }
+  .kicker { display: inline-flex; align-self: flex-start; font-size: 24px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase;
+    color: var(--accent); background: var(--blue-bg); padding: 8px 18px; border-radius: 999px; }
+  .title { font-size: 68px; font-weight: 800; letter-spacing: -1px; line-height: 1.08; }
+  .title::after { content: ''; display: block; width: 120px; height: 7px; border-radius: 4px; margin-top: 18px;
+    background: linear-gradient(90deg, var(--accent), var(--accent2)); }
+  .body { display: flex; flex-direction: column; gap: 22px; }
+  .body.compact { gap: 16px; }
+
+  .el { will-change: transform, opacity; position: relative; }
+
+  .callout { background: var(--card); border-radius: 26px; padding: 30px 40px; border-left: 12px solid var(--tc);
+    box-shadow: 0 14px 40px -18px rgba(20, 40, 100, .35); }
+  .callout .ct { font-size: 28px; font-weight: 800; color: var(--tc); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px; }
+  .callout .cb { font-size: 40px; line-height: 1.35; }
+
+  .chips { display: flex; gap: 26px; flex-wrap: wrap; }
+  .chip { font-size: 38px; padding: 18px 34px; border-radius: 20px; background: var(--tbg); color: var(--tc); border: 3px solid var(--tc); }
+
+  .line { display: flex; align-items: center; gap: 26px; background: var(--card); border-radius: 22px; padding: 20px 30px;
+    box-shadow: 0 10px 30px -18px rgba(20, 40, 100, .35); border: 3px solid transparent; }
+  .line .ic { flex: 0 0 auto; width: 60px; height: 60px; border-radius: 16px; display: grid; place-items: center;
+    font-size: 32px; font-weight: 800; background: var(--tbg); color: var(--tc); }
+  .line .tx { flex: 1; font-size: 36px; line-height: 1.3; }
+  .line .badge { flex: 0 0 auto; font-size: 28px; font-weight: 800; padding: 10px 22px; border-radius: 14px; background: var(--tbg); color: var(--tc); }
+  .compact .line { padding: 14px 28px; }
+  .compact .line .tx { font-size: 33px; }
+
+  .note { font-size: 34px; font-weight: 700; color: var(--amber); display: flex; align-items: center; gap: 14px; }
+  .note::before { content: '⚠'; font-size: 38px; }
+
+  .result { align-self: flex-start; font-size: 46px; padding: 22px 44px; border-radius: 24px; color: #fff;
+    background: linear-gradient(120deg, var(--accent), var(--accent2)); box-shadow: 0 18px 40px -16px rgba(60, 60, 200, .6); }
+
+  .trow, .thead { display: grid; grid-template-columns: 1fr 1fr 1.4fr 1.4fr; gap: 14px; }
+  .thead div { font-size: 34px; font-weight: 800; color: #fff; background: var(--ink); border-radius: 16px; padding: 18px; text-align: center; }
+  .trow div { font-size: 40px; font-weight: 800; border-radius: 16px; padding: 16px; text-align: center; }
+  .trow .I { background: var(--green-bg); color: var(--green); }
+  .trow .H { background: var(--red-bg); color: var(--red); }
+
+  .c-red { color: var(--red); } .c-blue { color: var(--blue); } .c-green { color: var(--green); }
+
+  /* Címdia */
+  .slide.title-layout { display: grid; grid-template-columns: 1.15fr 1fr; gap: 80px; align-items: center; padding: 90px 120px; }
+  .tl .kicker { margin-bottom: 26px; }
+  .tl h1 { font-size: 120px; font-weight: 900; line-height: 1; letter-spacing: -3px;
+    background: linear-gradient(120deg, var(--ink) 30%, var(--accent) 100%); -webkit-background-clip: text; color: transparent; padding-bottom: 12px; }
+  .tl .sub { font-size: 36px; color: var(--muted); margin-top: 26px; line-height: 1.35; }
+  .agenda-list { display: flex; flex-direction: column; gap: 18px; }
+  .agenda { display: flex; align-items: center; gap: 24px; background: var(--card); border-radius: 22px; padding: 20px 28px;
+    box-shadow: 0 10px 30px -18px rgba(20, 40, 100, .35); }
+  .agenda .num { width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; font-size: 30px; font-weight: 800; color: #fff;
+    background: linear-gradient(135deg, var(--accent), var(--accent2)); flex: 0 0 auto; }
+  .agenda .at { font-size: 36px; font-weight: 600; }
+
+  .tone-blue   { --tc: var(--blue);   --tbg: var(--blue-bg); }
+  .tone-green  { --tc: var(--green);  --tbg: var(--green-bg); }
+  .tone-red    { --tc: var(--red);    --tbg: var(--red-bg); }
+  .tone-amber  { --tc: var(--amber);  --tbg: var(--amber-bg); }
+  .tone-purple { --tc: var(--purple); --tbg: var(--purple-bg); }
+  .tone-indigo { --tc: var(--indigo); --tbg: var(--indigo-bg); }
+  .tone-cyan   { --tc: var(--cyan);   --tbg: var(--cyan-bg); }
+  .tone-neutral { --tc: #8a96b8; --tbg: #eef1f8; }   /* a még ki nem mondott ítélet helyén */
+  /* ---- kézírás: a definíciók, levezetések, eredmények */
+  @font-face { font-family: 'Kezi'; src: url('fonts/Caveat.ttf') format('truetype'); font-weight: 400 700; }
+  .callout .cb, .line .tx, .result, .note, .trow div, .chip {
+    font-family: 'Kezi', 'Segoe UI', sans-serif; font-weight: 500;
+    white-space: pre-wrap; }   /* a több szóköz elválasztóként megmarad (pl. „√144 = 12      √225 = 15”) */
+  .callout .cb b, .line .tx b, .result b, .note b, .chip b { font-weight: 700; }
+  .callout .cb { font-size: 54px; line-height: 1.2; }
+  .line .tx { font-size: 48px; line-height: 1.15; }
+  .compact .line .tx { font-size: 43px; }
+  .result { font-size: 60px; padding: 16px 44px; }
+  .note { font-size: 46px; }
+  .trow div { font-size: 54px; font-weight: 700; padding: 8px; }
+  .chip { font-size: 50px; padding: 12px 34px; }
+  .ch { opacity: 0; }
+  /* szakaszos tizedestört: pont a számjegy fölött (<span class="szak">3</span>), a számjeggyel együtt íródik */
+  .szak .ch { position: relative; }
+  .szak .ch::after { content: ""; position: absolute; left: 62%; top: 0.02em; width: 0.13em; height: 0.13em; margin-left: -0.065em; border-radius: 50%; background: currentColor; }
+  /* áthúzás: az írás után húzódik meg */
+  s { text-decoration: none; position: relative; color: inherit; opacity: 1; }
+  s::after { content: ''; position: absolute; left: -4px; top: 52%; height: 5px; border-radius: 3px; background: var(--red);
+    width: calc(var(--sp, 0) * (100% + 8px)); transform: rotate(-2deg); transform-origin: left; }
+  s .ch { color: color-mix(in srgb, var(--ink) calc((1 - var(--sp, 0) * .45) * 100%), var(--red)); }
+  .pen { position: absolute; left: 0; top: 0; pointer-events: none; z-index: 50; opacity: 0;
+    filter: drop-shadow(0 8px 8px rgba(20, 40, 100, .25)); }
+  .diag .tray { position: absolute; border: 4px dashed #b8c3e0; border-radius: 26px; background: #ffffff80; }
+  .diag .count { position: absolute; font-family: 'Kezi', sans-serif; font-size: 50px; font-weight: 700; color: var(--ink); white-space: nowrap; }
+  .diag .ring { position: absolute; border-radius: 50%; border: 6px solid var(--tc); background: var(--tbg); opacity: 0; z-index: 1; }
+
+  /* ---- ábra: skatulyák és tárgyak */
+  .diag { position: relative; width: 100%; }
+  .diag .box { position: absolute; border: 5px solid #7d8bb3; border-top: none; border-radius: 0 0 22px 22px;
+    background: linear-gradient(180deg, #ffffff00, #ffffffcc); }
+  .diag .box::before { content: ''; position: absolute; left: calc(-1 * var(--rim, 14px)); right: calc(-1 * var(--rim, 14px)); top: 0; height: 5px; border-radius: 3px; background: #7d8bb3; }
+  .diag .box .bl { position: absolute; left: -20px; right: -20px; top: calc(100% + 10px); text-align: center;
+    font-family: 'Kezi', sans-serif; font-size: 40px; font-weight: 600; color: var(--muted); }
+  .diag .glow { position: absolute; inset: -12px -18px -12px -18px; border-radius: 16px 16px 30px 30px; border: 6px solid var(--tc);
+    background: var(--tbg); opacity: 0; z-index: -1; }
+  .diag .it { position: absolute; left: 0; top: 0; line-height: 1; text-align: center; z-index: 2; }
+  .diag .it .tint { position: absolute; inset: 8%; border-radius: 50%; z-index: -1; }
+  .diag .tag { position: absolute; font-family: 'Kezi', sans-serif; font-weight: 700; font-size: 46px; color: var(--tc);
+    white-space: nowrap; transform: translateX(-50%); }
+
+  /* ---- ábra: Venn-diagram */
+  .diag svg.vsvg { position: absolute; left: 0; top: 0; overflow: visible; z-index: 0; }
+  .diag .vlab { position: absolute; font-family: 'Kezi', 'Segoe UI', sans-serif; font-size: 66px; font-weight: 700; color: var(--tc);
+    transform: translate(-50%, -50%); white-space: nowrap; z-index: 1; }
+  .diag .vit { font-family: 'Kezi', 'Segoe UI', sans-serif; font-weight: 700; white-space: nowrap; padding: 0 8px; color: var(--tc, var(--ink)); }
+  .diag .vit .vring { position: absolute; left: -16px; right: -16px; top: -10px; bottom: -10px; border-radius: 50%;
+    border: 5px solid var(--rc); background: color-mix(in srgb, var(--rc) 12%, transparent); opacity: 0; z-index: -1; }
+
+  /* ---- feladatmegoldás: feladatkártya, szünet (visszaszámláló), válasz */
+  .feladat { background: var(--card); border-radius: 26px; padding: 24px 40px 30px; border: 4px solid var(--tc, var(--blue));
+    box-shadow: 0 14px 40px -18px rgba(20, 40, 100, .35); }
+  .feladat .fh { display: flex; align-items: center; gap: 22px; margin-bottom: 10px; }
+  .feladat .fn { font-size: 30px; font-weight: 800; color: #fff; background: var(--tc, var(--blue)); padding: 6px 22px; border-radius: 14px;
+    text-transform: uppercase; letter-spacing: 1px; }
+  .feladat .fs { font-size: 38px; letter-spacing: 4px; color: #f7b500; }
+  .feladat .fs .off { color: #d5dbea; }
+  .feladat .fb { font-family: 'Kezi', 'Segoe UI', sans-serif; font-weight: 500; white-space: pre-wrap; font-size: 54px; line-height: 1.2; }
+  .feladat .fb b { font-weight: 700; }
+  .szunet { align-self: center; display: flex; align-items: center; gap: 30px; background: #fff8e1; border: 4px dashed #f7b500;
+    border-radius: 999px; padding: 14px 44px 14px 18px; }
+  .szunet .sz-kor { position: relative; width: 110px; height: 110px; flex: 0 0 auto; }
+  .szunet .sz-kor svg { position: absolute; inset: 0; }
+  .szunet .sz-num { position: absolute; inset: 0; display: grid; place-items: center; font-size: 54px; font-weight: 900; color: #c77700; }
+  .szunet .sz-tx { display: flex; flex-direction: column; gap: 2px; }
+  .szunet .sz-tx b { font-size: 42px; font-weight: 800; color: #8a5300; }
+  .szunet .sz-tx span { font-size: 30px; color: var(--muted); }
+  .valasz { align-self: flex-start; display: flex; align-items: center; gap: 24px; background: var(--green-bg); border: 5px solid var(--green);
+    border-radius: 24px; padding: 12px 40px 12px 16px; box-shadow: 0 16px 36px -18px rgba(15, 157, 99, .7); }
+  .valasz .vk { width: 74px; height: 74px; border-radius: 50%; background: var(--green); color: #fff; display: grid; place-items: center;
+    font-size: 48px; font-weight: 900; flex: 0 0 auto; }
+  .valasz .vt { font-family: 'Kezi', 'Segoe UI', sans-serif; font-weight: 500; white-space: pre-wrap; font-size: 60px; color: #0b5e3c; }
+  .valasz .vt b { font-weight: 700; }
+
+  /* ---- ábra: számegyenes */
+  .diag .nlab { position: absolute; font-family: 'Kezi', 'Segoe UI', sans-serif; font-size: 46px; font-weight: 700; color: var(--ink);
+    transform: translateX(-50%); opacity: 0; }
+  .diag .nlab.big { color: var(--accent); }
+
+  /* ---- ábra: esetszétválasztás (két oszlop) */
+  .diag.esetek { display: flex; gap: 56px; }
+  .eset { position: relative; flex: 1; background: var(--card); border-radius: 26px; border-top: 12px solid var(--tc); padding: 22px 34px;
+    box-shadow: 0 14px 40px -18px rgba(20, 40, 100, .35); }
+  .eset .ec { font-size: 34px; font-weight: 800; color: var(--tc); margin-bottom: 8px; }
+  .eset .esor { font-family: 'Kezi', 'Segoe UI', sans-serif; font-weight: 500; white-space: pre-wrap; font-size: 46px; line-height: 1.2; margin-top: 6px; }
+  .eset .esor b { font-weight: 700; }
+  .eset .ered { position: absolute; right: 26px; bottom: 20px; display: flex; align-items: center; gap: 14px; opacity: 0; transform-origin: right center; }
+  .eset .ered .ek { width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; font-size: 44px; font-weight: 900; color: #fff; }
+  .eset .ered .et { font-family: 'Kezi', 'Segoe UI', sans-serif; font-size: 50px; font-weight: 700; }
+  .eset .ered.x .ek { background: var(--red); } .eset .ered.x .et { color: var(--red); }
+  .eset .ered.ok .ek { background: var(--green); } .eset .ered.ok .et { color: var(--green); }
+  .eset .dim { position: absolute; inset: 0; border-radius: 26px; background: var(--red-bg); opacity: 0; pointer-events: none; mix-blend-mode: multiply; }
+
+  .el.hl > .line { border-color:color-mix(in srgb, var(--tc) calc(var(--h, 0) * 100%), transparent); }
+  .el.hl > .line, .el.hl > .callout { position: relative; }
+  .el.hl > .line::before, .el.hl > .callout::before { content: ''; position: absolute; left: -30px; top: 14%; bottom: 14%; width: 9px;
+    border-radius: 5px; background: var(--tc, var(--accent)); opacity: var(--h, 0); }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="blob a"></div><div class="blob b"></div>
+  <div id="slides"></div>
+  <div class="brand" id="brand"></div>
+  <div class="progress" id="progress"></div>
+</div>
+<script>
+const clamp = (x) => Math.max(0, Math.min(1, x));
+const easeOut = (x) => 1 - Math.pow(1 - clamp(x), 3);
+const easeInOut = (x) => { x = clamp(x); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const SEG = new Intl.Segmenter('hu', { granularity: 'grapheme' });
+const WRITE_SEL = '.callout .cb, .line .tx, .result, .note, .trow div, .thead div, .chip, .agenda .at, .feladat .fb, .valasz .vt';
+const VERDICT_IC = ['I', 'H', '✓', '✗', '?', '!'];   // ítéletet mutató ikonok (lásd: verdicts)
+const DIAGS = ['skatulya', 'huzas', 'venn', 'szamegyenes', 'esetek'];
+const CPS = 11;          // írás sebessége (karakter/mp), ha van rá idő
+const SLIDE_W = 1680;    // a dia hasznos szélessége
+const FILTERS = {
+  black: 'grayscale(1) brightness(0.32) contrast(1.4)',
+  white: 'grayscale(1) brightness(1.55) drop-shadow(0 0 1.5px #7d8bb3) drop-shadow(0 0 1px #7d8bb3)',
+};
+let TL = null;
+
+function elHTML(e) {
+  const tone = e.tone ? `tone-${e.tone}` : '';
+  switch (e.t) {
+    case 'agenda': return `<div class="agenda"><span class="num">${e.n}</span><span class="at">${e.html}</span></div>`;
+    case 'callout': return `<div class="callout ${tone}"><div class="ct">${e.title}</div><div class="cb">${e.html}</div></div>`;
+    case 'chips': return `<div class="chips">${e.items.map(i => `<span class="chip tone-${i.tone}">${i.html}</span>`).join('')}</div>`;
+    case 'line': return `<div class="line ${tone}"><span class="ic">${e.icon || '•'}</span><span class="tx">${e.html}</span>${e.badge ? `<span class="badge">${e.badge}</span>` : ''}</div>`;
+    case 'note': return `<div class="note"><span>${e.html}</span></div>`;
+    case 'result': return `<div class="result">${e.html}</div>`;
+    case 'thead': return `<div class="thead">${e.cells.map(c => `<div>${c}</div>`).join('')}</div>`;
+    case 'trow': return `<div class="trow">${e.cells.map(c => `<div class="${c}">${c}</div>`).join('')}</div>`;
+    case 'skatulya': case 'huzas': case 'venn': case 'szamegyenes': case 'esetek':
+      return `<div class="diag${e.t === 'esetek' ? ' esetek' : ''}" style="height:${e.h || ({ szamegyenes: 260, esetek: 420 }[e.t] || 470)}px"></div>`;
+    // feladatkártya: { t:'feladat', n: 3, szint: 1..3, html, tone }
+    case 'feladat': {
+      const sz = e.szint || 1;
+      const stars = '★'.repeat(sz) + `<span class="off">${'★'.repeat(Math.max(0, 3 - sz))}</span>`;
+      return `<div class="feladat ${tone}"><div class="fh"><span class="fn">${e.cim || (e.n ? e.n + '. feladat' : 'Feladat')}</span><span class="fs">${stars}</span></div><div class="fb">${e.html}</div></div>`;
+    }
+    // szünet: { t:'szunet', sec: 5, html?, sub? } – a visszaszámláló a lépés "pause" idejében fut
+    case 'szunet': {
+      const C = 2 * Math.PI * 46;
+      return `<div class="szunet"><div class="sz-kor"><svg viewBox="0 0 110 110"><circle cx="55" cy="55" r="46" fill="#fff" stroke="#f3dfa6" stroke-width="10"/>` +
+        `<circle class="sz-arc" cx="55" cy="55" r="46" fill="none" stroke="#f7b500" stroke-width="10" stroke-linecap="round" transform="rotate(-90 55 55)" stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="0"/></svg>` +
+        `<span class="sz-num">${e.sec || 5}</span></div><div class="sz-tx"><b>${e.html || '⏸ Állítsd meg a videót!'}</b><span>${e.sub || 'Próbáld meg egyedül, aztán nézd tovább!'}</span></div></div>`;
+    }
+    // válasz: { t:'valasz', html }
+    case 'valasz': return `<div class="valasz"><span class="vk">✓</span><span class="vt">${e.html}</span></div>`;
+  }
+  throw new Error('Ismeretlen elem: ' + e.t);
+}
+
+// a szöveget betűnként <span class="ch">-ba csomagolja; visszaadja a betűket és az áthúzásokat
+function wrapChars(root) {
+  const chars = [], strikes = [];
+  const nodes = []; const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  while (w.nextNode()) nodes.push(w.currentNode);
+  nodes.forEach((n) => {
+    const frag = document.createDocumentFragment();
+    for (const { segment } of SEG.segment(n.data)) {
+      if (/^\s+$/.test(segment)) { frag.appendChild(document.createTextNode(segment)); continue; }
+      const sp = document.createElement('span'); sp.className = 'ch'; sp.textContent = segment;
+      frag.appendChild(sp); chars.push(sp);
+    }
+    n.replaceWith(frag);
+  });
+  root.querySelectorAll('s').forEach((s) => {
+    const last = [...s.querySelectorAll('.ch')].pop();
+    if (last) strikes.push({ node: s, idx: chars.indexOf(last) });
+  });
+  return { chars, strikes };
+}
+
+// ceruza: az emojit vászonra rajzoljuk, és megkeressük a hegyét (a bal alsó csúcsot)
+function makePen() {
+  const SZ = 240, c = document.createElement('canvas'); c.width = c.height = SZ;
+  const g = c.getContext('2d');
+  g.font = '124px "Segoe UI Emoji"'; g.textBaseline = 'middle'; g.fillText('✏️', 40, SZ / 2);
+  const px = g.getImageData(0, 0, SZ, SZ).data;
+  let best = -1e9, tx = 0, ty = 0;
+  for (let y = 0; y < SZ; y++) for (let x = 0; x < SZ; x++) if (px[(y * SZ + x) * 4 + 3] > 140 && y - x > best) { best = y - x; tx = x; ty = y; }
+  const img = document.createElement('img'); img.className = 'pen'; img.src = c.toDataURL();
+  img.dataset.tx = tx; img.dataset.ty = ty;
+  return img;
+}
+
+// íróművelet: a betűk [ws, we] között jelennek meg, a toll követi
+function makeWriter(chars, strikes, ws, we) {
+  return { chars, strikes: strikes.map((s) => ({ node: s.node, t: ws + ((s.idx + 1) / chars.length) * (we - ws) + 0.1 })), ws, we, last: [] };
+}
+
+// ---------------------------------------------------------------- skatulya ábra
+function buildDiag(node, spec, events) {
+  const H = spec.h || 470, n = spec.boxes.length, M = spec.items.length;
+  const cnt = new Array(n).fill(0);
+  events.filter((e) => e.kind === 'drop').forEach((e) => cnt[e.box]++);
+  const cap = Math.max(1, ...cnt);
+  const gap = n > 6 ? 18 : 80;
+  const bw = Math.min(250, (SLIDE_W - (n - 1) * gap) / n);
+  const S = Math.min(96, Math.floor(bw * 0.62), Math.floor((SLIDE_W - 20) / (M * 1.15)));
+  const boxH = cap * S * 1.02 + 26, boxBottom = H - 62, boxTop = boxBottom - boxH;
+  const x0 = (SLIDE_W - (n * bw + (n - 1) * gap)) / 2;
+  const boxes = spec.boxes.map((lab, b) => {
+    const d = document.createElement('div');
+    d.className = 'box'; d.style.cssText = `--rim:${Math.min(14, gap / 2 - 4)}px;left:${x0 + b * (bw + gap)}px;top:${boxTop}px;width:${bw}px;height:${boxH}px`;
+    d.innerHTML = `<div class="glow"></div><div class="bl">${lab}</div>`;
+    node.appendChild(d);
+    return { node: d, glow: d.querySelector('.glow'), x: x0 + b * (bw + gap), fill: 0, hl: [] };
+  });
+  const step = S * 1.15, px0 = (SLIDE_W - M * step) / 2 + (step - S) / 2;
+  const items = spec.items.map((it, k) => {
+    const o = typeof it === 'string' ? { e: it } : it;
+    const d = document.createElement('div');
+    d.className = 'it'; d.style.cssText = `width:${S}px;height:${S}px;font-size:${Math.round(S * 0.82)}px`;
+    d.innerHTML = (o.bg ? `<span class="tint" style="background:${o.bg}"></span>` : '') + o.e;
+    if (o.f) d.style.filter = FILTERS[o.f] || o.f;
+    node.appendChild(d);
+    return { node: d, x: px0 + k * step, y: 6, drop: null };
+  });
+  let next = 0;
+  events.forEach((e) => {
+    if (e.kind === 'drop') {
+      const it = items[next++], b = boxes[e.box];
+      it.drop = { t: e.t, x: b.x + (bw - S) / 2, y: boxBottom - 14 - (b.fill + 1) * S * 1.02 };
+      b.fill++;
+    } else if (e.kind === 'hl') {
+      boxes[e.box].hl.push(e);
+      boxes[e.box].node.classList.add(`tone-${e.tone || 'red'}`);
+    } else if (e.kind === 'tag') {
+      const d = document.createElement('div');
+      d.className = `tag tone-${e.tone || 'red'}`; d.innerHTML = e.text;
+      const b = boxes[e.box];
+      d.style.cssText = `left:${b.x + bw / 2}px;top:${boxTop - 66}px`;
+      node.appendChild(d);
+      const { chars, strikes } = wrapChars(d);
+      e.writer = makeWriter(chars, strikes, e.t, e.t + Math.max(0.4, chars.length / CPS));
+    }
+  });
+  return {
+    render(t) {
+      items.forEach((it) => {
+        let x = it.x, y = it.y, rot = 0, sy = 1;
+        if (it.drop && t > it.drop.t) {
+          const p = easeInOut((t - it.drop.t) / 0.75);
+          x = it.x + (it.drop.x - it.x) * p;
+          y = it.y + (it.drop.y - it.y) * p - 130 * Math.sin(Math.PI * p);
+          rot = -14 * Math.sin(Math.PI * p);
+          const q = (t - it.drop.t - 0.75) / 0.25;
+          if (q > 0 && q < 1) sy = 1 - 0.12 * Math.sin(Math.PI * q);
+        }
+        it.node.style.transform = `translate(${x}px,${y}px) rotate(${rot}deg) scaleY(${sy})`;
+      });
+      boxes.forEach((b) => {
+        let g = 0, s = 1;
+        b.hl.forEach((h) => {
+          g = Math.max(g, clamp((t - h.t) / 0.3));
+          const q = (t - h.t) / 0.6; if (q > 0 && q < 1) s = 1 + 0.07 * Math.sin(Math.PI * q);
+        });
+        b.glow.style.opacity = g;
+        b.node.style.transform = `scale(${s})`;
+      });
+    },
+  };
+}
+
+// ---------------------------------------------------------------- golyóhúzás ábra
+// spec: { t:'huzas', id, balls: { '🔴': 10, '🔵': 8, '🟢': 6 } }   do: { draw: [['🔴', 10]], hl: true, tag: 'szöveg' }
+// további spec-mezők: look: { kulcs: '<svg…>' } (a golyó helyett rajz, pl. cipő), size (px), cols (oszlopok a dobozban), outCols
+function buildHuzas(node, spec, events) {
+  const S = spec.size || 62, st = Math.round(S * 1.23), cols = spec.cols || 6, outCols = spec.outCols || 10, ost = Math.round(S * 1.32);
+  const list = []; Object.entries(spec.balls).forEach(([c, n]) => { for (let i = 0; i < n; i++) list.push(c); });
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  for (let i = list.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [list[i], list[j]] = [list[j], list[i]]; }
+  const rows = Math.ceil(list.length / cols);
+  const bx = 0, by = 70, bw = cols * st + 40, bh = rows * st + 40;
+  const box = document.createElement('div'); box.className = 'box';
+  box.style.cssText = `left:${bx}px;top:${by}px;width:${bw}px;height:${bh}px`;
+  box.innerHTML = `<div class="bl">${spec.label || 'a doboz'}</div>`;
+  node.appendChild(box);
+  const ox = bx + bw + 110, oy = by + 30;
+  const nDraw = events.filter((e) => e.kind === 'draw').length;
+  const tray = document.createElement('div'); tray.className = 'tray';
+  tray.style.cssText = `left:${ox - 24}px;top:${oy - 24}px;width:${outCols * ost + 34}px;height:${Math.max(1, Math.ceil(nDraw / outCols)) * ost + 34}px`;
+  node.appendChild(tray);
+  const cnt = document.createElement('div'); cnt.className = 'count'; cnt.style.cssText = `left:${ox - 10}px;top:${by - 66}px`;
+  cnt.innerHTML = `${spec.countLabel || 'Kihúzva'}: <span>0</span>`; node.appendChild(cnt);
+  const num = cnt.querySelector('span');
+  const balls = list.map((c, i) => {
+    const d = document.createElement('div'); d.className = 'it';
+    d.style.cssText = `width:${S}px;height:${S}px;font-size:${Math.round(S * 0.86)}px`;
+    if (spec.look && spec.look[c]) { d.innerHTML = spec.look[c]; d.style.fontSize = S + 'px'; } else d.textContent = c;
+    node.appendChild(d);
+    return { c, node: d, x: bx + 20 + (i % cols) * st + (st - S) / 2, y: by + 20 + Math.floor(i / cols) * st + (st - S) / 2, drop: null };
+  });
+  const lands = [], extra = []; let k = 0, lastBall = null;
+  events.forEach((e) => {
+    if (e.kind === 'draw') {
+      const b = balls.find((x) => x.c === e.color && !x.drop);
+      if (!b) throw new Error('Nincs több ilyen golyó: ' + e.color);
+      b.drop = { t: e.t, x: ox + (k % outCols) * ost + (ost - S) / 2 - 12, y: oy + Math.floor(k / outCols) * ost + (ost - S) / 2 - 12 };
+      lands.push(e.t + 0.6); k++; lastBall = b;
+    } else if (e.kind === 'hl' && lastBall) {
+      const r = document.createElement('div'); r.className = `ring tone-${e.tone || 'green'}`;
+      const pad = 12; r.style.cssText = `left:${lastBall.drop.x - pad}px;top:${lastBall.drop.y - pad}px;width:${S + 2 * pad}px;height:${S + 2 * pad}px`;
+      node.appendChild(r); extra.push({ node: r, t: e.t });
+    } else if (e.kind === 'tag' && lastBall) {
+      const d = document.createElement('div'); d.className = `tag tone-${e.tone || 'green'}`; d.innerHTML = e.text;
+      d.style.cssText = `left:${lastBall.drop.x + S / 2}px;top:${lastBall.drop.y + S + 34}px`;
+      node.appendChild(d);
+      const { chars, strikes } = wrapChars(d);
+      e.writer = makeWriter(chars, strikes, e.t, e.t + Math.max(0.4, chars.length / CPS));
+    }
+  });
+  return {
+    render(t) {
+      balls.forEach((it) => {
+        let x = it.x, y = it.y, rot = 0, sc = 1;
+        if (it.drop && t > it.drop.t) {
+          const p = easeInOut((t - it.drop.t) / 0.6);
+          x = it.x + (it.drop.x - it.x) * p;
+          y = it.y + (it.drop.y - it.y) * p - 110 * Math.sin(Math.PI * p);
+          rot = 360 * p; sc = 1 + 0.15 * Math.sin(Math.PI * p);
+        }
+        it.node.style.transform = `translate(${x}px,${y}px) rotate(${rot}deg) scale(${sc})`;
+      });
+      extra.forEach((r) => {
+        r.node.style.opacity = clamp((t - r.t) / 0.3);
+        const pq = (t - r.t) / 0.6;
+        r.node.style.transform = `scale(${pq > 0 && pq < 1 ? 1 + 0.15 * Math.sin(Math.PI * pq) : 1})`;
+      });
+      const n = lands.filter((l) => t >= l).length;
+      if (num.textContent !== String(n)) num.textContent = n;
+    },
+  };
+}
+
+// ---------------------------------------------------------------- Venn-diagram
+// spec: { t:'venn', id, h, u:{ label:'U', x, y, w, h }, sets:[{ name:'A', label, cx, cy, rx, ry, tone, later, lx, ly }],
+//         items:[{ v:'2', x, y, tone }], pool:true|false, poolY, size }
+// do:   { id, outline:['B'], put:[0,1,2], hl:['A'], ring:[3], tone, tags:[{ text, x, y } | { item, text, dx, dy }] }
+// A koordináták az ábrán belüliek (szélesség 1680 px, magasság h). A ki nem jelölt (nem "later") alakzatokat
+// a ceruza rajzolja meg, amikor az ábra megjelenik.
+const SVGNS = 'http://www.w3.org/2000/svg';
+function shapePts(sh) {
+  if (sh.rect) {
+    const { x, y, w, h } = sh;
+    return [[x, y], [x + w, y], [x + w, y + h], [x, y + h], [x, y - 3]];
+  }
+  const pts = [], N = 160, a0 = -Math.PI * 0.62, ph = (sh.cx * 0.013 + sh.cy * 0.007) % 6;
+  for (let i = 0; i <= N; i++) {
+    const q = i / N, th = a0 + (2 * Math.PI + 0.24) * q;
+    const k = 1 + 0.012 * Math.sin(3 * th + ph) - 0.022 * q;
+    pts.push([sh.cx + sh.rx * k * Math.cos(th), sh.cy + sh.ry * k * Math.sin(th)]);
+  }
+  return pts;
+}
+function polyAt(pts, cum, p) {
+  const L = cum[cum.length - 1] * p;
+  let i = 1; while (i < cum.length - 1 && cum[i] < L) i++;
+  const f = (L - cum[i - 1]) / Math.max(1e-6, cum[i] - cum[i - 1]);
+  return [pts[i - 1][0] + (pts[i][0] - pts[i - 1][0]) * f, pts[i - 1][1] + (pts[i][1] - pts[i - 1][1]) * f];
+}
+function buildVenn(node, spec, events) {
+  const H = spec.h || 520, S = spec.size || 66;
+  const svg = document.createElementNS(SVGNS, 'svg');
+  svg.setAttribute('class', 'vsvg'); svg.setAttribute('width', SLIDE_W); svg.setAttribute('height', H);
+  node.appendChild(svg);
+  // a kitöltések külön rétegben, a vonalak alatt (így a belső halmazok vonala nem halványul el)
+  const fillLayer = document.createElementNS(SVGNS, 'g'), strokeLayer = document.createElementNS(SVGNS, 'g');
+  svg.appendChild(fillLayer); svg.appendChild(strokeLayer);
+  const shapes = {};
+  const mk = (sh, name, tone, label, lx, ly) => {
+    const g = document.createElementNS(SVGNS, 'g'); g.setAttribute('class', `tone-${tone}`);
+    let fill = null;
+    if (!sh.rect) {
+      const fg = document.createElementNS(SVGNS, 'g'); fg.setAttribute('class', `tone-${tone}`);
+      fill = document.createElementNS(SVGNS, 'ellipse');
+      fill.setAttribute('cx', sh.cx); fill.setAttribute('cy', sh.cy); fill.setAttribute('rx', sh.rx * 0.99); fill.setAttribute('ry', sh.ry * 0.99);
+      fill.setAttribute('style', 'fill:var(--tbg);opacity:0'); fg.appendChild(fill); fillLayer.appendChild(fg);
+    }
+    const pts = shapePts(sh), cum = [0];
+    for (let i = 1; i < pts.length; i++) cum.push(cum[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
+    const path = document.createElementNS(SVGNS, 'path');
+    path.setAttribute('d', 'M' + pts.map((p) => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' L'));
+    path.setAttribute('style', `fill:none;stroke:var(--tc);stroke-width:${sh.rect ? 5 : 6};stroke-linecap:round;stroke-linejoin:round;` +
+      `stroke-dasharray:${cum[cum.length - 1]};stroke-dashoffset:${cum[cum.length - 1]}${sh.rect ? ';stroke-opacity:.75' : ''}`);
+    g.appendChild(path); strokeLayer.appendChild(g);
+    let lab = null;
+    if (label) {
+      lab = document.createElement('div'); lab.className = `vlab tone-${tone}`; lab.innerHTML = label;
+      lab.style.left = lx + 'px'; lab.style.top = ly + 'px';
+      node.appendChild(lab);
+    }
+    shapes[name] = { sh, fill, path, pts, cum, lab, draw: null, hl: [] };
+  };
+  if (spec.u) {
+    const u = spec.u;
+    mk({ rect: true, x: u.x ?? 10, y: u.y ?? 110, w: u.w ?? SLIDE_W - 20, h: u.h ?? H - 120 }, 'U', u.tone || 'indigo', u.label || 'U',
+      u.lx ?? (u.x ?? 10) + 46, u.ly ?? (u.y ?? 110) + 46);
+  }
+  (spec.sets || []).forEach((s) => mk(s, s.name, s.tone || 'blue', s.label ?? s.name,
+    s.lx ?? s.cx - s.rx * 0.78, s.ly ?? s.cy - s.ry * 0.92));
+  // elemek
+  const n = spec.items.length, step = S * 1.9;
+  const px0 = (SLIDE_W - (n - 1) * step) / 2, py = spec.poolY ?? 40;
+  const items = spec.items.map((it, k) => {
+    const d = document.createElement('div');
+    d.className = 'it vit' + (it.tone ? ` tone-${it.tone}` : '');
+    d.style.fontSize = `${it.size || S}px`;
+    d.innerHTML = `<span class="vring"></span>${it.v}`;
+    node.appendChild(d);
+    return { node: d, ring: d.querySelector('.vring'), x: px0 + k * step, y: py, tx: it.x, ty: it.y, put: null, rings: [] };
+  });
+  const drawers = [];
+  events.forEach((e) => {
+    if (e.kind === 'outline') {
+      const s = shapes[e.name]; if (!s) throw new Error('Nincs ilyen halmaz: ' + e.name);
+      s.draw = { ws: e.t, we: e.t + e.dur };
+      drawers.push({ ws: e.t, we: e.t + e.dur, node, at: (p) => polyAt(s.pts, s.cum, p) });
+      if (s.lab) {
+        const { chars, strikes } = wrapChars(s.lab);
+        e.writer = makeWriter(chars, strikes, e.t + e.dur + 0.1, e.t + e.dur + 0.1 + Math.max(0.35, chars.length / CPS));
+      }
+    } else if (e.kind === 'put') {
+      items[e.item].put = { t: e.t };
+    } else if (e.kind === 'hl') {
+      shapes[e.name].hl.push(e);
+    } else if (e.kind === 'ring') {
+      const it = items[e.item];
+      it.ring.style.setProperty('--rc', `var(--${e.tone || 'red'})`);
+      it.rings.push(e);
+    } else if (e.kind === 'tag') {
+      const d = document.createElement('div');
+      d.className = `tag tone-${e.tone || 'red'}`; d.innerHTML = e.text;
+      let x = e.x, y = e.y;
+      if (e.item != null) { x = items[e.item].tx + (e.dx || 0); y = items[e.item].ty + (e.dy ?? 52); }
+      d.style.cssText = `left:${x}px;top:${y}px;z-index:3`;
+      node.appendChild(d);
+      const { chars, strikes } = wrapChars(d);
+      e.writer = makeWriter(chars, strikes, e.t, e.t + Math.max(0.4, chars.length / CPS));
+    }
+  });
+  const pool = spec.pool !== false;
+  return {
+    drawers,
+    render(t) {
+      Object.values(shapes).forEach((s) => {
+        const L = s.cum[s.cum.length - 1];
+        const p = s.draw ? clamp((t - s.draw.ws) / (s.draw.we - s.draw.ws)) : 0;
+        const pe = 0.5 - 0.5 * Math.cos(Math.PI * p);
+        s.path.style.strokeDashoffset = (L * (1 - (p >= 1 ? 1.001 : pe))).toFixed(1);
+        s.path.style.visibility = p > 0.002 ? 'visible' : 'hidden';
+        let f = s.draw ? 0.55 * clamp((t - s.draw.we) / 0.5) : 0, w = 1;
+        s.hl.forEach((h) => {
+          f = Math.max(f, 0.55 + 0.45 * clamp((t - h.t) / 0.35));
+          const q = (t - h.t) / 0.7; if (q > 0 && q < 1) w = 1 + 0.8 * Math.sin(Math.PI * q);
+        });
+        if (s.fill) s.fill.style.opacity = f.toFixed(3);
+        s.path.style.strokeWidth = ((s.sh.rect ? 5 : 6) * w).toFixed(2);
+      });
+      items.forEach((it) => {
+        let x = it.x, y = it.y, rot = 0, sc = 1, op = pool ? 1 : 0;
+        if (it.put && t > it.put.t) {
+          const p = easeInOut((t - it.put.t) / 0.7);
+          if (pool) {
+            x = it.x + (it.tx - it.x) * p;
+            y = it.y + (it.ty - it.y) * p - 120 * Math.sin(Math.PI * p);
+            rot = -12 * Math.sin(Math.PI * p);
+            const q = (t - it.put.t - 0.7) / 0.25; if (q > 0 && q < 1) sc = 1 + 0.1 * Math.sin(Math.PI * q);
+          } else {
+            x = it.tx; y = it.ty; op = clamp((t - it.put.t) / 0.25);
+            const q = clamp((t - it.put.t) / 0.45); sc = q < 1 ? 0.3 + 0.7 * q + 0.25 * Math.sin(Math.PI * q) : 1;
+          }
+        } else if (!pool) { x = it.tx; y = it.ty; }
+        it.node.style.opacity = op;
+        it.node.style.transform = `translate(${x}px,${y}px) translate(-50%,-50%) rotate(${rot}deg) scale(${sc})`;
+        let r = 0; it.rings.forEach((e) => { r = Math.max(r, clamp((t - e.t) / 0.3)); });
+        it.ring.style.opacity = r;
+        const rq = it.rings.length ? (t - it.rings[0].t) / 0.6 : -1;
+        it.ring.style.transform = `scale(${rq > 0 && rq < 1 ? 1 + 0.18 * Math.sin(Math.PI * rq) : 1})`;
+      });
+    },
+  };
+}
+
+// ---------------------------------------------------------------- ceruzával húzott vonal (közös segéd)
+function mkStroke(parent, pts, style) {
+  const cum = [0];
+  for (let i = 1; i < pts.length; i++) cum.push(cum[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
+  const L = cum[cum.length - 1];
+  const path = document.createElementNS(SVGNS, 'path');
+  path.setAttribute('d', 'M' + pts.map((p) => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' L'));
+  path.setAttribute('style', `fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:${L};stroke-dashoffset:${L};${style}`);
+  parent.appendChild(path);
+  return {
+    pts, cum, path,
+    at: (p) => polyAt(pts, cum, p),
+    render(p) {
+      const pe = 0.5 - 0.5 * Math.cos(Math.PI * clamp(p));
+      path.style.strokeDashoffset = (L * (1 - (p >= 1 ? 1.001 : pe))).toFixed(1);
+      path.style.visibility = p > 0.002 ? 'visible' : 'hidden';
+    },
+  };
+}
+
+// ---------------------------------------------------------------- számegyenes
+// spec: { t:'szamegyenes', id, from: 0, to: 16, h: 260, labels: [0, 5, 12] (alapból minden egész), big: [5, 12] }
+// do:   { id, szakasz: [{ a: 5|null, b: 12|null, za: true, zb: false, tone: 'blue', szint: 0|1 }], tags: [{ x: 8.5, text, szint, tone }] }
+//       a/b = null: a sugár a számegyenes végéig tart.  za/zb: zárt (teli) vagy nyitott (üres) karika.
+function buildSzamegyenes(node, spec, events) {
+  const H = spec.h || 260, axisY = spec.axisY || H - 110, pad = 70;
+  const X = (v) => pad + ((v - spec.from) / (spec.to - spec.from)) * (SLIDE_W - 2 * pad);
+  const lv = (sz) => axisY - (sz || 0) * 62;
+  const svg = document.createElementNS(SVGNS, 'svg');
+  svg.setAttribute('class', 'vsvg'); svg.setAttribute('width', SLIDE_W); svg.setAttribute('height', H);
+  node.appendChild(svg);
+  const gAxis = document.createElementNS(SVGNS, 'g'), gSeg = document.createElementNS(SVGNS, 'g'), gDot = document.createElementNS(SVGNS, 'g');
+  svg.append(gAxis, gSeg, gDot);
+  const x0 = 14, x1 = SLIDE_W - 14;
+  const axis = mkStroke(gAxis, [[x0, axisY], [x1, axisY], [x1 - 26, axisY - 15], [x1, axisY], [x1 - 26, axisY + 15]], 'stroke:#43507a;stroke-width:5');
+  const labels = spec.labels || Array.from({ length: spec.to - spec.from + 1 }, (_, i) => spec.from + i);
+  const ticks = labels.map((v) => {
+    const big = (spec.big || []).includes(v);
+    const tk = document.createElementNS(SVGNS, 'line');
+    tk.setAttribute('x1', X(v)); tk.setAttribute('x2', X(v)); tk.setAttribute('y1', axisY - (big ? 18 : 12)); tk.setAttribute('y2', axisY + (big ? 18 : 12));
+    tk.setAttribute('style', `stroke:#43507a;stroke-width:${big ? 5 : 3};opacity:0`); gAxis.appendChild(tk);
+    const lab = document.createElement('div'); lab.className = 'nlab' + (big ? ' big' : ''); lab.textContent = String(v).replace('-', '−');
+    lab.style.left = X(v) + 'px'; lab.style.top = (axisY + 24) + 'px'; node.appendChild(lab);
+    return { v, tk, lab };
+  });
+  const drawers = [], segs = [], dots = [];
+  let axisEv = null;
+  events.forEach((e) => {
+    if (e.kind === 'outline') {
+      axisEv = e;
+      drawers.push({ ws: e.t, we: e.t + e.dur, node, at: axis.at });
+    } else if (e.kind === 'seg') {
+      const s = e.seg, y = lv(s.szint);
+      const xa = s.a == null ? x0 + 6 : X(s.a), xb = s.b == null ? x1 - 6 : X(s.b);
+      const g = document.createElementNS(SVGNS, 'g'); g.setAttribute('class', `tone-${s.tone || 'blue'}`); gSeg.appendChild(g);
+      // a nyitott végtől a zárt felé, a végtelen sugár a végén van
+      const fromB = s.a == null;
+      const pts = fromB ? [[xb, y], [xa, y]] : [[xa, y], [xb, y]];
+      const st = mkStroke(g, pts, 'stroke:var(--tc);stroke-width:12;stroke-opacity:.85');
+      segs.push({ st, ws: e.t, we: e.t + e.dur });
+      drawers.push({ ws: e.t, we: e.t + e.dur, node, at: st.at });
+      const ends = [];
+      if (s.a != null) ends.push({ x: xa, z: s.za, t: fromB ? e.t + e.dur : e.t });
+      if (s.b != null) ends.push({ x: xb, z: s.zb, t: fromB ? e.t : e.t + e.dur });
+      ends.forEach((en) => {
+        const dg = document.createElementNS(SVGNS, 'g'); dg.setAttribute('class', `tone-${s.tone || 'blue'}`);
+        const c = document.createElementNS(SVGNS, 'circle');
+        c.setAttribute('cx', en.x); c.setAttribute('cy', y); c.setAttribute('r', 15);
+        c.setAttribute('style', `stroke:var(--tc);stroke-width:6;fill:${en.z ? 'var(--tc)' : '#fff'}`);
+        dg.appendChild(c); gDot.appendChild(dg);
+        dg.style.transformOrigin = `${en.x}px ${y}px`; dg.style.transformBox = 'view-box';
+        dots.push({ node: dg, t: en.t });
+      });
+    } else if (e.kind === 'tag') {
+      const d = document.createElement('div');
+      d.className = `tag tone-${e.tone || 'blue'}`; d.innerHTML = e.text;
+      d.style.cssText = `left:${X(e.x)}px;top:${lv(e.szint) - 92}px;z-index:3`;
+      node.appendChild(d);
+      const { chars, strikes } = wrapChars(d);
+      e.writer = makeWriter(chars, strikes, e.t, e.t + Math.max(0.4, chars.length / CPS));
+    }
+  });
+  return {
+    drawers,
+    render(t) {
+      const ap = axisEv ? clamp((t - axisEv.t) / axisEv.dur) : 1;
+      axis.render(ap);
+      ticks.forEach((k, i) => {
+        const o = axisEv ? clamp((t - axisEv.t - axisEv.dur * (0.15 + 0.8 * (X(k.v) / SLIDE_W))) / 0.25) : 1;
+        k.tk.style.opacity = o; k.lab.style.opacity = o;
+      });
+      segs.forEach((s) => s.st.render((t - s.ws) / (s.we - s.ws)));
+      dots.forEach((d) => {
+        const q = clamp((t - d.t) / 0.35);
+        d.node.style.opacity = q > 0 ? 1 : 0;
+        d.node.style.transform = `scale(${q < 1 ? 0.3 + 0.7 * q + 0.35 * Math.sin(Math.PI * q) : 1})`;
+      });
+    },
+  };
+}
+
+// ---------------------------------------------------------------- esetszétválasztás (két oszlop)
+// spec: { t:'esetek', id, h: 420, cols: [{ cim: 'Ha B lovag…', tone: 'blue' }, { cim: 'Ha B lókötő…', tone: 'purple' }] }
+// do:   { id, col: 0, html: 'egy sor' }   – a ceruza beírja a sort az oszlopba
+//       { id, col: 0, jel: 'x' | 'ok', text: 'Ellentmondás!' }  – pecsét; az 'x' oszlop elhalványul
+function buildEsetek(node, spec, events) {
+  const cols = spec.cols.map((c) => {
+    const d = document.createElement('div'); d.className = `eset tone-${c.tone || 'blue'}`;
+    d.innerHTML = `<div class="dim"></div><div class="ec">${c.cim}</div>`;
+    node.appendChild(d);
+    return { node: d, dim: d.querySelector('.dim'), jel: null };
+  });
+  events.forEach((e) => {
+    const c = cols[e.col]; if (!c) throw new Error('Nincs ilyen oszlop: ' + e.col);
+    if (e.kind === 'sor') {
+      const r = document.createElement('div'); r.className = 'esor'; r.innerHTML = e.html;
+      c.node.appendChild(r);
+      const { chars, strikes } = wrapChars(r);
+      const want = Math.max(0.5, chars.length / CPS), avail = Math.max(0.6, (e.t1 - e.t) * 0.85);
+      e.writer = makeWriter(chars, strikes, e.t, e.t + Math.min(want, avail));
+    } else if (e.kind === 'jel') {
+      const r = document.createElement('div'); r.className = `ered ${e.jel === 'ok' ? 'ok' : 'x'}`;
+      r.innerHTML = `<span class="et">${e.text || (e.jel === 'ok' ? 'Ez működik!' : 'Ellentmondás!')}</span><span class="ek">${e.jel === 'ok' ? '✓' : '⚡'}</span>`;
+      c.node.appendChild(r);
+      c.jel = { node: r, t: e.t, x: e.jel !== 'ok' };
+    }
+  });
+  return {
+    render(t) {
+      cols.forEach((c) => {
+        if (!c.jel) return;
+        const q = clamp((t - c.jel.t) / 0.4);
+        c.jel.node.style.opacity = q;
+        c.jel.node.style.transform = `scale(${q < 1 ? 0.4 + 0.6 * q + 0.3 * Math.sin(Math.PI * q) : 1}) rotate(${-4 * q}deg)`;
+        if (c.jel.x) {
+          const d = clamp((t - c.jel.t - 0.3) / 0.5);
+          c.dim.style.opacity = (0.9 * d).toFixed(3);
+          c.node.style.borderTopColor = d > 0 ? `color-mix(in srgb, var(--red) ${Math.round(d * 100)}%, var(--tc))` : '';
+        }
+      });
+    },
+  };
+}
+
+// ---------------------------------------------------------------- felépítés
+// data: content.js tartalma; timing: [{ start, end, reveals: [lépésenkénti abszolút idő] }]
+window.setup = function (data, timing, brand) {
+  const root = document.getElementById('slides');
+  document.getElementById('brand').textContent = brand || '';
+  const pen = makePen();
+  document.getElementById('stage').appendChild(pen);
+  TL = { total: timing[timing.length - 1].end, slides: [], pen, ranges: [[0, 0.9]] };
+  const R = (a, b) => TL.ranges.push([a, b]);
+
+  data.slides.forEach((s, i) => {
+    const node = document.createElement('section');
+    const isTitle = s.layout === 'title';
+    node.className = 'slide' + (isTitle ? ' title-layout' : '');
+    const T = timing[i];
+    const stepEnd = (k) => (k + 1 < T.reveals.length ? T.reveals[k + 1] : T.end - 0.9);
+    const items = [], acts = [];
+    s.steps.forEach((st, k) => {
+      const shows = st.show ? (Array.isArray(st.show) ? st.show : [st.show]) : [];
+      shows.forEach((e) => (e.t === 'do' ? acts : items).push({ e, step: k, t0: T.reveals[k], t1: stepEnd(k) }));
+    });
+    // kiemelés: a következő látható lépés indulásáig
+    items.forEach((it) => {
+      const nxt = items.find((o) => o.step > it.step);
+      it.rNext = nxt ? nxt.t0 : Infinity;
+    });
+    const bodyHTML = items.map((it, j) => `<div class="el${['line', 'callout'].includes(it.e.t) ? ' hl' : ''}" data-j="${j}"${it.e.t === 'szunet' ? ' style="align-self:center"' : ''}>${elHTML(it.e)}</div>`).join('');
+    if (isTitle) {
+      node.innerHTML = `<div class="tl head"><span class="kicker">${s.kicker}</span><h1>${s.title}</h1><div class="sub">${s.subtitle || ''}</div></div>
+        <div class="agenda-list">${bodyHTML}</div>`;
+    } else {
+      const compact = items.length >= 5 ? ' compact' : '';
+      node.innerHTML = `<div class="head"><span class="kicker">${s.kicker}</span><div class="title">${s.title}</div></div>
+        <div class="body${compact}">${bodyHTML}</div>`;
+    }
+    root.appendChild(node);
+    const elNodes = [...node.querySelectorAll('.el')];
+    const writers = [], els = [], diags = {}, timers = [], verdicts = [];
+
+    // lépésenként: a keretek megjelennek, a szövegek egymás után íródnak
+    const steps = [...new Set(items.map((it) => it.step))];
+    steps.forEach((k) => {
+      const group = items.map((it, j) => ({ it, j })).filter((o) => o.it.step === k);
+      const wr = group.map(({ it, j }) => {
+        const targets = it.e.write === false ? [] : [...elNodes[j].querySelectorAll(WRITE_SEL)];
+        const all = { chars: [], strikes: [] };
+        targets.forEach((tg) => {
+          const w = wrapChars(tg);
+          w.strikes.forEach((x) => all.strikes.push({ node: x.node, idx: x.idx + all.chars.length }));
+          all.chars.push(...w.chars);
+        });
+        return all;
+      });
+      const t0 = group[0].it.t0, t1 = group[0].it.t1;
+      const want = wr.map((w) => (w.chars.length ? Math.max(0.5, w.chars.length / CPS) : 0));
+      const avail = Math.max(0.6, 0.85 * (t1 - t0 - 0.35) - 0.15 * (group.length - 1));
+      const scale = Math.min(1, avail / Math.max(0.01, want.reduce((a, b) => a + b, 0)));
+      let cur = t0 + 0.35;
+      group.forEach(({ it, j }, g) => {
+        let r, wEnd = null;
+        if (wr[g].chars.length) {
+          const d = want[g] * scale;
+          r = g === 0 ? t0 : cur - 0.3;
+          writers.push(makeWriter(wr[g].chars, wr[g].strikes, cur, cur + d));
+          R(cur - 0.05, cur + d + 0.6);
+          wEnd = cur + d;
+          cur += d + 0.15;
+        } else {
+          r = t0 + g * 0.2;
+        }
+        els.push({ node: elNodes[j], r, rNext: it.rNext });
+        // ítélet (I/H ikon, címke, a sor színe): csak akkor jelenik meg, amikor a tanár kimondja, addig a sor semleges
+        const line = elNodes[j].querySelector('.line');
+        if (it.e.t === 'line' && line && (it.e.badge || VERDICT_IC.includes(it.e.icon))) {
+          const say = (s.steps[it.step].say || '').toLowerCase();
+          const span = it.t1 - it.t0;
+          let vt = null;
+          if (it.e.badgeAt != null) vt = it.t0 + it.e.badgeAt * span;
+          else if (it.e.badge) {
+            const kw = it.e.badge.toLowerCase().replace(/\(.*?\)/g, '').trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+            const m = kw ? say.search(new RegExp('(^|[^0-9a-záéíóöőúüű])' + kw)) : -1;
+            if (m >= 0) vt = it.t0 + 0.4 + ((m + 1) / say.length) * (span - 0.6) + 0.3;
+          }
+          if (vt == null) vt = (wEnd ?? it.t0 + 0.5 * span) + 0.25;
+          vt = Math.max(vt, (wEnd ?? it.t0) - 0.3, it.t0 + 0.6);
+          verdicts.push({ line, tone: it.e.tone || 'blue', vt, parts: [line.querySelector('.ic'), line.querySelector('.badge')].filter(Boolean), on: null });
+          R(vt - 0.05, vt + 0.6);
+        }
+        R(r - 0.05, r + 0.7);
+        if (it.rNext !== Infinity) R(it.rNext - 0.05, it.rNext + 0.45);
+        if (DIAGS.includes(it.e.t)) diags[it.e.id] = { spec: it.e, node: elNodes[j].querySelector('.diag'), events: [] };
+        if (it.e.t === 'szunet') {
+          // a visszaszámláló a lépés szünetében fut (build.js: step.pause); ha nincs ilyen, a lépés utolsó "sec" másodpercében
+          const pz = (T.pauses || []).find((p) => p.step === it.step);
+          const sec = it.e.sec || 5;
+          const w = pz ? [pz.t0, pz.t1] : [Math.max(r + 0.8, it.t1 - sec), it.t1];
+          timers.push({ node: elNodes[j], arc: elNodes[j].querySelector('.sz-arc'), num: elNodes[j].querySelector('.sz-num'), t0: w[0], t1: w[1], sec });
+          R(w[0] - 0.05, w[1] + 0.6);
+        }
+        if (it.e.t === 'szamegyenes') {
+          diags[it.e.id].events.push({ kind: 'outline', t: r + 0.45, dur: 1.3 });
+          R(r + 0.4, r + 2.2);
+        }
+        if (it.e.t === 'venn') {
+          // az alaphalmaz és a nem később rajzolt halmazok megrajzolása az ábra megjelenésekor
+          const names = (it.e.u ? ['U'] : []).concat((it.e.sets || []).filter((x) => !x.later).map((x) => x.name));
+          const dur = 1.25, gapD = Math.min(1.6, Math.max(dur + 0.3, (it.t1 - r - 1) / Math.max(1, names.length)));
+          names.forEach((nm, q) => {
+            const ts = r + 0.5 + q * gapD;
+            diags[it.e.id].events.push({ kind: 'outline', name: nm, t: ts, dur });
+            R(ts - 0.05, ts + dur + 0.2);
+          });
+        }
+      });
+    });
+    // ábra-műveletek (dobás, kiemelés, felirat)
+    acts.forEach((a) => {
+      const d = diags[a.e.id]; if (!d) throw new Error('Nincs ilyen ábra: ' + a.e.id);
+      const base = a.t0 + 0.25 + (a.e.delay || 0);
+      if (d.spec.t === 'szamegyenes') {
+        let cur = base;
+        (a.e.szakasz || []).forEach((sg) => {
+          d.events.push({ kind: 'seg', seg: sg, t: cur, dur: 1.0 }); R(cur - 0.05, cur + 1.5); cur += 1.25;
+        });
+        const tags = a.e.tags || (a.e.tag ? [a.e.tag] : []);
+        tags.forEach((o) => {
+          d.events.push({ kind: 'tag', ...o, tone: o.tone || a.e.tone, t: cur + 0.1 });
+          cur += 0.1 + Math.max(0.4, o.text.replace(/<[^>]+>/g, '').length / CPS) + 0.15;
+        });
+        return;
+      }
+      if (d.spec.t === 'esetek') {
+        if (a.e.html) d.events.push({ kind: 'sor', col: a.e.col, html: a.e.html, t: base, t1: a.t1 });
+        if (a.e.jel) {
+          const tj = a.e.html ? base + Math.min(Math.max(0.5, a.e.html.replace(/<[^>]+>/g, '').length / CPS), (a.t1 - base) * 0.85) + 0.3 : base;
+          d.events.push({ kind: 'jel', col: a.e.col, jel: a.e.jel, text: a.e.text, t: tj }); R(tj - 0.05, tj + 1.0);
+        }
+        return;
+      }
+      if (d.spec.t === 'venn') {
+        let cur = base;
+        (a.e.outline || []).forEach((nm) => { d.events.push({ kind: 'outline', name: nm, t: cur, dur: 1.25 }); R(cur - 0.05, cur + 1.45); cur += 1.4; });
+        if (a.e.outline && a.e.outline.length) cur += 0.4;
+        const puts = a.e.put || [];
+        const g = puts.length ? Math.min(0.9, Math.max(0.22, 0.7 * (a.t1 - cur) / puts.length)) : 0;
+        puts.forEach((ix, q) => { d.events.push({ kind: 'put', item: ix, t: cur + q * g }); R(cur + q * g - 0.05, cur + q * g + 1.05); });
+        if (puts.length) cur += (puts.length - 1) * g + 0.95;
+        (a.e.hl || []).forEach((nm) => { d.events.push({ kind: 'hl', name: nm, t: cur }); R(cur - 0.05, cur + 0.8); });
+        (a.e.ring || []).forEach((ix) => { d.events.push({ kind: 'ring', item: ix, tone: a.e.tone, t: cur }); R(cur - 0.05, cur + 0.7); });
+        if ((a.e.hl || []).length || (a.e.ring || []).length) cur += 0.3;
+        const tags = a.e.tags || (a.e.tag ? [a.e.tag] : []);
+        tags.forEach((tg) => {
+          const o = typeof tg === 'string' ? { text: tg } : tg;
+          d.events.push({ kind: 'tag', ...o, tone: o.tone || a.e.tone, t: cur + 0.2 });
+          cur += 0.2 + Math.max(0.4, o.text.replace(/<[^>]+>/g, '').length / CPS) + 0.15;
+        });
+        return;
+      }
+      const seq = a.e.drop ? a.e.drop.map((b) => ({ kind: 'drop', box: b }))
+        : a.e.draw ? a.e.draw.flatMap(([c, n]) => Array.from({ length: n }, () => ({ kind: 'draw', color: c }))) : [];
+      const gap = seq.length ? Math.min(0.9, Math.max(0.2, 0.75 * (a.t1 - base) / seq.length)) : 0;
+      seq.forEach((ev, q) => { d.events.push({ ...ev, t: base + q * gap }); R(base + q * gap - 0.05, base + q * gap + 1.05); });
+      const after = base + (seq.length ? (seq.length - 1) * gap + 0.9 : 0);
+      const hls = a.e.hl === true ? [null] : (a.e.hl || []);
+      hls.forEach((b) => { d.events.push({ kind: 'hl', box: b, tone: a.e.tone, t: after }); R(after - 0.05, after + 0.7); });
+      if (a.e.tag) {
+        const tg = typeof a.e.tag === 'string' ? { text: a.e.tag } : a.e.tag;
+        d.events.push({ kind: 'tag', box: tg.box, text: tg.text, tone: a.e.tone, t: after + 0.2 });
+      }
+    });
+    const drawers = [];
+    const dlist = Object.values(diags).map((d) => {
+      d.events.sort((x, y) => x.t - y.t);
+      const obj = ({ huzas: buildHuzas, venn: buildVenn, szamegyenes: buildSzamegyenes, esetek: buildEsetek }[d.spec.t] || buildDiag)(d.node, d.spec, d.events);
+      d.events.filter((e) => e.writer).forEach((e) => { writers.push(e.writer); R(e.writer.ws - 0.05, e.writer.we + 0.3); });
+      (obj.drawers || []).forEach((dr) => drawers.push(dr));
+      return obj;
+    });
+    R(T.start - 0.05, T.start + 0.7);
+    TL.slides.push({ start: T.start, end: T.end, node, head: node.querySelector('.head'), els, writers, drawers, diags: dlist, timers, verdicts });
+  });
+  // ha nem fér ki a dia, kicsinyítjük a törzset
+  TL.slides.forEach((s) => {
+    s.node.style.opacity = 1;
+    const body = s.node.querySelector('.body');
+    if (body) {
+      const avail = 1080 - 90 - body.getBoundingClientRect().top;
+      const h = body.scrollHeight;
+      if (h > avail) { body.style.transformOrigin = 'top left'; body.style.zoom = (avail / h).toFixed(3); }
+    }
+    s.node.style.opacity = 0;
+  });
+  // összefésült mozgásos szakaszok (a build ezekben rögzít minden képkockát)
+  const rs = TL.ranges.map(([a, b]) => [Math.max(0, a), Math.min(TL.total, b)]).sort((x, y) => x[0] - y[0]);
+  const merged = [];
+  rs.forEach((r) => { const m = merged[merged.length - 1]; if (m && r[0] <= m[1]) m[1] = Math.max(m[1], r[1]); else merged.push([...r]); });
+  return { total: TL.total, ranges: merged };
+};
+
+function renderWriter(w, t) {
+  const N = w.chars.length;
+  const q = ((t - w.ws) / (w.we - w.ws)) * N;
+  for (let i = 0; i < N; i++) {
+    const o = clamp((q - i) * 1.5);
+    if (w.last[i] !== o) { w.chars[i].style.opacity = o; w.last[i] = o; }
+  }
+  w.strikes.forEach((s) => s.node.style.setProperty('--sp', easeOut((t - s.t) / 0.35).toFixed(3)));
+}
+
+// képernyő-koordináták -> a 1920×1080-as színpad koordinátái (a csúszkás előnézetben a színpad kicsinyítve van)
+function stageRect(rc) {
+  const st = document.getElementById('stage').getBoundingClientRect(), k = st.width / 1920;
+  const left = (rc.left - st.left) / k, top = (rc.top - st.top) / k;
+  return { left, top, right: left + rc.width / k, bottom: top + rc.height / k, width: rc.width / k, height: rc.height / k };
+}
+
+window.renderAt = function (t) {
+  const n = TL.slides.length;
+  let penShown = false;
+  TL.slides.forEach((s, i) => {
+    const fadeIn = i === 0 ? 1 : easeOut((t - s.start) / 0.55);
+    const fadeOut = i === n - 1 ? 0 : easeOut((t - s.end) / 0.45);
+    const op = fadeIn * (1 - fadeOut);
+    s.node.style.opacity = op;
+    s.node.style.visibility = op > 0.001 ? 'visible' : 'hidden';
+    if (op <= 0.001) return;
+    s.node.style.transform = `scale(${1 - 0.02 * fadeOut})`;
+    const hp = i === 0 ? easeOut(t / 0.8) : fadeIn;
+    s.head.style.transform = `translateX(${(1 - hp) * -60}px)`;
+    s.head.style.opacity = hp;
+    s.els.forEach((e) => {
+      const p = easeOut((t - e.r) / 0.45);
+      e.node.style.opacity = p;
+      e.node.style.transform = `translateY(${(1 - p) * 18}px)`;
+      const h = clamp((t - e.r) / 0.4) * (1 - clamp((t - e.rNext) / 0.4));
+      e.node.style.setProperty('--h', h.toFixed(3));
+    });
+    s.diags.forEach((d) => d.render(t));
+    s.verdicts.forEach((v) => {
+      const on = t >= v.vt;
+      if (v.on !== on) { v.line.className = `line tone-${on ? v.tone : 'neutral'}`; v.on = on; }
+      const q = clamp((t - v.vt) / 0.35);
+      v.parts.forEach((p) => {
+        p.style.opacity = q;
+        p.style.transform = `scale(${q < 1 ? 0.4 + 0.6 * q + 0.35 * Math.sin(Math.PI * q) : 1})`;
+      });
+    });
+    s.timers.forEach((m) => {
+      // visszaszámláló: a gyűrű fogy, a szám lépked; a végén ▶ és zöld
+      const p = clamp((t - m.t0) / (m.t1 - m.t0));
+      const C = 2 * Math.PI * 46;
+      m.arc.style.strokeDashoffset = (C * p).toFixed(1);
+      const done = t >= m.t1;
+      const txt = done ? '▶' : String(Math.max(1, Math.ceil(m.sec * (1 - p) - 1e-6)));
+      if (m.num.textContent !== txt) m.num.textContent = txt;
+      m.num.style.color = done ? 'var(--green)' : '';
+      const fr = (m.sec * p) % 1, beat = t > m.t0 && !done ? 1 + 0.08 * Math.max(0, 1 - fr * 4) : 1;
+      m.num.style.transform = `scale(${beat})`;
+    });
+    s.writers.forEach((w) => {
+      renderWriter(w, t);
+      // toll: írás közben a legutóbb megjelent betű után
+      if (!penShown && t > w.ws - 0.15 && t < w.we + 0.2 && op > 0.5) {
+        const N = w.chars.length;
+        const c = Math.max(0, Math.min(N - 1, Math.floor(((t - w.ws) / (w.we - w.ws)) * N)));
+        const rc = stageRect(w.chars[c].getBoundingClientRect());
+        const po = clamp((t - w.ws + 0.15) / 0.15) * clamp((w.we + 0.2 - t) / 0.2) * op;
+        // a hegy a most íródó betű jobb alsó részénél (az alapvonal közelében)
+        const x = rc.right - 2 - +TL.pen.dataset.tx + Math.sin(t * 31) * 2;
+        const y = rc.top + rc.height * 0.74 - +TL.pen.dataset.ty + Math.sin(t * 23) * 2.5 - 5 * Math.abs(Math.sin(t * 9));
+        TL.pen.style.transform = `translate(${x}px,${y}px)`;
+        TL.pen.style.opacity = po;
+        penShown = true;
+      }
+    });
+    // toll: vonalrajzolás közben a vonal végén
+    s.drawers.forEach((d) => {
+      if (penShown || !(t > d.ws - 0.15 && t < d.we + 0.2 && op > 0.5)) return;
+      const p = clamp((t - d.ws) / (d.we - d.ws));
+      const [px, py] = d.at(0.5 - 0.5 * Math.cos(Math.PI * p));
+      const rc = stageRect(d.node.getBoundingClientRect()), k = rc.width / SLIDE_W;
+      const po = clamp((t - d.ws + 0.15) / 0.15) * clamp((d.we + 0.2 - t) / 0.2) * op;
+      TL.pen.style.transform = `translate(${rc.left + px * k - +TL.pen.dataset.tx}px,${rc.top + py * k - +TL.pen.dataset.ty}px)`;
+      TL.pen.style.opacity = po;
+      penShown = true;
+    });
+  });
+  if (!penShown) TL.pen.style.opacity = 0;
+  let prog = 0;
+  TL.slides.forEach((s) => { prog += easeOut((t - s.start) / 0.6); });
+  document.getElementById('progress').style.width = `${(prog / n) * 1920}px`;
+};
+</script>
+</body>
+</html>
