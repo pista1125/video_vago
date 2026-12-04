@@ -1,0 +1,70 @@
+# video_vago – útmutató Claude-nak
+
+## Kivel dolgozol
+- A felhasználó magyar matematikatanár (keresztneve: István), a **Skill Up Academy / DiákZóna** oktatóoldal szerzője. Mindig **magyarul** kommunikálj.
+- Ha azt mondja, hogy „csak kérdezek”, akkor választ vár, ne cselekedj.
+- A tárolóhoz két projekt tartozik: `oktato_videok/` (a fő munka) és `karacsonyi_manok/` (egyszeri karácsonyi videó).
+- **A GitHub-tároló NYILVÁNOS.** Személyes fotó, hang, videó vagy kulcs nem kerülhet bele (lásd `.gitignore`).
+
+## Oktató videók (oktato_videok/)
+Cél: a 8. osztály minden témakörének minden altémájához animált oktatóvideó készül. A szöveg „íródik” (kézírás + ceruza), az ábrák mozognak, a hangot a tanár mondja fel.
+**Nincs AI-hang**: az ElevenLabs-t túl drágának találta, ne javasolj fizetős TTS-t vagy hangklónt.
+
+Forrás tananyag: a `skillup-academy` tároló (React/Vite + Firebase), `src/components/math/grade-8/<témakör>/<altéma>/` (README.md + *Theory.tsx + kvíz).
+Témakörök: I. szamok-es-betuk (12 altéma), II. geometria (7), III. egyenletek (8), IV. pitagorasz-tetel (7), V. hozzarendelesek-valoszinuseg-sorozatok (12), VI. testek (6).
+
+### Mappaszerkezet
+```
+oktato_videok/
+  engine/                  közös motor (render.html, build.js, intro.js, bevezeto.js, kozos.js, zokni.js, cipo.js, fonts/, intro_assets/)
+  tanar.json               a tanár neve a bevezetőhöz
+  8_osztaly/01_szamok_es_betuk/NN_altema/
+      tananyag/            tananyagvideó: content.js, forgatokonyv.md, fejlesztesi_terv.md, (hangok, mp4-ek, .build/, feltoltes/)
+      feladatmegoldas/     feladatmegoldó videó: ugyanígy
+```
+- A témakör-mappa neve megegyezik a DiákZóna témakörének nevével (pl. `01_szamok_es_betuk`).
+- A content.js-ből az engine így érhető el: `require('../../../../engine/zokni')`.
+- Új altéma előtt a felhasználó **fejlesztési tervet** kér (`fejlesztesi_terv.md`), utána jön a content.js és a forgatókönyv.
+
+### Munkafolyamat és parancsok (az oktato_videok/ mappából)
+```
+node engine/build.js <lecke> script        -> forgatokonyv.md (amit fel kell mondani)
+node engine/build.js <lecke> preview       -> elonezet.mp4 (hang nélkül, becsült időzítéssel)
+node engine/build.js <lecke> preview 4,7   -> proba.mp4 (csak a megadott diák)
+node engine/build.js <lecke> csuszka       -> csuszka.html (böngészős, csúszkás előnézet renderelés nélkül)
+node engine/build.js <lecke>               -> <id>.mp4 (a hangfájlokkal)
+node engine/bevezeto.js <lecke> [--elonezet | --osszefuz]   -> kamerás bevezető feliratokkal; --osszefuz: <id>_teljes.mp4
+node engine/intro.js <lecke> 3 [--osszefuz]                 -> intro
+```
+1. Claude megírja a content.js-t (diák + `say` szöveg), és legenerálja a forgatókönyvet.
+2. A tanár diánként felveszi a hangot: `02.mp3 … NN.mp3` közvetlenül a lecke mappájába (a `hang/` almappa is jó). A ▸ jelnél kb. 1 mp szünetet tart. A felvételek elején lévő 2–7 mp csendet a motor levágja.
+3. Claude renderel. Az időzítés a beszédszünetekből jön, kézzel a `timings.json` fájllal javítható.
+- A preview-kat **ne futtasd párhuzamosan**, mert a Chrome összeakad. Egy teljes render kb. 12 perc.
+- Követelmények: Node, `npm install` (puppeteer-core), helyi Chrome (`CHROME` környezeti változó), ffmpeg (winget `Gyan.FFmpeg`; más helyen az `FFMPEG_DIR` környezeti változó).
+
+### Videó felépítése (sablon)
+**01. dia = kamerás bevezető** (`{ kamera: true, kicker, title, steps: [] }`, a videó a `01.mp4`, a feliratok a content.js `bevezeto` listájában). Utána a **3. intro (képletzápor)**, majd a lecke a 02. diától (02.mp3…).
+- A bevezető tartalma: köszönés → hétköznapi fejtörő (a válasz a lecke egyik diáján jön, visszautalással: „a videó eleji kérdés”) → témalista (`temak` elem) → „kezdjük”. Hossza 30–45 mp.
+- `kihagy: true`: a dia kimarad a videóból, de a számozás (és a hangfájlok neve) nem változik.
+- Kamerás nyersanyag: DroidCam, 1920×1080, 60 fps, a kép tetején „using droidcam.app” vízjellel. A `01.mp4` ffmpeg-gel készül vágással/kivágással (crop vagy delogo). A feliratok a jobb oldalra kerülnek, ezért az arc a bal oldalon legyen.
+- Az intro zenéje még nincs véglegesítve: a saját szintetizált dallam nem tetszett. Jelöltek: `intro_hangok/` (CC0, `FORRASOK.md`).
+
+### Stílus és motor, tanulságok
+- A címek Segoe UI betűvel, a definíciók és levezetések kézírással (Caveat), világos háttéren, emojis ábrákkal. A ceruza ✏️ nagy, és a hegye az íródó betűnél van.
+- DiákZóna-színek: kék #2b5ce6, sárga #f7b500, lila #7c4dff.
+- Ábrák: skatulya, huzas (golyóhúzás), venn, szamegyenes, esetek, feladat, szunet (+ lépésen `pause`), valasz, note, temak. A zoknihoz a `zokni.js`, a cipőhöz a `cipo.js` kell; a 🧦 emoji helyett mindig ezeket használd (a 🧦 egy párat mutat).
+- Ítéletes sorok (I/H/✓/✗, badge): a válasz **nem derülhet ki előre**. A motor szürkén írja ki a sort, és az ikon csak akkor ugrik be, amikor a `say` szövegben elhangzik a címke szava (kézi beállítás: `badgeAt`).
+- Szakaszos tizedestört: `<span class="szak">3</span>` (a U+0307 kombináló jelet NE használd). Kitevő: `<sup>`.
+- A zászló-emoji Windows-Chrome-ban betűként jelenik meg, ne használd. A Venn `u` téglalapjánál hosszú címke esetén ne `x: 10`-ről indulj.
+- Feladatmegoldó videó: feladatonként kártya → ⏸ „állítsd meg” + visszaszámláló → ötlet → megoldás → bekeretezett válasz → tipikus hiba. Nehézség szerint ⭐→⭐⭐⭐, a végén házi kihívás. A tananyagvideó példáit nem ismétli.
+
+### Állapot (2026-12-04)
+- I. témakör: mind a 12 altémának kész a tananyag- és a feladatmegoldó forgatókönyve.
+- Az 1. altéma tananyagvideója **teljesen kész, hanggal** (`8_01_logikai_feladatok_teljes.mp4`). A feladatmegoldó videó hang nélküli előnézete kész, a 02–22.mp3 hangfájlokra vár.
+- Nyitott: a 3. altémához a Venn `shade` funkciója (A∩B, A∪B, A\B, A') még nincs a motorban. Az intro zenéje még nincs kiválasztva. A II–VI. témakörnek még nincs mappája.
+
+## Karácsonyi manók (karacsonyi_manok/)
+`node prep.js kepek build` (egyszer), utána `node build.js <ffmpeg_bin_mappa>`. A sorrendet a `sorrend.txt` adja. A `kepek/` (fotók) és a `zene/` nincs a gitben: kézzel kell átvinni.
+
+## Ami nincs a gitben (kézzel kell átvinni)
+Kész videók és hangfelvételek (mp4/mp3/m4a/wav), `.build/` és `build/` mappák, `feltoltes/`, `node_modules/`, `karacsonyi_manok/kepek/`, `intro_hangok/*.mp3`.
