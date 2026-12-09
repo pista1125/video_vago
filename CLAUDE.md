@@ -37,7 +37,7 @@ node engine/bevezeto.js <lecke> [--elonezet | --osszefuz]   -> kamerás bevezet�
 node engine/intro.js <lecke> 3 [--osszefuz]                 -> intro
 ```
 1. Claude megírja a content.js-t (diák + `say` szöveg), és legenerálja a forgatókönyvet.
-2. A tanár diánként felveszi a hangot: `02.mp3 … NN.mp3` közvetlenül a lecke mappájába (a `hang/` almappa is jó). A ▸ jelnél kb. 1 mp szünetet tart. A felvételek elején lévő 2–7 mp csendet a motor levágja.
+2. A tanár diánként felveszi a hangot: `02.mp3 … NN.mp3` közvetlenül a lecke mappájába (a `hang/` almappa is jó). Videófelvétel is jó (`02.mp4 … NN.mp4`, mov): a motor a hangsávját használja. A ▸ jelnél kb. 1 mp szünetet tart. A felvételek elején lévő 2–7 mp csendet a motor levágja.
 3. Claude renderel. Az időzítés a beszédszünetekből jön, kézzel a `timings.json` fájllal javítható.
 - A preview-kat **ne futtasd párhuzamosan**, mert a Chrome összeakad. Egy teljes render kb. 12 perc.
 - Követelmények: Node, `npm install` (puppeteer-core), helyi Chrome (`CHROME` környezeti változó), ffmpeg (winget `Gyan.FFmpeg`; más helyen az `FFMPEG_DIR` környezeti változó).
@@ -46,7 +46,7 @@ node engine/intro.js <lecke> 3 [--osszefuz]                 -> intro
 **01. dia = kamerás bevezető** (`{ kamera: true, kicker, title, steps: [] }`, a videó a `01.mp4`, a feliratok a content.js `bevezeto` listájában). Utána a **3. intro (képletzápor)**, majd a lecke a 02. diától (02.mp3…).
 - A bevezető tartalma: köszönés → hétköznapi fejtörő (a válasz a lecke egyik diáján jön, visszautalással: „a videó eleji kérdés”) → témalista (`temak` elem) → „kezdjük”. Hossza 30–45 mp.
 - `kihagy: true`: a dia kimarad a videóból, de a számozás (és a hangfájlok neve) nem változik.
-- Kamerás nyersanyag: DroidCam, 1920×1080, 60 fps, a kép tetején „using droidcam.app” vízjellel. A `01.mp4` ffmpeg-gel készül vágással/kivágással (crop vagy delogo). A feliratok a jobb oldalra kerülnek, ezért az arc a bal oldalon legyen.
+- Kamerás nyersanyag: DroidCam, 1920×1080, 60 fps, a kép tetején „using droidcam.app” vízjellel. A `01.mp4` ffmpeg-gel készül vágással/kivágással (crop vagy delogo). Bevált: `-vf "crop=1280:720:620:160,scale=1920:1080:flags=lanczos,setsar=1" -crf 18 -c:a copy` (a vízjel lemarad, az arc balra kerül; új kameraállásnál egy kivett képkockán ellenőrizd). A feliratok a jobb oldalra kerülnek, ezért az arc a bal oldalon legyen.
 - Az intro zenéje még nincs véglegesítve: a saját szintetizált dallam nem tetszett. Jelöltek: `intro_hangok/` (CC0, `FORRASOK.md`).
 
 ### Stílus és motor, tanulságok
@@ -58,9 +58,9 @@ node engine/intro.js <lecke> 3 [--osszefuz]                 -> intro
 - A zászló-emoji Windows-Chrome-ban betűként jelenik meg, ne használd. A Venn `u` téglalapjánál hosszú címke esetén ne `x: 10`-ről indulj.
 - Feladatmegoldó videó: feladatonként kártya → ⏸ „állítsd meg” + visszaszámláló → ötlet → megoldás → bekeretezett válasz → tipikus hiba. Nehézség szerint ⭐→⭐⭐⭐, a végén házi kihívás. A tananyagvideó példáit nem ismétli.
 
-### Állapot (2026-12-04)
+### Állapot (2026-12-09)
 - I. témakör: mind a 12 altémának kész a tananyag- és a feladatmegoldó forgatókönyve.
-- Az 1. altéma tananyagvideója **teljesen kész, hanggal** (`8_01_logikai_feladatok_teljes.mp4`). A feladatmegoldó videó hang nélküli előnézete kész, a 02–22.mp3 hangfájlokra vár.
+- Az 1. altéma tananyagvideója **teljesen kész, hanggal** (`8_01_logikai_feladatok_teljes.mp4`). A feladatmegoldó videó is **kész, hanggal** (`8_01_logikai_feladatok_feladatmegoldas_teljes.mp4`, kb. 15 perc; a hang a `hang/02–22.mp4` felvételekből jön).
 - Nyitott: a 3. altémához a Venn `shade` funkciója (A∩B, A∪B, A\B, A') még nincs a motorban. Az intro zenéje még nincs kiválasztva. A II–VI. témakörnek még nincs mappája.
 
 ## Karácsonyi manók (karacsonyi_manok/)
