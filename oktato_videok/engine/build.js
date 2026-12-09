@@ -5,7 +5,7 @@
 //   node engine/build.js <lecke_mappa> preview 4,7 -> proba.mp4 (csak a megadott diák, hang nélkül)
 //   node engine/build.js <lecke_mappa>            -> <id>.mp4 (a hang/NN.* felvételekkel)
 //
-// A lecke mappájában: content.js, hang/01.m4a, hang/02.m4a, ... (vagy közvetlenül a mappában: 01.mp3, 02.mp3, ...) (mp3/m4a/wav/ogg/webm/aac is jó)
+// A lecke mappájában: content.js, hang/01.m4a, hang/02.m4a, ... (vagy közvetlenül a mappában: 01.mp3, 02.mp3, ...) (mp3/m4a/wav/ogg/webm/aac is jó, sőt mp4/mov videó is: annak a hangsávját használjuk)
 // Kézi időzítés-javítás (opcionális): timings.json  { "3": [0, 6.2, 11.8, ...] }  (mp-ben, a beszéd elejétől)
 // kamera: true -> ez a dia a személyes bevezető (a tanár kamerába beszél, 01.mp4; a szövege a "bevezeto" listában van).
 //   Nem kerül a leckevideóba (a bevezeto.js készíti), de megtartja a sorszámát: a lecke a 02. diával indul.
@@ -25,7 +25,7 @@ const FPS = 30;
 const LEAD = 0.7;        // mennyi idő után kezd beszélni a dia megjelenése után (mp)
 const TAIL = 1.0;        // csend a dia végén
 const LAST_TAIL = 2.5;
-const AUDIO_EXT = ['.m4a', '.mp3', '.wav', '.ogg', '.webm', '.aac', '.flac', '.opus'];
+const AUDIO_EXT = ['.m4a', '.mp3', '.wav', '.ogg', '.webm', '.aac', '.flac', '.opus', '.mp4', '.mov']; // videóból a hangsávot használjuk
 
 const [, , lessonArg, mode = 'build', slideArg] = process.argv;
 if (!lessonArg) { console.error('Használat: node engine/build.js <lecke_mappa> [script|preview]'); process.exit(1); }
