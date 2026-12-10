@@ -31,7 +31,7 @@
 
 **Szöveg:**
 
-Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket a nyolcadikos matek videósorozat következő részében!
+Szia! István vagyok, matematikatanár. Üdvözöllek titeket a nyolcadikos matek videósorozat következő részében!
 <sub>🖥️ melletted: névkártya alul: 👋 István · matematikatanár</sub>
 
 ▸ Kezdjük egy kérdéssel! A pizzázóban háromféle feltétből választhatsz: gomba, kukorica és sonka. Bármennyit kérhetsz belőlük, akár egyet sem. Hányféle pizzát rendelhetsz?

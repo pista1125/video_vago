@@ -6,6 +6,7 @@
 //   node engine/build.js <lecke_mappa>            -> <id>.mp4 (a hang/NN.* felvételekkel)
 //
 // A lecke mappájában: content.js, hang/01.m4a, hang/02.m4a, ... (vagy közvetlenül a mappában: 01.mp3, 02.mp3, ...) (mp3/m4a/wav/ogg/webm/aac is jó, sőt mp4/mov videó is: annak a hangsávját használjuk)
+// Külön felvett dia-cím (opcionális): hang/cim/NN.* -> a motor a dia hangja elé vágja, a lépések ennyivel később jönnek.
 // Kézi időzítés-javítás (opcionális): timings.json  { "3": [0, 6.2, 11.8, ...] }  (mp-ben, a beszéd elejétől)
 // kamera: true -> ez a dia a személyes bevezető (a tanár kamerába beszél, 01.mp4; a szövege a "bevezeto" listában van).
 //   Nem kerül a leckevideóba (a bevezeto.js készíti), de megtartja a sorszámát: a lecke a 02. diával indul.
@@ -25,6 +26,7 @@ const FPS = 30;
 const LEAD = 0.7;        // mennyi idő után kezd beszélni a dia megjelenése után (mp)
 const TAIL = 1.0;        // csend a dia végén
 const LAST_TAIL = 2.5;
+const CIM_GAP = 0.6;     // szünet a külön felvett dia-cím (hang/cim/NN.*) és a dia szövege között
 const AUDIO_EXT = ['.m4a', '.mp3', '.wav', '.ogg', '.webm', '.aac', '.flac', '.opus', '.mp4', '.mov']; // videóból a hangsávot használjuk
 
 const [, , lessonArg, mode = 'build', slideArg] = process.argv;
@@ -167,9 +169,10 @@ function ff(args) { execFileSync(FFMPEG, ['-v', 'error', '-y', ...args], { stdio
 function duration(file) {
   return parseFloat(execFileSync(FFPROBE, ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', file]).toString());
 }
-function findAudio(num) {
+// sub = 'cim': a dia címe külön felvételen (hang/cim/NN.*), ezt a motor a dia hangja elé vágja
+function findAudio(num, sub = '') {
   const names = [String(num).padStart(2, '0'), String(num)];
-  for (const dir of [path.join(LESSON, 'hang'), LESSON]) for (const n of names) for (const ext of AUDIO_EXT) {
+  for (const dir of [path.join(LESSON, 'hang', sub), path.join(LESSON, sub)]) for (const n of names) for (const ext of AUDIO_EXT) {
     const f = path.join(dir, n + ext);
     if (fs.existsSync(f)) return f;
   }
@@ -182,7 +185,7 @@ function planTiming(preview) {
   const plan = []; const missing = [];
   let t = 0;
   data.slides.forEach((s, i) => {
-    const file = preview ? null : findAudio(s.num);
+    let file = preview ? null : findAudio(s.num);
     let speech, rel, trimStart = 0;
     if (file) {
       const dur = duration(file);
@@ -204,6 +207,24 @@ function planTiming(preview) {
       speech = a;
     }
     if (overrides[s.num]) rel = overrides[s.num];
+    // külön felvett cím: elé fűzzük (cím + CIM_GAP csend + a dia hangja), a lépések ennyivel később jönnek
+    const cim = file && findAudio(s.num, 'cim');
+    if (cim) {
+      const cs = silences(cim, -38, 0.2), cd = duration(cim);
+      const a = cs.length && cs[0].start < 0.05 ? Math.max(0, cs[0].end - 0.1) : 0;
+      const l = cs[cs.length - 1];
+      const b = l && (l.end === Infinity || l.end >= cd - 0.05) ? Math.min(cd, l.start + 0.2) : cd;
+      fs.mkdirSync(path.join(WORK, 'cimes'), { recursive: true });
+      const comb = path.join(WORK, 'cimes', NN(s) + '.wav');
+      ff(['-i', cim, '-i', file, '-filter_complex',
+        `[0:a]atrim=start=${a.toFixed(3)}:end=${b.toFixed(3)},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=mono,afade=t=out:st=${Math.max(0, b - a - 0.08).toFixed(3)}:d=0.08[c];` +
+        `anullsrc=r=48000:cl=mono,atrim=duration=${CIM_GAP}[g];` +
+        `[1:a]atrim=start=${trimStart.toFixed(3)}:duration=${speech.toFixed(3)},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=mono[m];` +
+        '[c][g][m]concat=n=3:v=0:a=1[o]', '-map', '[o]', comb]);
+      const off = b - a + CIM_GAP;
+      rel = rel.map((r) => r + off);
+      file = comb; trimStart = 0; speech += off;
+    }
     // pause: N -> a lépés után N mp csend kerül a hangba (alatta fut a ⏸ visszaszámláló); a későbbi lépések eltolódnak
     const cuts = [];      // { at: a beszédben hol (mp), dur, step }
     s.steps.forEach((st, k) => {

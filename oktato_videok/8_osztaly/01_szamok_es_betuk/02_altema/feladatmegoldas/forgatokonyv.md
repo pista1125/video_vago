@@ -31,7 +31,7 @@
 
 **Szöveg:**
 
-Sziasztok! István vagyok. Az előző videóban megismertük a halmazokat: hogyan adjuk meg őket, mit jelent az elem, az elemszám és a részhalmaz. Most gyakorolunk!
+Szia! István vagyok. Az előző videóban megismertük a halmazokat: hogyan adjuk meg őket, mit jelent az elem, az elemszám és a részhalmaz. Most gyakorolunk!
 <sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
 ▸ Nyolc feladat jön, a könnyebbektől a nehezebbek felé. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg először egyedül!

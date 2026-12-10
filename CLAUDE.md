@@ -37,7 +37,7 @@ node engine/bevezeto.js <lecke> [--elonezet | --osszefuz]   -> kamerás bevezet�
 node engine/intro.js <lecke> 3 [--osszefuz]                 -> intro
 ```
 1. Claude megírja a content.js-t (diák + `say` szöveg), és legenerálja a forgatókönyvet.
-2. A tanár diánként felveszi a hangot: `02.mp3 … NN.mp3` közvetlenül a lecke mappájába (a `hang/` almappa is jó). Videófelvétel is jó (`02.mp4 … NN.mp4`, mov): a motor a hangsávját használja. A ▸ jelnél kb. 1 mp szünetet tart. A felvételek elején lévő 2–7 mp csendet a motor levágja.
+2. A tanár diánként felveszi a hangot: `02.mp3 … NN.mp3` közvetlenül a lecke mappájába (a `hang/` almappa is jó). Videófelvétel is jó (`02.mp4 … NN.mp4`, mov): a motor a hangsávját használja. A ▸ jelnél kb. 1 mp szünetet tart. A felvételek elején lévő 2–7 mp csendet a motor levágja. Ha a dia címét külön vette fel: `hang/cim/02.wav …` (egy közös felvételből szünetek mentén vágva) – a motor a dia hangja elé fűzi, és a lépések ennyivel később jönnek.
 3. Claude renderel. Az időzítés a beszédszünetekből jön, kézzel a `timings.json` fájllal javítható.
 - A preview-kat **ne futtasd párhuzamosan**, mert a Chrome összeakad. Egy teljes render kb. 12 perc.
 - Követelmények: Node, `npm install` (puppeteer-core), helyi Chrome (`CHROME` környezeti változó), ffmpeg (winget `Gyan.FFmpeg`; más helyen az `FFMPEG_DIR` környezeti változó).
@@ -58,9 +58,10 @@ node engine/intro.js <lecke> 3 [--osszefuz]                 -> intro
 - A zászló-emoji Windows-Chrome-ban betűként jelenik meg, ne használd. A Venn `u` téglalapjánál hosszú címke esetén ne `x: 10`-ről indulj.
 - Feladatmegoldó videó: feladatonként kártya → ⏸ „állítsd meg” + visszaszámláló → ötlet → megoldás → bekeretezett válasz → tipikus hiba. Nehézség szerint ⭐→⭐⭐⭐, a végén házi kihívás. A tananyagvideó példáit nem ismétli.
 
-### Állapot (2026-12-09)
+### Állapot (2026-12-10)
 - I. témakör: mind a 12 altémának kész a tananyag- és a feladatmegoldó forgatókönyve.
 - Az 1. altéma tananyagvideója **teljesen kész, hanggal** (`8_01_logikai_feladatok_teljes.mp4`). A feladatmegoldó videó is **kész, hanggal** (`8_01_logikai_feladatok_feladatmegoldas_teljes.mp4`, kb. 15 perc; a hang a `hang/02–22.mp4` felvételekből jön).
+- A 2. altéma tananyagvideója **kész, hanggal** (`8_02_mit_tudunk_a_halmazokrol_teljes.mp4`, kb. 14 perc; a diacímek a `hang/cim/` mappából). Ennél a kameraállásnál a 01.mp4: `-vf "delogo=x=600:y=278:w=720:h=66,crop=1216:684:704:230,scale=1920:1080:flags=lanczos,setsar=1"`.
 - Nyitott: a 3. altémához a Venn `shade` funkciója (A∩B, A∪B, A\B, A') még nincs a motorban. Az intro zenéje még nincs kiválasztva. A II–VI. témakörnek még nincs mappája.
 
 ## Karácsonyi manók (karacsonyi_manok/)

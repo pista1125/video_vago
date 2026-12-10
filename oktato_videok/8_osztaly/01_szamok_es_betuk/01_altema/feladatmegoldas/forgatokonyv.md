@@ -150,7 +150,7 @@ Harmadik feladat, ez már egy kicsit nehezebb. Tagadjuk ezt az állítást: x na
 
 🎙️ Hangfájl: **07**
 
-Negyedik feladat. Melyik kétjegyű számok oszthatók 5-tel, és a számjegyeik összege 6? Mind a kettőnek teljesülnie kell!
+Negyedik feladat. Mely kétjegyű számok oszthatók 5-tel, és a számjegyeik összege 6? Mind a kettőnek teljesülnie kell!
 <sub>🖥️ képernyőn: 4. feladat ★★: Melyik kétjegyű szám osztható 5-tel  ÉS  a számjegyeinek összege 6?</sub>
 
 ▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
