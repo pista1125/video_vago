@@ -31,7 +31,7 @@
 
 **Szöveg:**
 
-Sziasztok! István vagyok. Az előző videóban megtanultuk, hogyan szorzunk betűs kifejezéseket, hogyan bontjuk fel a zárójelet, és hogyan emelünk ki. Most gyakorolunk!
+Szia! István vagyok. Az előző videóban megtanultuk, hogyan szorzunk betűs kifejezéseket, hogyan bontjuk fel a zárójelet, és hogyan emelünk ki. Most gyakorolunk!
 <sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
 ▸ Nyolc feladat jön, egyre nehezebbek. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg először egyedül!
@@ -40,7 +40,7 @@ Sziasztok! István vagyok. Az előző videóban megtanultuk, hogyan szorzunk bet
 ▸ Szorzunk egytagúakat, felbontjuk a zárójeleket, kiemelünk, és a végén két igazi trükkös feladat is jön.
 <sub>🖥️ melletted: témalista „✏️ Mai feladatok”: 1. Egytagúak szorzása · 2. Zárójelbontás · 3. Kiemelés · 4. Trükkös feladatok (egyenként jelennek meg, ahogy mondod)</sub>
 
-▸ A végén egy kihívás-feladat is vár rátok. Füzetet, tollat elő, és kezdjük!
+▸ A végén egy kihívás-feladat is vár rád. Füzetet, tollat elő, és kezdjük!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
 
 <sub>✂️ Utána: DiákZóna intro → 02. dia</sub>
@@ -278,7 +278,7 @@ b)  Egyszerűsítsd:   (6x2 − 9x) / (3x)     (x ≠ 0)</sub>
 
 🎙️ Hangfájl: **11**
 
-Ügyesek voltatok! Nézzük, mit gyakoroltunk.
+Ügyes voltál! Nézzük, mit gyakoroltunk.
 
 ▸ Szorzásnál az együtthatókat összeszorozzuk, a kitevőket összeadjuk. Zárójelbontásnál minden tagot szorzunk, az előjelekkel együtt.
 <sub>🖥️ képernyőn: 5x3 · (−2x) = −10x4;   −5a(2a − 3b) = −10a2 + 15ab</sub>
@@ -289,7 +289,7 @@ b)  Egyszerűsítsd:   (6x2 − 9x) / (3x)     (x ≠ 0)</sub>
 ▸ És a trükkök: előbb egyszerűsíts, utána helyettesíts, és keresd a rejtett közös tényezőt!
 <sub>🖥️ képernyőn: Trükkök: (y − x) = −(x − y)</sub>
 
-▸ És végül a beígért kihívás! Mi kerül a pontozott helyre: 20x köb y négyzet mínusz 15x négyzet y köb egyenlő 5x négyzet y négyzet szorozva a zárójellel? Oldd meg, és ellenőrizd a DiákZóna kvízében! Sziasztok!
+▸ És végül a beígért kihívás! Mi kerül a pontozott helyre: 20x köb y négyzet mínusz 15x négyzet y köb egyenlő 5x négyzet y négyzet szorozva a zárójellel? Oldd meg, és ellenőrizd a DiákZóna kvízében! Szia!
 <sub>🖥️ képernyőn: Feladat ★★★: 20x3y2 − 15x2y3 = 5x2y2 · ( . . . )
 Mi kerül a zárójelbe?</sub>
 

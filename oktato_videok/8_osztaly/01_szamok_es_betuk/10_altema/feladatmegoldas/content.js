@@ -18,7 +18,7 @@ module.exports = {
   theme: 'blue',
   // 01. dia – személyes bevezető (kamerába, 01.mp4); a feliratok a kép jobb oldalán jelennek meg
   bevezeto: [
-    { say: 'Sziasztok! István vagyok. Az előző videóban megtanultuk, hogyan szorzunk betűs kifejezéseket, hogyan bontjuk fel a zárójelet, és hogyan emelünk ki. Most gyakorolunk!',
+    { say: 'Szia! István vagyok. Az előző videóban megtanultuk, hogyan szorzunk betűs kifejezéseket, hogyan bontjuk fel a zárójelet, és hogyan emelünk ki. Most gyakorolunk!',
       show: { t: 'nev', at: 0.1 } },
     { say: 'Nyolc feladat jön, egyre nehezebbek. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg először egyedül!',
       show: [{ t: 'emoji', e: '⏸️', at: 0.45 }, { t: 'iras', text: 'Állítsd meg, és próbáld meg!', at: 0.7 }] },
@@ -28,7 +28,7 @@ module.exports = {
         { html: 'Zárójelbontás', szo: 'zárójeleket' },
         { html: 'Kiemelés', szo: 'kiemelünk' },
         { html: 'Trükkös feladatok', szo: 'trükkös' }] } },
-    { say: 'A végén egy kihívás-feladat is vár rátok. Füzetet, tollat elő, és kezdjük!',
+    { say: 'A végén egy kihívás-feladat is vár rád. Füzetet, tollat elő, és kezdjük!',
       show: [{ t: 'emojik', e: ['📓', '✏️'], at: 0.3 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.65 }] },
   ],
   slides: [
@@ -211,14 +211,14 @@ module.exports = {
       kicker: 'Összefoglalás',
       title: 'Mit gyakoroltunk?',
       steps: [
-        { say: 'Ügyesek voltatok! Nézzük, mit gyakoroltunk.' },
+        { say: 'Ügyes voltál! Nézzük, mit gyakoroltunk.' },
         { say: 'Szorzásnál az együtthatókat összeszorozzuk, a kitevőket összeadjuk. Zárójelbontásnál minden tagot szorzunk, az előjelekkel együtt.',
           show: { t: 'line', tone: 'amber', icon: '1', html: '5x<sup>3</sup> · (−2x) = −10x<sup>4</sup>;   −5a(2a − 3b) = −10a<sup>2</sup> + 15ab' } },
         { say: 'Kiemelésnél: a számokból a legnagyobb közös osztót, a betűkből a legkisebb kitevőt. És mindig ellenőrizz visszaszorzással!',
           show: { t: 'line', tone: 'green', icon: '2', html: '<b>Kiemelés:</b> 18x<sup>4</sup> − 24x<sup>3</sup> + 12x<sup>2</sup> = 6x<sup>2</sup>(3x<sup>2</sup> − 4x + 2)' } },
         { say: 'És a trükkök: előbb egyszerűsíts, utána helyettesíts, és keresd a rejtett közös tényezőt!',
           show: { t: 'line', tone: 'purple', icon: '3', html: '<b>Trükkök:</b> (y − x) = −(x − y)' } },
-        { say: 'És végül a beígért kihívás! Mi kerül a pontozott helyre: 20x köb y négyzet mínusz 15x négyzet y köb egyenlő 5x négyzet y négyzet szorozva a zárójellel? Oldd meg, és ellenőrizd a DiákZóna kvízében! Sziasztok!',
+        { say: 'És végül a beígért kihívás! Mi kerül a pontozott helyre: 20x köb y négyzet mínusz 15x négyzet y köb egyenlő 5x négyzet y négyzet szorozva a zárójellel? Oldd meg, és ellenőrizd a DiákZóna kvízében! Szia!',
           show: { t: 'feladat', cim: '🏆 Házi kihívás', szint: 3, tone: 'purple', html: '20x<sup>3</sup>y<sup>2</sup> − 15x<sup>2</sup>y<sup>3</sup> = 5x<sup>2</sup>y<sup>2</sup> · ( . . . )\nMi kerül a zárójelbe?' } },
       ],
     },

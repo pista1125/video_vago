@@ -50,6 +50,7 @@ node engine/intro.js <lecke> 3 [--osszefuz]                 -> intro
 - Az intro zenéje még nincs véglegesítve: a saját szintetizált dallam nem tetszett. Jelöltek: `intro_hangok/` (CC0, `FORRASOK.md`).
 
 ### Stílus és motor, tanulságok
+- **Megszólítás egyes számban** (egy nézőhöz beszél): „Szia!”, „próbáld ki”, „Most te jössz!”, „Ügyes voltál!” – soha nem „Sziasztok”, „próbáljátok”, „nektek”. A „kezdjük”, „nézzük meg együtt” (mi) maradhat.
 - A címek Segoe UI betűvel, a definíciók és levezetések kézírással (Caveat), világos háttéren, emojis ábrákkal. A ceruza ✏️ nagy, és a hegye az íródó betűnél van.
 - DiákZóna-színek: kék #2b5ce6, sárga #f7b500, lila #7c4dff.
 - Ábrák: skatulya, huzas (golyóhúzás), venn, szamegyenes, esetek, feladat, szunet (+ lépésen `pause`), valasz, note, temak. A zoknihoz a `zokni.js`, a cipőhöz a `cipo.js` kell; a 🧦 emoji helyett mindig ezeket használd (a 🧦 egy párat mutat).

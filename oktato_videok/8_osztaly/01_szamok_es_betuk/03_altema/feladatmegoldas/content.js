@@ -23,7 +23,7 @@ module.exports = {
   theme: 'blue',
   // 01. dia – személyes bevezető (kamerába, 01.mp4); a feliratok a kép jobb oldalán jelennek meg
   bevezeto: [
-    { say: 'Sziasztok! István vagyok. Az előző videóban megtanultuk a halmazműveleteket: a metszetet, az uniót, a különbséget, a komplementert, és a szita-formulát. Most gyakorolunk!',
+    { say: 'Szia! István vagyok. Az előző videóban megtanultuk a halmazműveleteket: a metszetet, az uniót, a különbséget, a komplementert, és a szita-formulát. Most gyakorolunk!',
       show: { t: 'nev', at: 0.1 } },
     { say: 'Nyolc feladat jön, egyre nehezebbek. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg először egyedül!',
       show: [{ t: 'emoji', e: '⏸️', at: 0.45 }, { t: 'iras', text: 'Állítsd meg, és próbáld meg!', at: 0.7 }] },
@@ -33,7 +33,7 @@ module.exports = {
         { html: 'Elemszámok', szo: 'elemszámokkal' },
         { html: 'Szöveges feladatok', szo: 'szöveges' },
         { html: 'Számok 1-től 100-ig', szo: '100-ig' }] } },
-    { say: 'A végén egy kihívás-feladat is vár rátok. Füzetet, tollat elő, és kezdjük!',
+    { say: 'A végén egy kihívás-feladat is vár rád. Füzetet, tollat elő, és kezdjük!',
       show: [{ t: 'emojik', e: ['📓', '✏️'], at: 0.3 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.65 }] },
   ],
   slides: [
@@ -240,14 +240,14 @@ module.exports = {
       kicker: 'Összefoglalás',
       title: 'Mit gyakoroltunk?',
       steps: [
-        { say: 'Ügyesek voltatok! Nézzük, mit gyakoroltunk.' },
+        { say: 'Ügyes voltál! Nézzük, mit gyakoroltunk.' },
         { say: 'A halmazműveleteket Venn-diagramról a legkönnyebb leolvasni. A különbségnél a sorrend számít!',
           show: { t: 'line', tone: 'amber', icon: '1', html: '<b>Rajzolj Venn-diagramot!</b>   A \\ B ≠ B \\ A' } },
         { say: 'Az unió elemszámát a szita-formulával számoljuk: a közös részt egyszer levonjuk.',
           show: { t: 'line', tone: 'green', icon: '2', html: '<b>Szita:</b> |A ∪ B| = |A| + |B| − |A ∩ B|' } },
         { say: 'Szöveges feladatnál figyelj azokra, akik egyik halmazba sem tartoznak!',
           show: { t: 'line', tone: 'purple', icon: '3', html: '<b>„Egyik sem”:</b> ők az unión <b>kívül</b> vannak!' } },
-        { say: 'És végül a beígért kihívás! Egy vetélkedőn 50 diák vett részt. Matematikából 30-an, fizikából 25-en kaptak dicséretet, és 5 diák egyikből sem. Hányan kaptak csak fizikából dicséretet? Oldd meg, és ellenőrizd a DiákZóna kvízében! Sziasztok!',
+        { say: 'És végül a beígért kihívás! Egy vetélkedőn 50 diák vett részt. Matematikából 30-an, fizikából 25-en kaptak dicséretet, és 5 diák egyikből sem. Hányan kaptak csak fizikából dicséretet? Oldd meg, és ellenőrizd a DiákZóna kvízében! Szia!',
           show: { t: 'feladat', cim: '🏆 Házi kihívás', szint: 3, tone: 'purple', html: '50 diák:  <b>30</b> matek-dicséret,  <b>25</b> fizika-dicséret,  <b>5</b> egyik sem.\nHányan kaptak dicséretet <b>csak fizikából</b>?' } },
       ],
     },

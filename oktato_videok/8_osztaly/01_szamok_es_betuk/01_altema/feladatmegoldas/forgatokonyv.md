@@ -31,7 +31,7 @@
 
 **Szöveg:**
 
-Sziasztok! István vagyok. Az előző videóban megtanultuk, mi az a matematikai állítás, hogyan kell helyesen tagadni, és mi az a skatulya-elv. Most gyakorolunk!
+Szia! István vagyok. Az előző videóban megtanultuk, mi az a matematikai állítás, hogyan kell helyesen tagadni, és mi az a skatulya-elv. Most gyakorolunk!
 <sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
 ▸ Kilenc feladatot oldunk meg, a könnyebbektől a nehezebbek felé. Minden feladatnál megjelenik egy ilyen jel: ilyenkor állítsd meg a videót, és próbáld meg először egyedül!
@@ -40,7 +40,7 @@ Sziasztok! István vagyok. Az előző videóban megtanultuk, mi az a matematikai
 ▸ Lesznek feladatok az állításokról és a tagadásról, az „és” meg a „vagy” használatáról, a skatulya-elvről, és a végén újra ellátogatunk a lovagok szigetére.
 <sub>🖥️ melletted: témalista „✏️ Mai feladatok”: 1. Állítások és tagadás · 2. ÉS, VAGY, igazságtábla · 3. Skatulya-elv, legrosszabb eset · 4. Lovagok és lókötők (egyenként jelennek meg, ahogy mondod)</sub>
 
-▸ A legvégén egy kihívás-feladat is vár rátok. Füzetet, tollat elő, és kezdjük!
+▸ A legvégén egy kihívás-feladat is vár rád. Füzetet, tollat elő, és kezdjük!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
 
 <sub>✂️ Utána: DiákZóna intro → 02. dia</sub>
@@ -150,7 +150,7 @@ Harmadik feladat, ez már egy kicsit nehezebb. Tagadjuk ezt az állítást: x na
 
 🎙️ Hangfájl: **07**
 
-Negyedik feladat. Mely kétjegyű számok oszthatók 5-tel, és a számjegyeik összege 6? Mind a kettőnek teljesülnie kell!
+Negyedik feladat. Melyik kétjegyű számok oszthatók 5-tel, és a számjegyeik összege 6? Mind a kettőnek teljesülnie kell!
 <sub>🖥️ képernyőn: 4. feladat ★★: Melyik kétjegyű szám osztható 5-tel  ÉS  a számjegyeinek összege 6?</sub>
 
 ▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
@@ -373,7 +373,7 @@ Aki a zoknis feladatra gondolt, az most azt mondhatja: két szín, plusz egy, az
 
 🎙️ Hangfájl: **20**
 
-És az utolsó feladat: visszatérünk a lovagok és lókötők szigetére. Emlékeztek: a lovagok mindig igazat mondanak, a lókötők mindig hazudnak.
+És az utolsó feladat: visszatérünk a lovagok és lókötők szigetére. Emlékszel: a lovagok mindig igazat mondanak, a lókötők mindig hazudnak.
 <sub>🖥️ képernyőn: 🛡️ Lovag: mindig igazat mond · 🎭 Lókötő: mindig hazudik</sub>
 
 ▸ A azt mondja: B lókötő. B pedig azt mondja: mindketten lovagok vagyunk. Ki kicsoda?
@@ -415,7 +415,7 @@ Válasszuk szét az eseteket! B vagy lovag, vagy lókötő. Nézzük meg mindket
 
 🎙️ Hangfájl: **22**
 
-Ügyesek voltatok! Nézzük, mit gyakoroltunk.
+Ügyes voltál! Nézzük, mit gyakoroltunk.
 
 ▸ A tagadás nem az ellentét. Az „és” tagadásából „vagy” lesz.
 <sub>🖥️ képernyőn: Tagadás: nem az ellentét!  ÉS ⟶ VAGY</sub>
@@ -426,7 +426,7 @@ Válasszuk szét az eseteket! B vagy lovag, vagy lókötő. Nézzük meg mindket
 ▸ A fejtörőknél pedig válaszd szét az eseteket, és keresd az ellentmondást.
 <sub>🖥️ képernyőn: Fejtörők: esetszétválasztás, ellentmondás</sub>
 
-▸ És végül a beígért kihívás! Egy 5 feladatos versenyen minden feladat 1 pontot ér, tehát 0 és 5 pont között lehet a pontszám. Legalább hány versenyző kell ahhoz, hogy biztosan legyen három, akinek ugyanannyi a pontja? Oldd meg, és ellenőrizd a DiákZóna kvízében! Sziasztok!
+▸ És végül a beígért kihívás! Egy 5 feladatos versenyen minden feladat 1 pontot ér, tehát 0 és 5 pont között lehet a pontszám. Legalább hány versenyző kell ahhoz, hogy biztosan legyen három, akinek ugyanannyi a pontja? Oldd meg, és ellenőrizd a DiákZóna kvízében! Szia!
 <sub>🖥️ képernyőn: Feladat ★★★: Egy 5 feladatos versenyen 0–5 pont lehet.
 Hány versenyző kell, hogy biztosan legyen 3 azonos pontszámú?</sub>
 

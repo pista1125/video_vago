@@ -11,7 +11,7 @@ module.exports = {
   theme: 'blue',
   // 01. dia – személyes bevezető (kamera). Elemek: nev · cim · iras · jel · emoji · emojik · cimke · temak · csillogas
   bevezeto: [
-    { say: 'Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket újra a nyolcadikos matekban!',
+    { say: 'Szia! István vagyok, matematikatanár. Üdvözöllek újra a nyolcadikos matekban!',
       show: { t: 'nev', at: 0.1 } },
     { say: 'Kezdjük egy fejszámolással! Mennyi 2 egész 5 tized szorozva 17-tel, szorozva 4-gyel? Számológép nincs, papír sincs. Adok rá tíz másodpercet!',
       show: [{ t: 'iras', text: '2,5 · 17 · 4 = ?', at: 0.25 }, { t: 'emoji', e: '⏱️', at: 0.75 }] },
@@ -24,7 +24,7 @@ module.exports = {
         { html: 'Előjelszabályok', szo: 'előjel' },
         { html: 'Műveleti sorrend', szo: 'sorrend' },
         { html: 'Műveletek törtekkel', szo: 'törtekkel' }] } },
-    { say: 'Készítsetek elő egy füzetet meg egy tollat, és kezdjük is!',
+    { say: 'Készíts elő egy füzetet meg egy tollat, és kezdjük is!',
       show: [{ t: 'emojik', e: ['📓', '✏️'], at: 0.05 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.6 }] },
   ],
   slides: [
@@ -115,7 +115,7 @@ module.exports = {
           show: { t: 'line', tone: 'green', icon: '4', html: '(−2) · (−2) · (−2) · (−2) = <b>+16</b>', badge: '4 negatív' } },
         { say: 'A szabály: a negatív tényezők párosával kioltják egymást. Ha páros sok negatív tényező van, a szorzat pozitív, ha páratlan sok, negatív.',
           show: { t: 'callout', tone: 'purple', title: 'Szabály', html: '<b>Páros</b> sok negatív tényező ⟹ <b>pozitív</b>      <b>páratlan</b> sok ⟹ <b>negatív</b>' } },
-        { say: 'Tipp: először csak számoljátok meg a mínuszokat, és írjátok le az előjelet. Utána már csak a számokkal kell foglalkozni.',
+        { say: 'Tipp: először csak számold meg a mínuszokat, és írd le az előjelet. Utána már csak a számokkal kell foglalkozni.',
           show: { t: 'note', html: 'Előbb számold meg a mínuszokat!' } },
       ],
     },
@@ -186,7 +186,7 @@ module.exports = {
       kicker: 'Gyakorlás',
       title: 'Próbáld ki!',
       steps: [
-        { say: 'Most ti jöttök! Mennyi egyketted plusz egyharmad szorozva háromnegyeddel? Négy válasz közül választhattok. Állítsd meg a videót, és gondold végig!',
+        { say: 'Most te jössz! Mennyi egyketted plusz egyharmad szorozva háromnegyeddel? Négy válasz közül választhatsz. Állítsd meg a videót, és gondold végig!',
           show: [{ t: 'callout', tone: 'amber', title: '⏸️ Kérdés', html: '1/2 + 1/3 · 3/4 = ?' },
             { t: 'chips', items: [{ tone: 'blue', html: 'A) 5/8' }, { tone: 'blue', html: 'B) 3/4' }, { tone: 'blue', html: 'C) 2/9' }, { tone: 'blue', html: 'D) 1/8' }] }] },
         { say: 'Na, megvan? A műveleti sorrend szerint először a szorzást végezzük el: egyharmad szorozva háromnegyeddel az egynegyed.',
@@ -211,7 +211,7 @@ module.exports = {
           show: { t: 'line', tone: 'purple', icon: '3', html: '<b>Sorrend:</b> zárójel → hatvány → · : → + −' } },
         { say: 'Törteknél összeadás előtt közös nevezőre hozunk, osztásnál pedig a reciprokkal szorzunk.',
           show: { t: 'line', tone: 'indigo', icon: '4', html: '<b>Törtek:</b> + − közös nevezővel;  : helyett · a reciprokkal' } },
-        { say: 'Most pedig próbáljátok ki magatokat a gyakorló feladatokban! Sziasztok!',
+        { say: 'Most pedig próbáld ki magad a gyakorló feladatokban! Szia!',
           show: { t: 'result', html: 'Jöhetnek a gyakorló feladatok! 💪' } },
       ],
     },

@@ -40,7 +40,7 @@ Szia! István vagyok. Az előző videóban megismertük a halmazokat: hogyan adj
 ▸ Lesz szó arról, mi halmaz és mi nem, a halmazok megadásáról és elemszámáról, a jelekről, és végül a részhalmazok számolásáról.
 <sub>🖥️ melletted: témalista „✏️ Mai feladatok”: 1. Halmaz vagy nem? · 2. Felsorolás, elemszám · 3. ∈, ∉, ⊆ jelek · 4. Részhalmazok száma (egyenként jelennek meg, ahogy mondod)</sub>
 
-▸ A végén egy kihívás-feladat is vár rátok. Füzetet, tollat elő, és kezdjük!
+▸ A végén egy kihívás-feladat is vár rád. Füzetet, tollat elő, és kezdjük!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
 
 <sub>✂️ Utána: DiákZóna intro → 02. dia</sub>
@@ -308,7 +308,7 @@ Mit mondhatunk biztosan A és C kapcsolatáról?
 
 🎙️ Hangfájl: **14**
 
-Ügyesek voltatok! Nézzük, mit gyakoroltunk.
+Ügyes voltál! Nézzük, mit gyakoroltunk.
 
 ▸ Halmaz csak az lehet, amelyről minden dologra egyértelműen eldönthető, hogy benne van-e. Az elemszámnál az ismétlődő elem csak egyszer számít.
 <sub>🖥️ képernyőn: Halmaz: egyértelmű legyen;  az ismétlődés nem számít</sub>
@@ -319,7 +319,7 @@ Mit mondhatunk biztosan A és C kapcsolatáról?
 ▸ Egy n elemű halmaznak 2 az n-ediken részhalmaza van, és egy új elem megduplázza a számukat.
 <sub>🖥️ képernyőn: Részhalmazok: 2n;  +1 elem ⟹ duplázódik</sub>
 
-▸ És végül a beígért kihívás! Az A halmaz elemei: 1, 2, 3, 4, 5. Hány olyan részhalmaza van, amelyben benne van az 1-es? Oldd meg, és ellenőrizd a DiákZóna kvízében! Sziasztok!
+▸ És végül a beígért kihívás! Az A halmaz elemei: 1, 2, 3, 4, 5. Hány olyan részhalmaza van, amelyben benne van az 1-es? Oldd meg, és ellenőrizd a DiákZóna kvízében! Szia!
 <sub>🖥️ képernyőn: Feladat ★★★: A = {1, 2, 3, 4, 5}.
 Hány olyan részhalmaza van, amelyben benne van az 1?</sub>
 

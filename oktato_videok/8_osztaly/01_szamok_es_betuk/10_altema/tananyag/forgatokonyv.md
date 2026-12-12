@@ -31,8 +31,8 @@
 
 **Szöveg:**
 
-Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket újra a nyolcadikos matekban!
-<sub>🖥️ melletted: névkártya alul: 👋 István · matematikatanár</sub>
+Szia! István vagyok, matematikatanár. Üdvözöllek újra a nyolcadikos matekban!
+<sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
 ▸ Kezdjük egy fejszámolással! Mennyi 37-szer 13, plusz 37-szer 87? Számológép nélkül, fejben! Adok rá tíz másodpercet.
 <sub>🖥️ melletted: a ceruza felírja: 37 · 13 + 37 · 87 = ? · ⏱️</sub>
@@ -43,7 +43,7 @@ Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket újra a nyolc
 ▸ Ma ezekről lesz szó: hogyan szorzunk össze egytagú kifejezéseket, hogyan bontunk fel egy zárójelet, és végül a kiemelés, ami a zárójelbontás megfordítása.
 <sub>🖥️ melletted: témalista „📋 Mai témák”: 1. Egytagúak szorzása · 2. Zárójelbontás · 3. Kiemelés (egyenként jelennek meg, ahogy mondod)</sub>
 
-▸ Készítsetek elő egy füzetet meg egy tollat, és kezdjük is!
+▸ Készíts elő egy füzetet meg egy tollat, és kezdjük is!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
 
 <sub>✂️ Utána: DiákZóna intro → 02. dia</sub>
@@ -81,7 +81,7 @@ Mi a helyzet, ha egy zárójelet szorzunk? A széttagolhatóság szerint a zár�
 ▸ Itt van a leggyakoribb hiba: sokan csak az első tagot szorozzák meg, és 6x plusz 5 jön ki. Ez nem jó, kihúzom!
 <sub>🖥️ képernyőn: 3 · (2x + 5) = 6x + 5 [az 5-öt is szorozni kell!]</sub>
 
-▸ Tipp: rajzoljatok egy-egy kis ívet a kinti számtól minden belső taghoz. Így egyiket sem felejtitek ki!
+▸ Tipp: rajzolj egy-egy kis ívet a kinti számtól minden belső taghoz. Így egyiket sem felejted ki!
 <sub>🖥️ képernyőn: Húzz ívet a kinti tényezőtől minden belső taghoz!</sub>
 
 ---
@@ -99,7 +99,7 @@ Ha a kinti tényező negatív, nagyon figyeljünk az előjelekre! Mínusz 2x szo
 ▸ Háromtagú zárójellel is ugyanígy megy: 4a négyzet szorozva 2a köb mínusz 3a plusz 1-gyel. Minden tagot megszorzunk: 8a az ötödiken, mínusz 12a a köbön, plusz 4a a négyzeten.
 <sub>🖥️ képernyőn: 4a2 · (2a3 − 3a + 1) = 8a5 − 12a3 + 4a2</sub>
 
-▸ Figyeljétek meg: a plusz 1-et is megszoroztuk, ebből lett a 4a a négyzeten.
+▸ Figyeld meg: a plusz 1-et is megszoroztuk, ebből lett a 4a a négyzeten.
 <sub>🖥️ képernyőn: Az 1-es tagot se felejtsd el: 4a2 · 1 = 4a2</sub>
 
 ---
@@ -150,7 +150,7 @@ Nézzünk két csapdát! Az első: mínusz 4x mínusz 8. Ha mínusz 4-et emelün
 ▸ A második: 5a plusz 5. Ha kiemeljük az 5-öt, mi marad a második tag helyén? Sokan semmit sem írnak, de ott 1 marad! Hiszen 5 osztva 5-tel az 1.
 <sub>🖥️ képernyőn: 5a + 5 = 5 · (a)      helyesen: 5a + 5 = 5 · (a + 1)</sub>
 
-▸ Jegyezzétek meg: ha egy tagot teljes egészében kiemelünk, a helyén 1 marad.
+▸ Jegyezd meg: ha egy tagot teljes egészében kiemelünk, a helyén 1 marad.
 <sub>🖥️ képernyőn: Ha egy tag teljesen „elfogy”, a helyén 1 marad!</sub>
 
 ---
@@ -159,7 +159,7 @@ Nézzünk két csapdát! Az első: mínusz 4x mínusz 8. Ha mínusz 4-et emelün
 
 🎙️ Hangfájl: **08**
 
-És most jöjjön a videó eleji fejszámolás! 37-szer 13 plusz 37-szer 87. Észrevettétek? Mindkét tagban ott van a 37!
+És most jöjjön a videó eleji fejszámolás! 37-szer 13 plusz 37-szer 87. Észrevetted? Mindkét tagban ott van a 37!
 <sub>🖥️ képernyőn: 37 · 13 + 37 · 87</sub>
 
 ▸ Emeljük ki! 37-szer, zárójelben 13 plusz 87.
@@ -177,7 +177,7 @@ Nézzünk két csapdát! Az első: mínusz 4x mínusz 8. Ha mínusz 4-et emelün
 
 🎙️ Hangfájl: **09**
 
-Most ti jöttök! Emeljetek ki a 12x a négyzeten plusz 18x kifejezésből a lehető legtöbbet! Négy válasz közül választhattok. Állítsd meg a videót, és gondold végig!
+Most te jössz! Emelj ki a 12x a négyzeten plusz 18x kifejezésből a lehető legtöbbet! Négy válasz közül választhatsz. Állítsd meg a videót, és gondold végig!
 <sub>🖥️ képernyőn: ⏸️ Kérdés: 12x2 + 18x = ?   (emelj ki a lehető legtöbbet!) | A) 6 · (2x2 + 3x) · B) 6x · (2x + 3) · C) 3x · (4x + 6) · D) 6x · (2x + 18)</sub>
 
 ▸ Na, megvan? A 12 és a 18 legnagyobb közös osztója a 6, és mindkét tagban van x. Tehát 6x-et emelünk ki: marad 2x plusz 3. A helyes válasz a B.
@@ -203,7 +203,7 @@ Foglaljuk össze, mit tanultunk!
 ▸ A kiemelés a zárójelbontás megfordítása: a legnagyobb közös osztót és a legkisebb kitevőjű betűket emeljük ki, és mindig ellenőrzünk.
 <sub>🖥️ képernyőn: Kiemelés: 8x2 − 12x = 4x · (2x − 3)</sub>
 
-▸ És a kiemeléssel fejben is villámgyorsan számolhattok. Most pedig próbáljátok ki magatokat a gyakorló feladatokban! Sziasztok!
+▸ És a kiemeléssel fejben is villámgyorsan számolhatsz. Most pedig próbáld ki magad a gyakorló feladatokban! Szia!
 <sub>🖥️ képernyőn: Jöhetnek a gyakorló feladatok! 💪</sub>
 
 ---

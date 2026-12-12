@@ -20,7 +20,7 @@ module.exports = {
   theme: 'blue',
   // 01. dia – személyes bevezető (kamerába, 01.mp4); a feliratok a kép jobb oldalán jelennek meg
   bevezeto: [
-    { say: 'Sziasztok! István vagyok. Elérkeztünk az első fejezet utolsó feladatvideójához. Ez egy vegyes feladatsor, olyan, mint egy témazáró dolgozat. Minden témakörből jön egy-két feladat.',
+    { say: 'Szia! István vagyok. Elérkeztünk az első fejezet utolsó feladatvideójához. Ez egy vegyes feladatsor, olyan, mint egy témazáró dolgozat. Minden témakörből jön egy-két feladat.',
       show: { t: 'nev', at: 0.1 } },
     { say: 'Nyolc feladat jön, egyre nehezebbek. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg először egyedül! Ha egy feladat nem megy, nézd vissza a témakör videóját!',
       show: [{ t: 'emoji', e: '⏸️', at: 0.3 }, { t: 'iras', text: 'Állítsd meg, és próbáld meg!', at: 0.5 }] },
@@ -30,7 +30,7 @@ module.exports = {
         { html: 'Racionális számok', szo: 'racionális' },
         { html: 'Hatvány és gyök', szo: 'hatványok' },
         { html: 'Betűs kifejezések', szo: 'betűs' }] } },
-    { say: 'A végén egy kihívás-feladat is vár rátok. Füzetet, tollat elő, és kezdjük!',
+    { say: 'A végén egy kihívás-feladat is vár rád. Füzetet, tollat elő, és kezdjük!',
       show: [{ t: 'emojik', e: ['📓', '✏️'], at: 0.3 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.65 }] },
   ],
   slides: [
@@ -203,14 +203,14 @@ module.exports = {
       kicker: 'Összefoglalás',
       title: 'Kész az első fejezet!',
       steps: [
-        { say: 'Gratulálok, végigértetek az első fejezet összes feladatán! Nézzük, mire figyelj a témazáróban.' },
+        { say: 'Gratulálok, végigértél az első fejezet összes feladatán! Nézzük, mire figyelj a témazáróban.' },
         { say: 'A tagadásnál a „minden” tagadása: van olyan, amelyik nem. A „biztosan” kérdéseknél gondolj a legrosszabb esetre.',
           show: { t: 'line', tone: 'amber', icon: '1', html: '<b>Logika:</b> minden ⟶ van olyan, amelyik nem;   legrosszabb eset' } },
         { say: 'A törteket egyszerűsítsd, a normálalakot ellenőrizd, és a gyököknél a legnagyobb négyzetszámot keresd.',
           show: { t: 'line', tone: 'green', icon: '2', html: '<b>Számok:</b> 30 · 10<sup>4</sup> = 3 · 10<sup>5</sup>;   √50 = 5√2' } },
         { say: 'És a nevezetes azonosságoknál soha ne felejtsd el a középső tagot!',
           show: { t: 'line', tone: 'purple', icon: '3', html: '<b>Azonosságok:</b> (a + b)<sup>2</sup> = a<sup>2</sup> <b>+ 2ab</b> + b<sup>2</sup>' } },
-        { say: 'És végül a beígért kihívás! Egyszerűsítsd ezt az összeget: x négyzet mínusz 9 per x plusz 3, plusz x négyzet plusz 6x plusz 9 per x plusz 3. Oldd meg, és ellenőrizd a DiákZóna kvízében! A következő fejezet a geometria lesz. Sziasztok!',
+        { say: 'És végül a beígért kihívás! Egyszerűsítsd ezt az összeget: x négyzet mínusz 9 per x plusz 3, plusz x négyzet plusz 6x plusz 9 per x plusz 3. Oldd meg, és ellenőrizd a DiákZóna kvízében! A következő fejezet a geometria lesz. Szia!',
           show: { t: 'feladat', cim: '🏆 Házi kihívás', szint: 3, tone: 'purple', html: '(x<sup>2</sup> − 9)/(x + 3)  +  (x<sup>2</sup> + 6x + 9)/(x + 3) = ?     (x ≠ −3)' } },
       ],
     },

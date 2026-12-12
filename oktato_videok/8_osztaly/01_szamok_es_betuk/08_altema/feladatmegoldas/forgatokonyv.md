@@ -31,7 +31,7 @@
 
 **Szöveg:**
 
-Sziasztok! István vagyok. Az előző videóban megtanultuk a gyökvonás azonosságait, a kiemelést a gyökjel elé, a becslést, és megismertük az irracionális számokat. Most gyakorolunk!
+Szia! István vagyok. Az előző videóban megtanultuk a gyökvonás azonosságait, a kiemelést a gyökjel elé, a becslést, és megismertük az irracionális számokat. Most gyakorolunk!
 <sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
 ▸ Nyolc feladat jön, egyre nehezebbek. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg először egyedül!
@@ -40,7 +40,7 @@ Sziasztok! István vagyok. Az előző videóban megtanultuk a gyökvonás azonos
 ▸ Gyököket számolunk az azonosságokkal, kiemelünk és összevonunk, összehasonlítunk, és a végén egy nevezetes azonosság is előkerül.
 <sub>🖥️ melletted: témalista „✏️ Mai feladatok”: 1. Azonosságok · 2. Kiemelés, összevonás · 3. Összehasonlítás · 4. Irracionális számok (egyenként jelennek meg, ahogy mondod)</sub>
 
-▸ A végén egy kihívás-feladat is vár rátok. Füzetet, tollat elő, és kezdjük!
+▸ A végén egy kihívás-feladat is vár rád. Füzetet, tollat elő, és kezdjük!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
 
 <sub>✂️ Utána: DiákZóna intro → 02. dia</sub>
@@ -282,7 +282,7 @@ b)  √2,5 · √10 = ?</sub>
 
 🎙️ Hangfájl: **11**
 
-Ügyesek voltatok! Nézzük, mit gyakoroltunk.
+Ügyes voltál! Nézzük, mit gyakoroltunk.
 
 ▸ Szorzatnál és hányadosnál egy gyökjel alá vonhatjuk a számokat, összegnél nem!
 <sub>🖥️ képernyőn: √12 · √3 = √36 = 6,   de  √20 + √45 = √65</sub>
@@ -293,7 +293,7 @@ b)  √2,5 · √10 = ?</sub>
 ▸ Összehasonlításnál és becslésnél vidd be a számot a gyökjel alá!
 <sub>🖥️ képernyőn: 4√2 = √32,   2√10 = √40</sub>
 
-▸ És végül a beígért kihívás! Hozd a legegyszerűbb alakra: gyök 200 mínusz gyök 32. Oldd meg, és ellenőrizd a DiákZóna kvízében! Sziasztok!
+▸ És végül a beígért kihívás! Hozd a legegyszerűbb alakra: gyök 200 mínusz gyök 32. Oldd meg, és ellenőrizd a DiákZóna kvízében! Szia!
 <sub>🖥️ képernyőn: Feladat ★★★: Hozd a legegyszerűbb alakra:
 √200 − √32 = ?</sub>
 

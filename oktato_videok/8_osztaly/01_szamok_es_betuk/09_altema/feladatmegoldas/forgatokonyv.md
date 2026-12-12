@@ -11,7 +11,7 @@
 
 ### A videó felépítése
 
-1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
+1. **01. dia – személyes bevezető** (kb. 35 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
 3. **A lecke** (02–10. dia)
 
@@ -19,7 +19,7 @@
 
 ## 01. dia – Személyes bevezető (kamerába)
 
-🎥 Videófájl: **01** (pl. `01.mp4`)  ·  ⏱️ kb. 40 másodperc
+🎥 Videófájl: **01** (pl. `01.mp4`)  ·  ⏱️ kb. 35 másodperc
 
 **Felvételi tippek:**
 - **Fekvő** telefonnal vegyél fel (16:9), szemmagasságban, és nézz a kamerába, ne a kijelzőre.
@@ -31,7 +31,7 @@
 
 **Szöveg:**
 
-Sziasztok! István vagyok. Az előző videóban átismételtük a betűs kifejezéseket: az együtthatót, az egynemű tagokat, az összevonást és a helyettesítési értéket. Most gyakorolunk!
+Szia! István vagyok. Az előző videóban átismételtük a betűs kifejezéseket: az együtthatót, az egynemű tagokat, az összevonást és a helyettesítési értéket. Most gyakorolunk!
 <sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
 ▸ Nyolc feladat jön, egyre nehezebbek. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg először egyedül!
@@ -40,7 +40,7 @@ Sziasztok! István vagyok. Az előző videóban átismételtük a betűs kifejez
 ▸ Lesz szó az alapfogalmakról, zárójelbontásról és összevonásról, helyettesítésről, és a végén egy kis bizonyítás is jön.
 <sub>🖥️ melletted: témalista „✏️ Mai feladatok”: 1. Együttható, egynemű tagok · 2. Zárójelbontás, összevonás · 3. Helyettesítési érték · 4. Bizonyítás betűkkel (egyenként jelennek meg, ahogy mondod)</sub>
 
-▸ A végén egy kihívás-feladat is vár rátok. Füzetet, tollat elő, és kezdjük!
+▸ A végén egy kihívás-feladat is vár rád. Füzetet, tollat elő, és kezdjük!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
 
 <sub>✂️ Utána: DiákZóna intro → 02. dia</sub>
@@ -274,7 +274,7 @@ mindig osztható 3-mal?  Bizonyítsd betűkkel!</sub>
 
 🎙️ Hangfájl: **10**
 
-Ügyesek voltatok! Nézzük, mit gyakoroltunk.
+Ügyes voltál! Nézzük, mit gyakoroltunk.
 
 ▸ Az előjel mindig a taghoz tartozik, és csak egynemű tagokat vonhatunk össze.
 <sub>🖥️ képernyőn: −5x együtthatója −5;   4ab − ba = 3ab</sub>
@@ -285,7 +285,7 @@ mindig osztható 3-mal?  Bizonyítsd betűkkel!</sub>
 ▸ Negatív számot zárójelben helyettesíts be, és a betűkkel minden számra egyszerre be tudunk bizonyítani valamit.
 <sub>🖥️ képernyőn: (−3)2 = 9,   −(−4)2 = −16;   n + (n+1) + (n+2) = 3(n+1)</sub>
 
-▸ És végül a beígért kihívás! Mennyi a 2x mínusz 5 abszolútértéke, mínusz 3x, ha x egyenlő mínusz 2? Oldd meg, és ellenőrizd a DiákZóna kvízében! Sziasztok!
+▸ És végül a beígért kihívás! Mennyi a 2x mínusz 5 abszolútértéke, mínusz 3x, ha x egyenlő mínusz 2? Oldd meg, és ellenőrizd a DiákZóna kvízében! Szia!
 <sub>🖥️ képernyőn: Feladat ★★★: |2x − 5| − 3x = ?,     ha  x = −2</sub>
 
 ---

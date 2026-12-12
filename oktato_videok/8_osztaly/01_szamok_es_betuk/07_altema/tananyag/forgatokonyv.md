@@ -11,7 +11,7 @@
 
 ### A videó felépítése
 
-1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
+1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
 3. **A lecke** (02–11. dia)
 
@@ -19,7 +19,7 @@
 
 ## 01. dia – Személyes bevezető (kamerába)
 
-🎥 Videófájl: **01** (pl. `01.mp4`)  ·  ⏱️ kb. 45 másodperc
+🎥 Videófájl: **01** (pl. `01.mp4`)  ·  ⏱️ kb. 40 másodperc
 
 **Felvételi tippek:**
 - **Fekvő** telefonnal vegyél fel (16:9), szemmagasságban, és nézz a kamerába, ne a kijelzőre.
@@ -31,8 +31,8 @@
 
 **Szöveg:**
 
-Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket újra a nyolcadikos matekban!
-<sub>🖥️ melletted: névkártya alul: 👋 István · matematikatanár</sub>
+Szia! István vagyok, matematikatanár. Üdvözöllek újra a nyolcadikos matekban!
+<sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
 ▸ Kezdjük egy kérdéssel! Anyukád a kertben egy négyzet alakú virágágyást szeretne, pontosan 49 négyzetméter területűt. Hány méter kerítés kell köré?
 <sub>🖥️ melletted: 🌷 🌻 🌼 · a ceruza felírja: T = 49 m², kerítés = ? · nagy ?</sub>
@@ -43,7 +43,7 @@ Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket újra a nyolc
 ▸ Ma ezekről lesz szó: mi a négyzetgyök pontos fogalma, miért nem lehet negatív a gyökvonás eredménye, mikor nincs értelme a gyökvonásnak, és hogyan függ össze a négyzetre emelés és a gyökvonás.
 <sub>🖥️ melletted: témalista „📋 Mai témák”: 1. A négyzetgyök fogalma · 2. Az eredmény sosem negatív · 3. Negatív szám alatt nincs gyök · 4. Négyzet és gyök kapcsolata (egyenként jelennek meg, ahogy mondod)</sub>
 
-▸ Készítsetek elő egy füzetet meg egy tollat, és kezdjük is!
+▸ Készíts elő egy füzetet meg egy tollat, és kezdjük is!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
 
 <sub>✂️ Utána: DiákZóna intro → 02. dia</sub>
@@ -117,7 +117,7 @@ Most jön egy nagyon fontos dolog! Mennyi gyök 25? Sokan azt mondják, hogy 5 v
 ▸ Helyesen: gyök 25 egyenlő 5.
 <sub>🖥️ képernyőn: √25 = 5 [Helyes]</sub>
 
-▸ Jegyezzétek meg: a gyökvonás eredménye soha nem negatív.
+▸ Jegyezd meg: a gyökvonás eredménye soha nem negatív.
 <sub>🖥️ képernyőn: A gyökvonás eredménye soha nem negatív:  √a ≥ 0</sub>
 
 ---
@@ -135,7 +135,7 @@ Akkor hová lett a mínusz 5? Egy másik kérdésnél kerül elő. Ha azt kérde
 ▸ Tehát a különbség: a gyök 25 egy szám, az 5. Az x a négyzeten egyenlő 25 egyenletnek viszont két megoldása van, plusz 5 és mínusz 5.
 <sub>🖥️ képernyőn: √25 · x² = 25</sub>
 
-▸ Ezt a kettőt nagyon gyakran összekeverik, úgyhogy figyeljetek rá!
+▸ Ezt a kettőt nagyon gyakran összekeverik, úgyhogy figyelj rá!
 <sub>🖥️ képernyőn: egyetlen szám: <b>5</b> · két megoldás: <b>5</b> és <b>−5</b></sub>
 
 ---
@@ -171,7 +171,7 @@ Mi történik, ha egy számból előbb gyököt vonunk, aztán négyzetre emelj�
 ▸ De mi van mínusz 5-tel? Mínusz 5 a négyzeten 25, és gyök 25 az 5, nem mínusz 5! Nem kaptuk vissza az eredeti számot, csak az abszolútértékét.
 <sub>🖥️ képernyőn: √((−5)2) = √25 = 5 = |−5|</sub>
 
-▸ Ezért az általános szabály: gyök a a négyzeten egyenlő a abszolútértékével. Emlékeztek? Az abszolútérték a nullától mért távolság.
+▸ Ezért az általános szabály: gyök a a négyzeten egyenlő a abszolútértékével. Emlékszel? Az abszolútérték a nullától mért távolság.
 <sub>🖥️ képernyőn: Szabály: √(a2) = |a|      minden a számra</sub>
 
 ---
@@ -189,7 +189,7 @@ A gyökvonáshoz nagyon hasznos, ha fejből tudjuk a négyzetszámokat. Nézzük
 ▸ És még néhány: 11 a négyzeten 121, 12 a négyzeten 144, 13 a négyzeten 169, 15 a négyzeten 225.
 <sub>🖥️ képernyőn: 112 = 121 · 122 = 144 · 132 = 169 · 152 = 225</sub>
 
-▸ Ha ezeket tudjátok, akkor a gyökük is megvan: gyök 144 az 12, gyök 225 az 15.
+▸ Ha ezeket tudod, akkor a gyökük is megvan: gyök 144 az 12, gyök 225 az 15.
 <sub>🖥️ képernyőn: √144 = 12        √225 = 15</sub>
 
 ---
@@ -198,7 +198,7 @@ A gyökvonáshoz nagyon hasznos, ha fejből tudjuk a négyzetszámokat. Nézzük
 
 🎙️ Hangfájl: **10**
 
-Most ti jöttök! Az alábbi négy állítás közül melyik igaz? Állítsd meg a videót, és gondold végig!
+Most te jössz! Az alábbi négy állítás közül melyik igaz? Állítsd meg a videót, és gondold végig!
 <sub>🖥️ képernyőn: ⏸️ Melyik igaz?: Csak egy állítás igaz a négy közül. | A) √16 = ±4 · B) √(−9) = −3 · C) √((−3)2) = 3 · D) (√5)2 = 25</sub>
 
 ▸ Na, nézzük! Az A hamis, mert a négyzetgyök sosem negatív: gyök 16 csak 4.
@@ -233,7 +233,7 @@ Foglaljuk össze, mit tanultunk!
 ▸ Gyök a a négyzeten egyenlő a, a négyzetének a gyöke pedig a abszolútértéke.
 <sub>🖥️ képernyőn: (√a)2 = a,    √(a2) = |a|</sub>
 
-▸ És ne felejtsétek: a 49 négyzetméteres ágyás köré 28 méter kerítés kell. Most pedig próbáljátok ki magatokat a gyakorló feladatokban! Sziasztok!
+▸ És ne felejtsd: a 49 négyzetméteres ágyás köré 28 méter kerítés kell. Most pedig próbáld ki magad a gyakorló feladatokban! Szia!
 <sub>🖥️ képernyőn: Jöhetnek a gyakorló feladatok! 💪</sub>
 
 ---

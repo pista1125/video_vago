@@ -31,7 +31,7 @@
 
 **Szöveg:**
 
-Sziasztok! István vagyok. Az előző videóban megtanultuk a hatványozás azonosságait, a nulla és a negatív kitevőt, és a normálalakot. Most gyakorolunk!
+Szia! István vagyok. Az előző videóban megtanultuk a hatványozás azonosságait, a nulla és a negatív kitevőt, és a normálalakot. Most gyakorolunk!
 <sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
 ▸ Nyolc feladat jön, egyre nehezebbek. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg először egyedül!
@@ -40,7 +40,7 @@ Sziasztok! István vagyok. Az előző videóban megtanultuk a hatványozás azon
 ▸ Lesz egy kis bemelegítés, utána az azonosságok, a negatív kitevő, a normálalak, és a végén a fény sebessége is.
 <sub>🖥️ melletted: témalista „✏️ Mai feladatok”: 1. Hatványok értéke · 2. Azonosságok · 3. Negatív kitevő · 4. Normálalak (egyenként jelennek meg, ahogy mondod)</sub>
 
-▸ A végén egy kihívás-feladat is vár rátok. Füzetet, tollat elő, és kezdjük!
+▸ A végén egy kihívás-feladat is vár rád. Füzetet, tollat elő, és kezdjük!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
 
 <sub>✂️ Utána: DiákZóna intro → 02. dia</sub>
@@ -281,7 +281,7 @@ Hány métert tesz meg 1 perc alatt?  (normálalakban)</sub>
 
 🎙️ Hangfájl: **11**
 
-Ügyesek voltatok! Nézzük, mit gyakoroltunk.
+Ügyes voltál! Nézzük, mit gyakoroltunk.
 
 ▸ Azonos alapnál a kitevőkkel, azonos kitevőnél az alapokkal számolunk. Hatvány hatványánál a kitevőket szorozzuk.
 <sub>🖥️ képernyőn: Azonos alap: kitevők + −     azonos kitevő: alapok · :</sub>
@@ -292,7 +292,7 @@ Hány métert tesz meg 1 perc alatt?  (normálalakban)</sub>
 ▸ A normálalakban az első tényező 1 és 10 között van, és összeadásnál nem adjuk össze a kitevőket.
 <sub>🖥️ képernyőn: Normálalak: 1 ≤ a 8 = 1,2 · 109</sub>
 
-▸ És végül a beígért kihívás! Számold ki ezt a törtet: a számlálóban 10 a hetediken szorozva 6 a negyedikennel, a nevezőben 2 a negyediken, szorozva 3 a negyedikennel, szorozva 10 az ötödikennel. Oldd meg, és ellenőrizd a DiákZóna kvízében! Sziasztok!
+▸ És végül a beígért kihívás! Számold ki ezt a törtet: a számlálóban 10 a hetediken szorozva 6 a negyedikennel, a nevezőben 2 a negyediken, szorozva 3 a negyedikennel, szorozva 10 az ötödikennel. Oldd meg, és ellenőrizd a DiákZóna kvízében! Szia!
 <sub>🖥️ képernyőn: Feladat ★★★: (107 · 64) : (24 · 34 · 105) = ?</sub>
 
 ---

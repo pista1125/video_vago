@@ -31,8 +31,8 @@
 
 **Szöveg:**
 
-Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket újra a nyolcadikos matekban!
-<sub>🖥️ melletted: névkártya alul: 👋 István · matematikatanár</sub>
+Szia! István vagyok, matematikatanár. Üdvözöllek újra a nyolcadikos matekban!
+<sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
 ▸ Kezdjük egy fejszámolással! Mennyi 2 egész 5 tized szorozva 17-tel, szorozva 4-gyel? Számológép nincs, papír sincs. Adok rá tíz másodpercet!
 <sub>🖥️ melletted: a ceruza felírja: 2,5 · 17 · 4 = ? · ⏱️</sub>
@@ -43,7 +43,7 @@ Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket újra a nyolc
 ▸ Ma ezekről lesz szó: a műveletek tulajdonságai és az ésszerű számolás, az előjelszabályok, a műveleti sorrend, és végül a törtekkel végzett műveletek.
 <sub>🖥️ melletted: témalista „📋 Mai témák”: 1. A műveletek tulajdonságai · 2. Ésszerű számolás · 3. Előjelszabályok · 4. Műveleti sorrend · 5. Műveletek törtekkel (egyenként jelennek meg, ahogy mondod)</sub>
 
-▸ Készítsetek elő egy füzetet meg egy tollat, és kezdjük is!
+▸ Készíts elő egy füzetet meg egy tollat, és kezdjük is!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
 
 <sub>✂️ Utána: DiákZóna intro → 02. dia</sub>
@@ -150,7 +150,7 @@ Most jöjjenek az előjelek! Szorzásnál és osztásnál az előjelet külön h
 ▸ A szabály: a negatív tényezők párosával kioltják egymást. Ha páros sok negatív tényező van, a szorzat pozitív, ha páratlan sok, negatív.
 <sub>🖥️ képernyőn: Szabály: Páros sok negatív tényező ⟹ pozitív      páratlan sok ⟹ negatív</sub>
 
-▸ Tipp: először csak számoljátok meg a mínuszokat, és írjátok le az előjelet. Utána már csak a számokkal kell foglalkozni.
+▸ Tipp: először csak számold meg a mínuszokat, és írd le az előjelet. Utána már csak a számokkal kell foglalkozni.
 <sub>🖥️ képernyőn: Előbb számold meg a mínuszokat!</sub>
 
 ---
@@ -234,7 +234,7 @@ A szorzás egyszerűbb: számlálót a számlálóval, nevezőt a nevezővel szo
 
 🎙️ Hangfájl: **12**
 
-Most ti jöttök! Mennyi egyketted plusz egyharmad szorozva háromnegyeddel? Négy válasz közül választhattok. Állítsd meg a videót, és gondold végig!
+Most te jössz! Mennyi egyketted plusz egyharmad szorozva háromnegyeddel? Négy válasz közül választhatsz. Állítsd meg a videót, és gondold végig!
 <sub>🖥️ képernyőn: ⏸️ Kérdés: 1/2 + 1/3 · 3/4 = ? | A) 5/8 · B) 3/4 · C) 2/9 · D) 1/8</sub>
 
 ▸ Na, megvan? A műveleti sorrend szerint először a szorzást végezzük el: egyharmad szorozva háromnegyeddel az egynegyed.
@@ -266,7 +266,7 @@ Foglaljuk össze, mit tanultunk!
 ▸ Törteknél összeadás előtt közös nevezőre hozunk, osztásnál pedig a reciprokkal szorzunk.
 <sub>🖥️ képernyőn: Törtek: + − közös nevezővel;  : helyett · a reciprokkal</sub>
 
-▸ Most pedig próbáljátok ki magatokat a gyakorló feladatokban! Sziasztok!
+▸ Most pedig próbáld ki magad a gyakorló feladatokban! Szia!
 <sub>🖥️ képernyőn: Jöhetnek a gyakorló feladatok! 💪</sub>
 
 ---

@@ -31,19 +31,19 @@
 
 **Szöveg:**
 
-Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket újra a nyolcadikos matekban!
-<sub>🖥️ melletted: névkártya alul: 👋 István · matematikatanár</sub>
+Szia! István vagyok, matematikatanár. Üdvözöllek újra a nyolcadikos matekban!
+<sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
 ▸ Kezdjük egy fejszámolással! Mennyi 42-szer 38? Fejben, papír nélkül! Aki ismeri a mai trükköt, öt másodperc alatt megmondja.
 <sub>🖥️ melletted: a ceruza felírja: 42 · 38 = ? · ⏱️</sub>
 
-▸ Nem megy ilyen gyorsan? A videó végére nektek is menni fog!
+▸ Nem megy ilyen gyorsan? A videó végére neked is menni fog!
 <sub>🖥️ melletted: 🤔 · 🔍 A trükk a videóban!</sub>
 
 ▸ Ma ezekről lesz szó: hogyan szorzunk össze két kéttagú kifejezést, megismerjük a nevezetes azonosságokat, vagyis az összeg és a különbség négyzetét, meg az összeg és a különbség szorzatát, és végül a szorzattá alakítást. Ez kiegészítő tananyag, de a felvételin nagyon jól jön!
 <sub>🖥️ melletted: témalista „📋 Mai témák”: 1. Kéttagúak szorzása · 2. Összeg és különbség négyzete · 3. Összeg és különbség szorzata · 4. Szorzattá alakítás (egyenként jelennek meg, ahogy mondod)</sub>
 
-▸ Készítsetek elő egy füzetet meg egy tollat, és kezdjük is!
+▸ Készíts elő egy füzetet meg egy tollat, és kezdjük is!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
 
 <sub>✂️ Utána: DiákZóna intro → 02. dia</sub>
@@ -147,7 +147,7 @@ A második azonosság a különbség négyzete. Ugyanúgy működik, csak a köz
 ▸ 3x mínusz 1 a négyzeten: 9x a négyzeten, mínusz 6x, plusz 1.
 <sub>🖥️ képernyőn: (3x − 1)2 = 9x2 − 6x + 1</sub>
 
-▸ Figyeljétek meg: az utolsó tag itt is pozitív! A b négyzet mindig pozitív, hiszen mínusz 5-ször mínusz 5 is plusz 25.
+▸ Figyeld meg: az utolsó tag itt is pozitív! A b négyzet mindig pozitív, hiszen mínusz 5-ször mínusz 5 is plusz 25.
 <sub>🖥️ képernyőn: Csak a középső tag negatív, a b2 mindig pozitív!</sub>
 
 ---
@@ -171,7 +171,7 @@ A harmadik azonosság talán a legszebb. Szorozzuk össze a plusz b-t és a mín
 
 🎙️ Hangfájl: **09**
 
-És most jöjjön a videó eleji fejszámolás! 42-szer 38. Vegyétek észre: a 42 az 40 plusz 2, a 38 pedig 40 mínusz 2!
+És most jöjjön a videó eleji fejszámolás! 42-szer 38. Vedd észre: a 42 az 40 plusz 2, a 38 pedig 40 mínusz 2!
 <sub>🖥️ képernyőn: 42 · 38 = (40 + 2) · (40 − 2)</sub>
 
 ▸ Ez pont a harmadik azonosság! 40 a négyzeten mínusz 2 a négyzeten.
@@ -198,7 +198,7 @@ Az azonosságokat visszafelé is használhatjuk: egy összegből szorzatot kész
 ▸ x a négyzeten mínusz 49: két négyzet különbsége, hiszen 49 az 7 a négyzeten. Ez x plusz 7 szorozva x mínusz 7-tel.
 <sub>🖥️ képernyőn: x2 − 49 = x2 − 72 = (x + 7)(x − 7)</sub>
 
-▸ Ha két négyzet különbségét látjátok, mindig jusson eszetekbe a harmadik azonosság!
+▸ Ha két négyzet különbségét látod, mindig jusson eszedbe a harmadik azonosság!
 <sub>🖥️ képernyőn: a2 − b2 = (a + b)(a − b)</sub>
 
 ---
@@ -207,7 +207,7 @@ Az azonosságokat visszafelé is használhatjuk: egy összegből szorzatot kész
 
 🎙️ Hangfájl: **11**
 
-Most ti jöttök! Mennyi x mínusz 3 a négyzeten? Négy válasz közül választhattok. Állítsd meg a videót, és gondold végig!
+Most te jössz! Mennyi x mínusz 3 a négyzeten? Négy válasz közül választhatsz. Állítsd meg a videót, és gondold végig!
 <sub>🖥️ képernyőn: ⏸️ Kérdés: (x − 3)2 = ? | A) x2 − 9 · B) x2 + 9 · C) x2 − 6x + 9 · D) x2 − 3x + 9</sub>
 
 ▸ Na, megvan? A második azonosság szerint: x a négyzeten, mínusz 2-szer x-szer 3, az mínusz 6x, plusz 3 a négyzeten, az 9. A helyes válasz a C.
@@ -233,7 +233,7 @@ Foglaljuk össze, mit tanultunk!
 ▸ Az összeg és a különbség szorzata a két négyzet különbsége.
 <sub>🖥️ képernyőn: (a + b)(a − b) = a2 − b2</sub>
 
-▸ Az azonosságokat visszafelé, szorzattá alakításra is használhatjuk, és fejszámolásra is: 42-szer 38 az 1596. Most pedig próbáljátok ki magatokat a gyakorló feladatokban! Sziasztok!
+▸ Az azonosságokat visszafelé, szorzattá alakításra is használhatjuk, és fejszámolásra is: 42-szer 38 az 1596. Most pedig próbáld ki magad a gyakorló feladatokban! Szia!
 <sub>🖥️ képernyőn: Jöhetnek a gyakorló feladatok! 💪</sub>
 
 ---

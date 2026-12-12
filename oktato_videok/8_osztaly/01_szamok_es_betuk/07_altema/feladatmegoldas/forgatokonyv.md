@@ -31,7 +31,7 @@
 
 **Szöveg:**
 
-Sziasztok! István vagyok. Az előző videóban megtanultuk, mi a négyzetgyök, miért nem negatív soha, és hogy negatív szám alatt nincs gyök. Most gyakorolunk!
+Szia! István vagyok. Az előző videóban megtanultuk, mi a négyzetgyök, miért nem negatív soha, és hogy negatív szám alatt nincs gyök. Most gyakorolunk!
 <sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
 ▸ Nyolc feladat jön, egyre nehezebbek. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg először egyedül!
@@ -40,7 +40,7 @@ Sziasztok! István vagyok. Az előző videóban megtanultuk, mi a négyzetgyök,
 ▸ Gyököt vonunk egész számokból és tizedestörtekből, megnézzük, mikor van értelme a gyöknek, becslünk, és a végén egy gyökös egyenletet is megoldunk.
 <sub>🖥️ melletted: témalista „✏️ Mai feladatok”: 1. Gyökvonás · 2. Mikor értelmezett? · 3. Becslés · 4. Gyökös egyenlet (egyenként jelennek meg, ahogy mondod)</sub>
 
-▸ A végén egy kihívás-feladat is vár rátok. Füzetet, tollat elő, és kezdjük!
+▸ A végén egy kihívás-feladat is vár rád. Füzetet, tollat elő, és kezdjük!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
 
 <sub>✂️ Utána: DiákZóna intro → 02. dia</sub>
@@ -285,7 +285,7 @@ b)  Melyik egész van a legközelebb a  √83-hoz ?</sub>
 
 🎙️ Hangfájl: **12**
 
-Ügyesek voltatok! Nézzük, mit gyakoroltunk.
+Ügyes voltál! Nézzük, mit gyakoroltunk.
 
 ▸ A gyök sosem negatív, és a gyökjel alatt sem állhat negatív szám.
 <sub>🖥️ képernyőn: √a ≥ 0,  és csak a ≥ 0 esetén értelmezett</sub>
@@ -296,7 +296,7 @@ b)  Melyik egész van a legközelebb a  √83-hoz ?</sub>
 ▸ A becsléshez keresd a szomszédos négyzetszámokat, és gyökös egyenletnél mindig ellenőrizz!
 <sub>🖥️ képernyőn: Becslés: 49 egyenlet: ellenőrizz!</sub>
 
-▸ És végül a beígért kihívás! Állítsd nagyság szerint sorba ezt a három számot: a 20 gyöke, a 4,5 és a 25 gyöke. Oldd meg, és ellenőrizd a DiákZóna kvízében! Sziasztok!
+▸ És végül a beígért kihívás! Állítsd nagyság szerint sorba ezt a három számot: a 20 gyöke, a 4,5 és a 25 gyöke. Oldd meg, és ellenőrizd a DiákZóna kvízében! Szia!
 <sub>🖥️ képernyőn: Feladat ★★★: Állítsd növekvő sorrendbe:
 A = √20,      B = 4,5,      C = √25</sub>
 

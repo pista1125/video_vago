@@ -18,7 +18,7 @@ module.exports = {
   theme: 'blue',
   // 01. dia – személyes bevezető (kamerába, 01.mp4); a feliratok a kép jobb oldalán jelennek meg
   bevezeto: [
-    { say: 'Sziasztok! István vagyok. Az előző videóban megtanultuk, mi az a matematikai állítás, hogyan kell helyesen tagadni, és mi az a skatulya-elv. Most gyakorolunk!',
+    { say: 'Szia! István vagyok. Az előző videóban megtanultuk, mi az a matematikai állítás, hogyan kell helyesen tagadni, és mi az a skatulya-elv. Most gyakorolunk!',
       show: { t: 'nev', at: 0.1 } },
     { say: 'Kilenc feladatot oldunk meg, a könnyebbektől a nehezebbek felé. Minden feladatnál megjelenik egy ilyen jel: ilyenkor állítsd meg a videót, és próbáld meg először egyedül!',
       show: [{ t: 'emoji', e: '⏸️', at: 0.45 }, { t: 'iras', text: 'Állítsd meg, és próbáld meg!', at: 0.7 }] },
@@ -28,7 +28,7 @@ module.exports = {
         { html: 'ÉS, VAGY, igazságtábla', szo: '„és”' },
         { html: 'Skatulya-elv, legrosszabb eset', szo: 'skatulya' },
         { html: 'Lovagok és lókötők', szo: 'lovagok' }] } },
-    { say: 'A legvégén egy kihívás-feladat is vár rátok. Füzetet, tollat elő, és kezdjük!',
+    { say: 'A legvégén egy kihívás-feladat is vár rád. Füzetet, tollat elő, és kezdjük!',
       show: [{ t: 'emojik', e: ['📓', '✏️'], at: 0.3 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.65 }] },
   ],
   slides: [
@@ -301,7 +301,7 @@ module.exports = {
       kicker: 'Lovagok és lókötők',
       title: '9. feladat: Ki kicsoda?',
       steps: [
-        { say: 'És az utolsó feladat: visszatérünk a lovagok és lókötők szigetére. Emlékeztek: a lovagok mindig igazat mondanak, a lókötők mindig hazudnak.',
+        { say: 'És az utolsó feladat: visszatérünk a lovagok és lókötők szigetére. Emlékszel: a lovagok mindig igazat mondanak, a lókötők mindig hazudnak.',
           show: { t: 'chips', items: [{ tone: 'green', html: '🛡️ <b>Lovag</b>: mindig igazat mond' }, { tone: 'red', html: '🎭 <b>Lókötő</b>: mindig hazudik' }] } },
         { say: 'A azt mondja: B lókötő. B pedig azt mondja: mindketten lovagok vagyunk. Ki kicsoda?',
           show: { t: 'feladat', n: 9, szint: 3, html: 'A:  „B lókötő.”\nB:  „Mindketten lovagok vagyunk.”\nKi lovag, és ki lókötő?' } },
@@ -334,14 +334,14 @@ module.exports = {
       kicker: 'Összefoglalás',
       title: 'Mit gyakoroltunk?',
       steps: [
-        { say: 'Ügyesek voltatok! Nézzük, mit gyakoroltunk.' },
+        { say: 'Ügyes voltál! Nézzük, mit gyakoroltunk.' },
         { say: 'A tagadás nem az ellentét. Az „és” tagadásából „vagy” lesz.',
           show: { t: 'line', tone: 'amber', icon: '1', html: '<b>Tagadás:</b> nem az ellentét!  ÉS ⟶ VAGY' } },
         { say: 'A skatulya-elvnél és a „biztosan” kérdéseknél mindig a legrosszabb esetre gondolj.',
           show: { t: 'line', tone: 'green', icon: '2', html: '<b>„Biztosan”:</b> gondolj a legrosszabb esetre!' } },
         { say: 'A fejtörőknél pedig válaszd szét az eseteket, és keresd az ellentmondást.',
           show: { t: 'line', tone: 'purple', icon: '3', html: '<b>Fejtörők:</b> esetszétválasztás, ellentmondás' } },
-        { say: 'És végül a beígért kihívás! Egy 5 feladatos versenyen minden feladat 1 pontot ér, tehát 0 és 5 pont között lehet a pontszám. Legalább hány versenyző kell ahhoz, hogy biztosan legyen három, akinek ugyanannyi a pontja? Oldd meg, és ellenőrizd a DiákZóna kvízében! Sziasztok!',
+        { say: 'És végül a beígért kihívás! Egy 5 feladatos versenyen minden feladat 1 pontot ér, tehát 0 és 5 pont között lehet a pontszám. Legalább hány versenyző kell ahhoz, hogy biztosan legyen három, akinek ugyanannyi a pontja? Oldd meg, és ellenőrizd a DiákZóna kvízében! Szia!',
           show: { t: 'feladat', cim: '🏆 Házi kihívás', szint: 3, tone: 'purple', html: 'Egy 5 feladatos versenyen 0–5 pont lehet.\nHány versenyző kell, hogy <b>biztosan</b> legyen <b>3</b> azonos pontszámú?' } },
       ],
     },

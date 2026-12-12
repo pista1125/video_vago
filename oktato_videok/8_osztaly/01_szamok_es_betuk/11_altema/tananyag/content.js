@@ -12,11 +12,11 @@ module.exports = {
   theme: 'blue',
   // 01. dia – személyes bevezető (kamera). Elemek: nev · cim · iras · jel · emoji · emojik · cimke · temak · csillogas
   bevezeto: [
-    { say: 'Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket újra a nyolcadikos matekban!',
+    { say: 'Szia! István vagyok, matematikatanár. Üdvözöllek újra a nyolcadikos matekban!',
       show: { t: 'nev', at: 0.1 } },
     { say: 'Kezdjük egy fejszámolással! Mennyi 42-szer 38? Fejben, papír nélkül! Aki ismeri a mai trükköt, öt másodperc alatt megmondja.',
       show: [{ t: 'iras', text: '42 · 38 = ?', at: 0.2 }, { t: 'emoji', e: '⏱️', at: 0.6 }] },
-    { say: 'Nem megy ilyen gyorsan? A videó végére nektek is menni fog!',
+    { say: 'Nem megy ilyen gyorsan? A videó végére neked is menni fog!',
       show: [{ t: 'emoji', e: '🤔', at: 0.05 }, { t: 'cimke', html: '🔍 A trükk a videóban!', at: 0.4 }] },
     { say: 'Ma ezekről lesz szó: hogyan szorzunk össze két kéttagú kifejezést, megismerjük a nevezetes azonosságokat, vagyis az összeg és a különbség négyzetét, meg az összeg és a különbség szorzatát, és végül a szorzattá alakítást. Ez kiegészítő tananyag, de a felvételin nagyon jól jön!',
       show: { t: 'temak', cim: '📋 Mai témák', items: [
@@ -24,7 +24,7 @@ module.exports = {
         { html: 'Összeg és különbség négyzete', szo: 'négyzetét' },
         { html: 'Összeg és különbség szorzata', szo: 'szorzatát' },
         { html: 'Szorzattá alakítás', szo: 'szorzattá' }] } },
-    { say: 'Készítsetek elő egy füzetet meg egy tollat, és kezdjük is!',
+    { say: 'Készíts elő egy füzetet meg egy tollat, és kezdjük is!',
       show: [{ t: 'emojik', e: ['📓', '✏️'], at: 0.05 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.6 }] },
   ],
   slides: [
@@ -113,7 +113,7 @@ module.exports = {
           show: { t: 'line', tone: 'blue', icon: '1', html: '(x − 5)<sup>2</sup> = x<sup>2</sup> − 10x + 25' } },
         { say: '3x mínusz 1 a négyzeten: 9x a négyzeten, mínusz 6x, plusz 1.',
           show: { t: 'line', tone: 'blue', icon: '2', html: '(3x − 1)<sup>2</sup> = 9x<sup>2</sup> − 6x + 1' } },
-        { say: 'Figyeljétek meg: az utolsó tag itt is pozitív! A b négyzet mindig pozitív, hiszen mínusz 5-ször mínusz 5 is plusz 25.',
+        { say: 'Figyeld meg: az utolsó tag itt is pozitív! A b négyzet mindig pozitív, hiszen mínusz 5-ször mínusz 5 is plusz 25.',
           show: { t: 'note', html: 'Csak a <b>középső</b> tag negatív, a b<sup>2</sup> mindig pozitív!' } },
       ],
     },
@@ -135,7 +135,7 @@ module.exports = {
       kicker: '2. Nevezetes azonosságok',
       title: 'A videó eleji feladat: 42 · 38',
       steps: [
-        { say: 'És most jöjjön a videó eleji fejszámolás! 42-szer 38. Vegyétek észre: a 42 az 40 plusz 2, a 38 pedig 40 mínusz 2!',
+        { say: 'És most jöjjön a videó eleji fejszámolás! 42-szer 38. Vedd észre: a 42 az 40 plusz 2, a 38 pedig 40 mínusz 2!',
           show: { t: 'line', tone: 'blue', icon: '1', html: '42 · 38 = (40 + 2) · (40 − 2)' } },
         { say: 'Ez pont a harmadik azonosság! 40 a négyzeten mínusz 2 a négyzeten.',
           show: { t: 'line', tone: 'indigo', icon: '2', html: '= 40<sup>2</sup> − 2<sup>2</sup> = 1600 − 4' } },
@@ -156,7 +156,7 @@ module.exports = {
           show: { t: 'line', tone: 'blue', icon: '1', html: 'x<sup>2</sup> + 10x + 25 = x<sup>2</sup> + 2 · x · 5 + 5<sup>2</sup> = <b>(x + 5)<sup>2</sup></b>' } },
         { say: 'x a négyzeten mínusz 49: két négyzet különbsége, hiszen 49 az 7 a négyzeten. Ez x plusz 7 szorozva x mínusz 7-tel.',
           show: { t: 'line', tone: 'purple', icon: '2', html: 'x<sup>2</sup> − 49 = x<sup>2</sup> − 7<sup>2</sup> = <b>(x + 7)(x − 7)</b>' } },
-        { say: 'Ha két négyzet különbségét látjátok, mindig jusson eszetekbe a harmadik azonosság!',
+        { say: 'Ha két négyzet különbségét látod, mindig jusson eszedbe a harmadik azonosság!',
           show: { t: 'result', html: 'a<sup>2</sup> − b<sup>2</sup> = (a + b)(a − b)' } },
       ],
     },
@@ -165,7 +165,7 @@ module.exports = {
       kicker: 'Gyakorlás',
       title: 'Próbáld ki!',
       steps: [
-        { say: 'Most ti jöttök! Mennyi x mínusz 3 a négyzeten? Négy válasz közül választhattok. Állítsd meg a videót, és gondold végig!',
+        { say: 'Most te jössz! Mennyi x mínusz 3 a négyzeten? Négy válasz közül választhatsz. Állítsd meg a videót, és gondold végig!',
           show: [{ t: 'callout', tone: 'amber', title: '⏸️ Kérdés', html: '(x − 3)<sup>2</sup> = ?' },
             { t: 'chips', items: [{ tone: 'blue', html: 'A) x<sup>2</sup> − 9' }, { tone: 'blue', html: 'B) x<sup>2</sup> + 9' }, { tone: 'blue', html: 'C) x<sup>2</sup> − 6x + 9' }, { tone: 'blue', html: 'D) x<sup>2</sup> − 3x + 9' }] }] },
         { say: 'Na, megvan? A második azonosság szerint: x a négyzeten, mínusz 2-szer x-szer 3, az mínusz 6x, plusz 3 a négyzeten, az 9. A helyes válasz a C.',
@@ -186,7 +186,7 @@ module.exports = {
           show: { t: 'line', tone: 'green', icon: '2', html: '<b>(a ± b)<sup>2</sup></b> = a<sup>2</sup> ± 2ab + b<sup>2</sup>   (a 2ab-t ne felejtsd!)' } },
         { say: 'Az összeg és a különbség szorzata a két négyzet különbsége.',
           show: { t: 'line', tone: 'purple', icon: '3', html: '<b>(a + b)(a − b)</b> = a<sup>2</sup> − b<sup>2</sup>' } },
-        { say: 'Az azonosságokat visszafelé, szorzattá alakításra is használhatjuk, és fejszámolásra is: 42-szer 38 az 1596. Most pedig próbáljátok ki magatokat a gyakorló feladatokban! Sziasztok!',
+        { say: 'Az azonosságokat visszafelé, szorzattá alakításra is használhatjuk, és fejszámolásra is: 42-szer 38 az 1596. Most pedig próbáld ki magad a gyakorló feladatokban! Szia!',
           show: { t: 'result', html: 'Jöhetnek a gyakorló feladatok! 💪' } },
       ],
     },

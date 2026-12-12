@@ -20,7 +20,7 @@ module.exports = {
   theme: 'blue',
   // 01. dia – személyes bevezető (kamerába, 01.mp4); a feliratok a kép jobb oldalán jelennek meg
   bevezeto: [
-    { say: 'Sziasztok! István vagyok. Az előző videóban megismertük a racionális számokat: a tizedestörteket, a szakaszos tizedestörteket, az ellentettet, az abszolútértéket és a reciprokot. Most gyakorolunk!',
+    { say: 'Szia! István vagyok. Az előző videóban megismertük a racionális számokat: a tizedestörteket, a szakaszos tizedestörteket, az ellentettet, az abszolútértéket és a reciprokot. Most gyakorolunk!',
       show: { t: 'nev', at: 0.1 } },
     { say: 'Nyolc feladat jön, egyre nehezebbek. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg először egyedül!',
       show: [{ t: 'emoji', e: '⏸️', at: 0.45 }, { t: 'iras', text: 'Állítsd meg, és próbáld meg!', at: 0.7 }] },
@@ -30,7 +30,7 @@ module.exports = {
         { html: 'Ellentett, reciprok, |a|', szo: 'ellentettről' },
         { html: 'Tizedestörtek', szo: 'tizedestörtekről' },
         { html: 'Fejtörő', szo: 'fejtörő' }] } },
-    { say: 'A végén egy kihívás-feladat is vár rátok. Füzetet, tollat elő, és kezdjük!',
+    { say: 'A végén egy kihívás-feladat is vár rád. Füzetet, tollat elő, és kezdjük!',
       show: [{ t: 'emojik', e: ['📓', '✏️'], at: 0.3 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.65 }] },
   ],
   slides: [
@@ -241,14 +241,14 @@ module.exports = {
       kicker: 'Összefoglalás',
       title: 'Mit gyakoroltunk?',
       steps: [
-        { say: 'Ügyesek voltatok! Nézzük, mit gyakoroltunk.' },
+        { say: 'Ügyes voltál! Nézzük, mit gyakoroltunk.' },
         { say: 'Egy számot az értéke alapján sorolunk be. A törtet mindig egyszerűsítsd először!',
           show: { t: 'line', tone: 'amber', icon: '1', html: '<b>Egyszerűsíts először!</b>  4/2 ∈ ℕ,  21/28 = 3/4 véges' } },
         { say: 'A reciprok előjele ugyanaz, az ellentetté ellentétes, az abszolútérték sosem negatív.',
           show: { t: 'line', tone: 'green', icon: '2', html: '<b>−3/5:</b>  ellentett 3/5,  reciprok −5/3,  |−3/5| = 3/5' } },
         { say: 'A szakaszos tizedestörtnél: egy jegyű szakasz per 9, két jegyű per 99.',
           show: { t: 'line', tone: 'purple', icon: '3', html: `0,${SZ(3)} = 3/9,    0,${SZ(1)}${SZ(2)} = 12/99` } },
-        { say: 'És végül a beígért kihívás! Az a egyenlő mínusz 2 harmad, a b egyenlő 3 negyed. Mennyi az a-szor b abszolútértéke? Oldd meg, és ellenőrizd a DiákZóna kvízében! Sziasztok!',
+        { say: 'És végül a beígért kihívás! Az a egyenlő mínusz 2 harmad, a b egyenlő 3 negyed. Mennyi az a-szor b abszolútértéke? Oldd meg, és ellenőrizd a DiákZóna kvízében! Szia!',
           show: { t: 'feladat', cim: '🏆 Házi kihívás', szint: 3, tone: 'purple', html: 'a = −2/3,    b = 3/4.\n|a · b| = ?' } },
       ],
     },

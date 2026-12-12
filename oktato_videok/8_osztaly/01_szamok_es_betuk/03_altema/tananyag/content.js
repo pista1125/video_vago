@@ -32,7 +32,7 @@ module.exports = {
   // 01. dia – személyes bevezető: a tanár kamerába beszél (01.mp4 a lecke mappájában), a feliratok a kép jobb oldalán jelennek meg.
   // Elemek: nev · cim · iras (a ceruza felírja) · jel · emoji · emojik · cimke · temak (témalista) · csillogas;  at: mikor jelenjen meg a lépésen belül (0–1)
   bevezeto: [
-    { say: 'Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket újra a nyolcadikos matekban!',
+    { say: 'Szia! István vagyok, matematikatanár. Üdvözöllek újra a nyolcadikos matekban!',
       show: { t: 'nev', at: 0.1 } },
     { say: 'Kezdjük egy fejtörővel! Egy 28 fős osztályban mindenki szereti a focit vagy a kosarat, legalább az egyiket. 18-an a focit, 16-an a kosarat. De 18 meg 16 az 34! Hogy lehet ez? Hányan szeretik mindkettőt?',
       show: [{ t: 'emojik', e: ['⚽', '🏀'], size: 120, at: 0.12 }, { t: 'iras', text: '18 + 16 = 34 > 28', at: 0.6 }, { t: 'jel', text: '?', at: 0.82 }] },
@@ -45,7 +45,7 @@ module.exports = {
         { html: 'Különbség (\\)', szo: 'különbségük' },
         { html: 'Komplementer (A\')', szo: 'komplementer' },
         { html: 'Szita-formula', szo: 'szita' }] } },
-    { say: 'Készítsetek elő egy füzetet meg egy tollat, és kezdjük is!',
+    { say: 'Készíts elő egy füzetet meg egy tollat, és kezdjük is!',
       show: [{ t: 'emojik', e: ['📓', '✏️'], at: 0.05 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.6 }] },
   ],
   slides: [
@@ -90,11 +90,11 @@ module.exports = {
       kicker: '1. Metszet',
       title: 'Metszet és az „és”',
       steps: [
-        { say: 'Emlékeztek a logikai feladatokra? A metszet pontosan az „és” kapcsolat: egy szám akkor eleme a metszetnek, ha eleme A-nak, és eleme B-nek is.',
+        { say: 'Emlékszel a logikai feladatokra? A metszet pontosan az „és” kapcsolat: egy szám akkor eleme a metszetnek, ha eleme A-nak, és eleme B-nek is.',
           show: { t: 'line', tone: 'indigo', icon: '∧', html: 'x ∈ A ∩ B  ⟺  x ∈ A <b>és</b> x ∈ B' } },
         { say: 'És mi van, ha két halmaznak nincs közös eleme? Például a páros és a páratlan számoknak? Ilyenkor a metszetük az üres halmaz.',
           show: { t: 'line', tone: 'red', icon: '∅', html: 'páros számok ∩ páratlan számok = ∅' } },
-        { say: 'Az ilyen halmazokat diszjunkt halmazoknak nevezzük. Ez új szó, jegyezzétek meg!',
+        { say: 'Az ilyen halmazokat diszjunkt halmazoknak nevezzük. Ez új szó, jegyezd meg!',
           show: { t: 'callout', tone: 'purple', title: 'Diszjunkt halmazok', html: 'Nincs közös elemük:  <b>A ∩ B = ∅</b>' } },
       ],
     },
@@ -158,7 +158,7 @@ module.exports = {
           show: OP_VENN('c1') },
         { say: 'Az A-n kívüli részt satírozom be, egészen az alaphalmaz széléig. Ide tartozik az 5, a 6, a 7 és a 8.',
           show: { t: 'do', id: 'c1', shade: 'A\'', tone: 'cyan' } },
-        { say: 'Tehát A komplementere 5, 6, 7, 8. Figyeljétek meg: az 5 és a 6 benne van ugyan B-ben, de ez most nem számít. Csak az számít, hogy A-n kívül vannak.',
+        { say: 'Tehát A komplementere 5, 6, 7, 8. Figyeld meg: az 5 és a 6 benne van ugyan B-ben, de ez most nem számít. Csak az számít, hogy A-n kívül vannak.',
           show: { t: 'do', id: 'c1', tag: { text: 'A\' = {5, 6, 7, 8}', x: 1430, y: 395, tone: 'cyan' } } },
       ],
     },
@@ -167,7 +167,7 @@ module.exports = {
       kicker: '4. Komplementer',
       title: 'Hasznos összefüggések',
       steps: [
-        { say: 'Nézzünk néhány hasznos összefüggést! Ezeket nem kell bemagolni: ha értitek, maguktól adódnak.',
+        { say: 'Nézzünk néhány hasznos összefüggést! Ezeket nem kell bemagolni: ha érted, maguktól adódnak.',
           show: { t: 'thead', cells: ['Összefüggés', 'Mit jelent?'] } },
         { say: 'A unió A komplementere az alaphalmaz: a halmaz és a kiegészítője együtt mindent lefed.',
           show: { t: 'trow', cells: ['A ∪ A\' = U', 'együtt kiadják az alaphalmazt'] } },
@@ -250,7 +250,7 @@ module.exports = {
       kicker: 'Gyakorlás',
       title: 'Próbáld ki!',
       steps: [
-        { say: 'Végül egy gyors kérdés nektek! A egyenlő 1, 3, 5, 7, 9, B pedig 5, 7, 11. Hány eleme van A mínusz B-nek? Állítsd meg a videót, és gondold végig!',
+        { say: 'Végül egy gyors kérdés neked! A egyenlő 1, 3, 5, 7, 9, B pedig 5, 7, 11. Hány eleme van A mínusz B-nek? Állítsd meg a videót, és gondold végig!',
           show: { t: 'callout', tone: 'amber', title: '⏸️ Kérdés', html: 'A = {1, 3, 5, 7, 9},  B = {5, 7, 11}.  Hány eleme van az <b>A \\ B</b> halmaznak?' } },
         { say: 'Na, megvan? Először keressük meg a közös elemeket: ez az 5 és a 7.',
           show: { t: 'line', tone: 'blue', icon: '1', html: 'Közös elemek:  A ∩ B = {5, 7}' } },
@@ -276,7 +276,7 @@ module.exports = {
           show: { t: 'line', tone: 'cyan', icon: '′', html: '<b>Komplementer:</b> A\' – ami U-ban van, de A-ban nincs' } },
         { say: 'A szita-formula pedig: az unió elemszáma A elemszáma plusz B elemszáma, mínusz a metszet elemszáma.',
           show: { t: 'line', tone: 'green', icon: '#', html: '<b>Szita-formula:</b> |A ∪ B| = |A| + |B| − |A ∩ B|' } },
-        { say: 'Most pedig próbáljátok ki magatokat a gyakorló feladatokban! Sziasztok!',
+        { say: 'Most pedig próbáld ki magad a gyakorló feladatokban! Szia!',
           show: { t: 'result', html: 'Jöhetnek a gyakorló feladatok! 💪' } },
       ],
     },

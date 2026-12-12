@@ -18,9 +18,9 @@ module.exports = {
   theme: 'blue',
   // 01. dia – személyes bevezető (kamerába, 01.mp4); a feliratok a kép jobb oldalán jelennek meg
   bevezeto: [
-    { say: 'Sziasztok! István vagyok. Az előző videóban átismételtük a műveleteket a racionális számokkal: az előjelszabályokat, a műveleti sorrendet, a törteket és az ésszerű számolás trükkjeit. Most gyakorolunk!',
+    { say: 'Szia! István vagyok. Az előző videóban átismételtük a műveleteket a racionális számokkal: az előjelszabályokat, a műveleti sorrendet, a törteket és az ésszerű számolás trükkjeit. Most gyakorolunk!',
       show: { t: 'nev', at: 0.1 } },
-    { say: 'Nyolc feladat jön, egyre nehezebbek. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg először egyedül! Számológépet most tegyétek el!',
+    { say: 'Nyolc feladat jön, egyre nehezebbek. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg először egyedül! Számológépet most tedd el!',
       show: [{ t: 'emoji', e: '⏸️', at: 0.35 }, { t: 'iras', text: 'Állítsd meg, és próbáld meg!', at: 0.55 }, { t: 'cimke', html: '🚫 számológép', at: 0.85 }] },
     { say: 'Lesznek előjeles feladatok, műveleti sorrend, ésszerű számolás, törtek, és a végén két igazi trükkös feladat.',
       show: { t: 'temak', cim: '✏️ Mai feladatok', items: [
@@ -28,7 +28,7 @@ module.exports = {
         { html: 'Műveleti sorrend', szo: 'sorrend' },
         { html: 'Ésszerű számolás', szo: 'ésszerű' },
         { html: 'Törtek', szo: 'törtek' }] } },
-    { say: 'A végén egy kihívás-feladat is vár rátok. Füzetet, tollat elő, és kezdjük!',
+    { say: 'A végén egy kihívás-feladat is vár rád. Füzetet, tollat elő, és kezdjük!',
       show: [{ t: 'emojik', e: ['📓', '✏️'], at: 0.3 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.65 }] },
   ],
   slides: [
@@ -205,14 +205,14 @@ module.exports = {
       kicker: 'Összefoglalás',
       title: 'Mit gyakoroltunk?',
       steps: [
-        { say: 'Ügyesek voltatok! Nézzük, mit gyakoroltunk.' },
+        { say: 'Ügyes voltál! Nézzük, mit gyakoroltunk.' },
         { say: 'Szorzásnál számold meg a negatív tényezőket: ha páros sok, pozitív, ha páratlan sok, negatív az eredmény.',
           show: { t: 'line', tone: 'amber', icon: '1', html: '<b>Előjel:</b> páros sok negatív ⟹ +,   páratlan sok ⟹ −' } },
         { say: 'A sorrend: zárójel, hatvány, szorzás és osztás, végül összeadás és kivonás.',
           show: { t: 'line', tone: 'green', icon: '2', html: '<b>Sorrend:</b> ( ) [ ] → hatvány → · : → + −' } },
         { say: 'És keresd a trükköt: jó párokat, kiemelést, széttagolást, egyszerűsítést!',
           show: { t: 'line', tone: 'purple', icon: '3', html: '<b>Trükkök:</b> csoportosítás, kiemelés, széttagolás' } },
-        { say: 'És végül a beígért kihívás! Ez egy lánctört: 1 osztva 1 plusz egy törttel, amelyben 1 osztva 1 plusz 1 ketteddel. Belülről kifelé haladj! Oldd meg, és ellenőrizd a DiákZóna kvízében! Sziasztok!',
+        { say: 'És végül a beígért kihívás! Ez egy lánctört: 1 osztva 1 plusz egy törttel, amelyben 1 osztva 1 plusz 1 ketteddel. Belülről kifelé haladj! Oldd meg, és ellenőrizd a DiákZóna kvízében! Szia!',
           show: { t: 'feladat', cim: '🏆 Házi kihívás', szint: 3, tone: 'purple', html: '1 : ( 1 + 1 : ( 1 + 1/2 ) ) = ?\n(Tipp: belülről kifelé!)' } },
       ],
     },

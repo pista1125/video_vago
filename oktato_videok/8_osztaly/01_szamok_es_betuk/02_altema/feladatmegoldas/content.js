@@ -18,7 +18,7 @@ module.exports = {
   theme: 'blue',
   // 01. dia – személyes bevezető (kamerába, 01.mp4); a feliratok a kép jobb oldalán jelennek meg
   bevezeto: [
-    { say: 'Sziasztok! István vagyok. Az előző videóban megismertük a halmazokat: hogyan adjuk meg őket, mit jelent az elem, az elemszám és a részhalmaz. Most gyakorolunk!',
+    { say: 'Szia! István vagyok. Az előző videóban megismertük a halmazokat: hogyan adjuk meg őket, mit jelent az elem, az elemszám és a részhalmaz. Most gyakorolunk!',
       show: { t: 'nev', at: 0.1 } },
     { say: 'Nyolc feladat jön, a könnyebbektől a nehezebbek felé. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg először egyedül!',
       show: [{ t: 'emoji', e: '⏸️', at: 0.45 }, { t: 'iras', text: 'Állítsd meg, és próbáld meg!', at: 0.7 }] },
@@ -28,7 +28,7 @@ module.exports = {
         { html: 'Felsorolás, elemszám', szo: 'megadásáról' },
         { html: '∈, ∉, ⊆ jelek', szo: 'jelekről' },
         { html: 'Részhalmazok száma', szo: 'részhalmazok' }] } },
-    { say: 'A végén egy kihívás-feladat is vár rátok. Füzetet, tollat elő, és kezdjük!',
+    { say: 'A végén egy kihívás-feladat is vár rád. Füzetet, tollat elő, és kezdjük!',
       show: [{ t: 'emojik', e: ['📓', '✏️'], at: 0.3 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.65 }] },
   ],
   slides: [
@@ -242,14 +242,14 @@ module.exports = {
       kicker: 'Összefoglalás',
       title: 'Mit gyakoroltunk?',
       steps: [
-        { say: 'Ügyesek voltatok! Nézzük, mit gyakoroltunk.' },
+        { say: 'Ügyes voltál! Nézzük, mit gyakoroltunk.' },
         { say: 'Halmaz csak az lehet, amelyről minden dologra egyértelműen eldönthető, hogy benne van-e. Az elemszámnál az ismétlődő elem csak egyszer számít.',
           show: { t: 'line', tone: 'amber', icon: '1', html: '<b>Halmaz:</b> egyértelmű legyen;  az ismétlődés nem számít' } },
         { say: 'Elemre a „benne van” jelet, halmazra a részhalmaz jelet használjuk.',
           show: { t: 'line', tone: 'green', icon: '2', html: '<b>Jelek:</b> elem ⟶ ∈,  halmaz ⟶ ⊆' } },
         { say: 'Egy n elemű halmaznak 2 az n-ediken részhalmaza van, és egy új elem megduplázza a számukat.',
           show: { t: 'line', tone: 'purple', icon: '3', html: '<b>Részhalmazok:</b> 2<sup>n</sup>;  +1 elem ⟹ duplázódik' } },
-        { say: 'És végül a beígért kihívás! Az A halmaz elemei: 1, 2, 3, 4, 5. Hány olyan részhalmaza van, amelyben benne van az 1-es? Oldd meg, és ellenőrizd a DiákZóna kvízében! Sziasztok!',
+        { say: 'És végül a beígért kihívás! Az A halmaz elemei: 1, 2, 3, 4, 5. Hány olyan részhalmaza van, amelyben benne van az 1-es? Oldd meg, és ellenőrizd a DiákZóna kvízében! Szia!',
           show: { t: 'feladat', cim: '🏆 Házi kihívás', szint: 3, tone: 'purple', html: 'A = {1, 2, 3, 4, 5}.\nHány olyan részhalmaza van, amelyben <b>benne van az 1</b>?' } },
       ],
     },

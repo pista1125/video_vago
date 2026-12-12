@@ -31,8 +31,8 @@
 
 **Szöveg:**
 
-Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket a nyolcadikos matek videósorozatban!
-<sub>🖥️ melletted: névkártya alul: 👋 István · matematikatanár</sub>
+Szia! István vagyok, matematikatanár. Üdvözöllek a nyolcadikos matek videósorozatban!
+<sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
 ▸ Kezdjük egy kérdéssel! Reggel sietsz, még sötét van, és a fiókban összevissza fekete meg fehér zoknik vannak. Hány zoknit kell kihúznod, hogy biztosan legyen egy párod?
 <sub>🖥️ melletted: zokni (fekete) zokni (fehér) zokni (fekete) zokni (fehér) · a ceruza felírja: Hány zoknit kell kihúzni? · nagy ?</sub>
@@ -43,7 +43,7 @@ Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket a nyolcadikos
 ▸ Ma ezekről lesz szó: mi az a matematikai állítás, hogyan tagadunk helyesen, mit jelent az „és”, meg a „vagy”, mi az a skatulya-elv, és végül ellátogatunk a lovagok és lókötők szigetére.
 <sub>🖥️ melletted: témalista „📋 Mai témák”: 1. Mi az a matematikai állítás? · 2. Állítások tagadása · 3. Az ÉS és a VAGY · 4. A skatulya-elv · 5. Lovagok és lókötők (egyenként jelennek meg, ahogy mondod)</sub>
 
-▸ Készítsetek elő egy füzetet meg egy tollat, és kezdjük is!
+▸ Készíts elő egy füzetet meg egy tollat, és kezdjük is!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
 
 <sub>✂️ Utána: DiákZóna intro → 02. dia</sub>
@@ -114,13 +114,13 @@ Jöjjön a tagadás! Egy A állítás tagadása pontosan akkor igaz, amikor A ha
 
 🎙️ Hangfájl: **05**
 
-A tagadásnál a legfontosabb szabály a „minden” és a „van olyan” szavakhoz kapcsolódik. Figyeljetek, mert ezt nagyon sokan elrontják!
+A tagadásnál a legfontosabb szabály a „minden” és a „van olyan” szavakhoz kapcsolódik. Figyelj, mert ezt nagyon sokan elrontják!
 <sub>🖥️ képernyőn: A legtöbb hiba itt születik!</sub>
 
 ▸ Minden madár tud repülni. Ennek a tagadása nem az, hogy egyik madár sem tud repülni. Ezt kihúzom.
 <sub>🖥️ képernyőn: „Minden madár tud repülni.” ⟶ „Egyik madár sem tud repülni.”</sub>
 
-▸ A helyes tagadás: van olyan madár, amelyik nem tud repülni. Gondoljatok csak a pingvinre vagy a struccra!
+▸ A helyes tagadás: van olyan madár, amelyik nem tud repülni. Gondolj csak a pingvinre vagy a struccra!
 <sub>🖥️ képernyőn: ⟶ „Van olyan madár, amelyik nem tud repülni.” 🐧</sub>
 
 ▸ Fordítva is működik. Van olyan diák, aki kitűnő. A tagadása nem az, hogy van olyan diák, aki nem kitűnő,
@@ -228,7 +228,7 @@ Egy másik példa: egy dobókockával hétszer dobunk. Állítom, hogy lesz olya
 
 🎙️ Hangfájl: **11**
 
-És most visszatérünk a videó eleji kérdésre! Emlékeztek? Reggel sietsz, még sötét van, és a fiókban összevissza fekete meg fehér zoknik vannak. Hány zoknit kell kihúznod, hogy biztosan legyen egy párod? A skatulya-elvvel most már meg tudjuk oldani!
+És most visszatérünk a videó eleji kérdésre! Emlékszel? Reggel sietsz, még sötét van, és a fiókban összevissza fekete meg fehér zoknik vannak. Hány zoknit kell kihúznod, hogy biztosan legyen egy párod? A skatulya-elvvel most már meg tudjuk oldani!
 <sub>🖥️ képernyőn: 🌙 A reggeli kérdés: Fekete és fehér zoknik, sötétben. Hányat kell kihúzni, hogy biztosan legyen egy pár? | [ábra: 2 skatulya, 3 tárgy]</sub>
 
 ▸ Két szín van, a fekete és a fehér, ez lesz a két skatulya. Legyünk pechesek: az első zokni fekete, a második fehér. Még nincs párunk.
@@ -240,7 +240,7 @@ Egy másik példa: egy dobókockával hétszer dobunk. Állítom, hogy lesz olya
 ▸ Tehát két szín, két skatulya, plusz egy: három zokni elég. Akármilyen sötét van, három zoknival biztosan lesz párod!
 <sub>🖥️ képernyőn: 2 szín + 1 = 3 zokni</sub>
 
-▸ És figyeljétek meg: az nem is számít, hány zokni van a fiókban. Csak az számít, hány színük van!
+▸ És figyeld meg: az nem is számít, hány zokni van a fiókban. Csak az számít, hány színük van!
 <sub>🖥️ képernyőn: Nem a zoknik száma számít, hanem a színeké!</sub>
 
 ---
@@ -323,7 +323,7 @@ Foglaljuk össze, mit tanultunk!
 ▸ A logikai fejtörőknél pedig tegyünk fel valamit, és keressük az ellentmondást.
 <sub>🖥️ képernyőn: Fejtörők: tegyünk fel valamit, és keressük az ellentmondást.</sub>
 
-▸ Most pedig próbáljátok ki magatokat a gyakorló feladatokban! Sziasztok!
+▸ Most pedig próbáld ki magad a gyakorló feladatokban! Szia!
 <sub>🖥️ képernyőn: Jöhetnek a gyakorló feladatok! 💪</sub>
 
 ---

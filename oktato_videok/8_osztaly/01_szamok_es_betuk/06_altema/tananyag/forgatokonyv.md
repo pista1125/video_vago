@@ -11,7 +11,7 @@
 
 ### A videó felépítése
 
-1. **01. dia – személyes bevezető** (kb. 50 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
+1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
 3. **A lecke** (02–14. dia)
 
@@ -19,7 +19,7 @@
 
 ## 01. dia – Személyes bevezető (kamerába)
 
-🎥 Videófájl: **01** (pl. `01.mp4`)  ·  ⏱️ kb. 50 másodperc
+🎥 Videófájl: **01** (pl. `01.mp4`)  ·  ⏱️ kb. 45 másodperc
 
 **Felvételi tippek:**
 - **Fekvő** telefonnal vegyél fel (16:9), szemmagasságban, és nézz a kamerába, ne a kijelzőre.
@@ -31,19 +31,19 @@
 
 **Szöveg:**
 
-Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket újra a nyolcadikos matekban!
-<sub>🖥️ melletted: névkártya alul: 👋 István · matematikatanár</sub>
+Szia! István vagyok, matematikatanár. Üdvözöllek újra a nyolcadikos matekban!
+<sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
 ▸ Kezdjük egy kérdéssel! Fogj egy papírlapot, és hajtsd félbe. Aztán még egyszer, és még egyszer. Ha 42-szer félbe tudnád hajtani, milyen vastag lenne? Mint egy könyv? Mint egy ház? Vagy még annál is vastagabb?
 <sub>🖥️ melletted: 📄 📚 🏠 · a ceruza felírja: 42 hajtás = ? · nagy ?</sub>
 
-▸ Tippeljetek! A videó végére biztosan tudni fogjátok a választ, és nagyon meg fogtok lepődni.
+▸ Tippelj! A videó végére biztosan tudni fogod a választ, és nagyon meg fogsz lepődni.
 <sub>🖥️ melletted: 🤔 · 🔍 A válasz a videóban!</sub>
 
 ▸ Ma ezekről lesz szó: felidézzük, mi az a hatvány, megnézzük a hatványozás azonosságait, megtudjuk, mit jelent a nulla és a negatív kitevő, és végül a számok normálalakját.
 <sub>🖥️ melletted: témalista „📋 Mai témák”: 1. Mi az a hatvány? · 2. A hatványozás azonosságai · 3. 0 és negatív kitevő · 4. Normálalak (egyenként jelennek meg, ahogy mondod)</sub>
 
-▸ Készítsetek elő egy füzetet meg egy tollat, és kezdjük is!
+▸ Készíts elő egy füzetet meg egy tollat, és kezdjük is!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
 
 <sub>✂️ Utána: DiákZóna intro → 02. dia</sub>
@@ -123,7 +123,7 @@ Mi a helyzet, ha egy hatványt újra hatványozunk? 2 a harmadikon, a négyzeten
 
 🎙️ Hangfájl: **06**
 
-Itt nagyon sokan hibáznak, ezért figyeljetek!
+Itt nagyon sokan hibáznak, ezért figyelj!
 <sub>🖥️ képernyőn: Gyakori hiba!</sub>
 
 ▸ Szorzásnál a kitevőket nem összeszorozzuk, hanem összeadjuk! 2 a harmadikon szorozva 2 a negyedikennel nem 2 a tizenkettediken. Kihúzom!
@@ -144,7 +144,7 @@ Itt nagyon sokan hibáznak, ezért figyeljetek!
 Mit jelent az, hogy 2 a nulladikon? Nulla darab 2-est szorzunk össze? Nézzük meg egy mintázattal! Írjuk egymás alá a 2 hatványait.
 <sub>🖥️ képernyőn: Hatvány · Érték</sub>
 
-▸ 2 a harmadikon 8, 2 a négyzeten 4, 2 az elsőn 2. Látjátok? Ahogy a kitevő eggyel csökken, az érték mindig a felére csökken.
+▸ 2 a harmadikon 8, 2 a négyzeten 4, 2 az elsőn 2. Látod? Ahogy a kitevő eggyel csökken, az érték mindig a felére csökken.
 <sub>🖥️ képernyőn: 2<sup>3</sup> · 8 | 2<sup>2</sup> · 4 | 2<sup>1</sup> · 2</sub>
 
 ▸ Folytassuk! A 2-nek a fele 1, tehát 2 a nulladikon 1.
@@ -186,7 +186,7 @@ Most jöjjenek a nagyon nagy számok! A csillagászatban, a fizikában rengeteg 
 ▸ Például 350 ezer. A tizedesvesszőt addig toljuk balra, amíg 1 és 10 közötti számot kapunk: 3 egész 5. Ehhez 5 helyet léptünk, tehát 3 egész 5 szorozva 10 az ötödikennel.
 <sub>🖥️ képernyőn: 350 000 = 3,5 · 105 [5 hely balra]</sub>
 
-▸ A Föld és a Hold távolsága 384 ezer 400 kilométer. Normálalakban: 3 egész 844 szorozva 10 az ötödikennel kilométer. Ezt jegyezzétek meg, még szükségünk lesz rá!
+▸ A Föld és a Hold távolsága 384 ezer 400 kilométer. Normálalakban: 3 egész 844 szorozva 10 az ötödikennel kilométer. Ezt jegyezd meg, még szükségünk lesz rá!
 <sub>🖥️ képernyőn: Föld–Hold: 384 400 km = 3,844 · 105 km</sub>
 
 ---
@@ -201,7 +201,7 @@ A nagyon kicsi számokat is felírhatjuk normálalakban, csak ekkor a kitevő ne
 ▸ Egy atom mérete körülbelül egy tízmilliárdod méter. Normálalakban: 1 szorozva 10 a mínusz tizedikennel méter.
 <sub>🖥️ képernyőn: atom: 0,000 000 000 1 m = 1 · 10−10 m</sub>
 
-▸ Jegyezzétek meg: ha a szám nagy, a kitevő pozitív, ha a szám 1-nél kisebb, a kitevő negatív.
+▸ Jegyezd meg: ha a szám nagy, a kitevő pozitív, ha a szám 1-nél kisebb, a kitevő negatív.
 <sub>🖥️ képernyőn: Nagy szám ⟹ pozitív kitevő      1-nél kisebb szám ⟹ negatív kitevő</sub>
 
 ▸ És egy csapda: a 42-szer 10 a harmadikon helyes érték, de nem normálalak, mert a 42 nagyobb 10-nél. Normálalakban 4 egész 2 szorozva 10 a negyedikennel.
@@ -249,7 +249,7 @@ Normálalakban könnyű szorozni: a számokat összeszorozzuk, a 10 hatványain�
 
 🎙️ Hangfájl: **13**
 
-Most ti jöttök! Mennyi 2 az ötödiken szorozva 2 a mínusz harmadikonnal? Négy válasz közül választhattok. Állítsd meg a videót, és gondold végig!
+Most te jössz! Mennyi 2 az ötödiken szorozva 2 a mínusz harmadikonnal? Négy válasz közül választhatsz. Állítsd meg a videót, és gondold végig!
 <sub>🖥️ képernyőn: ⏸️ Kérdés: 25 · 2−3 = ? | A) 2−15 · B) 4 · C) 1/4 · D) 28</sub>
 
 ▸ Na, megvan? Azonos alapú hatványokat szorzunk, tehát a kitevőket összeadjuk: 5 plusz mínusz 3 az 2.
@@ -278,7 +278,7 @@ Foglaljuk össze, mit tanultunk!
 ▸ A normálalak egy 1 és 10 közötti szám szorozva 10 egy egész kitevős hatványával.
 <sub>🖥️ képernyőn: Normálalak: a · 10k,  1 ≤ a < 10</sub>
 
-▸ És ne felejtsétek el: 42 hajtással a Holdig jutnánk! Most pedig próbáljátok ki magatokat a gyakorló feladatokban! Sziasztok!
+▸ És ne felejtsd el: 42 hajtással a Holdig jutnánk! Most pedig próbáld ki magad a gyakorló feladatokban! Szia!
 <sub>🖥️ képernyőn: Jöhetnek a gyakorló feladatok! 💪</sub>
 
 ---

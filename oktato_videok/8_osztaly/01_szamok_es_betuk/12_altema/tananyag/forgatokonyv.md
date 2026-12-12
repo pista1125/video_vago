@@ -31,8 +31,8 @@
 
 **Szöveg:**
 
-Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket az első fejezet utolsó videójában!
-<sub>🖥️ melletted: névkártya alul: 👋 István · matematikatanár</sub>
+Szia! István vagyok, matematikatanár. Üdvözöllek az első fejezet utolsó videójában!
+<sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
 ▸ Ma átismételjük az egész fejezetet. Kezdésnek egy kérdés, ami két témát is összeköt: hány részhalmaza van egy 10 elemű halmaznak? Több, vagy kevesebb, mint ezer?
 <sub>🖥️ melletted: a ceruza felírja: 10 elem: részhalmaz > 1000 ? · nagy ?</sub>
@@ -40,10 +40,10 @@ Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket az első feje
 ▸ Gondolkozz rajta! A videóban kiderül a válasz.
 <sub>🖥️ melletted: 🤔 · 🔍 A válasz a videóban!</sub>
 
-▸ Ma végigmegyünk a fejezet minden témáján: logika és halmazok, a racionális számok, a hatványozás és a négyzetgyök, a betűs kifejezések, és a végén jönnek a villámkérdések, amikkel ellenőrizhetitek magatokat.
+▸ Ma végigmegyünk a fejezet minden témáján: logika és halmazok, a racionális számok, a hatványozás és a négyzetgyök, a betűs kifejezések, és a végén jönnek a villámkérdések, amikkel ellenőrizheted magad.
 <sub>🖥️ melletted: témalista „📋 Mai témák”: 1. Logika és halmazok · 2. Racionális számok · 3. Hatvány és négyzetgyök · 4. Betűs kifejezések · 5. Villámkérdések ⚡ (egyenként jelennek meg, ahogy mondod)</sub>
 
-▸ Készítsetek elő egy füzetet meg egy tollat, és kezdjük is!
+▸ Készíts elő egy füzetet meg egy tollat, és kezdjük is!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
 
 <sub>✂️ Utána: DiákZóna intro → 02. dia</sub>
@@ -78,7 +78,7 @@ Kezdjük a logikával! A legfontosabb a tagadás. A „minden” tagadása: „v
 ▸ Az „és” csak akkor igaz, ha mindkét állítás igaz. A „vagy” akkor igaz, ha legalább az egyik igaz.
 <sub>🖥️ képernyőn: ÉS: mindkettő igaz      VAGY: legalább az egyik igaz</sub>
 
-▸ A skatulya-elv: ha több tárgyat teszünk a skatulyákba, mint ahány skatulya van, valamelyikbe legalább kettő kerül. Emlékeztek a zoknikra? Két szín, tehát három zokni elég.
+▸ A skatulya-elv: ha több tárgyat teszünk a skatulyákba, mint ahány skatulya van, valamelyikbe legalább kettő kerül. Emlékszel a zoknikra? Két szín, tehát három zokni elég.
 <sub>🖥️ képernyőn: Skatulya-elv: n + 1 tárgy, n skatulya ⟹ valahol legalább 2</sub>
 
 ---
@@ -144,7 +144,7 @@ A hatványozás azonosságai: azonos alapú hatványok szorzásánál a kitevők
 ▸ A nulladik hatvány 1, a negatív kitevő reciprokot jelent.
 <sub>🖥️ képernyőn: a0 = 1       a−n = 1/an       (a ≠ 0)</sub>
 
-▸ A normálalak: egy 1 és 10 közötti szám szorozva 10 valahányadik hatványával. Emlékeztek? 42 hajtással a Holdig érnénk!
+▸ A normálalak: egy 1 és 10 közötti szám szorozva 10 valahányadik hatványával. Emlékszel? 42 hajtással a Holdig érnénk!
 <sub>🖥️ képernyőn: Normálalak: a · 10k,  1 ≤ a < 10</sub>
 
 ---
@@ -213,10 +213,10 @@ Jöjjön még három kérdés! Állítsd meg a videót, és válaszolj!
 ▸ Az ötödik: előbb összeadunk, 9 meg 16 az 25, és gyök 25 az 5. Aki 7-et mondott, az beleesett a csapdába!
 <sub>🖥️ képernyőn: √(9 + 16) = √25 = 5    (nem 7!)</sub>
 
-▸ A hatodik: az első nevezetes azonosság szerint x a négyzeten, plusz 2x, plusz 1. A középső tagot ne felejtsétek!
+▸ A hatodik: az első nevezetes azonosság szerint x a négyzeten, plusz 2x, plusz 1. A középső tagot ne felejtsd!
 <sub>🖥️ képernyőn: (x + 1)2 = x2 + 2x + 1</sub>
 
-▸ Hányat találtatok el? Ha mind a hatot, gratulálok! Ha nem, nézzétek vissza az adott témáról szóló videót.
+▸ Hányat találtál el? Ha mind a hatot, gratulálok! Ha nem, nézd vissza az adott témáról szóló videót.
 <sub>🖥️ képernyőn: 6 / 6? Gratulálok! 🏆</sub>
 
 ---
@@ -225,7 +225,7 @@ Jöjjön még három kérdés! Állítsd meg a videót, és válaszolj!
 
 🎙️ Hangfájl: **12**
 
-Végül összegyűjtöttem a fejezet leggyakoribb csapdáit. Ezekre a dolgozatban és a felvételin is nagyon figyeljetek!
+Végül összegyűjtöttem a fejezet leggyakoribb csapdáit. Ezekre a dolgozatban és a felvételin is nagyon figyelj!
 <sub>🖥️ képernyőn: Ezekre figyelj a dolgozatban és a felvételin!</sub>
 
 ▸ A „minden” tagadása nem az, hogy „egyik sem”, hanem hogy „van olyan, amelyik nem”.
@@ -237,7 +237,7 @@ Végül összegyűjtöttem a fejezet leggyakoribb csapdáit. Ezekre a dolgozatba
 ▸ A négyzetgyök sosem negatív, és összegből nem vonhatunk tagonként gyököt.
 <sub>🖥️ képernyőn: √25 = 5 (±5);    √(a + b) ≠ √a + √b</sub>
 
-▸ Az összeg négyzeténél pedig sose felejtsétek el a középső tagot, a 2ab-t!
+▸ Az összeg négyzeténél pedig sose felejtsd el a középső tagot, a 2ab-t!
 <sub>🖥️ képernyőn: (a + b)2 ≠ a2 + b2  —  ott a 2ab!</sub>
 
 ---
@@ -246,13 +246,13 @@ Végül összegyűjtöttem a fejezet leggyakoribb csapdáit. Ezekre a dolgozatba
 
 🎙️ Hangfájl: **13**
 
-Gratulálok, végigértetek a „Számok és betűk” fejezeten! Ez egy hosszú út volt a logikától a nevezetes azonosságokig.
+Gratulálok, végigértél a „Számok és betűk” fejezeten! Ez egy hosszú út volt a logikától a nevezetes azonosságokig.
 <sub>🖥️ képernyőn: Kész az I. fejezet: Számok és betűk! 🎉</sub>
 
-▸ Mielőtt témazáró dolgozatot írtok, oldjátok meg a gyakorló feladatokat, és ha valami nem megy, nézzétek vissza az adott videót.
+▸ Mielőtt témazáró dolgozatot írsz, oldd meg a gyakorló feladatokat, és ha valami nem megy, nézd vissza az adott videót.
 <sub>🖥️ képernyőn: Gyakorló feladatok + a nehéz részek videóinak visszanézése</sub>
 
-▸ A következő fejezetben a geometriával folytatjuk. Ott találkozunk! Sziasztok!
+▸ A következő fejezetben a geometriával folytatjuk. Ott találkozunk! Szia!
 <sub>🖥️ képernyőn: Következik: II. Geometria  👋</sub>
 
 ---

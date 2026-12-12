@@ -22,7 +22,7 @@ module.exports = {
   // 01. dia – személyes bevezető: a tanár kamerába beszél (01.mp4 a lecke mappájában), a feliratok a kép jobb oldalán jelennek meg.
   // Elemek: nev · cim · iras (a ceruza felírja) · jel · emoji · emojik · cimke · temak (témalista) · csillogas;  at: mikor jelenjen meg a lépésen belül (0–1)
   bevezeto: [
-    { say: 'Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket a nyolcadikos matek videósorozat következő részében!',
+    { say: 'Szia! István vagyok, matematikatanár. Üdvözöllek a nyolcadikos matek videósorozat következő részében!',
       show: { t: 'nev', at: 0.1 } },
     { say: 'Kezdjük egy kérdéssel! A pizzázóban háromféle feltétből választhatsz: gomba, kukorica és sonka. Bármennyit kérhetsz belőlük, akár egyet sem. Hányféle pizzát rendelhetsz?',
       show: [{ t: 'emojik', e: ['🍄', '🌽', '🥓'], size: 120, at: 0.15 }, { t: 'emoji', e: '🍕', size: 120, at: 0.55 },
@@ -36,7 +36,7 @@ module.exports = {
         { html: 'Üres halmaz, számhalmazok', szo: 'üres halmaz' },
         { html: 'Részhalmazok', szo: 'mi az a részhalmaz' },
         { html: 'Hány részhalmaza van?', szo: 'kiszámoljuk' }] } },
-    { say: 'Készítsetek elő egy füzetet meg egy tollat, és kezdjük is!',
+    { say: 'Készíts elő egy füzetet meg egy tollat, és kezdjük is!',
       show: [{ t: 'emojik', e: ['📓', '✏️'], at: 0.05 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.6 }] },
   ],
   slides: [
@@ -55,7 +55,7 @@ module.exports = {
           show: { t: 'line', tone: 'green', icon: '✓', html: 'A 10-nél kisebb prímszámok', badge: 'Halmaz' } },
         { say: 'Az osztályunk tanulói is halmazt alkotnak: mindenkiről tudjuk, hogy ebbe az osztályba jár-e.',
           show: { t: 'line', tone: 'green', icon: '✓', html: 'Az osztályunk tanulói', badge: 'Halmaz' } },
-        { say: 'De mi a helyzet az osztály magas tanulóival? Ki számít magasnak? Ezt nem lehet egyértelműen eldönteni, ezért ez nem halmaz. Emlékeztek? Az állításoknál is pontosan ez volt a lényeg.',
+        { say: 'De mi a helyzet az osztály magas tanulóival? Ki számít magasnak? Ezt nem lehet egyértelműen eldönteni, ezért ez nem halmaz. Emlékszel? Az állításoknál is pontosan ez volt a lényeg.',
           show: { t: 'line', tone: 'red', icon: '✗', html: 'Az osztály <b>magas</b> tanulói', badge: 'Nem halmaz' } },
       ],
     },
@@ -160,7 +160,7 @@ module.exports = {
           show: { t: 'line', tone: 'red', icon: '✗', html: 'Az üres halmaz: <s>{∅}</s>', badge: 'Hibás' } },
         { say: 'Ez ugyanis egy olyan halmaz, amelynek van egy eleme: maga az üres halmaz. Helyesen tehát vagy csak az áthúzott nulla, vagy csak az üres kapcsos zárójel.',
           show: { t: 'line', tone: 'green', icon: '✓', html: 'Az üres halmaz: <b>∅</b> vagy <b>{ }</b>', badge: 'Helyes' } },
-        { say: 'Képzeljétek el így: az üres halmaz egy üres doboz. A kapcsos zárójeles változat pedig egy doboz, amiben ott van egy üres doboz. Az már nem üres!',
+        { say: 'Képzeld el így: az üres halmaz egy üres doboz. A kapcsos zárójeles változat pedig egy doboz, amiben ott van egy üres doboz. Az már nem üres!',
           show: { t: 'line', tone: 'amber', icon: '📦', html: '∅ = üres doboz  ·  {∅} = doboz, benne egy üres dobozzal' } },
       ],
     },
@@ -224,7 +224,7 @@ module.exports = {
       kicker: '4. Részhalmazok',
       title: 'Elem vagy részhalmaz?',
       steps: [
-        { say: 'Itt nagyon sokan hibáznak, ezért figyeljetek!',
+        { say: 'Itt nagyon sokan hibáznak, ezért figyelj!',
           show: { t: 'note', html: 'Gyakori hiba!' } },
         { say: 'A 3 eleme az 1, 2, 3 halmaznak. Ez így helyes, mert a 3 egy szám, egy elem.',
           show: { t: 'line', tone: 'green', icon: '✓', html: '3 ∈ {1, 2, 3}', badge: 'a 3 egy elem' } },
@@ -286,7 +286,7 @@ module.exports = {
           show: { t: 'line', tone: 'green', icon: '4', html: '<b>Részhalmaz:</b> B ⊆ A, ha B minden eleme A-ban is van' } },
         { say: 'Egy n elemű halmaznak pedig 2 az n-ediken részhalmaza van.',
           show: { t: 'line', tone: 'purple', icon: '5', html: '<b>n elem ⟹ 2ⁿ részhalmaz</b>' } },
-        { say: 'Most pedig próbáljátok ki magatokat a gyakorló feladatokban! Sziasztok!',
+        { say: 'Most pedig próbáld ki magad a gyakorló feladatokban! Szia!',
           show: { t: 'result', html: 'Jöhetnek a gyakorló feladatok! 💪' } },
       ],
     },

@@ -31,8 +31,8 @@
 
 **Szöveg:**
 
-Szia! István vagyok, matematikatanár. Üdvözöllek titeket a nyolcadikos matek videósorozat következő részében!
-<sub>🖥️ melletted: névkártya alul: 👋 István · matematikatanár</sub>
+Szia! István vagyok, matematikatanár. Üdvözöllek a nyolcadikos matek videósorozat következő részében!
+<sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
 ▸ Kezdjük egy kérdéssel! A pizzázóban háromféle feltétből választhatsz: gomba, kukorica és sonka. Bármennyit kérhetsz belőlük, akár egyet sem. Hányféle pizzát rendelhetsz?
 <sub>🖥️ melletted: 🍄 🌽 🥓 · 🍕 · a ceruza felírja: Hányféle pizza rendelhető? · nagy ?</sub>
@@ -43,7 +43,7 @@ Szia! István vagyok, matematikatanár. Üdvözöllek titeket a nyolcadikos mate
 ▸ Ma ezekről lesz szó: mi az a halmaz, hogyan rajzolunk Venn-diagramot, mi az üres halmaz és melyek a nevezetes számhalmazok, mi az a részhalmaz, és végül kiszámoljuk, hány részhalmaza van egy halmaznak.
 <sub>🖥️ melletted: témalista „📋 Mai témák”: 1. Mi az a halmaz? · 2. Venn-diagram, jelölések · 3. Üres halmaz, számhalmazok · 4. Részhalmazok · 5. Hány részhalmaza van? (egyenként jelennek meg, ahogy mondod)</sub>
 
-▸ Készítsetek elő egy füzetet meg egy tollat, és kezdjük is!
+▸ Készíts elő egy füzetet meg egy tollat, és kezdjük is!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
 
 <sub>✂️ Utána: DiákZóna intro → 02. dia</sub>
@@ -63,7 +63,7 @@ Kezdjük a definícióval! A halmaz bizonyos dolgok összessége. Ezeket a dolgo
 ▸ Az osztályunk tanulói is halmazt alkotnak: mindenkiről tudjuk, hogy ebbe az osztályba jár-e.
 <sub>🖥️ képernyőn: Az osztályunk tanulói [Halmaz]</sub>
 
-▸ De mi a helyzet az osztály magas tanulóival? Ki számít magasnak? Ezt nem lehet egyértelműen eldönteni, ezért ez nem halmaz. Emlékeztek? Az állításoknál is pontosan ez volt a lényeg.
+▸ De mi a helyzet az osztály magas tanulóival? Ki számít magasnak? Ezt nem lehet egyértelműen eldönteni, ezért ez nem halmaz. Emlékszel? Az állításoknál is pontosan ez volt a lényeg.
 <sub>🖥️ képernyőn: Az osztály magas tanulói [Nem halmaz]</sub>
 
 ---
@@ -183,7 +183,7 @@ Az üres halmaz az a halmaz, amelynek egyetlen eleme sincs. A jele egy áthúzot
 ▸ Ez ugyanis egy olyan halmaz, amelynek van egy eleme: maga az üres halmaz. Helyesen tehát vagy csak az áthúzott nulla, vagy csak az üres kapcsos zárójel.
 <sub>🖥️ képernyőn: Az üres halmaz: ∅ vagy { } [Helyes]</sub>
 
-▸ Képzeljétek el így: az üres halmaz egy üres doboz. A kapcsos zárójeles változat pedig egy doboz, amiben ott van egy üres doboz. Az már nem üres!
+▸ Képzeld el így: az üres halmaz egy üres doboz. A kapcsos zárójeles változat pedig egy doboz, amiben ott van egy üres doboz. Az már nem üres!
 <sub>🖥️ képernyőn: ∅ = üres doboz  ·  {∅} = doboz, benne egy üres dobozzal</sub>
 
 ---
@@ -243,7 +243,7 @@ Dobjunk egy dobókockával! A lehetséges eredmények halmaza legyen A: 1, 2, 3,
 
 🎙️ Hangfájl: **13**
 
-Itt nagyon sokan hibáznak, ezért figyeljetek!
+Itt nagyon sokan hibáznak, ezért figyelj!
 <sub>🖥️ képernyőn: Gyakori hiba!</sub>
 
 ▸ A 3 eleme az 1, 2, 3 halmaznak. Ez így helyes, mert a 3 egy szám, egy elem.
@@ -323,7 +323,7 @@ Foglaljuk össze, mit tanultunk!
 ▸ Egy n elemű halmaznak pedig 2 az n-ediken részhalmaza van.
 <sub>🖥️ képernyőn: n elem ⟹ 2ⁿ részhalmaz</sub>
 
-▸ Most pedig próbáljátok ki magatokat a gyakorló feladatokban! Sziasztok!
+▸ Most pedig próbáld ki magad a gyakorló feladatokban! Szia!
 <sub>🖥️ képernyőn: Jöhetnek a gyakorló feladatok! 💪</sub>
 
 ---

@@ -18,7 +18,7 @@ module.exports = {
   // Elemek: nev (névkártya, a tanar.json-ból) · cim · iras (a ceruza felírja) · jel (nagy írásjel) · emoji · emojik · cimke · csillogas
   // at: a lépésen belül mikor jelenjen meg (0 = a lépés elején, 1 = a végén)
   bevezeto: [
-    { say: 'Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket a nyolcadikos matek videósorozatban!',
+    { say: 'Szia! István vagyok, matematikatanár. Üdvözöllek a nyolcadikos matek videósorozatban!',
       show: { t: 'nev', at: 0.1 } },
     { say: 'Kezdjük egy kérdéssel! Reggel sietsz, még sötét van, és a fiókban összevissza fekete meg fehér zoknik vannak. Hány zoknit kell kihúznod, hogy biztosan legyen egy párod?',
       show: [{ t: 'emojik', e: [SOCK('black'), SOCK('white'), SOCK('black'), SOCK('white')], size: 120, at: 0.2 },
@@ -32,7 +32,7 @@ module.exports = {
         { html: 'Az ÉS és a VAGY', szo: '„és”' },
         { html: 'A skatulya-elv', szo: 'skatulya' },
         { html: 'Lovagok és lókötők', szo: 'lovagok' }] } },
-    { say: 'Készítsetek elő egy füzetet meg egy tollat, és kezdjük is!',
+    { say: 'Készíts elő egy füzetet meg egy tollat, és kezdjük is!',
       show: [{ t: 'emojik', e: ['📓', '✏️'], at: 0.05 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.6 }] },
   ],
   slides: [
@@ -94,11 +94,11 @@ module.exports = {
       kicker: '2. Tagadás',
       title: 'A „minden” és a „van olyan” tagadása',
       steps: [
-        { say: 'A tagadásnál a legfontosabb szabály a „minden” és a „van olyan” szavakhoz kapcsolódik. Figyeljetek, mert ezt nagyon sokan elrontják!',
+        { say: 'A tagadásnál a legfontosabb szabály a „minden” és a „van olyan” szavakhoz kapcsolódik. Figyelj, mert ezt nagyon sokan elrontják!',
           show: { t: 'note', html: 'A legtöbb hiba itt születik!' } },
         { say: 'Minden madár tud repülni. Ennek a tagadása nem az, hogy egyik madár sem tud repülni. Ezt kihúzom.',
           show: { t: 'line', tone: 'red', icon: '✗', html: '„<b>Minden</b> madár tud repülni.” ⟶ <s>„Egyik madár sem tud repülni.”</s>' } },
-        { say: 'A helyes tagadás: van olyan madár, amelyik nem tud repülni. Gondoljatok csak a pingvinre vagy a struccra!',
+        { say: 'A helyes tagadás: van olyan madár, amelyik nem tud repülni. Gondolj csak a pingvinre vagy a struccra!',
           show: { t: 'line', tone: 'green', icon: '✓', html: '⟶ „<b>Van olyan</b> madár, amelyik <b>nem</b> tud repülni.” 🐧' } },
         { say: 'Fordítva is működik. Van olyan diák, aki kitűnő. A tagadása nem az, hogy van olyan diák, aki nem kitűnő,',
           show: { t: 'line', tone: 'red', icon: '✗', html: '„<b>Van olyan</b> diák, aki kitűnő.” ⟶ <s>„Van olyan diák, aki nem kitűnő.”</s>' } },
@@ -188,7 +188,7 @@ module.exports = {
       kicker: '4. Skatulya-elv',
       title: 'Zoknik a sötétben',
       steps: [
-        { say: 'És most visszatérünk a videó eleji kérdésre! Emlékeztek? Reggel sietsz, még sötét van, és a fiókban összevissza fekete meg fehér zoknik vannak. Hány zoknit kell kihúznod, hogy biztosan legyen egy párod? A skatulya-elvvel most már meg tudjuk oldani!',
+        { say: 'És most visszatérünk a videó eleji kérdésre! Emlékszel? Reggel sietsz, még sötét van, és a fiókban összevissza fekete meg fehér zoknik vannak. Hány zoknit kell kihúznod, hogy biztosan legyen egy párod? A skatulya-elvvel most már meg tudjuk oldani!',
           show: [{ t: 'callout', tone: 'blue', title: '🌙 A reggeli kérdés', html: 'Fekete és fehér zoknik, sötétben. Hányat kell kihúzni, hogy <b>biztosan</b> legyen egy pár?' },
             { t: 'skatulya', id: 'zo', h: 380, boxes: ['fekete', 'fehér'], items: [SOCK('black'), SOCK('white'), SOCK('black')] }] },
         { say: 'Két szín van, a fekete és a fehér, ez lesz a két skatulya. Legyünk pechesek: az első zokni fekete, a második fehér. Még nincs párunk.',
@@ -197,7 +197,7 @@ module.exports = {
           show: { t: 'do', id: 'zo', drop: [0], hl: [0], tone: 'green', tag: { box: 0, text: 'pár!' } } },
         { say: 'Tehát két szín, két skatulya, plusz egy: három zokni elég. Akármilyen sötét van, három zoknival biztosan lesz párod!',
           show: { t: 'result', html: '2 szín + 1 = <b>3 zokni</b>' } },
-        { say: 'És figyeljétek meg: az nem is számít, hány zokni van a fiókban. Csak az számít, hány színük van!',
+        { say: 'És figyeld meg: az nem is számít, hány zokni van a fiókban. Csak az számít, hány színük van!',
           show: { t: 'note', html: 'Nem a zoknik száma számít, hanem a <b>színeké</b>!' } },
       ],
     },
@@ -264,7 +264,7 @@ module.exports = {
           show: { t: 'line', tone: 'green', icon: '4', html: '<b>Skatulya-elv:</b> több tárgy, mint skatulya ⟹ valahol legalább 2' } },
         { say: 'A logikai fejtörőknél pedig tegyünk fel valamit, és keressük az ellentmondást.',
           show: { t: 'line', tone: 'purple', icon: '5', html: '<b>Fejtörők:</b> tegyünk fel valamit, és keressük az ellentmondást.' } },
-        { say: 'Most pedig próbáljátok ki magatokat a gyakorló feladatokban! Sziasztok!',
+        { say: 'Most pedig próbáld ki magad a gyakorló feladatokban! Szia!',
           show: { t: 'result', html: 'Jöhetnek a gyakorló feladatok! 💪' } },
       ],
     },

@@ -31,7 +31,7 @@
 
 **Szöveg:**
 
-Sziasztok! István vagyok. Elérkeztünk az első fejezet utolsó feladatvideójához. Ez egy vegyes feladatsor, olyan, mint egy témazáró dolgozat. Minden témakörből jön egy-két feladat.
+Szia! István vagyok. Elérkeztünk az első fejezet utolsó feladatvideójához. Ez egy vegyes feladatsor, olyan, mint egy témazáró dolgozat. Minden témakörből jön egy-két feladat.
 <sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
 ▸ Nyolc feladat jön, egyre nehezebbek. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg először egyedül! Ha egy feladat nem megy, nézd vissza a témakör videóját!
@@ -40,7 +40,7 @@ Sziasztok! István vagyok. Elérkeztünk az első fejezet utolsó feladatvideój
 ▸ Lesz logika és halmazok, racionális számok, hatványok és gyökök, és betűs kifejezések.
 <sub>🖥️ melletted: témalista „✏️ Mai feladatok”: 1. Logika és halmazok · 2. Racionális számok · 3. Hatvány és gyök · 4. Betűs kifejezések (egyenként jelennek meg, ahogy mondod)</sub>
 
-▸ A végén egy kihívás-feladat is vár rátok. Füzetet, tollat elő, és kezdjük!
+▸ A végén egy kihívás-feladat is vár rád. Füzetet, tollat elő, és kezdjük!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
 
 <sub>✂️ Utána: DiákZóna intro → 02. dia</sub>
@@ -261,7 +261,7 @@ Most jönnek a nehezebbek! Hetedik feladat. Fejtsd ki: gyök 3 plusz gyök 2, a 
 
 🎙️ Hangfájl: **10**
 
-Gratulálok, végigértetek az első fejezet összes feladatán! Nézzük, mire figyelj a témazáróban.
+Gratulálok, végigértél az első fejezet összes feladatán! Nézzük, mire figyelj a témazáróban.
 
 ▸ A tagadásnál a „minden” tagadása: van olyan, amelyik nem. A „biztosan” kérdéseknél gondolj a legrosszabb esetre.
 <sub>🖥️ képernyőn: Logika: minden ⟶ van olyan, amelyik nem;   legrosszabb eset</sub>
@@ -272,7 +272,7 @@ Gratulálok, végigértetek az első fejezet összes feladatán! Nézzük, mire 
 ▸ És a nevezetes azonosságoknál soha ne felejtsd el a középső tagot!
 <sub>🖥️ képernyőn: Azonosságok: (a + b)2 = a2 + 2ab + b2</sub>
 
-▸ És végül a beígért kihívás! Egyszerűsítsd ezt az összeget: x négyzet mínusz 9 per x plusz 3, plusz x négyzet plusz 6x plusz 9 per x plusz 3. Oldd meg, és ellenőrizd a DiákZóna kvízében! A következő fejezet a geometria lesz. Sziasztok!
+▸ És végül a beígért kihívás! Egyszerűsítsd ezt az összeget: x négyzet mínusz 9 per x plusz 3, plusz x négyzet plusz 6x plusz 9 per x plusz 3. Oldd meg, és ellenőrizd a DiákZóna kvízében! A következő fejezet a geometria lesz. Szia!
 <sub>🖥️ képernyőn: Feladat ★★★: (x2 − 9)/(x + 3)  +  (x2 + 6x + 9)/(x + 3) = ?     (x ≠ −3)</sub>
 
 ---

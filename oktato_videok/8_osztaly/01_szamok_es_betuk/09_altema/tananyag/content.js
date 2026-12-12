@@ -11,7 +11,7 @@ module.exports = {
   theme: 'blue',
   // 01. dia – személyes bevezető (kamera). Elemek: nev · cim · iras · jel · emoji · emojik · cimke · temak · csillogas
   bevezeto: [
-    { say: 'Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket újra a nyolcadikos matekban!',
+    { say: 'Szia! István vagyok, matematikatanár. Üdvözöllek újra a nyolcadikos matekban!',
       show: { t: 'nev', at: 0.1 } },
     { say: 'Kezdjük egy játékkal! Gondolj egy számra. Szorozd meg 2-vel. Adj hozzá 10-et. Oszd el 2-vel. Végül vond ki belőle azt a számot, amire gondoltál.',
       show: [{ t: 'emoji', e: '🎩', at: 0.05 }, { t: 'iras', text: 'Gondolj egy számra!', at: 0.15 }] },
@@ -23,7 +23,7 @@ module.exports = {
         { html: 'Egynemű kifejezések', szo: 'egynemű' },
         { html: 'Összevonás', szo: 'vonjuk össze' },
         { html: 'Helyettesítési érték', szo: 'helyettesítési' }] } },
-    { say: 'Készítsetek elő egy füzetet meg egy tollat, és kezdjük is!',
+    { say: 'Készíts elő egy füzetet meg egy tollat, és kezdjük is!',
       show: [{ t: 'emojik', e: ['📓', '✏️'], at: 0.05 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.6 }] },
   ],
   slides: [
@@ -101,7 +101,7 @@ module.exports = {
           show: { t: 'line', tone: 'indigo', icon: '3', html: ': 2   ⟹   (2x + 10) : 2 = x + 5' } },
         { say: 'Végül vond ki a gondolt számot, vagyis x-et: x plusz 5 mínusz x. Az x-ek kiesnek, és marad az 5. Akármire gondoltál, mindig 5 jön ki!',
           show: { t: 'result', html: 'x + 5 − x = <b>5</b>   🎩' } },
-        { say: 'Ez a betűs kifejezések ereje: egyszerre minden számra kiszámoltuk az eredményt. Próbáljátok ki a családon!',
+        { say: 'Ez a betűs kifejezések ereje: egyszerre minden számra kiszámoltuk az eredményt. Próbáld ki a családon!',
           show: { t: 'note', html: 'A betűvel <b>minden számra egyszerre</b> számolunk!' } },
       ],
     },
@@ -131,7 +131,7 @@ module.exports = {
           show: { t: 'line', tone: 'amber', icon: '!', html: '−3<sup>2</sup> = −(3 · 3) = <b>−9</b>' } },
         { say: 'Ezért ha x helyére negatív számot írunk, mindig tegyük zárójelbe! Ha x egyenlő mínusz 3, akkor x a négyzeten az mínusz 3, zárójelben, a négyzeten, vagyis 9. Nem mínusz 9! Ezt kihúzom.',
           show: { t: 'line', tone: 'red', icon: '✗', html: 'x = −3:   x<sup>2</sup> = (−3)<sup>2</sup> = 9      <s>x<sup>2</sup> = −3<sup>2</sup> = −9</s>' } },
-        { say: 'Jegyezzétek meg: negatív számot mindig zárójelben helyettesítünk be!',
+        { say: 'Jegyezd meg: negatív számot mindig zárójelben helyettesítünk be!',
           show: { t: 'note', html: 'Negatív számot mindig <b>zárójelben</b> írj be!' } },
       ],
     },
@@ -140,7 +140,7 @@ module.exports = {
       kicker: 'Gyakorlás',
       title: 'Próbáld ki!',
       steps: [
-        { say: 'Most ti jöttök! Vonjátok össze: 2a mínusz 3b plusz 4a plusz b. Négy válasz közül választhattok. Állítsd meg a videót, és gondold végig!',
+        { say: 'Most te jössz! Vond össze: 2a mínusz 3b plusz 4a plusz b. Négy válasz közül választhatsz. Állítsd meg a videót, és gondold végig!',
           show: [{ t: 'callout', tone: 'amber', title: '⏸️ Kérdés', html: '2a − 3b + 4a + b = ?' },
             { t: 'chips', items: [{ tone: 'blue', html: 'A) 3ab' }, { tone: 'blue', html: 'B) 6a − 2b' }, { tone: 'blue', html: 'C) 6a + 4b' }, { tone: 'blue', html: 'D) 6a − 4b' }] }] },
         { say: 'Na, megvan? Az a-sok: 2a plusz 4a az 6a. A b-sek: mínusz 3b plusz b, ami mínusz 2b. A helyes válasz a B.',
@@ -161,7 +161,7 @@ module.exports = {
           show: { t: 'line', tone: 'green', icon: '2', html: '<b>Összevonás:</b> csak egynemű tagokat:  3x + 5x = 8x' } },
         { say: 'A helyettesítési értéknél a negatív számot mindig zárójelben írjuk be.',
           show: { t: 'line', tone: 'purple', icon: '3', html: '<b>Helyettesítés:</b> (−3)<sup>2</sup> = 9,  de −3<sup>2</sup> = −9' } },
-        { say: 'És most már tudjátok a gondolatolvasós trükk titkát is! Most pedig próbáljátok ki magatokat a gyakorló feladatokban! Sziasztok!',
+        { say: 'És most már tudod a gondolatolvasós trükk titkát is! Most pedig próbáld ki magad a gyakorló feladatokban! Szia!',
           show: { t: 'result', html: 'Jöhetnek a gyakorló feladatok! 💪' } },
       ],
     },

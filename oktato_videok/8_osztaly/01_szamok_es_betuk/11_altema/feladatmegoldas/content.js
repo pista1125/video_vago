@@ -18,7 +18,7 @@ module.exports = {
   theme: 'blue',
   // 01. dia – személyes bevezető (kamerába, 01.mp4); a feliratok a kép jobb oldalán jelennek meg
   bevezeto: [
-    { say: 'Sziasztok! István vagyok. Az előző videóban megtanultuk, hogyan szorzunk össze két kéttagú kifejezést, és megismertük a nevezetes azonosságokat. Most gyakorolunk!',
+    { say: 'Szia! István vagyok. Az előző videóban megtanultuk, hogyan szorzunk össze két kéttagú kifejezést, és megismertük a nevezetes azonosságokat. Most gyakorolunk!',
       show: { t: 'nev', at: 0.1 } },
     { say: 'Nyolc feladat jön, egyre nehezebbek. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg először egyedül!',
       show: [{ t: 'emoji', e: '⏸️', at: 0.45 }, { t: 'iras', text: 'Állítsd meg, és próbáld meg!', at: 0.7 }] },
@@ -28,7 +28,7 @@ module.exports = {
         { html: 'Nevezetes azonosságok', szo: 'nevezetes' },
         { html: 'Fejszámolás trükkökkel', szo: 'fejben' },
         { html: 'Szorzattá alakítás', szo: 'vissza' }] } },
-    { say: 'A végén egy kihívás-feladat is vár rátok. Füzetet, tollat elő, és kezdjük!',
+    { say: 'A végén egy kihívás-feladat is vár rád. Füzetet, tollat elő, és kezdjük!',
       show: [{ t: 'emojik', e: ['📓', '✏️'], at: 0.3 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.65 }] },
   ],
   slides: [
@@ -202,14 +202,14 @@ module.exports = {
       kicker: 'Összefoglalás',
       title: 'Mit gyakoroltunk?',
       steps: [
-        { say: 'Ügyesek voltatok! Nézzük, mit gyakoroltunk.' },
+        { say: 'Ügyes voltál! Nézzük, mit gyakoroltunk.' },
         { say: 'Két kéttagú szorzatánál minden tagot minden taggal szorzunk: 4 szorzat, aztán összevonás.',
           show: { t: 'line', tone: 'amber', icon: '1', html: '(x − 7)(x − 2) = x<sup>2</sup> − 9x + 14' } },
         { say: 'A kéttagú négyzeténél ne felejtsd a középső tagot, a 2ab-t!',
           show: { t: 'line', tone: 'green', icon: '2', html: '(3x − 4)<sup>2</sup> = 9x<sup>2</sup> <b>− 24x</b> + 16' } },
         { say: 'Az azonosságok visszafelé is működnek: szorzattá alakításra és fejszámolásra.',
           show: { t: 'line', tone: 'purple', icon: '3', html: '65<sup>2</sup> − 35<sup>2</sup> = 100 · 30;    x<sup>2</sup> − 81 = (x + 9)(x − 9)' } },
-        { say: 'És végül a beígért kihívás! Egyszerűsítsd: x négyzet plusz 6x plusz 9, per x plusz 3. Oldd meg, és ellenőrizd a DiákZóna kvízében! Sziasztok!',
+        { say: 'És végül a beígért kihívás! Egyszerűsítsd: x négyzet plusz 6x plusz 9, per x plusz 3. Oldd meg, és ellenőrizd a DiákZóna kvízében! Szia!',
           show: { t: 'feladat', cim: '🏆 Házi kihívás', szint: 3, tone: 'purple', html: 'Egyszerűsítsd:   (x<sup>2</sup> + 6x + 9) / (x + 3) = ?     (x ≠ −3)' } },
       ],
     },

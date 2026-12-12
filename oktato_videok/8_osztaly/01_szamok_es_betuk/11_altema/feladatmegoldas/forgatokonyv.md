@@ -31,7 +31,7 @@
 
 **Szöveg:**
 
-Sziasztok! István vagyok. Az előző videóban megtanultuk, hogyan szorzunk össze két kéttagú kifejezést, és megismertük a nevezetes azonosságokat. Most gyakorolunk!
+Szia! István vagyok. Az előző videóban megtanultuk, hogyan szorzunk össze két kéttagú kifejezést, és megismertük a nevezetes azonosságokat. Most gyakorolunk!
 <sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
 ▸ Nyolc feladat jön, egyre nehezebbek. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg először egyedül!
@@ -40,7 +40,7 @@ Sziasztok! István vagyok. Az előző videóban megtanultuk, hogyan szorzunk ös
 ▸ Szorzunk kéttagúakat, használjuk a nevezetes azonosságokat oda és vissza, fejben számolunk velük, és a végén egy négyzetes feladat is jön.
 <sub>🖥️ melletted: témalista „✏️ Mai feladatok”: 1. Kéttagúak szorzása · 2. Nevezetes azonosságok · 3. Fejszámolás trükkökkel · 4. Szorzattá alakítás (egyenként jelennek meg, ahogy mondod)</sub>
 
-▸ A végén egy kihívás-feladat is vár rátok. Füzetet, tollat elő, és kezdjük!
+▸ A végén egy kihívás-feladat is vár rád. Füzetet, tollat elő, és kezdjük!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
 
 <sub>✂️ Utána: DiákZóna intro → 02. dia</sub>
@@ -271,7 +271,7 @@ Bónusz:  (x2 − 25) / (x − 5) = ?   (x ≠ 5)</sub>
 
 🎙️ Hangfájl: **10**
 
-Ügyesek voltatok! Nézzük, mit gyakoroltunk.
+Ügyes voltál! Nézzük, mit gyakoroltunk.
 
 ▸ Két kéttagú szorzatánál minden tagot minden taggal szorzunk: 4 szorzat, aztán összevonás.
 <sub>🖥️ képernyőn: (x − 7)(x − 2) = x2 − 9x + 14</sub>
@@ -282,7 +282,7 @@ Bónusz:  (x2 − 25) / (x − 5) = ?   (x ≠ 5)</sub>
 ▸ Az azonosságok visszafelé is működnek: szorzattá alakításra és fejszámolásra.
 <sub>🖥️ képernyőn: 652 − 352 = 100 · 30;    x2 − 81 = (x + 9)(x − 9)</sub>
 
-▸ És végül a beígért kihívás! Egyszerűsítsd: x négyzet plusz 6x plusz 9, per x plusz 3. Oldd meg, és ellenőrizd a DiákZóna kvízében! Sziasztok!
+▸ És végül a beígért kihívás! Egyszerűsítsd: x négyzet plusz 6x plusz 9, per x plusz 3. Oldd meg, és ellenőrizd a DiákZóna kvízében! Szia!
 <sub>🖥️ képernyőn: Feladat ★★★: Egyszerűsítsd:   (x2 + 6x + 9) / (x + 3) = ?     (x ≠ −3)</sub>
 
 ---

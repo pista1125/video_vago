@@ -31,8 +31,8 @@
 
 **Szöveg:**
 
-Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket újra a nyolcadikos matekban!
-<sub>🖥️ melletted: névkártya alul: 👋 István · matematikatanár</sub>
+Szia! István vagyok, matematikatanár. Üdvözöllek újra a nyolcadikos matekban!
+<sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
 ▸ Kezdjük egy játékkal! Gondolj egy számra. Szorozd meg 2-vel. Adj hozzá 10-et. Oszd el 2-vel. Végül vond ki belőle azt a számot, amire gondoltál.
 <sub>🖥️ melletted: 🎩 · a ceruza felírja: Gondolj egy számra!</sub>
@@ -43,7 +43,7 @@ Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket újra a nyolc
 ▸ Ma átismételjük a betűs kifejezéseket: mi a változó és az együttható, mik az egynemű kifejezések, hogyan vonjuk össze őket, és hogyan számoljuk ki a helyettesítési értéket.
 <sub>🖥️ melletted: témalista „📋 Mai témák”: 1. Változó és együttható · 2. Egynemű kifejezések · 3. Összevonás · 4. Helyettesítési érték (egyenként jelennek meg, ahogy mondod)</sub>
 
-▸ Készítsetek elő egy füzetet meg egy tollat, és kezdjük is!
+▸ Készíts elő egy füzetet meg egy tollat, és kezdjük is!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
 
 <sub>✂️ Utána: DiákZóna intro → 02. dia</sub>
@@ -135,7 +135,7 @@ Nézzük a leggyakoribb hibákat!
 ▸ Végül vond ki a gondolt számot, vagyis x-et: x plusz 5 mínusz x. Az x-ek kiesnek, és marad az 5. Akármire gondoltál, mindig 5 jön ki!
 <sub>🖥️ képernyőn: x + 5 − x = 5   🎩</sub>
 
-▸ Ez a betűs kifejezések ereje: egyszerre minden számra kiszámoltuk az eredményt. Próbáljátok ki a családon!
+▸ Ez a betűs kifejezések ereje: egyszerre minden számra kiszámoltuk az eredményt. Próbáld ki a családon!
 <sub>🖥️ képernyőn: A betűvel minden számra egyszerre számolunk!</sub>
 
 ---
@@ -171,7 +171,7 @@ A helyettesítésnél a legtöbb hiba a negatív számoknál történik. Mínusz
 ▸ Ezért ha x helyére negatív számot írunk, mindig tegyük zárójelbe! Ha x egyenlő mínusz 3, akkor x a négyzeten az mínusz 3, zárójelben, a négyzeten, vagyis 9. Nem mínusz 9! Ezt kihúzom.
 <sub>🖥️ képernyőn: x = −3:   x2 = (−3)2 = 9      x2 = −32 = −9</sub>
 
-▸ Jegyezzétek meg: negatív számot mindig zárójelben helyettesítünk be!
+▸ Jegyezd meg: negatív számot mindig zárójelben helyettesítünk be!
 <sub>🖥️ képernyőn: Negatív számot mindig zárójelben írj be!</sub>
 
 ---
@@ -180,7 +180,7 @@ A helyettesítésnél a legtöbb hiba a negatív számoknál történik. Mínusz
 
 🎙️ Hangfájl: **09**
 
-Most ti jöttök! Vonjátok össze: 2a mínusz 3b plusz 4a plusz b. Négy válasz közül választhattok. Állítsd meg a videót, és gondold végig!
+Most te jössz! Vond össze: 2a mínusz 3b plusz 4a plusz b. Négy válasz közül választhatsz. Állítsd meg a videót, és gondold végig!
 <sub>🖥️ képernyőn: ⏸️ Kérdés: 2a − 3b + 4a + b = ? | A) 3ab · B) 6a − 2b · C) 6a + 4b · D) 6a − 4b</sub>
 
 ▸ Na, megvan? Az a-sok: 2a plusz 4a az 6a. A b-sek: mínusz 3b plusz b, ami mínusz 2b. A helyes válasz a B.
@@ -206,7 +206,7 @@ Foglaljuk össze, mit tanultunk!
 ▸ A helyettesítési értéknél a negatív számot mindig zárójelben írjuk be.
 <sub>🖥️ képernyőn: Helyettesítés: (−3)2 = 9,  de −32 = −9</sub>
 
-▸ És most már tudjátok a gondolatolvasós trükk titkát is! Most pedig próbáljátok ki magatokat a gyakorló feladatokban! Sziasztok!
+▸ És most már tudod a gondolatolvasós trükk titkát is! Most pedig próbáld ki magad a gyakorló feladatokban! Szia!
 <sub>🖥️ képernyőn: Jöhetnek a gyakorló feladatok! 💪</sub>
 
 ---

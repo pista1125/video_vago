@@ -18,7 +18,7 @@ module.exports = {
   theme: 'blue',
   // 01. dia – személyes bevezető (kamerába, 01.mp4); a feliratok a kép jobb oldalán jelennek meg
   bevezeto: [
-    { say: 'Sziasztok! István vagyok. Az előző videóban átismételtük a betűs kifejezéseket: az együtthatót, az egynemű tagokat, az összevonást és a helyettesítési értéket. Most gyakorolunk!',
+    { say: 'Szia! István vagyok. Az előző videóban átismételtük a betűs kifejezéseket: az együtthatót, az egynemű tagokat, az összevonást és a helyettesítési értéket. Most gyakorolunk!',
       show: { t: 'nev', at: 0.1 } },
     { say: 'Nyolc feladat jön, egyre nehezebbek. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg először egyedül!',
       show: [{ t: 'emoji', e: '⏸️', at: 0.45 }, { t: 'iras', text: 'Állítsd meg, és próbáld meg!', at: 0.7 }] },
@@ -28,7 +28,7 @@ module.exports = {
         { html: 'Zárójelbontás, összevonás', szo: 'zárójelbontásról' },
         { html: 'Helyettesítési érték', szo: 'helyettesítésről' },
         { html: 'Bizonyítás betűkkel', szo: 'bizonyítás' }] } },
-    { say: 'A végén egy kihívás-feladat is vár rátok. Füzetet, tollat elő, és kezdjük!',
+    { say: 'A végén egy kihívás-feladat is vár rád. Füzetet, tollat elő, és kezdjük!',
       show: [{ t: 'emojik', e: ['📓', '✏️'], at: 0.3 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.65 }] },
   ],
   slides: [
@@ -204,14 +204,14 @@ module.exports = {
       kicker: 'Összefoglalás',
       title: 'Mit gyakoroltunk?',
       steps: [
-        { say: 'Ügyesek voltatok! Nézzük, mit gyakoroltunk.' },
+        { say: 'Ügyes voltál! Nézzük, mit gyakoroltunk.' },
         { say: 'Az előjel mindig a taghoz tartozik, és csak egynemű tagokat vonhatunk össze.',
           show: { t: 'line', tone: 'amber', icon: '1', html: '<b>−5x</b> együtthatója −5;   4ab − ba = 3ab' } },
         { say: 'Ha mínusz áll a zárójel előtt, a zárójelben minden tag előjele megfordul.',
           show: { t: 'line', tone: 'green', icon: '2', html: '<b>−(3x − 4) = −3x + 4</b>' } },
         { say: 'Negatív számot zárójelben helyettesíts be, és a betűkkel minden számra egyszerre be tudunk bizonyítani valamit.',
           show: { t: 'line', tone: 'purple', icon: '3', html: '<b>(−3)<sup>2</sup> = 9</b>,   −(−4)<sup>2</sup> = −16;   n + (n+1) + (n+2) = 3(n+1)' } },
-        { say: 'És végül a beígért kihívás! Mennyi a 2x mínusz 5 abszolútértéke, mínusz 3x, ha x egyenlő mínusz 2? Oldd meg, és ellenőrizd a DiákZóna kvízében! Sziasztok!',
+        { say: 'És végül a beígért kihívás! Mennyi a 2x mínusz 5 abszolútértéke, mínusz 3x, ha x egyenlő mínusz 2? Oldd meg, és ellenőrizd a DiákZóna kvízében! Szia!',
           show: { t: 'feladat', cim: '🏆 Házi kihívás', szint: 3, tone: 'purple', html: '|2x − 5| − 3x = ?,     ha  x = −2' } },
       ],
     },

@@ -31,16 +31,16 @@
 
 **Szöveg:**
 
-Sziasztok! István vagyok. Az előző videóban átismételtük a műveleteket a racionális számokkal: az előjelszabályokat, a műveleti sorrendet, a törteket és az ésszerű számolás trükkjeit. Most gyakorolunk!
+Szia! István vagyok. Az előző videóban átismételtük a műveleteket a racionális számokkal: az előjelszabályokat, a műveleti sorrendet, a törteket és az ésszerű számolás trükkjeit. Most gyakorolunk!
 <sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
-▸ Nyolc feladat jön, egyre nehezebbek. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg először egyedül! Számológépet most tegyétek el!
+▸ Nyolc feladat jön, egyre nehezebbek. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg először egyedül! Számológépet most tedd el!
 <sub>🖥️ melletted: ⏸️ · a ceruza felírja: Állítsd meg, és próbáld meg! · 🚫 számológép</sub>
 
 ▸ Lesznek előjeles feladatok, műveleti sorrend, ésszerű számolás, törtek, és a végén két igazi trükkös feladat.
 <sub>🖥️ melletted: témalista „✏️ Mai feladatok”: 1. Előjelek · 2. Műveleti sorrend · 3. Ésszerű számolás · 4. Törtek (egyenként jelennek meg, ahogy mondod)</sub>
 
-▸ A végén egy kihívás-feladat is vár rátok. Füzetet, tollat elő, és kezdjük!
+▸ A végén egy kihívás-feladat is vár rád. Füzetet, tollat elő, és kezdjük!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
 
 <sub>✂️ Utána: DiákZóna intro → 02. dia</sub>
@@ -270,7 +270,7 @@ Bónusz: és ha a szorzat egészen  (1 − 1/100)-ig tart?</sub>
 
 🎙️ Hangfájl: **11**
 
-Ügyesek voltatok! Nézzük, mit gyakoroltunk.
+Ügyes voltál! Nézzük, mit gyakoroltunk.
 
 ▸ Szorzásnál számold meg a negatív tényezőket: ha páros sok, pozitív, ha páratlan sok, negatív az eredmény.
 <sub>🖥️ képernyőn: Előjel: páros sok negatív ⟹ +,   páratlan sok ⟹ −</sub>
@@ -281,7 +281,7 @@ Bónusz: és ha a szorzat egészen  (1 − 1/100)-ig tart?</sub>
 ▸ És keresd a trükköt: jó párokat, kiemelést, széttagolást, egyszerűsítést!
 <sub>🖥️ képernyőn: Trükkök: csoportosítás, kiemelés, széttagolás</sub>
 
-▸ És végül a beígért kihívás! Ez egy lánctört: 1 osztva 1 plusz egy törttel, amelyben 1 osztva 1 plusz 1 ketteddel. Belülről kifelé haladj! Oldd meg, és ellenőrizd a DiákZóna kvízében! Sziasztok!
+▸ És végül a beígért kihívás! Ez egy lánctört: 1 osztva 1 plusz egy törttel, amelyben 1 osztva 1 plusz 1 ketteddel. Belülről kifelé haladj! Oldd meg, és ellenőrizd a DiákZóna kvízében! Szia!
 <sub>🖥️ képernyőn: Feladat ★★★: 1 : ( 1 + 1 : ( 1 + 1/2 ) ) = ?
 (Tipp: belülről kifelé!)</sub>
 

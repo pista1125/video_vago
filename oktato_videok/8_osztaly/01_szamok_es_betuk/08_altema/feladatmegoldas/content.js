@@ -18,7 +18,7 @@ module.exports = {
   theme: 'blue',
   // 01. dia – személyes bevezető (kamerába, 01.mp4); a feliratok a kép jobb oldalán jelennek meg
   bevezeto: [
-    { say: 'Sziasztok! István vagyok. Az előző videóban megtanultuk a gyökvonás azonosságait, a kiemelést a gyökjel elé, a becslést, és megismertük az irracionális számokat. Most gyakorolunk!',
+    { say: 'Szia! István vagyok. Az előző videóban megtanultuk a gyökvonás azonosságait, a kiemelést a gyökjel elé, a becslést, és megismertük az irracionális számokat. Most gyakorolunk!',
       show: { t: 'nev', at: 0.1 } },
     { say: 'Nyolc feladat jön, egyre nehezebbek. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg először egyedül!',
       show: [{ t: 'emoji', e: '⏸️', at: 0.45 }, { t: 'iras', text: 'Állítsd meg, és próbáld meg!', at: 0.7 }] },
@@ -28,7 +28,7 @@ module.exports = {
         { html: 'Kiemelés, összevonás', szo: 'kiemelünk' },
         { html: 'Összehasonlítás', szo: 'összehasonlítunk' },
         { html: 'Irracionális számok', szo: 'nevezetes' }] } },
-    { say: 'A végén egy kihívás-feladat is vár rátok. Füzetet, tollat elő, és kezdjük!',
+    { say: 'A végén egy kihívás-feladat is vár rád. Füzetet, tollat elő, és kezdjük!',
       show: [{ t: 'emojik', e: ['📓', '✏️'], at: 0.3 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.65 }] },
   ],
   slides: [
@@ -213,14 +213,14 @@ module.exports = {
       kicker: 'Összefoglalás',
       title: 'Mit gyakoroltunk?',
       steps: [
-        { say: 'Ügyesek voltatok! Nézzük, mit gyakoroltunk.' },
+        { say: 'Ügyes voltál! Nézzük, mit gyakoroltunk.' },
         { say: 'Szorzatnál és hányadosnál egy gyökjel alá vonhatjuk a számokat, összegnél nem!',
           show: { t: 'line', tone: 'amber', icon: '1', html: '√12 · √3 = √36 = 6,   de  <s>√20 + √45 = √65</s>' } },
         { say: 'Kiemelésnél a legnagyobb négyzetszám osztót keresd, összevonni csak az azonos gyökös tagokat lehet.',
           show: { t: 'line', tone: 'green', icon: '2', html: '<b>√108 = 6√3</b>;   2√5 + 3√5 = 5√5' } },
         { say: 'Összehasonlításnál és becslésnél vidd be a számot a gyökjel alá!',
           show: { t: 'line', tone: 'purple', icon: '3', html: '<b>4√2 = √32</b>,   2√10 = √40' } },
-        { say: 'És végül a beígért kihívás! Hozd a legegyszerűbb alakra: gyök 200 mínusz gyök 32. Oldd meg, és ellenőrizd a DiákZóna kvízében! Sziasztok!',
+        { say: 'És végül a beígért kihívás! Hozd a legegyszerűbb alakra: gyök 200 mínusz gyök 32. Oldd meg, és ellenőrizd a DiákZóna kvízében! Szia!',
           show: { t: 'feladat', cim: '🏆 Házi kihívás', szint: 3, tone: 'purple', html: 'Hozd a legegyszerűbb alakra:\n√200 − √32 = ?' } },
       ],
     },

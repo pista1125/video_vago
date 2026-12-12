@@ -18,7 +18,7 @@ module.exports = {
   theme: 'blue',
   // 01. dia – személyes bevezető (kamerába, 01.mp4); a feliratok a kép jobb oldalán jelennek meg
   bevezeto: [
-    { say: 'Sziasztok! István vagyok. Az előző videóban megtanultuk, mi a négyzetgyök, miért nem negatív soha, és hogy negatív szám alatt nincs gyök. Most gyakorolunk!',
+    { say: 'Szia! István vagyok. Az előző videóban megtanultuk, mi a négyzetgyök, miért nem negatív soha, és hogy negatív szám alatt nincs gyök. Most gyakorolunk!',
       show: { t: 'nev', at: 0.1 } },
     { say: 'Nyolc feladat jön, egyre nehezebbek. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg először egyedül!',
       show: [{ t: 'emoji', e: '⏸️', at: 0.45 }, { t: 'iras', text: 'Állítsd meg, és próbáld meg!', at: 0.7 }] },
@@ -28,7 +28,7 @@ module.exports = {
         { html: 'Mikor értelmezett?', szo: 'értelme' },
         { html: 'Becslés', szo: 'becslünk' },
         { html: 'Gyökös egyenlet', szo: 'egyenletet' }] } },
-    { say: 'A végén egy kihívás-feladat is vár rátok. Füzetet, tollat elő, és kezdjük!',
+    { say: 'A végén egy kihívás-feladat is vár rád. Füzetet, tollat elő, és kezdjük!',
       show: [{ t: 'emojik', e: ['📓', '✏️'], at: 0.3 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.65 }] },
   ],
   slides: [
@@ -223,14 +223,14 @@ module.exports = {
       kicker: 'Összefoglalás',
       title: 'Mit gyakoroltunk?',
       steps: [
-        { say: 'Ügyesek voltatok! Nézzük, mit gyakoroltunk.' },
+        { say: 'Ügyes voltál! Nézzük, mit gyakoroltunk.' },
         { say: 'A gyök sosem negatív, és a gyökjel alatt sem állhat negatív szám.',
           show: { t: 'line', tone: 'amber', icon: '1', html: '<b>√a ≥ 0</b>,  és csak <b>a ≥ 0</b> esetén értelmezett' } },
         { say: 'Összegből és különbségből nem vonhatunk tagonként gyököt: először számolj a gyökjel alatt!',
           show: { t: 'line', tone: 'green', icon: '2', html: '√(100 − 64) = √36 = 6,   <b>nem</b> 10 − 8' } },
         { say: 'A becsléshez keresd a szomszédos négyzetszámokat, és gyökös egyenletnél mindig ellenőrizz!',
           show: { t: 'line', tone: 'purple', icon: '3', html: '<b>Becslés:</b> 49 < 54 < 64;   <b>egyenlet:</b> ellenőrizz!' } },
-        { say: 'És végül a beígért kihívás! Állítsd nagyság szerint sorba ezt a három számot: a 20 gyöke, a 4,5 és a 25 gyöke. Oldd meg, és ellenőrizd a DiákZóna kvízében! Sziasztok!',
+        { say: 'És végül a beígért kihívás! Állítsd nagyság szerint sorba ezt a három számot: a 20 gyöke, a 4,5 és a 25 gyöke. Oldd meg, és ellenőrizd a DiákZóna kvízében! Szia!',
           show: { t: 'feladat', cim: '🏆 Házi kihívás', szint: 3, tone: 'purple', html: 'Állítsd növekvő sorrendbe:\nA = √20,      B = 4,5,      C = √25' } },
       ],
     },

@@ -19,7 +19,7 @@ module.exports = {
   theme: 'blue',
   // 01. dia – személyes bevezető (kamerába, 01.mp4); a feliratok a kép jobb oldalán jelennek meg
   bevezeto: [
-    { say: 'Sziasztok! István vagyok. Az előző videóban megtanultuk a hatványozás azonosságait, a nulla és a negatív kitevőt, és a normálalakot. Most gyakorolunk!',
+    { say: 'Szia! István vagyok. Az előző videóban megtanultuk a hatványozás azonosságait, a nulla és a negatív kitevőt, és a normálalakot. Most gyakorolunk!',
       show: { t: 'nev', at: 0.1 } },
     { say: 'Nyolc feladat jön, egyre nehezebbek. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg először egyedül!',
       show: [{ t: 'emoji', e: '⏸️', at: 0.45 }, { t: 'iras', text: 'Állítsd meg, és próbáld meg!', at: 0.7 }] },
@@ -29,7 +29,7 @@ module.exports = {
         { html: 'Azonosságok', szo: 'azonosságok' },
         { html: 'Negatív kitevő', szo: 'negatív' },
         { html: 'Normálalak', szo: 'normálalak' }] } },
-    { say: 'A végén egy kihívás-feladat is vár rátok. Füzetet, tollat elő, és kezdjük!',
+    { say: 'A végén egy kihívás-feladat is vár rád. Füzetet, tollat elő, és kezdjük!',
       show: [{ t: 'emojik', e: ['📓', '✏️'], at: 0.3 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.65 }] },
   ],
   slides: [
@@ -212,14 +212,14 @@ module.exports = {
       kicker: 'Összefoglalás',
       title: 'Mit gyakoroltunk?',
       steps: [
-        { say: 'Ügyesek voltatok! Nézzük, mit gyakoroltunk.' },
+        { say: 'Ügyes voltál! Nézzük, mit gyakoroltunk.' },
         { say: 'Azonos alapnál a kitevőkkel, azonos kitevőnél az alapokkal számolunk. Hatvány hatványánál a kitevőket szorozzuk.',
           show: { t: 'line', tone: 'amber', icon: '1', html: '<b>Azonos alap:</b> kitevők + −     <b>azonos kitevő:</b> alapok · :' } },
         { say: 'A negatív kitevő reciprokot jelent, nem negatív számot.',
           show: { t: 'line', tone: 'green', icon: '2', html: '<b>3<sup>−2</sup> = 1/9</b>,  nem −9!' } },
         { say: 'A normálalakban az első tényező 1 és 10 között van, és összeadásnál nem adjuk össze a kitevőket.',
           show: { t: 'line', tone: 'purple', icon: '3', html: '<b>Normálalak:</b> 1 ≤ a < 10;   12 · 10<sup>8</sup> = 1,2 · 10<sup>9</sup>' } },
-        { say: 'És végül a beígért kihívás! Számold ki ezt a törtet: a számlálóban 10 a hetediken szorozva 6 a negyedikennel, a nevezőben 2 a negyediken, szorozva 3 a negyedikennel, szorozva 10 az ötödikennel. Oldd meg, és ellenőrizd a DiákZóna kvízében! Sziasztok!',
+        { say: 'És végül a beígért kihívás! Számold ki ezt a törtet: a számlálóban 10 a hetediken szorozva 6 a negyedikennel, a nevezőben 2 a negyediken, szorozva 3 a negyedikennel, szorozva 10 az ötödikennel. Oldd meg, és ellenőrizd a DiákZóna kvízében! Szia!',
           show: { t: 'feladat', cim: '🏆 Házi kihívás', szint: 3, tone: 'purple', html: '(10<sup>7</sup> · 6<sup>4</sup>) : (2<sup>4</sup> · 3<sup>4</sup> · 10<sup>5</sup>) = ?' } },
       ],
     },

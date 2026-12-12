@@ -31,8 +31,8 @@
 
 **Szöveg:**
 
-Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket újra a nyolcadikos matekban!
-<sub>🖥️ melletted: névkártya alul: 👋 István · matematikatanár</sub>
+Szia! István vagyok, matematikatanár. Üdvözöllek újra a nyolcadikos matekban!
+<sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
 ▸ Kezdjük egy kérdéssel! Egy négyzet alakú szoba területe 20 négyzetméter. Hosszabb-e az oldala 4 és fél méternél? Számológép nélkül kell eldönteni!
 <sub>🖥️ melletted: 🏠 📏 · a ceruza felírja: 20 m²: oldal > 4,5 m ? · nagy ?</sub>
@@ -43,7 +43,7 @@ Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket újra a nyolc
 ▸ Ma ezekről lesz szó: a gyökvonás azonosságai, hogyan lehet kiemelni a gyökjel elé, hogyan becsüljük meg egy gyök értékét, és megismerkedünk az irracionális számokkal.
 <sub>🖥️ melletted: témalista „📋 Mai témák”: 1. A gyökvonás azonosságai · 2. Kiemelés a gyökjel elé · 3. Gyökök becslése · 4. Irracionális számok (egyenként jelennek meg, ahogy mondod)</sub>
 
-▸ Készítsetek elő egy füzetet meg egy tollat, és kezdjük is!
+▸ Készíts elő egy füzetet meg egy tollat, és kezdjük is!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
 
 <sub>✂️ Utána: DiákZóna intro → 02. dia</sub>
@@ -78,7 +78,7 @@ Törtnél hasonló a helyzet: a számlálóból és a nevezőből külön vonunk
 ▸ Tizedestörtnél írjuk át törtté! A 0 egész 09 az 9 század, ennek a gyöke 3 tized, vagyis 0 egész 3.
 <sub>🖥️ képernyőn: √0,09 = √(9/100) = 3/10 = 0,3</sub>
 
-▸ Egy gyakori hiba: gyök 0 egész 9 nem 0 egész 3! Hiszen 0 egész 3 a négyzeten 0 egész 09. Számoljátok vissza mindig!
+▸ Egy gyakori hiba: gyök 0 egész 9 nem 0 egész 3! Hiszen 0 egész 3 a négyzeten 0 egész 09. Számold vissza mindig!
 <sub>🖥️ képernyőn: √0,9 = 0,3      mert 0,32 = 0,09 [ellenőrizz!]</sub>
 
 ---
@@ -87,7 +87,7 @@ Törtnél hasonló a helyzet: a számlálóból és a nevezőből külön vonunk
 
 🎙️ Hangfájl: **04**
 
-Itt van a legnagyobb csapda, ezért figyeljetek!
+Itt van a legnagyobb csapda, ezért figyelj!
 <sub>🖥️ képernyőn: Gyakori hiba!</sub>
 
 ▸ Szorzatra és törtre működik az azonosság. De összegre? Számoljuk ki gyök 9 plusz 16-ot! 9 meg 16 az 25, és gyök 25 az 5.
@@ -174,7 +174,7 @@ Mennyi gyök 20? A 20 nem négyzetszám, így nem kapunk egész számot. De meg 
 Mennyi pontosan gyök 2? Ha számológéppel kiszámoljuk: 1 egész 41421356, és így tovább.
 <sub>🖥️ képernyőn: √2 = 1,414 213 562 373 095 …</sub>
 
-▸ A tizedesjegyek sosem érnek véget, és sosem kezdenek el ismétlődni sem. Emlékeztek? A racionális számok tizedestört alakja vagy véges, vagy szakaszos. Ez egyik sem!
+▸ A tizedesjegyek sosem érnek véget, és sosem kezdenek el ismétlődni sem. Emlékszel? A racionális számok tizedestört alakja vagy véges, vagy szakaszos. Ez egyik sem!
 <sub>🖥️ képernyőn: végtelen, de nem szakaszos tizedestört</sub>
 
 ▸ Ezért a gyök 2 nem írható fel két egész szám hányadosaként, vagyis nem racionális szám. Az ilyen számokat irracionális számoknak nevezzük.
@@ -207,7 +207,7 @@ A racionális és az irracionális számok együtt alkotják a valós számok ha
 
 🎙️ Hangfájl: **11**
 
-Most ti jöttök! Hozzátok egyszerűbb alakra a gyök 75-öt! Négy válasz közül választhattok. Állítsd meg a videót, és gondold végig!
+Most te jössz! Hozd egyszerűbb alakra a gyök 75-öt! Négy válasz közül választhatsz. Állítsd meg a videót, és gondold végig!
 <sub>🖥️ képernyőn: ⏸️ Kérdés: √75 = ? | A) 3√5 · B) 5√3 · C) 25√3 · D) 15</sub>
 
 ▸ Na, megvan? A 75 legnagyobb négyzetszám osztója a 25: 75 az 25-ször 3.
@@ -239,7 +239,7 @@ Foglaljuk össze, mit tanultunk!
 ▸ Az irracionális számok végtelen, nem szakaszos tizedestörtek, és a racionálisakkal együtt adják a valós számokat.
 <sub>🖥️ képernyőn: Irracionális: √2, √3, π …;   ℚ + irracionális = ℝ</sub>
 
-▸ Most pedig próbáljátok ki magatokat a gyakorló feladatokban! Sziasztok!
+▸ Most pedig próbáld ki magad a gyakorló feladatokban! Szia!
 <sub>🖥️ képernyőn: Jöhetnek a gyakorló feladatok! 💪</sub>
 
 ---

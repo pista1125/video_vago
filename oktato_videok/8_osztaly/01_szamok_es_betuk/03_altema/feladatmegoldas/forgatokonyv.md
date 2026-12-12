@@ -31,7 +31,7 @@
 
 **Szöveg:**
 
-Sziasztok! István vagyok. Az előző videóban megtanultuk a halmazműveleteket: a metszetet, az uniót, a különbséget, a komplementert, és a szita-formulát. Most gyakorolunk!
+Szia! István vagyok. Az előző videóban megtanultuk a halmazműveleteket: a metszetet, az uniót, a különbséget, a komplementert, és a szita-formulát. Most gyakorolunk!
 <sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
 ▸ Nyolc feladat jön, egyre nehezebbek. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg először egyedül!
@@ -40,7 +40,7 @@ Sziasztok! István vagyok. Az előző videóban megtanultuk a halmazműveleteket
 ▸ Először halmazokkal számolunk, aztán az elemszámokkal, és a végén szöveges feladatok jönnek: nyelvtanulók, tábor, és az 1-től 100-ig terjedő számok.
 <sub>🖥️ melletted: témalista „✏️ Mai feladatok”: 1. ∩, ∪, \, komplementer · 2. Elemszámok · 3. Szöveges feladatok · 4. Számok 1-től 100-ig (egyenként jelennek meg, ahogy mondod)</sub>
 
-▸ A végén egy kihívás-feladat is vár rátok. Füzetet, tollat elő, és kezdjük!
+▸ A végén egy kihívás-feladat is vár rád. Füzetet, tollat elő, és kezdjük!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
 
 <sub>✂️ Utána: DiákZóna intro → 02. dia</sub>
@@ -282,7 +282,7 @@ Hány 3-mal osztható szám van 100-ig? 100 osztva 3-mal 33, maradék 1. Tehát 
 
 🎙️ Hangfájl: **14**
 
-Ügyesek voltatok! Nézzük, mit gyakoroltunk.
+Ügyes voltál! Nézzük, mit gyakoroltunk.
 
 ▸ A halmazműveleteket Venn-diagramról a legkönnyebb leolvasni. A különbségnél a sorrend számít!
 <sub>🖥️ képernyőn: Rajzolj Venn-diagramot!   A \ B ≠ B \ A</sub>
@@ -293,7 +293,7 @@ Hány 3-mal osztható szám van 100-ig? 100 osztva 3-mal 33, maradék 1. Tehát 
 ▸ Szöveges feladatnál figyelj azokra, akik egyik halmazba sem tartoznak!
 <sub>🖥️ képernyőn: „Egyik sem”: ők az unión kívül vannak!</sub>
 
-▸ És végül a beígért kihívás! Egy vetélkedőn 50 diák vett részt. Matematikából 30-an, fizikából 25-en kaptak dicséretet, és 5 diák egyikből sem. Hányan kaptak csak fizikából dicséretet? Oldd meg, és ellenőrizd a DiákZóna kvízében! Sziasztok!
+▸ És végül a beígért kihívás! Egy vetélkedőn 50 diák vett részt. Matematikából 30-an, fizikából 25-en kaptak dicséretet, és 5 diák egyikből sem. Hányan kaptak csak fizikából dicséretet? Oldd meg, és ellenőrizd a DiákZóna kvízében! Szia!
 <sub>🖥️ képernyőn: Feladat ★★★: 50 diák:  30 matek-dicséret,  25 fizika-dicséret,  5 egyik sem.
 Hányan kaptak dicséretet csak fizikából?</sub>
 

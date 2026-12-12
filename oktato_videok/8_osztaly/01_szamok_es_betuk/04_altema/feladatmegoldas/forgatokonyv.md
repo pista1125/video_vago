@@ -31,7 +31,7 @@
 
 **Szöveg:**
 
-Sziasztok! István vagyok. Az előző videóban megismertük a racionális számokat: a tizedestörteket, a szakaszos tizedestörteket, az ellentettet, az abszolútértéket és a reciprokot. Most gyakorolunk!
+Szia! István vagyok. Az előző videóban megismertük a racionális számokat: a tizedestörteket, a szakaszos tizedestörteket, az ellentettet, az abszolútértéket és a reciprokot. Most gyakorolunk!
 <sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
 ▸ Nyolc feladat jön, egyre nehezebbek. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg először egyedül!
@@ -40,7 +40,7 @@ Sziasztok! István vagyok. Az előző videóban megismertük a racionális szám
 ▸ Lesz szó a számhalmazokról és a számegyenesről, az ellentettről és a reciprokról, a tizedestörtekről, és a végén egy igazi fejtörő is jön.
 <sub>🖥️ melletted: témalista „✏️ Mai feladatok”: 1. ℕ, ℤ, ℚ és a számegyenes · 2. Ellentett, reciprok, |a| · 3. Tizedestörtek · 4. Fejtörő (egyenként jelennek meg, ahogy mondod)</sub>
 
-▸ A végén egy kihívás-feladat is vár rátok. Füzetet, tollat elő, és kezdjük!
+▸ A végén egy kihívás-feladat is vár rád. Füzetet, tollat elő, és kezdjük!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
 
 <sub>✂️ Utána: DiákZóna intro → 02. dia</sub>
@@ -299,7 +299,7 @@ Próbálgassunk! A 2 reciproka 1 ketted, az ellentettje mínusz 2. Nem egyenlők
 
 🎙️ Hangfájl: **13**
 
-Ügyesek voltatok! Nézzük, mit gyakoroltunk.
+Ügyes voltál! Nézzük, mit gyakoroltunk.
 
 ▸ Egy számot az értéke alapján sorolunk be. A törtet mindig egyszerűsítsd először!
 <sub>🖥️ képernyőn: Egyszerűsíts először!  4/2 ∈ ℕ,  21/28 = 3/4 véges</sub>
@@ -310,7 +310,7 @@ Próbálgassunk! A 2 reciproka 1 ketted, az ellentettje mínusz 2. Nem egyenlők
 ▸ A szakaszos tizedestörtnél: egy jegyű szakasz per 9, két jegyű per 99.
 <sub>🖥️ képernyőn: 0,3̇ = 3/9,    0,1̇2̇ = 12/99</sub>
 
-▸ És végül a beígért kihívás! Az a egyenlő mínusz 2 harmad, a b egyenlő 3 negyed. Mennyi az a-szor b abszolútértéke? Oldd meg, és ellenőrizd a DiákZóna kvízében! Sziasztok!
+▸ És végül a beígért kihívás! Az a egyenlő mínusz 2 harmad, a b egyenlő 3 negyed. Mennyi az a-szor b abszolútértéke? Oldd meg, és ellenőrizd a DiákZóna kvízében! Szia!
 <sub>🖥️ képernyőn: Feladat ★★★: a = −2/3,    b = 3/4.
 |a · b| = ?</sub>
 

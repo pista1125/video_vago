@@ -31,8 +31,8 @@
 
 **Szöveg:**
 
-Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket újra a nyolcadikos matekban!
-<sub>🖥️ melletted: névkártya alul: 👋 István · matematikatanár</sub>
+Szia! István vagyok, matematikatanár. Üdvözöllek újra a nyolcadikos matekban!
+<sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
 ▸ Kezdjük egy fejtörővel! Egy 28 fős osztályban mindenki szereti a focit vagy a kosarat, legalább az egyiket. 18-an a focit, 16-an a kosarat. De 18 meg 16 az 34! Hogy lehet ez? Hányan szeretik mindkettőt?
 <sub>🖥️ melletted: ⚽ 🏀 · a ceruza felírja: 18 + 16 = 34 > 28 · nagy ?</sub>
@@ -43,7 +43,7 @@ Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket újra a nyolc
 ▸ Ma ezekről lesz szó: két halmaz metszete és uniója, a különbségük, a komplementer halmaz, és végül a szita-formula, amivel az ilyen fejtörők gyerekjátékká válnak.
 <sub>🖥️ melletted: témalista „📋 Mai témák”: 1. Metszet (∩) · 2. Unió (∪) · 3. Különbség (\) · 4. Komplementer (A') · 5. Szita-formula (egyenként jelennek meg, ahogy mondod)</sub>
 
-▸ Készítsetek elő egy füzetet meg egy tollat, és kezdjük is!
+▸ Készíts elő egy füzetet meg egy tollat, és kezdjük is!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
 
 <sub>✂️ Utána: DiákZóna intro → 02. dia</sub>
@@ -93,13 +93,13 @@ Az első művelet a metszet. Két halmaz metszete azokból az elemekből áll, a
 
 🎙️ Hangfájl: **04**
 
-Emlékeztek a logikai feladatokra? A metszet pontosan az „és” kapcsolat: egy szám akkor eleme a metszetnek, ha eleme A-nak, és eleme B-nek is.
+Emlékszel a logikai feladatokra? A metszet pontosan az „és” kapcsolat: egy szám akkor eleme a metszetnek, ha eleme A-nak, és eleme B-nek is.
 <sub>🖥️ képernyőn: x ∈ A ∩ B  ⟺  x ∈ A és x ∈ B</sub>
 
 ▸ És mi van, ha két halmaznak nincs közös eleme? Például a páros és a páratlan számoknak? Ilyenkor a metszetük az üres halmaz.
 <sub>🖥️ képernyőn: páros számok ∩ páratlan számok = ∅</sub>
 
-▸ Az ilyen halmazokat diszjunkt halmazoknak nevezzük. Ez új szó, jegyezzétek meg!
+▸ Az ilyen halmazokat diszjunkt halmazoknak nevezzük. Ez új szó, jegyezd meg!
 <sub>🖥️ képernyőn: Diszjunkt halmazok: Nincs közös elemük:  A ∩ B = ∅</sub>
 
 ---
@@ -177,7 +177,7 @@ A negyedik művelet a komplementer, magyarul kiegészítő halmaz. Az A halmaz k
 ▸ Az A-n kívüli részt satírozom be, egészen az alaphalmaz széléig. Ide tartozik az 5, a 6, a 7 és a 8.
 <sub>🖥️ képernyőn: [ábra: A' besatírozása]</sub>
 
-▸ Tehát A komplementere 5, 6, 7, 8. Figyeljétek meg: az 5 és a 6 benne van ugyan B-ben, de ez most nem számít. Csak az számít, hogy A-n kívül vannak.
+▸ Tehát A komplementere 5, 6, 7, 8. Figyeld meg: az 5 és a 6 benne van ugyan B-ben, de ez most nem számít. Csak az számít, hogy A-n kívül vannak.
 <sub>🖥️ képernyőn: [ábra: „A' = {5, 6, 7, 8}”]</sub>
 
 ---
@@ -186,7 +186,7 @@ A negyedik művelet a komplementer, magyarul kiegészítő halmaz. Az A halmaz k
 
 🎙️ Hangfájl: **09**
 
-Nézzünk néhány hasznos összefüggést! Ezeket nem kell bemagolni: ha értitek, maguktól adódnak.
+Nézzünk néhány hasznos összefüggést! Ezeket nem kell bemagolni: ha érted, maguktól adódnak.
 <sub>🖥️ képernyőn: Összefüggés · Mit jelent?</sub>
 
 ▸ A unió A komplementere az alaphalmaz: a halmaz és a kiegészítője együtt mindent lefed.
@@ -282,7 +282,7 @@ Most nézzünk egy igazi felvételi feladatot! Egy 30 fős osztályban mindenki 
 
 🎙️ Hangfájl: **14**
 
-Végül egy gyors kérdés nektek! A egyenlő 1, 3, 5, 7, 9, B pedig 5, 7, 11. Hány eleme van A mínusz B-nek? Állítsd meg a videót, és gondold végig!
+Végül egy gyors kérdés neked! A egyenlő 1, 3, 5, 7, 9, B pedig 5, 7, 11. Hány eleme van A mínusz B-nek? Állítsd meg a videót, és gondold végig!
 <sub>🖥️ képernyőn: ⏸️ Kérdés: A = {1, 3, 5, 7, 9},  B = {5, 7, 11}.  Hány eleme van az A \ B halmaznak?</sub>
 
 ▸ Na, megvan? Először keressük meg a közös elemeket: ez az 5 és a 7.
@@ -317,7 +317,7 @@ Foglaljuk össze, mit tanultunk!
 ▸ A szita-formula pedig: az unió elemszáma A elemszáma plusz B elemszáma, mínusz a metszet elemszáma.
 <sub>🖥️ képernyőn: Szita-formula: |A ∪ B| = |A| + |B| − |A ∩ B|</sub>
 
-▸ Most pedig próbáljátok ki magatokat a gyakorló feladatokban! Sziasztok!
+▸ Most pedig próbáld ki magad a gyakorló feladatokban! Szia!
 <sub>🖥️ képernyőn: Jöhetnek a gyakorló feladatok! 💪</sub>
 
 ---

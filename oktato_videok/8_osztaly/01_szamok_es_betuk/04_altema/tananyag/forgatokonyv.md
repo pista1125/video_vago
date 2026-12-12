@@ -31,8 +31,8 @@
 
 **Szöveg:**
 
-Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket újra a nyolcadikos matekban!
-<sub>🖥️ melletted: névkártya alul: 👋 István · matematikatanár</sub>
+Szia! István vagyok, matematikatanár. Üdvözöllek újra a nyolcadikos matekban!
+<sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
 ▸ Kezdjük egy kérdéssel! Melyik a nagyobb: a nulla egész kilenc-kilenc-kilenc, ahol a kilencesek sosem érnek véget, vagy az 1? Sokan rávágják, hogy az 1. Biztos ez?
 <sub>🖥️ melletted: a ceruza felírja: 0,999…  vagy  1 · nagy ? · 🤨</sub>
@@ -43,7 +43,7 @@ Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket újra a nyolc
 ▸ Ma ezekről lesz szó: hogyan épülnek egymásra a számhalmazok, mikor lesz egy tört véges és mikor végtelen tizedestört, hogyan írjuk vissza a szakaszos tizedestörtet törtté, és végül az ellentett, az abszolútérték és a reciprok.
 <sub>🖥️ melletted: témalista „📋 Mai témák”: 1. Számhalmazok: ℕ ⊂ ℤ ⊂ ℚ · 2. Véges és szakaszos tizedestörtek · 3. Szakaszos tizedestört → tört · 4. Ellentett, abszolútérték, reciprok (egyenként jelennek meg, ahogy mondod)</sub>
 
-▸ Készítsetek elő egy füzetet meg egy tollat, és kezdjük is!
+▸ Készíts elő egy füzetet meg egy tollat, és kezdjük is!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
 
 <sub>✂️ Utána: DiákZóna intro → 02. dia</sub>
@@ -120,7 +120,7 @@ Minden racionális szám felírható tizedestört alakban is: egyszerűen eloszt
 ▸ 9 osztva 20-szal 0 egész 45 század. Ez is véges.
 <sub>🖥️ képernyőn: 9/20 = 0,45 [nevező: 20 = 2² · 5]</sub>
 
-▸ Látjátok, mi a közös bennük? A nevezőben csak a 2 és az 5 szerepel prímtényezőként. Ez nem véletlen: a 10 is 2-szer 5, ezért az ilyen nevezőt mindig fel tudjuk bővíteni 10-re, 100-ra vagy 1000-re.
+▸ Látod, mi a közös bennük? A nevezőben csak a 2 és az 5 szerepel prímtényezőként. Ez nem véletlen: a 10 is 2-szer 5, ezért az ilyen nevezőt mindig fel tudjuk bővíteni 10-re, 100-ra vagy 1000-re.
 <sub>🖥️ képernyőn: Mikor véges?: Ha a tovább nem egyszerűsíthető tört nevezőjében csak a 2 és az 5 szerepel prímtényezőként.</sub>
 
 ---
@@ -150,7 +150,7 @@ Minden racionális szám felírható tizedestört alakban is: egyszerűen eloszt
 
 🎙️ Hangfájl: **07**
 
-Most ti jöttök! Döntsétek el osztás nélkül, csak a nevezőt megnézve, hogy véges vagy végtelen szakaszos tizedestört lesz-e! Állítsd meg a videót, és gondold végig!
+Most te jössz! Döntsd el osztás nélkül, csak a nevezőt megnézve, hogy véges vagy végtelen szakaszos tizedestört lesz-e! Állítsd meg a videót, és gondold végig!
 <sub>🖥️ képernyőn: Tört · Nevező · Tizedestört</sub>
 
 ▸ Na, nézzük! A 3 nyolcad nevezője 8, ami 2 a harmadikon. Csak 2-es van benne, tehát véges.
@@ -180,7 +180,7 @@ Most fordítva: egy végtelen szakaszos tizedestörtet írjunk vissza törtté! 
 ▸ És most jön a trükk: vonjuk ki az alsó sorból a felsőt! A tizedesvessző után mindkét számban pontosan ugyanazok a végtelen sok 7-esek állnak, ezért ezek kiesnek. 10x mínusz x az 9x, a jobb oldalon pedig 7 marad.
 <sub>🖥️ képernyőn: 10x − x = 7,777… − 0,777…   ⟹   9x = 7</sub>
 
-▸ Ebből x egyenlő 7 kilenced. Ellenőrizhetitek: 7 osztva 9-cel tényleg 0 egész 777 és így tovább.
+▸ Ebből x egyenlő 7 kilenced. Ellenőrizheted: 7 osztva 9-cel tényleg 0 egész 777 és így tovább.
 <sub>🖥️ képernyőn: x = 7/9</sub>
 
 ▸ Ebből egy szabály is adódik: ha a szakasz egyjegyű, a szakasz számjegye kerül a számlálóba, a nevezőbe pedig 9. Ha kétjegyű, akkor 99 kerül a nevezőbe: például 0 egész 45, 45 és így tovább az 45 kilencvenkilenced, vagyis 5 tizenegyed.
@@ -204,7 +204,7 @@ A vegyes szakaszosnál egy kicsit többet kell dolgozni. Legyen y egyenlő 0 eg�
 ▸ Tehát y egyenlő 23 kilencvened.
 <sub>🖥️ képernyőn: y = 23/90</sub>
 
-▸ Jegyezzétek meg: a nevezőben annyi 9-es van, ahány számjegyű a szakasz, és utána annyi 0, ahány nem ismétlődő számjegy van előtte.
+▸ Jegyezd meg: a nevezőben annyi 9-es van, ahány számjegyű a szakasz, és utána annyi 0, ahány nem ismétlődő számjegy van előtte.
 <sub>🖥️ képernyőn: Nevező: annyi 9, ahány jegyű a szakasz, utána annyi 0, ahány jegy előtte van.</sub>
 
 ---
@@ -225,7 +225,7 @@ A vegyes szakaszosnál egy kicsit többet kell dolgozni. Legyen y egyenlő 0 eg�
 ▸ Vagyis x egyenlő 1! A 0 egész 999 és így tovább nem kisebb az 1-nél, hanem pontosan egyenlő vele. Ugyanaz a szám, csak kétféleképpen leírva!
 <sub>🖥️ képernyőn: 0,999… = 1  🤯</sub>
 
-▸ Ha nem hiszitek, gondoljátok meg: ha két szám különböző, akkor van köztük egy harmadik szám, például a kettő átlaga. De a 0 egész 999 és így tovább meg az 1 közé semmit sem tudunk beírni, mert a kilencesek sosem érnek véget.
+▸ Ha nem hiszed, gondold meg: ha két szám különböző, akkor van köztük egy harmadik szám, például a kettő átlaga. De a 0 egész 999 és így tovább meg az 1 közé semmit sem tudunk beírni, mert a kilencesek sosem érnek véget.
 <sub>🖥️ képernyőn: A 0,999… és az 1 között nincs más szám ⟹ egyenlők.</sub>
 
 ---
@@ -273,7 +273,7 @@ A harmadik fogalom a reciprok. Egy szám reciproka az a szám, amellyel megszoro
 
 🎙️ Hangfájl: **13**
 
-Itt nagyon sokan hibáznak, ezért figyeljetek!
+Itt nagyon sokan hibáznak, ezért figyelj!
 <sub>🖥️ képernyőn: Gyakori hiba!</sub>
 
 ▸ Az abszolútérték mínusz 5 az plusz 5, hiszen a mínusz 5 is 5 egységre van a nullától.
@@ -294,7 +294,7 @@ Itt nagyon sokan hibáznak, ezért figyeljetek!
 
 🎙️ Hangfájl: **14**
 
-Végül egy kérdés nektek! Írjátok fel a 0 egész 6, 6, 6 és így tovább tizedestörtet tovább már nem egyszerűsíthető törtként! Négy válasz közül választhattok. Állítsd meg a videót, és gondold végig!
+Végül egy kérdés neked! Írd fel a 0 egész 6, 6, 6 és így tovább tizedestörtet tovább már nem egyszerűsíthető törtként! Négy válasz közül választhatsz. Állítsd meg a videót, és gondold végig!
 <sub>🖥️ képernyőn: ⏸️ Kérdés: Írd fel a 0,666… = 0,6̇ számot tovább nem egyszerűsíthető törtként! | A) 6/10 · B) 2/3 · C) 6/99 · D) 3/5</sub>
 
 ▸ Na, megvan? Tiszta szakaszos, egyjegyű a szakasz, tehát a szabály szerint 6 kilenced.
@@ -326,10 +326,10 @@ Foglaljuk össze, mit tanultunk!
 ▸ Az ellentett előjelet vált, az abszolútérték a 0-tól mért távolság, a reciprok pedig a fejre állított tört.
 <sub>🖥️ képernyőn: Ellentett −a · abszolútérték |a| ≥ 0 · reciprok 1/a</sub>
 
-▸ És ne felejtsétek el: a 0 egész 999 és így tovább pontosan 1!
+▸ És ne felejtsd el: a 0 egész 999 és így tovább pontosan 1!
 <sub>🖥️ képernyőn: 0,999… = 1</sub>
 
-▸ Most pedig próbáljátok ki magatokat a gyakorló feladatokban! Sziasztok!
+▸ Most pedig próbáld ki magad a gyakorló feladatokban! Szia!
 <sub>🖥️ képernyőn: Jöhetnek a gyakorló feladatok! 💪</sub>
 
 ---

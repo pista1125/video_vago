@@ -12,11 +12,11 @@ module.exports = {
   theme: 'blue',
   // 01. dia – személyes bevezető (kamera). Elemek: nev · cim · iras · jel · emoji · emojik · cimke · temak · csillogas
   bevezeto: [
-    { say: 'Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket újra a nyolcadikos matekban!',
+    { say: 'Szia! István vagyok, matematikatanár. Üdvözöllek újra a nyolcadikos matekban!',
       show: { t: 'nev', at: 0.1 } },
     { say: 'Kezdjük egy kérdéssel! Fogj egy papírlapot, és hajtsd félbe. Aztán még egyszer, és még egyszer. Ha 42-szer félbe tudnád hajtani, milyen vastag lenne? Mint egy könyv? Mint egy ház? Vagy még annál is vastagabb?',
       show: [{ t: 'emojik', e: ['📄', '📚', '🏠'], size: 120, at: 0.15 }, { t: 'iras', text: '42 hajtás = ?', at: 0.55 }, { t: 'jel', text: '?', at: 0.8 }] },
-    { say: 'Tippeljetek! A videó végére biztosan tudni fogjátok a választ, és nagyon meg fogtok lepődni.',
+    { say: 'Tippelj! A videó végére biztosan tudni fogod a választ, és nagyon meg fogsz lepődni.',
       show: [{ t: 'emoji', e: '🤔', at: 0.05 }, { t: 'cimke', html: '🔍 A válasz a videóban!', at: 0.4 }] },
     { say: 'Ma ezekről lesz szó: felidézzük, mi az a hatvány, megnézzük a hatványozás azonosságait, megtudjuk, mit jelent a nulla és a negatív kitevő, és végül a számok normálalakját.',
       show: { t: 'temak', cim: '📋 Mai témák', items: [
@@ -24,7 +24,7 @@ module.exports = {
         { html: 'A hatványozás azonosságai', szo: 'azonosságait' },
         { html: '0 és negatív kitevő', szo: 'negatív kitevő' },
         { html: 'Normálalak', szo: 'normálalak' }] } },
-    { say: 'Készítsetek elő egy füzetet meg egy tollat, és kezdjük is!',
+    { say: 'Készíts elő egy füzetet meg egy tollat, és kezdjük is!',
       show: [{ t: 'emojik', e: ['📓', '✏️'], at: 0.05 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.6 }] },
   ],
   slides: [
@@ -94,7 +94,7 @@ module.exports = {
       kicker: '2. Azonosságok',
       title: 'Csapdák az azonosságoknál',
       steps: [
-        { say: 'Itt nagyon sokan hibáznak, ezért figyeljetek!',
+        { say: 'Itt nagyon sokan hibáznak, ezért figyelj!',
           show: { t: 'note', html: 'Gyakori hiba!' } },
         { say: 'Szorzásnál a kitevőket nem összeszorozzuk, hanem összeadjuk! 2 a harmadikon szorozva 2 a negyedikennel nem 2 a tizenkettediken. Kihúzom!',
           show: { t: 'line', tone: 'red', icon: '✗', html: '<s>2<sup>3</sup> · 2<sup>4</sup> = 2<sup>12</sup></s>     helyesen: 2<sup>7</sup>', badge: 'összeadjuk!' } },
@@ -111,7 +111,7 @@ module.exports = {
       steps: [
         { say: 'Mit jelent az, hogy 2 a nulladikon? Nulla darab 2-est szorzunk össze? Nézzük meg egy mintázattal! Írjuk egymás alá a 2 hatványait.',
           show: { t: 'thead', cells: ['Hatvány', 'Érték'] } },
-        { say: '2 a harmadikon 8, 2 a négyzeten 4, 2 az elsőn 2. Látjátok? Ahogy a kitevő eggyel csökken, az érték mindig a felére csökken.',
+        { say: '2 a harmadikon 8, 2 a négyzeten 4, 2 az elsőn 2. Látod? Ahogy a kitevő eggyel csökken, az érték mindig a felére csökken.',
           show: [{ t: 'trow', cells: ['2<sup>3</sup>', '8'] }, { t: 'trow', cells: ['2<sup>2</sup>', '4'] }, { t: 'trow', cells: ['2<sup>1</sup>', '2'] }] },
         { say: 'Folytassuk! A 2-nek a fele 1, tehát 2 a nulladikon 1.',
           show: { t: 'trow', cells: ['2<sup>0</sup>', '<b>1</b>'] } },
@@ -145,7 +145,7 @@ module.exports = {
           show: { t: 'callout', tone: 'blue', title: 'Normálalak', html: 'a · 10<sup>k</sup>,  ahol <b>1 ≤ a < 10</b>  és  k egész szám' } },
         { say: 'Például 350 ezer. A tizedesvesszőt addig toljuk balra, amíg 1 és 10 közötti számot kapunk: 3 egész 5. Ehhez 5 helyet léptünk, tehát 3 egész 5 szorozva 10 az ötödikennel.',
           show: { t: 'line', tone: 'green', icon: '1', html: '350 000 = 3,5 · 10<sup>5</sup>', badge: '5 hely balra' } },
-        { say: 'A Föld és a Hold távolsága 384 ezer 400 kilométer. Normálalakban: 3 egész 844 szorozva 10 az ötödikennel kilométer. Ezt jegyezzétek meg, még szükségünk lesz rá!',
+        { say: 'A Föld és a Hold távolsága 384 ezer 400 kilométer. Normálalakban: 3 egész 844 szorozva 10 az ötödikennel kilométer. Ezt jegyezd meg, még szükségünk lesz rá!',
           show: { t: 'line', tone: 'indigo', icon: '🌙', html: 'Föld–Hold: 384 400 km = 3,844 · 10<sup>5</sup> km' } },
       ],
     },
@@ -158,7 +158,7 @@ module.exports = {
           show: { t: 'line', tone: 'green', icon: '1', html: '0,000 42 = 4,2 · 10<sup>−4</sup>', badge: '4 hely jobbra' } },
         { say: 'Egy atom mérete körülbelül egy tízmilliárdod méter. Normálalakban: 1 szorozva 10 a mínusz tizedikennel méter.',
           show: { t: 'line', tone: 'indigo', icon: '⚛️', html: 'atom: 0,000 000 000 1 m = 1 · 10<sup>−10</sup> m' } },
-        { say: 'Jegyezzétek meg: ha a szám nagy, a kitevő pozitív, ha a szám 1-nél kisebb, a kitevő negatív.',
+        { say: 'Jegyezd meg: ha a szám nagy, a kitevő pozitív, ha a szám 1-nél kisebb, a kitevő negatív.',
           show: { t: 'note', html: 'Nagy szám ⟹ <b>pozitív</b> kitevő      1-nél kisebb szám ⟹ <b>negatív</b> kitevő' } },
         { say: 'És egy csapda: a 42-szer 10 a harmadikon helyes érték, de nem normálalak, mert a 42 nagyobb 10-nél. Normálalakban 4 egész 2 szorozva 10 a negyedikennel.',
           show: { t: 'line', tone: 'red', icon: '✗', html: '<s>42 · 10<sup>3</sup></s> nem normálalak  ⟹  4,2 · 10<sup>4</sup>', badge: 'a < 10 kell!' } },
@@ -199,7 +199,7 @@ module.exports = {
       kicker: 'Gyakorlás',
       title: 'Próbáld ki!',
       steps: [
-        { say: 'Most ti jöttök! Mennyi 2 az ötödiken szorozva 2 a mínusz harmadikonnal? Négy válasz közül választhattok. Állítsd meg a videót, és gondold végig!',
+        { say: 'Most te jössz! Mennyi 2 az ötödiken szorozva 2 a mínusz harmadikonnal? Négy válasz közül választhatsz. Állítsd meg a videót, és gondold végig!',
           show: [{ t: 'callout', tone: 'amber', title: '⏸️ Kérdés', html: '2<sup>5</sup> · 2<sup>−3</sup> = ?' },
             { t: 'chips', items: [{ tone: 'blue', html: 'A) 2<sup>−15</sup>' }, { tone: 'blue', html: 'B) 4' }, { tone: 'blue', html: 'C) 1/4' }, { tone: 'blue', html: 'D) 2<sup>8</sup>' }] }] },
         { say: 'Na, megvan? Azonos alapú hatványokat szorzunk, tehát a kitevőket összeadjuk: 5 plusz mínusz 3 az 2.',
@@ -222,7 +222,7 @@ module.exports = {
           show: { t: 'line', tone: 'purple', icon: '3', html: '<b>a<sup>0</sup> = 1</b>,   <b>a<sup>−n</sup> = 1/a<sup>n</sup></b>' } },
         { say: 'A normálalak egy 1 és 10 közötti szám szorozva 10 egy egész kitevős hatványával.',
           show: { t: 'line', tone: 'green', icon: '4', html: '<b>Normálalak:</b> a · 10<sup>k</sup>,  1 ≤ a < 10' } },
-        { say: 'És ne felejtsétek el: 42 hajtással a Holdig jutnánk! Most pedig próbáljátok ki magatokat a gyakorló feladatokban! Sziasztok!',
+        { say: 'És ne felejtsd el: 42 hajtással a Holdig jutnánk! Most pedig próbáld ki magad a gyakorló feladatokban! Szia!',
           show: { t: 'result', html: 'Jöhetnek a gyakorló feladatok! 💪' } },
       ],
     },

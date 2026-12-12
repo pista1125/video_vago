@@ -12,7 +12,7 @@ module.exports = {
   theme: 'blue',
   // 01. dia – személyes bevezető (kamera). Elemek: nev · cim · iras · jel · emoji · emojik · cimke · temak · csillogas
   bevezeto: [
-    { say: 'Sziasztok! István vagyok, matematikatanár. Üdvözöllek titeket újra a nyolcadikos matekban!',
+    { say: 'Szia! István vagyok, matematikatanár. Üdvözöllek újra a nyolcadikos matekban!',
       show: { t: 'nev', at: 0.1 } },
     { say: 'Kezdjük egy kérdéssel! Egy négyzet alakú szoba területe 20 négyzetméter. Hosszabb-e az oldala 4 és fél méternél? Számológép nélkül kell eldönteni!',
       show: [{ t: 'emojik', e: ['🏠', '📏'], size: 120, at: 0.15 }, { t: 'iras', text: '20 m²: oldal > 4,5 m ?', at: 0.5 }, { t: 'jel', text: '?', at: 0.8 }] },
@@ -24,7 +24,7 @@ module.exports = {
         { html: 'Kiemelés a gyökjel elé', szo: 'kiemelni' },
         { html: 'Gyökök becslése', szo: 'becsüljük' },
         { html: 'Irracionális számok', szo: 'irracionális' }] } },
-    { say: 'Készítsetek elő egy füzetet meg egy tollat, és kezdjük is!',
+    { say: 'Készíts elő egy füzetet meg egy tollat, és kezdjük is!',
       show: [{ t: 'emojik', e: ['📓', '✏️'], at: 0.05 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.6 }] },
   ],
   slides: [
@@ -55,7 +55,7 @@ module.exports = {
           show: { t: 'line', tone: 'green', icon: '1', html: '√(25/81) = √25 / √81 = <b>5/9</b>' } },
         { say: 'Tizedestörtnél írjuk át törtté! A 0 egész 09 az 9 század, ennek a gyöke 3 tized, vagyis 0 egész 3.',
           show: { t: 'line', tone: 'green', icon: '2', html: '√0,09 = √(9/100) = 3/10 = <b>0,3</b>' } },
-        { say: 'Egy gyakori hiba: gyök 0 egész 9 nem 0 egész 3! Hiszen 0 egész 3 a négyzeten 0 egész 09. Számoljátok vissza mindig!',
+        { say: 'Egy gyakori hiba: gyök 0 egész 9 nem 0 egész 3! Hiszen 0 egész 3 a négyzeten 0 egész 09. Számold vissza mindig!',
           show: { t: 'line', tone: 'red', icon: '✗', html: '<s>√0,9 = 0,3</s>      mert 0,3<sup>2</sup> = 0,09', badge: 'ellenőrizz!' } },
       ],
     },
@@ -64,7 +64,7 @@ module.exports = {
       kicker: '1. Azonosságok',
       title: 'Csapda: összegre nem működik!',
       steps: [
-        { say: 'Itt van a legnagyobb csapda, ezért figyeljetek!',
+        { say: 'Itt van a legnagyobb csapda, ezért figyelj!',
           show: { t: 'note', html: 'Gyakori hiba!' } },
         { say: 'Szorzatra és törtre működik az azonosság. De összegre? Számoljuk ki gyök 9 plusz 16-ot! 9 meg 16 az 25, és gyök 25 az 5.',
           show: { t: 'line', tone: 'blue', icon: '1', html: '√(9 + 16) = √25 = <b>5</b>' } },
@@ -137,7 +137,7 @@ module.exports = {
       steps: [
         { say: 'Mennyi pontosan gyök 2? Ha számológéppel kiszámoljuk: 1 egész 41421356, és így tovább.',
           show: { t: 'line', tone: 'blue', icon: '√', html: '√2 = 1,414 213 562 373 095 …' } },
-        { say: 'A tizedesjegyek sosem érnek véget, és sosem kezdenek el ismétlődni sem. Emlékeztek? A racionális számok tizedestört alakja vagy véges, vagy szakaszos. Ez egyik sem!',
+        { say: 'A tizedesjegyek sosem érnek véget, és sosem kezdenek el ismétlődni sem. Emlékszel? A racionális számok tizedestört alakja vagy véges, vagy szakaszos. Ez egyik sem!',
           show: { t: 'line', tone: 'amber', icon: '!', html: 'végtelen, de <b>nem szakaszos</b> tizedestört' } },
         { say: 'Ezért a gyök 2 nem írható fel két egész szám hányadosaként, vagyis nem racionális szám. Az ilyen számokat irracionális számoknak nevezzük.',
           show: { t: 'callout', tone: 'purple', title: 'Irracionális számok', html: 'Végtelen, <b>nem szakaszos</b> tizedestörtek; <b>nem</b> írhatók fel a/b alakban.' } },
@@ -169,7 +169,7 @@ module.exports = {
       kicker: 'Gyakorlás',
       title: 'Próbáld ki!',
       steps: [
-        { say: 'Most ti jöttök! Hozzátok egyszerűbb alakra a gyök 75-öt! Négy válasz közül választhattok. Állítsd meg a videót, és gondold végig!',
+        { say: 'Most te jössz! Hozd egyszerűbb alakra a gyök 75-öt! Négy válasz közül választhatsz. Állítsd meg a videót, és gondold végig!',
           show: [{ t: 'callout', tone: 'amber', title: '⏸️ Kérdés', html: '√75 = ?' },
             { t: 'chips', items: [{ tone: 'blue', html: 'A) 3√5' }, { tone: 'blue', html: 'B) 5√3' }, { tone: 'blue', html: 'C) 25√3' }, { tone: 'blue', html: 'D) 15' }] }] },
         { say: 'Na, megvan? A 75 legnagyobb négyzetszám osztója a 25: 75 az 25-ször 3.',
@@ -194,7 +194,7 @@ module.exports = {
           show: { t: 'line', tone: 'indigo', icon: '3', html: '<b>Becslés:</b> 16 < 20 < 25 ⟹ 4 < √20 < 5' } },
         { say: 'Az irracionális számok végtelen, nem szakaszos tizedestörtek, és a racionálisakkal együtt adják a valós számokat.',
           show: { t: 'line', tone: 'green', icon: '4', html: '<b>Irracionális:</b> √2, √3, π …;   ℚ + irracionális = ℝ' } },
-        { say: 'Most pedig próbáljátok ki magatokat a gyakorló feladatokban! Sziasztok!',
+        { say: 'Most pedig próbáld ki magad a gyakorló feladatokban! Szia!',
           show: { t: 'result', html: 'Jöhetnek a gyakorló feladatok! 💪' } },
       ],
     },
