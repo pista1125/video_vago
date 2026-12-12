@@ -62,6 +62,8 @@ node engine/intro.js <lecke> 3 [--osszefuz]                 -> intro
 - I. témakör: mind a 12 altémának kész a tananyag- és a feladatmegoldó forgatókönyve.
 - Az 1. altéma tananyagvideója **teljesen kész, hanggal** (`8_01_logikai_feladatok_teljes.mp4`). A feladatmegoldó videó is **kész, hanggal** (`8_01_logikai_feladatok_feladatmegoldas_teljes.mp4`, kb. 15 perc; a hang a `hang/02–22.mp4` felvételekből jön).
 - A 2. altéma tananyagvideója **kész, hanggal** (`8_02_mit_tudunk_a_halmazokrol_teljes.mp4`, kb. 14 perc; a diacímek a `hang/cim/` mappából). Ennél a kameraállásnál a 01.mp4: `-vf "delogo=x=600:y=278:w=720:h=66,crop=1216:684:704:230,scale=1920:1080:flags=lanczos,setsar=1"`.
+- A 2. altéma feladatmegoldó videója is **kész, hanggal** (2026-12-12, `8_02_mit_tudunk_a_halmazokrol_feladatmegoldas_teljes.mp4`, kb. 11 perc; a hang a `hang/02–14.mp4` felvételekből). Ennél a kameraállásnál nem volt vízjel, a 01.mp4: `-vf "crop=1216:684:620:280,scale=1920:1080:flags=lanczos,setsar=1"`.
+- Az 1. altéma tananyagvideójához 2026-12-12-én új bevezető készült (01.mp4 = `crop=1216:684:640:330,…`; a régi: `01_regi.mp4`), a `_teljes.mp4` újra összefűzve.
 - Nyitott: a 3. altémához a Venn `shade` funkciója (A∩B, A∪B, A\B, A') még nincs a motorban. Az intro zenéje még nincs kiválasztva. A II–VI. témakörnek még nincs mappája.
 
 ## Karácsonyi manók (karacsonyi_manok/)
