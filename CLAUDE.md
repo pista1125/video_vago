@@ -46,7 +46,7 @@ node engine/intro.js <lecke> 3 [--osszefuz]                 -> intro
 **01. dia = kamerás bevezető** (`{ kamera: true, kicker, title, steps: [] }`, a videó a `01.mp4`, a feliratok a content.js `bevezeto` listájában). Utána a **3. intro (képletzápor)**, majd a lecke a 02. diától (02.mp3…).
 - A bevezető tartalma: köszönés → hétköznapi fejtörő (a válasz a lecke egyik diáján jön, visszautalással: „a videó eleji kérdés”) → témalista (`temak` elem) → „kezdjük”. Hossza 30–45 mp.
 - `kihagy: true`: a dia kimarad a videóból, de a számozás (és a hangfájlok neve) nem változik.
-- Kamerás nyersanyag: DroidCam, 1920×1080, 60 fps, a kép tetején „using droidcam.app” vízjellel. A `01.mp4` ffmpeg-gel készül vágással/kivágással (crop vagy delogo). Bevált: `-vf "crop=1280:720:620:160,scale=1920:1080:flags=lanczos,setsar=1" -crf 18 -c:a copy` (a vízjel lemarad, az arc balra kerül; új kameraállásnál egy kivett képkockán ellenőrizd). A feliratok a jobb oldalra kerülnek, ezért az arc a bal oldalon legyen.
+- Kamerás nyersanyag: DroidCam, 1920×1080, 60 fps. 2026-12-14 óta előfizetéses a DroidCam, ezért a felvételeken **nincs vízjel**: delogo nem kell, és a vízjel miatt crop sem. A feliratok a jobb oldalra kerülnek, ezért az arc a bal oldalon legyen; ha nem ott van, kivágással kell odatenni. Bevált minta: `-vf "crop=1280:720:620:160,scale=1920:1080:flags=lanczos,setsar=1" -crf 18 -c:a copy` (új kameraállásnál egy kivett képkockán ellenőrizd). A régebbi, vízjeles felvételeknél a vízjel a kép tetején volt („using droidcam.app”).
 - Az intro zenéje még nincs véglegesítve: a saját szintetizált dallam nem tetszett. Jelöltek: `intro_hangok/` (CC0, `FORRASOK.md`).
 
 ### Stílus és motor, tanulságok
@@ -65,6 +65,7 @@ node engine/intro.js <lecke> 3 [--osszefuz]                 -> intro
 - A 2. altéma tananyagvideója **kész, hanggal** (`8_02_mit_tudunk_a_halmazokrol_teljes.mp4`, kb. 14 perc; a diacímek a `hang/cim/` mappából). Ennél a kameraállásnál a 01.mp4: `-vf "delogo=x=600:y=278:w=720:h=66,crop=1216:684:704:230,scale=1920:1080:flags=lanczos,setsar=1"`.
 - A 2. altéma feladatmegoldó videója is **kész, hanggal** (2026-12-12, `8_02_mit_tudunk_a_halmazokrol_feladatmegoldas_teljes.mp4`, kb. 11 perc; a hang a `hang/02–14.mp4` felvételekből). Ennél a kameraállásnál nem volt vízjel, a 01.mp4: `-vf "crop=1216:684:620:280,scale=1920:1080:flags=lanczos,setsar=1"`.
 - Az 1. altéma tananyagvideójához 2026-12-12-én új bevezető készült (01.mp4 = `crop=1216:684:640:330,…`; a régi: `01_regi.mp4`), a `_teljes.mp4` újra összefűzve.
+- 2026-12-14: a 3–12. altéma kamerás bevezetői elkészültek, vízjel nélkül. Mindegyik a tananyag és a feladatmegoldó videóhoz is `01.mp4` néven került a mappájába (forrás: `Videos/NN_01.mp4` és `NN_02.mp4`, vágatlanul).
 - Nyitott: a 3. altémához a Venn `shade` funkciója (A∩B, A∪B, A\B, A') még nincs a motorban. Az intro zenéje még nincs kiválasztva. A II–VI. témakörnek még nincs mappája.
 
 ## Karácsonyi manók (karacsonyi_manok/)
