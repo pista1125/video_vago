@@ -161,6 +161,18 @@ function introScreenText(e) {
   return strip(e.html || e.text || '');
 }
 function screenText(e) {
+  const tiszta = (h) => String(h).replace(/<span class="alatt">.*?<span class="ak"><span>(.*?)<\/span><span>(.*?)<\/span><\/span>.*?<\/span><\/span>/g, '($1 alatt a $2)').replace(/<[^>]+>/g, '');
+  if (e.t === 'rekesz') return `[${e.n || e.cimkek.length} üres rekesz${e.cimkek ? ': ' + e.cimkek.join(', ') : ''}]`;
+  if (e.t === 'do' && (e.ir || e.ered)) return `[rekeszek: ${[e.ir ? e.ir.map((o) => tiszta(o.v) + (o.ok ? ` (${tiszta(o.ok).replace(/\n/g, ' ')})` : '')).join(' · ') : null, e.ered ? tiszta(e.ered) : null].filter(Boolean).join(' ')}]`;
+  if (e.t === 'graf') return `[gráf: ${e.leiras || Object.keys(e.pontok).length + ' pont' + ((e.elek || []).length ? ', ' + e.elek.length + ' él' : '')}]`;
+  if (e.t === 'abra') return `[ábra: ${e.leiras || ''}]`;
+  if (e.t === 'do' && e.leir) return `[ábra: ${e.leir}]`;
+  if (e.t === 'do' && (e.el || e.torol || e.mozog || e.pont || e.cimke || e.fok || e.mutat || e.rejt || e.szin && Array.isArray(e.szin[0]) || e.mozgat)) {
+    const tg = e.tags || (e.tag ? [e.tag] : []);
+    return `[ábra: ${[e.mozog ? 'átrendeződik' : null, e.torol ? e.torol.length + ' él eltűnik' : null, e.el ? e.el.length + ' él berajzolása' : null, e.pont ? 'pontok kiemelése' : null,
+      e.cimke ? 'feliratok a pontok mellett: ' + Object.values(e.cimke).join(', ') : null, e.fok ? 'fokszámok megjelennek' : null, e.mutat ? 'új rész megjelenik' : null, e.mozgat ? 'elmozdulás' : null, e.szin ? 'kiszíneződik' : null,
+      ...tg.map((o) => '„' + tiszta(o.text) + '”')].filter(Boolean).join(', ')}]`;
+  }
   if (e.t === 'svg') return `[ábra: ${e.leiras || ''}]`;
   if (e.t === 'domino') return `[dominósor: ${e.labels.join(' ')}]`;
   if (e.t === 'do' && (e.szin || e.dol != null)) return `[dominók: ${[e.szin ? 'kiszíneződnek' : null, e.dol != null ? 'sorban eldőlnek' : null].filter(Boolean).join(', ')}]`;
@@ -174,7 +186,7 @@ function screenText(e) {
       e.ring ? 'bekarikázás' : null, e.hl ? 'kiemelés' : null, ...tags.map((t) => '„' + (t.text || t) + '”')].filter(Boolean).join(', ')}]`;
   }
   if (e.t === 'do') return `[ábra: ${e.drop ? 'dobás ' + e.drop.length + '×' : ''}${e.draw ? 'húzás: ' + e.draw.map(([c, n]) => n + ' ' + c).join(', ') : ''}${e.hl ? ' kiemelés' : ''}${e.tag ? ' „' + (e.tag.text || e.tag) + '”' : ''}]`;
-  const st = (h) => h.replace(/<span class="kom">(.*?)<\/span>/g, (m, x) => [...x].map((y) => y + '\u0305').join('')).replace(/<span class="kom2">(.*?)<\/span>/g, '($1)′').replace(/<span class="tort"><span>(.*?)<\/span><span class="tv">—<\/span><span>(.*?)<\/span><\/span>/g, '($1)/($2)').replace(/<br>/g, ' / ').replace(/<[^>]+>/g, '');
+  const st = (h) => h.replace(/<span class="alatt">.*?<span class="ak"><span>(.*?)<\/span><span>(.*?)<\/span><\/span>.*?<\/span><\/span>/g, '($1 alatt a $2)').replace(/<span class="kom">(.*?)<\/span>/g, (m, x) => [...x].map((y) => y + '\u0305').join('')).replace(/<span class="kom2">(.*?)<\/span>/g, '($1)′').replace(/<span class="tort"><span>(.*?)<\/span><span class="tv">—<\/span><span>(.*?)<\/span><\/span>/g, '($1)/($2)').replace(/<br>/g, ' / ').replace(/<[^>]+>/g, '');
   if (e.t === 'feladat') return `${e.n ? e.n + '. feladat' : 'Feladat'} ${'★'.repeat(e.szint || 1)}${e.forras ? ` (${e.forras}${e.pont ? ', ' + e.pont + ' pont' : ''})` : ''}: ${st(e.html)}`;
   if (e.t === 'szunet') return `[⏸ Állítsd meg a videót! – ${e.sec || 5} mp-es visszaszámláló]`;
   if (e.t === 'valasz') return `✓ ${st(e.html)}`;
@@ -184,7 +196,7 @@ function screenText(e) {
   if (e.t === 'do' && e.col != null) return `[${e.col + 1}. oszlop: ${e.html ? '„' + st(e.html) + '”' : ''}${e.jel ? (e.jel === 'ok' ? ' ✓' : ' ⚡ ellentmondás') : ''}]`;
   if (e.t === 'skatulya') return `[ábra: ${e.boxes.length} skatulya, ${e.items.length} tárgy]`;
   if (e.t === 'huzas') return `[ábra: doboz, benne ${Object.entries(e.balls).map(([c, n]) => n + ' ' + (e.nevek && e.nevek[c] || c)).join(', ')}]`;
-  const strip = (h) => h.replace(/<span class="kom">(.*?)<\/span>/g, (m, x) => [...x].map((y) => y + '\u0305').join('')).replace(/<span class="kom2">(.*?)<\/span>/g, '($1)′').replace(/<span class="tort"><span>(.*?)<\/span><span class="tv">—<\/span><span>(.*?)<\/span><\/span>/g, '($1)/($2)').replace(/<span class="szak">(.*?)<\/span>/g, (m, d) => [...d].map((c) => c + '̇').join('')).replace(/<br>/g, ' / ').replace(/<[^>]+>/g, '');
+  const strip = (h) => h.replace(/<span class="alatt">.*?<span class="ak"><span>(.*?)<\/span><span>(.*?)<\/span><\/span>.*?<\/span><\/span>/g, '($1 alatt a $2)').replace(/<span class="kom">(.*?)<\/span>/g, (m, x) => [...x].map((y) => y + '\u0305').join('')).replace(/<span class="kom2">(.*?)<\/span>/g, '($1)′').replace(/<span class="tort"><span>(.*?)<\/span><span class="tv">—<\/span><span>(.*?)<\/span><\/span>/g, '($1)/($2)').replace(/<span class="szak">(.*?)<\/span>/g, (m, d) => [...d].map((c) => c + '̇').join('')).replace(/<br>/g, ' / ').replace(/<[^>]+>/g, '');
   if (e.t === 'chips') return e.items.map((i) => strip(i.html)).join(' · ');
   if (e.t === 'trow' || e.t === 'thead') return e.cells.join(' · ');
   if (e.t === 'callout') return `${strip(e.title)}: ${strip(e.html)}`;

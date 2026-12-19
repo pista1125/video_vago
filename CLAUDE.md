@@ -57,6 +57,8 @@ node engine/intro.js <lecke> 3 [--osszefuz]                 -> intro
 - Ábrák: skatulya, huzas (golyóhúzás), venn, szamegyenes, esetek, feladat, szunet (+ lépésen `pause`), valasz, note, temak. A zoknihoz a `zokni.js`, a cipőhöz a `cipo.js` kell; a 🧦 emoji helyett mindig ezeket használd (a 🧦 egy párat mutat).
 - Venn-satírozás: `do: { id, shade: '(A∩B)\\C', tone }` (∩, ∪, \\, ', zárójel, 3 halmaz is); az új a régit lecseréli. Kész két- és háromkörös elrendezés: `engine/halmazabra.js` (`ket`, `harom`); rövid írásmód a diákhoz: `engine/elemek.js`.
 - Számegyenes több sávval: `padL: 230, koz: 80`, a szakaszon `nev`, a `do`-ban `seged: [1, 4]`. Döntési fa: `fa`. Dominósor (teljes indukció): `domino`. Tört: `tort(a, b)` az `elemek.js`-ből. Kész SVG: `{ t: 'svg', html, leiras }`. Komplementer felülvonással: `<span class="kom">A</span>`.
+- Kombinatorika és gráfok elemei (részletes leírás a render.html és az abrak.js megjegyzéseiben): `rekesz` + `ir` (üres helyek, sorban beíródó számok), `alatt(n, k)` (n alatt a k), `graf` (pontok, élek; `do`: `el`, `torol`, `mozog`, `pont`, `fok`, `mutat`), `abra` (kész SVG mozgatható részekkel: `engine/abrak.js` – Pascal-háromszög, rács, kártyák, golyók-pálcikák, kerek asztal, színezhető tartományok, kocka, fa). A műveletek rövid alakja: `cs(id, { … })`.
+- Két hasáb: az ábrán `bal: true` és `w`; a `teljes: true` elem végigér a dián. Gráfnál a fokszám a pont mellé kerül, ezért alul hagyj kb. 60 px helyet (`h`), különben a következő doboz takarja.
 - Érettségi feladatkártya: `forras` és `pont` mező; a feladat szövege és a pontozás a hivatalos OH-lapról való.
 - Ítéletes sorok (I/H/✓/✗, badge): a válasz **nem derülhet ki előre**. A motor szürkén írja ki a sort, és az ikon csak akkor ugrik be, amikor a `say` szövegben elhangzik a címke szava (kézi beállítás: `badgeAt`).
 - Szakaszos tizedestört: `<span class="szak">3</span>` (a U+0307 kombináló jelet NE használd). Kitevő: `<sup>`.
@@ -71,6 +73,7 @@ node engine/intro.js <lecke> 3 [--osszefuz]                 -> intro
 - Az 1. altéma tananyagvideójához 2026-12-12-én új bevezető készült (01.mp4 = `crop=1216:684:640:330,…`; a régi: `01_regi.mp4`), a `_teljes.mp4` újra összefűzve.
 - 2026-12-14: a 3–12. altéma kamerás bevezetői elkészültek, vízjel nélkül. Mindegyik a tananyag és a feladatmegoldó videóhoz is `01.mp4` néven került a mappájába (forrás: `Videos/NN_01.mp4` és `NN_02.mp4`, vágatlanul).
 - 2026-12-19: **érettségi felkészítő, 1. Halmazok és logika** (`oktato_videok/erettsegi/01_halmazok_logika/`, terv: `fejlesztesi_terv.md`): a 6 középszintű videó content.js-e és forgatókönyve kész (1.1 és 1.3: tananyag + feladatmegoldás; 1.2 és 1.4: csak tananyag). Az 5 emelt szintű kiegészítőé is kész (`emelt_tananyag/`, az 1.4-nél `emelt_feladatmegoldas/` is). Hang még nincs.
+- 2026-12-19: **érettségi felkészítő, 2. Kombinatorika és gráfok** (`oktato_videok/erettsegi/02_kombinatorika_grafok/fejlesztesi_terv.md`): mind a 15 videó (8 középszintű + 7 emelt) content.js-e, forgatókönyve és csúszkás előnézete kész. A 2.5 csak emelt; a 2.4–2.5 közös emelt feladatmegoldója az `05_graf_bizonyitasok/emelt_feladatmegoldas/` mappában van. Hang még nincs.
 - Nyitott: az intro zenéje még nincs kiválasztva. A II–VI. témakörnek még nincs mappája.
 
 ## Karácsonyi manók (karacsonyi_manok/)
