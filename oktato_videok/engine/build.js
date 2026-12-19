@@ -70,7 +70,29 @@ function writeSlider() {
   fs.writeFileSync(out, html, 'utf8');
   console.log('Kész:', out, hasAudio ? '(valódi hanggal)' : '(becsült időzítés, hang nélkül)');
 }
-main().catch((e) => { console.error(e); process.exit(1); });
+if (mode === 'kockak') stills().catch((e) => { console.error(e); process.exit(1); });
+else main().catch((e) => { console.error(e); process.exit(1); });
+
+// ---------------------------------------------------------------- gyors ellenőrzés: diánként egy állókép
+//   node engine/build.js <lecke_mappa> kockak [4,7]  -> .build/kockak/NN.png (a dia végállapota, becsült időzítéssel)
+async function stills() {
+  const plan = planTiming(true), dir = path.join(WORK, 'kockak');
+  fs.mkdirSync(dir, { recursive: true });
+  const browser = await require('puppeteer-core').launch({ executablePath: CHROME, headless: true, args: ['--force-device-scale-factor=1', '--hide-scrollbars'] });
+  const page = await browser.newPage();
+  page.on('pageerror', (e) => console.error('Oldalhiba:', e.message));
+  await page.setViewport({ width: 1920, height: 1080 });
+  await page.goto('file:///' + path.join(__dirname, 'render.html').replace(/\\/g, '/'));
+  await page.evaluate(() => document.fonts.load('50px Kezi', 'aő'));
+  await page.evaluate((d, tm, b) => { window.setup(d, tm, b); }, data, plan, data.lesson);
+  for (let i = 0; i < plan.length; i++) {
+    await page.evaluate((t) => window.renderAt(t), plan[i].end - 0.05);
+    await page.screenshot({ path: path.join(dir, NN(data.slides[i]) + '.png') });
+  }
+  const zoom = await page.evaluate(() => [...document.querySelectorAll('.slide .body')].map((b) => b.style.zoom || '1'));
+  await browser.close();
+  console.log('Kész:', dir, '· kicsinyítés:', zoom.map((z, i) => NN(data.slides[i]) + ':' + z).filter((z) => !z.endsWith(':1')).join(' ') || 'nincs');
+}
 
 // ---------------------------------------------------------------- forgatókönyv
 function writeScript() {
@@ -139,6 +161,11 @@ function introScreenText(e) {
   return strip(e.html || e.text || '');
 }
 function screenText(e) {
+  if (e.t === 'svg') return `[ábra: ${e.leiras || ''}]`;
+  if (e.t === 'domino') return `[dominósor: ${e.labels.join(' ')}]`;
+  if (e.t === 'do' && (e.szin || e.dol != null)) return `[dominók: ${[e.szin ? 'kiszíneződnek' : null, e.dol != null ? 'sorban eldőlnek' : null].filter(Boolean).join(', ')}]`;
+  if (e.t === 'fa') return `[döntési fa: ${e.elemek.join(', ')}]`;
+  if (e.t === 'do' && e.szint && !e.szakasz) return `[a fa ${e.szint}. szintjének megrajzolása]`;
   if (e.t === 'venn') return `[Venn-diagram: ${[e.u ? 'alaphalmaz' : null, ...(e.sets || []).filter((s) => !s.later).map((s) => s.label || s.name)].filter(Boolean).join(', ')} megrajzolása]`;
   if (e.t === 'do' && (e.put || e.outline || e.ring || e.shade || e.tags || (e.tag && e.tag.x != null) || (e.tag && e.tag.item != null))) {
     const tags = e.tags || (e.tag ? [e.tag] : []);
@@ -147,8 +174,8 @@ function screenText(e) {
       e.ring ? 'bekarikázás' : null, e.hl ? 'kiemelés' : null, ...tags.map((t) => '„' + (t.text || t) + '”')].filter(Boolean).join(', ')}]`;
   }
   if (e.t === 'do') return `[ábra: ${e.drop ? 'dobás ' + e.drop.length + '×' : ''}${e.draw ? 'húzás: ' + e.draw.map(([c, n]) => n + ' ' + c).join(', ') : ''}${e.hl ? ' kiemelés' : ''}${e.tag ? ' „' + (e.tag.text || e.tag) + '”' : ''}]`;
-  const st = (h) => h.replace(/<br>/g, ' / ').replace(/<[^>]+>/g, '');
-  if (e.t === 'feladat') return `${e.n ? e.n + '. feladat' : 'Feladat'} ${'★'.repeat(e.szint || 1)}: ${st(e.html)}`;
+  const st = (h) => h.replace(/<span class="kom">(.*?)<\/span>/g, (m, x) => [...x].map((y) => y + '\u0305').join('')).replace(/<span class="kom2">(.*?)<\/span>/g, '($1)′').replace(/<span class="tort"><span>(.*?)<\/span><span class="tv">—<\/span><span>(.*?)<\/span><\/span>/g, '($1)/($2)').replace(/<br>/g, ' / ').replace(/<[^>]+>/g, '');
+  if (e.t === 'feladat') return `${e.n ? e.n + '. feladat' : 'Feladat'} ${'★'.repeat(e.szint || 1)}${e.forras ? ` (${e.forras}${e.pont ? ', ' + e.pont + ' pont' : ''})` : ''}: ${st(e.html)}`;
   if (e.t === 'szunet') return `[⏸ Állítsd meg a videót! – ${e.sec || 5} mp-es visszaszámláló]`;
   if (e.t === 'valasz') return `✓ ${st(e.html)}`;
   if (e.t === 'szamegyenes') return `[számegyenes ${e.from}-tól ${e.to}-ig]`;
@@ -157,7 +184,7 @@ function screenText(e) {
   if (e.t === 'do' && e.col != null) return `[${e.col + 1}. oszlop: ${e.html ? '„' + st(e.html) + '”' : ''}${e.jel ? (e.jel === 'ok' ? ' ✓' : ' ⚡ ellentmondás') : ''}]`;
   if (e.t === 'skatulya') return `[ábra: ${e.boxes.length} skatulya, ${e.items.length} tárgy]`;
   if (e.t === 'huzas') return `[ábra: doboz, benne ${Object.entries(e.balls).map(([c, n]) => n + ' ' + (e.nevek && e.nevek[c] || c)).join(', ')}]`;
-  const strip = (h) => h.replace(/<span class="szak">(.*?)<\/span>/g, (m, d) => [...d].map((c) => c + '̇').join('')).replace(/<br>/g, ' / ').replace(/<[^>]+>/g, '');
+  const strip = (h) => h.replace(/<span class="kom">(.*?)<\/span>/g, (m, x) => [...x].map((y) => y + '\u0305').join('')).replace(/<span class="kom2">(.*?)<\/span>/g, '($1)′').replace(/<span class="tort"><span>(.*?)<\/span><span class="tv">—<\/span><span>(.*?)<\/span><\/span>/g, '($1)/($2)').replace(/<span class="szak">(.*?)<\/span>/g, (m, d) => [...d].map((c) => c + '̇').join('')).replace(/<br>/g, ' / ').replace(/<[^>]+>/g, '');
   if (e.t === 'chips') return e.items.map((i) => strip(i.html)).join(' · ');
   if (e.t === 'trow' || e.t === 'thead') return e.cells.join(' · ');
   if (e.t === 'callout') return `${strip(e.title)}: ${strip(e.html)}`;

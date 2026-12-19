@@ -36,5 +36,5 @@ Forrás: `skillup-academy/src/components/math/grade-8/szamok-es-betuk/muveletek-
 ## Lépések
 1. ✅ `content.js` és `forgatokonyv.md`
 2. ⬜ A tanár átnézi a forgatókönyvet.
-3. ⬜ Motor: `shade` a Venn-ábrán, utána a hang nélküli előnézet (`elonezet.mp4`, `bevezeto_elonezet.mp4`).
+3. ✅ Motor: `shade` a Venn-ábrán (2026-12-19). ⬜ Utána a hang nélküli előnézet (`elonezet.mp4`, `bevezeto_elonezet.mp4`).
 4. ⬜ A kamerás 01.mp4 és a hang (02–15), majd a végleges videó.

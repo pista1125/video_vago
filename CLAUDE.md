@@ -32,6 +32,7 @@ node engine/build.js <lecke> script        -> forgatokonyv.md (amit fel kell mon
 node engine/build.js <lecke> preview       -> elonezet.mp4 (hang nélkül, becsült időzítéssel)
 node engine/build.js <lecke> preview 4,7   -> proba.mp4 (csak a megadott diák)
 node engine/build.js <lecke> csuszka       -> csuszka.html (böngészős, csúszkás előnézet renderelés nélkül)
+node engine/build.js <lecke> kockak [4,7]  -> .build/kockak/NN.png (diánként egy állókép, gyors ellenőrzés)
 node engine/build.js <lecke>               -> <id>.mp4 (a hangfájlokkal)
 node engine/bevezeto.js <lecke> [--elonezet | --osszefuz]   -> kamerás bevezető feliratokkal; --osszefuz: <id>_teljes.mp4
 node engine/intro.js <lecke> 3 [--osszefuz]                 -> intro
@@ -54,6 +55,9 @@ node engine/intro.js <lecke> 3 [--osszefuz]                 -> intro
 - A címek Segoe UI betűvel, a definíciók és levezetések kézírással (Caveat), világos háttéren, emojis ábrákkal. A ceruza ✏️ nagy, és a hegye az íródó betűnél van.
 - DiákZóna-színek: kék #2b5ce6, sárga #f7b500, lila #7c4dff.
 - Ábrák: skatulya, huzas (golyóhúzás), venn, szamegyenes, esetek, feladat, szunet (+ lépésen `pause`), valasz, note, temak. A zoknihoz a `zokni.js`, a cipőhöz a `cipo.js` kell; a 🧦 emoji helyett mindig ezeket használd (a 🧦 egy párat mutat).
+- Venn-satírozás: `do: { id, shade: '(A∩B)\\C', tone }` (∩, ∪, \\, ', zárójel, 3 halmaz is); az új a régit lecseréli. Kész két- és háromkörös elrendezés: `engine/halmazabra.js` (`ket`, `harom`); rövid írásmód a diákhoz: `engine/elemek.js`.
+- Számegyenes több sávval: `padL: 230, koz: 80`, a szakaszon `nev`, a `do`-ban `seged: [1, 4]`. Döntési fa: `fa`. Dominósor (teljes indukció): `domino`. Tört: `tort(a, b)` az `elemek.js`-ből. Kész SVG: `{ t: 'svg', html, leiras }`. Komplementer felülvonással: `<span class="kom">A</span>`.
+- Érettségi feladatkártya: `forras` és `pont` mező; a feladat szövege és a pontozás a hivatalos OH-lapról való.
 - Ítéletes sorok (I/H/✓/✗, badge): a válasz **nem derülhet ki előre**. A motor szürkén írja ki a sort, és az ikon csak akkor ugrik be, amikor a `say` szövegben elhangzik a címke szava (kézi beállítás: `badgeAt`).
 - Szakaszos tizedestört: `<span class="szak">3</span>` (a U+0307 kombináló jelet NE használd). Kitevő: `<sup>`.
 - A zászló-emoji Windows-Chrome-ban betűként jelenik meg, ne használd. A Venn `u` téglalapjánál hosszú címke esetén ne `x: 10`-ről indulj.
@@ -66,7 +70,8 @@ node engine/intro.js <lecke> 3 [--osszefuz]                 -> intro
 - A 2. altéma feladatmegoldó videója is **kész, hanggal** (2026-12-12, `8_02_mit_tudunk_a_halmazokrol_feladatmegoldas_teljes.mp4`, kb. 11 perc; a hang a `hang/02–14.mp4` felvételekből). Ennél a kameraállásnál nem volt vízjel, a 01.mp4: `-vf "crop=1216:684:620:280,scale=1920:1080:flags=lanczos,setsar=1"`.
 - Az 1. altéma tananyagvideójához 2026-12-12-én új bevezető készült (01.mp4 = `crop=1216:684:640:330,…`; a régi: `01_regi.mp4`), a `_teljes.mp4` újra összefűzve.
 - 2026-12-14: a 3–12. altéma kamerás bevezetői elkészültek, vízjel nélkül. Mindegyik a tananyag és a feladatmegoldó videóhoz is `01.mp4` néven került a mappájába (forrás: `Videos/NN_01.mp4` és `NN_02.mp4`, vágatlanul).
-- Nyitott: a 3. altémához a Venn `shade` funkciója (A∩B, A∪B, A\B, A') még nincs a motorban. Az intro zenéje még nincs kiválasztva. A II–VI. témakörnek még nincs mappája.
+- 2026-12-19: **érettségi felkészítő, 1. Halmazok és logika** (`oktato_videok/erettsegi/01_halmazok_logika/`, terv: `fejlesztesi_terv.md`): a 6 középszintű videó content.js-e és forgatókönyve kész (1.1 és 1.3: tananyag + feladatmegoldás; 1.2 és 1.4: csak tananyag). Az 5 emelt szintű kiegészítőé is kész (`emelt_tananyag/`, az 1.4-nél `emelt_feladatmegoldas/` is). Hang még nincs.
+- Nyitott: az intro zenéje még nincs kiválasztva. A II–VI. témakörnek még nincs mappája.
 
 ## Karácsonyi manók (karacsonyi_manok/)
 `node prep.js kepek build` (egyszer), utána `node build.js <ffmpeg_bin_mappa>`. A sorrendet a `sorrend.txt` adja. A `kepek/` (fotók) és a `zene/` nincs a gitben: kézzel kell átvinni.

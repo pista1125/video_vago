@@ -109,6 +109,18 @@
   /* szakaszos tizedestört: pont a számjegy fölött (<span class="szak">3</span>), a számjeggyel együtt íródik */
   .szak .ch { position: relative; }
   .szak .ch::after { content: ""; position: absolute; left: 62%; top: 0.02em; width: 0.13em; height: 0.13em; margin-left: -0.065em; border-radius: 50%; background: currentColor; }
+  /* komplementer: felülvonás (<span class="kom">A</span>), a betűvel együtt íródik */
+  .kom .ch { position: relative; }
+  .kom .ch::before { content: ""; position: absolute; left: -5%; right: -7%; top: 0.1em; height: 0.06em; border-radius: 3px; background: currentColor; }
+  /* második felülvonás (az egész kifejezés fölött): <span class="kom2"><span class="kom">A</span>∪B</span> – szóköz nélkül! */
+  .kom2 .ch { position: relative; }
+  .kom2 .ch::after { content: ""; position: absolute; left: -5%; right: -7%; top: -0.08em; height: 0.06em; border-radius: 3px; background: currentColor; }
+  /* tört (elemek.js: tort('számláló', 'nevező')): a törtvonal egy „betű”, ezért a számláló után húzódik meg */
+  .tort { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; line-height: 1.05; font-size: .8em; margin: 0 .18em; }
+  .tort .tv { align-self: stretch; margin: .05em -.12em; }
+  .tort .tv .ch { display: block; height: .065em; line-height: 0; overflow: hidden; text-indent: -9em; border-radius: 2px; background: currentColor; }
+  .svgabra { display: flex; justify-content: center; }
+  .svgabra text { font-family: 'Kezi', 'Segoe UI', sans-serif; font-weight: 700; }
   /* áthúzás: az írás után húzódik meg */
   s { text-decoration: none; position: relative; color: inherit; opacity: 1; }
   s::after { content: ''; position: absolute; left: -4px; top: 52%; height: 5px; border-radius: 3px; background: var(--red);
@@ -150,6 +162,8 @@
     text-transform: uppercase; letter-spacing: 1px; }
   .feladat .fs { font-size: 38px; letter-spacing: 4px; color: #f7b500; }
   .feladat .fs .off { color: #d5dbea; }
+  .feladat .ff { margin-left: auto; font-size: 30px; font-weight: 700; color: var(--muted); }
+  .feladat .fp { font-size: 30px; font-weight: 800; color: #8a5300; background: #fff0c2; padding: 6px 20px; border-radius: 14px; }
   .feladat .fb { font-family: 'Kezi', 'Segoe UI', sans-serif; font-weight: 500; white-space: pre-wrap; font-size: 54px; line-height: 1.2; }
   .feladat .fb b { font-weight: 700; }
   .szunet { align-self: center; display: flex; align-items: center; gap: 30px; background: #fff8e1; border: 4px dashed #f7b500;
@@ -171,6 +185,19 @@
   .diag .nlab { position: absolute; font-family: 'Kezi', 'Segoe UI', sans-serif; font-size: 46px; font-weight: 700; color: var(--ink);
     transform: translateX(-50%); opacity: 0; }
   .diag .nlab.big { color: var(--accent); }
+  .diag .sav { position: absolute; left: 0; font-family: 'Kezi', 'Segoe UI', sans-serif; font-size: 50px; font-weight: 700; color: var(--tc);
+    transform: translateY(-54%); white-space: nowrap; }
+
+  /* ---- ábra: döntési fa */
+  .diag .fpont { position: absolute; transform: translate(-50%, -50%); font-family: 'Kezi', 'Segoe UI', sans-serif; font-size: 44px; font-weight: 700;
+    color: var(--ink); white-space: nowrap; background: var(--card); border: 4px solid var(--accent); border-radius: 18px; padding: 2px 16px; }
+  .diag .fszint { position: absolute; left: 0; transform: translateY(-50%); font-family: 'Kezi', 'Segoe UI', sans-serif; font-size: 46px; font-weight: 700; color: var(--purple); white-space: nowrap; }
+
+  /* ---- ábra: dominósor (teljes indukció) */
+  .diag .dom { position: absolute; border-radius: 10px; border: 4px solid #43507a; background: linear-gradient(160deg, #fff, #dfe6f7); transform-origin: 100% 100%; }
+  .diag .dom .fed { position: absolute; inset: -4px; border-radius: 10px; border: 4px solid var(--tc); background: color-mix(in srgb, var(--tc) 35%, #fff); opacity: 0; }
+  .diag .doml { position: absolute; transform: translateX(-50%); font-family: 'Kezi', 'Segoe UI', sans-serif; font-size: 46px; font-weight: 700; color: var(--ink); }
+  .diag .fold { position: absolute; left: 0; right: 0; height: 5px; border-radius: 3px; background: #43507a; }
 
   /* ---- ábra: esetszétválasztás (két oszlop) */
   .diag.esetek { display: flex; gap: 56px; }
@@ -206,7 +233,7 @@ const easeInOut = (x) => { x = clamp(x); return x < 0.5 ? 4 * x * x * x : 1 - Ma
 const SEG = new Intl.Segmenter('hu', { granularity: 'grapheme' });
 const WRITE_SEL = '.callout .cb, .line .tx, .result, .note, .trow div, .thead div, .chip, .agenda .at, .feladat .fb, .valasz .vt';
 const VERDICT_IC = ['I', 'H', '✓', '✗', '?', '!'];   // ítéletet mutató ikonok (lásd: verdicts)
-const DIAGS = ['skatulya', 'huzas', 'venn', 'szamegyenes', 'esetek'];
+const DIAGS = ['skatulya', 'huzas', 'venn', 'szamegyenes', 'esetek', 'fa', 'domino'];
 const CPS = 11;          // írás sebessége (karakter/mp), ha van rá idő
 const SLIDE_W = 1680;    // a dia hasznos szélessége
 const FILTERS = {
@@ -224,15 +251,17 @@ function elHTML(e) {
     case 'line': return `<div class="line ${tone}"><span class="ic">${e.icon || '•'}</span><span class="tx">${e.html}</span>${e.badge ? `<span class="badge">${e.badge}</span>` : ''}</div>`;
     case 'note': return `<div class="note"><span>${e.html}</span></div>`;
     case 'result': return `<div class="result">${e.html}</div>`;
-    case 'thead': return `<div class="thead">${e.cells.map(c => `<div>${c}</div>`).join('')}</div>`;
-    case 'trow': return `<div class="trow">${e.cells.map(c => `<div class="${c}">${c}</div>`).join('')}</div>`;
-    case 'skatulya': case 'huzas': case 'venn': case 'szamegyenes': case 'esetek':
+    case 'thead': return `<div class="thead"${e.cols ? ` style="grid-template-columns:${e.cols}"` : ''}>${e.cells.map(c => `<div>${c}</div>`).join('')}</div>`;
+    case 'trow': return `<div class="trow"${e.cols ? ` style="grid-template-columns:${e.cols}"` : ''}>${e.cells.map(c => `<div class="${c}">${c}</div>`).join('')}</div>`;
+    case 'skatulya': case 'huzas': case 'venn': case 'szamegyenes': case 'esetek': case 'fa': case 'domino':
       return `<div class="diag${e.t === 'esetek' ? ' esetek' : ''}" style="height:${e.h || ({ szamegyenes: 260, esetek: 420 }[e.t] || 470)}px"></div>`;
-    // feladatkártya: { t:'feladat', n: 3, szint: 1..3, html, tone }
+    // kész ábra: { t:'svg', html: '<svg …>', leiras: 'a forgatókönyvbe kerülő szöveg' }
+    case 'svg': return `<div class="svgabra">${e.html}</div>`;
+    // feladatkártya: { t:'feladat', n: 3, szint: 1..3, html, tone, forras: '2024. október · I. rész, 1. feladat', pont: 3 }
     case 'feladat': {
       const sz = e.szint || 1;
       const stars = '★'.repeat(sz) + `<span class="off">${'★'.repeat(Math.max(0, 3 - sz))}</span>`;
-      return `<div class="feladat ${tone}"><div class="fh"><span class="fn">${e.cim || (e.n ? e.n + '. feladat' : 'Feladat')}</span><span class="fs">${stars}</span></div><div class="fb">${e.html}</div></div>`;
+      return `<div class="feladat ${tone}"><div class="fh"><span class="fn">${e.cim || (e.n ? e.n + '. feladat' : 'Feladat')}</span><span class="fs">${stars}</span>${e.forras ? `<span class="ff">${e.forras}</span>` : ''}${e.pont ? `<span class="fp"${e.forras ? '' : ' style="margin-left:auto"'}>${e.pont} pont</span>` : ''}</div><div class="fb">${e.html}</div></div>`;
     }
     // szünet: { t:'szunet', sec: 5, html?, sub? } – a visszaszámláló a lépés "pause" idejében fut
     case 'szunet': {
@@ -457,14 +486,99 @@ function polyAt(pts, cum, p) {
   const f = (L - cum[i - 1]) / Math.max(1e-6, cum[i] - cum[i - 1]);
   return [pts[i - 1][0] + (pts[i][0] - pts[i - 1][0]) * f, pts[i - 1][1] + (pts[i][1] - pts[i - 1][1]) * f];
 }
+// Satírozás: shade: halmazkifejezés, pl. 'A∩B', 'A∪B', 'A\\B', "A'", 'C\\(A∪B)', "(A∩B)\\C", "(A∪B∪C)'".
+//   ' = komplementer (az alaphalmaz téglalapjára), U = alaphalmaz. A ∩ erősebb, mint a ∪ és a \ (ezek balról jobbra).
+//   Egy új shade a korábbit lecseréli; shade: '' csak letörli.
+function parseSets(expr) {
+  const tok = expr.replace(/[’′]/g, "'").match(/[0-9A-Za-zÀ-ž]+|[∩∪\\()']|\S/g) || [];
+  let i = 0;
+  const fail = () => { throw new Error('Hibás halmazkifejezés: ' + expr); };
+  const prim = () => {
+    let f; const k = tok[i++];
+    if (k === '(') { f = sum(); if (tok[i++] !== ')') fail(); }
+    else if (k && /^[0-9A-Za-zÀ-ž]+$/.test(k)) f = k === 'U' ? () => true : (has) => has(k);
+    else fail();
+    while (tok[i] === "'") { i++; const g = f; f = (has) => !g(has); }
+    return f;
+  };
+  const prod = () => { let f = prim(); while (tok[i] === '∩') { i++; const a = f, b = prim(); f = (h) => a(h) && b(h); } return f; };
+  const sum = () => {
+    let f = prod();
+    while (tok[i] === '∪' || tok[i] === '\\') { const op = tok[i++], a = f, b = prod(); f = op === '∪' ? (h) => a(h) || b(h) : (h) => a(h) && !b(h); }
+    return f;
+  };
+  const f = sum(); if (i !== tok.length) fail();
+  return f;
+}
+// a pont a kézzel rajzolt (kissé hullámos) görbén belül van-e – ugyanaz a képlet, mint a shapePts-ben
+function inShape(sh, x, y) {
+  if (sh.rect) return x >= sh.x && x <= sh.x + sh.w && y >= sh.y && y <= sh.y + sh.h;
+  const u = (x - sh.cx) / sh.rx, v = (y - sh.cy) / sh.ry, r = Math.hypot(u, v);
+  if (r > 1.02) return false; if (r < 0.95) return true;
+  const a0 = -Math.PI * 0.62, ph = (sh.cx * 0.013 + sh.cy * 0.007) % 6;
+  let th = Math.atan2(v, u); while (th < a0) th += 2 * Math.PI;
+  return r <= 1 + 0.012 * Math.sin(3 * th + ph) - 0.022 * (th - a0) / (2 * Math.PI + 0.24);
+}
+function buildShade(layer, spec, shapes, H, e) {
+  const g = document.createElementNS(SVGNS, 'g'); g.setAttribute('class', `tone-${e.tone || 'amber'}`); layer.appendChild(g);
+  const f = parseSets(e.expr);
+  const frame = shapes.U ? shapes.U.sh : { rect: true, x: 0, y: 0, w: SLIDE_W, h: H };
+  const inside = (x, y) => inShape(frame, x, y) && f((nm) => { if (!shapes[nm]) throw new Error('Nincs ilyen halmaz: ' + nm); return inShape(shapes[nm].sh, x, y); });
+  // halvány kitöltés: vízszintes csíkokból (a lépcsőzés a halmazvonal alatt marad)
+  let d = '';
+  for (let y = frame.y; y < frame.y + frame.h; y += 2) {
+    let a = null;
+    for (let x = frame.x; x <= frame.x + frame.w + 2; x += 2) {
+      const on = x <= frame.x + frame.w && inside(x, y + 1);
+      if (on && a == null) a = x;
+      if (!on && a != null) { d += `M${a} ${y}H${x}V${y + 2.2}H${a}Z`; a = null; }
+    }
+  }
+  const fill = document.createElementNS(SVGNS, 'path'); fill.setAttribute('d', d); fill.setAttribute('style', 'fill:var(--tc);opacity:0'); g.appendChild(fill);
+  // ferde ceruzavonalak, oda-vissza húzva
+  const segs = [], gap = 20, x1 = frame.x + frame.w, y1 = frame.y + frame.h; let flip = false;
+  for (let c = frame.x + frame.y + gap / 2; c < x1 + y1; c += gap) {
+    const row = []; let a = null, last = null;
+    for (let y = Math.max(frame.y, c - x1); y <= Math.min(y1, c - frame.x); y += 2) {
+      const x = c - y;
+      if (inside(x, y)) { if (!a) a = [x, y]; last = [x, y]; } else if (a) { row.push([a, last]); a = null; }
+    }
+    if (a) row.push([a, last]);
+    const ok = row.filter(([p, q]) => Math.hypot(p[0] - q[0], p[1] - q[1]) > 7);
+    if (flip) ok.reverse();
+    ok.forEach(([p, q]) => segs.push(flip ? [q, p] : [p, q]));
+    if (ok.length) flip = !flip;
+  }
+  const pre = [0], str = [''];
+  segs.forEach(([p, q]) => { pre.push(pre[pre.length - 1] + Math.hypot(p[0] - q[0], p[1] - q[1]));
+    str.push(str[str.length - 1] + `M${p[0].toFixed(1)} ${p[1].toFixed(1)}L${q[0].toFixed(1)} ${q[1].toFixed(1)}`); });
+  const lines = document.createElementNS(SVGNS, 'path');
+  lines.setAttribute('style', 'fill:none;stroke:var(--tc);stroke-width:4;stroke-linecap:round;stroke-opacity:.55'); g.appendChild(lines);
+  const L = pre[pre.length - 1];
+  const tip = (p) => { const l = L * p; let i = 0; while (i < segs.length - 1 && pre[i + 1] < l) i++;
+    const [a, b] = segs[i], q = clamp((l - pre[i]) / Math.max(1e-6, pre[i + 1] - pre[i])); return { i, x: a[0] + (b[0] - a[0]) * q, y: a[1] + (b[1] - a[1]) * q }; };
+  return {
+    ws: e.t, we: e.t + e.dur, until: Infinity, empty: !segs.length,
+    at: (p) => { const o = tip(p); return [o.x, o.y]; },
+    render(t) {
+      const p = clamp((t - this.ws) / (this.we - this.ws)), out = 1 - clamp((t - this.until) / 0.35);
+      g.style.opacity = out; g.style.display = p > 0 && out > 0 && segs.length ? '' : 'none';
+      if (!(p > 0) || !segs.length) return;
+      fill.style.opacity = (0.16 * p).toFixed(3);
+      if (p >= 1) lines.setAttribute('d', str[segs.length]);
+      else { const o = tip(0.5 - 0.5 * Math.cos(Math.PI * p)); lines.setAttribute('d', str[o.i] + `M${segs[o.i][0][0].toFixed(1)} ${segs[o.i][0][1].toFixed(1)}L${o.x.toFixed(1)} ${o.y.toFixed(1)}`); }
+    },
+  };
+}
 function buildVenn(node, spec, events) {
   const H = spec.h || 520, S = spec.size || 66;
   const svg = document.createElementNS(SVGNS, 'svg');
   svg.setAttribute('class', 'vsvg'); svg.setAttribute('width', SLIDE_W); svg.setAttribute('height', H);
   node.appendChild(svg);
   // a kitöltések külön rétegben, a vonalak alatt (így a belső halmazok vonala nem halványul el)
-  const fillLayer = document.createElementNS(SVGNS, 'g'), strokeLayer = document.createElementNS(SVGNS, 'g');
-  svg.appendChild(fillLayer); svg.appendChild(strokeLayer);
+  const fillLayer = document.createElementNS(SVGNS, 'g'), shadeLayer = document.createElementNS(SVGNS, 'g'), strokeLayer = document.createElementNS(SVGNS, 'g');
+  svg.append(fillLayer, shadeLayer, strokeLayer);
+  const shades = [];
   const shapes = {};
   const mk = (sh, name, tone, label, lx, ly) => {
     const g = document.createElementNS(SVGNS, 'g'); g.setAttribute('class', `tone-${tone}`);
@@ -518,6 +632,12 @@ function buildVenn(node, spec, events) {
         const { chars, strikes } = wrapChars(s.lab);
         e.writer = makeWriter(chars, strikes, e.t + e.dur + 0.1, e.t + e.dur + 0.1 + Math.max(0.35, chars.length / CPS));
       }
+    } else if (e.kind === 'shade') {
+      if (shades.length) shades[shades.length - 1].until = Math.min(shades[shades.length - 1].until, e.t - 0.1);
+      if (!e.expr) return;
+      const sd = buildShade(shadeLayer, spec, shapes, H, e);
+      shades.push(sd);
+      if (!sd.empty) drawers.push({ ws: sd.ws, we: sd.we, node, at: sd.at });
     } else if (e.kind === 'put') {
       items[e.item].put = { t: e.t };
     } else if (e.kind === 'hl') {
@@ -555,6 +675,7 @@ function buildVenn(node, spec, events) {
         if (s.fill) s.fill.style.opacity = f.toFixed(3);
         s.path.style.strokeWidth = ((s.sh.rect ? 5 : 6) * w).toFixed(2);
       });
+      shades.forEach((sd) => sd.render(t));
       items.forEach((it) => {
         let x = it.x, y = it.y, rot = 0, sc = 1, op = pool ? 1 : 0;
         if (it.put && t > it.put.t) {
@@ -603,17 +724,20 @@ function mkStroke(parent, pts, style) {
 // ---------------------------------------------------------------- számegyenes
 // spec: { t:'szamegyenes', id, from: 0, to: 16, h: 260, labels: [0, 5, 12] (alapból minden egész), big: [5, 12] }
 // do:   { id, szakasz: [{ a: 5|null, b: 12|null, za: true, zb: false, tone: 'blue', szint: 0|1 }], tags: [{ x: 8.5, text, szint, tone }] }
+//       nev: 'A' -> a sáv neve bal oldalt (ehhez a specben padL: 230 kell); koz: a sávok távolsága (alap: 62)
+//       seged: [1, 4] -> függőleges szaggatott segédvonalak a végpontoknál
 //       a/b = null: a sugár a számegyenes végéig tart.  za/zb: zárt (teli) vagy nyitott (üres) karika.
 function buildSzamegyenes(node, spec, events) {
-  const H = spec.h || 260, axisY = spec.axisY || H - 110, pad = 70;
-  const X = (v) => pad + ((v - spec.from) / (spec.to - spec.from)) * (SLIDE_W - 2 * pad);
-  const lv = (sz) => axisY - (sz || 0) * 62;
+  const H = spec.h || 260, axisY = spec.axisY || H - 110, pad = 70, padL = spec.padL || pad;
+  const X = (v) => padL + ((v - spec.from) / (spec.to - spec.from)) * (SLIDE_W - pad - padL);
+  const lv = (sz) => axisY - (sz || 0) * (spec.koz || 62);
   const svg = document.createElementNS(SVGNS, 'svg');
   svg.setAttribute('class', 'vsvg'); svg.setAttribute('width', SLIDE_W); svg.setAttribute('height', H);
   node.appendChild(svg);
   const gAxis = document.createElementNS(SVGNS, 'g'), gSeg = document.createElementNS(SVGNS, 'g'), gDot = document.createElementNS(SVGNS, 'g');
-  svg.append(gAxis, gSeg, gDot);
-  const x0 = 14, x1 = SLIDE_W - 14;
+  const gSeged = document.createElementNS(SVGNS, 'g'), segedek = [];
+  svg.append(gSeged, gAxis, gSeg, gDot);
+  const x0 = padL - 56, x1 = SLIDE_W - 14;
   const axis = mkStroke(gAxis, [[x0, axisY], [x1, axisY], [x1 - 26, axisY - 15], [x1, axisY], [x1 - 26, axisY + 15]], 'stroke:#43507a;stroke-width:5');
   const labels = spec.labels || Array.from({ length: spec.to - spec.from + 1 }, (_, i) => spec.from + i);
   const ticks = labels.map((v) => {
@@ -633,6 +757,11 @@ function buildSzamegyenes(node, spec, events) {
       drawers.push({ ws: e.t, we: e.t + e.dur, node, at: axis.at });
     } else if (e.kind === 'seg') {
       const s = e.seg, y = lv(s.szint);
+      if (s.nev) {
+        const d = document.createElement('div'); d.className = `sav tone-${s.tone || 'blue'}`; d.innerHTML = s.nev; d.style.top = y + 'px'; node.appendChild(d);
+        const { chars, strikes } = wrapChars(d);
+        e.writer = makeWriter(chars, strikes, e.t + e.dur + 0.05, e.t + e.dur + 0.05 + Math.max(0.35, chars.length / 16));
+      }
       const xa = s.a == null ? x0 + 6 : X(s.a), xb = s.b == null ? x1 - 6 : X(s.b);
       const g = document.createElementNS(SVGNS, 'g'); g.setAttribute('class', `tone-${s.tone || 'blue'}`); gSeg.appendChild(g);
       // a nyitott végtől a zárt felé, a végtelen sugár a végén van
@@ -653,6 +782,11 @@ function buildSzamegyenes(node, spec, events) {
         dg.style.transformOrigin = `${en.x}px ${y}px`; dg.style.transformBox = 'view-box';
         dots.push({ node: dg, t: en.t });
       });
+    } else if (e.kind === 'seged') {
+      const ln = document.createElementNS(SVGNS, 'line');
+      ln.setAttribute('x1', X(e.x)); ln.setAttribute('x2', X(e.x)); ln.setAttribute('y1', axisY); ln.setAttribute('y2', lv(e.szint) - 24);
+      ln.setAttribute('style', 'stroke:#8a96b8;stroke-width:4;stroke-dasharray:12 10;opacity:0'); gSeged.appendChild(ln);
+      segedek.push({ ln, t: e.t });
     } else if (e.kind === 'tag') {
       const d = document.createElement('div');
       d.className = `tag tone-${e.tone || 'blue'}`; d.innerHTML = e.text;
@@ -671,6 +805,7 @@ function buildSzamegyenes(node, spec, events) {
         const o = axisEv ? clamp((t - axisEv.t - axisEv.dur * (0.15 + 0.8 * (X(k.v) / SLIDE_W))) / 0.25) : 1;
         k.tk.style.opacity = o; k.lab.style.opacity = o;
       });
+      segedek.forEach((s) => { s.ln.style.opacity = clamp((t - s.t) / 0.4); });
       segs.forEach((s) => s.st.render((t - s.ws) / (s.we - s.ws)));
       dots.forEach((d) => {
         const q = clamp((t - d.t) / 0.35);
@@ -722,6 +857,58 @@ function buildEsetek(node, spec, events) {
       });
     },
   };
+}
+
+// ---------------------------------------------------------------- döntési fa (részhalmazok)
+// spec: { t:'fa', id, h: 560, elemek: ['a', 'b', 'c'] }   do: { id, szint: 1 }  – a ceruza megrajzolja az 1. elem ágait
+//   bal ág: benne van (zöld), jobb ág: nincs benne (piros); a pontokban az eddig kiválasztott részhalmaz áll
+function buildFa(node, spec, events) {
+  const H = spec.h || 560, n = spec.elemek.length, x0 = 190, W = SLIDE_W - x0, Y = (k) => 36 + k * ((H - 72) / n);
+  const X = (k, i) => x0 + W * (i + 0.5) / 2 ** k;
+  const svg = document.createElementNS(SVGNS, 'svg'); svg.setAttribute('class', 'vsvg'); svg.setAttribute('width', SLIDE_W); svg.setAttribute('height', H); node.appendChild(svg);
+  const pts = [], drawers = [], strokes = [];
+  const label = (k, i) => { const v = spec.elemek.filter((_, j) => j < k && !((i >> (k - 1 - j)) & 1)); return v.length ? `{${v.join('; ')}}` : '∅'; };
+  const add = (k, i, t) => { const d = document.createElement('div'); d.className = 'fpont'; d.textContent = k ? label(k, i) : 'kezdés'; d.style.left = X(k, i) + 'px'; d.style.top = Y(k) + 'px'; node.appendChild(d); pts.push({ d, t }); };
+  add(0, 0, -1);
+  events.forEach((e) => {
+    const k = e.szint, cnt = 2 ** k, dt = e.dur / cnt;
+    const q = document.createElement('div'); q.className = 'fszint'; q.innerHTML = spec.elemek[k - 1] + ' kell?'; q.style.top = (Y(k - 1) + Y(k)) / 2 + 'px'; node.appendChild(q); pts.push({ d: q, t: e.t, side: true });
+    for (let i = 0; i < cnt; i++) {
+      const ts = e.t + 0.3 + i * dt, p = i >> 1;
+      const st = mkStroke(svg, [[X(k - 1, p), Y(k - 1) + 30], [X(k, i), Y(k) - 32]], `stroke:var(--${i & 1 ? 'red' : 'green'});stroke-width:6`);
+      strokes.push({ st, ws: ts, we: ts + dt * 0.8 }); drawers.push({ ws: ts, we: ts + dt * 0.8, node, at: st.at });
+      add(k, i, ts + dt * 0.7);
+    }
+  });
+  return { drawers, render(t) {
+    strokes.forEach((s) => s.st.render((t - s.ws) / (s.we - s.ws)));
+    pts.forEach((p) => { p.d.style.opacity = p.t < 0 ? 1 : clamp((t - p.t) / 0.3); });
+  } };
+}
+
+// ---------------------------------------------------------------- dominósor
+// spec: { t:'domino', id, h: 300, labels: ['1.', '2.', …] }
+// do:   { id, szin: [0], tone: 'green' }  – kiszínezi a dominókat;   { id, dol: true }  – sorban eldőlnek (dol: 2 -> a 2. indextől)
+function buildDomino(node, spec, events) {
+  const H = spec.h || 300, n = spec.labels.length, w = 44, h = H - 90, lep = (SLIDE_W - 160) / n, X = (i) => 40 + i * lep;
+  const fold = document.createElement('div'); fold.className = 'fold'; fold.style.top = h + 12 + 'px'; node.appendChild(fold);
+  const dl = spec.labels.map((lab, i) => {
+    const d = document.createElement('div'); d.className = 'dom'; d.style.cssText = `left:${X(i)}px;top:10px;width:${w}px;height:${h}px`; node.appendChild(d);
+    const l = document.createElement('div'); l.className = 'doml'; l.textContent = lab; l.style.left = X(i) + w / 2 + 'px'; l.style.top = h + 18 + 'px'; node.appendChild(l);
+    return { d, fed: [], dol: null };
+  });
+  const max = Math.asin(Math.min(0.95, (lep - w) / h)) * 180 / Math.PI;
+  events.forEach((e) => {
+    if (e.kind === 'szin') e.idx.forEach((i) => { const f = document.createElement('div'); f.className = `fed tone-${e.tone || 'green'}`; dl[i].d.appendChild(f); dl[i].fed.push({ f, t: e.t }); });
+    else for (let i = e.tol; i < n; i++) dl[i].dol = e.t + (i - e.tol) * e.lep;
+  });
+  return { render(t) {
+    dl.forEach((o, i) => {
+      o.fed.forEach((x) => { x.f.style.opacity = clamp((t - x.t) / 0.4); });
+      const p = o.dol == null ? 0 : clamp((t - o.dol) / 0.42);
+      o.d.style.transform = `rotate(${(i === n - 1 ? 86 : max) * p * p}deg)`;
+    });
+  } };
 }
 
 // ---------------------------------------------------------------- felépítés
@@ -845,6 +1032,8 @@ window.setup = function (data, timing, brand) {
       const base = a.t0 + 0.25 + (a.e.delay || 0);
       if (d.spec.t === 'szamegyenes') {
         let cur = base;
+        (a.e.seged || []).forEach((x) => { d.events.push({ kind: 'seged', x, szint: a.e.segedSzint || 3, t: cur }); R(cur - 0.05, cur + 0.5); });
+        if (a.e.seged) cur += 0.5;
         (a.e.szakasz || []).forEach((sg) => {
           d.events.push({ kind: 'seg', seg: sg, t: cur, dur: 1.0 }); R(cur - 0.05, cur + 1.5); cur += 1.25;
         });
@@ -853,6 +1042,19 @@ window.setup = function (data, timing, brand) {
           d.events.push({ kind: 'tag', ...o, tone: o.tone || a.e.tone, t: cur + 0.1 });
           cur += 0.1 + Math.max(0.4, o.text.replace(/<[^>]+>/g, '').length / CPS) + 0.15;
         });
+        return;
+      }
+      if (d.spec.t === 'domino') {
+        if (a.e.szin) { d.events.push({ kind: 'szin', idx: a.e.szin, tone: a.e.tone, t: base }); R(base - 0.05, base + 0.5); }
+        if (a.e.dol != null && a.e.dol !== false) {
+          const tol = a.e.dol === true ? 0 : a.e.dol, lep = 0.3, t0 = base + (a.e.szin ? 0.5 : 0.1);
+          d.events.push({ kind: 'dol', tol, lep, t: t0 }); R(t0 - 0.05, t0 + (d.spec.labels.length - tol) * lep + 0.6);
+        }
+        return;
+      }
+      if (d.spec.t === 'fa') {
+        const dur = Math.max(1.2, Math.min(4, 0.8 * (a.t1 - base) - 0.3));
+        d.events.push({ kind: 'szint', szint: a.e.szint, t: base, dur }); R(base - 0.05, base + dur + 0.8);
         return;
       }
       if (d.spec.t === 'esetek') {
@@ -871,6 +1073,10 @@ window.setup = function (data, timing, brand) {
         const g = puts.length ? Math.min(0.9, Math.max(0.22, 0.7 * (a.t1 - cur) / puts.length)) : 0;
         puts.forEach((ix, q) => { d.events.push({ kind: 'put', item: ix, t: cur + q * g }); R(cur + q * g - 0.05, cur + q * g + 1.05); });
         if (puts.length) cur += (puts.length - 1) * g + 0.95;
+        if (a.e.shade != null) {
+          const dur = Math.max(1.0, Math.min(2.2, 0.7 * (a.t1 - cur)));
+          d.events.push({ kind: 'shade', expr: a.e.shade, tone: a.e.tone, t: cur, dur }); R(cur - 0.2, cur + dur + 0.3); if (a.e.shade) cur += dur + 0.1;
+        }
         (a.e.hl || []).forEach((nm) => { d.events.push({ kind: 'hl', name: nm, t: cur }); R(cur - 0.05, cur + 0.8); });
         (a.e.ring || []).forEach((ix) => { d.events.push({ kind: 'ring', item: ix, tone: a.e.tone, t: cur }); R(cur - 0.05, cur + 0.7); });
         if ((a.e.hl || []).length || (a.e.ring || []).length) cur += 0.3;
@@ -897,7 +1103,7 @@ window.setup = function (data, timing, brand) {
     const drawers = [];
     const dlist = Object.values(diags).map((d) => {
       d.events.sort((x, y) => x.t - y.t);
-      const obj = ({ huzas: buildHuzas, venn: buildVenn, szamegyenes: buildSzamegyenes, esetek: buildEsetek }[d.spec.t] || buildDiag)(d.node, d.spec, d.events);
+      const obj = ({ huzas: buildHuzas, venn: buildVenn, szamegyenes: buildSzamegyenes, esetek: buildEsetek, fa: buildFa, domino: buildDomino }[d.spec.t] || buildDiag)(d.node, d.spec, d.events);
       d.events.filter((e) => e.writer).forEach((e) => { writers.push(e.writer); R(e.writer.ws - 0.05, e.writer.we + 0.3); });
       (obj.drawers || []).forEach((dr) => drawers.push(dr));
       return obj;

@@ -21,7 +21,7 @@ Kamerás bevezető (01.mp4) → intro 3 („… · 3. lecke”, „Műveletek ha
 | 🏠 | kihívás | 50 diák, 30 matek-, 25 fizika-dicséret, 5 egyik sem: csak fizika? | (15 – a videóban nincs megoldás) | – |
 
 ## Motor
-Új elem nem kell. **A Venn-satírozás (`shade`) még nincs kész**, ezért itt bekarikázással (`ring`) és címkével (`tags`) jelöljük a tartományt. Ha a `shade` elkészül, az 1. és a 2. feladat ábrája szebb lehet vele.
+Új elem nem kell. **A Venn-satírozás (`shade`) a forgatókönyv írásakor még nem volt kész** (2026-12-19 óta használható), ezért itt bekarikázással (`ring`) és címkével (`tags`) jelöljük a tartományt. Ha a `shade` elkészül, az 1. és a 2. feladat ábrája szebb lehet vele.
 
 ## Lépések
 1. ✅ `content.js` (14 dia) és `forgatokonyv.md` kész.
