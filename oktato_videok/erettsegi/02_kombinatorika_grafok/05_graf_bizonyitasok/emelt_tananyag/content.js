@@ -94,13 +94,13 @@ module.exports = {
       { say: 'Ezzel teljes a bizonyítás.', show: valasz('összefüggő és körmentes  ⟶  <b>fa</b> ∎') },
     ] },
     // 10
-    { kicker: 'Érettségi feladat', title: 'Fa és komplementere', steps: [
-      { say: 'Nézzük, hogyan kérdezik ezt az írásbelin! Legyen G egy ötpontú fagráf. Lehetséges-e, hogy G komplementere is fagráf?', show: feladat(1, 2, '2025. május · 8. a)', 4, 'Legyen G egy <b>ötpontú fagráf</b>. Lehetséges-e, hogy ekkor G <b>komplementere is fagráf</b>?') },
-      SZUNET(),
-      { say: 'G-nek 5 pontja van, tehát 4 éle. Az ötpontú teljes gráfnak 10 éle van.', show: sor('blue', '1', `G éleinek száma:   5 − 1 = 4,      a teljes gráfé:   ${alatt(5, 2)} = 10`) },
-      { say: 'A komplementernek így 6 éle van. De egy ötpontú fának csak 4 lehet!', show: sor('red', '2', 'a komplementeré:   10 − 4 = 6   ≠   4') },
-      { say: 'Tehát nem lehetséges.', show: valasz('<b>nem lehetséges</b>') },
-      { say: 'Válasz, G élszáma, a teljes gráf élszáma, és a 6 él az ellentmondással: mind 1 pont.', show: pontok('válasz 1 + G élei 1 + teljes gráf élei 1 + ellentmondás 1') },
+    { kicker: 'Alkalmazás', title: 'Hány darabból áll?', steps: [
+      { say: 'Használjuk a tételt! Egy 12 pontú gráfban nincs kör, és 9 éle van. Hány összefüggő darabból áll?', show: kiemelt('blue', 'Kérdés', '12 pont, 9 él, <b>nincs kör</b>. Hány összefüggő darabból áll a gráf?') },
+      { say: 'Minden darab összefüggő és körmentes, vagyis fa. Itt egy ilyen gráf.',
+        show: G('e', { A: [60, 70], B: [190, 70], C: [125, 180], D: [125, 300], E: [300, 60], F: [300, 180], H: [240, 300], I: [360, 300], J: [400, 90], K: [510, 70], L: [510, 190], M: [510, 310] }, { elek: ['AC', 'BC', 'CD', 'EF', 'FH', 'FI', 'FJ', 'KL', 'LM'], r: 26, h: 380 }) },
+      { say: 'Minden fának eggyel kevesebb éle van, mint pontja. Darabonként egy él hiányzik.', show: sor('purple', '1', 'darabonként:   élek = pontok − 1') },
+      { say: 'Ha c darab van, akkor az élek száma 12 mínusz c. Ez 9, tehát c egyenlő 3.', show: valasz('12 − c = 9   ⟶   <b>3 darab</b>') },
+      { say: 'Általában: egy n pontú, körmentes gráfnak pontosan n mínusz c éle van, ha c darabból áll.', show: jegyzet('Körmentes gráf: élek = pontok − darabok') },
     ] },
     // 11
     { kicker: 'Bizonyítás', title: 'G vagy a komplementere összefüggő', steps: [
@@ -147,7 +147,7 @@ module.exports = {
       { say: 'Skatulyaelv: van két egyforma fokszám, és hat ember között a három.', show: sor('green', '2', 'skatulyaelv:   két egyforma fokszám,   hat ember') },
       { say: 'Leghosszabb út: minden fában van levél.', show: sor('purple', '3', 'leghosszabb út:   van levél') },
       { say: 'Indukció levél elhagyásával: az n pontú fának n mínusz 1 éle van.', show: sor('amber', '4', 'indukció:   n pontú fa, n − 1 él') },
-      { say: 'A következő videóban mindezt érettségi feladatokon használjuk. Ügyes voltál, szia!', show: eredmeny('Jöhetnek a bizonyítós feladatok! 💪') },
+      { say: 'A feladatmegoldó videóban mindezt érettségi és gyakorló feladatokon használjuk. Ügyes voltál, szia!', show: eredmeny('Jöhetnek a bizonyítós feladatok! 💪') },
     ] },
   ],
 };

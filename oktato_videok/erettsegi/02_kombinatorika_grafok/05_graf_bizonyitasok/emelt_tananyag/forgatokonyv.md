@@ -216,28 +216,24 @@ Egy dolgot még meg kell indokolni: miért fa az, ami maradt? Ezt sokan kihagyj�
 
 ---
 
-## 10. dia – Fa és komplementere
+## 10. dia – Hány darabból áll?
 
 🎙️ Hangfájl: **10**
 
-Nézzük, hogyan kérdezik ezt az írásbelin! Legyen G egy ötpontú fagráf. Lehetséges-e, hogy G komplementere is fagráf?
-<sub>🖥️ képernyőn: 1. feladat ★★ (2025. május · 8. a), 4 pont): Legyen G egy ötpontú fagráf. Lehetséges-e, hogy ekkor G komplementere is fagráf?</sub>
+Használjuk a tételt! Egy 12 pontú gráfban nincs kör, és 9 éle van. Hány összefüggő darabból áll?
+<sub>🖥️ képernyőn: Kérdés: 12 pont, 9 él, nincs kör. Hány összefüggő darabból áll a gráf?</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
+▸ Minden darab összefüggő és körmentes, vagyis fa. Itt egy ilyen gráf.
+<sub>🖥️ képernyőn: [gráf: 12 pont, 9 él]</sub>
 
-▸ G-nek 5 pontja van, tehát 4 éle. Az ötpontú teljes gráfnak 10 éle van.
-<sub>🖥️ képernyőn: G éleinek száma:   5 − 1 = 4,      a teljes gráfé:   (5 alatt a 2) = 10</sub>
+▸ Minden fának eggyel kevesebb éle van, mint pontja. Darabonként egy él hiányzik.
+<sub>🖥️ képernyőn: darabonként:   élek = pontok − 1</sub>
 
-▸ A komplementernek így 6 éle van. De egy ötpontú fának csak 4 lehet!
-<sub>🖥️ képernyőn: a komplementeré:   10 − 4 = 6   ≠   4</sub>
+▸ Ha c darab van, akkor az élek száma 12 mínusz c. Ez 9, tehát c egyenlő 3.
+<sub>🖥️ képernyőn: ✓ 12 − c = 9   ⟶   3 darab</sub>
 
-▸ Tehát nem lehetséges.
-<sub>🖥️ képernyőn: ✓ nem lehetséges</sub>
-
-▸ Válasz, G élszáma, a teljes gráf élszáma, és a 6 él az ellentmondással: mind 1 pont.
-<sub>🖥️ képernyőn: Pontozás: válasz 1 + G élei 1 + teljes gráf élei 1 + ellentmondás 1</sub>
+▸ Általában: egy n pontú, körmentes gráfnak pontosan n mínusz c éle van, ha c darabból áll.
+<sub>🖥️ képernyőn: Körmentes gráf: élek = pontok − darabok</sub>
 
 ---
 
@@ -356,7 +352,7 @@ Foglaljuk össze! Kétszeres számolás: a fokszámok összege 2e, és a páratl
 ▸ Indukció levél elhagyásával: az n pontú fának n mínusz 1 éle van.
 <sub>🖥️ képernyőn: indukció:   n pontú fa, n − 1 él</sub>
 
-▸ A következő videóban mindezt érettségi feladatokon használjuk. Ügyes voltál, szia!
+▸ A feladatmegoldó videóban mindezt érettségi és gyakorló feladatokon használjuk. Ügyes voltál, szia!
 <sub>🖥️ képernyőn: Jöhetnek a bizonyítós feladatok! 💪</sub>
 
 ---

@@ -1,7 +1,7 @@
 // Érettségi · 2. Kombinatorika és gráfok · 2.1 Összeszámlálás · EMELT SZINTŰ TANANYAG
 // Forrás: skillup-academy …/graduation/topics/02-kombinatorika-grafok/01-osszeszamlalas (emelt rész)
-// Párja: ../emelt_feladatmegoldas. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 15.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, fej, tabla, rekesz, ir, cs, SZUNET } = require('../../../../engine/elemek');
+// Párja: ../emelt_feladatmegoldas (az érettségi feladatok ott vannak). Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 14.
+const { sor, kiemelt, jegyzet, eredmeny, valasz, fej, tabla, rekesz, ir, cs, SZUNET } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 // Kördiagram-szerű térkép négy körcikkből (A, B, C, D körben)
@@ -22,9 +22,9 @@ module.exports = {
   bevezeto: [
     { say: 'Szia! István vagyok, matematikatanár. Ez az összeszámlálás emelt szintű kiegészítője. Az előző két videóra építünk.',
       show: { t: 'nev', at: 0.1 } },
-    { say: 'Itt a fejtörő! Gondolj a húszjegyű számokra. Melyikből van több: amelyikben van 7-es, vagy amelyikben nincs?',
-      show: [{ t: 'iras', text: '20 jegyű számok', at: 0.2 }, { t: 'iras', text: 'van 7-es?   nincs 7-es?', at: 0.55 }] },
-    { say: 'Tippelj most, a videó közben kiderül, jó volt-e! Ez egyébként érettségi feladat volt.',
+    { say: 'Itt a fejtörő! Gondolj az ötjegyű számokra. Melyikből van több: amelyikben van 7-es, vagy amelyikben nincs?',
+      show: [{ t: 'iras', text: '5 jegyű számok', at: 0.2 }, { t: 'iras', text: 'van 7-es?   nincs 7-es?', at: 0.55 }] },
+    { say: 'Tippelj most, a videó közben kiderül, jó volt-e!',
       show: [{ t: 'emoji', e: '🤔', at: 0.05 }, { t: 'cimke', html: '🔍 A válasz a videóban!', at: 0.5 }] },
     { say: 'Ma ezekről lesz szó: az ügyes esetbontásról, a tiltott helyekről, a térképszínezésről, és arról, mikor ugyanaz valami forgatás után.',
       show: { t: 'temak', cim: '📋 Mai témák', items: [
@@ -66,13 +66,12 @@ module.exports = {
       { say: 'Összesen 225. Aki háromszor 81-et számol, elfelejti, hogy a szám nem kezdődhet nullával.', show: valasz('81 + 72 + 72 = <b>225</b>      (nem 3 · 81)') },
     ] },
     // 6
-    { kicker: 'Érettségi feladat', title: 'A videó eleji fejtörő', steps: [
-      { say: 'És itt a videó eleji kérdés, ahogy az érettségin szerepelt. H a húszjegyű számok halmaza, A pedig azoké, amelyekben van 7-es. A nagyobb, vagy a komplementere?',
-        show: feladat(1, 2, '2025. május · 9. b)', 5, 'Legyen a H alaphalmaz a húszjegyű pozitív egész számok halmaza, az A halmaz pedig a 7-es számjegyet tartalmazó húszjegyű pozitív egész számok halmaza. Melyik a nagyobb: |A| vagy |<span class="kom">A</span>|?') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Melyiket könnyebb megszámolni?'),
-      { say: 'A 7-es nélkülieket könnyű: az első jegy 8-féle, a többi tizenkilenc jegy 9-féle.', show: sor('blue', '1', 'nincs 7-es:   |<span class="kom">A</span>| = 8 · 9<sup>19</sup> ≈ 1,08 · 10<sup>19</sup>') },
-      { say: 'Az összes húszjegyű szám 9-szer 10 a tizenkilencediken. A különbség nagyjából 7,92-szer 10 a tizenkilencediken.', show: sor('green', '2', 'van 7-es:   |A| = 9 · 10<sup>19</sup> − 8 · 9<sup>19</sup> ≈ 7,92 · 10<sup>19</sup>') },
-      { say: 'Tehát a 7-est tartalmazókból van több, méghozzá több mint hétszer annyi! Jól tippeltél?', show: valasz('<b>|A| a nagyobb</b>, több mint hétszer akkora') },
+    { kicker: 'Esetbontás helyett', title: 'A videó eleji fejtörő: van 7-es?', steps: [
+      { say: 'És itt a videó eleji kérdés! Ötjegyű számok: melyikből van több, amelyikben van 7-es, vagy amelyikben nincs? Ha a 7-esek helye szerint bontanánk, nagyon sok eset lenne.', show: kiemelt('blue', 'Fejtörő', 'Ötjegyű számok: melyikből van több, amelyikben <b>van</b> 7-es, vagy amelyikben <b>nincs</b>?') },
+      { say: 'Ezért fordítsuk meg! A 7-es nélkülieket könnyű megszámolni: az első jegy 8-féle, mert nem lehet sem 0, sem 7. A többi négy jegy 9-féle.', show: sor('blue', '1', 'nincs 7-es:   8 · 9<sup>4</sup> = 52 488') },
+      { say: 'Az összes ötjegyű szám 90 000. A különbség 37 512.', show: sor('green', '2', 'van 7-es:   90 000 − 52 488 = 37 512') },
+      { say: 'Ötjegyű számoknál tehát még a 7-es nélküliekből van több! De minél hosszabb a szám, annál inkább fordul a helyzet. Húszjegyűeknél már a 7-est tartalmazókból van hétszer annyi, ez a feladatmegoldó videóban érettségi feladatként jön.', show: valasz('ötjegyűeknél: <b>nincs 7-es</b> a több (52 488 &gt; 37 512)') },
+      { say: 'A tanulság: ha a „van” nehéz, számold meg a „nincs”-et, és vond ki az összesből.', show: jegyzet('„Van benne” nehéz? Összes − „nincs benne”') },
     ] },
     // 7
     { kicker: 'Tiltott helyek', title: 'Szita tiltott helyekkel', steps: [
@@ -122,27 +121,21 @@ module.exports = {
       { say: 'És egy jó trükk: ahány eset van két piros lapra, ugyanannyi van két fehér lapra is. A feladatmegoldó videóban ezt használjuk.', show: jegyzet('2 piros lap ugyanannyi eset, mint 2 fehér (4 piros)') },
     ] },
     // 13
-    { kicker: 'Érettségi feladat', title: 'A „hatos” rendszámok', steps: [
-      { say: 'Most te jössz! A hatos rendszámokban a HAT betűket három számjegy követi, és ezek összege 6. Hány ilyen rendszám van?',
-        show: feladat(2, 2, '2020. május · 2. b)', 5, 'A rendszámok három betűből és az azokat követő három számjegyből állnak. „Hatos” az a rendszám, amelyben a <b>HAT</b> betűket követő három számjegy <b>összege 6</b>. Hány különböző „hatos” rendszám készíthető?') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Előbb csak azt írd össze, melyik három számjegy jöhet szóba!'),
+    { kicker: 'Gyakorlás', title: 'Most te jössz! Rendezett felsorolás', steps: [
+      { say: 'Most te jössz! Hány olyan háromjegyű szám van, amelynek a számjegyeinek összege 5? Előbb csak azt írd össze, melyik három számjegy jöhet szóba, sorrend nélkül!', show: sor('blue', '❓', 'háromjegyű számok, a jegyek <b>összege 5</b>:   hány ilyen van?') },
+      SZUNET(),
+      { say: 'A számjegyhármasok csökkenő sorrendben: 5, 0, 0, aztán 4, 1, 0, 3, 2, 0, 3, 1, 1 és 2, 2, 1.', show: fej(['számjegyek', 'háromjegyű számok'], '3fr 2fr') },
+      { say: 'Az 5, 0, 0-ból csak egy szám lesz, 500, mert a 0 nem állhat elöl. A 4, 1, 0-ból és a 3, 2, 0-ból 4-4, mert a nullát nem tehetjük előre.', show: tabla(['5, 0, 0     4, 1, 0     3, 2, 0', '1 + 4 + 4 = 9'], '3fr 2fr') },
+      { say: 'A 3, 1, 1 és a 2, 2, 1 3-3 számot ad.', show: tabla(['3, 1, 1     2, 2, 1', '3 + 3 = 6'], '3fr 2fr') },
+      { say: 'Összesen 15. Látod a különbséget? Számnál a 0 nem állhat elöl, ezért kevesebb a sorrend, mint egy rendszámnál.', show: valasz('9 + 6 = <b>15</b> szám      (a 0 nem állhat elöl!)') },
     ] },
     // 14
-    { kicker: 'Érettségi feladat', title: 'A megoldás rendezett táblázatban', steps: [
-      { say: 'Előbb a számjegyhármasok sorrend nélkül, a legnagyobb jegy szerint csökkenve. Aztán mindegyikhez a sorrendek száma.', show: fej(['számjegyek', 'sorrendek'], '3fr 2fr') },
-      { say: 'Három különböző jegynél 6 sorrend van: 5, 1, 0, aztán 4, 2, 0, és 3, 2, 1. Ez 18.', show: tabla(['5, 1, 0     4, 2, 0     3, 2, 1', '3 · 6 = 18'], '3fr 2fr') },
-      { say: 'Ha kettő egyforma, csak 3 sorrend van: 6, 0, 0, aztán 4, 1, 1, és 3, 3, 0. Ez 9.', show: tabla(['6, 0, 0     4, 1, 1     3, 3, 0', '3 · 3 = 9'], '3fr 2fr') },
-      { say: 'Ha mind egyforma, 2, 2, 2, az 1.', show: tabla(['2, 2, 2', '1'], '3fr 2fr') },
-      { say: 'Összesen 28. Itt a nulla állhat elöl is, hiszen ez rendszám, nem szám!', show: valasz('18 + 9 + 1 = <b>28</b>      (rendszámnál a 0 állhat elöl is)') },
-      { say: 'A hét lehetőség felírása 2 pont, a sorrendek száma 2, az összeg 1 pont.', show: pontok('a hét összeg 2 + a sorrendek 2 + az összeg 1') },
-    ] },
-    // 15
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! Aszerint bonts esetekre, ami a többi lehetőséget megváltoztatja.', show: sor('blue', '1', 'aszerint bonts, ami a többit <b>megváltoztatja</b>') },
       { say: 'Több tiltásnál használj szitát: ami mindkettőbe beletartozik, azt csak egyszer vond le.', show: sor('red', '2', 'több tiltás ⟶ <b>szita</b>:   6 + 6 − 2') },
       { say: 'Színezésnél, ha körbeérsz, nézd meg, egyforma-e a két szomszéd.', show: sor('green', '3', 'színezés körben ⟶ egyforma vagy különböző a két szomszéd?') },
       { say: 'Forgatásnál darabszám és elhelyezkedés szerint sorolj fel, ne ossz!', show: sor('purple', '4', 'forgatás ⟶ <b>rendezett felsorolás</b>, nem osztás') },
-      { say: 'A következő videóban hét emelt szintű feladat vár. Ügyes voltál, szia!', show: eredmeny('Jöhetnek az emelt szintű feladatok! 💪') },
+      { say: 'A feladatmegoldó videóban kilenc emelt szintű érettségi feladat vár. Ügyes voltál, szia!', show: eredmeny('Jöhetnek az emelt szintű feladatok! 💪') },
     ] },
   ],
 };

@@ -11,15 +11,15 @@
 
 ### A videó felépítése
 
-1. **01. dia – személyes bevezető** (kb. 35 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
+1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–18. dia)
+3. **A lecke** (02–13. dia)
 
 ---
 
 ## 01. dia – Személyes bevezető (kamerába)
 
-🎥 Videófájl: **01** (pl. `01.mp4`)  ·  ⏱️ kb. 35 másodperc
+🎥 Videófájl: **01** (pl. `01.mp4`)  ·  ⏱️ kb. 40 másodperc
 
 **Felvételi tippek:**
 - **Fekvő** telefonnal vegyél fel (16:9), szemmagasságban, és nézz a kamerába, ne a kijelzőre.
@@ -34,13 +34,14 @@
 Szia! István vagyok, matematikatanár. Ez a gráfok emelt szintű kiegészítője.
 <sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
-▸ Itt a fejtörő! Le tudod rajzolni ezt az ábrát úgy, hogy nem emeled fel a ceruzát, és egy vonalon sem mész végig kétszer? És ha igen, hányféleképpen?
+▸ Itt a fejtörő! Hat ember van egy társaságban, és mindenki pontosan négy másikat ismer. Hány ismeretség van köztük? És le tudod rajzolni az ismeretségi hálót?
+<sub>🖥️ melletted: 👩 👨 👧 👦 👵 👴 · a ceruza felírja: mindenki 4-et ismer</sub>
 
-▸ Próbáld ki most egy papíron! A videó közben megkapod a választ, méghozzá egy érettségi feladatban.
+▸ Próbáld ki most egy papíron! Ha belegabalyodsz, ne aggódj: a videó közben megmutatom, hogyan lesz könnyű.
 <sub>🖥️ melletted: ✏️ · 🔍 A válasz a videóban!</sub>
 
-▸ Ma ezekről lesz szó: séta, út és kör, a komplementer gráf, az izomorf gráfok, és a végén négy érettségi feladat.
-<sub>🖥️ melletted: témalista „📋 Mai témák”: 1. Séta, út, kör · 2. Komplementer gráf · 3. Izomorf gráfok · 4. Négy érettségi feladat (egyenként jelennek meg, ahogy mondod)</sub>
+▸ Ma ezekről lesz szó: séta, út és kör, a komplementer gráf, az izomorf gráfok, és hogy hogyan indokolj.
+<sub>🖥️ melletted: témalista „📋 Mai témák”: 1. Séta, út, kör · 2. Komplementer gráf · 3. Izomorf gráfok · 4. Hogyan indokolj? (egyenként jelennek meg, ahogy mondod)</sub>
 
 ▸ Papírt, ceruzát elő, és kezdjük!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
@@ -62,7 +63,7 @@ Az alapok ugyanazok: pont, él, fokszám, és hogy a fokszámok összege az éle
 ▸ Új fogalom a komplementer gráf és az izomorf gráfok.
 <sub>🖥️ képernyőn: komplementer gráf,   izomorf gráfok</sub>
 
-▸ A feladatok pedig szinte mindig indoklást kérnek: miért lehetséges, vagy miért nem. A tételek bizonyítása a következő videóban jön.
+▸ A feladatok pedig szinte mindig indoklást kérnek: miért lehetséges, vagy miért nem. Az érettségi feladatokat a feladatmegoldó videóban oldjuk meg, a tételek bizonyítása pedig a 2.5-ös videóban jön.
 <sub>🖥️ képernyőn: „Lehetséges-e?”  ⟶  indoklás vagy ellenpélda</sub>
 
 ---
@@ -139,9 +140,30 @@ A fokszámok is kiegészítik egymást. Egy pontból összesen n mínusz 1 él i
 
 ---
 
-## 07. dia – Ugyanaz a gráf, másképp rajzolva
+## 07. dia – A videó eleji fejtörő: mindenki négyet ismer
 
 🎙️ Hangfájl: **07**
+
+És itt a videó eleji kérdés! Hat ember, mindenki négy másikat ismer. Az ismeretségek száma a fokszámok összegének fele: 6-szor 4 per 2, az 12.
+<sub>🖥️ képernyőn: [gráf: 6 pont] | ismeretségek:   (6 · 4)/(2) = 12</sub>
+
+▸ Lerajzolni már nehezebb. Nézzük inkább a komplementert, vagyis azt, hogy ki kit nem ismer! Mindenki 5 mínusz 4, vagyis egyetlen embert nem ismer.
+<sub>🖥️ képernyőn: komplementer:   mindenki (6 − 1) − 4 = 1 embert nem ismer</sub>
+
+▸ Ez három pár! Például A nem ismeri D-t, B nem ismeri E-t, C nem ismeri F-et.
+<sub>🖥️ képernyőn: [ábra: a három szaggatott piros él: AD, BE, CF – ők nem ismerik egymást]</sub>
+
+▸ Minden más pár ismeri egymást. Ez a 12 kék él, és kész a rajz!
+<sub>🖥️ képernyőn: [ábra: a többi 12 él kék] | ✓ 12 ismeretség;   a komplementer: három pár</sub>
+
+▸ És akárhogy választod a párokat, mindig ugyanilyen szerkezetű hálót kapsz. Ezt hívjuk majd izomorfnak.
+<sub>🖥️ képernyőn: Akármelyik három párt választod, ugyanaz a szerkezet jön ki</sub>
+
+---
+
+## 08. dia – Ugyanaz a gráf, másképp rajzolva
+
+🎙️ Hangfájl: **08**
 
 Ez egy négyzet: A, B, C, D, négy éllel.
 <sub>🖥️ képernyőn: [gráf: 4 pont, 4 él]</sub>
@@ -154,9 +176,9 @@ Ez egy négyzet: A, B, C, D, négy éllel.
 
 ---
 
-## 08. dia – Egyforma fokszámok, mégsem izomorfak
+## 09. dia – Egyforma fokszámok, mégsem izomorfak
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
 
 Ha két gráf izomorf, akkor ugyanannyi a pontjuk, az élük, és ugyanazok a fokszámaik. De visszafelé ez nem igaz!
 <sub>🖥️ képernyőn: [gráf: 6 pont, 6 él] | hatszög:   minden fokszám 2</sub>
@@ -172,9 +194,9 @@ Ha két gráf izomorf, akkor ugyanannyi a pontjuk, az élük, és ugyanazok a fo
 
 ---
 
-## 09. dia – Van ilyen gráf? 3, 3, 3, 1
+## 10. dia – Van ilyen gráf? 3, 3, 3, 1
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **10**
 
 Van-e olyan négypontú egyszerű gráf, amelyben a fokszámok 3, 3, 3 és 1? Az összeg 10, páros. Eddig tehát semmi baj.
 <sub>🖥️ képernyőn: [gráf: 4 pont] | 3 + 3 + 3 + 1 = 10, páros</sub>
@@ -190,142 +212,31 @@ Van-e olyan négypontú egyszerű gráf, amelyben a fokszámok 3, 3, 3 és 1? Az
 
 ---
 
-## 10. dia – A videó eleji fejtörő: bejárás
-
-🎙️ Hangfájl: **10**
-
-És itt a videó eleji ábra, ahogy az érettségin szerepelt! Hányféleképpen járható be ez a gráf, ha minden élén pontosan egyszer kell végigmenni?
-<sub>🖥️ képernyőn: [gráf: 5 pont, 6 él] | 1. feladat ★★ (2023. október · 5. c), 4 pont): Hányféleképpen járható be az ábrán látható ABCDE ötpontú gráf, ha mindegyik élén pontosan egyszer kell végighaladnunk? (A bejárás kezdőpontja a gráf egyik csúcsa.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
-▸ Nézd a fokszámokat! A, C és D foka 2, de B és E foka 3. Egy páratlan fokú pontból nem tudsz mindig ki-be járni, ezért ott kell kezdeni vagy befejezni.
-<sub>🖥️ képernyőn: [ábra: fokszámok; a két páratlan fokú pont, B és E piros]</sub>
-
-▸ Tehát aki B-ből indul, E-be érkezik, és fordítva.
-<sub>🖥️ képernyőn: B és E foka páratlan (3)   ⟶   az egyikből indulok, a másikba érkezem</sub>
-
----
-
-## 11. dia – 1. megoldás: számoljuk meg!
+## 11. dia – Most te jössz!
 
 🎙️ Hangfájl: **11**
 
-Induljunk B-ből! Háromféleképpen juthatok E-be: a C és D felé, az átlón, vagy az A ponton át.
-<sub>🖥️ képernyőn: [gráf: 5 pont, 6 él] | B-ből E-be 3 ág:   C–D,   átló,   A</sub>
+Most te jössz! Két rövid kérdés. Az első: egy 8 pontú egyszerű gráfnak 20 éle van. Hány éle van a komplementerének?
+<sub>🖥️ képernyőn: 8 pontú gráf, 20 él:   hány éle van a komplementernek?</sub>
 
-▸ Mondjuk a C, D felé mentem. E-ből vissza kell mennem B-be, ez a maradék két ágból 2 lehetőség. Az utolsó ág pedig visszavisz E-be.
-<sub>🖥️ képernyőn: [ábra: egy bejárás: B–C–D–E–B–A–E] | E-ből vissza 2 ág, aztán már csak 1</sub>
+▸ A második: hét ember, mindenki pontosan öt másikat ismer. Lehetséges ez?
+<sub>🖥️ képernyőn: 7 ember, mindenki pontosan 5 másikat ismer:   lehetséges?</sub>
 
-▸ B-ből indulva 3-szor 2-szer 1, az 6. E-ből indulva ugyanennyi.
-<sub>🖥️ képernyőn: B-ből:   3 · 2 · 1 = 6,      E-ből:   6</sub>
+▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
+<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
+<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Összesen 12 bejárás van. Sikerült legalább egyet megtalálnod?
-<sub>🖥️ képernyőn: ✓ 6 + 6 = 12 bejárás</sub>
+▸ Az első: a 8 pontú teljes gráfnak 28 éle van, tehát a komplementernek 28 mínusz 20, vagyis 8.
+<sub>🖥️ képernyőn: ✓ 1.   (8 alatt a 2) − 20 = 28 − 20 = 8 él</sub>
 
-▸ Pont jár azért is, ha leírod, miért nem lehet A-ból, C-ből vagy D-ből indulni.
-<sub>🖥️ képernyőn: Pontozás: indulópontok 1 + az ágak 1 + a B-ből induló bejárások 1 + végeredmény 1</sub>
+▸ A második: a komplementerben mindenki pontosan egy embert nem ismer, vagyis a hét ember párokba állna. De hét embert nem lehet párokba állítani! Nem lehetséges. A fokszámösszeg is ezt mondja: 7-szer 5, az 35, páratlan.
+<sub>🖥️ képernyőn: ✓ 2.   7 embert nem lehet párokba állítani (35 is páratlan)   ⟶   nem lehetséges</sub>
 
 ---
 
-## 12. dia – Két teljes gráf
+## 12. dia – Hogyan indokolj?
 
 🎙️ Hangfájl: **12**
-
-Egy k pontú és egy 2k pontú teljes gráfnak összesen 697 éle van. Mennyi a k?
-<sub>🖥️ képernyőn: 2. feladat ★★ (2024. május · 9. a), 5 pont): Egy k és egy 2k pontú teljes gráfnak összesen 697 éle van. Határozza meg k értékét!</sub>
-
-▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
-▸ Felírjuk a két élszámot, és összeadjuk.
-<sub>🖥️ képernyőn: (k(k − 1))/(2) + (2k(2k − 1))/(2) = 697</sub>
-
-▸ Kettővel szorzunk és rendezünk: 5k négyzet mínusz 3k mínusz 1394 egyenlő nulla.
-<sub>🖥️ képernyőn: 5k2 − 3k − 1394 = 0      ⟶      k = 17   vagy   k = −16,4</sub>
-
-▸ A k pozitív egész, tehát 17. Ellenőrzés: 136 meg 561, az 697.
-<sub>🖥️ képernyőn: ✓ k = 17      (136 + 561 = 697 ✓)</sub>
-
----
-
-## 13. dia – Függvények fagráfja
-
-🎙️ Hangfájl: **13**
-
-Négy függvény egy gráf négy pontja. Kettőt akkor kötünk össze, ha van közös zérushelyük. A p elsőfokú, x meg c. Hányféleképpen választható a c úgy, hogy a gráf fa legyen?
-<sub>🖥️ képernyőn: 3. feladat ★★★ (2020. október · 5. c), 5 pont): Egy négypontú gráf csúcsai a k, m, n, p függvények; két csúcsot akkor kötünk össze, ha a két függvénynek van közös zérushelye. k zérushelyei −5 és 3, m zérushelyei 3 és −3, n zérushelyei 5 és −5, és p(x) = x + c. Hányféleképpen választható meg c értéke úgy, hogy a gráf fagráf legyen?</sub>
-
-▸ Állítsd meg a videót, és próbáld meg egyedül! Segítség: előbb rajzold le a k, m, n pontokat!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
----
-
-## 14. dia – 3. megoldás: hová kapcsolódhat a p?
-
-🎙️ Hangfájl: **14**
-
-K és m közös zérushelye a 3, k és n közös zérushelye a mínusz 5. M és n között nincs közös.
-<sub>🖥️ képernyőn: [gráf: 4 pont] | [ábra: 2 él berajzolása] | k–m: a 3 miatt,      k–n: a −5 miatt</sub>
-
-▸ Egy négypontú fának 3 éle van, kettő már megvan. A p-nek tehát pontosan egy éle kell, hogy legyen.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a fához p-nek pontosan egy éle kell</sub>
-
-▸ P egyetlen zérushelye mínusz c. Ha ez 3 volna, k-val és m-mel is össze lenne kötve, és kör keletkezne. Ha mínusz 5, akkor k-val és n-nel, az is kör.
-<sub>🖥️ képernyőn: p zérushelye 3 vagy −5:   két él, kör keletkezik</sub>
-
-▸ Ha mínusz 3, akkor csak m-mel van összekötve. Ha 5, akkor csak n-nel. Mindkettő jó!
-<sub>🖥️ képernyőn: [ábra: 1 él berajzolása] | [ábra: 1 él berajzolása] | p zérushelye −3 (csak m),   vagy 5 (csak n)</sub>
-
-▸ Tehát c kétféle lehet: 3 vagy mínusz 5.
-<sub>🖥️ képernyőn: ✓ kétféleképpen:   c = 3   vagy   c = −5</sub>
-
----
-
-## 15. dia – Lehetséges-e 23 mérkőzés után?
-
-🎙️ Hangfájl: **15**
-
-Kilenc versenyző körmérkőzést játszik. Eddig 23 mérkőzés volt. Lehetséges-e, hogy Balázs és Attila még csak egymás ellen játszott?
-<sub>🖥️ képernyőn: 4. feladat ★★ (2026. május · 6. c), 4 pont): Egy tollaslabda-bajnokságban 9 versenyző indult, köztük Balázs és Attila. Bármely két versenyző pontosan egyszer játszik egymás ellen. Január végéig 23 mérkőzésre került sor. Lehetséges-e, hogy Balázs és Attila január végéig még csak az egymás elleni mérkőzésüket játszották le?</sub>
-
-▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
-▸ Tegyük fel, hogy igen! Akkor a többi 22 mérkőzést a másik hét ember játszotta egymás között.
-<sub>🖥️ képernyőn: tegyük fel, hogy igen   ⟶   a többi 22 mérkőzés 7 ember között volt</sub>
-
-▸ Hét ember között legfeljebb 7 alatt a 2, vagyis 21 mérkőzés lehet.
-<sub>🖥️ képernyőn: 7 ember között legfeljebb (7 alatt a 2) = 21 mérkőzés   &lt;   22</sub>
-
-▸ Ez ellentmondás, tehát nem lehetséges.
-<sub>🖥️ képernyőn: ✓ nem lehetséges</sub>
-
----
-
-## 16. dia – Ugyanez a komplementerrel
-
-🎙️ Hangfájl: **16**
-
-Nézzük a hátralévő mérkőzések gráfját, vagyis a komplementert!
-<sub>🖥️ képernyőn: Másik megoldás: nézzük a hátralévő mérkőzéseket</sub>
-
-▸ Összesen 9 alatt a 2, azaz 36 mérkőzés lesz. 23 után még 13 van hátra.
-<sub>🖥️ képernyőn: hátravan:   (9 alatt a 2) − 23 = 36 − 23 = 13</sub>
-
-▸ De ha Balázs és Attila csak egymással játszott, akkor mindkettőjüknek 7-7 meccse hiányzik. Ez legalább 14.
-<sub>🖥️ képernyőn: Balázs 7 + Attila 7 = 14 hátralévő mérkőzés kellene</sub>
-
-▸ 14 nagyobb, mint 13, tehát nem lehetséges. Mindkét megoldás 4 pontot ér.
-<sub>🖥️ képernyőn: ✓ 14 &gt; 13   ⟶   nem lehetséges</sub>
-
----
-
-## 17. dia – Hogyan indokolj?
-
-🎙️ Hangfájl: **17**
 
 Ha a válasz igen, elég egyetlen példa: rajzold le a gráfot!
 <sub>🖥️ képernyőn: „lehetséges”  ⟶  egy jó példa elég</sub>
@@ -341,9 +252,9 @@ Ha a válasz igen, elég egyetlen példa: rajzold le a gráfot!
 
 ---
 
-## 18. dia – Mit vigyél magaddal?
+## 13. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **13**
 
 Foglaljuk össze! Sétában bármi ismétlődhet, útban egyik pont sem. A kör visszaér, és közben semmit sem ismétel.
 <sub>🖥️ képernyőn: séta: bármi ismétlődhet;   út: semmi;   kör: zárt út</sub>
@@ -354,9 +265,9 @@ Foglaljuk össze! Sétában bármi ismétlődhet, útban egyik pont sem. A kör 
 ▸ Izomorf gráfoknál ugyanazok a fokszámok, de ez önmagában nem elég.
 <sub>🖥️ képernyőn: izomorf ⟶ egyforma fokszámok,   de fordítva nem igaz</sub>
 
-▸ Ma 18 pontnyi emelt feladatot oldottunk meg. A következő videóban bizonyítunk. Ügyes voltál, szia!
-<sub>🖥️ képernyőn: Ez 18 pont volt! Jöhetnek a bizonyítások! 💪</sub>
+▸ A feladatmegoldó videóban mindezt nyolc érettségi feladaton gyakoroljuk, a bizonyítások pedig a 2.5-ös videóban jönnek. Ügyes voltál, szia!
+<sub>🖥️ képernyőn: Jöhetnek az érettségi feladatok! 💪</sub>
 
 ---
 
-*Becsült hossz: kb. 9 perc.*
+*Becsült hossz: kb. 6 perc.*

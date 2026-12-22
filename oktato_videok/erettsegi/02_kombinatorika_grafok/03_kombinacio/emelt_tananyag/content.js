@@ -1,7 +1,7 @@
 // Érettségi · 2. Kombinatorika és gráfok · 2.3 Kombináció · EMELT SZINTŰ KIEGÉSZÍTŐ (tananyag + feladatok)
-// Forrás: skillup-academy …/graduation/topics/02-kombinatorika-grafok/03-kombinacio (emelt rész); hivatalos (OH) feladatok.
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 19.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, fej, tabla, cs, tort, alatt, SZUNET } = require('../../../../engine/elemek');
+// Forrás: skillup-academy …/graduation/topics/02-kombinatorika-grafok/03-kombinacio (emelt rész).
+// Az érettségi feladatok a ../emelt_feladatmegoldas videóban vannak. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 13.
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, alatt, SZUNET } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const { piros: P, kek: K, zold: Z, sarga: S } = A.C;
@@ -19,10 +19,10 @@ module.exports = {
       show: [{ t: 'emoji', e: '🍨', at: 0.1 }, { t: 'iras', text: '5 gombóc, 3 íz', at: 0.3 }, { t: 'jel', text: '?', at: 0.88 }] },
     { say: 'Vigyázz, sem a 3 az ötödiken, sem az 5 alatt a 3 nem jó! A videó közben megkapod a választ.',
       show: [{ t: 'emoji', e: '🤔', at: 0.05 }, { t: 'cimke', html: '🔍 A válasz a videóban!', at: 0.65 }] },
-    { say: 'Ma ezekről lesz szó: a golyókról és pálcikákról, a Pascal-szabály bizonyításáról, a binomiális tételről, és négy érettségi feladatról.',
+    { say: 'Ma ezekről lesz szó: a golyókról és pálcikákról, a Pascal-szabály bizonyításáról, a binomiális tételről, és arról, hogyan keresel meg egyetlen tagot.',
       show: { t: 'temak', cim: '📋 Mai témák', items: [
         { html: 'Golyók és pálcikák', szo: 'golyókról' }, { html: 'A Pascal-szabály', szo: 'Pascal' },
-        { html: 'Binomiális tétel', szo: 'binomiális' }, { html: 'Négy érettségi feladat', szo: 'érettségi' }] } },
+        { html: 'Binomiális tétel', szo: 'binomiális' }, { html: 'Egy tag megkeresése', szo: 'tagot' }] } },
     { say: 'Papírt, számológépet elő, és kezdjük!', show: [{ t: 'emojik', e: ['📓', '🧮'], at: 0.05 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.5 }] },
   ],
   slides: [
@@ -106,67 +106,19 @@ module.exports = {
       { say: 'Ez azt jelenti, hogy ugyanannyi páros elemszámú részhalmaz van, mint páratlan elemszámú.', show: valasz('páros elemszámú részhalmaz = páratlan elemszámú részhalmaz') },
     ] },
     // 12
-    { kicker: '1. feladat', title: 'Kettes számrendszer és részhalmazok', steps: [
-      { say: 'Jöjjenek az érettségi feladatok! Két rövid kérdés egymás után, összesen 8 pontért.',
-        show: feladat(1, 2, '2024. május · 2. a), b)', 8, '<b>a)</b> Hány olyan hétjegyű szám van a <b>kettes számrendszerben</b>, amelyben legfeljebb két darab 0 számjegy található? <b>b)</b> Legyen H az egyjegyű pozitív egész számok halmaza. Hány olyan <b>4 elemű részhalmaza</b> van H-nak, amelynek az 1 <b>vagy</b> a 2 eleme?') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Figyelj: az első számjegy nem lehet 0!'),
+    { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
+      { say: 'Most te jössz! Két rövid kérdés. Az első: hét gombóc fagyit kérsz négyféle ízből, és mindegyik ízből legalább egyet. Hányféle adag lehet?', show: sor('blue', '1', '7 gombóc, 4 íz, mindegyikből <b>legalább egy</b>:   hányféle adag?') },
+      { say: 'A második: mennyi az x a negyediken együtthatója az x plusz 2 a hatodikon kifejtésében?', show: sor('purple', '2', '(x + 2)<sup>6</sup>   kifejtésében   x<sup>4</sup>   együtthatója?') },
+      SZUNET(),
+      { say: 'Az első: előre kiosztunk négy gombócot, marad három. Három golyó és három pálcika, az 6 hely: 6 alatt a 3, vagyis 20.', show: valasz(`1.   ${alatt(6, 3)} = <b>20</b> féle adag`) },
+      { say: 'A második: az x a negyediken mellett a 2 a másodikon áll, és 6 alatt a 2, vagyis 15 ilyen tag van. 15-ször 4, az 60.', show: valasz(`2.   ${alatt(6, 2)} · 2<sup>2</sup> = 15 · 4 = <b>60</b>`) },
     ] },
     // 13
-    { kicker: '1. feladat', title: '1. megoldás', steps: [
-      { say: 'Az a rész: az első jegy biztosan 1, a nullák a másik hat helyre kerülhetnek. Nulla darab nulla: 1. Egy: 6. Kettő: 6 alatt a 2, az 15.', show: sor('blue', 'a)', `${alatt(6, 0)} + ${alatt(6, 1)} + ${alatt(6, 2)} = 1 + 6 + 15`) },
-      { say: 'Összesen 22.', show: valasz('<b>a)</b>   22 szám') },
-      { say: 'A b rész: H-nak 9 eleme van. A vagy szó miatt az ellentett a legrövidebb: az összes négyelemű részhalmazból elhagyjuk, amiben sem az 1, sem a 2 nincs benne.', show: sor('purple', 'b)', `összes:  ${alatt(9, 4)} = 126,      sem 1, sem 2:  ${alatt(7, 4)} = 35`) },
-      { say: '126 mínusz 35, az 91.', show: valasz('<b>b)</b>   126 − 35 = 91 részhalmaz') },
-      { say: 'Mindkét rész 4 pontot ér. Az útmutató a b részre három különböző megoldást is elfogad, ez volt a legrövidebb.', show: jegyzet('a) 4 pont + b) 4 pont') },
-    ] },
-    // 14
-    { kicker: '2. feladat', title: 'Hatféle fűszer', steps: [
-      { say: 'Hatféle fűszer van. Három vagy négyféle használható, de az édes és a keserű együtt nem. Hányféle ízesítés van?',
-        show: feladat(2, 2, '2020. október · 2. b)', 6, 'Hatféle fűszer áll rendelkezésre: keserű, savanyú, édes, sós, csípős és fanyar. Hányféleképpen ízesíthetik az ételeiket a résztvevők úgy, hogy a hatból <b>három- vagy négyféle</b> fűszert használhatnak, de az <b>édes és a keserű nem szerepelhet egyszerre</b>?') },
-      SZUNET(),
-      { say: 'Tiltás nélkül: 6 alatt a 3 meg 6 alatt a 4, vagyis 20 meg 15, az 35.', show: sor('blue', '1', `összes:   ${alatt(6, 3)} + ${alatt(6, 4)} = 20 + 15 = 35`) },
-      { say: 'Rossz, ha az édes és a keserű is benne van. Akkor a másik négyből már csak egyet vagy kettőt választunk: 4 meg 6, az 10.', show: sor('red', '2', `édes is, keserű is:   ${alatt(4, 1)} + ${alatt(4, 2)} = 4 + 6 = 10`) },
-      { say: '35 mínusz 10, az 25.', show: valasz('35 − 10 = <b>25</b>      (pontozás: 1 + 2 + 2 + 1)') },
-    ] },
-    // 15
-    { kicker: '3. feladat', title: 'Három pár hat emberből', steps: [
-      { say: 'Hat barát három kétfős csapatot alkot. Igazold, hogy 15-féleképpen tehetik meg!',
-        show: feladat(3, 3, '2023. október · 6. a)', 5, 'Egy hatfős baráti társaság (Attila, Boróka, Csaba, Dóra, Emil, Fanni) három, egyenként 2 tagú csapatot alkot, mindenki pontosan egy csapat tagja. <b>Igazolja</b>, hogy <b>15 különböző lehetőség</b> van a három csapat kialakítására!') },
-      SZUNET(),
-      { say: 'Első csapat: 6 alatt a 2, az 15. Második: 4 alatt a 2, az 6. A harmadik a maradék kettő. Ez 90.', show: sor('blue', '1', `${alatt(6, 2)} · ${alatt(4, 2)} · ${alatt(2, 2)} = 15 · 6 · 1 = 90`) },
-      { say: 'De a csapatoknak nincs sorrendje! Ugyanazt a három párt 3 faktoriális, 6-féle sorrendben is megkaptuk. Osztunk 6-tal.', show: sor('red', '2', 'a három csapat sorrendje nem számít:   : 3! = 6') },
-      { say: '90 osztva 6-tal, az 15. Aki 90-et ír, az pont ezt az osztást felejtette el.', show: valasz('90 : 6 = <b>15</b> ✓') },
-    ] },
-    // 16
-    { kicker: '3. feladat', title: 'Egy gyorsabb indoklás', steps: [
-      { say: 'Van egy gyorsabb út is, szintén az útmutatóból. Attila társa 5-féle lehet.',
-        show: [{ t: 'graf', id: 'p', w: 520, h: 360, bal: true, r: 32, pontok: A.kor('ABCDEF', 260, 180, 190, 130), leiras: 'hat pont: A, B, C, D, E, F' }, sor('blue', '1', 'Attila társa:   5-féle'), cs('p', { el: ['AB'], tone: 'red', leir: 'Attila és Boróka párja' })] },
-      { say: 'A maradék négyből az egyik társa 3-féle lehet, és az utolsó kettő már adott.', show: [cs('p', { el: ['CE', 'DF'], tone: 'green', leir: 'a másik két pár: CE és DF' }), sor('green', '2', 'a következő ember társa:   3-féle')] },
-      { say: '5-ször 3, az 15.', show: valasz('5 · 3 · 1 = <b>15</b>') },
-      { say: 'Itt nem kell osztani, mert mindig egy konkrét ember társát választjuk, és így nem keletkezik sorrend.', show: { ...jegyzet('Egy konkrét ember társát választom ⟶ nem keletkezik sorrend, nem kell osztani'), teljes: true } },
-    ] },
-    // 17
-    { kicker: '4. feladat', title: 'A 218 pontos pontozólap', steps: [
-      { say: 'Egy falmászó versenyen 20 út van. Egy sikeres út 10 pont, elsőre teljesítve 12, különben 0. Réka 218 pontot szerzett. Hányféleképpen lehet kitöltve a pontozólapja?',
-        show: feladat(4, 3, '2026. október · 2. c)', 6, 'Egy falmászó versenyen <b>20 út</b> van. Minden út sikeres teljesítése 10 pontot ér, és további 2 pontot, ha a versenyző a <b>legelső próbálkozásra</b> teljesíti. (Utanként tehát 0, 10 vagy 12 pont szerezhető.) Hányféleképpen lehet kitöltve egy olyan versenyző pontozólapja, aki <b>218 pontot</b> szerzett?') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Hány utat teljesíthetett összesen?'),
-      { say: 'Segítek elindulni: az a kérdés, hány út nem sikerült.', show: jegyzet('Bontás:   hány út <b>nem</b> sikerült?') },
-    ] },
-    // 18
-    { kicker: '4. feladat', title: '4. megoldás: hány út nem sikerült?', steps: [
-      { say: 'Ha mind a 20 sikerült, az 200 pont. A maradék 18 pont 9 elsőre teljesített út. 20 alatt a 9, az 167 960.', show: sor('green', '1', `20 sikeres:   200 + 9 · 2 = 218      ⟶      ${alatt(20, 9)} = 167 960`) },
-      { say: 'Ha egy nem sikerült, az 190 pont. A maradék 28 pont 14 elsőre teljesített út a 19-ből.', show: sor('green', '2', `19 sikeres:   190 + 14 · 2 = 218      ⟶      ${alatt(20, 1)} · ${alatt(19, 14)} = 232 560`) },
-      { say: 'Ha legalább kettő nem sikerült, legfeljebb 18-szor 12, vagyis 216 pont jöhet össze. Az kevés.', show: sor('red', '3', 'legfeljebb 18 sikeres:   legfeljebb 18 · 12 = 216 &lt; 218') },
-      { say: 'Összesen 400 520.', show: valasz('167 960 + 232 560 = <b>400 520</b>') },
-      { say: 'Itt is megmutattuk, miért nincs több eset. Enélkül nem teljes a megoldás!', show: jegyzet('A 216-os sor is kell: ez indokolja, miért nincs több eset') },
-    ] },
-    // 19
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! Ha egy fajtából többet is vihetsz, rajzolj golyókat és pálcikákat.', show: sor('blue', '1', `ismétléssel:   golyók és pálcikák,   ${alatt('n + k − 1', 'k')}`) },
       { say: 'A binomiális tételnél keresd az általános tagot, és nézd a kitevőt.', show: sor('purple', '2', `binomiális tétel:   általános tag   ${alatt('n', 'k')} a<sup>n−k</sup>b<sup>k</sup>`) },
-      { say: 'Ha a csoportoknak nincs sorrendjük, ossz a sorrendek számával.', show: sor('green', '3', 'egyforma csoportok ⟶ osztok a sorrendjükkel') },
-      { say: 'És itt a házi kihívás, ellenőrzésnek elárulom: 45 jön ki. Ügyes voltál, szia!',
-        show: { t: 'feladat', cim: '🏠 Házi kihívás', n: 0, szint: 1, forras: '2022. május · 8. a)', pont: 3, html: 'Egy összejövetelen 7 fiú és 5 lány vett részt, találkozáskor mindenki üdvözölte a többieket. A fiúk kézfogással köszöntek egymásnak, két lány, illetve egy fiú és egy lány pedig <b>öleléssel</b>. Hány olyan találkozás volt, ahol öleléssel köszöntötték egymást?      (✓ 45)' } },
+      { say: 'Bizonyításnál a Pascal-szabályhoz elég egy ember: vagy benne van, vagy nincs.', show: sor('green', '3', `Pascal-szabály:   Annával vagy Anna nélkül   ${alatt('n − 1', 'k − 1')} + ${alatt('n − 1', 'k')}`) },
+      { say: 'A feladatmegoldó videóban mindezt nyolc érettségi feladaton gyakoroljuk. Ügyes voltál, szia!', show: eredmeny('Jöhetnek az érettségi feladatok! 💪') },
     ] },
   ],
 };

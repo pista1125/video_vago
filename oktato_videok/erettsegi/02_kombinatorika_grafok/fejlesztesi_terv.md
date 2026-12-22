@@ -2,7 +2,7 @@
 
 Forrás: `skillup-academy/src/components/math/graduation/topics/02-kombinatorika-grafok/` (theory, examples, quiz).
 Érettségi feladatok: a 2020–2026-os hivatalos (OH) feladatlapok és javítási útmutatók, a weboldal feladattérképe alapján. A szövegek és a pontszámok a feladatlapokkal egyeztetve, a végeredmények számítógéppel is ellenőrizve.
-Állapot: **mind a 15 videó content.js-e, forgatókönyve és csúszkás előnézete kész** (2026-12-19). Hang még nincs. Ahol a terv és a content.js eltér (pl. két diára bontott feladat), a content.js az érvényes.
+Állapot: **mind a 15 videó content.js-e, forgatókönyve és csúszkás előnézete kész** (2026-12-19). 2026-12-22: a tanár döntése szerint minden altémához külön tananyag és külön feladatmegoldó videó tartozik, ezért 3 új emelt feladatmegoldó készült, és a 2.4–2.5 közös emelt feladatmegoldója két videóra vált (lásd a fájl végén). **Most 18 videó.** Hang még nincs. Ahol a terv és a content.js eltér (pl. két diára bontott feladat), a content.js az érvényes.
 
 ## 1. Milyen videók készülnek?
 
@@ -11,16 +11,16 @@ Forrás: `skillup-academy/src/components/math/graduation/topics/02-kombinatorika
 | Altéma | Közép | Emelt | Középszintű videók | Emelt kiegészítő videók |
 |---|---|---|---|---|
 | 2.1 Összeszámlálás, szorzási szabály | 8 / 13 | **13 / 13** | tananyag + feladatmegoldás | tananyag + feladatmegoldás |
-| 2.2 Permutáció és variáció | 9 / 13 | 5 / 13 | tananyag + feladatmegoldás | 1 videó |
-| 2.3 Kombináció, binomiális együtthatók | **11 / 13** | **12 / 13** | tananyag + feladatmegoldás | 1 videó |
-| 2.4 Gráfok alapjai | **12 / 13** | 9 / 13 | tananyag + feladatmegoldás | 1 videó |
+| 2.2 Permutáció és variáció | 9 / 13 | 5 / 13 | tananyag + feladatmegoldás | tananyag + feladatmegoldás |
+| 2.3 Kombináció, binomiális együtthatók | **11 / 13** | **12 / 13** | tananyag + feladatmegoldás | tananyag + feladatmegoldás |
+| 2.4 Gráfok alapjai | **12 / 13** | 9 / 13 | tananyag + feladatmegoldás | tananyag + feladatmegoldás |
 | 2.5 Gráfelméleti bizonyítások (csak emelt) | – | 4 / 13 | – | tananyag + feladatmegoldás |
 
-**Összesen: 8 középszintű + 7 emelt szintű videó.**
+**Összesen: 8 középszintű + 10 emelt szintű videó** (2026-12-22 óta; eredetileg 8 + 7).
 
 - **Ebben a témakörben minden középszintű altémához kell gyakorló videó.** A négy altéma együtt mind a 13 középszintű sorban előfordult, soronként 7–22 ponttal.
-- **A 2.1 emelten két videót kap**, mert minden sorban ott volt, és ezek a feladatok (színezés, rendszám, forgatás) sokfélék.
-- **A 2.5 a szóbeli miatt is fontos**, ezért kap külön tananyagvideót. A feladatmegoldó videója a 2.4 nehezebb feladatait is tartalmazza.
+- **Emelten is minden altéma két videót kap** (tananyag + feladatmegoldás). Két altéma soha nem kerül egy videóba, és a tananyag meg a feladatmegoldás sem. Ahol kevés a hivatalos feladat (2.5), saját, érettségi szintű gyakorló feladatok egészítik ki.
+- **A 2.5 a szóbeli miatt is fontos**, ezért kap külön tananyagvideót. Saját feladatmegoldó videója van; a 2.4 emelt feladatai a 2.4 saját emelt feladatmegoldójába kerültek.
 - **Valószínűség:** a 2.3 középszintű feladataiból 18-ból 14 valójában valószínűségi kérdés. Ezekből itt csak néhány szerepel, a kiválasztás megszámolása miatt. A többi a 16. témakörbe való.
 
 ## 2. Közös felépítés
@@ -176,7 +176,7 @@ Fejtörő: „Öt ember. Mindenki pontosan három másikkal fog kezet. Meg lehet
 
 ## 4. Emelt szintű kiegészítő videók
 
-### 2.1 E Tananyag (kb. 13 perc)
+### 2.1 E Tananyag (kb. 13 perc) – 2026-12-22: a két érettségi feladat átkerült a 2.1 E feladatmegoldóba, lásd a fájl végén
 Fejtörő: „Húszjegyű számok. Melyikből van több: amiben van 7-es, vagy amiben nincs?” (válasz: amiben van, kb. 7,9 · 10¹⁹ az 1,1 · 10¹⁹ ellen)
 
 | # | Dia | Tartalom |
@@ -191,7 +191,7 @@ Fejtörő: „Húszjegyű számok. Melyikből van több: amiben van 7-es, vagy a
 | 13 | Érettségi feladat | 2020. máj. 2. b), 5 pont: „hatos” rendszámok → 28 |
 | 14 | Összefoglalás | – |
 
-### 2.1 E Feladatmegoldás (kb. 17 perc, 35 pont)
+### 2.1 E Feladatmegoldás (kb. 17 perc, 35 pont) – 2026-12-22: kiegészült két feladattal (45 pont), lásd a fájl végén
 | # | Forrás | Pont | Feladat | Eredmény |
 |---|---|---|---|---|
 | 1 | 2026. máj. 3. c) | 3 | 299 elemű részhalmazok páros összeggel | 150 |
@@ -203,7 +203,7 @@ Fejtörő: „Húszjegyű számok. Melyikből van több: amiben van 7-es, vagy a
 | 7 | 2022. okt. 5. a) | 7 | hat tartomány négy színnel, A és C különböző | 144 |
 | 🏠 | 2021. máj. 2. b) | 6 | négyszög négy háromszöge, pontosan 3 szín | 48 |
 
-### 2.2 E Tananyag + feladatok (kb. 14 perc, 18 pont)
+### 2.2 E Tananyag + feladatok (kb. 14 perc, 18 pont) – 2026-12-22: a feladatok (10–17. dia) átkerültek a 2.2 E feladatmegoldóba, lásd a fájl végén
 Fejtörő: „Hat barát leül egy kerek asztalhoz. Hányféleképpen? Nem 720.” (válasz: 120, ha csak az számít, kinek ki ül mellette jobbról és balról)
 
 | # | Dia | Tartalom |
@@ -219,7 +219,7 @@ Fejtörő: „Hat barát leül egy kerek asztalhoz. Hányféleképpen? Nem 720.�
 | 13 | Érettségi feladat | 2024. okt. 7. c), 7 pont: legalább ketten a saját kulcsukat kapják → 7/24 |
 | 14 | Összefoglalás | – |
 
-### 2.3 E Tananyag + feladatok (kb. 16 perc, 25 pont)
+### 2.3 E Tananyag + feladatok (kb. 16 perc, 25 pont) – 2026-12-22: a feladatok (12–16. dia) átkerültek a 2.3 E feladatmegoldóba, lásd a fájl végén
 Fejtörő: „Öt gombóc fagyit kérsz tálkába, háromféle ízből. Hányféleképpen?” (válasz: 21)
 
 | # | Dia | Tartalom |
@@ -237,7 +237,7 @@ Fejtörő: „Öt gombóc fagyit kérsz tálkába, háromféle ízből. Hányfé
 | 15 | Érettségi feladat | 2026. okt. 2. c), 6 pont: 218 pontos pontozólap → 400 520 |
 | 16 | Összefoglalás + 🏠 | 2022. máj. 8. a), 3 pont: ölelések → 45 |
 
-### 2.4 E Tananyag + feladatok (kb. 14 perc, 18 pont)
+### 2.4 E Tananyag + feladatok (kb. 14 perc, 18 pont) – 2026-12-22: a feladatok (10–13. dia) és a fejtörő átkerültek a 2.4 E feladatmegoldóba, új fejtörő került a helyére; lásd a fájl végén
 Fejtörő: „Le tudod rajzolni ezt az ábrát úgy, hogy nem emeled fel a ceruzát, és egy vonalon sem mész végig kétszer? És hányféleképpen?” (az ábra a 2023. októberi feladat gráfja; a válasz: igen, 12-féleképpen)
 
 | # | Dia | Tartalom |
@@ -270,7 +270,7 @@ Fejtörő: „Hívj meg hat embert! Mindig lesz köztük három, akik mind ismer
 | 14 | Így mondd el a szóbelin | feltételek, módszer neve, lépések, saját példa |
 | 15 | Összefoglalás | – |
 
-### 2.4–2.5 E Feladatmegoldás (kb. 16 perc, 29 pont)
+### 2.4–2.5 E Feladatmegoldás (kb. 16 perc, 29 pont) – 2026-12-22: két videóra bontva, lásd a fájl végén
 A mappája: `05_graf_bizonyitasok/emelt_feladatmegoldas/`.
 
 | # | Forrás | Pont | Feladat | Eredmény |
@@ -287,9 +287,9 @@ A mappája: `05_graf_bizonyitasok/emelt_feladatmegoldas/`.
 oktato_videok/erettsegi/02_kombinatorika_grafok/
   fejlesztesi_terv.md                     (ez a fájl)
   01_osszeszamlalas/        tananyag/  feladatmegoldas/  emelt_tananyag/  emelt_feladatmegoldas/
-  02_permutacio_variacio/   tananyag/  feladatmegoldas/  emelt_tananyag/
-  03_kombinacio/            tananyag/  feladatmegoldas/  emelt_tananyag/
-  04_grafok/                tananyag/  feladatmegoldas/  emelt_tananyag/
+  02_permutacio_variacio/   tananyag/  feladatmegoldas/  emelt_tananyag/  emelt_feladatmegoldas/
+  03_kombinacio/            tananyag/  feladatmegoldas/  emelt_tananyag/  emelt_feladatmegoldas/
+  04_grafok/                tananyag/  feladatmegoldas/  emelt_tananyag/  emelt_feladatmegoldas/
   05_graf_bizonyitasok/                                  emelt_tananyag/  emelt_feladatmegoldas/
 ```
 Fájlnév pl. `erettsegi_2_4_grafok`, `erettsegi_2_4_grafok_feladatmegoldas`, `erettsegi_2_4_emelt_grafok`.
@@ -325,3 +325,81 @@ Megvan már: döntési fa, tört, skatulya, dominó, satírozás, feladatkártya
 6. ☐ Hangfelvétel, végleges videók, feltöltés (altémánként is mehet).
 
 A 2.4 azért jön a 2.3 előtt, mert a gráfábra a kézfogásos és az átlós diákhoz is kell.
+
+## Kiegészítő videók (2026-12-22): minden altémához külön feladatmegoldás
+
+A tanár döntése: minden altémához külön tananyag- és külön feladatmegoldó videó tartozik, emelten is. Ahol kevés a hivatalos feladat, saját, érettségi szintű **gyakorló feladat** kerül a videóba (a kártyán „Gyakorló feladat”, pontszám nélkül). A végeredményeket számítógéppel is ellenőriztem.
+
+### Áthelyezések
+- **2.2 E tananyag → 2.2 E feladatmegoldás:** 2024. okt. 5. b), 2022. máj. 5. c), 2024. máj. 5. c), 2024. okt. 7. c). A tananyag helyükre: „Faktoriálisos törtek” (saját példák: 10!/8! = 90; (n + 1)!/(n − 1)! = 30 ⟶ n = 5) és „Most te jössz!” (7 ember kerek asztalnál: 720; 12!/10! = 132). A témalista, a 2. dia és az összefoglalás igazítva, a végén utalás a feladatmegoldóra. Most 12 dia.
+- **2.3 E tananyag → 2.3 E feladatmegoldás:** 2024. máj. 2. a), b), 2020. okt. 2. b), 2023. okt. 6. a), 2026. okt. 2. c), és a házi kihívás, 2022. máj. 8. a). A tananyag helyükre: „Most te jössz!” (7 gombóc 4 ízből, mindegyikből legalább egy: 20; (x + 2)⁶-ban x⁴ együtthatója: 60). Most 13 dia.
+- **2.4 E tananyag → 2.4 E feladatmegoldás:** 2023. okt. 5. c) (ez volt a fejtörő is), 2024. máj. 9. a), 2020. okt. 5. c), 2026. máj. 6. c). Új fejtörő a tananyagban: „Hat ember, mindenki pontosan négy másikat ismer. Hány ismeretség van, és hogy rajzolod le?” (válasz a 7. dián: 12; a komplementer három pár). Új „Most te jössz!”: 8 pontú, 20 élű gráf komplementere: 8 él; 7 ember, mindenki 5-öt ismer: nem lehetséges. Most 13 dia.
+- **2.4–2.5 közös emelt feladatmegoldó szétbontva:** a 2022. máj. 8. b), a 2023. okt. 6. c) és a 2021. máj. 6. b) a 2.4 E feladatmegoldóba került; a 2020. máj. 3. c), a 2026. máj. 6. a), b) és a 2024. máj. 9. c) maradt a 2.5-ben.
+- **2.5 E tananyag → 2.5 E feladatmegoldás:** 2025. máj. 8. a). A tananyag helyére saját alkalmazás: „12 pont, 9 él, nincs kör: hány darabból áll?” ⟶ 3.
+
+### 2.2 E Feladatmegoldás – `02_permutacio_variacio/emelt_feladatmegoldas/` (17 dia, kb. 12 perc, 29 pont)
+Fejtörő: „Ketten pontoztok három filmet 1, 2, 3 ponttal. Hányféleképpen kaphat mindhárom film ugyanannyi pontot?” (válasz a 3. feladatnál: 6)
+
+| # | Forrás | Pont | Feladat | Eredmény |
+|---|---|---|---|---|
+| 1 | 2020. máj. 2. a) | 3 | „prímes” rendszámok | 4 · 3 = 12 |
+| 2 | 2024. okt. 5. b) | 3 | dobássorozat egy 1-esből, két 2-esből, három 3-asból | 60 |
+| 3 | 2023. máj. 5. b) | 3 | filmpontozás, mindhárom film pontösszege egyenlő | 3! = 6 |
+| 4 | 2022. máj. 5. c) | 3 | érmék előhúzásának sorrendje | 180 + 15 + 20 = 215 |
+| 5 | 2024. máj. 3. a) | 5 | kockapóker: Sor az első dobásra | 240 / 7776 = 5/162 ≈ 0,031 |
+| 6 | 2024. máj. 5. c) | 5 | (n + 4)! / n! = 24(n + 1)(n + 3) | n = 2 |
+| 7 | Gyakorló feladat | – | 6 fiú, 3 lány kerek asztalnál, két lány nem ülhet egymás mellett | 5! · 6 · 5 · 4 = 14 400 |
+| 8 | 2024. okt. 7. c) | 7 | kulcsok: legalább ketten a sajátjukat | 7/24 ≈ 0,292 |
+| 🏠 | Gyakorló feladat | – | 3 piros, 3 kék, 2 zöld golyó, a két zöld nem szomszédos | 560 − 140 = 420 |
+
+### 2.3 E Feladatmegoldás – `03_kombinacio/emelt_feladatmegoldas/` (16 dia, kb. 12 perc, 41 pont)
+Fejtörő: „Hat barát három kétfős csapatot alkot. Hányféleképpen? A 90 nem jó!” (válasz a 6. feladatnál: 15)
+
+| # | Forrás | Pont | Feladat | Eredmény |
+|---|---|---|---|---|
+| 1 | 2022. máj. 8. a) | 3 | ölelések 7 fiú és 5 lány között | 10 + 35 = 45 |
+| 2 | 2021. máj. 6. c) | 4 | hármas csoportok, A és B nincs együtt | 6 + 6 + 4 = 16 |
+| 3 | 2024. máj. 2. a), b) | 8 | kettes számrendszer; részhalmazok 1-gyel vagy 2-vel | 22; 126 − 35 = 91 |
+| 4 | 2026. máj. 3. b) | 4 | háromelemű részhalmaz, szorzat 2-vel igen, 4-gyel nem | 75 · 11 175 = 838 125 |
+| 5 | 2020. okt. 2. b) | 6 | fűszerek, édes és keserű nem együtt | 35 − 10 = 25 |
+| 6 | 2023. okt. 6. a) | 5 | három pár hat emberből | 90 : 3! = 15 |
+| 7 | 2020. okt. 9. a) | 5 | négyszögek a háromszög osztópontjaiból | 3⁴ = 81 |
+| 8 | 2026. okt. 2. c) | 6 | 218 pontos pontozólap | 400 520 |
+| 🏠 | 2022. okt. 8. c) | 6 | téglatest csúcshármasai, síkjukon nincs más csúcs | 8 |
+
+### 2.4 E Feladatmegoldás – `04_grafok/emelt_feladatmegoldas/` (18 dia, kb. 13 perc, 41 pont)
+Fejtörő: a 2023. októberi gráf („Le tudod rajzolni egy vonallal? Hányféleképpen?”), válasz a 4. feladatnál: 12.
+
+| # | Forrás | Pont | Feladat | Eredmény |
+|---|---|---|---|---|
+| 1 | 2024. máj. 9. a) | 5 | k és 2k pontú teljes gráf, 697 él | k = 17 |
+| 2 | 2020. máj. 3. b) | 4 | két csúcs véletlenül: él köti össze? | 12/28 = 3/7 ≈ 0,429 |
+| 3 | 2022. okt. 7. b) | 5 | racionális összegek gráfja | 4 él |
+| 4 | 2023. okt. 5. c) | 4 | ötpontú gráf bejárásai | 12 |
+| 5 | 2020. okt. 5. c) | 5 | függvények zérushely-gráfja fa | 2 (c = 3 vagy c = −5) |
+| 6 | 2026. máj. 6. c) | 4 | 23 mérkőzés után csak egymással? | nem lehetséges |
+| 7 | 2022. máj. 8. b) | 7 | pingpong: játszott Dóra Fannival? | nem |
+| 8 | 2023. okt. 6. c) | 7 | öt különböző meccsszám: Boróka? | 2 |
+| 🏠 | 2021. máj. 6. a), b) | 12 | D, E, F hálója; a teljes háló | 8; 12 |
+
+Fel nem használt 2.4-es emelt feladat: 2020. okt. 5. b) (függvények zérushelyei, inkább a függvényekhez való) és 2025. máj. 8. b) (oszthatósági gráf, valószínűség – a 16. témakörhöz).
+
+### 2.5 E Feladatmegoldás – `05_graf_bizonyitasok/emelt_feladatmegoldas/` (16 dia, kb. 11 perc, 19 pont + 3 gyakorló feladat)
+Fejtörő: „Egy tízpontú gráfnak 37 éle van. Széteshet két darabra?” (válasz a 2. feladatnál: nem, biztosan összefüggő)
+
+| # | Forrás | Pont | Feladat | Eredmény |
+|---|---|---|---|---|
+| 1 | 2025. máj. 8. a) | 4 | ötpontú fa komplementere is fa? | nem (6 ≠ 4 él) |
+| 2 | Gyakorló feladat | – | 10 pont, 37 él ⟹ összefüggő | bizonyítás: legalább 9 él hiányzik, legfeljebb 36 |
+| 3 | 2020. máj. 3. c) | 3 | 9 kék és 3 zöld él: mindig van egyszínű kör | bizonyítás |
+| 4 | 2026. máj. 6. a), b) | 6 | minden fokszám legalább 2 ⟹ van kör; a megfordítása | igaz; hamis |
+| 5 | Gyakorló feladat | – | fában legalább 3 fokú pont ⟹ legalább 3 levél | L ≥ 3 a fokszámösszegből |
+| 6 | 2024. máj. 9. c) | 6 | hat ember, öt különböző válasz: hány kézfogás? | 6 vagy 9 |
+| 7 | Gyakorló feladat | – | 9 ember, mindenki legalább 4-et ismer ⟹ közös ismerős | skatulyaelv: 4 + 4 > 7 |
+| 🏠 | Gyakorló feladat | – | fa egy 4 fokú és két 3 fokú ponttal, a többi 1 vagy 2: hány levél? | 6 |
+
+A 2.5-höz a feladattérképen csak 4 hivatalos emelt feladat tartozik, mind szerepel.
+
+### 2.1 E: áthelyezés a meglévő feladatmegoldóba
+- **2.1 E tananyag → 2.1 E feladatmegoldás:** 2025. máj. 9. b) (ez volt a fejtörő megoldása) és 2020. máj. 2. b) („hatos” rendszámok). A feladatmegoldóban ezek lettek a 3. és a 4. feladat (a régi 3–7. most 5–9.), így 9 feladat, 45 pont, 21 dia.
+- A tananyag helyükre: új fejtörő és saját minta, „Ötjegyű számok: melyikből van több, amelyikben van 7-es, vagy amelyikben nincs?” (8 · 9⁴ = 52 488 7-es nélkül, 37 512 7-essel; a húszjegyűekre utal a feladatmegoldó), és „Most te jössz!”: háromjegyű számok 5-ös jegyösszeggel, rendezett táblázattal: 15. Most 14 dia; a végén utalás a feladatmegoldóra.

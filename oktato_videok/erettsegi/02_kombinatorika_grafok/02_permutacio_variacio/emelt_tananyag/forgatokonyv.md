@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–18. dia)
+3. **A lecke** (02–12. dia)
 
 ---
 
@@ -40,8 +40,8 @@ Szia! István vagyok, matematikatanár. Ez a permutáció és a variáció emelt
 ▸ Gondolkodj rajta, a videó közben megkapod a választ!
 <sub>🖥️ melletted: 🤔 · 🔍 A válasz a videóban!</sub>
 
-▸ Ma ezekről lesz szó: honnan jönnek a képletek, mi van, ha valakik nem ülhetnek egymás mellett, hogyan számolunk kerek asztalnál, és a végén négy érettségi feladat.
-<sub>🖥️ melletted: témalista „📋 Mai témák”: 1. Honnan jönnek a képletek? · 2. Nem ülhetnek egymás mellett · 3. Kerek asztal · 4. Négy érettségi feladat (egyenként jelennek meg, ahogy mondod)</sub>
+▸ Ma ezekről lesz szó: honnan jönnek a képletek, mi van, ha valakik nem ülhetnek egymás mellett, hogyan számolunk kerek asztalnál, és hogyan egyszerűsítünk faktoriálisos törteket.
+<sub>🖥️ melletted: témalista „📋 Mai témák”: 1. Honnan jönnek a képletek? · 2. Nem ülhetnek egymás mellett · 3. Kerek asztal · 4. Faktoriálisos törtek (egyenként jelennek meg, ahogy mondod)</sub>
 
 ▸ Papírt, ceruzát elő, és kezdjük!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
@@ -61,7 +61,7 @@ Miben más az emelt szint? Nem elég tudni a képletet, meg is kell indokolnod, 
 <sub>🖥️ képernyőn: blokkok, tiltott szomszédok, kerek asztal</sub>
 
 ▸ És a faktoriális algebrai kifejezésekben is megjelenik, egyenletet oldasz meg vele.
-<sub>🖥️ képernyőn: faktoriálisos egyenlet:   (n + 4)! : n! = …</sub>
+<sub>🖥️ képernyőn: faktoriálisos egyenlet:   (n + 2)! : n! = …</sub>
 
 ▸ A szóbelin pedig el kell tudnod mondani, honnan jönnek a képletek. Kezdjük ezzel!
 <sub>🖥️ képernyőn: szóbelin:   honnan jönnek a képletek?</sub>
@@ -200,151 +200,46 @@ Most Anna és Béla mindenképpen egymás mellett akar ülni. Kössük össze ő
 
 ---
 
-## 10. dia – Hány dobássorozat?
+## 10. dia – Faktoriálisos törtek
 
 🎙️ Hangfájl: **10**
 
-Jöjjenek az érettségi feladatok! Hány olyan dobássorozat van, amely egy darab 1-esből, két darab 2-esből és három darab 3-asból áll?
-<sub>🖥️ képernyőn: 1. feladat ★ (2024. október · 5. b), 3 pont): Egy szabályos dobókockával hatszor dobtunk. Hány olyan különböző dobássorozat van, amely egy darab 1-esből, két darab 2-esből és három darab 3-asból áll?</sub>
+Emelten a faktoriális algebrai kifejezésekben is megjelenik. A kulcs: a nagyobbik faktoriálist addig írd ki, amíg a kisebbik meg nem jelenik benne.
+<sub>🖥️ képernyőn: (10!)/(8!) = (10 · 9 · 8!)/(8!) = 10 · 9 = 90</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
+▸ Betűkkel ugyanígy. N plusz 1 faktoriális per n mínusz 1 faktoriális: kiírom az n plusz 1-et és az n-et, utána jön az n mínusz 1 faktoriális, azzal egyszerűsítek.
+<sub>🖥️ képernyőn: ((n + 1)!)/((n − 1)!) = ((n + 1) · n · (n − 1)!)/((n − 1)!) = (n + 1) · n</sub>
 
-▸ Hat dobás, két egyforma és három egyforma: 6 faktoriális per 2 faktoriálisszor 3 faktoriális.
-<sub>🖥️ képernyőn: (6!)/(2! · 3!) = (720)/(2 · 6)</sub>
+▸ Most már egyenletet is meg tudsz oldani. Mennyi n, ha ez a tört 30? N plusz 1-szer n egyenlő 30, és két szomszédos egész szám szorzata 30: 6-szor 5.
+<sub>🖥️ képernyőn: ((n + 1)!)/((n − 1)!) = 30   ⟶   (n + 1) · n = 30   ⟶   n = 5</sub>
 
-▸ Ez 60.
-<sub>🖥️ képernyőn: ✓ 60 dobássorozat</sub>
+▸ A másodfokú egyenletnek van egy negatív gyöke is, a mínusz 6. De a faktoriális csak nemnegatív egészre értelmes, ezért kiesik.
+<sub>🖥️ képernyőn: ✓ n = 5      (a −6 kiesik: n nemnegatív egész)</sub>
 
-▸ Az útmutató másik útja: az 1-es helye 6-féle, a maradék 5 helyből kettőt választunk a 2-eseknek, ez 10. 6-szor 10, az is 60.
-<sub>🖥️ képernyőn: helyek választásával:   6 · (5 alatt a 2) = 6 · 10 = 60 ✓</sub>
+▸ Mindig ellenőrizd a végén, hogy a gyök természetes szám-e!
+<sub>🖥️ képernyőn: A faktoriális csak nemnegatív egészre értelmes: ellenőrizd a gyököt!</sub>
 
 ---
 
-## 11. dia – Lali érméi
+## 11. dia – Most te jössz!
 
 🎙️ Hangfájl: **11**
 
-Lali hat érmével fizet ki 210 forintot, és egyesével veszi elő őket. Azt már igazoltuk a 2.1 feladatmegoldó videójában, hogy háromféle érmekészlet jó. Hányféle sorrendben veheti elő az érméket?
-<sub>🖥️ képernyőn: 2. feladat ★★ (2022. május · 5. c), 3 pont): Hányféle sorrendben vehet elő Lali 6 olyan érmét a zsebéből, amelyek összege 210 Ft, ha egyesével húzza elő őket? (Az azonos címletűeket nem különböztetjük meg.) A három lehetőség: 100-50-20-20-10-10,   50-50-50-50-5-5,   50-50-50-20-20-20.</sub>
+Most te jössz! Hét barát leül egy kerek asztalhoz, és csak az számít, kinek ki a szomszédja. Hányféleképpen ülhetnek le? És mennyi 12 faktoriális per 10 faktoriális?
+<sub>🖥️ képernyőn: 7 ember kerek asztalnál:   hányféleképpen? | (12!)/(10!) = ?</sub>
 
 ▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
+▸ Kerek asztalnál n mínusz 1 faktoriális: 6 faktoriális, az 720. A törtben 12-szer 11 marad, az 132.
+<sub>🖥️ képernyőn: ✓ 1.   6! = 720            2.   12 · 11 = 132</sub>
+
 ---
 
-## 12. dia – 2. megoldás: három eset
+## 12. dia – Mit vigyél magaddal?
 
 🎙️ Hangfájl: **12**
-
-Az első készletben két húszas és két tízes egyforma: 720 osztva 4-gyel, az 180.
-<sub>🖥️ képernyőn: 100, 50, 20, 20, 10, 10:      (6!)/(2! · 2!) = 180</sub>
-
-▸ A másodikban négy ötvenes és két ötös: 15.
-<sub>🖥️ képernyőn: 50, 50, 50, 50, 5, 5:      (6!)/(4! · 2!) = 15</sub>
-
-▸ A harmadikban három ötvenes és három húszas: 20.
-<sub>🖥️ képernyőn: 50, 50, 50, 20, 20, 20:      (6!)/(3! · 3!) = 20</sub>
-
-▸ Vagy az egyik, vagy a másik, vagy a harmadik: összeadunk. 215.
-<sub>🖥️ képernyőn: ✓ 180 + 15 + 20 = 215 sorrend</sub>
-
-▸ A három szám 2 pontot ér, az összeg 1-et.
-<sub>🖥️ képernyőn: Pontozás: a három sorrendszám 2 + az összeg 1</sub>
-
----
-
-## 13. dia – Faktoriálisos egyenlet
-
-🎙️ Hangfájl: **13**
-
-Mely pozitív egész n számokra igaz, hogy n plusz 4 faktoriális per n faktoriális egyenlő 24-szer n plusz 1-szer n plusz 3?
-<sub>🖥️ képernyőn: 3. feladat ★★★ (2024. május · 5. c), 5 pont): Határozza meg azokat az n pozitív egész számokat, amelyekre teljesül, hogy ((n + 4)!)/(n!) = 24(n + 1)(n + 3).</sub>
-
-▸ Állítsd meg a videót, és próbáld meg egyedül! Segítség: írd ki a felső faktoriális első négy tényezőjét!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
----
-
-## 14. dia – 3. megoldás: egyszerűsíts!
-
-🎙️ Hangfájl: **14**
-
-A számláló első négy tényezője n plusz 4, n plusz 3, n plusz 2, n plusz 1, utána pedig n faktoriális jön. Azzal egyszerűsítünk.
-<sub>🖥️ képernyőn: (n + 4)(n + 3)(n + 2)(n + 1) = 24(n + 1)(n + 3)</sub>
-
-▸ Mivel n pozitív, sem n plusz 1, sem n plusz 3 nem nulla, oszthatunk velük.
-<sub>🖥️ képernyőn: (n + 4)(n + 2) = 24            (n > 0, ezért oszthatunk)</sub>
-
-▸ Kibontva, rendezve egy másodfokú egyenlet.
-<sub>🖥️ képernyőn: n2 + 6n − 16 = 0      ⟶      n = 2   vagy   n = −8</sub>
-
-▸ A mínusz 8 nem pozitív. Marad az n egyenlő 2. Ellenőrzés: 6 faktoriális per 2 faktoriális 360, és 24-szer 3-szor 5 is 360.
-<sub>🖥️ képernyőn: ✓ n = 2            ellenőrzés:   360 = 24 · 3 · 5 ✓</sub>
-
-▸ Pontonként halad: egyszerűsítés, osztás, rendezés, megoldás, ellenőrzés.
-<sub>🖥️ képernyőn: Pontozás: egyszerűsítés 1 + osztás 1 + rendezés 1 + a gyök 1 + ellenőrzés 1</sub>
-
----
-
-## 15. dia – Összekevert kulcsok
-
-🎙️ Hangfájl: **15**
-
-Alíz, Boglárka, Csenge és Dorka szekrénykulcsai összekeveredtek, és véletlenszerűen osztják el egymás közt őket. Mennyi a valószínűsége, hogy legalább két lány a saját kulcsát kapja vissza?
-<sub>🖥️ képernyőn: 4. feladat ★★★ (2024. október · 7. c), 7 pont): Alíz, Boglárka, Csenge és Dorka szekrénykulcsai összekeveredtek, és a négy lány véletlenszerűen osztja el egymás közt a négy kulcsot. Határozza meg annak a valószínűségét, hogy legalább két lány a saját kulcsát kapja vissza!</sub>
-
-▸ Állítsd meg a videót, és próbáld meg egyedül! Legalább kettő: kettő, három vagy négy. Biztos, hogy mindhárom lehetséges?
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
----
-
-## 16. dia – 4. megoldás: három eset, de…
-
-🎙️ Hangfájl: **16**
-
-Az összes eset a négy kulcs sorrendje: 24.
-<sub>🖥️ képernyőn: [ábra: a négy kulcs: A, B, C, D] | összes:   4! = 24</sub>
-
-▸ Mind a négyen a sajátjukat kapják: 1 eset.
-<sub>🖥️ képernyőn: mind a négy a sajátját:   1</sub>
-
-▸ Pontosan hárman? Ez nem lehetséges! Ha három lány a sajátját kapja, a negyediknek is csak a sajátja marad.
-<sub>🖥️ képernyőn: pontosan három:   lehetetlen, a negyediknek is a sajátja marad</sub>
-
-▸ Pontosan ketten: kiválasztom, melyik kettő, ez 4 alatt a 2, vagyis 6. A másik kettő kulcsa felcserélődik, ez egyféle.
-<sub>🖥️ képernyőn: [ábra: C és D kulcsa felcserélődik] | pontosan kettő:   (4 alatt a 2) = 6   (a másik kettő cserél)</sub>
-
-▸ Kedvező 1 meg 6, az 7. A valószínűség 7 huszonnegyed, nagyjából 0,292.
-<sub>🖥️ képernyőn: ✓ (1 + 6)/(24) = (7)/(24) ≈ 0,292</sub>
-
----
-
-## 17. dia – Mire jár a 7 pont?
-
-🎙️ Hangfájl: **17**
-
-Az összes eset 1 pont, a mind a négy eset szintén 1.
-<sub>🖥️ képernyőn: összes eset ⟶ 1 pont,      mind a négy ⟶ 1 pont</sub>
-
-▸ Arra is jár pont, hogy kimondod: pontosan három nem lehetséges. Ezt ne hagyd ki!
-<sub>🖥️ képernyőn: „pontosan három nem lehetséges” ⟶ 1 pont</sub>
-
-▸ A pontosan kettő esetért 2 pont jár, végül 1 a kedvező esetek összege, és 1 a valószínűség.
-<sub>🖥️ képernyőn: pontosan kettő ⟶ 2 pont,      kedvező összesen ⟶ 1,      valószínűség ⟶ 1</sub>
-
-▸ Ez az emelt szint lényege: a lehetetlen esetet is le kell írni, és meg kell indokolni.
-<sub>🖥️ képernyőn: A lehetetlen esetet is írd le, indoklással!</sub>
-
----
-
-## 18. dia – Mit vigyél magaddal?
-
-🎙️ Hangfájl: **18**
 
 Foglaljuk össze! Minden képletben azzal osztunk, ahányszor ugyanazt számoltuk: a kimaradók, az egyformák vagy a forgatások számával.
 <sub>🖥️ képernyőn: osztok azzal, ahányszor ugyanazt számoltam</sub>
@@ -358,9 +253,9 @@ Foglaljuk össze! Minden képletben azzal osztunk, ahányszor ugyanazt számoltu
 ▸ Faktoriálisos törtnél írd ki a nagyobbik első néhány tényezőjét, és egyszerűsíts.
 <sub>🖥️ képernyőn: faktoriálisos tört:   írd ki, és egyszerűsíts</sub>
 
-▸ Ma 18 pontnyi emelt feladatot oldottál meg. Ügyes voltál, szia!
-<sub>🖥️ képernyőn: Ez 18 pont volt, emelt szinten! 💪</sub>
+▸ A feladatmegoldó videóban mindezt érettségi feladatokon gyakoroljuk. Ügyes voltál, szia!
+<sub>🖥️ képernyőn: Jöhetnek az érettségi feladatok! 💪</sub>
 
 ---
 
-*Becsült hossz: kb. 8 perc.*
+*Becsült hossz: kb. 6 perc.*

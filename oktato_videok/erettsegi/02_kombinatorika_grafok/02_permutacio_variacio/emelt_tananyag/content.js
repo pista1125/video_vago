@@ -1,13 +1,12 @@
 // Érettségi · 2. Kombinatorika és gráfok · 2.2 Permutáció és variáció · EMELT SZINTŰ KIEGÉSZÍTŐ (tananyag + feladatok)
-// Forrás: skillup-academy …/graduation/topics/02-kombinatorika-grafok/02-permutacio-variacio (emelt rész); hivatalos (OH) feladatok.
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 18.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, fej, tabla, rekesz, ir, cs, tort, alatt, SZUNET } = require('../../../../engine/elemek');
+// Forrás: skillup-academy …/graduation/topics/02-kombinatorika-grafok/02-permutacio-variacio (emelt rész).
+// Az érettségi feladatok a ../emelt_feladatmegoldas videóban vannak. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 12.
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const { piros: P, kek: K, zold: Z, sarga: S, lila: L } = A.C;
 const FIUK = A.kartyak(['', 'F', '', 'F', '', 'F', '', 'F', ''], { cls: ['#eef3ff', 'kek', '#eef3ff', 'kek', '#eef3ff', 'kek', '#eef3ff', 'kek', '#eef3ff'], s: 110, h: 120, g: 24 });
 const ASZTAL = (id) => ({ ...A.abra(id, A.asztal(['A', 'B', 'C', 'D', 'E', 'F'], { r: 100 }), 'kerek asztal hat emberrel: A, B, C, D, E, F'), w: 440, bal: true });
-const KULCS = A.kartyak(['A', 'B', 'C', 'D'], { cls: [P, K, Z, S], s: 110, h: 130 });
 
 module.exports = {
   id: 'erettsegi_2_2_emelt_permutacio_variacio',
@@ -19,10 +18,10 @@ module.exports = {
     { say: 'Itt a fejtörő! Hat barát leül egy kerek asztalhoz. Csak az számít, kinek ki ül a jobb és a bal oldalán. Hányféleképpen ülhetnek le? Elárulom: nem 720.',
       show: [{ t: 'emoji', e: '🍽️', at: 0.1 }, { t: 'iras', text: '6 ember', at: 0.3 }, { t: 'iras', text: '6! = 720 ?', at: 0.85 }] },
     { say: 'Gondolkodj rajta, a videó közben megkapod a választ!', show: [{ t: 'emoji', e: '🤔', at: 0.05 }, { t: 'cimke', html: '🔍 A válasz a videóban!', at: 0.5 }] },
-    { say: 'Ma ezekről lesz szó: honnan jönnek a képletek, mi van, ha valakik nem ülhetnek egymás mellett, hogyan számolunk kerek asztalnál, és a végén négy érettségi feladat.',
+    { say: 'Ma ezekről lesz szó: honnan jönnek a képletek, mi van, ha valakik nem ülhetnek egymás mellett, hogyan számolunk kerek asztalnál, és hogyan egyszerűsítünk faktoriálisos törteket.',
       show: { t: 'temak', cim: '📋 Mai témák', items: [
         { html: 'Honnan jönnek a képletek?', szo: 'képletek' }, { html: 'Nem ülhetnek egymás mellett', szo: 'mellett' },
-        { html: 'Kerek asztal', szo: 'kerek' }, { html: 'Négy érettségi feladat', szo: 'érettségi' }] } },
+        { html: 'Kerek asztal', szo: 'kerek' }, { html: 'Faktoriálisos törtek', szo: 'faktoriálisos' }] } },
     { say: 'Papírt, ceruzát elő, és kezdjük!', show: [{ t: 'emojik', e: ['📓', '✏️'], at: 0.05 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.5 }] },
   ],
   slides: [
@@ -32,7 +31,7 @@ module.exports = {
     { kicker: 'Emelt szint', title: 'Mit kérnek emelten?', steps: [
       { say: 'Miben más az emelt szint? Nem elég tudni a képletet, meg is kell indokolnod, miért azt használod.', show: kiemelt('purple', 'Emelten', 'A képlet mellé <b>indoklás</b> is kell.') },
       { say: 'Itt már előfordul, hogy a blokkok és a tiltások együtt szerepelnek.', show: sor('blue', '1', 'blokkok, tiltott szomszédok, kerek asztal') },
-      { say: 'És a faktoriális algebrai kifejezésekben is megjelenik, egyenletet oldasz meg vele.', show: sor('green', '2', 'faktoriálisos egyenlet:   (n + 4)! : n! = …') },
+      { say: 'És a faktoriális algebrai kifejezésekben is megjelenik, egyenletet oldasz meg vele.', show: sor('green', '2', 'faktoriálisos egyenlet:   (n + 2)! : n! = …') },
       { say: 'A szóbelin pedig el kell tudnod mondani, honnan jönnek a képletek. Kezdjük ezzel!', show: sor('amber', '3', 'szóbelin:   honnan jönnek a képletek?') },
     ] },
     // 3
@@ -90,71 +89,26 @@ module.exports = {
       { say: 'Vigyázz, ha a székek számozottak, vagy számít, ki ül az ablaknál, akkor a forgatás már más ülésrend! Akkor a fejtörő válasza tényleg 720.', show: { ...kiemelt('amber', 'Olvasd el figyelmesen!', 'Számozott székek ⟶ a forgatás <b>más</b> eset ⟶ 6! = 720'), teljes: true } },
     ] },
     // 10
-    { kicker: '1. feladat', title: 'Hány dobássorozat?', steps: [
-      { say: 'Jöjjenek az érettségi feladatok! Hány olyan dobássorozat van, amely egy darab 1-esből, két darab 2-esből és három darab 3-asból áll?',
-        show: feladat(1, 1, '2024. október · 5. b)', 3, 'Egy szabályos dobókockával hatszor dobtunk. Hány olyan különböző dobássorozat van, amely <b>egy darab 1-esből, két darab 2-esből és három darab 3-asból</b> áll?') },
-      SZUNET(),
-      { say: 'Hat dobás, két egyforma és három egyforma: 6 faktoriális per 2 faktoriálisszor 3 faktoriális.', show: sor('blue', '1', `${tort('6!', '2! · 3!')} = ${tort('720', '2 · 6')}`) },
-      { say: 'Ez 60.', show: valasz('<b>60</b> dobássorozat') },
-      { say: 'Az útmutató másik útja: az 1-es helye 6-féle, a maradék 5 helyből kettőt választunk a 2-eseknek, ez 10. 6-szor 10, az is 60.', show: sor('purple', '2', `helyek választásával:   6 · ${alatt(5, 2)} = 6 · 10 = 60 ✓`) },
+    { kicker: 'Faktoriális', title: 'Faktoriálisos törtek', steps: [
+      { say: 'Emelten a faktoriális algebrai kifejezésekben is megjelenik. A kulcs: a nagyobbik faktoriálist addig írd ki, amíg a kisebbik meg nem jelenik benne.', show: sor('blue', '1', `${tort('10!', '8!')} = ${tort('10 · 9 · 8!', '8!')} = 10 · 9 = 90`) },
+      { say: 'Betűkkel ugyanígy. N plusz 1 faktoriális per n mínusz 1 faktoriális: kiírom az n plusz 1-et és az n-et, utána jön az n mínusz 1 faktoriális, azzal egyszerűsítek.', show: sor('purple', '2', `${tort('(n + 1)!', '(n − 1)!')} = ${tort('(n + 1) · n · (n − 1)!', '(n − 1)!')} = (n + 1) · n`) },
+      { say: 'Most már egyenletet is meg tudsz oldani. Mennyi n, ha ez a tört 30? N plusz 1-szer n egyenlő 30, és két szomszédos egész szám szorzata 30: 6-szor 5.', show: sor('green', '3', `${tort('(n + 1)!', '(n − 1)!')} = 30   ⟶   (n + 1) · n = 30   ⟶   n = 5`) },
+      { say: 'A másodfokú egyenletnek van egy negatív gyöke is, a mínusz 6. De a faktoriális csak nemnegatív egészre értelmes, ezért kiesik.', show: valasz('<b>n = 5</b>      (a −6 kiesik: n nemnegatív egész)') },
+      { say: 'Mindig ellenőrizd a végén, hogy a gyök természetes szám-e!', show: jegyzet('A faktoriális csak nemnegatív egészre értelmes: ellenőrizd a gyököt!') },
     ] },
     // 11
-    { kicker: '2. feladat', title: 'Lali érméi', steps: [
-      { say: 'Lali hat érmével fizet ki 210 forintot, és egyesével veszi elő őket. Azt már igazoltuk a 2.1 feladatmegoldó videójában, hogy háromféle érmekészlet jó. Hányféle sorrendben veheti elő az érméket?',
-        show: feladat(2, 2, '2022. május · 5. c)', 3, 'Hányféle sorrendben vehet elő Lali 6 olyan érmét a zsebéből, amelyek összege 210 Ft, ha egyesével húzza elő őket? (Az azonos címletűeket nem különböztetjük meg.) A három lehetőség: 100-50-20-20-10-10,   50-50-50-50-5-5,   50-50-50-20-20-20.') },
+    { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
+      { say: 'Most te jössz! Hét barát leül egy kerek asztalhoz, és csak az számít, kinek ki a szomszédja. Hányféleképpen ülhetnek le? És mennyi 12 faktoriális per 10 faktoriális?', show: [sor('blue', '1', '7 ember kerek asztalnál:   hányféleképpen?'), sor('purple', '2', `${tort('12!', '10!')} = ?`)] },
       SZUNET(),
+      { say: 'Kerek asztalnál n mínusz 1 faktoriális: 6 faktoriális, az 720. A törtben 12-szer 11 marad, az 132.', show: valasz(`1.   6! = <b>720</b>            2.   12 · 11 = <b>132</b>`) },
     ] },
     // 12
-    { kicker: '2. feladat', title: '2. megoldás: három eset', steps: [
-      { say: 'Az első készletben két húszas és két tízes egyforma: 720 osztva 4-gyel, az 180.', show: sor('green', '1', `100, 50, 20, 20, 10, 10:      ${tort('6!', '2! · 2!')} = 180`) },
-      { say: 'A másodikban négy ötvenes és két ötös: 15.', show: sor('green', '2', `50, 50, 50, 50, 5, 5:      ${tort('6!', '4! · 2!')} = 15`) },
-      { say: 'A harmadikban három ötvenes és három húszas: 20.', show: sor('green', '3', `50, 50, 50, 20, 20, 20:      ${tort('6!', '3! · 3!')} = 20`) },
-      { say: 'Vagy az egyik, vagy a másik, vagy a harmadik: összeadunk. 215.', show: valasz('180 + 15 + 20 = <b>215</b> sorrend') },
-      { say: 'A három szám 2 pontot ér, az összeg 1-et.', show: pontok('a három sorrendszám 2 + az összeg 1') },
-    ] },
-    // 13
-    { kicker: '3. feladat', title: 'Faktoriálisos egyenlet', steps: [
-      { say: 'Mely pozitív egész n számokra igaz, hogy n plusz 4 faktoriális per n faktoriális egyenlő 24-szer n plusz 1-szer n plusz 3?',
-        show: feladat(3, 3, '2024. május · 5. c)', 5, `Határozza meg azokat az n pozitív egész számokat, amelyekre teljesül, hogy <span style="white-space:nowrap">${tort('(n + 4)!', 'n!')} = 24(n + 1)(n + 3).</span>`) },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Segítség: írd ki a felső faktoriális első négy tényezőjét!'),
-    ] },
-    // 14
-    { kicker: '3. feladat', title: '3. megoldás: egyszerűsíts!', steps: [
-      { say: 'A számláló első négy tényezője n plusz 4, n plusz 3, n plusz 2, n plusz 1, utána pedig n faktoriális jön. Azzal egyszerűsítünk.', show: sor('blue', '1', '(n + 4)(n + 3)(n + 2)(n + 1) = 24(n + 1)(n + 3)') },
-      { say: 'Mivel n pozitív, sem n plusz 1, sem n plusz 3 nem nulla, oszthatunk velük.', show: sor('purple', '2', '(n + 4)(n + 2) = 24            (n > 0, ezért oszthatunk)') },
-      { say: 'Kibontva, rendezve egy másodfokú egyenlet.', show: sor('blue', '3', 'n<sup>2</sup> + 6n − 16 = 0      ⟶      n = 2   vagy   n = −8') },
-      { say: 'A mínusz 8 nem pozitív. Marad az n egyenlő 2. Ellenőrzés: 6 faktoriális per 2 faktoriális 360, és 24-szer 3-szor 5 is 360.', show: valasz('<b>n = 2</b>            ellenőrzés:   360 = 24 · 3 · 5 ✓') },
-      { say: 'Pontonként halad: egyszerűsítés, osztás, rendezés, megoldás, ellenőrzés.', show: pontok('egyszerűsítés 1 + osztás 1 + rendezés 1 + a gyök 1 + ellenőrzés 1') },
-    ] },
-    // 15
-    { kicker: '4. feladat', title: 'Összekevert kulcsok', steps: [
-      { say: 'Alíz, Boglárka, Csenge és Dorka szekrénykulcsai összekeveredtek, és véletlenszerűen osztják el egymás közt őket. Mennyi a valószínűsége, hogy legalább két lány a saját kulcsát kapja vissza?',
-        show: feladat(4, 3, '2024. október · 7. c)', 7, 'Alíz, Boglárka, Csenge és Dorka szekrénykulcsai összekeveredtek, és a négy lány véletlenszerűen osztja el egymás közt a négy kulcsot. Határozza meg annak a valószínűségét, hogy <b>legalább két lány</b> a <b>saját kulcsát</b> kapja vissza!') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Legalább kettő: kettő, három vagy négy. Biztos, hogy mindhárom lehetséges?'),
-    ] },
-    // 16
-    { kicker: '4. feladat', title: '4. megoldás: három eset, de…', steps: [
-      { say: 'Az összes eset a négy kulcs sorrendje: 24.', show: [A.abra('k', KULCS, 'a négy kulcs: A, B, C, D'), sor('blue', '1', 'összes:   4! = 24')] },
-      { say: 'Mind a négyen a sajátjukat kapják: 1 eset.', show: sor('green', '2', 'mind a négy a sajátját:   1') },
-      { say: 'Pontosan hárman? Ez nem lehetséges! Ha három lány a sajátját kapja, a negyediknek is csak a sajátja marad.', show: sor('red', '3', 'pontosan három:   <b>lehetetlen</b>, a negyediknek is a sajátja marad') },
-      { say: 'Pontosan ketten: kiválasztom, melyik kettő, ez 4 alatt a 2, vagyis 6. A másik kettő kulcsa felcserélődik, ez egyféle.',
-        show: [cs('k', { mozgat: { b2: [136, 0], b3: [-136, 0] }, leir: 'C és D kulcsa felcserélődik' }), sor('green', '4', `pontosan kettő:   ${alatt(4, 2)} = 6   (a másik kettő cserél)`)] },
-      { say: 'Kedvező 1 meg 6, az 7. A valószínűség 7 huszonnegyed, nagyjából 0,292.', show: valasz(`${tort('1 + 6', '24')} = ${tort('7', '24')} ≈ <b>0,292</b>`) },
-    ] },
-    // 17
-    { kicker: '4. feladat', title: 'Mire jár a 7 pont?', steps: [
-      { say: 'Az összes eset 1 pont, a mind a négy eset szintén 1.', show: sor('green', '1', 'összes eset ⟶ 1 pont,      mind a négy ⟶ 1 pont') },
-      { say: 'Arra is jár pont, hogy kimondod: pontosan három nem lehetséges. Ezt ne hagyd ki!', show: sor('amber', '2', '„pontosan három nem lehetséges” ⟶ 1 pont') },
-      { say: 'A pontosan kettő esetért 2 pont jár, végül 1 a kedvező esetek összege, és 1 a valószínűség.', show: sor('green', '3', 'pontosan kettő ⟶ 2 pont,      kedvező összesen ⟶ 1,      valószínűség ⟶ 1') },
-      { say: 'Ez az emelt szint lényege: a lehetetlen esetet is le kell írni, és meg kell indokolni.', show: jegyzet('A lehetetlen esetet is írd le, indoklással!') },
-    ] },
-    // 18
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! Minden képletben azzal osztunk, ahányszor ugyanazt számoltuk: a kimaradók, az egyformák vagy a forgatások számával.', show: sor('blue', '1', 'osztok azzal, <b>ahányszor ugyanazt számoltam</b>') },
       { say: 'Egymás mellett: blokk. Semelyik kettő egymás mellett: rések.', show: sor('purple', '2', 'egymás mellett ⟶ blokk,      semelyik kettő ⟶ <b>rések</b>') },
       { say: 'Kerek asztalnál n mínusz 1 faktoriális, ha csak a szomszédok számítanak.', show: sor('green', '3', 'kerek asztal:   (n − 1)!   (ha csak a szomszédok számítanak)') },
       { say: 'Faktoriálisos törtnél írd ki a nagyobbik első néhány tényezőjét, és egyszerűsíts.', show: sor('amber', '4', 'faktoriálisos tört:   írd ki, és <b>egyszerűsíts</b>') },
-      { say: 'Ma 18 pontnyi emelt feladatot oldottál meg. Ügyes voltál, szia!', show: eredmeny('Ez 18 pont volt, emelt szinten! 💪') },
+      { say: 'A feladatmegoldó videóban mindezt érettségi feladatokon gyakoroljuk. Ügyes voltál, szia!', show: eredmeny('Jöhetnek az érettségi feladatok! 💪') },
     ] },
   ],
 };

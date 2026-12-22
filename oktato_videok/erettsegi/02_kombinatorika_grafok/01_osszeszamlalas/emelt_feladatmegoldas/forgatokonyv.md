@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 30 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–18. dia)
+3. **A lecke** (02–21. dia)
 
 ---
 
@@ -31,13 +31,13 @@
 
 **Szöveg:**
 
-Szia! István vagyok. Hét emelt szintű érettségi feladatot oldunk meg együtt, mindegyik összeszámlálás. Ez összesen 35 pont!
+Szia! István vagyok. Kilenc emelt szintű érettségi feladatot oldunk meg együtt, mindegyik összeszámlálás. Ez összesen 45 pont!
 <sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
 ▸ Számológép alig kell hozzá, türelem annál inkább. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg egyedül!
 <sub>🖥️ melletted: ⏸️</sub>
 
-▸ Lesz itt részhalmaz, háromféle színezés, pénzfizetés, sőt még rendszám is.
+▸ Lesz itt részhalmaz, húszjegyű számok, háromféle színezés, pénzfizetés, sőt még kétféle rendszám is.
 <sub>🖥️ melletted: témalista „✏️ Mai feladatok”: 1. Részhalmazok · 2. Színezések · 3. Fizetés hat érmével · 4. Rendszámok (egyenként jelennek meg, ahogy mondod)</sub>
 
 ▸ Papírt, ceruzát, és ha van, színes tollakat elő! Kezdjük!
@@ -88,12 +88,74 @@ Az ábra négy tartományát piros, kék és zöld színnel színezzük. A szoms
 
 ---
 
-## 04. dia – Kétszínű, nyitott doboz
+## 04. dia – Van benne 7-es, vagy nincs?
 
 🎙️ Hangfájl: **04**
 
+H a húszjegyű pozitív egészek halmaza, A pedig azoké, amelyekben van 7-es számjegy. Melyik a nagyobb: A elemszáma, vagy a komplementeréé?
+<sub>🖥️ képernyőn: 3. feladat ★★ (2025. május · 9. b), 5 pont): Legyen a H alaphalmaz a húszjegyű pozitív egész számok halmaza, az A halmaz pedig a 7-es számjegyet tartalmazó húszjegyű pozitív egész számok halmaza. Melyik a nagyobb: |A| vagy |A̅|?</sub>
+
+▸ Állítsd meg a videót, és próbáld meg egyedül! Melyiket könnyebb megszámolni?
+<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
+<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
+
+▸ A 7-es nélkülieket könnyű megszámolni: az első jegy 8-féle, mert nem lehet sem 0, sem 7. A többi tizenkilenc jegy 9-féle.
+<sub>🖥️ képernyőn: nincs 7-es:   |A̅| = 8 · 919 ≈ 1,08 · 1019</sub>
+
+▸ Az összes húszjegyű szám 9-szer 10 a tizenkilencediken. A különbség nagyjából 7,92-szer 10 a tizenkilencediken.
+<sub>🖥️ képernyőn: van 7-es:   |A| = 9 · 1019 − 8 · 919 ≈ 7,92 · 1019</sub>
+
+▸ Tehát a 7-est tartalmazókból van több, méghozzá több mint hétszer annyi!
+<sub>🖥️ képernyőn: ✓ |A| a nagyobb, több mint hétszer akkora</sub>
+
+▸ Az első jegy 1 pont, a többi jegy 1, az összes szám 1, az A elemszáma 1, és a döntés 1.
+<sub>🖥️ képernyőn: Pontozás: első jegy 1 + többi jegy 1 + |H| 1 + |A| 1 + döntés 1</sub>
+
+---
+
+## 05. dia – A „hatos” rendszámok
+
+🎙️ Hangfájl: **05**
+
+A hatos rendszámokban a HAT betűket három számjegy követi, és ezek összege 6. Hány ilyen rendszám van?
+<sub>🖥️ képernyőn: 4. feladat ★★ (2020. május · 2. b), 5 pont): A rendszámok három betűből és az azokat követő három számjegyből állnak. „Hatos” az a rendszám, amelyben a HAT betűket követő három számjegy összege 6. Hány különböző „hatos” rendszám készíthető?</sub>
+
+▸ Állítsd meg a videót, és próbáld meg egyedül! Előbb csak azt írd össze, melyik három számjegy jöhet szóba!
+<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
+<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
+
+---
+
+## 06. dia – 4. megoldás: rendezett táblázat
+
+🎙️ Hangfájl: **06**
+
+Előbb a számjegyhármasok sorrend nélkül, a legnagyobb jegy szerint csökkenve. Aztán mindegyikhez a sorrendek száma.
+<sub>🖥️ képernyőn: számjegyek · sorrendek</sub>
+
+▸ Három különböző jegynél 6 sorrend van: 5, 1, 0, aztán 4, 2, 0, és 3, 2, 1. Ez 18.
+<sub>🖥️ képernyőn: 5, 1, 0     4, 2, 0     3, 2, 1 · 3 · 6 = 18</sub>
+
+▸ Ha kettő egyforma, csak 3 sorrend van: 6, 0, 0, aztán 4, 1, 1, és 3, 3, 0. Ez 9.
+<sub>🖥️ képernyőn: 6, 0, 0     4, 1, 1     3, 3, 0 · 3 · 3 = 9</sub>
+
+▸ Ha mind egyforma, 2, 2, 2, az 1.
+<sub>🖥️ képernyőn: 2, 2, 2 · 1</sub>
+
+▸ Összesen 28. Itt a nulla állhat elöl is, hiszen ez rendszám, nem szám!
+<sub>🖥️ képernyőn: ✓ 18 + 9 + 1 = 28      (rendszámnál a 0 állhat elöl is)</sub>
+
+▸ A hét lehetőség felírása 2 pont, a sorrendek száma 2, az összeg 1 pont.
+<sub>🖥️ képernyőn: Pontozás: a hét összeg 2 + a sorrendek 2 + az összeg 1</sub>
+
+---
+
+## 07. dia – Kétszínű, nyitott doboz
+
+🎙️ Hangfájl: **07**
+
 Egy felül nyitott, négyzet alapú doboz alaplapját és négy oldallapját kívül kékre vagy pirosra festjük. Hányféle doboz készíthető, ha a forgatással egymásba vihetőket nem különböztetjük meg?
-<sub>🖥️ képernyőn: 3. feladat ★★ (2025. május · 7. c), 4 pont): Felül nyitott, négyzet alapú egyenes hasáb alakú doboz alaplapját és négy oldallapját kívül kékre vagy pirosra festjük, egy-egy lapot egyszínűre. Hányféle különböző színezésű doboz készíthető? (Két színezés különböző, ha forgatással nem vihetők át egymásba. Nem szükséges mindkét színt felhasználni.)</sub>
+<sub>🖥️ képernyőn: 5. feladat ★★ (2025. május · 7. c), 4 pont): Felül nyitott, négyzet alapú egyenes hasáb alakú doboz alaplapját és négy oldallapját kívül kékre vagy pirosra festjük, egy-egy lapot egyszínűre. Hányféle különböző színezésű doboz készíthető? (Két színezés különböző, ha forgatással nem vihetők át egymásba. Nem szükséges mindkét színt felhasználni.)</sub>
 
 ▸ Állítsd meg a videót, és próbáld meg egyedül! Kezdd azzal, hogy az alaplap kék.
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -101,9 +163,9 @@ Egy felül nyitott, négyzet alapú doboz alaplapját és négy oldallapját kí
 
 ---
 
-## 05. dia – 3. megoldás: rajzold le alulról!
+## 08. dia – 5. megoldás: rajzold le alulról!
 
-🎙️ Hangfájl: **05**
+🎙️ Hangfájl: **08**
 
 Tegyük fel, hogy az alaplap kék. Alulról nézve középen az alaplap, körülötte a négy oldallap. Hány oldallap piros? Lehet nulla. Lehet egy. Lehet kettő: egymás mellett vagy egymással szemben. Lehet három. És lehet mind a négy.
 <sub>🖥️ képernyőn: [ábra: hat doboz alulról, kék alaplappal] | [ábra: 0, 1, 2 (kétféle), 3, 4 piros oldallap]</sub>
@@ -122,12 +184,12 @@ Tegyük fel, hogy az alaplap kék. Alulról nézve középen az alaplap, körül
 
 ---
 
-## 06. dia – 210 forint hat érmével
+## 09. dia – 210 forint hat érmével
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **09**
 
 Lali zsebében 100, 50, 20, 10 és 5 forintosok vannak, mindegyikből több is. Igazold, hogy a 210 forint hat érmével pontosan háromféleképpen fizethető ki!
-<sub>🖥️ képernyőn: 4. feladat ★★★ (2022. május · 5. b), 5 pont): Lali vesz egy lekváros palacsintát 210 Ft-ért. Zsebében 100, 50, 20, 10 és 5 Ft-os érmék vannak, mindegyikből több is. Igazolja, hogy 6 érmével három különböző módon fizethető ki 210 Ft! (Két fizetés különböző, ha legalább az egyik címletű érméből eltérő számút használunk fel.)</sub>
+<sub>🖥️ képernyőn: 6. feladat ★★★ (2022. május · 5. b), 5 pont): Lali vesz egy lekváros palacsintát 210 Ft-ért. Zsebében 100, 50, 20, 10 és 5 Ft-os érmék vannak, mindegyikből több is. Igazolja, hogy 6 érmével három különböző módon fizethető ki 210 Ft! (Két fizetés különböző, ha legalább az egyik címletű érméből eltérő számút használunk fel.)</sub>
 
 ▸ Állítsd meg a videót, és próbáld meg egyedül! A legnagyobb érmével kezdd!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -135,9 +197,9 @@ Lali zsebében 100, 50, 20, 10 és 5 forintosok vannak, mindegyikből több is. 
 
 ---
 
-## 07. dia – 4. megoldás: a százas szerint
+## 10. dia – 6. megoldás: a százas szerint
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **10**
 
 Hány százas lehet? Kettő nem, mert a maradék 10 forinthoz legfeljebb két érme kell. Ez összesen csak négy érme.
 <sub>🖥️ képernyőn: 2 db 100-as:   marad 10 Ft, legfeljebb 2 érme  ⟶  kevés</sub>
@@ -159,12 +221,12 @@ Hány százas lehet? Kettő nem, mert a maradék 10 forinthoz legfeljebb két é
 
 ---
 
-## 08. dia – Az új magyar rendszámok
+## 11. dia – Az új magyar rendszámok
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **11**
 
 Az új rendszám 4 betű és 3 számjegy. Az első két betű vagy két magánhangzó, vagy két mássalhangzó, de nem lehet kétjegyű betű. Hány rendszám készíthető?
-<sub>🖥️ képernyőn: 5. feladat ★★ (2023. május · 2. b), 6 pont): Egy rendszám 4 betű a latin ábécéből (26 betű: 5 magánhangzó, 21 mássalhangzó), majd 3 számjegy. Az első két betű vagy mindkettő magánhangzó, vagy mindkettő mássalhangzó, de nem lehet CS, GY, LY, NY, SZ, TY, ZS. A 3. és 4. betű tetszőleges. A három számjegy tetszőleges, de nem lehet 000. Hány ilyen rendszám készíthető?</sub>
+<sub>🖥️ képernyőn: 7. feladat ★★ (2023. május · 2. b), 6 pont): Egy rendszám 4 betű a latin ábécéből (26 betű: 5 magánhangzó, 21 mássalhangzó), majd 3 számjegy. Az első két betű vagy mindkettő magánhangzó, vagy mindkettő mássalhangzó, de nem lehet CS, GY, LY, NY, SZ, TY, ZS. A 3. és 4. betű tetszőleges. A három számjegy tetszőleges, de nem lehet 000. Hány ilyen rendszám készíthető?</sub>
 
 ▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -172,9 +234,9 @@ Az új rendszám 4 betű és 3 számjegy. Az első két betű vagy két magánha
 
 ---
 
-## 09. dia – 5. megoldás: előbb a betűpár
+## 12. dia – 7. megoldás: előbb a betűpár
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **12**
 
 Az első két betűvel van a baj, tehát azzal kezdünk. Két magánhangzó: 5-ször 5, az 25.
 <sub>🖥️ képernyőn: két magánhangzó:   5 · 5 = 25</sub>
@@ -193,9 +255,9 @@ Az első két betűvel van a baj, tehát azzal kezdünk. Két magánhangzó: 5-s
 
 ---
 
-## 10. dia – Mire jár a 6 pont?
+## 13. dia – Mire jár a 6 pont?
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **13**
 
 A magánhangzós eset 1 pont. A mássalhangzós, a 7 tiltott pár levonásával együtt, 2 pont. Az összegük 1.
 <sub>🖥️ képernyőn: 25 ⟶ 1 pont,      434 ⟶ 2 pont,      459 ⟶ 1 pont</sub>
@@ -211,12 +273,12 @@ A magánhangzós eset 1 pont. A mássalhangzós, a 7 tiltott pár levonásával 
 
 ---
 
-## 11. dia – Nyolc kocka
+## 14. dia – Nyolc kocka
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **14**
 
 Egy fémkocka minden lapja sárga vagy kék, és mindkét szín előfordul. Igazold, hogy összesen 8-féle kocka van, ha a forgatással egymásba vihetőket nem különböztetjük meg!
-<sub>🖥️ képernyőn: 6. feladat ★★★ (2021. október · 8. a), 6 pont): A fémkocka mindegyik lapja sárga vagy kék színűre van festve úgy, hogy mind a két szín előfordul. Igazolja, hogy (színezés szerint) összesen 8-féle kocka van, ha a forgatással egymásba vihető színezéseket nem tekintjük különbözőnek!</sub>
+<sub>🖥️ képernyőn: 8. feladat ★★★ (2021. október · 8. a), 6 pont): A fémkocka mindegyik lapja sárga vagy kék színűre van festve úgy, hogy mind a két szín előfordul. Igazolja, hogy (színezés szerint) összesen 8-féle kocka van, ha a forgatással egymásba vihető színezéseket nem tekintjük különbözőnek!</sub>
 
 ▸ Állítsd meg a videót, és próbáld meg egyedül! A sárga lapok száma szerint bonts esetekre!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -224,9 +286,9 @@ Egy fémkocka minden lapja sárga vagy kék, és mindkét szín előfordul. Igaz
 
 ---
 
-## 12. dia – 6. megoldás: a sárga lapok száma szerint
+## 15. dia – 8. megoldás: a sárga lapok száma szerint
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **15**
 
 Kiterítve rajzolom a kockákat. Egy sárga lap: 1 eset, mindegy, melyik lap az.
 <sub>🖥️ képernyőn: [ábra: nyolc kocka hálója] | [ábra: 1 sárga lap] | 1 sárga:   1 eset</sub>
@@ -245,12 +307,12 @@ Kiterítve rajzolom a kockákat. Egy sárga lap: 1 eset, mindegy, melyik lap az.
 
 ---
 
-## 13. dia – Hat tartomány négy színnel
+## 16. dia – Hat tartomány négy színnel
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **16**
 
 A téglalap hat tartományát négy színnel színezzük, az érintkezők nem lehetnek egyformák. Hányféleképpen tehetjük meg úgy, hogy A és C színe különböző legyen?
-<sub>🖥️ képernyőn: [ábra: téglalap hat tartománnyal] | 7. feladat ★★★ (2022. október · 5. a), 7 pont): A hat tartományt úgy kell kiszínezni, hogy azonos színű tartományok ne érintkezzenek. A színek: piros, kék, zöld, sárga (nem kötelező mindet felhasználni). Hányféleképpen színezhető ki a téglalap úgy, hogy az A és C tartományok színe különböző legyen? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
+<sub>🖥️ képernyőn: [ábra: téglalap hat tartománnyal] | 9. feladat ★★★ (2022. október · 5. a), 7 pont): A hat tartományt úgy kell kiszínezni, hogy azonos színű tartományok ne érintkezzenek. A színek: piros, kék, zöld, sárga (nem kötelező mindet felhasználni). Hányféleképpen színezhető ki a téglalap úgy, hogy az A és C tartományok színe különböző legyen? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ Hol kezdjük? A, B és D páronként szomszédosak, tehát ők hárman biztosan különböznek. 4-szer 3-szor 2, az 24.
@@ -261,9 +323,9 @@ A téglalap hat tartományát négy színnel színezzük, az érintkezők nem le
 
 ---
 
-## 14. dia – 7. megoldás: C dönti el a többit
+## 17. dia – 9. megoldás: C dönti el a többit
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **17**
 
 A piros, B kék, D zöld. C nem lehet kék a B miatt, és nem lehet piros, mert A-tól különböznie kell. Tehát sárga vagy zöld.
 <sub>🖥️ képernyőn: [ábra: téglalap hat tartománnyal] | [ábra: kiszíneződik] | C:   sárga vagy zöld</sub>
@@ -279,9 +341,9 @@ A piros, B kék, D zöld. C nem lehet kék a B miatt, és nem lehet piros, mert 
 
 ---
 
-## 15. dia – Miért nem elég végigszorozni?
+## 18. dia – Miért nem elég végigszorozni?
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **18**
 
 Érdemes lerajzolni gráffal is: a tartományok a pontok, a szomszédságok az élek.
 <sub>🖥️ képernyőn: [gráf: 6 pont, 9 él]</sub>
@@ -297,9 +359,9 @@ A piros, B kék, D zöld. C nem lehet kék a B miatt, és nem lehet piros, mert 
 
 ---
 
-## 16. dia – Mi szerint bontottunk?
+## 19. dia – Mi szerint bontottunk?
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **19**
 
 Nézzük végig, mi volt a kulcs! A részhalmaznál megfordítottuk: melyik az az egy, ami kimarad?
 <sub>🖥️ képernyőn: részhalmaz:   mi marad ki?</sub>
@@ -315,9 +377,9 @@ Nézzük végig, mi volt a kulcs! A részhalmaznál megfordítottuk: melyik az a
 
 ---
 
-## 17. dia – Tipikus hibák emelten
+## 20. dia – Tipikus hibák emelten
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **20**
 
 Az első hiba: végigszoroz, pedig egy későbbi lépés függ a korábbitól.
 <sub>🖥️ képernyőn: végigszoroz, pedig a későbbi lépés függ a korábbitól</sub>
@@ -333,11 +395,11 @@ Az első hiba: végigszoroz, pedig egy későbbi lépés függ a korábbitól.
 
 ---
 
-## 18. dia – Összegzés és házi kihívás
+## 21. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **21**
 
-Ügyes voltál, ez 35 pontnyi emelt szintű feladat volt! És itt a házi kihívás: egy konvex négyszöget az átlói négy háromszögre bontanak. Négy színünk van, a szomszédosak különböznek. Hány olyan színezés van, amelyhez pontosan 3 színt használunk?
+Ügyes voltál, ez 45 pontnyi emelt szintű feladat volt! És itt a házi kihívás: egy konvex négyszöget az átlói négy háromszögre bontanak. Négy színünk van, a szomszédosak különböznek. Hány olyan színezés van, amelyhez pontosan 3 színt használunk?
 <sub>🖥️ képernyőn: Feladat ★★★ (2021. május · 2. b), 6 pont): Az ABCD konvex négyszöget az átlói négy háromszögre bontják. Ezeket pirosra, kékre, sárgára vagy zöldre színezzük úgy, hogy bármely két szomszédos háromszög különböző színű legyen, de az egymással szemben fekvők azonos színűek is lehetnek. Hány olyan színezés lehetséges, amelyhez pontosan 3 színt használunk?</sub>
 
 ▸ Segítségül: négy háromszög, három szín, tehát kettő biztosan egyforma. Melyik kettő lehet az?
@@ -351,4 +413,4 @@ Az első hiba: végigszoroz, pedig egy későbbi lépés függ a korábbitól.
 
 ---
 
-*Becsült hossz: kb. 9 perc.*
+*Becsült hossz: kb. 11 perc.*

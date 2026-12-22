@@ -1,4 +1,4 @@
-# Gráfok és bizonyítások – emelt szintű feladatok – forgatókönyv
+# Gráfelméleti bizonyítások – emelt szintű feladatok – forgatókönyv
 
 *Érettségi · Emelt szint · 2. Kombinatorika és gráfok*
 
@@ -11,7 +11,7 @@
 
 ### A videó felépítése
 
-1. **01. dia – személyes bevezető** (kb. 30 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
+1. **01. dia – személyes bevezető** (kb. 35 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
 3. **A lecke** (02–16. dia)
 
@@ -19,7 +19,7 @@
 
 ## 01. dia – Személyes bevezető (kamerába)
 
-🎥 Videófájl: **01** (pl. `01.mp4`)  ·  ⏱️ kb. 30 másodperc
+🎥 Videófájl: **01** (pl. `01.mp4`)  ·  ⏱️ kb. 35 másodperc
 
 **Felvételi tippek:**
 - **Fekvő** telefonnal vegyél fel (16:9), szemmagasságban, és nézz a kamerába, ne a kijelzőre.
@@ -31,14 +31,14 @@
 
 **Szöveg:**
 
-Szia! István vagyok. Öt emelt szintű gráfos feladatot oldunk meg együtt, összesen 29 pontért. Mindegyikben indokolni kell!
+Szia! István vagyok. Ma bizonyítós gráffeladatokat oldunk meg: négy érettségi feladatot és három gyakorló feladatot. Mindegyikben indokolni kell!
 <sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
-▸ Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg egyedül. A gráfot mindig rajzold le, úgy sokkal könnyebb!
-<sub>🖥️ melletted: ⏸️</sub>
+▸ Itt a fejtörő! Egy tízpontú gráfnak 37 éle van. Lehet, hogy mégis két darabra esik szét? Vagy biztosan összefüggő?
+<sub>🖥️ melletted: 🕸️ · a ceruza felírja: 10 pont, 37 él · nagy ?</sub>
 
-▸ Lesz színezett gráf, egy állítás és a megfordítása, kézfogások, és két pingpongos feladat is.
-<sub>🖥️ melletted: témalista „✏️ Mai feladatok”: 1. Színezett gráf · 2. Állítás és megfordítása · 3. Kézfogások · 4. Két bajnokság (egyenként jelennek meg, ahogy mondod)</sub>
+▸ Gondolkodj rajta, a videó közben megkapod a választ! Lesz még fa és komplementere, egyszínű kör, egy állítás és a megfordítása, és kézfogások.
+<sub>🖥️ melletted: témalista „✏️ Mai feladatok”: 1. Fa és komplementere · 2. Egyszínű kör · 3. Állítás és megfordítása · 4. Kézfogások (egyenként jelennek meg, ahogy mondod)</sub>
 
 ▸ Papírt, ceruzát elő, és kezdjük!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
@@ -47,12 +47,71 @@ Szia! István vagyok. Öt emelt szintű gráfos feladatot oldunk meg együtt, ö
 
 ---
 
-## 02. dia – Egyszínű kör
+## 02. dia – Fa és komplementere
 
 🎙️ Hangfájl: **02**
 
+Kezdjük egy rövid érettségi feladattal! Legyen G egy ötpontú fagráf. Lehetséges-e, hogy G komplementere is fagráf?
+<sub>🖥️ képernyőn: 1. feladat ★ (2025. május · 8. a), 4 pont): Legyen G egy ötpontú fagráf. Lehetséges-e, hogy ekkor G komplementere is fagráf?</sub>
+
+▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
+<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
+<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
+
+▸ G-nek 5 pontja van, tehát 4 éle. Az ötpontú teljes gráfnak 10 éle van.
+<sub>🖥️ képernyőn: G éleinek száma:   5 − 1 = 4,      a teljes gráfé:   (5 alatt a 2) = 10</sub>
+
+▸ A komplementernek így 6 éle van. De egy ötpontú fának csak 4 lehet!
+<sub>🖥️ képernyőn: a komplementeré:   10 − 4 = 6   ≠   4</sub>
+
+▸ Tehát nem lehetséges.
+<sub>🖥️ képernyőn: ✓ nem lehetséges</sub>
+
+▸ Válasz, G élszáma, a teljes gráf élszáma, és a 6 él az ellentmondással: mind 1 pont.
+<sub>🖥️ képernyőn: Pontozás: válasz 1 + G élei 1 + teljes gráf élei 1 + ellentmondás 1</sub>
+
+---
+
+## 03. dia – A videó eleji fejtörő: 37 él
+
+🎙️ Hangfájl: **03**
+
+És itt a videó eleji kérdés, gyakorló feladatként. Egy tízpontú egyszerű gráfnak 37 éle van. Bizonyítsd be, hogy összefüggő!
+<sub>🖥️ képernyőn: 2. feladat ★★ (Gyakorló feladat): Egy tízpontú egyszerű gráfnak 37 éle van. Bizonyítsa be, hogy a gráf összefüggő!</sub>
+
+▸ Állítsd meg a videót, és próbáld meg egyedül! Segítség: tegyük fel, hogy nem összefüggő. Mit tudsz mondani két olyan pontról, amelyek különböző részben vannak?
+<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
+<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
+
+---
+
+## 04. dia – 2. megoldás: két pont, két részben
+
+🎙️ Hangfájl: **04**
+
+Indirekt bizonyítunk. Tegyük fel, hogy nem összefüggő! Akkor van két pont, u és v, amelyek között nincs út.
+<sub>🖥️ képernyőn: [gráf: 10 pont] | [ábra: u és v piros] | tegyük fel:   u és v között nincs út</sub>
+
+▸ Az u v él biztosan hiányzik. És nézz bármelyik másik pontot, mondjuk a-t! Ha u-val és v-vel is össze volna kötve, akkor u-ból a-n át v-be jutnék. Tehát az ua és a va él közül legalább az egyik hiányzik.
+<sub>🖥️ képernyőn: [ábra: az ua él megvan] | [ábra: a va él hiányzik] | uv hiányzik;   minden más pontnál legalább egy a két él közül hiányzik</sub>
+
+▸ A másik 8 pont mindegyikénél hiányzik legalább egy él, és hiányzik az uv is. Ez legalább 9 hiányzó él.
+<sub>🖥️ képernyőn: hiányzik legalább   8 + 1 = 9   él</sub>
+
+▸ A teljes gráfnak 45 éle van, így legfeljebb 36 maradhat. De 37 van! Ellentmondás, tehát a gráf összefüggő.
+<sub>🖥️ képernyőn: ✓ legfeljebb (10 alatt a 2) − 9 = 45 − 9 = 36 &lt; 37   ⟶   összefüggő ∎</sub>
+
+▸ Figyeld meg: 36 éllel még szét is eshet. Egy pont egyedül, a többi kilenc pedig teljes gráf.
+<sub>🖥️ képernyőn: 36 él még kevés: egy magányos pont + a 9 pontú teljes gráf ((9 alatt a 2) = 36 él)</sub>
+
+---
+
+## 05. dia – Egyszínű kör
+
+🎙️ Hangfájl: **05**
+
 A gráf 9 élét kékre, 3 élét zöldre színezzük. Igazold, hogy bárhogyan is színezünk, mindig lesz egyszínű kör!
-<sub>🖥️ képernyőn: [gráf: 8 pont, 12 él] | 1. feladat ★★ (2020. május · 3. c), 3 pont): A nyolcpontú gráf 9 élét kékre, 3 élét pedig zöldre színezzük. Igazolja, hogy bármelyik ilyen színezésnél lesz a gráfban egyszínű (gráfelméleti) kör! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
+<sub>🖥️ képernyőn: [gráf: 8 pont, 12 él] | 3. feladat ★★ (2020. május · 3. c), 3 pont): A nyolcpontú gráf 9 élét kékre, 3 élét pedig zöldre színezzük. Igazolja, hogy bármelyik ilyen színezésnél lesz a gráfban egyszínű (gráfelméleti) kör! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ Az első megoldás: négy háromszög van az ábrán, és nincs közös élük.
@@ -61,11 +120,14 @@ A gráf 9 élét kékre, 3 élét zöldre színezzük. Igazold, hogy bárhogyan 
 ▸ A 3 zöld él legfeljebb három háromszögbe jut. Marad legalább egy, amelynek minden éle kék. Ez egyszínű kör!
 <sub>🖥️ képernyőn: ✓ 3 zöld él  ⟶  marad egy csupa kék háromszög ∎</sub>
 
+▸ A háromszögek észrevétele 1 pont, a befejezés 2.
+<sub>🖥️ képernyőn: Pontozás: négy háromszög, közös él nélkül 1 + a csupa kék háromszög 2</sub>
+
 ---
 
-## 03. dia – Egy másik bizonyítás
+## 06. dia – Egy másik bizonyítás
 
-🎙️ Hangfájl: **03**
+🎙️ Hangfájl: **06**
 
 Van egy másik út is, és ez a színezés elhelyezkedését egyáltalán nem használja.
 <sub>🖥️ képernyőn: Amit tudunk: Ha egy n pontú gráfban nincs kör, akkor legfeljebb n − 1 éle van.</sub>
@@ -81,12 +143,12 @@ Van egy másik út is, és ez a színezés elhelyezkedését egyáltalán nem ha
 
 ---
 
-## 04. dia – Egy állítás és a megfordítása
+## 07. dia – Egy állítás és a megfordítása
 
-🎙️ Hangfájl: **04**
+🎙️ Hangfájl: **07**
 
 Kilencpontú, összefüggő, egyszerű gráfokról beszélünk. Az állítás: ha minden pont fokszáma legalább 2, akkor a gráfban van kör. Igaz vagy hamis? És mi a helyzet a megfordításával?
-<sub>🖥️ képernyőn: 2. feladat ★★ (2026. május · 6. a), b), 6 pont): Ha egy (kilencpontú, összefüggő, egyszerű) gráfban minden pont fokszáma legalább 2, akkor a gráfban van kör. a) Döntse el, hogy az állítás igaz vagy hamis! Válaszát indokolja! b) Fogalmazza meg az állítás megfordítását, és döntse el, hogy igaz vagy hamis! Válaszát indokolja!</sub>
+<sub>🖥️ képernyőn: 4. feladat ★★ (2026. május · 6. a), b), 6 pont): Ha egy (kilencpontú, összefüggő, egyszerű) gráfban minden pont fokszáma legalább 2, akkor a gráfban van kör. a) Döntse el, hogy az állítás igaz vagy hamis! Válaszát indokolja! b) Fogalmazza meg az állítás megfordítását, és döntse el, hogy igaz vagy hamis! Válaszát indokolja!</sub>
 
 ▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -94,9 +156,9 @@ Kilencpontú, összefüggő, egyszerű gráfokról beszélünk. Az állítás: h
 
 ---
 
-## 05. dia – 2. a) Az állítás igaz
+## 08. dia – 4. a) Az állítás igaz
 
-🎙️ Hangfájl: **05**
+🎙️ Hangfájl: **08**
 
 Az állítás igaz. Tegyük fel, hogy nincs benne kör! Akkor ez az összefüggő gráf fa.
 <sub>🖥️ képernyőn: tegyük fel, hogy nincs kör   ⟶   összefüggő és körmentes:   fa</sub>
@@ -115,9 +177,9 @@ Az állítás igaz. Tegyük fel, hogy nincs benne kör! Akkor ez az összefügg�
 
 ---
 
-## 06. dia – 2. b) A megfordítás hamis
+## 09. dia – 4. b) A megfordítás hamis
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **09**
 
 A megfordításban a feltétel és a következmény helyet cserél: ha a gráfban van kör, akkor minden pont fokszáma legalább 2.
 <sub>🖥️ képernyőn: A megfordítás: Ha egy ilyen gráfban van kör, akkor minden pontjának fokszáma legalább 2.</sub>
@@ -133,25 +195,50 @@ A megfordításban a feltétel és a következmény helyet cserél: ha a gráfba
 
 ---
 
-## 07. dia – Hány kézfogás történhetett?
+## 10. dia – Hány levele van a fának?
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **10**
+
+Gyakorló feladat jön. Egy fának van legalább 3 fokú pontja. Bizonyítsd be, hogy legalább 3 levele van!
+<sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Egy fagráfnak van olyan pontja, amelynek a fokszáma legalább 3. Bizonyítsa be, hogy a fának legalább 3 levele (1 fokú pontja) van!</sub>
+
+▸ Állítsd meg a videót, és próbáld meg egyedül! Segítség: mennyi egy n pontú fa fokszámainak összege?
+<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
+<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
+
+▸ Legyen n pont és L levél. Az n pontú fának n mínusz 1 éle van, ezért a fokszámok összege 2n mínusz 2.
+<sub>🖥️ képernyőn: n pont, n − 1 él   ⟶   fokszámösszeg = 2n − 2</sub>
+
+▸ Becsüljük alulról! A levelek 1-et adnak, a nagy pont legalább 3-at, a többi n mínusz L mínusz 1 pont legalább 2-t, hiszen nem levél.
+<sub>🖥️ képernyőn: fokszámösszeg ≥ L · 1 + 3 + 2 · (n − L − 1) = 2n + 1 − L</sub>
+
+▸ Tehát 2n plusz 1 mínusz L legfeljebb 2n mínusz 2. Rendezve: L legalább 3.
+<sub>🖥️ képernyőn: ✓ 2n + 1 − L ≤ 2n − 2   ⟶   L ≥ 3 ∎</sub>
+
+▸ A becslésnél ne felejtsd el kimondani: aki nem levél, annak a foka legalább 2. Fában nincs 0 fokú pont, ha legalább két pontja van.
+<sub>🖥️ képernyőn: Kulcs: aki nem levél, annak a foka legalább 2</sub>
+
+---
+
+## 11. dia – Hány kézfogás történhetett?
+
+🎙️ Hangfájl: **11**
 
 Hat ember van az öltözőben, néhányan már kezet fogtak. Mindenkitől megkérdezzük, hány emberrel fogott kezet. A válaszok között öt különböző érték van. Hány kézfogás történhetett összesen?
-<sub>🖥️ képernyőn: 3. feladat ★★★ (2024. május · 9. c), 6 pont): Az öltözőben hatan vannak, akik közül néhányan már kezet fogtak egymással. Mind a hat embertől megkérdeztük, hogy eddig hány másik emberrel fogott kezet. A válaszok között van öt különböző érték. Hány kézfogás történhetett eddig összesen?</sub>
+<sub>🖥️ képernyőn: 6. feladat ★★★ (2024. május · 9. c), 6 pont): Az öltözőben hatan vannak, akik közül néhányan már kezet fogtak egymással. Mind a hat embertől megkérdeztük, hogy eddig hány másik emberrel fogott kezet. A válaszok között van öt különböző érték. Hány kézfogás történhetett eddig összesen?</sub>
 
 ▸ Állítsd meg a videót, és próbáld meg egyedül! Segítség: lehet egyszerre 0 és 5 is a válaszok között?
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Hat pont, a fokszám 0-tól 5-ig bármi lehet. De a 0 és az 5 nem fordulhat elő egyszerre, ezt az előző videóban bizonyítottuk. Tehát az öt különböző érték vagy 0, 1, 2, 3, 4, vagy 1, 2, 3, 4, 5.
+▸ Hat pont, a fokszám 0-tól 5-ig bármi lehet. De a 0 és az 5 nem fordulhat elő egyszerre, ezt a tananyagvideóban bizonyítottuk. Tehát az öt különböző érték vagy 0, 1, 2, 3, 4, vagy 1, 2, 3, 4, 5.
 <sub>🖥️ képernyőn: 0 és 5 együtt nem lehet   ⟶   0, 1, 2, 3, 4   vagy   1, 2, 3, 4, 5</sub>
 
 ---
 
-## 08. dia – 3. megoldás: mennyi a hatodik fokszám?
+## 12. dia – 6. megoldás: mennyi a hatodik fokszám?
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **12**
 
 Első eset: 0, 1, 2, 3, 4, és egy x. A pontokba a fokszámokat írtam. A 4-es a 0-son kívül mindenkivel össze van kötve.
 <sub>🖥️ képernyőn: [gráf: hat pont, bennük a fokszám: 4, 3, x, 0, 1, 2] | [ábra: a 4-es élei] | 4-es:   mindenkivel, csak a 0-val nem</sub>
@@ -167,9 +254,9 @@ Első eset: 0, 1, 2, 3, 4, és egy x. A pontokba a fokszámokat írtam. A 4-es a
 
 ---
 
-## 09. dia – A második eset lerajzolva
+## 13. dia – A második eset lerajzolva
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **13**
 
 Rajzoljuk le a második esetet is! Az 5-ös mindenkivel össze van kötve.
 <sub>🖥️ képernyőn: [gráf: hat pont, bennük a fokszám: 5, 4, 3, x, 2, 1] | [ábra: az 5-ös élei] | 5-ös:   mindenkivel</sub>
@@ -188,104 +275,34 @@ Rajzoljuk le a második esetet is! Az 5-ös mindenkivel össze van kötve.
 
 ---
 
-## 10. dia – Játszott-e Dóra Fanni ellen?
-
-🎙️ Hangfájl: **10**
-
-Hat barát pingpongbajnokságot játszik, mindenki mindenkivel egyszer. 9 mérkőzés után mindenki páratlan számú mérkőzésen van túl. András csak Bori ellen játszott, Csaba még nem játszott Ervin ellen. Játszott-e már Dóra Fanni ellen?
-<sub>🖥️ képernyőn: 4. feladat ★★★ (2022. május · 8. b), 7 pont): András, Bori, Csaba, Dóra, Ervin és Fanni bajnokságán mindenki mindenki ellen egy mérkőzést játszik. 9 mérkőzés után mindegyikük páratlan számú mérkőzésen van túl. András az eddigi egyetlen meccsét Bori ellen játszotta, Csaba még nem játszott Ervin ellen. Játszott-e már Dóra Fanni ellen?</sub>
-
-▸ Állítsd meg a videót, és próbáld meg egyedül! Kezdd a fokszámok összegével!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
----
-
-## 11. dia – 4. megoldás: a fokszámok
-
-🎙️ Hangfájl: **11**
-
-9 él van, tehát a fokszámok összege 18. Andrásé 1, a másik ötnek összesen 17 jut.
-<sub>🖥️ képernyőn: [gráf: 6 pont] | [ábra: 1 él berajzolása] | 2 · 9 = 18,      B + C + D + E + F = 17</sub>
-
-▸ Mind az öt páratlan: 1, 3 vagy 5. Ha nem lenne köztük 5-ös, legfeljebb 5-ször 3, vagyis 15 jönne ki. Tehát van 5-ös.
-<sub>🖥️ képernyőn: mind páratlan; 5-ös nélkül legfeljebb 15   ⟶   van 5-ös</sub>
-
-▸ 5-ös csak az lehet, aki Andrással is játszott, vagyis Bori.
-<sub>🖥️ képernyőn: [ábra: 4 él berajzolása, pontok kiemelése] | az 5-ös András ellen is játszott   ⟶   Bori</sub>
-
-▸ Csabára, Dórára, Ervinre és Fannira 12 marad. Egyikük sem 5-ös, tehát mindegyikük foka pontosan 3.
-<sub>🖥️ képernyőn: C + D + E + F = 12,   mindegyik legfeljebb 3   ⟶   mindegyik 3</sub>
-
----
-
-## 12. dia – 4. megoldás: a hiányzó él
-
-🎙️ Hangfájl: **12**
-
-Itt tartunk. Csaba nem játszott Ervinnel és Andrással. A 3 mérkőzése tehát Bori, Dóra és Fanni ellen volt.
-<sub>🖥️ képernyőn: [gráf: 6 pont, 5 él] | [ábra: 2 él berajzolása] | Csaba:   B, D, F</sub>
-
-▸ Ervin ugyanígy: Bori, Dóra és Fanni.
-<sub>🖥️ képernyőn: [ábra: 2 él berajzolása] | Ervin:   B, D, F</sub>
-
-▸ Most nézd Dórát! Bori, Csaba, Ervin: megvan a három mérkőzése. Több nem lehet.
-<sub>🖥️ képernyőn: [ábra: pontok kiemelése] | Dóra:   B, C, E   ⟶   megvan a 3</sub>
-
-▸ Tehát Dóra még nem játszott Fanni ellen.
-<sub>🖥️ képernyőn: ✓ Dóra még nem játszott Fanni ellen</sub>
-
-▸ Ha csak a kész gráfot rajzolod le, indoklás nélkül, 7 helyett 4 pontot kapsz.
-<sub>🖥️ képernyőn: Csak a kész gráf, indoklás nélkül: 7 helyett 4 pont</sub>
-
----
-
-## 13. dia – Hányat játszott Boróka?
-
-🎙️ Hangfájl: **13**
-
-Három kétfős csapat van: Attila és Boróka, Csaba és Dóra, Emil és Fanni. Mindenki a másik két csapat mindkét tagjával játszik egyszer. Egy adott pillanatban a többi öt játékos mind különböző számú mérkőzést játszott. Hányat játszott Boróka?
-<sub>🖥️ képernyőn: 5. feladat ★★★ (2023. október · 6. c), 7 pont): A csapatok: Attila–Boróka, Csaba–Dóra, Emil–Fanni. Mindhárom csapat mindkét tagja egyszer játszik a másik két csapat mindkét tagjával (az egy csapatba tartozók nem játszanak egymás ellen). Az egyik mérkőzés után Attila megfigyelte, hogy a többi öt játékos mind különböző számú mérkőzést játszott eddig. Hány mérkőzést játszott eddig Boróka?</sub>
-
-▸ Állítsd meg a videót, és próbáld meg egyedül! Segítség: legfeljebb hány mérkőzése lehet valakinek?
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
----
-
-## 14. dia – 5. megoldás: ki a 4-es és ki a 0-s?
+## 14. dia – Mindig van közös ismerős?
 
 🎙️ Hangfájl: **14**
 
-Mindenkinek legfeljebb 4 ellenfele van. Öt ember, öt különböző szám: 0, 1, 2, 3 és 4, mindegyik pontosan egyszer.
-<sub>🖥️ képernyőn: [gráf: A–B, C–D, E–F csapattársak egymás alatt] | legfeljebb 4 meccs   ⟶   0, 1, 2, 3, 4 mind egyszer</sub>
+Az utolsó gyakorló feladat. Kilenc ember van egy társaságban, és mindenki legalább négy másikat ismer. Bizonyítsd be, hogy bármely két ember vagy ismeri egymást, vagy van közös ismerősük!
+<sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Egy kilencfős társaságban mindenki legalább négy másikat ismer (az ismeretség kölcsönös). Bizonyítsa be, hogy bármely két ember vagy ismeri egymást, vagy van közös ismerősük!</sub>
 
-▸ Aki 4-et játszott, az mindenkivel játszott, csak a csapattársával nem. A 0-s tehát csak a 4-es csapattársa lehet!
-<sub>🖥️ képernyőn: a 0-s a 4-es csapattársa</sub>
-
-▸ Boróka nem lehet a 4-es, mert az ő csapattársa Attila, és a 0-nak a többi öt között kell lennie. A 0-s sem lehet, ugyanezért. Legyen mondjuk Csaba a 4-es, akkor Dóra a 0-s.
-<sub>🖥️ képernyőn: [ábra: 4 él berajzolása, pontok kiemelése] | legyen Csaba 4-es, Dóra 0-s</sub>
-
-▸ Boróka, Emil és Fanni foka így valamilyen sorrendben 1, 2, 3.
-<sub>🖥️ képernyőn: Boróka, Emil, Fanni:   1, 2, 3 valamilyen sorrendben</sub>
+▸ Állítsd meg a videót, és próbáld meg egyedül! Segítség: hány ember jöhet szóba közös ismerősként?
+<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
+<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ---
 
-## 15. dia – 5. megoldás: 1, 2 vagy 3?
+## 15. dia – 7. megoldás: skatulyaelv
 
 🎙️ Hangfájl: **15**
 
-Mindhármuk játszott már Csabával, tehát egy mérkőzésük van. Ha Borókának 3 lenne, akkor Emillel és Fannival is játszott volna. Így mindkettőnek legalább 2 lenne, és senkié sem lenne 1.
-<sub>🖥️ képernyőn: [gráf: 6 pont, 4 él] | Boróka 3:   Emil és Fanni is legalább 2   ⟶   nincs 1-es</sub>
+Legyen u és v két ember, akik nem ismerik egymást. A többiek száma 9 mínusz 2, vagyis 7.
+<sub>🖥️ képernyőn: [gráf: 9 pont] | [ábra: u és v piros] | u és v nem ismeri egymást;   a többiek:   7 ember</sub>
 
-▸ Ha Borókának 1 lenne, akkor sem Emillel, sem Fannival nem játszott. Így Emil és Fanni csak Csabával és Attilával játszhatott, legfeljebb kettőt, és senkié sem lenne 3.
-<sub>🖥️ képernyőn: Boróka 1:   Emil és Fanni legfeljebb 2   ⟶   nincs 3-as</sub>
+▸ U legalább 4 ismerőse és v legalább 4 ismerőse mind e hét ember közül kerül ki.
+<sub>🖥️ képernyőn: [ábra: u négy ismerőse] | [ábra: v négy ismerőse] | legalább 4 + 4 = 8 ismerős,   de csak 7 hely</sub>
 
-▸ Marad a 2. És ez lehetséges is: Emil játszott Attilával és Borókával is, Fanni csak Csabával.
-<sub>🖥️ képernyőn: [ábra: 2 él berajzolása] | [ábra: pontok kiemelése] | Emil 3, Boróka 2, Fanni 1</sub>
+▸ Nyolc ismerős, hét ember: a skatulyaelv miatt valaki kétszer szerepel. Ő a közös ismerős!
+<sub>🖥️ képernyőn: [ábra: d a közös ismerős] | ✓ 8 &gt; 7   ⟶   van közös ismerős ∎</sub>
 
-▸ Boróka tehát 2 mérkőzést játszott. Egyetlen jó rajzért indoklás nélkül csak 2 pont járna a 7-ből!
-<sub>🖥️ képernyőn: ✓ Boróka 2 mérkőzést játszott      (csak egy rajz: 7 helyett 2 pont)</sub>
+▸ Ebből az is következik, hogy a gráf összefüggő. És figyeld meg: ha a 4 helyett 3 állna, 3 meg 3 csak 6, és a bizonyítás nem működne.
+<sub>🖥️ képernyőn: Ha mindenki csak 3 embert ismerne: 3 + 3 = 6 &lt; 7, a skatulyaelv nem segít</sub>
 
 ---
 
@@ -293,17 +310,17 @@ Mindhármuk játszott már Csabával, tehát egy mérkőzésük van. Ha Boróká
 
 🎙️ Hangfájl: **16**
 
-Ügyes voltál, ez 29 pontnyi emelt szintű gráfos feladat volt! A közös recept: fokszámösszeg, a legnagyobb fokszám, aztán ellentmondás.
-<sub>🖥️ képernyőn: recept:   fokszámösszeg ⟶ legnagyobb fokszám ⟶ ellentmondás</sub>
+Ügyes voltál! Nézd, milyen eszközöket használtunk: élszámolást, fokszámösszeget, skatulyaelvet, és indirekt bizonyítást.
+<sub>🖥️ képernyőn: élszám ⟶ fokszámösszeg ⟶ skatulyaelv ⟶ indirekt bizonyítás</sub>
 
-▸ És a házi kihívás, 9 pontért! Egy hattagú társaságban A-nak 5, B-nek 4, C-nek 3 ismerőse van, és D, E, F mind ismerik egymást. Hányféle lehet az ismeretségi háló?
-<sub>🖥️ képernyőn: Feladat ★★★ (2021. május · 6. b), 9 pont): Az A, B, C, D, E, F hattagú társaságban A-nak 5, B-nek 4, C-nek 3 ismerőse van, és a D, E, F csoportban mindenki ismeri a másik két személyt. (Az ismeretség kölcsönös.) Hányféle lehet a társaság ismeretségi hálója?</sub>
+▸ És a házi kihívás! Egy fában van egy 4 fokú és két 3 fokú pont, a többi pont foka 1 vagy 2. Hány levele van?
+<sub>🖥️ képernyőn: Feladat ★★★ (Gyakorló feladat): Egy fagráfban egy 4 fokú és két 3 fokú pont van, a többi pont fokszáma 1 vagy 2. Hány levele van a fának? (Vigyázz: a pontok számát nem ismerjük!)</sub>
 
-▸ Segítségül: rajzold be, ami biztos, aztán bontsd két esetre: ismeri-e egymást B és C?
-<sub>🖥️ képernyőn: Két eset: ismeri-e egymást B és C?</sub>
+▸ Segítségül: írd fel a fokszámok összegét kétféleképpen, mint az 5. feladatban!
+<sub>🖥️ képernyőn: Fokszámösszeg kétféleképpen, mint az 5. feladatban</sub>
 
-▸ Ellenőrzésnek elárulom: 12. Ezzel a teljes kombinatorika és gráfok témakör végére értünk. Ügyes voltál, szia!
-<sub>🖥️ képernyőn: ✓ 12      Kész a 2. témakör! 💪</sub>
+▸ Ellenőrzésnek elárulom: 6, akárhány 2 fokú pont van. Ezzel a teljes kombinatorika és gráfok témakör végére értünk. Ügyes voltál, szia!
+<sub>🖥️ képernyőn: ✓ 6 levél      Kész a 2. témakör! 💪</sub>
 
 ---
 

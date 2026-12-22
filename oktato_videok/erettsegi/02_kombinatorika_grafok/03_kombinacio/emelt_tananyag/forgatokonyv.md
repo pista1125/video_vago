@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–19. dia)
+3. **A lecke** (02–13. dia)
 
 ---
 
@@ -40,8 +40,8 @@ Szia! István vagyok, matematikatanár. Ez a kombináció emelt szintű kiegész
 ▸ Vigyázz, sem a 3 az ötödiken, sem az 5 alatt a 3 nem jó! A videó közben megkapod a választ.
 <sub>🖥️ melletted: 🤔 · 🔍 A válasz a videóban!</sub>
 
-▸ Ma ezekről lesz szó: a golyókról és pálcikákról, a Pascal-szabály bizonyításáról, a binomiális tételről, és négy érettségi feladatról.
-<sub>🖥️ melletted: témalista „📋 Mai témák”: 1. Golyók és pálcikák · 2. A Pascal-szabály · 3. Binomiális tétel · 4. Négy érettségi feladat (egyenként jelennek meg, ahogy mondod)</sub>
+▸ Ma ezekről lesz szó: a golyókról és pálcikákról, a Pascal-szabály bizonyításáról, a binomiális tételről, és arról, hogyan keresel meg egyetlen tagot.
+<sub>🖥️ melletted: témalista „📋 Mai témák”: 1. Golyók és pálcikák · 2. A Pascal-szabály · 3. Binomiális tétel · 4. Egy tag megkeresése (egyenként jelennek meg, ahogy mondod)</sub>
 
 ▸ Papírt, számológépet elő, és kezdjük!
 <sub>🖥️ melletted: 📓 🧮 · csillogás: Kezdjük! 🚀</sub>
@@ -239,142 +239,31 @@ Tipikus kérdés: mennyi az állandó tag, vagyis az x nélküli, ebben a hatodi
 
 ---
 
-## 12. dia – Kettes számrendszer és részhalmazok
+## 12. dia – Most te jössz!
 
 🎙️ Hangfájl: **12**
 
-Jöjjenek az érettségi feladatok! Két rövid kérdés egymás után, összesen 8 pontért.
-<sub>🖥️ képernyőn: 1. feladat ★★ (2024. május · 2. a), b), 8 pont): a) Hány olyan hétjegyű szám van a kettes számrendszerben, amelyben legfeljebb két darab 0 számjegy található? b) Legyen H az egyjegyű pozitív egész számok halmaza. Hány olyan 4 elemű részhalmaza van H-nak, amelynek az 1 vagy a 2 eleme?</sub>
+Most te jössz! Két rövid kérdés. Az első: hét gombóc fagyit kérsz négyféle ízből, és mindegyik ízből legalább egyet. Hányféle adag lehet?
+<sub>🖥️ képernyőn: 7 gombóc, 4 íz, mindegyikből legalább egy:   hányféle adag?</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Figyelj: az első számjegy nem lehet 0!
+▸ A második: mennyi az x a negyediken együtthatója az x plusz 2 a hatodikon kifejtésében?
+<sub>🖥️ képernyőn: (x + 2)6   kifejtésében   x4   együtthatója?</sub>
+
+▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
+▸ Az első: előre kiosztunk négy gombócot, marad három. Három golyó és három pálcika, az 6 hely: 6 alatt a 3, vagyis 20.
+<sub>🖥️ képernyőn: ✓ 1.   (6 alatt a 3) = 20 féle adag</sub>
+
+▸ A második: az x a negyediken mellett a 2 a másodikon áll, és 6 alatt a 2, vagyis 15 ilyen tag van. 15-ször 4, az 60.
+<sub>🖥️ képernyőn: ✓ 2.   (6 alatt a 2) · 22 = 15 · 4 = 60</sub>
+
 ---
 
-## 13. dia – 1. megoldás
+## 13. dia – Mit vigyél magaddal?
 
 🎙️ Hangfájl: **13**
-
-Az a rész: az első jegy biztosan 1, a nullák a másik hat helyre kerülhetnek. Nulla darab nulla: 1. Egy: 6. Kettő: 6 alatt a 2, az 15.
-<sub>🖥️ képernyőn: (6 alatt a 0) + (6 alatt a 1) + (6 alatt a 2) = 1 + 6 + 15</sub>
-
-▸ Összesen 22.
-<sub>🖥️ képernyőn: ✓ a)   22 szám</sub>
-
-▸ A b rész: H-nak 9 eleme van. A vagy szó miatt az ellentett a legrövidebb: az összes négyelemű részhalmazból elhagyjuk, amiben sem az 1, sem a 2 nincs benne.
-<sub>🖥️ képernyőn: összes:  (9 alatt a 4) = 126,      sem 1, sem 2:  (7 alatt a 4) = 35</sub>
-
-▸ 126 mínusz 35, az 91.
-<sub>🖥️ képernyőn: ✓ b)   126 − 35 = 91 részhalmaz</sub>
-
-▸ Mindkét rész 4 pontot ér. Az útmutató a b részre három különböző megoldást is elfogad, ez volt a legrövidebb.
-<sub>🖥️ képernyőn: a) 4 pont + b) 4 pont</sub>
-
----
-
-## 14. dia – Hatféle fűszer
-
-🎙️ Hangfájl: **14**
-
-Hatféle fűszer van. Három vagy négyféle használható, de az édes és a keserű együtt nem. Hányféle ízesítés van?
-<sub>🖥️ képernyőn: 2. feladat ★★ (2020. október · 2. b), 6 pont): Hatféle fűszer áll rendelkezésre: keserű, savanyú, édes, sós, csípős és fanyar. Hányféleképpen ízesíthetik az ételeiket a résztvevők úgy, hogy a hatból három- vagy négyféle fűszert használhatnak, de az édes és a keserű nem szerepelhet egyszerre?</sub>
-
-▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
-▸ Tiltás nélkül: 6 alatt a 3 meg 6 alatt a 4, vagyis 20 meg 15, az 35.
-<sub>🖥️ képernyőn: összes:   (6 alatt a 3) + (6 alatt a 4) = 20 + 15 = 35</sub>
-
-▸ Rossz, ha az édes és a keserű is benne van. Akkor a másik négyből már csak egyet vagy kettőt választunk: 4 meg 6, az 10.
-<sub>🖥️ képernyőn: édes is, keserű is:   (4 alatt a 1) + (4 alatt a 2) = 4 + 6 = 10</sub>
-
-▸ 35 mínusz 10, az 25.
-<sub>🖥️ képernyőn: ✓ 35 − 10 = 25      (pontozás: 1 + 2 + 2 + 1)</sub>
-
----
-
-## 15. dia – Három pár hat emberből
-
-🎙️ Hangfájl: **15**
-
-Hat barát három kétfős csapatot alkot. Igazold, hogy 15-féleképpen tehetik meg!
-<sub>🖥️ képernyőn: 3. feladat ★★★ (2023. október · 6. a), 5 pont): Egy hatfős baráti társaság (Attila, Boróka, Csaba, Dóra, Emil, Fanni) három, egyenként 2 tagú csapatot alkot, mindenki pontosan egy csapat tagja. Igazolja, hogy 15 különböző lehetőség van a három csapat kialakítására!</sub>
-
-▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
-▸ Első csapat: 6 alatt a 2, az 15. Második: 4 alatt a 2, az 6. A harmadik a maradék kettő. Ez 90.
-<sub>🖥️ képernyőn: (6 alatt a 2) · (4 alatt a 2) · (2 alatt a 2) = 15 · 6 · 1 = 90</sub>
-
-▸ De a csapatoknak nincs sorrendje! Ugyanazt a három párt 3 faktoriális, 6-féle sorrendben is megkaptuk. Osztunk 6-tal.
-<sub>🖥️ képernyőn: a három csapat sorrendje nem számít:   : 3! = 6</sub>
-
-▸ 90 osztva 6-tal, az 15. Aki 90-et ír, az pont ezt az osztást felejtette el.
-<sub>🖥️ képernyőn: ✓ 90 : 6 = 15 ✓</sub>
-
----
-
-## 16. dia – Egy gyorsabb indoklás
-
-🎙️ Hangfájl: **16**
-
-Van egy gyorsabb út is, szintén az útmutatóból. Attila társa 5-féle lehet.
-<sub>🖥️ képernyőn: [gráf: hat pont: A, B, C, D, E, F] | Attila társa:   5-féle | [ábra: Attila és Boróka párja]</sub>
-
-▸ A maradék négyből az egyik társa 3-féle lehet, és az utolsó kettő már adott.
-<sub>🖥️ képernyőn: [ábra: a másik két pár: CE és DF] | a következő ember társa:   3-féle</sub>
-
-▸ 5-ször 3, az 15.
-<sub>🖥️ képernyőn: ✓ 5 · 3 · 1 = 15</sub>
-
-▸ Itt nem kell osztani, mert mindig egy konkrét ember társát választjuk, és így nem keletkezik sorrend.
-<sub>🖥️ képernyőn: Egy konkrét ember társát választom ⟶ nem keletkezik sorrend, nem kell osztani</sub>
-
----
-
-## 17. dia – A 218 pontos pontozólap
-
-🎙️ Hangfájl: **17**
-
-Egy falmászó versenyen 20 út van. Egy sikeres út 10 pont, elsőre teljesítve 12, különben 0. Réka 218 pontot szerzett. Hányféleképpen lehet kitöltve a pontozólapja?
-<sub>🖥️ képernyőn: 4. feladat ★★★ (2026. október · 2. c), 6 pont): Egy falmászó versenyen 20 út van. Minden út sikeres teljesítése 10 pontot ér, és további 2 pontot, ha a versenyző a legelső próbálkozásra teljesíti. (Utanként tehát 0, 10 vagy 12 pont szerezhető.) Hányféleképpen lehet kitöltve egy olyan versenyző pontozólapja, aki 218 pontot szerzett?</sub>
-
-▸ Állítsd meg a videót, és próbáld meg egyedül! Hány utat teljesíthetett összesen?
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
-▸ Segítek elindulni: az a kérdés, hány út nem sikerült.
-<sub>🖥️ képernyőn: Bontás:   hány út nem sikerült?</sub>
-
----
-
-## 18. dia – 4. megoldás: hány út nem sikerült?
-
-🎙️ Hangfájl: **18**
-
-Ha mind a 20 sikerült, az 200 pont. A maradék 18 pont 9 elsőre teljesített út. 20 alatt a 9, az 167 960.
-<sub>🖥️ képernyőn: 20 sikeres:   200 + 9 · 2 = 218      ⟶      (20 alatt a 9) = 167 960</sub>
-
-▸ Ha egy nem sikerült, az 190 pont. A maradék 28 pont 14 elsőre teljesített út a 19-ből.
-<sub>🖥️ képernyőn: 19 sikeres:   190 + 14 · 2 = 218      ⟶      (20 alatt a 1) · (19 alatt a 14) = 232 560</sub>
-
-▸ Ha legalább kettő nem sikerült, legfeljebb 18-szor 12, vagyis 216 pont jöhet össze. Az kevés.
-<sub>🖥️ képernyőn: legfeljebb 18 sikeres:   legfeljebb 18 · 12 = 216 &lt; 218</sub>
-
-▸ Összesen 400 520.
-<sub>🖥️ képernyőn: ✓ 167 960 + 232 560 = 400 520</sub>
-
-▸ Itt is megmutattuk, miért nincs több eset. Enélkül nem teljes a megoldás!
-<sub>🖥️ képernyőn: A 216-os sor is kell: ez indokolja, miért nincs több eset</sub>
-
----
-
-## 19. dia – Mit vigyél magaddal?
-
-🎙️ Hangfájl: **19**
 
 Foglaljuk össze! Ha egy fajtából többet is vihetsz, rajzolj golyókat és pálcikákat.
 <sub>🖥️ képernyőn: ismétléssel:   golyók és pálcikák,   (n + k − 1 alatt a k)</sub>
@@ -382,12 +271,12 @@ Foglaljuk össze! Ha egy fajtából többet is vihetsz, rajzolj golyókat és p�
 ▸ A binomiális tételnél keresd az általános tagot, és nézd a kitevőt.
 <sub>🖥️ képernyőn: binomiális tétel:   általános tag   (n alatt a k) an−kbk</sub>
 
-▸ Ha a csoportoknak nincs sorrendjük, ossz a sorrendek számával.
-<sub>🖥️ képernyőn: egyforma csoportok ⟶ osztok a sorrendjükkel</sub>
+▸ Bizonyításnál a Pascal-szabályhoz elég egy ember: vagy benne van, vagy nincs.
+<sub>🖥️ képernyőn: Pascal-szabály:   Annával vagy Anna nélkül   (n − 1 alatt a k − 1) + (n − 1 alatt a k)</sub>
 
-▸ És itt a házi kihívás, ellenőrzésnek elárulom: 45 jön ki. Ügyes voltál, szia!
-<sub>🖥️ képernyőn: Feladat ★ (2022. május · 8. a), 3 pont): Egy összejövetelen 7 fiú és 5 lány vett részt, találkozáskor mindenki üdvözölte a többieket. A fiúk kézfogással köszöntek egymásnak, két lány, illetve egy fiú és egy lány pedig öleléssel. Hány olyan találkozás volt, ahol öleléssel köszöntötték egymást?      (✓ 45)</sub>
+▸ A feladatmegoldó videóban mindezt nyolc érettségi feladaton gyakoroljuk. Ügyes voltál, szia!
+<sub>🖥️ képernyőn: Jöhetnek az érettségi feladatok! 💪</sub>
 
 ---
 
-*Becsült hossz: kb. 9 perc.*
+*Becsült hossz: kb. 6 perc.*

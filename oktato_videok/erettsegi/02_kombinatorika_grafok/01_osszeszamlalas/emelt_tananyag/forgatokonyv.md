@@ -11,15 +11,15 @@
 
 ### A videó felépítése
 
-1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
+1. **01. dia – személyes bevezető** (kb. 35 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–15. dia)
+3. **A lecke** (02–14. dia)
 
 ---
 
 ## 01. dia – Személyes bevezető (kamerába)
 
-🎥 Videófájl: **01** (pl. `01.mp4`)  ·  ⏱️ kb. 40 másodperc
+🎥 Videófájl: **01** (pl. `01.mp4`)  ·  ⏱️ kb. 35 másodperc
 
 **Felvételi tippek:**
 - **Fekvő** telefonnal vegyél fel (16:9), szemmagasságban, és nézz a kamerába, ne a kijelzőre.
@@ -34,10 +34,10 @@
 Szia! István vagyok, matematikatanár. Ez az összeszámlálás emelt szintű kiegészítője. Az előző két videóra építünk.
 <sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
-▸ Itt a fejtörő! Gondolj a húszjegyű számokra. Melyikből van több: amelyikben van 7-es, vagy amelyikben nincs?
-<sub>🖥️ melletted: a ceruza felírja: 20 jegyű számok · a ceruza felírja: van 7-es?   nincs 7-es?</sub>
+▸ Itt a fejtörő! Gondolj az ötjegyű számokra. Melyikből van több: amelyikben van 7-es, vagy amelyikben nincs?
+<sub>🖥️ melletted: a ceruza felírja: 5 jegyű számok · a ceruza felírja: van 7-es?   nincs 7-es?</sub>
 
-▸ Tippelj most, a videó közben kiderül, jó volt-e! Ez egyébként érettségi feladat volt.
+▸ Tippelj most, a videó közben kiderül, jó volt-e!
 <sub>🖥️ melletted: 🤔 · 🔍 A válasz a videóban!</sub>
 
 ▸ Ma ezekről lesz szó: az ügyes esetbontásról, a tiltott helyekről, a térképszínezésről, és arról, mikor ugyanaz valami forgatás után.
@@ -122,25 +122,24 @@ Hány háromjegyű számban van pontosan egy darab 7-es? Most a 7-es helye szeri
 
 ---
 
-## 06. dia – A videó eleji fejtörő
+## 06. dia – A videó eleji fejtörő: van 7-es?
 
 🎙️ Hangfájl: **06**
 
-És itt a videó eleji kérdés, ahogy az érettségin szerepelt. H a húszjegyű számok halmaza, A pedig azoké, amelyekben van 7-es. A nagyobb, vagy a komplementere?
-<sub>🖥️ képernyőn: 1. feladat ★★ (2025. május · 9. b), 5 pont): Legyen a H alaphalmaz a húszjegyű pozitív egész számok halmaza, az A halmaz pedig a 7-es számjegyet tartalmazó húszjegyű pozitív egész számok halmaza. Melyik a nagyobb: |A| vagy |A̅|?</sub>
+És itt a videó eleji kérdés! Ötjegyű számok: melyikből van több, amelyikben van 7-es, vagy amelyikben nincs? Ha a 7-esek helye szerint bontanánk, nagyon sok eset lenne.
+<sub>🖥️ képernyőn: Fejtörő: Ötjegyű számok: melyikből van több, amelyikben van 7-es, vagy amelyikben nincs?</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Melyiket könnyebb megszámolni?
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
+▸ Ezért fordítsuk meg! A 7-es nélkülieket könnyű megszámolni: az első jegy 8-féle, mert nem lehet sem 0, sem 7. A többi négy jegy 9-féle.
+<sub>🖥️ képernyőn: nincs 7-es:   8 · 94 = 52 488</sub>
 
-▸ A 7-es nélkülieket könnyű: az első jegy 8-féle, a többi tizenkilenc jegy 9-féle.
-<sub>🖥️ képernyőn: nincs 7-es:   |A̅| = 8 · 919 ≈ 1,08 · 1019</sub>
+▸ Az összes ötjegyű szám 90 000. A különbség 37 512.
+<sub>🖥️ képernyőn: van 7-es:   90 000 − 52 488 = 37 512</sub>
 
-▸ Az összes húszjegyű szám 9-szer 10 a tizenkilencediken. A különbség nagyjából 7,92-szer 10 a tizenkilencediken.
-<sub>🖥️ képernyőn: van 7-es:   |A| = 9 · 1019 − 8 · 919 ≈ 7,92 · 1019</sub>
+▸ Ötjegyű számoknál tehát még a 7-es nélküliekből van több! De minél hosszabb a szám, annál inkább fordul a helyzet. Húszjegyűeknél már a 7-est tartalmazókból van hétszer annyi, ez a feladatmegoldó videóban érettségi feladatként jön.
+<sub>🖥️ képernyőn: ✓ ötjegyűeknél: nincs 7-es a több (52 488 &gt; 37 512)</sub>
 
-▸ Tehát a 7-est tartalmazókból van több, méghozzá több mint hétszer annyi! Jól tippeltél?
-<sub>🖥️ képernyőn: ✓ |A| a nagyobb, több mint hétszer akkora</sub>
+▸ A tanulság: ha a „van” nehéz, számold meg a „nincs”-et, és vond ki az összesből.
+<sub>🖥️ képernyőn: „Van benne” nehéz? Összes − „nincs benne”</sub>
 
 ---
 
@@ -252,46 +251,34 @@ Kockánál ugyanez a módszer. Válaszd ki, hány lap piros, aztán kérdezd meg
 
 ---
 
-## 13. dia – A „hatos” rendszámok
+## 13. dia – Most te jössz! Rendezett felsorolás
 
 🎙️ Hangfájl: **13**
 
-Most te jössz! A hatos rendszámokban a HAT betűket három számjegy követi, és ezek összege 6. Hány ilyen rendszám van?
-<sub>🖥️ képernyőn: 2. feladat ★★ (2020. május · 2. b), 5 pont): A rendszámok három betűből és az azokat követő három számjegyből állnak. „Hatos” az a rendszám, amelyben a HAT betűket követő három számjegy összege 6. Hány különböző „hatos” rendszám készíthető?</sub>
+Most te jössz! Hány olyan háromjegyű szám van, amelynek a számjegyeinek összege 5? Előbb csak azt írd össze, melyik három számjegy jöhet szóba, sorrend nélkül!
+<sub>🖥️ képernyőn: háromjegyű számok, a jegyek összege 5:   hány ilyen van?</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Előbb csak azt írd össze, melyik három számjegy jöhet szóba!
+▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
+▸ A számjegyhármasok csökkenő sorrendben: 5, 0, 0, aztán 4, 1, 0, 3, 2, 0, 3, 1, 1 és 2, 2, 1.
+<sub>🖥️ képernyőn: számjegyek · háromjegyű számok</sub>
+
+▸ Az 5, 0, 0-ból csak egy szám lesz, 500, mert a 0 nem állhat elöl. A 4, 1, 0-ból és a 3, 2, 0-ból 4-4, mert a nullát nem tehetjük előre.
+<sub>🖥️ képernyőn: 5, 0, 0     4, 1, 0     3, 2, 0 · 1 + 4 + 4 = 9</sub>
+
+▸ A 3, 1, 1 és a 2, 2, 1 3-3 számot ad.
+<sub>🖥️ képernyőn: 3, 1, 1     2, 2, 1 · 3 + 3 = 6</sub>
+
+▸ Összesen 15. Látod a különbséget? Számnál a 0 nem állhat elöl, ezért kevesebb a sorrend, mint egy rendszámnál.
+<sub>🖥️ képernyőn: ✓ 9 + 6 = 15 szám      (a 0 nem állhat elöl!)</sub>
+
 ---
 
-## 14. dia – A megoldás rendezett táblázatban
+## 14. dia – Mit vigyél magaddal?
 
 🎙️ Hangfájl: **14**
-
-Előbb a számjegyhármasok sorrend nélkül, a legnagyobb jegy szerint csökkenve. Aztán mindegyikhez a sorrendek száma.
-<sub>🖥️ képernyőn: számjegyek · sorrendek</sub>
-
-▸ Három különböző jegynél 6 sorrend van: 5, 1, 0, aztán 4, 2, 0, és 3, 2, 1. Ez 18.
-<sub>🖥️ képernyőn: 5, 1, 0     4, 2, 0     3, 2, 1 · 3 · 6 = 18</sub>
-
-▸ Ha kettő egyforma, csak 3 sorrend van: 6, 0, 0, aztán 4, 1, 1, és 3, 3, 0. Ez 9.
-<sub>🖥️ képernyőn: 6, 0, 0     4, 1, 1     3, 3, 0 · 3 · 3 = 9</sub>
-
-▸ Ha mind egyforma, 2, 2, 2, az 1.
-<sub>🖥️ képernyőn: 2, 2, 2 · 1</sub>
-
-▸ Összesen 28. Itt a nulla állhat elöl is, hiszen ez rendszám, nem szám!
-<sub>🖥️ képernyőn: ✓ 18 + 9 + 1 = 28      (rendszámnál a 0 állhat elöl is)</sub>
-
-▸ A hét lehetőség felírása 2 pont, a sorrendek száma 2, az összeg 1 pont.
-<sub>🖥️ képernyőn: Pontozás: a hét összeg 2 + a sorrendek 2 + az összeg 1</sub>
-
----
-
-## 15. dia – Mit vigyél magaddal?
-
-🎙️ Hangfájl: **15**
 
 Foglaljuk össze! Aszerint bonts esetekre, ami a többi lehetőséget megváltoztatja.
 <sub>🖥️ képernyőn: aszerint bonts, ami a többit megváltoztatja</sub>
@@ -305,7 +292,7 @@ Foglaljuk össze! Aszerint bonts esetekre, ami a többi lehetőséget megváltoz
 ▸ Forgatásnál darabszám és elhelyezkedés szerint sorolj fel, ne ossz!
 <sub>🖥️ képernyőn: forgatás ⟶ rendezett felsorolás, nem osztás</sub>
 
-▸ A következő videóban hét emelt szintű feladat vár. Ügyes voltál, szia!
+▸ A feladatmegoldó videóban kilenc emelt szintű érettségi feladat vár. Ügyes voltál, szia!
 <sub>🖥️ képernyőn: Jöhetnek az emelt szintű feladatok! 💪</sub>
 
 ---
