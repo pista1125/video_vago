@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–13. dia)
+3. **A lecke** (02–11. dia)
 
 ---
 
@@ -84,7 +84,7 @@ Tízesben a háromjegyű számok 100-tól 999-ig tartanak. Vagyis 10 a négyzete
 ▸ És fordítva: melyek a háromjegyű számok nyolcasban? A legkisebb az 1, 0, 0, az 64. A legnagyobb a 7, 7, 7, ami 1000 mínusz 1 nyolcasban, vagyis 511.
 <sub>🖥️ képernyőn: nyolcasban háromjegyű:   1008 = 64   …   7778 = 511</sub>
 
-▸ Ezt jegyezd meg, mert mindjárt egy érettségi feladatban kelleni fog!
+▸ Ezt jegyezd meg, mert a feladatmegoldó videóban egy érettségi feladatban kelleni fog!
 <sub>🖥️ képernyőn: A legnagyobb n jegyű: an − 1, a legkisebb: an − 1</sub>
 
 ---
@@ -236,49 +236,9 @@ Melyik számrendszerben igaz, hogy 23 meg 45 az 101? Első lépés mindig a kik�
 
 ---
 
-## 11. dia – Nyolcasban és kilencesben is háromjegyű
+## 11. dia – Mit vigyél magaddal?
 
 🎙️ Hangfájl: **11**
-
-Jöjjön egy érettségi feladat 7 pontért! A nyolcas számrendszerben háromjegyű számok közül választunk egyet. Mennyi a valószínűsége, hogy a kilences számrendszerben is háromjegyű?
-<sub>🖥️ képernyőn: 1. feladat ★★★ (2021. október · emelt 3. b), 7 pont): A 8-as számrendszerben háromjegyű pozitív egész számok közül véletlenszerűen kiválasztunk egyet. Mennyi a valószínűsége annak, hogy a kiválasztott szám a 9-es számrendszerben is háromjegyű?</sub>
-
-▸ Állítsd meg a videót, és próbáld meg! Tipp: írd fel a határokat tízesben.
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
-▸ A határokat már ismered: nyolcasban a háromjegyűek 64-től 511-ig tartanak. Ez 511 mínusz 63, vagyis 448 szám. Ez az összes eset.
-<sub>🖥️ képernyőn: 8-asban háromjegyű:   1008 = 64   …   7778 = 511   ⟶   511 − 63 = 448</sub>
-
-▸ Kilencesben a legkisebb háromjegyű az 1, 0, 0, vagyis 81. Felül nincs gond: az 511 kisebb, mint 729, tehát nem lesz négyjegyű.
-<sub>🖥️ képernyőn: 9-esben háromjegyű:   1009 = 81 ≤ x,   és 511 &lt; 729 = 93</sub>
-
-▸ A kedvező esetek 81-től 511-ig: 511 mínusz 80, az 431. A valószínűség 431 per 448, nagyjából 0,962.
-<sub>🖥️ képernyőn: ✓ kedvező: 511 − 80 = 431      P = (431)/(448) ≈ 0,962</sub>
-
-▸ A pontozás lépésenként megy, mind a hét lépés 1 pontot ér. A legkisebb és a legnagyobb nyolcas háromjegyű, az összes eset, a kilences alsó és felső határ, a kedvező esetek, végül a valószínűség.
-<sub>🖥️ képernyőn: Pontozás: 64: 1 + 511: 1 + 448 összes eset: 1 + 81: 1 + felső határ (511): 1 + 431 kedvező: 1 + valószínűség: 1</sub>
-
----
-
-## 12. dia – Emlékszel még?
-
-🎙️ Hangfájl: **12**
-
-A másik emelt feladat a kettes számrendszerről a kombinatorikai videóban már szerepelt. Hány hétjegyű kettes számrendszerbeli szám van, amelyben legfeljebb két 0 jegy áll?
-<sub>🖥️ képernyőn: 2024. május · emelt 2. a): Hány olyan hétjegyű szám van a kettes számrendszerben, amelyben legfeljebb két darab 0 számjegy található?</sub>
-
-▸ Emlékeztetőül: az első jegy biztosan 1. A maradék hat helyre nulla, egy vagy két 0 kerülhet.
-<sub>🖥️ képernyőn: az első jegy 1, a többi 6 helyből 0, 1 vagy 2 helyre kerül 0</sub>
-
-▸ Ez 1 meg 6 meg 15, vagyis 22. Ha nem emlékszel rá, nézd meg újra a 2.3-as emelt videót!
-<sub>🖥️ képernyőn: ✓ 1 + 6 + 15 = 22      (részletesen: a 2.3 emelt videóban)</sub>
-
----
-
-## 13. dia – Mit vigyél magaddal?
-
-🎙️ Hangfájl: **13**
 
 Foglaljuk össze! Egy szám n jegyű az a-as számrendszerben, ha a az n mínusz egyediken legfeljebb akkora, és a az n-ediken már nagyobb.
 <sub>🖥️ képernyőn: n jegyű:   an − 1 ≤ x &lt; an</sub>
@@ -292,9 +252,9 @@ Foglaljuk össze! Egy szám n jegyű az a-as számrendszerben, ha a az n mínusz
 ▸ Oszthatóság: az alap osztóinál az utolsó jegy, az alap mínusz 1-nél a jegyösszeg, az alap plusz 1-nél a váltakozó összeg dönt.
 <sub>🖥️ képernyőn: a: utolsó jegy   a − 1: jegyösszeg   a + 1: váltakozó összeg</sub>
 
-▸ Ismeretlen alapnál pedig a kikötéssel kezdj! Ügyes voltál, szia!
+▸ Ismeretlen alapnál pedig a kikötéssel kezdj! Az érettségi feladatot és további emelt szintű feladatokat a következő, feladatmegoldó videóban oldjuk meg. Ügyes voltál, szia!
 <sub>🖥️ képernyőn: Ismeretlen alap: kikötéssel kezdj! 💪</sub>
 
 ---
 
-*Becsült hossz: kb. 8 perc.*
+*Becsült hossz: kb. 6 perc.*

@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 35 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–13. dia)
+3. **A lecke** (02–12. dia)
 
 ---
 
@@ -228,50 +228,24 @@ Három hiba, amit kerülj el! Az első: balról kezdi a kitevők számozását. 
 
 🎙️ Hangfájl: **11**
 
-Most te jössz! Három kérdés. Írd fel a 2026-ot kettes számrendszerben! Mennyi a 212 hármas számrendszerben tízesben? És melyik nagyobb: a 100 hetes számrendszerben, vagy az 1000 hármasban?
-<sub>🖥️ képernyőn: Feladat ★★: 1) Írd fel a 2026-ot kettes számrendszerben!
-2) Mennyi 2123 tízes számrendszerben?
-3) Melyik nagyobb: 1007 vagy 10003?</sub>
+Most te jössz! Egy gyors kérdés: mennyi az 1, 1, 0, 1 kettes számrendszerben, tízesben felírva?
+<sub>🖥️ képernyőn: Feladat ★: Mennyi 11012 tízes számrendszerben?</sub>
 
 ▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Kezdjük a könnyebbekkel! A második: kétszer 9, egyszer 3, és 2. Az 18 meg 3 meg 2, vagyis 23.
-<sub>🖥️ képernyőn: 2123 = 2 · 9 + 1 · 3 + 2 = 23</sub>
+▸ Jobbról a helyiértékek: 1, 2, 4, 8. Ahol 1-es áll, azt összeadom: 8 meg 4 meg 1, az 13.
+<sub>🖥️ képernyőn: ✓ 11012 = 8 + 4 + 1 = 13</sub>
 
-▸ A harmadik: a 100 hetesben 7 a négyzeten, 49. Az 1000 hármasban 3 a köbön, 27. A rövidebb szám a nagyobb!
-<sub>🖥️ képernyőn: 1007 = 49  &gt;  27 = 10003   –   a rövidebb a nagyobb!</sub>
-
-▸ Az első hosszabb, azt a következő dián nézzük meg együtt.
-<sub>🖥️ képernyőn: A 2026 átváltása: a következő dián!</sub>
+▸ További gyakorló feladatokat a következő, feladatmegoldó videóban találsz: átváltás oda és vissza, helyiérték, műveletek.
+<sub>🖥️ képernyőn: Még több feladat: a feladatmegoldó videóban!</sub>
 
 ---
 
-## 12. dia – A 2026 kettes számrendszerben
+## 12. dia – Mit vigyél magaddal?
 
 🎙️ Hangfájl: **12**
-
-Most a másik módszert mutatom meg: a hatványok levonását. Felírom a 2 hatványait 1024-ig, mert a 2048 már nagyobb, mint 2026.
-<sub>🖥️ képernyőn: [ábra: 2026 kettes számrendszerben: helyiérték-táblázat 1024-től 1-ig]</sub>
-
-▸ A 2026-ba belefér az 1024, marad 1002. Abba az 512, marad 490. Aztán 256, 128, 64 és 32: marad 10.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik, kiszíneződik] | 2026 − 1024 − 512 − 256 − 128 − 64 − 32 = 10</sub>
-
-▸ A 16 nem fér bele a 10-be, oda 0 kerül. A 8 belefér, marad 2. A 4 nem, a 2 igen, az 1 megint nem.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik, kiszíneződik] | 10 = 8 + 2</sub>
-
-▸ Ahol egy hatvány belefért, ott 1-es áll. A 2026 kettesben tizenegy jegyű.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ 2026 = 111111010102</sub>
-
-▸ Ha a maradékos osztással csináltad, az is tökéletes. Ugyanez jön ki, csak több sorban.
-<sub>🖥️ képernyőn: Maradékos osztással is ugyanez jön ki.</sub>
-
----
-
-## 13. dia – Mit vigyél magaddal?
-
-🎙️ Hangfájl: **13**
 
 Foglaljuk össze! A helyiértékek az alap hatványai, jobbról a nulladik hatvánnyal kezdve.
 <sub>🖥️ képernyőn: helyiérték: a0, a1, a2 … – jobbról, 0-tól</sub>
@@ -285,9 +259,9 @@ Foglaljuk össze! A helyiértékek az alap hatványai, jobbról a nulladik hatv�
 ▸ Az a-as számrendszerben a jegyek 0-tól a mínusz 1-ig mennek, és mindig ellenőrizz visszaszámolással!
 <sub>🖥️ képernyőn: jegyek: 0 … a − 1      mindig ellenőrizz!</sub>
 
-▸ Ha emelt szintre készülsz, a következő videóban számolunk is más számrendszerekben. Ügyes voltál, szia!
+▸ A következő videóban gyakorló feladatokon próbálod ki mindezt. Ha emelt szintre készülsz, az emelt videóban számolunk is más számrendszerekben. Ügyes voltál, szia!
 <sub>🖥️ képernyőn: Ennyi a számrendszer! 💪</sub>
 
 ---
 
-*Becsült hossz: kb. 7 perc.*
+*Becsült hossz: kb. 6 perc.*

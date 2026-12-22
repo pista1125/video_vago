@@ -1,7 +1,7 @@
 // Érettségi · 3. Számok és számelmélet · 3.3 Racionális és irracionális számok · EMELT SZINTŰ TANANYAG
 // Forrás: skillup-academy/src/components/math/graduation/topics/03-szamok-szamelmelet/03-valos-szamok (theory.tsx, emelt rész)
 // Az egyetlen emelt szintű érettségi feladatot (2022. okt. 7. a), b)) az 1.2 E videó dolgozta fel, itt csak visszautalás.
-// Fő cél: a szóbeli tétel (√2 irracionális). Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 14.
+// Fő cél: a szóbeli tétel (√2 irracionális). Gyakorló feladatok: ../emelt_feladatmegoldas. Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 14.
 const { sor, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, cs, tort } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
@@ -177,7 +177,7 @@ module.exports = {
       { say: 'A gyök 2 irracionális: indirekt bizonyítás, a kulcs a p négyzet egyenlő 2 q négyzet.', show: sor('purple', '2', '√2 ∉ ℚ:   p<sup>2</sup> = 2q<sup>2</sup> ⟶ p és q is páros ⟶ ellentmondás') },
       { say: 'Racionális meg irracionális: irracionális. Két irracionálisból viszont lehet racionális is.', show: sor('green', '3', 'ℚ + (ℝ \\ ℚ) ⊂ ℝ \\ ℚ      két irracionális ⟶ bármi lehet') },
       { say: 'Az abszolútérték távolság, ezzel a több abszolútértékes egyenlet is gyorsan megy.', show: sor('amber', '4', '|x − a| + |x − b|: távolságok összege') },
-      { say: 'A szóbelin pedig te is el tudod mondani ezt a tételt. Ügyes voltál, szia!', show: eredmeny('Kész a szóbeli tétel! 💪') },
+      { say: 'A szóbelin pedig te is el tudod mondani ezt a tételt. A következő, feladatmegoldó videóban emelt szintű feladatokon gyakorolsz. Ügyes voltál, szia!', show: eredmeny('Kész a szóbeli tétel! 💪') },
     ] },
   ],
 };

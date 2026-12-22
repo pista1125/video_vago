@@ -291,7 +291,7 @@ Foglaljuk össze! Szakaszos tört átírásakor úgy szorozz 10 hatványaival, h
 ▸ Az abszolútérték távolság, ezzel a több abszolútértékes egyenlet is gyorsan megy.
 <sub>🖥️ képernyőn: |x − a| + |x − b|: távolságok összege</sub>
 
-▸ A szóbelin pedig te is el tudod mondani ezt a tételt. Ügyes voltál, szia!
+▸ A szóbelin pedig te is el tudod mondani ezt a tételt. A következő, feladatmegoldó videóban emelt szintű feladatokon gyakorolsz. Ügyes voltál, szia!
 <sub>🖥️ képernyőn: Kész a szóbeli tétel! 💪</sub>
 
 ---

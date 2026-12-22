@@ -1,8 +1,8 @@
-// Érettségi · 3. Számok és számelmélet · 3.2 Számrendszerek · EMELT SZINTŰ TANANYAG + FELADATOK
+// Érettségi · 3. Számok és számelmélet · 3.2 Számrendszerek · EMELT SZINTŰ TANANYAG
 // Forrás: skillup-academy/src/components/math/graduation/topics/03-szamok-szamelmelet/02-szamrendszerek (theory.tsx, emelt rész)
-// Érettségi feladat: 2021. október, emelt 3. b) (7 pont). A 2024. május, emelt 2. a) a 2.3 E videóban szerepelt, itt csak visszautalás.
-// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 13.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, cs, tort, SZUNET } = require('../../../../engine/elemek');
+// Az érettségi feladat (2021. október, emelt 3. b), 7 pont) és a 2024. májusi visszautalás a ../emelt_feladatmegoldas videóba került.
+// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 11.
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const bal = (id, html, leiras, w) => ({ ...A.abra(id, html, leiras), w, bal: true });
@@ -83,7 +83,7 @@ module.exports = {
         show: sor('green', '1', '2<sup>6</sup> = 64 ≤ 100 &lt; 128 = 2<sup>7</sup>   ⟶   <b>7 jegyű</b>   (1100100<sub>2</sub>)') },
       { say: 'És fordítva: melyek a háromjegyű számok nyolcasban? A legkisebb az 1, 0, 0, az 64. A legnagyobb a 7, 7, 7, ami 1000 mínusz 1 nyolcasban, vagyis 511.',
         show: sor('amber', '2', 'nyolcasban háromjegyű:   100<sub>8</sub> = 64   …   777<sub>8</sub> = 511') },
-      { say: 'Ezt jegyezd meg, mert mindjárt egy érettségi feladatban kelleni fog!', show: jegyzet('A legnagyobb n jegyű: a<sup>n</sup> − 1, a legkisebb: a<sup>n − 1</sup>') },
+      { say: 'Ezt jegyezd meg, mert a feladatmegoldó videóban egy érettségi feladatban kelleni fog!', show: jegyzet('A legnagyobb n jegyű: a<sup>n</sup> − 1, a legkisebb: a<sup>n − 1</sup>') },
     ] },
     // 4
     { kicker: 'Bitcsoportok', title: 'Kettesből nyolcasba és tizenhatosba', steps: [
@@ -175,36 +175,13 @@ module.exports = {
       { say: 'Ha a kikötést elhagyod, az az érettségin pontlevonás, akkor is, ha a végeredmény jó!', show: jegyzet('A kikötés pontot ér: mindig írd le!') },
     ] },
     // 11
-    { kicker: 'Érettségi feladat', title: 'Nyolcasban és kilencesben is háromjegyű', steps: [
-      { say: 'Jöjjön egy érettségi feladat 7 pontért! A nyolcas számrendszerben háromjegyű számok közül választunk egyet. Mennyi a valószínűsége, hogy a kilences számrendszerben is háromjegyű?',
-        show: feladat(1, 3, '2021. október · emelt 3. b)', 7, 'A 8-as számrendszerben háromjegyű pozitív egész számok közül véletlenszerűen kiválasztunk egyet. Mennyi a valószínűsége annak, hogy a kiválasztott szám a <b>9-es számrendszerben is háromjegyű</b>?') },
-      SZUNET('Állítsd meg a videót, és próbáld meg! Tipp: írd fel a határokat tízesben.'),
-      { say: 'A határokat már ismered: nyolcasban a háromjegyűek 64-től 511-ig tartanak. Ez 511 mínusz 63, vagyis 448 szám. Ez az összes eset.',
-        show: sor('blue', '1', '8-asban háromjegyű:   100<sub>8</sub> = 64   …   777<sub>8</sub> = 511   ⟶   511 − 63 = <b>448</b>') },
-      { say: 'Kilencesben a legkisebb háromjegyű az 1, 0, 0, vagyis 81. Felül nincs gond: az 511 kisebb, mint 729, tehát nem lesz négyjegyű.',
-        show: sor('green', '2', '9-esben háromjegyű:   100<sub>9</sub> = 81 ≤ x,   és 511 &lt; 729 = 9<sup>3</sup>') },
-      { say: 'A kedvező esetek 81-től 511-ig: 511 mínusz 80, az 431. A valószínűség 431 per 448, nagyjából 0,962.',
-        show: valasz(`kedvező: 511 − 80 = 431      P = ${tort('431', '448')} ≈ <b>0,962</b>`) },
-      { say: 'A pontozás lépésenként megy, mind a hét lépés 1 pontot ér. A legkisebb és a legnagyobb nyolcas háromjegyű, az összes eset, a kilences alsó és felső határ, a kedvező esetek, végül a valószínűség.',
-        show: { ...pontok('64: 1 + 511: 1 + 448 összes eset: 1 + 81: 1 + felső határ (511): 1 + 431 kedvező: 1 + valószínűség: 1'), teljes: true } },
-    ] },
-    // 12
-    { kicker: 'Visszautalás', title: 'Emlékszel még?', steps: [
-      { say: 'A másik emelt feladat a kettes számrendszerről a kombinatorikai videóban már szerepelt. Hány hétjegyű kettes számrendszerbeli szám van, amelyben legfeljebb két 0 jegy áll?',
-        show: kiemelt('blue', '2024. május · emelt 2. a)', 'Hány olyan hétjegyű szám van a kettes számrendszerben, amelyben legfeljebb két darab 0 számjegy található?') },
-      { say: 'Emlékeztetőül: az első jegy biztosan 1. A maradék hat helyre nulla, egy vagy két 0 kerülhet.',
-        show: sor('green', '1', `az első jegy 1, a többi 6 helyből 0, 1 vagy 2 helyre kerül 0`) },
-      { say: 'Ez 1 meg 6 meg 15, vagyis 22. Ha nem emlékszel rá, nézd meg újra a 2.3-as emelt videót!',
-        show: valasz('1 + 6 + 15 = <b>22</b>      (részletesen: a 2.3 emelt videóban)') },
-    ] },
-    // 13
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! Egy szám n jegyű az a-as számrendszerben, ha a az n mínusz egyediken legfeljebb akkora, és a az n-ediken már nagyobb.',
         show: sor('blue', '1', 'n jegyű:   a<sup>n − 1</sup> ≤ x &lt; a<sup>n</sup>') },
       { say: 'Kettes, nyolcas, tizenhatos között: hármas és négyes csoportok, mindig jobbról.', show: sor('green', '2', '2 ⟷ 8: hármas,   2 ⟷ 16: négyes csoportok, jobbról') },
       { say: 'Írásbeli műveleteknél az átvitel és a kölcsön az alapot éri, nem tízet.', show: sor('purple', '3', 'átvitel, kölcsön: az <b>alapot</b> éri') },
       { say: 'Oszthatóság: az alap osztóinál az utolsó jegy, az alap mínusz 1-nél a jegyösszeg, az alap plusz 1-nél a váltakozó összeg dönt.', show: sor('indigo', '4', 'a: utolsó jegy   a − 1: jegyösszeg   a + 1: váltakozó összeg') },
-      { say: 'Ismeretlen alapnál pedig a kikötéssel kezdj! Ügyes voltál, szia!', show: eredmeny('Ismeretlen alap: kikötéssel kezdj! 💪') },
+      { say: 'Ismeretlen alapnál pedig a kikötéssel kezdj! Az érettségi feladatot és további emelt szintű feladatokat a következő, feladatmegoldó videóban oldjuk meg. Ügyes voltál, szia!', show: eredmeny('Ismeretlen alap: kikötéssel kezdj! 💪') },
     ] },
   ],
 };

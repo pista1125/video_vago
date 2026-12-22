@@ -2,7 +2,7 @@
 
 Forrás: `skillup-academy/src/components/math/graduation/topics/03-szamok-szamelmelet/` (theory, examples, quiz).
 Érettségi feladatok: a 2020–2026-os hivatalos (OH) feladatlapok és javítási útmutatók, a weboldal feladattérképe (`taskMap/ohTaskMap.json`) alapján. A szövegek és a pontszámok a feladatlapokkal egyeztetve, a végeredmények számítógéppel is ellenőrizve.
-Állapot: **mind a 11 videó content.js-e, forgatókönyve és csúszkás előnézete kész** (2026-12-22). Hang még nincs. Ahol a terv és a content.js eltér (pl. két diára bontott feladat), a content.js az érvényes.
+Állapot: **mind a 16 videó content.js-e, forgatókönyve és csúszkás előnézete kész** (2026-12-22; az 5 kiegészítő feladatmegoldó videó a fájl végén). Hang még nincs. Ahol a terv és a content.js eltér (pl. két diára bontott feladat), a content.js az érvényes.
 
 ## 1. Milyen videók készülnek?
 
@@ -11,16 +11,16 @@ Forrás: `skillup-academy/src/components/math/graduation/topics/03-szamok-szamel
 | Altéma | Közép | Emelt | Középszintű videók | Emelt kiegészítő videók |
 |---|---|---|---|---|
 | 3.1 Oszthatóság, prímek, LNKO, LKKT | **13 / 13** | **10 / 13** | tananyag + feladatmegoldás | tananyag + feladatmegoldás |
-| 3.2 Számrendszerek | 0 / 13 | 2 / 13 | **csak tananyag** (a végén 3 rövid feladattal) | 1 videó |
-| 3.3 Racionális és irracionális számok, abszolútérték | 3 / 13 | 1 / 13 | **csak tananyag** (a végén 4 érettségi feladattal) | 1 videó |
-| 3.4 Normálalak, kerekítés, becslés | **8 / 13** | 4 / 13 | tananyag + feladatmegoldás | 1 videó |
+| 3.2 Számrendszerek | 0 / 13 | 2 / 13 | tananyag + feladatmegoldás (gyakorló feladatok) | tananyag + feladatmegoldás |
+| 3.3 Racionális és irracionális számok, abszolútérték | 3 / 13 | 1 / 13 | tananyag + feladatmegoldás | tananyag + feladatmegoldás |
+| 3.4 Normálalak, kerekítés, becslés | **8 / 13** | 4 / 13 | tananyag + feladatmegoldás | tananyag + feladatmegoldás |
 
-**Összesen: 6 középszintű + 5 emelt szintű videó** (ugyanannyi, mint az 1. témakörnél).
+**Összesen: 8 középszintű + 8 emelt szintű videó.** (Eredetileg 6 + 5 volt; 2026-12-22-én a tanár döntése szerint minden altémához külön feladatmegoldó videó készült, lásd a fájl végén.)
 
 - **A 3.1 a témakör gerince.** Középszinten minden sorban ott volt: az I. részben 2–3 pontos LNKO-, LKKT- és prímtényezős feladatként, a II. részben halmazokkal és számképzéssel együtt. Emelten 10 sorban volt, ezért itt is két videót kap (szita, maradékok, osztók száma, bizonyítás).
 - **A 3.4 önálló feladatként szinte sosem jön elő, mégis 8 sorban volt.** Egy hosszabb II. részbeli feladat 2–4 pontos része: mértékegység-átváltás, „adja meg tíz grammra kerekítve”, normálalak. Ezért kap gyakorló videót: ezeket a pontokat olcsón el lehet veszíteni.
-- **A 3.2-höz nem kell középszintű gyakorló videó.** Középszinten egyszer sem volt, de a követelményben benne van, és az emelt szinthez kell.
-- **A 3.3 középszinten négy rövid I. részbeli feladat volt** (2–3 pont). Ezek a tananyagvideó végére kerülnek. Az emelt videó főleg a szóbelire készít fel (a √2 irracionalitása).
+- **A 3.2 is kap középszintű feladatmegoldó videót**, saját gyakorló feladatokkal: középszinten egyszer sem volt, de a követelményben benne van, és az emelt szinthez kell.
+- **A 3.3 középszinten négy rövid I. részbeli feladat volt** (2–3 pont). Ezek a feladatmegoldó videóba kerülnek, gyakorló feladatokkal kiegészítve. Az emelt videó főleg a szóbelire készít fel (a √2 irracionalitása).
 - **Átfedés az 1.2 videóval:** a számhalmazokat (ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ) és a „racionális vagy irracionális?” kérdést az 1.2 már tanítja. A 3.3 csak visszautal rá, és a tizedes törtekre meg az abszolútértékre koncentrál.
 
 ## 2. Közös felépítés
@@ -74,6 +74,7 @@ Fejtörő: „Az amerikai kabócák egy része 13 évente, más része 17 évent
 Már szerepelt, ezért kimarad: 2020. máj. 5. (1.3), 2022. máj. 18. d) és 2024. okt. 8. (2.1), 2026. máj. 14. a) és d) (1.1, 1.4), 2026. okt. 14. d) (2.4). A videóban egy mondattal visszautalok rájuk.
 
 ### 3.2 Tananyag – Számrendszerek (kb. 10 perc)
+(2026-12-22: a 11–12. dia feladatai a feladatmegoldó videóba kerültek; helyettük egy rövid „Most te jössz!”: 1101₂ = 13. A videó 12 dia.)
 Fejtörő: „Két kezeden tíz ujj van. Meddig tudsz rajtuk elszámolni? Nem tízig!” (válasz a 8. dián: 1023-ig, ha minden ujj egy kettes számrendszerbeli jegy)
 
 | # | Dia | Tartalom | Ábra |
@@ -92,6 +93,7 @@ Fejtörő: „Két kezeden tíz ujj van. Meddig tudsz rajtuk elszámolni? Nem t�
 | 12 | Összefoglalás | – | – |
 
 ### 3.3 Tananyag – Tizedes törtek, irracionális számok, abszolútérték (kb. 13 perc)
+(2026-12-22: a 13–14. sor érettségi feladatai a feladatmegoldó videóba kerültek; helyettük egy rövid „Most te jössz!”: |x + 1| = 4 → 3 vagy −5. A videó 16 dia.)
 Fejtörő: „0,999… – a kilencesek sosem érnek véget. Kisebb ez, mint 1?” (válasz a 7. dián: nem, egyenlő vele, mert 1/3 = 0,333…, és ennek háromszorosa 0,999… = 1)
 
 | # | Dia | Tartalom | Ábra |
@@ -180,7 +182,8 @@ Fejtörő: „Egy iskolában 100 zárt szekrény van és 100 diák. Az 1. diák 
 | 7 | 2026. okt. 6. b), c) | 8 | c és d mértani közepe √392, c ≤ d; a 12-vel vett mértani közép egész | 6 számpár; 5 szám |
 | 🏠 | 2021. okt. 6. b) | 7 | 1000-nél kisebb szorzók, amelyekkel 6! négyzetszám lesz | 14 |
 
-### 3.2 E Tananyag + feladatok (kb. 12 perc, 7 pont)
+### 3.2 E Tananyag (kb. 6 perc)
+(2026-12-22: a 9–10. sor – az érettségi feladat és a visszautalás – az emelt feladatmegoldó videóba került. A videó 11 dia.)
 Fejtörő: „Írd fel a 121-et bármilyen 2-nél nagyobb alapú számrendszerben, és számold ki tízesben! Mindig négyzetszám jön ki. Miért?” (válasz: 121ₐ = a² + 2a + 1 = (a + 1)²)
 
 | # | Dia | Tartalom |
@@ -213,10 +216,11 @@ Fejtörő: „Van-e olyan kis egység, amely a négyzet oldalába és átlójáb
 | 12 | Így mondd el a szóbelin | – |
 | 13 | Összefoglalás | – |
 
-Az egyetlen emelt szintű érettségi feladatot (2022. okt. 7. a), b)) az 1.2 E videó már feldolgozta, ezért ide csak visszautalás kerül.
+Az egyetlen emelt szintű érettségi feladatot (2022. okt. 7. a), b)) az 1.2 E videó már feldolgozta, ezért ide csak visszautalás kerül. (2026-12-22: gyakorló feladatok a külön emelt feladatmegoldó videóban.)
 
-### 3.4 E Tananyag + feladatok (kb. 14 perc, 15 pont)
-Fejtörő: „Hány homokszem van egy 2 dl-es pohár homokban?” (válasz a 11. dián: kb. 29 millió; 2024. máj. 7. a))
+### 3.4 E Tananyag (kb. 7 perc)
+(2026-12-22: a 8–11. sor négy érettségi feladata az emelt feladatmegoldó videóba került, a homokszemes fejtörővel együtt. Új fejtörő: „4,5% helyett 5%-kal számolva mennyit tévedsz 20 év alatt egymillió forinton?” – válasz a 7. dián: kb. 241 ezer Ft. Új diák: 8. összetett mértékegységek (90 km/h = 25 m/s, 7,8 g/cm³ = 7800 kg/m³), 9. nagyságrendi becslés (80 év ≈ 2,52 · 10⁹ s), 10. „Most te jössz!” (72 km/h = 20 m/s). A videó 11 dia.)
+Eredeti fejtörő: „Hány homokszem van egy 2 dl-es pohár homokban?” (most az emelt feladatmegoldó videóé)
 
 | # | Dia | Tartalom |
 |---|---|---|
@@ -237,9 +241,9 @@ Fejtörő: „Hány homokszem van egy 2 dl-es pohár homokban?” (válasz a 11.
 oktato_videok/erettsegi/03_szamok_szamelmelet/
   fejlesztesi_terv.md                     (ez a fájl)
   01_oszthatosag/           tananyag/  feladatmegoldas/  emelt_tananyag/  emelt_feladatmegoldas/
-  02_szamrendszerek/        tananyag/                    emelt_tananyag/
-  03_valos_szamok/          tananyag/                    emelt_tananyag/
-  04_normalalak_kerekites/  tananyag/  feladatmegoldas/  emelt_tananyag/
+  02_szamrendszerek/        tananyag/  feladatmegoldas/  emelt_tananyag/  emelt_feladatmegoldas/
+  03_valos_szamok/          tananyag/  feladatmegoldas/  emelt_tananyag/  emelt_feladatmegoldas/
+  04_normalalak_kerekites/  tananyag/  feladatmegoldas/  emelt_tananyag/  emelt_feladatmegoldas/
 ```
 Fájlnév pl. `erettsegi_3_1_oszthatosag`, `erettsegi_3_1_oszthatosag_feladatmegoldas`, `erettsegi_3_1_emelt_oszthatosag`.
 Weboldal-kulcsok: `e-oszthatosag`, `e-szamrendszerek`, `e-valos-szamok`, `e-normalalak-kerekites`.
@@ -274,5 +278,92 @@ Megvan már: számegyenes több sávval (kabócák, abszolútérték), Venn és 
 A 3.4 azért jön a 3.3 és a 3.2 előtt, mert érettségin sokkal gyakoribb.
 
 ## 9. Döntések
-1. **3.2:** két külön videó marad (rövid középszintű + emelt).
-2. **3.3 E:** külön videó marad, érettségi feladat nélkül is (a √2 bizonyítása szóbeli tétel).
+1. **3.2:** két külön videó marad (rövid középszintű + emelt). 2026-12-22: mindkettő mellé külön feladatmegoldó videó is készült.
+2. **3.3 E:** külön videó marad, érettségi feladat nélkül is (a √2 bizonyítása szóbeli tétel). 2026-12-22: mellé emelt feladatmegoldó videó készült, saját feladatokkal.
+3. **2026-12-22:** minden altémához külön feladatmegoldó videó (közép és emelt); ahol kevés a hivatalos feladat, saját gyakorló feladatok.
+
+## Kiegészítő videók (2026-12-22): minden altémához külön feladatmegoldás
+
+A tanár döntése: minden altémánál külön tananyag és feladatmegoldás, középszinten és emelt szinten is. A hivatalos feladatok szövege és pontozása az OH-lapokról, a gyakorló feladatok saját, érettségi szintű feladatok (a kártyán „Gyakorló feladat”, pontszám nélkül). Minden eredmény számítógéppel ellenőrizve.
+
+**Áthelyezések:**
+- 3.2 tananyag, 11–12. dia (2026 kettesben, 212₃, 100₇ vagy 1000₃) ⟶ 3.2 feladatmegoldás, 1–3. feladat. A tananyagban helyette: „Most te jössz!” 1101₂ = 13.
+- 3.3 tananyag, 15–18. dia (2020. máj. 8. és 9., 2022. máj. 3., 2026. máj. 10.) ⟶ 3.3 feladatmegoldás. A tananyagban helyette: „Most te jössz!” |x + 1| = 4.
+- 3.2 E tananyag, 11–12. dia (2021. okt. emelt 3. b), visszautalás a 2024. máj. emelt 2. a)-ra) ⟶ 3.2 E feladatmegoldás.
+- 3.4 E tananyag, 8–15. dia (2023. máj. emelt 2. a), 2024. okt. emelt 8. a), 2026. okt. emelt 2. b), 2024. máj. emelt 7. a)) ⟶ 3.4 E feladatmegoldás; a homokszemes fejtörő is oda került, a tananyag új fejtörőt kapott (kamatos kamat).
+- A tananyagok bevezetője, „mit kérnek” diája és összefoglalása igazítva; a végükön egy mondat utal a feladatmegoldó videóra.
+
+### 3.2 Feladatmegoldás (középszint; 14 dia, a forgatókönyv szerint kb. 7 perc)
+Középszinten 2020 óta nem volt önálló számrendszeres feladat (a bevezető ezt egy mondatban elmondja). Fejtörő: „Lehet-e egy rövidebb szám nagyobb? 100₇ vagy 1000₃?” (válasz a 2. feladatban).
+
+| # | Forrás | Pont | Feladat | Eredmény |
+|---|---|---|---|---|
+| 1 | Gyakorló | – | 212₃ tízesben | 23 |
+| 2 | Gyakorló | – | melyik nagyobb: 100₇ vagy 1000₃? | 49 > 27, a rövidebb a nagyobb |
+| 3 | Gyakorló | – | 2026 kettesben | 11111101010₂ |
+| 4 | Gyakorló | – | a 3-as valódi értéke a 2301₄-ben; a szám tízesben | 48; 177 |
+| 5 | Gyakorló | – | legkisebb és legnagyobb négyjegyű hármasban; hány van? | 27, 80; 54 |
+| 6 | Gyakorló | – | 1011₂ + 110₂ kettesben | 10001₂ (= 17) |
+| 7 | Gyakorló | – | melyik alapban 22 = 31ₐ? | a = 7 |
+| 8 | Gyakorló | – | kakukktojás: 101101₂, 1200₃, 2E₁₆, 140₅ | 2E₁₆ = 46 (a többi 45) |
+| 🏠 | Gyakorló | – | hány ujj kell 2026-ig? | 11 (2¹¹ − 1 = 2047) |
+
+### 3.3 Feladatmegoldás (középszint; 15 dia, kb. 8 perc)
+Fejtörő: „Mi az 5/7 tizedesvessző utáni 100. jegye?” (válasz a 9. feladatban).
+
+| # | Forrás | Pont | Feladat | Eredmény |
+|---|---|---|---|---|
+| 1 | 2020. máj. 8. | 2 | hány egész szám abszolútértéke kisebb 6-nál? | 11 |
+| 2 | 2022. máj. 3. | 2 | 10-zel kisebb az ellentettjénél | −5 |
+| 3 | 2026. máj. 10. | 2 | különbségük 6, abszolútértékük egyenlő | 3 és −3 |
+| 4 | Gyakorló | – | racionális vagy irracionális: √16, √12, 0,(3), π/2, 0,1010010001…, 22/7 | R, I, R, I, I, R |
+| 5 | Gyakorló | – | véges vagy végtelen: 7/40, 11/30, 21/28 | véges, végtelen, véges |
+| 6 | Gyakorló | – | 0,(4) és 0,(27) törtként | 4/9; 3/11 |
+| 7 | Gyakorló | – | √90 és −√30 helye; 3√5 vagy 7? | 9 és 10; −6 és −5; 7 > 3√5 |
+| 8 | Gyakorló | – | \|x + 2\| = 7; \|x − 1\| ≤ 3 egész megoldásai | 5, −9; 7 db |
+| 9 | 2020. máj. 9. | 3 | az 5/7 századik jegye | 2 |
+| 🏠 | Gyakorló | – | \|x − 4\| = \|x + 2\| | x = 1 |
+
+### 3.2 E Feladatmegoldás (emelt; 13 dia, kb. 7 perc)
+Fejtörő: „Az 1001ₐ mindig osztható 11ₐ-val?” (válasz a 7. feladatban).
+
+| # | Forrás | Pont | Feladat | Eredmény |
+|---|---|---|---|---|
+| 1 | Gyakorló | – | 3A7₁₆ kettesben és nyolcasban, bitcsoportokkal | 1110100111₂ = 1647₈ (= 935) |
+| 2 | Gyakorló | – | 4562₇ + 3655₇ és 4562₇ − 3655₇ írásban | 11550₇; 604₇ |
+| 3 | Gyakorló | – | mely alapokban háromjegyű a 2026? | 13 ≤ a ≤ 45, 33 alap |
+| 4 | Gyakorló | – | 5x31₉ osztható 8-cal, ill. 10-zel | x = 7 mindkettőnél (4240) |
+| 5 | Gyakorló | – | 35ₐ · 4 = 152ₐ | a = 9 |
+| 6 | 2021. okt. emelt 3. b) | 7 | 8-asban háromjegyű, 9-esben is háromjegyű: valószínűség | 431/448 ≈ 0,962 |
+| 7 | Gyakorló | – | 1001ₐ osztható 11ₐ-val (bizonyítás) | a³ + 1 = (a + 1)(a² − a + 1) |
+| ↩ | 2024. máj. emelt 2. a); 2021. okt. emelt 3. a) | – | visszautalás (2.3 E, 3.1 E) | 22; 200 |
+| 🏠 | Gyakorló | – | kettesben tízjegyű, hármasban hatjegyű számok | 217 |
+
+### 3.3 E Feladatmegoldás (emelt; 13 dia, kb. 8 perc)
+Az egyetlen emelt feladat (2022. okt. emelt 7.) az 1.2 E videóban van: itt csak visszautalás, a többi saját feladat. Fejtörő: „√(9 + 4√5) egyszerűbben?” (válasz a 6. feladatban).
+
+| # | Forrás | Pont | Feladat | Eredmény |
+|---|---|---|---|---|
+| 1 | Gyakorló | – | 0,2(45) törtként | 27/110 |
+| 2 | Gyakorló | – | √2·√18, (1 + √2)², (√3 − 1)(√3 + 1), √2 + √8 | R, I, R, I |
+| 3 | Gyakorló | – | hány n-re (2 ≤ n ≤ 100) véges az 1/n? | 14 |
+| 4 | Gyakorló | – | \|x + 1\| + \|x − 3\| = 4, illetve < 6 | −1 ≤ x ≤ 3; −2 < x < 4 |
+| 5 | Gyakorló | – | \|2x − 6\| = x + 3 | x = 9 vagy x = 1 |
+| 6 | Gyakorló | – | (a + b√5)² = 9 + 4√5, a, b ∈ ℚ, a > 0 | a = 2, b = 1; √(9 + 4√5) = 2 + √5 |
+| 7 | Gyakorló | – | √2 + √3 irracionális (bizonyítás) | indirekt, √6-ra visszavezetve |
+| ↩ | 2022. okt. emelt 7. a), b) | – | visszautalás (1.2 E) | – |
+| 🏠 | Gyakorló | – | lehet-e x irracionális, ha x² és x³ racionális? | nem (x = x³/x², ha x ≠ 0) |
+
+### 3.4 E Feladatmegoldás (emelt; 15 dia, kb. 8 perc, 15 pontnyi érettségi feladat)
+Fejtörő: homokszemek egy 2 dl-es pohárban (az emelt tananyagból áthelyezve; válasz a 7. feladatban).
+
+| # | Forrás | Pont | Feladat | Eredmény |
+|---|---|---|---|---|
+| 1 | 2024. okt. emelt 8. a) | 3 | egy tonna zabmag, ezermagtömeg 35 g | ≈ 2,857 · 10⁷ mag |
+| 2 | 2026. okt. emelt 2. b) | 3 | 3²⁰ pontozólap, millióra kerekítve | 3487 millió |
+| 3 | Gyakorló | – | négyzet oldala cm-re kerekítve 8 cm: terület határai, hiba | 56,25 ≤ T < 72,25; Δ < 8,25 cm², ≈ 12,9% |
+| 4 | 2023. máj. emelt 2. a) | 4 | 25,4 mérföld/gallon ⟶ l/100 km | ≈ 9,3 l/100 km |
+| 5 | Gyakorló | – | csepp víz a Balatonban (0,05 ml, 1,9 km³) | 3,8 · 10¹⁶ |
+| 6 | Gyakorló | – | alumíniumkocka (4,0 cm, 173 g) sűrűsége és határai | ≈ 2703 kg/m³; kb. 2597 … 2815 kg/m³ |
+| 7 | 2024. máj. emelt 7. a) | 5 | homokszemek a pohárban | ≈ 29 millió |
+| 🏠 | Gyakorló | – | a Nap fénye a Földig (1,5 · 10¹¹ m, 3 · 10⁸ m/s) | 500 s = 8 perc 20 s |

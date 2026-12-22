@@ -1,16 +1,13 @@
 // Érettségi · 3. Számok és számelmélet · 3.3 Tizedes törtek, irracionális számok, abszolútérték · TANANYAG (középszint)
 // Forrás: skillup-academy/src/components/math/graduation/topics/03-szamok-szamelmelet/03-valos-szamok (theory.tsx)
 // A számhalmazokat és a „racionális vagy irracionális?” kérdést az 1.2 videó tanítja (erettsegi/01_halmazok_logika/02_szamhalmazok), itt csak visszautalás.
-// Érettségi feladatok a végén: 2020. máj. 8. és 9., 2022. máj. 3., 2026. máj. 10. Külön feladatmegoldó videó nincs. Párja: ../emelt_tananyag.
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 19.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, cs, tort, SZUNET } = require('../../../../engine/elemek');
+// Az érettségi feladatok (2020. máj. 8. és 9., 2022. máj. 3., 2026. máj. 10.) a ../feladatmegoldas videóba kerültek. Emelt párja: ../emelt_tananyag.
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 16.
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const SZ = (s) => `<span class="szak">${s}</span>`;
 // számegyenes több sávval
-// az 5/7 szakaszának jegyei a 97–102. helyen (kulcs: b0 … b5)
-const JEGYEK = A.svg(570, 190, ['7', '1', '4', '2', '8', '5'].map((c, i) => A.resz('b' + i, `<rect data-sz="" x="${8 + i * 92}" y="10" width="80" height="100" rx="14" fill="#fff" stroke="${A.VON}" stroke-width="5"/>`
-  + A.tx(48 + i * 92, 62, c, 64)) + A.tx(48 + i * 92, 150, (97 + i) + '.', 34, { c: '#5a6788' })).join(''));
 const VONAL = (id, from, to, big, o) => ({ t: 'szamegyenes', id, from, to, h: 330, axisY: 240, koz: 80, big, ...o });
 
 module.exports = {
@@ -43,7 +40,7 @@ module.exports = {
         show: kiemelt('blue', 'Rövid, gyors pontok', 'I. rész, 2–3 pont   ·   13 feladatsorból 3-ban, összesen 4 feladat') },
       { say: 'Kérdezték egy tört tizedesjegyét, és az abszolútértéket is, többször.', show: sor('green', '1', 'tizedes tört: hányadik jegy? véges vagy végtelen?') },
       { say: 'Az abszolútérték ráadásul később is előkerül: az egyenleteknél és a függvényeknél.', show: sor('purple', '2', 'abszolútérték: itt, és később az egyenleteknél, függvényeknél') },
-      { say: 'A videó végén mind a négy érettségi feladatot megoldjuk!', show: jegyzet('A végén: mind a 4 érettségi feladat!') },
+      { say: 'Mind a négy érettségi feladatot a feladatmegoldó videóban oldjuk meg. Most jöjjön az elmélet!', show: jegyzet('A 4 érettségi feladat: a feladatmegoldó videóban!') },
     ] },
     // 3
     { kicker: 'Ismétlés', title: 'Emlékszel még?', steps: [
@@ -187,59 +184,23 @@ module.exports = {
       { say: 'És egy bónusz: a 3,14 nem a pí, csak a közelítése.', show: jegyzet('π ≠ 3,14  –  csak közelítés!') },
     ] },
     // 15
-    { kicker: 'Érettségi feladat', title: 'Érettségi feladatok – 1.', steps: [
-      { say: 'Jöjjenek az érettségi feladatok! Az első 2 pontos: hány olyan egész szám van, amelynek az abszolútértéke kisebb 6-nál?',
-        show: feladat(1, 1, '2020. május · I. rész, 8. feladat', 2, 'Hány olyan egész szám van, amelynek az abszolút értéke kisebb 6-nál?') },
+    { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
+      { say: 'Most te jössz! Oldd meg: az x plusz 1 abszolútértéke egyenlő 4. Gondolj a távolságra!',
+        show: { t: 'feladat', n: 0, szint: 1, html: 'Oldja meg az egyenletet:   |x + 1| = 4' } },
       SZUNET(),
-      { say: 'A 0-tól 6-nál kisebb távolságra lévő egészek kellenek. A 6 és a mínusz 6 már nem jó, mert ott a távolság pont 6.',
-        show: [VONAL('a', -7, 7, [-6, 0, 6], { h: 260, axisY: 170 }), { t: 'do', id: 'a', szakasz: [{ a: -6, b: 6, za: false, zb: false, tone: 'green', szint: 1 }] }] },
-      { say: 'Mínusz 5-től 5-ig: öt negatív, öt pozitív és a 0. Ez 11. A nullát sokan kihagyják, pedig a nulla abszolútértéke 0, és az kisebb 6-nál!',
-        show: valasz('−5, −4, …, 4, 5   ⟶   <b>11</b> egész szám   (a 0 is!)') },
+      { say: 'Az x plusz 1 az x mínusz mínusz 1. Tehát az x a mínusz 1-től 4 egységre van: jobbra 3, balra mínusz 5.',
+        show: valasz('|x − (−1)| = 4   ⟶   x = <b>3</b>   vagy   x = <b>−5</b>') },
+      { say: 'Az érettségi feladatokat a következő, feladatmegoldó videóban oldjuk meg, további gyakorló feladatokkal együtt.',
+        show: jegyzet('Érettségi feladatok: a feladatmegoldó videóban!') },
     ] },
     // 16
-    { kicker: 'Érettségi feladat', title: 'Érettségi feladatok – 2.', steps: [
-      { say: 'A második szintén 2 pontos: melyik az a szám, amely 10-zel kisebb az ellentettjénél?',
-        show: feladat(2, 1, '2022. május · I. rész, 3. feladat', 2, 'Melyik az a szám, amely 10-zel kisebb az ellentettjénél?') },
-      SZUNET(),
-      { say: 'Legyen a szám x. Az ellentettje mínusz x. A szám 10-zel kisebb ennél, tehát x egyenlő mínusz x mínusz 10.',
-        show: sor('blue', '1', 'x = −x − 10') },
-      { say: 'Rendezve: 2x egyenlő mínusz 10, vagyis x mínusz 5.',
-        show: sor('blue', '2', '2x = −10   ⟶   x = −5') },
-      { say: 'Ellenőrzés: a mínusz 5 ellentettje 5, és 5 mínusz 10 tényleg mínusz 5.',
-        show: valasz('x = <b>−5</b>      ellenőrzés: 5 − 10 = −5 ✓') },
-    ] },
-    // 17
-    { kicker: 'Érettségi feladat', title: 'Érettségi feladatok – 3.', steps: [
-      { say: 'A harmadik 2026-ból, 2 pontért: adja meg azt a két egész számot, amelyeknek a különbsége 6, az abszolútértékük pedig egyenlő!',
-        show: feladat(3, 1, '2026. május · I. rész, 10. feladat', 2, 'Adja meg azt a két egész számot, amelyeknek a különbsége 6, az abszolútértékük pedig egyenlő!') },
-      SZUNET(),
-      { say: 'Egyenlő az abszolútértékük: tehát ugyanolyan messze vannak a 0-tól. Ha egyenlők lennének, a különbségük 0 lenne. Tehát egymás ellentettjei, a 0 két oldalán.',
-        show: [VONAL('c', -5, 5, [-3, 0, 3], { h: 300, axisY: 210 }), { t: 'do', id: 'c', szakasz: [{ a: -3, b: 3, za: true, zb: true, tone: 'purple', szint: 1 }], tags: [{ x: 0, text: '6', szint: 1, tone: 'purple' }] }] },
-      { say: 'A 6 távolság felét kapja mindkét oldal: 3 és mínusz 3.',
-        show: valasz('<b>3</b> és <b>−3</b>      3 − (−3) = 6,   |3| = |−3| = 3 ✓') },
-    ] },
-    // 18
-    { kicker: 'Érettségi feladat', title: 'Érettségi feladatok – 4.', steps: [
-      { say: 'Az utolsó 3 pontos. Az öthetedről tudjuk, hogy 0,714285 szakaszos tizedes tört. Mi a tizedesvessző utáni századik jegy?',
-        show: { teljes: true, ...feladat(4, 2, '2020. május · I. rész, 9. feladat', 3, `Tudjuk, hogy az ${tort('5', '7')} = 0,${SZ('714285')} végtelen szakaszos tizedes tört. Adja meg a tizedesvessző utáni <b>századik</b> számjegyet! Válaszát indokolja!`) } },
-      { ...SZUNET(), show: { ...SZUNET().show, teljes: true } },
-      { say: 'A szakasz 6 jegy hosszú. Minden hatodik jegy után újra kezdődik: a 6., a 12., a 96. jegy mind 5-ös, a szakasz vége.',
-        show: [{ ...A.abra('j', JEGYEK, '714285: a 97–102. jegy'), w: 600, bal: true }, sor('blue', '1', 'a szakasz hossza: <b>6</b> jegy')] },
-      { say: 'A 100-at elosztom 6-tal: 16-szor van meg, és a maradék 4. Tehát 16 teljes szakasz után a szakasz 4. jegye jön.',
-        show: [cs('j', { szin: [['b3', 'sarga']] }), sor('blue', '2', '100 = 6 · 16 + <b>4</b>   ⟶   a szakasz 4. jegye')] },
-      { say: 'A szakasz negyedik jegye a 2. Ez a századik jegy.',
-        show: valasz('a századik jegy: <b>2</b>') },
-      { say: 'A pontozás: 1 pont, hogy a szakasz 6 jegyű, 1 pont a maradékos osztásért, és 1 pont a válaszért.',
-        show: { ...pontok('szakaszhossz 6: 1 + 100 = 6 · 16 + 4: 1 + a 100. jegy a 2: 1'), teljes: true } },
-    ] },
-    // 19
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! Egy tört tizedes alakja véges, ha egyszerűsítés után a nevezőben csak 2 és 5 van. Különben szakaszos.',
         show: sor('blue', '1', 'egyszerűsítés után csak 2 és 5 a nevezőben ⟶ véges, különben szakaszos') },
       { say: 'A 0,999 és így tovább pontosan 1.', show: sor('purple', '2', `0,${SZ('9')} = 1`) },
       { say: 'Az irracionális szám tizedes alakja végtelen és nem szakaszos. A helyét a szomszédos négyzetszámokkal zárod közre.', show: sor('indigo', '3', 'irracionális: végtelen, nem szakaszos      49 &lt; 50 &lt; 64 ⟶ 7 &lt; √50 &lt; 8') },
       { say: 'Az abszolútérték távolság, ezért sosem negatív. Az x mínusz a abszolútértéke az x távolsága az a-tól.', show: sor('green', '4', '|x − a| = x távolsága az a-tól   ·   |x| ≥ 0') },
-      { say: 'A következő videóban a normálalakkal és a kerekítéssel folytatjuk. Ügyes voltál, szia!', show: eredmeny('Jöhet a normálalak! 💪') },
+      { say: 'A következő videóban érettségi feladatokon gyakorolsz, utána pedig a normálalakkal folytatjuk. Ügyes voltál, szia!', show: eredmeny('Jöhet a normálalak! 💪') },
     ] },
   ],
 };

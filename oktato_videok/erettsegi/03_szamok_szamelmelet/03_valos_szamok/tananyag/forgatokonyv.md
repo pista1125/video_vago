@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–19. dia)
+3. **A lecke** (02–16. dia)
 
 ---
 
@@ -63,8 +63,8 @@ Ez a téma középszinten az első részben jön elő, rövid, 2-3 pontos felada
 ▸ Az abszolútérték ráadásul később is előkerül: az egyenleteknél és a függvényeknél.
 <sub>🖥️ képernyőn: abszolútérték: itt, és később az egyenleteknél, függvényeknél</sub>
 
-▸ A videó végén mind a négy érettségi feladatot megoldjuk!
-<sub>🖥️ képernyőn: A végén: mind a 4 érettségi feladat!</sub>
+▸ Mind a négy érettségi feladatot a feladatmegoldó videóban oldjuk meg. Most jöjjön az elmélet!
+<sub>🖥️ képernyőn: A 4 érettségi feladat: a feladatmegoldó videóban!</sub>
 
 ---
 
@@ -296,94 +296,28 @@ Három hiba, amit kerülj el! Az első: megoldást keres az x abszolútértéke 
 
 ---
 
-## 15. dia – Érettségi feladatok – 1.
+## 15. dia – Most te jössz!
 
 🎙️ Hangfájl: **15**
 
-Jöjjenek az érettségi feladatok! Az első 2 pontos: hány olyan egész szám van, amelynek az abszolútértéke kisebb 6-nál?
-<sub>🖥️ képernyőn: 1. feladat ★ (2020. május · I. rész, 8. feladat, 2 pont): Hány olyan egész szám van, amelynek az abszolút értéke kisebb 6-nál?</sub>
+Most te jössz! Oldd meg: az x plusz 1 abszolútértéke egyenlő 4. Gondolj a távolságra!
+<sub>🖥️ képernyőn: Feladat ★: Oldja meg az egyenletet:   |x + 1| = 4</sub>
 
 ▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ A 0-tól 6-nál kisebb távolságra lévő egészek kellenek. A 6 és a mínusz 6 már nem jó, mert ott a távolság pont 6.
-<sub>🖥️ képernyőn: [számegyenes -7-tól 7-ig] | [ábra: ]</sub>
+▸ Az x plusz 1 az x mínusz mínusz 1. Tehát az x a mínusz 1-től 4 egységre van: jobbra 3, balra mínusz 5.
+<sub>🖥️ képernyőn: ✓ |x − (−1)| = 4   ⟶   x = 3   vagy   x = −5</sub>
 
-▸ Mínusz 5-től 5-ig: öt negatív, öt pozitív és a 0. Ez 11. A nullát sokan kihagyják, pedig a nulla abszolútértéke 0, és az kisebb 6-nál!
-<sub>🖥️ képernyőn: ✓ −5, −4, …, 4, 5   ⟶   11 egész szám   (a 0 is!)</sub>
+▸ Az érettségi feladatokat a következő, feladatmegoldó videóban oldjuk meg, további gyakorló feladatokkal együtt.
+<sub>🖥️ képernyőn: Érettségi feladatok: a feladatmegoldó videóban!</sub>
 
 ---
 
-## 16. dia – Érettségi feladatok – 2.
+## 16. dia – Mit vigyél magaddal?
 
 🎙️ Hangfájl: **16**
-
-A második szintén 2 pontos: melyik az a szám, amely 10-zel kisebb az ellentettjénél?
-<sub>🖥️ képernyőn: 2. feladat ★ (2022. május · I. rész, 3. feladat, 2 pont): Melyik az a szám, amely 10-zel kisebb az ellentettjénél?</sub>
-
-▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
-▸ Legyen a szám x. Az ellentettje mínusz x. A szám 10-zel kisebb ennél, tehát x egyenlő mínusz x mínusz 10.
-<sub>🖥️ képernyőn: x = −x − 10</sub>
-
-▸ Rendezve: 2x egyenlő mínusz 10, vagyis x mínusz 5.
-<sub>🖥️ képernyőn: 2x = −10   ⟶   x = −5</sub>
-
-▸ Ellenőrzés: a mínusz 5 ellentettje 5, és 5 mínusz 10 tényleg mínusz 5.
-<sub>🖥️ képernyőn: ✓ x = −5      ellenőrzés: 5 − 10 = −5 ✓</sub>
-
----
-
-## 17. dia – Érettségi feladatok – 3.
-
-🎙️ Hangfájl: **17**
-
-A harmadik 2026-ból, 2 pontért: adja meg azt a két egész számot, amelyeknek a különbsége 6, az abszolútértékük pedig egyenlő!
-<sub>🖥️ képernyőn: 3. feladat ★ (2026. május · I. rész, 10. feladat, 2 pont): Adja meg azt a két egész számot, amelyeknek a különbsége 6, az abszolútértékük pedig egyenlő!</sub>
-
-▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
-▸ Egyenlő az abszolútértékük: tehát ugyanolyan messze vannak a 0-tól. Ha egyenlők lennének, a különbségük 0 lenne. Tehát egymás ellentettjei, a 0 két oldalán.
-<sub>🖥️ képernyőn: [számegyenes -5-tól 5-ig] | [ábra: „6”]</sub>
-
-▸ A 6 távolság felét kapja mindkét oldal: 3 és mínusz 3.
-<sub>🖥️ képernyőn: ✓ 3 és −3      3 − (−3) = 6,   |3| = |−3| = 3 ✓</sub>
-
----
-
-## 18. dia – Érettségi feladatok – 4.
-
-🎙️ Hangfájl: **18**
-
-Az utolsó 3 pontos. Az öthetedről tudjuk, hogy 0,714285 szakaszos tizedes tört. Mi a tizedesvessző utáni századik jegy?
-<sub>🖥️ képernyőn: 4. feladat ★★ (2020. május · I. rész, 9. feladat, 3 pont): Tudjuk, hogy az (5)/(7) = 0,714285 végtelen szakaszos tizedes tört. Adja meg a tizedesvessző utáni századik számjegyet! Válaszát indokolja!</sub>
-
-▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
-▸ A szakasz 6 jegy hosszú. Minden hatodik jegy után újra kezdődik: a 6., a 12., a 96. jegy mind 5-ös, a szakasz vége.
-<sub>🖥️ képernyőn: [ábra: 714285: a 97–102. jegy] | a szakasz hossza: 6 jegy</sub>
-
-▸ A 100-at elosztom 6-tal: 16-szor van meg, és a maradék 4. Tehát 16 teljes szakasz után a szakasz 4. jegye jön.
-<sub>🖥️ képernyőn: [ábra: kiszíneződik] | 100 = 6 · 16 + 4   ⟶   a szakasz 4. jegye</sub>
-
-▸ A szakasz negyedik jegye a 2. Ez a századik jegy.
-<sub>🖥️ képernyőn: ✓ a századik jegy: 2</sub>
-
-▸ A pontozás: 1 pont, hogy a szakasz 6 jegyű, 1 pont a maradékos osztásért, és 1 pont a válaszért.
-<sub>🖥️ képernyőn: Pontozás: szakaszhossz 6: 1 + 100 = 6 · 16 + 4: 1 + a 100. jegy a 2: 1</sub>
-
----
-
-## 19. dia – Mit vigyél magaddal?
-
-🎙️ Hangfájl: **19**
 
 Foglaljuk össze! Egy tört tizedes alakja véges, ha egyszerűsítés után a nevezőben csak 2 és 5 van. Különben szakaszos.
 <sub>🖥️ képernyőn: egyszerűsítés után csak 2 és 5 a nevezőben ⟶ véges, különben szakaszos</sub>
@@ -397,9 +331,9 @@ Foglaljuk össze! Egy tört tizedes alakja véges, ha egyszerűsítés után a n
 ▸ Az abszolútérték távolság, ezért sosem negatív. Az x mínusz a abszolútértéke az x távolsága az a-tól.
 <sub>🖥️ képernyőn: |x − a| = x távolsága az a-tól   ·   |x| ≥ 0</sub>
 
-▸ A következő videóban a normálalakkal és a kerekítéssel folytatjuk. Ügyes voltál, szia!
+▸ A következő videóban érettségi feladatokon gyakorolsz, utána pedig a normálalakkal folytatjuk. Ügyes voltál, szia!
 <sub>🖥️ képernyőn: Jöhet a normálalak! 💪</sub>
 
 ---
 
-*Becsült hossz: kb. 10 perc.*
+*Becsült hossz: kb. 8 perc.*

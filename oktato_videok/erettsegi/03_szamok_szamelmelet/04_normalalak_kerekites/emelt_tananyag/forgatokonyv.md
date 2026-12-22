@@ -11,15 +11,15 @@
 
 ### A videó felépítése
 
-1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
+1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–16. dia)
+3. **A lecke** (02–11. dia)
 
 ---
 
 ## 01. dia – Személyes bevezető (kamerába)
 
-🎥 Videófájl: **01** (pl. `01.mp4`)  ·  ⏱️ kb. 40 másodperc
+🎥 Videófájl: **01** (pl. `01.mp4`)  ·  ⏱️ kb. 45 másodperc
 
 **Felvételi tippek:**
 - **Fekvő** telefonnal vegyél fel (16:9), szemmagasságban, és nézz a kamerába, ne a kijelzőre.
@@ -34,14 +34,14 @@
 Szia! István vagyok, matematikatanár. Ez a normálalak és a kerekítés emelt szintű kiegészítője. A két középszintű videóra építünk.
 <sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
-▸ Itt a fejtörő! Töltsünk meg egy 2 decis poharat finom homokkal. Mit gondolsz, hány homokszem van benne? Ezer? Egymillió? Egymilliárd?
-<sub>🖥️ melletted: 🥛 ⏳ · a ceruza felírja: 2 dl homok = ? szem · nagy ?</sub>
+▸ Itt a fejtörő! Egymillió forintot 20 évre beteszel a bankba, évi 4,5 százalékos kamatos kamatra. Valaki kényelemből 5 százalékkal számol. Mennyit téved? Pár ezer forintot? Vagy többet?
+<sub>🖥️ melletted: 💰 🏦 · a ceruza felírja: 4,5% ≈ 5% ⟶ mennyi a hiba? · nagy ?</sub>
 
-▸ Tippelj most! Ez egy emelt szintű érettségi feladat volt, a videó végén kiszámoljuk.
+▸ Tippelj most! A videó közben kiszámoljuk.
 <sub>🖥️ melletted: 🤔 · 🔍 A válasz a videóban!</sub>
 
-▸ Ma ezekről lesz szó: mekkora lehetett a kerekítés előtti szám, mi az abszolút és a relatív hiba, hogyan terjed a hiba a műveletekben, és négy érettségi feladat.
-<sub>🖥️ melletted: témalista „📋 Mai témák”: 1. Kerekítési intervallum · 2. Abszolút és relatív hiba · 3. Hiba a műveletekben · 4. Érettségi feladatok (egyenként jelennek meg, ahogy mondod)</sub>
+▸ Ma ezekről lesz szó: mekkora lehetett a kerekítés előtti szám, mi az abszolút és a relatív hiba, hogyan terjed a hiba a műveletekben, és az összetett mértékegységek.
+<sub>🖥️ melletted: témalista „📋 Mai témák”: 1. Kerekítési intervallum · 2. Abszolút és relatív hiba · 3. Hiba a műveletekben · 4. Összetett mértékegységek (egyenként jelennek meg, ahogy mondod)</sub>
 
 ▸ Számológépet elő, és kezdjük!
 <sub>🖥️ melletted: 🧮 ✏️ · csillogás: Kezdjük! 🚀</sub>
@@ -149,11 +149,11 @@ Egy téglalap oldalai tized centiméterre kerekítve 12,3 és 4,6 centiméter. M
 
 ---
 
-## 07. dia – Kerekíts a legvégén!
+## 07. dia – A videó eleji fejtörő: kerekíts a legvégén!
 
 🎙️ Hangfájl: **07**
 
-Egymillió forintot teszel be 20 évre, évi 4,5 százalékos kamatos kamatra. A szorzó 1,045 a huszadikon.
+És itt a videó eleji kérdés! Egymillió forintot teszel be 20 évre, évi 4,5 százalékos kamatos kamatra. A szorzó 1,045 a huszadikon.
 <sub>🖥️ képernyőn: 1 000 000 Ft · 1,04520</sub>
 
 ▸ Pontosan számolva 1,045 a huszadikon kb. 2,412. Ez 2 millió 412 ezer forint.
@@ -162,7 +162,7 @@ Egymillió forintot teszel be 20 évre, évi 4,5 százalékos kamatos kamatra. A
 ▸ Ha valaki előbb kerekít, és 1,05-tel számol, 2,653-at kap. Ez 2 millió 653 ezer forint.
 <sub>🖥️ képernyőn: 1,0520 ≈ 2,653   ⟶   ≈ 2 653 000 Ft</sub>
 
-▸ Egyetlen korai kerekítés közel 241 ezer forint, vagyis kb. 10 százalék eltérés! A hatványozás felnagyítja a hibát.
+▸ Tehát nem pár ezer forint a tévedés: egyetlen korai kerekítés közel 241 ezer forint, vagyis kb. 10 százalék eltérés! A hatványozás felnagyítja a hibát.
 <sub>🖥️ képernyőn: egy korai kerekítés ⟶ kb. 10% hiba</sub>
 
 ▸ Szabály: a részeredményt hagyd a gépben vagy pontos alakban, és csak a végén kerekíts!
@@ -170,130 +170,70 @@ Egymillió forintot teszel be 20 évre, évi 4,5 százalékos kamatos kamatra. A
 
 ---
 
-## 08. dia – Mérföld per gallon
+## 08. dia – Összetett mértékegységek
 
 🎙️ Hangfájl: **08**
 
-Az Egyesült Államokban a fogyasztást mérföld per gallonban adják meg: egy gallonnal hány mérföldet tesz meg az autó. A 2020-as autók átlaga 25,4 mérföld per gallon volt. Mennyi ez liter per 100 kilométerben, egy tizedesjegyre kerekítve? Egy gallon kb. 3,79 liter, egy mérföld kb. 1,61 kilométer. Állítsd meg a videót, és próbáld meg!
-<sub>🖥️ képernyőn: 1. feladat ★★ (2023. május · emelt, 2. a), 4 pont): Az Egyesült Államokban a 2020-ban gyártott autók átlagfogyasztása 25,4 mérföld/gallon volt (azaz 1 gallon üzemanyaggal átlagosan 25,4 mérföldet tudunk megtenni). Fejezze ki ezt a fogyasztást liter/100 km-ben! Válaszát 1 tizedesjegyre kerekítve adja meg! (1 gallon ≈ 3,79 liter, és 1 mérföld ≈ 1,61 km.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
+Emelten az átváltás gyakran összetett egységgel jön: kilométer per óra, gramm per köbcentiméter. A módszer: a számlálót és a nevezőt külön váltod át.
+<sub>🖥️ képernyőn: A módszer: számláló és nevező külön, aztán osztás</sub>
+
+▸ Hány méter per másodperc a 90 kilométer per óra? 90 kilométer az 90 ezer méter, egy óra 3600 másodperc. Osztva: 25 méter per másodperc.
+<sub>🖥️ képernyőn: 90 km/h = (90 000 m)/(3600 s) = 25 m/s</sub>
+
+▸ Innen jön a gyors szabály: kilométer per órából méter per másodpercbe 3,6-tal osztunk.
+<sub>🖥️ képernyőn: km/h ⟶ m/s:  : 3,6        m/s ⟶ km/h:  · 3,6</sub>
+
+▸ Most a sűrűség: a vas 7,8 gramm per köbcentiméter. Mennyi ez kilogramm per köbméterben? A gramm ezred kilogramm, a köbcentiméter pedig milliomod köbméter.
+<sub>🖥️ képernyőn: 7,8 g/cm³ = (7,8 · 10−3 kg)/(10−6 m³) = 7,8 · 103 kg/m³ = 7800 kg/m³</sub>
+
+▸ Gyors ellenőrzés: egy köbméter víz egy tonna, ezer kilogramm. A vas ennél nehezebb, tehát a 7800 reális.
+<sub>🖥️ képernyőn: ✓ 7,8 g/cm³ = 7800 kg/m³   (víz: 1000 kg/m³)</sub>
 
 ---
 
-## 09. dia – Mérföld per gallon – megoldás
+## 09. dia – Nagyságrendi becslés
 
 🎙️ Hangfájl: **09**
 
-Figyeld, hogy itt fordított a mennyiség: a mérföld per gallon azt mondja, mennyi utat teszel meg, a liter per 100 kilométer azt, hogy mennyi üzemanyag fogy. Ezért nem elég átváltani, meg is kell fordítani.
-<sub>🖥️ képernyőn: Vigyázz!: mérföld/gallon: út egy egységnyi üzemanyaggal   ⟷   liter/100 km: üzemanyag egységnyi útra</sub>
+Emelten gyakran azt kérik: kb. hány darab, kb. mennyi idő? Ilyenkor normálalakban számolj, és nézd a nagyságrendet!
+<sub>🖥️ képernyőn: Nagyságrendi becslés: kerek adatok, normálalak, a végén: reális-e?</sub>
 
-▸ Egy gallonnal 25,4 mérföldet, vagyis 25,4-szer 1,61, kb. 40,89 kilométert tesz meg.
-<sub>🖥️ képernyőn: 25,4 · 1,61 ≈ 40,89 km / gallon</sub>
+▸ Példa: hány másodpercig él egy ember, ha 80 évet él? Egy év kb. 365 nap, egy nap 24 óra, egy óra 3600 másodperc.
+<sub>🖥️ képernyőn: 80 · 365 · 24 · 3600 s</sub>
 
-▸ 100 kilométerhez 100 osztva 40,89, kb. 2,45 gallon kell. Ez 2,45-ször 3,79, kb. 9,29 liter.
-<sub>🖥️ képernyőn: 100 : 40,89 ≈ 2,45 gallon   ⟶   2,45 · 3,79 ≈ 9,29 liter</sub>
+▸ Becslés normálalakkal: egy év kb. 3,2-szer 10 a hetediken másodperc. Szorozva 80-nal, az kb. 2,5-szer 10 a kilencediken.
+<sub>🖥️ képernyőn: 1 év ≈ 3,2 · 107 s   ⟶   80 év ≈ 2,5 · 109 s</sub>
 
-▸ Egy tizedesjegyre: 9,3 liter per 100 kilométer. Reális, egy átlagos autó ennyit fogyaszt.
-<sub>🖥️ képernyőn: ✓ ≈ 9,3 liter / 100 km</sub>
+▸ Pontosabban, a szökőévekkel: 80-szor 365,25 nap, az kb. 2,52-szer 10 a kilencediken másodperc. Vagyis két és fél milliárd!
+<sub>🖥️ képernyőn: ✓ 80 év ≈ 2,52 · 109 s   – kb. két és fél milliárd másodperc</sub>
 
-▸ Mind a négy lépés egy-egy pont.
-<sub>🖥️ képernyőn: Pontozás: 40,89 km: 1 + 2,45 gallon: 1 + 9,29 liter: 1 + 9,3 l/100 km: 1</sub>
+▸ A feladatmegoldó videóban ilyen becslésből egy érettségi feladat is lesz: a homokszemek egy pohárban.
+<sub>🖥️ képernyőn: Érettségin: zabmagok egy tonnában, homokszemek egy pohárban – a feladatmegoldó videóban!</sub>
 
 ---
 
-## 10. dia – Egy tonna zabmag
+## 10. dia – Most te jössz!
 
 🎙️ Hangfájl: **10**
 
-Ezer darab mag tömege grammban az ezermagtömeg. Egy zabfajtáé 35 gramm. Kb. hány magot tartalmaz egy tonna zabmag? Normálalakban add meg! Állítsd meg a videót, és próbáld meg!
-<sub>🖥️ képernyőn: 2. feladat ★ (2024. október · emelt, 8. a), 3 pont): Egy növényfaj ezer darab magjának tömegét grammban megadva kapjuk az úgynevezett ezermagtömeget. Egy bizonyos fajta zab ezermagtömege 35 gramm. Kb. hány darab magot tartalmaz egy tonna zabmag ebből a fajtából? Válaszát normálalakban adja meg! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
+Most te jössz! Egy gyors kérdés: egy autó 72 kilométer per órával megy. Hány méter per másodperc ez?
+<sub>🖥️ képernyőn: Feladat ★: Egy autó sebessége 72 km/h. Hány m/s ez?</sub>
+
+▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
+<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
+
+▸ A szabály szerint 3,6-tal osztunk: 72 osztva 3,6-tal, az 20 méter per másodperc.
+<sub>🖥️ képernyőn: ✓ 72 : 3,6 = 20 m/s</sub>
+
+▸ Az érettségi feladatokat a következő, feladatmegoldó videóban oldjuk meg: mérföld per gallon, zabmag, pontozólap és homokszemek.
+<sub>🖥️ képernyőn: Az érettségi feladatok: a feladatmegoldó videóban!</sub>
 
 ---
 
-## 11. dia – Egy tonna zabmag – megoldás
+## 11. dia – Mit vigyél magaddal?
 
 🎙️ Hangfájl: **11**
-
-Egy tonna ezer kilogramm, az egymillió gramm.
-<sub>🖥️ képernyőn: 1 t = 1000 kg = 1 000 000 g = 106 g</sub>
-
-▸ Becslés: 35 gramm kb. ezer mag, egymillió gramm kb. 30 ezerszer ennyi, az 30 millió mag körül lesz.
-<sub>🖥️ képernyőn: Becslés: 106 : 35 ≈ 30 000 csomag · 1000 mag ≈ 3 · 107</sub>
-
-▸ Pontosan: egymillió osztva 35-tel, szorozva ezerrel, kb. 28,57 millió.
-<sub>🖥️ képernyőn: (1 000 000)/(35) · 1000 ≈ 28,57 millió</sub>
-
-▸ Normálalakban: 2,857-szer 10 a hetediken mag.
-<sub>🖥️ képernyőn: ✓ ≈ 2,857 · 107 mag</sub>
-
-▸ Egy pont az átváltásért, egy a számolásért, egy a normálalakért.
-<sub>🖥️ képernyőn: Pontozás: 106 g: 1 + 28,57 millió: 1 + normálalak: 1</sub>
-
----
-
-## 12. dia – A pontozólapok, millióra kerekítve
-
-🎙️ Hangfájl: **12**
-
-Egy falmászó versenyen 20 utat lehet megmászni. Minden útnál a pontozólap egy sorába egy X kerül: 0, 10 vagy 12 pont. Hányféleképpen tölthető ki egy üres pontozólap, millióra kerekítve? Állítsd meg a videót, és próbáld meg!
-<sub>🖥️ képernyőn: 3. feladat ★ (2026. október · emelt, 2. b), 3 pont): Egy falmászó versenyen 20 kiépített utat lehet megmászni. A versenybírók az egyéni pontozólapon minden út sorszáma mellett egy X jellel rögzítik, hogy az adott úton hány pontot szerzett a versenyző: 0, 10 vagy 12. (A verseny végére minden sorba egy darab X jel kerül.) Hányféleképpen tölthető ki egy üres pontozólap? Válaszát millióra kerekítve adja meg! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
----
-
-## 13. dia – A pontozólapok, millióra kerekítve – megoldás
-
-🎙️ Hangfájl: **13**
-
-Minden sorban 3 helyre kerülhet az X, és 20 sor van. Ez 3 a huszadikon.
-<sub>🖥️ képernyőn: 3 · 3 · … · 3 = 320</sub>
-
-▸ Becslés: 3 a huszadikon az 9 a tizediken, ez kicsit kevesebb, mint 10 a tizediken. Milliárdos nagyságrend.
-<sub>🖥️ képernyőn: Becslés: 320 = 910 &lt; 1010   ⟶   néhány milliárd</sub>
-
-▸ Pontosan 3 486 784 401. Millióra kerekítve: 3 milliárd 487 millió, vagyis 3487 millió.
-<sub>🖥️ képernyőn: ✓ 3 486 784 401 ≈ 3487 millió</sub>
-
-▸ Figyelj: millióra kerekítve, és nem millióban! A 3,5 milliárd vagy a 3486 millió már nem jó.
-<sub>🖥️ képernyőn: Pontozás: 3 hely soronként: 1 + 320: 1 + 3487 millió: 1</sub>
-
----
-
-## 14. dia – A videó eleji fejtörő: homokszemek
-
-🎙️ Hangfájl: **14**
-
-És most a videó eleji kérdés, ahogy az érettségin szerepelt! A homokszemek 0,1 milliméter sugarú gömbök. A 2 decis pohárban a homok a térfogat 60 százalékát tölti ki. Hány homokszem van a pohárban, millióra kerekítve? Állítsd meg a videót, és próbáld meg!
-<sub>🖥️ képernyőn: 4. feladat ★★ (2024. május · emelt, 7. a), 5 pont): A finom homokban az egyes gömb alakú homokszemek sugarát egységesen 0,1 mm-nek tekinthetjük. Egy 2 dl-es poharat teletöltünk finom homokkal. A homok (mivel a gömb alakú homokszemek nem töltik ki teljesen a teret) a pohár űrtartalmának 60%-át tölti ki. Határozza meg, hány homokszem található a 2 dl-es pohárban! Válaszát millióra kerekítve adja meg! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
----
-
-## 15. dia – A videó eleji fejtörő: homokszemek – megoldás
-
-🎙️ Hangfájl: **15**
-
-Egy homokszem térfogata: négyharmad pí r köb, kb. 0,00419 köbmilliméter.
-<sub>🖥️ képernyőn: Vszem = (4 · 0,1³ · π)/(3) ≈ 0,00419 mm³</sub>
-
-▸ A homok 2 deciliter 60 százaléka, 1,2 deciliter, vagyis 0,12 köbdeciméter. Köbmilliméterben? Egy deciméter 100 milliméter, így egy köbdeciméter 10 a hatodikon köbmilliméter. Ez 120 ezer köbmilliméter.
-<sub>🖥️ képernyőn: 0,6 · 2 dl = 0,12 dm³ = 0,12 · 106 mm³ = 120 000 mm³</sub>
-
-▸ Becslés: 120 ezer osztva kb. 0,004-del, az 3-szor 10 a hetediken, vagyis kb. 30 millió.
-<sub>🖥️ képernyőn: Becslés: 1,2 · 105 : (4 · 10−3) = 3 · 107</sub>
-
-▸ 120 ezer osztva 0,00419-cel, kb. 28,64 millió. Millióra kerekítve: kb. 29 millió homokszem! Ha a gépben hagyod a pontos térfogatot, 28,65 millió jön ki, a kerekített válasz ugyanaz.
-<sub>🖥️ képernyőn: ✓ (120 000)/(0,00419) ≈ 28 639 618   ⟶   ≈ 29 millió homokszem</sub>
-
-▸ A térfogatért 1, az átváltásért 2, az osztásért 1, és a jó kerekítésért 1 pont.
-<sub>🖥️ képernyőn: Pontozás: Vszem: 1 + 120 000 mm³: 2 + osztás: 1 + 29 millió: 1 (csak jó kerekítéssel)</sub>
-
----
-
-## 16. dia – Mit vigyél magaddal?
-
-🎙️ Hangfájl: **16**
 
 Foglaljuk össze! Ha d pontosságra kerekítettünk, a pontos érték az a mínusz d per kettő és az a plusz d per kettő között van, a bal végpont benne, a jobb nem.
 <sub>🖥️ képernyőn: a − (d)/(2) ≤ x &lt; a + (d)/(2)</sub>
@@ -307,9 +247,9 @@ Foglaljuk össze! Ha d pontosságra kerekítettünk, a pontos érték az a mínu
 ▸ Kerekíts a legvégén, és előtte mindig becsülj!
 <sub>🖥️ képernyőn: előtte becsülj, a végén kerekíts!</sub>
 
-▸ Ügyes voltál, szia!
+▸ A következő, feladatmegoldó videóban négy emelt szintű érettségi feladaton és gyakorló feladatokon próbálod ki mindezt. Ügyes voltál, szia!
 <sub>🖥️ képernyőn: Megvannak a közelítő értékek! 💪</sub>
 
 ---
 
-*Becsült hossz: kb. 9 perc.*
+*Becsült hossz: kb. 7 perc.*

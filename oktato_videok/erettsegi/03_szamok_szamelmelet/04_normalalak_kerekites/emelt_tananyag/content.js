@@ -1,15 +1,13 @@
-// Érettségi · 3. Számok és számelmélet · 3.4 Normálalak, kerekítés, becslés · EMELT SZINTŰ TANANYAG + FELADATOK
+// Érettségi · 3. Számok és számelmélet · 3.4 Normálalak, kerekítés, becslés · EMELT SZINTŰ TANANYAG
 // Forrás: skillup-academy …/graduation/topics/03-szamok-szamelmelet/04-normalalak-kerekites (theory.tsx, emelt rész)
-// Érettségi feladatok: 2023. máj. 2. a), 2024. okt. 8. a), 2026. okt. 2. b), 2024. máj. 7. a) – 15 pont; pontozás a javítási útmutatókból.
-// A középszintű párja: ../tananyag és ../feladatmegoldas. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 16.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, cs, tort, SZUNET } = require('../../../../engine/elemek');
+// Az érettségi feladatok (2023. máj. 2. a), 2024. okt. 8. a), 2026. okt. 2. b), 2024. máj. 7. a) – 15 pont) a ../emelt_feladatmegoldas videóba kerültek.
+// A középszintű párja: ../tananyag és ../feladatmegoldas. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 11.
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const telj = (e) => ({ ...e, teljes: true });
 const T = (k) => `10<sup>${k}</sup>`;
 const BECSLES = (html) => sor('cyan', '≈', '<b>Becslés:</b> ' + html);
-// egy érettségi feladat két dián: az elsőn a kártya és a megállás, a másodikon a megoldás
-const ket = (d) => [{ ...d, steps: [d.steps[0]] }, { kicker: d.kicker, title: d.title + ' – megoldás', steps: d.steps.slice(1) }];
 
 // Számegyenes tizedesvesszős címkékkel (a motor számegyenese tizedespontot írna ki). Ugyanaz, mint a ../tananyag-ban.
 //   kulcsok: t (tengely), c0, c1 … (címkék), a szakaszok és a pontok saját kulcsa (rejtve; a ceruza húzza)
@@ -42,14 +40,14 @@ module.exports = {
   bevezeto: [
     { say: 'Szia! István vagyok, matematikatanár. Ez a normálalak és a kerekítés emelt szintű kiegészítője. A két középszintű videóra építünk.',
       show: { t: 'nev', at: 0.1 } },
-    { say: 'Itt a fejtörő! Töltsünk meg egy 2 decis poharat finom homokkal. Mit gondolsz, hány homokszem van benne? Ezer? Egymillió? Egymilliárd?',
-      show: [{ t: 'emojik', e: ['🥛', '⏳'], at: 0.2 }, { t: 'iras', text: '2 dl homok = ? szem', at: 0.5 }, { t: 'jel', text: '?', at: 0.88 }] },
-    { say: 'Tippelj most! Ez egy emelt szintű érettségi feladat volt, a videó végén kiszámoljuk.',
+    { say: 'Itt a fejtörő! Egymillió forintot 20 évre beteszel a bankba, évi 4,5 százalékos kamatos kamatra. Valaki kényelemből 5 százalékkal számol. Mennyit téved? Pár ezer forintot? Vagy többet?',
+      show: [{ t: 'emojik', e: ['💰', '🏦'], at: 0.2 }, { t: 'iras', text: '4,5% ≈ 5% ⟶ mennyi a hiba?', at: 0.5 }, { t: 'jel', text: '?', at: 0.88 }] },
+    { say: 'Tippelj most! A videó közben kiszámoljuk.',
       show: [{ t: 'emoji', e: '🤔', at: 0.05 }, { t: 'cimke', html: '🔍 A válasz a videóban!', at: 0.5 }] },
-    { say: 'Ma ezekről lesz szó: mekkora lehetett a kerekítés előtti szám, mi az abszolút és a relatív hiba, hogyan terjed a hiba a műveletekben, és négy érettségi feladat.',
+    { say: 'Ma ezekről lesz szó: mekkora lehetett a kerekítés előtti szám, mi az abszolút és a relatív hiba, hogyan terjed a hiba a műveletekben, és az összetett mértékegységek.',
       show: { t: 'temak', cim: '📋 Mai témák', items: [
         { html: 'Kerekítési intervallum', szo: 'kerekítés előtti' }, { html: 'Abszolút és relatív hiba', szo: 'abszolút' },
-        { html: 'Hiba a műveletekben', szo: 'terjed' }, { html: 'Érettségi feladatok', szo: 'négy' }] } },
+        { html: 'Hiba a műveletekben', szo: 'terjed' }, { html: 'Összetett mértékegységek', szo: 'mértékegységek' }] } },
     { say: 'Számológépet elő, és kezdjük!', show: [{ t: 'emojik', e: ['🧮', '✏️'], at: 0.05 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.5 }] },
   ],
   slides: [
@@ -99,59 +97,56 @@ module.exports = {
       { say: 'Osztásnál vigyázz! A legkisebb hányadoshoz a legkisebb számlálót a legnagyobb nevezővel osztod.', show: kiemelt('purple', 'Intervallum-módszer', `szorzat: a<sub>min</sub>·b<sub>min</sub> … a<sub>max</sub>·b<sub>max</sub><br>hányados: ${tort('a<sub>min</sub>', 'b<sub>max</sub>')} … ${tort('a<sub>max</sub>', 'b<sub>min</sub>')}`) },
     ] },
     // 7
-    { kicker: 'Kerekítés', title: 'Kerekíts a legvégén!', steps: [
-      { say: 'Egymillió forintot teszel be 20 évre, évi 4,5 százalékos kamatos kamatra. A szorzó 1,045 a huszadikon.', show: sor('blue', '💰', '1 000 000 Ft · 1,045<sup>20</sup>') },
+    { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: kerekíts a legvégén!', steps: [
+      { say: 'És itt a videó eleji kérdés! Egymillió forintot teszel be 20 évre, évi 4,5 százalékos kamatos kamatra. A szorzó 1,045 a huszadikon.', show: sor('blue', '💰', '1 000 000 Ft · 1,045<sup>20</sup>') },
       { say: 'Pontosan számolva 1,045 a huszadikon kb. 2,412. Ez 2 millió 412 ezer forint.', show: sor('green', '✓', '1,045<sup>20</sup> ≈ 2,412   ⟶   ≈ 2 412 000 Ft') },
       { say: 'Ha valaki előbb kerekít, és 1,05-tel számol, 2,653-at kap. Ez 2 millió 653 ezer forint.', show: sor('red', '✗', '1,05<sup>20</sup> ≈ 2,653   ⟶   ≈ 2 653 000 Ft') },
-      { say: 'Egyetlen korai kerekítés közel 241 ezer forint, vagyis kb. 10 százalék eltérés! A hatványozás felnagyítja a hibát.', show: eredmeny('egy korai kerekítés ⟶ kb. 10% hiba') },
+      { say: 'Tehát nem pár ezer forint a tévedés: egyetlen korai kerekítés közel 241 ezer forint, vagyis kb. 10 százalék eltérés! A hatványozás felnagyítja a hibát.', show: eredmeny('egy korai kerekítés ⟶ kb. 10% hiba') },
       { say: 'Szabály: a részeredményt hagyd a gépben vagy pontos alakban, és csak a végén kerekíts!', show: jegyzet('Részeredmény a gépben, kerekítés csak a végén!') },
     ] },
-    // 8–9
-    ...ket({ kicker: 'Érettségi feladat', title: 'Mérföld per gallon', steps: [
-      { say: 'Az Egyesült Államokban a fogyasztást mérföld per gallonban adják meg: egy gallonnal hány mérföldet tesz meg az autó. A 2020-as autók átlaga 25,4 mérföld per gallon volt. Mennyi ez liter per 100 kilométerben, egy tizedesjegyre kerekítve? Egy gallon kb. 3,79 liter, egy mérföld kb. 1,61 kilométer. Állítsd meg a videót, és próbáld meg!', pause: 5,
-        show: [telj(feladat(1, 2, '2023. május · emelt, 2. a)', 4, 'Az Egyesült Államokban a 2020-ban gyártott autók átlagfogyasztása <b>25,4 mérföld/gallon</b> volt (azaz 1 gallon üzemanyaggal átlagosan 25,4 mérföldet tudunk megtenni). Fejezze ki ezt a fogyasztást <b>liter/100 km</b>-ben! Válaszát <b>1 tizedesjegyre</b> kerekítve adja meg! (1 gallon ≈ 3,79 liter, és 1 mérföld ≈ 1,61 km.)')), telj(SZUNET().show)] },
-      { say: 'Figyeld, hogy itt fordított a mennyiség: a mérföld per gallon azt mondja, mennyi utat teszel meg, a liter per 100 kilométer azt, hogy mennyi üzemanyag fogy. Ezért nem elég átváltani, meg is kell fordítani.', show: kiemelt('purple', 'Vigyázz!', 'mérföld/gallon: út egy egységnyi üzemanyaggal   ⟷   liter/100 km: üzemanyag egységnyi útra') },
-      { say: 'Egy gallonnal 25,4 mérföldet, vagyis 25,4-szer 1,61, kb. 40,89 kilométert tesz meg.', show: sor('indigo', '1', '25,4 · 1,61 ≈ 40,89 km / gallon') },
-      { say: '100 kilométerhez 100 osztva 40,89, kb. 2,45 gallon kell. Ez 2,45-ször 3,79, kb. 9,29 liter.', show: sor('indigo', '2', '100 : 40,89 ≈ 2,45 gallon   ⟶   2,45 · 3,79 ≈ 9,29 liter') },
-      { say: 'Egy tizedesjegyre: 9,3 liter per 100 kilométer. Reális, egy átlagos autó ennyit fogyaszt.', show: valasz('≈ <b>9,3 liter / 100 km</b>') },
-      { say: 'Mind a négy lépés egy-egy pont.', show: pontok('40,89 km: 1 + 2,45 gallon: 1 + 9,29 liter: 1 + 9,3 l/100 km: 1') },
-    ] }),
-    // 10–11
-    ...ket({ kicker: 'Érettségi feladat', title: 'Egy tonna zabmag', steps: [
-      { say: 'Ezer darab mag tömege grammban az ezermagtömeg. Egy zabfajtáé 35 gramm. Kb. hány magot tartalmaz egy tonna zabmag? Normálalakban add meg! Állítsd meg a videót, és próbáld meg!', pause: 5,
-        show: [telj(feladat(2, 1, '2024. október · emelt, 8. a)', 3, 'Egy növényfaj ezer darab magjának tömegét grammban megadva kapjuk az úgynevezett <b>ezermagtömeget</b>. Egy bizonyos fajta zab ezermagtömege <b>35 gramm</b>. Kb. hány darab magot tartalmaz <b>egy tonna</b> zabmag ebből a fajtából? Válaszát <b>normálalakban</b> adja meg!')), telj(SZUNET().show)] },
-      { say: 'Egy tonna ezer kilogramm, az egymillió gramm.', show: sor('indigo', '1', `1 t = 1000 kg = 1 000 000 g = ${T(6)} g`) },
-      { say: 'Becslés: 35 gramm kb. ezer mag, egymillió gramm kb. 30 ezerszer ennyi, az 30 millió mag körül lesz.', show: BECSLES(`${T(6)} : 35 ≈ 30 000 csomag · 1000 mag ≈ 3 · ${T(7)}`) },
-      { say: 'Pontosan: egymillió osztva 35-tel, szorozva ezerrel, kb. 28,57 millió.', show: sor('indigo', '2', `${tort('1 000 000', '35')} · 1000 ≈ 28,57 millió`) },
-      { say: 'Normálalakban: 2,857-szer 10 a hetediken mag.', show: valasz(`≈ <b>2,857 · ${T(7)}</b> mag`) },
-      { say: 'Egy pont az átváltásért, egy a számolásért, egy a normálalakért.', show: pontok(`10<sup>6</sup> g: 1 + 28,57 millió: 1 + normálalak: 1`) },
-    ] }),
-    // 12–13
-    ...ket({ kicker: 'Érettségi feladat', title: 'A pontozólapok, millióra kerekítve', steps: [
-      { say: 'Egy falmászó versenyen 20 utat lehet megmászni. Minden útnál a pontozólap egy sorába egy X kerül: 0, 10 vagy 12 pont. Hányféleképpen tölthető ki egy üres pontozólap, millióra kerekítve? Állítsd meg a videót, és próbáld meg!', pause: 5,
-        show: [telj(feladat(3, 1, '2026. október · emelt, 2. b)', 3, 'Egy falmászó versenyen <b>20</b> kiépített utat lehet megmászni. A versenybírók az egyéni pontozólapon minden út sorszáma mellett egy X jellel rögzítik, hogy az adott úton hány pontot szerzett a versenyző: <b>0, 10 vagy 12</b>. (A verseny végére minden sorba egy darab X jel kerül.) Hányféleképpen tölthető ki egy üres pontozólap? Válaszát <b>millióra kerekítve</b> adja meg!')), telj(SZUNET().show)] },
-      { say: 'Minden sorban 3 helyre kerülhet az X, és 20 sor van. Ez 3 a huszadikon.', show: sor('indigo', '1', '3 · 3 · … · 3 = 3<sup>20</sup>') },
-      { say: 'Becslés: 3 a huszadikon az 9 a tizediken, ez kicsit kevesebb, mint 10 a tizediken. Milliárdos nagyságrend.', show: BECSLES(`3<sup>20</sup> = 9<sup>10</sup> &lt; ${T(10)}   ⟶   néhány milliárd`) },
-      { say: 'Pontosan 3 486 784 401. Millióra kerekítve: 3 milliárd 487 millió, vagyis 3487 millió.', show: valasz('3 486 784 401 ≈ <b>3487 millió</b>') },
-      { say: 'Figyelj: millióra kerekítve, és nem millióban! A 3,5 milliárd vagy a 3486 millió már nem jó.', show: pontok('3 hely soronként: 1 + 3<sup>20</sup>: 1 + 3487 millió: 1') },
-    ] }),
-    // 14–15
-    ...ket({ kicker: 'A fejtörő', title: 'A videó eleji fejtörő: homokszemek', steps: [
-      { say: 'És most a videó eleji kérdés, ahogy az érettségin szerepelt! A homokszemek 0,1 milliméter sugarú gömbök. A 2 decis pohárban a homok a térfogat 60 százalékát tölti ki. Hány homokszem van a pohárban, millióra kerekítve? Állítsd meg a videót, és próbáld meg!', pause: 5,
-        show: [telj(feladat(4, 2, '2024. május · emelt, 7. a)', 5, 'A finom homokban az egyes gömb alakú homokszemek sugarát egységesen <b>0,1 mm</b>-nek tekinthetjük. Egy <b>2 dl</b>-es poharat teletöltünk finom homokkal. A homok (mivel a gömb alakú homokszemek nem töltik ki teljesen a teret) a pohár űrtartalmának <b>60%</b>-át tölti ki. Határozza meg, hány homokszem található a 2 dl-es pohárban! Válaszát <b>millióra kerekítve</b> adja meg!')), telj(SZUNET().show)] },
-      { say: 'Egy homokszem térfogata: négyharmad pí r köb, kb. 0,00419 köbmilliméter.', show: sor('indigo', '1', `V<sub>szem</sub> = ${tort('4 · 0,1³ · π', '3')} ≈ 0,00419 mm³`) },
-      { say: 'A homok 2 deciliter 60 százaléka, 1,2 deciliter, vagyis 0,12 köbdeciméter. Köbmilliméterben? Egy deciméter 100 milliméter, így egy köbdeciméter 10 a hatodikon köbmilliméter. Ez 120 ezer köbmilliméter.', show: sor('indigo', '2', `0,6 · 2 dl = 0,12 dm³ = 0,12 · ${T(6)} mm³ = 120 000 mm³`) },
-      { say: 'Becslés: 120 ezer osztva kb. 0,004-del, az 3-szor 10 a hetediken, vagyis kb. 30 millió.', show: BECSLES(`1,2 · ${T(5)} : (4 · ${T('−3')}) = 3 · ${T(7)}`) },
-      { say: '120 ezer osztva 0,00419-cel, kb. 28,64 millió. Millióra kerekítve: kb. 29 millió homokszem! Ha a gépben hagyod a pontos térfogatot, 28,65 millió jön ki, a kerekített válasz ugyanaz.', show: valasz(`${tort('120 000', '0,00419')} ≈ 28 639 618   ⟶   ≈ <b>29 millió</b> homokszem`) },
-      { say: 'A térfogatért 1, az átváltásért 2, az osztásért 1, és a jó kerekítésért 1 pont.', show: pontok('V<sub>szem</sub>: 1 + 120 000 mm³: 2 + osztás: 1 + 29 millió: 1 (csak jó kerekítéssel)') },
-    ] }),
-    // 16
+    // 8
+    { kicker: 'Átváltás', title: 'Összetett mértékegységek', steps: [
+      { say: 'Emelten az átváltás gyakran összetett egységgel jön: kilométer per óra, gramm per köbcentiméter. A módszer: a számlálót és a nevezőt külön váltod át.',
+        show: kiemelt('purple', 'A módszer', 'számláló és nevező <b>külön</b>, aztán osztás') },
+      { say: 'Hány méter per másodperc a 90 kilométer per óra? 90 kilométer az 90 ezer méter, egy óra 3600 másodperc. Osztva: 25 méter per másodperc.',
+        show: sor('blue', '1', `90 km/h = ${tort('90 000 m', '3600 s')} = 25 m/s`) },
+      { say: 'Innen jön a gyors szabály: kilométer per órából méter per másodpercbe 3,6-tal osztunk.',
+        show: jegyzet('km/h ⟶ m/s:  : 3,6        m/s ⟶ km/h:  · 3,6') },
+      { say: 'Most a sűrűség: a vas 7,8 gramm per köbcentiméter. Mennyi ez kilogramm per köbméterben? A gramm ezred kilogramm, a köbcentiméter pedig milliomod köbméter.',
+        show: sor('green', '2', `7,8 g/cm³ = ${tort('7,8 · 10<sup>−3</sup> kg', '10<sup>−6</sup> m³')} = 7,8 · ${T(3)} kg/m³ = 7800 kg/m³`) },
+      { say: 'Gyors ellenőrzés: egy köbméter víz egy tonna, ezer kilogramm. A vas ennél nehezebb, tehát a 7800 reális.',
+        show: valasz('7,8 g/cm³ = <b>7800 kg/m³</b>   (víz: 1000 kg/m³)') },
+    ] },
+    // 9
+    { kicker: 'Becslés', title: 'Nagyságrendi becslés', steps: [
+      { say: 'Emelten gyakran azt kérik: kb. hány darab, kb. mennyi idő? Ilyenkor normálalakban számolj, és nézd a nagyságrendet!',
+        show: kiemelt('blue', 'Nagyságrendi becslés', 'kerek adatok, normálalak, a végén: reális-e?') },
+      { say: 'Példa: hány másodpercig él egy ember, ha 80 évet él? Egy év kb. 365 nap, egy nap 24 óra, egy óra 3600 másodperc.',
+        show: sor('blue', '1', '80 · 365 · 24 · 3600 s') },
+      { say: 'Becslés normálalakkal: egy év kb. 3,2-szer 10 a hetediken másodperc. Szorozva 80-nal, az kb. 2,5-szer 10 a kilencediken.',
+        show: sor('cyan', '≈', `1 év ≈ 3,2 · ${T(7)} s   ⟶   80 év ≈ 2,5 · ${T(9)} s`) },
+      { say: 'Pontosabban, a szökőévekkel: 80-szor 365,25 nap, az kb. 2,52-szer 10 a kilencediken másodperc. Vagyis két és fél milliárd!',
+        show: valasz(`80 év ≈ <b>2,52 · ${T(9)} s</b>   – kb. két és fél milliárd másodperc`) },
+      { say: 'A feladatmegoldó videóban ilyen becslésből egy érettségi feladat is lesz: a homokszemek egy pohárban.',
+        show: jegyzet('Érettségin: zabmagok egy tonnában, homokszemek egy pohárban – a feladatmegoldó videóban!') },
+    ] },
+    // 10
+    { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
+      { say: 'Most te jössz! Egy gyors kérdés: egy autó 72 kilométer per órával megy. Hány méter per másodperc ez?',
+        show: { t: 'feladat', n: 0, szint: 1, html: 'Egy autó sebessége <b>72 km/h</b>. Hány m/s ez?' } },
+      SZUNET(),
+      { say: 'A szabály szerint 3,6-tal osztunk: 72 osztva 3,6-tal, az 20 méter per másodperc.',
+        show: valasz('72 : 3,6 = <b>20 m/s</b>') },
+      { say: 'Az érettségi feladatokat a következő, feladatmegoldó videóban oldjuk meg: mérföld per gallon, zabmag, pontozólap és homokszemek.',
+        show: jegyzet('Az érettségi feladatok: a feladatmegoldó videóban!') },
+    ] },
+    // 11
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! Ha d pontosságra kerekítettünk, a pontos érték az a mínusz d per kettő és az a plusz d per kettő között van, a bal végpont benne, a jobb nem.', show: sor('purple', '1', `a − ${tort('d', '2')} ≤ x &lt; a + ${tort('d', '2')}`) },
       { say: 'A pontosságot a relatív hiba mutatja meg.', show: sor('blue', '2', 'relatív hiba = Δx : x   (százalékban)') },
       { say: 'Összeadásnál és kivonásnál az abszolút hibák összeadódnak. Szorzásnál a legkisebbeket és a legnagyobbakat szorozd.', show: sor('green', '3', '±: hibák összeadódnak   ·   szorzás: min·min … max·max') },
       { say: 'Kerekíts a legvégén, és előtte mindig becsülj!', show: sor('amber', '4', 'előtte becsülj, a végén kerekíts!') },
-      { say: 'Ügyes voltál, szia!', show: eredmeny('Megvannak a közelítő értékek! 💪') },
+      { say: 'A következő, feladatmegoldó videóban négy emelt szintű érettségi feladaton és gyakorló feladatokon próbálod ki mindezt. Ügyes voltál, szia!', show: eredmeny('Megvannak a közelítő értékek! 💪') },
     ] },
   ],
 };

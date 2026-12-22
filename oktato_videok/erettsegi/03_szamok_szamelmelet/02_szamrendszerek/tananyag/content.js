@@ -1,7 +1,7 @@
 // Érettségi · 3. Számok és számelmélet · 3.2 Számrendszerek · TANANYAG (középszint)
 // Forrás: skillup-academy/src/components/math/graduation/topics/03-szamok-szamelmelet/02-szamrendszerek (theory.tsx)
-// Külön középszintű feladatmegoldó videó nincs hozzá (középszinten 2020 óta nem volt önálló feladat). Párja: ../emelt_tananyag.
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 13.
+// A gyakorló feladatok (2026 kettesben, 212₃, 100₇ vagy 1000₃ és továbbiak) a ../feladatmegoldas videóban vannak. Emelt párja: ../emelt_tananyag.
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 12.
 const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, SZUNET } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
@@ -141,36 +141,22 @@ module.exports = {
     ] },
     // 11
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Három kérdés. Írd fel a 2026-ot kettes számrendszerben! Mennyi a 212 hármas számrendszerben tízesben? És melyik nagyobb: a 100 hetes számrendszerben, vagy az 1000 hármasban?',
-        show: { t: 'feladat', n: 0, szint: 2, html: '1) Írd fel a 2026-ot kettes számrendszerben!\n2) Mennyi 212<sub>3</sub> tízes számrendszerben?\n3) Melyik nagyobb: 100<sub>7</sub> vagy 1000<sub>3</sub>?' } },
+      { say: 'Most te jössz! Egy gyors kérdés: mennyi az 1, 1, 0, 1 kettes számrendszerben, tízesben felírva?',
+        show: { t: 'feladat', n: 0, szint: 1, html: 'Mennyi <b>1101<sub>2</sub></b> tízes számrendszerben?' } },
       SZUNET(),
-      { say: 'Kezdjük a könnyebbekkel! A második: kétszer 9, egyszer 3, és 2. Az 18 meg 3 meg 2, vagyis 23.',
-        show: sor('green', '2', '212<sub>3</sub> = 2 · 9 + 1 · 3 + 2 = <b>23</b>') },
-      { say: 'A harmadik: a 100 hetesben 7 a négyzeten, 49. Az 1000 hármasban 3 a köbön, 27. A rövidebb szám a nagyobb!',
-        show: sor('green', '3', '100<sub>7</sub> = 49  &gt;  27 = 1000<sub>3</sub>   –   a rövidebb a nagyobb!') },
-      { say: 'Az első hosszabb, azt a következő dián nézzük meg együtt.', show: jegyzet('A 2026 átváltása: a következő dián!') },
+      { say: 'Jobbról a helyiértékek: 1, 2, 4, 8. Ahol 1-es áll, azt összeadom: 8 meg 4 meg 1, az 13.',
+        show: valasz('1101<sub>2</sub> = 8 + 4 + 1 = <b>13</b>') },
+      { say: 'További gyakorló feladatokat a következő, feladatmegoldó videóban találsz: átváltás oda és vissza, helyiérték, műveletek.',
+        show: jegyzet('Még több feladat: a feladatmegoldó videóban!') },
     ] },
     // 12
-    { kicker: 'Gyakorlás', title: 'A 2026 kettes számrendszerben', steps: [
-      { say: 'Most a másik módszert mutatom meg: a hatványok levonását. Felírom a 2 hatványait 1024-ig, mert a 2048 már nagyobb, mint 2026.',
-        show: A.abra('g', A.helyiertek('11111101010', 2, { ertek: true, latszik: ['h', 'e'], s: 140, m: 46, osszeg: '1024 + 512 + 256 + 128 + 64 + 32 + 8 + 2 = 2026' }), '2026 kettes számrendszerben: helyiérték-táblázat 1024-től 1-ig') },
-      { say: 'A 2026-ba belefér az 1024, marad 1002. Abba az 512, marad 490. Aztán 256, 128, 64 és 32: marad 10.',
-        show: [cs('g', { mutat: ['j0', 'j1', 'j2', 'j3', 'j4', 'j5'], szin: [['j0+j1+j2+j3+j4+j5', 'sarga']] }), sor('blue', '1', '2026 − 1024 − 512 − 256 − 128 − 64 − 32 = 10')] },
-      { say: 'A 16 nem fér bele a 10-be, oda 0 kerül. A 8 belefér, marad 2. A 4 nem, a 2 igen, az 1 megint nem.',
-        show: [cs('g', { mutat: ['j6', 'j7', 'j8', 'j9', 'j10'], szin: [['j7+j9', 'sarga']] }), sor('blue', '2', '10 = 8 + 2')] },
-      { say: 'Ahol egy hatvány belefért, ott 1-es áll. A 2026 kettesben tizenegy jegyű.',
-        show: [cs('g', { mutat: ['ossz'] }), valasz('2026 = <b>11111101010<sub>2</sub></b>')] },
-      { say: 'Ha a maradékos osztással csináltad, az is tökéletes. Ugyanez jön ki, csak több sorban.',
-        show: jegyzet('Maradékos osztással is ugyanez jön ki.') },
-    ] },
-    // 13
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! A helyiértékek az alap hatványai, jobbról a nulladik hatvánnyal kezdve.',
         show: sor('blue', '1', 'helyiérték: a<sup>0</sup>, a<sup>1</sup>, a<sup>2</sup> … – jobbról, 0-tól') },
       { say: 'Más alapról tízesre: jegy szorozva helyiértékkel, és összeadod.', show: sor('purple', '2', 'a-as ⟶ tízes:   jegy · helyiérték, összeadva') },
       { say: 'Tízesről más alapra: maradékos osztás, és a maradékokat alulról felfelé olvasod.', show: sor('green', '3', 'tízes ⟶ a-as:   maradékos osztás, <b>alulról felfelé</b>') },
       { say: 'Az a-as számrendszerben a jegyek 0-tól a mínusz 1-ig mennek, és mindig ellenőrizz visszaszámolással!', show: sor('amber', '4', 'jegyek: 0 … a − 1      mindig ellenőrizz!') },
-      { say: 'Ha emelt szintre készülsz, a következő videóban számolunk is más számrendszerekben. Ügyes voltál, szia!', show: eredmeny('Ennyi a számrendszer! 💪') },
+      { say: 'A következő videóban gyakorló feladatokon próbálod ki mindezt. Ha emelt szintre készülsz, az emelt videóban számolunk is más számrendszerekben. Ügyes voltál, szia!', show: eredmeny('Ennyi a számrendszer! 💪') },
     ] },
   ],
 };
