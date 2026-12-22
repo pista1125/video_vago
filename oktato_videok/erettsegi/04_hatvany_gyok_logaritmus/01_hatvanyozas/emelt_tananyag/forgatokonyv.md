@@ -1,4 +1,4 @@
-# Hatvány és gyök emelt szinten – forgatókönyv
+# Hatványozás emelt szinten – forgatókönyv
 
 *Érettségi · Emelt szint · 4. Hatvány, gyök, logaritmus*
 
@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–12. dia)
+3. **A lecke** (02–09. dia)
 
 ---
 
@@ -31,7 +31,7 @@
 
 **Szöveg:**
 
-Szia! István vagyok, matematikatanár. Ez a hatványozás és a gyökvonás közös emelt szintű videója, és benne van egy szóbeli tétel is.
+Szia! István vagyok, matematikatanár. Ez a hatványozás emelt szintű videója, és benne van egy teljes szóbeli tétel is.
 <sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
 ▸ Itt a fejtörő! Mennyi 2 a gyök 2-ediken? Egyáltalán, mit jelent az, ha a kitevő irracionális? Kétszer kettő, az világos. De gyök kettőször?
@@ -40,8 +40,8 @@ Szia! István vagyok, matematikatanár. Ez a hatványozás és a gyökvonás kö
 ▸ Gondold végig! A videóban kiderül, hogyan lehet ennek mégis pontos értelmet adni.
 <sub>🖥️ melletted: 🤔 · 🔍 A válasz a videóban!</sub>
 
-▸ Ma ezekről lesz szó: miért 1 a nulladik hatvány, hogyan bizonyítjuk az azonosságokat, mit jelent a tört és az irracionális kitevő, és hogyan tüntetünk el gyököt a nevezőből.
-<sub>🖥️ melletted: témalista „📋 Mai témák”: 1. Miért 1 a 2⁰? · 2. Bizonyítások · 3. Tört és irracionális kitevő · 4. Gyöktelenítés (egyenként jelennek meg, ahogy mondod)</sub>
+▸ Ma ezekről lesz szó: hogyan bizonyítjuk az azonosságokat, miért 1 a nulladik hatvány, mit jelent a tört és az irracionális kitevő, és hogyan hasonlítunk össze óriási hatványokat.
+<sub>🖥️ melletted: témalista „📋 Mai témák”: 1. Bizonyítások · 2. Miért 1 a 2⁰? · 3. Tört és irracionális kitevő · 4. Óriási hatványok összehasonlítása (egyenként jelennek meg, ahogy mondod)</sub>
 
 ▸ Papírt, ceruzát elő, és kezdjük!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
@@ -63,11 +63,11 @@ Mindig ugyanaz a három szám: alap, kitevő, eredmény. Középszinten a kitev�
 ▸ A szóbelin viszont tétel: a hatványozás fogalmának kiterjesztése, és az azonosságok bizonyítása. Ma ezt rakjuk össze lépésről lépésre.
 <sub>🖥️ képernyőn: szóbeli: a hatványfogalom kiterjesztése, bizonyítások</sub>
 
-▸ A gyököknél pedig két eszköz kell: a gyöktelenítés konjugálttal, és az egymásba ágyazott gyökök egyszerűsítése.
-<sub>🖥️ képernyőn: gyökök: konjugált, √(a ± 2√b)</sub>
+▸ A II. részben pedig jól jön egy ügyes fogás: hogyan döntsd el számológép nélkül, melyik nagyobb két óriási hatvány közül.
+<sub>🖥️ képernyőn: II. rész: óriási hatványok összehasonlítása közös kitevővel</sub>
 
-▸ A 2022. októberi gyökös emelt feladatot az 1.2-es emelt videóban már megoldottuk.
-<sub>🖥️ képernyőn: 2022. október, emelt 7. a): megoldva az 1.2 emelt videóban.</sub>
+▸ A gyökök emelt szintű kérdései, a konjugált és a gyök a gyökben, külön videóban jönnek.
+<sub>🖥️ képernyőn: A gyökök emelt szinten (konjugált, √(a ± 2√b)): a 4.2 emelt videóban.</sub>
 
 ---
 
@@ -188,81 +188,9 @@ Hogyan mondd el a szóbelin? Először a definíció: pozitív egész kitevőre 
 
 ---
 
-## 08. dia – A gyökazonosság bizonyítása
+## 08. dia – Nagy hatványok összehasonlítása
 
 🎙️ Hangfájl: **08**
-
-Most a gyökök! Bizonyítsuk be: ha a és b nemnegatív, akkor gyök a szor gyök b egyenlő gyök a-szor-b.
-<sub>🖥️ képernyőn: Állítás: a ≥ 0, b ≥ 0   ⟹   √a · √b = √(ab)</sub>
-
-▸ Legyen x a gyök a, y a gyök b. A definíció két dolgot mond: x és y nemnegatív, és a négyzetük a, illetve b.
-<sub>🖥️ képernyőn: x = √a,  y = √b:     x ≥ 0,  y ≥ 0,     x2 = a,  y2 = b</sub>
-
-▸ Az első feltétel: x-szer y nemnegatív, mert két nemnegatív szám szorzata.
-<sub>🖥️ képernyőn: x · y ≥ 0</sub>
-
-▸ A második: x-szer y a négyzeten, az x négyzet szor y négyzet, vagyis a-szor b.
-<sub>🖥️ képernyőn: (xy)2 = x2 · y2 = ab</sub>
-
-▸ Tehát x-szer y egy nemnegatív szám, amelynek a négyzete a-szor b. Ilyen szám csak egy van: a gyök a-szor-b. Kész a bizonyítás!
-<sub>🖥️ képernyőn: ✓ xy ≥ 0 és (xy)2 = ab   ⟹   xy = √(ab)   ∎</sub>
-
-▸ Miért kell a nemnegativitás? Mert a mínusz 3 négyzete is 9, mégsem gyök 9. A szóbelin erre gyakran rákérdeznek. Ugyanígy megy az n-edik gyökre is.
-<sub>🖥️ képernyőn: A „≥ 0” nélkül nem bizonyítás: (−3)2 = 9, de √9 = 3. Ugyanígy: n√a · n√b = n√(ab).</sub>
-
----
-
-## 09. dia – Gyöktelenítés konjugálttal
-
-🎙️ Hangfájl: **09**
-
-Mi a helyzet, ha a nevezőben két tag van, például gyök 3 mínusz gyök 2? Ha csak gyök 3-mal bővítünk, a gyök 2 ott marad.
-<sub>🖥️ képernyőn: (1)/(√3 − √2)   =   ?</sub>
-
-▸ Az ötlet a nevezetes azonosság: x mínusz y, szor x plusz y, az x négyzet mínusz y négyzet. A négyzetre emelés eltünteti a gyököket. A párt, vagyis az ellentétes előjelűt, konjugáltnak hívjuk.
-<sub>🖥️ képernyőn: Konjugált: (x − y)(x + y) = x2 − y2:   √3 − √2  párja  √3 + √2</sub>
-
-▸ Bővítsünk gyök 3 plusz gyök 2-vel! A nevező: 3 mínusz 2, vagyis 1.
-<sub>🖥️ képernyőn: (1)/(√3 − √2) · (√3 + √2)/(√3 + √2) = (√3 + √2)/((√3)2 − (√2)2) = (√3 + √2)/(3 − 2)</sub>
-
-▸ Az eredmény gyök 3 plusz gyök 2.
-<sub>🖥️ képernyőn: ✓ (1)/(√3 − √2) = √3 + √2</sub>
-
-▸ Még egy: 4 per 3 plusz gyök 5. A konjugált 3 mínusz gyök 5. A nevező 9 mínusz 5, vagyis 4, és ez egyszerűsödik a számlálóval.
-<sub>🖥️ képernyőn: (4)/(3 + √5) = (4(3 − √5))/(9 − 5) = 3 − √5</sub>
-
-▸ Számológéppel gyorsan ellenőrizheted: mindkét alak 0,764.
-<sub>🖥️ képernyőn: Ellenőrzés: 4 : (3 + √5) ≈ 0,764 és 3 − √5 ≈ 0,764 ✓</sub>
-
----
-
-## 10. dia – Egymásba ágyazott gyök
-
-🎙️ Hangfájl: **10**
-
-Most egy furcsa kifejezés: gyök alatt 7 plusz 4 gyök 3. Lehet ezt egyszerűbben írni? A kulcs egy teljes négyzet.
-<sub>🖥️ képernyőn: Teljes négyzet: (√x + √y)2 = x + y + 2√(xy)</sub>
-
-▸ Írjuk át a 4 gyök 3-at 2 gyök 12 alakba! Így a képlet szerint x plusz y egyenlő 7, és x-szer y egyenlő 12.
-<sub>🖥️ képernyőn: √(7 + 4√3) = √(7 + 2√12)   ⟹   x + y = 7,   xy = 12</sub>
-
-▸ Melyik két szám összege 7, szorzata 12? A 4 és a 3.
-<sub>🖥️ képernyőn: x = 4,   y = 3</sub>
-
-▸ Tehát a kifejezés gyök 4 plusz gyök 3, vagyis 2 plusz gyök 3.
-<sub>🖥️ képernyőn: ✓ √(7 + 4√3) = √4 + √3 = 2 + √3</sub>
-
-▸ Ellenőrzés négyzetre emeléssel: 2 plusz gyök 3 a négyzeten 4 plusz 4 gyök 3 plusz 3, az 7 plusz 4 gyök 3. Stimmel!
-<sub>🖥️ képernyőn: (2 + √3)2 = 4 + 4√3 + 3 = 7 + 4√3</sub>
-
-▸ Mínusz esetén vigyázz a sorrendre! Gyök alatt 11 mínusz 6 gyök 2: x plusz y 11, x-szer y 18, tehát 9 és 2. Az eredmény 3 mínusz gyök 2, a nagyobbikból vonjuk ki a kisebbet, mert a gyök nem lehet negatív.
-<sub>🖥️ képernyőn: √(11 − 6√2) = √(11 − 2√18) = √9 − √2 = 3 − √2   (nem √2 − 3!)</sub>
-
----
-
-## 11. dia – Nagy hatványok összehasonlítása
-
-🎙️ Hangfájl: **11**
 
 Melyik nagyobb: 2 a háromszázadikon vagy 3 a kétszázadikon? Számológép ezt már nem írja ki.
 <sub>🖥️ képernyőn: 2300   vagy   3200?</sub>
@@ -285,9 +213,9 @@ Melyik nagyobb: 2 a háromszázadikon vagy 3 a kétszázadikon? Számológép ez
 
 ---
 
-## 12. dia – Mit vigyél magaddal?
+## 09. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **09**
 
 Foglaljuk össze! Pozitív egész kitevőre az azonosságok a definícióból jönnek: tényezőket számolunk.
 <sub>🖥️ képernyőn: am · an = am+n:   m darab + n darab tényező</sub>
@@ -298,12 +226,12 @@ Foglaljuk össze! Pozitív egész kitevőre az azonosságok a definícióból j�
 ▸ Az irracionális kitevőt egyre pontosabb közelítésekkel értelmezzük: 2 a gyök 2-ediken körülbelül 2,665.
 <sub>🖥️ képernyőn: 21,4, 21,41, 21,414, …  ⟶  2√2 ≈ 2,665</sub>
 
-▸ A gyököknél: a bizonyításban ne felejtsd a nemnegativitást, a kéttagú nevezőt konjugálttal tüntesd el, a gyök a gyökben pedig teljes négyzetet rejt.
-<sub>🖥️ képernyőn: bizonyításban: ≥ 0 !   konjugált: (x − y)(x + y)   √(7 + 4√3) = 2 + √3</sub>
+▸ Óriási hatványokat közös kitevőre hozva hasonlítunk össze: ekkor már csak az alapokat kell összevetni.
+<sub>🖥️ képernyőn: 2300 = 8100 &lt; 9100 = 3200:   közös kitevő, és az alapok döntenek</sub>
 
-▸ Ezzel a szóbeli tétel a kezedben van. Ügyes voltál, szia!
+▸ Ezzel a szóbeli tétel a kezedben van. A hatványos emelt szintű feladatokat a feladatmegoldó videóban gyakoroljuk, a gyökök emelt szinten pedig külön videóban jönnek. Ügyes voltál, szia!
 <sub>🖥️ képernyőn: Kész a szóbeli tétel! 💪</sub>
 
 ---
 
-*Becsült hossz: kb. 9 perc.*
+*Becsült hossz: kb. 7 perc.*

@@ -1,9 +1,9 @@
-// Érettségi · 4. Hatvány, gyök, logaritmus · 4.3 A logaritmus · EMELT SZINTŰ TANANYAG + FELADATOK
+// Érettségi · 4. Hatvány, gyök, logaritmus · 4.3 A logaritmus · EMELT SZINTŰ TANANYAG
 // Forrás: skillup-academy/src/components/math/graduation/topics/04-hatvany-gyok-logaritmus/03-logaritmus (theory.tsx, emelt rész)
-// Érettségi feladatok (12 pont): 2020. május emelt 2. c) (LOG-abc rendszám, 6 pont, a fejtörő) és 2021. május emelt 1. b) (6 pont).
-//   A 2021. máj. 1. b) utolsó tagja log₄ 8⁹ (a feladatlap pdf-szövegében „89”); a megoldás x = 8. A logaritmusos egyenletek a 6.7 videóban jönnek.
-// Szóbeli tétel: a logaritmus-azonosságok és az alapváltás bizonyítása. Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 12.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, tort, SZUNET } = require('../../../../engine/elemek');
+// Csak elmélet és kidolgozott minták. A két hivatalos érettségi feladat (2020. május emelt 2. c), LOG-abc rendszám, és 2021. május emelt 1. b))
+// 2026-12-22-én átkerült a párjába: ../emelt_feladatmegoldas. Az új fejtörő: log₂ 3 irracionális (indirekt bizonyítás, a 9. dián).
+// Szóbeli tétel: a logaritmus-azonosságok és az alapváltás bizonyítása. Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 11.
+const { sor, kiemelt, jegyzet, eredmeny, valasz, tort, SZUNET } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 // Alap – kitevő – eredmény ábra (a témakör visszatérő ábrája; később egységesítve lesz):
@@ -19,18 +19,18 @@ module.exports = {
   lesson: 'A logaritmus emelt szinten',
   theme: 'purple',
   bevezeto: [
-    { say: 'Szia! István vagyok, matematikatanár. Ez a logaritmus emelt szintű kiegészítője: bizonyítások a szóbelire, és két érettségi feladat.',
+    { say: 'Szia! István vagyok, matematikatanár. Ez a logaritmus emelt szintű kiegészítője: bizonyítások a szóbelire, és átalakítások az írásbelire.',
       show: { t: 'nev', at: 0.1 } },
-    { say: 'Itt a fejtörő! A rendszám: LOG, utána három számjegy, a, b és c, és a alapú logaritmus b egyenlő c. Például a LOG 2 8 3 jó, mert 2 a harmadikon 8. Hány ilyen rendszám van?',
-      show: [{ t: 'emoji', e: '🚗', at: 0.05 }, { t: 'cimke', html: 'LOG-283', at: 0.3 }, { t: 'iras', text: 'log a b = c   –   hány ilyen van?', at: 0.7 }] },
-    { say: 'Gondold végig! Ez érettségi feladat volt, a videóban megoldjuk.',
+    { say: 'Itt a fejtörő! Kettes alapú logaritmus 8 az 3, kettes alapú logaritmus 4 az 2. De mennyi a kettes alapú logaritmus 3? A számológép 1,58496-ot ír ki. Felírható ez két egész szám hányadosaként?',
+      show: [{ t: 'cimke', html: 'log<sub>2</sub> 3 ≈ 1,58496…', at: 0.3 }, { t: 'iras', text: 'tört lehet?', at: 0.75 }, { t: 'jel', text: '?', at: 0.88 }] },
+    { say: 'Gondold végig! A videóban be is bizonyítjuk, nem csak megsejtjük.',
       show: [{ t: 'emoji', e: '🤔', at: 0.05 }, { t: 'cimke', html: '🔍 A válasz a videóban!', at: 0.5 }] },
-    { say: 'Ma ezekről lesz szó: hogyan bizonyítjuk az azonosságokat, hogyan váltunk alapot, hogyan fejezünk ki egy logaritmust betűkkel, és megoldunk két érettségi feladatot.',
+    { say: 'Ma ezekről lesz szó: hogyan bizonyítjuk az azonosságokat, hogyan váltunk alapot, hogyan fejezünk ki egy logaritmust betűkkel, és egy indirekt bizonyítás a fejtörőhöz.',
       show: { t: 'temak', cim: '📋 Mai témák', items: [
         { html: 'Bizonyítások', szo: 'bizonyítjuk' },
         { html: 'Alapváltás', szo: 'alapot' },
         { html: 'Paraméteres kifejezés', szo: 'betűkkel' },
-        { html: 'Két érettségi feladat', szo: 'érettségi' }] } },
+        { html: 'Indirekt bizonyítás', szo: 'indirekt' }] } },
     { say: 'Papírt, ceruzát elő, és kezdjük!', show: [{ t: 'emojik', e: ['📓', '✏️'], at: 0.05 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.5 }] },
   ],
   slides: [
@@ -44,10 +44,10 @@ module.exports = {
         show: sor('purple', '1', 'szóbeli: az azonosságok <b>bizonyítása</b>') },
       { say: 'Az írásbelin: alapváltás és átalakítás, például egy logaritmus kifejezése betűkkel.',
         show: sor('blue', '2', 'írásbeli: <b>alapváltás</b>, átalakítás, paraméteres kifejezés') },
-      { say: 'És gyakran logaritmusos egyenlet. Ezekkel a 6.7-es videó foglalkozik részletesen, ma egyet nézünk meg.',
-        show: sor('green', '3', 'egyenletek: a 6.7 videóban, ma egy érettségi példa') },
-      { say: 'Ma két érettségi feladat jön, összesen 12 pont értékben.',
-        show: jegyzet('Ma: 2020. május 2. c) és 2021. május 1. b) – 12 pont') },
+      { say: 'És gyakran logaritmusos egyenlet. Ezekkel a 6.7-es videó foglalkozik részletesen.',
+        show: sor('green', '3', 'egyenletek: a 6.7 videóban') },
+      { say: 'Ebben a videóban az elmélet és a kidolgozott minták jönnek. Az érettségi feladatokat a feladatmegoldó videóban oldjuk meg.',
+        show: jegyzet('Érettségi feladatok (2020. május 2. c), 2021. május 1. b) és mások): a feladatmegoldó videóban.') },
     ] },
     // 3
     { kicker: 'Szóbeli tétel', title: 'A szorzat logaritmusa – bizonyítás', steps: [
@@ -97,7 +97,7 @@ module.exports = {
         show: sor('purple', '2', `${LOG('a<sup>k</sup>', 'b')} = ${tort('1', 'k')} · ${LOG('a', 'b')}:      ${LOG('4', '8')} = ${tort('1', '2')} · ${LOG('2', '8')} = ${tort('3', '2')}`) },
       { say: 'A harmadik a láncszabály: kettes alapú logaritmus 5 szor ötös alapú logaritmus 8 egyenlő kettes alapú logaritmus 8, vagyis 3.',
         show: sor('green', '3', `${LOG('a', 'b')} · ${LOG('b', 'c')} = ${LOG('a', 'c')}:      ${LOG('2', '5')} · ${LOG('5', '8')} = ${LOG('2', '8')} = 3`) },
-      { say: 'A tipp: ha a feladatban 2, 4 és 8 alapú logaritmusok vannak, írd át mindet kettes alapra! Ez kell majd a mai második érettségi feladatban is.',
+      { say: 'A tipp: ha a feladatban 2, 4 és 8 alapú logaritmusok vannak, írd át mindet kettes alapra! Ez kell majd a feladatmegoldó videóban is.',
         show: jegyzet('Tipp: 2, 4, 8 alap ⟶ minden kettes alapra; 3, 9, 27 ⟶ hármas alapra.') },
     ] },
     // 7
@@ -110,7 +110,7 @@ module.exports = {
         show: sor('blue', '2', 'lg x<sup>2</sup> = 2   ⟹   x<sup>2</sup> = 100   ⟹   x = 10  vagy  x = −10') },
       { say: 'Ha viszont rögtön 2 lg x-et írsz, akkor csak a 10 jön ki. A mínusz 10 elveszett!',
         show: sor('red', '3', '2 · lg x = 2   ⟹   x = 10   – a −10 <b>elveszett!</b>') },
-      { say: 'Ha viszont az értelmezési tartományból úgyis x pozitív, mert például log x a köbön is szerepel, akkor nyugodtan írhatsz 2 log x-et. Ez lesz a második érettségi feladatban.',
+      { say: 'Ha viszont az értelmezési tartományból úgyis x pozitív, mert például log x a köbön is szerepel, akkor nyugodtan írhatsz 2 log x-et. Ilyen lesz a feladatmegoldó videó egyik érettségi feladata.',
         show: jegyzet('Ha az értelmezési tartomány miatt úgyis x &gt; 0, akkor szabad: log x<sup>2</sup> = 2 · log x.') },
     ] },
     // 8
@@ -127,51 +127,30 @@ module.exports = {
         show: eredmeny('Recept: alapváltás ⟶ prímtényezők ⟶ lg 5 = 1 − lg 2') },
     ] },
     // 9
-    { kicker: 'Érettségi feladat', title: 'A rendszámos feladat', steps: [
-      { say: 'És most a videó eleji kérdés! Ez a 2020. májusi emelt érettségi 2. feladatának c) része, 6 pontért.',
-        show: feladat(1, 2, '2020. május · 2. c)', 6, '(A rendszámok Magyarországon három betűből és az azokat követő három számjegyből állnak.) Egy harmadik típus a „logaritmusos”. Ezek általános alakja: LOG-abc, ahol az a, b és c számjegyekre (ebben a sorrendben) teljesül, hogy <b>log<sub>a</sub> b = c</b>. Hány különböző „logaritmusos” rendszám készíthető?') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Kezdd a feltételekkel: milyen számjegy lehet az a és a b?'),
-      { say: 'Írjuk át hatványra: a alapú logaritmus b egyenlő c azt jelenti, hogy a a c-ediken b.',
-        show: sor('blue', '1', `${LOG('a', 'b')} = c   ⟺   a<sup>c</sup> = b`) },
-      { say: 'A feltételek: az alap pozitív és nem 1, tehát a 2-től 9-ig lehet. A b pozitív, tehát 1-től 9-ig.',
-        show: sor('purple', '2', 'a &gt; 0, a ≠ 1   ⟹   a = 2, …, 9;      b &gt; 0   ⟹   b = 1, …, 9') },
-      { say: 'Az esetszétválasztás c szerint a legjobb: c kicsi, mert a b legfeljebb 9.',
-        show: eredmeny('Esetek a c értéke szerint: c = 0, 1, 2, 3, …') },
+    { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: lehet-e tört a log₂ 3?', steps: [
+      { say: 'És itt a videó eleji kérdés! Kettes alapú logaritmus 3: felírható két egész szám hányadosaként? Bebizonyítjuk, hogy nem. Indirekt módon: feltesszük az ellenkezőjét, és ellentmondásra jutunk.',
+        show: { ...aker('2', '?', '3', 'kitevo', { sz: 380 }), w: 400, bal: true } },
+      { say: 'Először: a kettes alapú logaritmus 3 pozitív, mert 3 nagyobb, mint 1. Tegyük fel, hogy egyenlő p per q-val, ahol p és q pozitív egészek.',
+        show: sor('blue', '1', `tegyük fel:   ${LOG('2', '3')} = ${tort('p', 'q')}      (p, q pozitív egészek)`) },
+      { say: 'A definíció szerint ekkor 2 a p per q-adikon 3. Emeljük mindkét oldalt a q-adik hatványra: 2 a p-ediken egyenlő 3 a q-adikon.',
+        show: sor('purple', '2', `2<sup>p/q</sup> = 3   ⟹   (2<sup>p/q</sup>)<sup>q</sup> = 3<sup>q</sup>   ⟹   <b>2<sup>p</sup> = 3<sup>q</sup></b>`) },
+      { say: 'De a bal oldal páros, hiszen p legalább 1, a jobb oldal pedig páratlan, mert páratlan számok szorzata. Páros szám nem lehet egyenlő páratlannal!',
+        show: sor('red', '!', '2<sup>p</sup> páros,   3<sup>q</sup> páratlan   ⟹   <b>ellentmondás</b>') },
+      { say: 'Tehát a feltevés hamis: a kettes alapú logaritmus 3 nem írható fel törtként, vagyis irracionális.',
+        show: valasz(`${LOG('2', '3')} <b>irracionális</b>   ∎`) },
+      { say: 'Ugyanígy látszik, hogy lg 2 vagy lg 3 is irracionális. A szóbelin ez jó saját példa, és jól mutatja: a logaritmus egy kitevő, és a hatványok tulajdonságaival bizonyítunk.',
+        show: jegyzet('Ugyanígy: lg 2, lg 3, log<sub>3</sub> 5 … irracionális (lg 2 = p/q esetén 10<sup>p</sup> = 2<sup>q</sup>: a bal oldal osztható 5-tel, a jobb nem).') },
     ] },
     // 10
-    { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: hány rendszám?', steps: [
-      { say: 'Ha c egyenlő 0, akkor b egyenlő 1, mert minden szám nulladik hatványa 1. Az a bármelyik lehet 2-től 9-ig: ez 8 eset.',
-        show: sor('blue', '0', 'c = 0:   a<sup>0</sup> = 1,   b = 1,  a = 2, …, 9   ⟶   <b>8</b>') },
-      { say: 'Ha c egyenlő 1, akkor b egyenlő a. Ez is 8 eset.',
-        show: sor('blue', '1', 'c = 1:   a<sup>1</sup> = a,   b = a = 2, …, 9   ⟶   <b>8</b>') },
-      { say: 'Ha c egyenlő 2, akkor b egy négyzetszám, legfeljebb 9: 2 a négyzeten 4, 3 a négyzeten 9. Ez 2 eset.',
-        show: sor('purple', '2', 'c = 2:   2<sup>2</sup> = 4,   3<sup>2</sup> = 9   ⟶   <b>2</b>') },
-      { say: 'Ha c egyenlő 3, akkor csak 2 a harmadikon 8 jó. Ez 1 eset. A negyediktől már 2 a negyediken is 16, az nem számjegy.',
-        show: sor('purple', '3', 'c = 3:   2<sup>3</sup> = 8   ⟶   <b>1</b>;      c ≥ 4:  a<sup>c</sup> ≥ 2<sup>4</sup> = 16 &gt; 9') },
-      { say: 'Összesen 8 plusz 8 plusz 2 plusz 1, vagyis 19 logaritmusos rendszám van.',
-        show: valasz('8 + 8 + 2 + 1 = <b>19</b> rendszám') },
-      { say: 'Mire jár a pont? 1 pont a definícióért a feltételekkel, 1-1 pont a négy esetért, és 1 pont azért, hogy c legalább 4 nem lehet, és az összegzésért.',
-        show: pontok('definíció + feltételek 1;  c = 0, 1, 2, 3 esetek 1–1;  c ≥ 4 kizárása és összegzés 1') },
-      { say: 'A tipikus hiba: az a egyenlő 1 megengedése. Az 1 nem lehet alap, ezért az útmutató szerint 1 pont levonás jár.',
-        show: sor('red', '!', 'tipikus hiba: <b>a = 1</b> megengedése  ⟶  −1 pont (az 1 nem lehet alap)') },
+    { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
+      { say: 'Most te jössz! Legyen lg 2 egyenlő a, lg 3 egyenlő b. Fejezd ki a-val és b-vel: lg 18, lg 1,5, és a hármas alapú logaritmus 10. Állítsd meg a videót, és próbáld ki!', pause: 5,
+        show: [{ t: 'feladat', n: 0, szint: 2, html: `lg 2 = a,   lg 3 = b.   Fejezd ki a-val és b-vel!\na)   lg 18        b)   lg 1,5        c)   ${LOG('3', '10')}`, teljes: true }, { ...SZUNET().show, teljes: true }] },
+      { say: 'Az a) részben 18 az 2-szer 3 a négyzeten, tehát a plusz 2b.', show: sor('blue', 'a', 'lg 18 = lg (2 · 3<sup>2</sup>) = <b>a + 2b</b>') },
+      { say: 'A b) részben 1,5 az 3 per 2, tehát b mínusz a.', show: sor('purple', 'b', `lg 1,5 = lg ${tort('3', '2')} = <b>b − a</b>`) },
+      { say: 'A c) részben alapváltás tízes alapra: lg 10 per lg 3, vagyis 1 per b.', show: sor('green', 'c', `${LOG('3', '10')} = ${tort('lg 10', 'lg 3')} = <b>${tort('1', 'b')}</b>`) },
+      { say: 'Ha mindhárom megvan, ügyes voltál!', show: valasz(`a) a + 2b      b) b − a      c) ${tort('1', 'b')}`) },
     ] },
     // 11
-    { kicker: 'Érettségi feladat', title: 'Egy logaritmusos egyenlet', steps: [
-      { say: 'A második feladat a 2021. májusi emelt érettségi 1. b) része, 6 pontért. Logaritmusos egyenlet: a 6.7-es videóban sok ilyen lesz, ezt most az azonosságok miatt nézzük meg.',
-        show: feladat(2, 2, '2021. május · 1. b)', 6, 'Oldja meg a valós számok halmazán az alábbi egyenletet!<br><b>2 log<sub>4</sub> x<sup>2</sup> + 3 log<sub>4</sub> x<sup>3</sup> = log<sub>4</sub> x<sup>4</sup> + log<sub>4</sub> 8<sup>9</sup></b>') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Kezdd az értelmezési tartománnyal!'),
-      { say: 'Értelmezési tartomány: a log x a köbön miatt x pozitív. Ezért a páros kitevőnél most nem kell abszolútérték.',
-        show: sor('blue', '1', 'ÉT:  x<sup>3</sup> &gt; 0   ⟹   <b>x &gt; 0</b>   (így log x<sup>2</sup> = 2 log x szabad)') },
-      { say: 'A hatvány logaritmusa szabállyal minden kitevő szorzó lesz: 4 log x, plusz 9 log x, egyenlő 4 log x plusz 9 log 8.',
-        show: sor('purple', '2', `4 ${LOG('4', 'x')} + 9 ${LOG('4', 'x')} = 4 ${LOG('4', 'x')} + 9 ${LOG('4', '8')}`) },
-      { say: 'A 4 log x mindkét oldalon ott van, elvesszük. Marad 9 log x egyenlő 9 log 8, osztunk 9-cel.',
-        show: sor('purple', '3', `9 ${LOG('4', 'x')} = 9 ${LOG('4', '8')}   ⟹   ${LOG('4', 'x')} = ${LOG('4', '8')}`) },
-      { say: 'A logaritmusfüggvény kölcsönösen egyértelmű, tehát x egyenlő 8. Ez pozitív, benne van az értelmezési tartományban.',
-        show: valasz('<b>x = 8</b>') },
-      { say: 'Mire jár a pont? 1 pont az értelmezési tartomány, 2 pont az azonosságok alkalmazása, 2 pont az x egyenlő 8 a kölcsönös egyértelműségre hivatkozva, és 1 pont az ellenőrzés.',
-        show: pontok('értelmezési tartomány 1;  azonosságok 2;  x = 8 (kölcsönös egyértelműség) 2;  ellenőrzés 1') },
-    ] },
-    // 12
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! A bizonyítások receptje: logaritmusból hatvány, hatványazonosság, vissza logaritmusra. A szóbelin a feltételeket és a monotonitást is mondd ki!',
         show: sor('purple', '1', `${LOG('a', '(xy)')} = ${LOG('a', 'x')} + ${LOG('a', 'y')}:   a<sup>u</sup> · a<sup>v</sup> = a<sup>u+v</sup>`) },
@@ -181,7 +160,8 @@ module.exports = {
         show: sor('red', '3', 'lg x<sup>2</sup> = 2 · lg |x|') },
       { say: 'Paraméteres kifejezésnél prímtényezők, és az lg 5 egyenlő 1 mínusz lg 2.',
         show: sor('green', '4', 'lg 2 = a:   lg 5 = 1 − a') },
-      { say: 'És a rendszámos feladatnál: az alap nem lehet 1! Ügyes voltál, szia!', show: eredmeny('Kész a logaritmus emelt szinten! 💪') },
+      { say: 'És a fejtörő: a kettes alapú logaritmus 3 irracionális, mert 2 a p-ediken sosem lehet 3 a q-adikon. A feladatmegoldó videóban érettségi feladatok várnak, köztük egy rendszámos. Ügyes voltál, szia!',
+        show: [sor('amber', '5', `${LOG('2', '3')} irracionális:   2<sup>p</sup> ≠ 3<sup>q</sup>`), eredmeny('Kész a logaritmus emelt szinten! 💪')] },
     ] },
   ],
 };

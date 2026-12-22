@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–12. dia)
+3. **A lecke** (02–11. dia)
 
 ---
 
@@ -31,17 +31,17 @@
 
 **Szöveg:**
 
-Szia! István vagyok, matematikatanár. Ez a logaritmus emelt szintű kiegészítője: bizonyítások a szóbelire, és két érettségi feladat.
+Szia! István vagyok, matematikatanár. Ez a logaritmus emelt szintű kiegészítője: bizonyítások a szóbelire, és átalakítások az írásbelire.
 <sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
 
-▸ Itt a fejtörő! A rendszám: LOG, utána három számjegy, a, b és c, és a alapú logaritmus b egyenlő c. Például a LOG 2 8 3 jó, mert 2 a harmadikon 8. Hány ilyen rendszám van?
-<sub>🖥️ melletted: 🚗 · LOG-283 · a ceruza felírja: log a b = c   –   hány ilyen van?</sub>
+▸ Itt a fejtörő! Kettes alapú logaritmus 8 az 3, kettes alapú logaritmus 4 az 2. De mennyi a kettes alapú logaritmus 3? A számológép 1,58496-ot ír ki. Felírható ez két egész szám hányadosaként?
+<sub>🖥️ melletted: log2 3 ≈ 1,58496… · a ceruza felírja: tört lehet? · nagy ?</sub>
 
-▸ Gondold végig! Ez érettségi feladat volt, a videóban megoldjuk.
+▸ Gondold végig! A videóban be is bizonyítjuk, nem csak megsejtjük.
 <sub>🖥️ melletted: 🤔 · 🔍 A válasz a videóban!</sub>
 
-▸ Ma ezekről lesz szó: hogyan bizonyítjuk az azonosságokat, hogyan váltunk alapot, hogyan fejezünk ki egy logaritmust betűkkel, és megoldunk két érettségi feladatot.
-<sub>🖥️ melletted: témalista „📋 Mai témák”: 1. Bizonyítások · 2. Alapváltás · 3. Paraméteres kifejezés · 4. Két érettségi feladat (egyenként jelennek meg, ahogy mondod)</sub>
+▸ Ma ezekről lesz szó: hogyan bizonyítjuk az azonosságokat, hogyan váltunk alapot, hogyan fejezünk ki egy logaritmust betűkkel, és egy indirekt bizonyítás a fejtörőhöz.
+<sub>🖥️ melletted: témalista „📋 Mai témák”: 1. Bizonyítások · 2. Alapváltás · 3. Paraméteres kifejezés · 4. Indirekt bizonyítás (egyenként jelennek meg, ahogy mondod)</sub>
 
 ▸ Papírt, ceruzát elő, és kezdjük!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
@@ -63,11 +63,11 @@ Emlékszel? A logaritmus egy hiányzó kitevő. 2 a hányadikon 32? Az ötödike
 ▸ Az írásbelin: alapváltás és átalakítás, például egy logaritmus kifejezése betűkkel.
 <sub>🖥️ képernyőn: írásbeli: alapváltás, átalakítás, paraméteres kifejezés</sub>
 
-▸ És gyakran logaritmusos egyenlet. Ezekkel a 6.7-es videó foglalkozik részletesen, ma egyet nézünk meg.
-<sub>🖥️ képernyőn: egyenletek: a 6.7 videóban, ma egy érettségi példa</sub>
+▸ És gyakran logaritmusos egyenlet. Ezekkel a 6.7-es videó foglalkozik részletesen.
+<sub>🖥️ képernyőn: egyenletek: a 6.7 videóban</sub>
 
-▸ Ma két érettségi feladat jön, összesen 12 pont értékben.
-<sub>🖥️ képernyőn: Ma: 2020. május 2. c) és 2021. május 1. b) – 12 pont</sub>
+▸ Ebben a videóban az elmélet és a kidolgozott minták jönnek. Az érettségi feladatokat a feladatmegoldó videóban oldjuk meg.
+<sub>🖥️ képernyőn: Érettségi feladatok (2020. május 2. c), 2021. május 1. b) és mások): a feladatmegoldó videóban.</sub>
 
 ---
 
@@ -147,7 +147,7 @@ Az alapváltásból három gyors szabály jön. Az első: ha c helyére b-t íru
 ▸ A harmadik a láncszabály: kettes alapú logaritmus 5 szor ötös alapú logaritmus 8 egyenlő kettes alapú logaritmus 8, vagyis 3.
 <sub>🖥️ képernyőn: loga b · logb c = loga c:      log2 5 · log5 8 = log2 8 = 3</sub>
 
-▸ A tipp: ha a feladatban 2, 4 és 8 alapú logaritmusok vannak, írd át mindet kettes alapra! Ez kell majd a mai második érettségi feladatban is.
+▸ A tipp: ha a feladatban 2, 4 és 8 alapú logaritmusok vannak, írd át mindet kettes alapra! Ez kell majd a feladatmegoldó videóban is.
 <sub>🖥️ képernyőn: Tipp: 2, 4, 8 alap ⟶ minden kettes alapra; 3, 9, 27 ⟶ hármas alapra.</sub>
 
 ---
@@ -168,7 +168,7 @@ Most egy csapda. Lg x négyzet egyenlő 2 lg x? Csak akkor, ha x pozitív! Az x 
 ▸ Ha viszont rögtön 2 lg x-et írsz, akkor csak a 10 jön ki. A mínusz 10 elveszett!
 <sub>🖥️ képernyőn: 2 · lg x = 2   ⟹   x = 10   – a −10 elveszett!</sub>
 
-▸ Ha viszont az értelmezési tartományból úgyis x pozitív, mert például log x a köbön is szerepel, akkor nyugodtan írhatsz 2 log x-et. Ez lesz a második érettségi feladatban.
+▸ Ha viszont az értelmezési tartományból úgyis x pozitív, mert például log x a köbön is szerepel, akkor nyugodtan írhatsz 2 log x-et. Ilyen lesz a feladatmegoldó videó egyik érettségi feladata.
 <sub>🖥️ képernyőn: Ha az értelmezési tartomány miatt úgyis x &gt; 0, akkor szabad: log x2 = 2 · log x.</sub>
 
 ---
@@ -194,86 +194,56 @@ Gyakori emelt feladat: legyen lg 2 egyenlő a, lg 3 egyenlő b. Fejezzük ki má
 
 ---
 
-## 09. dia – A rendszámos feladat
+## 09. dia – A videó eleji fejtörő: lehet-e tört a log₂ 3?
 
 🎙️ Hangfájl: **09**
 
-És most a videó eleji kérdés! Ez a 2020. májusi emelt érettségi 2. feladatának c) része, 6 pontért.
-<sub>🖥️ képernyőn: 1. feladat ★★ (2020. május · 2. c), 6 pont): (A rendszámok Magyarországon három betűből és az azokat követő három számjegyből állnak.) Egy harmadik típus a „logaritmusos”. Ezek általános alakja: LOG-abc, ahol az a, b és c számjegyekre (ebben a sorrendben) teljesül, hogy loga b = c. Hány különböző „logaritmusos” rendszám készíthető?</sub>
+És itt a videó eleji kérdés! Kettes alapú logaritmus 3: felírható két egész szám hányadosaként? Bebizonyítjuk, hogy nem. Indirekt módon: feltesszük az ellenkezőjét, és ellentmondásra jutunk.
+<sub>🖥️ képernyőn: [ábra: 2 a(z) ?. hatványon = 3]</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Kezdd a feltételekkel: milyen számjegy lehet az a és a b?
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
+▸ Először: a kettes alapú logaritmus 3 pozitív, mert 3 nagyobb, mint 1. Tegyük fel, hogy egyenlő p per q-val, ahol p és q pozitív egészek.
+<sub>🖥️ képernyőn: tegyük fel:   log2 3 = (p)/(q)      (p, q pozitív egészek)</sub>
 
-▸ Írjuk át hatványra: a alapú logaritmus b egyenlő c azt jelenti, hogy a a c-ediken b.
-<sub>🖥️ képernyőn: loga b = c   ⟺   ac = b</sub>
+▸ A definíció szerint ekkor 2 a p per q-adikon 3. Emeljük mindkét oldalt a q-adik hatványra: 2 a p-ediken egyenlő 3 a q-adikon.
+<sub>🖥️ képernyőn: 2p/q = 3   ⟹   (2p/q)q = 3q   ⟹   2p = 3q</sub>
 
-▸ A feltételek: az alap pozitív és nem 1, tehát a 2-től 9-ig lehet. A b pozitív, tehát 1-től 9-ig.
-<sub>🖥️ képernyőn: a &gt; 0, a ≠ 1   ⟹   a = 2, …, 9;      b &gt; 0   ⟹   b = 1, …, 9</sub>
+▸ De a bal oldal páros, hiszen p legalább 1, a jobb oldal pedig páratlan, mert páratlan számok szorzata. Páros szám nem lehet egyenlő páratlannal!
+<sub>🖥️ képernyőn: 2p páros,   3q páratlan   ⟹   ellentmondás</sub>
 
-▸ Az esetszétválasztás c szerint a legjobb: c kicsi, mert a b legfeljebb 9.
-<sub>🖥️ képernyőn: Esetek a c értéke szerint: c = 0, 1, 2, 3, …</sub>
+▸ Tehát a feltevés hamis: a kettes alapú logaritmus 3 nem írható fel törtként, vagyis irracionális.
+<sub>🖥️ képernyőn: ✓ log2 3 irracionális   ∎</sub>
+
+▸ Ugyanígy látszik, hogy lg 2 vagy lg 3 is irracionális. A szóbelin ez jó saját példa, és jól mutatja: a logaritmus egy kitevő, és a hatványok tulajdonságaival bizonyítunk.
+<sub>🖥️ képernyőn: Ugyanígy: lg 2, lg 3, log3 5 … irracionális (lg 2 = p/q esetén 10p = 2q: a bal oldal osztható 5-tel, a jobb nem).</sub>
 
 ---
 
-## 10. dia – A videó eleji fejtörő: hány rendszám?
+## 10. dia – Most te jössz!
 
 🎙️ Hangfájl: **10**
 
-Ha c egyenlő 0, akkor b egyenlő 1, mert minden szám nulladik hatványa 1. Az a bármelyik lehet 2-től 9-ig: ez 8 eset.
-<sub>🖥️ képernyőn: c = 0:   a0 = 1,   b = 1,  a = 2, …, 9   ⟶   8</sub>
-
-▸ Ha c egyenlő 1, akkor b egyenlő a. Ez is 8 eset.
-<sub>🖥️ képernyőn: c = 1:   a1 = a,   b = a = 2, …, 9   ⟶   8</sub>
-
-▸ Ha c egyenlő 2, akkor b egy négyzetszám, legfeljebb 9: 2 a négyzeten 4, 3 a négyzeten 9. Ez 2 eset.
-<sub>🖥️ képernyőn: c = 2:   22 = 4,   32 = 9   ⟶   2</sub>
-
-▸ Ha c egyenlő 3, akkor csak 2 a harmadikon 8 jó. Ez 1 eset. A negyediktől már 2 a negyediken is 16, az nem számjegy.
-<sub>🖥️ képernyőn: c = 3:   23 = 8   ⟶   1;      c ≥ 4:  ac ≥ 24 = 16 &gt; 9</sub>
-
-▸ Összesen 8 plusz 8 plusz 2 plusz 1, vagyis 19 logaritmusos rendszám van.
-<sub>🖥️ képernyőn: ✓ 8 + 8 + 2 + 1 = 19 rendszám</sub>
-
-▸ Mire jár a pont? 1 pont a definícióért a feltételekkel, 1-1 pont a négy esetért, és 1 pont azért, hogy c legalább 4 nem lehet, és az összegzésért.
-<sub>🖥️ képernyőn: Pontozás: definíció + feltételek 1;  c = 0, 1, 2, 3 esetek 1–1;  c ≥ 4 kizárása és összegzés 1</sub>
-
-▸ A tipikus hiba: az a egyenlő 1 megengedése. Az 1 nem lehet alap, ezért az útmutató szerint 1 pont levonás jár.
-<sub>🖥️ képernyőn: tipikus hiba: a = 1 megengedése  ⟶  −1 pont (az 1 nem lehet alap)</sub>
-
----
-
-## 11. dia – Egy logaritmusos egyenlet
-
-🎙️ Hangfájl: **11**
-
-A második feladat a 2021. májusi emelt érettségi 1. b) része, 6 pontért. Logaritmusos egyenlet: a 6.7-es videóban sok ilyen lesz, ezt most az azonosságok miatt nézzük meg.
-<sub>🖥️ képernyőn: 2. feladat ★★ (2021. május · 1. b), 6 pont): Oldja meg a valós számok halmazán az alábbi egyenletet! / 2 log4 x2 + 3 log4 x3 = log4 x4 + log4 89</sub>
-
-▸ Állítsd meg a videót, és próbáld meg egyedül! Kezdd az értelmezési tartománnyal!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
+Most te jössz! Legyen lg 2 egyenlő a, lg 3 egyenlő b. Fejezd ki a-val és b-vel: lg 18, lg 1,5, és a hármas alapú logaritmus 10. Állítsd meg a videót, és próbáld ki!
+<sub>🖥️ képernyőn: Feladat ★★: lg 2 = a,   lg 3 = b.   Fejezd ki a-val és b-vel!
+a)   lg 18        b)   lg 1,5        c)   log3 10 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Értelmezési tartomány: a log x a köbön miatt x pozitív. Ezért a páros kitevőnél most nem kell abszolútérték.
-<sub>🖥️ képernyőn: ÉT:  x3 &gt; 0   ⟹   x &gt; 0   (így log x2 = 2 log x szabad)</sub>
+▸ Az a) részben 18 az 2-szer 3 a négyzeten, tehát a plusz 2b.
+<sub>🖥️ képernyőn: lg 18 = lg (2 · 32) = a + 2b</sub>
 
-▸ A hatvány logaritmusa szabállyal minden kitevő szorzó lesz: 4 log x, plusz 9 log x, egyenlő 4 log x plusz 9 log 8.
-<sub>🖥️ képernyőn: 4 log4 x + 9 log4 x = 4 log4 x + 9 log4 8</sub>
+▸ A b) részben 1,5 az 3 per 2, tehát b mínusz a.
+<sub>🖥️ képernyőn: lg 1,5 = lg (3)/(2) = b − a</sub>
 
-▸ A 4 log x mindkét oldalon ott van, elvesszük. Marad 9 log x egyenlő 9 log 8, osztunk 9-cel.
-<sub>🖥️ képernyőn: 9 log4 x = 9 log4 8   ⟹   log4 x = log4 8</sub>
+▸ A c) részben alapváltás tízes alapra: lg 10 per lg 3, vagyis 1 per b.
+<sub>🖥️ képernyőn: log3 10 = (lg 10)/(lg 3) = (1)/(b)</sub>
 
-▸ A logaritmusfüggvény kölcsönösen egyértelmű, tehát x egyenlő 8. Ez pozitív, benne van az értelmezési tartományban.
-<sub>🖥️ képernyőn: ✓ x = 8</sub>
-
-▸ Mire jár a pont? 1 pont az értelmezési tartomány, 2 pont az azonosságok alkalmazása, 2 pont az x egyenlő 8 a kölcsönös egyértelműségre hivatkozva, és 1 pont az ellenőrzés.
-<sub>🖥️ képernyőn: Pontozás: értelmezési tartomány 1;  azonosságok 2;  x = 8 (kölcsönös egyértelműség) 2;  ellenőrzés 1</sub>
+▸ Ha mindhárom megvan, ügyes voltál!
+<sub>🖥️ képernyőn: ✓ a) a + 2b      b) b − a      c) (1)/(b)</sub>
 
 ---
 
-## 12. dia – Mit vigyél magaddal?
+## 11. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **11**
 
 Foglaljuk össze! A bizonyítások receptje: logaritmusból hatvány, hatványazonosság, vissza logaritmusra. A szóbelin a feltételeket és a monotonitást is mondd ki!
 <sub>🖥️ képernyőn: loga (xy) = loga x + loga y:   au · av = au+v</sub>
@@ -287,9 +257,9 @@ Foglaljuk össze! A bizonyítások receptje: logaritmusból hatvány, hatványaz
 ▸ Paraméteres kifejezésnél prímtényezők, és az lg 5 egyenlő 1 mínusz lg 2.
 <sub>🖥️ képernyőn: lg 2 = a:   lg 5 = 1 − a</sub>
 
-▸ És a rendszámos feladatnál: az alap nem lehet 1! Ügyes voltál, szia!
-<sub>🖥️ képernyőn: Kész a logaritmus emelt szinten! 💪</sub>
+▸ És a fejtörő: a kettes alapú logaritmus 3 irracionális, mert 2 a p-ediken sosem lehet 3 a q-adikon. A feladatmegoldó videóban érettségi feladatok várnak, köztük egy rendszámos. Ügyes voltál, szia!
+<sub>🖥️ képernyőn: log2 3 irracionális:   2p ≠ 3q | Kész a logaritmus emelt szinten! 💪</sub>
 
 ---
 
-*Becsült hossz: kb. 8 perc.*
+*Becsült hossz: kb. 7 perc.*

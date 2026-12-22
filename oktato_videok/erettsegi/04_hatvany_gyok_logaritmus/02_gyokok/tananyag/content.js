@@ -1,13 +1,12 @@
 // Érettségi · 4. Hatvány, gyök, logaritmus · 4.2 Négyzetgyök és n-edik gyök · TANANYAG (középszint)
 // Forrás: skillup-academy/src/components/math/graduation/topics/04-hatvany-gyok-logaritmus/02-gyokok (theory.tsx)
-// Érettségi feladat: 2021. okt. 6. (a 14–15. dián). Külön feladatmegoldó videó nincs. Az emelt kiegészítő a 4.1-gyel közös (../../01_hatvanyozas/emelt_tananyag).
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, cs, tort, SZUNET } = require('../../../../engine/elemek');
+// Csak elmélet és kidolgozott minták, a végén egy rövid „Most te jössz!”. Az érettségi feladat (2021. okt. 6., kőtömb) 2026-12-22-én
+// átkerült a feladatmegoldó videóba: ../feladatmegoldas. Az emelt kiegészítő: ../emelt_tananyag.
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 15.
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const telj = (e) => ({ ...e, teljes: true });
-// egy feladat két dián: az elsőn a kártya és a megállás, a másodikon a megoldás
-const ket = (d) => [{ ...d, steps: [d.steps[0]] }, { kicker: d.kicker, title: d.title + ' – megoldás', steps: d.steps.slice(1) }];
 const H = (a, k) => `${a}<sup>${k}</sup>`;    // hatvány a szövegben
 const GY = (n, x) => `<sup>${n}</sup>√${x}`;  // n-edik gyök a szövegben: GY(3, 8)
 
@@ -39,16 +38,6 @@ const A4 = (() => {
     + A.resz('atlo', A.huz(`M${x0} ${y0 + h}L${x0 + w} ${y0}`, A.TON.purple, 5), true), 470);
 })();
 
-// Téglatest (45 × 120 × 135) és a vele egyenlő térfogatú kocka, ferde nézetben (kulcsok: t = téglatest, k = kocka, kq = az él „?”-e, kv = „90 cm”)
-const DOBOZ = (x, y, w, h, d, fill) => `<path d="M${x} ${y}L${x + d} ${y - d * 0.6}H${x + w + d}L${x + w} ${y}Z" fill="#dfe8ff" stroke="${A.VON}" stroke-width="5" stroke-linejoin="round"/>`
-  + `<path d="M${x + w} ${y}L${x + w + d} ${y - d * 0.6}V${y + h - d * 0.6}L${x + w} ${y + h}Z" fill="#cdd9f7" stroke="${A.VON}" stroke-width="5" stroke-linejoin="round"/>`
-  + `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${fill}" stroke="${A.VON}" stroke-width="5"/>`;
-const KOCKA = A.svg(980, 420,
-  A.resz('t', DOBOZ(30, 120, 300, 225, 70, '#eef3ff') + A.tx(180, 380, '120 cm', 38) + A.tx(415, 270, '135 cm', 38, { a: 'start' }) + A.tx(412, 84, '45 cm', 38, { a: 'start' }))
-  + A.resz('k', DOBOZ(640, 140, 200, 200, 70, A.C.sarga), true)
-  + A.resz('kq', A.tx(740, 380, 'él = ?', 42, { c: A.TON.red }), true)
-  + A.resz('kv', `<rect x="650" y="352" width="190" height="56" fill="#fff"/>` + A.tx(740, 380, '90 cm', 44, { c: A.TON.green }), true), 860);
-
 module.exports = {
   id: 'erettsegi_4_2_gyokok',
   course: 'Érettségi · 4. Hatvány, gyök, logaritmus',
@@ -78,7 +67,7 @@ module.exports = {
       { say: 'Önálló gyökös feladat ritkán van az érettségin: 13 középszintű feladatsorból csak kettőben.', show: kiemelt('blue', 'Ritkán önállóan', '13 középszintű feladatsorból 2-ben volt önálló gyökös feladat.') },
       { say: 'Viszont szinte minden geometriai feladatban ott van: a Pitagorasz-tételnél, a kocka élénél, a kör sugaránál.', show: sor('green', '1', 'geometria: Pitagorasz-tétel, kocka éle, négyzet oldala') },
       { say: 'És az egyenleteknél is: a másodfokú egyenlet megoldóképletében is gyök van.', show: sor('purple', '2', 'egyenletek: másodfokú megoldóképlet, gyökös egyenletek') },
-      { say: 'Ezért ez a videó a biztos alap: ha a gyökökkel ügyesen bánsz, minden más feladat gyorsabban megy.', show: jegyzet('Ritkán önállóan, de mindenhol ott van!') },
+      { say: 'Ezért ez a videó a biztos alap: ha a gyökökkel ügyesen bánsz, minden más feladat gyorsabban megy. Az érettségi feladatot és sok gyakorló feladatot a feladatmegoldó videóban oldjuk meg.', show: jegyzet('Ritkán önállóan, de mindenhol ott van!   Feladatok: a feladatmegoldó videóban.') },
     ] },
     // 3
     { kicker: 'Alapok', title: 'A hiányzó alap', steps: [
@@ -171,16 +160,7 @@ module.exports = {
       { say: 'A harmadik: gyök x négyzet nem x, hanem x abszolútértéke.', show: sor('red', '✗', `√(${H('x', 2)}) ≠ x      √(${H('x', 2)}) = |x|`) },
       { say: 'A negyedik: különböző gyökök nem vonhatók össze. 2 gyök 3 meg 5 gyök 2 nem 7 gyök 5.', show: sor('red', '✗', '2√3 + 5√2 ≠ 7√5') },
     ] },
-    // 14–15
-    ...ket({ kicker: 'Érettségi feladat', title: 'A kőtömb', steps: [
-      { say: 'Jöjjön egy érettségi feladat! Egy kocka alakú és egy téglatest alakú kőtömb térfogata egyenlő. A téglatest élei 45, 120 és 135 centiméteresek. Milyen hosszú a kocka éle? Állítsd meg a videót, és próbáld meg!', pause: 5,
-        show: [telj(feladat(0, 1, '2021. október · I. rész, 6. feladat', 2, 'Egy kocka alakú és egy téglatest alakú kőtömb térfogata egyenlő. A téglatest alakú kőtömb élei <b>45 cm, 120 cm és 135 cm</b> hosszúak. Hány centiméter hosszú a kocka alakú kőtömb egy éle?')), telj(SZUNET().show)] },
-      { say: 'A téglatest térfogata az élek szorzata: 45-ször 120-szor 135, az 729 ezer köbcentiméter.', show: [A.abra('k', KOCKA, 'a téglatest (120, 135, 45 cm) és mellette a kocka'), sor('blue', '1', 'V = 45 · 120 · 135 = 729 000 cm³'), cs('k', { mutat: ['k', 'kq'] })] },
-      { say: 'A kocka térfogata az él köbe. Az él tehát a térfogat köbgyöke: köbgyök 729 ezer, az 90.', show: [sor('green', '2', `${H('a', 3)} = 729 000   ⟶   a = ${GY(3, '729 000')} = 90`), cs('k', { rejt: ['kq'], mutat: ['kv'] })] },
-      { say: 'A kocka éle 90 centiméter. Ellenőrzés: 90 a köbön 729 ezer. Ez 2 pont.', show: [valasz('a kocka éle <b>90 cm</b>'), pontok(`(${GY(3, '729 000')} =) 90 cm: 2 pont`)] },
-      { say: 'A 3.4-es videóban a négyszögöl területéből négyzetgyököt vontunk, itt a térfogatból köbgyököt. Területből négyzetgyök, térfogatból köbgyök!', show: jegyzet('terület ⟶ √      térfogat ⟶ ³√') },
-    ] }),
-    // 16
+    // 14
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
       { say: 'Most te jössz! Három rövid feladat: gyök 50 meg gyök 8, aztán 10 osztva gyök 5-tel, végül köbgyök mínusz 27. Állítsd meg a videót, és próbáld meg!', pause: 5,
         show: [telj({ t: 'feladat', n: 0, szint: 1, html: `a)   √50 + √8 = ?        b)   ${tort(10, '√5')} = ?   (gyökteleníts!)        c)   ${GY(3, '(−27)')} = ?` }), telj(SZUNET().show)] },
@@ -189,13 +169,13 @@ module.exports = {
       { say: 'A c) részben: mínusz 3 a köbön mínusz 27, tehát az eredmény mínusz 3.', show: sor('purple', 'c', `${GY(3, '(−27)')} = <b>−3</b>,   mert   ${H('(−3)', 3)} = −27`) },
       { say: 'Ha mindhárom megvan, ügyes voltál!', show: valasz('a) 7√2      b) 2√5      c) −3') },
     ] },
-    // 17
+    // 15
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! Gyök a az a nemnegatív szám, amelynek a négyzete a. Gyök 9 az 3, nem plusz-mínusz 3.', show: sor('blue', '1', '√a ≥ 0,   √9 = 3      páros gyökkitevő: csak a ≥ 0') },
       { say: 'Gyök a négyzet egyenlő a abszolútértékével.', show: sor('purple', '2', `√(${H('a', 2)}) = |a|`) },
       { say: 'Szorzatnál és hányadosnál tényezőnként vonhatunk gyököt, összegnél nem.', show: sor('green', '3', '√(ab) = √a · √b,   de   √(a + b) ≠ √a + √b') },
       { say: 'Kihozás, bevitel, gyöktelenítés: ezekkel írjuk egyszerűbb alakba a gyökös kifejezéseket.', show: sor('amber', '4', `√72 = 6√2      3√2 = √18      ${tort(6, '√3')} = 2√3`) },
-      { say: 'A következő videóban a harmadik eset jön: amikor a kitevő hiányzik. Ez a logaritmus. Ügyes voltál, szia!', show: eredmeny('Jöhet a logaritmus! 💪') },
+      { say: 'A feladatmegoldó videóban egy érettségi feladat és sok gyakorló feladat vár rád. Utána jön a harmadik eset, amikor a kitevő hiányzik: a logaritmus. Ügyes voltál, szia!', show: eredmeny('Jöhet a logaritmus! 💪') },
     ] },
   ],
 };

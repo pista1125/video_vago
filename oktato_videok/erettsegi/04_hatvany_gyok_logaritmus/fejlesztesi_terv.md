@@ -2,7 +2,7 @@
 
 Forrás: `skillup-academy/src/components/math/graduation/topics/04-hatvany-gyok-logaritmus/` (theory, examples, quiz).
 Érettségi feladatok: a 2020–2026-os hivatalos (OH) feladatlapok és javítási útmutatók, a weboldal feladattérképe (`taskMap/ohTaskMap.json`) alapján. A szövegek és a pontszámok a feladatlapokkal egyeztetve, a végeredmények számítógéppel is ellenőrizve.
-Állapot: **mind a 7 videó content.js-e, forgatókönyve és csúszkás előnézete kész** (2026-12-22). Hang még nincs. Ahol a terv és a content.js eltér, a content.js az érvényes.
+Állapot: **mind a 12 videó content.js-e, forgatókönyve és csúszkás előnézete kész** (2026-12-22; a 4.1 E és a 4.2 E szétválasztva, és minden altémához külön feladatmegoldó videó is készült, lásd a fájl végén). Hang még nincs. Ahol a terv és a content.js eltér, a content.js az érvényes.
 
 ## 1. Milyen videók készülnek?
 
@@ -10,15 +10,15 @@ Forrás: `skillup-academy/src/components/math/graduation/topics/04-hatvany-gyok-
 
 | Altéma | Közép | Emelt | Középszintű videók | Emelt kiegészítő videók |
 |---|---|---|---|---|
-| 4.1 Hatványozás és azonosságai | **8 / 13** | 4 / 13 | tananyag + feladatmegoldás | **közös videó a 4.2-vel** |
-| 4.2 Négyzetgyök és n-edik gyök | 2 / 13 | 0 / 13 | **csak tananyag** (a végén 1 érettségi feladattal) | (a 4.1-gyel közös) |
-| 4.3 A logaritmus és azonosságai | 4 / 13 | 2 / 13 | tananyag + feladatmegoldás | 1 videó |
+| 4.1 Hatványozás és azonosságai | **8 / 13** | 4 / 13 | tananyag + feladatmegoldás | 4.1 E tananyag + 4.1 E feladatmegoldás |
+| 4.2 Négyzetgyök és n-edik gyök | 2 / 13 | 0 / 13 | tananyag + feladatmegoldás | 4.2 E tananyag + 4.2 E feladatmegoldás |
+| 4.3 A logaritmus és azonosságai | 4 / 13 | 2 / 13 | tananyag + feladatmegoldás | 4.3 E tananyag + 4.3 E feladatmegoldás |
 
-**Összesen: 5 középszintű + 2 emelt szintű videó.** Ez a legkisebb témakör eddig.
+**Összesen: 6 középszintű + 6 emelt szintű videó** (2026-12-22-i döntés: minden altémához külön tananyag és külön feladatmegoldás, középszinten és emelt szinten is).
 
 - **A 4.1 az I. rész biztos 2 pontja.** 8 sorban volt, mindig ugyanúgy: „írd fel 2 hatványaként”, „mennyi n?”. Ezért a feladatmegoldó videója egy gyors villámkör: 8 rövid feladat, 17 pont.
-- **A 4.2 önálló feladatként szinte sosem jön elő**, a gyökös kifejezések viszont minden geometriai és egyenletes feladatban ott vannak. Ezért kap egy rendes tananyagvideót, de gyakorló videót nem. Az egyik érettségi feladata (2023. máj. 18. b), öl) már a 3.4-ben szerepelt.
-- **Emelt hatvány és gyök: egy közös videó.** Az emelt sorokban a hatványozás 4-szer volt, de mindig egy sorozatos feladat részeként (ezek a 9. témakörbe valók). A gyökök emelten egyszer sem. A közös videó a szóbelire készít fel: a hatványfogalom kiterjesztése (permanencia-elv), az azonosságok bizonyítása, gyöktelenítés konjugálttal.
+- **A 4.2 önálló feladatként szinte sosem jön elő**, a gyökös kifejezések viszont minden geometriai és egyenletes feladatban ott vannak. Ezért a tananyagvideó mellé (2026-12-22-i döntés) külön feladatmegoldó videó is kerül: az egyetlen fel nem használt érettségi feladat (2021. okt. 6.) és saját gyakorló feladatok. A másik érettségi feladata (2023. máj. 18. b), öl) már a 3.4-ben szerepelt.
+- **Emelt hatvány és gyök: két külön videó** (2026-12-22-i döntés; eredetileg egy közös volt). Az emelt sorokban a hatványozás 4-szer volt, de mindig sorozatos feladat részeként (9. témakör), a gyökök egyszer sem. Mindkét videó főleg a szóbelire és a II. rész átalakításaira készít fel.
 - **A logaritmus és a 6. témakör határa.** Az exponenciális és a logaritmusos *egyenletek* a 6. témakörbe tartoznak (6.6, 6.7: 11 + 1 középszintű sor). Ide csak az kerül, amihez a logaritmus fogalma és a számológép kell: a „képletes” szöveges feladatok (kutyaév, légnyomás, népesség, baktériumok). A 6.6 videó ezekre majd visszautal, és a többi exponenciális feladatból válogat.
 
 ## 2. Közös felépítés
@@ -85,9 +85,10 @@ Fejtörő: „Hajtsd félbe az A4-es lapot! A fele (A5) pontosan ugyanolyan alak
 | 11 | Gyöktelenítés | 6 / √3 = 2√3: bővítés √3-mal | – |
 | 12 | Gyökös számok összehasonlítása | 3√2 vagy 2√3? Bevitellel: √18 > √12 | – |
 | 13 | Tipikus hibák | √9 = ±3; √(a + b) szétbontása; √a² páros kitevőnél abszolútérték nélkül | – |
-| 14 | Érettségi feladat | 2021. okt. 6., 2 pont: téglatesttel (45 × 120 × 135 cm) egyenlő térfogatú kocka éle → ³√729 000 = 90 cm; visszautalás a 3.4 „öl” feladatára | kocka |
-| 15 | Most te jössz! | √50 + √8 = 7√2; 10 / √5 = 2√5; ³√(−27) = −3 | – |
-| 16 | Összefoglalás | – | – |
+| 14 | Most te jössz! | √50 + √8 = 7√2; 10 / √5 = 2√5; ³√(−27) = −3 | – |
+| 15 | Összefoglalás | utalás a feladatmegoldó videóra | – |
+
+Az érettségi feladat (2021. okt. 6., kőtömb, régen a 14–15. dián) 2026-12-22-én átkerült a 4.2 feladatmegoldó videóba.
 
 ### 4.3 Tananyag – A logaritmus (kb. 13 perc)
 Fejtörő: „Hány jegyű a 2¹⁰⁰? Felírni nem tudod, számológép sem írja ki. Mégis megmondható!” (válasz a 11. dián: lg 2¹⁰⁰ = 100 · lg 2 ≈ 30,1, ezért 31 jegyű; visszautalás a 4.1 fejtörőjére)
@@ -123,69 +124,148 @@ A 2025. máj. 18. d) a 2.2 feladatmegoldásban már szerepelt.
 
 ## 4. Emelt szintű kiegészítő videók
 
-### 4.1–4.2 E Tananyag – Hatvány és gyök emelt szinten (kb. 13 perc)
-Fejtörő: „Mennyi 2^√2? Egyáltalán: mit jelent, ha a kitevő irracionális? Kétszer kettő… gyök kettőször?” (válasz a 6. dián: közelítő racionális kitevőkkel, 2^1,4; 2^1,41; 2^1,414 … ≈ 2,665)
+### 4.1 E Tananyag – Hatványozás emelt szinten (kb. 9 perc)
+Fejtörő: „Mennyi 2^√2? Egyáltalán: mit jelent, ha a kitevő irracionális?” (válasz a 6. dián: közelítő racionális kitevőkkel, 2^1,4; 2^1,41; 2^1,414 … ≈ 2,665)
 
 | # | Dia | Tartalom |
 |---|---|---|
 | 1–2 | Bevezető, mit kérnek emelten? | a szóbeli tétel: a hatványozás fogalmának kiterjesztése; bizonyítás |
 | 3 | Az azonosságok bizonyítása | pozitív egész kitevőre, a definícióból |
-| 4 | Miért 1 a 2⁰ és ½ a 2⁻¹? | permanencia-elv: úgy definiáljuk, hogy az azonosságok megmaradjanak |
+| 4 | Miért 1 a 2⁰ és ½ a 2⁻¹? | permanencia-elv; a 0⁰ nincs értelmezve |
 | 5 | Tört kitevő | a^(1/n) = ⁿ√a; miért kell a > 0? ((−8)^(1/3) és (−8)^(2/6)) |
 | 6 | A videó eleji fejtörő | irracionális kitevő szemléletesen, közelítő sorozattal |
 | 7 | Így mondd el a szóbelin | fogalom, kiterjesztés lépései, egy indoklás, saját példa |
-| 8 | A gyökazonosságok bizonyítása | √a · √b = √(ab): mindkét oldal nemnegatív, és a négyzetük egyenlő |
-| 9 | Gyöktelenítés konjugálttal | 1 / (√3 − √2) = √3 + √2 |
-| 10 | Egymásba ágyazott gyök | √(7 + 4√3) = 2 + √3 |
-| 11 | Nagy hatványok összehasonlítása | 2³⁰⁰ vagy 3²⁰⁰: (2³)¹⁰⁰ < (3²)¹⁰⁰ |
-| 12 | Összefoglalás | – |
+| 8 | Nagy hatványok összehasonlítása | 2³⁰⁰ < 3²⁰⁰; Most te jössz: 2⁷⁰ > 5³⁰ |
+| 9 | Összefoglalás | – |
 
-Érettségi feladat nincs benne: az emelt sorok hatványos feladatai sorozatos feladatok részei (9. témakör), a 2022. okt. 7. a) pedig az 1.2 E-ben már szerepelt. Ez a videó a szóbelire készít fel.
+Érettségi feladat nincs benne: az emelt sorok hatványos feladatai sorozatos feladatok részei (9. témakör), a 2022. okt. 7. a) az 1.2 E-ben már szerepelt. A tisztán hatványozásos részek a 4.1 E feladatmegoldásban vannak (lásd a fájl végén).
 
-### 4.3 E Tananyag + feladatok (kb. 13 perc, 12 pont)
-Fejtörő: „A LOG-abc rendszámban a három számjegyre igaz, hogy logₐ b = c. Hány ilyen rendszám van?” (válasz a 10. dián: 19; 2020. máj. 2. c), 6 pont)
+### 4.2 E Tananyag – Gyökök emelt szinten (kb. 10 perc)
+Fejtörő: „Számold ki számológép nélkül: √(7 + 4√3) − √3. Egész szám jön ki!” (válasz a 8. dián: √(7 + 4√3) = 2 + √3, ezért az eredmény 2)
 
 | # | Dia | Tartalom |
 |---|---|---|
-| 1–2 | Bevezető, mit kérnek emelten? | bizonyítás, alapváltás, átalakítás |
+| 1–2 | Bevezető, mit kérnek emelten? | bizonyítás, konjugált, egymásba ágyazott gyök, paraméter |
+| 3 | A gyökazonosságok bizonyítása | √a · √b = √(ab): mindkét oldal nemnegatív, és a négyzetük egyenlő; miért kötelező kimondani a nemnegativitást |
+| 4 | √(a²) = \|a\| paraméterrel | √(x² − 6x + 9) = \|x − 3\|: esetszétválasztás |
+| 5 | Gyöktelenítés konjugálttal | 1/(√3 − √2) = √3 + √2; 4/(3 + √5) = 3 − √5 |
+| 6 | Köbgyökös nevező | 1/(∛2 − 1) = ∛4 + ∛2 + 1 (a³ − b³ azonossággal) |
+| 7 | √(a ± 2√b) típus | keresünk két számot, amelyek összege a, szorzata b: √(5 ± 2√6) = √3 ± √2 |
+| 8 | A videó eleji fejtörő | √(7 + 4√3) = 2 + √3 |
+| 9 | Összehasonlítás négyzetre emeléssel | √3 + √5 vagy √2 + √6? 8 + 2√15 > 8 + 2√12 |
+| 10 | Most te jössz! | √(11 − 6√2) = 3 − √2; 2/(√5 + √3) = √5 − √3 |
+| 11 | Összefoglalás | – |
+
+Emelt érettségi feladat ehhez az altémához nem volt; a 4.2 E feladatmegoldás saját gyakorló feladatokból áll (lásd a fájl végén).
+
+### 4.3 E Tananyag – A logaritmus emelt szinten (kb. 11 perc)
+Fejtörő (2026-12-22 óta): „log₂ 3 ≈ 1,58496… Felírható két egész szám hányadosaként?” (válasz a 9. dián: indirekt bizonyítás, 2ᵖ = 3^q lehetetlen, mert a bal oldal páros, a jobb páratlan). A régi fejtörő, a LOG-abc rendszám (2020. máj. 2. c)) érettségi feladat, ezért átkerült a 4.3 E feladatmegoldásba.
+
+| # | Dia | Tartalom |
+|---|---|---|
+| 1–2 | Bevezető, mit kérnek emelten? | bizonyítás, alapváltás, átalakítás; az érettségi feladatok a feladatmegoldó videóban |
 | 3–4 | Az azonosságok bizonyítása | log (xy) = log x + log y a definícióból (szóbeli tétel) |
 | 5 | Alapváltás | log_a b = log_c b / log_c a; bizonyítás |
 | 6 | Következmények | log_a b · log_b a = 1; log_(a^k) b = (1/k) · log_a b |
 | 7 | Páros kitevő | log x² = 2 · log \|x\|, nem 2 · log x |
 | 8 | Paraméteres kifejezés | lg 2 = a, lg 3 = b: lg 12 = 2a + b; lg 5 = 1 − a |
-| 9 | Esetszétválasztás | a fejtörő végiggondolása c szerint |
-| 10 | A videó eleji fejtörő | 8 + 8 + 2 + 1 = 19 |
-| 11 | Érettségi feladat | 2021. máj. 1. b), 6 pont: 2 log₄ x² + 3 log₄ x³ = log₄ x⁴ + log₄ 8⁹ → x = 8 (a feladatlap pdf-szövegében „89” látszik; az útmutató szerint 8⁹) |
-| 12 | Összefoglalás | – |
+| 9 | A videó eleji fejtörő | log₂ 3 irracionális (indirekt bizonyítás) |
+| 10 | Most te jössz! | lg 18 = a + 2b; lg 1,5 = b − a; log₃ 10 = 1/b |
+| 11 | Összefoglalás | utalás a feladatmegoldó videóra |
 
 ## 5. Mappák és nevek
 ```
 oktato_videok/erettsegi/04_hatvany_gyok_logaritmus/
   fejlesztesi_terv.md                     (ez a fájl)
-  01_hatvanyozas/   tananyag/  feladatmegoldas/  emelt_tananyag/   (az emelt videó a 4.1 és a 4.2 közös videója)
-  02_gyokok/        tananyag/
-  03_logaritmus/    tananyag/  feladatmegoldas/  emelt_tananyag/
+  01_hatvanyozas/   tananyag/  feladatmegoldas/  emelt_tananyag/  emelt_feladatmegoldas/
+  02_gyokok/        tananyag/  feladatmegoldas/  emelt_tananyag/  emelt_feladatmegoldas/
+  03_logaritmus/    tananyag/  feladatmegoldas/  emelt_tananyag/  emelt_feladatmegoldas/
 ```
-Fájlnév pl. `erettsegi_4_1_hatvanyozas`, `erettsegi_4_1_hatvanyozas_feladatmegoldas`, `erettsegi_4_1_emelt_hatvany_gyok`.
+Fájlnév pl. `erettsegi_4_1_hatvanyozas`, `erettsegi_4_1_hatvanyozas_feladatmegoldas`, `erettsegi_4_1_emelt_hatvanyozas`, `erettsegi_4_1_emelt_hatvanyozas_feladatmegoldas`, `erettsegi_4_2_emelt_gyokok`.
 Weboldal-kulcsok: `e-hatvanyozas`, `e-gyokok`, `e-logaritmus`.
 
 ## 6. Motor
-Az alap–kitevő–eredmény ábra a motorba került: `A.aker` (`engine/abrak.js`). Más új motorelem nem kellett. Az alap–kitevő–eredmény ábra, az A4-es lap, a logaritmikus skála és a „felezős” 2ⁿ-sor saját svg (az `abrak.js` segítőivel), a kitevő `<sup>`, svg-ben `A.fel`.
+Az alap–kitevő–eredmény ábra a motorba került: `A.aker` (`engine/abrak.js`). Más új motorelem nem kellett. Az alap–kitevő–eredmény ábra, az A4-es lap, a logaritmikus skála és a „felezős” 2ⁿ-sor saját svg (az `abrak.js` segítőivel), a kitevő `<sup>`, svg-ben `A.fel`. A kiegészítő videók saját svg-i (content.js-ben): a négyzet alakú kert (4.2 F), a kőtömb (a 4.2 tananyagból áthozva), az |x + 2| + |x − 1| grafikonja (4.2 E F).
 
 ## 7. A weboldalon talált eltérések
 1. **4.2 Gyökök:** a feladattérképen csak 2 középszintű és 0 emelt feladat van hozzá sorolva, pedig gyökös átalakítás sok geometriai és egyenletes feladatban kell. Ez a besorolás logikája szerint rendben van, de a weboldalon a „mennyire fontos” jelzés félrevezető lehet.
 2. **2021. máj. emelt 1. b):** a feladatlap szövegében a log₄ 8⁹ tag a pdf-ből kinyerve „log₄ 89”-nek látszik. Ha a weboldalon is így szerepel, javítani kell.
-3. **2020. okt. emelt 6. a), 2023. máj. emelt 4. b), 2024. okt. emelt 9. c):** hatványozáshoz is be vannak sorolva, de valójában sorozatos feladatok.
+3. **2020. okt. emelt 6. a), 2023. máj. emelt 4. b), 2024. okt. emelt 9. c):** hatványozáshoz is be vannak sorolva, és sorozatos/képletes feladatok részei, de a megoldásuk tisztán hatványozás: ezért a 4.1 E feladatmegoldásba kerültek. A 2020. okt. emelt 6. b) a feladattérképen az exponenciális egyenletekhez (6. témakör) tartozik, képletes feladatként a 4.3 E feladatmegoldásban van; a 6.6 videó erre visszautalhat.
 
 ## 8. Sorrend
 1. ☑ A terv jóváhagyása.
 2. ☑ 4.1 (2 videó) és 4.2 (1 videó).
 3. ☑ 4.3 (2 videó).
 4. ☑ Emelt kiegészítők (2 videó).
-5. ☐ Hangfelvétel, végleges videók, feltöltés.
-
-Agentekkel három szálon is mehet: 4.1 + 4.2, 4.3 közép, emelt.
+5. ☑ Kiegészítő videók (2026-12-22): 4.2 feladatmegoldás, 4.1 E, 4.2 E és 4.3 E feladatmegoldás (4 videó).
+6. ☐ Hangfelvétel, végleges videók, feltöltés.
 
 ## 9. Döntések
-1. **Emelt hatvány és gyök:** egy közös videó (`01_hatvanyozas/emelt_tananyag/`).
+1. **Emelt hatvány és gyök:** először egy közös videó készült, 2026-12-22-én kettéválasztva: 4.1 E (`01_hatvanyozas/emelt_tananyag/`) és 4.2 E (`02_gyokok/emelt_tananyag/`).
 2. **4.3 feladatmegoldás:** a népességes és a baktériumos feladat ide kerül; a 6.6 videó majd visszautal rájuk.
+3. **Minden altémához külön feladatmegoldás** (2026-12-22): középszinten és emelt szinten is külön tananyag és külön feladatmegoldó videó. A tananyagok végéről a hivatalos érettségi feladatok átkerültek a feladatmegoldó videókba; ahol kevés a hivatalos feladat, saját, érettségi szintű gyakorló feladatok vannak (a kártyán „Gyakorló feladat”, pontszám nélkül).
+
+## Kiegészítő videók (2026-12-22): minden altémához külön feladatmegoldás
+
+### 4.2 Feladatmegoldás – Négyzetgyök és n-edik gyök (`02_gyokok/feladatmegoldas/`, 14 dia, becslés kb. 9 perc)
+Fejtörő: „Egy négyzet alakú kert területe 200 m². Elég-e 56 m kerítés?” (válasz a 7. dián: K = 40√2 ≈ 56,57 m, nem elég)
+
+| # | Forrás | Pont | Feladat | Eredmény |
+|---|---|---|---|---|
+| 1 | Gyakorló feladat | – | √1,44; ³√(−64); ⁴√(1/16); √((−7)²) | 1,2; −4; 1/2; 7 |
+| 2 | 2021. okt. 6. | 2 | kőtömb: téglatesttel (45 × 120 × 135 cm) egyenlő térfogatú kocka éle | 90 cm |
+| 3 | Gyakorló feladat | – | √98, √48 kihozás; 5√3 bevitel; 5, 3√3, 2√7 sorrendje | 7√2, 4√3; √75; 5 < 3√3 < 2√7 |
+| 4 | Gyakorló feladat (fejtörő) | – | 200 m²-es négyzet alakú kert, 56 m kerítés | 40√2 ≈ 56,57 m, nem elég |
+| 5 | Gyakorló feladat | – | √12 + √27 − √75; (√5 + √2)(√5 − √2); (√3 + 1)² | 0; 3; 4 + 2√3 |
+| 6 | Gyakorló feladat | – | 12/√6; 9/(2√3); (√6 + 3)/√3 | 2√6; 3√3/2; √2 + √3 |
+| 7 | Gyakorló feladat | – | ³√16 · ³√4; ⁴√(3⁸); ³√54 − ³√16 | 4; 9; ³√2 |
+| 8 | Gyakorló feladat | – | x² − 4x + 1, ha x = 2 + √3 | 0 |
+| 🏠 | Gyakorló feladat | – | négyzet átlója 6 cm: oldal, terület | 3√2 cm; 18 cm² |
+
+Áthelyezve: a 2021. okt. 6. (kőtömb) a 4.2 tananyag 14–15. diájáról. A 2023. máj. 18. b) (öl) a 3.4-ben van, itt csak visszautalás.
+
+### 4.1 E Feladatmegoldás – Hatványozás emelt szinten (`01_hatvanyozas/emelt_feladatmegoldas/`, 14 dia, becslés kb. 8 perc, 16 pont)
+Fejtörő: „Mi a 3²⁰²⁶ + 7²⁰²⁶ utolsó számjegye?” (válasz az 5. dián: 8)
+
+| # | Forrás | Pont | Feladat | Eredmény |
+|---|---|---|---|---|
+| 1 | Gyakorló feladat | – | (8^(2/3) · 4^(−1/2)) / 16^(3/4); (√a³ · ³√a²) / ⁶√a | 1/4; a² |
+| 2 | 2020. okt. 6. a) | 3 | influenza-modell B(t) = L / (1 + (L/B₀ − 1) · 0,75ᵗ), L = 1,5 millió, B₀ = 1000: B(5) | ≈ 4204,98, kb. 4200 beteg |
+| 3 | Gyakorló feladat (fejtörő) | – | 3²⁰²⁶ + 7²⁰²⁶ utolsó jegye | 8 |
+| 4 | 2023. máj. 4. b) | 7 | mértani sorozat, a₁ = q = 3, az első n tag szorzata 3⁴³⁵ | n = 29 |
+| 5 | Gyakorló feladat | – | 31¹¹ vagy 17¹⁴? | 17¹⁴ (31¹¹ < 2⁵⁵ < 2⁵⁶ < 17¹⁴) |
+| 6 | 2024. okt. 9. c) | 6 | bₙ = 2 · (−1/2)ⁿ + 2: igazolja, hogy 2bₙ₊₂ − bₙ₊₁ − bₙ = 0 | bizonyítás (az útmutató 2. megoldása) |
+| 7 | Gyakorló feladat | – | 2ˣ + 2⁻ˣ ≥ 2 bizonyítása | (t − 1)² ≥ 0; egyenlőség x = 0-nál |
+| 🏠 | Gyakorló feladat | – | 3ⁿ⁺² − 2ⁿ⁺² + 3ⁿ − 2ⁿ osztható 10-zel | 10 · 3ⁿ − 5 · 2ⁿ = 10 · (3ⁿ − 2ⁿ⁻¹) |
+
+Nem került bele: 2022. okt. emelt 7. a) (az 1.2 E-ben van). A 4.1 E tananyag példái (2³⁰⁰ vs 3²⁰⁰, 2⁷⁰ vs 5³⁰, 2^√2) nem ismétlődnek.
+
+### 4.2 E Feladatmegoldás – Gyökök emelt szinten (`02_gyokok/emelt_feladatmegoldas/`, 12 dia, becslés kb. 8 perc)
+Emelt szintű önálló gyökös érettségi feladat nem volt, ezért minden feladat saját. Fejtörő: „1/(1 + √2) + 1/(√2 + √3) + … + 1/(√99 + √100) = ?” (válasz a 7. dián: 9)
+
+| # | Forrás | Pont | Feladat | Eredmény |
+|---|---|---|---|---|
+| 1 | Gyakorló feladat | – | (√7 + √3)/(√7 − √3) gyöktelenítése | (5 + √21)/2 |
+| 2 | Gyakorló feladat | – | √(x² + 4x + 4) + √(x² − 2x + 1) esetekre bontva | −2x − 1 (x < −2); 3 (−2 ≤ x < 1); 2x + 1 (x ≥ 1) |
+| 3 | Gyakorló feladat | – | √(6 + 2√5) − √(6 − 2√5) | 2 |
+| 4 | Gyakorló feladat | – | √10 − 3 vagy 3 − √8? | 3 − √8 a nagyobb |
+| 5 | Gyakorló feladat (fejtörő) | – | teleszkópos összeg 99 taggal | 9 |
+| 6 | Gyakorló feladat | – | (a − b)/(√a − √b) − (a√a + b√b)/(a − √(ab) + b) | 0 |
+| 7 | Gyakorló feladat | – | ³√(2 + √5) + ³√(2 − √5) = 1 bizonyítása | x³ + 3x − 4 = 0 ⟹ x = 1 |
+| 🏠 | Gyakorló feladat | – | 1/(√2 + √3 + √5) gyöktelenítése | (2√3 + 3√2 − √30)/12 |
+
+### 4.3 E Feladatmegoldás – A logaritmus emelt szinten (`03_logaritmus/emelt_feladatmegoldas/`, 12 dia, becslés kb. 8 perc, 18 pont)
+Fejtörő: „Egy porszívó 70 dB. Két porszívó 140 dB?” (válasz a 7. dián: ≈ 73 dB). Logaritmusos és exponenciális egyenlet csak az azonosságok miatt (2021. máj. 1. b)), a többi a 6. témakörben.
+
+| # | Forrás | Pont | Feladat | Eredmény |
+|---|---|---|---|---|
+| 1 | Gyakorló feladat | – | log₃ 7 · log₇ 81; 2^(log₂ 5 + log₄ 9) | 4; 15 |
+| 2 | 2021. máj. 1. b) | 6 | 2 log₄ x² + 3 log₄ x³ = log₄ x⁴ + log₄ 8⁹ | x = 8 |
+| 3 | Gyakorló feladat | – | log₂ 3 = p: log₁₂ 18 = ? | (1 + 2p)/(2 + p) |
+| 4 | 2020. máj. 2. c) | 6 | LOG-abc rendszám, logₐ b = c | 19 |
+| 5 | Gyakorló feladat (fejtörő) | – | decibel L = 10 · lg (I/I₀): két 70 dB-es porszívó; hány ad 80 dB-t? | ≈ 73,0 dB; 10 |
+| 6 | 2020. okt. 6. b) | 6 | influenza-modell: mikor lesz a lakosság 10%-a beteg? | 0,75ᵗ = 9/1499, t ≈ 17,78, kb. 18 nap |
+| 7 | Gyakorló feladat | – | log₂ 3 vagy log₃ 5? | log₂ 3 > 3/2 > log₃ 5 |
+| 🏠 | Gyakorló feladat | – | logₐ b + log_b a ≥ 2 (a, b > 1) | t + 1/t ≥ 2 |
+
+Áthelyezve: a 2020. máj. 2. c) (rendszám, a régi fejtörő) és a 2021. máj. 1. b) a 4.3 E tananyag 9–11. diájáról; helyükre új fejtörő (log₂ 3 irracionális) és egy rövid „Most te jössz!” került.

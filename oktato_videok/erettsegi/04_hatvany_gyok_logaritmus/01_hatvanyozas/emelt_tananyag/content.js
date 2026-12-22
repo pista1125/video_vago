@@ -1,8 +1,9 @@
-// Érettségi · 4. Hatvány, gyök, logaritmus · 4.1–4.2 Hatvány és gyök · EMELT SZINTŰ TANANYAG (a 4.1 és a 4.2 közös emelt videója)
-// Forrás: skillup-academy/src/components/math/graduation/topics/04-hatvany-gyok-logaritmus/01-hatvanyozas és 02-gyokok (theory.tsx, emelt részek)
-// Érettségi feladat nincs benne: az emelt sorok hatványos feladatai sorozatos feladatok részei (9. témakör), a 2022. okt. 7. a) az 1.2 E-ben szerepelt.
-// Fő cél: a szóbeli tétel (a hatványfogalom kiterjesztése, permanencia-elv, bizonyítások), gyöktelenítés konjugálttal, √(a ± 2√b).
-// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 12.
+// Érettségi · 4. Hatvány, gyök, logaritmus · 4.1 Hatványozás · EMELT SZINTŰ TANANYAG
+// Forrás: skillup-academy/src/components/math/graduation/topics/04-hatvany-gyok-logaritmus/01-hatvanyozas (theory.tsx, emelt részek)
+// Érettségi feladat nincs benne: az emelt sorok hatványos feladatai sorozatos feladatok részei (9. témakör).
+// Fő cél: a szóbeli tétel (a hatványfogalom kiterjesztése, permanencia-elv, bizonyítások), nagy hatványok összehasonlítása.
+// A gyökök emelt szintű része külön videó: ../../02_gyokok/emelt_tananyag (2026-12-22-én választva ketté).
+// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 09.
 const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
@@ -34,28 +35,28 @@ const KOZELITES = A.svg(620, 340,
     + A.tx(X(2.6651) + 22, 262, `2${A.fel('√2', 34)}≈ 2,665`, 34, { a: 'start', c: A.TON.red, halo: true }), true));
 
 module.exports = {
-  id: 'erettsegi_4_1_emelt_hatvany_gyok',
+  id: 'erettsegi_4_1_emelt_hatvanyozas',
   course: 'Érettségi · Emelt szint · 4. Hatvány, gyök, logaritmus',
-  lesson: 'Hatvány és gyök emelt szinten',
+  lesson: 'Hatványozás emelt szinten',
   theme: 'purple',
   bevezeto: [
-    { say: 'Szia! István vagyok, matematikatanár. Ez a hatványozás és a gyökvonás közös emelt szintű videója, és benne van egy szóbeli tétel is.',
+    { say: 'Szia! István vagyok, matematikatanár. Ez a hatványozás emelt szintű videója, és benne van egy teljes szóbeli tétel is.',
       show: { t: 'nev', at: 0.1 } },
     { say: 'Itt a fejtörő! Mennyi 2 a gyök 2-ediken? Egyáltalán, mit jelent az, ha a kitevő irracionális? Kétszer kettő, az világos. De gyök kettőször?',
       show: [{ t: 'cimke', html: '2<sup>√2</sup> = ?', at: 0.15 }, { t: 'iras', text: 'kétszer kettő… gyök kettőször?', at: 0.6 }, { t: 'jel', text: '?', at: 0.85 }] },
     { say: 'Gondold végig! A videóban kiderül, hogyan lehet ennek mégis pontos értelmet adni.',
       show: [{ t: 'emoji', e: '🤔', at: 0.05 }, { t: 'cimke', html: '🔍 A válasz a videóban!', at: 0.5 }] },
-    { say: 'Ma ezekről lesz szó: miért 1 a nulladik hatvány, hogyan bizonyítjuk az azonosságokat, mit jelent a tört és az irracionális kitevő, és hogyan tüntetünk el gyököt a nevezőből.',
+    { say: 'Ma ezekről lesz szó: hogyan bizonyítjuk az azonosságokat, miért 1 a nulladik hatvány, mit jelent a tört és az irracionális kitevő, és hogyan hasonlítunk össze óriási hatványokat.',
       show: { t: 'temak', cim: '📋 Mai témák', items: [
-        { html: 'Miért 1 a 2⁰?', szo: 'nulladik' },
         { html: 'Bizonyítások', szo: 'bizonyítjuk' },
+        { html: 'Miért 1 a 2⁰?', szo: 'nulladik' },
         { html: 'Tört és irracionális kitevő', szo: 'irracionális' },
-        { html: 'Gyöktelenítés', szo: 'nevezőből' }] } },
+        { html: 'Óriási hatványok összehasonlítása', szo: 'óriási' }] } },
     { say: 'Papírt, ceruzát elő, és kezdjük!', show: [{ t: 'emojik', e: ['📓', '✏️'], at: 0.05 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.5 }] },
   ],
   slides: [
     // 1
-    { kamera: true, kicker: 'Érettségi · Emelt szint · 4.1–4.2', title: 'Hatvány és gyök emelt szinten', steps: [] },
+    { kamera: true, kicker: 'Érettségi · Emelt szint · 4.1', title: 'Hatványozás emelt szinten', steps: [] },
     // 2
     { kicker: 'Emelt szint', title: 'Mit kérnek emelt szinten?', steps: [
       { say: 'Mindig ugyanaz a három szám: alap, kitevő, eredmény. Középszinten a kitevő pozitív egész volt. Emelt szinten az a kérdés, mi történik, ha a kitevő nulla, negatív, tört, vagy akár irracionális.',
@@ -64,10 +65,10 @@ module.exports = {
         show: sor('blue', '1', 'írásbeli: a hatvány egy <b>sorozatos feladat</b> része (9. témakör)') },
       { say: 'A szóbelin viszont tétel: a hatványozás fogalmának kiterjesztése, és az azonosságok bizonyítása. Ma ezt rakjuk össze lépésről lépésre.',
         show: sor('purple', '2', 'szóbeli: a hatványfogalom <b>kiterjesztése</b>, bizonyítások') },
-      { say: 'A gyököknél pedig két eszköz kell: a gyöktelenítés konjugálttal, és az egymásba ágyazott gyökök egyszerűsítése.',
-        show: sor('green', '3', 'gyökök: <b>konjugált</b>, √(a ± 2√b)') },
-      { say: 'A 2022. októberi gyökös emelt feladatot az 1.2-es emelt videóban már megoldottuk.',
-        show: jegyzet('2022. október, emelt 7. a): megoldva az 1.2 emelt videóban.') },
+      { say: 'A II. részben pedig jól jön egy ügyes fogás: hogyan döntsd el számológép nélkül, melyik nagyobb két óriási hatvány közül.',
+        show: sor('green', '3', 'II. rész: óriási hatványok összehasonlítása <b>közös kitevővel</b>') },
+      { say: 'A gyökök emelt szintű kérdései, a konjugált és a gyök a gyökben, külön videóban jönnek.',
+        show: jegyzet('A gyökök emelt szinten (konjugált, √(a ± 2√b)): a 4.2 emelt videóban.') },
     ] },
     // 3
     { kicker: 'Szóbeli tétel', title: 'Az azonosságok bizonyítása pozitív egész kitevőre', steps: [
@@ -144,51 +145,6 @@ module.exports = {
         show: jegyzet('Plusz pont: irracionális kitevő szemléletesen (2<sup>1,4</sup>, 2<sup>1,41</sup>, 2<sup>1,414</sup>, …).') },
     ] },
     // 8
-    { kicker: 'Gyökök', title: 'A gyökazonosság bizonyítása', steps: [
-      { say: 'Most a gyökök! Bizonyítsuk be: ha a és b nemnegatív, akkor gyök a szor gyök b egyenlő gyök a-szor-b.',
-        show: kiemelt('purple', 'Állítás', 'a ≥ 0, b ≥ 0   ⟹   √a · √b = √(ab)') },
-      { say: 'Legyen x a gyök a, y a gyök b. A definíció két dolgot mond: x és y nemnegatív, és a négyzetük a, illetve b.',
-        show: sor('blue', '1', 'x = √a,  y = √b:     x ≥ 0,  y ≥ 0,     x<sup>2</sup> = a,  y<sup>2</sup> = b') },
-      { say: 'Az első feltétel: x-szer y nemnegatív, mert két nemnegatív szám szorzata.',
-        show: sor('blue', '2', 'x · y ≥ 0') },
-      { say: 'A második: x-szer y a négyzeten, az x négyzet szor y négyzet, vagyis a-szor b.',
-        show: sor('blue', '3', '(xy)<sup>2</sup> = x<sup>2</sup> · y<sup>2</sup> = ab') },
-      { say: 'Tehát x-szer y egy nemnegatív szám, amelynek a négyzete a-szor b. Ilyen szám csak egy van: a gyök a-szor-b. Kész a bizonyítás!',
-        show: valasz('xy ≥ 0 és (xy)<sup>2</sup> = ab   ⟹   <b>xy = √(ab)</b>   ∎') },
-      { say: 'Miért kell a nemnegativitás? Mert a mínusz 3 négyzete is 9, mégsem gyök 9. A szóbelin erre gyakran rákérdeznek. Ugyanígy megy az n-edik gyökre is.',
-        show: jegyzet('A „≥ 0” nélkül nem bizonyítás: (−3)<sup>2</sup> = 9, de √9 = 3. Ugyanígy: <sup>n</sup>√a · <sup>n</sup>√b = <sup>n</sup>√(ab).') },
-    ] },
-    // 9
-    { kicker: 'Gyöktelenítés', title: 'Gyöktelenítés konjugálttal', steps: [
-      { say: 'Mi a helyzet, ha a nevezőben két tag van, például gyök 3 mínusz gyök 2? Ha csak gyök 3-mal bővítünk, a gyök 2 ott marad.',
-        show: sor('blue', '1', `${tort('1', '√3 − √2')}   =   ?`) },
-      { say: 'Az ötlet a nevezetes azonosság: x mínusz y, szor x plusz y, az x négyzet mínusz y négyzet. A négyzetre emelés eltünteti a gyököket. A párt, vagyis az ellentétes előjelűt, konjugáltnak hívjuk.',
-        show: kiemelt('purple', 'Konjugált', '(x − y)(x + y) = x<sup>2</sup> − y<sup>2</sup>:   √3 − √2  párja  √3 + √2') },
-      { say: 'Bővítsünk gyök 3 plusz gyök 2-vel! A nevező: 3 mínusz 2, vagyis 1.',
-        show: sor('blue', '2', `${tort('1', '√3 − √2')} · ${tort('√3 + √2', '√3 + √2')} = ${tort('√3 + √2', '(√3)<sup>2</sup> − (√2)<sup>2</sup>')} = ${tort('√3 + √2', '3 − 2')}`) },
-      { say: 'Az eredmény gyök 3 plusz gyök 2.',
-        show: valasz(`${tort('1', '√3 − √2')} = <b>√3 + √2</b>`) },
-      { say: 'Még egy: 4 per 3 plusz gyök 5. A konjugált 3 mínusz gyök 5. A nevező 9 mínusz 5, vagyis 4, és ez egyszerűsödik a számlálóval.',
-        show: sor('green', '3', `${tort('4', '3 + √5')} = ${tort('4(3 − √5)', '9 − 5')} = <b>3 − √5</b>`) },
-      { say: 'Számológéppel gyorsan ellenőrizheted: mindkét alak 0,764.',
-        show: jegyzet('Ellenőrzés: 4 : (3 + √5) ≈ 0,764 és 3 − √5 ≈ 0,764 ✓') },
-    ] },
-    // 10
-    { kicker: 'Gyökök', title: 'Egymásba ágyazott gyök', steps: [
-      { say: 'Most egy furcsa kifejezés: gyök alatt 7 plusz 4 gyök 3. Lehet ezt egyszerűbben írni? A kulcs egy teljes négyzet.',
-        show: kiemelt('purple', 'Teljes négyzet', '(√x + √y)<sup>2</sup> = x + y + 2√(xy)') },
-      { say: 'Írjuk át a 4 gyök 3-at 2 gyök 12 alakba! Így a képlet szerint x plusz y egyenlő 7, és x-szer y egyenlő 12.',
-        show: sor('blue', '1', '√(7 + 4√3) = √(7 + 2√12)   ⟹   x + y = 7,   xy = 12') },
-      { say: 'Melyik két szám összege 7, szorzata 12? A 4 és a 3.',
-        show: sor('blue', '2', 'x = 4,   y = 3') },
-      { say: 'Tehát a kifejezés gyök 4 plusz gyök 3, vagyis 2 plusz gyök 3.',
-        show: valasz('√(7 + 4√3) = √4 + √3 = <b>2 + √3</b>') },
-      { say: 'Ellenőrzés négyzetre emeléssel: 2 plusz gyök 3 a négyzeten 4 plusz 4 gyök 3 plusz 3, az 7 plusz 4 gyök 3. Stimmel!',
-        show: sor('green', '✓', '(2 + √3)<sup>2</sup> = 4 + 4√3 + 3 = 7 + 4√3') },
-      { say: 'Mínusz esetén vigyázz a sorrendre! Gyök alatt 11 mínusz 6 gyök 2: x plusz y 11, x-szer y 18, tehát 9 és 2. Az eredmény 3 mínusz gyök 2, a nagyobbikból vonjuk ki a kisebbet, mert a gyök nem lehet negatív.',
-        show: sor('red', '!', '√(11 − 6√2) = √(11 − 2√18) = √9 − √2 = <b>3 − √2</b>   (nem √2 − 3!)') },
-    ] },
-    // 11
     { kicker: 'Összehasonlítás', title: 'Nagy hatványok összehasonlítása', steps: [
       { say: 'Melyik nagyobb: 2 a háromszázadikon vagy 3 a kétszázadikon? Számológép ezt már nem írja ki.',
         show: sor('blue', '?', '2<sup>300</sup>   vagy   3<sup>200</sup>?') },
@@ -203,7 +159,7 @@ module.exports = {
       { say: 'Ugyanezt csináltuk a középszintű videó fejtörőjében is a 2 a századikon és a 10 a harmincadikon: ott a 2 a tizedik, 1024, volt nagyobb, mint az 1000.',
         show: jegyzet('Középszinten: 2<sup>100</sup> = (2<sup>10</sup>)<sup>10</sup> &gt; (10<sup>3</sup>)<sup>10</sup> = 10<sup>30</sup>') },
     ] },
-    // 12
+    // 9
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! Pozitív egész kitevőre az azonosságok a definícióból jönnek: tényezőket számolunk.',
         show: sor('blue', '1', 'a<sup>m</sup> · a<sup>n</sup> = a<sup>m+n</sup>:   m darab + n darab tényező') },
@@ -211,9 +167,9 @@ module.exports = {
         show: sor('purple', '2', `a<sup>0</sup> = 1,   a<sup>−n</sup> = ${tort('1', 'a<sup>n</sup>')},   a<sup>m/n</sup> = <sup>n</sup>√a<sup>m</sup>  (a &gt; 0)`) },
       { say: 'Az irracionális kitevőt egyre pontosabb közelítésekkel értelmezzük: 2 a gyök 2-ediken körülbelül 2,665.',
         show: sor('green', '3', '2<sup>1,4</sup>, 2<sup>1,41</sup>, 2<sup>1,414</sup>, …  ⟶  2<sup>√2</sup> ≈ 2,665') },
-      { say: 'A gyököknél: a bizonyításban ne felejtsd a nemnegativitást, a kéttagú nevezőt konjugálttal tüntesd el, a gyök a gyökben pedig teljes négyzetet rejt.',
-        show: sor('amber', '4', 'bizonyításban: ≥ 0 !   konjugált: (x − y)(x + y)   √(7 + 4√3) = 2 + √3') },
-      { say: 'Ezzel a szóbeli tétel a kezedben van. Ügyes voltál, szia!', show: eredmeny('Kész a szóbeli tétel! 💪') },
+      { say: 'Óriási hatványokat közös kitevőre hozva hasonlítunk össze: ekkor már csak az alapokat kell összevetni.',
+        show: sor('amber', '4', '2<sup>300</sup> = 8<sup>100</sup> &lt; 9<sup>100</sup> = 3<sup>200</sup>:   közös kitevő, és az alapok döntenek') },
+      { say: 'Ezzel a szóbeli tétel a kezedben van. A hatványos emelt szintű feladatokat a feladatmegoldó videóban gyakoroljuk, a gyökök emelt szinten pedig külön videóban jönnek. Ügyes voltál, szia!', show: eredmeny('Kész a szóbeli tétel! 💪') },
     ] },
   ],
 };

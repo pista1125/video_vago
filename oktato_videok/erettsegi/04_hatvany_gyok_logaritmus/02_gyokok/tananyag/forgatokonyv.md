@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–17. dia)
+3. **A lecke** (02–15. dia)
 
 ---
 
@@ -63,8 +63,8 @@ Szia! István vagyok, matematikatanár. Ma a gyökökről lesz szó: négyzetgy�
 ▸ És az egyenleteknél is: a másodfokú egyenlet megoldóképletében is gyök van.
 <sub>🖥️ képernyőn: egyenletek: másodfokú megoldóképlet, gyökös egyenletek</sub>
 
-▸ Ezért ez a videó a biztos alap: ha a gyökökkel ügyesen bánsz, minden más feladat gyorsabban megy.
-<sub>🖥️ képernyőn: Ritkán önállóan, de mindenhol ott van!</sub>
+▸ Ezért ez a videó a biztos alap: ha a gyökökkel ügyesen bánsz, minden más feladat gyorsabban megy. Az érettségi feladatot és sok gyakorló feladatot a feladatmegoldó videóban oldjuk meg.
+<sub>🖥️ képernyőn: Ritkán önállóan, de mindenhol ott van!   Feladatok: a feladatmegoldó videóban.</sub>
 
 ---
 
@@ -284,37 +284,9 @@ Négy hiba, amit kerülj el! Az első: gyök 9 nem plusz-mínusz 3, hanem 3. A p
 
 ---
 
-## 14. dia – A kőtömb
+## 14. dia – Most te jössz!
 
 🎙️ Hangfájl: **14**
-
-Jöjjön egy érettségi feladat! Egy kocka alakú és egy téglatest alakú kőtömb térfogata egyenlő. A téglatest élei 45, 120 és 135 centiméteresek. Milyen hosszú a kocka éle? Állítsd meg a videót, és próbáld meg!
-<sub>🖥️ képernyőn: Feladat ★ (2021. október · I. rész, 6. feladat, 2 pont): Egy kocka alakú és egy téglatest alakú kőtömb térfogata egyenlő. A téglatest alakú kőtömb élei 45 cm, 120 cm és 135 cm hosszúak. Hány centiméter hosszú a kocka alakú kőtömb egy éle? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
----
-
-## 15. dia – A kőtömb – megoldás
-
-🎙️ Hangfájl: **15**
-
-A téglatest térfogata az élek szorzata: 45-ször 120-szor 135, az 729 ezer köbcentiméter.
-<sub>🖥️ képernyőn: [ábra: a téglatest (120, 135, 45 cm) és mellette a kocka] | V = 45 · 120 · 135 = 729 000 cm³ | [ábra: új rész megjelenik]</sub>
-
-▸ A kocka térfogata az él köbe. Az él tehát a térfogat köbgyöke: köbgyök 729 ezer, az 90.
-<sub>🖥️ képernyőn: a3 = 729 000   ⟶   a = 3√729 000 = 90 | [ábra: új rész megjelenik]</sub>
-
-▸ A kocka éle 90 centiméter. Ellenőrzés: 90 a köbön 729 ezer. Ez 2 pont.
-<sub>🖥️ képernyőn: ✓ a kocka éle 90 cm | Pontozás: (3√729 000 =) 90 cm: 2 pont</sub>
-
-▸ A 3.4-es videóban a négyszögöl területéből négyzetgyököt vontunk, itt a térfogatból köbgyököt. Területből négyzetgyök, térfogatból köbgyök!
-<sub>🖥️ képernyőn: terület ⟶ √      térfogat ⟶ ³√</sub>
-
----
-
-## 16. dia – Most te jössz!
-
-🎙️ Hangfájl: **16**
 
 Most te jössz! Három rövid feladat: gyök 50 meg gyök 8, aztán 10 osztva gyök 5-tel, végül köbgyök mínusz 27. Állítsd meg a videót, és próbáld meg!
 <sub>🖥️ képernyőn: Feladat ★: a)   √50 + √8 = ?        b)   (10)/(√5) = ?   (gyökteleníts!)        c)   3√(−27) = ? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -334,9 +306,9 @@ Most te jössz! Három rövid feladat: gyök 50 meg gyök 8, aztán 10 osztva gy
 
 ---
 
-## 17. dia – Mit vigyél magaddal?
+## 15. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **15**
 
 Foglaljuk össze! Gyök a az a nemnegatív szám, amelynek a négyzete a. Gyök 9 az 3, nem plusz-mínusz 3.
 <sub>🖥️ képernyőn: √a ≥ 0,   √9 = 3      páros gyökkitevő: csak a ≥ 0</sub>
@@ -350,9 +322,9 @@ Foglaljuk össze! Gyök a az a nemnegatív szám, amelynek a négyzete a. Gyök 
 ▸ Kihozás, bevitel, gyöktelenítés: ezekkel írjuk egyszerűbb alakba a gyökös kifejezéseket.
 <sub>🖥️ képernyőn: √72 = 6√2      3√2 = √18      (6)/(√3) = 2√3</sub>
 
-▸ A következő videóban a harmadik eset jön: amikor a kitevő hiányzik. Ez a logaritmus. Ügyes voltál, szia!
+▸ A feladatmegoldó videóban egy érettségi feladat és sok gyakorló feladat vár rád. Utána jön a harmadik eset, amikor a kitevő hiányzik: a logaritmus. Ügyes voltál, szia!
 <sub>🖥️ képernyőn: Jöhet a logaritmus! 💪</sub>
 
 ---
 
-*Becsült hossz: kb. 9 perc.*
+*Becsült hossz: kb. 8 perc.*
