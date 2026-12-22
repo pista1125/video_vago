@@ -93,4 +93,78 @@ function halo(x, y, s, z) {
 // Gráfokhoz: pontok egy ellipszisen (felülről, az óramutató járása szerint), illetve a teljes gráf összes éle
 const kor = (nevek, cx, cy, rx, ry = rx, el = 0) => Object.fromEntries([...nevek].map((k, i, l) => { const th = -Math.PI / 2 + el + 2 * Math.PI * i / l.length; return [k, [Math.round(cx + rx * Math.cos(th)), Math.round(cy + ry * Math.sin(th))]]; }));
 const teljes = (nevek) => [...nevek].flatMap((a, i, l) => l.slice(i + 1).map((b) => a + '-' + b));
-module.exports = { kor, teljes, C, TON, INK, VON, svg, abra, tx, resz, huz, tartomanyok, fa, pascal, sorK, racs, kartyak, golyok, asztal, kockaLap, kocka, halo };
+
+// ---------------------------------------------------------------- 3. témakör: számelmélet, számrendszerek, normálalak
+const fel = (k, m) => `<tspan dy="${-m * 0.38}" font-size="${m * 0.62}">${k}</tspan><tspan dy="${m * 0.38}"> </tspan>`;  // kitevő svg-szövegben
+
+// Létra (prímtényezős felbontás, maradékos osztás). sorok: [[360, 2], [180, 2], …, [1]] – bal oszlop: a szám, jobb oszlop: az osztó (vagy a maradék)
+//   kulcsok: n0, n1, … (bal oszlop), d0, d1, … (jobb oszlop), v (a függőleges vonal), fej (fejléc), nyil (felfelé mutató nyíl a jobb oszlop mellett)
+//   o: { m: betűméret, dy: sorköz, lathato: true -> minden látszik (különben csak n0 és a vonal), fej: ['45 : 2', 'maradék'], nyil: true, pre: 'a' (kulcs-előtag) }
+//   A jobb oszlop elemei mögött színezhető folt van: szin: [['d0+d1', 'sarga']] – így emelhetők ki a közös prímek.
+function letraTest(L, o = {}, x0 = 0) {
+  const m = o.m || 54, dy = o.dy || m * 1.12, p = o.pre || '', fejH = o.fej ? m * 1.25 : 0, wN = o.wN || Math.max(...L.map((r) => String(r[0]).length)) * m * 0.52 + 30;
+  const wD = o.wD || Math.max(2, ...L.map((r) => String(r[1] ?? '').length)) * m * 0.52 + 30, X = x0 + wN, top = 10 + fejH, rej = !o.lathato;
+  let b = o.fej ? resz(p + 'fej', tx(X - 18, 10 + m * 0.55, o.fej[0], m * 0.8, { a: 'end', c: TON.blue }) + tx(X + 18, 10 + m * 0.55, o.fej[1] || '', m * 0.8, { a: 'start', c: TON.blue }), rej) : '';
+  b += resz(p + 'v', huz(`M${X} ${top}V${top + L.length * dy}`, VON, 5), rej);
+  L.forEach((r, i) => { const y = top + (i + 0.5) * dy;
+    b += resz(p + 'n' + i, tx(X - 18, y, r[0], m, { a: 'end' }), rej && i > 0);
+    if (r[1] != null) b += resz(p + 'd' + i, `<rect data-sz="" x="${X + 8}" y="${y - dy * 0.45}" width="${wD - 16}" height="${dy * 0.9}" rx="14" fill="#ffffff00"/>` + tx(X + 18, y, r[1], m, { a: 'start', c: o.dc || TON.red }), rej); });
+  if (o.nyil) { const xa = X + wD + 10; b += resz(p + 'nyil', huz(`M${xa} ${top + L.length * dy - 10}V${top + 14}M${xa - 16} ${top + 34}L${xa} ${top + 12}L${xa + 16} ${top + 34}`, TON.green, 6), rej); }
+  return { b, w: wN + wD + (o.nyil ? 50 : 0), h: top + L.length * dy + 10 };
+}
+const letra = (L, o = {}) => { const t = letraTest(L, o, 10); return svg(t.w + 20, t.h, t.b, o.sz); };
+// Két létra egymás mellett (LNKO, LKKT): kulcsok a_n0, a_d0 … és b_n0, b_d0 …; o.koz: a két létra távolsága
+function ketLetra(L1, L2, o = {}) {
+  const a = letraTest(L1, { ...o, pre: 'a_' }, 10), b = letraTest(L2, { ...o, pre: 'b_' }, 10 + a.w + (o.koz || 120));
+  return svg(10 + a.w + (o.koz || 120) + b.w + 20, Math.max(a.h, b.h), a.b + b.b, o.sz);
+}
+
+// Helyiérték-táblázat: helyiertek('101101', 2) – oszlopfej: alap^kitevő (h0, h1 …, balról), alatta a helyiérték (e0 …), a jegy (j0 …), a szorzat (p0 …), és az összeg (ossz)
+//   o: { ertek: true -> a helyiérték sora (pl. 32), szorzat: true -> a szorzatok sora (1·32), osszeg: '= 45', latszik: ['h', 'j'] (ezek a sorok kezdetben látszanak), s: oszlopszélesség, m }
+//   Minden cella mögött színezhető folt: szin: [['j0+j2', 'sarga']]. A 16-os jegyek (A–F) is mehetnek: helyiertek(['2', 'F'], 16).
+function helyiertek(jegyek, alap, o = {}) {
+  const J = Array.isArray(jegyek) ? jegyek : [...jegyek], n = J.length, s = o.s || 150, m = o.m || 54, lat = o.latszik || ['h', 'e', 'j'];
+  const sorok = ['h', ...(o.ertek ? ['e'] : []), 'j', ...(o.szorzat ? ['p'] : [])], rh = m * 1.35, W = n * s + 20;
+  const ert = (c) => (/^[0-9]$/.test(c) ? +c : c.charCodeAt(0) - 55);
+  let b = '';
+  sorok.forEach((r, q) => { const y = 10 + q * rh;
+    J.forEach((c, i) => { const k = n - 1 - i, x = 10 + i * s, cx = x + s / 2;
+      const txt = r === 'h' ? `${alap}${fel(k, m)}` : r === 'e' ? String(alap ** k) : r === 'j' ? c : `${c}·${alap ** k}`;
+      const sz = r === 'p' && String(alap ** k).length > 3 ? m * 0.7 : m;
+      b += resz(r + i, `<rect data-sz="" x="${x + 4}" y="${y + 4}" width="${s - 8}" height="${rh - 8}" rx="14" fill="${r === 'h' ? '#e8eefc' : '#ffffff'}" stroke="${r === 'j' ? TON.blue : '#c3cde6'}" stroke-width="${r === 'j' ? 5 : 3}"/>`
+        + tx(cx, y + rh / 2 + 2, txt, sz, { c: r === 'j' ? INK : r === 'p' ? TON.purple : '#43507a' }), !lat.includes(r)); }); });
+  const H = 10 + sorok.length * rh;
+  if (o.osszeg) b += resz('ossz', tx(W / 2, H + m * 0.8, o.osszeg, m * 1.05, { c: TON.green }), true);
+  return svg(W, H + (o.osszeg ? m * 1.6 : 10), b, o.sz);
+}
+
+// Ugráló tizedesvessző: vesszo('384000', 6, 1) – a jegyek dobozokban; a vessző a 6. jegy után áll, és az 1. jegy utánra ugrik.
+//   kulcsok: d0, d1 … (jegyek, színezhetők), v (a vessző: mozgat: { v: [A.vesszoDx(-5), 0] }), u1, u2 … (az ugrások íve, a ceruza húzza),
+//   c1, c2 … (az ugrások számlálója az ív fölött), ered (o.ered szövege alul). A vessző az elején a 'kezd' helyen látszik (kezd = n: a szám végén, ott nem rajzoljuk ki, ha o.rejtVesszo).
+//   o: { ered: '= 3,84 · 10<tspan…>', s: dobozszélesség (alap 90), m }
+const VS = 90;
+const vesszoDx = (lepes, o = {}) => lepes * (o.s || VS);
+function vesszo(jegyek, kezd, cel, o = {}) {
+  const J = [...jegyek], s = o.s || VS, m = o.m || 64, n = J.length, top = 120, W = (n + 2) * s, X = (i) => s + i * s;  // X(i): az i. jegy bal széle
+  let b = J.map((c, i) => resz('d' + i, `<rect data-sz="" x="${X(i) + 6}" y="${top}" width="${s - 12}" height="${s * 1.15}" rx="14" fill="#fff" stroke="#c3cde6" stroke-width="3"/>` + tx(X(i) + s / 2, top + s * 0.6, c, m))).join('');
+  b += resz('v', `<circle cx="${X(kezd)}" cy="${top + s * 1.1}" r="${m * 0.16}" fill="${TON.red}"/><path d="M${X(kezd) + 2} ${top + s * 1.1}q2 22 -14 36" stroke="${TON.red}" stroke-width="8" fill="none" stroke-linecap="round"/>`, !!o.rejtVesszo);
+  const L = Math.abs(cel - kezd), ir = Math.sign(cel - kezd);
+  for (let q = 1; q <= L; q++) { const a = X(kezd + ir * (q - 1)), c = X(kezd + ir * q), mx = (a + c) / 2;
+    b += resz('u' + q, huz(`M${a} ${top - 8}Q${mx} ${top - 85} ${c} ${top - 8}`, TON.blue, 5), true) + resz('c' + q, tx(mx, top - 82, q, m * 0.6, { c: TON.blue }), true); }
+  if (o.ered) b += resz('ered', tx(W / 2, top + s * 1.15 + m * 1.2, o.ered, m * 1.05, { c: TON.green }), true);
+  return svg(W, top + s * 1.15 + (o.ered ? m * 2 : 70), b, o.sz);
+}
+
+// Szekrényajtók (100 ajtó, 10 soronként): ajtok(100) – kulcsok: a1 … a100 (színezhetők). A k. kör színezése: ajtoKor(k, 100)
+//   -> [['a2+a4+…', zöld vagy szürke], …]: a k többszörösei váltanak (nyitott: zöld, csukott: szürke). Kezdetben minden ajtó csukott (szürke).
+function ajtok(n, o = {}) {
+  const sor = o.sor || 10, s = o.s || 92, h = s * 1.15, W = sor * s + 20, H = Math.ceil(n / sor) * (h + 12) + 10;
+  return svg(W, H, Array.from({ length: n }, (_, i) => { const x = 10 + (i % sor) * s, y = 10 + Math.floor(i / sor) * (h + 12);
+    return resz('a' + (i + 1), `<rect data-sz="" x="${x + 6}" y="${y}" width="${s - 12}" height="${h}" rx="10" fill="${C.szurke}" stroke="${VON}" stroke-width="4"/>` + tx(x + s / 2, y + h / 2 + 2, i + 1, s * 0.4)); }).join(''), o.sz);
+}
+function ajtoKor(k, n) {
+  const nyit = [], csuk = [];
+  for (let m = k; m <= n; m += k) { let d = 0; for (let j = 1; j <= k; j++) if (m % j === 0) d++; (d % 2 ? nyit : csuk).push('a' + m); }
+  return [...(nyit.length ? [[nyit.join('+'), C.zold]] : []), ...(csuk.length ? [[csuk.join('+'), C.szurke]] : [])];
+}
+module.exports = { fel, letra, ketLetra, helyiertek, vesszo, vesszoDx, ajtok, ajtoKor, kor, teljes, C, TON, INK, VON, svg, abra, tx, resz, huz, tartomanyok, fa, pascal, sorK, racs, kartyak, golyok, asztal, kockaLap, kocka, halo };

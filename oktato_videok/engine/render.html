@@ -1089,7 +1089,8 @@ function buildAbra(node, spec, events) {
     else if (e.kind === 'szin') o.szin.push(e);
   });
   Object.values(st).forEach((o) => { o.cel = o.els.map((x) => x.querySelector('[data-sz]') || x); o.alap = o.cel.map((x) => getComputedStyle(x).fill); });
-  const col = (c) => (/^[a-z]+$/.test(c) ? `var(--${c})` : c);
+  const MAGYAR = { piros: '#f4a3ad', kek: '#9db8ff', zold: '#9fe0c0', sarga: '#ffdf80', lila: '#cdb8ff', feher: '#ffffff', szurke: '#dfe5f3' };  // = abrak.js C
+  const col = (c) => MAGYAR[c] || (/^[a-z]+$/.test(c) ? `var(--${c})` : c);
   return { drawers, render(t) {
     Object.values(st).forEach((o) => {
       let op = o.r0 ? 0 : 1; o.vis.forEach((v) => { const q = clamp((t - v.t) / 0.35); op += ((v.on ? 1 : 0) - op) * q; });
