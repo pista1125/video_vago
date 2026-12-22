@@ -1,6 +1,6 @@
 // Érettségi · 1. Halmazok és logika · 1.4 Tételek és bizonyítások · TANANYAG (középszint)
 // Forrás: skillup-academy/src/components/math/graduation/topics/01-halmazok-logika/04-bizonyitas (theory.tsx)
-// Külön feladatmegoldó videó nincs hozzá (a 13. dia valódi érettségi feladat). Hangfájlok: 02 … 14.
+// Párja: ../feladatmegoldas (gyakorló feladatok és a 2026. májusi 14. d)). Hangfájlok: 02 … 11.
 const { sor, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, SZUNET } = require('../../../../engine/elemek');
 
 module.exports = {
@@ -15,12 +15,12 @@ module.exports = {
       show: [{ t: 'iras', text: 'n² + n + 41', at: 0.2 }, { t: 'cimke', html: '43, 47, 53, 61, … mind prím!', at: 0.75 }] },
     { say: 'Akkor ez mindig prímszám lesz? Gondolkozz rajta, a videó közben megkapod a választ!',
       show: [{ t: 'emoji', e: '🤔', at: 0.05 }, { t: 'cimke', html: '🔍 A válasz a videóban!', at: 0.6 }] },
-    { say: 'Ma megnézzük, mi a különbség a definíció és a tétel között, mikor elég egy ellenpélda, hogyan bizonyítunk betűkkel, és megoldunk egy érettségi feladatot is.',
+    { say: 'Ma megnézzük, mi a különbség a definíció és a tétel között, mikor elég egy ellenpélda, hogyan bizonyítunk betűkkel, és megkeressük a hibát egy hamis bizonyításban.',
       show: { t: 'temak', cim: '📋 Mai témák', items: [
         { html: 'Definíció, tétel, sejtés', szo: 'definíció' },
         { html: 'Példa és ellenpélda', szo: 'ellenpélda' },
         { html: 'Bizonyítás betűkkel', szo: 'betűkkel' },
-        { html: 'Érettségi feladat', szo: 'érettségi' }] } },
+        { html: 'Hol a hiba?', szo: 'hibát' }] } },
     { say: 'Füzetet, tollat elő, és kezdjük!',
       show: [{ t: 'emojik', e: ['📓', '✏️'], at: 0.05 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.6 }] },
   ],
@@ -125,36 +125,6 @@ module.exports = {
         show: valasz('a − b = 0,   az 5. lépésben <b>nullával osztottunk!</b>') },
     ] },
     // 11
-    { kicker: 'Gyakorlás', title: 'Most te jössz! – 1. és 2.', steps: [
-      { say: 'Most te jössz! Első: igaz-e, hogy ha egy szám osztható 2-vel és 6-tal, akkor osztható 12-vel is? Második: bizonyítsd be, hogy három egymást követő egész szám összege osztható 3-mal!',
-        show: { t: 'feladat', n: 0, szint: 2, html: '1) Igaz vagy hamis? Ha egy szám osztható 2-vel és 6-tal, akkor osztható 12-vel is.\n2) Bizonyítsd be: három egymást követő egész szám összege osztható 3-mal!' } },
-      SZUNET(),
-      { say: 'Az első hamis. Ellenpélda a 6: osztható 2-vel és 6-tal, de 12-vel nem. Itt egyetlen szám elég volt!',
-        show: sor('red', '1', 'Hamis.   Ellenpélda: 6') },
-      { say: 'A másodiknál betűk kellenek. A három szám: n mínusz 1, n, n plusz 1.', show: sor('indigo', '2', '(n − 1) + n + (n + 1) = 3n') },
-      { say: 'Az összegük 3n, ami 3-nak többszöröse. Ezzel bebizonyítottuk!', show: valasz('3n osztható 3-mal, bármilyen egész az n. ✓') },
-    ] },
-    // 12
-    { kicker: 'Gyakorlás', title: 'Most te jössz! – 3.', steps: [
-      { say: 'A harmadik feladat: bizonyítsd be, hogy x a négyzeten, mínusz 10x, plusz 27 minden valós x-re pozitív!',
-        show: { t: 'feladat', n: 0, szint: 2, html: 'Bizonyítsd be, hogy minden valós x-re:   x<sup>2</sup> − 10x + 27 &gt; 0' } },
-      { say: 'Egy segítség: a 10 fele 5.', show: jegyzet('Ötlet: teljes négyzet,   10 : 2 = 5') },
-      SZUNET(),
-      { say: 'x mínusz 5 a négyzeten az x a négyzeten mínusz 10x plusz 25. A 27-ből még 2 marad.', show: sor('indigo', '1', 'x<sup>2</sup> − 10x + 27 = (x − 5)<sup>2</sup> + 2') },
-      { say: 'A négyzet legalább 0, ezért az összeg legalább 2, tehát mindig pozitív.', show: valasz('(x − 5)<sup>2</sup> + 2 ≥ 2 &gt; 0 ✓') },
-    ] },
-    // 13
-    { kicker: 'Érettségi feladat', title: 'Van-e olyan háromjegyű szám?', steps: [
-      { say: 'És most egy igazi érettségi feladat 2026 májusából, 3 pontért! Van-e olyan háromjegyű szám, amelyik csupa azonos számjegyből áll, és 2-vel, 3-mal és 5-tel is osztható?',
-        show: feladat(0, 2, '2026. május · II. rész, 14. d)', 3, 'Van-e olyan háromjegyű pozitív egész szám, amelyik csupa azonos számjegyből áll, és 2-vel, 3-mal és 5-tel is osztható? Ha van ilyen szám, akkor adjon meg egyet, ha nincs ilyen, akkor pedig bizonyítsa be, hogy nincs!') },
-      SZUNET(),
-      { say: 'Ha egy szám osztható 2-vel és 5-tel is, akkor osztható 10-zel, tehát 0-ra végződik.', show: sor('indigo', '1', 'osztható 2-vel és 5-tel   ⟹   0-ra végződik') },
-      { say: 'De minden számjegye azonos, tehát csak a 000 lehetne. Ez viszont nem háromjegyű szám!', show: sor('indigo', '2', 'azonos számjegyek   ⟹   000,   ez nem háromjegyű') },
-      { say: 'Tehát nincs ilyen szám, és be is bizonyítottuk.', show: valasz('<b>Nincs ilyen szám.</b>') },
-      { say: 'Az is teljes pontot ért, ha valaki végignézte mind a kilenc számot 111-től 999-ig. Ha kevés eset van, ez is bizonyítás! De ha csak néhányat próbálsz ki, az nem elég.',
-        show: pontok('mind a 9 eset (111, 222, …, 999) végignézése is teljes értékű') },
-    ] },
-    // 14
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! Cáfolni egyetlen ellenpélda elég, de akárhány jó példa sem bizonyítás.',
         show: sor('red', '1', 'Egy ellenpélda cáfol, sok példa <b>nem</b> bizonyít.') },
@@ -162,7 +132,7 @@ module.exports = {
         show: sor('indigo', '2', 'páros: 2k      páratlan: 2k + 1      két számhoz <b>két betű</b>!') },
       { say: 'Egyenlőtlenségnél jusson eszedbe a teljes négyzet, ami sosem negatív.', show: sor('purple', '3', 'egyenlőtlenség: teljes négyzet ≥ 0') },
       { say: 'És mindig írd le az indoklást, mert pontot ér!', show: sor('green', '4', 'Az indoklás <b>pontot ér</b>: írd le!') },
-      { say: 'Ezzel a halmazok és a logika témakör végére értünk. Ügyes voltál, szia!', show: eredmeny('Kész az első témakör! 🎉') },
+      { say: 'A következő, feladatmegoldó videóban gyakorló feladatokon és egy érettségi feladaton próbálod ki mindezt. Ügyes voltál, szia!', show: eredmeny('Jönnek a feladatok! 💪') },
     ] },
   ],
 };

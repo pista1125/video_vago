@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–14. dia)
+3. **A lecke** (02–11. dia)
 
 ---
 
@@ -40,8 +40,8 @@ Szia! István vagyok, matematikatanár. Ma a bizonyításokról lesz szó. Ne ij
 ▸ Akkor ez mindig prímszám lesz? Gondolkozz rajta, a videó közben megkapod a választ!
 <sub>🖥️ melletted: 🤔 · 🔍 A válasz a videóban!</sub>
 
-▸ Ma megnézzük, mi a különbség a definíció és a tétel között, mikor elég egy ellenpélda, hogyan bizonyítunk betűkkel, és megoldunk egy érettségi feladatot is.
-<sub>🖥️ melletted: témalista „📋 Mai témák”: 1. Definíció, tétel, sejtés · 2. Példa és ellenpélda · 3. Bizonyítás betűkkel · 4. Érettségi feladat (egyenként jelennek meg, ahogy mondod)</sub>
+▸ Ma megnézzük, mi a különbség a definíció és a tétel között, mikor elég egy ellenpélda, hogyan bizonyítunk betűkkel, és megkeressük a hibát egy hamis bizonyításban.
+<sub>🖥️ melletted: témalista „📋 Mai témák”: 1. Definíció, tétel, sejtés · 2. Példa és ellenpélda · 3. Bizonyítás betűkkel · 4. Hol a hiba? (egyenként jelennek meg, ahogy mondod)</sub>
 
 ▸ Füzetet, tollat elő, és kezdjük!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
@@ -240,79 +240,9 @@ Most bebizonyítom neked, hogy 2 egyenlő 1. Figyelj, és keresd a hibát! Legye
 
 ---
 
-## 11. dia – Most te jössz! – 1. és 2.
+## 11. dia – Mit vigyél magaddal?
 
 🎙️ Hangfájl: **11**
-
-Most te jössz! Első: igaz-e, hogy ha egy szám osztható 2-vel és 6-tal, akkor osztható 12-vel is? Második: bizonyítsd be, hogy három egymást követő egész szám összege osztható 3-mal!
-<sub>🖥️ képernyőn: Feladat ★★: 1) Igaz vagy hamis? Ha egy szám osztható 2-vel és 6-tal, akkor osztható 12-vel is.
-2) Bizonyítsd be: három egymást követő egész szám összege osztható 3-mal!</sub>
-
-▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
-▸ Az első hamis. Ellenpélda a 6: osztható 2-vel és 6-tal, de 12-vel nem. Itt egyetlen szám elég volt!
-<sub>🖥️ képernyőn: Hamis.   Ellenpélda: 6</sub>
-
-▸ A másodiknál betűk kellenek. A három szám: n mínusz 1, n, n plusz 1.
-<sub>🖥️ képernyőn: (n − 1) + n + (n + 1) = 3n</sub>
-
-▸ Az összegük 3n, ami 3-nak többszöröse. Ezzel bebizonyítottuk!
-<sub>🖥️ képernyőn: ✓ 3n osztható 3-mal, bármilyen egész az n. ✓</sub>
-
----
-
-## 12. dia – Most te jössz! – 3.
-
-🎙️ Hangfájl: **12**
-
-A harmadik feladat: bizonyítsd be, hogy x a négyzeten, mínusz 10x, plusz 27 minden valós x-re pozitív!
-<sub>🖥️ képernyőn: Feladat ★★: Bizonyítsd be, hogy minden valós x-re:   x2 − 10x + 27 &gt; 0</sub>
-
-▸ Egy segítség: a 10 fele 5.
-<sub>🖥️ képernyőn: Ötlet: teljes négyzet,   10 : 2 = 5</sub>
-
-▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
-▸ x mínusz 5 a négyzeten az x a négyzeten mínusz 10x plusz 25. A 27-ből még 2 marad.
-<sub>🖥️ képernyőn: x2 − 10x + 27 = (x − 5)2 + 2</sub>
-
-▸ A négyzet legalább 0, ezért az összeg legalább 2, tehát mindig pozitív.
-<sub>🖥️ képernyőn: ✓ (x − 5)2 + 2 ≥ 2 &gt; 0 ✓</sub>
-
----
-
-## 13. dia – Van-e olyan háromjegyű szám?
-
-🎙️ Hangfájl: **13**
-
-És most egy igazi érettségi feladat 2026 májusából, 3 pontért! Van-e olyan háromjegyű szám, amelyik csupa azonos számjegyből áll, és 2-vel, 3-mal és 5-tel is osztható?
-<sub>🖥️ képernyőn: Feladat ★★ (2026. május · II. rész, 14. d), 3 pont): Van-e olyan háromjegyű pozitív egész szám, amelyik csupa azonos számjegyből áll, és 2-vel, 3-mal és 5-tel is osztható? Ha van ilyen szám, akkor adjon meg egyet, ha nincs ilyen, akkor pedig bizonyítsa be, hogy nincs!</sub>
-
-▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
-▸ Ha egy szám osztható 2-vel és 5-tel is, akkor osztható 10-zel, tehát 0-ra végződik.
-<sub>🖥️ képernyőn: osztható 2-vel és 5-tel   ⟹   0-ra végződik</sub>
-
-▸ De minden számjegye azonos, tehát csak a 000 lehetne. Ez viszont nem háromjegyű szám!
-<sub>🖥️ képernyőn: azonos számjegyek   ⟹   000,   ez nem háromjegyű</sub>
-
-▸ Tehát nincs ilyen szám, és be is bizonyítottuk.
-<sub>🖥️ képernyőn: ✓ Nincs ilyen szám.</sub>
-
-▸ Az is teljes pontot ért, ha valaki végignézte mind a kilenc számot 111-től 999-ig. Ha kevés eset van, ez is bizonyítás! De ha csak néhányat próbálsz ki, az nem elég.
-<sub>🖥️ képernyőn: Pontozás: mind a 9 eset (111, 222, …, 999) végignézése is teljes értékű</sub>
-
----
-
-## 14. dia – Mit vigyél magaddal?
-
-🎙️ Hangfájl: **14**
 
 Foglaljuk össze! Cáfolni egyetlen ellenpélda elég, de akárhány jó példa sem bizonyítás.
 <sub>🖥️ képernyőn: Egy ellenpélda cáfol, sok példa nem bizonyít.</sub>
@@ -326,9 +256,9 @@ Foglaljuk össze! Cáfolni egyetlen ellenpélda elég, de akárhány jó példa 
 ▸ És mindig írd le az indoklást, mert pontot ér!
 <sub>🖥️ képernyőn: Az indoklás pontot ér: írd le!</sub>
 
-▸ Ezzel a halmazok és a logika témakör végére értünk. Ügyes voltál, szia!
-<sub>🖥️ képernyőn: Kész az első témakör! 🎉</sub>
+▸ A következő, feladatmegoldó videóban gyakorló feladatokon és egy érettségi feladaton próbálod ki mindezt. Ügyes voltál, szia!
+<sub>🖥️ képernyőn: Jönnek a feladatok! 💪</sub>
 
 ---
 
-*Becsült hossz: kb. 8 perc.*
+*Becsült hossz: kb. 6 perc.*

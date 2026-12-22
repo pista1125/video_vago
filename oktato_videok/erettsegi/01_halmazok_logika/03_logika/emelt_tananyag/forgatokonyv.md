@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 55 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–15. dia)
+3. **A lecke** (02–11. dia)
 
 ---
 
@@ -40,8 +40,8 @@ Szia! István vagyok, matematikatanár. Ez a videó az emelt szintű érettségi
 ▸ Vigyázz, a legtöbben elrontják! Döntsd el most, és a videó közben kiderül, jól választottál-e.
 <sub>🖥️ melletted: 🤔</sub>
 
-▸ Ma átnézzük, hogyan kell tagadni a „ha, akkor” állítást, mi az a kontrapozíció, mit jelent a szükséges és az elégséges feltétel, és a végén három érettségi feladatot oldunk meg.
-<sub>🖥️ melletted: témalista „📋 Mai témák”: 1. A „ha–akkor” tagadása · 2. Kontrapozíció · 3. Szükséges és elégséges · 4. Három érettségi feladat (egyenként jelennek meg, ahogy mondod)</sub>
+▸ Ma átnézzük, hogyan kell tagadni a „ha, akkor” állítást, mi az a kontrapozíció, mit jelent a szükséges és az elégséges feltétel, és a végén a kizáró vagyot és a De Morgan-azonosságokat.
+<sub>🖥️ melletted: témalista „📋 Mai témák”: 1. A „ha–akkor” tagadása · 2. Kontrapozíció · 3. Szükséges és elégséges · 4. Kizáró „vagy”, De Morgan (egyenként jelennek meg, ahogy mondod)</sub>
 
 ▸ Füzetet, tollat elő, és kezdjük!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
@@ -234,95 +234,9 @@ A halmazos videóból ismerős lehet: ha a tagadást beviszed a zárójelbe, a j
 
 ---
 
-## 11. dia – 1. feladat: Másodfokú állítás
+## 11. dia – Mit vigyél magaddal?
 
 🎙️ Hangfájl: **11**
-
-Jöjjenek az érettségi feladatok! Legyen f x egyenlő x négyzet mínusz 9x plusz 14. Az állítás: ha x nagyobb, mint 7, akkor f x pozitív. Igaz-e? Mi a megfordítása, és az igaz-e?
-<sub>🖥️ képernyőn: 1. feladat ★★ (2021. október · I. rész, 1. b), c), 7 pont): f(x) = x2 − 9x + 14.   „Ha x &gt; 7, akkor f(x) &gt; 0.”
-b)  Igaz vagy hamis? Válaszát indokolja!
-c)  Fogalmazza meg az állítás megfordítását! Igaz-e? Válaszát indokolja!</sub>
-
-▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
-▸ A zérushelyek: 2 és 7. A parabola felfelé nyitott, tehát a két gyökön kívül pozitív. Ha x nagyobb, mint 7, akkor f x tényleg pozitív. Az állítás igaz.
-<sub>🖥️ képernyőn: b) zérushelyek: 2 és 7, felfelé nyitott parabola [Igaz]</sub>
-
-▸ A megfordítás: ha f x pozitív, akkor x nagyobb, mint 7. Ez hamis! Mert 2-től balra is pozitív a függvény. Például f 0 egyenlő 14.
-<sub>🖥️ képernyőn: c) Ha f(x) &gt; 0, akkor x &gt; 7.      Ellenpélda: x = 0, f(0) = 14 &gt; 0 [Hamis]</sub>
-
-▸ A b) rész 4 pontot ér, abból 3 az indoklás! A c) részben 1 pont jár a megfordításért, 1 a döntésért és 1 az ellenpéldáért.
-<sub>🖥️ képernyőn: Pontozás: b) 1 + indoklás 3      c) megfordítás 1 + döntés 1 + ellenpélda 1</sub>
-
----
-
-## 12. dia – 2. feladat: Halmazos megfordítás
-
-🎙️ Hangfájl: **12**
-
-A második feladat 2024 májusából való. H az egyjegyű pozitív egész számok halmaza, A és B ennek két részhalmaza. Az állítás: ha A egyenlő B komplementerével, akkor a metszetük üres. Ez igaz. Add meg a megfordítását, és döntsd el, igaz-e!
-<sub>🖥️ képernyőn: 2. feladat ★★ (2024. május · I. rész, 2. c), 3 pont): H az egyjegyű pozitív egész számok halmaza, A és B a H alaphalmaz két részhalmaza. Adja meg az alábbi (igaz) állítás megfordítását, és a megfordítás logikai értékét! Válaszát indokolja!
-„Ha A = B̅, akkor A ∩ B = ∅.”</sub>
-
-▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
-▸ A megfordítás: ha A metszet B üres, akkor A egyenlő B komplementerével.
-<sub>🖥️ képernyőn: Ha A ∩ B = ∅, akkor A = B̅.</sub>
-
-▸ Attól, hogy nincs közös elemük, még nem biztos, hogy együtt kiadják az egész H-t! Legyen A egyetlen eleme az 1, B egyetlen eleme a 2. A metszet üres, de B komplementere nyolcelemű. A megfordítás hamis.
-<sub>🖥️ képernyőn: Ellenpélda: A = {1}, B = {2}.   A ∩ B = ∅, de B̅ = {1; 3; 4; …; 9} ≠ A [Hamis]</sub>
-
-▸ Megint ugyanaz a három pont: megfordítás, döntés, ellenpélda.
-<sub>🖥️ képernyőn: Pontozás: megfordítás 1 + döntés 1 + ellenpélda 1</sub>
-
----
-
-## 13. dia – 3. feladat: Mit lehet tudni?
-
-🎙️ Hangfájl: **13**
-
-A harmadik 2024 októberéből való, és itt csak jelekkel van felírva minden. Tudjuk, hogy ez a kijelentés igaz: A és nem B, és közben A vagy nem C. Mit lehet tudni A-ról, B-ről és C-ről?
-<sub>🖥️ képernyőn: 3. feladat ★★★ (2024. október · I. rész, 1. d), 3 pont): Tudjuk, hogy az  (A ∧ ¬B) ∧ (A ∨ ¬C)  kijelentés logikai értéke igaz.
-Mit lehet tudni az A, B és C kijelentések logikai értékéről?
-(biztosan igaz  /  biztosan hamis  /  nem lehet eldönteni)</sub>
-
-▸ Segítségül: a két zárójel között „és” áll. Mikor igaz egy „és”?
-<sub>🖥️ képernyőn: Kezdd a középső ∧ jellel!</sub>
-
-▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
----
-
-## 14. dia – 3. megoldás
-
-🎙️ Hangfájl: **14**
-
-Az „és” csak akkor igaz, ha mindkét zárójel igaz.
-<sub>🖥️ képernyőn: (A ∧ ¬B) igaz   és   (A ∨ ¬C) igaz</sub>
-
-▸ Az első zárójelben is „és” van. Tehát A igaz, és „nem B” is igaz, vagyis B hamis.
-<sub>🖥️ képernyőn: A ∧ ¬B igaz   ⟹   A igaz,   B hamis</sub>
-
-▸ A második zárójel: A vagy nem C. Mivel A igaz, ez már magától teljesül, akármi is C!
-<sub>🖥️ képernyőn: A igaz   ⟹   A ∨ ¬C mindenképp igaz, C bármi lehet</sub>
-
-▸ Tehát A biztosan igaz, B biztosan hamis, C-ről nem lehet eldönteni.
-<sub>🖥️ képernyőn: ✓ A: biztosan igaz    B: biztosan hamis    C: nem lehet eldönteni</sub>
-
-▸ Soronként egy pont. A „nem lehet eldönteni” is teljes értékű válasz, ne ijedj meg tőle!
-<sub>🖥️ képernyőn: Pontozás: 1–1–1 pont</sub>
-
----
-
-## 15. dia – Mit vigyél magaddal?
-
-🎙️ Hangfájl: **15**
 
 Foglaljuk össze! A „ha A, akkor B” tagadása: A, és mégsem B.
 <sub>🖥️ képernyőn: ¬(A ⟹ B)   =   A ∧ ¬B</sub>
@@ -336,9 +250,9 @@ Foglaljuk össze! A „ha A, akkor B” tagadása: A, és mégsem B.
 ▸ Tagadásnál az „és” és a „vagy” helyet cserél.
 <sub>🖥️ képernyőn: De Morgan:   ¬(A ∧ B) = ¬A ∨ ¬B</sub>
 
-▸ A következő emelt szintű videóban bizonyítani fogunk: indirekt módon, skatulyaelvvel és teljes indukcióval. Ügyes voltál, szia!
-<sub>🖥️ képernyőn: Folytatjuk a bizonyításokkal! 💪</sub>
+▸ Az érettségi feladatokat a következő, feladatmegoldó videóban oldjuk meg együtt. Ügyes voltál, szia!
+<sub>🖥️ képernyőn: Jönnek az érettségi feladatok! 💪</sub>
 
 ---
 
-*Becsült hossz: kb. 9 perc.*
+*Becsült hossz: kb. 6 perc.*

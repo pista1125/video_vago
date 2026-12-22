@@ -1,6 +1,6 @@
 // Érettségi · 1. Halmazok és logika · 1.2 Számhalmazok, intervallumok · TANANYAG (középszint)
 // Forrás: skillup-academy/src/components/math/graduation/topics/01-halmazok-logika/02-szamhalmazok-intervallumok (theory.tsx)
-// Külön feladatmegoldó videó nincs hozzá. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 15.
+// Párja: ../feladatmegoldas (gyakorló feladatok). Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 13.
 const { sor, kiemelt, jegyzet, eredmeny, valasz, SZUNET } = require('../../../../engine/elemek');
 
 // három sáv: A felül, B középen, az eredmény alul
@@ -159,31 +159,6 @@ module.exports = {
         show: eredmeny('n elem ⟶ <b>2<sup>n</sup></b> részhalmaz      2<sup>3</sup> = 8   (nem 3<sup>2</sup> = 9!)') },
     ] },
     // 13
-    { kicker: 'Gyakorlás', title: 'Most te jössz! – 1.', steps: [
-      { say: 'Most te jössz! A a mínusz 1-től 4-ig tartó, balról nyílt, jobbról zárt intervallum. B a 2-től 7-ig tartó, balról zárt, jobbról nyílt intervallum. Add meg a metszetüket, az uniójukat és az A mínusz B halmazt!',
-        show: { t: 'feladat', n: 0, szint: 2, html: 'A = ]−1; 4]      B = [2; 7[\nAdd meg:   A ∩ B,   A ∪ B,   A \\ B' } },
-      SZUNET('Állítsd meg a videót, rajzolj számegyenest, és próbáld meg egyedül!'),
-      { say: 'Rajzoljuk fel! Felül az A, alatta a B.',
-        show: [{ ...VONAL('g', -3, 9, [-1, 2, 4, 7]), h: 310, axisY: 220 },
-          { t: 'do', id: 'g', szakasz: [{ a: -1, b: 4, za: false, zb: true, tone: 'blue', szint: 2, nev: 'A' }, { a: 2, b: 7, za: true, zb: false, tone: 'green', szint: 1, nev: 'B' }], delay: 2 }] },
-      { say: 'Metszet: 2-től 4-ig. A 2 és a 4 is benne van mindkettőben, tehát zárt. Unió: mínusz 1-től 7-ig, mindkét végén nyílt.',
-        show: sor('purple', '✓', 'A ∩ B = <b>[2; 4]</b>      A ∪ B = <b>]−1; 7[</b>') },
-      { say: 'A mínusz B: mínusz 1-től 2-ig. A 2 benne van B-ben, tehát kiesik. Nyílt a vége!',
-        show: sor('red', '✓', 'A \\ B = <b>]−1; 2[</b>      mert 2 ∈ B') },
-    ] },
-    // 14
-    { kicker: 'Gyakorlás', title: 'Most te jössz! – 2. és 3.', steps: [
-      { say: 'Két rövid kérdés még! Az első: az előbbi metszetben, a 2-től 4-ig tartó zárt intervallumban hány egész szám van? A második: egy halmaznak 32 részhalmaza van. Hány eleme van a halmaznak?',
-        show: { t: 'feladat', n: 0, szint: 1, html: '1) Hány egész szám van a [2; 4] intervallumban?\n2) Egy halmaznak 32 részhalmaza van. Hány eleme van?' } },
-      SZUNET(),
-      { say: 'Az első: a 2, a 3 és a 4, tehát három egész szám. A két végpont is számít, mert zárt az intervallum.',
-        show: sor('green', '1', '2;  3;  4      ⟶      <b>3</b> egész szám') },
-      { say: 'Valós számból viszont végtelen sok van benne! Ha egész számokat kérdeznek, azokat fel kell sorolni.',
-        show: jegyzet('Valós szám végtelen sok van benne, egész csak 3.') },
-      { say: 'A második: 2 hányadik hatványa a 32? 2, 4, 8, 16, 32: az ötödik. Tehát 5 eleme van.',
-        show: sor('green', '2', '2<sup>n</sup> = 32 = 2<sup>5</sup>      ⟶      <b>5</b> elem') },
-    ] },
-    // 15
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! Természetes, egész, racionális, valós: mindegyik benne van a következőben. Gyökös számnál előbb egyszerűsíts!',
         show: sor('blue', '1', 'ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ      gyökös szám: előbb egyszerűsíts!') },
@@ -192,7 +167,7 @@ module.exports = {
       { say: 'Műveletnél rajzolj sávokat egymás fölé, és a végpontokat külön-külön vizsgáld meg!',
         show: sor('green', '3', 'Műveletek: sávok egymás fölé, a végpontokat <b>külön</b> nézd meg!') },
       { say: 'Egy n elemű halmaznak 2 az n-ediken részhalmaza van.', show: sor('amber', '4', 'n elem ⟶ 2<sup>n</sup> részhalmaz') },
-      { say: 'A következő témában a matematikai logikával folytatjuk. Ügyes voltál, szia!', show: eredmeny('Folytatjuk a logikával! 💪') },
+      { say: 'A következő videóban feladatokon gyakoroljuk az intervallumokat és a számhalmazokat. Ügyes voltál, szia!', show: eredmeny('Jönnek a gyakorló feladatok! 💪') },
     ] },
   ],
 };

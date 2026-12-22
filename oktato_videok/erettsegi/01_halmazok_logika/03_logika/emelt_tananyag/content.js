@@ -1,6 +1,6 @@
 // Érettségi · 1. Halmazok és logika · 1.3 Matematikai logika · EMELT SZINTŰ KIEGÉSZÍTŐ
 // Forrás: skillup-academy …/01-halmazok-logika/03-logika (theory.tsx, EMELT részek) + emelt szintű OH-feladatok.
-// A középszintű tananyagvideóra épül (../tananyag). Hangfájlok: 02 … 15.
+// A középszintű tananyagvideóra épül (../tananyag). Az érettségi feladatok a ../emelt_feladatmegoldas videóban vannak. Hangfájlok: 02 … 11.
 const { sor, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, fej, tabla, SZUNET } = require('../../../../engine/elemek');
 const K = (x) => `<span class="kom">${x}</span>`;
 const O4 = '1fr 1fr 1.5fr 1.5fr', O3 = '1fr 1fr 2fr';
@@ -17,12 +17,12 @@ module.exports = {
       show: [{ t: 'iras', text: 'A     K     4     7', at: 0.35 }, { t: 'cimke', html: 'Ha magánhangzó ⟹ páros szám', at: 0.6 }] },
     { say: 'Vigyázz, a legtöbben elrontják! Döntsd el most, és a videó közben kiderül, jól választottál-e.',
       show: { t: 'emoji', e: '🤔', at: 0.05 } },
-    { say: 'Ma átnézzük, hogyan kell tagadni a „ha, akkor” állítást, mi az a kontrapozíció, mit jelent a szükséges és az elégséges feltétel, és a végén három érettségi feladatot oldunk meg.',
+    { say: 'Ma átnézzük, hogyan kell tagadni a „ha, akkor” állítást, mi az a kontrapozíció, mit jelent a szükséges és az elégséges feltétel, és a végén a kizáró vagyot és a De Morgan-azonosságokat.',
       show: { t: 'temak', cim: '📋 Mai témák', items: [
         { html: 'A „ha–akkor” tagadása', szo: 'tagadni' },
         { html: 'Kontrapozíció', szo: 'kontrapozíció' },
         { html: 'Szükséges és elégséges', szo: 'szükséges' },
-        { html: 'Három érettségi feladat', szo: 'érettségi' }] } },
+        { html: 'Kizáró „vagy”, De Morgan', szo: 'kizáró' }] } },
     { say: 'Füzetet, tollat elő, és kezdjük!',
       show: [{ t: 'emojik', e: ['📓', '✏️'], at: 0.05 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.6 }] },
   ],
@@ -116,49 +116,12 @@ module.exports = {
       { say: 'Tipikus hiba, hogy az „és” benne marad. De olyan szám nincs, amelyik egyszerre legfeljebb 2 és legalább 5!', show: jegyzet('Tagadásnál az „és”-ből <b>„vagy”</b> lesz, és fordítva!') },
     ] },
     // 11
-    { kicker: 'Érettségi feladat', title: '1. feladat: Másodfokú állítás', steps: [
-      { say: 'Jöjjenek az érettségi feladatok! Legyen f x egyenlő x négyzet mínusz 9x plusz 14. Az állítás: ha x nagyobb, mint 7, akkor f x pozitív. Igaz-e? Mi a megfordítása, és az igaz-e?',
-        show: feladat(1, 2, '2021. október · I. rész, 1. b), c)', 7, 'f(x) = x<sup>2</sup> − 9x + 14.   „Ha x &gt; 7, akkor f(x) &gt; 0.”\nb)  Igaz vagy hamis? Válaszát indokolja!\nc)  Fogalmazza meg az állítás megfordítását! Igaz-e? Válaszát indokolja!') },
-      SZUNET(),
-      { say: 'A zérushelyek: 2 és 7. A parabola felfelé nyitott, tehát a két gyökön kívül pozitív. Ha x nagyobb, mint 7, akkor f x tényleg pozitív. Az állítás igaz.',
-        show: igaz('<b>b)</b> zérushelyek: 2 és 7, felfelé nyitott parabola') },
-      { say: 'A megfordítás: ha f x pozitív, akkor x nagyobb, mint 7. Ez hamis! Mert 2-től balra is pozitív a függvény. Például f 0 egyenlő 14.',
-        show: hamis('<b>c)</b> Ha f(x) &gt; 0, akkor x &gt; 7.      Ellenpélda: x = 0, f(0) = 14 &gt; 0') },
-      { say: 'A b) rész 4 pontot ér, abból 3 az indoklás! A c) részben 1 pont jár a megfordításért, 1 a döntésért és 1 az ellenpéldáért.',
-        show: pontok('b) 1 + indoklás 3      c) megfordítás 1 + döntés 1 + ellenpélda 1') },
-    ] },
-    // 12
-    { kicker: 'Érettségi feladat', title: '2. feladat: Halmazos megfordítás', steps: [
-      { say: 'A második feladat 2024 májusából való. H az egyjegyű pozitív egész számok halmaza, A és B ennek két részhalmaza. Az állítás: ha A egyenlő B komplementerével, akkor a metszetük üres. Ez igaz. Add meg a megfordítását, és döntsd el, igaz-e!',
-        show: feladat(2, 2, '2024. május · I. rész, 2. c)', 3, `H az egyjegyű pozitív egész számok halmaza, A és B a H alaphalmaz két részhalmaza. Adja meg az alábbi (igaz) állítás megfordítását, és a megfordítás logikai értékét! Válaszát indokolja!\n<b>„Ha A = ${K('B')}, akkor A ∩ B = ∅.”</b>`) },
-      SZUNET(),
-      { say: 'A megfordítás: ha A metszet B üres, akkor A egyenlő B komplementerével.', show: sor('purple', '⇄', `Ha A ∩ B = ∅, akkor A = ${K('B')}.`) },
-      { say: 'Attól, hogy nincs közös elemük, még nem biztos, hogy együtt kiadják az egész H-t! Legyen A egyetlen eleme az 1, B egyetlen eleme a 2. A metszet üres, de B komplementere nyolcelemű. A megfordítás hamis.',
-        show: hamis(`Ellenpélda: A = {1}, B = {2}.   A ∩ B = ∅, de ${K('B')} = {1; 3; 4; …; 9} ≠ A`) },
-      { say: 'Megint ugyanaz a három pont: megfordítás, döntés, ellenpélda.', show: pontok('megfordítás 1 + döntés 1 + ellenpélda 1') },
-    ] },
-    // 13
-    { kicker: 'Érettségi feladat', title: '3. feladat: Mit lehet tudni?', steps: [
-      { say: 'A harmadik 2024 októberéből való, és itt csak jelekkel van felírva minden. Tudjuk, hogy ez a kijelentés igaz: A és nem B, és közben A vagy nem C. Mit lehet tudni A-ról, B-ről és C-ről?',
-        show: feladat(3, 3, '2024. október · I. rész, 1. d)', 3, 'Tudjuk, hogy az  <b>(A ∧ ¬B) ∧ (A ∨ ¬C)</b>  kijelentés logikai értéke igaz.\nMit lehet tudni az A, B és C kijelentések logikai értékéről?\n(biztosan igaz  /  biztosan hamis  /  nem lehet eldönteni)') },
-      { say: 'Segítségül: a két zárójel között „és” áll. Mikor igaz egy „és”?', show: jegyzet('Kezdd a középső ∧ jellel!') },
-      SZUNET(),
-    ] },
-    // 14
-    { kicker: 'Érettségi feladat', title: '3. megoldás', steps: [
-      { say: 'Az „és” csak akkor igaz, ha mindkét zárójel igaz.', show: sor('blue', '1', '(A ∧ ¬B) igaz   <b>és</b>   (A ∨ ¬C) igaz') },
-      { say: 'Az első zárójelben is „és” van. Tehát A igaz, és „nem B” is igaz, vagyis B hamis.', show: sor('indigo', '2', 'A ∧ ¬B igaz   ⟹   A igaz,   B hamis') },
-      { say: 'A második zárójel: A vagy nem C. Mivel A igaz, ez már magától teljesül, akármi is C!', show: sor('indigo', '3', 'A igaz   ⟹   A ∨ ¬C mindenképp igaz, <b>C bármi lehet</b>') },
-      { say: 'Tehát A biztosan igaz, B biztosan hamis, C-ről nem lehet eldönteni.', show: valasz('A: <b>biztosan igaz</b>    B: <b>biztosan hamis</b>    C: <b>nem lehet eldönteni</b>') },
-      { say: 'Soronként egy pont. A „nem lehet eldönteni” is teljes értékű válasz, ne ijedj meg tőle!', show: pontok('1–1–1 pont') },
-    ] },
-    // 15
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! A „ha A, akkor B” tagadása: A, és mégsem B.', show: sor('purple', '1', '¬(A ⟹ B)   =   A ∧ ¬B') },
       { say: 'A kontrapozíció egyenértékű az állítással, a megfordítás nem.', show: sor('green', '2', 'A ⟹ B   egyenértékű:   ¬B ⟹ ¬A      (a megfordítás nem!)') },
       { say: 'Elégséges: ha teljesül, az elég. Szükséges: nélküle nem megy. Mindig mindkét nyilat vizsgáld!', show: sor('blue', '3', 'elégséges: elég      szükséges: nélküle nem megy') },
       { say: 'Tagadásnál az „és” és a „vagy” helyet cserél.', show: sor('indigo', '4', 'De Morgan:   ¬(A ∧ B) = ¬A ∨ ¬B') },
-      { say: 'A következő emelt szintű videóban bizonyítani fogunk: indirekt módon, skatulyaelvvel és teljes indukcióval. Ügyes voltál, szia!', show: eredmeny('Folytatjuk a bizonyításokkal! 💪') },
+      { say: 'Az érettségi feladatokat a következő, feladatmegoldó videóban oldjuk meg együtt. Ügyes voltál, szia!', show: eredmeny('Jönnek az érettségi feladatok! 💪') },
     ] },
   ],
 };

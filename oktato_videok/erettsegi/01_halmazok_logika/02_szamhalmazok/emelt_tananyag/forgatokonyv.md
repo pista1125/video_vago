@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–15. dia)
+3. **A lecke** (02–12. dia)
 
 ---
 
@@ -40,8 +40,8 @@ Szia! István vagyok, matematikatanár. Ez a videó az emelt szintű érettségi
 ▸ Gondolkozz rajta, a videó közben megkapod a választ!
 <sub>🖥️ melletted: 🤔</sub>
 
-▸ Ma bebizonyítjuk, hány részhalmaza van egy halmaznak. Megtanuljuk, hogyan lehet végtelen halmazokat párba állítani, és kiderül, hogy a végtelenek sem egyformák. Közben két érettségi feladatot is megoldunk.
-<sub>🖥️ melletted: témalista „📋 Mai témák”: 1. A 2ⁿ bizonyítása · 2. Párba állítás · 3. Kétféle végtelen · 4. Érettségi feladatok (egyenként jelennek meg, ahogy mondod)</sub>
+▸ Ma bebizonyítjuk, hány részhalmaza van egy halmaznak. Megtanuljuk, hogyan lehet végtelen halmazokat párba állítani, és kiderül, hogy a végtelenek sem egyformák. Azt is megnézzük, hány legalább kételemű részhalmaz van.
+<sub>🖥️ melletted: témalista „📋 Mai témák”: 1. A 2ⁿ bizonyítása · 2. Párba állítás · 3. Kétféle végtelen · 4. Legalább kételemű részhalmazok (egyenként jelennek meg, ahogy mondod)</sub>
 
 ▸ Füzetet, tollat elő, és kezdjük!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Ez a videó az emelt szintű érettségi
 
 🎙️ Hangfájl: **02**
 
-Az írásbelin ez a téma ritkábban jön elő, de akkor szép, rövid pontokat ér. Kettőt meg is oldunk belőlük.
+Az írásbelin ez a téma ritkábban jön elő, de akkor szép, rövid pontokat ér. Ezeket a feladatmegoldó videóban oldjuk meg.
 <sub>🖥️ képernyőn: Írásbeli: részhalmazok száma, számhalmazok – ritkább, de rövid</sub>
 
 ▸ A szóbelin viszont a halmazok számosságáról is lehet beszélni, és ott a bizonyítás a lényeg.
@@ -122,32 +122,9 @@ Egy tipikus kérdés: egy 8 elemű halmaznak hány legalább 2 elemű részhalma
 
 ---
 
-## 06. dia – 1. feladat: Belépőkártyák
+## 06. dia – A végtelen szálloda
 
 🎙️ Hangfájl: **06**
-
-Nézzük, hogyan kérdezték ezt az érettségin! Egy konferencián minden belépőkártyán egy ötszög látható az átlóival. Az oldalak és átlók közül valahányat megvastagítanak, akár egyet sem, akár mindet. 400 résztvevő van. Jut mindenkinek különböző kártya?
-<sub>🖥️ képernyőn: 1. feladat ★ (2021. október · I. rész, 4. a), 3 pont): A belépőkártyán egy konvex ötszög és az átlói láthatók. A szakaszok közül valahányat (akár egyet sem, akár az összeset) megvastagítanak, így különböző kártyák készülnek.
-A konferenciának 400 résztvevője lesz. Jut-e mindenkinek különböző belépőkártya?</sub>
-
-▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
-▸ Az ötszögnek 5 oldala és 5 átlója van, ez 10 szakasz.
-<sub>🖥️ képernyőn: 5 oldal + 5 átló = 10 szakasz</sub>
-
-▸ Mindegyik vagy vastag, vagy nem: két lehetőség. Ez pontosan a 0–1 kód! Összesen 2 a tizediken, vagyis 1024 kártya.
-<sub>🖥️ képernyőn: 210 = 1024 különböző kártya</sub>
-
-▸ 1024 több, mint 400, tehát igen, mindenkinek jut.
-<sub>🖥️ képernyőn: ✓ 1024 &gt; 400   ⟹   igen, jut</sub>
-
----
-
-## 07. dia – A végtelen szálloda
-
-🎙️ Hangfájl: **07**
 
 És most a videó eleji kérdés! Végtelen sok szoba, mind foglalt, és jön egy új vendég. Van megoldás?
 <sub>🖥️ képernyőn: 🏨 A fejtörő: Végtelen sok szoba, mind foglalt. Tudsz szobát adni egy új vendégnek?</sub>
@@ -163,9 +140,9 @@ A konferenciának 400 résztvevője lesz. Jut-e mindenkinek különböző belép
 
 ---
 
-## 08. dia – Mikor van „ugyanannyi” elem?
+## 07. dia – Mikor van „ugyanannyi” elem?
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **07**
 
 Honnan tudod, hogy egy teremben ugyanannyi szék van, mint ember? Nem kell megszámolni: ha mindenki ül, és nincs üres szék, akkor ugyanannyi. Ez a párba állítás.
 <sub>🖥️ képernyőn: Egyenlő számosság: Két halmaz elemei párba állíthatók: mindenkinek pontosan egy párja van, és senki sem marad ki.</sub>
@@ -181,9 +158,9 @@ Honnan tudod, hogy egy teremben ugyanannyi szék van, mint ember? Nem kell megsz
 
 ---
 
-## 09. dia – Egész számból is ugyanannyi van
+## 08. dia – Egész számból is ugyanannyi van
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **08**
 
 És az egész számokkal mi a helyzet? Azok mindkét irányban végtelenek. Ha először az összes pozitívat sorolnánk fel, sosem jutnánk el a negatívokig.
 <sub>🖥️ képernyőn: 0, 1, 2, 3, 4, …, −1, −2, …      a negatívokig sosem érünk el</sub>
@@ -199,9 +176,9 @@ Honnan tudod, hogy egy teremben ugyanannyi szék van, mint ember? Nem kell megsz
 
 ---
 
-## 10. dia – A racionális számok is sorba rendezhetők
+## 09. dia – A racionális számok is sorba rendezhetők
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **09**
 
 Most valami igazán meglepő! Két tört között mindig végtelen sok másik tört van. Mégis sorba lehet rendezni az összeset! Írjuk a pozitív törteket táblázatba: a sor a számláló, az oszlop a nevező.
 <sub>🖥️ képernyőn: 1/1 · 1/2 · 1/3 · 1/4 · … | 2/1 · 2/2 · 2/3 · 2/4 · … | 3/1 · 3/2 · 3/3 · 3/4 · …</sub>
@@ -217,9 +194,9 @@ Most valami igazán meglepő! Két tört között mindig végtelen sok másik t�
 
 ---
 
-## 11. dia – A valós számok viszont nem!
+## 10. dia – A valós számok viszont nem!
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **10**
 
 Akkor minden végtelen egyforma? Nem! Tegyük fel, hogy a 0 és 1 közötti összes valós számot sikerült listába írni. Mondjuk így kezdődik a lista.
 <sub>🖥️ képernyőn: 0,51728… | 0,30915… | 0,88426…</sub>
@@ -235,9 +212,9 @@ Akkor minden végtelen egyforma? Nem! Tegyük fel, hogy a 0 és 1 közötti öss
 
 ---
 
-## 12. dia – A nagy kép
+## 11. dia – A nagy kép
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **11**
 
 Rakjuk össze! Megszámlálhatóan végtelen a természetes, az egész és a racionális számok halmaza.
 <sub>🖥️ képernyőn: Megszámlálható: ℕ,   ℤ,   ℚ      (a páros számok, a prímszámok is)</sub>
@@ -253,56 +230,9 @@ Rakjuk össze! Megszámlálhatóan végtelen a természetes, az egész és a rac
 
 ---
 
-## 13. dia – 2. feladat: Hová tartozik?
+## 12. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **13**
-
-Jöjjön a második érettségi feladat! Az f függvény x-hez a 3 mínusz x-edik hatványát rendeli. Helyezd el a halmazábrán az f mínusz 2, az f 0,5 és az f 5 értékét!
-<sub>🖥️ képernyőn: 2. feladat ★★ (2022. október · II. rész, 7. a), 3 pont): f(x) = 3−x   (x ∈ ℝ).   Helyezze el a halmazábra (ℕ, ℤ, ℚ, ℝ \ ℚ) megfelelő részeibe az f(−2), f(0,5) és f(5) függvényértékeket!</sub>
-
-▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
-▸ Az f mínusz 2: a 3 négyzete, az 9. Ez természetes szám.
-<sub>🖥️ képernyőn: f(−2) = 32 = 9      ∈ ℕ</sub>
-
-▸ Az f 0,5: 3 a mínusz egyketted-iken, vagyis 1 per gyök 3. Ez irracionális.
-<sub>🖥️ képernyőn: f(0,5) = 3−0,5 = (1)/(√3)      ∈ ℝ \ ℚ</sub>
-
-▸ Az f 5: 1 per 3 az ötödiken, vagyis 1 per 243. Racionális, de nem egész.
-<sub>🖥️ képernyőn: f(5) = 3−5 = (1)/(243)      ∈ ℚ \ ℤ</sub>
-
-▸ Írd oda a kiszámolt értékeket is! Indoklás nélkül a 3 pontból legfeljebb 2 jár.
-<sub>🖥️ képernyőn: Pontozás: értékenként 1 pont; számolás nélkül legfeljebb 2</sub>
-
----
-
-## 14. dia – Ugyanennek a feladatnak a b) része
-
-🎙️ Hangfájl: **14**
-
-A b) rész is ide tartozik. Egy ötpontú gráf pontjaihoz öt számot írtak. Két pontot akkor kötünk össze, ha a két szám összege racionális. Hány él van?
-<sub>🖥️ képernyőn: 2. feladat ★★★ (2022. október · II. rész, 7. b), 5 pont): Egy ötpontú egyszerű gráf A, B, C, D, E pontjaihoz rendre a 3−2, 3−7, 3−12, 1 − √2 és (1)/(√2 − 1) számokat írtuk. Két pont akkor és csak akkor van összekötve, ha a számok összege racionális. Hány éle van a gráfnak?</sub>
-
-▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
-▸ Az első három szám racionális. Két racionális szám összege is racionális, tehát A, B és C között megvan mind a 3 él.
-<sub>🖥️ képernyőn: A, B, C racionális   ⟹   3 él</sub>
-
-▸ D és E irracionális. Gyöktelenítsük E-t! Gyök 2 plusz 1 lesz belőle. D és E összege 1 mínusz gyök 2 plusz gyök 2 plusz 1, az 2. Racionális! Ez még egy él.
-<sub>🖥️ képernyőn: E = √2 + 1   ⟹   D + E = (1 − √2) + (√2 + 1) = 2   ⟹   1 él</sub>
-
-▸ Racionális és irracionális összege mindig irracionális, tehát több él nincs. Összesen 4.
-<sub>🖥️ képernyőn: ✓ rac. + irrac. = irrac.   ⟹   összesen 4 él</sub>
-
----
-
-## 15. dia – Mit vigyél magaddal?
-
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **12**
 
 Foglaljuk össze! A 2 az n-ediken bizonyítása: 0–1 kód, vagy az új elem dupláz.
 <sub>🖥️ képernyőn: 2n részhalmaz:   0–1 kód,   vagy „az új elem dupláz”</sub>
@@ -316,9 +246,9 @@ Foglaljuk össze! A 2 az n-ediken bizonyítása: 0–1 kód, vagy az új elem du
 ▸ A racionális számok sorba rendezhetők, a valós számok nem.
 <sub>🖥️ képernyőn: ℕ, ℤ, ℚ megszámlálható      ℝ nem</sub>
 
-▸ A következő emelt szintű videóban a logikával folytatjuk. Ügyes voltál, szia!
-<sub>🖥️ képernyőn: Folytatjuk a logikával! 💪</sub>
+▸ A következő, feladatmegoldó videóban érettségi feladatokon gyakoroljuk mindezt. Ügyes voltál, szia!
+<sub>🖥️ képernyőn: Jönnek a feladatok! 💪</sub>
 
 ---
 
-*Becsült hossz: kb. 9 perc.*
+*Becsült hossz: kb. 6 perc.*

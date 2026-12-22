@@ -119,6 +119,10 @@
   .tort { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; line-height: 1.05; font-size: .8em; margin: 0 .18em; }
   .tort .tv { align-self: stretch; margin: .05em -.12em; }
   .tort .tv .ch { display: block; height: .065em; line-height: 0; overflow: hidden; text-indent: -9em; border-radius: 2px; background: currentColor; }
+  /* n alatt a k (elemek.js: alatt(n, k)) */
+  .alatt { display: inline-flex; align-items: center; vertical-align: middle; margin: 0 .08em; }
+  .alatt .ak { display: inline-flex; flex-direction: column; align-items: center; line-height: .92; font-size: .82em; }
+  .alatt .az { display: inline-block; transform: scale(1, 1.75); line-height: 1; }
   .svgabra { display: flex; justify-content: center; }
   .svgabra text { font-family: 'Kezi', 'Segoe UI', sans-serif; font-weight: 700; }
   /* áthúzás: az írás után húzódik meg */
@@ -193,6 +197,26 @@
     color: var(--ink); white-space: nowrap; background: var(--card); border: 4px solid var(--accent); border-radius: 18px; padding: 2px 16px; }
   .diag .fszint { position: absolute; left: 0; transform: translateY(-50%); font-family: 'Kezi', 'Segoe UI', sans-serif; font-size: 46px; font-weight: 700; color: var(--purple); white-space: nowrap; }
 
+  /* ---- ábra: rekeszek (lehetőségek száma) */
+  .diag .rek { position: absolute; border: 6px solid var(--tc, var(--accent)); border-radius: 24px; background: #fff; box-shadow: 0 12px 30px -18px rgba(20, 40, 100, .5); }
+  .diag .rtx { position: absolute; transform: translate(-50%, -50%); font-family: 'Kezi', 'Segoe UI', sans-serif; font-weight: 700; color: var(--tc, var(--ink)); white-space: nowrap; line-height: 1; }
+  .diag .rcim { font-size: 44px; color: var(--muted); }
+  .diag .rok { position: absolute; transform: translateX(-50%); font-family: 'Kezi', 'Segoe UI', sans-serif; font-weight: 600; font-size: 40px; line-height: 1.05; text-align: center; color: var(--ink); white-space: pre-line; }
+
+  /* ---- ábra: gráf; kész ábra lépésenként (abra) */
+  .diag .gnev { font-family: 'Kezi', 'Segoe UI', sans-serif; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+  .diag.abra svg { display: block; margin: 0 auto; overflow: visible; }
+  .diag.abra svg text { font-family: 'Kezi', 'Segoe UI', sans-serif; font-weight: 700; }
+  .diag.abra .huz { stroke-dasharray: 1; }
+
+  /* ---- két hasáb: az ábra balra (bal: true), a sorok jobbra; a teljes: true elem végigér */
+  .ketto { display: flex; gap: 56px; align-items: flex-start; }
+  .ketto > .kb { flex: 0 0 auto; }
+  .ketto > .kj { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+  .kj .line { padding: 14px 24px; gap: 20px; } .kj .line .tx { font-size: 44px; }
+  .kj .callout { padding: 22px 32px; } .kj .callout .cb { font-size: 48px; }
+  .kj .feladat .fb { font-size: 46px; } .kj .valasz .vt { font-size: 54px; }
+
   /* ---- ábra: dominósor (teljes indukció) */
   .diag .dom { position: absolute; border-radius: 10px; border: 4px solid #43507a; background: linear-gradient(160deg, #fff, #dfe6f7); transform-origin: 100% 100%; }
   .diag .dom .fed { position: absolute; inset: -4px; border-radius: 10px; border: 4px solid var(--tc); background: color-mix(in srgb, var(--tc) 35%, #fff); opacity: 0; }
@@ -233,7 +257,7 @@ const easeInOut = (x) => { x = clamp(x); return x < 0.5 ? 4 * x * x * x : 1 - Ma
 const SEG = new Intl.Segmenter('hu', { granularity: 'grapheme' });
 const WRITE_SEL = '.callout .cb, .line .tx, .result, .note, .trow div, .thead div, .chip, .agenda .at, .feladat .fb, .valasz .vt';
 const VERDICT_IC = ['I', 'H', '✓', '✗', '?', '!'];   // ítéletet mutató ikonok (lásd: verdicts)
-const DIAGS = ['skatulya', 'huzas', 'venn', 'szamegyenes', 'esetek', 'fa', 'domino'];
+const DIAGS = ['skatulya', 'huzas', 'venn', 'szamegyenes', 'esetek', 'fa', 'domino', 'rekesz', 'graf', 'abra'];
 const CPS = 11;          // írás sebessége (karakter/mp), ha van rá idő
 const SLIDE_W = 1680;    // a dia hasznos szélessége
 const FILTERS = {
@@ -252,9 +276,12 @@ function elHTML(e) {
     case 'note': return `<div class="note"><span>${e.html}</span></div>`;
     case 'result': return `<div class="result">${e.html}</div>`;
     case 'thead': return `<div class="thead"${e.cols ? ` style="grid-template-columns:${e.cols}"` : ''}>${e.cells.map(c => `<div>${c}</div>`).join('')}</div>`;
-    case 'trow': return `<div class="trow"${e.cols ? ` style="grid-template-columns:${e.cols}"` : ''}>${e.cells.map(c => `<div class="${c}">${c}</div>`).join('')}</div>`;
+    case 'trow': return `<div class="trow"${e.cols ? ` style="grid-template-columns:${e.cols}"` : ''}>${e.cells.map(c => `<div class="${c === 'I' || c === 'H' ? c : ''}">${c}</div>`).join('')}</div>`;
     case 'skatulya': case 'huzas': case 'venn': case 'szamegyenes': case 'esetek': case 'fa': case 'domino':
       return `<div class="diag${e.t === 'esetek' ? ' esetek' : ''}" style="height:${e.h || ({ szamegyenes: 260, esetek: 420 }[e.t] || 470)}px"></div>`;
+    case 'rekesz': case 'graf':
+      return `<div class="diag" style="height:${e.h || (e.t === 'graf' ? 460 : 300)}px${e.w ? `;width:${e.w}px` : ''}"></div>`;
+    case 'abra': return `<div class="diag abra"${e.w ? ` style="width:${e.w}px"` : ''}>${e.html}</div>`;
     // kész ábra: { t:'svg', html: '<svg …>', leiras: 'a forgatókönyvbe kerülő szöveg' }
     case 'svg': return `<div class="svgabra">${e.html}</div>`;
     // feladatkártya: { t:'feladat', n: 3, szint: 1..3, html, tone, forras: '2024. október · I. rész, 1. feladat', pont: 3 }
@@ -911,6 +938,172 @@ function buildDomino(node, spec, events) {
   } };
 }
 
+// ---------------------------------------------------------------- rekeszek (szorzási szabály)
+// spec: { t:'rekesz', id, h: 300, n: 3, cimkek: ['százas', 'tízes', 'egyes'], jel: '·', s: 150, koz: 70, w }
+// do:   { id, ir: [{ i: 0, v: '4', ok: 'nem lehet 0', tone }], ered: '= 100' }   – a ceruza beírja a számot, alá az indokot
+function buildRekesz(node, spec, events) {
+  const W = spec.w || SLIDE_W, n = spec.n || spec.cimkek.length, S = spec.s || 150, koz = spec.koz || 70, cim = spec.cimkek ? 58 : 6;
+  const plain = (h) => h.replace(/<[^>]+>/g, '');
+  const er = events.filter((e) => e.kind === 'ered').map((e) => plain(e.html).length);
+  const erW = er.length ? Math.max(...er) * 38 + 50 : 0, ossz = n * S + (n - 1) * koz;
+  const x0 = Math.max(0, (W - ossz - erW) / 2), X = (i) => x0 + i * (S + koz) + S / 2, cy = cim + S / 2;
+  const put = (cls, html, x, y, css) => { const d = document.createElement('div'); d.className = cls; d.innerHTML = html; d.style.cssText = `left:${x}px;top:${y}px;${css || ''}`; node.appendChild(d); return d; };
+  const boxes = Array.from({ length: n }, (_, i) => {
+    const b = put('rek', '', X(i) - S / 2, cim, `width:${S}px;height:${S}px`);
+    if (spec.cimkek) put('rtx rcim', spec.cimkek[i], X(i), 26);
+    const j = i ? put('rtx', spec.jel ?? '·', X(i) - S / 2 - koz / 2, cy, 'font-size:80px;opacity:0') : null;
+    return { b, j, t: Infinity };
+  });
+  const wr = (d, t, cps) => { const { chars, strikes } = wrapChars(d); const w = makeWriter(chars, strikes, t, t + Math.max(0.35, chars.length / cps)); return w; };
+  const extra = [];
+  events.forEach((e) => {
+    if (e.kind === 'ir') {
+      const b = boxes[e.i]; if (!b) throw new Error('Nincs ilyen rekesz: ' + e.i);
+      b.t = e.t; if (e.tone) b.b.classList.add(`tone-${e.tone}`);
+      const fs = Math.min(S * 0.72, S * 1.5 / Math.max(1, plain(e.v).length) * 0.95);
+      e.writer = wr(put(`rtx${e.tone ? ` tone-${e.tone}` : ''}`, e.v, X(e.i), cy, `font-size:${fs}px`), e.t, 8);
+      if (e.ok) extra.push({ kind: 'x', writer: wr(put('rok', e.ok, X(e.i), cim + S + 14, `width:${S + koz - 10}px`), e.writer.we + 0.1, 18) });
+    } else {
+      const d = put('rtx', e.html, x0 + ossz + 34, cy, 'font-size:92px;transform:translateY(-50%);color:var(--green)');
+      e.writer = wr(d, e.t, CPS);
+    }
+  });
+  extra.forEach((x) => events.push(x));
+  return { render(t) { boxes.forEach((b, i) => {
+    if (b.j) b.j.style.opacity = clamp((t - Math.max(b.t, boxes[i - 1].t)) / 0.3);
+    const q = (t - b.t) / 0.5; b.b.style.transform = `scale(${q > 0 && q < 1 ? 1 + 0.08 * Math.sin(Math.PI * q) : 1})`;
+  }); } };
+}
+
+// ---------------------------------------------------------------- gráf
+// spec: { t:'graf', id, h: 460, w, pontok: { A: [x, y], … }, nevek: { A: 'Anna' }, elek: ['AB', 'A-C', 'A-A' (hurok)], r: 34, size, iv: { 'AB': 60 } (ívelt él), fok: true }
+//       rejtve: ['E'] -> a pont csak akkor jelenik meg, amikor a do "mutat" kéri
+// do:   { id, mozog: { A: [x, y] }, torol: ['AB'], mutat: ['E'], el: ['AB'] (új él, vagy a meglévő átszínezése), tone, szagg: true, vastag: true,
+//         pont: ['A'] vagy { A: 'red' }, cimke: { A: '3' } (felirat a pont mellett), fok: true | ['A'] (élő fokszám), tags: [{ text, x, y, tone }] }
+function buildGraf(node, spec, events) {
+  const W = spec.w || SLIDE_W, H = spec.h || 460, R0 = spec.r || 34, fs = spec.size || Math.round(R0 * 1.45);
+  const svg = document.createElementNS(SVGNS, 'svg'); svg.setAttribute('class', 'vsvg'); svg.setAttribute('width', W); svg.setAttribute('height', H); node.appendChild(svg);
+  const gE = document.createElementNS(SVGNS, 'g'), gP = document.createElementNS(SVGNS, 'g'); svg.append(gE, gP);
+  const mk = (tag, par, attrs) => { const x = document.createElementNS(SVGNS, tag); Object.entries(attrs).forEach(([k, v]) => x.setAttribute(k, v)); par.appendChild(x); return x; };
+  const names = Object.keys(spec.pontok), P = {};
+  const all = Object.values(spec.pontok), cx = all.reduce((a, p) => a + p[0], 0) / all.length, cyy = all.reduce((a, p) => a + p[1], 0) / all.length;
+  names.forEach((k) => {
+    const nev = spec.nevek ? (spec.nevek[k] ?? k) : k, g = mk('g', gP, {}), w = Math.max(2 * R0, nev.length * fs * 0.48 + 34);
+    const sh = mk('rect', g, { x: -w / 2, y: -R0, width: w, height: 2 * R0, rx: R0, style: 'fill:#fff;stroke:var(--ink);stroke-width:5' });
+    const tx = mk('text', g, { class: 'gnev', y: 3, 'font-size': fs, style: 'fill:var(--ink)' }); tx.textContent = nev;
+    const c = mk('text', g, { class: 'gnev', 'font-size': 50, style: 'fill:var(--purple);opacity:0;paint-order:stroke;stroke:#f4f7ff;stroke-width:9' });
+    P[k] = { g, sh, tx, c, w, x: spec.pontok[k][0], y: spec.pontok[k][1], mozog: [], szin: [], cim: [], fok: Infinity, t: (spec.rejtve || []).includes(k) ? Infinity : -1 };
+  });
+  const pos = (k, t) => { const p = P[k]; let x = p.x, y = p.y; p.mozog.forEach((m) => { const q = easeInOut((t - m.t) / m.dur); x += (m.x - x) * q; y += (m.y - y) * q; }); return [x, y]; };
+  const parse = (e) => { const r = e.includes('-') ? e.split('-') : [e.slice(0, e.length / 2), e.slice(e.length / 2)]; r.forEach((k) => { if (!P[k]) throw new Error('Nincs ilyen pont: ' + e); }); return r; };
+  const E = {}, drawers = [];
+  const key = (a, b) => [a, b].sort().join('-');
+  const line = (a, b, iv, t) => {
+    const [x1, y1] = pos(a, t), [x2, y2] = pos(b, t);
+    if (a === b) return Array.from({ length: 33 }, (_, i) => { const th = Math.PI / 2 + (2 * Math.PI * i) / 32; return [x1 + 44 * Math.cos(th), y1 - R0 - 30 + 44 * Math.sin(th)]; });
+    if (!iv) return [[x1, y1], [x2, y2]];
+    const L = Math.hypot(x2 - x1, y2 - y1) || 1, mx = (x1 + x2) / 2 - ((y2 - y1) / L) * iv * 2, my = (y1 + y2) / 2 + ((x2 - x1) / L) * iv * 2;
+    return Array.from({ length: 25 }, (_, i) => { const q = i / 24, u = 1 - q; return [u * u * x1 + 2 * u * q * mx + q * q * x2, u * u * y1 + 2 * u * q * my + q * q * y2]; });
+  };
+  const cumOf = (pts) => { const c = [0]; for (let i = 1; i < pts.length; i++) c.push(c[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1])); return c; };
+  const stroke = (name, t, dur, tone, szagg, vastag) => {
+    const par = name.endsWith('*'), [a, b] = parse(name.replace('*', '')), k = key(a, b) + (par ? '*' : '');   // 'AB*' = második (párhuzamos) él
+    const iv = (spec.iv || {})[name] || 0, uj = !E[k] || E[k].every((s) => s.until < t);
+    const path = mk('path', gE, { style: `fill:none;stroke-linecap:round;stroke-linejoin:round;stroke:var(--${tone || 'blue'});stroke-width:${uj && !vastag ? 8 : 13}${szagg ? ';stroke-dasharray:20 18' : ''}` });
+    (E[k] = E[k] || []).push({ a, b, iv, path, t, dur, until: Infinity, uj });
+    if (t >= 0) drawers.push({ ws: t, we: t + dur, node, w: W, at: (p) => { const pts = line(a, b, iv, t + dur); return polyAt(pts, cumOf(pts), p); } });
+  };
+  (spec.elek || []).forEach((e) => stroke(e, -2, 1, spec.tone));
+  if (spec.fok) names.forEach((k) => { P[k].fok = -1; });
+  const tags = [];
+  events.forEach((e) => {
+    if (e.kind === 'mozog') Object.entries(e.hova).forEach(([k, [x, y]]) => P[k].mozog.push({ t: e.t, dur: e.dur, x, y }));
+    else if (e.kind === 'torol') { const [a, b] = parse(e.el); (E[key(a, b)] || []).forEach((s) => { if (s.until === Infinity) s.until = e.t; }); }
+    else if (e.kind === 'el') stroke(e.el, e.t, e.dur, e.tone, e.szagg, e.vastag);
+    else if (e.kind === 'pont') P[e.p].szin.push({ t: e.t, tone: e.tone || 'amber' });
+    else if (e.kind === 'mutat') P[e.p].t = e.t;
+    else if (e.kind === 'cimke') P[e.p].cim.push({ t: e.t, v: e.v });
+    else if (e.kind === 'fok') P[e.p].fok = Math.min(P[e.p].fok, e.t);
+    else if (e.kind === 'tag') {
+      const d = document.createElement('div'); d.className = `tag tone-${e.tone || 'purple'}`; d.innerHTML = e.text; d.style.cssText = `left:${e.x}px;top:${e.y}px;z-index:3`; node.appendChild(d);
+      const { chars, strikes } = wrapChars(d); e.writer = makeWriter(chars, strikes, e.t, e.t + Math.max(0.4, chars.length / CPS));
+      if (e.until) tags.push({ d, until: e.until });
+    }
+  });
+  return { drawers, render(t) {
+    const deg = {}; names.forEach((k) => { deg[k] = 0; });
+    Object.values(E).forEach((list) => {
+      let van = false;
+      list.forEach((s) => {
+        const p = clamp((t - s.t) / s.dur), out = 1 - clamp((t - s.until) / 0.4);
+        s.path.style.opacity = p > 0 ? out : 0;
+        if (!(p > 0)) return;
+        if (p >= 0.9 && out > 0.5) van = true;
+        const pts = line(s.a, s.b, s.iv, t), cum = cumOf(pts), q = 0.5 - 0.5 * Math.cos(Math.PI * p);
+        let d = `M${pts[0][0].toFixed(1)} ${pts[0][1].toFixed(1)}`;
+        for (let i = 1; i < pts.length; i++) { if (cum[i] < cum[cum.length - 1] * q) d += `L${pts[i][0].toFixed(1)} ${pts[i][1].toFixed(1)}`; else { const e = polyAt(pts, cum, q); d += `L${e[0].toFixed(1)} ${e[1].toFixed(1)}`; break; } }
+        s.path.setAttribute('d', d);
+      });
+      if (van) { deg[list[0].a]++; deg[list[0].b]++; }
+    });
+    names.forEach((k) => {
+      const p = P[k], [x, y] = pos(k, t);
+      p.g.setAttribute('transform', `translate(${x.toFixed(1)} ${y.toFixed(1)})`);
+      p.g.style.opacity = p.t < 0 ? 1 : clamp((t - p.t) / 0.35);
+      const s = p.szin.filter((o) => t >= o.t).pop();
+      p.sh.style.stroke = s ? `var(--${s.tone})` : 'var(--ink)'; p.sh.style.fill = s ? `color-mix(in srgb, var(--${s.tone}) 28%, #fff)` : '#fff';
+      p.sh.style.strokeWidth = s ? (5 + 5 * Math.max(0, Math.sin(Math.PI * clamp((t - s.t) / 0.5)))).toFixed(1) : 5;
+      // felirat a ponton kívül, a gráf közepétől elfelé
+      const c = p.cim.filter((o) => t >= o.t).pop(), dx = x - cx, dy = y - cyy, L = Math.hypot(dx, dy) || 1;
+      const oldal = (spec.fokhely || {})[k] || [dx / L, dy / L];
+      p.c.setAttribute('x', (oldal[0] * (p.w / 2 + 32)).toFixed(1)); p.c.setAttribute('y', (oldal[1] * (R0 + 32)).toFixed(1));
+      const t0 = c ? c.t : p.fok, v = c ? c.v : String(deg[k]);
+      if (p.c.textContent !== v) p.c.textContent = v;
+      p.c.style.opacity = t0 < 0 ? 1 : clamp((t - t0) / 0.3);
+    });
+    tags.forEach((o) => { o.d.style.opacity = 1 - clamp((t - o.until) / 0.3); });
+  } };
+}
+
+// ---------------------------------------------------------------- kész ábra lépésenként (svg, kulcsolt részekkel)
+// spec: { t:'abra', id, html: '<svg …>', leiras, w }  az svg részein data-k="kulcs"; data-r: kezdetben rejtett; class="huz" pathLength="1": a ceruza húzza meg
+//       data-sz: a részen belül ez a színezhető alakzat (ha nincs, maga a rész)
+// do:   { id, rejt: ['a'], mozgat: { a: [dx, dy] }, mutat: ['a', 'b+c'] (egymás után; a + jelűek egyszerre), szin: [['a', 'red' | '#fca']], leir: 'mi történik' }
+function buildAbra(node, spec, events) {
+  const svg = node.querySelector('svg'), vb = svg.viewBox.baseVal, K = {}, drawers = [];
+  svg.querySelectorAll('[data-k]').forEach((x) => { (K[x.dataset.k] = K[x.dataset.k] || []).push(x); });
+  const st = {};
+  const get = (k) => { if (!K[k]) throw new Error('Nincs ilyen ábrarész: ' + k);
+    return st[k] = st[k] || { els: K[k], vis: [], moz: [], szin: [], huz: K[k].flatMap((x) => [...(x.matches('.huz') ? [x] : []), ...x.querySelectorAll('.huz')]), r0: K[k][0].hasAttribute('data-r') }; };
+  Object.keys(K).forEach(get);
+  const W = spec.w || SLIDE_W;
+  events.forEach((e) => {
+    const o = get(e.k);
+    if (e.kind === 'vis') {
+      o.vis.push({ t: e.t, on: e.on });
+      if (e.on) { o.dur = o.huz.length ? 0.8 : 0; o.ht = e.t;
+        if (o.huz.length) { const h = o.huz[0]; drawers.push({ ws: e.t, we: e.t + 0.8, node, w: W, at: (p) => {
+          const q = h.getPointAtLength(h.getTotalLength() * p), a = svg.getBoundingClientRect(), b = node.getBoundingClientRect(), f = W / b.width, s = a.width / vb.width;
+          return [(a.left - b.left + (q.x - vb.x) * s) * f, (a.top - b.top + (q.y - vb.y) * s) * f]; } }); } }
+    } else if (e.kind === 'moz') o.moz.push(e);
+    else if (e.kind === 'szin') o.szin.push(e);
+  });
+  Object.values(st).forEach((o) => { o.cel = o.els.map((x) => x.querySelector('[data-sz]') || x); o.alap = o.cel.map((x) => getComputedStyle(x).fill); });
+  const MAGYAR = { piros: '#f4a3ad', kek: '#9db8ff', zold: '#9fe0c0', sarga: '#ffdf80', lila: '#cdb8ff', feher: '#ffffff', szurke: '#dfe5f3' };  // = abrak.js C
+  const col = (c) => MAGYAR[c] || (/^[a-z]+$/.test(c) ? `var(--${c})` : c);
+  return { drawers, render(t) {
+    Object.values(st).forEach((o) => {
+      let op = o.r0 ? 0 : 1; o.vis.forEach((v) => { const q = clamp((t - v.t) / 0.35); op += ((v.on ? 1 : 0) - op) * q; });
+      let x = 0, y = 0; o.moz.forEach((m) => { const q = easeInOut((t - m.t) / m.dur); x += (m.d[0] - x) * q; y += (m.d[1] - y) * q; });
+      const on = o.vis.filter((v) => v.on).pop(), pq = on ? (t - on.t) / 0.4 : 2;
+      const sc = !o.huz.length && pq > 0 && pq < 1 ? 1 + 0.12 * Math.sin(Math.PI * pq) : 1;
+      o.els.forEach((el) => { el.style.opacity = op; if (o.moz.length) el.style.translate = `${x.toFixed(1)}px ${y.toFixed(1)}px`; el.style.transformBox = 'fill-box'; el.style.transformOrigin = 'center'; el.style.scale = sc; });
+      if (o.ht != null) o.huz.forEach((h) => { const p = clamp((t - o.ht) / 0.8); h.style.strokeDashoffset = (1 - (p >= 1 ? 1.001 : 0.5 - 0.5 * Math.cos(Math.PI * p))).toFixed(4); h.style.visibility = p > 0.002 ? '' : 'hidden'; });
+      if (o.szin.length) o.cel.forEach((c, i) => { let f = o.alap[i]; o.szin.forEach((z) => { const q = clamp((t - z.t) / 0.4); if (q > 0) f = q >= 1 ? col(z.c) : `color-mix(in srgb, ${col(z.c)} ${Math.round(q * 100)}%, ${f})`; }); c.style.fill = f; });
+    });
+  } };
+}
+
 // ---------------------------------------------------------------- felépítés
 // data: content.js tartalma; timing: [{ start, end, reveals: [lépésenkénti abszolút idő] }]
 window.setup = function (data, timing, brand) {
@@ -937,17 +1130,22 @@ window.setup = function (data, timing, brand) {
       const nxt = items.find((o) => o.step > it.step);
       it.rNext = nxt ? nxt.t0 : Infinity;
     });
-    const bodyHTML = items.map((it, j) => `<div class="el${['line', 'callout'].includes(it.e.t) ? ' hl' : ''}" data-j="${j}"${it.e.t === 'szunet' ? ' style="align-self:center"' : ''}>${elHTML(it.e)}</div>`).join('');
+    const html = items.map((it, j) => `<div class="el${['line', 'callout'].includes(it.e.t) ? ' hl' : ''}" data-j="${j}"${it.e.t === 'szunet' ? ' style="align-self:center"' : ''}>${elHTML(it.e)}</div>`);
+    const bal = items.findIndex((it) => it.e.bal);
+    const resz = (f) => html.filter((_, j) => f(j)).join('');
+    const bodyHTML = bal < 0 ? html.join('') : resz((j) => j !== bal && items[j].e.teljes && j < bal)
+      + `<div class="ketto"><div class="kb" style="width:${items[bal].e.w}px">${html[bal]}</div><div class="kj">${resz((j) => j !== bal && !items[j].e.teljes)}</div></div>`
+      + resz((j) => j > bal && items[j].e.teljes);
     if (isTitle) {
       node.innerHTML = `<div class="tl head"><span class="kicker">${s.kicker}</span><h1>${s.title}</h1><div class="sub">${s.subtitle || ''}</div></div>
         <div class="agenda-list">${bodyHTML}</div>`;
     } else {
-      const compact = items.length >= 5 ? ' compact' : '';
+      const compact = items.length >= (bal < 0 ? 5 : 8) ? ' compact' : '';
       node.innerHTML = `<div class="head"><span class="kicker">${s.kicker}</span><div class="title">${s.title}</div></div>
         <div class="body${compact}">${bodyHTML}</div>`;
     }
     root.appendChild(node);
-    const elNodes = [...node.querySelectorAll('.el')];
+    const elNodes = []; node.querySelectorAll('.el').forEach((x) => { elNodes[+x.dataset.j] = x; });
     const writers = [], els = [], diags = {}, timers = [], verdicts = [];
 
     // lépésenként: a keretek megjelennek, a szövegek egymás után íródnak
@@ -1044,6 +1242,34 @@ window.setup = function (data, timing, brand) {
         });
         return;
       }
+      if (d.spec.t === 'rekesz') {
+        const L = a.e.ir || [], g = Math.min(2.2, Math.max(0.6, 0.85 * (a.t1 - base) / (L.length + (a.e.ered ? 1 : 0) || 1)));
+        L.forEach((o, q) => { d.events.push({ kind: 'ir', ...o, v: String(o.v), tone: o.tone || a.e.tone, t: base + q * g }); R(base + q * g - 0.05, base + q * g + 0.7); });
+        if (a.e.ered) d.events.push({ kind: 'ered', html: a.e.ered, t: base + L.length * g + 0.1 });
+        return;
+      }
+      if (d.spec.t === 'graf') {
+        let cur = base; const x = a.e, lista = (v) => (Array.isArray(v) ? v.map((k) => [k, x.tone]) : Object.entries(v));
+        if (x.mozog) { d.events.push({ kind: 'mozog', hova: x.mozog, t: cur, dur: 1.6 }); R(cur - 0.05, cur + 1.7); cur += 1.7; }
+        if (x.torol) { x.torol.forEach((k) => d.events.push({ kind: 'torol', el: k, t: cur })); R(cur - 0.05, cur + 0.5); cur += 0.5; }
+        if (x.mutat) { x.mutat.forEach((k, q) => { d.events.push({ kind: 'mutat', p: k, t: cur + q * 0.25 }); }); R(cur - 0.05, cur + x.mutat.length * 0.25 + 0.5); cur += x.mutat.length * 0.25 + 0.2; }
+        if (x.pont && !x.pontVegen) { const l = lista(x.pont); l.forEach(([k, tn], q) => d.events.push({ kind: 'pont', p: k, tone: tn, t: cur + q * 0.25 })); R(cur - 0.05, cur + l.length * 0.25 + 0.6); cur += l.length * 0.25; }
+        if (x.fok) (x.fok === true ? Object.keys(d.spec.pontok) : x.fok).forEach((k) => { d.events.push({ kind: 'fok', p: k, t: cur }); R(cur - 0.05, cur + 0.4); });
+        if (x.el) { const g = Math.min(1.1, Math.max(0.16, 0.8 * (a.t1 - cur) / x.el.length)), dur = Math.min(0.75, g * 0.9);
+          x.el.forEach((k, q) => d.events.push({ kind: 'el', el: k, tone: x.tone, szagg: x.szagg, vastag: x.vastag, t: cur + q * g, dur })); R(cur - 0.2, cur + x.el.length * g + 0.4); cur += x.el.length * g; }
+        if (x.cimke) { const l = Object.entries(x.cimke), g = Math.min(0.6, Math.max(0.1, 0.7 * (a.t1 - cur) / l.length)); l.forEach(([k, v], q) => d.events.push({ kind: 'cimke', p: k, v: String(v), t: cur + q * g })); R(cur - 0.05, cur + l.length * g + 0.4); cur += l.length * g; }
+        (x.tags || (x.tag ? [x.tag] : [])).forEach((o) => { d.events.push({ kind: 'tag', ...o, tone: o.tone || x.tone, t: cur + 0.1 }); cur += 0.25 + Math.max(0.4, o.text.replace(/<[^>]+>/g, '').length / CPS); });
+        return;
+      }
+      if (d.spec.t === 'abra') {
+        let cur = base; const x = a.e;
+        if (x.rejt) { x.rejt.forEach((k) => d.events.push({ kind: 'vis', on: false, k, t: cur })); R(cur - 0.05, cur + 0.5); cur += 0.4; }
+        if (x.mozgat) { Object.entries(x.mozgat).forEach(([k, v]) => d.events.push({ kind: 'moz', k, d: v, t: cur, dur: 1.1 })); R(cur - 0.05, cur + 1.2); cur += 1.2; }
+        const sorban = (L, f) => { const g = Math.min(1, Math.max(0.12, 0.75 * (a.t1 - cur) / L.length)); L.forEach((o, q) => { f(o, cur + q * g); R(cur + q * g - 0.2, cur + q * g + 1.05); }); cur += L.length * g; };
+        if (x.mutat) sorban(x.mutat, (o, t) => o.split('+').forEach((k) => d.events.push({ kind: 'vis', on: true, k, t })));
+        if (x.szin) sorban(x.szin, ([k, c], t) => k.split('+').forEach((m) => d.events.push({ kind: 'szin', k: m, c, t })));
+        return;
+      }
       if (d.spec.t === 'domino') {
         if (a.e.szin) { d.events.push({ kind: 'szin', idx: a.e.szin, tone: a.e.tone, t: base }); R(base - 0.05, base + 0.5); }
         if (a.e.dol != null && a.e.dol !== false) {
@@ -1103,7 +1329,7 @@ window.setup = function (data, timing, brand) {
     const drawers = [];
     const dlist = Object.values(diags).map((d) => {
       d.events.sort((x, y) => x.t - y.t);
-      const obj = ({ huzas: buildHuzas, venn: buildVenn, szamegyenes: buildSzamegyenes, esetek: buildEsetek, fa: buildFa, domino: buildDomino }[d.spec.t] || buildDiag)(d.node, d.spec, d.events);
+      const obj = ({ huzas: buildHuzas, venn: buildVenn, szamegyenes: buildSzamegyenes, esetek: buildEsetek, fa: buildFa, domino: buildDomino, rekesz: buildRekesz, graf: buildGraf, abra: buildAbra }[d.spec.t] || buildDiag)(d.node, d.spec, d.events);
       d.events.filter((e) => e.writer).forEach((e) => { writers.push(e.writer); R(e.writer.ws - 0.05, e.writer.we + 0.3); });
       (obj.drawers || []).forEach((dr) => drawers.push(dr));
       return obj;
@@ -1210,7 +1436,7 @@ window.renderAt = function (t) {
       if (penShown || !(t > d.ws - 0.15 && t < d.we + 0.2 && op > 0.5)) return;
       const p = clamp((t - d.ws) / (d.we - d.ws));
       const [px, py] = d.at(0.5 - 0.5 * Math.cos(Math.PI * p));
-      const rc = stageRect(d.node.getBoundingClientRect()), k = rc.width / SLIDE_W;
+      const rc = stageRect(d.node.getBoundingClientRect()), k = rc.width / (d.w || SLIDE_W);
       const po = clamp((t - d.ws + 0.15) / 0.15) * clamp((d.we + 0.2 - t) / 0.2) * op;
       TL.pen.style.transform = `translate(${rc.left + px * k - +TL.pen.dataset.tx}px,${rc.top + py * k - +TL.pen.dataset.ty}px)`;
       TL.pen.style.opacity = po;
@@ -1257,9 +1483,9 @@ window.renderAt = function (t) {
   <div class="info" id="info"></div>
 </div>
 <script>
-const DATA = {"id":"erettsegi_1_4_bizonyitas","course":"Érettségi · 1. Halmazok és logika","lesson":"Tételek és bizonyítások","theme":"blue","bevezeto":[{"say":"Szia! István vagyok, matematikatanár. Ma a bizonyításokról lesz szó. Ne ijedj meg tőle, sokkal egyszerűbb, mint hinnéd!","show":{"t":"nev","at":0.1}},{"say":"Itt a mai fejtörő! Vedd ezt a kifejezést: n a négyzeten, plusz n, plusz 41. Ha n helyére 1-et írsz, 43 jön ki, az prímszám. Ha 2-t, 47, az is prím. És ez így megy tovább, 39-ig minden szám prímet ad!","show":[{"t":"iras","text":"n² + n + 41","at":0.2},{"t":"cimke","html":"43, 47, 53, 61, … mind prím!","at":0.75}]},{"say":"Akkor ez mindig prímszám lesz? Gondolkozz rajta, a videó közben megkapod a választ!","show":[{"t":"emoji","e":"🤔","at":0.05},{"t":"cimke","html":"🔍 A válasz a videóban!","at":0.6}]},{"say":"Ma megnézzük, mi a különbség a definíció és a tétel között, mikor elég egy ellenpélda, hogyan bizonyítunk betűkkel, és megoldunk egy érettségi feladatot is.","show":{"t":"temak","cim":"📋 Mai témák","items":[{"html":"Definíció, tétel, sejtés","szo":"definíció"},{"html":"Példa és ellenpélda","szo":"ellenpélda"},{"html":"Bizonyítás betűkkel","szo":"betűkkel"},{"html":"Érettségi feladat","szo":"érettségi"}]}},{"say":"Füzetet, tollat elő, és kezdjük!","show":[{"t":"emojik","e":["📓","✏️"],"at":0.05},{"t":"csillogas","text":"Kezdjük! 🚀","at":0.6}]}],"slides":[{"kicker":"Az érettségin","title":"Mit kérhetnek az érettségin?","steps":[{"say":"Középszinten nem kell hosszú bizonyításokat írnod. De ezekkel a mondatokkal biztosan találkozol!","show":{"t":"callout","tone":"blue","title":"Középszinten","html":"Rövid, 2–3 lépéses gondolatmenet kell, nem hosszú bizonyítás."}},{"say":"„Válaszát indokolja!” Ez a leggyakoribb. Itt az indoklás külön pontot ér.","show":{"t":"line","tone":"green","icon":"1","html":"„Válaszát indokolja!”"}},{"say":"„Bizonyítsa be!”, „Igazolja!” vagy „Mutassa meg!”. Ez a három ugyanazt jelenti.","show":{"t":"line","tone":"purple","icon":"2","html":"„Bizonyítsa be!”   =   „Igazolja!”   =   „Mutassa meg!”"}},{"say":"„Van-e olyan?” Itt vagy mutatsz egyet, vagy megindoklod, hogy miért nincs.","show":{"t":"line","tone":"indigo","icon":"3","html":"„Van-e olyan…?”   egy példa, vagy indoklás, hogy miért nincs"}},{"say":"Ha csak a végeredményt írod le, ezeknél a feladatoknál pontot veszítesz.","show":{"t":"note","html":"Az indoklás <b>pontot ér</b>: mindig írd le, amit gondoltál!"}}],"num":2},{"kicker":"Fogalmak","title":"Axióma, definíció, tétel, sejtés","steps":[{"say":"Négy fogalmat tisztázzunk! Az axióma olyan alapállítás, amit bizonyítás nélkül elfogadunk. Például: két különböző ponton át pontosan egy egyenes húzható.","show":{"t":"callout","tone":"cyan","title":"Axióma – elfogadjuk","html":"Két különböző ponton át pontosan egy egyenes húzható."}},{"say":"A definíció megmondja, mit jelent egy szó. Ezt nem bizonyítjuk, ebben megállapodunk.","show":{"t":"callout","tone":"blue","title":"Definíció – megállapodunk benne","html":"Prímszám: pontosan két pozitív osztója van."}},{"say":"A tétel olyan állítás, amit már bebizonyítottak. Ilyen a Pitagorasz-tétel.","show":{"t":"callout","tone":"green","title":"Tétel – bebizonyították","html":"Pitagorasz-tétel: derékszögű háromszögben a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup>"}},{"say":"A sejtés olyan állítás, amit igaznak gondolunk, de még senki sem bizonyította be. Ilyen a Goldbach-sejtés: minden 2-nél nagyobb páros szám felírható két prímszám összegeként. Több mint 250 éve keresik rá a bizonyítást!","show":{"t":"callout","tone":"amber","title":"Sejtés – még nem tudjuk","html":"Goldbach: minden 2-nél nagyobb páros szám két prím összege.   (10 = 3 + 7)"}}],"num":3},{"kicker":"Fogalmak","title":"Miből indulunk, hová jutunk?","steps":[{"say":"A legtöbb tétel „ha, akkor” alakú. A „ha” utáni rész a feltétel: ezt tudjuk, ebből indulunk.","show":{"t":"callout","tone":"blue","title":"Feltétel (ezt tudjuk)","html":"<b>Ha</b> egy szám osztható 6-tal, …"}},{"say":"Az „akkor” utáni rész az állítás: ide kell eljutnunk.","show":{"t":"callout","tone":"purple","title":"Állítás (ezt kell megmutatni)","html":"… <b>akkor</b> osztható 3-mal."}},{"say":"A bizonyítás a kettő közötti út, biztos lépésekkel. Ha a szám osztható 6-tal, akkor felírható 6-szor k alakban, ahol k egész szám.","show":{"t":"line","tone":"indigo","icon":"1","html":"a szám = 6k      (k egész)"}},{"say":"A 6k pedig 3-szor 2k. Ez 3-nak a többszöröse, tehát osztható 3-mal. Kész a bizonyítás!","show":{"t":"line","tone":"green","icon":"2","html":"6k = 3 · (2k)   ⟹   osztható 3-mal ✓"}},{"say":"A tipikus hiba az, ha valaki abból indul ki, amit be kellene bizonyítania. Azt még nem tudjuk!","show":{"t":"note","html":"Soha ne abból indulj ki, amit <b>bizonyítani</b> kell!"}}],"num":4},{"kicker":"Példa, ellenpélda","title":"A videó eleji fejtörő","steps":[{"say":"Térjünk vissza a fejtörőre! n a négyzeten, plusz n, plusz 41. 1-től 39-ig tényleg minden számra prímet ad. Akkor ez bizonyítás?","show":{"t":"callout","tone":"blue","title":"🔍 A fejtörő","html":"n<sup>2</sup> + n + 41   minden pozitív egész n-re prímszám?"}},{"say":"Nézzük meg a 40-et! 40-szer 40, plusz 40, plusz 41.","show":{"t":"line","tone":"indigo","icon":"1","html":"n = 40:   40<sup>2</sup> + 40 + 41 = 1681"}},{"say":"Emeld ki a 40-et: 40-szer 41, plusz 41. Ez pontosan 41-szer 41! Nem prím!","show":{"t":"line","tone":"red","icon":"2","html":"40 · 41 + 41 = 41 · 41      nem prím!"}},{"say":"Az állítás tehát hamis, pedig 39 példa is mellette szólt.","show":{"t":"line","tone":"red","icon":"H","html":"n<sup>2</sup> + n + 41 mindig prímszám.      Ellenpélda: n = 40","badge":"Hamis"}},{"say":"Ez a nap legfontosabb mondata: akárhány jó példa sem bizonyítás, de egyetlen ellenpélda már cáfolat.","show":{"t":"result","html":"Sok példa <b>nem bizonyítás</b>. Egy ellenpélda viszont <b>cáfolat</b>!"}}],"num":5},{"kicker":"Bizonyítás betűkkel","title":"Így írd fel betűkkel!","steps":[{"say":"Ha minden számra akarunk valamit megmutatni, betűket használunk. Tanuld meg ezt a kis szótárt! Mindenhol k és n egész számot jelöl.","show":{"t":"callout","tone":"blue","title":"Szótár","html":"k és n egész számot jelöl"}},{"say":"Páros szám: 2k.","show":{"t":"line","tone":"green","icon":"1","html":"páros szám:   <b>2k</b>"}},{"say":"Páratlan szám: 2k plusz 1. Egy párosnál eggyel nagyobb.","show":{"t":"line","tone":"purple","icon":"2","html":"páratlan szám:   <b>2k + 1</b>"}},{"say":"Öttel osztható szám: 5k. Ha 5-tel osztva 2 maradékot ad, akkor 5k plusz 2.","show":{"t":"line","tone":"indigo","icon":"3","html":"5-tel osztható:   <b>5k</b>      5-tel osztva 2 a maradéka:   <b>5k + 2</b>"}},{"say":"Három egymást követő egész szám: n mínusz 1, n, n plusz 1. Ha középre teszed az n-et, sokkal kényelmesebb számolni!","show":{"t":"line","tone":"amber","icon":"4","html":"három egymást követő egész:   <b>n − 1;  n;  n + 1</b>"}}],"num":6},{"kicker":"Bizonyítás betűkkel","title":"Az első bizonyításunk","steps":[{"say":"Bizonyítsuk be: két egymást követő páratlan szám összege mindig osztható 4-gyel!","show":{"t":"callout","tone":"blue","title":"Állítás","html":"Két egymást követő páratlan szám összege osztható 4-gyel."}},{"say":"Előbb próbáljuk ki! 3 meg 5 az 8, 7 meg 9 az 16. Működik, de ez még nem bizonyítás.","show":{"t":"line","tone":"cyan","icon":"🔍","html":"Próba:   3 + 5 = 8      7 + 9 = 16      (ez még nem bizonyítás)"}},{"say":"Írjuk fel betűkkel! A két szám legyen 2k mínusz 1 és 2k plusz 1. Ezek között van a 2k páros szám.","show":{"t":"line","tone":"indigo","icon":"1","html":"a két szám:   2k − 1   és   2k + 1"}},{"say":"Adjuk össze őket! A mínusz 1 és a plusz 1 kiesik, marad 4k.","show":{"t":"line","tone":"indigo","icon":"2","html":"(2k − 1) + (2k + 1) = 4k"}},{"say":"4k a 4-nek többszöröse, tehát osztható 4-gyel. Mivel k bármilyen egész lehet, ezzel az összes esetet egyszerre elintéztük!","show":{"t":"valasz","html":"4k osztható 4-gyel, bármilyen egész a k. ✓"}}],"num":7},{"kicker":"Csapda","title":"Két szám, két betű!","steps":[{"say":"Most egy csapda! Bizonyítsuk be: két páratlan szám összege páros. Figyelj, itt nincs szó arról, hogy egymást követik!","show":{"t":"callout","tone":"blue","title":"Állítás","html":"Két páratlan szám összege mindig páros."}},{"say":"Sokan mindkét számot 2k plusz 1-nek írják. Ez hibás, mert így a két szám egyenlő lenne! Csak azt mutatnád meg, hogy 3 meg 3, 5 meg 5 páros.","show":{"t":"line","tone":"red","icon":"✗","html":"<s>(2k + 1) + (2k + 1)</s>      ez csak két <b>egyenlő</b> szám","badge":"Hibás"}},{"say":"Két különböző számhoz két különböző betű kell: 2a plusz 1 és 2b plusz 1.","show":{"t":"line","tone":"green","icon":"1","html":"a két szám:   2a + 1   és   2b + 1"}},{"say":"Az összegük 2a meg 2b meg 2, kiemeljük a 2-t: 2-szer a plusz b plusz 1.","show":{"t":"line","tone":"green","icon":"2","html":"2a + 1 + 2b + 1 = 2 · (a + b + 1)"}},{"say":"Ez 2-nek többszöröse, tehát páros. Ezzel bebizonyítottuk!","show":{"t":"valasz","html":"2 · (a + b + 1) páros. ✓"}}],"num":8},{"kicker":"Egyenlőtlenség","title":"A négyzet sosem negatív","steps":[{"say":"Egy másik hasznos eszköz: bármely valós szám négyzete nagyobb vagy egyenlő nullánál. Nézzük, hogyan lehet ezt kihasználni!","show":{"t":"callout","tone":"purple","title":"Eszköz","html":"Minden valós számra:   a<sup>2</sup> ≥ 0"}},{"say":"Bizonyítsuk be, hogy x a négyzeten, mínusz 6x, plusz 11 minden valós x-re pozitív!","show":{"t":"callout","tone":"blue","title":"Állítás","html":"x<sup>2</sup> − 6x + 11 &gt; 0   minden valós x-re."}},{"say":"Alakítsuk teljes négyzetté! x mínusz 3 a négyzeten, az x a négyzeten mínusz 6x plusz 9. A 11-ből így még 2 marad.","show":{"t":"line","tone":"indigo","icon":"1","html":"x<sup>2</sup> − 6x + 11 = (x − 3)<sup>2</sup> + 2"}},{"say":"A négyzet legalább 0, tehát az egész legalább 2.","show":{"t":"line","tone":"indigo","icon":"2","html":"(x − 3)<sup>2</sup> ≥ 0      ⟹      (x − 3)<sup>2</sup> + 2 ≥ 2"}},{"say":"Ami legalább 2, az biztosan pozitív. Kész vagyunk!","show":{"t":"valasz","html":"(x − 3)<sup>2</sup> + 2 ≥ 2 &gt; 0 ✓"}}],"num":9},{"kicker":"Keresd a hibát!","title":"Hol a hiba? 2 = 1","steps":[{"say":"Most bebizonyítom neked, hogy 2 egyenlő 1. Figyelj, és keresd a hibát! Legyen a egyenlő b, és egyik sem nulla.","show":{"t":"line","tone":"blue","icon":"1","html":"a = b      (a, b ≠ 0)"}},{"say":"Szorozzuk meg mindkét oldalt a-val, aztán vonjunk ki b négyzetet!","show":[{"t":"line","tone":"blue","icon":"2","html":"a<sup>2</sup> = ab"},{"t":"line","tone":"blue","icon":"3","html":"a<sup>2</sup> − b<sup>2</sup> = ab − b<sup>2</sup>"}]},{"say":"Alakítsuk szorzattá mindkét oldalt, és osszunk a mínusz b-vel!","show":[{"t":"line","tone":"blue","icon":"4","html":"(a + b)(a − b) = b(a − b)"},{"t":"line","tone":"blue","icon":"5","html":"a + b = b"}]},{"say":"Mivel a egyenlő b, ez azt jelenti, hogy 2b egyenlő b, tehát 2 egyenlő 1. Na, hol a hiba?","show":{"t":"line","tone":"amber","icon":"6","html":"2b = b   ⟹   2 = 1   ???"}},{"say":"Állítsd meg a videót, és keresd meg a hibás lépést!","pause":5,"show":{"t":"szunet","sec":5}},{"say":"Az ötödik lépés a hibás! a egyenlő b, tehát a mínusz b az nulla. Nullával osztottunk, azt pedig sosem szabad!","show":{"t":"valasz","html":"a − b = 0,   az 5. lépésben <b>nullával osztottunk!</b>"}}],"num":10},{"kicker":"Gyakorlás","title":"Most te jössz! – 1. és 2.","steps":[{"say":"Most te jössz! Első: igaz-e, hogy ha egy szám osztható 2-vel és 6-tal, akkor osztható 12-vel is? Második: bizonyítsd be, hogy három egymást követő egész szám összege osztható 3-mal!","show":{"t":"feladat","n":0,"szint":2,"html":"1) Igaz vagy hamis? Ha egy szám osztható 2-vel és 6-tal, akkor osztható 12-vel is.\n2) Bizonyítsd be: három egymást követő egész szám összege osztható 3-mal!"}},{"say":"Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!","pause":5,"show":{"t":"szunet","sec":5}},{"say":"Az első hamis. Ellenpélda a 6: osztható 2-vel és 6-tal, de 12-vel nem. Itt egyetlen szám elég volt!","show":{"t":"line","tone":"red","icon":"1","html":"Hamis.   Ellenpélda: 6"}},{"say":"A másodiknál betűk kellenek. A három szám: n mínusz 1, n, n plusz 1.","show":{"t":"line","tone":"indigo","icon":"2","html":"(n − 1) + n + (n + 1) = 3n"}},{"say":"Az összegük 3n, ami 3-nak többszöröse. Ezzel bebizonyítottuk!","show":{"t":"valasz","html":"3n osztható 3-mal, bármilyen egész az n. ✓"}}],"num":11},{"kicker":"Gyakorlás","title":"Most te jössz! – 3.","steps":[{"say":"A harmadik feladat: bizonyítsd be, hogy x a négyzeten, mínusz 10x, plusz 27 minden valós x-re pozitív!","show":{"t":"feladat","n":0,"szint":2,"html":"Bizonyítsd be, hogy minden valós x-re:   x<sup>2</sup> − 10x + 27 &gt; 0"}},{"say":"Egy segítség: a 10 fele 5.","show":{"t":"note","html":"Ötlet: teljes négyzet,   10 : 2 = 5"}},{"say":"Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!","pause":5,"show":{"t":"szunet","sec":5}},{"say":"x mínusz 5 a négyzeten az x a négyzeten mínusz 10x plusz 25. A 27-ből még 2 marad.","show":{"t":"line","tone":"indigo","icon":"1","html":"x<sup>2</sup> − 10x + 27 = (x − 5)<sup>2</sup> + 2"}},{"say":"A négyzet legalább 0, ezért az összeg legalább 2, tehát mindig pozitív.","show":{"t":"valasz","html":"(x − 5)<sup>2</sup> + 2 ≥ 2 &gt; 0 ✓"}}],"num":12},{"kicker":"Érettségi feladat","title":"Van-e olyan háromjegyű szám?","steps":[{"say":"És most egy igazi érettségi feladat 2026 májusából, 3 pontért! Van-e olyan háromjegyű szám, amelyik csupa azonos számjegyből áll, és 2-vel, 3-mal és 5-tel is osztható?","show":{"t":"feladat","n":0,"szint":2,"forras":"2026. május · II. rész, 14. d)","pont":3,"html":"Van-e olyan háromjegyű pozitív egész szám, amelyik csupa azonos számjegyből áll, és 2-vel, 3-mal és 5-tel is osztható? Ha van ilyen szám, akkor adjon meg egyet, ha nincs ilyen, akkor pedig bizonyítsa be, hogy nincs!"}},{"say":"Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!","pause":5,"show":{"t":"szunet","sec":5}},{"say":"Ha egy szám osztható 2-vel és 5-tel is, akkor osztható 10-zel, tehát 0-ra végződik.","show":{"t":"line","tone":"indigo","icon":"1","html":"osztható 2-vel és 5-tel   ⟹   0-ra végződik"}},{"say":"De minden számjegye azonos, tehát csak a 000 lehetne. Ez viszont nem háromjegyű szám!","show":{"t":"line","tone":"indigo","icon":"2","html":"azonos számjegyek   ⟹   000,   ez nem háromjegyű"}},{"say":"Tehát nincs ilyen szám, és be is bizonyítottuk.","show":{"t":"valasz","html":"<b>Nincs ilyen szám.</b>"}},{"say":"Az is teljes pontot ért, ha valaki végignézte mind a kilenc számot 111-től 999-ig. Ha kevés eset van, ez is bizonyítás! De ha csak néhányat próbálsz ki, az nem elég.","show":{"t":"line","tone":"amber","icon":"🎯","html":"<b>Pontozás:</b> mind a 9 eset (111, 222, …, 999) végignézése is teljes értékű"}}],"num":13},{"kicker":"Összefoglalás","title":"Mit vigyél magaddal?","steps":[{"say":"Foglaljuk össze! Cáfolni egyetlen ellenpélda elég, de akárhány jó példa sem bizonyítás.","show":{"t":"line","tone":"red","icon":"1","html":"Egy ellenpélda cáfol, sok példa <b>nem</b> bizonyít."}},{"say":"Ha minden számra kell bizonyítani, írd fel betűkkel: páros 2k, páratlan 2k plusz 1. Két számhoz két betű kell!","show":{"t":"line","tone":"indigo","icon":"2","html":"páros: 2k      páratlan: 2k + 1      két számhoz <b>két betű</b>!"}},{"say":"Egyenlőtlenségnél jusson eszedbe a teljes négyzet, ami sosem negatív.","show":{"t":"line","tone":"purple","icon":"3","html":"egyenlőtlenség: teljes négyzet ≥ 0"}},{"say":"És mindig írd le az indoklást, mert pontot ér!","show":{"t":"line","tone":"green","icon":"4","html":"Az indoklás <b>pontot ér</b>: írd le!"}},{"say":"Ezzel a halmazok és a logika témakör végére értünk. Ügyes voltál, szia!","show":{"t":"result","html":"Kész az első témakör! 🎉"}}],"num":14}]};
-const TIMING = [{"start":0,"end":33.84285714285714,"reveals":[0.44999999999999996,8.357142857142856,14.37142857142857,20.814285714285713,26.9],"pauses":[]},{"start":33.84285714285714,"end":76.52857142857142,"reveals":[34.292857142857144,46.27142857142857,53.07142857142857,59.15714285714286],"pauses":[]},{"start":76.52857142857142,"end":114.72857142857143,"reveals":[76.97857142857143,84.6,89.18571428571428,99.27142857142857,106.21428571428572],"pauses":[]},{"start":114.72857142857143,"end":149.57142857142856,"reveals":[115.17857142857143,125.3,129.74285714285713,135.75714285714287,140.62857142857143],"pauses":[]},{"start":149.57142857142856,"end":183.1285714285714,"reveals":[150.02142857142854,160.4285714285714,162.29999999999998,167.0285714285714,173.1142857142857],"pauses":[]},{"start":183.1285714285714,"end":220.3285714285714,"reveals":[183.5785714285714,190.3428571428571,197.07142857142853,204.79999999999995,209.8142857142857],"pauses":[]},{"start":220.3285714285714,"end":258.59999999999997,"reveals":[220.77857142857138,230.18571428571425,240.91428571428565,246.8571428571428,252.72857142857137],"pauses":[]},{"start":258.59999999999997,"end":293.9428571428571,"reveals":[259.04999999999995,268.8142857142857,275.47142857142853,284.3428571428571,288.57142857142856],"pauses":[]},{"start":293.9428571428571,"end":340.08571428571423,"reveals":[294.3928571428571,303.29999999999995,308.74285714285713,313.97142857142853,321.0571428571428,330.5],"pauses":[{"step":4,"t0":325.09999999999997,"t1":330.09999999999997}]},{"start":340.08571428571423,"end":386.5714285714285,"reveals":[340.5357142857142,354.5142857142857,366.88571428571424,374.7571428571428,380.41428571428565],"pauses":[{"step":1,"t0":361.4857142857142,"t1":366.4857142857142}]},{"start":386.5714285714285,"end":423.9142857142856,"reveals":[387.0214285714285,395.3571428571428,398.0142857142856,410.3857142857142,417.0428571428571],"pauses":[{"step":2,"t0":404.9857142857142,"t1":409.9857142857142}]},{"start":423.9142857142856,"end":481.0571428571427,"reveals":[424.3642857142856,437.34285714285704,449.7142857142856,456.442857142857,463.3142857142856,467.4714285714284],"pauses":[{"step":1,"t0":444.3142857142856,"t1":449.3142857142856}]},{"start":481.0571428571427,"end":515.6142857142855,"reveals":[481.5071428571427,488.77142857142843,497.4285714285713,503.1571428571427,507.24285714285696],"pauses":[]}];
-const SLIDES = [{"nn":"02","title":"Mit kérhetnek az érettségin?","start":0},{"nn":"03","title":"Axióma, definíció, tétel, sejtés","start":33.84285714285714},{"nn":"04","title":"Miből indulunk, hová jutunk?","start":76.52857142857142},{"nn":"05","title":"A videó eleji fejtörő","start":114.72857142857143},{"nn":"06","title":"Így írd fel betűkkel!","start":149.57142857142856},{"nn":"07","title":"Az első bizonyításunk","start":183.1285714285714},{"nn":"08","title":"Két szám, két betű!","start":220.3285714285714},{"nn":"09","title":"A négyzet sosem negatív","start":258.59999999999997},{"nn":"10","title":"Hol a hiba? 2 = 1","start":293.9428571428571},{"nn":"11","title":"Most te jössz! – 1. és 2.","start":340.08571428571423},{"nn":"12","title":"Most te jössz! – 3.","start":386.5714285714285},{"nn":"13","title":"Van-e olyan háromjegyű szám?","start":423.9142857142856},{"nn":"14","title":"Mit vigyél magaddal?","start":481.0571428571427}];
+const DATA = {"id":"erettsegi_1_4_bizonyitas","course":"Érettségi · 1. Halmazok és logika","lesson":"Tételek és bizonyítások","theme":"blue","bevezeto":[{"say":"Szia! István vagyok, matematikatanár. Ma a bizonyításokról lesz szó. Ne ijedj meg tőle, sokkal egyszerűbb, mint hinnéd!","show":{"t":"nev","at":0.1}},{"say":"Itt a mai fejtörő! Vedd ezt a kifejezést: n a négyzeten, plusz n, plusz 41. Ha n helyére 1-et írsz, 43 jön ki, az prímszám. Ha 2-t, 47, az is prím. És ez így megy tovább, 39-ig minden szám prímet ad!","show":[{"t":"iras","text":"n² + n + 41","at":0.2},{"t":"cimke","html":"43, 47, 53, 61, … mind prím!","at":0.75}]},{"say":"Akkor ez mindig prímszám lesz? Gondolkozz rajta, a videó közben megkapod a választ!","show":[{"t":"emoji","e":"🤔","at":0.05},{"t":"cimke","html":"🔍 A válasz a videóban!","at":0.6}]},{"say":"Ma megnézzük, mi a különbség a definíció és a tétel között, mikor elég egy ellenpélda, hogyan bizonyítunk betűkkel, és megkeressük a hibát egy hamis bizonyításban.","show":{"t":"temak","cim":"📋 Mai témák","items":[{"html":"Definíció, tétel, sejtés","szo":"definíció"},{"html":"Példa és ellenpélda","szo":"ellenpélda"},{"html":"Bizonyítás betűkkel","szo":"betűkkel"},{"html":"Hol a hiba?","szo":"hibát"}]}},{"say":"Füzetet, tollat elő, és kezdjük!","show":[{"t":"emojik","e":["📓","✏️"],"at":0.05},{"t":"csillogas","text":"Kezdjük! 🚀","at":0.6}]}],"slides":[{"kicker":"Az érettségin","title":"Mit kérhetnek az érettségin?","steps":[{"say":"Középszinten nem kell hosszú bizonyításokat írnod. De ezekkel a mondatokkal biztosan találkozol!","show":{"t":"callout","tone":"blue","title":"Középszinten","html":"Rövid, 2–3 lépéses gondolatmenet kell, nem hosszú bizonyítás."}},{"say":"„Válaszát indokolja!” Ez a leggyakoribb. Itt az indoklás külön pontot ér.","show":{"t":"line","tone":"green","icon":"1","html":"„Válaszát indokolja!”"}},{"say":"„Bizonyítsa be!”, „Igazolja!” vagy „Mutassa meg!”. Ez a három ugyanazt jelenti.","show":{"t":"line","tone":"purple","icon":"2","html":"„Bizonyítsa be!”   =   „Igazolja!”   =   „Mutassa meg!”"}},{"say":"„Van-e olyan?” Itt vagy mutatsz egyet, vagy megindoklod, hogy miért nincs.","show":{"t":"line","tone":"indigo","icon":"3","html":"„Van-e olyan…?”   egy példa, vagy indoklás, hogy miért nincs"}},{"say":"Ha csak a végeredményt írod le, ezeknél a feladatoknál pontot veszítesz.","show":{"t":"note","html":"Az indoklás <b>pontot ér</b>: mindig írd le, amit gondoltál!"}}],"num":2},{"kicker":"Fogalmak","title":"Axióma, definíció, tétel, sejtés","steps":[{"say":"Négy fogalmat tisztázzunk! Az axióma olyan alapállítás, amit bizonyítás nélkül elfogadunk. Például: két különböző ponton át pontosan egy egyenes húzható.","show":{"t":"callout","tone":"cyan","title":"Axióma – elfogadjuk","html":"Két különböző ponton át pontosan egy egyenes húzható."}},{"say":"A definíció megmondja, mit jelent egy szó. Ezt nem bizonyítjuk, ebben megállapodunk.","show":{"t":"callout","tone":"blue","title":"Definíció – megállapodunk benne","html":"Prímszám: pontosan két pozitív osztója van."}},{"say":"A tétel olyan állítás, amit már bebizonyítottak. Ilyen a Pitagorasz-tétel.","show":{"t":"callout","tone":"green","title":"Tétel – bebizonyították","html":"Pitagorasz-tétel: derékszögű háromszögben a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup>"}},{"say":"A sejtés olyan állítás, amit igaznak gondolunk, de még senki sem bizonyította be. Ilyen a Goldbach-sejtés: minden 2-nél nagyobb páros szám felírható két prímszám összegeként. Több mint 250 éve keresik rá a bizonyítást!","show":{"t":"callout","tone":"amber","title":"Sejtés – még nem tudjuk","html":"Goldbach: minden 2-nél nagyobb páros szám két prím összege.   (10 = 3 + 7)"}}],"num":3},{"kicker":"Fogalmak","title":"Miből indulunk, hová jutunk?","steps":[{"say":"A legtöbb tétel „ha, akkor” alakú. A „ha” utáni rész a feltétel: ezt tudjuk, ebből indulunk.","show":{"t":"callout","tone":"blue","title":"Feltétel (ezt tudjuk)","html":"<b>Ha</b> egy szám osztható 6-tal, …"}},{"say":"Az „akkor” utáni rész az állítás: ide kell eljutnunk.","show":{"t":"callout","tone":"purple","title":"Állítás (ezt kell megmutatni)","html":"… <b>akkor</b> osztható 3-mal."}},{"say":"A bizonyítás a kettő közötti út, biztos lépésekkel. Ha a szám osztható 6-tal, akkor felírható 6-szor k alakban, ahol k egész szám.","show":{"t":"line","tone":"indigo","icon":"1","html":"a szám = 6k      (k egész)"}},{"say":"A 6k pedig 3-szor 2k. Ez 3-nak a többszöröse, tehát osztható 3-mal. Kész a bizonyítás!","show":{"t":"line","tone":"green","icon":"2","html":"6k = 3 · (2k)   ⟹   osztható 3-mal ✓"}},{"say":"A tipikus hiba az, ha valaki abból indul ki, amit be kellene bizonyítania. Azt még nem tudjuk!","show":{"t":"note","html":"Soha ne abból indulj ki, amit <b>bizonyítani</b> kell!"}}],"num":4},{"kicker":"Példa, ellenpélda","title":"A videó eleji fejtörő","steps":[{"say":"Térjünk vissza a fejtörőre! n a négyzeten, plusz n, plusz 41. 1-től 39-ig tényleg minden számra prímet ad. Akkor ez bizonyítás?","show":{"t":"callout","tone":"blue","title":"🔍 A fejtörő","html":"n<sup>2</sup> + n + 41   minden pozitív egész n-re prímszám?"}},{"say":"Nézzük meg a 40-et! 40-szer 40, plusz 40, plusz 41.","show":{"t":"line","tone":"indigo","icon":"1","html":"n = 40:   40<sup>2</sup> + 40 + 41 = 1681"}},{"say":"Emeld ki a 40-et: 40-szer 41, plusz 41. Ez pontosan 41-szer 41! Nem prím!","show":{"t":"line","tone":"red","icon":"2","html":"40 · 41 + 41 = 41 · 41      nem prím!"}},{"say":"Az állítás tehát hamis, pedig 39 példa is mellette szólt.","show":{"t":"line","tone":"red","icon":"H","html":"n<sup>2</sup> + n + 41 mindig prímszám.      Ellenpélda: n = 40","badge":"Hamis"}},{"say":"Ez a nap legfontosabb mondata: akárhány jó példa sem bizonyítás, de egyetlen ellenpélda már cáfolat.","show":{"t":"result","html":"Sok példa <b>nem bizonyítás</b>. Egy ellenpélda viszont <b>cáfolat</b>!"}}],"num":5},{"kicker":"Bizonyítás betűkkel","title":"Így írd fel betűkkel!","steps":[{"say":"Ha minden számra akarunk valamit megmutatni, betűket használunk. Tanuld meg ezt a kis szótárt! Mindenhol k és n egész számot jelöl.","show":{"t":"callout","tone":"blue","title":"Szótár","html":"k és n egész számot jelöl"}},{"say":"Páros szám: 2k.","show":{"t":"line","tone":"green","icon":"1","html":"páros szám:   <b>2k</b>"}},{"say":"Páratlan szám: 2k plusz 1. Egy párosnál eggyel nagyobb.","show":{"t":"line","tone":"purple","icon":"2","html":"páratlan szám:   <b>2k + 1</b>"}},{"say":"Öttel osztható szám: 5k. Ha 5-tel osztva 2 maradékot ad, akkor 5k plusz 2.","show":{"t":"line","tone":"indigo","icon":"3","html":"5-tel osztható:   <b>5k</b>      5-tel osztva 2 a maradéka:   <b>5k + 2</b>"}},{"say":"Három egymást követő egész szám: n mínusz 1, n, n plusz 1. Ha középre teszed az n-et, sokkal kényelmesebb számolni!","show":{"t":"line","tone":"amber","icon":"4","html":"három egymást követő egész:   <b>n − 1;  n;  n + 1</b>"}}],"num":6},{"kicker":"Bizonyítás betűkkel","title":"Az első bizonyításunk","steps":[{"say":"Bizonyítsuk be: két egymást követő páratlan szám összege mindig osztható 4-gyel!","show":{"t":"callout","tone":"blue","title":"Állítás","html":"Két egymást követő páratlan szám összege osztható 4-gyel."}},{"say":"Előbb próbáljuk ki! 3 meg 5 az 8, 7 meg 9 az 16. Működik, de ez még nem bizonyítás.","show":{"t":"line","tone":"cyan","icon":"🔍","html":"Próba:   3 + 5 = 8      7 + 9 = 16      (ez még nem bizonyítás)"}},{"say":"Írjuk fel betűkkel! A két szám legyen 2k mínusz 1 és 2k plusz 1. Ezek között van a 2k páros szám.","show":{"t":"line","tone":"indigo","icon":"1","html":"a két szám:   2k − 1   és   2k + 1"}},{"say":"Adjuk össze őket! A mínusz 1 és a plusz 1 kiesik, marad 4k.","show":{"t":"line","tone":"indigo","icon":"2","html":"(2k − 1) + (2k + 1) = 4k"}},{"say":"4k a 4-nek többszöröse, tehát osztható 4-gyel. Mivel k bármilyen egész lehet, ezzel az összes esetet egyszerre elintéztük!","show":{"t":"valasz","html":"4k osztható 4-gyel, bármilyen egész a k. ✓"}}],"num":7},{"kicker":"Csapda","title":"Két szám, két betű!","steps":[{"say":"Most egy csapda! Bizonyítsuk be: két páratlan szám összege páros. Figyelj, itt nincs szó arról, hogy egymást követik!","show":{"t":"callout","tone":"blue","title":"Állítás","html":"Két páratlan szám összege mindig páros."}},{"say":"Sokan mindkét számot 2k plusz 1-nek írják. Ez hibás, mert így a két szám egyenlő lenne! Csak azt mutatnád meg, hogy 3 meg 3, 5 meg 5 páros.","show":{"t":"line","tone":"red","icon":"✗","html":"<s>(2k + 1) + (2k + 1)</s>      ez csak két <b>egyenlő</b> szám","badge":"Hibás"}},{"say":"Két különböző számhoz két különböző betű kell: 2a plusz 1 és 2b plusz 1.","show":{"t":"line","tone":"green","icon":"1","html":"a két szám:   2a + 1   és   2b + 1"}},{"say":"Az összegük 2a meg 2b meg 2, kiemeljük a 2-t: 2-szer a plusz b plusz 1.","show":{"t":"line","tone":"green","icon":"2","html":"2a + 1 + 2b + 1 = 2 · (a + b + 1)"}},{"say":"Ez 2-nek többszöröse, tehát páros. Ezzel bebizonyítottuk!","show":{"t":"valasz","html":"2 · (a + b + 1) páros. ✓"}}],"num":8},{"kicker":"Egyenlőtlenség","title":"A négyzet sosem negatív","steps":[{"say":"Egy másik hasznos eszköz: bármely valós szám négyzete nagyobb vagy egyenlő nullánál. Nézzük, hogyan lehet ezt kihasználni!","show":{"t":"callout","tone":"purple","title":"Eszköz","html":"Minden valós számra:   a<sup>2</sup> ≥ 0"}},{"say":"Bizonyítsuk be, hogy x a négyzeten, mínusz 6x, plusz 11 minden valós x-re pozitív!","show":{"t":"callout","tone":"blue","title":"Állítás","html":"x<sup>2</sup> − 6x + 11 &gt; 0   minden valós x-re."}},{"say":"Alakítsuk teljes négyzetté! x mínusz 3 a négyzeten, az x a négyzeten mínusz 6x plusz 9. A 11-ből így még 2 marad.","show":{"t":"line","tone":"indigo","icon":"1","html":"x<sup>2</sup> − 6x + 11 = (x − 3)<sup>2</sup> + 2"}},{"say":"A négyzet legalább 0, tehát az egész legalább 2.","show":{"t":"line","tone":"indigo","icon":"2","html":"(x − 3)<sup>2</sup> ≥ 0      ⟹      (x − 3)<sup>2</sup> + 2 ≥ 2"}},{"say":"Ami legalább 2, az biztosan pozitív. Kész vagyunk!","show":{"t":"valasz","html":"(x − 3)<sup>2</sup> + 2 ≥ 2 &gt; 0 ✓"}}],"num":9},{"kicker":"Keresd a hibát!","title":"Hol a hiba? 2 = 1","steps":[{"say":"Most bebizonyítom neked, hogy 2 egyenlő 1. Figyelj, és keresd a hibát! Legyen a egyenlő b, és egyik sem nulla.","show":{"t":"line","tone":"blue","icon":"1","html":"a = b      (a, b ≠ 0)"}},{"say":"Szorozzuk meg mindkét oldalt a-val, aztán vonjunk ki b négyzetet!","show":[{"t":"line","tone":"blue","icon":"2","html":"a<sup>2</sup> = ab"},{"t":"line","tone":"blue","icon":"3","html":"a<sup>2</sup> − b<sup>2</sup> = ab − b<sup>2</sup>"}]},{"say":"Alakítsuk szorzattá mindkét oldalt, és osszunk a mínusz b-vel!","show":[{"t":"line","tone":"blue","icon":"4","html":"(a + b)(a − b) = b(a − b)"},{"t":"line","tone":"blue","icon":"5","html":"a + b = b"}]},{"say":"Mivel a egyenlő b, ez azt jelenti, hogy 2b egyenlő b, tehát 2 egyenlő 1. Na, hol a hiba?","show":{"t":"line","tone":"amber","icon":"6","html":"2b = b   ⟹   2 = 1   ???"}},{"say":"Állítsd meg a videót, és keresd meg a hibás lépést!","pause":5,"show":{"t":"szunet","sec":5}},{"say":"Az ötödik lépés a hibás! a egyenlő b, tehát a mínusz b az nulla. Nullával osztottunk, azt pedig sosem szabad!","show":{"t":"valasz","html":"a − b = 0,   az 5. lépésben <b>nullával osztottunk!</b>"}}],"num":10},{"kicker":"Összefoglalás","title":"Mit vigyél magaddal?","steps":[{"say":"Foglaljuk össze! Cáfolni egyetlen ellenpélda elég, de akárhány jó példa sem bizonyítás.","show":{"t":"line","tone":"red","icon":"1","html":"Egy ellenpélda cáfol, sok példa <b>nem</b> bizonyít."}},{"say":"Ha minden számra kell bizonyítani, írd fel betűkkel: páros 2k, páratlan 2k plusz 1. Két számhoz két betű kell!","show":{"t":"line","tone":"indigo","icon":"2","html":"páros: 2k      páratlan: 2k + 1      két számhoz <b>két betű</b>!"}},{"say":"Egyenlőtlenségnél jusson eszedbe a teljes négyzet, ami sosem negatív.","show":{"t":"line","tone":"purple","icon":"3","html":"egyenlőtlenség: teljes négyzet ≥ 0"}},{"say":"És mindig írd le az indoklást, mert pontot ér!","show":{"t":"line","tone":"green","icon":"4","html":"Az indoklás <b>pontot ér</b>: írd le!"}},{"say":"A következő, feladatmegoldó videóban gyakorló feladatokon és egy érettségi feladaton próbálod ki mindezt. Ügyes voltál, szia!","show":{"t":"result","html":"Jönnek a feladatok! 💪"}}],"num":11}]};
+const TIMING = [{"start":0,"end":33.84285714285714,"reveals":[0.44999999999999996,8.357142857142856,14.37142857142857,20.814285714285713,26.9],"pauses":[]},{"start":33.84285714285714,"end":76.52857142857142,"reveals":[34.292857142857144,46.27142857142857,53.07142857142857,59.15714285714286],"pauses":[]},{"start":76.52857142857142,"end":114.72857142857143,"reveals":[76.97857142857143,84.6,89.18571428571428,99.27142857142857,106.21428571428572],"pauses":[]},{"start":114.72857142857143,"end":149.57142857142856,"reveals":[115.17857142857143,125.3,129.74285714285713,135.75714285714287,140.62857142857143],"pauses":[]},{"start":149.57142857142856,"end":183.1285714285714,"reveals":[150.02142857142854,160.4285714285714,162.29999999999998,167.0285714285714,173.1142857142857],"pauses":[]},{"start":183.1285714285714,"end":220.3285714285714,"reveals":[183.5785714285714,190.3428571428571,197.07142857142853,204.79999999999995,209.8142857142857],"pauses":[]},{"start":220.3285714285714,"end":258.59999999999997,"reveals":[220.77857142857138,230.18571428571425,240.91428571428565,246.8571428571428,252.72857142857137],"pauses":[]},{"start":258.59999999999997,"end":293.9428571428571,"reveals":[259.04999999999995,268.8142857142857,275.47142857142853,284.3428571428571,288.57142857142856],"pauses":[]},{"start":293.9428571428571,"end":340.08571428571423,"reveals":[294.3928571428571,303.29999999999995,308.74285714285713,313.97142857142853,321.0571428571428,330.5],"pauses":[{"step":4,"t0":325.09999999999997,"t1":330.09999999999997}]},{"start":340.08571428571423,"end":378.49999999999994,"reveals":[340.5357142857142,347.79999999999995,356.4571428571428,362.1857142857142,366.2714285714285],"pauses":[]}];
+const SLIDES = [{"nn":"02","title":"Mit kérhetnek az érettségin?","start":0},{"nn":"03","title":"Axióma, definíció, tétel, sejtés","start":33.84285714285714},{"nn":"04","title":"Miből indulunk, hová jutunk?","start":76.52857142857142},{"nn":"05","title":"A videó eleji fejtörő","start":114.72857142857143},{"nn":"06","title":"Így írd fel betűkkel!","start":149.57142857142856},{"nn":"07","title":"Az első bizonyításunk","start":183.1285714285714},{"nn":"08","title":"Két szám, két betű!","start":220.3285714285714},{"nn":"09","title":"A négyzet sosem negatív","start":258.59999999999997},{"nn":"10","title":"Hol a hiba? 2 = 1","start":293.9428571428571},{"nn":"11","title":"Mit vigyél magaddal?","start":340.08571428571423}];
 const HANG = false;
 (function () {
   const info = window.setup(DATA, TIMING, DATA.lesson);

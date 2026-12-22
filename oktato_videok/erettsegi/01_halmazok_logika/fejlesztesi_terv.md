@@ -10,15 +10,15 @@ A döntés alapja: 13 középszintű és 13 emelt szintű feladatsorból hányba
 
 | Altéma | Közép | Emelt | Középszintű videók | Emelt kiegészítő videók |
 |---|---|---|---|---|
-| 1.1 Halmazműveletek, Venn-diagram | **13 / 13** | 10 / 13 | tananyag + feladatmegoldás | 1 videó |
-| 1.2 Számhalmazok, intervallumok | 0 / 13 | 2 / 13 | **csak tananyag** (a végén 3 rövid feladattal) | 1 videó |
-| 1.3 Matematikai logika | **9 / 13** | 7 / 13 | tananyag + feladatmegoldás | 1 videó |
-| 1.4 Tételek és bizonyítások | 1 / 13 | 2 / 13 | **csak tananyag** (a végén 4 feladattal) | tananyag + feladatmegoldás |
+| 1.1 Halmazműveletek, Venn-diagram | **13 / 13** | 10 / 13 | tananyag + feladatmegoldás | emelt tananyag + emelt feladatmegoldás |
+| 1.2 Számhalmazok, intervallumok | 0 / 13 | 2 / 13 | tananyag + feladatmegoldás (gyakorló feladatok) | emelt tananyag + emelt feladatmegoldás |
+| 1.3 Matematikai logika | **9 / 13** | 7 / 13 | tananyag + feladatmegoldás | emelt tananyag + emelt feladatmegoldás |
+| 1.4 Tételek és bizonyítások | 1 / 13 | 2 / 13 | tananyag + feladatmegoldás (1 érettségi + gyakorló feladatok) | emelt tananyag + emelt feladatmegoldás |
 
-**Összesen: 6 középszintű + 5 emelt szintű videó.**
+**Összesen: 8 középszintű + 8 emelt szintű videó** (2026-12-22 óta; korábban 6 + 5, lásd a fájl végét).
 
-- **Az 1.2-höz nem kell külön gyakorló videó.** Középszinten önálló feladatként egyszer sem volt, csak más feladatok részeként (pl. függvény értelmezési tartománya). A tudás viszont kell a későbbi témakörökhöz.
-- **Az 1.4-hez középszinten nem kell külön gyakorló videó.** Egyetlen 3 pontos részfeladat volt (2026. május, 14. d), ez bekerül a tananyagvideóba.
+- **Az 1.2-nek is van külön feladatmegoldó videója** (a tanár döntése, 2026-12-22: minden altémánál külön tananyag és feladatmegoldás). Középszinten önálló feladatként egyszer sem volt, ezért a videó saját, érettségi szintű gyakorló feladatokból áll (intervallumok, számhalmazok, értelmezési tartomány).
+- **Az 1.4-nek is van külön középszintű feladatmegoldó videója** (2026-12-22). Egyetlen 3 pontos részfeladat volt (2026. május, 14. d): ez a feladatmegoldó videó utolsó feladata, mellette saját gyakorló feladatok.
 - **Az emelt anyag külön videó**, nem a középszintű vége. Így a középszintű diák nem fut bele számára fölösleges részbe, az emelt szintű pedig mindkettőt megnézi.
 
 ## 2. Közös felépítés
@@ -73,7 +73,7 @@ Fejtörő: „100 embert megkérdeztek. 70-en szeretik a kávét, 60-an a teát,
 | 8 | 2022. okt. 16. b) | 7 | 33 fő, három program, x a közepén: egyenlet | 3 |
 | 🏠 | 2025. máj. 16. c) | 8 | Alfa, Béta, Gamma szolgáltató | 10 (a videóban csak a végeredmény) |
 
-### 1.2 Tananyag – Számhalmazok, intervallumok (kb. 12 perc, külön gyakorló videó nélkül)
+### 1.2 Tananyag – Számhalmazok, intervallumok (kb. 12 perc; a feladatok a külön feladatmegoldó videóban)
 Fejtörő: „Melyik a legnagyobb szám, amelyik kisebb 5-nél? 4,9? 4,99? 4,999?” (válasz a 7. dián: nincs ilyen, ezért kell a nyílt intervallum)
 
 | # | Dia | Tartalom | Ábra |
@@ -90,9 +90,9 @@ Fejtörő: „Melyik a legnagyobb szám, amelyik kisebb 5-nél? 4,9? 4,99? 4,999
 | 10 | Különbség: a legtöbb hiba helye | [−3; 1], mert az 1 nincs B-ben | számegyenes |
 | 11 | Komplementer | minden végpont átfordul | számegyenes |
 | 12 | Hány részhalmaz? | 2ⁿ, döntési fa; nem n²! | döntési fa |
-| 13 | Most te jössz! 1. | A = ]−1; 4], B = [2; 7[ → metszet, unió, A \ B | számegyenes |
-| 14 | Most te jössz! 2–3. | a metszet egész elemei: 2, 3, 4 · 32 részhalmaz → 5 elem | – |
-| 15 | Összefoglalás | – | – |
+| 13 | Összefoglalás | a végén utalás a feladatmegoldó videóra | – |
+
+*2026-12-22: a korábbi 13–14. dia („Most te jössz!” 1–3.) átkerült az 1.2 feladatmegoldó videóba.*
 
 ### 1.3 Tananyag – Matematikai logika (kb. 12 perc)
 Fejtörő: „Anyukád azt mondja: ha megírod a leckét, mehetsz moziba. Nem írtad meg, mégis mehettél. Hazudott?” (válasz a 8. dián: nem)
@@ -128,7 +128,7 @@ Fejtörő: „Anyukád azt mondja: ha megírod a leckét, mehetsz moziba. Nem í
 | 8 | 2024. okt. 15. c), d) | 5 | tengelyes ⟹ középpontos szimmetria, és a megfordítása | H (húrtrapéz), H (paralelogramma) |
 | 🏠 | 2023. máj. 13. d) | 2 | az (x + 3)² − 2,25 függvény értékkészlete az összes valós szám? | H |
 
-### 1.4 Tananyag – Tételek és bizonyítások (kb. 12 perc, külön gyakorló videó nélkül)
+### 1.4 Tananyag – Tételek és bizonyítások (kb. 12 perc; a feladatok a külön feladatmegoldó videóban)
 Fejtörő: „n² + n + 41. Beírom az 1-et: 43, prím. A 2-t: 47, prím. 39-ig minden szám prímet ad. Akkor mindig prím lesz?” (válasz az 5. dián: n = 40-nél 41 · 41)
 
 | # | Dia | Tartalom |
@@ -143,31 +143,33 @@ Fejtörő: „n² + n + 41. Beírom az 1-et: 43, prím. A 2-t: 47, prím. 39-ig 
 | 8 | Két szám, két betű | 2a + 1 és 2b + 1, nem kétszer 2k + 1 |
 | 9 | Egyenlőtlenség teljes négyzettel | x² − 6x + 11 = (x − 3)² + 2 > 0 |
 | 10 | Hol a hiba? 2 = 1 | nullával osztottunk |
-| 11 | Most te jössz! 1–2. | „2-vel és 6-tal osztható ⟹ 12-vel is”: hamis (6) · három egymást követő egész összege 3n |
-| 12 | Most te jössz! 3. | x² − 10x + 27 = (x − 5)² + 2 > 0 |
-| 13 | Érettségi feladat | 2026. máj. 14. d) (3 pont): nincs csupa azonos jegyű háromjegyű szám, amely 2-vel, 3-mal és 5-tel is osztható |
-| 14 | Összefoglalás | – |
+| 11 | Összefoglalás | a végén utalás a feladatmegoldó videóra |
+
+*2026-12-22: a korábbi 11–13. dia (a három „Most te jössz!” és a 2026. máj. 14. d)) átkerült az 1.4 feladatmegoldó videóba.*
 
 ## 4. Emelt szintű kiegészítő videók (második ütem)
 
 | Videó | Tartalom | Érettségi feladatok a végén |
 |---|---|---|
-| **1.1 E** (kb. 13 perc) | műveleti tulajdonságok; De Morgan és bizonyítása; legalább / legfeljebb feladatok; ismeretlen hármas metszet | 2022. máj. 3. a) → 15 és 31 · 2026. máj. 3. a) → 80 · 2023. máj. 7. c) → 90 |
-| **1.2 E** (kb. 12 perc) | 2ⁿ bizonyítása; végtelen halmazok, párba állítás; ℚ megszámlálható, ℝ nem | 2021. okt. 4. a) → 2¹⁰ = 1024 · 2022. okt. 7. a) |
-| **1.3 E** (kb. 13 perc) | kontrapozíció; szükséges és elégséges feltétel; kizáró „vagy”; a „ha…, akkor…” tagadása | 2021. okt. 1. b), c) · 2024. máj. 2. c) · 2024. okt. 1. d) → A igaz, B hamis, C nem dönthető el |
+| **1.1 E tananyag** | műveleti tulajdonságok; De Morgan és bizonyítása; legalább / legfeljebb feladatok; ismeretlen hármas metszet (saját kidolgozott minta) | – (áthelyezve az 1.1 E feladatmegoldásba) |
+| **1.1 E feladatmegoldás** | lásd a fájl végét | 2022. máj. 3. a) · 2026. máj. 3. a) · 2020. okt. 8. a) · 2024. okt. 5. d) · 2023. máj. 7. c) |
+| **1.2 E tananyag** | 2ⁿ bizonyítása; végtelen halmazok, párba állítás; ℚ megszámlálható, ℝ nem | – (áthelyezve az 1.2 E feladatmegoldásba) |
+| **1.2 E feladatmegoldás** | lásd a fájl végét | 2021. okt. 4. a) · 2022. okt. 7. a), b) |
+| **1.3 E tananyag** | kontrapozíció; szükséges és elégséges feltétel; kizáró „vagy”; a „ha…, akkor…” tagadása | – (áthelyezve az 1.3 E feladatmegoldásba) |
+| **1.3 E feladatmegoldás** | lásd a fájl végét | 2023. máj. 2. c) · 2026. okt. 6. a) · 2024. okt. 1. a), b), d) · 2024. máj. 2. c) · 2021. okt. 1. b), c) · 2021. máj. 5. c) |
 | **1.4 E tananyag** (kb. 15 perc) | indirekt bizonyítás: √2, végtelen sok prím; skatulyaelv; teljes indukció (dominó); hogyan mondd el a szóbelin | – |
 | **1.4 E feladatmegoldás** (kb. 13 perc) | skatulyaelv maradékokkal és négyzetben (saját, érettségi szintű); indukció: 1 + 3 + … + (2n − 1), 3 osztja 4ⁿ − 1-et | 2023. okt. 9. b), c) (12 pont) |
 
-A diák és a szövegek az `emelt_tananyag/` és az `emelt_feladatmegoldas/` mappák forgatókönyveiben vannak. Az 1.2 E-be a 2022. okt. 7. b) is bekerült (4 él).
+A diák és a szövegek az `emelt_tananyag/` és az `emelt_feladatmegoldas/` mappák forgatókönyveiben vannak.
 
 ## 5. Mappák és nevek
 ```
 oktato_videok/erettsegi/01_halmazok_logika/
   fejlesztesi_terv.md                     (ez a fájl)
-  01_halmazmuveletek/   tananyag/  feladatmegoldas/  emelt_tananyag/
-  02_szamhalmazok/      tananyag/                    emelt_tananyag/
-  03_logika/            tananyag/  feladatmegoldas/  emelt_tananyag/
-  04_bizonyitas/        tananyag/                    emelt_tananyag/  emelt_feladatmegoldas/
+  01_halmazmuveletek/   tananyag/  feladatmegoldas/  emelt_tananyag/  emelt_feladatmegoldas/
+  02_szamhalmazok/      tananyag/  feladatmegoldas/  emelt_tananyag/  emelt_feladatmegoldas/
+  03_logika/            tananyag/  feladatmegoldas/  emelt_tananyag/  emelt_feladatmegoldas/
+  04_bizonyitas/        tananyag/  feladatmegoldas/  emelt_tananyag/  emelt_feladatmegoldas/
 ```
 - Minden mappában `content.js` + `forgatokonyv.md`; a hang és a videó ugyanúgy kerül ide, mint a 8. osztálynál.
 - Fájlnév pl. `erettsegi_1_1_halmazmuveletek`, `erettsegi_1_1_halmazmuveletek_feladatmegoldas`.
@@ -206,4 +208,84 @@ A fül minden érettségi altémánál megvan, jelenleg a „Hamarosan” kárty
 6. ☐ Hangfelvétel, végleges videók, feltöltés a Videótárba (altémánként is mehet).
 7. ✅ Emelt kiegészítők: mind az 5 videó `content.js`-e és forgatókönyve (2026-12-19). ☐ Hangfelvétel, végleges videók.
 
+8. ✅ Kiegészítő videók (2026-12-22): 1.2 és 1.4 feladatmegoldás, 1.1 E, 1.2 E és 1.3 E feladatmegoldás (lásd a fájl végét). ☐ Hangfelvétel.
+
 Az 1.3 azért jön az 1.2 előtt, mert jóval gyakoribb a vizsgán.
+
+## Kiegészítő videók (2026-12-22): minden altémához külön feladatmegoldás
+
+A tanár döntése: minden altémánál külön videó a tananyag és a feladatmegoldás, középszinten és emelt szinten is. Ahol kevés a hivatalos feladat, saját, érettségi szintű gyakorló feladatok kerülnek be (a kártyán „Gyakorló feladat”, pontszám nélkül). Öt új videó készült; a content.js, a forgatókönyv és a csúszkás előnézet kész, a diák állóképen ellenőrizve. Hang még nincs.
+
+### 1.2 Feladatmegoldás – Számhalmazok, intervallumok (`02_szamhalmazok/feladatmegoldas/`, 11 dia)
+| # | Forrás | Pont | Feladat | Eredmény |
+|---|---|---|---|---|
+| 1 | gyakorló (a tananyagból áthelyezve) | – | A = ]−1; 4], B = [2; 7[: ∩, ∪, A \ B | [2; 4], ]−1; 7[, ]−1; 2[ |
+| 2 | gyakorló (a tananyagból áthelyezve) | – | a [2; 4] egész elemei · 32 részhalmaz | 3 egész · 5 elem |
+| 3 | gyakorló | – | 0, √16, −7, ⅜, √20, √2·√18 a halmazábrán | ℕ: 0, 4, 6 · ℤ: −7 · ℚ: ⅜ · ℝ \ ℚ: √20 |
+| 4 | gyakorló | – | egyenlőtlenség ⟷ intervallum | ]−2; 5], [−1; ∞[, ]−∞; 0[ ∪ [4; ∞[, −3 ≤ x < 1 |
+| 5 | gyakorló | – | A = [−2; 3], B = ]0; ∞[: ∩, A \ B, B \ A, komplementer | ]0; 3], [−2; 0], ]3; ∞[, ]−∞; −2[ ∪ ]3; ∞[ |
+| 6 | gyakorló | – | értelmezési tartomány: √(x − 2), 1 : (x + 3), √(6 − 2x), √(x + 1) : (x − 4) | [2; ∞[, ℝ \ {−3}, ]−∞; 3], [−1; 4[ ∪ ]4; ∞[ |
+| 7 | gyakorló | – | x + 4 > 2x − 1 és 3x + 6 ≥ 0 | [−2; 5[, egészek: −2 … 4 |
+| 🏠 | gyakorló | – | {x ∈ ℤ \| −2 < x ≤ 2} részhalmazai | 16, ebből 8 tartalmazza a 0-t |
+
+### 1.4 Feladatmegoldás – Tételek és bizonyítások (`04_bizonyitas/feladatmegoldas/`, 10 dia)
+| # | Forrás | Pont | Feladat | Eredmény |
+|---|---|---|---|---|
+| 1 | gyakorló (a tananyagból) | – | 2-vel és 6-tal ⟹ 12-vel? és a megfordítása | hamis (6); a megfordítás igaz |
+| 2 | gyakorló | – | „Minden prím páratlan”, „Van 3-ra végződő négyzetszám” tagadása | mindkét tagadás igaz (2; végződések) |
+| 3 | gyakorló | – | „bizonyítás” példákkal: két páratlan összege 4-gyel osztható? | példa ≠ bizonyítás; hamis: 1 + 5 = 6 |
+| 4 | gyakorló (a tananyagból) | – | három egymást követő egész összege | 3n |
+| 5 | gyakorló | – | páratlan szám négyzete páratlan | 2(2k² + 2k) + 1 |
+| 6 | gyakorló (a tananyagból) | – | x² − 10x + 27 > 0 | (x − 5)² + 2 ≥ 2 |
+| 7 | gyakorló | – | két egymást követő pozitív egész összege 100? | nincs (2n + 1 páratlan) |
+| 8 | 2026. máj. 14. d) (a tananyagból) | 3 | csupa azonos jegyű háromjegyű, 2-vel, 3-mal, 5-tel osztható | nincs ilyen |
+| 🏠 | gyakorló | – | négy egymást követő egész összege nem osztható 4-gyel | 4(n + 1) + 2 |
+
+### 1.1 E Feladatmegoldás – Halmazműveletek (`01_halmazmuveletek/emelt_feladatmegoldas/`, 16 dia, 27 pontnyi érettségi feladat)
+| # | Forrás | Pont | Feladat | Eredmény |
+|---|---|---|---|---|
+| 1 | 2022. máj. 3. a) (az E tananyagból) | 5 | 50 lakó, nem szemüveges férfiak | legalább 15, legfeljebb 31 |
+| 2 | gyakorló | – | A \ (B ∪ C) = (A \ B) ∩ (A \ C) bizonyítása | elemmódszer |
+| 3 | 2026. máj. 3. a) (az E tananyagból) | 5 | 300-ig sem 2-vel, sem 3-mal, sem 5-tel | 80 |
+| 4 | 2020. okt. 8. a) | 5 | háromjegyűek, A \ (B ∩ C) (1-es, 2-es, 3-as jegy) | 246 |
+| 5 | 2024. okt. 5. d) | 5 | két kocka, (k, z) párok Venn-diagramon | B ∩ C üres; példák: (1;1), (1;2), (2;3), (1;3), (2;2), (2;4) |
+| 6 | gyakorló (a bevezető fejtörője) | – | 30 fő: 24, 22, 20 – mindhármat legalább / legfeljebb | 6 és 20 |
+| 7 | 2023. máj. 7. c) (az E tananyagból) | 7 | selejtraktár, T, H, E kódok | 90 |
+| 🏠 | gyakorló | – | 1–100: sem 2-vel, sem 3-mal, sem 7-tel | 28 |
+
+### 1.2 E Feladatmegoldás – Részhalmazok, számhalmazok (`02_szamhalmazok/emelt_feladatmegoldas/`, 11 dia, 11 pontnyi érettségi feladat)
+| # | Forrás | Pont | Feladat | Eredmény |
+|---|---|---|---|---|
+| 1 | 2021. okt. 4. a) (az E tananyagból) | 3 | belépőkártyák, ötszög | 2¹⁰ = 1024 > 400, jut |
+| 2 | gyakorló | – | {1; …; 10}: 1 benne, 2 nem · legalább háromelemű | 256 · 968 |
+| 3 | 2022. okt. 7. a) (az E tananyagból) | 3 | f(x) = 3⁻ˣ értékei a halmazábrán | 9 ∈ ℕ, 1/√3 ∈ ℝ \ ℚ, 1/243 ∈ ℚ \ ℤ |
+| 4 | 2022. okt. 7. b) (az E tananyagból) | 5 | racionális összegek gráfja | 4 él |
+| 5 | gyakorló (a bevezető fejtörője) | – | irrac. + irrac., rac. + irrac., irrac. · irrac. | H, I, I |
+| 6 | gyakorló | – | párba állítás: ℤ ⟷ 3ℤ, ]0; 1[ ⟷ ]2; 7[ | n ↦ 3n, x ↦ 5x + 2 |
+| 7 | gyakorló | – | két racionális között van irracionális | a + (b − a)·√2/2 |
+| 🏠 | gyakorló | – | {1; …; 10} páros összegű részhalmazai | 512 |
+
+### 1.3 E Feladatmegoldás – Matematikai logika (`03_logika/emelt_feladatmegoldas/`, 14 dia, 27 pontnyi érettségi feladat)
+| # | Forrás | Pont | Feladat | Eredmény |
+|---|---|---|---|---|
+| 1 | 2023. máj. 2. c) | 2 | „Bármely két rendszám különböző” tagadása | C |
+| 2 | 2026. okt. 6. a) | 2 | mértani közép egész ⟹ számtani is? | hamis (1 és 4) |
+| 3 | 2024. okt. 1. a), b) | 5 | a > 6, b > 8 ⟹ számtani közép > 7; megfordítás | igaz; a megfordítás hamis (5 és 11) |
+| 4 | 2024. máj. 2. c) (az E tananyagból) | 3 | A = B̄ ⟹ A ∩ B = ∅ megfordítása | hamis (A = {1}, B = {2}) |
+| 5 | 2024. okt. 1. d) (az E tananyagból) | 3 | (A ∧ ¬B) ∧ (A ∨ ¬C) igaz | A igaz, B hamis, C nem dönthető el |
+| 6 | gyakorló | – | n² páros ⟹ n páros (kontrapozíció), tagadás, szükséges és elégséges | igaz; A ∧ ¬B; szükséges és elégséges |
+| 7 | 2021. okt. 1. b), c) (az E tananyagból) | 7 | x > 7 ⟹ x² − 9x + 14 > 0; megfordítás | igaz; a megfordítás hamis (x = 0) |
+| 8 | 2021. máj. 5. c) | 5 | (A ∧ B) ∨ C valószínűsége | 0,744 |
+| 🏠 | gyakorló | – | (A ⟹ B) ∨ (B ⟹ A) | mindig igaz |
+
+### Áthelyezések
+- `02_szamhalmazok/tananyag/`: a 13–14. dia (3 rövid „Most te jössz!” feladat) → `02_szamhalmazok/feladatmegoldas/` 1–2. feladat. A tananyag 13 diás lett; a végén utalás a feladatmegoldó videóra.
+- `04_bizonyitas/tananyag/`: a 11–13. dia (3 „Most te jössz!” feladat és a 2026. máj. 14. d)) → `04_bizonyitas/feladatmegoldas/` 1., 4., 6. és 8. feladat. A tananyag 11 diás lett; a témalistában az „Érettségi feladat” helyett „Hol a hiba?”.
+- `01_halmazmuveletek/emelt_tananyag/`: a 11–15. dia (2022. máj. 3. a), 2026. máj. 3. a), 2023. máj. 7. c)) → az 1.1 E feladatmegoldás 1., 3. és 7. feladata. Helyettük egy saját kidolgozott minta (11. dia: három halmaz, súlyozott számolás: 40 fő, 30 + 18 + 12, pontosan kettő 10 → mindhárom 5). A tananyag 12 diás.
+- `02_szamhalmazok/emelt_tananyag/`: a 6., 13. és 14. dia (2021. okt. 4. a), 2022. okt. 7. a), b)) → az 1.2 E feladatmegoldás 1., 3. és 4. feladata. A tananyag 12 diás.
+- `03_logika/emelt_tananyag/`: a 11–14. dia (2021. okt. 1. b), c), 2024. máj. 2. c), 2024. okt. 1. d)) → az 1.3 E feladatmegoldás 7., 4. és 5. feladata. A tananyag 11 diás.
+- Minden érintett tananyagban igazítva: a bevezető témalistája, a „mit kérnek” szöveg és az összefoglalás vége (utalás a feladatmegoldó videóra).
+
+### Kimaradt hivatalos feladatok
+- 2025. máj. 6. a), b) (függvények konvexitás, monotonitás szerint a Venn-diagramon) és 2026. okt. 7. a), b) (sorozatok határérték, korlátosság szerint): a feladattérkép ide is sorolja őket, de a függvényvizsgálat és a határérték ismerete kell hozzájuk. A függvényes és a sorozatos témakörben a helyük.
+- 2020. máj. 6. a), 2021. okt. 3. a), 2025. máj. 9. b), 2026. máj. 6. b): már szerepelnek más témakörök videóiban (kombinatorika, számelmélet, gráfok).

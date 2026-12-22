@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 50 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–16. dia)
+3. **A lecke** (02–12. dia)
 
 ---
 
@@ -40,8 +40,8 @@ Szia! István vagyok, matematikatanár. Ez a videó az emelt szintű érettségi
 ▸ Gondolkozz rajta, a videó közben megkapod a választ!
 <sub>🖥️ melletted: 🤔</sub>
 
-▸ Ma megnézzük a műveletek tulajdonságait, bebizonyítjuk a De Morgan-azonosságokat, aztán jönnek a legalább és legfeljebb típusú kérdések, a végén pedig három emelt szintű érettségi feladat.
-<sub>🖥️ melletted: témalista „📋 Mai témák”: 1. Műveleti tulajdonságok · 2. De Morgan-azonosságok · 3. „Legalább” és „legfeljebb” · 4. Három érettségi feladat (egyenként jelennek meg, ahogy mondod)</sub>
+▸ Ma megnézzük a műveletek tulajdonságait, bebizonyítjuk a De Morgan-azonosságokat, aztán jönnek a legalább és legfeljebb típusú kérdések, a végén pedig egy háromhalmazos feladatot egyenletekkel oldunk meg.
+<sub>🖥️ melletted: témalista „📋 Mai témák”: 1. Műveleti tulajdonságok · 2. De Morgan-azonosságok · 3. „Legalább” és „legfeljebb” · 4. Három halmaz egyenletekkel (egyenként jelennek meg, ahogy mondod)</sub>
 
 ▸ Füzetet, tollat elő, és kezdjük!
 <sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
@@ -216,118 +216,33 @@ Térjünk vissza a fejtörőre! 50 fős csoport, 36-an tudnak angolul, 29-en né
 
 ---
 
-## 11. dia – 1. feladat: A társasház lakói
+## 11. dia – Kidolgozott minta: ismeretlenek három halmaznál
 
 🎙️ Hangfájl: **11**
 
-Jöjjön az első érettségi feladat! Egy társasházban 50-en laknak. A lakók 38 százaléka nő, 32 százaléka szemüveges. Legalább, illetve legfeljebb hány nem szemüveges férfi lehet?
-<sub>🖥️ képernyőn: 1. feladat ★★ (2022. május · I. rész, 3. a), 5 pont): Egy társasházban 50-en laknak. A lakók 38%-a nő, 32%-a szemüveges.
-Legalább, illetve legfeljebb hányan lehetnek a lakók között a nem szemüveges férfiak?</sub>
+Végül egy kidolgozott minta, mert az emelt szinten a három halmaznál sokszor hiányzik a középső adat. Egy 40 fős osztályban mindenki tanul legalább egy nyelvet az angol, a német és a francia közül. Angolt 30-an, németet 18-an, franciát 12-en tanulnak, pontosan két nyelvet 10-en. Hányan tanulják mindhármat?
+<sub>🖥️ képernyőn: Minta: 40 fő, mindenki tanul legalább egy nyelvet.   Angol 30, német 18, francia 12.   Pontosan két nyelvet 10-en tanulnak.   Hányan tanulják mindhármat?</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
+▸ Két ismeretlen kell: x-en tanulnak pontosan egy nyelvet, y-an mindhármat.
+<sub>🖥️ képernyőn: pontosan egy nyelv: x      pontosan kettő: 10      mindhárom: y</sub>
 
-▸ Előbb a létszámok: 19 nő, tehát 31 férfi. 16 szemüveges, tehát 34 nem szemüveges.
-<sub>🖥️ képernyőn: férfi: 50 − 19 = 31      nem szemüveges: 50 − 16 = 34</sub>
+▸ Fejenként számolva mindenki egyszer szerepel: x meg 10 meg y, az 40.
+<sub>🖥️ képernyőn: fejenként:   x + 10 + y = 40</sub>
 
-▸ Legfeljebb 31, ha egyik férfi sem szemüveges.
-<sub>🖥️ képernyőn: legfeljebb 31:  ha egyik férfi sem szemüveges</sub>
+▸ A három létszám összegében viszont aki két nyelvet tanul, kétszer szerepel, aki hármat, háromszor. Ez 30 meg 18 meg 12, vagyis 60.
+<sub>🖥️ képernyőn: nyelvenként:   x + 2 · 10 + 3y = 30 + 18 + 12 = 60</sub>
 
-▸ Legalább 31 mínusz 16, az 15, ha minden szemüveges lakó férfi. A képlettel is ennyi: 31 meg 34 mínusz 50.
-<sub>🖥️ képernyőn: legalább 31 − 16 = 15:  ha minden szemüveges férfi</sub>
+▸ Vond ki az elsőt a másodikból: 10 meg 2y egyenlő 20, tehát y egyenlő 5, és x egyenlő 25.
+<sub>🖥️ képernyőn: ✓ 10 + 2y = 20   ⟹   y = 5 fő tanulja mindhármat      (x = 25)</sub>
 
-▸ Az öt pontból kettő a létszámokért jár, a többi a két határért és az indoklásukért.
-<sub>🖥️ képernyőn: Pontozás: létszámok 2 + legfeljebb 1 + legalább 2</sub>
+▸ Ez a súlyozott számolás: mindenkit annyiszor számolunk, ahány halmazban benne van. A feladatmegoldó videóban egy érettségi feladatban is ilyen egyenletrendszer lesz.
+<sub>🖥️ képernyőn: Súlyozott számolás: mindenki annyiszor számít, ahány halmazban benne van.</sub>
 
 ---
 
-## 12. dia – 2. feladat: Egyikkel sem osztható
+## 12. dia – Mit vigyél magaddal?
 
 🎙️ Hangfájl: **12**
-
-A második feladat 2026 májusából való. A 300-nál nem nagyobb pozitív egészek között hány olyan van, amelyik sem 2-vel, sem 3-mal, sem 5-tel nem osztható?
-<sub>🖥️ képernyőn: 2. feladat ★★ (2026. május · I. rész, 3. a), 5 pont): Legyen H a 300-nál nem nagyobb pozitív egész számok halmaza.
-Hány olyan eleme van H-nak, amely nem osztható sem 2-vel, sem 3-mal, sem 5-tel?</sub>
-
-▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
-▸ De Morgan szerint ez az unió komplementere. Számoljuk meg tehát azokat, amelyek legalább az egyikkel oszthatók! 2-vel 150, 3-mal 100, 5-tel 60.
-<sub>🖥️ képernyőn: 2-vel: 150      3-mal: 100      5-tel: 60</sub>
-
-▸ A párok: 6-tal 50, 10-zel 30, 15-tel 20. Mindhárommal, vagyis 30-cal 10.
-<sub>🖥️ képernyőn: 6-tal: 50      10-zel: 30      15-tel: 20      30-cal: 10</sub>
-
-▸ Szita: 310 mínusz 100 plusz 10, az 220. A válasz 300 mínusz 220, vagyis 80.
-<sub>🖥️ képernyőn: ✓ 300 − (310 − 100 + 10) = 300 − 220 = 80</sub>
-
-▸ Van egy ügyes gyorsítás is: 30-asával ismétlődik a minta. Az első 30 szám között 8 ilyen van, és 300-ig tízszer ismétlődik. 8-szor 10, az 80.
-<sub>🖥️ képernyőn: Másképp: 1–30 között 8 ilyen szám van,   8 · 10 = 80</sub>
-
----
-
-## 13. dia – 3. feladat: A selejtraktár
-
-🎙️ Hangfájl: **13**
-
-A harmadik a legnehezebb, 7 pontért. Egy selejtraktárban a termékek háromféle hibakódot kaphatnak: T, H és E. Olvasd el figyelmesen az adatokat!
-<sub>🖥️ képernyőn: 3. feladat ★★★ (2023. május · II. rész, 7. c), 7 pont): A selejtes termékek T, H és E kódot kaphatnak, akár többfélét is.
-• A csak T, a csak H és a csak E kódú termékek száma megegyezik.
-• Olyan termék nincs, amelynek háromféle kódja is van.
-• T kódja 35, H kódja 40, E kódja 45 terméknek van.
-• T és E kódja kétszer annyi terméknek van, mint T és H kódja.
-Hány selejtes termék van a raktárban?</sub>
-
-▸ Állítsd meg a videót, rajzolj halmazábrát, és vezess be ismeretleneket!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
----
-
-## 14. dia – 3. megoldás: ismeretlenek az ábrán
-
-🎙️ Hangfájl: **14**
-
-Rajzoljuk fel! Középre 0 kerül, mert háromféle kódja egyik terméknek sincs.
-<sub>🖥️ képernyőn: [Venn-diagram: alaphalmaz, T (35), H (40), E (45) megrajzolása] | [ábra: 1 elem a helyére]</sub>
-
-▸ A három külső rész egyenlő, legyen mind a három x.
-<sub>🖥️ képernyőn: [ábra: 3 elem a helyére, (T\(H∪E))∪(H\(T∪E))∪(E\(T∪H)) besatírozása]</sub>
-
-▸ T és H kódja y darabnak van, akkor T és E kódja 2y darabnak.
-<sub>🖥️ képernyőn: [ábra: 2 elem a helyére, (T∩H\E)∪(T∩E\H) besatírozása]</sub>
-
-▸ A H és E közös részéről semmit sem tudunk, legyen z.
-<sub>🖥️ képernyőn: [ábra: 1 elem a helyére, (H∩E)\T besatírozása]</sub>
-
----
-
-## 15. dia – 3. megoldás: egyenletrendszer
-
-🎙️ Hangfájl: **15**
-
-Írjuk fel a három kört! T: x meg y meg 2y, az 35.
-<sub>🖥️ képernyőn: x + 3y = 35</sub>
-
-▸ H: x meg y meg z, az 40. E: x meg 2y meg z, az 45.
-<sub>🖥️ képernyőn: x + y + z = 40 | x + 2y + z = 45</sub>
-
-▸ Vond ki a harmadikból a másodikat! Majdnem minden kiesik, marad y egyenlő 5. Ebből x egyenlő 20, z pedig 15.
-<sub>🖥️ képernyőn: E − H:   y = 5   ⟹   x = 20   ⟹   z = 15</sub>
-
-▸ Az összes termék: háromszor x, meg y, meg 2y, meg z. 60 meg 15 meg 15, az 90.
-<sub>🖥️ képernyőn: ✓ 3x + 3y + z = 60 + 15 + 15 = 90 termék</sub>
-
-▸ Ne állj meg az ismeretleneknél! A kérdés az összes termék száma volt. Az utolsó összeadás is pontot ér.
-<sub>🖥️ képernyőn: A végén mindig arra válaszolj, amit kérdeztek!</sub>
-
----
-
-## 16. dia – Mit vigyél magaddal?
-
-🎙️ Hangfájl: **16**
 
 Foglaljuk össze! De Morgan: a felülvonást kettévágod, és a jel megfordul.
 <sub>🖥️ képernyőn: A̅∪̅B̅ = A̅ ∩ B̅      A̅∩̅B̅ = A̅ ∪ B̅</sub>
@@ -341,9 +256,9 @@ Foglaljuk össze! De Morgan: a felülvonást kettévágod, és a jel megfordul.
 ▸ Ha sok az ismeretlen, tedd be őket az ábrába, és írj fel körönként egy egyenletet!
 <sub>🖥️ képernyőn: Ismeretlenek az ábrába, körönként egy egyenlet</sub>
 
-▸ A következő emelt szintű videóban a végtelen halmazokkal foglalkozunk. Ügyes voltál, szia!
-<sub>🖥️ képernyőn: Folytatjuk a végtelennel! ♾️</sub>
+▸ Az emelt szintű érettségi feladatokat a következő, feladatmegoldó videóban oldjuk meg együtt. Ügyes voltál, szia!
+<sub>🖥️ képernyőn: Jönnek az érettségi feladatok! 💪</sub>
 
 ---
 
-*Becsült hossz: kb. 8 perc.*
+*Becsült hossz: kb. 6 perc.*

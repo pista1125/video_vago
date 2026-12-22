@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–15. dia)
+3. **A lecke** (02–13. dia)
 
 ---
 
@@ -272,55 +272,9 @@ Egy rövid kitérő, ami szintén elő szokott kerülni. Hány részhalmaza van 
 
 ---
 
-## 13. dia – Most te jössz! – 1.
+## 13. dia – Mit vigyél magaddal?
 
 🎙️ Hangfájl: **13**
-
-Most te jössz! A a mínusz 1-től 4-ig tartó, balról nyílt, jobbról zárt intervallum. B a 2-től 7-ig tartó, balról zárt, jobbról nyílt intervallum. Add meg a metszetüket, az uniójukat és az A mínusz B halmazt!
-<sub>🖥️ képernyőn: Feladat ★★: A = ]−1; 4]      B = [2; 7[
-Add meg:   A ∩ B,   A ∪ B,   A \ B</sub>
-
-▸ Állítsd meg a videót, rajzolj számegyenest, és próbáld meg egyedül!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
-▸ Rajzoljuk fel! Felül az A, alatta a B.
-<sub>🖥️ képernyőn: [számegyenes -3-tól 9-ig] | [ábra: ]</sub>
-
-▸ Metszet: 2-től 4-ig. A 2 és a 4 is benne van mindkettőben, tehát zárt. Unió: mínusz 1-től 7-ig, mindkét végén nyílt.
-<sub>🖥️ képernyőn: A ∩ B = [2; 4]      A ∪ B = ]−1; 7[</sub>
-
-▸ A mínusz B: mínusz 1-től 2-ig. A 2 benne van B-ben, tehát kiesik. Nyílt a vége!
-<sub>🖥️ képernyőn: A \ B = ]−1; 2[      mert 2 ∈ B</sub>
-
----
-
-## 14. dia – Most te jössz! – 2. és 3.
-
-🎙️ Hangfájl: **14**
-
-Két rövid kérdés még! Az első: az előbbi metszetben, a 2-től 4-ig tartó zárt intervallumban hány egész szám van? A második: egy halmaznak 32 részhalmaza van. Hány eleme van a halmaznak?
-<sub>🖥️ képernyőn: Feladat ★: 1) Hány egész szám van a [2; 4] intervallumban?
-2) Egy halmaznak 32 részhalmaza van. Hány eleme van?</sub>
-
-▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
-<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
-
-▸ Az első: a 2, a 3 és a 4, tehát három egész szám. A két végpont is számít, mert zárt az intervallum.
-<sub>🖥️ képernyőn: 2;  3;  4      ⟶      3 egész szám</sub>
-
-▸ Valós számból viszont végtelen sok van benne! Ha egész számokat kérdeznek, azokat fel kell sorolni.
-<sub>🖥️ képernyőn: Valós szám végtelen sok van benne, egész csak 3.</sub>
-
-▸ A második: 2 hányadik hatványa a 32? 2, 4, 8, 16, 32: az ötödik. Tehát 5 eleme van.
-<sub>🖥️ képernyőn: 2n = 32 = 25      ⟶      5 elem</sub>
-
----
-
-## 15. dia – Mit vigyél magaddal?
-
-🎙️ Hangfájl: **15**
 
 Foglaljuk össze! Természetes, egész, racionális, valós: mindegyik benne van a következőben. Gyökös számnál előbb egyszerűsíts!
 <sub>🖥️ képernyőn: ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ      gyökös szám: előbb egyszerűsíts!</sub>
@@ -334,9 +288,9 @@ Foglaljuk össze! Természetes, egész, racionális, valós: mindegyik benne van
 ▸ Egy n elemű halmaznak 2 az n-ediken részhalmaza van.
 <sub>🖥️ képernyőn: n elem ⟶ 2n részhalmaz</sub>
 
-▸ A következő témában a matematikai logikával folytatjuk. Ügyes voltál, szia!
-<sub>🖥️ képernyőn: Folytatjuk a logikával! 💪</sub>
+▸ A következő videóban feladatokon gyakoroljuk az intervallumokat és a számhalmazokat. Ügyes voltál, szia!
+<sub>🖥️ képernyőn: Jönnek a gyakorló feladatok! 💪</sub>
 
 ---
 
-*Becsült hossz: kb. 8 perc.*
+*Becsült hossz: kb. 7 perc.*

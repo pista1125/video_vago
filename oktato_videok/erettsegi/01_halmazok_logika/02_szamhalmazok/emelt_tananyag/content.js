@@ -1,6 +1,6 @@
 // Érettségi · 1. Halmazok és logika · 1.2 Számhalmazok · EMELT SZINTŰ KIEGÉSZÍTŐ (részhalmazok száma, számosság)
 // Forrás: skillup-academy …/01-halmazok-logika/02-szamhalmazok-intervallumok (theory.tsx, EMELT részek) + emelt szintű OH-feladatok.
-// A középszintű tananyagvideóra épül (../tananyag). Hangfájlok: 02 … 15.
+// A középszintű tananyagvideóra épül (../tananyag). Az érettségi feladatok a ../emelt_feladatmegoldas videóban vannak. Hangfájlok: 02 … 12.
 const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, fej, tabla, tort, SZUNET } = require('../../../../engine/elemek');
 
 const O6 = '1.3fr 1fr 1fr 1fr 1fr 1fr', O7 = '1.4fr 1fr 1fr 1fr 1fr 1fr .7fr', O5 = '1fr 1fr 1fr 1fr 1fr';
@@ -17,12 +17,12 @@ module.exports = {
       show: [{ t: 'emojik', e: ['🏨', '🧳'], size: 120, at: 0.1 }, { t: 'iras', text: '1, 2, 3, 4, …  mind foglalt', at: 0.5 }, { t: 'jel', text: '?', at: 0.9 }] },
     { say: 'Gondolkozz rajta, a videó közben megkapod a választ!',
       show: { t: 'emoji', e: '🤔', at: 0.05 } },
-    { say: 'Ma bebizonyítjuk, hány részhalmaza van egy halmaznak. Megtanuljuk, hogyan lehet végtelen halmazokat párba állítani, és kiderül, hogy a végtelenek sem egyformák. Közben két érettségi feladatot is megoldunk.',
+    { say: 'Ma bebizonyítjuk, hány részhalmaza van egy halmaznak. Megtanuljuk, hogyan lehet végtelen halmazokat párba állítani, és kiderül, hogy a végtelenek sem egyformák. Azt is megnézzük, hány legalább kételemű részhalmaz van.',
       show: { t: 'temak', cim: '📋 Mai témák', items: [
         { html: 'A 2ⁿ bizonyítása', szo: 'részhalmaza' },
         { html: 'Párba állítás', szo: 'párba' },
         { html: 'Kétféle végtelen', szo: 'egyformák' },
-        { html: 'Érettségi feladatok', szo: 'érettségi' }] } },
+        { html: 'Legalább kételemű részhalmazok', szo: 'kételemű' }] } },
     { say: 'Füzetet, tollat elő, és kezdjük!',
       show: [{ t: 'emojik', e: ['📓', '✏️'], at: 0.05 }, { t: 'csillogas', text: 'Kezdjük! 🚀', at: 0.6 }] },
   ],
@@ -31,7 +31,7 @@ module.exports = {
     { kamera: true, kicker: 'Érettségi · Emelt szint · 1.2', title: 'Részhalmazok, végtelen halmazok – emelt szint', steps: [] },
     // 2
     { kicker: 'Emelt szint', title: 'Mire kell ez az emelt érettségin?', steps: [
-      { say: 'Az írásbelin ez a téma ritkábban jön elő, de akkor szép, rövid pontokat ér. Kettőt meg is oldunk belőlük.',
+      { say: 'Az írásbelin ez a téma ritkábban jön elő, de akkor szép, rövid pontokat ér. Ezeket a feladatmegoldó videóban oldjuk meg.',
         show: sor('blue', '1', '<b>Írásbeli:</b> részhalmazok száma, számhalmazok – ritkább, de rövid') },
       { say: 'A szóbelin viszont a halmazok számosságáról is lehet beszélni, és ott a bizonyítás a lényeg.',
         show: sor('purple', '2', '<b>Szóbeli:</b> számosság, végtelen halmazok – itt a gondolatmenet számít') },
@@ -69,15 +69,6 @@ module.exports = {
       { say: '256 mínusz 1 mínusz 8, az 247.', show: valasz('256 − 1 − 8 = <b>247</b>') },
     ] },
     // 6
-    { kicker: 'Érettségi feladat', title: '1. feladat: Belépőkártyák', steps: [
-      { say: 'Nézzük, hogyan kérdezték ezt az érettségin! Egy konferencián minden belépőkártyán egy ötszög látható az átlóival. Az oldalak és átlók közül valahányat megvastagítanak, akár egyet sem, akár mindet. 400 résztvevő van. Jut mindenkinek különböző kártya?',
-        show: feladat(1, 1, '2021. október · I. rész, 4. a)', 3, 'A belépőkártyán egy konvex ötszög és az átlói láthatók. A szakaszok közül valahányat (akár egyet sem, akár az összeset) megvastagítanak, így különböző kártyák készülnek.\nA konferenciának 400 résztvevője lesz. <b>Jut-e mindenkinek különböző belépőkártya?</b>') },
-      SZUNET(),
-      { say: 'Az ötszögnek 5 oldala és 5 átlója van, ez 10 szakasz.', show: sor('blue', '1', '5 oldal + 5 átló = 10 szakasz') },
-      { say: 'Mindegyik vagy vastag, vagy nem: két lehetőség. Ez pontosan a 0–1 kód! Összesen 2 a tizediken, vagyis 1024 kártya.', show: sor('indigo', '2', '2<sup>10</sup> = 1024 különböző kártya') },
-      { say: '1024 több, mint 400, tehát igen, mindenkinek jut.', show: valasz('1024 &gt; 400   ⟹   <b>igen, jut</b>') },
-    ] },
-    // 7
     { kicker: 'Végtelen', title: 'A végtelen szálloda', steps: [
       { say: 'És most a videó eleji kérdés! Végtelen sok szoba, mind foglalt, és jön egy új vendég. Van megoldás?',
         show: kiemelt('blue', '🏨 A fejtörő', 'Végtelen sok szoba, mind foglalt. Tudsz szobát adni egy új vendégnek?') },
@@ -87,7 +78,7 @@ module.exports = {
       { say: 'Véges szállodában ez nem menne, mert az utolsó szobából nincs hová költözni. A végtelen halmazok másképp viselkednek, mint a végesek!',
         show: jegyzet('Ez a Hilbert-szálloda. Véges szállodában az utolsó vendég kint maradna.') },
     ] },
-    // 8
+    // 7
     { kicker: 'Végtelen', title: 'Mikor van „ugyanannyi” elem?', steps: [
       { say: 'Honnan tudod, hogy egy teremben ugyanannyi szék van, mint ember? Nem kell megszámolni: ha mindenki ül, és nincs üres szék, akkor ugyanannyi. Ez a párba állítás.',
         show: kiemelt('blue', 'Egyenlő számosság', 'Két halmaz elemei <b>párba állíthatók</b>: mindenkinek pontosan egy párja van, és senki sem marad ki.') },
@@ -97,7 +88,7 @@ module.exports = {
         show: sor('green', '✓', 'n ⟷ 2n      <b>ugyanolyan számosságú</b>, pedig valódi részhalmaz!') },
       { say: 'Véges halmazzal ilyet nem lehet csinálni. Végtelennel mindig!', show: jegyzet('Egy végtelen halmaz párba állítható egy valódi részhalmazával.') },
     ] },
-    // 9
+    // 8
     { kicker: 'Végtelen', title: 'Egész számból is ugyanannyi van', steps: [
       { say: 'És az egész számokkal mi a helyzet? Azok mindkét irányban végtelenek. Ha először az összes pozitívat sorolnánk fel, sosem jutnánk el a negatívokig.',
         show: sor('red', '✗', '<s>0, 1, 2, 3, 4, …, −1, −2, …</s>      a negatívokig sosem érünk el') },
@@ -107,7 +98,7 @@ module.exports = {
       { say: 'Az olyan végtelen halmazt, amelynek az elemei így megsorszámozhatók, megszámlálhatóan végtelennek nevezzük.',
         show: kiemelt('purple', 'Megszámlálhatóan végtelen', 'Az elemei <b>sorszámozhatók</b>: párba állítható a természetes számokkal.') },
     ] },
-    // 10
+    // 9
     { kicker: 'Végtelen', title: 'A racionális számok is sorba rendezhetők', steps: [
       { say: 'Most valami igazán meglepő! Két tört között mindig végtelen sok másik tört van. Mégis sorba lehet rendezni az összeset! Írjuk a pozitív törteket táblázatba: a sor a számláló, az oszlop a nevező.',
         show: [tabla(['1/1', '1/2', '1/3', '1/4', '…'], O5), tabla(['2/1', '2/2', '2/3', '2/4', '…'], O5), tabla(['3/1', '3/2', '3/3', '3/4', '…'], O5)] },
@@ -117,7 +108,7 @@ module.exports = {
       { say: 'Minden átló véges, ezért minden tört sorra kerül. A 0-val és a negatívokkal ugyanúgy felváltva bánunk el, mint az egész számoknál.',
         show: valasz('A racionális számok halmaza <b>megszámlálható</b>.') },
     ] },
-    // 11
+    // 10
     { kicker: 'Végtelen', title: 'A valós számok viszont nem!', steps: [
       { say: 'Akkor minden végtelen egyforma? Nem! Tegyük fel, hogy a 0 és 1 közötti összes valós számot sikerült listába írni. Mondjuk így kezdődik a lista.',
         show: [sor('blue', '1.', '0,<b class="c-red">5</b>1728…'), sor('blue', '2.', '0,3<b class="c-red">0</b>915…'), sor('blue', '3.', '0,88<b class="c-red">4</b>26…')] },
@@ -128,7 +119,7 @@ module.exports = {
       { say: 'Pedig azt állítottuk, hogy mindegyik rajta van. Ez ellentmondás, tehát ilyen lista nem létezhet.',
         show: valasz('A valós számok halmaza <b>nem megszámlálható</b>.') },
     ] },
-    // 12
+    // 11
     { kicker: 'Végtelen', title: 'A nagy kép', steps: [
       { say: 'Rakjuk össze! Megszámlálhatóan végtelen a természetes, az egész és a racionális számok halmaza.',
         show: kiemelt('green', 'Megszámlálható', 'ℕ,   ℤ,   ℚ      (a páros számok, a prímszámok is)') },
@@ -139,33 +130,13 @@ module.exports = {
       { say: 'És ne keverd össze a hosszt a számossággal! A 0 és 1 közötti számok párba állíthatók a 0 és 5 közöttiekkel: mindenkihez az ötszörösét rendeled.',
         show: jegyzet(']0; 1[ ⟷ ]0; 5[      x ⟷ 5x      (a hossz más, a számosság ugyanaz)') },
     ] },
-    // 13
-    { kicker: 'Érettségi feladat', title: '2. feladat: Hová tartozik?', steps: [
-      { say: 'Jöjjön a második érettségi feladat! Az f függvény x-hez a 3 mínusz x-edik hatványát rendeli. Helyezd el a halmazábrán az f mínusz 2, az f 0,5 és az f 5 értékét!',
-        show: feladat(2, 2, '2022. október · II. rész, 7. a)', 3, 'f(x) = 3<sup>−x</sup>   (x ∈ ℝ).   Helyezze el a halmazábra (ℕ, ℤ, ℚ, ℝ \\ ℚ) megfelelő részeibe az f(−2), f(0,5) és f(5) függvényértékeket!') },
-      SZUNET(),
-      { say: 'Az f mínusz 2: a 3 négyzete, az 9. Ez természetes szám.', show: sor('blue', '1', 'f(−2) = 3<sup>2</sup> = 9      ∈ ℕ') },
-      { say: 'Az f 0,5: 3 a mínusz egyketted-iken, vagyis 1 per gyök 3. Ez irracionális.', show: sor('purple', '2', `f(0,5) = 3<sup>−0,5</sup> = ${tort('1', '√3')}      ∈ ℝ \\ ℚ`) },
-      { say: 'Az f 5: 1 per 3 az ötödiken, vagyis 1 per 243. Racionális, de nem egész.', show: sor('green', '3', `f(5) = 3<sup>−5</sup> = ${tort('1', '243')}      ∈ ℚ \\ ℤ`) },
-      { say: 'Írd oda a kiszámolt értékeket is! Indoklás nélkül a 3 pontból legfeljebb 2 jár.', show: pontok('értékenként 1 pont; számolás nélkül legfeljebb 2') },
-    ] },
-    // 14
-    { kicker: 'Érettségi feladat', title: 'Ugyanennek a feladatnak a b) része', steps: [
-      { say: 'A b) rész is ide tartozik. Egy ötpontú gráf pontjaihoz öt számot írtak. Két pontot akkor kötünk össze, ha a két szám összege racionális. Hány él van?',
-        show: feladat(2, 3, '2022. október · II. rész, 7. b)', 5, `Egy ötpontú egyszerű gráf A, B, C, D, E pontjaihoz rendre a 3<sup>−2</sup>, 3<sup>−7</sup>, 3<sup>−12</sup>, 1 − √2 és ${tort('1', '√2 − 1')} számokat írtuk. Két pont akkor és csak akkor van összekötve, ha a számok <b>összege racionális</b>. Hány éle van a gráfnak?`) },
-      SZUNET(),
-      { say: 'Az első három szám racionális. Két racionális szám összege is racionális, tehát A, B és C között megvan mind a 3 él.', show: sor('green', '1', 'A, B, C racionális   ⟹   3 él') },
-      { say: 'D és E irracionális. Gyöktelenítsük E-t! Gyök 2 plusz 1 lesz belőle. D és E összege 1 mínusz gyök 2 plusz gyök 2 plusz 1, az 2. Racionális! Ez még egy él.',
-        show: sor('purple', '2', 'E = √2 + 1   ⟹   D + E = (1 − √2) + (√2 + 1) = 2   ⟹   1 él') },
-      { say: 'Racionális és irracionális összege mindig irracionális, tehát több él nincs. Összesen 4.', show: valasz('rac. + irrac. = irrac.   ⟹   összesen <b>4 él</b>') },
-    ] },
-    // 15
+    // 12
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! A 2 az n-ediken bizonyítása: 0–1 kód, vagy az új elem dupláz.', show: sor('blue', '1', '2<sup>n</sup> részhalmaz:   0–1 kód,   vagy „az új elem dupláz”') },
       { say: 'Legalább típusú kérdésnél az összesből vond ki, ami nem kell!', show: sor('indigo', '2', '„legalább”:   összes − ami nem kell') },
       { say: 'Két halmaz számossága egyenlő, ha az elemeik párba állíthatók.', show: sor('purple', '3', 'egyenlő számosság = <b>párba állítás</b>') },
       { say: 'A racionális számok sorba rendezhetők, a valós számok nem.', show: sor('green', '4', 'ℕ, ℤ, ℚ megszámlálható      ℝ <b>nem</b>') },
-      { say: 'A következő emelt szintű videóban a logikával folytatjuk. Ügyes voltál, szia!', show: eredmeny('Folytatjuk a logikával! 💪') },
+      { say: 'A következő, feladatmegoldó videóban érettségi feladatokon gyakoroljuk mindezt. Ügyes voltál, szia!', show: eredmeny('Jönnek a feladatok! 💪') },
     ] },
   ],
 };
