@@ -167,4 +167,26 @@ function ajtoKor(k, n) {
   for (let m = k; m <= n; m += k) { let d = 0; for (let j = 1; j <= k; j++) if (m % j === 0) d++; (d % 2 ? nyit : csuk).push('a' + m); }
   return [...(nyit.length ? [[nyit.join('+'), C.zold]] : []), ...(csuk.length ? [[csuk.join('+'), C.szurke]] : [])];
 }
-module.exports = { fel, letra, ketLetra, helyiertek, vesszo, vesszoDx, ajtok, ajtoKor, kor, teljes, C, TON, INK, VON, svg, abra, tx, resz, huz, tartomanyok, fa, pascal, sorK, racs, kartyak, golyok, asztal, kockaLap, kocka, halo };
+
+// Alap – kitevő – eredmény (4. témakör: hatvány, gyök, logaritmus – mindig más hiányzik).
+//   aker(2, 5, 32, 'eredmeny') -> svg;  hianyzik: 'alap' | 'kitevo' | 'eredmeny' | null
+//   kulcsok: a, k, e (a három szám), q (a piros „?”), v (a hiányzó érték zölden, rejtve), c (feliratok: alap, kitevő, eredmény – rejtve; o.cimke: true -> látszik)
+//   felfedés: cs(id, { rejt: ['q'], mutat: ['v'] });  o.sz: megjelenített szélesség
+function aker(alap, kitevo, eredmeny, hianyzik, o = {}) {
+  const KEK = '#2b5ce6', PIROS = '#d6334a', ZOLD = '#0f9d63', HALV = '#5a6788';
+  const M = { alap: 150, kitevo: 84, eredmeny: 130 }, V = { alap, kitevo, eredmeny }, KU = { alap: 'a', kitevo: 'k', eredmeny: 'e' };
+  const w = (n) => Math.max([...String(V[n])].length * M[n] * 0.5, n === 'eredmeny' ? 80 : M[n] * 0.5);
+  const ax = 50, aw = w('alap'), kx = ax + aw + 8, kw = w('kitevo'), qx = kx + kw + 30, ex = qx + 100, ew = w('eredmeny');
+  const W = Math.round(ex + ew + 50), Hh = 330;
+  const X = { alap: ax + aw, kitevo: kx, eredmeny: ex }, Y = { alap: 196, kitevo: 112, eredmeny: 196 }, AN = { alap: 'end', kitevo: 'start', eredmeny: 'start' };
+  let b = `<rect x="6" y="6" width="${W - 12}" height="${Hh - 12}" rx="30" fill="#f5f8ff" stroke="${KEK}" stroke-width="6"/>`;
+  for (const n of ['alap', 'kitevo', 'eredmeny']) {
+    if (n === hianyzik) b += resz('q', tx(X[n], Y[n], '?', M[n], { c: PIROS, a: AN[n] })) + resz('v', tx(X[n], Y[n], V[n], M[n], { c: ZOLD, a: AN[n] }), true);
+    else b += resz(KU[n], tx(X[n], Y[n], V[n], M[n], { a: AN[n] }));
+  }
+  b += tx(qx + 34, 196, '=', 110);
+  b += resz('c', tx(ax + aw / 2, 300, 'alap', 34, { c: HALV }) + tx(kx + kw / 2, 40, 'kitevő', 32, { c: HALV }) + tx(ex + ew / 2, 300, 'eredmény', 34, { c: HALV }), !o.cimke);
+  return svg(W, Hh, b, o.sz);
+}
+
+module.exports = { aker, fel, letra, ketLetra, helyiertek, vesszo, vesszoDx, ajtok, ajtoKor, kor, teljes, C, TON, INK, VON, svg, abra, tx, resz, huz, tartomanyok, fa, pascal, sorK, racs, kartyak, golyok, asztal, kockaLap, kocka, halo };
