@@ -1,0 +1,349 @@
+# A függvény fogalma – emelt szint – forgatókönyv
+
+*Érettségi · Emelt szint · 8. Függvények*
+
+## Felvételi útmutató
+
+- **Diánként egy külön hangfájlt** vegyél fel, és nevezd el a dia számáról: `02`, `03`, … (pl. `02.m4a`). A telefon diktafonja is tökéletes. Az 1. dia a kamerás bevezető, ahhoz videó kell (`01.mp4`).
+- A **▸** jelnél tarts egy rövid, kb. 1 másodperces szünetet. Ilyenkor kezd íródni a képernyőn a következő sor, vagy mozdul az ábra.
+- Nem kell szóról szóra felolvasni. Mondd nyugodtan a saját szavaiddal, csak a ▸ jelek sorrendje maradjon meg.
+- Csendes szobában, a telefontól kb. 20–30 cm-re beszélj. Ha elrontod, a fájlt nyugodtan felveheted újra.
+
+### A videó felépítése
+
+1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
+2. **DiákZóna intro** (képletzápor, kb. 9 mp)
+3. **A lecke** (02–15. dia)
+
+---
+
+## 01. dia – Személyes bevezető (kamerába)
+
+🎥 Videófájl: **01** (pl. `01.mp4`)  ·  ⏱️ kb. 40 másodperc
+
+**Felvételi tippek:**
+- **Fekvő** telefonnal vegyél fel (16:9), szemmagasságban, és nézz a kamerába, ne a kijelzőre.
+- **Ülj vagy állj a kép bal oldalára** (kb. a bal kétharmadába). A jobb oldalon jelennek meg a feliratok és az emojik, így nem takarnak ki.
+- A fény elölről vagy oldalról jöjjön (pl. ablak felől), ne a hátad mögül.
+- Mosolyogj, és beszélj lazán, mintha a tanítványaidhoz szólnál az óra elején. Nem kell szó szerint felmondani.
+- A **▸** jelnél itt is tarts egy kb. 1 másodperces szünetet: ilyenkor vált a felirat melletted.
+- Az elején és a végén tarts 1–2 másodperc csendet, ott lesz a vágás.
+
+**Szöveg:**
+
+Szia! István vagyok, matematikatanár. Ez az emelt szintű videó a függvény fogalmáról. Az alapokat már ismered, most az összetett képletek jönnek.
+<sub>🖥️ melletted: névkártya alul: 👋 [neved] · matematikatanár</sub>
+
+▸ Itt a fejtörő! Az f függvény x-hez 2x plusz 1 per x mínusz 3-at rendel. Van egy szám, amelyet ez a függvény soha nem vesz fel. Melyik az?
+<sub>🖥️ melletted: a ceruza felírja: f(x) = (2x + 1) / (x − 3) · a ceruza felírja: melyik értéket nem veszi fel? · nagy ?</sub>
+
+▸ Gondolkozz rajta! A választ a videóban megkapod.
+<sub>🖥️ melletted: 🤔 · 🔍 A válasz a videóban!</sub>
+
+▸ Ma ezekről lesz szó: összetett képletek értelmezési tartománya, paraméteres kikötés, két függvény egyenlősége, és az értékkészlet algebrai úton.
+<sub>🖥️ melletted: témalista „📋 Mai témák”: 1. Összetett képletek · 2. Paraméteres kikötés · 3. Függvények egyenlősége · 4. Értékkészlet algebrai úton (egyenként jelennek meg, ahogy mondod)</sub>
+
+▸ Füzetet, tollat elő, és kezdjük!
+<sub>🖥️ melletted: 📓 ✏️ · csillogás: Kezdjük! 🚀</sub>
+
+<sub>✂️ Utána: DiákZóna intro → 02. dia</sub>
+
+---
+
+## 02. dia – Mit kérnek emelt szinten?
+
+🎙️ Hangfájl: **02**
+
+Emelt szinten egy képletben egyszerre több kikötés is van: gyök, tört, logaritmus, akár változó alapú logaritmus is.
+<sub>🖥️ képernyőn: Összetett képletek: gyök + tört + logaritmus egy képletben ⟶ a kikötések metszete</sub>
+
+▸ Gyakori a paraméteres kérdés: mely p esetén értelmezett a függvény minden valós számra?
+<sub>🖥️ képernyőn: paraméteres: „mely p-re értelmezett minden valós x-re?”</sub>
+
+▸ Kérdezhetik, egyenlő-e két függvény. És az értékkészletet algebrai úton kell meghatározni.
+<sub>🖥️ képernyőn: két függvény egyenlősége;   értékkészlet algebrai úton</sub>
+
+▸ A második részben sokszor egy szöveges modell függvényét kell felírni, az értelmezési tartománnyal együtt.
+<sub>🖥️ képernyőn: szöveges modell: függvény + értelmezési tartomány</sub>
+
+▸ Az összetett képletekhez itt a recept: írd fel az összes kikötést, oldd meg őket külön-külön, ábrázold egy közös számegyenesen, és vedd a közös részt. A végén nézd meg a végpontokat!
+<sub>🖥️ képernyőn: Recept: 1. minden kikötés   2. külön megoldás   3. közös számegyenes   4. metszet + végpontok</sub>
+
+---
+
+## 03. dia – Több kikötés egyszerre
+
+🎙️ Hangfájl: **03**
+
+Nézzük a receptet egy példán: gyök alatt x plusz 2, per természetes alapú logaritmus 5 mínusz x. Három kikötés van!
+<sub>🖥️ képernyőn: f(x) = (√(x + 2))/(ln(5 − x)) | [számegyenes -3-tól 6-ig]</sub>
+
+▸ A gyök miatt x plusz 2 legalább 0: x legalább mínusz 2.
+<sub>🖥️ képernyőn: Kikötés:  x + 2 ≥ 0  ⟶  x ≥ −2 | [ábra: ]</sub>
+
+▸ A logaritmus miatt 5 mínusz x pozitív: x kisebb 5-nél.
+<sub>🖥️ képernyőn: Kikötés:  5 − x &gt; 0  ⟶  x &lt; 5 | [ábra: ]</sub>
+
+▸ És a rejtett csapda: a nevező nem lehet nulla. Az ln 5 mínusz x akkor nulla, ha 5 mínusz x egyenlő 1, vagyis x egyenlő 4. A 4-et ki kell venni!
+<sub>🖥️ képernyőn: Kikötés:  ln(5 − x) ≠ 0  ⟶  5 − x ≠ 1  ⟶  x ≠ 4</sub>
+
+▸ A közös rész: mínusz 2-től 5-ig, a 4 nélkül.
+<sub>🖥️ képernyőn: [ábra: ] | ✓ Df = [−2; 4[ ∪ ]4; 5[</sub>
+
+---
+
+## 04. dia – Logaritmus a nevezőben és az alapban
+
+🎙️ Hangfájl: **04**
+
+Ha logaritmus áll a nevezőben, két feltétel kell: az argumentum pozitív, és nem egyenlő 1-gyel, mert a logaritmus 1 az nulla.
+<sub>🖥️ képernyőn: Nevezőben logaritmus: (…)/(loga A(x))   ⟶   A(x) &gt; 0   és   A(x) ≠ 1</sub>
+
+▸ Ha változó van a logaritmus alapjában, három feltétel kell: az alap pozitív, az alap nem 1, és az argumentum pozitív.
+<sub>🖥️ képernyőn: Változó alap: loga(x) b(x)   ⟶   a(x) &gt; 0,   a(x) ≠ 1,   b(x) &gt; 0</sub>
+
+▸ Ezeket a feltételeket felejtik el a legtöbben: az emelt útmutató külön pontot ad rájuk.
+<sub>🖥️ képernyőn: Az alap ≠ 1 és a nevezőben lévő log ≠ 0 feltétel a leggyakrabban elfelejtett kikötés!</sub>
+
+---
+
+## 05. dia – Példa: változó alapú logaritmus
+
+🎙️ Hangfájl: **05**
+
+Példa: x mínusz 1 alapú logaritmus 6 mínusz x. Az alap pozitív: x nagyobb 1-nél.
+<sub>🖥️ képernyőn: g(x) = logx − 1(6 − x) | Kikötés:  x − 1 &gt; 0  ⟶  x &gt; 1</sub>
+
+▸ Az alap nem 1: x nem 2.
+<sub>🖥️ képernyőn: Kikötés:  x − 1 ≠ 1  ⟶  x ≠ 2</sub>
+
+▸ Az argumentum pozitív: x kisebb 6-nál.
+<sub>🖥️ képernyőn: Kikötés:  6 − x &gt; 0  ⟶  x &lt; 6</sub>
+
+▸ A közös rész: 1-től 6-ig, a 2 nélkül.
+<sub>🖥️ képernyőn: ✓ Dg = ]1; 2[ ∪ ]2; 6[</sub>
+
+▸ Ellenőrzés: x egyenlő 3-nál az alap 2, az argumentum 3, ez értelmes. x egyenlő 2-nél az alap 1 lenne: nincs értelme.
+<sub>🖥️ képernyőn: Ellenőrzés: x = 3: log2 3 ✓      x = 2: log1 4 ✗</sub>
+
+---
+
+## 06. dia – Másodfokú kifejezés a kikötésben
+
+🎙️ Hangfájl: **06**
+
+Ha a gyök vagy a logaritmus alatt másodfokú kifejezés áll, a kikötés egy másodfokú egyenlőtlenség. Ezt a 6.4-es videóban tanultad.
+<sub>🖥️ képernyőn: h(x) = √(x + 6) + lg(x2 + 2x − 8) | [számegyenes -8-tól 5-ig]</sub>
+
+▸ A gyök miatt x legalább mínusz 6.
+<sub>🖥️ képernyőn: Kikötés:  x + 6 ≥ 0  ⟶  x ≥ −6 | [ábra: ]</sub>
+
+▸ A logaritmus miatt x négyzet plusz 2x mínusz 8 pozitív. A gyökök mínusz 4 és 2, a parabola felfelé nyílik, tehát a gyökökön kívül pozitív.
+<sub>🖥️ képernyőn: Kikötés:  x2 + 2x − 8 = (x + 4)(x − 2) &gt; 0  ⟶  x &lt; −4  vagy  x &gt; 2 | [ábra: ]</sub>
+
+▸ A közös rész két darab: mínusz 6-tól mínusz 4-ig, és 2-től végtelenig.
+<sub>🖥️ képernyőn: [ábra: ] | ✓ Dh = [−6; −4[ ∪ ]2; ∞[</sub>
+
+▸ Ellenőrzés egy-egy próbaszámmal: mínusz 5-nél gyök 1 és lg 7, értelmes. 0-nál lg mínusz 8 lenne: nincs értelme. Jó a kizárás.
+<sub>🖥️ képernyőn: Ellenőrzés: h(−5) = √1 + lg 7 ✓      h(0) = √6 + lg(−8) ✗</sub>
+
+---
+
+## 07. dia – Mikor értelmezett minden valós számra?
+
+🎙️ Hangfájl: **07**
+
+Mely p valós számokra értelmezett az 1 per gyök alatt x négyzet plusz 2px plusz 9 függvény minden valós x-re?
+<sub>🖥️ képernyőn: k(x) = (1)/(√(x2 + 2px + 9))      minden x ∈ ℝ-re?</sub>
+
+▸ A gyök a nevezőben van, ezért a gyök alatt minden x-re szigorúan pozitív szám kell.
+<sub>🖥️ képernyőn: Kikötés:  x2 + 2px + 9 &gt; 0   minden valós x-re</sub>
+
+▸ A felfelé nyíló parabola pontosan akkor van mindenhol az x tengely fölött, ha nincs zérushelye, vagyis a diszkrimináns negatív.
+<sub>🖥️ képernyőn: felfelé nyíló parabola mindenhol pozitív  ⟺  nincs gyöke  ⟺  D &lt; 0</sub>
+
+▸ A diszkrimináns: 2p a négyzeten mínusz 4-szer 9, vagyis 4p négyzet mínusz 36. Ez negatív, ha p négyzet kisebb 9-nél.
+<sub>🖥️ képernyőn: D = (2p)2 − 4 · 9 = 4p2 − 36 &lt; 0   ⟶   p2 &lt; 9</sub>
+
+▸ A válasz: p mínusz 3 és 3 között, a végpontok nélkül.
+<sub>🖥️ képernyőn: ✓ −3 &lt; p &lt; 3</sub>
+
+▸ Ha nem a nevezőben lenne a gyök, a nulla is megengedett lenne: akkor a diszkrimináns lehet nulla is, és a végpontok is jók. Ha az x négyzet együtthatója is paraméter, a nullát külön kell megnézni!
+<sub>🖥️ képernyőn: √(…) ≥ 0 ⟶ D ≤ 0;   1/√(…) vagy lg(…) ⟶ D &lt; 0;   ha a főegyüttható is paraméter: a = 0 külön eset!</sub>
+
+---
+
+## 08. dia – Kikötés trigonometrikus függvénynél
+
+🎙️ Hangfájl: **08**
+
+Röviden a trigonometrikus kikötésekről, ezeket a trigonometria témakörében részletesen is látod. A tangens ott nincs értelmezve, ahol a koszinusz nulla.
+<sub>🖥️ képernyőn: tg A(x):   A(x) ≠ π/2 + kπ,   k ∈ ℤ</sub>
+
+▸ Példa: tangens 2x. A 2x nem lehet pí per 2 plusz k pí. Az egészet, a k pí-t is, el kell osztani 2-vel!
+<sub>🖥️ képernyőn: tg(2x):   2x ≠ π/2 + kπ   ⟶   x ≠ π/4 + k · π/2,   k ∈ ℤ</sub>
+
+▸ Az 1 per szinusz x ott nincs értelmezve, ahol a szinusz nulla: x nem lehet k pí.
+<sub>🖥️ képernyőn: 1 / sin x:   x ≠ kπ,   k ∈ ℤ</sub>
+
+▸ Mindig írd ki, hogy k egész szám, és radiánban dolgozz! Ezért is pont jár.
+<sub>🖥️ képernyőn: A „k ∈ ℤ” kiírása kötelező, és a végeredmény radiánban!</sub>
+
+---
+
+## 09. dia – Mikor egyenlő két függvény?
+
+🎙️ Hangfájl: **09**
+
+Két függvény akkor egyenlő, ha két dolog teljesül: ugyanaz az értelmezési tartományuk, és minden helyen ugyanazt az értéket adják.
+<sub>🖥️ képernyőn: [ábra: az x + 1 egyenes, lyukkal az (1; 2) pontban] | f = g, ha: Df = Dg   és   f(x) = g(x) minden x ∈ Df-re</sub>
+
+▸ Az x négyzet mínusz 1 per x mínusz 1 egyszerűsítve x plusz 1. A grafikonjuk mégsem ugyanaz: az elsőnél x nem lehet 1.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (x2 − 1)/(x − 1) = x + 1,  de csak ha x ≠ 1</sub>
+
+▸ Az első függvény grafikonján lyuk van az 1; 2 pontban. A két függvény nem egyenlő.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a grafikonon lyuk van: (1; 2) ⟶ nem egyenlők</sub>
+
+▸ Ugyanígy nem egyenlő az lg x négyzet és a 2 lg x. Az első minden nem nulla számra értelmezett, a második csak pozitívra.
+<sub>🖥️ képernyőn: lg x2: x ≠ 0;      2 lg x: x &gt; 0   ⟶   nem egyenlők</sub>
+
+▸ A gyök alatt x négyzet viszont minden valós számra egyenlő x abszolút értékével. Ez a két függvény egyenlő!
+<sub>🖥️ képernyőn: √x2 = |x|   minden x ∈ ℝ-re   ⟶   egyenlők</sub>
+
+▸ Ha egy függvényt csak az értelmezési tartománya egy részén nézünk, az a szűkítés. Ez új függvény: más az értelmezési tartománya, és az értékkészlete is változhat.
+<sub>🖥️ képernyőn: Szűkítés: kisebb értelmezési tartomány ⟶ új függvény, az értékkészlet is változhat.</sub>
+
+---
+
+## 10. dia – Értékkészlet teljes négyzettel
+
+🎙️ Hangfájl: **10**
+
+Most jön az értékkészlet algebrai úton. Másodfokú függvénynél a teljes négyzet a kulcs. Legyen f x egyenlő mínusz 2x négyzet plusz 8x mínusz 3.
+<sub>🖥️ képernyőn: f(x) = −2x2 + 8x − 3</sub>
+
+▸ Kiemelem a mínusz 2-t, és teljes négyzetté alakítok: mínusz 2-szer x mínusz 2 a négyzeten, plusz 5.
+<sub>🖥️ képernyőn: f(x) = −2(x2 − 4x) − 3 = −2(x − 2)2 + 8 − 3 = −2(x − 2)2 + 5</sub>
+
+▸ A négyzet legalább 0, mínusz 2-vel szorozva legfeljebb 0. Tehát f x legfeljebb 5, és az 5-öt x egyenlő 2-nél fel is veszi.
+<sub>🖥️ képernyőn: −2(x − 2)2 ≤ 0   ⟶   f(x) ≤ 5,   f(2) = 5</sub>
+
+▸ Az értékkészlet mínusz végtelentől 5-ig.
+<sub>🖥️ képernyőn: ✓ Rf = ]−∞; 5]</sub>
+
+▸ Ha csak a 0-tól 3-ig tartó intervallumon nézzük: a 2 benne van, ott a maximum 5. A végpontok: f 0 mínusz 3, f 3 egyenlő 3. A legkisebb a mínusz 3.
+<sub>🖥️ képernyőn: a [0; 3] intervallumon:  f(0) = −3,  f(2) = 5,  f(3) = 3   ⟶   R = [−3; 5]</sub>
+
+▸ Intervallumon mindig nézd meg, benne van-e a csúcs. Ha igen, ott a szélsőérték, a másikat a végpontokban keresd.
+<sub>🖥️ képernyőn: Intervallumon: csúcs (ha benne van) + mindkét végpont!</sub>
+
+---
+
+## 11. dia – Értékkészlet becsléssel
+
+🎙️ Hangfájl: **11**
+
+Második módszer: indulj ki egy ismert korlátból, és lépésenként építsd fel a függvényt! A gyök sosem negatív.
+<sub>🖥️ képernyőn: Láncmódszer: ismert korlát (√ ≥ 0,  2x &gt; 0,  −1 ≤ sin x ≤ 1)  ⟶  lépésenként a függvényig</sub>
+
+▸ f x egyenlő 3 mínusz gyök alatt x plusz 1. A gyök legalább 0, mínusszal legfeljebb 0, hozzáadva 3-at legfeljebb 3.
+<sub>🖥️ képernyőn: √(x + 1) ≥ 0  ⟶  −√(x + 1) ≤ 0  ⟶  f(x) ≤ 3      Rf = ]−∞; 3]</sub>
+
+▸ g x egyenlő 2 az x-ediken plusz 1. A 2 az x-ediken minden pozitív számot felvesz, de nullát soha. Így g x minden 1-nél nagyobb számot felvesz.
+<sub>🖥️ képernyőn: 2x &gt; 0  ⟶  g(x) = 2x + 1 &gt; 1      Rg = ]1; ∞[</sub>
+
+▸ h x egyenlő 5 per x négyzet plusz 1. A nevező legalább 1, ezért a tört pozitív, és legfeljebb 5. Az 5-öt x egyenlő 0-nál felveszi, a nullát soha.
+<sub>🖥️ képernyőn: x2 + 1 ≥ 1  ⟶  0 &lt; (5)/(x2 + 1) ≤ 5      Rh = ]0; 5]</sub>
+
+▸ Vigyázz: a becslés csak felső vagy alsó korlátot ad. Azt is meg kell mutatni, hogy a köztes értékeket tényleg felveszi.
+<sub>🖥️ képernyőn: A korlát még nem elég: a határt felveszi-e, és a köztes értékeket is?</sub>
+
+---
+
+## 12. dia – A videó eleji fejtörő: x kifejezése
+
+🎙️ Hangfájl: **12**
+
+És itt a videó eleji kérdés! Melyik számot nem veszi fel a 2x plusz 1 per x mínusz 3? A harmadik módszer: az y benne van az értékkészletben, ha az f x egyenlő y egyenletnek van megoldása.
+<sub>🖥️ képernyőn: y = (2x + 1)/(x − 3)   ⟶   mely y-ra van megoldás?</sub>
+
+▸ Szorzok x mínusz 3-mal, és x-et kifejezem: xy mínusz 3y egyenlő 2x plusz 1, x-szer y mínusz 2 egyenlő 3y plusz 1.
+<sub>🖥️ képernyőn: y(x − 3) = 2x + 1   ⟶   xy − 2x = 3y + 1   ⟶   x(y − 2) = 3y + 1</sub>
+
+▸ Ha y nem 2, el tudok osztani: x egyenlő 3y plusz 1 per y mínusz 2. Ha y egyenlő 2, a bal oldal nulla, a jobb oldal 7: nincs megoldás.
+<sub>🖥️ képernyőn: y ≠ 2:  x = (3y + 1)/(y − 2);      y = 2:  0 = 7  ⟶  nincs megoldás</sub>
+
+▸ Még azt kell megnézni, hogy a kapott x nem a tiltott 3-e. Ha 3y plusz 1 per y mínusz 2 egyenlő 3 lenne, akkor 1 egyenlő mínusz 6 lenne: ez lehetetlen.
+<sub>🖥️ képernyőn: Ellenőrzés: (3y + 1)/(y − 2) = 3  ⟶  3y + 1 = 3y − 6  ⟶  1 = −6 ✗,  tehát x ≠ 3 mindig</sub>
+
+▸ Tehát a függvény a 2-t soha nem veszi fel, minden mást igen. A gyors szabály: ilyen tört esetén a két x-es együttható hányadosa a kimaradó érték.
+<sub>🖥️ képernyőn: ✓ Rf = ℝ \ {2}      (a kimaradó érték: 2 : 1 = 2)</sub>
+
+▸ Ugyanígy kapod az x plusz 1 per x értékkészletét: az x négyzet mínusz yx plusz 1 egyenletnek akkor van megoldása, ha a diszkrimináns legalább 0. A 4.1-es emelt videóban láttad, hogy pozitív x-re ez legalább 2.
+<sub>🖥️ képernyőn: y = x + (1)/(x):  x2 − yx + 1 = 0,  y2 − 4 ≥ 0  ⟶  R = ]−∞; −2] ∪ [2; ∞[</sub>
+
+---
+
+## 13. dia – Függvény szöveges feltételekből
+
+🎙️ Hangfájl: **13**
+
+Egy téglalap kerülete 20 centiméter. Írd fel a területét az egyik oldal hosszának függvényében! Ha az egyik oldal x, a másik 10 mínusz x.
+<sub>🖥️ képernyőn: [ábra: a T(x) = x(10 − x) parabolaív] | oldalak: x és 10 − x      T(x) = x(10 − x)</sub>
+
+▸ Az értelmezési tartományt a szöveg adja: mindkét oldal pozitív, tehát x 0 és 10 között van, a végpontok nélkül.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x &gt; 0  és  10 − x &gt; 0   ⟶   DT = ]0; 10[</sub>
+
+▸ Az értékkészlethez teljes négyzet: 25 mínusz x mínusz 5 a négyzeten. A legnagyobb érték 25, a négyzetnél. A nullához tetszőlegesen közel kerül, de a nullát nem veszi fel.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T(x) = 25 − (x − 5)2   ⟶   RT = ]0; 25]</sub>
+
+▸ A szöveges feladatban az értelmezési tartomány a szövegből jön. A képlet a valós számokon is értelmes lenne, de a téglalap oldala nem lehet negatív.
+<sub>🖥️ képernyőn: Szöveges modellnél az értelmezési tartományt a szöveg adja, nem a képlet!</sub>
+
+---
+
+## 14. dia – Most te jössz!
+
+🎙️ Hangfájl: **14**
+
+Most te jössz! Két feladat: egy értelmezési tartomány és egy értékkészlet. Állítsd meg a videót, és próbáld meg!
+<sub>🖥️ képernyőn: Feladat ★★★: a)  Add meg az  f(x) = (√(4 − x))/(lg(x + 2))  függvény legbővebb értelmezési tartományát!
+b)  Add meg a  g: [−3; 1] → ℝ,  g(x) = x2 + 4x + 7  függvény értékkészletét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
+<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
+
+▸ Az a) részben: a gyök miatt x legfeljebb 4, a logaritmus miatt x nagyobb mínusz 2-nél, és a nevező miatt x plusz 2 nem 1, vagyis x nem mínusz 1.
+<sub>🖥️ képernyőn: x ≤ 4,   x &gt; −2,   x + 2 ≠ 1 ⟶ x ≠ −1      Df = ]−2; −1[ ∪ ]−1; 4]</sub>
+
+▸ A b) részben teljes négyzet: x plusz 2 a négyzeten, plusz 3. A csúcs, a mínusz 2, benne van az intervallumban: ott 3 a legkisebb érték.
+<sub>🖥️ képernyőn: g(x) = (x + 2)2 + 3:   g(−2) = 3  (csúcs)</sub>
+
+▸ A végpontok: g mínusz 3 egyenlő 4, g 1 egyenlő 12. A legnagyobb a 12. Az értékkészlet 3-tól 12-ig.
+<sub>🖥️ képernyőn: g(−3) = 4,   g(1) = 12   ⟶   Rg = [3; 12]</sub>
+
+▸ Ha az a) részben a mínusz 1 nem esett ki, a nevezőben álló logaritmus csapdájába estél.
+<sub>🖥️ képernyőn: lg(x + 2) = 0, ha x + 2 = 1: a −1-et ki kell zárni!</sub>
+
+---
+
+## 15. dia – Mit vigyél magaddal?
+
+🎙️ Hangfájl: **15**
+
+Foglaljuk össze! Összetett képletnél minden kikötést felírsz, és a közös részt veszed, számegyenesen.
+<sub>🖥️ képernyőn: összes kikötés ⟶ közös számegyenes ⟶ metszet</sub>
+
+▸ Nevezőben a logaritmus argumentuma nem 1, a változó alap pozitív és nem 1.
+<sub>🖥️ képernyőn: nevezőben log: A(x) ≠ 1;   változó alap: a(x) &gt; 0,  a(x) ≠ 1</sub>
+
+▸ Paraméteresnél a parabola mindenhol pozitív, ha felfelé nyílik és a diszkrimináns negatív.
+<sub>🖥️ képernyőn: minden x-re pozitív:  a &gt; 0  és  D &lt; 0</sub>
+
+▸ Két függvény egyenlő, ha az értelmezési tartomány és a hozzárendelés is egyezik. Az értékkészlet: teljes négyzet, becslés, vagy x kifejezése.
+<sub>🖥️ képernyőn: értékkészlet: teljes négyzet,  láncbecslés,  x kifejezése</sub>
+
+▸ A következő videóban emelt szintű feladatokon gyakorolunk. Ügyes voltál, szia!
+<sub>🖥️ képernyőn: Jöhetnek az emelt szintű feladatok! 💪</sub>
+
+---
+
+*Becsült hossz: kb. 10 perc.*
