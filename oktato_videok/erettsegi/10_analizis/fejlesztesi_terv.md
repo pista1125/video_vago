@@ -77,7 +77,7 @@ Csak visszautalás: sorozat határértéke, ε és küszöbindex, ∞/∞, konju
 Fel nem használt hivatalos feladat további gyakorlásra: nincs (függvény-határértékes vagy folytonossági feladat 2020–2026 között nem volt; a 2020. máj. 5. feladat csak megjegyzi, hogy „a g függvény az f-nek egy folytonos kiterjesztése”, a kérdései trigonometria és integrál).
 
 #### Megjegyzések
-- A 6. feladatban a középső darab (x + 4) éppen a bal darab egyszerűsített alakjának folytatása. Szándékos, a megoldás végén ki is mondjuk. Ha a tanár túl átlátszónak érzi, a bal darab cserélhető (pl. (x² + x − 2)/(x − 1) → 3, ekkor a = 5/3, b = 4/3).
+- A 6. feladatban a középső darab (x + 4) éppen a bal darab egyszerűsített alakjának folytatása. Szándékos, a megoldás végén ki is mondjuk. A tanár döntése (2026-12-23): így marad.
 - A tananyag 12. diája a sin x / x-et és az e-t csak megemlíti (a terv szerint), a házi kihívás épít rájuk.
 
 ### 10.2 A derivált és a deriválási szabályok (csak emelt)
