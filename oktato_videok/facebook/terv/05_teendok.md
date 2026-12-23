@@ -3,10 +3,10 @@
 ## Nyitott kérdések (a tanár dönt)
 1. **Az élő órák kezdete:** a `schedule.ts`-ben az első óra **2027. jan. 12., kedd 17:00** (jan. 11. hétfő). Így marad?
 2. **Jelentkezés:** a kódban `registrationOpen: false`. A jan. 5-i bejelentő poszthoz már nyitva kell lennie. Mikor nyílik?
-3. **KvízMester:** ingyenes? Kell hozzá regisztráció? Van tanári jóváhagyás? (Ettől függ a C sorozat felszólítása.)
+3. ✅ **KvízMester (2026-12-23):** ingyenes. Az AI-kvízgenerálás a tanár API-kulcsát használja, ezért arra majd egy minimális keret kerül. A posztban: „ingyenes”, az AI-generálásnál nem ígérünk korlátlan használatot.
 4. **Felvételi rész:** elég kész ahhoz, hogy jan. 14-én reklámozzuk?
-5. **Hang a Reelekhez:** felmondod az okos matek videókat (heti 1, 30–60 mp), vagy minden felirattal és zenével megy?
-6. **Kamerás videók:** a Bemutatkozás, a B1 („miért érdemes tanárként”), a B15 és az élő óra meghívója a te arcoddal. Rendben? Telefonnal állítva fel tudod venni?
+5. ✅ **Hang (2026-12-23):** a hangot a tanár veszi fel. Témát bemutató, oktató jellegű videóknál (E okos matek, érettségi tipp, eszköz- és játékbemutató) **csak a hang** kell, arc nem.
+6. ✅ **Arc (2026-12-23):** a reklámjellegű videókban (élő érettségi órák, bemutatkozás, „miért érdemes tanárként”) a tanár kamerával szerepel.
 7. **Demo-adatok a képernyőfelvételekhez:** demo tanári fiók és demo osztály kitalált nevekkel **az éles oldalon** (egyszerű, de a valódi adatbázisba kerül), vagy helyi tesztkörnyezetben (Firebase emulátor: tiszta, de előtte be kell állítani)?
 8. **Fizetett hirdetés:** legyen-e kis havi keret, főleg az élő órákra (pl. 10–20 ezer Ft/hó)? A Meta a 18 év alattiaknál korlátozza a célzást, ezért a 18+ végzősöket és a szülőket érdemes célozni.
 9. **Kommentek:** ki válaszol? Javaslat: a tanár. Claude hetente összefoglalót készít a kérdésekről, és válaszvázlatot ír.
@@ -34,7 +34,7 @@
 - [ ] **a január 4–31. csomag** → jóváhagyás → ütemezés (a jan. 4–10. hét legkésőbb jan. 2-ig fent legyen)
 
 ## Fejlesztési sorrend (ha kevés az idő)
-1. Kártyák + ütemező: ezzel már az A sorozat és a fejtörők teljesen automatikusan mennek.
+1. Kártyák + ütemező: ezzel már az A sorozat és a fejtörők teljesen automatikusan mennek. Januárra a Facebook saját ütemezése, utána a saját Firebase-ütemező (lásd 04, „Ütemezés”), ha a tanár jóváhagyja.
 2. Képernyőfelvétel-motor: ezzel jön a B, C, D és később a G.
 3. A motor álló módja: ezzel jön az E és az érettségi tippek.
 4. Statisztika és áttekintő oldal.

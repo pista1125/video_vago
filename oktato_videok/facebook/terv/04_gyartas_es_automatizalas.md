@@ -55,10 +55,7 @@ Jelentkezés: (link)
 ### c) Animált Reelek (E, F megoldás, A tipp) – a meglévő motorral
 - A motor most 1920×1080-as, fekvő formátumú. **Fejlesztés: álló (1080×1920) mód.** Egy hasáb, nagyobb betű, az ábra felül, a szöveg alatta; a content.js-ben `formatum: 'allo'`.
 - Egy Reel 3–5 dia, 20–60 mp. Sok ábra már kész: zokni, 100 ajtó, Venn, gráfok, Pascal-háromszög, létrák, számegyenes.
-- **Hang:** két lehetőség, ezt a tanár dönti el:
-  1. felirat + halk zene, hang nélkül: teljesen automatikus;
-  2. a tanár felmond 30–60 mp-et (a forgatókönyvet Claude írja). Az időzítés a beszédszünetekből jön, ahogy a mostani videóknál. Személyesebb, jobban köti a nézőt.
-  Javaslat: az E (okos matek) kapja a tanár hangját, az A tipp és az F megoldás felirattal menjen.
+- **Hang (a tanár döntése, 2026-12-23):** a tanár hangja szól, arc nélkül. A forgatókönyvet Claude írja, az időzítés a beszédszünetekből jön, ahogy a mostani videóknál. Felirat mindig kerül rá, mert a Reeleket sokan hang nélkül nézik.
 
 ### d) Kamerás videók (H bemutatkozás, B1, B15, élő óra meghívó)
 - DroidCam, a mostani beállítással. Reelhez álló kép kell: vagy a telefonnal **állítva** veszi fel a tanár (ez a jobb), vagy a fekvő képből Claude kivág egy 9:16-os sávot az arc körül.
@@ -68,9 +65,28 @@ Jelentkezés: (link)
 - Rendes videóként mennek fel, a leírásban fejezetekkel és a DiákZóna-témakör linkjével.
 - Minden hosszú videóhoz Claude kivág egy 30–60 mp-es Reelt (a legérdekesebb dia), és az visz a teljes videóra.
 
+## Ütemezés: saját ütemező vagy a Facebooké?
+A tanár ötlete (2026-12-23): nem kell a Facebook ütemezésére hagyatkozni, írhatunk sajátot is. Három lehetőség:
+
+| | Facebook saját ütemezése | **Firebase ütemezett függvény** (javaslat) | GitHub Actions cron (külön tároló) |
+|---|---|---|---|
+| Hogyan | a posztot előre feltöltjük, időponttal | a posztok egy Firestore-gyűjteményben (`social_posts`), a média a Firebase Storage-ban; egy függvény 5–15 percenként kiteszi, ami esedékes | egy privát tárolóban a posztsor; óránkénti futás teszi ki az esedékeset |
+| Reelek | bizonytalan, ki kell próbálni | ✅ a kitétel pillanatában tölti fel, így bármi mehet | ✅ |
+| Meddig előre | korlátozott (néhány hét) | korlátlan | korlátlan |
+| Időzítés pontossága | pontos | pár perc | a GitHub cron akár 15–60 percet is késhet |
+| Átütemezés (ha egy élő óra áthelyeződik) | törölni és újra feltölteni | egy mező átírása; a függvény akár a `live_sessions`-ből is olvashat | commit |
+| Jóváhagyás | – | **a DiákZóna admin felületén** lehetne egy „Közösségi posztok” fül: lista, előnézet, jóváhagyás gomb | a tárolóban |
+| Instagram később | külön | ugyanaz a függvény, még egy hívás | ugyanaz |
+| Titkos token | – | Firebase Secret Manager | GitHub Secrets |
+| Költség | ingyenes | a skillup-academy már használ Cloud Functionst; egy ütemezett függvény elhanyagolható költség | ingyenes |
+
+**Javaslat:** Firebase ütemezett függvény a skillup-academy projektben. Ott már megvan a Firestore, a Storage és a Functions, és az élő órák adatai (`live_sessions`) is ott vannak, így az A sorozat posztjai maguktól követik az órarendet. A jóváhagyó felület az admin panel része lehet. Ezt a gyártás (kártyák, videók) itt, a video_vago tárolóban készíti el, egy `feltolt.js` pedig beteszi a Firestore-ba és a Storage-ba `vazlat` állapottal.
+
+**Első lépésnek, a januári indulásig:** ha a saját ütemező addig nem készül el, a jan. 4–31. posztjai a Facebook saját ütemezésével mennek (a Reelek pedig a Meta Business Suite-ban, kézzel ütemezve). Így az indulás nem függ a fejlesztéstől.
+
 ## A Facebook-oldal technikai oldala
-- **Ütemezés:** a Graph API-ban a poszt, a kép és a videó is feltölthető `published=false` + `scheduled_publish_time` beállítással. A Facebook csak korlátozott időre előre enged ütemezni (néhány hét, ezt az első próbánál pontosan kimérjük), ezért **havi csomagokban** dolgozunk.
-- **Reelek:** a Reel-feltöltés (`/video_reels`) külön végpont. Az első héten kipróbáljuk, hogy ütemezhető-e az API-n. Ha nem, a Reelek rendes álló videóként mennek ütemezve, vagy a Meta Business Suite tervezőjében kézzel ütemezzük őket (havonta kb. 15 perc).
+- **A Facebook saját ütemezése** (átmenetileg): a Graph API-ban a poszt, a kép és a videó is feltölthető `published=false` + `scheduled_publish_time` beállítással. Hogy meddig előre, azt az első próbánál kimérjük.
+- **Reelek:** a Reel-feltöltés (`/video_reels`) külön végpont. A saját ütemező a kitétel pillanatában tölti fel, ezért ott nem kérdés, hogy ütemezhető-e.
 - **Kell még:** a `publish_video` engedély (videó), a `read_insights` (statisztika) és az alkalmazás **élő módja**, hogy a posztokat mindenki lássa. Az élő módhoz az adatvédelmi oldal: https://diakzona.hu/adatkezeles.
 - **Tervezett scriptek** (`facebook/`):
   - `kartyak.js <hónap>`: a hónap kártyáinak legyártása;
