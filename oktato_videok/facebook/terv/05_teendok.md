@@ -10,7 +10,10 @@
 7. ✅ **Demo-adatok (2026-12-23):** demo tanári fiók lesz a diakzona.hu-n, kitalált nevű demo osztállyal. Valódi diák nem szerepelhet a felvételeken.
 8. **Fizetett hirdetés:** legyen-e kis havi keret, főleg az élő órákra (pl. 10–20 ezer Ft/hó)? A Meta a 18 év alattiaknál korlátozza a célzást, ezért a 18+ végzősöket és a szülőket érdemes célozni.
 9. **Kommentek:** ki válaszol? Javaslat: a tanár. Claude hetente összefoglalót készít a kérdésekről, és válaszvázlatot ír.
-10. **Más csatornák:** Instagram, YouTube Shorts, TikTok kell-e, és mikortól? Javaslat: az Instagram áprilistól, ugyanazokkal a Reelekkel.
+10. ✅ **Más csatornák (2026-12-23):** lesz **Instagram és TikTok** is, a Facebookkal egy időben. A tartalom ugyanaz, de mindig az adott felülethez igazítva: képarány, szöveghossz, hashtagek, a link helye (Instagramon és TikTokon a posztban nem kattintható, ott „link a profilban”). Technikai teendők:
+    - **Instagram:** szakmai (Creator/Business) fiók, az oldalhoz kötve; Graph API, `instagram_content_publish` engedély. Képet, körhintát és Reelt is lehet API-n kitenni.
+    - **TikTok:** Content Posting API, saját TikTok-fejlesztői alkalmazással. **Figyelem:** amíg a TikTok nem hagyja jóvá (audit) az alkalmazást, az API-n feltöltött videók csak privátként jelennek meg. Az auditot időben kérni kell; addig a TikTok-videók kézi feltöltéssel mennek (a kész fájl és a szöveg előkészítve).
+    - A saját ütemező (04) mindhárom felületre egyszerre posztol; a `poszt.md` platformonként külön szöveget kaphat (`szoveg_fb`, `szoveg_ig`, `szoveg_tt`).
 
 ## Január 3-ig
 
