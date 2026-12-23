@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<title>DiákZóna – Facebook-borítókép</title>
+<style>
+  /* Facebook-borítókép: 1640×624. Telefonon a két szél levágódik, ezért a lényeg a középső ~1100 px-ben van;
+     alul középen és balra lent hagyunk helyet a profilképnek. */
+  @font-face { font-family: 'Kezi'; src: url('../engine/fonts/Caveat.ttf') format('truetype'); font-weight: 400 700; }
+  :root { --kek: #2b5ce6; --sarga: #f7b500; --lila: #7c4dff; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1640px; height: 624px; overflow: hidden; }
+  body {
+    position: relative; font-family: 'Segoe UI', sans-serif; color: #1f2a44;
+    background:
+      radial-gradient(ellipse 60% 70% at 50% 42%, rgba(255,255,255,.96) 0%, rgba(255,255,255,.75) 55%, rgba(255,255,255,0) 100%),
+      linear-gradient(rgba(43,92,230,.07) 1px, transparent 1px) 0 0 / 32px 32px,
+      linear-gradient(90deg, rgba(43,92,230,.07) 1px, transparent 1px) 0 0 / 32px 32px,
+      linear-gradient(160deg, #eef3ff 0%, #f8f6ff 50%, #fff8e6 100%);
+  }
+  /* szétszórt képletek (mint a videók képletzáporában) */
+  .k { position: absolute; font-family: 'Kezi', sans-serif; font-weight: 600; white-space: nowrap; opacity: .55; }
+  .k.kek { color: var(--kek); } .k.sarga { color: #d99a00; } .k.lila { color: var(--lila); }
+
+  .kozep { position: absolute; left: 50%; top: 60px; transform: translateX(-50%); width: 1060px; text-align: center; }
+  .cim { position: relative; display: inline-block; font-family: 'Kezi', sans-serif; font-weight: 700;
+         font-size: 132px; line-height: 1; color: var(--kek); letter-spacing: 1px; }
+  .cim .z { color: var(--sarga); }
+  .cim svg { position: absolute; left: 2%; bottom: -16px; width: 96%; height: 34px; }
+  .ceruza { position: absolute; right: -104px; top: 4px; font-size: 76px; transform: rotate(8deg); }
+  .alcim { margin-top: 30px; font-size: 34px; font-weight: 600; color: #33405e; }
+  .alcim b { color: var(--lila); font-weight: 700; }
+  .chipek { margin-top: 18px; display: flex; justify-content: center; gap: 16px; }
+  .chip { display: flex; align-items: center; gap: 10px; padding: 9px 22px; border-radius: 999px;
+          background: #fff; border: 3px solid var(--c); font-size: 25px; font-weight: 600; color: #1f2a44;
+          box-shadow: 0 4px 0 rgba(31,42,68,.08); white-space: nowrap; }
+  .chip span { font-size: 32px; line-height: 1; }
+  .web { position: absolute; left: 50%; transform: translateX(-50%); top: 512px; font-size: 30px; font-weight: 700; color: var(--kek); }
+  .web em { font-style: normal; color: var(--sarga); }
+</style>
+</head>
+<body>
+  <!-- bal szél (a bal alsó sarok szabadon marad a profilképnek) -->
+  <div class="k kek"   style="left:36px;  top:34px;  font-size:50px; transform:rotate(-8deg)">a² + b² = c²</div>
+  <div class="k sarga" style="left:60px;  top:150px; font-size:58px; transform:rotate(6deg)">π ≈ 3,14</div>
+  <div class="k lila"  style="left:40px;  top:262px; font-size:48px; transform:rotate(-4deg)">A ∩ B</div>
+  <div class="k kek"   style="left:44px; top:370px; font-size:40px; transform:rotate(8deg)">½ + ¼ = ¾</div>
+  <!-- jobb szél -->
+  <div class="k lila"  style="right:40px;  top:30px;  font-size:48px; transform:rotate(7deg)">y = 2x + 1</div>
+  <div class="k kek"   style="right:60px;  top:130px; font-size:44px; transform:rotate(-7deg)">√144 = 12</div>
+  <div class="k sarga" style="right:36px;  top:230px; font-size:40px; transform:rotate(-4deg)">3x + 7 = 22</div>
+  <div class="k kek"   style="right:36px;  top:330px; font-size:36px; transform:rotate(6deg)">x² − 5x + 6 = 0</div>
+  <div class="k lila"  style="right:90px; top:430px; font-size:40px; transform:rotate(-7deg)">P = 1/6</div>
+
+  <div class="kozep">
+    <div class="cim">Matek ér<span class="z">t</span>hetően
+      <svg viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M1 7 C 25 2, 55 2, 99 5" stroke="#f7b500" stroke-width="3.2" fill="none" stroke-linecap="round"/></svg>
+      <span class="ceruza">✏️</span>
+    </div>
+    <div class="alcim">Lépésről lépésre, <b>1. osztálytól az érettségiig</b></div>
+    <div class="chipek">
+      <div class="chip" style="--c:#2b5ce6"><span>📚</span>Tananyagok és tesztek</div>
+      <div class="chip" style="--c:#f7b500"><span>🎯</span>Felvételi felkészítés</div>
+      <div class="chip" style="--c:#7c4dff"><span>🎓</span>Érettségi felkészítés</div>
+    </div>
+    <div class="chipek">
+      <div class="chip" style="--c:#7c4dff"><span>🎬</span>Oktatóvideók</div>
+      <div class="chip" style="--c:#2b5ce6"><span>🎮</span>Matek játékok</div>
+      <div class="chip" style="--c:#f7b500"><span>🧑‍🏫</span>Tanári eszközök</div>
+    </div>
+  </div>
+  <div class="web">diakzona<em>.hu</em></div>
+</body>
+</html>

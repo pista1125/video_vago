@@ -85,6 +85,12 @@ node engine/intro.js <lecke> 3 [--osszefuz]                 -> intro
 - 2026-12-23: **érettségi felkészítő, 9. Sorozatok** (`oktato_videok/erettsegi/09_sorozatok/fejlesztesi_terv.md`): mind a 18 videó (9.1–9.4 négy-négy, a csak emelt 9.5 kettő) content.js-e, forgatókönyve és csúszkás előnézete kész. Hang még nincs. Altémánkénti ábrák: `abrak91.js`–`abrak95.js`. **A kidolgozás a tanár kérésére itt szünetel:** a 10. (Analízis, csak emelt), a 11. (Síkgeometria) és a 12. (Trigonometria) témakörnek csak a terve kész, a 13–16. témakörnek még terve sincs.
 - Nyitott: az intro zenéje még nincs kiválasztva. A II–VI. témakörnek még nincs mappája.
 
+## DiákZóna Facebook-oldal (oktato_videok/facebook/)
+- 2026-12-23: kész az oldal (profilkép, borító: `boritokep.html` → `node facebook/render.js`, bemutatkozás). Claude a Graph API-n kezeli; a tokenek a tárolón KÍVÜL vannak (`C:\Users\István\Documents\facebook_diakzona.txt`), soha ne kerüljenek gitbe, és ne írd ki őket.
+- Promóciós terv: `oktato_videok/facebook/terv/` (stratégia, sorozatok A–H, 2027. jan–máj. naptár, gyártás és automatizálás, teendők). Indulás 2027. jan. 4-én, az élő érettségi órák jan. 12-én kezdődnek.
+- A DiákZóna nem csak 8. osztály és érettségi: 1–12. osztály, felvételi, kompetencia, játékok, tanári eszközök, tanári felület, KvízMester (quiz.diakzona.hu, minden tantárgyhoz), korrepetálás. Posztba diák neve, arca, eredménye nem kerülhet; a bemutatókhoz demo-adatok kellenek.
+- Bármit kitenni vagy ütemezni csak a tanár jóváhagyása után szabad.
+
 ## Karácsonyi manók (karacsonyi_manok/)
 `node prep.js kepek build` (egyszer), utána `node build.js <ffmpeg_bin_mappa>`. A sorrendet a `sorrend.txt` adja. A `kepek/` (fotók) és a `zene/` nincs a gitben: kézzel kell átvinni.
 
