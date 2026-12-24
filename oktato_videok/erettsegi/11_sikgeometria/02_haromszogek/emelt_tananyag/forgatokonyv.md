@@ -190,7 +190,7 @@ Tétel: a súlyvonalak egy pontban metszik egymást, és ez a pont mindegyiket a
 <sub>🖥️ képernyőn: AS : SFa = BS : SFb = 2 : 1</sub>
 
 ▸ A harmadik súlyvonalra ugyanígy: az is abban a pontban metszi az A F a-t, amelyik azt 2 : 1 arányban osztja. Az pedig éppen az S. Tehát mindhárom súlyvonal az S-en megy át.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a három súlyvonal egy pontban: S,   arány 2 : 1</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a három súlyvonal egy pontban: S,   2 : 1</sub>
 
 ---
 
@@ -369,7 +369,7 @@ b)  Egy derékszögű háromszög befogói 20 és 21. Mekkora a köré írt és 
 <sub>🖥️ képernyőn: megfordítás: segédháromszög + egybevágóság, nem maga a tétel</sub>
 
 ▸ A harmadik: a nevezetes pontoknál csak két egyenes metszéspontját mutatod meg. A lényeg, hogy a harmadik is átmegy rajta!
-<sub>🖥️ képernyőn: két egyenes mindig metszi egymást: a harmadikat kell igazolni</sub>
+<sub>🖥️ képernyőn: két egyenes metszéspontja kevés: a harmadikat is igazolni kell</sub>
 
 ▸ A negyedik: a szögfelezőtételben felcseréled az arányt. A szomszédos darab a szomszédos oldalhoz tartozik.
 <sub>🖥️ képernyőn: BD : DA = a : b   (BD a BC mellett)</sub>

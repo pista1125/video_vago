@@ -9,7 +9,7 @@ const G = require('../abrak113');
 
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
-const GY = (x) => `√<span style="text-decoration:overline">${x}</span>`;
+const GY = (x) => (/^([\d ]+|[a-z])$/i.test(`${x}`) ? `√${x}` : `√(${x})`);
 const AB = (id, svg, leiras, w = 640, h = 560) => ({ ...A.abra(id, G.illeszt(svg, w - 10, h), leiras), bal: true, w });
 
 // ---- ábrák (a koordináták a megadott adatokból) ----

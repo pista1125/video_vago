@@ -28,8 +28,8 @@ const FE1 = GR('k', { bb: [-6.4, 6.4, -6.0, 6.4] }, [
   ...ERT.flatMap((v, i) => [{ t: 'gyuru', c: O, R: 5, r: 3, t1: 72 + 36 * i, t2: 108 + 36 * i, fill: SZN[v], op: v === 2000 ? 0.9 : 0.45, szin: 'ink' },
     { t: 'tx', p: p(O, 4, 90 + 36 * i), s: String(v), m: 22, halo: false }]),
   { t: 'pont', p: O, nev: 'O', d: 'l' },
-  { k: 'm', r: true, t: 'szak', a: O, b: p(O, 5, 198), szin: 'red' }, { k: 'm', r: true, t: 'tx', p: p(O, 2.5, 198), s: '50', d: [0, 24], szin: 'red' },
-  { k: 'm', r: true, t: 'szak', a: O, b: p(O, 3, 234), szin: 'blue' }, { k: 'm', r: true, t: 'tx', p: p(O, 1.6, 234), s: '30', d: [-24, 0], szin: 'blue' },
+  { k: 'm', r: true, t: 'szak', a: O, b: p(O, 5, 198), szin: 'red' }, { k: 'm', r: true, t: 'tx', p: p(O, 2.5, 198), s: '50', d: [4, -24], szin: 'red' },
+  { k: 'm', r: true, t: 'szak', a: O, b: p(O, 3, 234), szin: 'blue' }, { k: 'm', r: true, t: 'tx', p: p(O, 1.6, 234), s: '30', d: [28, 12], szin: 'blue' },
   { k: 'm', r: true, t: 'tx', p: p(O, 5.6, 180), s: '20', d: [-6, -20], szin: 'purple' },
   { k: 'ki', r: true, t: 'gyuru', c: O, R: 5, r: 3, t1: 72, t2: 108, fill: 'piros', op: 0.95, szin: 'red' }, { k: 'ki', r: true, t: 'szog', c: O, a: p(O, 3, 72), b: p(O, 3, 108), r: 46, nev: '36°', szin: 'red', ld: 22 },
 ], 'körgyűrű alakú szerencsekerék tíz 36 fokos cikkel', 520);
@@ -86,13 +86,13 @@ const FE5 = GR('l', { bb: [-5.4, 5.4, -5.9, 6.1], P: { A: [-3, 0], B: [3, 0], O1
 ], 'az AB szakasz 60 fokos látószögköríve és a tőle 4 egységre húzott párhuzamosok', 560);
 
 // ---- a fejtörő: hol látszik a kapu a legnagyobb szögben? (9 és 16 m) ----
-const FR = GR('r', { bb: [-7.2, 26.6, -3.8, 25.6], P: { K1: [9, 0], K2: [16, 0], T: [0, 12], M: [12.5, 12], Z: [0, 21] } }, [
+const FR = GR('r', { bb: [-7.2, 26.6, -3.8, 28], P: { K1: [9, 0], K2: [16, 0], T: [0, 12], M: [12.5, 12], Z: [0, 21] } }, [
   { t: 'szak', a: [-3, 0], b: [26, 0], szin: 'ink', w: 5 }, { t: 'tx', p: [21.5, 0], s: 'gólvonal', d: [0, 24], m: 26 },
   { t: 'szak', a: 'K1', b: 'K2', szin: 'red', w: 12 }, { t: 'pont', p: 'K1', nev: '9', d: 'l', m: 28 }, { t: 'pont', p: 'K2', nev: '16', d: 'l', m: 28 },
-  { t: 'szak', a: [0, 0], b: [0, 25], szin: 'green', szagg: true, w: 4 }, { t: 'tx', p: [0, 24], s: 'a futás vonala', d: [16, 0], a: 'start', m: 26, szin: 'green' },
+  { t: 'szak', a: [0, 0], b: [0, 25], szin: 'green', szagg: true, w: 4 }, { t: 'tx', p: [0, 26.5], s: 'a futás vonala', d: [-20, 0], a: 'start', m: 26, szin: 'green' },
   { k: 'k', r: true, t: 'kor', c: 'M', r: 12.5, szin: 'purple', w: 4 }, { k: 'k', r: true, t: 'pont', p: 'M', nev: 'M', d: 'fj', szin: 'purple' },
   { k: 'k', r: true, t: 'szak', a: 'M', b: 'T', szin: 'purple', szagg: true }, { k: 'k', r: true, t: 'derek', c: 'T', a: 'M', b: [0, 0] },
-  { k: 'k', r: true, t: 'szak', a: 'M', b: 'K1', szin: 'purple', szagg: true }, { k: 'k', r: true, t: 'tx', p: [10.75, 6], s: '12,5', d: [-34, 0], szin: 'purple', m: 28 },
+  { k: 'k', r: true, t: 'szak', a: 'M', b: 'K1', szin: 'purple', szagg: true }, { k: 'k', r: true, t: 'tx', p: [10.75, 6], s: '12,5', d: [40, 26], szin: 'purple', m: 28 },
   { k: 't', r: true, t: 'szak', a: 'T', b: 'K1', szin: 'amber', w: 3 }, { k: 't', r: true, t: 'szak', a: 'T', b: 'K2', szin: 'amber', w: 3 },
   { k: 't', r: true, t: 'szog', c: 'T', a: 'K1', b: 'K2', r: 80, nev: '16,3°', szin: 'amber', ld: 42 }, { k: 't', r: true, t: 'pont', p: 'T', nev: '🏃 12 m', d: 'b', dd: 70, m: 30 },
   { k: 'z', r: true, t: 'szak', a: 'Z', b: 'K1', szin: 'szurke', w: 3, szagg: true }, { k: 'z', r: true, t: 'szak', a: 'Z', b: 'K2', szin: 'szurke', w: 3, szagg: true },
@@ -124,7 +124,7 @@ const FE7 = GR('t', { bb: [-6.9, 11.2, -6.8, 7.4], P: KP }, [
   { k: 'tr', r: true, t: 'derek', c: 'A', a: 'O1', b: 'B' }, { k: 'tr', r: true, t: 'derek', c: 'B', a: 'O2', b: 'A' },
   { k: 'seg', r: true, t: 'szak', a: 'O2', b: 'H', szin: 'purple', szagg: true }, { k: 'seg', r: true, t: 'derek', c: 'H', a: 'O1', b: 'O2' },
   { k: 'seg', r: true, t: 'tx', p: K.kozep(O, KP.H), s: '4', d: [-22, 2], szin: 'purple' }, { k: 'seg', r: true, t: 'tx', p: [4, 0], s: '8', d: [0, 24] },
-  { k: 'sz', r: true, t: 'szog', c: 'O1', a: 'O2', b: 'A', r: 40, nev: 'φ', szin: 'amber', ld: 22 }, { k: 'sz', r: true, t: 'szog', c: 'O2', a: 'B', b: 'O1', r: 34, nev: '180° − φ', szin: 'green', ld: 44 },
+  { k: 'sz', r: true, t: 'szog', c: 'O1', a: 'O2', b: 'A', r: 40, nev: 'φ', szin: 'amber', ld: 22 }, { k: 'sz', r: true, t: 'szog', c: 'O2', a: 'B', b: 'O1', r: 34, nev: '', szin: 'green' }, { k: 'sz', r: true, t: 'tx', p: 'O2', s: '180° − φ', d: [20, 88], szin: 'green', m: 30 },
 ], 'két kívülről érintkező kör, a közös külső érintő és a köztük lévő hézag', 600);
 
 module.exports = {

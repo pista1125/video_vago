@@ -12,7 +12,7 @@ const G = require('../abrak113');
 
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
-const GY = (x) => `√<span style="text-decoration:overline">${x}</span>`;
+const GY = (x) => (/^([\d ]+|[a-z])$/i.test(`${x}`) ? `√${x}` : `√(${x})`);
 const KARTYA = (say, n, szint, forras, pont, html) => ({ say, pause: 5, show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
 const AB = (id, svg, leiras, w = 600, h = 560) => ({ ...A.abra(id, G.illeszt(svg, w - 10, h), leiras), bal: true, w });
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
@@ -277,9 +277,9 @@ module.exports = {
       { say: 'Ha még gyakorolnál, itt van két hasonló rövid kérdés: a 2022. októberi 6. feladat, egy konvex nyolcszög átlói, és a 2026. májusi 4. feladat, egy konvex 11-szög átlói.',
         show: sor('blue', '📝', 'További gyakorlásra: 2022. okt. 6. (nyolcszög átlói: 20) · 2026. máj. 4. (11-szög átlói: 44)') },
       { say: 'Ezek a feladatok más videókban szerepelnek. A négyszögekről szóló igaz-hamis állítások, a 2026. októberi 9. és a 2025. májusi 14. c), az 1.3-as logika videóban vannak.',
-        show: sor('purple', '↺', 'Igaz-hamis négyszögekről: 2026. okt. 9., 2025. máj. 14. c) – 1.3 FM') },
+        show: sor('purple', '↺', 'Igaz-hamis négyszögekről: 2026. okt. 9., 2025. máj. 14. c) – az 1.3-as feladatvideóban') },
       { say: 'A 2015 átlós sokszög a 6.3-as, a nyolcszög átlói a 2.3-as, az arányos szögű négyszög a 7.1-es videóban van.',
-        show: sor('purple', '↺', '2024. máj. 14. c) (2015 átló) – 6.3 FM · 2024. okt. 6. (nyolcszög) – 2.3 · 2021. máj. 4. (szögek aránya) – 7.1 FM') },
+        show: sor('purple', '↺', '2024. máj. 14. c) (2015 átló) – 6.3-as feladatvideó · 2024. okt. 6. (nyolcszög) – 2.3 · 2021. máj. 4. (szögek aránya) – 7.1-es feladatvideó') },
       { say: 'A rombusz és a trapéz más részfeladatai a háromszögekről és a területről szóló videókban jönnek, a szögfüggvényeseket pedig a trigonometria témakörben oldjuk meg.',
         show: sor('amber', '→', '11.2: 2023. máj. 14. a), 17. b), 2020. máj. 18. a) · 11.7: 2022. okt. 14. c) · 12.: 2021. máj. 14. a), 2023. máj. 14. b), 2023. okt. 14. b)') },
     ] },

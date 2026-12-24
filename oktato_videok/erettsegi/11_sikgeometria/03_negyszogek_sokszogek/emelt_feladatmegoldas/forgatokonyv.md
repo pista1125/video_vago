@@ -72,7 +72,7 @@ a) Mekkora a kert kerülete és területe? | [⏸ Állítsd meg a videót! – 5
 🎙️ Hangfájl: **03**
 
 Pitagorasz-tétellel: BC négyzet egyenlő 36 négyzet plusz 11 négyzet, ez 1417, a BC körülbelül 37,6 méter. Az AD négyzet 64 plusz 121, az 185, az AD körülbelül 13,6 méter.
-<sub>🖥️ képernyőn: BC = √362 + 112 = √1417 ≈ 37,6 m      AD = √82 + 112 = √185 ≈ 13,6 m</sub>
+<sub>🖥️ képernyőn: BC = √(362 + 112) = √1417 ≈ 37,6 m      AD = √(82 + 112) = √185 ≈ 13,6 m</sub>
 
 ▸ A kerület: 36 plusz 37,6 plusz 8 plusz 13,6, az 95,2 méter.
 <sub>🖥️ képernyőn: K = 36 + 37,6 + 8 + 13,6 ≈ 95,2 m</sub>
@@ -181,7 +181,7 @@ c) Számítsd ki a deltoid beírt körének sugarát! | [⏸ Állítsd meg a vid
 <sub>🖥️ képernyőn: [ábra: derékszögű deltoid: AB = AD = 15, CB = CD = 20] | [ábra: új rész megjelenik] | ADC∢ = ABC∢ = 90°  ⟶  90° + 90° = 180°:  húrnégyszög ✓</sub>
 
 ▸ A köré írt kör a B-n és D-n át megy, ahol derékszög van: Thalész-tétel szerint az AC az átmérő! Az AC: 225 plusz 400, az 625, a gyöke 25. A sugár 12,5 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AC = √152 + 202 = 25 cm   ⟶   R = 12,5 cm</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AC = √(152 + 202) = 25 cm   ⟶   R = 12,5 cm</sub>
 
 ---
 
@@ -193,7 +193,7 @@ A b) részben az ABC derékszögű háromszög területét kétféleképpen írj
 <sub>🖥️ képernyőn: [ábra: derékszögű deltoid a köré írt körrel és a BD átlóval] | [ábra: új rész megjelenik] | (15 · 20)/(2) = (25 · BE)/(2)   ⟶   BE = 12 cm   ⟶   BD = 24 cm</sub>
 
 ▸ Tehát BE egyenlő 12, és mivel az AC felezi a BD-t, a BD 24 centi.
-<sub>🖥️ képernyőn: Ellenőrzés: AE = √152 − 122 = 9,   EC = √202 − 122 = 16,   9 + 16 = 25 ✓</sub>
+<sub>🖥️ képernyőn: Ellenőrzés: AE = √(152 − 122) = 9,   EC = √(202 − 122) = 16,   9 + 16 = 25 ✓</sub>
 
 ▸ A c) részben: minden deltoid érintőnégyszög, így T egyenlő r-szer s. A terület kétszer 150, az 300, a félkerület 15 plusz 20, az 35. Az r egyenlő 300 per 35, vagyis 60 heted, körülbelül 8,57 centi.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T = 2 · 150 = 300 cm²,   s = 15 + 20 = 35 cm   ⟶   r = (300)/(35) = (60)/(7) ≈ 8,57 cm</sub>
@@ -280,7 +280,7 @@ Ezért a félkerület a plusz c, és b plusz d is.
 <sub>🖥️ képernyőn: s − a = c,   s − b = d,   s − c = a,   s − d = b</sub>
 
 ▸ Ezt beírjuk a húrnégyszög képletébe: gyök alatt c-szer d-szer a-szor b, vagyis gyök alatt a-szor b-szer c-szer d. Ezt kellett igazolni.
-<sub>🖥️ képernyőn: T = √(s − a)(s − b)(s − c)(s − d) = √c · d · a · b = √abcd ∎</sub>
+<sub>🖥️ képernyőn: T = √((s − a)(s − b)(s − c)(s − d)) = √(c · d · a · b) = √(abcd) ∎</sub>
 
 ---
 
@@ -292,7 +292,7 @@ A d) részben hiányzik a negyedik oldal. Érintőnégyszög: EF plusz GH egyenl
 <sub>🖥️ képernyőn: [ábra: az EFGH bicentrikus négyszög a köré írt és a beírt körrel] | [ábra: új rész megjelenik] | HE = EF + GH − FG = 21 + 42 − 56 = 7 cm</sub>
 
 ▸ A terület: gyök alatt 21-szer 56-szor 42-szer 7, az gyök 345 744, vagyis 588 négyzetcenti.
-<sub>🖥️ képernyőn: T = √21 · 56 · 42 · 7 = √345 744 = 588 cm²</sub>
+<sub>🖥️ képernyőn: T = √(21 · 56 · 42 · 7) = √345 744 = 588 cm²</sub>
 
 ▸ Ellenőrzés a beírt körrel: a félkerület 63, így r egyenlő 588 per 63, körülbelül 9,33 centi. Ez az ábrán is stimmel.
 <sub>🖥️ képernyőn: Ellenőrzés: s = 21 + 42 = 63 cm,   r = T : s = 588 : 63 ≈ 9,33 cm</sub>
@@ -313,7 +313,7 @@ b) Mekkora a trapéz köré írt körének sugara? | [⏸ Állítsd meg a videó
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ Az a) részben a szár az alapok átlaga: 25 centi. A levágott darab 7, a magasság gyök alatt 625 mínusz 49, az gyök 576, vagyis 24 centi. Ez megegyezik a gyök alatt 32-szer 18-cal.
-<sub>🖥️ képernyőn: [ábra: érintő húrtrapéz: alapjai 32 és 18, a beírt körrel] | [ábra: új rész megjelenik] | b = (32 + 18)/(2) = 25,   m = √252 − 72 = 24 = √32 · 18 ✓</sub>
+<sub>🖥️ képernyőn: [ábra: érintő húrtrapéz: alapjai 32 és 18, a beírt körrel] | [ábra: új rész megjelenik] | b = (32 + 18)/(2) = 25,   m = √(252 − 72) = 24 = √(32 · 18) ✓</sub>
 
 ▸ A beírt kör sugara a magasság fele, 12 centi. A terület 25-ször 24, az 600 négyzetcenti.
 <sub>🖥️ képernyőn: r = 24 : 2 = 12 cm,   T = 25 · 24 = 600 cm²</sub>
@@ -331,7 +331,7 @@ A b) rész: a húrtrapéz húrnégyszög, a köré írt kör középpontja a szi
 <sub>🖥️ képernyőn: 162 + y2 = 92 + (24 − y)2   ⟶   256 = 657 − 48y   ⟶   y = (401)/(48) ≈ 8,35</sub>
 
 ▸ A sugár: gyök alatt 256 plusz 8,35 négyzet, körülbelül 18,05 centi.
-<sub>🖥️ képernyőn: R = √162 + 8,352 ≈ 18,05 cm</sub>
+<sub>🖥️ képernyőn: R = √(162 + 8,352) ≈ 18,05 cm</sub>
 
 ▸ Ellenőrzés: a sugár nagyobb, mint a hosszabb alap fele, 16, és a középpont a trapéz belsejében van, mert y kisebb a 24-nél.
 <sub>🖥️ képernyőn: Ellenőrzés: 16 &lt; 18,05;  0 &lt; y ≈ 8,35 &lt; 24 ✓ | ✓ b = 25 cm, m = 24 cm, r = 12 cm, T = 600 cm²;   R ≈ 18,05 cm</sub>
@@ -364,7 +364,7 @@ A b) rész: a húrtrapéz húrnégyszög, a köré írt kör középpontja a szi
 🎙️ Hangfájl: **19**
 
 A 2025. májusi emelt 3. a) feladatban egy négyszög szögei rekurzív sorozatot alkotnak. Ezt a 9.1-es emelt videóban már megoldottuk.
-<sub>🖥️ képernyőn: 2025. máj. emelt 3. a) (négyszög szögei sorozattal) – 9.1 E FM</sub>
+<sub>🖥️ képernyőn: 2025. máj. emelt 3. a) (négyszög szögei sorozattal) – a 9.1-es emelt feladatvideóban</sub>
 
 ▸ Ezeknek a feladatoknak a másik részei más videókba kerülnek: a kert c) része a hasonlóságnál, az ötszög területe a területszámításnál.
 <sub>🖥️ képernyőn: 2023. máj. 3. c) – 11.6 · 2023. okt. 5. b) – 11.7</sub>

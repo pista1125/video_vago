@@ -109,7 +109,7 @@ const KOT = { pontok: PI, kozep: [1.3, 1], hmax: 640, e: [
   { k: 'nk', r: true, t: 'negyzet', p: 'B A', fill: 'sarga', c: 'sarga', nev: '25' },
   { t: 'sok', p: 'ABC', fill: '#fbf3e4', c: '#9a6a2a', w: 6 },
   { t: 'pontsor', p: 'CBAC', lep: 1, c: 'piros', m: 8 },
-  { t: 'tx', at: 'C B', s: '4', d: [0, -30] }, { t: 'tx', at: 'A C', s: '3', d: [30, 0] }, { t: 'tx', at: 'A B', s: '5', d: [-22, 30] },
+  { t: 'tx', at: 'C B', s: '4', d: [34, -24] }, { t: 'tx', at: 'A C', s: '3', d: [26, 6] }, { t: 'tx', at: 'A B', s: '5', d: [-30, 14] },
   { k: 'der', r: true, t: 'der', p: 'B C A', c: 'piros', s: 30 },
 ] };
 

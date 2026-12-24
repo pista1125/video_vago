@@ -219,7 +219,7 @@ b) Számítsd ki a deltoid kerületét és területét! | [⏸ Állítsd meg a v
 <sub>🖥️ képernyőn: [ábra: deltoid: AB = AD = 13, CB = CD = 20, BD = 24] | [ábra: új rész megjelenik] | AC ⊥ BD, és E felezi BD-t:  BE = ED = 12 cm</sub>
 
 ▸ Az AC két darabból áll. A sárga háromszögben: 169 mínusz 144, az 25, tehát AE egyenlő 5.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AE = √132 − 122 = √25 = 5 cm</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AE = √(132 − 122) = √25 = 5 cm</sub>
 
 ---
 
@@ -228,7 +228,7 @@ b) Számítsd ki a deltoid kerületét és területét! | [⏸ Állítsd meg a v
 🎙️ Hangfájl: **11**
 
 A kék háromszögben: 400 mínusz 144, az 256, tehát EC egyenlő 16. Az AC átló 5 plusz 16, vagyis 21 centi.
-<sub>🖥️ képernyőn: [ábra: deltoid a két derékszögű háromszöggel] | [ábra: új rész megjelenik] | EC = √202 − 122 = √256 = 16 cm   ⟶   AC = 5 + 16 = 21 cm</sub>
+<sub>🖥️ képernyőn: [ábra: deltoid a két derékszögű háromszöggel] | [ábra: új rész megjelenik] | EC = √(202 − 122) = √256 = 16 cm   ⟶   AC = 5 + 16 = 21 cm</sub>
 
 ▸ A kerület: kétszer 13 plusz kétszer 20, az 66 centi. A terület az átlók szorzatának a fele: 21-szer 24 per 2, az 252 négyzetcenti.
 <sub>🖥️ képernyőn: K = 2 · 13 + 2 · 20 = 66 cm      T = (21 · 24)/(2) = 252 cm²</sub>
@@ -256,7 +256,7 @@ c) Milyen hosszú az ágyás átlója? | [⏸ Állítsd meg a videót! – 5 mp-
 <sub>🖥️ képernyőn: [ábra: húrtrapéz: alapjai 26 és 10, szárai 17] | K = 26 + 10 + 2 · 17 = 70 m</sub>
 
 ▸ A b) részhez kell a magasság. Húzd be a D-ből! A levágott darab 26 mínusz 10, osztva 2-vel, az 8 méter.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AT = (26 − 10)/(2) = 8 m,   m = √172 − 82 = √225 = 15 m</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AT = (26 − 10)/(2) = 8 m,   m = √(172 − 82) = √225 = 15 m</sub>
 
 ▸ A magasság: 289 mínusz 64, az 225, a gyöke 15 méter. A terület: az alapok átlaga 18, szorozva 15-tel, az 270 négyzetméter.
 <sub>🖥️ képernyőn: T = (26 + 10)/(2) · 15 = 18 · 15 = 270 m²</sub>
@@ -268,7 +268,7 @@ c) Milyen hosszú az ágyás átlója? | [⏸ Állítsd meg a videót! – 5 mp-
 🎙️ Hangfájl: **13**
 
 A c) részben az AC átló egy újabb derékszögű háromszög átfogója. A C-ből húzott magasság talppontja az A-tól 8 plusz 10, vagyis 18 méterre van, és a befogó itt is 15.
-<sub>🖥️ képernyőn: [ábra: húrtrapéz az AC átlóval] | [ábra: új rész megjelenik] | AC = √182 + 152 = √549 ≈ 23,4 m</sub>
+<sub>🖥️ képernyőn: [ábra: húrtrapéz az AC átlóval] | [ábra: új rész megjelenik] | AC = √(182 + 152) = √549 ≈ 23,4 m</sub>
 
 ▸ Ellenőrzés: az átló hosszabb a szárnál, 17-nél, és rövidebb az alapnál, 26-nál. Ez rendben van.
 <sub>🖥️ képernyőn: Ellenőrzés: 17 &lt; 23,4 &lt; 26 ✓</sub>
@@ -299,7 +299,7 @@ c) Az ACDF négyszög téglalap. Hány százaléka a területe a hatszög terül
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ABM∢ = 60°, BAM∢ = 30°: az ABM egy szabályos háromszög fele   ⟶   BM = 8 : 2 = 4 cm</sub>
 
 ▸ Az ABM egy szabályos háromszög fele, ezért BM a 8 fele, 4 centi. Pitagorasz-tétellel: AM négyzet egyenlő 64 mínusz 16, az 48. AM gyök 48, az AC ennek a kétszerese.
-<sub>🖥️ képernyőn: AM = √82 − 42 = √48 = 4√3   ⟶   AC = 8√3 ≈ 13,9 cm</sub>
+<sub>🖥️ képernyőn: AM = √(82 − 42) = √48 = 4√3   ⟶   AC = 8√3 ≈ 13,9 cm</sub>
 
 ---
 
@@ -329,10 +329,10 @@ Ha még gyakorolnál, itt van két hasonló rövid kérdés: a 2022. októberi 6
 <sub>🖥️ képernyőn: További gyakorlásra: 2022. okt. 6. (nyolcszög átlói: 20) · 2026. máj. 4. (11-szög átlói: 44)</sub>
 
 ▸ Ezek a feladatok más videókban szerepelnek. A négyszögekről szóló igaz-hamis állítások, a 2026. októberi 9. és a 2025. májusi 14. c), az 1.3-as logika videóban vannak.
-<sub>🖥️ képernyőn: Igaz-hamis négyszögekről: 2026. okt. 9., 2025. máj. 14. c) – 1.3 FM</sub>
+<sub>🖥️ képernyőn: Igaz-hamis négyszögekről: 2026. okt. 9., 2025. máj. 14. c) – az 1.3-as feladatvideóban</sub>
 
 ▸ A 2015 átlós sokszög a 6.3-as, a nyolcszög átlói a 2.3-as, az arányos szögű négyszög a 7.1-es videóban van.
-<sub>🖥️ képernyőn: 2024. máj. 14. c) (2015 átló) – 6.3 FM · 2024. okt. 6. (nyolcszög) – 2.3 · 2021. máj. 4. (szögek aránya) – 7.1 FM</sub>
+<sub>🖥️ képernyőn: 2024. máj. 14. c) (2015 átló) – 6.3-as feladatvideó · 2024. okt. 6. (nyolcszög) – 2.3 · 2021. máj. 4. (szögek aránya) – 7.1-es feladatvideó</sub>
 
 ▸ A rombusz és a trapéz más részfeladatai a háromszögekről és a területről szóló videókban jönnek, a szögfüggvényeseket pedig a trigonometria témakörben oldjuk meg.
 <sub>🖥️ képernyőn: 11.2: 2023. máj. 14. a), 17. b), 2020. máj. 18. a) · 11.7: 2022. okt. 14. c) · 12.: 2021. máj. 14. a), 2023. máj. 14. b), 2023. okt. 14. b)</sub>

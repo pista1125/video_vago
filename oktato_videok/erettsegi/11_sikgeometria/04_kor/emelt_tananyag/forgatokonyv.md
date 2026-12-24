@@ -192,7 +192,7 @@ Adott egy A, B szakasz. Mely pontokból látszik 60 fokos szögben? Ha P ilyen p
 ▸ És az A, B szakasz másik oldalán, tükörképként, ugyanilyen ív van. A két ív együtt a 60 fokos látószögkörív. Az A és a B pont nem tartozik hozzá.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | Látószögkörív: Azok a P pontok, amelyekből AB α szögben látszik: két, AB-re szimmetrikus körív, A és B nélkül.</sub>
 
-▸ Ha egy pont az íven belül van, nagyobb szögben látja a szakaszt. Ha kívül, kisebben. Ezt a feladatmegoldó videóban egy rögbis fejtörőnél használjuk.
+▸ Ha egy pont az íven belül van, nagyobb szögben látja a szakaszt. Ha kívül, kisebben. Ezt a feladatmegoldó videóban egy focis fejtörőnél használjuk.
 <sub>🖥️ képernyőn: íven belül: ∠APB &gt; α;   íven kívül: ∠APB &lt; α</sub>
 
 ---

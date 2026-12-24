@@ -10,7 +10,7 @@ const G = require('../abrak113');
 
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
-const GY = (x) => `√<span style="text-decoration:overline">${x}</span>`;
+const GY = (x) => (/^([\d ]+|[a-z])$/i.test(`${x}`) ? `√${x}` : `√(${x})`);
 const AB = (id, svg, leiras, w = 620, h = 560) => ({ ...A.abra(id, G.illeszt(svg, w - 10, h), leiras), bal: true, w });
 
 // ---- ábrák ----
@@ -218,7 +218,7 @@ module.exports = {
       { say: 'A beírt kör az alapokat érinti, ezért az átmérője a magasság: r egyenlő 6. A terület: 13-szor 12, az 156 négyzetcenti.',
         show: [cs('t', { mutat: ['r'] }), sor('green', '3', 'r = m : 2 = 6 cm      T = 13 · 12 = 156 cm²   (= r · s = 6 · 26 ✓)')] },
       { say: 'Általánosan is igaz: érintő húrtrapézban a szár az alapok számtani, a magasság a mértani közepe. Itt gyök alatt 18-szor 8, az gyök 144, vagyis 12.',
-        show: eredmeny(`érintő húrtrapéz:  b = ${tort('a + c', '2')},   m = 2r = ${GY('a · c')}`) },
+        show: eredmeny(`érintő húrtrapéz:  b = ${tort('a + c', '2')},   m = 2r = ${GY('ac')}`) },
     ] },
     // 11
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 1.', steps: [

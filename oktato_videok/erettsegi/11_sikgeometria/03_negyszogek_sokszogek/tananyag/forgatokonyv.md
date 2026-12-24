@@ -124,7 +124,7 @@ A paralelogrammában két-két szemközti oldal párhuzamos. A szemközti oldala
 <sub>🖥️ képernyőn: α + (α + 36°) = 180°   ⟶   α = 72°,  β = 108°</sub>
 
 ▸ A téglalap olyan paralelogramma, amelynek minden szöge derékszög. Az átlói ráadásul egyenlők is. Egy 8 és 15 centis téglalap átlója: 64 plusz 225, az 289, ennek a gyöke 17.
-<sub>🖥️ képernyőn: téglalap: egyenlő átlók,  e = √82 + 152 = √289 = 17 cm</sub>
+<sub>🖥️ képernyőn: téglalap: egyenlő átlók,  e = √(82 + 152) = √289 = 17 cm</sub>
 
 ▸ A téglalap köré kör írható: a középpontja az átlók metszéspontja, a sugara az átló fele, itt 8,5 centi.
 <sub>🖥️ képernyőn: téglalap köré írt köre:  R = e : 2 = 8,5 cm</sub>
@@ -142,7 +142,7 @@ A deltoid két-két szomszédos oldala egyenlő, a rombusznak mind a négy oldal
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | rombusz: az átlók merőlegesen felezik egymást      T = (e · f)/(2)</sub>
 
 ▸ Példa: a rombusz átlói 16 és 12 centi. Az átlók négy egybevágó derékszögű háromszögre bontják. Egy ilyen háromszög befogói az átlók fele: 8 és 6.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a = √82 + 62 = 10 cm      T = (16 · 12)/(2) = 96 cm²</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a = √(82 + 62) = 10 cm      T = (16 · 12)/(2) = 96 cm²</sub>
 
 ▸ Az oldal Pitagorasz-tétellel 10 centi, a terület 96 négyzetcenti. A magasság a terület osztva az oldallal: 9,6 centi.
 <sub>🖥️ képernyőn: a = 10 cm,   T = 96 cm²,   m = T : a = 9,6 cm</sub>
@@ -183,10 +183,10 @@ b)  Rombusz: a = 13 cm, e = 24 cm.   f = ?   T = ? | [⏸ Állítsd meg a videó
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ Az a) részben a levágott darab 14 mínusz 6, osztva 2-vel, az 4. A magasság: 25 mínusz 16, az 9, a gyöke 3. A terület: az alapok átlaga 10, szorozva 3-mal, 30.
-<sub>🖥️ képernyőn: (14 − 6)/(2) = 4,   m = √52 − 42 = 3 cm,   T = (14 + 6)/(2) · 3 = 30 cm²</sub>
+<sub>🖥️ képernyőn: (14 − 6)/(2) = 4,   m = √(52 − 42) = 3 cm,   T = (14 + 6)/(2) · 3 = 30 cm²</sub>
 
 ▸ A b) részben az átlók felezik egymást, a fél átló 12. A másik fél átló: 169 mínusz 144, az 25, a gyöke 5. A teljes átló 10, a terület 24-szer 10 per 2, 120.
-<sub>🖥️ képernyőn: (f)/(2) = √132 − 122 = 5,   f = 10 cm,   T = (24 · 10)/(2) = 120 cm²</sub>
+<sub>🖥️ képernyőn: (f)/(2) = √(132 − 122) = 5,   f = 10 cm,   T = (24 · 10)/(2) = 120 cm²</sub>
 
 ▸ Ha a b) részben 13 négyzet mínusz 24 négyzetet akartál számolni, a fél átlót felejtetted el. A derékszögű háromszögben a fél átlók szerepelnek!
 <sub>🖥️ képernyőn: A rombusz derékszögű háromszögében a fél átlók a befogók!</sub>

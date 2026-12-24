@@ -184,7 +184,7 @@ Fel nem használt hivatalos feladat további gyakorlásra:
 - 2022. máj. emelt 9. c) (5 p): az x² + 2y = 16 parabola és az x tengely közötti terület – 128/3
 - 2023. okt. emelt 4. c) (3 p): ∫₋₂³(½x² + 2x + 1) dx – 95/6
 - 2024. máj. emelt 5. d) (5 p): a 24(x + 1)(x + 3) parabola és az x tengely közötti terület (az x tengely alatt) – 32
-- 2025. máj. emelt 6. d) (5 p): ∫₀ᵖ sin x dx = 1/2, p ∈ [0; 2π] – p = π/3 vagy 5π/3
+- 2025. máj. emelt 6. d) (5 p): ∫₀ᵖ sin x dx = 1/2, p ∈ [0; 2π] – p = π/3 vagy 5π/3 – feldolgozva a 12.4 emelt feladatmegoldójában
 - 2026. okt. emelt 9. b) (5 p): síugrósánc oldalfala, ∫₀⁶(0,01x³ − 0,8x + 3,5) dx = 9,84 → 984 m²
 
 #### Megjegyzések

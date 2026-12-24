@@ -242,7 +242,7 @@ module.exports = {
       { say: 'Az F a és az F b összekötése középvonal: párhuzamos az AB oldallal, és fele olyan hosszú.', show: [cs('s', { mutat: ['kv'] }), sor('purple', '2', 'középvonal: F<sub>a</sub>F<sub>b</sub> ∥ AB,   F<sub>a</sub>F<sub>b</sub> = AB / 2')] },
       { say: 'Az ABS és az F a F b S háromszögben a váltószögek és a csúcsszögek egyenlők, ezért a két háromszög hasonló. A hasonlóság aránya AB per F a F b, vagyis 2.', show: [cs('s', { mutat: ['hs'] }), sor('purple', '3', 'ABS ∼ F<sub>a</sub>F<sub>b</sub>S   (váltó- és csúcsszögek),   λ = 2')] },
       { say: 'Ezért AS kétszer akkora, mint S F a, és BS kétszer akkora, mint S F b. Az S mindkét súlyvonalat 2 : 1 arányban osztja.', show: sor('green', '4', 'AS : SF<sub>a</sub> = BS : SF<sub>b</sub> = 2 : 1') },
-      { say: 'A harmadik súlyvonalra ugyanígy: az is abban a pontban metszi az A F a-t, amelyik azt 2 : 1 arányban osztja. Az pedig éppen az S. Tehát mindhárom súlyvonal az S-en megy át.', show: [cs('s', { mutat: ['cc'] }), eredmeny('a három súlyvonal egy pontban: S,   arány 2 : 1')] },
+      { say: 'A harmadik súlyvonalra ugyanígy: az is abban a pontban metszi az A F a-t, amelyik azt 2 : 1 arányban osztja. Az pedig éppen az S. Tehát mindhárom súlyvonal az S-en megy át.', show: [cs('s', { mutat: ['cc'] }), eredmeny('a három súlyvonal egy pontban: S,   2 : 1')] },
     ] },
     // 9
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: a kartonháromszög', steps: [
@@ -321,7 +321,7 @@ module.exports = {
     { kicker: 'Csapdák', title: 'Tipikus hibák a bizonyításokban', steps: [
       { say: 'Öt hiba, amit kerülj el! Az első: az átdarabolásnál nem indokolod, hogy a belső négyszög négyzet. Négy egyenlő oldal csak rombuszt ad.', show: sor('red', '1', 'c, c, c, c ⟶ csak rombusz: kell az α + β = 90° indoklás') },
       { say: 'A második: a megfordítást a tétellel bizonyítod. A tétel csak derékszögű háromszögre szól, a megfordításhoz az egybevágóság kell.', show: sor('red', '2', 'megfordítás: segédháromszög + egybevágóság, nem maga a tétel') },
-      { say: 'A harmadik: a nevezetes pontoknál csak két egyenes metszéspontját mutatod meg. A lényeg, hogy a harmadik is átmegy rajta!', show: sor('red', '3', 'két egyenes mindig metszi egymást: a <b>harmadikat</b> kell igazolni') },
+      { say: 'A harmadik: a nevezetes pontoknál csak két egyenes metszéspontját mutatod meg. A lényeg, hogy a harmadik is átmegy rajta!', show: sor('red', '3', 'két egyenes metszéspontja kevés: a <b>harmadikat</b> is igazolni kell') },
       { say: 'A negyedik: a szögfelezőtételben felcseréled az arányt. A szomszédos darab a szomszédos oldalhoz tartozik.', show: sor('red', '4', 'BD : DA = a : b   (BD a BC mellett)') },
       { say: 'Az ötödik: a súlypont 2 : 1 arányánál nem mondod ki, honnan számítasz. A csúcstól 2, a felezőponttól 1.', show: sor('red', '5', 'AS : SF<sub>a</sub> = 2 : 1 – a csúcs felől a hosszabb') },
     ] },

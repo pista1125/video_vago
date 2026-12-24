@@ -46,19 +46,21 @@ function rajz(o, L) {
     if (d >= 359.99) { const pm = polar(pt(c), r, t1 + 180); return `${uj ? 'M' : 'L'}${XY(p1)}A${R} ${R} 0 0 0 ${XY(pm)}A${R} ${R} 0 0 0 ${XY(p1)}`; }
     return `${uj ? 'M' : 'L'}${XY(p1)}A${R} ${R} 0 ${d > 180 ? 1 : 0} 0 ${XY(p2)}`;
   };
+  // a .huz osztály saját szaggatást kap (a ceruzához), ezért a szaggatott vonal sima path: egyben jelenik meg
+  const vonal = (d, sz, w, e) => (e.szagg ? `<path d="${d}" fill="none" stroke="${sz}" stroke-width="${w}" stroke-linecap="round" ${dash(e)}/>` : A.huz(d, sz, w));
   const dash = (e) => (e.szagg ? `stroke-dasharray="${e.szagg === true ? '14 10' : e.szagg}"` : '');
   const egy = (e) => {
     const sz = SZIN(e.szin), w = e.w || 5;
     switch (e.t) {
       case 'kor': {
         const fill = e.fill ? `<circle cx="${X(e.c)}" cy="${Y(e.c)}" r="${f1(e.r * s)}" fill="${TOLT(e.fill)}" fill-opacity="${e.op || 0.6}"/>` : '';
-        return fill + A.huz(arcD(e.c, e.r, e.t0 || 90, (e.t0 || 90) + 360), sz, w, dash(e));
+        return fill + vonal(arcD(e.c, e.r, e.t0 || 90, (e.t0 || 90) + 360), sz, w, e);
       }
       case 'szak': {
         let a = pt(e.a), b = pt(e.b);
         if (e.ki) { const l = tav(a, b), u = [(b[0] - a[0]) / l, (b[1] - a[1]) / l];
           a = [a[0] - u[0] * e.ki[0], a[1] - u[1] * e.ki[0]]; b = [b[0] + u[0] * e.ki[1], b[1] + u[1] * e.ki[1]]; }
-        return A.huz(`M${XY(a)}L${XY(b)}`, sz, w, dash(e));
+        return vonal(`M${XY(a)}L${XY(b)}`, sz, w, e);
       }
       case 'nyil': {
         const a = pt(e.a), b = pt(e.b), l = tav(a, b), u = [(b[0] - a[0]) / l, (b[1] - a[1]) / l], h = 18 / s;
@@ -89,7 +91,7 @@ function rajz(o, L) {
         return `<path d="M${XY(p1)}L${XY(p2)}L${XY(p3)}" fill="none" stroke="${SZIN(e.szin || 'ink')}" stroke-width="4"/>`
           + `<circle cx="${f1((X(c) + X(p2)) / 2)}" cy="${f1((Y(c) + Y(p2)) / 2)}" r="4" fill="${SZIN(e.szin || 'ink')}"/>`;
       }
-      case 'iv': return A.huz(arcD(e.c, e.r, e.t1, e.t2), sz, e.w || 8, dash(e));
+      case 'iv': return vonal(arcD(e.c, e.r, e.t1, e.t2), sz, e.w || 8, e);
       case 'cikk': return `<path d="M${XY(e.c)}${arcD(e.c, e.r, e.t1, e.t2, false)}Z" fill="${TOLT(e.fill || 'sarga')}" fill-opacity="${e.op || 0.8}" stroke="${SZIN(e.szin || 'amber')}" stroke-width="4"/>`;
       case 'szelet': return `<path d="${arcD(e.c, e.r, e.t1, e.t2)}Z" fill="${TOLT(e.fill || 'sarga')}" fill-opacity="${e.op || 0.8}" stroke="${SZIN(e.szin || 'amber')}" stroke-width="4"/>`;
       case 'gyuru': {

@@ -224,7 +224,7 @@ module.exports = {
         show: [cs('l', { mutat: ['p2'] }), sor('purple', '2', 'ugyanarra az ívre néző kerületi szögek egyenlők')] },
       { say: 'És az A, B szakasz másik oldalán, tükörképként, ugyanilyen ív van. A két ív együtt a 60 fokos látószögkörív. Az A és a B pont nem tartozik hozzá.',
         show: [cs('l', { mutat: ['iv2', 'q'] }), kiemelt('purple', 'Látószögkörív', 'Azok a P pontok, amelyekből AB α szögben látszik: két, AB-re szimmetrikus körív, A és B nélkül.')] },
-      { say: 'Ha egy pont az íven belül van, nagyobb szögben látja a szakaszt. Ha kívül, kisebben. Ezt a feladatmegoldó videóban egy rögbis fejtörőnél használjuk.',
+      { say: 'Ha egy pont az íven belül van, nagyobb szögben látja a szakaszt. Ha kívül, kisebben. Ezt a feladatmegoldó videóban egy focis fejtörőnél használjuk.',
         show: sor('green', '3', 'íven belül: ∠APB &gt; α;   íven kívül: ∠APB &lt; α') },
     ] },
     // 10

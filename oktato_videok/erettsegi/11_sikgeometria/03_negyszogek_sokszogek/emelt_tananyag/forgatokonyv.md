@@ -217,13 +217,13 @@ Az emelt feladatok kedvence az érintő húrtrapéz. Legyenek az alapjai 18 és 
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a + c = 2b   ⟶   b = (18 + 8)/(2) = 13 cm</sub>
 
 ▸ A levágott derékszögű háromszögben a vízszintes befogó 18 mínusz 8, osztva 2-vel, az 5. A magasság: 169 mínusz 25, az 144, a gyöke 12.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | m = √132 − 52 = 12 cm</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | m = √(132 − 52) = 12 cm</sub>
 
 ▸ A beírt kör az alapokat érinti, ezért az átmérője a magasság: r egyenlő 6. A terület: 13-szor 12, az 156 négyzetcenti.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | r = m : 2 = 6 cm      T = 13 · 12 = 156 cm²   (= r · s = 6 · 26 ✓)</sub>
 
 ▸ Általánosan is igaz: érintő húrtrapézban a szár az alapok számtani, a magasság a mértani közepe. Itt gyök alatt 18-szor 8, az gyök 144, vagyis 12.
-<sub>🖥️ képernyőn: érintő húrtrapéz:  b = (a + c)/(2),   m = 2r = √a · c</sub>
+<sub>🖥️ képernyőn: érintő húrtrapéz:  b = (a + c)/(2),   m = 2r = √(ac)</sub>
 
 ---
 
@@ -244,7 +244,7 @@ c)  Érintő húrtrapéz: a = 25 cm, c = 4 cm.   b = ?   m = ?   T = ? | [⏸ Á
 <sub>🖥️ képernyőn: γ = 180° − 64° = 116°,   δ = 180° − 117° = 63°</sub>
 
 ▸ A c) részben a szár 25 plusz 4 per 2, az 14,5 centi. A magasság gyök 25-ször 4, az gyök 100, vagyis 10 centi. A terület 14,5-ször 10, az 145 négyzetcenti.
-<sub>🖥️ képernyőn: b = (25 + 4)/(2) = 14,5 cm,   m = √25 · 4 = 10 cm,   T = 14,5 · 10 = 145 cm² | Ellenőrzés: 102 + 10,52 = 210,25 = 14,52 ✓</sub>
+<sub>🖥️ képernyőn: b = (25 + 4)/(2) = 14,5 cm,   m = √(25 · 4) = 10 cm,   T = 14,5 · 10 = 145 cm² | Ellenőrzés: 102 + 10,52 = 210,25 = 14,52 ✓</sub>
 
 ---
 
@@ -363,7 +363,7 @@ Foglaljuk össze! Húrnégyszög: a szemközti szögek összege 180 fok, oda-vis
 <sub>🖥️ képernyőn: érintőnégyszög ⟺ a + c = b + d;   T = r · s</sub>
 
 ▸ Érintő húrtrapézban a szár az alapok számtani, a magasság a mértani közepe.
-<sub>🖥️ képernyőn: b = (a + c)/(2),   m = 2r = √ac</sub>
+<sub>🖥️ képernyőn: b = (a + c)/(2),   m = 2r = √(ac)</sub>
 
 ▸ Szabályos sokszögben a csúcsok egy körön vannak: a szögeket kerületi szögekkel számolod. A külső szögek összege 360 fok, ebből sok bizonyítás jön.
 <sub>🖥️ képernyőn: szabályos n-szög: egy ív 360°/n, kerületi szög = ív fele;   külső szögek: 360°</sub>

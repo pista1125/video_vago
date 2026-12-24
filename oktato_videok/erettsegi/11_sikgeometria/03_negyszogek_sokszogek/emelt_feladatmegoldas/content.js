@@ -11,7 +11,7 @@ const G = require('../abrak113');
 
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
-const GY = (x) => `√<span style="text-decoration:overline">${x}</span>`;
+const GY = (x) => (/^([\d ]+|[a-z])$/i.test(`${x}`) ? `√${x}` : `√(${x})`);
 const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5, show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
 const AB = (id, svg, leiras, w = 600, h = 560) => ({ ...A.abra(id, G.illeszt(svg, w - 10, h), leiras), bal: true, w });
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
@@ -314,7 +314,7 @@ module.exports = {
     // 19
     { kicker: 'Gyakorlás', title: 'További gyakorlásra és visszautalások', steps: [
       { say: 'A 2025. májusi emelt 3. a) feladatban egy négyszög szögei rekurzív sorozatot alkotnak. Ezt a 9.1-es emelt videóban már megoldottuk.',
-        show: sor('purple', '↺', '2025. máj. emelt 3. a) (négyszög szögei sorozattal) – 9.1 E FM') },
+        show: sor('purple', '↺', '2025. máj. emelt 3. a) (négyszög szögei sorozattal) – a 9.1-es emelt feladatvideóban') },
       { say: 'Ezeknek a feladatoknak a másik részei más videókba kerülnek: a kert c) része a hasonlóságnál, az ötszög területe a területszámításnál.',
         show: sor('purple', '→', '2023. máj. 3. c) – 11.6 · 2023. okt. 5. b) – 11.7') },
       { say: 'A szinusz- és koszinusztételes négyszögfeladatokat a trigonometria témakörben oldjuk meg: a 2020. májusi 7. a), a 2021. májusi 2. a) és a 2026. májusi 4. a), b).',

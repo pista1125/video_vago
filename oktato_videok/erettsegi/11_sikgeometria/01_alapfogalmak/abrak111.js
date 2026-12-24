@@ -260,7 +260,7 @@ function szogfelezo(o = {}) {
   const za = ir(X, Z), zb = ir(Y, Z);
   return V.kesz([
     ['szog', false, [V.fel(O, A1, { c: 'ink', huz: false }), V.fel(O, B1, { c: 'ink', huz: false }), V.pont(O, 'O', { hol: 225 }), V.t([8.6, 0], 'A', { dy: 30 }), V.t(pol(O, al, 8.3), 'B', { dx: -30 }),
-      V.ivSzog(O, 0, al, { r: 34, f: 'szurke', c: 'gray', n: al + '°', nt: 215, m: 34, nc: 'ink' })]],
+      V.ivSzog(O, 0, al, { r: 34, f: 'szurke', c: 'gray', n: '' }), V.t(pol(O, al * 0.77, 4), al + '°', { m: 34 })]],
     ['iv1', true, [V.korIv(O, 3, -8, al + 8, { c: 'gray', w: 3 }), V.pont(X, '', { r: 6, c: 'gray' }), V.pont(Y, '', { r: 6, c: 'gray' })]],
     ['iv2', true, [V.korIv(X, 3, za - 14, za + 14, { c: 'gray', w: 3 }), V.korIv(Y, 3, zb + 14, zb - 14, { c: 'gray', w: 3, huz: false }), V.pont(Z, '', { r: 6, c: 'gray' })]],
     ['f', true, [V.fel(O, Z, { c: 'purple', w: 6 }), V.t(pol(O, h, 9.6), 'f', { c: 'purple', m: 42, dy: 10 })]],
@@ -276,7 +276,7 @@ function oszlop(o = {}) {
   const V = vaszon({ x: [-7.4, 7.4], y: [-5.8, 5.8], s: 40, sz: o.sz || 560 });
   const O = [0, 0], Ps = [[4, 3], [-4, 3], [-4, -3], [4, -3]];
   return V.kesz([
-    ['e', false, [V.egy([0, 0], [1, 0], { c: 'ink', huz: false, w: 7 }), V.t([-7.1, 0], 'e (út)', { dy: -28, a: 'start', m: 32 }), V.pont(O, 'O', { hol: 240, t: 34 })]],
+    ['e', false, [V.egy([0, 0], [1, 0], { c: 'ink', huz: false, w: 7 }), V.t([7.3, 0], 'e (út)', { dy: 28, a: 'end', m: 30 }), V.pont(O, 'O', { hol: 240, t: 34 })]],
     ['kor', true, [V.kor(O, 5, { c: 'purple', w: 5, kezd: 90 }), V.sz(O, pol(O, 125, 5), { c: 'purple', w: 4, huz: false }), V.t(pol(O, 125, 2.6), '5', { dx: -22, c: 'purple' })]],
     ['par', true, [V.egy([0, 3], [1, 3], { c: 'blue', sz: true }), V.egy([0, -3], [1, -3], { c: 'blue', sz: true }), V.t([-6.4, 1.5], '3', { c: 'blue' }), V.t([-6.4, -1.5], '3', { c: 'blue' }),
       V.sz([-6.9, 0], [-6.9, 3], { c: 'blue', w: 3, huz: false }), V.sz([-6.9, 0], [-6.9, -3], { c: 'blue', w: 3, huz: false })]],

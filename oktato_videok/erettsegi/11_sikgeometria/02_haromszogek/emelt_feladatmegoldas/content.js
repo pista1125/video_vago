@@ -21,7 +21,7 @@ const s2 = Math.SQRT2, s3 = Math.sqrt(3);
 
 // 1. feladat: a, a + 4, a + 8 oldalú háromszög (a rajzon a = 7)
 const H1 = { A: [0, 0], B: [15, 0], C: [9.9, Math.sqrt(121 - 9.9 ** 2)] };
-const F1 = { pontok: { ...H1, A2: [17, 0], B2: [29, 0], P1: [17, 0.35], P2: [21, 0.35], P3: [29, 0.35] }, kozep: [8, 1.6], hmax: 300, e: [
+const F1 = { pontok: { ...H1, A2: [19, 0], B2: [31, 0], P1: [19, 0.35], P2: [23, 0.35], P3: [31, 0.35] }, kozep: [8, 1.6], hmax: 300, e: [
   { t: 'sok', p: 'ABC', fill: 'kek' }, { t: 'pt', p: 'A' }, { t: 'pt', p: 'B' }, { t: 'pt', p: 'C' },
   { t: 'tx', at: 'B C', s: 'a', o: 26 }, { t: 'tx', at: 'A C', s: 'a + 4', d: [-40, -18] }, { t: 'tx', at: 'A B', s: 'a + 8', d: [0, 30], c: 'piros' },
   { k: 'lap', r: true, t: 'sz', p: 'A2 B2', c: 'szurke', w: 4 }, { k: 'lap', r: true, t: 'sz', p: 'P1 P2', c: 'piros', w: 8 }, { k: 'lap', r: true, t: 'sz', p: 'P2 P3', c: 'sarga', w: 8 },
@@ -58,7 +58,7 @@ const KO = { A: [0, 0], B: [10, 0], C: [14, 3.5], D: [4, 3.5], E: [0, 10], F: [1
 const F4a = { pontok: KO, kozep: [7, 6.7], hmax: 470, e: [
   { t: 'sz', p: 'A D', c: 'szurke', szagg: true, w: 3 }, { t: 'sz', p: 'D C', c: 'szurke', szagg: true, w: 3 }, { t: 'sz', p: 'D H', c: 'szurke', szagg: true, w: 3 },
   { t: 'sok', p: 'A B F E', fill: '#f4f6fc' }, { t: 'sok', p: 'B C G F', fill: '#e9eef9' }, { t: 'sok', p: 'E F G H', fill: '#eef1f8' },
-  ...'ABCDEFGH'.split('').map((p) => ({ t: 'pt', p, rr: 5 })),
+  ...'ABCDEFGH'.split('').map((p) => ({ t: 'pt', p, rr: 5, ...(p === 'F' || p === 'D' ? { d: [-32, -18] } : {}) })),
   { k: 'abg', r: true, t: 'sok', p: 'A B G', fill: 'sarga', c: 'sarga', w: 6, op: 0.8 },
   { k: 'abg', r: true, t: 'tx', at: 'A B', s: '10', d: [0, 30] }, { k: 'abg', r: true, t: 'tx', at: 'B G', s: '10√2', d: [40, 10], c: 'sarga' },
   { k: 'ag', r: true, t: 'tx', at: 'A G', s: '10√3', d: [-36, -14], c: 'piros' },
@@ -68,7 +68,7 @@ const SK = { A: [0, 0], B: [10, 0], G: [10, 10 * s2], O: [10 - r4, r4], R: [10 -
 const F4b = { pontok: { ...SK, Qp: G.talp(SK.O, SK.A, SK.G) }, kozep: [7, 4.5], hmax: 470, e: [
   { k: 'kor', r: true, t: 'sok', p: 'O R B P', fill: 'zold', c: 'zold', w: 3 },
   { t: 'sok', p: 'A B G', fill: 'sarga', c: 'sarga' }, { t: 'pt', p: 'A' }, { t: 'pt', p: 'B' }, { t: 'pt', p: 'G' }, { t: 'der', p: 'A B G' },
-  { t: 'tx', at: 'A B', s: '10', d: [0, 52] }, { t: 'tx', at: 'B G', s: '10√2', d: [40, -30] }, { t: 'tx', at: 'A G', s: '10√3', o: 34, c: 'piros' },
+  { t: 'tx', at: 'A B', s: '10', d: [0, 52] }, { t: 'tx', at: 'B G', s: '10√2', d: [42, 40] }, { t: 'tx', at: 'A G', s: '10√3', o: 34, c: 'piros' },
   { k: 'kor', r: true, t: 'kor', o: 'O', sug: r4, c: 'zold' }, { k: 'kor', r: true, t: 'pt', p: 'O', c: 'zold', rr: 5, d: [-20, -18] },
   { k: 'kor', r: true, t: 'tx', at: 'R B', s: 'r', d: [0, 26], c: 'zold' },
   { k: 'ers', r: true, t: 'tx', at: 'A R', s: '10 − r', d: [0, 26], c: 'lila', m: 32 }, { k: 'ers', r: true, t: 'tx', at: 'P G', s: '10√2 − r', d: [72, 0], c: 'lila', m: 32 },
@@ -199,7 +199,7 @@ module.exports = {
     // 12
     { kicker: '5. feladat', title: '5. megoldás: a sorok magassága', steps: [
       { say: 'Az alsó sorban 240 per 24, vagyis 10 kör fér el. A következő sor a körök közötti mélyedésekbe ül: ott csak 9 fér el. Így váltakoznak: 10, 9, 10, 9.',
-        show: [GR('r', { pontok: {}, e: [] }, '', 10), { ...A.abra('rk', G.ronkok({ sz: 600 }), 'a raktér keresztmetszete a farönkök soraival'), bal: true, w: 600 }, sor('blue', '1', 'páratlan sorokban 10, párosakban 9 kör')] },
+        show: [{ ...A.abra('rk', G.ronkok({ sz: 600 }), 'a raktér keresztmetszete a farönkök soraival'), bal: true, w: 600 }, sor('blue', '1', 'páratlan sorokban 10, párosakban 9 kör')] },
       { say: 'Három szomszédos kör középpontja egy 24 centi oldalú szabályos háromszöget alkot. Ennek a magassága 12 gyök 3, körülbelül 20,78 centi: ennyivel van feljebb minden következő sor.', show: [cs('rk', { mutat: ['s2', 'hsz', 'm'] }), sor('purple', '2', 'középpontok: 24 oldalú szabályos háromszög,   m = 12√3 ≈ 20,78 cm')] },
       { say: 'Ha k sor van, a rakomány magassága k mínusz 1-szer 12 gyök 3, plusz alul és felül egy-egy sugár, vagyis 24 centi. Ez legfeljebb 200 lehet.', show: sor('purple', '3', '(k − 1) · 12√3 + 2 · 12 ≤ 200') },
       { say: 'Ebből k mínusz 1 legfeljebb 176 per 12 gyök 3, vagyis k legfeljebb 9,47. Legfeljebb 9 sor fér el.', show: [cs('rk', { mutat: ['s3+s4+s5+s6+s7+s8+s9', 'fel'] }), sor('green', '4', `k ≤ ${tort(176, '12√3')} + 1 ≈ 9,47   ⟶   legfeljebb 9 sor`)] },
@@ -226,7 +226,7 @@ module.exports = {
       { say: 'Az AS F b háromszögben az átfogó a b oldal fele: b per 2 a négyzeten egyenlő 4x négyzet plusz y négyzet.', show: [cs('m', { mutat: ['h2'] }), sor('purple', '3', `ASF<sub>b</sub>:   ${N('(b/2)')} = 4${N('x')} + ${N('y')}`)] },
       { say: 'A BS F a háromszögben: a per 2 a négyzeten egyenlő x négyzet plusz 4y négyzet.', show: [cs('m', { mutat: ['h3'] }), sor('purple', '4', `BSF<sub>a</sub>:   ${N('(a/2)')} = ${N('x')} + 4${N('y')}`)] },
       { say: 'Add össze az utolsó kettőt: a négyzet plusz b négyzet per 4 egyenlő 5x négyzet plusz 5y négyzet. Ez éppen 5-ször c négyzet per 4. Szorozz 4-gyel, és kész!',
-        show: eredmeny(`${tort(`${N('a')} + ${N('b')}`, 4)} = 5(${N('x')} + ${N('y')}) = ${tort(`5${N('c')}`, 4)}   ⟹   ${N('a')} + ${N('b')} = 5${N('c')}`) },
+        show: [sor('green', '+', `${tort(`${N('a')} + ${N('b')}`, 4)} = 5(${N('x')} + ${N('y')}) = ${tort(`5${N('c')}`, 4)}`), eredmeny(`${N('a')} + ${N('b')} = 5${N('c')}  ■`)] },
     ] },
     // 16
     { kicker: '6. feladat', title: '6. megoldás: ellenőrzés', steps: [

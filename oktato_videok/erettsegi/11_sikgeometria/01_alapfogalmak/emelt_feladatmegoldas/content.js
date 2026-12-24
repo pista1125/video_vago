@@ -12,7 +12,7 @@ const telj = (e) => ({ ...e, teljes: true });
 const GR = (id, svg, leiras, w) => ({ ...A.abra(id, svg, leiras), bal: true, w: w || 600 });
 const KARTYA = (say, n, szint, html) => ({ say, pause: 5, show: [telj(feladat(n, szint, GY, null, html)), telj(SZUNET().show)] });
 
-const MER = G.merSzar({ alfa: 45, va: '45°', vg: '135°', sz: 520 });
+const MER = G.merSzar({ alfa: 45, ng: 'β', va: '45°', vg: '135°', sz: 520 });
 const ORA = G.ora(2, 300 / 11, { n: '90°', sz: 460 });
 const ERINTO = G.erintoKorok({ sz: 620 });
 const NT = G.negyzetTeglalap({ sz: 1300 });
