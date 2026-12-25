@@ -1130,7 +1130,9 @@ window.setup = function (data, timing, brand) {
       const nxt = items.find((o) => o.step > it.step);
       it.rNext = nxt ? nxt.t0 : Infinity;
     });
-    const html = items.map((it, j) => `<div class="el${['line', 'callout'].includes(it.e.t) ? ' hl' : ''}" data-j="${j}"${it.e.t === 'szunet' ? ' style="align-self:center"' : ''}>${elHTML(it.e)}</div>`);
+    // kitevő után görög betű (r²π, sin²α): keskeny, nem törhető szóköz, különben egymásra csúsznak
+    const kitevoKoz = (h) => h.replace(/([²³])(?=[α-ωΑ-Ω])/g, '$1\u202f\u202f').replace(/<\/sup>(?=[α-ωΑ-Ω])/g, '</sup>\u202f');
+    const html = items.map((it, j) => `<div class="el${['line', 'callout'].includes(it.e.t) ? ' hl' : ''}" data-j="${j}"${it.e.t === 'szunet' ? ' style="align-self:center"' : ''}>${kitevoKoz(elHTML(it.e))}</div>`);
     const bal = items.findIndex((it) => it.e.bal);
     const resz = (f) => html.filter((_, j) => f(j)).join('');
     const bodyHTML = bal < 0 ? html.join('') : resz((j) => j !== bal && items[j].e.teljes && j < bal)
