@@ -97,6 +97,7 @@
   .callout .cb, .line .tx, .result, .note, .trow div, .chip {
     font-family: 'Kezi', 'Segoe UI', sans-serif; font-weight: 500;
     white-space: pre-wrap; }   /* a több szóköz elválasztóként megmarad (pl. „√144 = 12      √225 = 15”) */
+  /* sor elején a Caveat „fi” ligatúrája elnyelte az i betűt („flmnél”), ezért nincs ligatúra */
   .callout .cb b, .line .tx b, .result b, .note b, .chip b { font-weight: 700; }
   .callout .cb { font-size: 54px; line-height: 1.2; }
   .line .tx { font-size: 48px; line-height: 1.15; }
@@ -105,7 +106,7 @@
   .note { font-size: 46px; }
   .trow div { font-size: 54px; font-weight: 700; padding: 8px; }
   .chip { font-size: 50px; padding: 12px 34px; }
-  .ch { opacity: 0; }
+  .ch { opacity: 0; font-variant-ligatures: no-common-ligatures; }
   /* szakaszos tizedestört: pont a számjegy fölött (<span class="szak">3</span>), a számjeggyel együtt íródik */
   .szak .ch { position: relative; }
   .szak .ch::after { content: ""; position: absolute; left: 62%; top: 0.02em; width: 0.13em; height: 0.13em; margin-left: -0.065em; border-radius: 50%; background: currentColor; }
