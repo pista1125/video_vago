@@ -76,7 +76,7 @@ const F13 = G.koord({ x: [-3, 5], y: [-5, 5], W: 520 }, [
   { t: 'vektor', a: [0, 0], b: [4, 2] }, { t: 'tx', p: [4, 2], s: 'v(4; 2)', szin: 'blue', d: [-6, -28] }]);
 // 14. a háromszög szöge
 const F14 = G.koord({ x: [-1, 8], y: [-1, 6], W: 640, P: { A: [1, 1], B: [6, 2], C: [3, 5] } }, [
-  { t: 'szog', k: 'al', r: true, c: 'A', a: 'B', b: 'C', nev: 'α', m: 40 }, { t: 'szak', a: 'A', b: 'B', szin: 'szurke' }, { t: 'szak', a: 'B', b: 'C', szin: 'szurke' }, { t: 'szak', a: 'A', b: 'C', szin: 'szurke' },
+  { t: 'szog', k: 'al', r: 60, c: 'A', a: 'B', b: 'C', nev: 'α', m: 40 }, { t: 'szak', a: 'A', b: 'B', szin: 'szurke' }, { t: 'szak', a: 'B', b: 'C', szin: 'szurke' }, { t: 'szak', a: 'A', b: 'C', szin: 'szurke' },
   { t: 'vektor', k: 'v', r: true, a: 'A', b: 'B' }, { t: 'vektor', k: 'v', r: true, a: 'A', b: 'C', szin: 'red' },
   { t: 'pont', p: 'A', nev: 'A', d: 'lb' }, { t: 'pont', p: 'B', nev: 'B', koord: true, d: 'j' }, { t: 'pont', p: 'C', nev: 'C', koord: true, d: 'f' }]);
 // 15. Most te jössz: négyzet

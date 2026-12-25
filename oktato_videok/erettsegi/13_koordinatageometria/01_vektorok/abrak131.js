@@ -2,7 +2,7 @@
 //   sik({ x: [x1, x2], y: [y1, y2], W, P, racs }, [elemek])   ábra tengelyek nélkül, fehér kártyán (racs: true → halvány négyzetrács);
 //        elemei: a rajz() elemei + { t: 'vektor', a, b | v, nev, masik, nd, szin, w, szagg } (a felirat a nyíl bal oldalán, masik: true → a jobb oldalán)
 //   ter({ x, y, W, P: { A: [x, y, z], … } }, [elemek])         ugyanez térbeli pontokkal: x jobbra, y hátrafelé (ferdén), z felfelé
-//   kocka(L, a): az ABCDEFGH kocka (A elöl balra lent, D az A mögött, E az A fölött), a takart élek szaggatottak; L: további elemek
+//   kocka(L, a, W, { D: 140 }): (az utolsó: betűk iránya fokban, ha a felirat vonalra esne) az ABCDEFGH kocka (A elöl balra lent, D az A mögött, E az A fölött), a takart élek szaggatottak; L: további elemek
 // Szöveg a diákra: AV('AB') = AB nyíllal a betűk fölött; V('a') = félkövér vektorbetű; kk(4, −3) = (4; −3) nem törik; pt('A', 1, 2) = A(1; 2).
 const A = require('../../../engine/abrak');
 const G = require('../koordgeo');
@@ -41,7 +41,7 @@ const kockaP = (a) => ({ A: [0, 0, 0], B: [a, 0, 0], C: [a, a, 0], D: [0, a, 0],
 const el = (a, b, o = {}) => ({ t: 'szak', a, b, szin: '#6b7899', w: 4, ...o });
 const rejtett = (a, b, o = {}) => el(a, b, { szagg: '10 9', w: 3, ...o });
 const testElek = [rejtett('A', 'D'), rejtett('D', 'C'), rejtett('D', 'H'), el('A', 'B'), el('B', 'C'), el('A', 'E'), el('B', 'F'), el('C', 'G'), el('E', 'F'), el('F', 'G'), el('G', 'H'), el('H', 'E')];
-const betuk = (m = 36) => [['A', 'lb'], ['B', 'l'], ['C', 'j'], ['D', 200], ['E', 'b'], ['F', 'lj'], ['G', 'fj'], ['H', 'f']].map(([p, d]) => ({ t: 'pont', p, nev: p, d, m, pr: 5, dd: 26 }));
-const kocka = (L, a = 4, W = 540) => ter({ x: [-0.8, a * 1.5 + 0.8], y: [-0.8, a * 1.36 + 0.8], W, P: kockaP(a) }, [...testElek, ...betuk(), ...L]);
+const betuk = (m = 36, irany = {}) => [['A', 'lb'], ['B', 'l'], ['C', 'j'], ['D', 280], ['E', 'b'], ['F', 'lj'], ['G', 'fj'], ['H', 'f']].map(([p, d]) => ({ t: 'pont', p, nev: p, d: irany[p] != null ? irany[p] : d, m, pr: 5, dd: p === 'D' ? 34 : 26 }));
+const kocka = (L, a = 4, W = 540, irany) => ter({ x: [-0.8, a * 1.5 + 0.8], y: [-0.8, a * 1.36 + 0.8], W, P: kockaP(a) }, [...testElek, ...betuk(36, irany), ...L]);
 
-module.exports = { sik, ter, kocka, vet, el, rejtett, testElek, betuk, AV, V, kk, pt, NB };
+module.exports = { sik, ter, kocka, kockaP, vet, el, rejtett, testElek, betuk, AV, V, kk, pt, NB };
