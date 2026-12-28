@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–17. dia)
+3. **A lecke** (02–21. dia)
 
 ---
 
@@ -102,8 +102,8 @@ Egy 5 centi sugarú kör középpontjától 13 centire van a P pont. Húzzunk P-
 ▸ Az ötlet: húzd be az érintési sugarat! Az érintő merőleges rá, így az O, T1, P háromszög derékszögű, az átfogója az OP.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | OT₁ ⊥ PT₁   ⟶   derékszögű háromszög, átfogó: OP</sub>
 
-▸ Pitagorasz-tétellel: 13 négyzet mínusz 5 négyzet, az 144, ennek a gyöke 12. Az érintőszakasz 12 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | PT₁ = √(132 − 52) = √144 = 12 cm</sub>
+▸ Pitagorasz-tétel: PT egy négyzet plusz 5 négyzet egyenlő 13 négyzet. Kivonok 25-öt: PT egy négyzet egyenlő 144. Gyököt vonok: az érintőszakasz 12 centi.
+<sub>🖥️ képernyőn: PT₁² + 5² = 13²   | − 25 | PT₁² = 144   | √ | PT₁ = 12 cm | [ábra: új rész megjelenik]</sub>
 
 ▸ P-ből két érintő húzható, és a két érintőszakasz egyenlő hosszú. Az ábra az OP egyenesre szimmetrikus.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | PT₁ = PT₂   (az OP egyenesre szimmetrikus)</sub>
@@ -126,8 +126,8 @@ Egy 13 centi sugarú körben egy húr 24 centi hosszú. Milyen messze van a húr
 ▸ A középpontból a húrra bocsátott merőleges felezi a húrt. Így két derékszögű háromszöget kapunk, a fél húr 12 centi.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a merőleges felezi a húrt:   AF = FB = 12 cm</sub>
 
-▸ Pitagorasz-tétellel: 13 négyzet mínusz 12 négyzet, az 25, a gyöke 5. A húr 5 centire van a középponttól.
-<sub>🖥️ képernyőn: m = √(132 − 122) = √25 = 5 | ✓ a húr 5 cm-re van a középponttól</sub>
+▸ Pitagorasz-tétel: m négyzet plusz 12 négyzet egyenlő 13 négyzet. Kivonok 144-et: m négyzet egyenlő 25. Gyököt vonok: m egyenlő 5. A húr 5 centire van a középponttól.
+<sub>🖥️ képernyőn: m² + 12² = 13²   | − 144 | m² = 25   | √ | m = 5 | ✓ a húr 5 cm-re van a középponttól</sub>
 
 ▸ Jegyezd meg ezt az összefüggést: a távolság négyzete plusz a fél húr négyzete egyenlő a sugár négyzetével.
 <sub>🖥️ képernyőn: m2 + (h/2)2 = r2</sub>
@@ -150,8 +150,8 @@ Vegyél egy kört, és benne egy AB átmérőt. Válassz a körön egy tetszőle
 ▸ Az egyenlő szárú háromszögben az alapon fekvő szögek egyenlők: bal oldalt kétszer alfa, jobb oldalt kétszer béta.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | OAC: két α szög;   OBC: két β szög</sub>
 
-▸ Az A, B, C háromszög szögeinek összege: alfa plusz alfa plusz béta plusz béta, az 180 fok. Tehát alfa plusz béta 90 fok, és éppen ez a C-nél lévő szög.
-<sub>🖥️ képernyőn: 2α + 2β = 180°   ⟶   α + β = 90° = ∠ACB ✓</sub>
+▸ Az A, B, C háromszög szögeinek összege: alfa plusz alfa plusz béta plusz béta, vagyis 2 alfa plusz 2 béta egyenlő 180 fok. Osztok 2-vel: alfa plusz béta 90 fok, és éppen ez a C-nél lévő szög.
+<sub>🖥️ képernyőn: 2α + 2β = 180°   | : 2 | α + β = 90° ✓</sub>
 
 ---
 
@@ -183,8 +183,11 @@ A Thalész-tétel megfordítva is igaz: ha egy háromszög derékszögű, akkor 
 ▸ Ebből jön az érettségi kedvenc kérdése. A derékszögű háromszög köré írt körének középpontja az átfogó felezőpontja.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | köré írt kör középpontja = az átfogó felezőpontja</sub>
 
-▸ A sugara pedig az átfogó fele. Ha a befogók 6 és 8 centisek, az átfogó Pitagorasz-tétellel 10, a sugár 5 centi.
-<sub>🖥️ képernyőn: c = √(62 + 82) = 10   ⟶   R = (c)/(2) = 5 cm</sub>
+▸ Legyenek a befogók 6 és 8 centisek. Pitagorasz-tétel: 6 négyzet plusz 8 négyzet egyenlő c négyzet, vagyis 100 egyenlő c négyzet. Gyököt vonok: az átfogó 10 centi.
+<sub>🖥️ képernyőn: 6² + 8² = c² | 100 = c²   | √ | 10 = c</sub>
+
+▸ A sugár az átfogó fele, vagyis 5 centi.
+<sub>🖥️ képernyőn: R = (c)/(2) = (10)/(2) = 5 cm</sub>
 
 ▸ Bónusz: a derékszögű csúcsból az átfogó felezőpontjába húzott súlyvonal is sugár, tehát szintén az átfogó fele, 5 centi.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | súlyvonal az átfogóhoz: sc = (c)/(2) = 5 cm</sub>
@@ -205,7 +208,7 @@ Nézzük a piros AB ívet! A középponti szög csúcsa a középpont, a szárai
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | kerületi szög: csúcsa a körön, szárai húrok</sub>
 
 ▸ A tétel: az ugyanahhoz az ívhez tartozó kerületi szög a középponti szög fele. Itt 116 fele, 58 fok.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | kerületi szög = középponti szög : 2      (58° = 116° : 2)</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | kerületi szög = középponti szög : 2</sub>
 
 ▸ Ebből következik: ugyanarra az ívre néző kerületi szögek mind egyenlők. Bárhová teszed a csúcsot a nagyobbik íven, mindig 58 fok.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ugyanarra az ívre néző kerületi szögek egyenlők</sub>
@@ -246,29 +249,41 @@ a)  ∠CAB = 34°.   ∠ABC = ?
 b)  r = 8,5 cm,  AC = 8 cm.   BC = ?   T(ABC) = ? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben: Thalész miatt a C-nél derékszög van. A harmadik szög 180 mínusz 90 mínusz 34, az 56 fok.
-<sub>🖥️ képernyőn: ∠ACB = 90° (Thalész)   ⟶   ∠ABC = 180° − 90° − 34° = 56°</sub>
-
-▸ A b) részben az átfogó az átmérő: 17 centi. Pitagorasz-tétellel B, C a 17 négyzet mínusz 8 négyzet gyöke, az 15 centi.
-<sub>🖥️ képernyőn: AB = 2 · 8,5 = 17,   BC = √(172 − 82) = √225 = 15 cm</sub>
-
-▸ A derékszögű háromszög területe a két befogó szorzatának fele: 8-szor 15 per 2, az 60 négyzetcenti.
-<sub>🖥️ képernyőn: T = (8 · 15)/(2) = 60 cm2 | Ha BC-re √(8,5² − 8²) jött ki: a sugár helyett az átmérő az átfogó!</sub>
+▸ Az a) részben: Thalész miatt a C-nél derékszög van. A szögek összege: 34 plusz 90 plusz az A, B, C szög egyenlő 180 fok. Kivonok 124-et: 56 fok.
+<sub>🖥️ képernyőn: ∠ACB = 90°   (Thalész) | 34° + 90° + ∠ABC = 180°   | − 124° | ∠ABC = 56°</sub>
 
 ---
 
-## 12. dia – Körív hossza és körcikk területe
+## 12. dia – Most te jössz! – 1.: a b) rész
 
 🎙️ Hangfájl: **12**
+
+Jöjjön a b) rész! A C-nél derékszög van, ezért az átfogó az AB átmérő: 2-szer 8,5, az 17 centi. Az egyik befogó AC, 8 centi.
+<sub>🖥️ képernyőn: átfogó: AB = 2 · 8,5 = 17 cm,   befogó: AC = 8 cm</sub>
+
+▸ Pitagorasz-tétel: BC négyzet plusz 8 négyzet egyenlő 17 négyzet. Kivonok 64-et: BC négyzet egyenlő 225. Gyököt vonok: BC 15 centi.
+<sub>🖥️ képernyőn: BC² + 8² = 17²   | − 64 | BC² = 225   | √ | BC = 15</sub>
+
+▸ A derékszögű háromszög területe a két befogó szorzatának fele: 8-szor 15 per 2, az 60 négyzetcenti.
+<sub>🖥️ képernyőn: T = (8 · 15)/(2) = 60 | ✓ BC = 15 cm,   T = 60 cm2</sub>
+
+▸ Ha BC-re gyök 8,25 jött ki, a 8,5-öt vetted átfogónak. De az a sugár! Az átfogó az átmérő, 17 centi.
+<sub>🖥️ képernyőn: Ha BC-re √(8,5² − 8²) jött ki: a sugár helyett az átmérő az átfogó!</sub>
+
+---
+
+## 13. dia – Körív hossza és körcikk területe
+
+🎙️ Hangfájl: **13**
 
 Egy 8 centi sugarú körben vegyünk egy 72 fokos középponti szöget. A hozzá tartozó körív és körcikk a teljes kör hányad része?
 <sub>🖥️ képernyőn: [ábra: kör, benne egy 72 fokos körcikk, kiemelt ívvel] | [ábra: új rész megjelenik] | 72° a teljes kör (72)/(360) = (1)/(5) része</sub>
 
-▸ A körív hossza a kerület ennyied része: 2-szer 8-szor pí, szorozva 72 per 360-nal. Ez 3,2 pí, körülbelül 10,05 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | i = 2rπ · (α)/(360°) = 16π · (1)/(5) = 3,2π ≈ 10,05 cm</sub>
+▸ A körív hossza a kerület ennyied része: 2-szer 8-szor pí, szorozva 72 per 360-nal. Ez 16 pí ötöde, 3,2 pí, körülbelül 10,05 centi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | i = 2rπ · (α)/(360°) | i = 2 · 8π · (1)/(5) | i = 3,2π   | ≈ 10,05 cm</sub>
 
 ▸ A körcikk területe a körlap területének ugyanennyied része: 64 pí szorozva egyötöddel, az 12,8 pí, körülbelül 40,21 négyzetcenti.
-<sub>🖥️ képernyőn: T = r2π · (α)/(360°) = 64π · (1)/(5) = 12,8π ≈ 40,21 cm2</sub>
+<sub>🖥️ képernyőn: T = r²π · (α)/(360°) | T = 64π · (1)/(5) | T = 12,8π   | ≈ 40,21 cm²</sub>
 
 ▸ Egy kényelmes képlet: a körcikk területe a sugár szorozva az ívhosszal, osztva 2-vel. Pont olyan, mint a háromszög területe. 8-szor 3,2 pí per 2, az is 12,8 pí.
 <sub>🖥️ képernyőn: Tcikk = (r · i)/(2)</sub>
@@ -278,51 +293,72 @@ Egy 8 centi sugarú körben vegyünk egy 72 fokos középponti szöget. A hozzá
 
 ---
 
-## 13. dia – Visszafelé, és a szög radiánban
+## 14. dia – Visszafelé: a területből a szög
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **14**
 
 Most visszafelé! Egy 9 centi sugarú körcikk területe 27 pí négyzetcenti. Mekkora a középponti szöge, az ívhossza és a kerülete?
 <sub>🖥️ képernyőn: r = 9 cm,   T = 27π cm²,   α = ?   i = ?   K = ?</sub>
 
-▸ A teljes körlap 81 pí. A 27 pí ennek a harmada, tehát a szög a 360 fok harmada, 120 fok.
-<sub>🖥️ képernyőn: (27π)/(81π) = (1)/(3)   ⟶   α = 360° : 3 = 120°</sub>
+▸ A teljes körlap területe 9 négyzet pí, vagyis 81 pí. Ennek alfa per 360-ad része a körcikk: 81 pí szorozva alfa per 360, egyenlő 27 pí.
+<sub>🖥️ képernyőn: 81π · (α)/(360°) = 27π   | : 81π</sub>
 
-▸ Az ívhossz a kerület harmada: 18 pí per 3, az 6 pí, körülbelül 18,85 centi. A kerület ehhez plusz a két sugár: körülbelül 36,85 centi.
-<sub>🖥️ képernyőn: i = 18π : 3 = 6π ≈ 18,85 cm,   K = 6π + 18 ≈ 36,85 cm</sub>
+▸ Osztok 81 píval: alfa per 360 egyenlő egyharmad. Szorzok 360 fokkal: alfa egyenlő 120 fok.
+<sub>🖥️ képernyőn: (α)/(360°) = (1)/(3)   | · 360° | α = 120°</sub>
 
-▸ Ha a szöget radiánban adják meg, még rövidebbek a képletek: az ív a sugár szorozva a szöggel, a terület a sugár négyzetének fele szorozva a szöggel. A 120 fok kétharmad pí.
-<sub>🖥️ képernyőn: radiánban:   i = r · α        T = (1)/(2) r2 · α        (120° = (2π)/(3))</sub>
-
-▸ Ellenőrzés radiánban: 9-szer kétharmad pí, az 6 pí. Ugyanaz jött ki!
-<sub>🖥️ képernyőn: Ellenőrzés: i = 9 · (2π)/(3) = 6π ✓      T = (1)/(2) · 81 · (2π)/(3) = 27π ✓</sub>
+▸ Az ívhossz a kerület harmada: 18 pí per 3, az 6 pí, körülbelül 18,85 centi. A körcikk kerületéhez hozzáadom a két sugarat: 6 pí plusz 18, körülbelül 36,85 centi.
+<sub>🖥️ képernyőn: i = 18π · (1)/(3) = 6π   | ≈ 18,85 cm | K = 6π + 2 · 9   | ≈ 36,85 cm</sub>
 
 ---
 
-## 14. dia – Körgyűrű és körszelet
+## 15. dia – Ívhossz és terület radiánban
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
+
+Ha a szöget radiánban adják meg, még rövidebbek a képletek: az ív a sugár szorozva a szöggel, a terület a sugár négyzetének fele szorozva a szöggel. A 120 fok kétharmad pí.
+<sub>🖥️ képernyőn: radiánban:   i = r · α        T = (1)/(2) r2 · α        (120° = (2π)/(3))</sub>
+
+▸ Ellenőrizzük az előző feladatot radiánban! A sugár 9, a szög kétharmad pí. Az ív: 9-szer kétharmad pí, az 6 pí. Ugyanaz jött ki!
+<sub>🖥️ képernyőn: i = 9 · (2π)/(3) | i = 6π ✓</sub>
+
+▸ A terület: egyketted-szer 81-szer kétharmad pí, az 27 pí. Ez is stimmel!
+<sub>🖥️ képernyőn: T = (1)/(2) · 81 · (2π)/(3) | T = 27π ✓</sub>
+
+---
+
+## 16. dia – Körgyűrű
+
+🎙️ Hangfájl: **16**
 
 A körgyűrű két közös középpontú kör közötti rész. A területe a nagy körlap mínusz a kis körlap.
 <sub>🖥️ képernyőn: [ábra: balra körgyűrű, jobbra derékszögű körcikk és a belőle kivágott körszelet] | [ábra: új rész megjelenik] | Tgyűrű = R2π − r2π = π(R2 − r2)</sub>
 
-▸ Ha a külső sugár 5, a belső 3 centi: pí szorozva 25 mínusz 9-cel, az 16 pí, körülbelül 50,27 négyzetcenti. Vigyázz: nem 5 mínusz 3 a négyzeten! Az csak 4 pí lenne.
-<sub>🖥️ képernyőn: R = 5,  r = 3:   π(25 − 9) = 16π ≈ 50,27 cm2 | π(R − r)2 = 4π rossz! Előbb négyzetre emelj, aztán vonj ki.</sub>
+▸ Legyen a külső sugár 5, a belső 3 centi! Pí szorozva 5 négyzet mínusz 3 négyzettel: 25 mínusz 9 az 16, tehát a terület 16 pí, körülbelül 50,27 négyzetcenti.
+<sub>🖥️ képernyőn: T = π(5² − 3²) | T = π(25 − 9) | T = 16π   | ≈ 50,27 cm²</sub>
 
-▸ A körszelet egy körív és a húrja közötti rész. A területe: a körcikk területéből kivonjuk a háromszöget, amelyet a két sugár és a húr alkot.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | Tszelet = Tcikk − Tháromszög</sub>
+▸ Vigyázz: nem 5 mínusz 3 a négyzeten! Az csak 4 pí lenne.
+<sub>🖥️ képernyőn: π(R − r)2 = 4π rossz! Előbb négyzetre emelj, aztán vonj ki.</sub>
 
-▸ Egy 6 centi sugarú kör negyede: a körcikk 9 pí, a derékszögű háromszög 6-szor 6 per 2, az 18. A körszelet 9 pí mínusz 18, körülbelül 10,27 négyzetcenti.
-<sub>🖥️ képernyőn: 90°, r = 6:   (36π)/(4) − (6 · 6)/(2) = 9π − 18 ≈ 10,27 cm2</sub>
+---
+
+## 17. dia – Körszelet
+
+🎙️ Hangfájl: **17**
+
+A körszelet egy körív és a húrja közötti rész. Az ábrán jobb oldalt látod. A területe: a körcikk területéből kivonjuk a háromszöget, amelyet a két sugár és a húr alkot.
+<sub>🖥️ képernyőn: [ábra: balra körgyűrű, jobbra derékszögű körcikk és a belőle kivágott körszelet] | [ábra: új rész megjelenik] | Tszelet = Tcikk − Tháromszög</sub>
+
+▸ Nézzük egy 6 centi sugarú kör negyedét! A körcikk 36 pí per 4, a derékszögű háromszög 6-szor 6 per 2. A körszelet tehát 9 pí mínusz 18, körülbelül 10,27 négyzetcenti.
+<sub>🖥️ képernyőn: r = 6 cm,   α = 90° | T = (36π)/(4) − (6 · 6)/(2) | T = 9π − 18   | ≈ 10,27 cm²</sub>
 
 ▸ Más szögnél a háromszög területéhez a magasságát Pitagorasz-tétellel vagy szögfüggvénnyel számolod. Ezt a feladatmegoldó videóban, a világítótoronynál látod.
 <sub>🖥️ képernyőn: Nem derékszögnél a háromszög magassága kell: Pitagorasz vagy szögfüggvény (12. témakör).</sub>
 
 ---
 
-## 15. dia – Tipikus hibák
+## 18. dia – Tipikus hibák
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **18**
 
 Öt hiba, amit kerülj el! Az első: átmérőt adnak meg, és azzal számolsz sugár helyett. Egy 20 centis pizza sugara 10 centi.
 <sub>🖥️ képernyőn: „20 cm átmérőjű” ⟶ r = 10 cm: írd ki külön!</sub>
@@ -341,32 +377,47 @@ A körgyűrű két közös középpontú kör közötti rész. A területe a nag
 
 ---
 
-## 16. dia – Most te jössz! – 2.
+## 19. dia – Most te jössz! – 2.
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **19**
 
 Most te jössz! Az a) részben egy körgyűrű külső sugara 10, a belső 6 centi. Mekkora a területe? A b) részben egy 12 centi sugarú kör 60 fokos körcikkének mekkora az ívhossza, a területe és a kerülete? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  Körgyűrű: R = 10 cm,  r = 6 cm.   T = ?
 b)  Körcikk: r = 12 cm,  α = 60°.   i = ?   T = ?   K = ? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben: pí szorozva 100 mínusz 36-tal, az 64 pí, körülbelül 201,06 négyzetcenti.
-<sub>🖥️ képernyőn: T = π(102 − 62) = 64π ≈ 201,06 cm2</sub>
+▸ Az a) részben: pí szorozva 10 négyzet mínusz 6 négyzettel. 100 mínusz 36 az 64, tehát 64 pí, körülbelül 201,06 négyzetcenti.
+<sub>🖥️ képernyőn: T = π(10² − 6²) | T = π(100 − 36) | T = 64π   | ≈ 201,06 cm²</sub>
 
-▸ A b) részben a 60 fok a teljes kör hatoda. Az ív 24 pí per 6, az 4 pí, körülbelül 12,57 centi. A terület 144 pí per 6, az 24 pí, körülbelül 75,40 négyzetcenti.
-<sub>🖥️ képernyőn: (60)/(360) = (1)/(6):   i = 24π : 6 = 4π ≈ 12,57 cm,   T = 144π : 6 = 24π ≈ 75,40 cm2</sub>
-
-▸ A kerület: 4 pí plusz 24, körülbelül 36,57 centi. Ellenőrzés: a sugár szorozva az ívvel, per 2: 12-szer 4 pí per 2, az 24 pí. Stimmel!
-<sub>🖥️ képernyőn: K = 4π + 24 ≈ 36,57 cm | Ellenőrzés: T = (r · i)/(2) = (12 · 4π)/(2) = 24π ✓</sub>
-
-▸ Ha az a) részben 16 pí jött ki, a 10 mínusz 6-ot emelted négyzetre.
+▸ Ha 16 pí jött ki, a 10 mínusz 6-ot emelted négyzetre.
 <sub>🖥️ képernyőn: 16π? Ez a π(10 − 6)²: előbb négyzetre emelj, aztán vonj ki!</sub>
 
 ---
 
-## 17. dia – Mit vigyél magaddal?
+## 20. dia – Most te jössz! – 2.: a b) rész
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **20**
+
+A b) részben r egyenlő 12, a szög 60 fok. A 60 fok a teljes kör hatoda.
+<sub>🖥️ képernyőn: r = 12 cm,   (60°)/(360°) = (1)/(6)</sub>
+
+▸ Az ív a kerület hatoda: 24 pí per 6, az 4 pí, körülbelül 12,57 centi.
+<sub>🖥️ képernyőn: i = 2 · 12π · (1)/(6) | i = 4π   | ≈ 12,57 cm</sub>
+
+▸ A terület a körlap hatoda: 144 pí per 6, az 24 pí, körülbelül 75,40 négyzetcenti.
+<sub>🖥️ képernyőn: T = 12²π · (1)/(6) | T = 24π   | ≈ 75,40 cm²</sub>
+
+▸ A kerület az ív és a két sugár: 4 pí plusz 24, körülbelül 36,57 centi.
+<sub>🖥️ képernyőn: K = 4π + 2 · 12   | ≈ 36,57 cm</sub>
+
+▸ Ellenőrzés: a sugár szorozva az ívvel, per 2: 12-szer 4 pí per 2, az 24 pí. Stimmel!
+<sub>🖥️ képernyőn: Ellenőrzés: T = (r · i)/(2) = (12 · 4π)/(2) = 24π ✓</sub>
+
+---
+
+## 21. dia – Mit vigyél magaddal?
+
+🎙️ Hangfájl: **21**
 
 Foglaljuk össze! Az érintő merőleges az érintési sugárra, a középpontból a húrra bocsátott merőleges felezi a húrt. Mindkettőből derékszögű háromszög lesz, jöhet Pitagorasz.
 <sub>🖥️ képernyőn: érintő ⊥ sugár;   m2 + (h/2)2 = r2;   PT = √(OP2 − r2)</sub>
@@ -385,4 +436,4 @@ Foglaljuk össze! Az érintő merőleges az érintési sugárra, a középpontb�
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 14 perc.*

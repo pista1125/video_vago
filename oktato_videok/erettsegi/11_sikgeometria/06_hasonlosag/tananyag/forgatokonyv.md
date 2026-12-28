@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–17. dia)
+3. **A lecke** (02–21. dia)
 
 ---
 
@@ -175,25 +175,37 @@ Négy állítás, dönts mindegyikről, mielőtt kimondom a választ! Az első: 
 🎙️ Hangfájl: **08**
 
 Az ABC háromszögben a DE szakasz párhuzamos a BC-vel. Ez az A-alak. AD 8, DB 4, AE 10, BC 18 centi. Mekkora EC és DE?
-<sub>🖥️ képernyőn: [ábra: háromszög, benne a BC-vel párhuzamos DE szakasz] | DE ∥ BC;   EC = ?   DE = ?</sub>
+<sub>🖥️ képernyőn: [ábra: háromszög, benne a BC-vel párhuzamos DE szakasz] | [ábra: új rész megjelenik] | DE ∥ BC;   EC = ?   DE = ?</sub>
 
-▸ A párhuzamos szelők tétele: a két száron a szakaszok aránya egyenlő. AD úgy aránylik a DB-hez, mint AE az EC-hez. 8 a 4-hez kétszeres, tehát EC a 10 fele, 5 centi.
-<sub>🖥️ képernyőn: (AD)/(DB) = (AE)/(EC):   (8)/(4) = (10)/(EC)   ⟶   EC = 5 cm | [ábra: új rész megjelenik]</sub>
+▸ A párhuzamos szelők tétele: a két száron a szakaszok aránya egyenlő. AD úgy aránylik a DB-hez, mint AE az EC-hez. Beírjuk a számokat: 8 per 4 egyenlő 10 per EC.
+<sub>🖥️ képernyőn: (AD)/(DB) = (AE)/(EC) | (8)/(4) = (10)/(EC)   | · EC</sub>
 
-▸ A párhuzamos szakaszokhoz viszont a két hasonló háromszög kell: a kis ADE és a nagy ABC. A nagy háromszög oldala nem a DB, hanem az egész AB: 12 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ADE ~ ABC:   (DE)/(BC) = (AD)/(AB) = (8)/(12) = (2)/(3)</sub>
+▸ 8 per 4 az 2, tehát kétszer EC egyenlő 10. Osztunk 2-vel: EC egyenlő 5 centi.
+<sub>🖥️ képernyőn: 2 · EC = 10   | : 2 | EC = 5 | ✓ EC = 5 cm</sub>
 
-▸ DE tehát a 18 kétharmada, 12 centi.
-<sub>🖥️ képernyőn: ✓ EC = 5 cm,   DE = 18 · ⅔ = 12 cm</sub>
+---
+
+## 09. dia – Az A-alak: a párhuzamos szakasz
+
+🎙️ Hangfájl: **09**
+
+A párhuzamos szakaszokhoz viszont a két hasonló háromszög kell: a kis ADE és a nagy ABC. A nagy háromszög oldala nem a DB, hanem az egész AB: 8 meg 4, az 12 centi.
+<sub>🖥️ képernyőn: [ábra: háromszög, benne a BC-vel párhuzamos DE szakasz] | [ábra: új rész megjelenik] | ADE ~ ABC,   AB = 8 + 4 = 12 cm</sub>
+
+▸ DE úgy aránylik a BC-hez, mint AD az AB-hez. A számokkal: DE per 18 egyenlő 8 per 12.
+<sub>🖥️ képernyőn: (DE)/(BC) = (AD)/(AB) | (DE)/(18) = (8)/(12)   | · 18</sub>
+
+▸ Szorzunk 18-cal: DE egyenlő 18-szor 8 per 12, vagyis 12 centi.
+<sub>🖥️ képernyőn: DE = (18 · 8)/(12) | DE = 12 | ✓ DE = 12 cm</sub>
 
 ▸ Ez a téma legnagyobb csapdája! Ha a párhuzamos szakaszok is szerepelnek, mindig kis háromszög per nagy háromszög az arány, sosem rész per rész.
 <sub>🖥️ képernyőn: Párhuzamos szakaszoknál: kis / nagy háromszög (8 : 12), nem rész / rész (8 : 4)!</sub>
 
 ---
 
-## 09. dia – Az X-alak: a trapéz átlói
+## 10. dia – Az X-alak: a trapéz átlói
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **10**
 
 Egy trapéz alapjai 15 és 10 centi, a magassága 10 centi. Az átlók az M pontban metszik egymást. Mekkora az ABM és a CDM háromszög területe?
 <sub>🖥️ képernyőn: [ábra: trapéz a két átlójával, a metszéspont M] | T(ABM) = ?   T(CDM) = ?</sub>
@@ -201,40 +213,43 @@ Egy trapéz alapjai 15 és 10 centi, a magassága 10 centi. Az átlók az M pont
 ▸ Az M-nél csúcsszögek vannak, a párhuzamos alapoknál pedig váltószögek. Két szög egyenlő, tehát a két háromszög hasonló. Az arány 15 a 10-hez, vagyis 3 a 2-höz.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | csúcsszög + váltószög:   ABM ~ CDM,   λ = (15)/(10) = (3)/(2)</sub>
 
-▸ A magasságok aránya is 3 a 2-höz, az összegük 10 centi. Tehát 6 és 4 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | magasságok: 3 : 2,  összegük 10   ⟶   6 cm és 4 cm</sub>
+▸ A magasságok aránya is 3 a 2-höz, legyenek 3x és 2x. Az összegük a trapéz magassága: 3x plusz 2x egyenlő 10, vagyis 5x egyenlő 10. Osztunk 5-tel: x egyenlő 2, tehát a magasságok 6 és 4 centi.
+<sub>🖥️ képernyőn: 3x + 2x = 10 | 5x = 10   | : 5 | x = 2   | magasságok: 6 és 4 | [ábra: új rész megjelenik]</sub>
 
 ▸ A területek: 15-ször 6 per 2, az 45. 10-szer 4 per 2, az 20 négyzetcenti.
-<sub>🖥️ képernyőn: ✓ T = (15 · 6)/(2) = 45 cm2,   (10 · 4)/(2) = 20 cm2</sub>
+<sub>🖥️ képernyőn: T(ABM) = (15 · 6)/(2) = 45 cm² | T(CDM) = (10 · 4)/(2) = 20 cm²</sub>
 
 ▸ Figyeld meg: az oldalak aránya 3 a 2-höz, a területeké viszont 45 a 20-hoz, vagyis 9 a 4-hez. Ez a 3 ketted négyzete! Nem véletlen, mindjárt meglátod.
 <sub>🖥️ képernyőn: (45)/(20) = (9)/(4) = ((3)/(2))2</sub>
 
 ---
 
-## 10. dia – Most te jössz! – 1.
+## 11. dia – Most te jössz! – 1.
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **11**
 
 Most te jössz! Az a) részben az ABC háromszögben DE párhuzamos BC-vel, AD 6, DB 3, BC 12 centi. Mekkora DE? A b) részben egy 2 méteres karó árnyéka 1,5 méter, ugyanekkor egy fa árnyéka 9 méter. Milyen magas a fa? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: a)  ABC háromszög, DE ∥ BC,  AD = 6 cm,  DB = 3 cm,  BC = 12 cm.   DE = ?
 b)  Egy 2 m-es karó árnyéka 1,5 m, egy fáé ugyanekkor 9 m.   Milyen magas a fa? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben az egész AB oldal 6 plusz 3, az 9. DE úgy aránylik a 12-höz, mint 6 a 9-hez, tehát 8 centi.
-<sub>🖥️ képernyőn: [ábra: a fa és az árnyéka, mellette a karó és az árnyéka] | AB = 9:   DE = 12 · (6)/(9) = 8 cm</sub>
+▸ Az a) részben az egész AB oldal 6 plusz 3, az 9. DE úgy aránylik a 12-höz, mint 6 a 9-hez.
+<sub>🖥️ képernyőn: [ábra: a fa és az árnyéka, mellette a karó és az árnyéka] | AB = 6 + 3 = 9 | (DE)/(12) = (6)/(9)   | · 12</sub>
 
-▸ A b) részben a magasság és az árnyék aránya mindkettőnél ugyanaz: h per 9 egyenlő 2 per 1,5.
-<sub>🖥️ képernyőn: (h)/(9) = (2)/(1,5)   ⟶   h = 9 · (2)/(1,5) = 12 m</sub>
+▸ Szorzunk 12-vel: DE egyenlő 8 centi.
+<sub>🖥️ képernyőn: DE = 8 cm</sub>
+
+▸ A b) részben a magasság és az árnyék aránya mindkettőnél ugyanaz: h per 9 egyenlő 2 per 1,5. Szorzunk 9-cel: h egyenlő 18 per 1,5, vagyis 12 méter.
+<sub>🖥️ képernyőn: (h)/(9) = (2)/(1,5)   | · 9 | h = (18)/(1,5) = 12 m</sub>
 
 ▸ Ha az a) részben 24 jött ki, rész per részt számoltál. Józan ésszel is látszik: a DE nem lehet hosszabb a BC-nél!
 <sub>🖥️ képernyőn: DE = 24? Az a 6 : 3 arány. A DE rövidebb, mint a BC!</sub>
 
 ---
 
-## 11. dia – Hogyan változik a kerület és a terület?
+## 12. dia – Hogyan változik a kerület és a terület?
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **12**
 
 Nagyítsunk egy háromszöget a kétszeresére! Minden oldala kétszeres, így a kerülete is kétszeres. És a területe? Nézd: négy eredeti háromszög fér bele!
 <sub>🖥️ képernyőn: [ábra: egy háromszög és a kétszeres nagyítása, amely négy eredeti háromszögből áll] | [ábra: új rész megjelenik] | λ = 2:   kerület · 2,   terület · 4</sub>
@@ -242,8 +257,11 @@ Nagyítsunk egy háromszöget a kétszeresére! Minden oldala kétszeres, így a
 ▸ Általánosan: a kerület és minden hossz lambdaszoros, a terület viszont lambda négyzetszeres.
 <sub>🖥️ képernyőn: (K′)/(K) = λ        (T′)/(T) = λ2</sub>
 
-▸ Példa: két hasonló háromszög kerülete 18 és 30 centi, a kisebb területe 18 négyzetcenti. A lambda 30 per 18, vagyis 5 harmad. A nagyobb területe 18-szor 25 kilenced, az 50 négyzetcenti.
-<sub>🖥️ képernyőn: λ = (30)/(18) = (5)/(3)   ⟶   T′ = 18 · (25)/(9) = 50 cm2</sub>
+▸ Példa: két hasonló háromszög kerülete 18 és 30 centi, a kisebb területe 18 négyzetcenti. A lambda 30 per 18, vagyis 5 harmad.
+<sub>🖥️ képernyőn: K = 18, K′ = 30, T = 18:   λ = (30)/(18) = (5)/(3)</sub>
+
+▸ A területek aránya ennek a négyzete: T vessző per 18 egyenlő 25 kilenced. Szorzunk 18-cal: T vessző egyenlő 50 négyzetcenti.
+<sub>🖥️ képernyőn: (T′)/(18) = ((5)/(3))² = (25)/(9)   | · 18 | T′ = 50 cm²</sub>
 
 ▸ Visszafelé gyököt vonunk: ha a területek aránya 9, az oldalaké gyök 9, vagyis 3.
 <sub>🖥️ képernyőn: λ = √(T′ : T)      pl. T′ : T = 9 ⟶ λ = 3</sub>
@@ -253,9 +271,9 @@ Nagyítsunk egy háromszöget a kétszeresére! Minden oldala kétszeres, így a
 
 ---
 
-## 12. dia – Egy magasság, három hasonló háromszög
+## 13. dia – Egy magasság, három hasonló háromszög
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **13**
 
 Vegyél egy derékszögű háromszöget, és húzd meg az átfogóhoz tartozó magasságát! A D talppont az átfogót két szeletre osztja: q és p.
 <sub>🖥️ képernyőn: [ábra: derékszögű háromszög az átfogóhoz tartozó magassággal, két kis háromszögre bontva] | [ábra: új rész megjelenik] | m: magasság;   p + q = c   (az átfogó)</sub>
@@ -274,9 +292,9 @@ Vegyél egy derékszögű háromszöget, és húzd meg az átfogóhoz tartozó m
 
 ---
 
-## 13. dia – Magasságtétel és befogótétel
+## 14. dia – Magasságtétel és befogótétel
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **14**
 
 A magasságtétel: a magasság négyzete egyenlő a két szelet szorzatával. Más szóval a magasság a két szelet mértani közepe.
 <sub>🖥️ képernyőn: [ábra: derékszögű háromszög, a magasság az átfogót 9 és 4 centis részre osztja] | Magasságtétel:   m2 = p · q</sub>
@@ -284,32 +302,41 @@ A magasságtétel: a magasság négyzete egyenlő a két szelet szorzatával. M�
 ▸ A befogótétel: a befogó négyzete egyenlő az átfogó és a befogó saját vetületének szorzatával.
 <sub>🖥️ képernyőn: Befogótétel:  a2 = c · p,   b2 = c · q</sub>
 
-▸ Nézzük számokkal! A szeletek 9 és 4 centi. A magasság 4-szer 9 gyöke, az 6 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | m = √(4 · 9) = √36 = 6 cm</sub>
+---
 
-▸ Az átfogó 13. Az a befogó 13-szor 4 gyöke, körülbelül 7,21, a b befogó 13-szor 9 gyöke, körülbelül 10,82 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | c = 13:   a = √(13 · 4) ≈ 7,21 cm,   b = √(13 · 9) ≈ 10,82 cm</sub>
+## 15. dia – A két tétel számokkal
+
+🎙️ Hangfájl: **15**
+
+Nézzük számokkal! A szeletek 9 és 4 centi. A magasságtétel: m négyzet egyenlő 4-szer 9, az 36. Gyököt vonunk: a magasság 6 centi.
+<sub>🖥️ képernyőn: [ábra: derékszögű háromszög, a magasság az átfogót 9 és 4 centis részre osztja] | [ábra: új rész megjelenik] | m² = 4 · 9 = 36   | √ | m = 6</sub>
+
+▸ Az átfogó 4 meg 9, az 13. Az a befogó vetülete a 4-es szelet: a négyzet egyenlő 13-szor 4, az 52. Gyököt vonunk: a körülbelül 7,21 centi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a² = 13 · 4 = 52   | √ | a ≈ 7,21</sub>
+
+▸ A b befogó vetülete a 9-es szelet: b négyzet egyenlő 13-szor 9, az 117. Gyököt vonunk: b körülbelül 10,82 centi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | b² = 13 · 9 = 117   | √ | b ≈ 10,82</sub>
 
 ▸ A terület az átfogóval és a magassággal: 13-szor 6 per 2, az 39 négyzetcenti. Ellenőrzés a két befogóval: gyök 52-ször gyök 117 per 2, az is 39.
 <sub>🖥️ képernyőn: T = (13 · 6)/(2) = 39 cm2      Ellenőrzés: (√52 · √117)/(2) = (78)/(2) = 39 ✓</sub>
 
 ---
 
-## 14. dia – Visszafelé: egy befogóból és a vetületéből
+## 16. dia – Visszafelé: egy befogóból és a vetületéből
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **16**
 
 Az egyik befogó 10 centi, a vetülete az átfogón 5 centi. Mekkora az átfogó, a másik befogó és a magasság?
 <sub>🖥️ képernyőn: [ábra: derékszögű háromszög: a = 10 és a vetülete p = 5] | a = 10 cm,   p = 5 cm;   c, b, m = ?</sub>
 
-▸ A befogótétel: 10 négyzet egyenlő c-szer 5. Az átfogó 100 per 5, az 20 centi.
-<sub>🖥️ képernyőn: 102 = c · 5   ⟶   c = 20 cm</sub>
+▸ A befogótétel: 10 négyzet egyenlő c-szer 5, vagyis 100 egyenlő 5c. Osztunk 5-tel: az átfogó 20 centi.
+<sub>🖥️ képernyőn: 10² = c · 5 | 100 = 5c   | : 5 | 20 = c   | q = 20 − 5 = 15</sub>
 
-▸ A másik szelet 20 mínusz 5, az 15. A másik befogó 20-szor 15 gyöke, gyök 300, körülbelül 17,32 centi.
-<sub>🖥️ képernyőn: q = 15:   b = √(20 · 15) = √300 ≈ 17,32 cm</sub>
+▸ A másik szelet 20 mínusz 5, az 15. Újra a befogótétel: b négyzet egyenlő 20-szor 15, az 300. Gyököt vonunk: b körülbelül 17,32 centi.
+<sub>🖥️ képernyőn: b² = 20 · 15 = 300   | √ | b ≈ 17,32</sub>
 
-▸ A magasság 5-ször 15 gyöke, gyök 75, körülbelül 8,66 centi.
-<sub>🖥️ képernyőn: m = √(5 · 15) = √75 ≈ 8,66 cm</sub>
+▸ A magasságtétel: m négyzet egyenlő 5-ször 15, az 75. Gyököt vonunk: m körülbelül 8,66 centi.
+<sub>🖥️ képernyőn: m² = 5 · 15 = 75   | √ | m ≈ 8,66 | ✓ c = 20,   b ≈ 17,32,   m ≈ 8,66 cm</sub>
 
 ▸ Ellenőrizz Pitagorasz-tétellel: 100 plusz 300 az 400, ez 20 négyzete. Stimmel!
 <sub>🖥️ képernyőn: Ellenőrzés: 102 + 300 = 400 = 202 ✓</sub>
@@ -319,9 +346,9 @@ Az egyik befogó 10 centi, a vetülete az átfogón 5 centi. Mekkora az átfogó
 
 ---
 
-## 15. dia – Tipikus hibák
+## 17. dia – Tipikus hibák
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **17**
 
 Öt hiba, amit kerülj el! Az első: a területet is lambdával szorzod. Ha az oldal háromszoros, a terület kilencszeres.
 <sub>🖥️ képernyőn: terület: · λ2      (λ = 3 ⟶ T · 9, nem T · 3)</sub>
@@ -340,32 +367,53 @@ Az egyik befogó 10 centi, a vetülete az átfogón 5 centi. Mekkora az átfogó
 
 ---
 
-## 16. dia – Most te jössz! – 2.
+## 18. dia – Most te jössz! – 2.
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **18**
 
 Most te jössz! Az a) részben egy derékszögű háromszög befogói 6 és 8 centisek. Mekkora az átfogó, a két vetület és az átfogóhoz tartozó magasság? A b) részben két hasonló sokszög kerületének aránya 3 a 4-hez, a kisebb területe 27 négyzetcenti. Mekkora a nagyobbé? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  Derékszögű háromszög, a = 6 cm,  b = 8 cm.   c = ?   p = ?   q = ?   m = ?
 b)  Két hasonló sokszög: K₁ : K₂ = 3 : 4,  T₁ = 27 cm².   T₂ = ? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben az átfogó Pitagorasz-tétellel 10. A befogótételből p egyenlő 36 per 10, az 3,6, és q egyenlő 64 per 10, az 6,4 centi. Az összegük tényleg 10.
-<sub>🖥️ képernyőn: c = 10;   p = (36)/(10) = 3,6 cm,   q = (64)/(10) = 6,4 cm      (3,6 + 6,4 = 10 ✓)</sub>
+▸ Az a) részben az átfogó Pitagorasz-tétellel: 6 négyzet plusz 8 négyzet egyenlő c négyzet, vagyis 100 egyenlő c négyzet. Gyököt vonunk: c egyenlő 10.
+<sub>🖥️ képernyőn: 6² + 8² = c² | 100 = c²   | √ | 10 = c</sub>
 
-▸ A magasság: 3,6-szer 6,4 gyöke, az 4,8 centi. Kétféle területből is ez jön ki: 6-szor 8 per 10.
-<sub>🖥️ képernyőn: m = √(3,6 · 6,4) = √23,04 = 4,8 cm      ((6 · 8)/(10) = 4,8 ✓)</sub>
+---
 
-▸ A b) részben a lambda 4 harmad, a területek aránya 16 kilenced. 27-szer 16 kilenced, az 48 négyzetcenti.
-<sub>🖥️ képernyőn: T₂ = 27 · ((4)/(3))2 = 27 · (16)/(9) = 48 cm2</sub>
+## 19. dia – Most te jössz! – 2.: vetületek, magasság
+
+🎙️ Hangfájl: **19**
+
+Jöhet a befogótétel! 6 négyzet egyenlő 10-szer p. Osztunk 10-zel: p egyenlő 3,6 centi.
+<sub>🖥️ képernyőn: 6² = 10p   | : 10 | 3,6 = p</sub>
+
+▸ A másik befogóval: 8 négyzet egyenlő 10-szer q. Osztunk 10-zel: q egyenlő 6,4 centi. Az összegük tényleg 10.
+<sub>🖥️ képernyőn: 8² = 10q   | : 10 | 6,4 = q   | 3,6 + 6,4 = 10 ✓</sub>
+
+▸ A magasságtétel: m négyzet egyenlő 3,6-szer 6,4, az 23,04. Gyököt vonunk: m egyenlő 4,8 centi. Kétféle területből is ez jön ki: 6-szor 8 per 10.
+<sub>🖥️ képernyőn: m² = 3,6 · 6,4 = 23,04   | √ | m = 4,8   | (6 · 8)/(10) = 4,8 ✓ | ✓ c = 10,   p = 3,6,   q = 6,4,   m = 4,8 cm</sub>
+
+---
+
+## 20. dia – Most te jössz! – 2.: a b) rész
+
+🎙️ Hangfájl: **20**
+
+A b) részben a lambda 4 harmad, a területek aránya ennek a négyzete, 16 kilenced.
+<sub>🖥️ képernyőn: λ = (4)/(3),   T₁ = 27 cm2 | (T₂)/(27) = ((4)/(3))² | (T₂)/(27) = (16)/(9)   | · 27</sub>
+
+▸ Szorzunk 27-tel: a nagyobb terület 48 négyzetcenti.
+<sub>🖥️ képernyőn: T₂ = 48 | ✓ T₂ = 48 cm2</sub>
 
 ▸ Ha 36 jött ki, a 4 harmadot elfelejtetted négyzetre emelni.
 <sub>🖥️ képernyőn: 36? Ez 27 · 4/3: a területhez a λ² kell!</sub>
 
 ---
 
-## 17. dia – Mit vigyél magaddal?
+## 21. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **21**
 
 Foglaljuk össze! A középpontos hasonlóság a szögeket megtartja, a hosszakat lambda abszolútértékszeresére változtatja.
 <sub>🖥️ képernyőn: középpontos hasonlóság: szögek maradnak, A′B′ = |λ| · AB</sub>
@@ -384,4 +432,4 @@ Foglaljuk össze! A középpontos hasonlóság a szögeket megtartja, a hosszaka
 
 ---
 
-*Becsült hossz: kb. 13 perc.*
+*Becsült hossz: kb. 14 perc.*

@@ -2,11 +2,13 @@
 // Hivatalos (OH) feladat ehhez az altémához 2020–2026 között csak a 2024. okt. 15. c), d) (2 + 3 pont) volt, és az már az 1.3 feladatmegoldójában
 // (ahogy a 2026. okt. 9. II. állítása is) szerepel (../../../01_halmazok_logika/03_logika/feladatmegoldas) – itt csak rövid visszautalás ábrával (17. dia). Ezért mind a nyolc feladat saját,
 // érettségi szintű gyakorló feladat (forrás és pont nélkül), plusz a házi kihívás. A tananyag és a 11.1–11.4 példáit nem ismétli.
-// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 21. Ábrák: ../abrak115.js (GR, mozdul).
-const { sor, jegyzet, eredmeny, valasz, feladat, igaz, hamis, tort, cs, SZUNET } = require('../../../../engine/elemek');
+// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 22. Ábrák: ../abrak115.js (GR, mozdul).
+const { sor, jegyzet, eredmeny, valasz, feladat, igaz, hamis, tort, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const T = require('../abrak115');
 
 const { GR, U } = T;
+// széles levezetés: a bal (és ha kell, a jobb) hasáb minden sorban ugyanakkora, így az egyenlőségjelek egymás alatt maradnak
+const SZ = (w, wj) => (b, j, muv, o) => lev(`<span style="display:inline-block;min-width:${w}px;white-space:nowrap">${b}</span>`, wj ? `<span style="display:inline-block;min-width:${wj}px;white-space:nowrap">${j}</span>` : j, muv, o);
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
 const GY = 'Gyakorló feladat';
@@ -219,8 +221,8 @@ module.exports = {
         show: [...T.mozdul('h', 'g', ['kep'], 'a háromszög fél fordulatot tesz az F körül'), sor('amber', '2', 'A′ = (2 · 3,5 − 1; 2 · 2,5 − 1) = <b>(6; 4)</b>')] },
       { say: 'A középpontos tükrözés minden szakaszt vele párhuzamos szakaszba visz. Ezért AB párhuzamos A vessző C-vel, és AC párhuzamos A vessző B-vel: a négyszög paralelogramma.',
         show: sor('green', '3', 'AB ∥ A′C,   AC ∥ A′B   ⟶   <b>paralelogramma</b>') },
-      { say: 'A területe két háromszög. Egy háromszög alapja 4, magassága 3, a területe 6. A paralelogrammáé 12 területegység.',
-        show: [cs('h', { mutat: ['m'] }), sor('purple', '4', `T = 2 · ${tort('4 · 3', 2)} = 12`), valasz('a) A′<b>(6; 4)</b>      b) paralelogramma, T = <b>12</b>')] },
+      { say: 'A területe két egybevágó háromszög. Egy háromszög alapja 4, magassága 3, a területe 4-szer 3 per 2, vagyis 6. A paralelogrammáé ennek a kétszerese, 12 területegység.',
+        show: [cs('h', { mutat: ['m'] }), lev('T', `2 · ${tort('4 · 3', 2)}`), lev('T', '12'), valasz('a) A′<b>(6; 4)</b>      b) paralelogramma, T = <b>12</b>')] },
       { say: 'Rombusz nem lehet, mert AB 4, AC pedig gyök 10. A tipikus hiba, hogy az ábra alapján többet mondasz, mint ami igaz.', show: jegyzet('AB = 4, AC = √10 ≈ 3,16: nem rombusz, „csak” paralelogramma.') },
     ] },
     // 11
@@ -233,10 +235,10 @@ module.exports = {
     { kicker: '5. feladat', title: '5. megoldás: célozd meg a tükörképet!', steps: [
       { say: 'B tükörképe az x tengelyre: 10; mínusz 2.', show: [F5, ...T.mozdul('b', 'g', ['b'], 'a B jelölése átfordul az asztal alsó falán', 'purple'), sor('purple', '1', 'B′(10; −2)')] },
       { say: 'Az A-t és a B vesszőt összekötő egyenes 9 egység alatt 6-ot süllyed. Egységenként kétharmadot.', show: [cs('b', { mutat: ['e'] }), sor('blue', '2', `9 egységen 6-ot süllyed ⟶ meredekség: −${tort(2, 3)}`)] },
-      { say: 'Az A 4 magasan van. A 4-hez 4 osztva kétharmaddal, vagyis 6 egységet kell jobbra menni. Így az 1-ről a 7-re jutunk: P a 7; 0.',
-        show: [cs('b', { mutat: ['p', 'p2'] }), sor('red', '3', `4 : ${tort(2, 3)} = 6,   1 + 6 = 7   ⟶   <b>P(7; 0)</b>`)] },
-      { say: 'Az út hossza AB vessző, mert PB egyenlő PB vessző. Pitagorasz-tétellel: 81 meg 36, vagyis 117 gyöke, körülbelül 10,82.',
-        show: [cs('b', { mutat: ['h'] }), valasz(`a) <b>P(7; 0)</b><br>b) √(${N(9)} + ${N(6)}) = √117 ≈ <b>10,82</b>`)] },
+      { say: 'Az A pont 4 magasan van. Legyen x, hogy mennyit kell jobbra menni, amíg az egyenes eléri a falat: x-szer kétharmad egyenlő 4. Szorzok 3-mal: 2x egyenlő 12. Osztok 2-vel: x egyenlő 6. Az 1-ről tehát a 7-re jutunk: P a 7; 0.',
+        show: [cs('b', { mutat: ['p', 'p2'] }), lev(`x · ${tort(2, 3)}`, '4', '· 3'), lev('2x', '12', ': 2'), lev('x', '6', 'P: 1 + 6 = 7')] },
+      { say: 'Az út hossza AB vessző, mert PB egyenlő PB vessző. Pitagorasz-tétellel: AB vessző négyzete egyenlő 9 négyzet plusz 6 négyzet, vagyis 81 meg 36, az 117. Gyököt vonunk: körülbelül 10,82.',
+        show: [cs('b', { mutat: ['h'] }), lev('AB′²', `${N(9)} + ${N(6)}`, null, { uj: true }), lev('AB′²', '117', '√'), lev('AB′', '10,82', null, { jel: '≈' }), valasz('a) <b>P(7; 0)</b>      b) kb. <b>10,82</b>')] },
       { say: 'Ellenőrzés: AP az 52 gyöke, PB a 13 gyöke, az összegük 7,21 meg 3,61, vagyis 10,82. Stimmel!', show: ELL('AP + PB = √52 + √13<br>≈ 7,21 + 3,61 = 10,82 ✓') },
     ] },
     // 13
@@ -252,17 +254,22 @@ module.exports = {
       { say: 'Két oldal és a közbezárt szög: az ADC és a BEC háromszög egybevágó. Az egyik a másik tükörképe a szimmetriatengelyre. Tehát AD egyenlő BE.',
         show: [cs('e', { mutat: ['adc'] }), ...T.mozdul('e', 'g', null, 'az ADC háromszög a tengelyen átfordulva a BEC helyére kerül', 'purple', 1), sor('purple', '2', 'ADC ≅ BEC   ⟶   <b>AD = BE</b> ✓')] },
       { say: 'A b) részben az egybevágóság miatt a CBE szög is 25 fok.', show: [cs('e', { rejt: ['adc'], mutat: ['sz'] }), sor('green', '3', '∠CBE = ∠CAD = 25°')] },
-      { say: 'Az alapon fekvő szögek 180 mínusz 40, osztva kettővel, vagyis 70 fokosak. Ebből levonjuk a 25-öt: az AMB háromszögben az A-nál és a B-nél is 45 fok van.',
-        show: [cs('e', { mutat: ['m'] }), sor('cyan', '4', '(180° − 40°) : 2 = 70°,   70° − 25° = 45°')] },
-      { say: 'A harmadik szög 180 mínusz kétszer 45, vagyis 90 fok. A csapda: ne az ábráról olvasd le, a derékszöget is számolni kell!', show: valasz('∠AMB = 180° − 2 · 45° = <b>90°</b>') },
     ] },
     // 15
+    { kicker: '6. feladat', title: '6. megoldás: az AMB szög', steps: [
+      { say: 'Az ABC háromszög alapján fekvő két szög egyenlő, legyen mindkettő béta. Kétszer béta plusz 40 egyenlő 180. Kivonunk 40-et, és osztunk 2-vel: béta egyenlő 70 fok.',
+        show: [F6, cs('e', { mutat: ['v', 'c', 'sz'] }), lev('2β + 40°', '180°', '− 40°'), lev('2β', '140°', ': 2'), lev('β', '70°')] },
+      { say: 'Ebből levonjuk a 25 fokot: az AMB háromszögben az A-nál és a B-nél is 45 fok van.', show: [cs('e', { mutat: ['m'] }), sor('cyan', '•', '∠MAB = ∠MBA = 70° − 25° = 45°')] },
+      { say: 'A harmadik szöget is a szögösszegből kapjuk: az AMB szög plusz kétszer 45, vagyis plusz 90 egyenlő 180. Kivonunk 90-et: az AMB szög 90 fok. A csapda: ne az ábráról olvasd le, a derékszöget is számolni kell!',
+        show: [lev('∠AMB + 90°', '180°', '− 90°', { uj: true }), lev('∠AMB', '90°'), valasz('b) ∠AMB = <b>90°</b>')] },
+    ] },
+    // 16
     { kicker: '7. feladat', title: 'Igaz vagy hamis?', steps: [
       KARTYA('A hetedik feladat négy állítás. Döntsd el, melyik igaz és melyik hamis, és indokold is! Egy: ha egy négyszögnek két szimmetriatengelye van, akkor középpontosan is szimmetrikus. Kettő: minden egyenlő szárú háromszögnek pontosan egy szimmetriatengelye van. Három: ha két derékszögű háromszög átfogója és egyik befogója egyenlő, akkor egybevágók. Négy: ha két háromszög területe egyenlő, akkor egybevágók.',
         7, 2, 'Igaz vagy hamis? Válaszodat indokold!\nI. Ha egy négyszögnek két szimmetriatengelye van, akkor középpontosan is szimmetrikus.\nII. Minden egyenlő szárú háromszögnek pontosan egy szimmetriatengelye van.\nIII. Ha két derékszögű háromszög átfogója és egyik befogója egyenlő, akkor egybevágók.\nIV. Ha két háromszög területe egyenlő, akkor egybevágók.'),
       { say: 'Az ötlet: próbálj ellenpéldát keresni! Egyetlen ellenpélda elég ahhoz, hogy egy állítás hamis legyen.', show: sor('blue', '💡', 'keress ellenpéldát: egyetlenegy is elég!') },
     ] },
-    // 16
+    // 17
     { kicker: '7. feladat', title: '7. megoldás: ellenpélda vagy indoklás', steps: [
       { say: 'Az első: két tengelye a téglalapnak és a rombusznak van, a négyzetnek még több is. Mindegyik paralelogramma, tehát középpontosan szimmetrikus. Ez igaz.',
         show: [F7, cs('i', { mutat: ['a'] }), igaz('<b>I.</b> téglalap, rombusz, négyzet: mind paralelogramma')] },
@@ -273,7 +280,7 @@ module.exports = {
         show: [cs('i', { mutat: ['d'] }), hamis('<b>IV.</b> befogók 6, 2 és 4, 3: T = 6 mindkettő')] },
       { say: 'Ahol indoklást kérnek, a puszta igaz vagy hamis szó csak a pontok egy részét éri.', show: jegyzet('Hamis ⟶ ellenpélda.   Igaz ⟶ rövid indoklás vagy tétel.') },
     ] },
-    // 17
+    // 18
     { kicker: 'Érettségin volt', title: 'Ismerős? 2024. október, 15. c), d)', steps: [
       { say: 'Az utóbbi évek legtöbbet érő szimmetriás érettségi kérdése is állítás volt: ha egy négyszög tengelyesen szimmetrikus, akkor középpontosan is az? A teljes megoldást az 1.3-as logika videóban találod, itt csak az ábrát nézzük meg.',
         show: [REF, sor('blue', '↺', '2024. okt. 15. c), d) – 5 pont, megoldva az <b>1.3</b> videóban')] },
@@ -281,28 +288,32 @@ module.exports = {
       { say: 'A megfordítása: ha középpontosan szimmetrikus, akkor tengelyesen is. A ferde paralelogramma fél fordulattal önmagába megy, de tengelye nincs. Ez is hamis.',
         show: [cs('r', { mutat: ['p', 'o'] }), ...T.mozdul('r', 'g', null, 'a paralelogramma fél fordulattal önmagába megy át', 'amber', 1.8), hamis('középpontos ⟹ tengelyes      ellenpélda: paralelogramma')] },
     ] },
-    // 18
+    // 19
     { kicker: '8. feladat', title: 'Papírhajtás', steps: [
       KARTYA('A nyolcadik, a legnehezebb. Egy téglalap alakú papírlap 10 centi széles és 8 centi magas. A D sarkát ráhajtjuk a BC oldalra úgy, hogy a hajtásvonal átmegy az A csúcson. A D sarok a BC oldal D vessző pontjába kerül, a hajtásvonal a CD oldalt E-ben metszi. a) Milyen messze van D vessző a B csúcstól? b) Milyen hosszú a DE szakasz? c) Milyen hosszú az AE hajtásvonal?',
         8, 3, 'Az ABCD téglalap alakú papírlapon BC = AD = 10 cm, AB = CD = 8 cm. A D sarkot ráhajtjuk a BC oldalra úgy, hogy a hajtásvonal átmegy az A csúcson; a sarok a D′ pontba kerül. A hajtásvonal a CD oldalt az E pontban metszi.\na) Milyen hosszú a BD′ szakasz?   b) Milyen hosszú a DE szakasz?\nc) Milyen hosszú az AE hajtásvonal? (Két tizedesjegyre kerekíts!)'),
       { say: 'Az ötlet: a hajtás tengelyes tükrözés, a tengely a hajtásvonal! Ezért AD vessző egyenlő AD, és ED vessző egyenlő ED.', show: sor('blue', '💡', 'hajtás = <b>tengelyes tükrözés</b> az AE egyenesre') },
     ] },
-    // 19
+    // 20
     { kicker: '8. feladat', title: '8. megoldás: a) a hajtás mint tükrözés', steps: [
       { say: 'A D sarok a hajtásvonalon átfordulva a BC oldalra kerül.', show: [F8, ...T.mozdul('l', 'g', ['kep'], 'a papír sarka átfordul a hajtásvonalon'), sor('amber', '1', 'AD′ = AD = 10,   ED′ = ED = x')] },
       { say: 'Az ABD vessző háromszögben a B-nél derékszög van, AB 8, az átfogó 10.', show: [cs('l', { mutat: ['b'] }), sor('blue', '2', 'ABD′ derékszögű: befogó 8, átfogó 10')] },
-      { say: 'Pitagorasz-tétellel BD vessző a 100 mínusz 64 gyöke, vagyis 6 centi.', show: valasz(`a) BD′ = √(${N(10)} − ${N(8)}) = <b>6 cm</b>`) },
+      { say: 'Pitagorasz-tétel: BD vessző négyzete plusz 8 négyzet egyenlő 10 négyzet. Kivonunk 64-et: 36 marad. Gyököt vonunk: BD vessző 6 centi.',
+        show: [lev(`BD′² + ${N(8)}`, N(10), '− 64'), lev('BD′²', '36', '√'), lev('BD′', '6'), valasz('a) BD′ = <b>6 cm</b>')] },
       { say: 'Akkor D vessző C 10 mínusz 6, vagyis 4 centi. Az EC pedig 8 mínusz x.', show: [cs('l', { mutat: ['c'] }), sor('purple', '3', 'D′C = 4,   EC = 8 − x')] },
     ] },
-    // 20
+    // 21
     { kicker: '8. feladat', title: '8. megoldás: b), c) a hajtásvonal', steps: [
-      { say: 'Az ECD vessző háromszög derékszögű, az átfogója x. Írjuk fel a Pitagorasz-tételt!', show: sor('purple', '4', `${N('x')} = ${N(4)} + ${N('(8 − x)')}`) },
-      { say: 'Kibontva: x négyzet egyenlő 16 meg 64 mínusz 16x meg x négyzet. Az x négyzet kiesik, 16x egyenlő 80, tehát x egyenlő 5.', show: [sor('green', '5', `${N('x')} = 16 + 64 − 16x + ${N('x')}   ⟶   16x = 80   ⟶   x = 5`), valasz('b) DE = <b>5 cm</b>')] },
-      { say: 'Az AE az ADE derékszögű háromszög átfogója: 100 meg 25, vagyis 125 gyöke, körülbelül 11,18 centi.', show: valasz(`c) AE = √(${N(10)} + ${N(5)}) = √125 ≈ <b>11,18 cm</b>`) },
+      { say: 'Az ECD vessző háromszög derékszögű, az átfogója x. Pitagorasz-tétel: 4 négyzet plusz 8 mínusz x a négyzeten egyenlő x négyzet. A zárójelet kibontjuk: 16 plusz 64 mínusz 16x plusz x négyzet egyenlő x négyzet.',
+        show: [lev(`${N(4)} + ${N('(8 − x)')}`, N('x'), 'zárójelbontás'), lev(`16 + 64 − 16x + ${N('x')}`, N('x'), `− ${N('x')}`)] },
+      { say: 'Az x négyzet kiesik: 80 mínusz 16x egyenlő 0. Hozzáadunk 16x-et: 80 egyenlő 16x. Osztunk 16-tal: x egyenlő 5.',
+        show: [lev('80 − 16x', '0', '+ 16x'), lev('80', '16x', ': 16'), lev('5', 'x', 'DE = 5 cm')] },
+      { say: 'Az AE az ADE derékszögű háromszög átfogója. AE négyzet egyenlő 10 négyzet plusz 5 négyzet, vagyis 125. Gyököt vonunk: körülbelül 11,18 centi.',
+        show: [lev('AE²', `${N(10)} + ${N(5)} = 125`, '√', { uj: true }), lev('AE', '11,18', null, { jel: '≈' }), valasz('b) DE = <b>5 cm</b>      c) AE ≈ <b>11,18 cm</b>')] },
       { say: 'Ellenőrzés: EC 3, D vessző C 4, az átfogó 5. Ez a 3, 4, 5-ös háromszög!', show: ELL('EC = 8 − 5 = 3:   3² + 4² = 25 = 5² ✓') },
       { say: 'A tipikus hiba, hogy nem jelölöd be az egyenlő szakaszokat, és túl sok ismeretlened lesz. Hajtásnál mindig a tükörképpel egyenlő szakaszokat keresd!', show: jegyzet('Hajtogatásnál először a tükrös, egyenlő szakaszokat jelöld be!') },
     ] },
-    // 21
+    // 22
     { kicker: 'Zárás', title: 'Vizsgatipp és házi kihívás', steps: [
       { say: 'Három dolog a vizsgára! Ha legrövidebb utat, visszapattanást vagy hajtást látsz, tükrözz. Ha két szakasz egyenlőségét kérik, keress két egybevágó háromszöget. És az alapesetet mindig nevezd meg!',
         show: [sor('blue', '1', 'legrövidebb út, visszapattanás, hajtás ⟶ <b>tükrözés</b>'), sor('purple', '2', 'egyenlő szakaszok ⟶ két <b>egybevágó</b> háromszög, az alapeset nevével')] },

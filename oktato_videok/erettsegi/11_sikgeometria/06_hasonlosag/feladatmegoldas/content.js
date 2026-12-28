@@ -2,11 +2,13 @@
 // Hivatalos (OH) középszintű feladat: 2021. okt. II. 16. c) (4 pont) – 2020 és 2026 között ez az egyetlen önálló hasonlósági részfeladat;
 // a pontozás a javítási-értékelési útmutatóból. A többi hét saját, érettségi szintű gyakorló feladat, és a házi kihívás.
 // Más témakörnek hagyva: 2021. okt. 16. a) (szög – 12), b) (magasságvonal egyenlete, magasságpont – 13). A tananyag példáit nem ismétli.
-// Visszautalás: méretarány – 7.1. Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 20. Ábrák: ../abrak116.js.
-const { sor, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, SZUNET } = require('../../../../engine/elemek');
+// Visszautalás: méretarány – 7.1. Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 23. Ábrák: ../abrak116.js.
+const { sor, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const H = require('../abrak116');
 
+// széles levezetés: a bal (és ha kell, a jobb) hasáb minden sorban ugyanakkora, így az egyenlőségjelek egymás alatt maradnak
+const SZ = (w, wj) => (b, j, muv, o) => lev(`<span style="display:inline-block;min-width:${w}px;white-space:nowrap">${b}</span>`, wj ? `<span style="display:inline-block;min-width:${wj}px;white-space:nowrap">${j}</span>` : j, muv, o);
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
 const CM2 = 'cm<sup>2</sup>';
@@ -105,7 +107,7 @@ module.exports = {
     // 3
     { kicker: '1. feladat', title: '1. megoldás: a kerületből a λ', steps: [
       { say: 'Az első háromszög kerülete 6 plusz 8 plusz 12, az 26 centi.', show: [FE1, sor('blue', '1', 'K = 6 + 8 + 12 = 26 cm')] },
-      { say: 'A hasonlóság aránya 39 per 26, vagyis másfél.', show: sor('purple', '2', `λ = ${tort(39, 26)} = 1,5`) },
+      { say: 'A kerületek aránya a lambda: lambdaszor 26 egyenlő 39. Osztunk 26-tal: lambda egyenlő másfél.', show: [lev('26λ', '39', ': 26'), lev('λ', '1,5')] },
       { say: 'Minden oldal másfélszeres: 9, 12 és 18 centi.', show: [cs('k', { mutat: ['n'] }), valasz('<b>9 cm, 12 cm, 18 cm</b>')] },
       { say: 'Ellenőrzés: 9 plusz 12 plusz 18 az 39. A tipikus hiba: a 13 centis különbséget hármas osztással szétosztod az oldalak között. De a hasonlóság szorzás, nem összeadás!',
         show: [ELL('9 + 12 + 18 = 39 ✓'), jegyzet('A hasonlóság <b>szorzás</b>: nem adhatsz minden oldalhoz ugyanannyit!')] },
@@ -151,8 +153,10 @@ module.exports = {
     { kicker: '4. feladat', title: '4. megoldás: kis és nagy háromszög', steps: [
       { say: 'Az árnyék hossza legyen x. Az ember és az oszlop is függőleges, az árnyék végénél lévő szög pedig közös. Két szög egyenlő: a két háromszög hasonló.',
         show: [FE4, cs('l', { mutat: ['kis', 'sz'] }), sor('blue', '1', 'derékszög + közös szög   ⟶   hasonlók')] },
-      { say: 'A nagy háromszög vízszintes befogója nem 6, hanem 6 plusz x! Az aránypár: x úgy aránylik az 1,8-hoz, mint x plusz 6 a 4,5-höz.', show: sor('purple', '2', `${tort('x', '1,8')} = ${tort('x + 6', '4,5')}`) },
-      { say: 'Keresztbe szorzunk: 4,5x egyenlő 1,8x plusz 10,8. Ebből 2,7x egyenlő 10,8, és x egyenlő 4.', show: sor('green', '3', '4,5x = 1,8x + 10,8   ⟶   2,7x = 10,8   ⟶   x = 4') },
+      { say: 'A nagy háromszög vízszintes befogója nem 6, hanem x plusz 6! Az aránypár: x úgy aránylik az 1,8-hoz, mint x plusz 6 a 4,5-höz. Szorzunk mindkét nevezővel: 4,5x egyenlő 1,8-szor x plusz 6.',
+        show: [lev(tort('x', '1,8'), tort('x + 6', '4,5'), '· 1,8 · 4,5'), lev('4,5x', '1,8 · (x + 6)', 'zárójelbontás')] },
+      { say: 'Felbontjuk a zárójelet: 4,5x egyenlő 1,8x plusz 10,8. Kivonunk 1,8x-et: 2,7x egyenlő 10,8. Osztunk 2,7-del: x egyenlő 4.',
+        show: [lev('4,5x', '1,8x + 10,8', '− 1,8x'), lev('2,7x', '10,8', ': 2,7'), lev('x', '4')] },
       { say: 'Az árnyék 4 méter hosszú. Ellenőrzés: 4 per 1,8 és 10 per 4,5 is körülbelül 2,22.', show: [valasz('Az árnyék <b>4 m</b> hosszú.'), ELL('4 : 1,8 ≈ 2,22;   10 : 4,5 ≈ 2,22 ✓')] },
       { say: 'A tipikus hiba: a nagy háromszögnél csak a 6 métert írod be, és 2,4 jön ki. A nagy háromszög az oszloptól az árnyék végéig tart.', show: telj(jegyzet('2,4 m? A nagy háromszög alapja <b>6 + x</b>, nem 6!')) },
     ] },
@@ -160,8 +164,8 @@ module.exports = {
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: eltakarni a Holdat', steps: [
       { say: 'És itt a videó eleji kérdés! Milyen messze tartsd az 1 centis korongot, hogy pont eltakarja a teliholdat? A Hold átmérője kerekítve 3500, a távolsága 385 ezer kilométer.',
         show: [FR, sor('blue', '❓', 'Hold: átmérő ≈ 3500 km,   távolság ≈ 385 000 km')] },
-      { say: 'A szemed, a korong és a Hold két hasonló háromszöget alkot. A távolság és az átmérő aránya mindkettőnél ugyanaz.', show: [cs('h', { mutat: ['d'] }), sor('purple', '1', `${tort('x', '1 cm')} = ${tort('385 000', 3500)} = 110`)] },
-      { say: 'Az arány 110. Tehát a korongot 110 centire, több mint egy méterre kell tartanod! A karod ennél rövidebb. A legtöbben 10-20 centit tippelnek.', show: valasz('x = <b>110 cm</b>,   több mint 1 méter!') },
+      { say: 'A szemed, a korong és a Hold két hasonló háromszöget alkot. A távolság és az átmérő aránya mindkettőnél ugyanaz: x per 1 egyenlő 385 ezer per 3500.', show: [cs('h', { mutat: ['d'] }), lev(tort('x', 1), tort('385 000', 3500))] },
+      { say: 'Elvégezzük az osztást: x egyenlő 110. Tehát a korongot 110 centire, több mint egy méterre kell tartanod! A karod ennél rövidebb. A legtöbben 10-20 centit tippelnek.', show: [lev('x', '110'), valasz('x = <b>110 cm</b>,   több mint 1 méter!')] },
       { say: 'Kinyújtott karral, nagyjából 60 centire, már egy 6 milliméteres borsó is eltakarja a Holdat. Próbáld ki a következő teliholdnál!', show: telj(jegyzet('Az ábra nem arányos. A Hold jóval kisebbnek látszik, mint gondolnád!')) },
     ] },
     // 11
@@ -174,7 +178,8 @@ module.exports = {
     { kicker: '5. feladat', title: '5. megoldás: λ és λ²', steps: [
       { say: 'DE párhuzamos AB-vel, tehát a C-nél közös a szög, a többi egyállású. A két háromszög hasonló, az arány 4 a 12-höz, vagyis egyharmad.',
         show: [FE5, cs('d', { mutat: ['kis'] }), sor('blue', '1', `CDE ~ CAB,   λ = ${tort(4, 12)} = ${tort(1, 3)}`)] },
-      { say: 'CE a 18 harmada, 6 centi. DE a 15 harmada, 5 centi.', show: [cs('d', { mutat: ['ae', 'db'] }), sor('green', 'a', 'CE = 18 : 3 = <b>6 cm</b>,   DE = 15 : 3 = <b>5 cm</b>')] },
+      { say: 'CE a 18 centis CB-hez tartozik: CE per 18 egyenlő egyharmad. Szorzunk 18-cal: CE egyenlő 6 centi.', show: [cs('d', { mutat: ['ae'] }), lev(tort('CE', 18), tort(1, 3), '· 18'), lev('CE', '6')] },
+      { say: 'DE a 15 centis AB-hez tartozik: DE per 15 egyenlő egyharmad. Szorzunk 15-tel: DE egyenlő 5 centi.', show: [cs('d', { mutat: ['db'] }), lev(tort('DE', 15), tort(1, 3), '· 15', { uj: true }), lev('DE', '5')] },
       { say: 'A területek aránya az egyharmad négyzete, egykilenced. A trapéz a maradék, nyolckilenced.', show: sor('green', 'b', `(${tort(1, 3)})<sup>2</sup> = ${tort(1, 9)};   trapéz: 1 − ${tort(1, 9)} = ${tort(8, 9)}`) },
       { say: 'A válasz: 6 és 5 centi, a kis háromszög a terület kilencede, a trapéz a nyolckilencede.', show: valasz('CE = <b>6 cm</b>,  DE = <b>5 cm</b>;   <b>1/9</b> és <b>8/9</b>') },
       { say: 'Két hiba is leselkedik: a 4 a 8-hoz arány, mert a nagy háromszög oldala az egész CA. És hogy a területnél is egyharmadot írsz.', show: telj(jegyzet('λ = CD : <b>CA</b> = 4 : 12, nem 4 : 8.   A területaránynál négyzetre emelj!')) },
@@ -187,48 +192,69 @@ module.exports = {
     ] },
     // 14
     { kicker: '6. feladat', title: '6. megoldás: a két tétel', steps: [
-      { say: 'A magasság 4-szer 6 gyöke, gyök 24, körülbelül 4,90 centi.', show: [FE6, cs('g', { mutat: ['mn'] }), sor('purple', '1', 'm = √(4 · 6) = √24 ≈ <b>4,90 cm</b>')] },
-      { say: 'Az átfogó 4 plusz 6, az 10 centi. A 4-es szelet fölötti befogó 10-szer 4 gyöke, körülbelül 6,32, a másik 10-szer 6 gyöke, körülbelül 7,75 centi.',
-        show: [cs('g', { mutat: ['a', 'b'] }), sor('green', '2', 'c = 10:   a = √(10 · 4) = √40 ≈ <b>6,32 cm</b>,   b = √(10 · 6) = √60 ≈ <b>7,75 cm</b>')] },
-      { say: 'A terület 10-szer gyök 24 per 2, körülbelül 24,49 négyzetcenti. A pontos gyökkel számolj, ne a kerekített 4,90-nel!',
-        show: sor('green', '3', `T = ${tort('10 · √24', 2)} ≈ <b>24,49 ${CM2}</b>`) },
+      { say: 'A magasságtétel: m négyzet egyenlő 4-szer 6, az 24. Gyököt vonunk: a magasság körülbelül 4,90 centi.', show: [FE6, cs('g', { mutat: ['mn'] }), lev(N('m'), '4 · 6 = 24', '√'), lev('m', '√24', '≈ 4,90 cm')] },
+      { say: 'Az átfogó 4 plusz 6, az 10 centi. A 4-es szelet fölötti befogó: a négyzet egyenlő 10-szer 4, az 40. Gyököt vonunk: a körülbelül 6,32 centi.',
+        show: [cs('g', { mutat: ['a'] }), lev(N('a'), '10 · 4 = 40', '√', { uj: true }), lev('a', '√40', '≈ 6,32 cm')] },
+      { say: 'A másik befogó: b négyzet egyenlő 10-szer 6, az 60. Gyököt vonunk: b körülbelül 7,75 centi.',
+        show: [cs('g', { mutat: ['b'] }), lev(N('b'), '10 · 6 = 60', '√', { uj: true }), lev('b', '√60', '≈ 7,75 cm')] },
+    ] },
+    // 15
+    { kicker: '6. feladat', title: '6. megoldás: terület és ellenőrzés', steps: [
+      { say: 'A terület 10-szer gyök 24 per 2, vagyis 5-ször gyök 24, körülbelül 24,49 négyzetcenti. A pontos gyökkel számolj, ne a kerekített 4,90-nel!',
+        show: [lev('T', tort('10 · √24', 2)), lev('T', '5 · √24', `≈ 24,49 ${CM2}`)] },
       { say: 'Ellenőrzés Pitagorasz-tétellel: 40 plusz 60 az 100, és ez 10 négyzete. Stimmel!', show: ELL(`40 + 60 = 100 = ${N(10)} ✓`) },
       { say: 'A válasz tehát: a magasság 4,90, a befogók 6,32 és 7,75 centi, a terület 24,49 négyzetcenti. A tipikus hiba: a magasságra 24 centit írsz, mert elmarad a gyök.',
         show: [telj(valasz(`m ≈ <b>4,90 cm</b>;   a ≈ <b>6,32 cm</b>,  b ≈ <b>7,75 cm</b>;   T ≈ <b>24,49 ${CM2}</b>`)), telj(jegyzet('m = 24 cm? Hosszabb lenne, mint az átfogó: elmaradt a gyökvonás!'))] },
     ] },
-    // 15
+    // 16
     { kicker: '7. feladat', title: 'A trapéz átlói', steps: [
       KARTYA('A hetedik gyakorló feladat. Az ABCD trapéz alapjai AB 12 és CD 8 centi, a magassága 7,5, az AC átló 15 centi. Az átlók metszéspontja M. Mekkora AM és MC? Mekkora az ABM, a CDM és a BCM háromszög területe?',
         7, 2, GY, null, 'Az ABCD trapéz alapjai AB = 12 cm és CD = 8 cm, magassága 7,5 cm, az AC átló 15 cm. Az átlók metszéspontja M.\na) Milyen hosszú az AM és az MC szakasz?\nb) Mekkora az ABM, a CDM és a BCM háromszög területe?'),
       { say: 'Az ötlet: X-alak. Az ABM és a CDM háromszög hasonló, az arány 12 a 8-hoz.', show: sor('blue', '💡', 'ABM ~ CDM   (csúcsszög + váltószögek)') },
     ] },
-    // 16
+    // 17
     { kicker: '7. feladat', title: '7. megoldás: az arány mindent eloszt', steps: [
-      { say: 'Az arány 12 a 8-hoz, vagyis 3 a 2-höz. Az átló tehát 5 részre oszlik: 15 per 5 az 3, így AM 9, MC 6 centi.',
-        show: [FE7, cs('x', { mutat: ['t1', 't2', 'am'] }), sor('blue', 'a', `λ = ${tort(12, 8)} = ${tort(3, 2)}:   AM = ${tort(3, 5)} · 15 = <b>9 cm</b>,   MC = <b>6 cm</b>`)] },
-      { say: 'A magasság ugyanígy oszlik: 7,5-nek a háromötöde 4,5, a kétötöde 3 centi.', show: [cs('x', { mutat: ['mag'] }), sor('purple', '1', 'magasságok: 4,5 cm és 3 cm')] },
-      { say: 'Az ABM területe 12-ször 4,5 per 2, az 27. A CDM területe 8-szor 3 per 2, az 12 négyzetcenti.', show: sor('green', 'b', `T(ABM) = ${tort('12 · 4,5', 2)} = <b>27</b>,   T(CDM) = ${tort('8 · 3', 2)} = <b>12 ${CM2}</b>`) },
-      { say: 'A BCM-hez vedd az egész ABC háromszöget: 12-ször 7,5 per 2, az 45. Ebből levonjuk a 27-et: 18 négyzetcenti.', show: [cs('x', { mutat: ['t3'] }), sor('green', '2', `T(BCM) = T(ABC) − 27 = ${tort('12 · 7,5', 2)} − 27 = 45 − 27 = <b>18 ${CM2}</b>`)] },
+      { say: 'Az arány 12 a 8-hoz, vagyis 3 a 2-höz. Legyen tehát AM 3x, MC 2x. A kettő együtt az átló: 3x plusz 2x egyenlő 15.',
+        show: [FE7, cs('x', { mutat: ['t1', 't2'] }), sor('blue', 'a', `λ = ${tort(12, 8)} = ${tort(3, 2)}:   AM = 3x,   MC = 2x`), lev('3x + 2x', '15'), lev('5x', '15', ': 5')] },
+      { say: 'Osztunk 5-tel: x egyenlő 3. Így AM háromszor 3, vagyis 9, MC kétszer 3, vagyis 6 centi.',
+        show: [lev('x', '3', 'AM = 9,   MC = 6'), cs('x', { mutat: ['am'] })] },
+      { say: 'A 7,5 centis magasság ugyanígy oszlik: 3y plusz 2y egyenlő 7,5, vagyis 5y egyenlő 7,5. Osztunk 5-tel: y egyenlő 1,5. A két magasság tehát 4,5 és 3 centi.', show: [lev('3y + 2y', '7,5', null, { uj: true }), lev('5y', '7,5', ': 5'), lev('y', '1,5', 'magasságok: 4,5 és 3'), cs('x', { mutat: ['mag'] })] },
+    ] },
+    // 18
+    { kicker: '7. feladat', title: '7. megoldás: a területek', steps: [
+      { say: 'Az ABM területe 12-ször 4,5 per 2, az 27 négyzetcenti.', show: [FE7, cs('x', { mutat: ['t1', 't2', 'am', 'mag'] }), SZ(150, 330)('T(ABM)', `${tort('12 · 4,5', 2)} = <b>27</b>`)] },
+      { say: 'A CDM területe 8-szor 3 per 2, az 12 négyzetcenti.', show: SZ(150, 330)('T(CDM)', `${tort('8 · 3', 2)} = <b>12</b>`) },
+      { say: 'A BCM-hez vedd az egész ABC háromszöget: 12-ször 7,5 per 2, az 45. Ebből levonjuk a 27-et: 18 négyzetcenti.',
+        show: [cs('x', { mutat: ['t3'] }), SZ(150, 330)('T(BCM)', 'T(ABC) − T(ABM)', null, { uj: true }), SZ(150, 330)('T(BCM)', `${tort('12 · 7,5', 2)} − 27`), SZ(150, 330)('T(BCM)', '45 − 27 = <b>18</b>')] },
       { say: 'A másik oldalsó háromszög, az ADM is 18. Ellenőrzés: 27 plusz 12 plusz kétszer 18, az 75, és a trapéz területe is 12 plusz 8 per 2, szorozva 7,5-del, 75.',
         show: [telj(valasz(`AM = <b>9 cm</b>, MC = <b>6 cm</b>;   <b>27</b>, <b>12</b> és <b>18 ${CM2}</b>`)), telj(ELL(`27 + 12 + 18 + 18 = 75 = ${tort('12 + 8', 2)} · 7,5 ✓      (tipikus hiba: 15 felezése – az átlók itt nem felezik egymást!)`))] },
     ] },
-    // 17
+    // 19
     { kicker: '8. feladat', title: 'Magasságtétel és egyenlet', steps: [
       KARTYA('A nyolcadik, a legnehezebb gyakorló feladat. Egy derékszögű háromszög átfogóhoz tartozó magassága 12 centi. Az átfogó két szelete közül az egyik 7 centivel hosszabb a másiknál. Mekkorák a háromszög oldalai, a kerülete és a területe?',
         8, 3, GY, null, 'Egy derékszögű háromszögben az átfogóhoz tartozó magasság 12 cm. A magasság talppontja az átfogót két részre osztja, az egyik rész 7 cm-rel hosszabb a másiknál.\nMekkorák a háromszög oldalai, a kerülete és a területe?'),
       { say: 'Az ötlet: legyen a rövidebb szelet x, a hosszabb x plusz 7. A magasságtétel egy másodfokú egyenletet ad.', show: sor('blue', '💡', 'x · (x + 7) = 12²') },
     ] },
-    // 18
+    // 20
     { kicker: '8. feladat', title: '8. megoldás: másodfokú egyenlet', steps: [
-      { say: 'A magasságtétel: x-szer x plusz 7 egyenlő 144. Rendezve: x négyzet plusz 7x mínusz 144 egyenlő 0.', show: [FE8, sor('blue', '1', `x(x + 7) = 144   ⟶   ${N('x')} + 7x − 144 = 0`)] },
-      { say: 'A megoldóképletben a gyök alatt 49 plusz 576, vagyis 625 áll, a gyöke 25. Az egyik gyök 9, a másik mínusz 16, de hossz nem lehet negatív.',
-        show: sor('purple', '2', `x = ${tort('−7 ± √(49 + 576)', 2)} = ${tort('−7 ± 25', 2)}   ⟶   x = 9   <s>x = −16</s>`) },
-      { say: 'A szeletek 9 és 16 centi, az átfogó 25. A befogótétellel: 25-ször 9 gyöke 15, 25-ször 16 gyöke 20 centi.', show: [cs('v', { mutat: ['a', 'b'] }), sor('green', '3', 'c = 9 + 16 = 25:   a = √(25 · 9) = 15,   b = √(25 · 16) = 20')] },
-      { say: 'A kerület 15 plusz 20 plusz 25, az 60 centi. A terület 15-ször 20 per 2, az 150 négyzetcenti.', show: valasz(`<b>15, 20, 25 cm</b>;   K = <b>60 cm</b>,   T = <b>150 ${CM2}</b>`) },
+      { say: 'A magasságtétel: x-szer x plusz 7 egyenlő 12 négyzet. Felbontjuk a zárójelet: x négyzet plusz 7x egyenlő 144. Kivonunk 144-et: x négyzet plusz 7x mínusz 144 egyenlő 0.',
+        show: [FE8, SZ(230, 330)('x · (x + 7)', N(12), 'zárójelbontás'), SZ(230, 330)(`${N('x')} + 7x`, '144', '− 144'), SZ(230, 330)(`${N('x')} + 7x − 144`, '0', 'megoldóképlet')] },
+      { say: 'A megoldóképletben a gyök alatt 7 négyzet plusz négyszer 144, vagyis 625 áll, a gyöke 25.',
+        show: [SZ(230, 330)('x<sub>1,2</sub>', tort(`−7 ± √(${N(7)} + 4 · 144)`, 2)), SZ(230, 330)('x<sub>1,2</sub>', `${tort('−7 ± √625', 2)} = ${tort('−7 ± 25', 2)}`)] },
+      { say: 'Az egyik gyök 9, a másik mínusz 16, de hossz nem lehet negatív. A rövidebb szelet tehát 9, a hosszabb 16 centi.',
+        show: [SZ(230, 330)('x<sub>1</sub>', '9'), SZ(230, 330)('x<sub>2</sub>', '−16', 'nem lehet hossz'), sor('green', '✓', 'a szeletek: <b>9 cm</b> és <b>16 cm</b>')] },
+    ] },
+    // 21
+    { kicker: '8. feladat', title: '8. megoldás: oldalak, kerület, terület', steps: [
+      { say: 'Az átfogó 9 meg 16, az 25 centi. A befogótétel: a négyzet egyenlő 25-ször 9, az 225. Gyököt vonunk: a egyenlő 15 centi.',
+        show: [FE8, cs('v', { mutat: ['a'] }), sor('blue', '1', 'x = 9,   x + 7 = 16   ⟶   c = 9 + 16 = 25'), lev(N('a'), '25 · 9 = 225', '√'), lev('a', '15')] },
+      { say: 'A másik befogó: b négyzet egyenlő 25-ször 16, az 400. Gyököt vonunk: b egyenlő 20 centi.', show: [cs('v', { mutat: ['b'] }), lev(N('b'), '25 · 16 = 400', '√', { uj: true }), lev('b', '20')] },
+      { say: 'A kerület 15 plusz 20 plusz 25, az 60 centi. A terület a két befogóból 15-ször 20 per 2, az 150 négyzetcenti.',
+        show: [lev('K', '15 + 20 + 25 = 60', null, { uj: true }), lev('T', `${tort('15 · 20', 2)} = 150`), valasz(`<b>15, 20, 25 cm</b>;   K = <b>60 cm</b>,   T = <b>150 ${CM2}</b>`)] },
       { say: 'Ellenőrzés: 25-ször 12 per 2, az is 150. A tipikus hiba: megállsz az x egyenlő 9-nél. Mindig olvasd vissza, mit kérdeznek!',
         show: [ELL(`T = ${tort('25 · 12', 2)} = 150 ✓`), telj(jegyzet('Az x = 9 még nem a válasz: az <b>oldalak</b> a kérdés!'))] },
     ] },
-    // 19
+    // 22
     { kicker: 'Vizsgatipp', title: 'Mire figyelj?', steps: [
       { say: 'Nézzük, mit tanultunk! Mindig indokold a hasonlóságot: írd le, melyik két szög egyenlő, és miért. Ez a lépés gyakran külön pontot ér.', show: sor('blue', '1', 'indoklás: közös szög, csúcsszög, egyállású szög, váltószög, derékszög') },
       { say: 'A kis háromszöget a nagyhoz hasonlítsd! A nagy háromszög oldala az egész szakasz.', show: sor('purple', '2', 'kis / nagy: a nagy háromszög oldala az <b>egész</b> szakasz (6 + x, 4 + 8)') },
@@ -236,7 +262,7 @@ module.exports = {
       { say: 'Ha derékszögű háromszögben az átfogó magasságáról van szó, írd fel a két szeletet, és jöhet a magasságtétel vagy a befogótétel.', show: sor('amber', '4', `átfogó magassága ⟶ ${N('m')} = p · q,   ${N('a')} = c · p`) },
       { say: 'Ha még gyakorolnál, a 7.1-es feladatmegoldó videóban is van térképes feladat, az emelt szintű videóban pedig öt hivatalos hasonlósági feladatot oldunk meg.', show: telj(jegyzet('További gyakorlás: 7.1 (méretarány) · 11.6 emelt szintű feladatmegoldó')) },
     ] },
-    // 20
+    // 23
     { kicker: 'Zárás', title: 'Összegzés és házi kihívás', steps: [
       { say: 'Ügyes voltál, nyolc feladaton vagy túl! Jöjjön a házi kihívás: egy derékszögű háromszög egyik befogója 12 centi, ennek a vetülete az átfogón 7,2 centi. Mekkora az átfogó, a másik befogó, a magasság és a terület?',
         show: { t: 'feladat', cim: '🏠 Házi kihívás', n: 0, szint: 2, forras: GY, html: 'Egy derékszögű háromszög egyik befogója 12 cm, ennek az átfogóra eső merőleges vetülete 7,2 cm.\nMekkora az átfogó, a másik befogó, az átfogóhoz tartozó magasság és a terület?' } },

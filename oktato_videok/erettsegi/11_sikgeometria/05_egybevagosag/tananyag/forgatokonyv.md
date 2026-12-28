@@ -222,8 +222,11 @@ c) eltolás a v(3; −2) vektorral      d) elforgatás az origó körül +90°-k
 ▸ Két pont között a legrövidebb út az egyenes! Kösd össze A-t B vesszővel: ahol átmetszi a folyót, ott merítsd meg a vödröt.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a legjobb hely: P = AB′ és a folyó metszéspontja</sub>
 
-▸ Ha a folyó mentén 6 kilométer a távolság, Pitagorasz-tétellel az út hossza is megvan: 6 négyzet plusz 8 négyzet gyöke, vagyis 10 kilométer.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ AB′ = √(62 + (3 + 5)2) = √100 = 10 km</sub>
+▸ Legyen a folyó mentén 6 kilométer a távolság. A merőleges befogó 3 meg 5, vagyis 8 kilométer. Pitagorasz-tétel: AB vessző négyzete egyenlő 6 négyzet plusz 8 négyzet.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AB′² = 6² + (3 + 5)²</sub>
+
+▸ A 36 meg 64 az 100. Gyököt vonunk: az út hossza 10 kilométer.
+<sub>🖥️ képernyőn: AB′² = 100   | √ | AB′ = 10 | [ábra: új rész megjelenik] | ✓ a legrövidebb út: 10 km</sub>
 
 ---
 

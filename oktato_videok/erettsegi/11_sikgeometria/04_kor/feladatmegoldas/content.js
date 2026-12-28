@@ -4,11 +4,13 @@
 // érintőszakasz) és a házi kihívás. Csak visszautalás: 2020. okt. 14. a) – 11.2 (a befogó Pitagorasz-tétellel).
 // Más témakörnek hagyva: 2020. okt. 14. b), 2026. máj. 16. c), 2026. okt. 16. a) – 12 (szögfüggvény); 2021. máj. 18. c), 2026. okt. 16. b) – 13
 // (koordinátageometria); 2026. okt. 16. d) – 14 (forgástest). A tananyag példáit nem ismétli.
-// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 22. Ábrák: ../abrak114.js (rajz, racs).
-const { sor, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, SZUNET } = require('../../../../engine/elemek');
+// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 24. Ábrák: ../abrak114.js (rajz, racs).
+const { sor, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const K = require('../abrak114');
 
+// széles levezetés: a bal (és ha kell, a jobb) hasáb minden sorban ugyanakkora, így az egyenlőségjelek egymás alatt maradnak
+const SZ = (w, wj) => (b, j, muv, o) => lev(`<span style="display:inline-block;min-width:${w}px;white-space:nowrap">${b}</span>`, wj ? `<span style="display:inline-block;min-width:${wj}px;white-space:nowrap">${j}</span>` : j, muv, o);
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
 const CM2 = 'cm<sup>2</sup>', KM2 = 'km<sup>2</sup>';
@@ -143,8 +145,9 @@ module.exports = {
     { kicker: '1. feladat', title: '1. megoldás: szögek a körben', steps: [
       { say: 'Rajzold meg az ábrát! A C-nél 38 fokos kerületi szög, a hozzá tartozó ív pirossal.', show: [F1, sor('blue', '1', 'ábra: ∠ACB = 38°, az AB ív kiemelve')] },
       { say: 'A középponti szög a kétszerese: 76 fok.', show: [cs('a', { mutat: ['o'] }), sor('purple', '2', '∠AOB = 2 · 38° = <b>76°</b>')] },
-      { say: 'Az O, A, B háromszögben O, A és O, B is sugár, tehát egyenlő szárú. Az alapon fekvő két szög egyenlő: 180 mínusz 76 az 104, ennek a fele 52 fok.',
-        show: [cs('a', { mutat: ['ab'] }), sor('green', '3', 'OA = OB ⟶ (180° − 76°) : 2 = <b>52°</b>')] },
+      { say: 'Az O, A, B háromszögben O, A és O, B is sugár, tehát egyenlő szárú. Az alapon fekvő két szög egyenlő, legyen mindkettő x. A szögek összege: 2x plusz 76 egyenlő 180.',
+        show: [cs('a', { mutat: ['ab'] }), sor('green', '3', 'OA = OB ⟶ egyenlő szárú'), lev('2x + 76°', '180°', '− 76°')] },
+      { say: 'Kivonok 76-ot: 2x egyenlő 104. Osztok 2-vel: x egyenlő 52 fok.', show: [lev('2x', '104°', ': 2'), lev('x', '52°')] },
       { say: 'Az O, A, B háromszög szögei tehát 76, 52 és 52 fok.', show: valasz('a) ∠AOB = <b>76°</b>      b) <b>76°, 52°, 52°</b>') },
       { say: 'Ellenőrzés: 76 plusz 52 plusz 52 az 180. A tipikus hiba itt a 19 fok: aki felezi a kerületi szöget, felcserélte a kettőt.', show: [ELL('76° + 52° + 52° = 180° ✓'), jegyzet('19°? A kerületi a kisebb: a középponti a <b>kétszerese</b>!')] },
     ] },
@@ -157,16 +160,17 @@ module.exports = {
     // 5
     { kicker: '2. feladat', title: '2. megoldás: körcikk területe és kerülete', steps: [
       { say: 'Az ábrán a 32 centi az átmérő, a sugár ennek a fele. Egy szelet egy 45 fokos körcikk.', show: [F2, cs('p', { mutat: ['d', 'cikk'] }), sor('blue', '1', 'r = 16 cm,   α = 45° = a kör nyolcada')] },
-      { say: 'A szelet területe a teljes pizza nyolcada: 256 pí per 8, az 32 pí, körülbelül 100,53 négyzetcenti.', show: sor('amber', '2', `T = ${tort(`${N(16)}π`, 8)} = 32π ≈ <b>100,53 ${CM2}</b>`) },
-      { say: 'Az ív a kerület nyolcada: 32 pí per 8, az 4 pí, körülbelül 12,57 centi.', show: [cs('p', { mutat: ['iv'] }), sor('red', '3', `i = ${tort('2 · 16π', 8)} = 4π ≈ 12,57 cm`)] },
-      { say: 'A szelet kerülete: az ív plusz a két vágás, vagyis a két sugár. 4 pí plusz 32, körülbelül 44,57 centi.', show: [sor('purple', '4', 'K = i + 2r = 4π + 32 ≈ <b>44,57 cm</b>'), valasz(`T ≈ <b>100,53 ${CM2}</b>,   K ≈ <b>44,57 cm</b>`)] },
+      { say: 'A szelet területe a teljes pizza nyolcada: 16 négyzet pí per 8. A 256 nyolcada 32, tehát 32 pí, körülbelül 100,53 négyzetcenti.', show: [lev('T', tort(`${N(16)}π`, 8)), lev('T', '32π', `≈ 100,53 ${CM2}`)] },
+      { say: 'Az ív a kerület nyolcada: 32 pí per 8, az 4 pí, körülbelül 12,57 centi.', show: [cs('p', { mutat: ['iv'] }), lev('i', tort('2 · 16π', 8), null, { uj: true }), lev('i', '4π', '≈ 12,57 cm')] },
+      { say: 'A szelet kerülete: az ív plusz a két vágás, vagyis a két sugár. 4 pí plusz 32, körülbelül 44,57 centi.', show: [lev('K', 'i + 2r', null, { uj: true }), lev('K', '4π + 32', '≈ 44,57 cm'), valasz(`T ≈ <b>100,53 ${CM2}</b>,   K ≈ <b>44,57 cm</b>`)] },
       { say: 'Két csapda: aki 32-vel számol sugárként, négyszer akkora területet kap. Aki a kerülethez csak az ívet adja meg, lehagyja a két vágási élt.', show: jegyzet('Átmérő ≠ sugár!   A szelet kerülete: ív + 2 sugár.') },
     ] },
     // 6
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: a bicikli kereke', steps: [
       { say: 'És itt a videó eleji kérdés! Egy 70 centi átmérőjű kerék hányat fordul 1 kilométeren?', show: sor('blue', '❓', 'd = 70 cm,   út: 1 km = 100 000 cm') },
       { say: 'Egy fordulat alatt a kerék a saját kerületével gurul előre: ez átmérő szorozva pível, 70 pí, körülbelül 219,9 centi.', show: sor('purple', '1', 'egy fordulat = a kerület:   K = d · π = 70π ≈ 219,9 cm') },
-      { say: 'Az 1 kilométer 100 ezer centi. Ezt osszuk el a kerülettel: körülbelül 454,7. Tehát nagyjából 455 fordulat.', show: valasz(`${tort('100 000', '70π')} ≈ 454,7   ⟶   kb. <b>455 fordulat</b>`) },
+      { say: 'Legyen a fordulatok száma x. Az x fordulat alatt megtett út x-szer 70 pí, ez egyenlő az 1 kilométerrel, vagyis 100 ezer centivel.', show: lev('x · 70π', '100 000', ': 70π') },
+      { say: 'Osztok 70 píval: x körülbelül 454,7. Tehát nagyjából 455 fordulat.', show: [lev('x', '454,7', null, { jel: '≈' }), valasz('kb. <b>455 fordulat</b>')] },
       { say: 'Vedd észre: itt is az átmérővel számoltunk, csak most a kerületképletben, ahol d szorozva pí éppen jó. Mindig nézd meg, melyik adat van meg!', show: jegyzet('K = 2rπ = dπ – itt az átmérő a kényelmes.') },
     ] },
     // 7
@@ -179,7 +183,7 @@ module.exports = {
     { kicker: '3. feladat', title: '3. megoldás: az átfogó az átmérő', steps: [
       { say: 'Az ábrán a derékszög a C-nél van, az A, B az átfogó.', show: [F3, sor('blue', '1', 'ábra: ∠ACB = 90°,   AB = 41 cm')] },
       { say: 'A Thalész-tétel megfordítása miatt a köré írt kör középpontja az átfogó felezőpontja. Ezt írd is le: ezért jár az első pont!', show: [cs('k', { mutat: ['o', 'kor'] }), sor('purple', '2', 'Thalész megfordítása: a középpont az AB felezőpontja')] },
-      { say: 'Tehát a kör átmérője maga az átfogó: 41 centi. A kerület átmérő szorozva pível: 41 pí, körülbelül 128,8, egészre kerekítve 129 centi.', show: [sor('green', '3', 'd = AB = 41 cm   ⟶   K = d · π = 41π ≈ 128,8 cm'), valasz('K ≈ <b>129 cm</b>')] },
+      { say: 'Tehát a kör átmérője maga az átfogó: 41 centi. A kerület átmérő szorozva pível: 41 pí, körülbelül 128,8, egészre kerekítve 129 centi.', show: [sor('green', '3', 'átmérő: d = AB = 41 cm'), lev('K', 'd · π'), lev('K', '41π', '≈ 128,8 cm'), valasz('K ≈ <b>129 cm</b>')] },
       { say: 'A pontozás: a Thalész-gondolat 1, az átmérő 1, a kerület képlete 1, és a helyes kerekítés 1 pont. Ha nem kerekítesz, vagy rosszul, az utolsó pont elvész!', show: telj(pontok('középpont = az átfogó felezőpontja: 1 + d = 41: 1 + K = 41π: 1 + ≈ 129 cm (kerekítés): 1')) },
     ] },
     // 9
@@ -191,8 +195,8 @@ module.exports = {
     // 10
     { kicker: '4. feladat', title: '4. megoldás: körgyűrűcikk', steps: [
       { say: 'Az ábrán a kar az O pont körül fordul. A lapát egy 120 fokos körgyűrűcikket söpör végig.', show: [F4, cs('w', { mutat: ['m2', 'gy', 'm'] }), sor('blue', '1', 'ábra: O forgáspont, R = 60, r = 15, α = 120°')] },
-      { say: 'A 120 fok a teljes kör harmada. A teljes körgyűrű területe pí szorozva 3600 mínusz 225-tel, az 3375 pí.', show: sor('purple', '2', `teljes gyűrű: π(${N(60)} − ${N(15)}) = 3375π`) },
-      { say: 'Ennek a harmada 1125 pí, körülbelül 3534 négyzetcenti. Ez nagyjából 0,35 négyzetméter.', show: [sor('green', '3', `T = ${tort(120, 360)} · 3375π = 1125π ≈ 3534,3 ${CM2}`), valasz(`T ≈ <b>3534 ${CM2}</b>   (≈ 0,35 m²)`)] },
+      { say: 'A teljes körgyűrű területe pí szorozva 60 négyzet mínusz 15 négyzettel: 3600 mínusz 225, az 3375 pí.', show: [SZ(180, 340)('T<sub>gyűrű</sub>', `π(${N(60)} − ${N(15)})`), SZ(180, 340)('T<sub>gyűrű</sub>', '3375π')] },
+      { say: 'A 120 fok a teljes kör harmada, ezért a letörölt rész a gyűrű harmada: 1125 pí, körülbelül 3534 négyzetcenti. Ez nagyjából 0,35 négyzetméter.', show: [SZ(180, 340)('T', `${tort('120°', '360°')} · 3375π`, null, { uj: true }), SZ(180, 340)('T', '1125π', `≈ 3534,3 ${CM2}`), valasz(`T ≈ <b>3534 ${CM2}</b>   (≈ 0,35 m²)`)] },
       { say: 'Ellenőrzés: egy 60 centis teljes körcikk 3770 négyzetcenti lenne, a lapát nélküli belső rész 236. A különbség 3534. Stimmel!', show: ELL(`${tort(1, 3)} · 3600π − ${tort(1, 3)} · 225π ≈ 3769,9 − 235,6 = 3534,3 ✓`) },
       { say: 'A tipikus hiba: 45 centivel mint sugárral számolni. A 45 a lapát hossza, a sugarak a forgásponttól mért távolságok!', show: jegyzet('A sugár mindig a <b>középponttól</b> mért távolság: 60 és 15, nem 45.') },
     ] },
@@ -208,8 +212,8 @@ module.exports = {
         show: [F5, cs('m', { mutat: ['d'] }), sor('blue', '1', `${N('LK')} = 4 + 16 = 20,   ${N('LM')} = 16 + 4 = 20,   ${N('KM')} = 36 + 4 = 40 ✓`)] },
       { say: 'Thalész miatt a középpont a K, M felezőpontja: mínusz 1 plusz 5 per 2 az 2, 5 plusz 3 per 2 az 4. A középpont F 2; 4.',
         show: [cs('m', { mutat: ['f'] }), sor('purple', '2', `F = (${tort('−1 + 5', 2)}; ${tort('5 + 3', 2)}) = (2; 4)`)] },
-      { say: 'A sugár a K, M fele: K, M a 40 gyöke, a sugár négyzete ennek a negyede, 10. A sugár gyök 10.',
-        show: [cs('m', { mutat: ['kor'] }), sor('green', '3', `r = ${tort('KM', 2)} = ${tort('√40', 2)} = √10   ⟶   ${N('r')} = 10`)] },
+      { say: 'A sugár a K, M fele. Négyzetre emelem: r négyzet egyenlő K, M négyzet per 4, vagyis 40 per 4, az 10. A sugár gyök 10.',
+        show: [cs('m', { mutat: ['kor'] }), lev('r', tort('KM', 2), 'négyzetre emelés'), lev(N('r'), `${tort(N('KM'), 4)} = ${tort(40, 4)}`), lev(N('r'), '10', '√'), lev('r', '√10')] },
       { say: 'A kör egyenlete: x mínusz 2 a négyzeten, plusz y mínusz 4 a négyzeten, egyenlő 10. A kör egyenletét a koordinátageometria témakörében részletesen is átnézzük.',
         show: valasz(`(x − 2)<sup>2</sup> + (y − 4)<sup>2</sup> = <b>10</b>`) },
     ] },
@@ -229,8 +233,8 @@ module.exports = {
     { kicker: '6. feladat', title: '6. megoldás: kör az átfogó fölött', steps: [
       { say: 'Az ábrán a derékszög az origónál van. A Thalész-tétel megfordítása miatt a köré írt kör középpontja az A, B átfogó felezőpontja: 4; 3.',
         show: [F6, cs('o', { mutat: ['f'] }), sor('purple', '1', `F = (${tort('8 + 0', 2)}; ${tort('0 + 6', 2)}) = (4; 3)`)] },
-      { say: 'Az átfogó Pitagorasz-tétellel 8 négyzet plusz 6 négyzet gyöke, az 10. A sugár ennek a fele, 5.',
-        show: [cs('o', { mutat: ['kor'] }), sor('green', '2', `AB = √(${N(8)} + ${N(6)}) = 10   ⟶   r = 5`)] },
+      { say: 'Az átfogó Pitagorasz-tétellel: 8 négyzet plusz 6 négyzet egyenlő AB négyzet, vagyis 100 egyenlő AB négyzet. Gyököt vonok: AB egyenlő 10. A sugár ennek a fele, 5.',
+        show: [cs('o', { mutat: ['kor'] }), lev(`${N(8)} + ${N(6)}`, N('AB')), lev('100', N('AB'), '√'), lev('10', 'AB', 'r = 10 : 2 = 5')] },
       { say: 'A kör egyenlete: x mínusz 4 a négyzeten, plusz y mínusz 3 a négyzeten, egyenlő 25.', show: valasz('(x − 4)<sup>2</sup> + (y − 3)<sup>2</sup> = <b>25</b>') },
       { say: 'Ellenőrzés az origóval: 16 plusz 9 az 25. Az origó is a körön van, ahogy kell!', show: ELL('O(0; 0): (0 − 4)² + (0 − 3)² = 16 + 9 = 25 ✓') },
       { say: 'A pontozás: a Thalész-gondolat 1, a középpont 1, az átfogó 1, a sugár 1, az egyenlet 2 pont. Az útmutató a másik utat is elfogadja: a befogók felezőmerőlegesei x egyenlő 4 és y egyenlő 3, ezek metszéspontja is a 4; 3.',
@@ -243,48 +247,58 @@ module.exports = {
       { say: 'Az ötlet: az érintő merőleges az érintési sugárra, így O, T1, P derékszögű háromszög. A húr fele ennek a háromszögnek az átfogóhoz tartozó magassága.', show: sor('blue', '💡', 'OT₁ ⊥ PT₁ ⟶ derékszögű háromszög;   T₁T₂ / 2 = az átfogóhoz tartozó magasság') },
     ] },
     // 17
-    { kicker: '7. feladat', title: '7. megoldás: Pitagorasz és a terület kétféleképpen', steps: [
+    { kicker: '7. feladat', title: '7. megoldás: az érintőszakasz', steps: [
       { say: 'Rajzold be az érintési sugarat! A derékszögű háromszög átfogója az O, P, 26 centi.', show: [F7, cs('e', { mutat: ['r'] }), sor('blue', '1', 'OT₁ = 10,   OP = 26,   ∠OT₁P = 90°')] },
-      { say: 'Az érintőszakasz Pitagorasz-tétellel: 26 négyzet mínusz 10 négyzet, az 576, a gyöke 24 centi.', show: [cs('e', { mutat: ['pt'] }), sor('green', 'a', `PT₁ = √(${N(26)} − ${N(10)}) = √576 = <b>24 cm</b>`)] },
-      { say: 'A T1, T2 húr merőleges az O, P egyenesre, és az F pontban felezi azt. A fele, T1, F, a derékszögű háromszög magassága.', show: [cs('e', { mutat: ['h'] }), sor('purple', '2', 'T₁F = x: a magasság az OP átfogóhoz')] },
-      { say: 'A háromszög területét kétféleképpen írjuk fel: a befogókkal 10-szer 24 per 2, a magassággal 26-szor x per 2. Ebből x egyenlő 240 per 26, körülbelül 9,23.',
-        show: sor('purple', '3', `${tort('10 · 24', 2)} = ${tort('26 · x', 2)}   ⟶   x = ${tort(240, 26)} ≈ 9,23 cm`) },
-      { say: 'A húr ennek a kétszerese: körülbelül 18,46 centi.', show: valasz('a) PT₁ = <b>24 cm</b>      b) T₁T₂ = 2x ≈ <b>18,46 cm</b>') },
+      { say: 'Az érintőszakasz Pitagorasz-tétellel: PT egy négyzet plusz 10 négyzet egyenlő 26 négyzet. A négyzetek: 100 és 676.',
+        show: [lev(`PT₁² + ${N(10)}`, N(26)), lev('PT₁² + 100', '676', '− 100')] },
+      { say: 'Kivonok 100-at: PT egy négyzet egyenlő 576. Gyököt vonok: az érintőszakasz 24 centi.',
+        show: [lev('PT₁²', '576', '√'), lev('PT₁', '24'), cs('e', { mutat: ['pt'] }), valasz('a) PT₁ = <b>24 cm</b>')] },
     ] },
     // 18
+    { kicker: '7. feladat', title: '7. megoldás: a húr, terület kétféleképpen', steps: [
+      { say: 'A T1, T2 húr merőleges az O, P egyenesre, és az F pontban metszi, ami a húr felezőpontja. A fele, T1, F, a derékszögű háromszög magassága. Legyen ez x.', show: [F7, cs('e', { mutat: ['r', 'pt', 'h'] }), sor('purple', 'b', 'T₁F = x: a magasság az OP átfogóhoz')] },
+      { say: 'A háromszög területét kétféleképpen írjuk fel: a magassággal 26-szor x per 2, a befogókkal 10-szer 24 per 2. Szorzok 2-vel: 26x egyenlő 240.',
+        show: [lev(tort('26 · x', 2), tort('10 · 24', 2), '· 2'), lev('26x', '240', ': 26')] },
+      { say: 'Osztok 26-tal: x körülbelül 9,23. A húr ennek a kétszerese: körülbelül 18,46 centi.', show: [lev('x', '9,23', '· 2', { jel: '≈' }), lev('2x', '18,46', null, { jel: '≈' }), valasz('b) T₁T₂ = 2x ≈ <b>18,46 cm</b>')] },
+    ] },
+    // 19
     { kicker: '8. feladat', title: 'A világítótorony fénye', steps: [
       KARTYA('A nyolcadik 2026 májusából, 7 pontért. Egy világítótorony a tengerparttól 3 kilométerre van a szárazföld belseje felé. A fénye 30 kilométerig látható. Mekkora az a terület a tengeren, ahonnan a torony fénye látható? A Föld görbületétől tekintsünk el, a partot vegyük egyenesnek.',
         8, 3, '2026. május · II. rész, 16. d)', 7, 'Az Ír-tengerhez közeli Bidston Lighthouse nevű világítótorony a tengerparttól 3 km-re található a szárazföld belseje felé (a valaha működő világítótornyok közül ez található a legmesszebb a tengertől). A világítótorony fénye jó látási viszonyok között kb. 30 km-ig látható.\nd) Határozza meg annak a területnek a nagyságát a tengeren, ahonnan – jó látási viszonyok között – egy, a tengerparttól 3 km-re található világítótorony fénye látható! (A Föld görbületétől tekintsünk el. A tengerpartot – jó közelítéssel – tekinthetjük egyenesnek.)'),
       { say: 'Az ötlet: a fény egy 30 kilométer sugarú körlapon látszik. Ebből a part egyenese levág egy darabot: a tengeri rész egy körszelet. A körszelet területe a körcikk mínusz a háromszög.', show: sor('blue', '💡', 'fénykör: r = 30 km;   a tengeri rész <b>körszelet</b> = körcikk − háromszög') },
     ] },
-    // 19
+    // 20
     { kicker: '8. feladat', title: '8. megoldás: ábra és középponti szög', steps: [
       { say: 'Az ábra pontot ér! A torony 3 kilométerre van a parttól, a 30 kilométeres fénykörből a part fölötti rész kell. Ennek a magassága 30 mínusz 3, vagyis 27 kilométer.',
         show: [F8, cs('l', { mutat: ['kor', 'sz', 'tav'] }), sor('blue', '1', 'körszelet: r = 30 km,   m = 30 − 3 = 27 km')] },
       { say: 'Kösd össze a tornyot a part és a kör két metszéspontjával! A torony, a part legközelebbi pontja és egy metszéspont derékszögű háromszöget alkot.',
         show: [cs('l', { mutat: ['sug', 'szog'] }), sor('purple', '2', 'derékszögű háromszög: befogó 3 km, átfogó 30 km')] },
-      { say: 'A középponti szög fele legyen alfa. A derékszögű háromszögben koszinusz alfa egyenlő 3 per 30, vagyis 0,1. Ebből alfa körülbelül 84,26 fok, a középponti szög körülbelül 168,5 fok.',
-        show: sor('purple', '3', `cos α = ${tort(3, 30)} = 0,1   ⟶   α ≈ 84,26°   ⟶   2α ≈ 168,5°`) },
+      { say: 'A középponti szög fele legyen alfa. A derékszögű háromszögben koszinusz alfa egyenlő 3 per 30, vagyis 0,1. Ebből alfa körülbelül 84,26 fok, a középponti szög ennek a kétszerese, körülbelül 168,5 fok.',
+        show: [lev('cos α', `${tort(3, 30)} = 0,1`), lev('α', '84,26°', '· 2', { jel: '≈' }), lev('2α', '168,5°', 'középponti szög', { jel: '≈' })] },
       { say: 'A szögfüggvényt a 12. témakörben, a trigonometriánál részletesen átnézzük. Itt elég ennyi: a szomszédos befogó osztva az átfogóval.', show: jegyzet('cos α = szomszédos befogó : átfogó (12. témakör)') },
     ] },
-    // 20
-    { kicker: '8. feladat', title: '8. megoldás: körcikk mínusz háromszög', steps: [
-      { say: 'A körcikk területe: 168,5 per 360, szorozva 900 pível. Ez körülbelül 1323,4 négyzetkilométer.', show: sor('amber', '4', `T<sub>cikk</sub> = ${tort('168,5°', '360°')} · ${N(30)}π ≈ 1323,4 ${KM2}`) },
-      { say: 'A háromszög alapja a húr: Pitagorasz-tétellel a fele a 900 mínusz 9 gyöke, körülbelül 29,85, a húr 59,7 kilométer. A magassága 3, tehát a területe körülbelül 89,5 négyzetkilométer.',
-        show: sor('blue', '5', `fél húr = √(${N(30)} − ${N(3)}) ≈ 29,85;   T<sub>háromszög</sub> = ${tort('59,7 · 3', 2)} ≈ 89,5 ${KM2}`) },
-      { say: 'A körszelet a kettő különbsége: körülbelül 1234 négyzetkilométer. Az útmutató szinusszal 89,7-et kap a háromszögre, és 1233,7-et a végén. A kerekítés miatti kis eltérés nem baj.',
-        show: [sor('green', '6', `T = 1323,4 − 89,5 ≈ 1234 ${KM2}`), valasz(`A tengeri terület kb. <b>1234 ${KM2}</b>   (az útmutatóban 1233,7)`)] },
+    // 21
+    { kicker: '8. feladat', title: '8. megoldás: a körcikk és a háromszög', steps: [
+      { say: 'A körcikk területe: 168,5 per 360, szorozva 30 négyzet pível. Ez körülbelül 1323,4 négyzetkilométer.', show: [F8, cs('l', { mutat: ['kor', 'sz', 'tav', 'sug', 'szog'] }), SZ(200, 330)('T<sub>cikk</sub>', `${tort('168,5°', '360°')} · ${N(30)}π`), SZ(200, 330)('T<sub>cikk</sub>', '1323,4', KM2, { jel: '≈' })] },
+      { say: 'A háromszög alapja a húr, legyen a fele x. Pitagorasz-tétel: x négyzet plusz 3 négyzet egyenlő 30 négyzet. Kivonok 9-et: x négyzet egyenlő 891. Gyököt vonok: x körülbelül 29,85, a teljes húr 59,7 kilométer.',
+        show: [SZ(200, 330)(`${N('x')} + ${N(3)}`, N(30), '− 9', { uj: true }), SZ(200, 330)(N('x'), '891', '√'), SZ(200, 330)('x', '29,85', 'húr: 2x ≈ 59,7', { jel: '≈' })] },
+      { say: 'A háromszög magassága 3, tehát a területe 59,7-szer 3 per 2, körülbelül 89,5 négyzetkilométer.', show: [SZ(200, 330)('T<sub>háromszög</sub>', tort('59,7 · 3', 2), null, { uj: true }), SZ(200, 330)('T<sub>háromszög</sub>', '89,5', KM2, { jel: '≈' })] },
+    ] },
+    // 22
+    { kicker: '8. feladat', title: '8. megoldás: a körszelet területe', steps: [
+      { say: 'A körszelet a kettő különbsége: 1323,4 mínusz 89,5, körülbelül 1234 négyzetkilométer. Az útmutató szinusszal 89,7-et kap a háromszögre, és 1233,7-et a végén. A kerekítés miatti kis eltérés nem baj.',
+        show: [lev('T', 'T<sub>cikk</sub> − T<sub>háromszög</sub>'), lev('T', '1323,4 − 89,5', null, { jel: '≈' }), lev('T', `1234 ${KM2}`, null, { jel: '≈' }), valasz(`A tengeri terület kb. <b>1234 ${KM2}</b>   (az útmutatóban 1233,7)`)] },
       { say: 'A pontozás: a jó ábra 1, a körszelet felismerése 1, a koszinusz 1, a középponti szög 1, a körcikk 1, a háromszög 1, a végeredmény 1 pont.', show: telj(pontok('ábra: 1 + körszelet (r = 30, m = 27): 1 + cos α = 0,1: 1 + 2α ≈ 168,5°: 1 + körcikk: 1 + háromszög: 1 + ≈ 1234 km²: 1')) },
       { say: 'A tipikus hiba: a teljes fél kört veszik, 1414 négyzetkilométert. A torony nem a parton áll, a part 3 kilométerrel levág belőle!', show: jegyzet('Nem félkör (450π ≈ 1414 km²): a torony 3 km-re van a parttól!') },
     ] },
-    // 21
+    // 23
     { kicker: 'Vizsgatipp', title: 'Mire figyelj?', steps: [
       { say: 'Nézzük, mit tanultunk! Mindig ábrával kezdj: a kör, a középpont, a sugarak. Az útmutató az ábráért is pontot ad.', show: sor('blue', '1', 'ábra: kör, középpont, sugarak – <b>pontot ér</b>') },
       { say: 'Ha derékszögű háromszöget látsz és kört, gondolj Thalészra: a középpont az átfogó felezőpontja. Ezt írd is le!', show: sor('purple', '2', 'derékszög + kör ⟶ Thalész: középpont = az átfogó felezőpontja (írd le!)') },
       { say: 'Érintőnél és húrnál rajzold be a sugarat a derékszöggel: jöhet Pitagorasz. Körcikknél, körgyűrűnél írd ki külön a sugarakat.', show: sor('green', '3', 'érintő ⊥ sugár, merőleges a húrra ⟶ Pitagorasz;   körcikk: r külön kiírva') },
       { say: 'A végén kerekíts úgy, ahogy kérik, és írj mértékegységet. Egy rossz kerekítés egy pontba kerül.', show: sor('amber', '4', 'kerekítés és mértékegység a válaszban') },
     ] },
-    // 22
+    // 24
     { kicker: 'Zárás', title: 'Összegzés és házi kihívás', steps: [
       { say: 'Ügyes voltál: nyolc feladat, ebből négy érettségi feladat, 22 pont! Jöjjön a házi kihívás: egy derékszögű háromszög befogói 5 és 12 centisek. Mekkora a köré írt kör területe, és milyen hosszú az átfogóhoz tartozó súlyvonal?',
         show: { t: 'feladat', cim: '🏠 Házi kihívás', n: 0, szint: 2, forras: GY, html: 'Egy derékszögű háromszög befogói 5 cm és 12 cm.\nMekkora a háromszög köré írt körének területe? Milyen hosszú az átfogóhoz tartozó súlyvonal?' } },

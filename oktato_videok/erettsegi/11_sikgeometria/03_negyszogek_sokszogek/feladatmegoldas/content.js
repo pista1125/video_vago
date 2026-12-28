@@ -4,16 +4,18 @@
 // Csak visszautalás (már más videóban szerepel): 2024. okt. 6. (2.3), 2024. máj. 14. c) (6.3 FM), 2026. okt. 9. és 2025. máj. 14. c) (1.3 FM),
 // 2021. máj. 4. (7.1 FM); a 11.2-é: 2020. máj. 18. a), 2023. máj. 14. a), 2023. máj. 17. b); a 11.7-é: 2022. okt. 14. c).
 // Más témakörnek (12. Trigonometria): 2021. máj. 14. a), 2023. máj. 14. b), 2023. okt. 14. b). További gyakorlásra: 2022. okt. 6., 2026. máj. 4.
-// Párja: ../tananyag (annak példáit nem ismétli). Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 18. Ábrák: ../abrak113.js.
-const { sor, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, SZUNET } = require('../../../../engine/elemek');
+// Párja: ../tananyag (annak példáit nem ismétli). Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 23. Ábrák: ../abrak113.js.
+const { sor, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const { harom } = require('../../../../engine/halmazabra');
 const G = require('../abrak113');
 
+// széles levezetés: a bal (és ha kell, a jobb) hasáb minden sorban ugyanakkora, így az egyenlőségjelek egymás alatt maradnak
+const SZ = (w, wj) => (b, j, muv, o) => lev(`<span style="display:inline-block;min-width:${w}px;white-space:nowrap">${b}</span>`, wj ? `<span style="display:inline-block;min-width:${wj}px;white-space:nowrap">${j}</span>` : j, muv, o);
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
 const GY = (x) => (/^([\d ]+|[a-z])$/i.test(`${x}`) ? `√${x}` : `√(${x})`);
-const KARTYA = (say, n, szint, forras, pont, html) => ({ say, pause: 5, show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
+const KARTYA = (say, n, szint, forras, pont, html) => ({ say, pause: 5, show: [telj(feladat(n, szint, forras, pont, html)), telj({ ...SZUNET().show, eltunik: true })] });
 const AB = (id, svg, leiras, w = 600, h = 560) => ({ ...A.abra(id, G.illeszt(svg, w - 10, h), leiras), bal: true, w });
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const GYF = 'Gyakorló feladat';
@@ -94,10 +96,10 @@ const VIRAG = G.rajz({ s: 22, pont: { A: [0, 0], B: [26, 0], C: [18, 15], D: [8,
   { tx: '26', kozep: 'AB', d: [0, 32] }, { tx: '10', kozep: 'CD' }, { tx: '17', kozep: 'AD', d: [-30, -4] }, { tx: '17', kozep: 'BC', d: [30, -4] },
   { vonas: 'AD', n: 1, tone: 'green' }, { vonas: 'BC', n: 1, tone: 'green' },
   { k: 'm', sz: 'DT', szagg: true, r: true }, { k: 'm', derek: 'DTA', r: true }, { k: 'm', pont: 'T', r: true },
-  { k: 'mt', tx: '8', kozep: 'AT', d: [0, 30], tone: 'red', r: true }, { k: 'mt', tx: 'm = 15', kozep: 'DT', d: [48, 0], tone: 'red', r: true },
+  { k: 'mt', tx: '8', kozep: 'AT', d: [0, 30], tone: 'red', r: true }, { k: 'mm', tx: 'm = 15', kozep: 'DT', d: [48, 0], tone: 'red', r: true },
   { k: 'cu', sz: 'CU', szagg: true, r: true }, { k: 'cu', derek: 'CUB', r: true }, { k: 'cu', pont: 'U', r: true }, { k: 'cu', tx: '15', kozep: 'CU', d: [26, 0], tone: 'red', r: true },
   { k: 'at', sz: 'AC', tone: 'purple', r: true }, { k: 'at2', tx: '18', kozep: 'AU', d: [0, -26], tone: 'purple', r: true },
-], elol: ['mt', 'at2'] });
+], elol: ['mt', 'mm', 'at2'] });
 
 // 8. feladat: szabályos hatszög, a = 8; ACDF téglalap; M az AC felezőpontja
 const P6 = G.nevez('ABCDEF', G.szabalyos(6, 8, 180));
@@ -159,24 +161,35 @@ module.exports = {
         2, 1, '2021. május · I. rész, 9. feladat', 2, 'Egy szabályos sokszög egyik csúcsából behúztunk két átlót, így a sokszöget egy háromszögre, egy négyszögre és egy ötszögre bontottuk.\nHány oldalú a szabályos sokszög?'),
       { say: 'Rajzold le! A két átló az A csúcsból indul, és a három darab egymás mellett fekszik.',
         show: [AB('n', NYOLC, 'nyolcszög, az A csúcsból két átló: háromszög, négyszög, ötszög', 520, 330), cs('n', { mutat: ['h3', 'h4', 'h5'] }), sor('blue', '💡', 'a darabok szögei együtt kiadják a sokszög szögeit')] },
-      { say: 'A darabok szögösszegei: 180, 360 és 540 fok, együtt 1080 fok. Ez a sokszög belső szögeinek összege: n mínusz 2-szer 180 egyenlő 1080, tehát n egyenlő 8.',
-        show: sor('purple', '1', '180° + 360° + 540° = 1080° = (n − 2) · 180°   ⟶   n − 2 = 6   ⟶   n = 8') },
+    ] },
+    // 5
+    { kicker: '2. feladat', title: '2. megoldás: a szögek összegéből', steps: [
+      { say: 'A darabok szögösszegei: 180, 360 és 540 fok, együtt 1080 fok. Ez a sokszög belső szögeinek összege: 1080 egyenlő n mínusz 2-szer 180.',
+        show: [AB('n', NYOLC, 'nyolcszög, az A csúcsból két átló: háromszög, négyszög, ötszög', 520), cs('n', { mutat: ['h3', 'h4', 'h5'] }), sor('purple', '•', '180° + 360° + 540° = 1080°'), lev('1080°', '(n − 2) · 180°', ': 180°')] },
+      { say: 'Osztok 180-nal: 6 egyenlő n mínusz 2. Hozzáadok 2-t: n egyenlő 8.', show: [lev('6', 'n − 2', '+ 2'), lev('8', 'n')] },
       { say: 'Ellenőrzés oldalszámlálással: a darabok oldalai együtt 3 plusz 4 plusz 5, az 12. Ebben a két átló kétszer szerepel, ez 4. Marad 8 oldal.',
         show: [ELL('3 + 4 + 5 − 2 · 2 = 8 oldal ✓'), valasz('A sokszög <b>nyolcszög</b>.          (2 pont)')] },
       { say: 'A tipikus hiba: összeadod az oldalszámokat, és 12-t mondasz. Az átlók nem oldalai az eredeti sokszögnek!', show: jegyzet('12? Az átlókat is oldalnak számoltad – azok belül vannak!') },
     ] },
-    // 5
+    // 6
     { kicker: '3. feladat', title: 'A szabályos tízszög belső szöge', steps: [
       KARTYA('A harmadik feladat 2024 májusából, 3 pontért. Egy szabályos tízszög egy oldalának hossza 10 centi. Igazold, hogy a tízszög egy belső szöge 144 fokos! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         3, 1, '2024. május · II. rész, 14. a)', 3, 'Egy szabályos tízszög egy oldalának hossza 10 cm.\na) Igazolja, hogy a tízszög egy belső szöge 144°-os!'),
       { say: 'Igazolni kell, tehát nem elég leírni a 144-et, le kell vezetni! Az első út: a tízszög belső szögeinek összege 8-szor 180, az 1440 fok.',
         show: [AB('z', TIZ, 'szabályos tízszög a középpontjával', 520, 330), cs('z', { mutat: ['bel'] }), sor('blue', '1', '(10 − 2) · 180° = 1440°')] },
-      { say: 'A szabályos tízszög szögei egyenlők, így egy szög 1440 osztva 10-zel, vagyis 144 fok, valóban.', show: sor('blue', '2', '1440° : 10 = 144° ✓') },
-      { say: 'A második út a külső szöggel: 360 osztva 10-zel, az 36 fok, és 180 mínusz 36 az 144.', show: [cs('z', { mutat: ['kul'] }), sor('green', '3', 'külső szög: 360° : 10 = 36°   ⟶   180° − 36° = 144° ✓')] },
-      { say: 'A harmadik út: a középpontból tíz egyenlő szárú háromszögre bontjuk. A szárszög 36 fok, az alapon fekvő szögek 72 fokosak, és egy belső szög két ilyen, 144.',
-        show: [cs('z', { mutat: ['har'] }), sor('purple', '4', '(180° − 36°) : 2 = 72°   ⟶   2 · 72° = 144° ✓'), pontok('összeg 1440°: 1 + egyenlő szögek: 1 + 144°: 1')] },
+      { say: 'A szabályos tízszögnek tíz egyenlő szöge van. Ha egy szög x, akkor 10x egyenlő 1440 fok. Osztok 10-zel: x egyenlő 144 fok, valóban.', show: [lev('10x', '1440°', ': 10'), lev('x', '144° ✓')] },
     ] },
-    // 6
+    // 7
+    { kicker: '3. feladat', title: '3. megoldás: még két út', steps: [
+      { say: 'A második út a külső szöggel megy. A tíz egyenlő külső szög összege 360 fok, tehát egy külső szög 360 osztva 10-zel, az 36 fok.',
+        show: [AB('z', TIZ, 'szabályos tízszög a külső szöggel', 520), cs('z', { mutat: ['kul'] }), sor('green', '2', 'külső szög: 360° : 10 = 36°')] },
+      { say: 'A belső és a külső szög együtt 180 fok: x plusz 36 egyenlő 180. Kivonok 36-ot: x egyenlő 144 fok.', show: [lev('x + 36°', '180°', '− 36°', { tone: 'green' }), lev('x', '144° ✓', null, { tone: 'green' })] },
+      { say: 'A harmadik út: a középpontból tíz egyenlő szárú háromszögre bontjuk. A szárszög 36 fok, az alapon fekvő két szög legyen y. Ekkor 2y plusz 36 egyenlő 180. Kivonok 36-ot: 2y egyenlő 144.',
+        show: [cs('z', { mutat: ['har'] }), sor('purple', '3', 'egyenlő szárú háromszög: a szárszög 36°'), lev('2y + 36°', '180°', '− 36°', { tone: 'purple' }), lev('2y', '144° ✓', null, { tone: 'purple' })] },
+      { say: 'A tízszög egy belső szöge éppen két ilyen alapon fekvő szögből áll, tehát 144 fok. Ez 3 pont: 1 az összegért, 1 az egyenlő szögekért, 1 a 144 fokért.',
+        show: [valasz('a belső szög valóban <b>144°</b>'), pontok('összeg 1440°: 1 + egyenlő szögek: 1 + 144°: 1')] },
+    ] },
+    // 8
     { kicker: '4. feladat', title: 'A három egyenlő oldalú trapéz', steps: [
       KARTYA('A negyedik feladat 2023 májusából, 3 pontért. Az ABCD trapéz AB alapja 24 centi, a többi oldala 12 centi hosszú. Igazold, hogy a trapéz A csúcsánál lévő belső szög 60 fokos! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         4, 2, '2023. május · II. rész, 17. a)', 3, 'Az ABCD trapéz AB alapja 24 cm, a többi oldala 12 cm hosszú.\na) Igazolja, hogy a trapéz A csúcsánál lévő belső szög 60°-os!'),
@@ -184,7 +197,7 @@ module.exports = {
         show: [AB('t', TRAP, 'trapéz: AB = 24, a többi oldal 12', 700, 330), cs('t', { mutat: ['m'] }), sor('blue', '1', 'húrtrapéz: a magasság levág egy derékszögű háromszöget')] },
       { say: 'A T az alapot két részre osztja: 24 mínusz 12, osztva 2-vel, az 6, a másik rész 18 centi.', show: [cs('t', { mutat: ['h', 'mt'] }), sor('blue', '2', `AT = ${tort('24 − 12', '2')} = 6 cm,   TB = 18 cm`)] },
     ] },
-    // 7
+    // 9
     { kicker: '4. feladat', title: '4. megoldás: a fél szabályos háromszög', steps: [
       { say: 'Az ATD derékszögű háromszögben az AT befogó 6, az AD átfogó 12: a befogó éppen az átfogó fele. Ez egy szabályos háromszög fele!',
         show: [AB('t', TRAP, 'trapéz a D-ből húzott magassággal', 700), cs('t', { mutat: ['m', 'h', 'mt'] }), sor('purple', '3', 'AT = 6 = AD : 2   ⟶   az ATD egy 12 cm oldalú szabályos háromszög fele')] },
@@ -194,14 +207,14 @@ module.exports = {
       { say: 'Ez 3 pont: a 6 és 18 centis darab 1 pont, a fél szabályos háromszög felismerése 2 pont. A koszinusszal is jó: 6 per 12 az egy fél. A tipikus hiba: nem indokolod, csak ráírod a 60 fokot az ábrára. Az nem igazolás!',
         show: [pontok('6 és 18 cm: 1 + fél szabályos háromszög ⟹ 60°: 2'), jegyzet('„Igazolja” ⟶ le kell vezetni; az ábráról leolvasás nem ér pontot!')] },
     ] },
-    // 8
+    // 10
     { kicker: '5. feladat', title: 'Négyszögek a Venn-diagramon', steps: [
       KARTYA('Az ötödik feladat 2023 októberéből, 7 pontért. A H alaphalmaz a négyszögek halmaza. A Venn-diagram három részhalmaza: az átlói egyenlők, az átlói merőlegesek, és az átlói felezik egymást. Írd be a megfelelő részbe: N, egy négyzet. T, egy 3-szor 5 centis téglalap. R, egy 60 fokos szögű rombusz. P, egy 3 és 5 centis oldalú, 60 fokos szögű paralelogramma. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         5, 2, '2023. október · II. rész, 15. a)', 7, 'A H alaphalmaz a négyszögek halmaza. Az alábbi Venn-diagramon a H három részhalmaza látható (átlói egyenlő hosszúak; átlói merőlegesek; átlói felezik egymást). Írja be az alábbi négyszögek betűjelét a diagram megfelelő részébe!\nN: Egy négyzet.   T: Egy téglalap, melynek oldalai 3, illetve 5 cm hosszúak.\nR: Egy rombusz, melynek egyik szöge 60 fokos.\nP: Egy paralelogramma, melynek oldalai 3, illetve 5 cm hosszúak, és egyik szöge 60 fokos.'),
       { say: 'Az ötlet: minden négyszögnél tedd fel a három kérdést! Egyenlők az átlók? Merőlegesek? Felezik egymást? Fontos: mind a négy négyszög paralelogramma, ezért mindegyiknek felezik egymást az átlói. Mind a négy betű az alsó körbe kerül!',
         show: sor('blue', '💡', '3 kérdés: egyenlők? · merőlegesek? · felezik egymást?   –   N, T, R, P mind paralelogramma ⟹ mind az alsó körben') },
     ] },
-    // 9
+    // 11
     { kicker: '5. feladat', title: '5. megoldás: a betűk helye', steps: [
       { say: 'A négyzet átlói egyenlők, merőlegesek és felezik egymást: N a közepére kerül.',
         show: [VENN('v'), { t: 'do', id: 'v', put: [0], shade: 'E∩M∩F', tone: 'amber', delay: 5.2 }] },
@@ -214,65 +227,84 @@ module.exports = {
       { say: 'Ez 7 pont: az N helye 1, a T, R és P helye 2-2 pont. Ha egy szempontot elrontasz, az a betű 1 pontot ér. Tipikus hiba: a P-t a körökön kívülre teszik, pedig a paralelogramma átlói felezik egymást.',
         show: pontok('N: 1 + T: 2 + R: 2 + P: 2 (egy szempont hibájáért −1)   ·   P nincs kívül: az átlói felezik egymást!') },
     ] },
-    // 10
+    // 12
     { kicker: '6. feladat', title: 'A deltoid átlói', steps: [
       KARTYA('A hatodik egy gyakorló feladat. Az ABCD deltoidban AB és AD 13 centi, CB és CD 20 centi, a BD átló 24 centi. Az a) részben számítsd ki az AC átló hosszát! A b) részben a deltoid kerületét és területét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         6, 2, GYF, null, 'Az ABCD deltoidban AB = AD = 13 cm, CB = CD = 20 cm, a BD átló 24 cm hosszú.\na) Számítsd ki az AC átló hosszát!\nb) Számítsd ki a deltoid kerületét és területét!'),
       { say: 'Az ábra: az AC a szimmetriatengely. Merőleges a BD átlóra, és felezi azt. Az E metszéspontnál a BD két 12 centis darabra esik.',
         show: [AB('d', DELT, 'deltoid: AB = AD = 13, CB = CD = 20, BD = 24', 520, 330), cs('d', { mutat: ['ac'] }), sor('blue', '1', 'AC ⊥ BD, és E felezi BD-t:  BE = ED = 12 cm')] },
-      { say: 'Az AC két darabból áll. A sárga háromszögben: 169 mínusz 144, az 25, tehát AE egyenlő 5.',
-        show: [cs('d', { mutat: ['h1', 'r1'] }), sor('amber', '2', `AE = ${GY(`${N(13)} − ${N(12)}`)} = ${GY(25)} = 5 cm`)] },
     ] },
-    // 11
-    { kicker: '6. feladat', title: '6. megoldás: átló, kerület, terület', steps: [
-      { say: 'A kék háromszögben: 400 mínusz 144, az 256, tehát EC egyenlő 16. Az AC átló 5 plusz 16, vagyis 21 centi.',
-        show: [AB('d', DELT, 'deltoid a két derékszögű háromszöggel', 520), cs('d', { mutat: ['ac', 'h1', 'r1', 'h2', 'r2'] }), sor('blue', '3', `EC = ${GY(`${N(20)} − ${N(12)}`)} = ${GY(256)} = 16 cm   ⟶   AC = 5 + 16 = 21 cm`)] },
-      { say: 'A kerület: kétszer 13 plusz kétszer 20, az 66 centi. A terület az átlók szorzatának a fele: 21-szer 24 per 2, az 252 négyzetcenti.',
-        show: sor('purple', '4', `K = 2 · 13 + 2 · 20 = 66 cm      T = ${tort('21 · 24', '2')} = 252 cm²`) },
-      { say: 'Ellenőrzés: a deltoid két egybevágó háromszögből áll, ABC és ADC. Egy ilyen 21-szer 12 per 2, az 126, kétszer 252. Stimmel!',
-        show: [ELL(`2 · ${tort('21 · 12', '2')} = 2 · 126 = 252 cm² ✓`), valasz('AC = <b>21 cm</b>,   K = <b>66 cm</b>,   T = <b>252 cm²</b>')] },
+    // 13
+    { kicker: '6. feladat', title: '6. megoldás: az AC átló', steps: [
+      { say: 'Az AC két darabból áll: AE és EC. A sárga háromszög derékszögű: AE négyzet plusz 12 négyzet egyenlő 13 négyzet. Kivonok 144-et: AE négyzet egyenlő 25. Gyököt vonok: 5.',
+        show: [AB('d', DELT, 'deltoid a két derékszögű háromszöggel', 520), cs('d', { mutat: ['ac', 'h1'] }), lev(`${N('AE')} + ${N(12)}`, N(13), '− 144'), lev(N('AE'), '25', '√'), lev('AE', '5'), cs('d', { mutat: ['r1'] })] },
+      { say: 'A kék háromszögben EC négyzet plusz 12 négyzet egyenlő 20 négyzet. Kivonok 144-et: EC négyzet egyenlő 256. Gyököt vonok: 16.',
+        show: [cs('d', { mutat: ['h2'] }), lev(`${N('EC')} + ${N(12)}`, N(20), '− 144', { uj: true }), lev(N('EC'), '256', '√'), lev('EC', '16'), cs('d', { mutat: ['r2'] })] },
+      { say: 'Az AC átló 5 plusz 16, vagyis 21 centi.', show: valasz('AC = 5 + 16 = <b>21 cm</b>') },
       { say: 'A tipikus hiba: az AC-t egyetlen Pitagorasz-tétellel akarod kiszámolni. Az AC nem oldal: két derékszögű háromszögből jön össze!', show: jegyzet('A szimmetriaátló két darabból áll: két Pitagorasz-tétel kell!') },
     ] },
-    // 12
+    // 14
+    { kicker: '6. feladat', title: '6. megoldás: kerület és terület', steps: [
+      { say: 'A kerület: kétszer 13 plusz kétszer 20, az 66 centi.',
+        show: [AB('d', DELT, 'deltoid a két átlójával', 520), cs('d', { mutat: ['ac', 'r1', 'r2'] }), lev('K', '2 · 13 + 2 · 20'), lev('K', '66 cm')] },
+      { say: 'A terület az átlók szorzatának a fele: 21-szer 24 per 2, az 252 négyzetcenti.', show: [lev('T', tort('21 · 24', '2'), null, { uj: true }), lev('T', '252 cm²')] },
+      { say: 'Ellenőrzés: a deltoid két egybevágó háromszögből áll, ABC és ADC. Egy ilyen 21-szer 12 per 2, az 126, kétszer 252. Stimmel!',
+        show: [ELL(`2 · ${tort('21 · 12', '2')} = 2 · 126 = 252 cm² ✓`), valasz('AC = <b>21 cm</b>,   K = <b>66 cm</b>,   T = <b>252 cm²</b>')] },
+    ] },
+    // 15
     { kicker: '7. feladat', title: 'Húrtrapéz alakú virágágyás', steps: [
       KARTYA('A hetedik is gyakorló feladat. Egy húrtrapéz alakú virágágyás párhuzamos oldalai 26 és 10 méter, a szárai 17 méter hosszúak. Az a) részben: hány méter szegélykő kell körbe? A b) részben: mekkora a területe? A c) részben: milyen hosszú az átlója? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         7, 3, GYF, null, 'Egy húrtrapéz alakú virágágyás párhuzamos oldalai 26 m és 10 m, szárai 17 m hosszúak.\na) Hány méter szegélykő kell az ágyás körbekerítéséhez?\nb) Mekkora az ágyás területe?\nc) Milyen hosszú az ágyás átlója?'),
       { say: 'Az a) rész egyszerű: a kerület 26 plusz 10 plusz kétszer 17, az 70 méter.', show: [AB('v', VIRAG, 'húrtrapéz: alapjai 26 és 10, szárai 17', 680, 330), sor('blue', 'a', 'K = 26 + 10 + 2 · 17 = 70 m')] },
-      { say: 'A b) részhez kell a magasság. Húzd be a D-ből! A levágott darab 26 mínusz 10, osztva 2-vel, az 8 méter.',
-        show: [cs('v', { mutat: ['m', 'h', 'mt'] }), sor('purple', '1', `AT = ${tort('26 − 10', '2')} = 8 m,   m = ${GY(`${N(17)} − ${N(8)}`)} = ${GY(225)} = 15 m`)] },
-      { say: 'A magasság: 289 mínusz 64, az 225, a gyöke 15 méter. A terület: az alapok átlaga 18, szorozva 15-tel, az 270 négyzetméter.', show: sor('purple', 'b', `T = ${tort('26 + 10', '2')} · 15 = 18 · 15 = 270 m²`) },
     ] },
-    // 13
-    { kicker: '7. feladat', title: '7. megoldás: az átló', steps: [
-      { say: 'A c) részben az AC átló egy újabb derékszögű háromszög átfogója. A C-ből húzott magasság talppontja az A-tól 8 plusz 10, vagyis 18 méterre van, és a befogó itt is 15.',
-        show: [AB('v', VIRAG, 'húrtrapéz az AC átlóval', 680), cs('v', { mutat: ['cu', 'at', 'at2'] }), sor('green', 'c', `AC = ${GY(`${N(18)} + ${N(15)}`)} = ${GY(549)} ≈ 23,4 m`)] },
-      { say: 'Ellenőrzés: az átló hosszabb a szárnál, 17-nél, és rövidebb az alapnál, 26-nál. Ez rendben van.', show: ELL('17 &lt; 23,4 &lt; 26 ✓') },
-      { say: 'A válaszok: 70 méter szegélykő, 270 négyzetméter terület, és körülbelül 23,4 méteres átló.', show: valasz('a) <b>70 m</b>      b) <b>270 m²</b>      c) ≈ <b>23,4 m</b>') },
+    // 16
+    { kicker: '7. feladat', title: '7. megoldás: magasság és terület', steps: [
+      { say: 'A b) részhez kell a magasság. Húzd be a D-ből! A levágott darab 26 mínusz 10, osztva 2-vel, az 8 méter.',
+        show: [AB('v', VIRAG, 'húrtrapéz a D-ből húzott magassággal', 680), cs('v', { mutat: ['m', 'h', 'mt'] }), sor('purple', 'b', `AT = ${tort('26 − 10', '2')} = 8 m`)] },
+      { say: 'Az ATD háromszögben Pitagorasz-tétel: m négyzet plusz 8 négyzet egyenlő 17 négyzet. Kivonok 64-et: 289 mínusz 64 az 225. Gyököt vonok: a magasság 15 méter.',
+        show: [lev(`${N('m')} + ${N(8)}`, N(17), '− 64'), lev(N('m'), '225', '√'), lev('m', '15'), cs('v', { mutat: ['mm'] })] },
+      { say: 'A terület: az alapok átlaga 18, szorozva 15-tel, az 270 négyzetméter.', show: [lev('T', `${tort('26 + 10', '2')} · 15`, null, { uj: true }), lev('T', '18 · 15 = 270')] },
       { say: 'A tipikus hiba: a levágott darabnak a teljes különbséget, 16-ot veszed. Akkor a magasság gyök 33, körülbelül 5,7 méter lenne, és minden további eredmény rossz. Mindig a különbség fele kell!',
         show: jegyzet(`levágott darab: ${tort('a − c', '2')} = 8, nem 16!`) },
     ] },
-    // 14
+    // 17
+    { kicker: '7. feladat', title: '7. megoldás: az átló', steps: [
+      { say: 'A c) részben az AC átló egy újabb derékszögű háromszög átfogója. A C-ből húzott magasság talppontja az A-tól 8 plusz 10, vagyis 18 méterre van, és a befogó itt is 15.',
+        show: [AB('v', VIRAG, 'húrtrapéz az AC átlóval', 680), cs('v', { mutat: ['cu', 'at', 'at2'] }), sor('green', 'c', 'befogók: 8 + 10 = 18 és 15,   átfogó: AC')] },
+      { say: 'Pitagorasz-tétel: 18 négyzet plusz 15 négyzet egyenlő AC négyzet. 324 plusz 225 az 549. Gyököt vonok: AC körülbelül 23,4 méter.',
+        show: [lev(`${N(18)} + ${N(15)}`, N('AC')), lev('549', N('AC'), '√'), lev('23,4', 'AC', null, { jel: '≈' })] },
+      { say: 'Ellenőrzés: az átló hosszabb a szárnál, 17-nél, és rövidebb az alapnál, 26-nál. Ez rendben van.', show: ELL('17 &lt; 23,4 &lt; 26 ✓') },
+      { say: 'A válaszok: 70 méter szegélykő, 270 négyzetméter terület, és körülbelül 23,4 méteres átló.', show: valasz('a) <b>70 m</b>      b) <b>270 m²</b>      c) ≈ <b>23,4 m</b>') },
+    ] },
+    // 18
     { kicker: '8. feladat', title: 'A szabályos hatszögbe írt téglalap', steps: [
       KARTYA('A nyolcadik, a legnehezebb, szintén gyakorló feladat. Az ABCDEF szabályos hatszög oldala 8 centi. Az a) részben: mekkora egy belső szöge? A b) részben: milyen hosszú az AC átló? A c) részben: az ACDF négyszög téglalap. Hány százaléka a területe a hatszög területének? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         8, 3, GYF, null, 'Az ABCDEF szabályos hatszög oldala 8 cm.\na) Mekkora a hatszög egy belső szöge?\nb) Milyen hosszú az AC átló?\nc) Az ACDF négyszög téglalap. Hány százaléka a területe a hatszög területének?'),
       { say: 'Az a) részben a külső szög 360 per 6, az 60 fok, a belső szög 120 fok.', show: [AB('h', HAT, 'szabályos hatszög, oldala 8', 560, 330), cs('h', { mutat: ['bel'] }), sor('blue', 'a', 'külső szög: 360° : 6 = 60°   ⟶   belső szög: 120°')] },
-      { say: 'A b) részben az ABC háromszög egyenlő szárú, a szárszöge 120 fok. Húzd be B-ből a magasságot az AC-re, a talppontja M. A szárszög felét, 60 fokot kapunk, az A-nál pedig 30 fok van.',
-        show: [cs('h', { rejt: ['bel'], mutat: ['abc', 'ac', 'bm'] }), sor('purple', '1', 'ABM∢ = 60°, BAM∢ = 30°: az ABM egy szabályos háromszög fele   ⟶   BM = 8 : 2 = 4 cm')] },
-      { say: 'Az ABM egy szabályos háromszög fele, ezért BM a 8 fele, 4 centi. Pitagorasz-tétellel: AM négyzet egyenlő 64 mínusz 16, az 48. AM gyök 48, az AC ennek a kétszerese.',
-        show: sor('purple', 'b', `AM = ${GY(`${N(8)} − ${N(4)}`)} = ${GY(48)} = 4${GY(3)}   ⟶   AC = 8${GY(3)} ≈ 13,9 cm`) },
     ] },
-    // 15
+    // 19
+    { kicker: '8. feladat', title: '8. megoldás: az AC átló', steps: [
+      { say: 'A b) részben az ABC háromszög egyenlő szárú, a szárszöge 120 fok. Húzd be B-ből a magasságot az AC-re, a talppontja M. A szárszög felét, 60 fokot kapunk, az A-nál pedig 30 fok van.',
+        show: [AB('h', HAT, 'szabályos hatszög, az AC átló és a B-ből húzott magasság', 560), cs('h', { mutat: ['abc', 'ac', 'bm'] }), sor('purple', 'b', 'ABM∢ = 60°,   BAM∢ = 30°')] },
+      { say: 'Az ABM egy szabályos háromszög fele, ezért BM a 8 fele, 4 centi.', show: sor('purple', '•', 'ABM: szabályos háromszög fele ⟶ BM = 4 cm') },
+      { say: 'Pitagorasz-tétel: AM négyzet plusz 4 négyzet egyenlő 8 négyzet. Kivonok 16-ot: AM négyzet egyenlő 48. Gyököt vonok: AM gyök 48, vagyis 4 gyök 3.',
+        show: [lev(`${N('AM')} + ${N(4)}`, N(8), '− 16'), lev(N('AM'), '48', '√'), lev('AM', `${GY(48)} = 4${GY(3)}`)] },
+      { say: 'Az AC ennek a kétszerese: 8 gyök 3, körülbelül 13,9 centi.', show: [lev('AC', `2 · 4${GY(3)}`, null, { uj: true }), lev('AC', `8${GY(3)} ≈ 13,9`)] },
+      { say: 'A tipikus hiba: az AC-t 16-nak veszik, mintha az a hosszabb átló volna. A hosszabb átló az AD!', show: jegyzet('Hosszabb átló: AD = 2a = 16;   rövidebb átló: AC = a√3') },
+    ] },
+    // 20
     { kicker: '8. feladat', title: '8. megoldás: területarány számolás nélkül', steps: [
       { say: 'A c) részben a téglalap oldalai AC és CD: 8 gyök 3-szor 8, az 64 gyök 3 négyzetcenti.',
-        show: [AB('h', HAT, 'szabályos hatszög, benne az ACDF téglalap', 560), cs('h', { mutat: ['t', 'te', 'abc', 'bm'] }), sor('blue', '2', `T(ACDF) = 8${GY(3)} · 8 = 64${GY(3)} cm²`)] },
+        show: [AB('h', HAT, 'szabályos hatszög, benne az ACDF téglalap', 560), cs('h', { mutat: ['t', 'te', 'abc', 'bm'] }), SZ(200, 440)('T<sub>ACDF</sub>', `8${GY(3)} · 8 = 64${GY(3)}`)] },
       { say: 'A hatszögből a téglalapon kívül két egybevágó háromszög marad, ABC és DEF. Egy ilyen alapja 8 gyök 3, magassága 4: a területe 16 gyök 3.',
-        show: sor('purple', '3', `T(ABC) = ${tort(`8${GY(3)} · 4`, '2')} = 16${GY(3)}   ⟶   T(hatszög) = 64${GY(3)} + 2 · 16${GY(3)} = 96${GY(3)} cm²`) },
+        show: SZ(200, 440)('T<sub>ABC</sub>', `${tort(`8${GY(3)} · 4`, '2')} = 16${GY(3)}`) },
+      { say: 'A hatszög területe tehát 64 gyök 3 meg kétszer 16 gyök 3, az 96 gyök 3 négyzetcenti.', show: [SZ(200, 440)('T<sub>hatszög</sub>', `64${GY(3)} + 2 · 16${GY(3)}`, null, { uj: true }), SZ(200, 440)('T<sub>hatszög</sub>', `96${GY(3)}`)] },
       { say: 'Az arány: 64 gyök 3 per 96 gyök 3. A gyök 3 kiesik, 64 per 96 az kétharmad, ez körülbelül 66,7 százalék.',
-        show: [sor('green', 'c', `${tort(`64${GY(3)}`, `96${GY(3)}`)} = ${tort(2, 3)} ≈ 0,667`), valasz('a) <b>120°</b>      b) AC = 8√3 ≈ <b>13,9 cm</b>      c) ≈ <b>66,7%</b>')] },
-      { say: 'Ellenőrzés a hatszög képletével: hat szabályos háromszög, mindegyik 16 gyök 3. Hatszor 16 gyök 3, az valóban 96 gyök 3. A tipikus hiba: az AC-t 16-nak veszik, mintha az a hosszabb átló volna. A hosszabb átló az AD!',
-        show: [ELL(`6 · ${tort(`${N(8)}${GY(3)}`, '4')} = 6 · 16${GY(3)} = 96${GY(3)} ✓`), jegyzet('Hosszabb átló: AD = 2a = 16;   rövidebb átló: AC = a√3')] },
+        show: [SZ(200, 440)(tort('T<sub>ACDF</sub>', 'T<sub>hatszög</sub>'), `${tort(`64${GY(3)}`, `96${GY(3)}`)} = ${tort(2, 3)} ≈ 0,667`, null, { uj: true }), telj(valasz('a) <b>120°</b>      b) AC = 8√3 ≈ <b>13,9 cm</b>      c) ≈ <b>66,7%</b>'))] },
+      { say: 'Ellenőrzés a hatszög képletével: hat szabályos háromszög, mindegyik 16 gyök 3. Hatszor 16 gyök 3, az valóban 96 gyök 3.',
+        show: telj(ELL(`6 · ${tort(`${N(8)}${GY(3)}`, '4')} = 6 · 16${GY(3)} = 96${GY(3)} ✓`)) },
     ] },
-    // 16
+    // 21
     { kicker: 'Gyakorlás', title: 'További gyakorlásra és visszautalások', steps: [
       { say: 'Ha még gyakorolnál, itt van két hasonló rövid kérdés: a 2022. októberi 6. feladat, egy konvex nyolcszög átlói, és a 2026. májusi 4. feladat, egy konvex 11-szög átlói.',
         show: sor('blue', '📝', 'További gyakorlásra: 2022. okt. 6. (nyolcszög átlói: 20) · 2026. máj. 4. (11-szög átlói: 44)') },
@@ -283,7 +315,7 @@ module.exports = {
       { say: 'A rombusz és a trapéz más részfeladatai a háromszögekről és a területről szóló videókban jönnek, a szögfüggvényeseket pedig a trigonometria témakörben oldjuk meg.',
         show: sor('amber', '→', '11.2: 2023. máj. 14. a), 17. b), 2020. máj. 18. a) · 11.7: 2022. okt. 14. c) · 12.: 2021. máj. 14. a), 2023. máj. 14. b), 2023. okt. 14. b)') },
     ] },
-    // 17
+    // 22
     { kicker: 'Vizsgatipp', title: 'Mire figyelj?', steps: [
       { say: 'Nézzük, mit tanultunk! Mindig rajzolj ábrát, és jelöld rajta az egyenlő oldalakat, a derékszöget, a keresett szakaszt. Az ábra pontot ér.',
         show: sor('blue', '1', 'ábra – adatok – összefüggés – számolás – válasz') },
@@ -293,7 +325,7 @@ module.exports = {
         show: sor('amber', '3', `(n − 2) · 180°   ·   ${tort('360°', 'n')}   ·   ${tort('n(n − 3)', '2')}`) },
       { say: 'Ha igazolni kell egy értéket, vezesd le, és a végén mondd ki: valóban annyi.', show: sor('green', '4', '„Igazolja” ⟶ levezetés, a végén: „… valóban 60°.”') },
     ] },
-    // 18
+    // 23
     { kicker: 'Zárás', title: 'Összegzés és házi kihívás', steps: [
       { say: 'Ügyes voltál: öt érettségi feladat és három gyakorló feladat! Jöjjön a házi kihívás: egy konvex sokszögnek háromszor annyi átlója van, mint ahány oldala. Hány oldalú a sokszög?',
         show: { t: 'feladat', cim: '🏠 Házi kihívás', n: 0, szint: 2, forras: GYF, html: 'Egy konvex sokszögnek háromszor annyi átlója van, mint ahány oldala.\nHány oldalú a sokszög?' } },

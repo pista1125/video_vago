@@ -3,7 +3,7 @@
 // Csak elmélet és kidolgozott minták; a feladatok a párjában vannak: ../feladatmegoldas.
 // Visszautalás: négyszögek családfája – 11.3; felezőmerőleges – 11.1; a szimmetriás érettségi állítások – 1.3.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17. Ábrák: ../abrak115.js (GR, mozdul: az alakzat tényleg mozog).
-const { sor, kiemelt, jegyzet, eredmeny, valasz, igaz, hamis, fej, tabla, cs, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, igaz, hamis, fej, tabla, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const T = require('../abrak115');
 
 const { GR, U } = T;
@@ -98,7 +98,7 @@ const FOLYO = GR('w', { bb: [-1.6, 8.2, -6.2, 6.2], P: { A: [0, 3], B: [6, 5], '
   { k: 'jo', r: true, t: 'szak', a: 'A', b: 'B′', szin: 'red', w: 6 }, { k: 'jo', r: true, t: 'pont', p: 'P', nev: 'P', d: 'lb', szin: 'red', pr: 11 },
   { k: 'jo2', r: true, t: 'szak', a: 'P', b: 'B', szin: 'red', w: 6 },
   { k: 'h', r: true, t: 'szak', a: 'A', b: 'G', szin: 'green', szagg: true }, { k: 'h', r: true, t: 'szak', a: 'G', b: 'B′', szin: 'green', szagg: true }, { k: 'h', r: true, t: 'derek', c: 'G', a: 'A', b: 'B′', szin: 'green' },
-  { k: 'h', r: true, t: 'tx', p: [0, -2], s: '8', d: [-24, 0], szin: 'green' }, { k: 'h', r: true, t: 'tx', p: [3, -5], s: '6', d: [0, 26], szin: 'green' }, { k: 'h', r: true, t: 'tx', p: [3.9, -2.2], s: '10', d: [30, -8], szin: 'red' },
+  { k: 'h', r: true, t: 'tx', p: [0, -2], s: '8', d: [-24, 0], szin: 'green' }, { k: 'h', r: true, t: 'tx', p: [3, -5], s: '6', d: [0, 26], szin: 'green' }, { k: 'h10', r: true, t: 'tx', p: [3.9, -2.2], s: '10', d: [30, -8], szin: 'red' },
 ], 'folyó, fölötte az A falu és a B tanya, a B tükörképe a folyó túloldalán', 520);
 
 // ---- 11. dia: szimmetrikus alakzatok ----
@@ -265,8 +265,9 @@ module.exports = {
         show: [...T.mozdul('w', 'g', ['b'], 'a B tanya átfordul a folyó túloldalára', 'purple'), sor('purple', '2', 'QB = QB′   ⟶   út = AQ + QB′')] },
       { say: 'Két pont között a legrövidebb út az egyenes! Kösd össze A-t B vesszővel: ahol átmetszi a folyót, ott merítsd meg a vödröt.',
         show: [cs('w', { rejt: ['q'], mutat: ['jo', 'jo2'] }), sor('red', '3', 'a legjobb hely: <b>P = AB′ és a folyó metszéspontja</b>')] },
-      { say: 'Ha a folyó mentén 6 kilométer a távolság, Pitagorasz-tétellel az út hossza is megvan: 6 négyzet plusz 8 négyzet gyöke, vagyis 10 kilométer.',
-        show: [cs('w', { mutat: ['h'] }), valasz(`AB′ = √(${N(6)} + ${N('(3 + 5)')}) = √100 = <b>10 km</b>`)] },
+      { say: 'Legyen a folyó mentén 6 kilométer a távolság. A merőleges befogó 3 meg 5, vagyis 8 kilométer. Pitagorasz-tétel: AB vessző négyzete egyenlő 6 négyzet plusz 8 négyzet.',
+        show: [cs('w', { mutat: ['h'] }), lev('AB′²', `${N(6)} + ${N('(3 + 5)')}`)] },
+      { say: 'A 36 meg 64 az 100. Gyököt vonunk: az út hossza 10 kilométer.', show: [lev('AB′²', '100', '√'), lev('AB′', '10'), cs('w', { mutat: ['h10'] }), valasz('a legrövidebb út: <b>10 km</b>')] },
     ] },
     // 11
     { kicker: 'Szimmetria', title: 'Szimmetrikus alakzatok', steps: [

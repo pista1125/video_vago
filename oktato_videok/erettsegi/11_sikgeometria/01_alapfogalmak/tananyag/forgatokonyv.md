@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 35 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–16. dia)
+3. **A lecke** (02–17. dia)
 
 ---
 
@@ -105,8 +105,14 @@ A szög két közös kezdőpontú félegyenes, a szárak, és köztük a tartom�
 ▸ Az egyenesszög 180 fok: a két szár egy egyenest alkot. A homorúszög 180 és 360 fok közötti. A teljesszög 360 fok.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik]</sub>
 
-▸ Két szög pótszög, ha az összegük 90 fok, és kiegészítő szög, ha 180 fok. Egy hegyesszög 24 fokkal nagyobb a pótszögénél. Legyen x a szög: x plusz x mínusz 24 egyenlő 90, tehát x egyenlő 57 fok, a kiegészítő szöge 123 fok.
-<sub>🖥️ képernyőn: pótszögek: α + β = 90°      kiegészítő szögek: α + β = 180°      x + (x − 24°) = 90° ⟶ x = 57°, kieg.: 123°</sub>
+▸ Két szög pótszög, ha az összegük 90 fok, és kiegészítő szög, ha 180 fok.
+<sub>🖥️ képernyőn: pótszögek: α + β = 90°      kiegészítő szögek: α + β = 180°</sub>
+
+▸ Példa: egy hegyesszög 24 fokkal nagyobb a pótszögénél. Legyen x a szög, ekkor a pótszöge x mínusz 24. Az összegük 90 fok. Összevonok: 2x mínusz 24 egyenlő 90.
+<sub>🖥️ képernyőn: x + (x − 24°) = 90°   | összevonás | 2x − 24° = 90°   | + 24°</sub>
+
+▸ Hozzáadok 24-et: 2x egyenlő 114. Osztok 2-vel: x egyenlő 57 fok. A kiegészítő szöge 180 mínusz 57, vagyis 123 fok.
+<sub>🖥️ képernyőn: 2x = 114°   | : 2 | x = 57° | 180° − x = 180° − 57° = 123°   | kiegészítő szög</sub>
 
 ▸ Ha szögperc is szerepel: egy fok 60 perc. A 180 fokot írd fel 179 fok 60 percnek, és úgy vonj ki: 180 fok mínusz 52 fok 35 perc az 127 fok 25 perc.
 <sub>🖥️ képernyőn: 1° = 60′:    180° − 52°35′ = 179°60′ − 52°35′ = 127°25′</sub>
@@ -126,8 +132,14 @@ Két metsző egyenes négy szöget alkot. Az alfa és a béta egymás mellett va
 ▸ Ezért egyetlen szögből mind a négy kijön. Ha alfa 60 fok, akkor béta 120, alfa vessző 60, béta vessző 120.
 <sub>🖥️ képernyőn: α = 60° ⟶ β = 120°, α′ = 60°, β′ = 120°</sub>
 
-▸ Egy példa: két mellékszög 3x plusz 15 és 2x mínusz 10 fok. Az összegük 180: 5x plusz 5 egyenlő 180, x egyenlő 35. A két szög 120 és 60 fok.
-<sub>🖥️ képernyőn: (3x + 15) + (2x − 10) = 180   ⟶   5x = 175   ⟶   x = 35:   120° és 60°</sub>
+▸ Egy példa: két mellékszög 3x plusz 15 és 2x mínusz 10 fok. Az összegük 180. Összevonok: 5x plusz 5 egyenlő 180.
+<sub>🖥️ képernyőn: (3x + 15) + (2x − 10) = 180   | összevonás | 5x + 5 = 180   | − 5</sub>
+
+▸ Kivonok 5-öt: 5x egyenlő 175. Osztok 5-tel: x egyenlő 35.
+<sub>🖥️ képernyőn: 5x = 175   | : 5 | x = 35</sub>
+
+▸ A két szög 3-szor 35 meg 15, az 120 fok, és 2-szer 35 mínusz 10, az 60 fok.
+<sub>🖥️ képernyőn: 3 · 35 + 15 = 120   | az egyik szög | 2 · 35 − 10 = 60   | a másik szög</sub>
 
 ▸ A két egyenes hajlásszöge a nem tompa szög a négy közül, itt 60 fok. Ha 120 jön ki, a hajlásszög 180 mínusz 120.
 <sub>🖥️ képernyőn: Két egyenes hajlásszöge: a négy szög közül a ≤ 90°-os (itt 60°, nem 120°).</sub>
@@ -145,7 +157,7 @@ Két metsző egyenes négy szöget alkot. Az alfa és a béta egymás mellett va
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | kismutató: 12 óra alatt 360° ⟶ 30° / óra = 0,5° / perc</sub>
 
 ▸ 15 perc alatt a kismutató 15-ször fél fokot, vagyis 7,5 fokot fordul. Ennyivel jár a 3-as után, tehát a két mutató között 7,5 fok van.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | kismutató: 3 · 30° + 15 · 0,5° = 97,5°      nagymutató: 15 · 6° = 90°</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | kismutató: 3 · 30° + 15 · 0,5° = 97,5°</sub>
 
 ▸ A válasz tehát 7,5 fok, és nem nulla.
 <sub>🖥️ képernyőn: ✓ 3 óra 15 perckor a mutatók szöge 7,5°</sub>
@@ -206,23 +218,41 @@ Most te jössz! Az a) részben két párhuzamos egyenest egy szelő metsz, két 
 b)  Egy szög kiegészítő szöge négyszer akkora, mint a pótszöge. Mekkora a szög? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben a társszögek összege 180: 6x plusz 30 egyenlő 180, x egyenlő 25. A két szög 110 és 70 fok.
-<sub>🖥️ képernyőn: [ábra: két párhuzamos egyenes, a szelő mellett két belső társszög] | [ábra: új rész megjelenik] | (4x + 10) + (2x + 20) = 180   ⟶   6x = 150   ⟶   x = 25</sub>
+▸ Az a) részben a társszögek összege 180. Összevonok: 6x plusz 30 egyenlő 180.
+<sub>🖥️ képernyőn: [ábra: két párhuzamos egyenes, a szelő mellett két belső társszög] | [ábra: új rész megjelenik] | (4x + 10) + (2x + 20) = 180   | összevonás | 6x + 30 = 180   | − 30</sub>
 
-▸ Ellenőrzés: 110 plusz 70 az 180. Stimmel!
+▸ Kivonok 30-at: 6x egyenlő 150. Osztok 6-tal: x egyenlő 25.
+<sub>🖥️ képernyőn: 6x = 150   | : 6 | x = 25</sub>
+
+▸ A két szög 4-szer 25 meg 10, az 110 fok, és 2-szer 25 meg 20, az 70 fok. Ellenőrzés: 110 plusz 70 az 180. Stimmel!
 <sub>🖥️ képernyőn: 4 · 25 + 10 = 110°,   2 · 25 + 20 = 70°,   110° + 70° = 180° ✓</sub>
 
-▸ A b) részben a kiegészítő szög 180 mínusz x, a pótszög 90 mínusz x. 180 mínusz x egyenlő 4-szer 90 mínusz x. Ebből 3x egyenlő 180, x egyenlő 60 fok.
-<sub>🖥️ képernyőn: 180 − x = 4 · (90 − x)   ⟶   3x = 180   ⟶   x = 60°      (120° = 4 · 30° ✓)</sub>
-
-▸ Ha az a) részben egyenlővé tetted a két szöget, összekeverted a társszöget a váltószöggel. A társszögek összege 180!
+▸ Ha egyenlővé tetted a két szöget, összekeverted a társszöget a váltószöggel. A társszögek összege 180!
 <sub>🖥️ képernyőn: Társszögek: összeg 180°.   Váltószögek: egyenlők.   Ne keverd!</sub>
 
 ---
 
-## 10. dia – Pont és egyenes távolsága
+## 10. dia – Most te jössz! – 1.: a b) rész
 
 🎙️ Hangfájl: **10**
+
+Jöjjön a b) rész! Legyen a keresett szög x. A kiegészítő szöge 180 mínusz x, a pótszöge 90 mínusz x.
+<sub>🖥️ képernyőn: a szög: x      kiegészítő szöge: 180 − x      pótszöge: 90 − x</sub>
+
+▸ A kiegészítő szög négyszer akkora: 180 mínusz x egyenlő 4-szer 90 mínusz x. Felbontom a zárójelet: 360 mínusz 4x.
+<sub>🖥️ képernyőn: 180 − x = 4 · (90 − x)   | zárójelbontás | 180 − x = 360 − 4x   | + 4x</sub>
+
+▸ Hozzáadok 4x-et: 180 plusz 3x egyenlő 360. Kivonok 180-at: 3x egyenlő 180. Osztok 3-mal: x egyenlő 60 fok.
+<sub>🖥️ képernyőn: 180 + 3x = 360   | − 180 | 3x = 180   | : 3 | x = 60</sub>
+
+▸ Ellenőrzés: a kiegészítő szög 120, a pótszög 30 fok, és 4-szer 30 az 120. A szög tehát 60 fokos.
+<sub>🖥️ képernyőn: 180° − 60° = 120°,   90° − 60° = 30°,   4 · 30° = 120° ✓ | ✓ a szög 60°</sub>
+
+---
+
+## 11. dia – Pont és egyenes távolsága
+
+🎙️ Hangfájl: **11**
 
 Mennyi a P pont távolsága az e egyenestől? Bocsáss merőlegest P-ből az egyenesre! A talppont T, és a PT szakasz hossza a távolság.
 <sub>🖥️ képernyőn: [ábra: pont és egyenes távolsága, két párhuzamos egyenes és egy pont] | [ábra: új rész megjelenik]</sub>
@@ -241,9 +271,9 @@ Mennyi a P pont távolsága az e egyenestől? Bocsáss merőlegest P-ből az egy
 
 ---
 
-## 11. dia – Kör és párhuzamos egyenespár
+## 12. dia – Kör és párhuzamos egyenespár
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **12**
 
 A ponthalmaz azoknak a pontoknak az összessége, amelyek egy feltételt teljesítenek. Két dolgot jelent: a halmaz minden pontja jó, és minden jó pont benne van a halmazban.
 <sub>🖥️ képernyőn: [ábra: kör és körlap, egy egyenes két oldalán két párhuzamos egyenes] | ponthalmaz: minden pontja jó, és minden jó pont benne van</sub>
@@ -262,9 +292,9 @@ A ponthalmaz azoknak a pontoknak az összessége, amelyek egy feltételt teljes�
 
 ---
 
-## 12. dia – Két ponttól egyenlő távolságra: a felezőmerőleges
+## 13. dia – Két ponttól egyenlő távolságra: a felezőmerőleges
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **13**
 
 Mely pontok vannak A-tól és B-től egyenlő távolságra? Szerkesszük meg! A-ból és B-ből ugyanakkora sugárral köríveket húzunk. A sugár legyen nagyobb, mint AB fele.
 <sub>🖥️ képernyőn: [ábra: az AB szakasz felezőmerőlegesének szerkesztése] | [ábra: új rész megjelenik] | körző: A-ból és B-ből ugyanazzal az r > AB/2 sugárral</sub>
@@ -278,14 +308,17 @@ Mely pontok vannak A-tól és B-től egyenlő távolságra? Szerkesszük meg! A-
 ▸ Példa: AB egyenlő 12 centi, és a P pont A-tól is, B-től is 10 centire van. Milyen messze van P az AB egyenestől? P a felezőmerőlegesen van, ezért a PFA háromszög derékszögű, a befogója 6, az átfogója 10.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | PFA derékszögű:   AF = 6,   PA = 10</sub>
 
-▸ Pitagorasz-tétellel PF egyenlő gyök alatt 100 mínusz 36, az gyök 64, vagyis 8 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ PF = √(10² − 6²) = √64 = 8 cm</sub>
+▸ Írjuk fel a Pitagorasz-tételt: PF négyzet plusz 6 négyzet egyenlő 10 négyzet. Kivonok 36-ot: PF négyzet egyenlő 100 mínusz 36, az 64.
+<sub>🖥️ képernyőn: PF² + 6² = 10²   | − 36 | PF² = 64   | √</sub>
+
+▸ Gyököt vonok: PF egyenlő 8 centi.
+<sub>🖥️ képernyőn: PF = 8 | [ábra: új rész megjelenik] | ✓ d(P, AB) = PF = 8 cm</sub>
 
 ---
 
-## 13. dia – A szög két szárától egyenlő távolságra: a szögfelező
+## 14. dia – A szög két szárától egyenlő távolságra: a szögfelező
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **14**
 
 A szögfelező a szöget két egyenlő részre bontja. Szerkesztése: körzővel az O csúcsból egy ívet húzunk, ez a két szárat X-ben és Y-ban metszi.
 <sub>🖥️ képernyőn: [ábra: a 68 fokos szög felezőjének szerkesztése] | [ábra: új rész megjelenik] | körző O-ból: a szárakon X és Y</sub>
@@ -299,14 +332,14 @@ A szögfelező a szöget két egyenlő részre bontja. Szerkesztése: körzővel
 ▸ Példa: a szög 68 fokos, és a P pont mindkét szártól 4,5 centire van. Mekkora az AOP szög és az OPT egy szög? P a szögfelezőn van, ezért az AOP szög a 68 fele, 34 fok.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | P egyenlő messze van a szárakon ⟶ P a szögfelezőn:   AOP∠ = 68° : 2 = 34°</sub>
 
-▸ Az OPT egy háromszög derékszögű, a T egynél van a derékszög. A harmadik szög 90 mínusz 34, vagyis 56 fok.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ AOP∠ = 34°,   OPT₁∠ = 90° − 34° = 56°</sub>
+▸ Az OPT egy háromszög derékszögű, a T egynél van a derékszög, ezért a két hegyesszög összege 90 fok. Kivonok 34-et: a harmadik szög 56 fok.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 34° + OPT₁∠ = 90°   | − 34° | OPT₁∠ = 56° | ✓ AOP∠ = 34°,   OPT₁∠ = 56°</sub>
 
 ---
 
-## 14. dia – Most te jössz! – 2.
+## 15. dia – Most te jössz! – 2.
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
 
 Most te jössz! Egy egyenes út szélén áll egy O jelzőoszlop. Hány olyan pont van, amely O-tól 5 méterre, az úttól pedig 3 méterre van? És milyen messze esik ezeknek a pontoknak az útra eső vetülete az oszloptól? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Egy egyenes út (e) szélén áll az O jelzőoszlop. Hány olyan pont van, amely O-tól 5 m-re, az úttól 3 m-re van?
@@ -319,17 +352,20 @@ Milyen messze van ezeknek a pontoknak az útra eső vetülete az O oszloptól? |
 ▸ A megoldás a kettő metszete. A kör mindkét egyenest két pontban metszi, ez összesen 4 pont.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | metszet: 2 + 2 = 4 pont</sub>
 
-▸ A vetület: a pontból merőlegest bocsátunk az útra. Derékszögű háromszög jön, az átfogó 5, az egyik befogó 3. A másik befogó gyök alatt 25 mínusz 9, az 4 méter.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | √(5² − 3²) = √16 = 4 m</sub>
+▸ A vetület: a pontból merőlegest bocsátunk az útra. Derékszögű háromszög jön, az átfogó 5, az egyik befogó 3, a másik, az x a keresett távolság. Pitagorasz-tétel: x négyzet plusz 3 négyzet egyenlő 5 négyzet.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x² + 3² = 5²   | − 9</sub>
+
+▸ Kivonok 9-et: x négyzet egyenlő 16. Gyököt vonok: x egyenlő 4 méter.
+<sub>🖥️ képernyőn: x² = 16   | √ | x = 4</sub>
 
 ▸ Négy ilyen pont van, és mindegyik vetülete 4 méterre van az oszloptól. Ha csak két pontot találtál, lemaradt az út másik oldala!
 <sub>🖥️ képernyőn: ✓ 4 pont; a vetületük 4 m-re van az oszloptól | Csak 2 pont jött ki? Az út másik oldalán is van párhuzamos!</sub>
 
 ---
 
-## 15. dia – Tipikus hibák
+## 16. dia – Tipikus hibák
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **16**
 
 Öt hiba, amit kerülj el! Az első: a társszögeket egyenlőnek veszed. A társszögek összege 180 fok, a váltószögek és az egyállású szögek egyenlők.
 <sub>🖥️ képernyőn: társszög: összeg 180°;   váltó- és egyállású szög: egyenlő</sub>
@@ -348,9 +384,9 @@ Milyen messze van ezeknek a pontoknak az útra eső vetülete az O oszloptól? |
 
 ---
 
-## 16. dia – Mit vigyél magaddal?
+## 17. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
 Foglaljuk össze! Mellékszögek összege 180 fok, a csúcsszögek egyenlők.
 <sub>🖥️ képernyőn: mellékszögek: α + β = 180°;   csúcsszögek: egyenlők</sub>
@@ -369,4 +405,4 @@ Foglaljuk össze! Mellékszögek összege 180 fok, a csúcsszögek egyenlők.
 
 ---
 
-*Becsült hossz: kb. 13 perc.*
+*Becsült hossz: kb. 14 perc.*

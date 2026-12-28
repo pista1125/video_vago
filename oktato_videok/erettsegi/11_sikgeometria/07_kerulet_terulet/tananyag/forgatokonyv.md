@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–17. dia)
+3. **A lecke** (02–24. dia)
 
 ---
 
@@ -102,8 +102,8 @@ Ennek a paralelogrammának az oldalai 12 és 8 centisek, a 12 centis oldalhoz ta
 ▸ Ezért a paralelogramma területe oldal szorozva a hozzá tartozó magassággal: 72 négyzetcenti.
 <sub>🖥️ képernyőn: T = a · ma = 12 · 6 = 72 cm2</sub>
 
-▸ Ugyanez a terület a másik oldallal is felírható: 8-szor m b, az is 72. Tehát a másik magasság 9 centi.
-<sub>🖥️ képernyőn: b · mb = 72   ⟶   mb = (72)/(8) = 9 cm</sub>
+▸ Ugyanez a terület a másik oldallal is felírható: 8-szor m b egyenlő 72. Osztunk 8-cal: a másik magasság 9 centi.
+<sub>🖥️ képernyőn: 8 · mb = 72   | : 8 | mb = 9 cm</sub>
 
 ▸ A leggyakoribb hiba: 12-szer 8, vagyis a két oldal szorzata. Az csak téglalapnál igaz! A kerület viszont tényleg az oldalakból jön: 40 centi.
 <sub>🖥️ képernyőn: T ≠ a · b   (az csak téglalapnál igaz)! / K = 2 · (12 + 8) = 40 cm</sub>
@@ -117,50 +117,83 @@ Ennek a paralelogrammának az oldalai 12 és 8 centisek, a 12 centis oldalhoz ta
 Vegyél két egyforma háromszöget! Az egyiket fordítsd el fél fordulattal, és illeszd a másikhoz: paralelogrammát kapsz. Tehát a háromszög területe a paralelogramma fele.
 <sub>🖥️ képernyőn: [ábra: háromszög és elforgatott másolata együtt egy paralelogramma] | [ábra: új rész megjelenik] | T = (a · ma)/(2)</sub>
 
-▸ Derékszögű háromszögnél az egyik befogó az alap, a másik a magasság. Ha a befogók 15 és 20 centisek, a terület 150 négyzetcenti.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | befogók: 15, 20   ⟶   T = (15 · 20)/(2) = 150 cm2</sub>
+▸ Derékszögű háromszögnél az egyik befogó az alap, a másik a magasság. Ha a befogók 15 és 20 centisek, a terület 15-ször 20 per 2, vagyis 150 négyzetcenti.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | befogók: 15 cm és 20 cm | T = (15 · 20)/(2) | T = 150 cm²</sub>
 
-▸ És mekkora az átfogóhoz tartozó magasság? Az átfogó Pitagorasz-tétellel 25. Írd fel a területet kétféleképpen! 25-ször m per 2 is 150, tehát m egyenlő 12 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (25 · m)/(2) = 150   ⟶   m = (300)/(25) = 12 cm</sub>
+---
+
+## 06. dia – Magasság a területből
+
+🎙️ Hangfájl: **06**
+
+És mekkora az átfogóhoz tartozó magasság? Előbb kell az átfogó. Pitagorasz-tétel: 15 négyzet plusz 20 négyzet egyenlő c négyzet, vagyis 625 egyenlő c négyzet. Gyököt vonunk: az átfogó 25 centi.
+<sub>🖥️ képernyőn: [ábra: háromszög és elforgatott másolata együtt egy paralelogramma] | [ábra: új rész megjelenik] | 15² + 20² = c² | 625 = c²   | √ | 25 = c | [ábra: új rész megjelenik]</sub>
+
+▸ Most írd fel a területet az átfogóval is! 25-ször m per 2 egyenlő 150. Szorzunk 2-vel: 25m egyenlő 300. Osztunk 25-tel: a magasság 12 centi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (25 · m)/(2) = 150   | · 2 | 25m = 300   | : 25 | m = 12 | ✓ m = 12 cm</sub>
 
 ▸ Ezt jegyezd meg: ha magasságot keresel, írd fel a területet kétféleképpen.
 <sub>🖥️ képernyőn: Magasság kell? Terület kétféleképpen!</sub>
 
-▸ Ha csak a három oldalt ismered, a függvénytáblázatban ott a Hérón-képlet, ahol s a kerület fele. Itt s egyenlő 30, és megint 150 jön ki. Két oldalból és a közbezárt szögből a szinuszos képlettel számolsz, az a 12. témakör.
-<sub>🖥️ képernyőn: Hérón: T = √(s(s − a)(s − b)(s − c)) / = √(30 · 15 · 10 · 5) = 150 ✓</sub>
+---
+
+## 07. dia – Terület a három oldalból
+
+🎙️ Hangfájl: **07**
+
+Ha csak a három oldalt ismered, a függvénytáblázatban ott a Hérón-képlet, ahol s a kerület fele.
+<sub>🖥️ képernyőn: Hérón:   T = √(s(s − a)(s − b)(s − c))</sub>
+
+▸ Próbáljuk ki az előző háromszögön! A kerület fele: 15 plusz 20 plusz 25, osztva 2-vel, az 30.
+<sub>🖥️ képernyőn: s = (15 + 20 + 25)/(2) | s = 30</sub>
+
+▸ Az s mínusz a, s mínusz b és s mínusz c sorban 15, 10 és 5. A gyök alatt 30-szor 15-ször 10-szer 5, vagyis 22500 áll. A gyöke megint 150!
+<sub>🖥️ képernyőn: T = √(30 · 15 · 10 · 5) | T = √22 500 | T = 150 cm² ✓</sub>
+
+▸ Két oldalból és a közbezárt szögből pedig a szinuszos képlettel számolsz, az a 12. témakör.
+<sub>🖥️ képernyőn: Két oldal és a közbezárt szög: szinuszos képlet (12. témakör).</sub>
 
 ---
 
-## 06. dia – A trapéz területe
+## 08. dia – A trapéz területe
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **08**
 
 Egy derékszögű trapéz alapjai 16 és 10 centisek, a magassága 8 centi. Ezt is megduplázzuk: a két példány együtt egy téglalap, 26-szor 8-as.
 <sub>🖥️ képernyőn: [ábra: derékszögű trapéz és elforgatott másolata együtt egy 26-szor 8-as téglalap] | [ábra: új rész megjelenik] | két trapéz = egy 26 × 8-as téglalap</sub>
 
-▸ Egy trapéz ennek a fele. A képlet: a két alap összegének a fele, szorozva a magassággal. 13-szor 8, az 104 négyzetcenti.
-<sub>🖥️ képernyőn: T = (a + c)/(2) · m = (16 + 10)/(2) · 8 = 104 cm2</sub>
+▸ Egy trapéz ennek a fele. A képlet: a két alap összegének a fele, szorozva a magassággal. 16 meg 10 per 2 az 13, és 13-szor 8 az 104 négyzetcenti.
+<sub>🖥️ képernyőn: T = (a + c)/(2) · m | T = (16 + 10)/(2) · 8 | T = 13 · 8 | T = 104 cm²</sub>
 
 ▸ Ferde trapéznál ugyanígy működik, csak ott a két példány paralelogrammát ad.
 <sub>🖥️ képernyőn: Ferde trapéznál a két példány paralelogramma – a képlet ugyanaz.</sub>
 
-▸ A kerülethez a ferde szár is kell. Húzd be a magasságot! A levágott háromszög befogói 6 és 8, tehát a szár Pitagorasz-tétellel 10 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 16 − 10 = 6   ⟶   b = √(62 + 82) = 10 cm</sub>
+---
+
+## 09. dia – A trapéz kerülete
+
+🎙️ Hangfájl: **09**
+
+A kerülethez a ferde szár is kell. Húzd be a magasságot! A levágott háromszög befogói 16 mínusz 10, vagyis 6, és 8.
+<sub>🖥️ képernyőn: [ábra: derékszögű trapéz és elforgatott másolata együtt egy 26-szor 8-as téglalap] | [ábra: új rész megjelenik] | befogók: 16 − 10 = 6 cm és 8 cm</sub>
+
+▸ Pitagorasz-tétel: b négyzet egyenlő 6 négyzet plusz 8 négyzet, az 100. Gyököt vonunk: a szár 10 centi.
+<sub>🖥️ képernyőn: b² = 6² + 8² | b² = 100   | √ | b = 10</sub>
 
 ▸ A kerület: 16 plusz 10 plusz 10 plusz 8, az 44 centi.
-<sub>🖥️ képernyőn: ✓ T = 104 cm2 / K = 16 + 10 + 10 + 8 = 44 cm</sub>
+<sub>🖥️ képernyőn: K = 16 + 10 + 10 + 8 | K = 44 | ✓ T = 104 cm2,   K = 44 cm</sub>
 
 ---
 
-## 07. dia – Deltoid, rombusz: az átlókból
+## 10. dia – Deltoid, rombusz: az átlókból
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **10**
 
 A deltoid és a rombusz átlói merőlegesek egymásra. Itt az átlók 14 és 10 centisek.
 <sub>🖥️ képernyőn: [ábra: deltoid a két merőleges átlóval és a köré rajzolt téglalappal] | [ábra: új rész megjelenik] | e ⊥ f,   e = 14 cm,   f = 10 cm</sub>
 
-▸ Rajzolj köré téglalapot, az átlókkal párhuzamosan! A téglalap 14-szer 10-es, és a deltoid pontosan a fele.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T = (e · f)/(2) = (14 · 10)/(2) = 70 cm2</sub>
+▸ Rajzolj köré téglalapot, az átlókkal párhuzamosan! A téglalap 14-szer 10-es, és a deltoid pontosan a fele: 14-szer 10 per 2, az 70 négyzetcenti.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T = (e · f)/(2) | T = (14 · 10)/(2) | T = 70 cm²</sub>
 
 ▸ Ez minden olyan négyszögre igaz, amelynek az átlói merőlegesek: a rombuszra és a négyzetre is. Egy 10 centis átlójú négyzet területe 50 négyzetcenti.
 <sub>🖥️ képernyőn: négyzet az átlójából:   T = (d2)/(2) = (100)/(2) = 50 cm2</sub>
@@ -173,62 +206,80 @@ A deltoid és a rombusz átlói merőlegesek egymásra. Itt az átlók 14 és 10
 
 ---
 
-## 08. dia – Most te jössz! – 1.
+## 11. dia – Most te jössz! – 1.
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **11**
 
 Most te jössz! Az a) részben egy trapéz alapjai 14 és 8 centisek, a területe 66 négyzetcenti. Mekkora a magassága? A b) részben egy rombusz átlói 18 és 24 centisek. Mekkora a területe és a kerülete? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: a)  Trapéz: a = 14 cm,  c = 8 cm,  T = 66 cm2.   m = ?
 b)  Rombusz: e = 18 cm,  f = 24 cm.   T = ?   K = ? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben az alapok számtani közepe 11. 11-szer m egyenlő 66, tehát a magasság 6 centi.
-<sub>🖥️ képernyőn: (14 + 8)/(2) · m = 66   ⟶   11m = 66   ⟶   m = 6 cm</sub>
+▸ Az a) részben beírjuk a képletbe az adatokat: 14 plusz 8 per 2, szorozva m-mel egyenlő 66. Az alapok számtani közepe 11, tehát 11m egyenlő 66. Osztunk 11-gyel: a magasság 6 centi.
+<sub>🖥️ képernyőn: (14 + 8)/(2) · m = 66 | 11m = 66   | : 11 | m = 6 | ✓ a) m = 6 cm</sub>
 
-▸ A b) részben a terület 18-szor 24 per 2, az 216 négyzetcenti.
-<sub>🖥️ képernyőn: T = (18 · 24)/(2) = 216 cm2</sub>
+---
 
-▸ A kerülethez az oldal kell. A rombusz átlói merőlegesen felezik egymást: a befogók 9 és 12, az oldal Pitagorasz-tétellel 15. A kerület 60 centi.
-<sub>🖥️ képernyőn: a = √(92 + 122) = 15 cm   ⟶   K = 4 · 15 = 60 cm</sub>
+## 12. dia – Most te jössz! – 1.: a rombusz
+
+🎙️ Hangfájl: **12**
+
+A b) részben a terület 18-szor 24 per 2, az 216 négyzetcenti.
+<sub>🖥️ képernyőn: T = (18 · 24)/(2) | T = 216</sub>
+
+▸ A kerülethez az oldal kell. A rombusz átlói merőlegesen felezik egymást: a befogók 9 és 12. Pitagorasz-tétel: a négyzet egyenlő 9 négyzet plusz 12 négyzet, az 225. Gyököt vonunk: az oldal 15 centi.
+<sub>🖥️ képernyőn: a² = 9² + 12² | a² = 225   | √ | a = 15</sub>
+
+▸ A kerület négyszer 15, vagyis 60 centi.
+<sub>🖥️ képernyőn: K = 4 · 15 = 60 | ✓ b) T = 216 cm2,   K = 60 cm</sub>
 
 ▸ Ha 432 jött ki, lemaradt a 2-vel osztás. Ha az oldalra 30, akkor a fél átlók helyett az egészekkel számoltál.
 <sub>🖥️ képernyőn: 432 cm2? Lemaradt a : 2.      a = 30? A fél átlók a befogók!</sub>
 
 ---
 
-## 09. dia – Szabályos háromszög és hatszög
+## 13. dia – A szabályos háromszög
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **13**
 
-Egy szabályos háromszög oldala 6 centi. A magasság felezi az alapot, tehát Pitagorasz-tétellel: 6 négyzet mínusz 3 négyzet gyöke, az 3 gyök 3, körülbelül 5,2.
-<sub>🖥️ képernyőn: [ábra: szabályos háromszög a magasságával, mellette hat ilyen háromszögből álló szabályos hatszög] | [ábra: új rész megjelenik] | m = √(62 − 32) = √27 = 3√3 ≈ 5,20 cm</sub>
+Egy szabályos háromszög oldala 6 centi. A magasság felezi az alapot, ezért Pitagorasz-tétellel: m négyzet plusz 3 négyzet egyenlő 6 négyzet. Kivonunk 9-et: m négyzet egyenlő 27. Gyököt vonunk: 3 gyök 3, körülbelül 5,2 centi.
+<sub>🖥️ képernyőn: [ábra: szabályos háromszög a magasságával, mellette hat ilyen háromszögből álló szabályos hatszög] | [ábra: új rész megjelenik] | m² + 3² = 6²   | − 9 | m² = 27   | √ | m = √27 = 3√3   | ≈ 5,20 cm</sub>
 
 ▸ A terület: 6-szor 3 gyök 3 per 2, az 9 gyök 3, körülbelül 15,59 négyzetcenti.
-<sub>🖥️ képernyőn: T = (6 · 3√3)/(2) = 9√3 ≈ 15,59 cm2</sub>
+<sub>🖥️ képernyőn: T = (6 · 3√3)/(2) | T = 9√3   | ≈ 15,59 cm²</sub>
 
 ▸ Általánosan: az oldal négyzete szorozva gyök 3-mal, osztva 4-gyel. Ez a képlet a táblázatban is megvan.
 <sub>🖥️ képernyőn: Tháromszög = (a2√3)/(4)</sub>
 
-▸ A szabályos hatszög hat ilyen háromszögből áll! A 6 centis oldalú hatszög területe hatszor 9 gyök 3, az 54 gyök 3, körülbelül 93,53 négyzetcenti.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | Thatszög = 6 · 9√3 = 54√3 ≈ 93,53 cm2</sub>
+---
+
+## 14. dia – A szabályos hatszög
+
+🎙️ Hangfájl: **14**
+
+A szabályos hatszög hat ilyen háromszögből áll!
+<sub>🖥️ képernyőn: [ábra: szabályos háromszög a magasságával, mellette hat ilyen háromszögből álló szabályos hatszög] | [ábra: új rész megjelenik] | hatszög = 6 szabályos háromszög</sub>
+
+▸ A 6 centis oldalú hatszög területe hatszor 9 gyök 3, az 54 gyök 3, körülbelül 93,53 négyzetcenti.
+<sub>🖥️ képernyőn: T = 6 · 9√3 | T = 54√3   | ≈ 93,53 cm² | ✓ Thatszög ≈ 93,53 cm2</sub>
 
 ▸ Bónusz: a hatszög köré írt körének sugara ugyanakkora, mint az oldala.
 <sub>🖥️ képernyőn: Szabályos hatszög: a köré írt kör sugara R = a</sub>
 
 ---
 
-## 10. dia – Bármelyik szabályos sokszög
+## 15. dia – Bármelyik szabályos sokszög
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **15**
 
 Egy szabályos nyolcszöget a középpontjából nyolc egybevágó háromszögre bontunk. Az oldala 10 centi.
 <sub>🖥️ képernyőn: [ábra: szabályos nyolcszög nyolc egybevágó háromszögre bontva] | [ábra: új rész megjelenik] | 8 egybevágó, egyenlő szárú háromszög</sub>
 
-▸ Egy háromszög alapja az oldal, a magassága a beírt kör sugara. Itt ez körülbelül 12,07 centi, így egy háromszög 60,35 négyzetcenti.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ϱ ≈ 12,07 cm   ⟶   (10 · 12,07)/(2) ≈ 60,35 cm2</sub>
+▸ Egy háromszög alapja az oldal, a magassága a beírt kör sugara. Itt ez körülbelül 12,07 centi, így egy háromszög területe 10-szer 12,07 per 2, az 60,35 négyzetcenti.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | magasság: ϱ ≈ 12,07 cm | T1 ≈ (10 · 12,07)/(2) = 60,35</sub>
 
 ▸ A nyolcszög ennek a nyolcszorosa: körülbelül 482,8 négyzetcenti.
-<sub>🖥️ képernyőn: T = 8 · 60,35 = 482,8 cm2</sub>
+<sub>🖥️ képernyőn: T ≈ 8 · 60,35 | T ≈ 482,8 cm²</sub>
 
 ▸ Általánosan: a terület a kerület szorozva a beírt kör sugarával, osztva 2-vel.
 <sub>🖥️ képernyőn: T = n · (a · ϱ)/(2) = (K · ϱ)/(2)</sub>
@@ -238,18 +289,18 @@ Egy szabályos nyolcszöget a középpontjából nyolc egybevágó háromszögre
 
 ---
 
-## 11. dia – A videó eleji fejtörő: 1 méterrel kijjebb
+## 16. dia – A videó eleji fejtörő: 1 méterrel kijjebb
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **16**
 
 És itt a videó eleji kérdés! A tó sugara legyen r méter. A part hossza a kör kerülete: 2-szer r-szer pí.
 <sub>🖥️ képernyőn: [ábra: kör alakú tó, körülötte 1 méterrel kijjebb a sétaút] | [ábra: új rész megjelenik] | a part hossza:   K1 = 2rπ</sub>
 
 ▸ Ha 1 méterrel kijjebb sétálsz, a te köröd sugara r plusz 1. Az utad 2-szer r plusz 1, szorozva pível.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a te utad:   K2 = 2(r + 1)π = 2rπ + 2π</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a te utad:   K2 = 2(r + 1)π</sub>
 
-▸ A különbség 2 pí, körülbelül 6,28 méter. Vedd észre: az r kiesett! Teljesen mindegy, mekkora a tó.
-<sub>🖥️ képernyőn: ✓ K2 − K1 = 2π ≈ 6,28 m   – bármekkora a kör!</sub>
+▸ Vonjuk ki a kettőt! Felbontjuk a zárójelet: 2r pí plusz 2 pí mínusz 2r pí. Vedd észre: az r kiesett! A különbség 2 pí, körülbelül 6,28 méter. Teljesen mindegy, mekkora a tó.
+<sub>🖥️ képernyőn: K2 − K1 = 2(r + 1)π − 2rπ | K2 − K1 = 2rπ + 2π − 2rπ | K2 − K1 = 2π   | ≈ 6,28 m | ✓ 6,28 m – bármekkora a kör!</sub>
 
 ▸ Ezért az Egyenlítőnél is ugyanez a válasz! A 40 ezer kilométeres kötelet elég alig 6 és fél méterrel megtoldani, hogy mindenhol 1 méter magasan legyen.
 <sub>🖥️ képernyőn: Egyenlítő (kb. 40 000 km): ott is csak 6,28 m!</sub>
@@ -259,57 +310,69 @@ Egy szabályos nyolcszöget a középpontjából nyolc egybevágó háromszögre
 
 ---
 
-## 12. dia – Körcikk és körszelet
+## 17. dia – Körcikk és körszelet
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **17**
 
-A kör részeit a 11.4-es videóban részletesen néztük, most egy gyors példa. A sugár 10 centi, a középponti szög 60 fok. A körcikk a teljes kör hatoda.
-<sub>🖥️ képernyőn: [ábra: 60 fokos körcikk, benne szabályos háromszög és a körszelet] | Tcikk = 102π · (60)/(360) ≈ 52,36 cm2</sub>
+A kör részeit a 11.4-es videóban részletesen néztük, most egy gyors példa. A sugár 10 centi, a középponti szög 60 fok. A körcikk a teljes kör hatoda: 100 pí per 6, körülbelül 52,36 négyzetcenti.
+<sub>🖥️ képernyőn: [ábra: 60 fokos körcikk, benne szabályos háromszög és a körszelet] | Tcikk = 10²π · (60°)/(360°) | Tcikk = (100π)/(6)   | ≈ 52,36 cm²</sub>
 
-▸ A két sugár és a húr háromszöge itt szabályos, mert a közbezárt szög 60 fok. A területe 100 gyök 3 per 4, körülbelül 43,30.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | Tháromszög = (100√3)/(4) ≈ 43,30 cm2</sub>
+▸ A két sugár és a húr háromszöge itt szabályos, mert a közbezárt szög 60 fok. A területe 10 négyzet gyök 3 per 4, körülbelül 43,30.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | Tháromszög = (10²√3)/(4)   | ≈ 43,30 cm²</sub>
 
-▸ A körszelet a körcikk mínusz a háromszög: 9,06 négyzetcenti.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ Tszelet ≈ 52,36 − 43,30 = 9,06 cm2</sub>
+▸ A körszelet a körcikk mínusz a háromszög: 52,36 mínusz 43,30, az 9,06 négyzetcenti.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | Tszelet ≈ 52,36 − 43,30 | Tszelet ≈ 9,06 cm²</sub>
 
-▸ A kerületek! A körcikket az ív és a két sugár határolja, a körszeletet az ív és a húr. Az ív itt 20 pí per 6, körülbelül 10,47 centi.
-<sub>🖥️ képernyőn: i ≈ 10,47:   Kcikk = i + 2r ≈ 30,47 cm,   Kszelet = i + h ≈ 20,47 cm</sub>
+---
+
+## 18. dia – Körcikk és körszelet kerülete
+
+🎙️ Hangfájl: **18**
+
+Jöhetnek a kerületek! Mindkettőhöz kell az ív: a teljes kerület hatoda, 20 pí per 6, körülbelül 10,47 centi.
+<sub>🖥️ képernyőn: [ábra: 60 fokos körcikk, benne szabályos háromszög és a körszelet] | [ábra: új rész megjelenik] | i = (2 · 10π)/(6)   | ≈ 10,47 cm</sub>
+
+▸ A körcikket az ív és a két sugár határolja: 10,47 plusz 20, vagyis 30,47 centi.
+<sub>🖥️ képernyőn: Kcikk = i + 2r | Kcikk ≈ 10,47 + 20 = 30,47 cm</sub>
+
+▸ A körszeletet az ív és a húr. A húr a szabályos háromszög miatt 10 centi, tehát 10,47 plusz 10, vagyis 20,47 centi.
+<sub>🖥️ képernyőn: Kszelet = i + h | Kszelet ≈ 10,47 + 10 = 20,47 cm</sub>
 
 ▸ A körgyűrűnél a két körlapot vonod ki egymásból: pí szorozva nagy R négyzet mínusz kis r négyzettel.
 <sub>🖥️ képernyőn: körgyűrű:   T = π(R2 − r2),   K = 2Rπ + 2rπ</sub>
 
 ---
 
-## 13. dia – Felbontás: összeadjuk a részeket
+## 19. dia – Felbontás: összeadjuk a részeket
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **19**
 
 Egy asztallap egy 10-szer 6 deciméteres téglalap, és az egyik rövidebb oldalához egy félkör csatlakozik. A félkör átmérője 6, a sugara 3.
 <sub>🖥️ képernyőn: [ábra: 10-szer 6-os téglalap, a jobb oldalához félkör csatlakozik] | [ábra: új rész megjelenik] | téglalap 10 × 6   +   félkör, r = 3</sub>
 
-▸ A területeket összeadjuk: 60 plusz 9 pí fele, körülbelül 74,14 négyzetdeci.
-<sub>🖥️ képernyőn: T = 60 + (9π)/(2) ≈ 60 + 14,14 = 74,14 dm2</sub>
+▸ A területeket összeadjuk: 10-szer 6, plusz 3 négyzet pí per 2. Ez 60 plusz 4,5 pí, körülbelül 74,14 négyzetdeci.
+<sub>🖥️ képernyőn: T = 10 · 6 + (3²π)/(2) | T = 60 + 4,5π   | ≈ 74,14 dm²</sub>
 
 ▸ A kerülethez járd körbe az ujjaddal a határvonalat! 10, 6, 10, és a félkörív, ami 3 pí. Összesen 26 plusz 3 pí, körülbelül 35,42 deci.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | K = 10 + 6 + 10 + 3π ≈ 35,42 dm</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | K = 10 + 6 + 10 + 3π | K = 26 + 3π   | ≈ 35,42 dm | ✓ T ≈ 74,14 dm2,   K ≈ 35,42 dm</sub>
 
 ▸ A téglalap és a félkör közös, 6 deciméteres szakasza a síkidom belsejében van. Az nem része a kerületnek!
 <sub>🖥️ képernyőn: A belső választóvonal nem tartozik a kerülethez!</sub>
 
 ---
 
-## 14. dia – Kiegészítés: kivonjuk, ami hiányzik
+## 20. dia – Kiegészítés: kivonjuk, ami hiányzik
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **20**
 
 Egy 12 centis négyzet mind a négy sarkából 6 centi sugarú negyedkört vágunk ki. Mi marad?
 <sub>🖥️ képernyőn: [ábra: 12-es négyzet, a négy sarkából 6 sugarú negyedköröket vágunk ki] | [ábra: új rész megjelenik] | négyzet − 4 negyedkör</sub>
 
-▸ A négy negyedkör együtt egy teljes kör! Tehát 144-ből vonunk ki 36 pít, körülbelül 30,90 négyzetcenti marad.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T = 122 − 62π = 144 − 36π ≈ 30,90 cm2</sub>
+▸ A négy negyedkör együtt egy teljes kör! A terület 12 négyzet mínusz 6 négyzet pí, vagyis 144 mínusz 36 pí, körülbelül 30,90 négyzetcenti.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T = 12² − 6²π | T = 144 − 36π   | ≈ 30,90 cm²</sub>
 
-▸ És a kerület? A négyzet oldalaiból semmi sem maradt, csak a négy negyedkörív: együtt egy teljes kör kerülete, 12 pí, körülbelül 37,70 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | K = 4 · negyedkörív = 2 · 6π = 12π ≈ 37,70 cm</sub>
+▸ És a kerület? A négyzet oldalaiból semmi sem maradt, csak a négy negyedkörív: együtt egy teljes kör kerülete, 2-szer 6 pí, az 12 pí, körülbelül 37,70 centi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | K = 2 · 6π | K = 12π   | ≈ 37,70 cm</sub>
 
 ▸ Vedd észre: a terület a kivágással csökken, a kerület viszont nőhet is.
 <sub>🖥️ képernyőn: Kivágás: a terület mindig csökken, a kerület nőhet is.</sub>
@@ -319,9 +382,9 @@ Egy 12 centis négyzet mind a négy sarkából 6 centi sugarú negyedkört vágu
 
 ---
 
-## 15. dia – Tipikus hibák
+## 21. dia – Tipikus hibák
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **21**
 
 Öt hiba, amit kerülj el! Az első: paralelogrammánál oldalt oldallal szorzol magasság helyett.
 <sub>🖥️ képernyőn: paralelogramma: T = a · ma,   nem a · b</sub>
@@ -340,32 +403,44 @@ Egy 12 centis négyzet mind a négy sarkából 6 centi sugarú negyedkört vágu
 
 ---
 
-## 16. dia – Most te jössz! – 2.
+## 22. dia – Most te jössz! – 2.
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **22**
 
 Most te jössz! Az a) részben egy 20 méter sugarú, kerek tavat 3 méter széles sétány vesz körül. Mekkora a sétány területe? A b) részben egy 10 centis négyzet két szemközti csúcsa körül 10 centi sugarú negyedkört rajzolunk. A közös részük egy levél. Mekkora a levél területe és kerülete? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  Kerek tó, r = 20 m, körülötte 3 m széles sétány.   T(sétány) = ?
 b)  10 cm-es négyzet, két szemközti csúcsa körül 10 cm sugarú negyedkör; a közös rész egy „levél”.   T = ?   K = ? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben a sétány körgyűrű, a külső sugár 23 méter. Pí szorozva 529 mínusz 400-zal, az 129 pí, körülbelül 405,27 négyzetméter.
-<sub>🖥️ képernyőn: [ábra: négyzet, két szemközti csúcsa körül rajzolt negyedkörök közös része egy levél] | T = π(232 − 202) = 129π ≈ 405,27 m2</sub>
+▸ Az a) részben a sétány körgyűrű, a külső sugár 20 plusz 3, vagyis 23 méter. A terület pí szorozva 23 négyzet mínusz 20 négyzettel.
+<sub>🖥️ képernyőn: körgyűrű:   R = 20 + 3 = 23 m,   r = 20 m | T = π(23² − 20²)</sub>
 
-▸ A b) részben add össze a két negyedkört! Lefedik az egész négyzetet, de a levelet kétszer. Ezért a levél a két negyedkör mínusz a négyzet: 50 pí mínusz 100, körülbelül 57,08 négyzetcenti.
-<sub>🖥️ képernyőn: T = 2 · (100π)/(4) − 100 = 50π − 100 ≈ 57,08 cm2</sub>
-
-▸ A kerülete a két negyedkörív: 2-szer 5 pí, az 10 pí, körülbelül 31,42 centi.
-<sub>🖥️ képernyőn: K = 2 · (20π)/(4) = 10π ≈ 31,42 cm</sub>
+▸ 529 mínusz 400 az 129. Tehát 129 pí, körülbelül 405,27 négyzetméter.
+<sub>🖥️ képernyőn: T = π(529 − 400) | T = 129π   | ≈ 405,27 m²</sub>
 
 ▸ Ha a sétányra 9 pí jött ki, a 3 métert emelted négyzetre. A két sugarat külön kell!
 <sub>🖥️ képernyőn: 9π? Nem a 3 m-t kell négyzetre emelni, hanem a két sugarat külön!</sub>
 
 ---
 
-## 17. dia – Mit vigyél magaddal?
+## 23. dia – Most te jössz! – 2.: a levél
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **23**
+
+A b) részben add össze a két negyedkört! Lefedik az egész négyzetet, de a levelet kétszer. Ezért a levél a két negyedkör mínusz a négyzet.
+<sub>🖥️ képernyőn: [ábra: négyzet, két szemközti csúcsa körül rajzolt negyedkörök közös része egy levél] | levél = 2 negyedkör − négyzet | T = 2 · (10²π)/(4) − 10²</sub>
+
+▸ Ez 50 pí mínusz 100, körülbelül 57,08 négyzetcenti.
+<sub>🖥️ képernyőn: T = 50π − 100   | ≈ 57,08 cm²</sub>
+
+▸ A kerülete a két negyedkörív: 2-szer 20 pí per 4, az 10 pí, körülbelül 31,42 centi.
+<sub>🖥️ képernyőn: K = 2 · (2 · 10π)/(4) | K = 10π   | ≈ 31,42 cm | ✓ T ≈ 57,08 cm2,   K ≈ 31,42 cm</sub>
+
+---
+
+## 24. dia – Mit vigyél magaddal?
+
+🎙️ Hangfájl: **24**
 
 Foglaljuk össze! A háromszög területe alapszor magasság per 2, a paralelogrammáé alapszor magasság.
 <sub>🖥️ képernyőn: háromszög: (a · ma)/(2);   paralelogramma: a · ma</sub>
@@ -384,4 +459,4 @@ Foglaljuk össze! A háromszög területe alapszor magasság per 2, a paralelogr
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 14 perc.*

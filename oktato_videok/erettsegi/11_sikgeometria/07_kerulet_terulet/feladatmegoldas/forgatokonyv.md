@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–22. dia)
+3. **A lecke** (02–25. dia)
 
 ---
 
@@ -72,11 +72,11 @@ b) Milyen hosszú a megmaradó rész teljes határvonala? (Két tizedesjegyre ke
 Az ábrán a kör sugara a négyzet oldalának a fele, 5 centi.
 <sub>🖥️ képernyőn: [ábra: 10 centis négyzet, belőle kivágva a beírt kör] | [ábra: új rész megjelenik] | a = 10 cm,   r = 10 : 2 = 5 cm</sub>
 
-▸ A maradék területe: 100 mínusz 25 pí, körülbelül 21,46 négyzetcenti.
-<sub>🖥️ képernyőn: T = 102 − 52π = 100 − 25π ≈ 21,46 cm2</sub>
+▸ A maradék területe a négyzet mínusz a kör: 10 négyzet mínusz 5 négyzet pí. Ez 100 mínusz 25 pí, körülbelül 21,46 négyzetcenti.
+<sub>🖥️ képernyőn: T = 10² − 5²π | T = 100 − 25π   | ≈ 21,46 cm²</sub>
 
 ▸ A határvonal két részből áll: kívül a négyzet kerülete, 40 centi, belül a kör kerülete, 10 pí. Összesen körülbelül 71,42 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | K = 4 · 10 + 2 · 5π = 40 + 10π ≈ 71,42 cm</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | K = 4 · 10 + 2 · 5π | K = 40 + 10π   | ≈ 71,42 cm</sub>
 
 ▸ A válasz tehát 21,46 négyzetcenti és 71,42 centi.
 <sub>🖥️ képernyőn: ✓ T ≈ 21,46 cm2,   K ≈ 71,42 cm</sub>
@@ -108,7 +108,7 @@ Az ábrán a két függőleges oldal 80 centi. Ezek távolsága 115: ez a 80 cen
 <sub>🖥️ képernyőn: [ábra: lépcsőkorlát: paralelogramma két függőleges oldallal, amelyek távolsága 115] | [ábra: új rész megjelenik] | a = 80 cm,   ma = 115 cm   (vízszintes!)</sub>
 
 ▸ A terület oldalszor magasság: 80-szor 115, az 9200 négyzetcenti.
-<sub>🖥️ képernyőn: T = 80 · 115 = 9200 cm2</sub>
+<sub>🖥️ képernyőn: T = 80 · 115 | T = 9200 cm²</sub>
 
 ▸ 1 négyzetméter 10 ezer négyzetcenti. 9200 kisebb ennél, tehát az állítás igaz.
 <sub>🖥️ képernyőn: 1 m2 = 10 000 cm2 > 9200 cm2 | ✓ T = 9200 cm2 = 0,92 m2, az állítás igaz</sub>
@@ -143,14 +143,14 @@ c) Hány százaléka a rombusz területe a téglalap területének? | [⏸ Áll�
 Rajzold meg a téglalapot és benne a rombuszt! A rombusz A, E oldala 7,5 centi.
 <sub>🖥️ képernyőn: [ábra: 12-szer 6-os téglalapba írt rombusz] | [ábra: új rész megjelenik] | AE = 7,5 cm a rombusz oldala</sub>
 
-▸ A rombusz két vízszintes oldala a téglalap két szemközti oldalán fekszik. Ezért a magassága a téglalap szélessége, 6 centi. A területe 45 négyzetcenti.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | Trombusz = 7,5 · 6 = 45 cm2</sub>
+▸ A rombusz két vízszintes oldala a téglalap két szemközti oldalán fekszik. Ezért a magassága a téglalap szélessége, 6 centi. A területe 7,5-ször 6, az 45 négyzetcenti.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | Trombusz = 7,5 · 6 = 45 cm²</sub>
 
 ▸ A téglalap területe 12-szer 6, az 72.
-<sub>🖥️ képernyőn: Ttéglalap = 12 · 6 = 72 cm2</sub>
+<sub>🖥️ képernyőn: Ttéglalap = 12 · 6 = 72 cm²</sub>
 
-▸ 45 per 72, az 0,625. Tehát a rombusz területe a téglalap területének 62,5 százaléka.
-<sub>🖥️ képernyőn: ✓ (45)/(72) = 0,625   ⟶   62,5%</sub>
+▸ Legyen a keresett arány p. A rombusz területét osztjuk a téglalapéval: 45 per 72, az 0,625. Tehát a rombusz területe a téglalap területének 62,5 százaléka.
+<sub>🖥️ képernyőn: p = (45)/(72) | p = 0,625   | · 100% | ✓ 62,5%</sub>
 
 ▸ A pontozás: a téglalap területe 1, a rombuszé 1, a hányados 1, a százalék 1 pont. Rövidebben: a magasság közös, ezért elég a 7,5 per 12.
 <sub>🖥️ képernyőn: Pontozás: 72: 1 + 45: 1 + 0,625: 1 + 62,5%: 1      (rövid út: közös magasság ⟶ 7,5 : 12)</sub>
@@ -206,8 +206,8 @@ Rajzolj a háromszög köré téglalapot, a tengelyekkel párhuzamos oldalakkal!
 ▸ Három derékszögű háromszög lóg ki. A bal felső befogói 5 és 5, a területe 12,5. A bal alsóé 2 és 4, a területe 4. A jobb alsóé 1 és 7, a területe 3,5.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (5 · 5)/(2) = 12,5;   (2 · 4)/(2) = 4;   (1 · 7)/(2) = 3,5</sub>
 
-▸ A háromszög területe: 35 mínusz 20, az 15 területegység.
-<sub>🖥️ képernyőn: 35 − (12,5 + 4 + 3,5) = 35 − 20 = 15 | ✓ T = 15 területegység</sub>
+▸ A háromszög területe: 35 mínusz a három sarok összege. 35 mínusz 20, az 15 területegység.
+<sub>🖥️ képernyőn: T = 35 − (12,5 + 4 + 3,5) | T = 35 − 20 = 15 | ✓ T = 15 területegység</sub>
 
 ▸ A pontozás: a befoglaló téglalap 1, a területe 1, a három kis háromszög 2, a kivonás 1, az eredmény 1 pont.
 <sub>🖥️ képernyőn: Pontozás: befoglalás: 1 + 35: 1 + három háromszög: 2 + kivonás: 1 + 15: 1</sub>
@@ -224,11 +224,14 @@ Ellenőrizzük egy másik úton! A c) rész szerint a háromszög egyenlő szár
 ▸ Az A, B felezőpontja F 3; 1.
 <sub>🖥️ képernyőn: F = ((1 + 5)/(2); (2 + 0)/(2)) = (3; 1)</sub>
 
-▸ Az alap 4 négyzet plusz 2 négyzet gyöke, az gyök 20. A magasság 3 négyzet plusz 6 négyzet gyöke, az gyök 45.
-<sub>🖥️ képernyőn: AB = √(42 + 22) = √20,   FC = √(32 + 62) = √45</sub>
+▸ Az alap négyzete 4 négyzet plusz 2 négyzet, az 20. Gyököt vonunk: AB gyök 20.
+<sub>🖥️ képernyőn: AB² = 4² + 2² = 20   | √ | AB = √20</sub>
+
+▸ A magasság négyzete 3 négyzet plusz 6 négyzet, az 45. Gyököt vonunk: FC gyök 45.
+<sub>🖥️ képernyőn: FC² = 3² + 6² = 45   | √ | FC = √45</sub>
 
 ▸ A terület gyök 20-szor gyök 45 per 2, vagyis gyök 900 per 2, az 15. Stimmel!
-<sub>🖥️ képernyőn: Ellenőrzés: T = (√20 · √45)/(2) = (√900)/(2) = 15 ✓</sub>
+<sub>🖥️ képernyőn: T = (√20 · √45)/(2) = (√900)/(2) | T = 15 ✓</sub>
 
 ▸ Tipp: ne kerekíts közben! Gyök 20-szor gyök 45 pontosan 30, a 4,47-szer 6,71 viszont csak közelítő érték.
 <sub>🖥️ képernyőn: Gyökökkel számolj végig, a végén kerekíts!</sub>
@@ -254,17 +257,26 @@ b) Számítsa ki az ABCDE ötszög területét! | [⏸ Állítsd meg a videót! 
 
 🎙️ Hangfájl: **13**
 
-A két szélső háromszög derékszögű, a befogóik 10 centisek. A területük darabonként 50 négyzetcenti.
-<sub>🖥️ képernyőn: [ábra: ötszög alakú kő, a D csúcsból két átlóval három háromszögre bontva] | [ábra: új rész megjelenik] | TAED = TBCD = (10 · 10)/(2) = 50 cm2</sub>
+A két szélső háromszög derékszögű, a befogóik 10 centisek. A területük darabonként 10-szer 10 per 2, az 50 négyzetcenti.
+<sub>🖥️ képernyőn: [ábra: ötszög alakú kő, a D csúcsból két átlóval három háromszögre bontva] | [ábra: új rész megjelenik] | TAED = TBCD = (10 · 10)/(2) = 50</sub>
 
-▸ Az átlók Pitagorasz-tétellel 10 gyök 2 centisek. A két szélső háromszögnek D-nél 45 fokos szöge van, így a középsőnek 120 mínusz 90, vagyis 30 fok marad.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | DA = DB = √(102 + 102) = 10√2;   ∠ADB = 120° − 2 · 45° = 30°</sub>
+▸ Az átlók Pitagorasz-tétellel: DA négyzet egyenlő 10 négyzet plusz 10 négyzet, az 200. Gyököt vonunk: DA egyenlő 10 gyök 2, és DB is ugyanennyi.
+<sub>🖥️ képernyőn: DA² = 10² + 10² = 200   | √ | DA = 10√2   | DB = DA</sub>
 
-▸ A középső háromszögben húzd be az A-ból induló magasságot! 30 fok mellett ez az átfogó, D, A fele: 5 gyök 2.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | m = (DA)/(2) = 5√2   (fél szabályos háromszög)</sub>
+▸ A két szélső háromszög egyenlő szárú is, ezért D-nél 45 fokos szögük van. A középső szög plusz kétszer 45 egyenlő 120. Kivonunk 90-et: 30 fok marad.
+<sub>🖥️ képernyőn: ∠ADB + 2 · 45° = 120°   | − 90° | ∠ADB = 30° | [ábra: új rész megjelenik]</sub>
 
-▸ A területe 10 gyök 2-ször 5 gyök 2 per 2, az megint pontosan 50!
-<sub>🖥️ képernyőn: TADB = (10√2 · 5√2)/(2) = (100)/(2) = 50 cm2</sub>
+---
+
+## 14. dia – 5. megoldás: a középső háromszög
+
+🎙️ Hangfájl: **14**
+
+A középső háromszögben húzd be az A-ból induló magasságot! 30 fok mellett ez az átfogó, D, A fele: 5 gyök 2.
+<sub>🖥️ képernyőn: [ábra: ötszög alakú kő, a D csúcsból két átlóval három háromszögre bontva] | [ábra: új rész megjelenik] | 30° mellett: fél szabályos háromszög | m = (DA)/(2) = 5√2</sub>
+
+▸ A területe 10 gyök 2-ször 5 gyök 2 per 2, vagyis 100 per 2, az megint pontosan 50!
+<sub>🖥️ képernyőn: TADB = (10√2 · 5√2)/(2) | TADB = (100)/(2) = 50</sub>
 
 ▸ Az ötszög területe tehát háromszor 50, az 150 négyzetcenti.
 <sub>🖥️ képernyőn: ✓ T = 50 + 50 + 50 = 150 cm2</sub>
@@ -274,9 +286,9 @@ A két szélső háromszög derékszögű, a befogóik 10 centisek. A területü
 
 ---
 
-## 14. dia – A szabályos tízszög területe
+## 15. dia – A szabályos tízszög területe
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
 
 A hatodik 2024 májusából, 5 pontért. Egy szabályos tízszög egy oldalának hossza 10 centi. Az a) részben igazolták, hogy egy belső szöge 144 fokos. Számítsd ki a tízszög területét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (2024. május · II. rész, 14. b), 5 pont): Egy szabályos tízszög egy oldalának hossza 10 cm.
@@ -289,21 +301,21 @@ b) Számítsa ki a tízszög területét! | [⏸ Állítsd meg a videót! – 5 
 
 ---
 
-## 15. dia – 6. megoldás: tízszer egy háromszög
+## 16. dia – 6. megoldás: tízszer egy háromszög
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **16**
 
 Kösd össze a középpontot a csúcsokkal! A sugarak felezik a belső szögeket, tehát az alapon fekvő szögek 144 fele, 72 fok.
 <sub>🖥️ képernyőn: [ábra: szabályos tízszög tíz egyenlő szárú háromszögre bontva] | [ábra: új rész megjelenik] | 144° : 2 = 72°</sub>
 
-▸ Húzd be a magasságot! Egy derékszögű háromszögben a 72 fok melletti befogó 5, a szemközti a magasság. Tangens 72 fok egyenlő m per 5, ebből m körülbelül 15,4 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | tg 72° = (m)/(5)   ⟶   m = 5 · tg 72° ≈ 15,4 cm</sub>
+▸ Húzd be a magasságot! Egy derékszögű háromszögben a 72 fok melletti befogó 5, a szemközti a magasság. Tangens 72 fok egyenlő m per 5. Szorzunk 5-tel: m egyenlő 5-ször tangens 72 fok, körülbelül 15,4 centi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (m)/(5) = tg 72°   | · 5 | m = 5 · tg 72°   | ≈ 15,4 cm</sub>
 
 ▸ Egy háromszög területe 10-szer 15,4 per 2, az 77 négyzetcenti.
-<sub>🖥️ képernyőn: (10 · 15,4)/(2) = 77 cm2</sub>
+<sub>🖥️ képernyőn: T1 ≈ (10 · 15,4)/(2) = 77</sub>
 
 ▸ A tízszögé ennek a tízszerese, körülbelül 770 négyzetcenti.
-<sub>🖥️ képernyőn: ✓ T ≈ 10 · 77 = 770 cm2</sub>
+<sub>🖥️ képernyőn: T ≈ 10 · 77 = 770 | ✓ T ≈ 770 cm2</sub>
 
 ▸ A pontozás: a felbontás a szöggel 1, a tangens 1, a magasság 1, a háromszög 1, a tízszög 1 pont.
 <sub>🖥️ képernyőn: Pontozás: felbontás, 72°: 1 + tg 72° = m/5: 1 + m ≈ 15,4: 1 + 77: 1 + 770: 1</sub>
@@ -313,9 +325,9 @@ Kösd össze a középpontot a csúcsokkal! A sugarak felezik a belső szögeket
 
 ---
 
-## 16. dia – Házfestés
+## 17. dia – Házfestés
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
 A hetedik gyakorló feladat. Egy ház homlokzata egy 8 méter széles, 5 méter magas téglalap, fölötte egy egyenlő szárú háromszög, aminek a szárai 5 méteresek. A falon két 1,5-ször 1,2 méteres ablak van, és egy ajtó: 1 méter széles, 2 méter magas téglalap, a tetején félkörrel. Mekkora a festendő felület? A falat kétszer festik át, 1 liter festék 6 négyzetméterre elég. Hány darab 5 literes vödör kell? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (Gyakorló feladat): Egy ház homlokzata egy 8 m széles, 5 m magas téglalapból és a fölötte lévő, 5 m szárú, egyenlő szárú háromszögből áll. Rajta két 1,5 m × 1,2 m-es ablak és egy ajtó van: 1 m széles, 2 m magas téglalap, a tetején félkörrel.
@@ -328,33 +340,45 @@ b) Kétszer festik át, 1 liter festék 6 m2-re elég. Hány 5 literes vödör k
 
 ---
 
-## 17. dia – 7. megoldás: hozzáadunk és kivonunk
+## 18. dia – 7. megoldás: hozzáadunk és kivonunk
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **18**
 
-Az oromzat magassága Pitagorasz-tétellel: 5 négyzet mínusz 4 négyzet gyöke, az 3 méter.
-<sub>🖥️ képernyőn: [ábra: házfal: téglalap és fölötte egyenlő szárú háromszög, két ablak és egy félköríves ajtó] | [ábra: új rész megjelenik] | m = √(52 − 42) = 3 m</sub>
+Az oromzat magassága Pitagorasz-tétellel: m négyzet plusz 4 négyzet egyenlő 5 négyzet. Kivonunk 16-ot: m négyzet egyenlő 9. Gyököt vonunk: a magasság 3 méter.
+<sub>🖥️ képernyőn: [ábra: házfal: téglalap és fölötte egyenlő szárú háromszög, két ablak és egy félköríves ajtó] | m² + 4² = 5²   | − 16 | m² = 9   | √ | m = 3 | [ábra: új rész megjelenik]</sub>
 
 ▸ A teljes homlokzat 8-szor 5, plusz 8-szor 3 per 2, az 52 négyzetméter.
-<sub>🖥️ képernyőn: 8 · 5 + (8 · 3)/(2) = 40 + 12 = 52 m2</sub>
+<sub>🖥️ képernyőn: Thomlokzat = 8 · 5 + (8 · 3)/(2) = 52</sub>
 
-▸ A két ablak együtt 3,6 négyzetméter. Az ajtó 2 plusz egy fél méter sugarú félkör, az 2,39.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ablakok: 2 · 1,5 · 1,2 = 3,6;   ajtó: 1 · 2 + (0,52π)/(2) ≈ 2,39</sub>
+▸ A két ablak együtt 3,6 négyzetméter.
+<sub>🖥️ képernyőn: Tablakok = 2 · 1,5 · 1,2 = 3,6</sub>
 
-▸ A festendő felület: 52 mínusz 3,6 mínusz 2,39, körülbelül 46,01 négyzetméter.
-<sub>🖥️ képernyőn: T ≈ 52 − 3,6 − 2,39 = 46,01 m2</sub>
+▸ Az ajtó 1-szer 2, plusz egy fél méter sugarú félkör, körülbelül 2,39.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | Tajtó = 1 · 2 + (0,5²π)/(2)   | ≈ 2,39</sub>
 
-▸ Kétszer festik: 92,02 négyzetméter. Osztva 6-tal, körülbelül 15,3 liter. Három vödörben csak 15 liter van, tehát 4 vödör kell!
-<sub>🖥️ képernyőn: 2 · 46,01 : 6 ≈ 15,3 liter;   15,3 : 5 ≈ 3,07 | ✓ a) ≈ 46 m2      b) 4 vödör</sub>
+---
+
+## 19. dia – 7. megoldás: a festék
+
+🎙️ Hangfájl: **19**
+
+A festendő felület: 52 mínusz 3,6 mínusz 2,39, körülbelül 46,01 négyzetméter.
+<sub>🖥️ képernyőn: T ≈ 52 − 3,6 − 2,39 | T ≈ 46,01 m²</sub>
+
+▸ Kétszer festik, ez 92,02 négyzetméter. Ha x liter kell, akkor 6x egyenlő 2-szer 46,01. Osztunk 6-tal: körülbelül 15,3 liter.
+<sub>🖥️ képernyőn: 6x = 2 · 46,01 | 6x = 92,02   | : 6 | x ≈ 15,3   | liter</sub>
+
+▸ Három vödörben csak 15 liter van, tehát 4 vödör kell!
+<sub>🖥️ képernyőn: 15,3 : 5 ≈ 3,07 | ✓ a) ≈ 46 m2      b) 4 vödör</sub>
 
 ▸ A tipikus hiba itt a kerekítés: 3,07 majdnem 3, de három vödör kevés. Vásárlásnál mindig felfelé kerekíts!
 <sub>🖥️ képernyőn: 3,07 ⟶ 4 vödör: vásárlásnál mindig felfelé kerekítünk!</sub>
 
 ---
 
-## 18. dia – A sportpálya
+## 20. dia – A sportpálya
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **20**
 
 A nyolcadik is gyakorló feladat, három részből. Egy sportpálya egy 100-szor 64 méteres téglalap, és a két 64 méteres oldalához kívülről egy-egy félkör csatlakozik. A pálya körül 5 méter széles futósáv van. Mekkora a pálya területe és kerülete? Mekkora a futósáv területe? Mennyivel hosszabb egy kör a sáv külső szélén, mint a belsőn? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Egy sportpálya egy 100 m × 64 m-es téglalapból és a két 64 m-es oldalához kívülről csatlakozó félkörből áll. A pálya körül mindenhol 5 m széles futósáv van.
@@ -368,30 +392,36 @@ c) Mennyivel hosszabb egy kör a sáv külső szélén, mint a belső szélén? 
 
 ---
 
-## 19. dia – 8. megoldás: pálya és futósáv
+## 21. dia – 8. megoldás: a pálya
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **21**
 
-A félkörök sugara 64 fele, 32 méter. A pálya területe 6400 plusz 1024 pí, körülbelül 9617 négyzetméter.
-<sub>🖥️ képernyőn: [ábra: téglalap és két félkör alakú sportpálya, körülötte futósáv] | [ábra: új rész megjelenik] | T = 100 · 64 + 322π ≈ 9617 m2</sub>
+A félkörök sugara 64 fele, 32 méter. A pálya területe 100-szor 64, plusz 32 négyzet pí. Ez 6400 plusz 1024 pí, körülbelül 9617 négyzetméter.
+<sub>🖥️ képernyőn: [ábra: téglalap és két félkör alakú sportpálya, körülötte futósáv] | [ábra: új rész megjelenik] | T = 100 · 64 + 32²π | T = 6400 + 1024π   | ≈ 9617 m²</sub>
 
 ▸ A kerülete két egyenes szakasz és egy teljes kör: 200 plusz 64 pí, körülbelül 401 méter. Az atlétikai pályák belső köre is nagyjából 400 méter!
-<sub>🖥️ képernyőn: K = 2 · 100 + 2 · 32π ≈ 401,1 m</sub>
-
-▸ A futósáv két részből áll. Az egyenesek mentén két 100-szor 5 méteres téglalap, a végein pedig a két fél körgyűrű együtt egy teljes körgyűrű.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T = 2 · 100 · 5 + π(372 − 322)</sub>
-
-▸ 1000 plusz 345 pí, körülbelül 2084 négyzetméter.
-<sub>🖥️ képernyőn: = 1000 + 345π ≈ 2084 m2</sub>
-
-▸ A külső körön az egyenesek ugyanakkorák, csak a kör sugara nagyobb 5 méterrel. A különbség 2-szer 5 pí, 31,4 méter.
-<sub>🖥️ képernyőn: Kkülső − Kbelső = 2 · 37π − 2 · 32π = 10π ≈ 31,4 m</sub>
+<sub>🖥️ képernyőn: K = 2 · 100 + 2 · 32π | K = 200 + 64π   | ≈ 401,1 m | ✓ a) T ≈ 9617 m2,   K ≈ 401 m</sub>
 
 ---
 
-## 20. dia – 8. megoldás: ellenőrzés
+## 22. dia – 8. megoldás: a futósáv
 
-🎙️ Hangfájl: **20**
+🎙️ Hangfájl: **22**
+
+A futósáv két részből áll. Az egyenesek mentén két 100-szor 5 méteres téglalap, a végein pedig a két fél körgyűrű együtt egy teljes körgyűrű, 37 és 32 méteres sugárral.
+<sub>🖥️ képernyőn: [ábra: téglalap és két félkör alakú sportpálya, körülötte futósáv] | [ábra: új rész megjelenik] | T = 2 · 100 · 5 + π(37² − 32²)</sub>
+
+▸ 1000 plusz 345 pí, körülbelül 2084 négyzetméter.
+<sub>🖥️ képernyőn: T = 1000 + 345π   | ≈ 2084 m²</sub>
+
+▸ A külső körön az egyenesek ugyanakkorák, csak a kör sugara nagyobb 5 méterrel. A különbség 2-szer 37 pí mínusz 2-szer 32 pí, az 10 pí, körülbelül 31,4 méter.
+<sub>🖥️ képernyőn: K2 − K1 = 2 · 37π − 2 · 32π | K2 − K1 = 10π   | ≈ 31,4 m</sub>
+
+---
+
+## 23. dia – 8. megoldás: ellenőrzés
+
+🎙️ Hangfájl: **23**
 
 Írjuk össze a válaszokat!
 <sub>🖥️ képernyőn: ✓ a) ≈ 9617 m2, ≈ 401 m      b) ≈ 2084 m2      c) ≈ 31,4 m</sub>
@@ -410,9 +440,9 @@ A félkörök sugara 64 fele, 32 méter. A pálya területe 6400 plusz 1024 pí,
 
 ---
 
-## 21. dia – Mire figyelj?
+## 24. dia – Mire figyelj?
 
-🎙️ Hangfájl: **21**
+🎙️ Hangfájl: **24**
 
 Nézzük, mit tanultunk! Minden feladatnál rajzolj, írd rá az adatokat, és csak utána keress képletet.
 <sub>🖥️ képernyőn: ábra ⟶ adatok ⟶ összefüggés ⟶ számolás ⟶ válasz</sub>
@@ -431,9 +461,9 @@ Nézzük, mit tanultunk! Minden feladatnál rajzolj, írd rá az adatokat, és c
 
 ---
 
-## 22. dia – Összegzés és házi kihívás
+## 25. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **22**
+🎙️ Hangfájl: **25**
 
 Ügyes voltál: öt érettségi feladat, 24 pont, és három gyakorló feladat! Jöjjön a házi kihívás: egy 8 centi oldalú szabályos háromszögből kivágjuk a beírt kört. Mekkora a maradék területe?
 <sub>🖥️ képernyőn: Feladat ★★★ (Gyakorló feladat): Egy 8 cm oldalú szabályos háromszögből kivágjuk a beírt kört.
@@ -447,4 +477,4 @@ Mekkora a megmaradó rész területe? (Két tizedesjegyre kerekíts!)</sub>
 
 ---
 
-*Becsült hossz: kb. 14 perc.*
+*Becsült hossz: kb. 15 perc.*

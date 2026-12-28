@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–21. dia)
+3. **A lecke** (02–22. dia)
 
 ---
 
@@ -205,8 +205,8 @@ Az F felezőpont a két végpont átlaga: 5 meg 2 per 2 az 3,5, és 1 meg 4 per 
 ▸ A középpontos tükrözés minden szakaszt vele párhuzamos szakaszba visz. Ezért AB párhuzamos A vessző C-vel, és AC párhuzamos A vessző B-vel: a négyszög paralelogramma.
 <sub>🖥️ képernyőn: AB ∥ A′C,   AC ∥ A′B   ⟶   paralelogramma</sub>
 
-▸ A területe két háromszög. Egy háromszög alapja 4, magassága 3, a területe 6. A paralelogrammáé 12 területegység.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T = 2 · (4 · 3)/(2) = 12 | ✓ a) A′(6; 4)      b) paralelogramma, T = 12</sub>
+▸ A területe két egybevágó háromszög. Egy háromszög alapja 4, magassága 3, a területe 4-szer 3 per 2, vagyis 6. A paralelogrammáé ennek a kétszerese, 12 területegység.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T = 2 · (4 · 3)/(2) | T = 12 | ✓ a) A′(6; 4)      b) paralelogramma, T = 12</sub>
 
 ▸ Rombusz nem lehet, mert AB 4, AC pedig gyök 10. A tipikus hiba, hogy az ábra alapján többet mondasz, mint ami igaz.
 <sub>🖥️ képernyőn: AB = 4, AC = √10 ≈ 3,16: nem rombusz, „csak” paralelogramma.</sub>
@@ -238,11 +238,11 @@ B tükörképe az x tengelyre: 10; mínusz 2.
 ▸ Az A-t és a B vesszőt összekötő egyenes 9 egység alatt 6-ot süllyed. Egységenként kétharmadot.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 9 egységen 6-ot süllyed ⟶ meredekség: −(2)/(3)</sub>
 
-▸ Az A 4 magasan van. A 4-hez 4 osztva kétharmaddal, vagyis 6 egységet kell jobbra menni. Így az 1-ről a 7-re jutunk: P a 7; 0.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 4 : (2)/(3) = 6,   1 + 6 = 7   ⟶   P(7; 0)</sub>
+▸ Az A pont 4 magasan van. Legyen x, hogy mennyit kell jobbra menni, amíg az egyenes eléri a falat: x-szer kétharmad egyenlő 4. Szorzok 3-mal: 2x egyenlő 12. Osztok 2-vel: x egyenlő 6. Az 1-ről tehát a 7-re jutunk: P a 7; 0.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x · (2)/(3) = 4   | · 3 | 2x = 12   | : 2 | x = 6   | P: 1 + 6 = 7</sub>
 
-▸ Az út hossza AB vessző, mert PB egyenlő PB vessző. Pitagorasz-tétellel: 81 meg 36, vagyis 117 gyöke, körülbelül 10,82.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ a) P(7; 0) / b) √(92 + 62) = √117 ≈ 10,82</sub>
+▸ Az út hossza AB vessző, mert PB egyenlő PB vessző. Pitagorasz-tétellel: AB vessző négyzete egyenlő 9 négyzet plusz 6 négyzet, vagyis 81 meg 36, az 117. Gyököt vonunk: körülbelül 10,82.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AB′² = 9² + 6² | AB′² = 117   | √ | AB′ ≈ 10,82 | ✓ a) P(7; 0)      b) kb. 10,82</sub>
 
 ▸ Ellenőrzés: AP az 52 gyöke, PB a 13 gyöke, az összegük 7,21 meg 3,61, vagyis 10,82. Stimmel!
 <sub>🖥️ képernyőn: Ellenőrzés: AP + PB = √52 + √13 / ≈ 7,21 + 3,61 = 10,82 ✓</sub>
@@ -277,17 +277,26 @@ Az a) rész. AC egyenlő BC, mert egyenlő szárú. CD egyenlő CE, ezt megadtá
 ▸ A b) részben az egybevágóság miatt a CBE szög is 25 fok.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ∠CBE = ∠CAD = 25°</sub>
 
-▸ Az alapon fekvő szögek 180 mínusz 40, osztva kettővel, vagyis 70 fokosak. Ebből levonjuk a 25-öt: az AMB háromszögben az A-nál és a B-nél is 45 fok van.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (180° − 40°) : 2 = 70°,   70° − 25° = 45°</sub>
+---
 
-▸ A harmadik szög 180 mínusz kétszer 45, vagyis 90 fok. A csapda: ne az ábráról olvasd le, a derékszöget is számolni kell!
-<sub>🖥️ képernyőn: ✓ ∠AMB = 180° − 2 · 45° = 90°</sub>
+## 15. dia – 6. megoldás: az AMB szög
+
+🎙️ Hangfájl: **15**
+
+Az ABC háromszög alapján fekvő két szög egyenlő, legyen mindkettő béta. Kétszer béta plusz 40 egyenlő 180. Kivonunk 40-et, és osztunk 2-vel: béta egyenlő 70 fok.
+<sub>🖥️ képernyőn: [ábra: egyenlő szárú háromszög, az A-ból és a B-ből a szemközti szár egy-egy pontjába húzott szakasszal] | [ábra: új rész megjelenik] | 2β + 40° = 180°   | − 40° | 2β = 140°   | : 2 | β = 70°</sub>
+
+▸ Ebből levonjuk a 25 fokot: az AMB háromszögben az A-nál és a B-nél is 45 fok van.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ∠MAB = ∠MBA = 70° − 25° = 45°</sub>
+
+▸ A harmadik szöget is a szögösszegből kapjuk: az AMB szög plusz kétszer 45, vagyis plusz 90 egyenlő 180. Kivonunk 90-et: az AMB szög 90 fok. A csapda: ne az ábráról olvasd le, a derékszöget is számolni kell!
+<sub>🖥️ képernyőn: ∠AMB + 90° = 180°   | − 90° | ∠AMB = 90° | ✓ b) ∠AMB = 90°</sub>
 
 ---
 
-## 15. dia – Igaz vagy hamis?
+## 16. dia – Igaz vagy hamis?
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **16**
 
 A hetedik feladat négy állítás. Döntsd el, melyik igaz és melyik hamis, és indokold is! Egy: ha egy négyszögnek két szimmetriatengelye van, akkor középpontosan is szimmetrikus. Kettő: minden egyenlő szárú háromszögnek pontosan egy szimmetriatengelye van. Három: ha két derékszögű háromszög átfogója és egyik befogója egyenlő, akkor egybevágók. Négy: ha két háromszög területe egyenlő, akkor egybevágók. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (Gyakorló feladat): Igaz vagy hamis? Válaszodat indokold!
@@ -302,9 +311,9 @@ IV. Ha két háromszög területe egyenlő, akkor egybevágók. | [⏸ Állítsd
 
 ---
 
-## 16. dia – 7. megoldás: ellenpélda vagy indoklás
+## 17. dia – 7. megoldás: ellenpélda vagy indoklás
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
 Az első: két tengelye a téglalapnak és a rombusznak van, a négyzetnek még több is. Mindegyik paralelogramma, tehát középpontosan szimmetrikus. Ez igaz.
 <sub>🖥️ képernyőn: [ábra: négy kis ábra, állításonként egy] | [ábra: új rész megjelenik] | I. téglalap, rombusz, négyzet: mind paralelogramma [Igaz]</sub>
@@ -323,9 +332,9 @@ Az első: két tengelye a téglalapnak és a rombusznak van, a négyzetnek még 
 
 ---
 
-## 17. dia – Ismerős? 2024. október, 15. c), d)
+## 18. dia – Ismerős? 2024. október, 15. c), d)
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **18**
 
 Az utóbbi évek legtöbbet érő szimmetriás érettségi kérdése is állítás volt: ha egy négyszög tengelyesen szimmetrikus, akkor középpontosan is az? A teljes megoldást az 1.3-as logika videóban találod, itt csak az ábrát nézzük meg.
 <sub>🖥️ képernyőn: [ábra: húrtrapéz a tengelyével és paralelogramma a középpontjával] | 2024. okt. 15. c), d) – 5 pont, megoldva az 1.3 videóban</sub>
@@ -338,9 +347,9 @@ Az utóbbi évek legtöbbet érő szimmetriás érettségi kérdése is állít�
 
 ---
 
-## 18. dia – Papírhajtás
+## 19. dia – Papírhajtás
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **19**
 
 A nyolcadik, a legnehezebb. Egy téglalap alakú papírlap 10 centi széles és 8 centi magas. A D sarkát ráhajtjuk a BC oldalra úgy, hogy a hajtásvonal átmegy az A csúcson. A D sarok a BC oldal D vessző pontjába kerül, a hajtásvonal a CD oldalt E-ben metszi. a) Milyen messze van D vessző a B csúcstól? b) Milyen hosszú a DE szakasz? c) Milyen hosszú az AE hajtásvonal? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Az ABCD téglalap alakú papírlapon BC = AD = 10 cm, AB = CD = 8 cm. A D sarkot ráhajtjuk a BC oldalra úgy, hogy a hajtásvonal átmegy az A csúcson; a sarok a D′ pontba kerül. A hajtásvonal a CD oldalt az E pontban metszi.
@@ -353,9 +362,9 @@ c) Milyen hosszú az AE hajtásvonal? (Két tizedesjegyre kerekíts!) | [⏸ Ál
 
 ---
 
-## 19. dia – 8. megoldás: a) a hajtás mint tükrözés
+## 20. dia – 8. megoldás: a) a hajtás mint tükrözés
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **20**
 
 A D sarok a hajtásvonalon átfordulva a BC oldalra kerül.
 <sub>🖥️ képernyőn: [ábra: téglalap alakú papír, a D sarok az AE hajtásvonal mentén a BC oldalra fordul] | [ábra: a papír sarka átfordul a hajtásvonalon] | [ábra: új rész megjelenik] | AD′ = AD = 10,   ED′ = ED = x</sub>
@@ -363,26 +372,26 @@ A D sarok a hajtásvonalon átfordulva a BC oldalra kerül.
 ▸ Az ABD vessző háromszögben a B-nél derékszög van, AB 8, az átfogó 10.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ABD′ derékszögű: befogó 8, átfogó 10</sub>
 
-▸ Pitagorasz-tétellel BD vessző a 100 mínusz 64 gyöke, vagyis 6 centi.
-<sub>🖥️ képernyőn: ✓ a) BD′ = √(102 − 82) = 6 cm</sub>
+▸ Pitagorasz-tétel: BD vessző négyzete plusz 8 négyzet egyenlő 10 négyzet. Kivonunk 64-et: 36 marad. Gyököt vonunk: BD vessző 6 centi.
+<sub>🖥️ képernyőn: BD′² + 8² = 10²   | − 64 | BD′² = 36   | √ | BD′ = 6 | ✓ a) BD′ = 6 cm</sub>
 
 ▸ Akkor D vessző C 10 mínusz 6, vagyis 4 centi. Az EC pedig 8 mínusz x.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | D′C = 4,   EC = 8 − x</sub>
 
 ---
 
-## 20. dia – 8. megoldás: b), c) a hajtásvonal
+## 21. dia – 8. megoldás: b), c) a hajtásvonal
 
-🎙️ Hangfájl: **20**
+🎙️ Hangfájl: **21**
 
-Az ECD vessző háromszög derékszögű, az átfogója x. Írjuk fel a Pitagorasz-tételt!
-<sub>🖥️ képernyőn: x2 = 42 + (8 − x)2</sub>
+Az ECD vessző háromszög derékszögű, az átfogója x. Pitagorasz-tétel: 4 négyzet plusz 8 mínusz x a négyzeten egyenlő x négyzet. A zárójelet kibontjuk: 16 plusz 64 mínusz 16x plusz x négyzet egyenlő x négyzet.
+<sub>🖥️ képernyőn: 4² + (8 − x)² = x²   | zárójelbontás | 16 + 64 − 16x + x² = x²   | − x²</sub>
 
-▸ Kibontva: x négyzet egyenlő 16 meg 64 mínusz 16x meg x négyzet. Az x négyzet kiesik, 16x egyenlő 80, tehát x egyenlő 5.
-<sub>🖥️ képernyőn: x2 = 16 + 64 − 16x + x2   ⟶   16x = 80   ⟶   x = 5 | ✓ b) DE = 5 cm</sub>
+▸ Az x négyzet kiesik: 80 mínusz 16x egyenlő 0. Hozzáadunk 16x-et: 80 egyenlő 16x. Osztunk 16-tal: x egyenlő 5.
+<sub>🖥️ képernyőn: 80 − 16x = 0   | + 16x | 80 = 16x   | : 16 | 5 = x   | DE = 5 cm</sub>
 
-▸ Az AE az ADE derékszögű háromszög átfogója: 100 meg 25, vagyis 125 gyöke, körülbelül 11,18 centi.
-<sub>🖥️ képernyőn: ✓ c) AE = √(102 + 52) = √125 ≈ 11,18 cm</sub>
+▸ Az AE az ADE derékszögű háromszög átfogója. AE négyzet egyenlő 10 négyzet plusz 5 négyzet, vagyis 125. Gyököt vonunk: körülbelül 11,18 centi.
+<sub>🖥️ képernyőn: AE² = 10² + 5² = 125   | √ | AE ≈ 11,18 | ✓ b) DE = 5 cm      c) AE ≈ 11,18 cm</sub>
 
 ▸ Ellenőrzés: EC 3, D vessző C 4, az átfogó 5. Ez a 3, 4, 5-ös háromszög!
 <sub>🖥️ képernyőn: Ellenőrzés: EC = 8 − 5 = 3:   3² + 4² = 25 = 5² ✓</sub>
@@ -392,9 +401,9 @@ Az ECD vessző háromszög derékszögű, az átfogója x. Írjuk fel a Pitagora
 
 ---
 
-## 21. dia – Vizsgatipp és házi kihívás
+## 22. dia – Vizsgatipp és házi kihívás
 
-🎙️ Hangfájl: **21**
+🎙️ Hangfájl: **22**
 
 Három dolog a vizsgára! Ha legrövidebb utat, visszapattanást vagy hajtást látsz, tükrözz. Ha két szakasz egyenlőségét kérik, keress két egybevágó háromszöget. És az alapesetet mindig nevezd meg!
 <sub>🖥️ képernyőn: legrövidebb út, visszapattanás, hajtás ⟶ tükrözés | egyenlő szakaszok ⟶ két egybevágó háromszög, az alapeset nevével</sub>
@@ -408,4 +417,4 @@ Melyik pontba kerül, és milyen messze van az A ponttól? (Két tizedesjegyre k
 
 ---
 
-*Becsült hossz: kb. 13 perc.*
+*Becsült hossz: kb. 14 perc.*

@@ -68,11 +68,11 @@ Mekkora a négy szög? Mekkora a két egyenes hajlásszöge? | [⏸ Állítsd me
 
 🎙️ Hangfájl: **03**
 
-Az ábrán a két csúcsszög egyenlő, és együtt 250 fok. Mindkettő 125 fok.
-<sub>🖥️ képernyőn: [ábra: két metsző egyenes, két 125 fokos és két 55 fokos szög] | [ábra: új rész megjelenik] | csúcsszögek, egyenlők:   2β = 250°   ⟶   β = 125°</sub>
+Az ábrán a két csúcsszög egyenlő, mindkettő béta, és együtt 250 fok. Vagyis 2 béta egyenlő 250 fok. Osztok 2-vel: béta egyenlő 125 fok.
+<sub>🖥️ képernyőn: [ábra: két metsző egyenes, két 125 fokos és két 55 fokos szög] | [ábra: új rész megjelenik] | β + β = 250°   | csúcsszögek | 2β = 250°   | : 2 | β = 125°</sub>
 
-▸ A másik kettő ezek mellékszöge: 180 mínusz 125, az 55 fok.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | mellékszög:   α = 180° − 125° = 55°</sub>
+▸ A másik kettő ezek mellékszöge: alfa plusz 125 egyenlő 180. Kivonok 125-öt: alfa egyenlő 55 fok.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | α + 125° = 180°   | − 125° | α = 55°</sub>
 
 ▸ A hajlásszög a nem tompa szög, tehát 55 fok.
 <sub>🖥️ képernyőn: ✓ a szögek: 125°, 55°, 125°, 55°;   a hajlásszög: 55°</sub>
@@ -176,8 +176,8 @@ Az AC egyenes szeli az e és az f párhuzamost. A C-nél, A felé eső szög és
 ▸ Ugyanígy a BC szelőnél a C-nél, B felé eső szög 67 fok.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | BC szelő:   váltószögek ⟶ 67°</sub>
 
-▸ A három szög együtt egyenesszög. A háromszög C-nél lévő szöge 180 mínusz 52 mínusz 67, az 61 fok.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ACB∠ = 180° − 52° − 67° = 61°</sub>
+▸ A három szög együtt egyenesszög: 52 fok meg a háromszög C-nél lévő szöge meg 67 fok egyenlő 180 fok. Kivonok 119-et: a C-nél lévő szög 61 fok.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 52° + ACB∠ + 67° = 180°   | − 119° | ACB∠ = 61°</sub>
 
 ▸ A külső szög a 61 fok mellékszöge: 180 mínusz 61, az 119 fok. Ez éppen a másik két belső szög összege, 52 plusz 67.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ ACB∠ = 61°,   a külső szög: 119° = 52° + 67°</sub>
@@ -205,14 +205,17 @@ Mekkorák a szögek? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámlál
 
 🎙️ Hangfájl: **11**
 
-Miért 180 az összegük? Rajzold le! Az alfa szárai és a gamma szárai egy négyszöget alkotnak, két derékszöggel.
-<sub>🖥️ képernyőn: [ábra: két merőleges szárú szög, a szárak egy négyszöget zárnak közre] | [ábra: új rész megjelenik] | a négyszög szögei: α + 90° + γ + 90° = 360°   ⟶   α + γ = 180°</sub>
+Miért 180 az összegük? Rajzold le! Az alfa szárai és a gamma szárai egy négyszöget alkotnak, két derékszöggel. A négy szög összege 360 fok. A két derékszöget kivonva: alfa plusz gamma egyenlő 180.
+<sub>🖥️ képernyőn: [ábra: két merőleges szárú szög, a szárak egy négyszöget zárnak közre] | [ábra: új rész megjelenik] | α + 90° + γ + 90° = 360°   | − 180° | α + γ = 180°</sub>
 
-▸ Legyen a hegyesszög alfa. A tompaszög 3 alfa mínusz 36. Az összegük 180: 4 alfa mínusz 36 egyenlő 180.
-<sub>🖥️ képernyőn: α + (3α − 36°) = 180°   ⟶   4α = 216°</sub>
+▸ A tompaszög 3 alfa mínusz 36, ezt írom gamma helyére. Összevonok: 4 alfa mínusz 36 egyenlő 180.
+<sub>🖥️ képernyőn: α + (3α − 36°) = 180°   | összevonás | 4α − 36° = 180°   | + 36°</sub>
 
-▸ Ebből alfa egyenlő 54 fok, a tompaszög pedig 3-szor 54 mínusz 36, az 126 fok.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | α = 54°,   γ = 3 · 54° − 36° = 126°</sub>
+▸ Hozzáadok 36-ot: 4 alfa egyenlő 216. Osztok 4-gyel: alfa egyenlő 54 fok.
+<sub>🖥️ képernyőn: 4α = 216°   | : 4 | α = 54°</sub>
+
+▸ A tompaszög gamma egyenlő 3-szor 54 mínusz 36. Ez 162 mínusz 36, vagyis 126 fok.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | γ = 3 · 54° − 36° | γ = 126°</sub>
 
 ▸ Ellenőrzés: 54 hegyes, 126 tompa, az összegük 180. Stimmel!
 <sub>🖥️ képernyőn: ✓ a két szög: 54° és 126°   (54° + 126° = 180° ✓)</sub>
@@ -281,8 +284,11 @@ A-tól 5 kilométerre egy kör, B-től 5 kilométerre egy másik kör. A két k�
 ▸ Mindkét pont a felezőmerőlegesen van, hiszen A-tól és B-től egyenlő messze vannak.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | PA = PB ⟶ P₁, P₂ a felezőmerőlegesen; AF = 4</sub>
 
-▸ Az AFP egy háromszög derékszögű: befogó 4, átfogó 5. A másik befogó gyök alatt 25 mínusz 16, az 3 kilométer.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | P₁F = √(5² − 4²) = √9 = 3 km</sub>
+▸ Az AFP egy háromszög derékszögű: befogó 4, átfogó 5. Pitagorasz-tétel: P egy F négyzet plusz 4 négyzet egyenlő 5 négyzet.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | P₁F² + 4² = 5²   | − 16</sub>
+
+▸ Kivonok 16-ot: P egy F négyzet egyenlő 9. Gyököt vonok: 3 kilométer.
+<sub>🖥️ képernyőn: P₁F² = 9   | √ | P₁F = 3 km</sub>
 
 ▸ A két hely az AB egyenes két oldalán van, egymástól 3 plusz 3, vagyis 6 kilométerre.
 <sub>🖥️ képernyőn: ✓ 2 hely;   az AB egyenestől 3 km-re, egymástól 6 km-re</sub>
@@ -350,8 +356,11 @@ Az út szelője a két párhuzamosnak. Az f-nél lévő szög és az e-nél lév
 Legyen T az A pont vetülete a középvonalon, AT 50 méter. Az ATP háromszög derékszögű, az átfogó AP, 130 méter.
 <sub>🖥️ képernyőn: [ábra: az ATP derékszögű háromszög] | [ábra: új rész megjelenik] | ATP₂ derékszögű:   AT = 50 m,   AP₂ = 130 m</sub>
 
-▸ Pitagorasz-tétellel TP egyenlő gyök alatt 130 négyzet mínusz 50 négyzet. Ez gyök 16 900 mínusz 2500, gyök 14 400, vagyis 120 méter.
-<sub>🖥️ képernyőn: TP₂ = √(130² − 50²) = √(16 900 − 2500) = √14 400 = 120 m</sub>
+▸ Pitagorasz-tétel: TP négyzet plusz 50 négyzet egyenlő 130 négyzet. Kiszámolom a négyzeteket: 2500 és 16 900.
+<sub>🖥️ képernyőn: TP₂² + 50² = 130² | TP₂² + 2500 = 16 900   | − 2500</sub>
+
+▸ Kivonok 2500-at: TP négyzet egyenlő 14 400. Gyököt vonok: TP egyenlő 120 méter.
+<sub>🖥️ képernyőn: TP₂² = 14 400   | √ | TP₂ = 120 m</sub>
 
 ▸ A két hely T két oldalán, szimmetrikusan van, ezért egymástól kétszer 120, vagyis 240 méterre.
 <sub>🖥️ képernyőn: ✓ a) 62° és 118°;   b) 2 hely, egymástól 240 m-re</sub>

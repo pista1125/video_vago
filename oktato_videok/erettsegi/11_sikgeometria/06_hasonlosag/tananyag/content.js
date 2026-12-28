@@ -2,11 +2,13 @@
 // Forrás: skillup-academy/src/components/math/graduation/topics/11-sikgeometria/06-hasonlosag (theory.tsx, examples.tsx); weboldal-kulcs: e-hasonlosag.
 // Csak elmélet és kidolgozott minták; a hivatalos érettségi feladat a párjában van: ../feladatmegoldas.
 // Visszautalás: méretarány – 7.1 (és 7.1 E), Pitagorasz-tétel – 11.2, középpontos tükrözés – 11.5.
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17. Ábrák: ../abrak116.js (magassag, aAlak, trapez, rajz).
-const { sor, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 21. Ábrák: ../abrak116.js (magassag, aAlak, trapez, rajz).
+const { sor, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const H = require('../abrak116');
 
+// széles levezetés: a bal (és ha kell, a jobb) hasáb minden sorban ugyanakkora, így az egyenlőségjelek egymás alatt maradnak
+const SZ = (w, wj) => (b, j, muv, o) => lev(`<span style="display:inline-block;min-width:${w}px;white-space:nowrap">${b}</span>`, wj ? `<span style="display:inline-block;min-width:${wj}px;white-space:nowrap">${j}</span>` : j, muv, o);
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
 const CM2 = 'cm<sup>2</sup>';
@@ -191,53 +193,63 @@ module.exports = {
     // 8
     { kicker: 'Párhuzamos szelők', title: 'Párhuzamos szelők: az A-alak', steps: [
       { say: 'Az ABC háromszögben a DE szakasz párhuzamos a BC-vel. Ez az A-alak. AD 8, DB 4, AE 10, BC 18 centi. Mekkora EC és DE?',
-        show: [AAL, sor('blue', '❓', 'DE ∥ BC;   EC = ?   DE = ?')] },
-      { say: 'A párhuzamos szelők tétele: a két száron a szakaszok aránya egyenlő. AD úgy aránylik a DB-hez, mint AE az EC-hez. 8 a 4-hez kétszeres, tehát EC a 10 fele, 5 centi.',
-        show: [sor('green', '1', `${tort('AD', 'DB')} = ${tort('AE', 'EC')}:   ${tort(8, 4)} = ${tort(10, 'EC')}   ⟶   EC = <b>5 cm</b>`), cs('a', { mutat: ['ec'] })] },
-      { say: 'A párhuzamos szakaszokhoz viszont a két hasonló háromszög kell: a kis ADE és a nagy ABC. A nagy háromszög oldala nem a DB, hanem az egész AB: 12 centi.',
-        show: [cs('a', { mutat: ['kis', 'den'] }), sor('purple', '2', `ADE ~ ABC:   ${tort('DE', 'BC')} = ${tort('AD', 'AB')} = ${tort(8, 12)} = ${tort(2, 3)}`)] },
-      { say: 'DE tehát a 18 kétharmada, 12 centi.', show: valasz('EC = <b>5 cm</b>,   DE = 18 · ⅔ = <b>12 cm</b>') },
+        show: [AAL, cs('a', { mutat: ['ec'] }), sor('blue', '❓', 'DE ∥ BC;   EC = ?   DE = ?')] },
+      { say: 'A párhuzamos szelők tétele: a két száron a szakaszok aránya egyenlő. AD úgy aránylik a DB-hez, mint AE az EC-hez. Beírjuk a számokat: 8 per 4 egyenlő 10 per EC.',
+        show: [lev(tort('AD', 'DB'), tort('AE', 'EC')), lev(tort(8, 4), tort(10, 'EC'), '· EC')] },
+      { say: '8 per 4 az 2, tehát kétszer EC egyenlő 10. Osztunk 2-vel: EC egyenlő 5 centi.',
+        show: [lev('2 · EC', '10', ': 2'), lev('EC', '5'), valasz('EC = <b>5 cm</b>')] },
+    ] },
+    // 9
+    { kicker: 'Párhuzamos szelők', title: 'Az A-alak: a párhuzamos szakasz', steps: [
+      { say: 'A párhuzamos szakaszokhoz viszont a két hasonló háromszög kell: a kis ADE és a nagy ABC. A nagy háromszög oldala nem a DB, hanem az egész AB: 8 meg 4, az 12 centi.',
+        show: [AAL, cs('a', { mutat: ['ec', 'kis', 'den'] }), sor('purple', '1', 'ADE ~ ABC,   AB = 8 + 4 = 12 cm')] },
+      { say: 'DE úgy aránylik a BC-hez, mint AD az AB-hez. A számokkal: DE per 18 egyenlő 8 per 12.',
+        show: [lev(tort('DE', 'BC'), tort('AD', 'AB')), lev(tort('DE', 18), tort(8, 12), '· 18')] },
+      { say: 'Szorzunk 18-cal: DE egyenlő 18-szor 8 per 12, vagyis 12 centi.', show: [lev('DE', tort('18 · 8', 12)), lev('DE', '12'), valasz('DE = <b>12 cm</b>')] },
       { say: 'Ez a téma legnagyobb csapdája! Ha a párhuzamos szakaszok is szerepelnek, mindig kis háromszög per nagy háromszög az arány, sosem rész per rész.',
         show: telj(jegyzet('Párhuzamos szakaszoknál: <b>kis / nagy</b> háromszög (8 : 12), nem rész / rész (8 : 4)!')) },
     ] },
-    // 9
+    // 10
     { kicker: 'Párhuzamos szelők', title: 'Az X-alak: a trapéz átlói', steps: [
       { say: 'Egy trapéz alapjai 15 és 10 centi, a magassága 10 centi. Az átlók az M pontban metszik egymást. Mekkora az ABM és a CDM háromszög területe?',
         show: [XAL, sor('blue', '❓', 'T(ABM) = ?   T(CDM) = ?')] },
       { say: 'Az M-nél csúcsszögek vannak, a párhuzamos alapoknál pedig váltószögek. Két szög egyenlő, tehát a két háromszög hasonló. Az arány 15 a 10-hez, vagyis 3 a 2-höz.',
         show: [cs('x', { mutat: ['t1', 't2'] }), sor('purple', '1', `csúcsszög + váltószög:   ABM ~ CDM,   λ = ${tort(15, 10)} = ${tort(3, 2)}`)] },
-      { say: 'A magasságok aránya is 3 a 2-höz, az összegük 10 centi. Tehát 6 és 4 centi.',
-        show: [cs('x', { mutat: ['mag'] }), sor('purple', '2', 'magasságok: 3 : 2,  összegük 10   ⟶   6 cm és 4 cm')] },
+      { say: 'A magasságok aránya is 3 a 2-höz, legyenek 3x és 2x. Az összegük a trapéz magassága: 3x plusz 2x egyenlő 10, vagyis 5x egyenlő 10. Osztunk 5-tel: x egyenlő 2, tehát a magasságok 6 és 4 centi.',
+        show: [lev('3x + 2x', '10'), lev('5x', '10', ': 5'), lev('x', '2', 'magasságok: 6 és 4'), cs('x', { mutat: ['mag'] })] },
       { say: 'A területek: 15-ször 6 per 2, az 45. 10-szer 4 per 2, az 20 négyzetcenti.',
-        show: valasz(`T = ${tort('15 · 6', 2)} = <b>45 ${CM2}</b>,   ${tort('10 · 4', 2)} = <b>20 ${CM2}</b>`) },
+        show: [SZ(150, 330)('T(ABM)', `${tort('15 · 6', 2)} = <b>45 ${CM2}</b>`, null, { uj: true }), SZ(150, 330)('T(CDM)', `${tort('10 · 4', 2)} = <b>20 ${CM2}</b>`)] },
       { say: 'Figyeld meg: az oldalak aránya 3 a 2-höz, a területeké viszont 45 a 20-hoz, vagyis 9 a 4-hez. Ez a 3 ketted négyzete! Nem véletlen, mindjárt meglátod.',
         show: telj(sor('amber', '👀', `${tort(45, 20)} = ${tort(9, 4)} = (${tort(3, 2)})<sup>2</sup>`)) },
     ] },
-    // 10
+    // 11
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 1.', steps: [
       { say: 'Most te jössz! Az a) részben az ABC háromszögben DE párhuzamos BC-vel, AD 6, DB 3, BC 12 centi. Mekkora DE? A b) részben egy 2 méteres karó árnyéka 1,5 méter, ugyanekkor egy fa árnyéka 9 méter. Milyen magas a fa? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
-        show: [telj({ t: 'feladat', n: 0, szint: 1, html: 'a)  ABC háromszög, DE ∥ BC,  AD = 6 cm,  DB = 3 cm,  BC = 12 cm.   DE = ?\nb)  Egy 2 m-es karó árnyéka 1,5 m, egy fáé ugyanekkor 9 m.   Milyen magas a fa?' }), telj(SZUNET().show)], pause: 5 },
-      { say: 'Az a) részben az egész AB oldal 6 plusz 3, az 9. DE úgy aránylik a 12-höz, mint 6 a 9-hez, tehát 8 centi.',
-        show: [FA, sor('blue', 'a', `AB = 9:   DE = 12 · ${tort(6, 9)} = <b>8 cm</b>`)] },
-      { say: 'A b) részben a magasság és az árnyék aránya mindkettőnél ugyanaz: h per 9 egyenlő 2 per 1,5.',
-        show: sor('green', 'b', `${tort('h', 9)} = ${tort(2, '1,5')}   ⟶   h = 9 · ${tort(2, '1,5')} = <b>12 m</b>`) },
+        show: [telj({ t: 'feladat', n: 0, szint: 1, html: 'a)  ABC háromszög, DE ∥ BC,  AD = 6 cm,  DB = 3 cm,  BC = 12 cm.   DE = ?\nb)  Egy 2 m-es karó árnyéka 1,5 m, egy fáé ugyanekkor 9 m.   Milyen magas a fa?' }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
+      { say: 'Az a) részben az egész AB oldal 6 plusz 3, az 9. DE úgy aránylik a 12-höz, mint 6 a 9-hez.',
+        show: [FA, sor('blue', 'a', 'AB = 6 + 3 = 9'), lev(tort('DE', 12), tort(6, 9), '· 12')] },
+      { say: 'Szorzunk 12-vel: DE egyenlő 8 centi.', show: lev('DE', '<b>8 cm</b>') },
+      { say: 'A b) részben a magasság és az árnyék aránya mindkettőnél ugyanaz: h per 9 egyenlő 2 per 1,5. Szorzunk 9-cel: h egyenlő 18 per 1,5, vagyis 12 méter.',
+        show: [lev(tort('h', 9), tort(2, '1,5'), '· 9', { uj: true }), lev('h', `${tort(18, '1,5')} = <b>12 m</b>`)] },
       { say: 'Ha az a) részben 24 jött ki, rész per részt számoltál. Józan ésszel is látszik: a DE nem lehet hosszabb a BC-nél!',
         show: jegyzet('DE = 24? Az a 6 : 3 arány. A DE rövidebb, mint a BC!') },
     ] },
-    // 11
+    // 12
     { kicker: 'Kerület és terület', title: 'Hogyan változik a kerület és a terület?', steps: [
       { say: 'Nagyítsunk egy háromszöget a kétszeresére! Minden oldala kétszeres, így a kerülete is kétszeres. És a területe? Nézd: négy eredeti háromszög fér bele!',
         show: [NEGY, cs('t', { mutat: ['negy'] }), sor('blue', '1', 'λ = 2:   kerület · 2,   terület · <b>4</b>')] },
       { say: 'Általánosan: a kerület és minden hossz lambdaszoros, a terület viszont lambda négyzetszeres.',
         show: eredmeny(`${tort('K′', 'K')} = λ        ${tort('T′', 'T')} = ${N('λ')}`) },
-      { say: 'Példa: két hasonló háromszög kerülete 18 és 30 centi, a kisebb területe 18 négyzetcenti. A lambda 30 per 18, vagyis 5 harmad. A nagyobb területe 18-szor 25 kilenced, az 50 négyzetcenti.',
-        show: sor('green', '2', `λ = ${tort(30, 18)} = ${tort(5, 3)}   ⟶   T′ = 18 · ${tort(25, 9)} = <b>50 ${CM2}</b>`) },
+      { say: 'Példa: két hasonló háromszög kerülete 18 és 30 centi, a kisebb területe 18 négyzetcenti. A lambda 30 per 18, vagyis 5 harmad.',
+        show: sor('green', '2', `K = 18, K′ = 30, T = 18:   λ = ${tort(30, 18)} = ${tort(5, 3)}`) },
+      { say: 'A területek aránya ennek a négyzete: T vessző per 18 egyenlő 25 kilenced. Szorzunk 18-cal: T vessző egyenlő 50 négyzetcenti.',
+        show: [lev(tort('T′', 18), `(${tort(5, 3)})<sup>2</sup> = ${tort(25, 9)}`, '· 18'), lev('T′', `50 ${CM2}`)] },
       { say: 'Visszafelé gyököt vonunk: ha a területek aránya 9, az oldalaké gyök 9, vagyis 3.',
         show: sor('purple', '3', `λ = √(T′ : T)      pl. T′ : T = 9 ⟶ λ = 3`) },
       { say: 'A méretarányt a 7.1-es videóból már ismered. Egy 1 a 20 ezerhez térképen 1 centi 200 méter. De 1 négyzetcenti az 200-szor 200, vagyis 40 ezer négyzetméter, az 4 hektár! Egy 5 négyzetcentis park tehát 20 hektáros.',
         show: telj(sor('amber', '🗺️', `1 : 20 000:   1 cm ⟶ 200 m,   1 ${CM2} ⟶ (200 m)<sup>2</sup> = 40 000 m<sup>2</sup> = 4 ha;      5 ${CM2} ⟶ <b>20 ha</b>`)) },
     ] },
-    // 12
+    // 13
     { kicker: 'Derékszögű háromszög', title: 'Egy magasság, három hasonló háromszög', steps: [
       { say: 'Vegyél egy derékszögű háromszöget, és húzd meg az átfogóhoz tartozó magasságát! A D talppont az átfogót két szeletre osztja: q és p.',
         show: [HAROM, cs('m', { mutat: ['m', 'q', 'p', 'a', 'b'] }), sor('blue', '1', 'm: magasság;   p + q = c   (az átfogó)')] },
@@ -250,33 +262,39 @@ module.exports = {
       { say: 'A két tétel, ami most jön, ebből a hasonlóságból következik. A teljes bizonyítást az emelt szintű videóban látod.',
         show: telj(jegyzet('Ebből jön a magasságtétel és a befogótétel (bizonyítás: emelt szintű videó).')) },
     ] },
-    // 13
+    // 14
     { kicker: 'A két tétel', title: 'Magasságtétel és befogótétel', steps: [
       { say: 'A magasságtétel: a magasság négyzete egyenlő a két szelet szorzatával. Más szóval a magasság a két szelet mértani közepe.',
         show: [TETEL, eredmeny(`Magasságtétel:   ${N('m')} = p · q`)] },
       { say: 'A befogótétel: a befogó négyzete egyenlő az átfogó és a befogó saját vetületének szorzatával.',
         show: eredmeny(`Befogótétel:  ${N('a')} = c · p,   ${N('b')} = c · q`) },
-      { say: 'Nézzük számokkal! A szeletek 9 és 4 centi. A magasság 4-szer 9 gyöke, az 6 centi.',
-        show: [cs('g', { mutat: ['mn'] }), sor('purple', '1', 'm = √(4 · 9) = √36 = <b>6 cm</b>')] },
-      { say: 'Az átfogó 13. Az a befogó 13-szor 4 gyöke, körülbelül 7,21, a b befogó 13-szor 9 gyöke, körülbelül 10,82 centi.',
-        show: [cs('g', { mutat: ['a', 'b'] }), sor('green', '2', 'c = 13:   a = √(13 · 4) ≈ <b>7,21 cm</b>,   b = √(13 · 9) ≈ <b>10,82 cm</b>')] },
+    ] },
+    // 15
+    { kicker: 'A két tétel', title: 'A két tétel számokkal', steps: [
+      { say: 'Nézzük számokkal! A szeletek 9 és 4 centi. A magasságtétel: m négyzet egyenlő 4-szer 9, az 36. Gyököt vonunk: a magasság 6 centi.',
+        show: [TETEL, cs('g', { mutat: ['mn'] }), lev(N('m'), '4 · 9 = 36', '√'), lev('m', '6')] },
+      { say: 'Az átfogó 4 meg 9, az 13. Az a befogó vetülete a 4-es szelet: a négyzet egyenlő 13-szor 4, az 52. Gyököt vonunk: a körülbelül 7,21 centi.',
+        show: [cs('g', { mutat: ['a'] }), lev(N('a'), '13 · 4 = 52', '√', { uj: true }), lev('a', '7,21', null, { jel: '≈' })] },
+      { say: 'A b befogó vetülete a 9-es szelet: b négyzet egyenlő 13-szor 9, az 117. Gyököt vonunk: b körülbelül 10,82 centi.',
+        show: [cs('g', { mutat: ['b'] }), lev(N('b'), '13 · 9 = 117', '√', { uj: true }), lev('b', '10,82', null, { jel: '≈' })] },
       { say: 'A terület az átfogóval és a magassággal: 13-szor 6 per 2, az 39 négyzetcenti. Ellenőrzés a két befogóval: gyök 52-ször gyök 117 per 2, az is 39.',
         show: telj(sor('green', '✓', `T = ${tort('13 · 6', 2)} = <b>39 ${CM2}</b>      Ellenőrzés: ${tort('√52 · √117', 2)} = ${tort(78, 2)} = 39 ✓`)) },
     ] },
-    // 14
+    // 16
     { kicker: 'A két tétel', title: 'Visszafelé: egy befogóból és a vetületéből', steps: [
       { say: 'Az egyik befogó 10 centi, a vetülete az átfogón 5 centi. Mekkora az átfogó, a másik befogó és a magasság?',
         show: [VISSZA, sor('blue', '❓', 'a = 10 cm,   p = 5 cm;   c, b, m = ?')] },
-      { say: 'A befogótétel: 10 négyzet egyenlő c-szer 5. Az átfogó 100 per 5, az 20 centi.',
-        show: sor('green', '1', `${N(10)} = c · 5   ⟶   c = <b>20 cm</b>`) },
-      { say: 'A másik szelet 20 mínusz 5, az 15. A másik befogó 20-szor 15 gyöke, gyök 300, körülbelül 17,32 centi.',
-        show: sor('green', '2', 'q = 15:   b = √(20 · 15) = √300 ≈ <b>17,32 cm</b>') },
-      { say: 'A magasság 5-ször 15 gyöke, gyök 75, körülbelül 8,66 centi.', show: sor('purple', '3', 'm = √(5 · 15) = √75 ≈ <b>8,66 cm</b>') },
+      { say: 'A befogótétel: 10 négyzet egyenlő c-szer 5, vagyis 100 egyenlő 5c. Osztunk 5-tel: az átfogó 20 centi.',
+        show: [lev(N(10), 'c · 5'), lev('100', '5c', ': 5'), lev('20', 'c', 'q = 20 − 5 = 15')] },
+      { say: 'A másik szelet 20 mínusz 5, az 15. Újra a befogótétel: b négyzet egyenlő 20-szor 15, az 300. Gyököt vonunk: b körülbelül 17,32 centi.',
+        show: [lev(N('b'), '20 · 15 = 300', '√', { uj: true }), lev('b', '17,32', null, { jel: '≈' })] },
+      { say: 'A magasságtétel: m négyzet egyenlő 5-ször 15, az 75. Gyököt vonunk: m körülbelül 8,66 centi.',
+        show: [lev(N('m'), '5 · 15 = 75', '√', { uj: true }), lev('m', '8,66', null, { jel: '≈' }), valasz('c = <b>20</b>,   b ≈ <b>17,32</b>,   m ≈ <b>8,66 cm</b>')] },
       { say: 'Ellenőrizz Pitagorasz-tétellel: 100 plusz 300 az 400, ez 20 négyzete. Stimmel!', show: sor('green', '✓', `Ellenőrzés: ${N(10)} + 300 = 400 = ${N(20)} ✓`) },
       { say: 'Melyik vetület tartozik melyik befogóhoz? Amelyikkel közös csúcsa van az átfogón. A betűket ne magold, mert a feladatok felcserélhetik őket!',
         show: telj(jegyzet('befogó² = teljes átfogó · a befogó <b>alatti</b> vetület   (közös csúcs az átfogón)')) },
     ] },
-    // 15
+    // 17
     { kicker: 'Csapdák', title: 'Tipikus hibák', steps: [
       { say: 'Öt hiba, amit kerülj el! Az első: a területet is lambdával szorzod. Ha az oldal háromszoros, a terület kilencszeres.',
         show: sor('red', '1', `terület: · ${N('λ')}      (λ = 3 ⟶ T · 9, nem T · 3)`) },
@@ -289,19 +307,29 @@ module.exports = {
       { say: 'Az ötödik: rossz oldalakat párosítasz. Az egyenlő szögekkel szemközti oldalak tartoznak össze, vagy tedd nagyság szerint sorba az oldalakat!',
         show: sor('red', '5', 'egyenlő szögekkel <b>szemközti</b> oldalak tartoznak össze') },
     ] },
-    // 16
+    // 18
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 2.', steps: [
       { say: 'Most te jössz! Az a) részben egy derékszögű háromszög befogói 6 és 8 centisek. Mekkora az átfogó, a két vetület és az átfogóhoz tartozó magasság? A b) részben két hasonló sokszög kerületének aránya 3 a 4-hez, a kisebb területe 27 négyzetcenti. Mekkora a nagyobbé? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
-        show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  Derékszögű háromszög, a = 6 cm,  b = 8 cm.   c = ?   p = ?   q = ?   m = ?\nb)  Két hasonló sokszög: K₁ : K₂ = 3 : 4,  T₁ = 27 cm².   T₂ = ?' }), telj(SZUNET().show)], pause: 5 },
-      { say: 'Az a) részben az átfogó Pitagorasz-tétellel 10. A befogótételből p egyenlő 36 per 10, az 3,6, és q egyenlő 64 per 10, az 6,4 centi. Az összegük tényleg 10.',
-        show: sor('blue', 'a', `c = 10;   p = ${tort(36, 10)} = <b>3,6 cm</b>,   q = ${tort(64, 10)} = <b>6,4 cm</b>      (3,6 + 6,4 = 10 ✓)`) },
-      { say: 'A magasság: 3,6-szer 6,4 gyöke, az 4,8 centi. Kétféle területből is ez jön ki: 6-szor 8 per 10.',
-        show: sor('purple', '→', `m = √(3,6 · 6,4) = √23,04 = <b>4,8 cm</b>      (${tort('6 · 8', 10)} = 4,8 ✓)`) },
-      { say: 'A b) részben a lambda 4 harmad, a területek aránya 16 kilenced. 27-szer 16 kilenced, az 48 négyzetcenti.',
-        show: sor('green', 'b', `T₂ = 27 · (${tort(4, 3)})<sup>2</sup> = 27 · ${tort(16, 9)} = <b>48 ${CM2}</b>`) },
+        show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  Derékszögű háromszög, a = 6 cm,  b = 8 cm.   c = ?   p = ?   q = ?   m = ?\nb)  Két hasonló sokszög: K₁ : K₂ = 3 : 4,  T₁ = 27 cm².   T₂ = ?' }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
+      { say: 'Az a) részben az átfogó Pitagorasz-tétellel: 6 négyzet plusz 8 négyzet egyenlő c négyzet, vagyis 100 egyenlő c négyzet. Gyököt vonunk: c egyenlő 10.',
+        show: [lev(`${N(6)} + ${N(8)}`, N('c')), lev('100', N('c'), '√'), lev('10', 'c')] },
+    ] },
+    // 19
+    { kicker: 'Gyakorlás', title: 'Most te jössz! – 2.: vetületek, magasság', steps: [
+      { say: 'Jöhet a befogótétel! 6 négyzet egyenlő 10-szer p. Osztunk 10-zel: p egyenlő 3,6 centi.', show: [lev(N(6), '10p', ': 10'), lev('3,6', 'p')] },
+      { say: 'A másik befogóval: 8 négyzet egyenlő 10-szer q. Osztunk 10-zel: q egyenlő 6,4 centi. Az összegük tényleg 10.',
+        show: [lev(N(8), '10q', ': 10', { uj: true }), lev('6,4', 'q', '3,6 + 6,4 = 10 ✓')] },
+      { say: 'A magasságtétel: m négyzet egyenlő 3,6-szer 6,4, az 23,04. Gyököt vonunk: m egyenlő 4,8 centi. Kétféle területből is ez jön ki: 6-szor 8 per 10.',
+        show: [lev(N('m'), '3,6 · 6,4 = 23,04', '√', { uj: true }), lev('m', '4,8', `${tort('6 · 8', 10)} = 4,8 ✓`), valasz('c = <b>10</b>,   p = <b>3,6</b>,   q = <b>6,4</b>,   m = <b>4,8 cm</b>')] },
+    ] },
+    // 20
+    { kicker: 'Gyakorlás', title: 'Most te jössz! – 2.: a b) rész', steps: [
+      { say: 'A b) részben a lambda 4 harmad, a területek aránya ennek a négyzete, 16 kilenced.',
+        show: [sor('green', 'b', `λ = ${tort(4, 3)},   T₁ = 27 ${CM2}`), lev(tort('T₂', 27), `(${tort(4, 3)})<sup>2</sup>`), lev(tort('T₂', 27), tort(16, 9), '· 27')] },
+      { say: 'Szorzunk 27-tel: a nagyobb terület 48 négyzetcenti.', show: [lev('T₂', '48'), valasz(`T₂ = <b>48 ${CM2}</b>`)] },
       { say: 'Ha 36 jött ki, a 4 harmadot elfelejtetted négyzetre emelni.', show: jegyzet('36? Ez 27 · 4/3: a területhez a λ² kell!') },
     ] },
-    // 17
+    // 21
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! A középpontos hasonlóság a szögeket megtartja, a hosszakat lambda abszolútértékszeresére változtatja.',
         show: sor('blue', '1', 'középpontos hasonlóság: szögek maradnak, A′B′ = |λ| · AB') },

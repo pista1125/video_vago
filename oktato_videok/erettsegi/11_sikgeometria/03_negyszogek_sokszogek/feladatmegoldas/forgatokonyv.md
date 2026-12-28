@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–18. dia)
+3. **A lecke** (02–23. dia)
 
 ---
 
@@ -99,8 +99,17 @@ Hány oldalú a szabályos sokszög? | [⏸ Állítsd meg a videót! – 5 mp-es
 ▸ Rajzold le! A két átló az A csúcsból indul, és a három darab egymás mellett fekszik.
 <sub>🖥️ képernyőn: [ábra: nyolcszög, az A csúcsból két átló: háromszög, négyszög, ötszög] | [ábra: új rész megjelenik] | a darabok szögei együtt kiadják a sokszög szögeit</sub>
 
-▸ A darabok szögösszegei: 180, 360 és 540 fok, együtt 1080 fok. Ez a sokszög belső szögeinek összege: n mínusz 2-szer 180 egyenlő 1080, tehát n egyenlő 8.
-<sub>🖥️ képernyőn: 180° + 360° + 540° = 1080° = (n − 2) · 180°   ⟶   n − 2 = 6   ⟶   n = 8</sub>
+---
+
+## 05. dia – 2. megoldás: a szögek összegéből
+
+🎙️ Hangfájl: **05**
+
+A darabok szögösszegei: 180, 360 és 540 fok, együtt 1080 fok. Ez a sokszög belső szögeinek összege: 1080 egyenlő n mínusz 2-szer 180.
+<sub>🖥️ képernyőn: [ábra: nyolcszög, az A csúcsból két átló: háromszög, négyszög, ötszög] | [ábra: új rész megjelenik] | 180° + 360° + 540° = 1080° | 1080° = (n − 2) · 180°   | : 180°</sub>
+
+▸ Osztok 180-nal: 6 egyenlő n mínusz 2. Hozzáadok 2-t: n egyenlő 8.
+<sub>🖥️ képernyőn: 6 = n − 2   | + 2 | 8 = n</sub>
 
 ▸ Ellenőrzés oldalszámlálással: a darabok oldalai együtt 3 plusz 4 plusz 5, az 12. Ebben a két átló kétszer szerepel, ez 4. Marad 8 oldal.
 <sub>🖥️ képernyőn: Ellenőrzés: 3 + 4 + 5 − 2 · 2 = 8 oldal ✓ | ✓ A sokszög nyolcszög.          (2 pont)</sub>
@@ -110,9 +119,9 @@ Hány oldalú a szabályos sokszög? | [⏸ Állítsd meg a videót! – 5 mp-es
 
 ---
 
-## 05. dia – A szabályos tízszög belső szöge
+## 06. dia – A szabályos tízszög belső szöge
 
-🎙️ Hangfájl: **05**
+🎙️ Hangfájl: **06**
 
 A harmadik feladat 2024 májusából, 3 pontért. Egy szabályos tízszög egy oldalának hossza 10 centi. Igazold, hogy a tízszög egy belső szöge 144 fokos! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (2024. május · II. rész, 14. a), 3 pont): Egy szabályos tízszög egy oldalának hossza 10 cm.
@@ -122,20 +131,32 @@ a) Igazolja, hogy a tízszög egy belső szöge 144°-os! | [⏸ Állítsd meg a
 ▸ Igazolni kell, tehát nem elég leírni a 144-et, le kell vezetni! Az első út: a tízszög belső szögeinek összege 8-szor 180, az 1440 fok.
 <sub>🖥️ képernyőn: [ábra: szabályos tízszög a középpontjával] | [ábra: új rész megjelenik] | (10 − 2) · 180° = 1440°</sub>
 
-▸ A szabályos tízszög szögei egyenlők, így egy szög 1440 osztva 10-zel, vagyis 144 fok, valóban.
-<sub>🖥️ képernyőn: 1440° : 10 = 144° ✓</sub>
-
-▸ A második út a külső szöggel: 360 osztva 10-zel, az 36 fok, és 180 mínusz 36 az 144.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | külső szög: 360° : 10 = 36°   ⟶   180° − 36° = 144° ✓</sub>
-
-▸ A harmadik út: a középpontból tíz egyenlő szárú háromszögre bontjuk. A szárszög 36 fok, az alapon fekvő szögek 72 fokosak, és egy belső szög két ilyen, 144.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (180° − 36°) : 2 = 72°   ⟶   2 · 72° = 144° ✓ | Pontozás: összeg 1440°: 1 + egyenlő szögek: 1 + 144°: 1</sub>
+▸ A szabályos tízszögnek tíz egyenlő szöge van. Ha egy szög x, akkor 10x egyenlő 1440 fok. Osztok 10-zel: x egyenlő 144 fok, valóban.
+<sub>🖥️ képernyőn: 10x = 1440°   | : 10 | x = 144° ✓</sub>
 
 ---
 
-## 06. dia – A három egyenlő oldalú trapéz
+## 07. dia – 3. megoldás: még két út
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **07**
+
+A második út a külső szöggel megy. A tíz egyenlő külső szög összege 360 fok, tehát egy külső szög 360 osztva 10-zel, az 36 fok.
+<sub>🖥️ képernyőn: [ábra: szabályos tízszög a külső szöggel] | [ábra: új rész megjelenik] | külső szög: 360° : 10 = 36°</sub>
+
+▸ A belső és a külső szög együtt 180 fok: x plusz 36 egyenlő 180. Kivonok 36-ot: x egyenlő 144 fok.
+<sub>🖥️ képernyőn: x + 36° = 180°   | − 36° | x = 144° ✓</sub>
+
+▸ A harmadik út: a középpontból tíz egyenlő szárú háromszögre bontjuk. A szárszög 36 fok, az alapon fekvő két szög legyen y. Ekkor 2y plusz 36 egyenlő 180. Kivonok 36-ot: 2y egyenlő 144.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | egyenlő szárú háromszög: a szárszög 36° | 2y + 36° = 180°   | − 36° | 2y = 144° ✓</sub>
+
+▸ A tízszög egy belső szöge éppen két ilyen alapon fekvő szögből áll, tehát 144 fok. Ez 3 pont: 1 az összegért, 1 az egyenlő szögekért, 1 a 144 fokért.
+<sub>🖥️ képernyőn: ✓ a belső szög valóban 144° | Pontozás: összeg 1440°: 1 + egyenlő szögek: 1 + 144°: 1</sub>
+
+---
+
+## 08. dia – A három egyenlő oldalú trapéz
+
+🎙️ Hangfájl: **08**
 
 A negyedik feladat 2023 májusából, 3 pontért. Az ABCD trapéz AB alapja 24 centi, a többi oldala 12 centi hosszú. Igazold, hogy a trapéz A csúcsánál lévő belső szög 60 fokos! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2023. május · II. rész, 17. a), 3 pont): Az ABCD trapéz AB alapja 24 cm, a többi oldala 12 cm hosszú.
@@ -150,9 +171,9 @@ a) Igazolja, hogy a trapéz A csúcsánál lévő belső szög 60°-os! | [⏸ �
 
 ---
 
-## 07. dia – 4. megoldás: a fél szabályos háromszög
+## 09. dia – 4. megoldás: a fél szabályos háromszög
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **09**
 
 Az ATD derékszögű háromszögben az AT befogó 6, az AD átfogó 12: a befogó éppen az átfogó fele. Ez egy szabályos háromszög fele!
 <sub>🖥️ képernyőn: [ábra: trapéz a D-ből húzott magassággal] | [ábra: új rész megjelenik] | AT = 6 = AD : 2   ⟶   az ATD egy 12 cm oldalú szabályos háromszög fele</sub>
@@ -168,9 +189,9 @@ Az ATD derékszögű háromszögben az AT befogó 6, az AD átfogó 12: a befog�
 
 ---
 
-## 08. dia – Négyszögek a Venn-diagramon
+## 10. dia – Négyszögek a Venn-diagramon
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **10**
 
 Az ötödik feladat 2023 októberéből, 7 pontért. A H alaphalmaz a négyszögek halmaza. A Venn-diagram három részhalmaza: az átlói egyenlők, az átlói merőlegesek, és az átlói felezik egymást. Írd be a megfelelő részbe: N, egy négyzet. T, egy 3-szor 5 centis téglalap. R, egy 60 fokos szögű rombusz. P, egy 3 és 5 centis oldalú, 60 fokos szögű paralelogramma. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2023. október · II. rész, 15. a), 7 pont): A H alaphalmaz a négyszögek halmaza. Az alábbi Venn-diagramon a H három részhalmaza látható (átlói egyenlő hosszúak; átlói merőlegesek; átlói felezik egymást). Írja be az alábbi négyszögek betűjelét a diagram megfelelő részébe!
@@ -184,9 +205,9 @@ P: Egy paralelogramma, melynek oldalai 3, illetve 5 cm hosszúak, és egyik szö
 
 ---
 
-## 09. dia – 5. megoldás: a betűk helye
+## 11. dia – 5. megoldás: a betűk helye
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **11**
 
 A négyzet átlói egyenlők, merőlegesek és felezik egymást: N a közepére kerül.
 <sub>🖥️ képernyőn: [Venn-diagram: alaphalmaz, átlói egyenlők, átlói merőlegesek, átlói felezik egymást megrajzolása] | [ábra: 1 elem a helyére, E∩M∩F besatírozása]</sub>
@@ -205,9 +226,9 @@ A négyzet átlói egyenlők, merőlegesek és felezik egymást: N a közepére 
 
 ---
 
-## 10. dia – A deltoid átlói
+## 12. dia – A deltoid átlói
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **12**
 
 A hatodik egy gyakorló feladat. Az ABCD deltoidban AB és AD 13 centi, CB és CD 20 centi, a BD átló 24 centi. Az a) részben számítsd ki az AC átló hosszát! A b) részben a deltoid kerületét és területét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (Gyakorló feladat): Az ABCD deltoidban AB = AD = 13 cm, CB = CD = 20 cm, a BD átló 24 cm hosszú.
@@ -218,32 +239,44 @@ b) Számítsd ki a deltoid kerületét és területét! | [⏸ Állítsd meg a v
 ▸ Az ábra: az AC a szimmetriatengely. Merőleges a BD átlóra, és felezi azt. Az E metszéspontnál a BD két 12 centis darabra esik.
 <sub>🖥️ képernyőn: [ábra: deltoid: AB = AD = 13, CB = CD = 20, BD = 24] | [ábra: új rész megjelenik] | AC ⊥ BD, és E felezi BD-t:  BE = ED = 12 cm</sub>
 
-▸ Az AC két darabból áll. A sárga háromszögben: 169 mínusz 144, az 25, tehát AE egyenlő 5.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AE = √(132 − 122) = √25 = 5 cm</sub>
-
 ---
 
-## 11. dia – 6. megoldás: átló, kerület, terület
+## 13. dia – 6. megoldás: az AC átló
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **13**
 
-A kék háromszögben: 400 mínusz 144, az 256, tehát EC egyenlő 16. Az AC átló 5 plusz 16, vagyis 21 centi.
-<sub>🖥️ képernyőn: [ábra: deltoid a két derékszögű háromszöggel] | [ábra: új rész megjelenik] | EC = √(202 − 122) = √256 = 16 cm   ⟶   AC = 5 + 16 = 21 cm</sub>
+Az AC két darabból áll: AE és EC. A sárga háromszög derékszögű: AE négyzet plusz 12 négyzet egyenlő 13 négyzet. Kivonok 144-et: AE négyzet egyenlő 25. Gyököt vonok: 5.
+<sub>🖥️ képernyőn: [ábra: deltoid a két derékszögű háromszöggel] | [ábra: új rész megjelenik] | AE² + 12² = 13²   | − 144 | AE² = 25   | √ | AE = 5 | [ábra: új rész megjelenik]</sub>
 
-▸ A kerület: kétszer 13 plusz kétszer 20, az 66 centi. A terület az átlók szorzatának a fele: 21-szer 24 per 2, az 252 négyzetcenti.
-<sub>🖥️ képernyőn: K = 2 · 13 + 2 · 20 = 66 cm      T = (21 · 24)/(2) = 252 cm²</sub>
+▸ A kék háromszögben EC négyzet plusz 12 négyzet egyenlő 20 négyzet. Kivonok 144-et: EC négyzet egyenlő 256. Gyököt vonok: 16.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | EC² + 12² = 20²   | − 144 | EC² = 256   | √ | EC = 16 | [ábra: új rész megjelenik]</sub>
 
-▸ Ellenőrzés: a deltoid két egybevágó háromszögből áll, ABC és ADC. Egy ilyen 21-szer 12 per 2, az 126, kétszer 252. Stimmel!
-<sub>🖥️ képernyőn: Ellenőrzés: 2 · (21 · 12)/(2) = 2 · 126 = 252 cm² ✓ | ✓ AC = 21 cm,   K = 66 cm,   T = 252 cm²</sub>
+▸ Az AC átló 5 plusz 16, vagyis 21 centi.
+<sub>🖥️ képernyőn: ✓ AC = 5 + 16 = 21 cm</sub>
 
 ▸ A tipikus hiba: az AC-t egyetlen Pitagorasz-tétellel akarod kiszámolni. Az AC nem oldal: két derékszögű háromszögből jön össze!
 <sub>🖥️ képernyőn: A szimmetriaátló két darabból áll: két Pitagorasz-tétel kell!</sub>
 
 ---
 
-## 12. dia – Húrtrapéz alakú virágágyás
+## 14. dia – 6. megoldás: kerület és terület
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **14**
+
+A kerület: kétszer 13 plusz kétszer 20, az 66 centi.
+<sub>🖥️ képernyőn: [ábra: deltoid a két átlójával] | [ábra: új rész megjelenik] | K = 2 · 13 + 2 · 20 | K = 66 cm</sub>
+
+▸ A terület az átlók szorzatának a fele: 21-szer 24 per 2, az 252 négyzetcenti.
+<sub>🖥️ képernyőn: T = (21 · 24)/(2) | T = 252 cm²</sub>
+
+▸ Ellenőrzés: a deltoid két egybevágó háromszögből áll, ABC és ADC. Egy ilyen 21-szer 12 per 2, az 126, kétszer 252. Stimmel!
+<sub>🖥️ képernyőn: Ellenőrzés: 2 · (21 · 12)/(2) = 2 · 126 = 252 cm² ✓ | ✓ AC = 21 cm,   K = 66 cm,   T = 252 cm²</sub>
+
+---
+
+## 15. dia – Húrtrapéz alakú virágágyás
+
+🎙️ Hangfájl: **15**
 
 A hetedik is gyakorló feladat. Egy húrtrapéz alakú virágágyás párhuzamos oldalai 26 és 10 méter, a szárai 17 méter hosszúak. Az a) részben: hány méter szegélykő kell körbe? A b) részben: mekkora a területe? A c) részben: milyen hosszú az átlója? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Egy húrtrapéz alakú virágágyás párhuzamos oldalai 26 m és 10 m, szárai 17 m hosszúak.
@@ -255,20 +288,35 @@ c) Milyen hosszú az ágyás átlója? | [⏸ Állítsd meg a videót! – 5 mp-
 ▸ Az a) rész egyszerű: a kerület 26 plusz 10 plusz kétszer 17, az 70 méter.
 <sub>🖥️ képernyőn: [ábra: húrtrapéz: alapjai 26 és 10, szárai 17] | K = 26 + 10 + 2 · 17 = 70 m</sub>
 
-▸ A b) részhez kell a magasság. Húzd be a D-ből! A levágott darab 26 mínusz 10, osztva 2-vel, az 8 méter.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AT = (26 − 10)/(2) = 8 m,   m = √(172 − 82) = √225 = 15 m</sub>
+---
 
-▸ A magasság: 289 mínusz 64, az 225, a gyöke 15 méter. A terület: az alapok átlaga 18, szorozva 15-tel, az 270 négyzetméter.
-<sub>🖥️ képernyőn: T = (26 + 10)/(2) · 15 = 18 · 15 = 270 m²</sub>
+## 16. dia – 7. megoldás: magasság és terület
+
+🎙️ Hangfájl: **16**
+
+A b) részhez kell a magasság. Húzd be a D-ből! A levágott darab 26 mínusz 10, osztva 2-vel, az 8 méter.
+<sub>🖥️ képernyőn: [ábra: húrtrapéz a D-ből húzott magassággal] | [ábra: új rész megjelenik] | AT = (26 − 10)/(2) = 8 m</sub>
+
+▸ Az ATD háromszögben Pitagorasz-tétel: m négyzet plusz 8 négyzet egyenlő 17 négyzet. Kivonok 64-et: 289 mínusz 64 az 225. Gyököt vonok: a magasság 15 méter.
+<sub>🖥️ képernyőn: m² + 8² = 17²   | − 64 | m² = 225   | √ | m = 15 | [ábra: új rész megjelenik]</sub>
+
+▸ A terület: az alapok átlaga 18, szorozva 15-tel, az 270 négyzetméter.
+<sub>🖥️ képernyőn: T = (26 + 10)/(2) · 15 | T = 18 · 15 = 270</sub>
+
+▸ A tipikus hiba: a levágott darabnak a teljes különbséget, 16-ot veszed. Akkor a magasság gyök 33, körülbelül 5,7 méter lenne, és minden további eredmény rossz. Mindig a különbség fele kell!
+<sub>🖥️ képernyőn: levágott darab: (a − c)/(2) = 8, nem 16!</sub>
 
 ---
 
-## 13. dia – 7. megoldás: az átló
+## 17. dia – 7. megoldás: az átló
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **17**
 
 A c) részben az AC átló egy újabb derékszögű háromszög átfogója. A C-ből húzott magasság talppontja az A-tól 8 plusz 10, vagyis 18 méterre van, és a befogó itt is 15.
-<sub>🖥️ képernyőn: [ábra: húrtrapéz az AC átlóval] | [ábra: új rész megjelenik] | AC = √(182 + 152) = √549 ≈ 23,4 m</sub>
+<sub>🖥️ képernyőn: [ábra: húrtrapéz az AC átlóval] | [ábra: új rész megjelenik] | befogók: 8 + 10 = 18 és 15,   átfogó: AC</sub>
+
+▸ Pitagorasz-tétel: 18 négyzet plusz 15 négyzet egyenlő AC négyzet. 324 plusz 225 az 549. Gyököt vonok: AC körülbelül 23,4 méter.
+<sub>🖥️ képernyőn: 18² + 15² = AC² | 549 = AC²   | √ | 23,4 ≈ AC</sub>
 
 ▸ Ellenőrzés: az átló hosszabb a szárnál, 17-nél, és rövidebb az alapnál, 26-nál. Ez rendben van.
 <sub>🖥️ képernyőn: Ellenőrzés: 17 &lt; 23,4 &lt; 26 ✓</sub>
@@ -276,14 +324,11 @@ A c) részben az AC átló egy újabb derékszögű háromszög átfogója. A C-
 ▸ A válaszok: 70 méter szegélykő, 270 négyzetméter terület, és körülbelül 23,4 méteres átló.
 <sub>🖥️ képernyőn: ✓ a) 70 m      b) 270 m²      c) ≈ 23,4 m</sub>
 
-▸ A tipikus hiba: a levágott darabnak a teljes különbséget, 16-ot veszed. Akkor a magasság gyök 33, körülbelül 5,7 méter lenne, és minden további eredmény rossz. Mindig a különbség fele kell!
-<sub>🖥️ képernyőn: levágott darab: (a − c)/(2) = 8, nem 16!</sub>
-
 ---
 
-## 14. dia – A szabályos hatszögbe írt téglalap
+## 18. dia – A szabályos hatszögbe írt téglalap
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **18**
 
 A nyolcadik, a legnehezebb, szintén gyakorló feladat. Az ABCDEF szabályos hatszög oldala 8 centi. Az a) részben: mekkora egy belső szöge? A b) részben: milyen hosszú az AC átló? A c) részben: az ACDF négyszög téglalap. Hány százaléka a területe a hatszög területének? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Az ABCDEF szabályos hatszög oldala 8 cm.
@@ -295,35 +340,53 @@ c) Az ACDF négyszög téglalap. Hány százaléka a területe a hatszög terül
 ▸ Az a) részben a külső szög 360 per 6, az 60 fok, a belső szög 120 fok.
 <sub>🖥️ képernyőn: [ábra: szabályos hatszög, oldala 8] | [ábra: új rész megjelenik] | külső szög: 360° : 6 = 60°   ⟶   belső szög: 120°</sub>
 
-▸ A b) részben az ABC háromszög egyenlő szárú, a szárszöge 120 fok. Húzd be B-ből a magasságot az AC-re, a talppontja M. A szárszög felét, 60 fokot kapunk, az A-nál pedig 30 fok van.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ABM∢ = 60°, BAM∢ = 30°: az ABM egy szabályos háromszög fele   ⟶   BM = 8 : 2 = 4 cm</sub>
+---
 
-▸ Az ABM egy szabályos háromszög fele, ezért BM a 8 fele, 4 centi. Pitagorasz-tétellel: AM négyzet egyenlő 64 mínusz 16, az 48. AM gyök 48, az AC ennek a kétszerese.
-<sub>🖥️ képernyőn: AM = √(82 − 42) = √48 = 4√3   ⟶   AC = 8√3 ≈ 13,9 cm</sub>
+## 19. dia – 8. megoldás: az AC átló
+
+🎙️ Hangfájl: **19**
+
+A b) részben az ABC háromszög egyenlő szárú, a szárszöge 120 fok. Húzd be B-ből a magasságot az AC-re, a talppontja M. A szárszög felét, 60 fokot kapunk, az A-nál pedig 30 fok van.
+<sub>🖥️ képernyőn: [ábra: szabályos hatszög, az AC átló és a B-ből húzott magasság] | [ábra: új rész megjelenik] | ABM∢ = 60°,   BAM∢ = 30°</sub>
+
+▸ Az ABM egy szabályos háromszög fele, ezért BM a 8 fele, 4 centi.
+<sub>🖥️ képernyőn: ABM: szabályos háromszög fele ⟶ BM = 4 cm</sub>
+
+▸ Pitagorasz-tétel: AM négyzet plusz 4 négyzet egyenlő 8 négyzet. Kivonok 16-ot: AM négyzet egyenlő 48. Gyököt vonok: AM gyök 48, vagyis 4 gyök 3.
+<sub>🖥️ képernyőn: AM² + 4² = 8²   | − 16 | AM² = 48   | √ | AM = √48 = 4√3</sub>
+
+▸ Az AC ennek a kétszerese: 8 gyök 3, körülbelül 13,9 centi.
+<sub>🖥️ képernyőn: AC = 2 · 4√3 | AC = 8√3 ≈ 13,9</sub>
+
+▸ A tipikus hiba: az AC-t 16-nak veszik, mintha az a hosszabb átló volna. A hosszabb átló az AD!
+<sub>🖥️ képernyőn: Hosszabb átló: AD = 2a = 16;   rövidebb átló: AC = a√3</sub>
 
 ---
 
-## 15. dia – 8. megoldás: területarány számolás nélkül
+## 20. dia – 8. megoldás: területarány számolás nélkül
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **20**
 
 A c) részben a téglalap oldalai AC és CD: 8 gyök 3-szor 8, az 64 gyök 3 négyzetcenti.
-<sub>🖥️ képernyőn: [ábra: szabályos hatszög, benne az ACDF téglalap] | [ábra: új rész megjelenik] | T(ACDF) = 8√3 · 8 = 64√3 cm²</sub>
+<sub>🖥️ képernyőn: [ábra: szabályos hatszög, benne az ACDF téglalap] | [ábra: új rész megjelenik] | TACDF = 8√3 · 8 = 64√3</sub>
 
 ▸ A hatszögből a téglalapon kívül két egybevágó háromszög marad, ABC és DEF. Egy ilyen alapja 8 gyök 3, magassága 4: a területe 16 gyök 3.
-<sub>🖥️ képernyőn: T(ABC) = (8√3 · 4)/(2) = 16√3   ⟶   T(hatszög) = 64√3 + 2 · 16√3 = 96√3 cm²</sub>
+<sub>🖥️ képernyőn: TABC = (8√3 · 4)/(2) = 16√3</sub>
+
+▸ A hatszög területe tehát 64 gyök 3 meg kétszer 16 gyök 3, az 96 gyök 3 négyzetcenti.
+<sub>🖥️ képernyőn: Thatszög = 64√3 + 2 · 16√3 | Thatszög = 96√3</sub>
 
 ▸ Az arány: 64 gyök 3 per 96 gyök 3. A gyök 3 kiesik, 64 per 96 az kétharmad, ez körülbelül 66,7 százalék.
-<sub>🖥️ képernyőn: (64√3)/(96√3) = (2)/(3) ≈ 0,667 | ✓ a) 120°      b) AC = 8√3 ≈ 13,9 cm      c) ≈ 66,7%</sub>
+<sub>🖥️ képernyőn: (TACDF)/(Thatszög) = (64√3)/(96√3) = (2)/(3) ≈ 0,667 | ✓ a) 120°      b) AC = 8√3 ≈ 13,9 cm      c) ≈ 66,7%</sub>
 
-▸ Ellenőrzés a hatszög képletével: hat szabályos háromszög, mindegyik 16 gyök 3. Hatszor 16 gyök 3, az valóban 96 gyök 3. A tipikus hiba: az AC-t 16-nak veszik, mintha az a hosszabb átló volna. A hosszabb átló az AD!
-<sub>🖥️ képernyőn: Ellenőrzés: 6 · (82√3)/(4) = 6 · 16√3 = 96√3 ✓ | Hosszabb átló: AD = 2a = 16;   rövidebb átló: AC = a√3</sub>
+▸ Ellenőrzés a hatszög képletével: hat szabályos háromszög, mindegyik 16 gyök 3. Hatszor 16 gyök 3, az valóban 96 gyök 3.
+<sub>🖥️ képernyőn: Ellenőrzés: 6 · (82√3)/(4) = 6 · 16√3 = 96√3 ✓</sub>
 
 ---
 
-## 16. dia – További gyakorlásra és visszautalások
+## 21. dia – További gyakorlásra és visszautalások
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **21**
 
 Ha még gyakorolnál, itt van két hasonló rövid kérdés: a 2022. októberi 6. feladat, egy konvex nyolcszög átlói, és a 2026. májusi 4. feladat, egy konvex 11-szög átlói.
 <sub>🖥️ képernyőn: További gyakorlásra: 2022. okt. 6. (nyolcszög átlói: 20) · 2026. máj. 4. (11-szög átlói: 44)</sub>
@@ -339,9 +402,9 @@ Ha még gyakorolnál, itt van két hasonló rövid kérdés: a 2022. októberi 6
 
 ---
 
-## 17. dia – Mire figyelj?
+## 22. dia – Mire figyelj?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **22**
 
 Nézzük, mit tanultunk! Mindig rajzolj ábrát, és jelöld rajta az egyenlő oldalakat, a derékszöget, a keresett szakaszt. Az ábra pontot ér.
 <sub>🖥️ képernyőn: ábra – adatok – összefüggés – számolás – válasz</sub>
@@ -357,9 +420,9 @@ Nézzük, mit tanultunk! Mindig rajzolj ábrát, és jelöld rajta az egyenlő o
 
 ---
 
-## 18. dia – Összegzés és házi kihívás
+## 23. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **23**
 
 Ügyes voltál: öt érettségi feladat és három gyakorló feladat! Jöjjön a házi kihívás: egy konvex sokszögnek háromszor annyi átlója van, mint ahány oldala. Hány oldalú a sokszög?
 <sub>🖥️ képernyőn: Feladat ★★ (Gyakorló feladat): Egy konvex sokszögnek háromszor annyi átlója van, mint ahány oldala.
@@ -373,4 +436,4 @@ Hány oldalú a sokszög?</sub>
 
 ---
 
-*Becsült hossz: kb. 13 perc.*
+*Becsült hossz: kb. 14 perc.*

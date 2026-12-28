@@ -4,10 +4,12 @@
 // a pontozás a javítási-értékelési útmutatókból. Fejtörő (a kínai bambusz) és házi kihívás (a létra): saját.
 // Már más videóban szerepel (csak visszautalás): 2020. máj. 18. c) – 6.1 FM; 2023. máj. 17. d) – 9.2 FM. A tananyag példáit nem ismétli.
 // Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 22. Ábrák: ../abrak112.js (G.rajz).
-const { sor, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, SZUNET } = require('../../../../engine/elemek');
+const { sor, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const G = require('../abrak112');
 
+// széles levezetés: a bal (és ha kell, a jobb) hasáb minden sorban ugyanakkora, így az egyenlőségjelek egymás alatt maradnak
+const SZ = (w, wj) => (b, j, muv, o) => lev(`<span style="display:inline-block;min-width:${w}px;white-space:nowrap">${b}</span>`, wj ? `<span style="display:inline-block;min-width:${wj}px;white-space:nowrap">${j}</span>` : j, muv, o);
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
 const ix = (s, i) => `${s}<tspan dy="8" font-size="26">${i}</tspan>`;
@@ -131,8 +133,9 @@ module.exports = {
     { kicker: '1. feladat', title: '1. megoldás', steps: [
       { say: 'Rajzold le! A derékszög a C-nél van, az átfogó a vele szemközti, 25 centis oldal. A kérdés a függőleges befogó.',
         show: [GR('f', F1, 'derékszögű háromszög 24 cm-es befogóval és 25 cm-es átfogóval', 600), cs('f', { mutat: ['kerd'] }), sor('blue', '1', 'átfogó: 25 (a derékszöggel szemben),   befogó: 24')] },
-      { say: 'A Pitagorasz-tétellel: a másik befogó négyzete 25 négyzet mínusz 24 négyzet, vagyis 625 mínusz 576, az 49.', show: sor('purple', '2', `${N('b')} = ${N(25)} − ${N(24)} = 625 − 576 = 49`) },
-      { say: 'A gyöke 7. A másik befogó 7 centiméter.', show: valasz('a másik befogó <b>7 cm</b>') },
+      { say: 'Pitagorasz-tétel: b négyzet plusz 24 négyzet egyenlő 25 négyzet. A 24 négyzete 576, a 25 négyzete 625.', show: [lev(`${N('b')} + ${N(24)}`, N(25)), lev(`${N('b')} + 576`, '625', '− 576')] },
+      { say: 'Kivonok 576-ot: b négyzet egyenlő 49. Gyököt vonok: b egyenlő 7.', show: [lev(N('b'), '49', '√'), lev('b', '7')] },
+      { say: 'A másik befogó 7 centiméter.', show: valasz('a másik befogó <b>7 cm</b>') },
       { say: 'Ellenőrzés: 7 négyzet plusz 24 négyzet az 49 plusz 576, vagyis 625, ez pont 25 négyzet. Ez 2 pont.', show: [ELL(`${N(7)} + ${N(24)} = 625 = ${N(25)} ✓`), pontok('7 cm: 2 pont')] },
       { say: 'Ha 34,7 jött ki, összeadtál. A befogó mindig rövidebb az átfogónál!', show: jegyzet('√(24² + 25²) ≈ 34,7? A befogó nem lehet hosszabb az átfogónál!') },
     ] },
@@ -146,7 +149,8 @@ module.exports = {
     { kicker: '2. feladat', title: '2. megoldás', steps: [
       { say: 'Az ábrán a 14-es befogó függőleges, az 50-es átfogó a derékszöggel szemben van. A kérdés a vízszintes befogó.',
         show: [GR('f', F2, 'derékszögű háromszög 14 cm-es befogóval és 50 cm-es átfogóval', 600), cs('f', { mutat: ['kerd'] }), sor('blue', '1', 'átfogó 50,   befogó 14,   a másik befogó: ?')] },
-      { say: 'A másik befogó négyzete 2500 mínusz 196, az 2304. Ennek a gyöke 48.', show: sor('purple', '2', `${N('a')} = ${N(50)} − ${N(14)} = 2500 − 196 = 2304   ⟶   a = 48`) },
+      { say: 'Pitagorasz-tétel: a négyzet plusz 14 négyzet egyenlő 50 négyzet. A 14 négyzete 196, az 50 négyzete 2500.', show: [lev(`${N('a')} + ${N(14)}`, N(50)), lev(`${N('a')} + 196`, '2500', '− 196')] },
+      { say: 'Kivonok 196-ot: a négyzet egyenlő 2304. Gyököt vonok: a egyenlő 48.', show: [lev(N('a'), '2304', '√'), lev('a', '48')] },
       { say: 'A másik befogó 48 centiméter. Ez 2 pont.', show: [valasz('a másik befogó <b>48 cm</b>'), pontok('48 cm: 2 pont')] },
       { say: 'Ügyes trükk: a 14, 48, 50 a 7, 24, 25-ös pitagoraszi számhármas kétszerese. Ha ezt észreveszed, fejben is megvan.', show: ELL('7 – 24 – 25 kétszerese: 14 – 48 – 50 ✓') },
     ] },
@@ -160,7 +164,8 @@ module.exports = {
     { kicker: '3. feladat', title: '3. megoldás', steps: [
       { say: 'Most a két befogó adott, és az átfogó a kérdés. Ilyenkor összeadunk.',
         show: [GR('f', F3, 'derékszögű háromszög 10 és 24 cm-es befogóval', 600), cs('f', { mutat: ['kerd'] }), sor('blue', '1', 'két befogó: 10 és 24 ⟶ az átfogó: <b>összeadás</b>')] },
-      { say: 'Az átfogó négyzete 100 plusz 576, az 676. Ennek a gyöke 26.', show: sor('purple', '2', `${N('c')} = ${N(10)} + ${N(24)} = 100 + 576 = 676   ⟶   c = 26`) },
+      { say: 'Pitagorasz-tétel: 10 négyzet plusz 24 négyzet egyenlő c négyzet. 100 plusz 576 az 676.', show: [lev(`${N(10)} + ${N(24)}`, N('c')), lev('100 + 576', N('c'), 'összevonás')] },
+      { say: 'Tehát 676 egyenlő c négyzet. Gyököt vonok: c egyenlő 26.', show: [lev('676', N('c'), '√'), lev('26', 'c')] },
       { say: 'Az átfogó 26 centiméter. A Pitagorasz-tétel felírása 1 pont, az eredmény 1 pont.', show: [valasz('az átfogó <b>26 cm</b>'), pontok('Pitagorasz-tétel: 1 + 26 cm: 1')] },
       { say: 'Ez is egy ismerős hármas: az 5, 12, 13 kétszerese.', show: ELL('5 – 12 – 13 kétszerese: 10 – 24 – 26 ✓') },
     ] },
@@ -191,7 +196,8 @@ module.exports = {
       { say: 'Az ábrán a derékszög a C-nél van, a CA befogó 5, a CB befogó 6 centi. Az 5 centis befogó F felezőpontját a B csúccsal köti össze a súlyvonal.',
         show: [GR('s', F5, 'derékszögű háromszög 5 és 6 cm-es befogóval, az 5 cm-es befogóhoz tartozó súlyvonallal', 560), sor('blue', '1', 'a súlyvonal felezi az 5 cm-es befogót:   CF = 2,5 cm')] },
       { say: 'A BCF háromszög derékszögű, a derékszög a C-nél van. A befogói 2,5 és 6, az átfogója a súlyvonal.', show: [cs('s', { mutat: ['bcf'] }), sor('purple', '2', 'BCF derékszögű:   befogók 2,5 és 6,   átfogó: s')] },
-      { say: 'A Pitagorasz-tétellel: s négyzet egyenlő 6,25 plusz 36, vagyis 42,25. A gyöke 6,5.', show: sor('purple', '3', `${N('s')} = ${N('2,5')} + ${N(6)} = 6,25 + 36 = 42,25   ⟶   s = 6,5`) },
+      { say: 'Pitagorasz-tétel: 2,5 négyzet plusz 6 négyzet egyenlő s négyzet. 6,25 plusz 36 az 42,25.', show: [lev(`${N('2,5')} + ${N(6)}`, N('s')), lev('6,25 + 36', N('s'), 'összevonás')] },
+      { say: 'Tehát 42,25 egyenlő s négyzet. Gyököt vonok: s egyenlő 6,5.', show: [lev('42,25', N('s'), '√'), lev('6,5', 's')] },
       { say: 'A súlyvonal 6,5 centiméter. 1 pont jár a felezésért, 1 a Pitagorasz-tételért, 1 az eredményért.', show: [valasz('a súlyvonal <b>6,5 cm</b>'), pontok('felezés: 1 + Pitagorasz-tétel: 1 + 6,5 cm: 1')] },
       { say: 'A tipikus hiba: rossz befogót felezel, és a 3-at meg az 5-öt teszed a tételbe. Az ábrán rögtön látszik, melyik oldal feleződik!', show: jegyzet('Az <b>5 cm-es</b> befogót felezi: 2,5 és 6, nem 3 és 5!') },
     ] },
@@ -205,8 +211,9 @@ module.exports = {
     { kicker: '6. feladat', title: '6. megoldás', steps: [
       { say: 'Az AB az átfogó, ezért a derékszög a C-nél van. A hiányzó oldal az AC befogó.',
         show: [GR('t', F6, 'derékszögű háromszög 40 cm-es befogóval és 41 cm-es átfogóval', 600), cs('t', { mutat: ['kerd'] }), sor('blue', '1', 'AB = 41 átfogó ⟶ a derékszög C-nél,   AC = ?')] },
-      { say: 'A Pitagorasz-tétel: AC négyzet plusz 40 négyzet egyenlő 41 négyzet. AC négyzete 1681 mínusz 1600, az 81, tehát AC egyenlő 9.', show: sor('purple', '2', `AC² + ${N(40)} = ${N(41)}   ⟶   AC² = 81   ⟶   AC = 9 cm`) },
-      { say: 'A terület 9-szer 40 per 2, az 180 négyzetcentiméter.', show: sor('purple', '3', `T = ${tort('9 · 40', 2)} = 180 cm²`) },
+      { say: 'A Pitagorasz-tétel: AC négyzet plusz 40 négyzet egyenlő 41 négyzet. A négyzetek: 1600 és 1681.', show: [lev(`${N('AC')} + ${N(40)}`, N(41)), lev(`${N('AC')} + 1600`, '1681', '− 1600')] },
+      { say: 'Kivonok 1600-at: AC négyzet egyenlő 81. Gyököt vonok: AC egyenlő 9 centiméter.', show: [lev(N('AC'), '81', '√'), lev('AC', '9')] },
+      { say: 'A terület a két befogó szorzatának a fele: 9-szer 40 per 2, az 180 négyzetcentiméter.', show: lev('T', `${tort('9 · 40', 2)} = 180`, null, { uj: true }) },
       { say: 'És a mértékegység! 1 négyzetdeciméter 100 négyzetcentiméter, ezért 180 négyzetcentiméter 1,8 négyzetdeciméter.', show: valasz('T = 180 cm² = <b>1,8 dm²</b>') },
       { say: 'Ez 5 pont: a Pitagorasz-tétel 1, AC 1, a terület képlete 1, a 180 négyzetcentiméter 1, az átváltás 1 pont. A tipikus hiba: 18 négyzetdeciméter, mert valaki 10-zel oszt 100 helyett.',
         show: [pontok('Pitagorasz: 1 + AC = 9: 1 + képlet: 1 + 180 cm²: 1 + 1,8 dm²: 1'), jegyzet('cm² ⟶ dm²: osztás <b>100</b>-zal, nem 10-zel!')] },
@@ -222,7 +229,8 @@ module.exports = {
       { say: 'Itt az ábra. A D, az A és a B csúcsnál 120 fokos szög van. Az E-nél és a C-nél lévő szög a kérdés.',
         show: [GR('o', F7, 'a szimmetrikus ABCDE ötszög három 120°-os szöggel', 560), cs('o', { mutat: ['der'] }), sor('blue', '1', 'D, A, B: 120°;   E és C: ?')] },
       { say: 'Az ötszöget két átlóval három háromszögre bonthatod, ezért a belső szögeinek összege 3-szor 180, vagyis 540 fok.', show: [cs('o', { mutat: ['sz'] }), sor('purple', '2', 'belső szögek összege: (5 − 2) · 180° = 540°')] },
-      { say: 'A három 120 fokos szög együtt 360 fok. A maradék 180 fok a szimmetria miatt egyenlően oszlik el: az E-nél és a C-nél 90-90 fok van.', show: sor('purple', '3', '(540° − 3 · 120°) : 2 = 90°') },
+      { say: 'A szimmetria miatt az E-nél és a C-nél ugyanakkora szög van, legyen ez x. A három 120 fokos szög meg 2x egyenlő 540 fok. 3-szor 120 az 360.', show: [lev('3 · 120° + 2x', '540°'), lev('360° + 2x', '540°', '− 360°')] },
+      { say: 'Kivonok 360-at: 2x egyenlő 180 fok. Osztok 2-vel: x egyenlő 90 fok.', show: [lev('2x', '180°', ': 2'), lev('x', '90°')] },
       { say: 'Tehát az AED háromszögben az E-nél, a BCD háromszögben a C-nél derékszög van. Ezt kellett igazolni.', show: [cs('o', { mutat: ['hsz'] }), valasz('E-nél és C-nél <b>90°</b>: az AED és a BCD háromszög derékszögű')] },
       { say: 'Ez 2 pont: a szögösszeg 1, a 90 fok 1 pont. A feladat c) részét, a közös munkát, a 6.1-es videóban már megoldottuk.', show: [pontok('540°: 1 + (540° − 360°) : 2 = 90°: 1'), sor('indigo', '↺', 'A c) rész (közös munka) – a 6.1-es videóban')] },
     ] },
@@ -237,9 +245,10 @@ module.exports = {
       { say: 'Az ábrán a rombusz minden oldala x, mert a rombusz oldalai egyenlők. Az AE is x, az EC is x.',
         show: [GR('r', F8, 'a 12 × 6-os téglalap a beleírt AECF rombusszal', 600), cs('r', { mutat: ['x'] }), sor('blue', '1', 'AE = EC = x   (a rombusz oldalai egyenlők)')] },
       { say: 'Az EB szakasz 12 mínusz x. Az EBC háromszögben a B-nél derékszög van, a befogók 12 mínusz x és 6, az átfogó x.', show: [cs('r', { mutat: ['ebc'] }), sor('purple', '2', 'EBC: befogók 12 − x és 6, átfogó x')] },
-      { say: 'A Pitagorasz-tétel: 12 mínusz x a négyzeten, plusz 36 egyenlő x négyzet.', show: sor('purple', '3', `${N('(12 − x)')} + ${N(6)} = ${N('x')}`) },
-      { say: 'Bontsd ki: 144 mínusz 24x plusz x négyzet plusz 36 egyenlő x négyzet. Az x négyzetek kiesnek: 180 egyenlő 24x, tehát x egyenlő 7,5. A rombusz oldala valóban 7,5 centiméter.',
-        show: [sor('green', '4', `144 − 24x + ${N('x')} + 36 = ${N('x')}   ⟶   180 = 24x   ⟶   x = 7,5`), valasz('a rombusz oldala <b>7,5 cm</b> ✓')] },
+      { say: 'A Pitagorasz-tétel: 12 mínusz x a négyzeten, plusz 6 négyzet egyenlő x négyzet. Felbontom a zárójelet: 144 mínusz 24x plusz x négyzet, plusz 36.',
+        show: [SZ(420)(`${N('(12 − x)')} + ${N(6)}`, N('x'), 'zárójelbontás'), SZ(420)(`144 − 24x + ${N('x')} + 36`, N('x'), `− ${N('x')}`)] },
+      { say: 'Kivonok x négyzetet mindkét oldalból, így az x négyzetek kiesnek: 180 mínusz 24x egyenlő 0. Hozzáadok 24x-et: 180 egyenlő 24x.', show: [SZ(420)('180 − 24x', '0', '+ 24x'), SZ(420)('180', '24x', ': 24')] },
+      { say: 'Osztok 24-gyel: x egyenlő 7,5. A rombusz oldala valóban 7,5 centiméter.', show: [SZ(420)('7,5', 'x'), valasz('a rombusz oldala <b>7,5 cm</b> ✓')] },
     ] },
     // 18
     { kicker: '8. feladat', title: '8. megoldás: ellenőrzés és pontozás', steps: [
@@ -259,9 +268,10 @@ module.exports = {
     { kicker: '9. feladat', title: '9. megoldás', steps: [
       { say: 'A trapéz szimmetrikus, mert a két szára egyenlő. A D-ből húzott magasság talppontja T. Az AT szakasz 24 mínusz 12, osztva 2-vel, vagyis 6.',
         show: [GR('t', F9, 'a 24, 12, 12, 12 oldalú húrtrapéz a D-ből húzott magassággal és a BD átlóval', 620), cs('t', { mutat: ['m'] }), sor('blue', '1', 'AT = (24 − 12) : 2 = 6')] },
-      { say: 'Az ATD háromszögben a magasság négyzete 144 mínusz 36, az 108. A magasság gyök 108, körülbelül 10,4 centiméter.', show: sor('purple', '2', `${N('m')} = ${N(12)} − ${N(6)} = 108   ⟶   m = √108 ≈ 10,4`) },
-      { say: 'A TBD háromszögben a TB 24 mínusz 6, az 18. Az átló négyzete 18 négyzet plusz 108, az 432.', show: [cs('t', { mutat: ['tb', 'bd'] }), sor('purple', '3', `TB = 18:   BD² = ${N(18)} + 108 = 432`)] },
-      { say: 'Az átló gyök 432, körülbelül 20,8 centiméter.', show: valasz('BD = √432 ≈ <b>20,8 cm</b>') },
+      { say: 'Az ATD háromszögben Pitagorasz-tétel: m négyzet plusz 6 négyzet egyenlő 12 négyzet. Kivonok 36-ot: m négyzet egyenlő 108.', show: [lev(`${N('m')} + ${N(6)}`, N(12), '− 36'), lev(N('m'), '108')] },
+      { say: 'A TBD háromszögben a TB 24 mínusz 6, az 18. Az átfogó a BD átló: 18 négyzet plusz m négyzet egyenlő BD négyzet. Az m négyzet helyére 108-at írok.',
+        show: [cs('t', { mutat: ['tb', 'bd'] }), lev(`${N(18)} + ${N('m')}`, N('BD'), `${N('m')} = 108`, { uj: true }), lev('324 + 108', N('BD'), 'összevonás')] },
+      { say: 'Tehát 432 egyenlő BD négyzet. Gyököt vonok: az átló gyök 432, körülbelül 20,8 centiméter.', show: [lev('432', N('BD'), '√'), lev('√432', 'BD'), valasz('BD = √432 ≈ <b>20,8 cm</b>')] },
       { say: 'Ez 3 pont: a magasság 1, a Pitagorasz-tétel a TBD háromszögben 1, az eredmény 1. A gyök 108-at nem kell kiszámolni, a négyzete kell! Az útmutató a koszinusztételt is elfogadja, arról a 12. témakörben lesz szó.',
         show: [pontok('m = √108: 1 + BD² = 18² + 108: 1 + 20,8 cm: 1'), jegyzet('Ne kerekíts közben: az m²-tel számolj tovább!')] },
     ] },
@@ -269,8 +279,10 @@ module.exports = {
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: a bambusz', steps: [
       { say: 'És itt a videó eleji kérdés! A 10 láb magas bambusz eltörik, a csúcsa a tövétől 3 lábra ér le. Legyen a megmaradt rész x láb. A letört rész 10 mínusz x.',
         show: [GR('b', BAM, 'a megtört bambusz: x magas tő, 3 láb a földön, 10 − x a letört rész', 520), sor('blue', '1', 'tő: x,   letört rész: 10 − x,   a földön: 3')] },
-      { say: 'A tő, a föld és a letört rész egy derékszögű háromszöget alkot, és az átfogó a letört rész.', show: sor('purple', '2', `${N('x')} + ${N(3)} = ${N('(10 − x)')}`) },
-      { say: 'Bontsd ki: x négyzet plusz 9 egyenlő 100 mínusz 20x plusz x négyzet. Az x négyzetek kiesnek: 20x egyenlő 91, x egyenlő 4,55.', show: sor('purple', '3', '9 = 100 − 20x   ⟶   20x = 91   ⟶   x = 4,55') },
+      { say: 'A tő, a föld és a letört rész egy derékszögű háromszöget alkot, és az átfogó a letört rész. Pitagorasz-tétel: x négyzet plusz 3 négyzet egyenlő 10 mínusz x a négyzeten. Felbontom a zárójelet: 100 mínusz 20x plusz x négyzet.',
+        show: [SZ(200, 330)(`${N('x')} + ${N(3)}`, N('(10 − x)'), 'zárójelbontás'), SZ(200, 330)(`${N('x')} + 9`, `100 − 20x + ${N('x')}`, `− ${N('x')}`)] },
+      { say: 'Kivonok x négyzetet, és az x négyzetek kiesnek: 9 egyenlő 100 mínusz 20x. Hozzáadok 20x-et, és kivonok 9-et: 20x egyenlő 91. Osztok 20-szal: x egyenlő 4,55.',
+        show: [SZ(200, 330)('9', '100 − 20x', '+ 20x − 9'), SZ(200, 330)('20x', '91', ': 20'), SZ(200, 330)('x', '4,55')] },
       { say: 'A bambusz 4,55 láb magasan tört el. Ugyanaz a trükk, mint a rombusznál: az ismeretlen négyzete kiesik!', show: valasz('<b>4,55 láb</b> magasan tört el') },
       { say: 'Ellenőrzés: a letört rész 5,45 láb. 4,55 négyzet plusz 9 az 29,7, és 5,45 négyzete is 29,7. Stimmel!', show: ELL(`${N('4,55')} + 9 = 29,7025 = ${N('5,45')} ✓`) },
     ] },

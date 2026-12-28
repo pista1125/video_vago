@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–20. dia)
+3. **A lecke** (02–23. dia)
 
 ---
 
@@ -71,8 +71,8 @@ Mekkorák a másik háromszög oldalai? | [⏸ Állítsd meg a videót! – 5 mp
 Az első háromszög kerülete 6 plusz 8 plusz 12, az 26 centi.
 <sub>🖥️ képernyőn: [ábra: két hasonló háromszög egymás alatt, a kisebb oldalai 6, 8, 12] | K = 6 + 8 + 12 = 26 cm</sub>
 
-▸ A hasonlóság aránya 39 per 26, vagyis másfél.
-<sub>🖥️ képernyőn: λ = (39)/(26) = 1,5</sub>
+▸ A kerületek aránya a lambda: lambdaszor 26 egyenlő 39. Osztunk 26-tal: lambda egyenlő másfél.
+<sub>🖥️ képernyőn: 26λ = 39   | : 26 | λ = 1,5</sub>
 
 ▸ Minden oldal másfélszeres: 9, 12 és 18 centi.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ 9 cm, 12 cm, 18 cm</sub>
@@ -174,11 +174,11 @@ Milyen hosszú az ember árnyéka a vízszintes járdán? | [⏸ Állítsd meg a
 Az árnyék hossza legyen x. Az ember és az oszlop is függőleges, az árnyék végénél lévő szög pedig közös. Két szög egyenlő: a két háromszög hasonló.
 <sub>🖥️ képernyőn: [ábra: lámpaoszlop, tőle 6 méterre egy ember és az árnyéka] | [ábra: új rész megjelenik] | derékszög + közös szög   ⟶   hasonlók</sub>
 
-▸ A nagy háromszög vízszintes befogója nem 6, hanem 6 plusz x! Az aránypár: x úgy aránylik az 1,8-hoz, mint x plusz 6 a 4,5-höz.
-<sub>🖥️ képernyőn: (x)/(1,8) = (x + 6)/(4,5)</sub>
+▸ A nagy háromszög vízszintes befogója nem 6, hanem x plusz 6! Az aránypár: x úgy aránylik az 1,8-hoz, mint x plusz 6 a 4,5-höz. Szorzunk mindkét nevezővel: 4,5x egyenlő 1,8-szor x plusz 6.
+<sub>🖥️ képernyőn: (x)/(1,8) = (x + 6)/(4,5)   | · 1,8 · 4,5 | 4,5x = 1,8 · (x + 6)   | zárójelbontás</sub>
 
-▸ Keresztbe szorzunk: 4,5x egyenlő 1,8x plusz 10,8. Ebből 2,7x egyenlő 10,8, és x egyenlő 4.
-<sub>🖥️ képernyőn: 4,5x = 1,8x + 10,8   ⟶   2,7x = 10,8   ⟶   x = 4</sub>
+▸ Felbontjuk a zárójelet: 4,5x egyenlő 1,8x plusz 10,8. Kivonunk 1,8x-et: 2,7x egyenlő 10,8. Osztunk 2,7-del: x egyenlő 4.
+<sub>🖥️ képernyőn: 4,5x = 1,8x + 10,8   | − 1,8x | 2,7x = 10,8   | : 2,7 | x = 4</sub>
 
 ▸ Az árnyék 4 méter hosszú. Ellenőrzés: 4 per 1,8 és 10 per 4,5 is körülbelül 2,22.
 <sub>🖥️ képernyőn: ✓ Az árnyék 4 m hosszú. | Ellenőrzés: 4 : 1,8 ≈ 2,22;   10 : 4,5 ≈ 2,22 ✓</sub>
@@ -195,11 +195,11 @@ Az árnyék hossza legyen x. Az ember és az oszlop is függőleges, az árnyék
 És itt a videó eleji kérdés! Milyen messze tartsd az 1 centis korongot, hogy pont eltakarja a teliholdat? A Hold átmérője kerekítve 3500, a távolsága 385 ezer kilométer.
 <sub>🖥️ képernyőn: [ábra: a szemből nézve az 1 centis korong éppen eltakarja a Holdat (az ábra nem arányos)] | Hold: átmérő ≈ 3500 km,   távolság ≈ 385 000 km</sub>
 
-▸ A szemed, a korong és a Hold két hasonló háromszöget alkot. A távolság és az átmérő aránya mindkettőnél ugyanaz.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (x)/(1 cm) = (385 000)/(3500) = 110</sub>
+▸ A szemed, a korong és a Hold két hasonló háromszöget alkot. A távolság és az átmérő aránya mindkettőnél ugyanaz: x per 1 egyenlő 385 ezer per 3500.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (x)/(1) = (385 000)/(3500)</sub>
 
-▸ Az arány 110. Tehát a korongot 110 centire, több mint egy méterre kell tartanod! A karod ennél rövidebb. A legtöbben 10-20 centit tippelnek.
-<sub>🖥️ képernyőn: ✓ x = 110 cm,   több mint 1 méter!</sub>
+▸ Elvégezzük az osztást: x egyenlő 110. Tehát a korongot 110 centire, több mint egy méterre kell tartanod! A karod ennél rövidebb. A legtöbben 10-20 centit tippelnek.
+<sub>🖥️ képernyőn: x = 110 | ✓ x = 110 cm,   több mint 1 méter!</sub>
 
 ▸ Kinyújtott karral, nagyjából 60 centire, már egy 6 milliméteres borsó is eltakarja a Holdat. Próbáld ki a következő teliholdnál!
 <sub>🖥️ képernyőn: Az ábra nem arányos. A Hold jóval kisebbnek látszik, mint gondolnád!</sub>
@@ -228,8 +228,11 @@ b) Az ABC háromszög területének hányadrésze a CDE háromszög, és hányad
 DE párhuzamos AB-vel, tehát a C-nél közös a szög, a többi egyállású. A két háromszög hasonló, az arány 4 a 12-höz, vagyis egyharmad.
 <sub>🖥️ képernyőn: [ábra: háromszög, a CA oldalon D, a CB oldalon E, DE párhuzamos AB-vel] | [ábra: új rész megjelenik] | CDE ~ CAB,   λ = (4)/(12) = (1)/(3)</sub>
 
-▸ CE a 18 harmada, 6 centi. DE a 15 harmada, 5 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | CE = 18 : 3 = 6 cm,   DE = 15 : 3 = 5 cm</sub>
+▸ CE a 18 centis CB-hez tartozik: CE per 18 egyenlő egyharmad. Szorzunk 18-cal: CE egyenlő 6 centi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (CE)/(18) = (1)/(3)   | · 18 | CE = 6</sub>
+
+▸ DE a 15 centis AB-hez tartozik: DE per 15 egyenlő egyharmad. Szorzunk 15-tel: DE egyenlő 5 centi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (DE)/(15) = (1)/(3)   | · 15 | DE = 5</sub>
 
 ▸ A területek aránya az egyharmad négyzete, egykilenced. A trapéz a maradék, nyolckilenced.
 <sub>🖥️ képernyőn: ((1)/(3))2 = (1)/(9);   trapéz: 1 − (1)/(9) = (8)/(9)</sub>
@@ -260,14 +263,23 @@ Mekkora a magasság, a két befogó és a háromszög területe? (Két tizedesje
 
 🎙️ Hangfájl: **14**
 
-A magasság 4-szer 6 gyöke, gyök 24, körülbelül 4,90 centi.
-<sub>🖥️ képernyőn: [ábra: derékszögű háromszög, az átfogó szeletei 6 és 4 centi] | [ábra: új rész megjelenik] | m = √(4 · 6) = √24 ≈ 4,90 cm</sub>
+A magasságtétel: m négyzet egyenlő 4-szer 6, az 24. Gyököt vonunk: a magasság körülbelül 4,90 centi.
+<sub>🖥️ képernyőn: [ábra: derékszögű háromszög, az átfogó szeletei 6 és 4 centi] | [ábra: új rész megjelenik] | m² = 4 · 6 = 24   | √ | m = √24   | ≈ 4,90 cm</sub>
 
-▸ Az átfogó 4 plusz 6, az 10 centi. A 4-es szelet fölötti befogó 10-szer 4 gyöke, körülbelül 6,32, a másik 10-szer 6 gyöke, körülbelül 7,75 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | c = 10:   a = √(10 · 4) = √40 ≈ 6,32 cm,   b = √(10 · 6) = √60 ≈ 7,75 cm</sub>
+▸ Az átfogó 4 plusz 6, az 10 centi. A 4-es szelet fölötti befogó: a négyzet egyenlő 10-szer 4, az 40. Gyököt vonunk: a körülbelül 6,32 centi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a² = 10 · 4 = 40   | √ | a = √40   | ≈ 6,32 cm</sub>
 
-▸ A terület 10-szer gyök 24 per 2, körülbelül 24,49 négyzetcenti. A pontos gyökkel számolj, ne a kerekített 4,90-nel!
-<sub>🖥️ képernyőn: T = (10 · √24)/(2) ≈ 24,49 cm2</sub>
+▸ A másik befogó: b négyzet egyenlő 10-szer 6, az 60. Gyököt vonunk: b körülbelül 7,75 centi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | b² = 10 · 6 = 60   | √ | b = √60   | ≈ 7,75 cm</sub>
+
+---
+
+## 15. dia – 6. megoldás: terület és ellenőrzés
+
+🎙️ Hangfájl: **15**
+
+A terület 10-szer gyök 24 per 2, vagyis 5-ször gyök 24, körülbelül 24,49 négyzetcenti. A pontos gyökkel számolj, ne a kerekített 4,90-nel!
+<sub>🖥️ képernyőn: T = (10 · √24)/(2) | T = 5 · √24   | ≈ 24,49 cm²</sub>
 
 ▸ Ellenőrzés Pitagorasz-tétellel: 40 plusz 60 az 100, és ez 10 négyzete. Stimmel!
 <sub>🖥️ képernyőn: Ellenőrzés: 40 + 60 = 100 = 102 ✓</sub>
@@ -277,9 +289,9 @@ A magasság 4-szer 6 gyöke, gyök 24, körülbelül 4,90 centi.
 
 ---
 
-## 15. dia – A trapéz átlói
+## 16. dia – A trapéz átlói
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **16**
 
 A hetedik gyakorló feladat. Az ABCD trapéz alapjai AB 12 és CD 8 centi, a magassága 7,5, az AC átló 15 centi. Az átlók metszéspontja M. Mekkora AM és MC? Mekkora az ABM, a CDM és a BCM háromszög területe? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (Gyakorló feladat): Az ABCD trapéz alapjai AB = 12 cm és CD = 8 cm, magassága 7,5 cm, az AC átló 15 cm. Az átlók metszéspontja M.
@@ -292,30 +304,42 @@ b) Mekkora az ABM, a CDM és a BCM háromszög területe? | [⏸ Állítsd meg a
 
 ---
 
-## 16. dia – 7. megoldás: az arány mindent eloszt
+## 17. dia – 7. megoldás: az arány mindent eloszt
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
-Az arány 12 a 8-hoz, vagyis 3 a 2-höz. Az átló tehát 5 részre oszlik: 15 per 5 az 3, így AM 9, MC 6 centi.
-<sub>🖥️ képernyőn: [ábra: trapéz a két átlójával] | [ábra: új rész megjelenik] | λ = (12)/(8) = (3)/(2):   AM = (3)/(5) · 15 = 9 cm,   MC = 6 cm</sub>
+Az arány 12 a 8-hoz, vagyis 3 a 2-höz. Legyen tehát AM 3x, MC 2x. A kettő együtt az átló: 3x plusz 2x egyenlő 15.
+<sub>🖥️ képernyőn: [ábra: trapéz a két átlójával] | [ábra: új rész megjelenik] | λ = (12)/(8) = (3)/(2):   AM = 3x,   MC = 2x | 3x + 2x = 15 | 5x = 15   | : 5</sub>
 
-▸ A magasság ugyanígy oszlik: 7,5-nek a háromötöde 4,5, a kétötöde 3 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | magasságok: 4,5 cm és 3 cm</sub>
+▸ Osztunk 5-tel: x egyenlő 3. Így AM háromszor 3, vagyis 9, MC kétszer 3, vagyis 6 centi.
+<sub>🖥️ képernyőn: x = 3   | AM = 9,   MC = 6 | [ábra: új rész megjelenik]</sub>
 
-▸ Az ABM területe 12-ször 4,5 per 2, az 27. A CDM területe 8-szor 3 per 2, az 12 négyzetcenti.
-<sub>🖥️ képernyőn: T(ABM) = (12 · 4,5)/(2) = 27,   T(CDM) = (8 · 3)/(2) = 12 cm2</sub>
+▸ A 7,5 centis magasság ugyanígy oszlik: 3y plusz 2y egyenlő 7,5, vagyis 5y egyenlő 7,5. Osztunk 5-tel: y egyenlő 1,5. A két magasság tehát 4,5 és 3 centi.
+<sub>🖥️ képernyőn: 3y + 2y = 7,5 | 5y = 7,5   | : 5 | y = 1,5   | magasságok: 4,5 és 3 | [ábra: új rész megjelenik]</sub>
+
+---
+
+## 18. dia – 7. megoldás: a területek
+
+🎙️ Hangfájl: **18**
+
+Az ABM területe 12-ször 4,5 per 2, az 27 négyzetcenti.
+<sub>🖥️ képernyőn: [ábra: trapéz a két átlójával] | [ábra: új rész megjelenik] | T(ABM) = (12 · 4,5)/(2) = 27</sub>
+
+▸ A CDM területe 8-szor 3 per 2, az 12 négyzetcenti.
+<sub>🖥️ képernyőn: T(CDM) = (8 · 3)/(2) = 12</sub>
 
 ▸ A BCM-hez vedd az egész ABC háromszöget: 12-ször 7,5 per 2, az 45. Ebből levonjuk a 27-et: 18 négyzetcenti.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T(BCM) = T(ABC) − 27 = (12 · 7,5)/(2) − 27 = 45 − 27 = 18 cm2</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T(BCM) = T(ABC) − T(ABM) | T(BCM) = (12 · 7,5)/(2) − 27 | T(BCM) = 45 − 27 = 18</sub>
 
 ▸ A másik oldalsó háromszög, az ADM is 18. Ellenőrzés: 27 plusz 12 plusz kétszer 18, az 75, és a trapéz területe is 12 plusz 8 per 2, szorozva 7,5-del, 75.
 <sub>🖥️ képernyőn: ✓ AM = 9 cm, MC = 6 cm;   27, 12 és 18 cm2 | Ellenőrzés: 27 + 12 + 18 + 18 = 75 = (12 + 8)/(2) · 7,5 ✓      (tipikus hiba: 15 felezése – az átlók itt nem felezik egymást!)</sub>
 
 ---
 
-## 17. dia – Magasságtétel és egyenlet
+## 19. dia – Magasságtétel és egyenlet
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **19**
 
 A nyolcadik, a legnehezebb gyakorló feladat. Egy derékszögű háromszög átfogóhoz tartozó magassága 12 centi. Az átfogó két szelete közül az egyik 7 centivel hosszabb a másiknál. Mekkorák a háromszög oldalai, a kerülete és a területe? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Egy derékszögű háromszögben az átfogóhoz tartozó magasság 12 cm. A magasság talppontja az átfogót két részre osztja, az egyik rész 7 cm-rel hosszabb a másiknál.
@@ -327,30 +351,42 @@ Mekkorák a háromszög oldalai, a kerülete és a területe? | [⏸ Állítsd m
 
 ---
 
-## 18. dia – 8. megoldás: másodfokú egyenlet
+## 20. dia – 8. megoldás: másodfokú egyenlet
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **20**
 
-A magasságtétel: x-szer x plusz 7 egyenlő 144. Rendezve: x négyzet plusz 7x mínusz 144 egyenlő 0.
-<sub>🖥️ képernyőn: [ábra: derékszögű háromszög, a magasság 12, az átfogó szeletei x és x + 7] | x(x + 7) = 144   ⟶   x2 + 7x − 144 = 0</sub>
+A magasságtétel: x-szer x plusz 7 egyenlő 12 négyzet. Felbontjuk a zárójelet: x négyzet plusz 7x egyenlő 144. Kivonunk 144-et: x négyzet plusz 7x mínusz 144 egyenlő 0.
+<sub>🖥️ képernyőn: [ábra: derékszögű háromszög, a magasság 12, az átfogó szeletei x és x + 7] | x · (x + 7) = 12²   | zárójelbontás | x² + 7x = 144   | − 144 | x² + 7x − 144 = 0   | megoldóképlet</sub>
 
-▸ A megoldóképletben a gyök alatt 49 plusz 576, vagyis 625 áll, a gyöke 25. Az egyik gyök 9, a másik mínusz 16, de hossz nem lehet negatív.
-<sub>🖥️ képernyőn: x = (−7 ± √(49 + 576))/(2) = (−7 ± 25)/(2)   ⟶   x = 9   x = −16</sub>
+▸ A megoldóképletben a gyök alatt 7 négyzet plusz négyszer 144, vagyis 625 áll, a gyöke 25.
+<sub>🖥️ képernyőn: x1,2 = (−7 ± √(7² + 4 · 144))/(2) | x1,2 = (−7 ± √625)/(2) = (−7 ± 25)/(2)</sub>
 
-▸ A szeletek 9 és 16 centi, az átfogó 25. A befogótétellel: 25-ször 9 gyöke 15, 25-ször 16 gyöke 20 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | c = 9 + 16 = 25:   a = √(25 · 9) = 15,   b = √(25 · 16) = 20</sub>
+▸ Az egyik gyök 9, a másik mínusz 16, de hossz nem lehet negatív. A rövidebb szelet tehát 9, a hosszabb 16 centi.
+<sub>🖥️ képernyőn: x1 = 9 | x2 = −16   | nem lehet hossz | a szeletek: 9 cm és 16 cm</sub>
 
-▸ A kerület 15 plusz 20 plusz 25, az 60 centi. A terület 15-ször 20 per 2, az 150 négyzetcenti.
-<sub>🖥️ képernyőn: ✓ 15, 20, 25 cm;   K = 60 cm,   T = 150 cm2</sub>
+---
+
+## 21. dia – 8. megoldás: oldalak, kerület, terület
+
+🎙️ Hangfájl: **21**
+
+Az átfogó 9 meg 16, az 25 centi. A befogótétel: a négyzet egyenlő 25-ször 9, az 225. Gyököt vonunk: a egyenlő 15 centi.
+<sub>🖥️ képernyőn: [ábra: derékszögű háromszög, a magasság 12, az átfogó szeletei x és x + 7] | [ábra: új rész megjelenik] | x = 9,   x + 7 = 16   ⟶   c = 9 + 16 = 25 | a² = 25 · 9 = 225   | √ | a = 15</sub>
+
+▸ A másik befogó: b négyzet egyenlő 25-ször 16, az 400. Gyököt vonunk: b egyenlő 20 centi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | b² = 25 · 16 = 400   | √ | b = 20</sub>
+
+▸ A kerület 15 plusz 20 plusz 25, az 60 centi. A terület a két befogóból 15-ször 20 per 2, az 150 négyzetcenti.
+<sub>🖥️ képernyőn: K = 15 + 20 + 25 = 60 | T = (15 · 20)/(2) = 150 | ✓ 15, 20, 25 cm;   K = 60 cm,   T = 150 cm2</sub>
 
 ▸ Ellenőrzés: 25-ször 12 per 2, az is 150. A tipikus hiba: megállsz az x egyenlő 9-nél. Mindig olvasd vissza, mit kérdeznek!
 <sub>🖥️ képernyőn: Ellenőrzés: T = (25 · 12)/(2) = 150 ✓ | Az x = 9 még nem a válasz: az oldalak a kérdés!</sub>
 
 ---
 
-## 19. dia – Mire figyelj?
+## 22. dia – Mire figyelj?
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **22**
 
 Nézzük, mit tanultunk! Mindig indokold a hasonlóságot: írd le, melyik két szög egyenlő, és miért. Ez a lépés gyakran külön pontot ér.
 <sub>🖥️ képernyőn: indoklás: közös szög, csúcsszög, egyállású szög, váltószög, derékszög</sub>
@@ -369,9 +405,9 @@ Nézzük, mit tanultunk! Mindig indokold a hasonlóságot: írd le, melyik két 
 
 ---
 
-## 20. dia – Összegzés és házi kihívás
+## 23. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **20**
+🎙️ Hangfájl: **23**
 
 Ügyes voltál, nyolc feladaton vagy túl! Jöjjön a házi kihívás: egy derékszögű háromszög egyik befogója 12 centi, ennek a vetülete az átfogón 7,2 centi. Mekkora az átfogó, a másik befogó, a magasság és a terület?
 <sub>🖥️ képernyőn: Feladat ★★ (Gyakorló feladat): Egy derékszögű háromszög egyik befogója 12 cm, ennek az átfogóra eső merőleges vetülete 7,2 cm.
@@ -385,4 +421,4 @@ Mekkora az átfogó, a másik befogó, az átfogóhoz tartozó magasság és a t
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 13 perc.*

@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–22. dia)
+3. **A lecke** (02–24. dia)
 
 ---
 
@@ -75,8 +75,11 @@ Rajzold meg az ábrát! A C-nél 38 fokos kerületi szög, a hozzá tartozó ív
 ▸ A középponti szög a kétszerese: 76 fok.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ∠AOB = 2 · 38° = 76°</sub>
 
-▸ Az O, A, B háromszögben O, A és O, B is sugár, tehát egyenlő szárú. Az alapon fekvő két szög egyenlő: 180 mínusz 76 az 104, ennek a fele 52 fok.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | OA = OB ⟶ (180° − 76°) : 2 = 52°</sub>
+▸ Az O, A, B háromszögben O, A és O, B is sugár, tehát egyenlő szárú. Az alapon fekvő két szög egyenlő, legyen mindkettő x. A szögek összege: 2x plusz 76 egyenlő 180.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | OA = OB ⟶ egyenlő szárú | 2x + 76° = 180°   | − 76°</sub>
+
+▸ Kivonok 76-ot: 2x egyenlő 104. Osztok 2-vel: x egyenlő 52 fok.
+<sub>🖥️ képernyőn: 2x = 104°   | : 2 | x = 52°</sub>
 
 ▸ Az O, A, B háromszög szögei tehát 76, 52 és 52 fok.
 <sub>🖥️ képernyőn: ✓ a) ∠AOB = 76°      b) 76°, 52°, 52°</sub>
@@ -107,14 +110,14 @@ Mekkora egy szelet területe és kerülete? (Két tizedesjegyre kerekíts!) | [�
 Az ábrán a 32 centi az átmérő, a sugár ennek a fele. Egy szelet egy 45 fokos körcikk.
 <sub>🖥️ képernyőn: [ábra: kör alakú pizza nyolc szeletre vágva, egy szelet kiemelve] | [ábra: új rész megjelenik] | r = 16 cm,   α = 45° = a kör nyolcada</sub>
 
-▸ A szelet területe a teljes pizza nyolcada: 256 pí per 8, az 32 pí, körülbelül 100,53 négyzetcenti.
-<sub>🖥️ képernyőn: T = (162π)/(8) = 32π ≈ 100,53 cm2</sub>
+▸ A szelet területe a teljes pizza nyolcada: 16 négyzet pí per 8. A 256 nyolcada 32, tehát 32 pí, körülbelül 100,53 négyzetcenti.
+<sub>🖥️ képernyőn: T = (16²π)/(8) | T = 32π   | ≈ 100,53 cm²</sub>
 
 ▸ Az ív a kerület nyolcada: 32 pí per 8, az 4 pí, körülbelül 12,57 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | i = (2 · 16π)/(8) = 4π ≈ 12,57 cm</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | i = (2 · 16π)/(8) | i = 4π   | ≈ 12,57 cm</sub>
 
 ▸ A szelet kerülete: az ív plusz a két vágás, vagyis a két sugár. 4 pí plusz 32, körülbelül 44,57 centi.
-<sub>🖥️ képernyőn: K = i + 2r = 4π + 32 ≈ 44,57 cm | ✓ T ≈ 100,53 cm2,   K ≈ 44,57 cm</sub>
+<sub>🖥️ képernyőn: K = i + 2r | K = 4π + 32   | ≈ 44,57 cm | ✓ T ≈ 100,53 cm2,   K ≈ 44,57 cm</sub>
 
 ▸ Két csapda: aki 32-vel számol sugárként, négyszer akkora területet kap. Aki a kerülethez csak az ívet adja meg, lehagyja a két vágási élt.
 <sub>🖥️ képernyőn: Átmérő ≠ sugár!   A szelet kerülete: ív + 2 sugár.</sub>
@@ -131,8 +134,11 @@ Az ábrán a 32 centi az átmérő, a sugár ennek a fele. Egy szelet egy 45 fok
 ▸ Egy fordulat alatt a kerék a saját kerületével gurul előre: ez átmérő szorozva pível, 70 pí, körülbelül 219,9 centi.
 <sub>🖥️ képernyőn: egy fordulat = a kerület:   K = d · π = 70π ≈ 219,9 cm</sub>
 
-▸ Az 1 kilométer 100 ezer centi. Ezt osszuk el a kerülettel: körülbelül 454,7. Tehát nagyjából 455 fordulat.
-<sub>🖥️ képernyőn: ✓ (100 000)/(70π) ≈ 454,7   ⟶   kb. 455 fordulat</sub>
+▸ Legyen a fordulatok száma x. Az x fordulat alatt megtett út x-szer 70 pí, ez egyenlő az 1 kilométerrel, vagyis 100 ezer centivel.
+<sub>🖥️ képernyőn: x · 70π = 100 000   | : 70π</sub>
+
+▸ Osztok 70 píval: x körülbelül 454,7. Tehát nagyjából 455 fordulat.
+<sub>🖥️ képernyőn: x ≈ 454,7 | ✓ kb. 455 fordulat</sub>
 
 ▸ Vedd észre: itt is az átmérővel számoltunk, csak most a kerületképletben, ahol d szorozva pí éppen jó. Mindig nézd meg, melyik adat van meg!
 <sub>🖥️ képernyőn: K = 2rπ = dπ – itt az átmérő a kényelmes.</sub>
@@ -164,7 +170,7 @@ Az ábrán a derékszög a C-nél van, az A, B az átfogó.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | Thalész megfordítása: a középpont az AB felezőpontja</sub>
 
 ▸ Tehát a kör átmérője maga az átfogó: 41 centi. A kerület átmérő szorozva pível: 41 pí, körülbelül 128,8, egészre kerekítve 129 centi.
-<sub>🖥️ képernyőn: d = AB = 41 cm   ⟶   K = d · π = 41π ≈ 128,8 cm | ✓ K ≈ 129 cm</sub>
+<sub>🖥️ képernyőn: átmérő: d = AB = 41 cm | K = d · π | K = 41π   | ≈ 128,8 cm | ✓ K ≈ 129 cm</sub>
 
 ▸ A pontozás: a Thalész-gondolat 1, az átmérő 1, a kerület képlete 1, és a helyes kerekítés 1 pont. Ha nem kerekítesz, vagy rosszul, az utolsó pont elvész!
 <sub>🖥️ képernyőn: Pontozás: középpont = az átfogó felezőpontja: 1 + d = 41: 1 + K = 41π: 1 + ≈ 129 cm (kerekítés): 1</sub>
@@ -192,11 +198,11 @@ Mekkora területet töröl le a lapát? (Egész cm²-re kerekíts!) | [⏸ Áll�
 Az ábrán a kar az O pont körül fordul. A lapát egy 120 fokos körgyűrűcikket söpör végig.
 <sub>🖥️ képernyőn: [ábra: ablaktörlő: a lapát 120 fokot fordul, egy körgyűrűcikket töröl le] | [ábra: új rész megjelenik] | ábra: O forgáspont, R = 60, r = 15, α = 120°</sub>
 
-▸ A 120 fok a teljes kör harmada. A teljes körgyűrű területe pí szorozva 3600 mínusz 225-tel, az 3375 pí.
-<sub>🖥️ képernyőn: teljes gyűrű: π(602 − 152) = 3375π</sub>
+▸ A teljes körgyűrű területe pí szorozva 60 négyzet mínusz 15 négyzettel: 3600 mínusz 225, az 3375 pí.
+<sub>🖥️ képernyőn: Tgyűrű = π(60² − 15²) | Tgyűrű = 3375π</sub>
 
-▸ Ennek a harmada 1125 pí, körülbelül 3534 négyzetcenti. Ez nagyjából 0,35 négyzetméter.
-<sub>🖥️ képernyőn: T = (120)/(360) · 3375π = 1125π ≈ 3534,3 cm2 | ✓ T ≈ 3534 cm2   (≈ 0,35 m²)</sub>
+▸ A 120 fok a teljes kör harmada, ezért a letörölt rész a gyűrű harmada: 1125 pí, körülbelül 3534 négyzetcenti. Ez nagyjából 0,35 négyzetméter.
+<sub>🖥️ képernyőn: T = (120°)/(360°) · 3375π | T = 1125π   | ≈ 3534,3 cm² | ✓ T ≈ 3534 cm2   (≈ 0,35 m²)</sub>
 
 ▸ Ellenőrzés: egy 60 centis teljes körcikk 3770 négyzetcenti lenne, a lapát nélküli belső rész 236. A különbség 3534. Stimmel!
 <sub>🖥️ képernyőn: Ellenőrzés: (1)/(3) · 3600π − (1)/(3) · 225π ≈ 3769,9 − 235,6 = 3534,3 ✓</sub>
@@ -231,8 +237,8 @@ A c) rész gyors ellenőrzése: L, K négyzete 20, L, M négyzete 20, K, M négy
 ▸ Thalész miatt a középpont a K, M felezőpontja: mínusz 1 plusz 5 per 2 az 2, 5 plusz 3 per 2 az 4. A középpont F 2; 4.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | F = ((−1 + 5)/(2); (5 + 3)/(2)) = (2; 4)</sub>
 
-▸ A sugár a K, M fele: K, M a 40 gyöke, a sugár négyzete ennek a negyede, 10. A sugár gyök 10.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | r = (KM)/(2) = (√40)/(2) = √10   ⟶   r2 = 10</sub>
+▸ A sugár a K, M fele. Négyzetre emelem: r négyzet egyenlő K, M négyzet per 4, vagyis 40 per 4, az 10. A sugár gyök 10.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | r = (KM)/(2)   | négyzetre emelés | r² = (KM²)/(4) = (40)/(4) | r² = 10   | √ | r = √10</sub>
 
 ▸ A kör egyenlete: x mínusz 2 a négyzeten, plusz y mínusz 4 a négyzeten, egyenlő 10. A kör egyenletét a koordinátageometria témakörében részletesen is átnézzük.
 <sub>🖥️ képernyőn: ✓ (x − 2)2 + (y − 4)2 = 10</sub>
@@ -275,8 +281,8 @@ c) Írja fel az OAB háromszög köré írt kör egyenletét! | [⏸ Állítsd m
 Az ábrán a derékszög az origónál van. A Thalész-tétel megfordítása miatt a köré írt kör középpontja az A, B átfogó felezőpontja: 4; 3.
 <sub>🖥️ képernyőn: [ábra: koordináta-rendszer, az O, A, B derékszögű háromszög és köré írt köre] | [ábra: új rész megjelenik] | F = ((8 + 0)/(2); (0 + 6)/(2)) = (4; 3)</sub>
 
-▸ Az átfogó Pitagorasz-tétellel 8 négyzet plusz 6 négyzet gyöke, az 10. A sugár ennek a fele, 5.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AB = √(82 + 62) = 10   ⟶   r = 5</sub>
+▸ Az átfogó Pitagorasz-tétellel: 8 négyzet plusz 6 négyzet egyenlő AB négyzet, vagyis 100 egyenlő AB négyzet. Gyököt vonok: AB egyenlő 10. A sugár ennek a fele, 5.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 8² + 6² = AB² | 100 = AB²   | √ | 10 = AB   | r = 10 : 2 = 5</sub>
 
 ▸ A kör egyenlete: x mínusz 4 a négyzeten, plusz y mínusz 3 a négyzeten, egyenlő 25.
 <sub>🖥️ képernyőn: ✓ (x − 4)2 + (y − 3)2 = 25</sub>
@@ -304,30 +310,39 @@ b) Milyen hosszú a T₁T₂ húr? (Két tizedesjegyre kerekíts!) | [⏸ Állí
 
 ---
 
-## 17. dia – 7. megoldás: Pitagorasz és a terület kétféleképpen
+## 17. dia – 7. megoldás: az érintőszakasz
 
 🎙️ Hangfájl: **17**
 
 Rajzold be az érintési sugarat! A derékszögű háromszög átfogója az O, P, 26 centi.
 <sub>🖥️ képernyőn: [ábra: kör, a külső P pontból húzott két érintő, az érintési pontokat összekötő húr] | [ábra: új rész megjelenik] | OT₁ = 10,   OP = 26,   ∠OT₁P = 90°</sub>
 
-▸ Az érintőszakasz Pitagorasz-tétellel: 26 négyzet mínusz 10 négyzet, az 576, a gyöke 24 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | PT₁ = √(262 − 102) = √576 = 24 cm</sub>
+▸ Az érintőszakasz Pitagorasz-tétellel: PT egy négyzet plusz 10 négyzet egyenlő 26 négyzet. A négyzetek: 100 és 676.
+<sub>🖥️ képernyőn: PT₁² + 10² = 26² | PT₁² + 100 = 676   | − 100</sub>
 
-▸ A T1, T2 húr merőleges az O, P egyenesre, és az F pontban felezi azt. A fele, T1, F, a derékszögű háromszög magassága.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T₁F = x: a magasság az OP átfogóhoz</sub>
-
-▸ A háromszög területét kétféleképpen írjuk fel: a befogókkal 10-szer 24 per 2, a magassággal 26-szor x per 2. Ebből x egyenlő 240 per 26, körülbelül 9,23.
-<sub>🖥️ képernyőn: (10 · 24)/(2) = (26 · x)/(2)   ⟶   x = (240)/(26) ≈ 9,23 cm</sub>
-
-▸ A húr ennek a kétszerese: körülbelül 18,46 centi.
-<sub>🖥️ képernyőn: ✓ a) PT₁ = 24 cm      b) T₁T₂ = 2x ≈ 18,46 cm</sub>
+▸ Kivonok 100-at: PT egy négyzet egyenlő 576. Gyököt vonok: az érintőszakasz 24 centi.
+<sub>🖥️ képernyőn: PT₁² = 576   | √ | PT₁ = 24 | [ábra: új rész megjelenik] | ✓ a) PT₁ = 24 cm</sub>
 
 ---
 
-## 18. dia – A világítótorony fénye
+## 18. dia – 7. megoldás: a húr, terület kétféleképpen
 
 🎙️ Hangfájl: **18**
+
+A T1, T2 húr merőleges az O, P egyenesre, és az F pontban metszi, ami a húr felezőpontja. A fele, T1, F, a derékszögű háromszög magassága. Legyen ez x.
+<sub>🖥️ képernyőn: [ábra: kör, a külső P pontból húzott két érintő, az érintési pontokat összekötő húr] | [ábra: új rész megjelenik] | T₁F = x: a magasság az OP átfogóhoz</sub>
+
+▸ A háromszög területét kétféleképpen írjuk fel: a magassággal 26-szor x per 2, a befogókkal 10-szer 24 per 2. Szorzok 2-vel: 26x egyenlő 240.
+<sub>🖥️ képernyőn: (26 · x)/(2) = (10 · 24)/(2)   | · 2 | 26x = 240   | : 26</sub>
+
+▸ Osztok 26-tal: x körülbelül 9,23. A húr ennek a kétszerese: körülbelül 18,46 centi.
+<sub>🖥️ képernyőn: x ≈ 9,23   | · 2 | 2x ≈ 18,46 | ✓ b) T₁T₂ = 2x ≈ 18,46 cm</sub>
+
+---
+
+## 19. dia – A világítótorony fénye
+
+🎙️ Hangfájl: **19**
 
 A nyolcadik 2026 májusából, 7 pontért. Egy világítótorony a tengerparttól 3 kilométerre van a szárazföld belseje felé. A fénye 30 kilométerig látható. Mekkora az a terület a tengeren, ahonnan a torony fénye látható? A Föld görbületétől tekintsünk el, a partot vegyük egyenesnek. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (2026. május · II. rész, 16. d), 7 pont): Az Ír-tengerhez közeli Bidston Lighthouse nevű világítótorony a tengerparttól 3 km-re található a szárazföld belseje felé (a valaha működő világítótornyok közül ez található a legmesszebb a tengertől). A világítótorony fénye jó látási viszonyok között kb. 30 km-ig látható.
@@ -339,9 +354,9 @@ d) Határozza meg annak a területnek a nagyságát a tengeren, ahonnan – jó 
 
 ---
 
-## 19. dia – 8. megoldás: ábra és középponti szög
+## 20. dia – 8. megoldás: ábra és középponti szög
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **20**
 
 Az ábra pontot ér! A torony 3 kilométerre van a parttól, a 30 kilométeres fénykörből a part fölötti rész kell. Ennek a magassága 30 mínusz 3, vagyis 27 kilométer.
 <sub>🖥️ képernyőn: [ábra: a parttól 3 km-re álló torony 30 km sugarú fénykörének tengeri része egy körszelet] | [ábra: új rész megjelenik] | körszelet: r = 30 km,   m = 30 − 3 = 27 km</sub>
@@ -349,26 +364,35 @@ Az ábra pontot ér! A torony 3 kilométerre van a parttól, a 30 kilométeres f
 ▸ Kösd össze a tornyot a part és a kör két metszéspontjával! A torony, a part legközelebbi pontja és egy metszéspont derékszögű háromszöget alkot.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | derékszögű háromszög: befogó 3 km, átfogó 30 km</sub>
 
-▸ A középponti szög fele legyen alfa. A derékszögű háromszögben koszinusz alfa egyenlő 3 per 30, vagyis 0,1. Ebből alfa körülbelül 84,26 fok, a középponti szög körülbelül 168,5 fok.
-<sub>🖥️ képernyőn: cos α = (3)/(30) = 0,1   ⟶   α ≈ 84,26°   ⟶   2α ≈ 168,5°</sub>
+▸ A középponti szög fele legyen alfa. A derékszögű háromszögben koszinusz alfa egyenlő 3 per 30, vagyis 0,1. Ebből alfa körülbelül 84,26 fok, a középponti szög ennek a kétszerese, körülbelül 168,5 fok.
+<sub>🖥️ képernyőn: cos α = (3)/(30) = 0,1 | α ≈ 84,26°   | · 2 | 2α ≈ 168,5°   | középponti szög</sub>
 
 ▸ A szögfüggvényt a 12. témakörben, a trigonometriánál részletesen átnézzük. Itt elég ennyi: a szomszédos befogó osztva az átfogóval.
 <sub>🖥️ képernyőn: cos α = szomszédos befogó : átfogó (12. témakör)</sub>
 
 ---
 
-## 20. dia – 8. megoldás: körcikk mínusz háromszög
+## 21. dia – 8. megoldás: a körcikk és a háromszög
 
-🎙️ Hangfájl: **20**
+🎙️ Hangfájl: **21**
 
-A körcikk területe: 168,5 per 360, szorozva 900 pível. Ez körülbelül 1323,4 négyzetkilométer.
-<sub>🖥️ képernyőn: Tcikk = (168,5°)/(360°) · 302π ≈ 1323,4 km2</sub>
+A körcikk területe: 168,5 per 360, szorozva 30 négyzet pível. Ez körülbelül 1323,4 négyzetkilométer.
+<sub>🖥️ képernyőn: [ábra: a parttól 3 km-re álló torony 30 km sugarú fénykörének tengeri része egy körszelet] | [ábra: új rész megjelenik] | Tcikk = (168,5°)/(360°) · 30²π | Tcikk ≈ 1323,4   | km²</sub>
 
-▸ A háromszög alapja a húr: Pitagorasz-tétellel a fele a 900 mínusz 9 gyöke, körülbelül 29,85, a húr 59,7 kilométer. A magassága 3, tehát a területe körülbelül 89,5 négyzetkilométer.
-<sub>🖥️ képernyőn: fél húr = √(302 − 32) ≈ 29,85;   Tháromszög = (59,7 · 3)/(2) ≈ 89,5 km2</sub>
+▸ A háromszög alapja a húr, legyen a fele x. Pitagorasz-tétel: x négyzet plusz 3 négyzet egyenlő 30 négyzet. Kivonok 9-et: x négyzet egyenlő 891. Gyököt vonok: x körülbelül 29,85, a teljes húr 59,7 kilométer.
+<sub>🖥️ képernyőn: x² + 3² = 30²   | − 9 | x² = 891   | √ | x ≈ 29,85   | húr: 2x ≈ 59,7</sub>
 
-▸ A körszelet a kettő különbsége: körülbelül 1234 négyzetkilométer. Az útmutató szinusszal 89,7-et kap a háromszögre, és 1233,7-et a végén. A kerekítés miatti kis eltérés nem baj.
-<sub>🖥️ képernyőn: T = 1323,4 − 89,5 ≈ 1234 km2 | ✓ A tengeri terület kb. 1234 km2   (az útmutatóban 1233,7)</sub>
+▸ A háromszög magassága 3, tehát a területe 59,7-szer 3 per 2, körülbelül 89,5 négyzetkilométer.
+<sub>🖥️ képernyőn: Tháromszög = (59,7 · 3)/(2) | Tháromszög ≈ 89,5   | km²</sub>
+
+---
+
+## 22. dia – 8. megoldás: a körszelet területe
+
+🎙️ Hangfájl: **22**
+
+A körszelet a kettő különbsége: 1323,4 mínusz 89,5, körülbelül 1234 négyzetkilométer. Az útmutató szinusszal 89,7-et kap a háromszögre, és 1233,7-et a végén. A kerekítés miatti kis eltérés nem baj.
+<sub>🖥️ képernyőn: T = Tcikk − Tháromszög | T ≈ 1323,4 − 89,5 | T ≈ 1234 km² | ✓ A tengeri terület kb. 1234 km2   (az útmutatóban 1233,7)</sub>
 
 ▸ A pontozás: a jó ábra 1, a körszelet felismerése 1, a koszinusz 1, a középponti szög 1, a körcikk 1, a háromszög 1, a végeredmény 1 pont.
 <sub>🖥️ képernyőn: Pontozás: ábra: 1 + körszelet (r = 30, m = 27): 1 + cos α = 0,1: 1 + 2α ≈ 168,5°: 1 + körcikk: 1 + háromszög: 1 + ≈ 1234 km²: 1</sub>
@@ -378,9 +402,9 @@ A körcikk területe: 168,5 per 360, szorozva 900 pível. Ez körülbelül 1323,
 
 ---
 
-## 21. dia – Mire figyelj?
+## 23. dia – Mire figyelj?
 
-🎙️ Hangfájl: **21**
+🎙️ Hangfájl: **23**
 
 Nézzük, mit tanultunk! Mindig ábrával kezdj: a kör, a középpont, a sugarak. Az útmutató az ábráért is pontot ad.
 <sub>🖥️ képernyőn: ábra: kör, középpont, sugarak – pontot ér</sub>
@@ -396,9 +420,9 @@ Nézzük, mit tanultunk! Mindig ábrával kezdj: a kör, a középpont, a sugara
 
 ---
 
-## 22. dia – Összegzés és házi kihívás
+## 24. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **22**
+🎙️ Hangfájl: **24**
 
 Ügyes voltál: nyolc feladat, ebből négy érettségi feladat, 22 pont! Jöjjön a házi kihívás: egy derékszögű háromszög befogói 5 és 12 centisek. Mekkora a köré írt kör területe, és milyen hosszú az átfogóhoz tartozó súlyvonal?
 <sub>🖥️ képernyőn: Feladat ★★ (Gyakorló feladat): Egy derékszögű háromszög befogói 5 cm és 12 cm.
@@ -412,4 +436,4 @@ Mekkora a háromszög köré írt körének területe? Milyen hosszú az átfog�
 
 ---
 
-*Becsült hossz: kb. 14 perc.*
+*Becsült hossz: kb. 15 perc.*

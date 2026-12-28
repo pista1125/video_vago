@@ -71,10 +71,13 @@ Hány cm hosszú a másik befogó? | [⏸ Állítsd meg a videót! – 5 mp-es v
 Rajzold le! A derékszög a C-nél van, az átfogó a vele szemközti, 25 centis oldal. A kérdés a függőleges befogó.
 <sub>🖥️ képernyőn: [ábra: derékszögű háromszög 24 cm-es befogóval és 25 cm-es átfogóval] | [ábra: új rész megjelenik] | átfogó: 25 (a derékszöggel szemben),   befogó: 24</sub>
 
-▸ A Pitagorasz-tétellel: a másik befogó négyzete 25 négyzet mínusz 24 négyzet, vagyis 625 mínusz 576, az 49.
-<sub>🖥️ képernyőn: b2 = 252 − 242 = 625 − 576 = 49</sub>
+▸ Pitagorasz-tétel: b négyzet plusz 24 négyzet egyenlő 25 négyzet. A 24 négyzete 576, a 25 négyzete 625.
+<sub>🖥️ képernyőn: b² + 24² = 25² | b² + 576 = 625   | − 576</sub>
 
-▸ A gyöke 7. A másik befogó 7 centiméter.
+▸ Kivonok 576-ot: b négyzet egyenlő 49. Gyököt vonok: b egyenlő 7.
+<sub>🖥️ képernyőn: b² = 49   | √ | b = 7</sub>
+
+▸ A másik befogó 7 centiméter.
 <sub>🖥️ képernyőn: ✓ a másik befogó 7 cm</sub>
 
 ▸ Ellenőrzés: 7 négyzet plusz 24 négyzet az 49 plusz 576, vagyis 625, ez pont 25 négyzet. Ez 2 pont.
@@ -106,8 +109,11 @@ Határozza meg a másik befogó hosszát! | [⏸ Állítsd meg a videót! – 5 
 Az ábrán a 14-es befogó függőleges, az 50-es átfogó a derékszöggel szemben van. A kérdés a vízszintes befogó.
 <sub>🖥️ képernyőn: [ábra: derékszögű háromszög 14 cm-es befogóval és 50 cm-es átfogóval] | [ábra: új rész megjelenik] | átfogó 50,   befogó 14,   a másik befogó: ?</sub>
 
-▸ A másik befogó négyzete 2500 mínusz 196, az 2304. Ennek a gyöke 48.
-<sub>🖥️ képernyőn: a2 = 502 − 142 = 2500 − 196 = 2304   ⟶   a = 48</sub>
+▸ Pitagorasz-tétel: a négyzet plusz 14 négyzet egyenlő 50 négyzet. A 14 négyzete 196, az 50 négyzete 2500.
+<sub>🖥️ képernyőn: a² + 14² = 50² | a² + 196 = 2500   | − 196</sub>
+
+▸ Kivonok 196-ot: a négyzet egyenlő 2304. Gyököt vonok: a egyenlő 48.
+<sub>🖥️ képernyőn: a² = 2304   | √ | a = 48</sub>
 
 ▸ A másik befogó 48 centiméter. Ez 2 pont.
 <sub>🖥️ képernyőn: ✓ a másik befogó 48 cm | Pontozás: 48 cm: 2 pont</sub>
@@ -137,8 +143,11 @@ A harmadik feladat 2023 októberéből. Egy derékszögű háromszög két befog
 Most a két befogó adott, és az átfogó a kérdés. Ilyenkor összeadunk.
 <sub>🖥️ képernyőn: [ábra: derékszögű háromszög 10 és 24 cm-es befogóval] | [ábra: új rész megjelenik] | két befogó: 10 és 24 ⟶ az átfogó: összeadás</sub>
 
-▸ Az átfogó négyzete 100 plusz 576, az 676. Ennek a gyöke 26.
-<sub>🖥️ képernyőn: c2 = 102 + 242 = 100 + 576 = 676   ⟶   c = 26</sub>
+▸ Pitagorasz-tétel: 10 négyzet plusz 24 négyzet egyenlő c négyzet. 100 plusz 576 az 676.
+<sub>🖥️ képernyőn: 10² + 24² = c² | 100 + 576 = c²   | összevonás</sub>
+
+▸ Tehát 676 egyenlő c négyzet. Gyököt vonok: c egyenlő 26.
+<sub>🖥️ képernyőn: 676 = c²   | √ | 26 = c</sub>
 
 ▸ Az átfogó 26 centiméter. A Pitagorasz-tétel felírása 1 pont, az eredmény 1 pont.
 <sub>🖥️ képernyőn: ✓ az átfogó 26 cm | Pontozás: Pitagorasz-tétel: 1 + 26 cm: 1</sub>
@@ -210,8 +219,11 @@ Az ábrán a derékszög a C-nél van, a CA befogó 5, a CB befogó 6 centi. Az 
 ▸ A BCF háromszög derékszögű, a derékszög a C-nél van. A befogói 2,5 és 6, az átfogója a súlyvonal.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | BCF derékszögű:   befogók 2,5 és 6,   átfogó: s</sub>
 
-▸ A Pitagorasz-tétellel: s négyzet egyenlő 6,25 plusz 36, vagyis 42,25. A gyöke 6,5.
-<sub>🖥️ képernyőn: s2 = 2,52 + 62 = 6,25 + 36 = 42,25   ⟶   s = 6,5</sub>
+▸ Pitagorasz-tétel: 2,5 négyzet plusz 6 négyzet egyenlő s négyzet. 6,25 plusz 36 az 42,25.
+<sub>🖥️ képernyőn: 2,5² + 6² = s² | 6,25 + 36 = s²   | összevonás</sub>
+
+▸ Tehát 42,25 egyenlő s négyzet. Gyököt vonok: s egyenlő 6,5.
+<sub>🖥️ képernyőn: 42,25 = s²   | √ | 6,5 = s</sub>
 
 ▸ A súlyvonal 6,5 centiméter. 1 pont jár a felezésért, 1 a Pitagorasz-tételért, 1 az eredményért.
 <sub>🖥️ képernyőn: ✓ a súlyvonal 6,5 cm | Pontozás: felezés: 1 + Pitagorasz-tétel: 1 + 6,5 cm: 1</sub>
@@ -242,11 +254,14 @@ a) Mekkora a háromszög területe? Válaszát dm²-ben adja meg! | [⏸ Állít
 Az AB az átfogó, ezért a derékszög a C-nél van. A hiányzó oldal az AC befogó.
 <sub>🖥️ képernyőn: [ábra: derékszögű háromszög 40 cm-es befogóval és 41 cm-es átfogóval] | [ábra: új rész megjelenik] | AB = 41 átfogó ⟶ a derékszög C-nél,   AC = ?</sub>
 
-▸ A Pitagorasz-tétel: AC négyzet plusz 40 négyzet egyenlő 41 négyzet. AC négyzete 1681 mínusz 1600, az 81, tehát AC egyenlő 9.
-<sub>🖥️ képernyőn: AC² + 402 = 412   ⟶   AC² = 81   ⟶   AC = 9 cm</sub>
+▸ A Pitagorasz-tétel: AC négyzet plusz 40 négyzet egyenlő 41 négyzet. A négyzetek: 1600 és 1681.
+<sub>🖥️ képernyőn: AC² + 40² = 41² | AC² + 1600 = 1681   | − 1600</sub>
 
-▸ A terület 9-szer 40 per 2, az 180 négyzetcentiméter.
-<sub>🖥️ képernyőn: T = (9 · 40)/(2) = 180 cm²</sub>
+▸ Kivonok 1600-at: AC négyzet egyenlő 81. Gyököt vonok: AC egyenlő 9 centiméter.
+<sub>🖥️ képernyőn: AC² = 81   | √ | AC = 9</sub>
+
+▸ A terület a két befogó szorzatának a fele: 9-szer 40 per 2, az 180 négyzetcentiméter.
+<sub>🖥️ képernyőn: T = (9 · 40)/(2) = 180</sub>
 
 ▸ És a mértékegység! 1 négyzetdeciméter 100 négyzetcentiméter, ezért 180 négyzetcentiméter 1,8 négyzetdeciméter.
 <sub>🖥️ képernyőn: ✓ T = 180 cm² = 1,8 dm²</sub>
@@ -280,8 +295,11 @@ Itt az ábra. A D, az A és a B csúcsnál 120 fokos szög van. Az E-nél és a 
 ▸ Az ötszöget két átlóval három háromszögre bonthatod, ezért a belső szögeinek összege 3-szor 180, vagyis 540 fok.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | belső szögek összege: (5 − 2) · 180° = 540°</sub>
 
-▸ A három 120 fokos szög együtt 360 fok. A maradék 180 fok a szimmetria miatt egyenlően oszlik el: az E-nél és a C-nél 90-90 fok van.
-<sub>🖥️ képernyőn: (540° − 3 · 120°) : 2 = 90°</sub>
+▸ A szimmetria miatt az E-nél és a C-nél ugyanakkora szög van, legyen ez x. A három 120 fokos szög meg 2x egyenlő 540 fok. 3-szor 120 az 360.
+<sub>🖥️ képernyőn: 3 · 120° + 2x = 540° | 360° + 2x = 540°   | − 360°</sub>
+
+▸ Kivonok 360-at: 2x egyenlő 180 fok. Osztok 2-vel: x egyenlő 90 fok.
+<sub>🖥️ képernyőn: 2x = 180°   | : 2 | x = 90°</sub>
 
 ▸ Tehát az AED háromszögben az E-nél, a BCD háromszögben a C-nél derékszög van. Ezt kellett igazolni.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ E-nél és C-nél 90°: az AED és a BCD háromszög derékszögű</sub>
@@ -315,11 +333,14 @@ Az ábrán a rombusz minden oldala x, mert a rombusz oldalai egyenlők. Az AE is
 ▸ Az EB szakasz 12 mínusz x. Az EBC háromszögben a B-nél derékszög van, a befogók 12 mínusz x és 6, az átfogó x.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | EBC: befogók 12 − x és 6, átfogó x</sub>
 
-▸ A Pitagorasz-tétel: 12 mínusz x a négyzeten, plusz 36 egyenlő x négyzet.
-<sub>🖥️ képernyőn: (12 − x)2 + 62 = x2</sub>
+▸ A Pitagorasz-tétel: 12 mínusz x a négyzeten, plusz 6 négyzet egyenlő x négyzet. Felbontom a zárójelet: 144 mínusz 24x plusz x négyzet, plusz 36.
+<sub>🖥️ képernyőn: (12 − x)² + 6² = x²   | zárójelbontás | 144 − 24x + x² + 36 = x²   | − x²</sub>
 
-▸ Bontsd ki: 144 mínusz 24x plusz x négyzet plusz 36 egyenlő x négyzet. Az x négyzetek kiesnek: 180 egyenlő 24x, tehát x egyenlő 7,5. A rombusz oldala valóban 7,5 centiméter.
-<sub>🖥️ képernyőn: 144 − 24x + x2 + 36 = x2   ⟶   180 = 24x   ⟶   x = 7,5 | ✓ a rombusz oldala 7,5 cm ✓</sub>
+▸ Kivonok x négyzetet mindkét oldalból, így az x négyzetek kiesnek: 180 mínusz 24x egyenlő 0. Hozzáadok 24x-et: 180 egyenlő 24x.
+<sub>🖥️ képernyőn: 180 − 24x = 0   | + 24x | 180 = 24x   | : 24</sub>
+
+▸ Osztok 24-gyel: x egyenlő 7,5. A rombusz oldala valóban 7,5 centiméter.
+<sub>🖥️ képernyőn: 7,5 = x | ✓ a rombusz oldala 7,5 cm ✓</sub>
 
 ---
 
@@ -362,14 +383,14 @@ b) Számítsa ki a BD átló hosszát! | [⏸ Állítsd meg a videót! – 5 mp-
 A trapéz szimmetrikus, mert a két szára egyenlő. A D-ből húzott magasság talppontja T. Az AT szakasz 24 mínusz 12, osztva 2-vel, vagyis 6.
 <sub>🖥️ képernyőn: [ábra: a 24, 12, 12, 12 oldalú húrtrapéz a D-ből húzott magassággal és a BD átlóval] | [ábra: új rész megjelenik] | AT = (24 − 12) : 2 = 6</sub>
 
-▸ Az ATD háromszögben a magasság négyzete 144 mínusz 36, az 108. A magasság gyök 108, körülbelül 10,4 centiméter.
-<sub>🖥️ képernyőn: m2 = 122 − 62 = 108   ⟶   m = √108 ≈ 10,4</sub>
+▸ Az ATD háromszögben Pitagorasz-tétel: m négyzet plusz 6 négyzet egyenlő 12 négyzet. Kivonok 36-ot: m négyzet egyenlő 108.
+<sub>🖥️ képernyőn: m² + 6² = 12²   | − 36 | m² = 108</sub>
 
-▸ A TBD háromszögben a TB 24 mínusz 6, az 18. Az átló négyzete 18 négyzet plusz 108, az 432.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | TB = 18:   BD² = 182 + 108 = 432</sub>
+▸ A TBD háromszögben a TB 24 mínusz 6, az 18. Az átfogó a BD átló: 18 négyzet plusz m négyzet egyenlő BD négyzet. Az m négyzet helyére 108-at írok.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 18² + m² = BD²   | m² = 108 | 324 + 108 = BD²   | összevonás</sub>
 
-▸ Az átló gyök 432, körülbelül 20,8 centiméter.
-<sub>🖥️ képernyőn: ✓ BD = √432 ≈ 20,8 cm</sub>
+▸ Tehát 432 egyenlő BD négyzet. Gyököt vonok: az átló gyök 432, körülbelül 20,8 centiméter.
+<sub>🖥️ képernyőn: 432 = BD²   | √ | √432 = BD | ✓ BD = √432 ≈ 20,8 cm</sub>
 
 ▸ Ez 3 pont: a magasság 1, a Pitagorasz-tétel a TBD háromszögben 1, az eredmény 1. A gyök 108-at nem kell kiszámolni, a négyzete kell! Az útmutató a koszinusztételt is elfogadja, arról a 12. témakörben lesz szó.
 <sub>🖥️ képernyőn: Pontozás: m = √108: 1 + BD² = 18² + 108: 1 + 20,8 cm: 1 | Ne kerekíts közben: az m²-tel számolj tovább!</sub>
@@ -383,11 +404,11 @@ A trapéz szimmetrikus, mert a két szára egyenlő. A D-ből húzott magasság 
 És itt a videó eleji kérdés! A 10 láb magas bambusz eltörik, a csúcsa a tövétől 3 lábra ér le. Legyen a megmaradt rész x láb. A letört rész 10 mínusz x.
 <sub>🖥️ képernyőn: [ábra: a megtört bambusz: x magas tő, 3 láb a földön, 10 − x a letört rész] | tő: x,   letört rész: 10 − x,   a földön: 3</sub>
 
-▸ A tő, a föld és a letört rész egy derékszögű háromszöget alkot, és az átfogó a letört rész.
-<sub>🖥️ képernyőn: x2 + 32 = (10 − x)2</sub>
+▸ A tő, a föld és a letört rész egy derékszögű háromszöget alkot, és az átfogó a letört rész. Pitagorasz-tétel: x négyzet plusz 3 négyzet egyenlő 10 mínusz x a négyzeten. Felbontom a zárójelet: 100 mínusz 20x plusz x négyzet.
+<sub>🖥️ képernyőn: x² + 3² = (10 − x)²   | zárójelbontás | x² + 9 = 100 − 20x + x²   | − x²</sub>
 
-▸ Bontsd ki: x négyzet plusz 9 egyenlő 100 mínusz 20x plusz x négyzet. Az x négyzetek kiesnek: 20x egyenlő 91, x egyenlő 4,55.
-<sub>🖥️ képernyőn: 9 = 100 − 20x   ⟶   20x = 91   ⟶   x = 4,55</sub>
+▸ Kivonok x négyzetet, és az x négyzetek kiesnek: 9 egyenlő 100 mínusz 20x. Hozzáadok 20x-et, és kivonok 9-et: 20x egyenlő 91. Osztok 20-szal: x egyenlő 4,55.
+<sub>🖥️ képernyőn: 9 = 100 − 20x   | + 20x − 9 | 20x = 91   | : 20 | x = 4,55</sub>
 
 ▸ A bambusz 4,55 láb magasan tört el. Ugyanaz a trükk, mint a rombusznál: az ismeretlen négyzete kiesik!
 <sub>🖥️ képernyőn: ✓ 4,55 láb magasan tört el</sub>
@@ -416,4 +437,4 @@ Milyen magasan ér a falhoz? Ha az alját még 1,6 m-rel kijjebb húzzuk, mennyi
 
 ---
 
-*Becsült hossz: kb. 13 perc.*
+*Becsült hossz: kb. 14 perc.*

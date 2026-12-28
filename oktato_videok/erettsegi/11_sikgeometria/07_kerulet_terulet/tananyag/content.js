@@ -2,10 +2,11 @@
 // Forrás: skillup-academy/src/components/math/graduation/topics/11-sikgeometria/07-kerulet-terulet (theory.tsx, examples.tsx); weboldal-kulcs: e-kerulet-terulet.
 // Csak elmélet és kidolgozott minták; a hivatalos érettségi feladatok a párjában vannak: ../feladatmegoldas.
 // Visszautalás: Pitagorasz-tétel – 11.2; a négyszögek tulajdonságai – 11.3; körív, körcikk, körgyűrű – 11.4; a szinuszos területképlet – 12.
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17. Ábrák: ../abrak117.js (gr) és ../../04_kor/abrak114.js (rajz).
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 24. Ábrák: ../abrak117.js (gr) és ../../04_kor/abrak114.js (rajz).
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const T = require('../abrak117');
 const { gr, telj, N, CM2, M2, ELL, ivp, keret } = T;
+const SZ = (w, wj) => (b, j, muv, o) => lev(`<span style="display:inline-block;min-width:${w}px;white-space:nowrap">${b}</span>`, wj ? `<span style="display:inline-block;min-width:${wj}px;white-space:nowrap">${j}</span>` : j, muv, o);
 
 const O = [0, 0], S3 = Math.sqrt(3);
 
@@ -177,8 +178,8 @@ module.exports = {
         show: [cs('p', { rejt: ['b'], mozgat: { har: [12 * T.lep(PB, 600), 0] } }), sor('amber', '2', 'átdarabolva: 12 × 6-os téglalap')] },
       { say: 'Ezért a paralelogramma területe oldal szorozva a hozzá tartozó magassággal: 72 négyzetcenti.',
         show: eredmeny(`T = a · m<sub>a</sub> = 12 · 6 = 72 ${CM2}`) },
-      { say: 'Ugyanez a terület a másik oldallal is felírható: 8-szor m b, az is 72. Tehát a másik magasság 9 centi.',
-        show: sor('green', '3', `b · m<sub>b</sub> = 72   ⟶   m<sub>b</sub> = ${tort(72, 8)} = <b>9 cm</b>`) },
+      { say: 'Ugyanez a terület a másik oldallal is felírható: 8-szor m b egyenlő 72. Osztunk 8-cal: a másik magasság 9 centi.',
+        show: [lev('8 · m<sub>b</sub>', '72', ': 8'), lev('m<sub>b</sub>', '9 cm')] },
       { say: 'A leggyakoribb hiba: 12-szer 8, vagyis a két oldal szorzata. Az csak téglalapnál igaz! A kerület viszont tényleg az oldalakból jön: 40 centi.',
         show: jegyzet('T ≠ a · b   (az csak téglalapnál igaz)!<br>K = 2 · (12 + 8) = 40 cm') },
     ] },
@@ -186,120 +187,149 @@ module.exports = {
     { kicker: 'Háromszög', title: 'A háromszög területe', steps: [
       { say: 'Vegyél két egyforma háromszöget! Az egyiket fordítsd el fél fordulattal, és illeszd a másikhoz: paralelogrammát kapsz. Tehát a háromszög területe a paralelogramma fele.',
         show: [HARI, cs('h', { mutat: ['a', 'm', 'mas'] }), eredmeny(`T = ${tort('a · m<sub>a</sub>', 2)}`)] },
-      { say: 'Derékszögű háromszögnél az egyik befogó az alap, a másik a magasság. Ha a befogók 15 és 20 centisek, a terület 150 négyzetcenti.',
-        show: [cs('h', { rejt: ['mas', 'a', 'm'], mutat: ['d'] }), sor('purple', '1', `befogók: 15, 20   ⟶   T = ${tort('15 · 20', 2)} = <b>150 ${CM2}</b>`)] },
-      { say: 'És mekkora az átfogóhoz tartozó magasság? Az átfogó Pitagorasz-tétellel 25. Írd fel a területet kétféleképpen! 25-ször m per 2 is 150, tehát m egyenlő 12 centi.',
-        show: [cs('h', { mutat: ['c', 'm'] }), sor('red', '2', `${tort('25 · m', 2)} = 150   ⟶   m = ${tort(300, 25)} = <b>12 cm</b>`)] },
-      { say: 'Ezt jegyezd meg: ha magasságot keresel, írd fel a területet kétféleképpen.', show: jegyzet('Magasság kell? Terület <b>kétféleképpen</b>!') },
-      { say: 'Ha csak a három oldalt ismered, a függvénytáblázatban ott a Hérón-képlet, ahol s a kerület fele. Itt s egyenlő 30, és megint 150 jön ki. Két oldalból és a közbezárt szögből a szinuszos képlettel számolsz, az a 12. témakör.',
-        show: sor('blue', '3', `Hérón: T = √(s(s − a)(s − b)(s − c))<br>= √(30 · 15 · 10 · 5) = 150 ✓`) },
+      { say: 'Derékszögű háromszögnél az egyik befogó az alap, a másik a magasság. Ha a befogók 15 és 20 centisek, a terület 15-ször 20 per 2, vagyis 150 négyzetcenti.',
+        show: [cs('h', { rejt: ['mas', 'a', 'm'], mutat: ['d'] }), sor('purple', '1', 'befogók: 15 cm és 20 cm'), lev('T', tort('15 · 20', 2)), lev('T', `150 ${CM2}`)] },
     ] },
     // 6
+    { kicker: 'Háromszög', title: 'Magasság a területből', steps: [
+      { say: 'És mekkora az átfogóhoz tartozó magasság? Előbb kell az átfogó. Pitagorasz-tétel: 15 négyzet plusz 20 négyzet egyenlő c négyzet, vagyis 625 egyenlő c négyzet. Gyököt vonunk: az átfogó 25 centi.',
+        show: [HARI, cs('h', { mutat: ['d'] }), lev(`${N(15)} + ${N(20)}`, N('c')), lev('625', N('c'), '√'), lev('25', 'c'), cs('h', { mutat: ['c'] })] },
+      { say: 'Most írd fel a területet az átfogóval is! 25-ször m per 2 egyenlő 150. Szorzunk 2-vel: 25m egyenlő 300. Osztunk 25-tel: a magasság 12 centi.',
+        show: [cs('h', { mutat: ['m'] }), lev(tort('25 · m', 2), '150', '· 2', { uj: true }), lev('25m', '300', ': 25'), lev('m', '12'), valasz('m = <b>12 cm</b>')] },
+      { say: 'Ezt jegyezd meg: ha magasságot keresel, írd fel a területet kétféleképpen.', show: jegyzet('Magasság kell? Terület <b>kétféleképpen</b>!') },
+    ] },
+    // 7
+    { kicker: 'Háromszög', title: 'Terület a három oldalból', steps: [
+      { say: 'Ha csak a három oldalt ismered, a függvénytáblázatban ott a Hérón-képlet, ahol s a kerület fele.', show: eredmeny('Hérón:   T = √(s(s − a)(s − b)(s − c))') },
+      { say: 'Próbáljuk ki az előző háromszögön! A kerület fele: 15 plusz 20 plusz 25, osztva 2-vel, az 30.', show: [lev('s', tort('15 + 20 + 25', 2)), lev('s', '30')] },
+      { say: 'Az s mínusz a, s mínusz b és s mínusz c sorban 15, 10 és 5. A gyök alatt 30-szor 15-ször 10-szer 5, vagyis 22500 áll. A gyöke megint 150!',
+        show: [lev('T', '√(30 · 15 · 10 · 5)', null, { uj: true }), lev('T', '√22 500'), lev('T', `150 ${CM2} ✓`)] },
+      { say: 'Két oldalból és a közbezárt szögből pedig a szinuszos képlettel számolsz, az a 12. témakör.', show: jegyzet('Két oldal és a közbezárt szög: szinuszos képlet (12. témakör).') },
+    ] },
+    // 8
     { kicker: 'Négyszögek', title: 'A trapéz területe', steps: [
       { say: 'Egy derékszögű trapéz alapjai 16 és 10 centisek, a magassága 8 centi. Ezt is megduplázzuk: a két példány együtt egy téglalap, 26-szor 8-as.',
         show: [TRAP, cs('r', { mutat: ['mas'] }), sor('amber', '1', 'két trapéz = egy 26 × 8-as téglalap')] },
-      { say: 'Egy trapéz ennek a fele. A képlet: a két alap összegének a fele, szorozva a magassággal. 13-szor 8, az 104 négyzetcenti.',
-        show: eredmeny(`T = ${tort('a + c', 2)} · m = ${tort('16 + 10', 2)} · 8 = 104 ${CM2}`) },
+      { say: 'Egy trapéz ennek a fele. A képlet: a két alap összegének a fele, szorozva a magassággal. 16 meg 10 per 2 az 13, és 13-szor 8 az 104 négyzetcenti.',
+        show: [eredmeny(`T = ${tort('a + c', 2)} · m`), lev('T', `${tort('16 + 10', 2)} · 8`), lev('T', '13 · 8'), lev('T', `104 ${CM2}`)] },
       { say: 'Ferde trapéznál ugyanígy működik, csak ott a két példány paralelogrammát ad.', show: jegyzet('Ferde trapéznál a két példány paralelogramma – a képlet ugyanaz.') },
-      { say: 'A kerülethez a ferde szár is kell. Húzd be a magasságot! A levágott háromszög befogói 6 és 8, tehát a szár Pitagorasz-tétellel 10 centi.',
-        show: [cs('r', { rejt: ['mas'], mutat: ['sz'] }), sor('purple', '2', `16 − 10 = 6   ⟶   b = √(${N(6)} + ${N(8)}) = 10 cm`)] },
-      { say: 'A kerület: 16 plusz 10 plusz 10 plusz 8, az 44 centi.', show: valasz(`T = <b>104 ${CM2}</b><br>K = 16 + 10 + 10 + 8 = <b>44 cm</b>`) },
     ] },
-    // 7
+    // 9
+    { kicker: 'Négyszögek', title: 'A trapéz kerülete', steps: [
+      { say: 'A kerülethez a ferde szár is kell. Húzd be a magasságot! A levágott háromszög befogói 16 mínusz 10, vagyis 6, és 8.',
+        show: [TRAP, cs('r', { mutat: ['sz'] }), sor('purple', '1', 'befogók: 16 − 10 = 6 cm és 8 cm')] },
+      { say: 'Pitagorasz-tétel: b négyzet egyenlő 6 négyzet plusz 8 négyzet, az 100. Gyököt vonunk: a szár 10 centi.',
+        show: [lev(N('b'), `${N(6)} + ${N(8)}`), lev(N('b'), '100', '√'), lev('b', '10')] },
+      { say: 'A kerület: 16 plusz 10 plusz 10 plusz 8, az 44 centi.', show: [SZ(90, 300)('K', '16 + 10 + 10 + 8', null, { uj: true }), SZ(90, 300)('K', '44'), valasz(`T = <b>104 ${CM2}</b>,   K = <b>44 cm</b>`)] },
+    ] },
+    // 10
     { kicker: 'Négyszögek', title: 'Deltoid, rombusz: az átlókból', steps: [
       { say: 'A deltoid és a rombusz átlói merőlegesek egymásra. Itt az átlók 14 és 10 centisek.',
         show: [DELT, cs('d', { mutat: ['atl'] }), sor('blue', '1', 'e ⊥ f,   e = 14 cm,   f = 10 cm')] },
-      { say: 'Rajzolj köré téglalapot, az átlókkal párhuzamosan! A téglalap 14-szer 10-es, és a deltoid pontosan a fele.',
-        show: [cs('d', { mutat: ['tegla'] }), eredmeny(`T = ${tort('e · f', 2)} = ${tort('14 · 10', 2)} = 70 ${CM2}`)] },
+      { say: 'Rajzolj köré téglalapot, az átlókkal párhuzamosan! A téglalap 14-szer 10-es, és a deltoid pontosan a fele: 14-szer 10 per 2, az 70 négyzetcenti.',
+        show: [cs('d', { mutat: ['tegla'] }), eredmeny(`T = ${tort('e · f', 2)}`), lev('T', tort('14 · 10', 2)), lev('T', `70 ${CM2}`)] },
       { say: 'Ez minden olyan négyszögre igaz, amelynek az átlói merőlegesek: a rombuszra és a négyzetre is. Egy 10 centis átlójú négyzet területe 50 négyzetcenti.',
         show: sor('green', '2', `négyzet az átlójából:   T = ${tort(N('d'), 2)} = ${tort(100, 2)} = 50 ${CM2}`) },
       { say: 'A rombusz egyszerre paralelogramma is, ezért a területe oldal szorozva magassággal is lehet. Azt a képletet válaszd, amelyikhez megvannak az adatok.',
         show: sor('purple', '3', `rombusz:   T = ${tort('e · f', 2)} = a · m`) },
       { say: 'És ne felejtsd el a 2-vel osztást: 14-szer 10 a téglalap területe, nem a deltoidé!', show: jegyzet('Az <b>osztva 2-vel</b> a leggyakrabban lemaradó lépés!') },
     ] },
-    // 8
+    // 11
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 1.', steps: [
       { say: 'Most te jössz! Az a) részben egy trapéz alapjai 14 és 8 centisek, a területe 66 négyzetcenti. Mekkora a magassága? A b) részben egy rombusz átlói 18 és 24 centisek. Mekkora a területe és a kerülete? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
-        show: [telj({ t: 'feladat', n: 0, szint: 1, html: `a)  Trapéz: a = 14 cm,  c = 8 cm,  T = 66 ${CM2}.   m = ?\nb)  Rombusz: e = 18 cm,  f = 24 cm.   T = ?   K = ?` }), telj(SZUNET().show)], pause: 5 },
-      { say: 'Az a) részben az alapok számtani közepe 11. 11-szer m egyenlő 66, tehát a magasság 6 centi.',
-        show: sor('blue', 'a', `${tort('14 + 8', 2)} · m = 66   ⟶   11m = 66   ⟶   m = <b>6 cm</b>`) },
-      { say: 'A b) részben a terület 18-szor 24 per 2, az 216 négyzetcenti.', show: sor('green', 'b', `T = ${tort('18 · 24', 2)} = <b>216 ${CM2}</b>`) },
-      { say: 'A kerülethez az oldal kell. A rombusz átlói merőlegesen felezik egymást: a befogók 9 és 12, az oldal Pitagorasz-tétellel 15. A kerület 60 centi.',
-        show: sor('green', '→', `a = √(${N(9)} + ${N(12)}) = 15 cm   ⟶   K = 4 · 15 = <b>60 cm</b>`) },
+        show: [telj({ t: 'feladat', n: 0, szint: 1, html: `a)  Trapéz: a = 14 cm,  c = 8 cm,  T = 66 ${CM2}.   m = ?\nb)  Rombusz: e = 18 cm,  f = 24 cm.   T = ?   K = ?` }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
+      { say: 'Az a) részben beírjuk a képletbe az adatokat: 14 plusz 8 per 2, szorozva m-mel egyenlő 66. Az alapok számtani közepe 11, tehát 11m egyenlő 66. Osztunk 11-gyel: a magasság 6 centi.',
+        show: [lev(`${tort('14 + 8', 2)} · m`, '66'), lev('11m', '66', ': 11'), lev('m', '6'), valasz('a) m = <b>6 cm</b>')] },
+    ] },
+    // 12
+    { kicker: 'Gyakorlás', title: 'Most te jössz! – 1.: a rombusz', steps: [
+      { say: 'A b) részben a terület 18-szor 24 per 2, az 216 négyzetcenti.', show: [lev('T', tort('18 · 24', 2)), lev('T', '216')] },
+      { say: 'A kerülethez az oldal kell. A rombusz átlói merőlegesen felezik egymást: a befogók 9 és 12. Pitagorasz-tétel: a négyzet egyenlő 9 négyzet plusz 12 négyzet, az 225. Gyököt vonunk: az oldal 15 centi.',
+        show: [lev(N('a'), `${N(9)} + ${N(12)}`, null, { uj: true }), lev(N('a'), '225', '√'), lev('a', '15')] },
+      { say: 'A kerület négyszer 15, vagyis 60 centi.', show: [lev('K', '4 · 15 = 60', null, { uj: true }), valasz(`b) T = <b>216 ${CM2}</b>,   K = <b>60 cm</b>`)] },
       { say: 'Ha 432 jött ki, lemaradt a 2-vel osztás. Ha az oldalra 30, akkor a fél átlók helyett az egészekkel számoltál.',
         show: jegyzet(`432 ${CM2}? Lemaradt a : 2.      a = 30? A <b>fél</b> átlók a befogók!`) },
     ] },
-    // 9
-    { kicker: 'Szabályos sokszögek', title: 'Szabályos háromszög és hatszög', steps: [
-      { say: 'Egy szabályos háromszög oldala 6 centi. A magasság felezi az alapot, tehát Pitagorasz-tétellel: 6 négyzet mínusz 3 négyzet gyöke, az 3 gyök 3, körülbelül 5,2.',
-        show: [HATSZ, cs('s', { mutat: ['m'] }), sor('red', '1', `m = √(${N(6)} − ${N(3)}) = √27 = 3√3 ≈ 5,20 cm`)] },
+    // 13
+    { kicker: 'Szabályos sokszögek', title: 'A szabályos háromszög', steps: [
+      { say: 'Egy szabályos háromszög oldala 6 centi. A magasság felezi az alapot, ezért Pitagorasz-tétellel: m négyzet plusz 3 négyzet egyenlő 6 négyzet. Kivonunk 9-et: m négyzet egyenlő 27. Gyököt vonunk: 3 gyök 3, körülbelül 5,2 centi.',
+        show: [HATSZ, cs('s', { mutat: ['m'] }), lev(`${N('m')} + ${N(3)}`, N(6), '− 9'), lev(N('m'), '27', '√'), lev('m', '√27 = 3√3', '≈ 5,20 cm')] },
       { say: 'A terület: 6-szor 3 gyök 3 per 2, az 9 gyök 3, körülbelül 15,59 négyzetcenti.',
-        show: sor('amber', '2', `T = ${tort('6 · 3√3', 2)} = 9√3 ≈ <b>15,59 ${CM2}</b>`) },
+        show: [lev('T', tort('6 · 3√3', 2), null, { uj: true }), lev('T', '9√3', `≈ 15,59 ${CM2}`)] },
       { say: 'Általánosan: az oldal négyzete szorozva gyök 3-mal, osztva 4-gyel. Ez a képlet a táblázatban is megvan.',
         show: eredmeny(`T<sub>háromszög</sub> = ${tort(N('a') + '√3', 4)}`) },
-      { say: 'A szabályos hatszög hat ilyen háromszögből áll! A 6 centis oldalú hatszög területe hatszor 9 gyök 3, az 54 gyök 3, körülbelül 93,53 négyzetcenti.',
-        show: [cs('s', { mutat: ['hat', 'hatok'] }), sor('purple', '3', `T<sub>hatszög</sub> = 6 · 9√3 = 54√3 ≈ <b>93,53 ${CM2}</b>`)] },
+    ] },
+    // 14
+    { kicker: 'Szabályos sokszögek', title: 'A szabályos hatszög', steps: [
+      { say: 'A szabályos hatszög hat ilyen háromszögből áll!', show: [HATSZ, cs('s', { mutat: ['m', 'hat', 'hatok'] }), sor('purple', '1', 'hatszög = 6 szabályos háromszög')] },
+      { say: 'A 6 centis oldalú hatszög területe hatszor 9 gyök 3, az 54 gyök 3, körülbelül 93,53 négyzetcenti.',
+        show: [lev('T', '6 · 9√3'), lev('T', '54√3', `≈ 93,53 ${CM2}`), valasz(`T<sub>hatszög</sub> ≈ <b>93,53 ${CM2}</b>`)] },
       { say: 'Bónusz: a hatszög köré írt körének sugara ugyanakkora, mint az oldala.', show: jegyzet('Szabályos hatszög: a köré írt kör sugara R = a') },
     ] },
-    // 10
+    // 15
     { kicker: 'Szabályos sokszögek', title: 'Bármelyik szabályos sokszög', steps: [
       { say: 'Egy szabályos nyolcszöget a középpontjából nyolc egybevágó háromszögre bontunk. Az oldala 10 centi.',
         show: [NYOLC, cs('n', { mutat: ['resz'] }), sor('blue', '1', '8 egybevágó, egyenlő szárú háromszög')] },
-      { say: 'Egy háromszög alapja az oldal, a magassága a beírt kör sugara. Itt ez körülbelül 12,07 centi, így egy háromszög 60,35 négyzetcenti.',
-        show: [cs('n', { mutat: ['kuldo'] }), sor('amber', '2', `ϱ ≈ 12,07 cm   ⟶   ${tort('10 · 12,07', 2)} ≈ 60,35 ${CM2}`)] },
-      { say: 'A nyolcszög ennek a nyolcszorosa: körülbelül 482,8 négyzetcenti.', show: sor('green', '3', `T = 8 · 60,35 = <b>482,8 ${CM2}</b>`) },
+      { say: 'Egy háromszög alapja az oldal, a magassága a beírt kör sugara. Itt ez körülbelül 12,07 centi, így egy háromszög területe 10-szer 12,07 per 2, az 60,35 négyzetcenti.',
+        show: [cs('n', { mutat: ['kuldo'] }), sor('amber', '2', 'magasság: ϱ ≈ 12,07 cm'), lev('T<sub>1</sub>', `${tort('10 · 12,07', 2)} = 60,35`, null, { jel: '≈' })] },
+      { say: 'A nyolcszög ennek a nyolcszorosa: körülbelül 482,8 négyzetcenti.', show: [lev('T', '8 · 60,35', null, { jel: '≈' }), lev('T', `482,8 ${CM2}`, null, { jel: '≈' })] },
       { say: 'Általánosan: a terület a kerület szorozva a beírt kör sugarával, osztva 2-vel.', show: eredmeny(`T = n · ${tort('a · ϱ', 2)} = ${tort('K · ϱ', 2)}`) },
       { say: 'Ha a beírt kör sugara nincs megadva, egy derékszögű háromszögből, tangenssel jön ki. Ezt a feladatmegoldó videóban, a tízszögnél látod.',
         show: jegyzet('ϱ nincs megadva? Derékszögű háromszög + tangens (a tízszögnél megnézzük).') },
     ] },
-    // 11
+    // 16
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: 1 méterrel kijjebb', steps: [
       { say: 'És itt a videó eleji kérdés! A tó sugara legyen r méter. A part hossza a kör kerülete: 2-szer r-szer pí.',
         show: [TO, cs('f', { mutat: ['r'] }), sor('blue', '1', 'a part hossza:   K<sub>1</sub> = 2rπ')] },
       { say: 'Ha 1 méterrel kijjebb sétálsz, a te köröd sugara r plusz 1. Az utad 2-szer r plusz 1, szorozva pível.',
-        show: [cs('f', { mutat: ['ut'] }), sor('red', '2', 'a te utad:   K<sub>2</sub> = 2(r + 1)π = 2rπ + 2π')] },
-      { say: 'A különbség 2 pí, körülbelül 6,28 méter. Vedd észre: az r kiesett! Teljesen mindegy, mekkora a tó.',
-        show: valasz('K<sub>2</sub> − K<sub>1</sub> = 2π ≈ <b>6,28 m</b>   – bármekkora a kör!') },
+        show: [cs('f', { mutat: ['ut'] }), sor('red', '2', 'a te utad:   K<sub>2</sub> = 2(r + 1)π')] },
+      { say: 'Vonjuk ki a kettőt! Felbontjuk a zárójelet: 2r pí plusz 2 pí mínusz 2r pí. Vedd észre: az r kiesett! A különbség 2 pí, körülbelül 6,28 méter. Teljesen mindegy, mekkora a tó.',
+        show: [SZ(140, 330)('K<sub>2</sub> − K<sub>1</sub>', '2(r + 1)π − 2rπ'), SZ(140, 330)('K<sub>2</sub> − K<sub>1</sub>', '2rπ + 2π − 2rπ'), SZ(140, 330)('K<sub>2</sub> − K<sub>1</sub>', '2π', '≈ 6,28 m'), valasz('<b>6,28 m</b> – bármekkora a kör!')] },
       { say: 'Ezért az Egyenlítőnél is ugyanez a válasz! A 40 ezer kilométeres kötelet elég alig 6 és fél méterrel megtoldani, hogy mindenhol 1 méter magasan legyen.',
         show: sor('green', '🌍', 'Egyenlítő (kb. 40 000 km): ott is csak <b>6,28 m</b>!') },
       { say: 'A kerület a sugárral egyenesen arányos. A terület viszont a sugár négyzetével: kétszer akkora sugárnál négyszer akkora!',
         show: jegyzet(`K = 2rπ,   T = ${N('r')}π:   2-szeres sugár ⟶ 2-szeres kerület, de <b>4-szeres</b> terület`) },
     ] },
-    // 12
+    // 17
     { kicker: 'A kör részei', title: 'Körcikk és körszelet', steps: [
-      { say: 'A kör részeit a 11.4-es videóban részletesen néztük, most egy gyors példa. A sugár 10 centi, a középponti szög 60 fok. A körcikk a teljes kör hatoda.',
-        show: [SZEL, sor('blue', '1', `T<sub>cikk</sub> = ${N(10)}π · ${tort(60, 360)} ≈ <b>52,36 ${CM2}</b>`)] },
-      { say: 'A két sugár és a húr háromszöge itt szabályos, mert a közbezárt szög 60 fok. A területe 100 gyök 3 per 4, körülbelül 43,30.',
-        show: [cs('k', { mutat: ['har'] }), sor('purple', '2', `T<sub>háromszög</sub> = ${tort('100√3', 4)} ≈ <b>43,30 ${CM2}</b>`)] },
-      { say: 'A körszelet a körcikk mínusz a háromszög: 9,06 négyzetcenti.',
-        show: [cs('k', { mutat: ['szel'] }), valasz(`T<sub>szelet</sub> ≈ 52,36 − 43,30 = <b>9,06 ${CM2}</b>`)] },
-      { say: 'A kerületek! A körcikket az ív és a két sugár határolja, a körszeletet az ív és a húr. Az ív itt 20 pí per 6, körülbelül 10,47 centi.',
-        show: sor('red', '3', 'i ≈ 10,47:   K<sub>cikk</sub> = i + 2r ≈ 30,47 cm,   K<sub>szelet</sub> = i + h ≈ 20,47 cm') },
+      { say: 'A kör részeit a 11.4-es videóban részletesen néztük, most egy gyors példa. A sugár 10 centi, a középponti szög 60 fok. A körcikk a teljes kör hatoda: 100 pí per 6, körülbelül 52,36 négyzetcenti.',
+        show: [SZEL, SZ(180, 300)('T<sub>cikk</sub>', `${N(10)}π · ${tort('60°', '360°')}`), SZ(180, 300)('T<sub>cikk</sub>', tort('100π', 6), `≈ 52,36 ${CM2}`)] },
+      { say: 'A két sugár és a húr háromszöge itt szabályos, mert a közbezárt szög 60 fok. A területe 10 négyzet gyök 3 per 4, körülbelül 43,30.',
+        show: [cs('k', { mutat: ['har'] }), SZ(180, 300)('T<sub>háromszög</sub>', tort(`${N(10)}√3`, 4), `≈ 43,30 ${CM2}`, { uj: true })] },
+      { say: 'A körszelet a körcikk mínusz a háromszög: 52,36 mínusz 43,30, az 9,06 négyzetcenti.',
+        show: [cs('k', { mutat: ['szel'] }), SZ(180, 300)('T<sub>szelet</sub>', '52,36 − 43,30', null, { uj: true, jel: '≈' }), SZ(180, 300)('T<sub>szelet</sub>', `<b>9,06 ${CM2}</b>`, null, { jel: '≈' })] },
+    ] },
+    // 18
+    { kicker: 'A kör részei', title: 'Körcikk és körszelet kerülete', steps: [
+      { say: 'Jöhetnek a kerületek! Mindkettőhöz kell az ív: a teljes kerület hatoda, 20 pí per 6, körülbelül 10,47 centi.',
+        show: [SZEL, cs('k', { mutat: ['har', 'szel'] }), SZ(150, 330)('i', tort('2 · 10π', 6), '≈ 10,47 cm')] },
+      { say: 'A körcikket az ív és a két sugár határolja: 10,47 plusz 20, vagyis 30,47 centi.', show: [SZ(150, 330)('K<sub>cikk</sub>', 'i + 2r', null, { uj: true }), SZ(150, 330)('K<sub>cikk</sub>', '10,47 + 20 = <b>30,47 cm</b>', null, { jel: '≈' })] },
+      { say: 'A körszeletet az ív és a húr. A húr a szabályos háromszög miatt 10 centi, tehát 10,47 plusz 10, vagyis 20,47 centi.', show: [SZ(150, 330)('K<sub>szelet</sub>', 'i + h', null, { uj: true }), SZ(150, 330)('K<sub>szelet</sub>', '10,47 + 10 = <b>20,47 cm</b>', null, { jel: '≈' })] },
       { say: 'A körgyűrűnél a két körlapot vonod ki egymásból: pí szorozva nagy R négyzet mínusz kis r négyzettel.', show: jegyzet(`körgyűrű:   T = π(${N('R')} − ${N('r')}),   K = 2Rπ + 2rπ`) },
     ] },
-    // 13
+    // 19
     { kicker: 'Összetett síkidomok', title: 'Felbontás: összeadjuk a részeket', steps: [
       { say: 'Egy asztallap egy 10-szer 6 deciméteres téglalap, és az egyik rövidebb oldalához egy félkör csatlakozik. A félkör átmérője 6, a sugara 3.',
         show: [FELKOR, cs('o', { mutat: ['fk'] }), sor('blue', '1', 'téglalap 10 × 6   +   félkör, r = 3')] },
-      { say: 'A területeket összeadjuk: 60 plusz 9 pí fele, körülbelül 74,14 négyzetdeci.',
-        show: sor('green', 'T', `T = 60 + ${tort('9π', 2)} ≈ 60 + 14,14 = <b>74,14 dm<sup>2</sup></b>`) },
+      { say: 'A területeket összeadjuk: 10-szer 6, plusz 3 négyzet pí per 2. Ez 60 plusz 4,5 pí, körülbelül 74,14 négyzetdeci.',
+        show: [SZ(60, 270)('T', `10 · 6 + ${tort(`${N(3)}π`, 2)}`), SZ(60, 270)('T', '60 + 4,5π', '≈ 74,14 dm<sup>2</sup>')] },
       { say: 'A kerülethez járd körbe az ujjaddal a határvonalat! 10, 6, 10, és a félkörív, ami 3 pí. Összesen 26 plusz 3 pí, körülbelül 35,42 deci.',
-        show: [cs('o', { mutat: ['ker'] }), sor('red', 'K', 'K = 10 + 6 + 10 + 3π ≈ <b>35,42 dm</b>')] },
+        show: [cs('o', { mutat: ['ker'] }), SZ(60, 270)('K', '10 + 6 + 10 + 3π', null, { uj: true }), SZ(60, 270)('K', '26 + 3π', '≈ 35,42 dm'), valasz('T ≈ <b>74,14 dm<sup>2</sup></b>,   K ≈ <b>35,42 dm</b>')] },
       { say: 'A téglalap és a félkör közös, 6 deciméteres szakasza a síkidom belsejében van. Az nem része a kerületnek!',
         show: jegyzet('A belső választóvonal <b>nem</b> tartozik a kerülethez!') },
     ] },
-    // 14
+    // 20
     { kicker: 'Összetett síkidomok', title: 'Kiegészítés: kivonjuk, ami hiányzik', steps: [
       { say: 'Egy 12 centis négyzet mind a négy sarkából 6 centi sugarú negyedkört vágunk ki. Mi marad?',
         show: [KIVAG, cs('v', { mutat: ['ki'] }), sor('blue', '1', 'négyzet − 4 negyedkör')] },
-      { say: 'A négy negyedkör együtt egy teljes kör! Tehát 144-ből vonunk ki 36 pít, körülbelül 30,90 négyzetcenti marad.',
-        show: [cs('v', { mutat: ['mar'] }), sor('green', 'T', `T = ${N(12)} − ${N(6)}π = 144 − 36π ≈ <b>30,90 ${CM2}</b>`)] },
-      { say: 'És a kerület? A négyzet oldalaiból semmi sem maradt, csak a négy negyedkörív: együtt egy teljes kör kerülete, 12 pí, körülbelül 37,70 centi.',
-        show: [cs('v', { mutat: ['ker'] }), sor('red', 'K', 'K = 4 · negyedkörív = 2 · 6π = 12π ≈ <b>37,70 cm</b>')] },
+      { say: 'A négy negyedkör együtt egy teljes kör! A terület 12 négyzet mínusz 6 négyzet pí, vagyis 144 mínusz 36 pí, körülbelül 30,90 négyzetcenti.',
+        show: [cs('v', { mutat: ['mar'] }), lev('T', `${N(12)} − ${N(6)}π`), lev('T', '144 − 36π', `≈ 30,90 ${CM2}`)] },
+      { say: 'És a kerület? A négyzet oldalaiból semmi sem maradt, csak a négy negyedkörív: együtt egy teljes kör kerülete, 2-szer 6 pí, az 12 pí, körülbelül 37,70 centi.',
+        show: [cs('v', { mutat: ['ker'] }), lev('K', '2 · 6π', null, { uj: true }), lev('K', '12π', '≈ 37,70 cm')] },
       { say: 'Vedd észre: a terület a kivágással csökken, a kerület viszont nőhet is.', show: jegyzet('Kivágás: a terület mindig csökken, a kerület <b>nőhet</b> is.') },
       { say: 'Ez a két módszer minden összetett síkidomra elég: felbontás és összeadás, vagy kiegészítés és kivonás.', show: eredmeny('felbontás: +      kiegészítés: −') },
     ] },
-    // 15
+    // 21
     { kicker: 'Csapdák', title: 'Tipikus hibák', steps: [
       { say: 'Öt hiba, amit kerülj el! Az első: paralelogrammánál oldalt oldallal szorzol magasság helyett.', show: sor('red', '1', 'paralelogramma: T = a · m<sub>a</sub>,   nem a · b') },
       { say: 'A második: lemarad a 2-vel osztás a háromszögnél, a deltoidnál, a rombusznál.', show: sor('red', '2', `háromszög: ${tort('a · m', 2)},   deltoid, rombusz: ${tort('e · f', 2)}`) },
@@ -307,18 +337,23 @@ module.exports = {
       { say: 'A negyedik: a kerületbe belszámolod a belső választóvonalat, vagy a körcikknél lehagyod a két sugarat.', show: sor('red', '4', 'kerület = a <b>külső határvonal</b> – járd körbe az ujjaddal!') },
       { say: 'Az ötödik: átmérővel számolsz sugár helyett. A területnél ez négyszeres hiba!', show: sor('red', '5', `átmérő helyett <b>sugár</b>:   T = ${N('r')}π   (d-vel 4-szeres eredmény jönne ki)`) },
     ] },
-    // 16
+    // 22
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 2.', steps: [
       { say: 'Most te jössz! Az a) részben egy 20 méter sugarú, kerek tavat 3 méter széles sétány vesz körül. Mekkora a sétány területe? A b) részben egy 10 centis négyzet két szemközti csúcsa körül 10 centi sugarú negyedkört rajzolunk. A közös részük egy levél. Mekkora a levél területe és kerülete? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
-        show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  Kerek tó, r = 20 m, körülötte 3 m széles sétány.   T(sétány) = ?\nb)  10 cm-es négyzet, két szemközti csúcsa körül 10 cm sugarú negyedkör; a közös rész egy „levél”.   T = ?   K = ?' }), telj(SZUNET().show)], pause: 5 },
-      { say: 'Az a) részben a sétány körgyűrű, a külső sugár 23 méter. Pí szorozva 529 mínusz 400-zal, az 129 pí, körülbelül 405,27 négyzetméter.',
-        show: [LEVEL, sor('blue', 'a', `T = π(${N(23)} − ${N(20)}) = 129π ≈ <b>405,27 ${M2}</b>`)] },
-      { say: 'A b) részben add össze a két negyedkört! Lefedik az egész négyzetet, de a levelet kétszer. Ezért a levél a két negyedkör mínusz a négyzet: 50 pí mínusz 100, körülbelül 57,08 négyzetcenti.',
-        show: sor('green', 'b', `T = 2 · ${tort('100π', 4)} − 100 = 50π − 100 ≈ <b>57,08 ${CM2}</b>`) },
-      { say: 'A kerülete a két negyedkörív: 2-szer 5 pí, az 10 pí, körülbelül 31,42 centi.', show: sor('green', '→', `K = 2 · ${tort('20π', 4)} = 10π ≈ <b>31,42 cm</b>`) },
+        show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  Kerek tó, r = 20 m, körülötte 3 m széles sétány.   T(sétány) = ?\nb)  10 cm-es négyzet, két szemközti csúcsa körül 10 cm sugarú negyedkör; a közös rész egy „levél”.   T = ?   K = ?' }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
+      { say: 'Az a) részben a sétány körgyűrű, a külső sugár 20 plusz 3, vagyis 23 méter. A terület pí szorozva 23 négyzet mínusz 20 négyzettel.',
+        show: [sor('blue', 'a', 'körgyűrű:   R = 20 + 3 = 23 m,   r = 20 m'), lev('T', `π(${N(23)} − ${N(20)})`)] },
+      { say: '529 mínusz 400 az 129. Tehát 129 pí, körülbelül 405,27 négyzetméter.', show: [lev('T', 'π(529 − 400)'), lev('T', '129π', `≈ 405,27 ${M2}`)] },
       { say: 'Ha a sétányra 9 pí jött ki, a 3 métert emelted négyzetre. A két sugarat külön kell!', show: jegyzet('9π? Nem a 3 m-t kell négyzetre emelni, hanem a két sugarat külön!') },
     ] },
-    // 17
+    // 23
+    { kicker: 'Gyakorlás', title: 'Most te jössz! – 2.: a levél', steps: [
+      { say: 'A b) részben add össze a két negyedkört! Lefedik az egész négyzetet, de a levelet kétszer. Ezért a levél a két negyedkör mínusz a négyzet.',
+        show: [LEVEL, sor('green', 'b', 'levél = 2 negyedkör − négyzet'), lev('T', `2 · ${tort(`${N(10)}π`, 4)} − ${N(10)}`)] },
+      { say: 'Ez 50 pí mínusz 100, körülbelül 57,08 négyzetcenti.', show: lev('T', '50π − 100', `≈ 57,08 ${CM2}`) },
+      { say: 'A kerülete a két negyedkörív: 2-szer 20 pí per 4, az 10 pí, körülbelül 31,42 centi.', show: [lev('K', `2 · ${tort('2 · 10π', 4)}`, null, { uj: true }), lev('K', '10π', '≈ 31,42 cm'), valasz(`T ≈ <b>57,08 ${CM2}</b>,   K ≈ <b>31,42 cm</b>`)] },
+    ] },
+    // 24
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! A háromszög területe alapszor magasság per 2, a paralelogrammáé alapszor magasság.', show: sor('blue', '1', `háromszög: ${tort('a · m<sub>a</sub>', 2)};   paralelogramma: a · m<sub>a</sub>`) },
       { say: 'A trapézé az alapok számtani közepe szorozva a magassággal, a deltoidé és a rombuszé az átlók szorzatának a fele.', show: sor('purple', '2', `trapéz: ${tort('a + c', 2)} · m;   deltoid, rombusz: ${tort('e · f', 2)}`) },

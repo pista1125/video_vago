@@ -3,10 +3,12 @@
 // saját, érettségi szintű GYAKORLÓ feladat (szögpárok, óramutatók, párhuzamos egyenesek és szelő, merőleges szárú szögek,
 // távolság, ponthalmazok metszete). A sokszögek szögei a 11.3-é. A tananyag példáit nem ismétli.
 // Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 21. Ábrák: ../abrak111.js.
-const { sor, jegyzet, eredmeny, valasz, feladat, cs, SZUNET } = require('../../../../engine/elemek');
+const { sor, jegyzet, eredmeny, valasz, feladat, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const G = require('../abrak111');
 
+// széles levezetés: a bal hasáb minden sorban ugyanakkora, így az egyenlőségjelek egymás alatt maradnak
+const SZ = (w, wj) => (b, j, muv, o) => lev(`<span style="display:inline-block;min-width:${w}px;white-space:nowrap">${b}</span>`, wj ? `<span style="display:inline-block;min-width:${wj}px;white-space:nowrap">${j}</span>` : j, muv, o);
 const GY = 'Gyakorló feladat';
 const telj = (e) => ({ ...e, teljes: true });
 const GR = (id, svg, leiras, w) => ({ ...A.abra(id, svg, leiras), bal: true, w: w || 600 });
@@ -54,9 +56,9 @@ module.exports = {
     ] },
     // 3
     { kicker: '1. feladat', title: '1. megoldás: csúcsszögek', steps: [
-      { say: 'Az ábrán a két csúcsszög egyenlő, és együtt 250 fok. Mindkettő 125 fok.',
-        show: [GR('m', METSZO, 'két metsző egyenes, két 125 fokos és két 55 fokos szög', 560), cs('m', { mutat: ['b1', 'b2'] }), sor('blue', '1', 'csúcsszögek, egyenlők:   2β = 250°   ⟶   β = 125°')] },
-      { say: 'A másik kettő ezek mellékszöge: 180 mínusz 125, az 55 fok.', show: [cs('m', { mutat: ['a1', 'a2'] }), sor('purple', '2', 'mellékszög:   α = 180° − 125° = 55°')] },
+      { say: 'Az ábrán a két csúcsszög egyenlő, mindkettő béta, és együtt 250 fok. Vagyis 2 béta egyenlő 250 fok. Osztok 2-vel: béta egyenlő 125 fok.',
+        show: [GR('m', METSZO, 'két metsző egyenes, két 125 fokos és két 55 fokos szög', 560), cs('m', { mutat: ['b1', 'b2'] }), lev('β + β', '250°', 'csúcsszögek'), lev('2β', '250°', ': 2'), lev('β', '125°')] },
+      { say: 'A másik kettő ezek mellékszöge: alfa plusz 125 egyenlő 180. Kivonok 125-öt: alfa egyenlő 55 fok.', show: [cs('m', { mutat: ['a1', 'a2'] }), lev('α + 125°', '180°', '− 125°', { uj: true }), lev('α', '55°')] },
       { say: 'A hajlásszög a nem tompa szög, tehát 55 fok.', show: valasz('a szögek: <b>125°, 55°, 125°, 55°</b>;   a hajlásszög: <b>55°</b>') },
       { say: 'A tipikus hiba: hajlásszögnek 125 fokot adnak meg. A hajlásszög legfeljebb 90 fok!', show: jegyzet('Két egyenes hajlásszöge ≤ 90°: 55°, nem 125°.') },
     ] },
@@ -104,7 +106,7 @@ module.exports = {
       { say: 'Az AC egyenes szeli az e és az f párhuzamost. A C-nél, A felé eső szög és az A-nál lévő 52 fok váltószögek, ezért ez is 52 fok.',
         show: [GR('h', HAROM, 'a C csúcsnál a két váltószög és a háromszög szöge', 600), cs('h', { mutat: ['v1'] }), sor('blue', '1', 'AC szelő:   váltószögek ⟶ 52°')] },
       { say: 'Ugyanígy a BC szelőnél a C-nél, B felé eső szög 67 fok.', show: [cs('h', { mutat: ['v2'] }), sor('blue', '2', 'BC szelő:   váltószögek ⟶ 67°')] },
-      { say: 'A három szög együtt egyenesszög. A háromszög C-nél lévő szöge 180 mínusz 52 mínusz 67, az 61 fok.', show: [cs('h', { mutat: ['g'] }), sor('purple', '3', 'ACB∠ = 180° − 52° − 67° = 61°')] },
+      { say: 'A három szög együtt egyenesszög: 52 fok meg a háromszög C-nél lévő szöge meg 67 fok egyenlő 180 fok. Kivonok 119-et: a C-nél lévő szög 61 fok.', show: [cs('h', { mutat: ['g'] }), SZ(350)('52° + ACB∠ + 67°', '180°', '− 119°'), SZ(350)('ACB∠', '61°')] },
       { say: 'A külső szög a 61 fok mellékszöge: 180 mínusz 61, az 119 fok. Ez éppen a másik két belső szög összege, 52 plusz 67.',
         show: [cs('h', { mutat: ['kulso'] }), valasz('ACB∠ = <b>61°</b>,   a külső szög: <b>119°</b> = 52° + 67°')] },
       { say: 'Ez egyben a háromszög szögösszeg-tételének bizonyítása is: a 180 fok pont az f egyenesen gyűlik össze. A háromszögekről a 11.2-es videó szól.', show: jegyzet('Ugyanez a gondolat bizonyítja: a háromszög szögeinek összege 180° (11.2).') },
@@ -117,10 +119,12 @@ module.exports = {
     ] },
     // 11
     { kicker: '5. feladat', title: '5. megoldás: egy négyszögben', steps: [
-      { say: 'Miért 180 az összegük? Rajzold le! Az alfa szárai és a gamma szárai egy négyszöget alkotnak, két derékszöggel.',
-        show: [GR('s', MER, 'két merőleges szárú szög, a szárak egy négyszöget zárnak közre', 540), cs('s', { mutat: ['g', 'd'] }), sor('blue', '1', 'a négyszög szögei: α + 90° + γ + 90° = 360°   ⟶   α + γ = 180°')] },
-      { say: 'Legyen a hegyesszög alfa. A tompaszög 3 alfa mínusz 36. Az összegük 180: 4 alfa mínusz 36 egyenlő 180.', show: sor('purple', '2', 'α + (3α − 36°) = 180°   ⟶   4α = 216°') },
-      { say: 'Ebből alfa egyenlő 54 fok, a tompaszög pedig 3-szor 54 mínusz 36, az 126 fok.', show: [cs('s', { mutat: ['n'] }), sor('green', '3', 'α = 54°,   γ = 3 · 54° − 36° = 126°')] },
+      { say: 'Miért 180 az összegük? Rajzold le! Az alfa szárai és a gamma szárai egy négyszöget alkotnak, két derékszöggel. A négy szög összege 360 fok. A két derékszöget kivonva: alfa plusz gamma egyenlő 180.',
+        show: [GR('s', MER, 'két merőleges szárú szög, a szárak egy négyszöget zárnak közre', 540), cs('s', { mutat: ['g', 'd'] }), lev('α + 90° + γ + 90°', '360°', '− 180°'), lev('α + γ', '180°')] },
+      { say: 'A tompaszög 3 alfa mínusz 36, ezt írom gamma helyére. Összevonok: 4 alfa mínusz 36 egyenlő 180.',
+        show: [lev('α + (3α − 36°)', '180°', 'összevonás', { uj: true }), lev('4α − 36°', '180°', '+ 36°')] },
+      { say: 'Hozzáadok 36-ot: 4 alfa egyenlő 216. Osztok 4-gyel: alfa egyenlő 54 fok.', show: [lev('4α', '216°', ': 4'), lev('α', '54°')] },
+      { say: 'A tompaszög gamma egyenlő 3-szor 54 mínusz 36. Ez 162 mínusz 36, vagyis 126 fok.', show: [cs('s', { mutat: ['n'] }), lev('γ', '3 · 54° − 36°', null, { uj: true }), lev('γ', '126°')] },
       { say: 'Ellenőrzés: 54 hegyes, 126 tompa, az összegük 180. Stimmel!', show: valasz('a két szög: <b>54°</b> és <b>126°</b>   (54° + 126° = 180° ✓)') },
       { say: 'Ha egyenlővé tetted a két szöget, alfa egyenlő 3 alfa mínusz 36, és alfa 18 fok jönne ki, de akkor mindkettő hegyes lenne. Ez ellentmond a feltételnek.', show: jegyzet('α = 3α − 36° ⟶ 18°: de akkor nincs tompaszög – ez nem lehet!') },
     ] },
@@ -154,7 +158,8 @@ module.exports = {
       { say: 'A-tól 5 kilométerre egy kör, B-től 5 kilométerre egy másik kör. A két kör két pontban metszi egymást.',
         show: [GR('k', KUT, 'két falu 8 km-re, a két 5 km sugarú kör és a felezőmerőleges', 620), cs('k', { mutat: ['kor'] }), sor('blue', '1', 'k(A; 5) ∩ k(B; 5):   5 + 5 > 8, ezért <b>2</b> metszéspont')] },
       { say: 'Mindkét pont a felezőmerőlegesen van, hiszen A-tól és B-től egyenlő messze vannak.', show: [cs('k', { mutat: ['f', 'P'] }), sor('purple', '2', 'PA = PB ⟶ P₁, P₂ a felezőmerőlegesen; AF = 4')] },
-      { say: 'Az AFP egy háromszög derékszögű: befogó 4, átfogó 5. A másik befogó gyök alatt 25 mínusz 16, az 3 kilométer.', show: [cs('k', { mutat: ['PF'] }), sor('green', '3', 'P₁F = √(5² − 4²) = √9 = 3 km')] },
+      { say: 'Az AFP egy háromszög derékszögű: befogó 4, átfogó 5. Pitagorasz-tétel: P egy F négyzet plusz 4 négyzet egyenlő 5 négyzet.', show: [cs('k', { mutat: ['PF'] }), lev('P₁F² + 4²', '5²', '− 16')] },
+      { say: 'Kivonok 16-ot: P egy F négyzet egyenlő 9. Gyököt vonok: 3 kilométer.', show: [lev('P₁F²', '9', '√'), lev('P₁F', '3 km')] },
       { say: 'A két hely az AB egyenes két oldalán van, egymástól 3 plusz 3, vagyis 6 kilométerre.', show: valasz('<b>2</b> hely;   az AB egyenestől <b>3 km</b>-re, egymástól <b>6 km</b>-re') },
       { say: 'Ha csak egy helyet találtál, a felezőmerőlegesnek csak az egyik felét nézted. Az egyenes mindkét irányban megy!', show: jegyzet('A felezőmerőleges teljes egyenes: AB mindkét oldalán van megoldás.') },
     ] },
@@ -186,9 +191,10 @@ module.exports = {
     // 19
     { kicker: '8. feladat', title: '8. megoldás: a két hely távolsága', steps: [
       { say: 'Legyen T az A pont vetülete a középvonalon, AT 50 méter. Az ATP háromszög derékszögű, az átfogó AP, 130 méter.',
-        show: [GR('c', CSAT, 'az ATP derékszögű háromszög', 700), cs('c', { mutat: ['m', 'g', 'kor', 'P', 'T'] }), sor('blue', '1', 'ATP₂ derékszögű:   AT = 50 m,   AP₂ = 130 m')] },
-      { say: 'Pitagorasz-tétellel TP egyenlő gyök alatt 130 négyzet mínusz 50 négyzet. Ez gyök 16 900 mínusz 2500, gyök 14 400, vagyis 120 méter.',
-        show: sor('purple', '2', 'TP₂ = √(130² − 50²) = √(16 900 − 2500) = √14 400 = 120 m') },
+        show: [GR('c', CSAT, 'az ATP derékszögű háromszög', 700), cs('c', { mutat: ['m', 'g', 'kor', 'P', 'T'] }), sor('blue', '•', 'ATP₂ derékszögű:   AT = 50 m,   AP₂ = 130 m')] },
+      { say: 'Pitagorasz-tétel: TP négyzet plusz 50 négyzet egyenlő 130 négyzet. Kiszámolom a négyzeteket: 2500 és 16 900.',
+        show: [lev('TP₂² + 50²', '130²'), lev('TP₂² + 2500', '16 900', '− 2500')] },
+      { say: 'Kivonok 2500-at: TP négyzet egyenlő 14 400. Gyököt vonok: TP egyenlő 120 méter.', show: [lev('TP₂²', '14 400', '√'), lev('TP₂', '120 m')] },
       { say: 'A két hely T két oldalán, szimmetrikusan van, ezért egymástól kétszer 120, vagyis 240 méterre.', show: valasz('a) <b>62°</b> és <b>118°</b>;   b) <b>2</b> hely, egymástól <b>240 m</b>-re') },
       { say: 'A tipikus hiba: valaki az A-tól mért 130 métert veszi a két hely távolságának a felére. A félhúr a TP, nem az AP!', show: jegyzet('A két hely távolsága 2 · TP = 240 m, nem 2 · 130 m!') },
     ] },

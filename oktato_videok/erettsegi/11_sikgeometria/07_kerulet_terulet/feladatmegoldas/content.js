@@ -3,10 +3,11 @@
 // 2024. máj. 14. b) (5 p) – összesen 24 pont, a pontozás a javítási-értékelési útmutatókból; három saját gyakorló feladat (négyzetből kivágott kör,
 // házfestés, sportpálya) és a házi kihívás. Csak visszautalás: 2020. okt. 14. a) – 11.2; 2025. máj. 13. b) – 6.3; 2022. máj. 15. c) – 7.1; 2023. máj. 18. d) – 6.2.
 // Más témakörnek hagyva: 2025. máj. 14. b) – 12 (szögfüggvények). A tananyag példáit nem ismétli.
-// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 22. Ábrák: ../abrak117.js (gr).
-const { sor, jegyzet, eredmeny, valasz, pontok, tort, cs } = require('../../../../engine/elemek');
+// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 25. Ábrák: ../abrak117.js (gr).
+const { sor, jegyzet, eredmeny, valasz, pontok, tort, cs, lev } = require('../../../../engine/elemek');
 const T = require('../abrak117');
 const { gr, telj, N, CM2, M2, GYF, ELL, KARTYA, ivp, keret } = T;
+const SZ = (w, wj) => (b, j, muv, o) => lev(`<span style="display:inline-block;min-width:${w}px;white-space:nowrap">${b}</span>`, wj ? `<span style="display:inline-block;min-width:${wj}px;white-space:nowrap">${j}</span>` : j, muv, o);
 
 const O = [0, 0];
 
@@ -69,7 +70,7 @@ const F5 = gr('o', { bb: [-11, 11, -16, 2.2], P: OP }, [
   { t: 'tx', p: T.kozep(OP.D, OP.E), s: '10', d: [-10, -26] }, { t: 'tx', p: T.kozep(OP.D, OP.C), s: '10', d: [10, -26] }, { t: 'tx', p: T.kozep(OP.E, OP.A), s: '10', d: [-28, 6] }, { t: 'tx', p: T.kozep(OP.B, OP.C), s: '10', d: [28, 6] },
   { k: 'szel', r: true, t: 'derek', c: 'E', a: 'A', b: 'D', szin: 'red' }, { k: 'szel', r: true, t: 'derek', c: 'C', a: 'B', b: 'D', szin: 'red' },
   { k: 'koz', r: true, t: 'szog', c: 'D', a: 'A', b: 'B', r: 74, nev: '30°', ld: 22, szin: 'red', m: 32 },
-  { k: 'mag', r: true, t: 'szak', a: 'A', b: 'H', szin: 'red', szagg: true }, { k: 'mag', r: true, t: 'derek', c: 'H', a: 'A', b: 'D', m: 20 }, { k: 'mag', r: true, t: 'tx', p: T.kozep(OP.A, OP.H), s: 'm', d: [-4, 22], szin: 'red', m: 32 },
+  { k: 'mag', r: true, t: 'szak', a: 'A', b: 'H', szin: 'red', szagg: true }, { k: 'mag', r: true, t: 'derek', c: 'H', a: 'A', b: 'D', m: 20 }, { k: 'mag', r: true, t: 'tx', p: T.kozep(OP.A, OP.H), s: 'm', d: [-6, -26], szin: 'red', m: 32 },
 ], 'ötszög alakú kő, a D csúcsból két átlóval három háromszögre bontva', 580);
 
 // ---- 6. feladat: 2024. máj. 14. b) – szabályos tízszög (a = 10) ----
@@ -133,9 +134,9 @@ module.exports = {
     // 3
     { kicker: '1. feladat', title: '1. megoldás: négyzet mínusz kör', steps: [
       { say: 'Az ábrán a kör sugara a négyzet oldalának a fele, 5 centi.', show: [F1, cs('a', { mutat: ['r'] }), sor('blue', '1', 'a = 10 cm,   r = 10 : 2 = 5 cm')] },
-      { say: 'A maradék területe: 100 mínusz 25 pí, körülbelül 21,46 négyzetcenti.', show: sor('green', 'a', `T = ${N(10)} − ${N(5)}π = 100 − 25π ≈ <b>21,46 ${CM2}</b>`) },
+      { say: 'A maradék területe a négyzet mínusz a kör: 10 négyzet mínusz 5 négyzet pí. Ez 100 mínusz 25 pí, körülbelül 21,46 négyzetcenti.', show: [lev('T', `${N(10)} − ${N(5)}π`), lev('T', '100 − 25π', `≈ 21,46 ${CM2}`)] },
       { say: 'A határvonal két részből áll: kívül a négyzet kerülete, 40 centi, belül a kör kerülete, 10 pí. Összesen körülbelül 71,42 centi.',
-        show: [cs('a', { mutat: ['ker'] }), sor('red', 'b', 'K = 4 · 10 + 2 · 5π = 40 + 10π ≈ <b>71,42 cm</b>')] },
+        show: [cs('a', { mutat: ['ker'] }), lev('K', '4 · 10 + 2 · 5π', null, { uj: true }), lev('K', '40 + 10π', '≈ 71,42 cm')] },
       { say: 'A válasz tehát 21,46 négyzetcenti és 71,42 centi.', show: valasz(`T ≈ <b>21,46 ${CM2}</b>,   K ≈ <b>71,42 cm</b>`) },
       { say: 'A tipikus hiba: a kerületnél is kivonod a kört. A lyuk a területet csökkenti, a határvonalat viszont növeli!', show: jegyzet('40 − 10π? A lyuk széle is határvonal: <b>hozzáadjuk</b>!') },
     ] },
@@ -149,8 +150,8 @@ module.exports = {
     { kicker: '2. feladat', title: '2. megoldás: a magasság „fekszik”', steps: [
       { say: 'Az ábrán a két függőleges oldal 80 centi. Ezek távolsága 115: ez a 80 centis oldalhoz tartozó magasság, csak most vízszintes.',
         show: [F2, cs('k', { mutat: ['al', 'm'] }), sor('purple', '1', 'a = 80 cm,   m<sub>a</sub> = 115 cm   (vízszintes!)')] },
-      { say: 'A terület oldalszor magasság: 80-szor 115, az 9200 négyzetcenti.', show: sor('green', '2', `T = 80 · 115 = <b>9200 ${CM2}</b>`) },
-      { say: '1 négyzetméter 10 ezer négyzetcenti. 9200 kisebb ennél, tehát az állítás igaz.', show: [sor('green', '3', `1 ${M2} = 10 000 ${CM2} > 9200 ${CM2}`), valasz(`T = 9200 ${CM2} = <b>0,92 ${M2}</b>, az állítás <b>igaz</b>`)] },
+      { say: 'A terület oldalszor magasság: 80-szor 115, az 9200 négyzetcenti.', show: [lev('T', '80 · 115'), lev('T', `9200 ${CM2}`)] },
+      { say: '1 négyzetméter 10 ezer négyzetcenti. 9200 kisebb ennél, tehát az állítás igaz.', show: [sor('green', '2', `1 ${M2} = 10 000 ${CM2} > 9200 ${CM2}`), valasz(`T = 9200 ${CM2} = <b>0,92 ${M2}</b>, az állítás <b>igaz</b>`)] },
       { say: 'A pontozás: a képlet behelyettesítése, a terület, és az összehasonlítás 1-1 pont.', show: telj(pontok(`T = 80 · 115: 1 + 9200 ${CM2}: 1 + átváltás és válasz: 1`)) },
       { say: 'A csapda: 80-szor 125 pontosan 10 ezer, és akkor hamisnak mondanád az állítást. A 125 centis oldal ferde, az nem magasság!', show: telj(jegyzet('80 · 125 = 10 000? A 125 <b>oldal</b>, nem magasság!')) },
     ] },
@@ -163,10 +164,11 @@ module.exports = {
     // 7
     { kicker: '3. feladat', title: '3. megoldás: két terület aránya', steps: [
       { say: 'Rajzold meg a téglalapot és benne a rombuszt! A rombusz A, E oldala 7,5 centi.', show: [F3, cs('b', { mutat: ['ae'] }), sor('blue', '1', 'AE = 7,5 cm a rombusz oldala')] },
-      { say: 'A rombusz két vízszintes oldala a téglalap két szemközti oldalán fekszik. Ezért a magassága a téglalap szélessége, 6 centi. A területe 45 négyzetcenti.',
-        show: [cs('b', { mutat: ['m'] }), sor('purple', '2', `T<sub>rombusz</sub> = 7,5 · 6 = <b>45 ${CM2}</b>`)] },
-      { say: 'A téglalap területe 12-szer 6, az 72.', show: sor('green', '3', `T<sub>téglalap</sub> = 12 · 6 = <b>72 ${CM2}</b>`) },
-      { say: '45 per 72, az 0,625. Tehát a rombusz területe a téglalap területének 62,5 százaléka.', show: valasz(`${tort(45, 72)} = 0,625   ⟶   <b>62,5%</b>`) },
+      { say: 'A rombusz két vízszintes oldala a téglalap két szemközti oldalán fekszik. Ezért a magassága a téglalap szélessége, 6 centi. A területe 7,5-ször 6, az 45 négyzetcenti.',
+        show: [cs('b', { mutat: ['m'] }), SZ(170, 330)('T<sub>rombusz</sub>', `7,5 · 6 = <b>45 ${CM2}</b>`)] },
+      { say: 'A téglalap területe 12-szer 6, az 72.', show: SZ(170, 330)('T<sub>téglalap</sub>', `12 · 6 = <b>72 ${CM2}</b>`) },
+      { say: 'Legyen a keresett arány p. A rombusz területét osztjuk a téglalapéval: 45 per 72, az 0,625. Tehát a rombusz területe a téglalap területének 62,5 százaléka.',
+        show: [SZ(170, 330)('p', tort(45, 72), null, { uj: true }), SZ(170, 330)('p', '0,625', '· 100%'), valasz('<b>62,5%</b>')] },
       { say: 'A pontozás: a téglalap területe 1, a rombuszé 1, a hányados 1, a százalék 1 pont. Rövidebben: a magasság közös, ezért elég a 7,5 per 12.',
         show: telj(pontok('72: 1 + 45: 1 + 0,625: 1 + 62,5%: 1      (rövid út: közös magasság ⟶ 7,5 : 12)')) },
       { say: 'Figyelj, minek a százaléka! Aki a 72-t osztja 45-tel, 160 százalékot kap, pedig a rombusz a kisebb.', show: telj(jegyzet('Aminek a százalékát keressük, az a <b>nevező</b>: itt a téglalap.')) },
@@ -194,7 +196,7 @@ module.exports = {
         show: [F4, cs('h', { mutat: ['teg'] }), sor('red', '1', 'téglalap: 5 · 7 = <b>35</b>')] },
       { say: 'Három derékszögű háromszög lóg ki. A bal felső befogói 5 és 5, a területe 12,5. A bal alsóé 2 és 4, a területe 4. A jobb alsóé 1 és 7, a területe 3,5.',
         show: [cs('h', { mutat: ['t1', 't2', 't3'] }), sor('green', '2', `${tort('5 · 5', 2)} = 12,5;   ${tort('2 · 4', 2)} = 4;   ${tort('1 · 7', 2)} = 3,5`)] },
-      { say: 'A háromszög területe: 35 mínusz 20, az 15 területegység.', show: [sor('blue', '3', '35 − (12,5 + 4 + 3,5) = 35 − 20 = 15'), valasz('T = <b>15</b> területegység')] },
+      { say: 'A háromszög területe: 35 mínusz a három sarok összege. 35 mínusz 20, az 15 területegység.', show: [SZ(60, 330)('T', '35 − (12,5 + 4 + 3,5)'), SZ(60, 330)('T', '35 − 20 = 15'), valasz('T = <b>15</b> területegység')] },
       { say: 'A pontozás: a befoglaló téglalap 1, a területe 1, a három kis háromszög 2, a kivonás 1, az eredmény 1 pont.', show: telj(pontok('befoglalás: 1 + 35: 1 + három háromszög: 2 + kivonás: 1 + 15: 1')) },
     ] },
     // 11
@@ -202,9 +204,9 @@ module.exports = {
       { say: 'Ellenőrizzük egy másik úton! A c) rész szerint a háromszög egyenlő szárú: A, C és B, C is gyök 50. Ezért a C-ből húzott magasság felezi az A, B alapot.',
         show: [{ ...F4, id: 'h2' }, cs('h2', { mutat: ['fc'] }), sor('blue', '1', 'AC = BC = √50   ⟶   a magasság az AB felezőpontjába fut')] },
       { say: 'Az A, B felezőpontja F 3; 1.', show: sor('purple', '2', `F = (${tort('1 + 5', 2)}; ${tort('2 + 0', 2)}) = (3; 1)`) },
-      { say: 'Az alap 4 négyzet plusz 2 négyzet gyöke, az gyök 20. A magasság 3 négyzet plusz 6 négyzet gyöke, az gyök 45.',
-        show: sor('purple', '3', `AB = √(${N(4)} + ${N(2)}) = √20,   FC = √(${N(3)} + ${N(6)}) = √45`) },
-      { say: 'A terület gyök 20-szor gyök 45 per 2, vagyis gyök 900 per 2, az 15. Stimmel!', show: ELL(`T = ${tort('√20 · √45', 2)} = ${tort('√900', 2)} = 15 ✓`) },
+      { say: 'Az alap négyzete 4 négyzet plusz 2 négyzet, az 20. Gyököt vonunk: AB gyök 20.', show: [lev('AB²', `${N(4)} + ${N(2)} = 20`, '√'), lev('AB', '√20')] },
+      { say: 'A magasság négyzete 3 négyzet plusz 6 négyzet, az 45. Gyököt vonunk: FC gyök 45.', show: [lev('FC²', `${N(3)} + ${N(6)} = 45`, '√', { uj: true }), lev('FC', '√45')] },
+      { say: 'A terület gyök 20-szor gyök 45 per 2, vagyis gyök 900 per 2, az 15. Stimmel!', show: [lev('T', `${tort('√20 · √45', 2)} = ${tort('√900', 2)}`, null, { uj: true }), lev('T', '15 ✓')] },
       { say: 'Tipp: ne kerekíts közben! Gyök 20-szor gyök 45 pontosan 30, a 4,47-szer 6,71 viszont csak közelítő érték.', show: jegyzet('Gyökökkel számolj végig, a végén kerekíts!') },
     ] },
     // 12
@@ -215,69 +217,81 @@ module.exports = {
     ] },
     // 13
     { kicker: '5. feladat', title: '5. megoldás: három háromszög', steps: [
-      { say: 'A két szélső háromszög derékszögű, a befogóik 10 centisek. A területük darabonként 50 négyzetcenti.',
-        show: [F5, cs('o', { mutat: ['szel'] }), sor('blue', '1', `T<sub>AED</sub> = T<sub>BCD</sub> = ${tort('10 · 10', 2)} = <b>50 ${CM2}</b>`)] },
-      { say: 'Az átlók Pitagorasz-tétellel 10 gyök 2 centisek. A két szélső háromszögnek D-nél 45 fokos szöge van, így a középsőnek 120 mínusz 90, vagyis 30 fok marad.',
-        show: [cs('o', { mutat: ['koz'] }), sor('amber', '2', `DA = DB = √(${N(10)} + ${N(10)}) = 10√2;   ∠ADB = 120° − 2 · 45° = 30°`)] },
+      { say: 'A két szélső háromszög derékszögű, a befogóik 10 centisek. A területük darabonként 10-szer 10 per 2, az 50 négyzetcenti.',
+        show: [F5, cs('o', { mutat: ['szel'] }), SZ(230, 330)('T<sub>AED</sub> = T<sub>BCD</sub>', `${tort('10 · 10', 2)} = <b>50</b>`)] },
+      { say: 'Az átlók Pitagorasz-tétellel: DA négyzet egyenlő 10 négyzet plusz 10 négyzet, az 200. Gyököt vonunk: DA egyenlő 10 gyök 2, és DB is ugyanennyi.',
+        show: [SZ(230, 330)('DA²', `${N(10)} + ${N(10)} = 200`, '√', { uj: true }), SZ(230, 330)('DA', '10√2', 'DB = DA')] },
+      { say: 'A két szélső háromszög egyenlő szárú is, ezért D-nél 45 fokos szögük van. A középső szög plusz kétszer 45 egyenlő 120. Kivonunk 90-et: 30 fok marad.',
+        show: [SZ(230, 330)('∠ADB + 2 · 45°', '120°', '− 90°', { uj: true }), SZ(230, 330)('∠ADB', '30°'), cs('o', { mutat: ['koz'] })] },
+    ] },
+    // 14
+    { kicker: '5. feladat', title: '5. megoldás: a középső háromszög', steps: [
       { say: 'A középső háromszögben húzd be az A-ból induló magasságot! 30 fok mellett ez az átfogó, D, A fele: 5 gyök 2.',
-        show: [cs('o', { mutat: ['mag'] }), sor('red', '3', `m = ${tort('DA', 2)} = 5√2   (fél szabályos háromszög)`)] },
-      { say: 'A területe 10 gyök 2-ször 5 gyök 2 per 2, az megint pontosan 50!', show: sor('amber', '4', `T<sub>ADB</sub> = ${tort('10√2 · 5√2', 2)} = ${tort(100, 2)} = <b>50 ${CM2}</b>`) },
+        show: [F5, cs('o', { mutat: ['szel', 'koz', 'mag'] }), sor('red', '1', '30° mellett: fél szabályos háromszög'), SZ(120, 330)('m', `${tort('DA', 2)} = 5√2`)] },
+      { say: 'A területe 10 gyök 2-ször 5 gyök 2 per 2, vagyis 100 per 2, az megint pontosan 50!', show: [SZ(120, 330)('T<sub>ADB</sub>', tort('10√2 · 5√2', 2), null, { uj: true }), SZ(120, 330)('T<sub>ADB</sub>', `${tort(100, 2)} = <b>50</b>`)] },
       { say: 'Az ötszög területe tehát háromszor 50, az 150 négyzetcenti.', show: valasz(`T = 50 + 50 + 50 = <b>150 ${CM2}</b>`) },
       { say: 'A pontozás: a felbontás 1, a derékszögű háromszögek 1, az átló 1, a középső háromszög 2, az összeg 1 pont.', show: telj(pontok('felbontás: 1 + 50: 1 + DA = 10√2: 1 + középső háromszög: 2 + összeg: 1')) },
     ] },
-    // 14
+    // 15
     { kicker: '6. feladat', title: 'A szabályos tízszög területe', steps: [
       KARTYA('A hatodik 2024 májusából, 5 pontért. Egy szabályos tízszög egy oldalának hossza 10 centi. Az a) részben igazolták, hogy egy belső szöge 144 fokos. Számítsd ki a tízszög területét!',
         6, 2, '2024. május · II. rész, 14. b)', 5, 'Egy szabályos tízszög egy oldalának hossza 10 cm.\na) Igazolja, hogy a tízszög egy belső szöge 144°-os!\nb) Számítsa ki a tízszög területét!'),
       { say: 'Az ötlet: a középpontból tíz egyforma, egyenlő szárú háromszög. Elég egynek a területe, abból pedig csak a magasság hiányzik. Az a) részt a 11.3-as feladatmegoldóban találod.', show: sor('blue', '💡', '10 egybevágó háromszög; alap: 10 cm; a <b>magasság</b> kell') },
     ] },
-    // 15
+    // 16
     { kicker: '6. feladat', title: '6. megoldás: tízszer egy háromszög', steps: [
       { say: 'Kösd össze a középpontot a csúcsokkal! A sugarak felezik a belső szögeket, tehát az alapon fekvő szögek 144 fele, 72 fok.',
         show: [F6, cs('t', { mutat: ['resz', 'egy', 'szog'] }), sor('purple', '1', '144° : 2 = <b>72°</b>')] },
-      { say: 'Húzd be a magasságot! Egy derékszögű háromszögben a 72 fok melletti befogó 5, a szemközti a magasság. Tangens 72 fok egyenlő m per 5, ebből m körülbelül 15,4 centi.',
-        show: [cs('t', { mutat: ['mag'] }), sor('red', '2', `tg 72° = ${tort('m', 5)}   ⟶   m = 5 · tg 72° ≈ <b>15,4 cm</b>`)] },
-      { say: 'Egy háromszög területe 10-szer 15,4 per 2, az 77 négyzetcenti.', show: sor('amber', '3', `${tort('10 · 15,4', 2)} = 77 ${CM2}`) },
-      { say: 'A tízszögé ennek a tízszerese, körülbelül 770 négyzetcenti.', show: valasz(`T ≈ 10 · 77 = <b>770 ${CM2}</b>`) },
+      { say: 'Húzd be a magasságot! Egy derékszögű háromszögben a 72 fok melletti befogó 5, a szemközti a magasság. Tangens 72 fok egyenlő m per 5. Szorzunk 5-tel: m egyenlő 5-ször tangens 72 fok, körülbelül 15,4 centi.',
+        show: [cs('t', { mutat: ['mag'] }), lev(tort('m', 5), 'tg 72°', '· 5'), lev('m', '5 · tg 72°', '≈ 15,4 cm')] },
+      { say: 'Egy háromszög területe 10-szer 15,4 per 2, az 77 négyzetcenti.', show: lev('T<sub>1</sub>', `${tort('10 · 15,4', 2)} = 77`, null, { uj: true, jel: '≈' }) },
+      { say: 'A tízszögé ennek a tízszerese, körülbelül 770 négyzetcenti.', show: [lev('T', '10 · 77 = 770', null, { jel: '≈' }), valasz(`T ≈ <b>770 ${CM2}</b>`)] },
       { say: 'A pontozás: a felbontás a szöggel 1, a tangens 1, a magasság 1, a háromszög 1, a tízszög 1 pont.', show: telj(pontok('felbontás, 72°: 1 + tg 72° = m/5: 1 + m ≈ 15,4: 1 + 77: 1 + 770: 1')) },
       { say: 'Kerekítés nélkül 769,4 jön ki. Mindkettő jó, de ha a 15,4-et még tovább kerekíted 15-re, már 750 lesz, és az hibás!', show: telj(jegyzet('Pontosabban ≈ 769,4 – a részeredményt legalább egy tizedesre tartsd meg!')) },
     ] },
-    // 16
+    // 17
     { kicker: '7. feladat', title: 'Házfestés', steps: [
       KARTYA('A hetedik gyakorló feladat. Egy ház homlokzata egy 8 méter széles, 5 méter magas téglalap, fölötte egy egyenlő szárú háromszög, aminek a szárai 5 méteresek. A falon két 1,5-ször 1,2 méteres ablak van, és egy ajtó: 1 méter széles, 2 méter magas téglalap, a tetején félkörrel. Mekkora a festendő felület? A falat kétszer festik át, 1 liter festék 6 négyzetméterre elég. Hány darab 5 literes vödör kell?',
         7, 2, GYF, null, `Egy ház homlokzata egy 8 m széles, 5 m magas téglalapból és a fölötte lévő, 5 m szárú, egyenlő szárú háromszögből áll. Rajta két 1,5 m × 1,2 m-es ablak és egy ajtó van: 1 m széles, 2 m magas téglalap, a tetején félkörrel.\na) Mekkora a festendő felület?\nb) Kétszer festik át, 1 liter festék 6 ${M2}-re elég. Hány 5 literes vödör kell?`),
       { say: 'Az ötlet: felbontás és kivonás egyszerre. Téglalap plusz háromszög, mínusz két ablak, mínusz az ajtó.', show: sor('blue', '💡', 'téglalap + háromszög − 2 ablak − ajtó (téglalap + félkör)') },
     ] },
-    // 17
+    // 18
     { kicker: '7. feladat', title: '7. megoldás: hozzáadunk és kivonunk', steps: [
-      { say: 'Az oromzat magassága Pitagorasz-tétellel: 5 négyzet mínusz 4 négyzet gyöke, az 3 méter.', show: [F7, cs('w', { mutat: ['m'] }), sor('purple', '1', `m = √(${N(5)} − ${N(4)}) = 3 m`)] },
-      { say: 'A teljes homlokzat 8-szor 5, plusz 8-szor 3 per 2, az 52 négyzetméter.', show: sor('green', '2', `8 · 5 + ${tort('8 · 3', 2)} = 40 + 12 = <b>52 ${M2}</b>`) },
-      { say: 'A két ablak együtt 3,6 négyzetméter. Az ajtó 2 plusz egy fél méter sugarú félkör, az 2,39.',
-        show: [cs('w', { mutat: ['aj'] }), sor('red', '3', `ablakok: 2 · 1,5 · 1,2 = 3,6;   ajtó: 1 · 2 + ${tort(`${N('0,5')}π`, 2)} ≈ 2,39`)] },
-      { say: 'A festendő felület: 52 mínusz 3,6 mínusz 2,39, körülbelül 46,01 négyzetméter.', show: sor('green', 'a', `T ≈ 52 − 3,6 − 2,39 = <b>46,01 ${M2}</b>`) },
-      { say: 'Kétszer festik: 92,02 négyzetméter. Osztva 6-tal, körülbelül 15,3 liter. Három vödörben csak 15 liter van, tehát 4 vödör kell!',
-        show: [sor('blue', 'b', '2 · 46,01 : 6 ≈ 15,3 liter;   15,3 : 5 ≈ 3,07'), valasz(`a) ≈ <b>46 ${M2}</b>      b) <b>4 vödör</b>`)] },
+      { say: 'Az oromzat magassága Pitagorasz-tétellel: m négyzet plusz 4 négyzet egyenlő 5 négyzet. Kivonunk 16-ot: m négyzet egyenlő 9. Gyököt vonunk: a magasság 3 méter.', show: [F7, SZ(170, 360)(`${N('m')} + ${N(4)}`, N(5), '− 16'), SZ(170, 360)(N('m'), '9', '√'), SZ(170, 360)('m', '3'), cs('w', { mutat: ['m'] })] },
+      { say: 'A teljes homlokzat 8-szor 5, plusz 8-szor 3 per 2, az 52 négyzetméter.', show: SZ(170, 360)('T<sub>homlokzat</sub>', `8 · 5 + ${tort('8 · 3', 2)} = <b>52</b>`, null, { uj: true }) },
+      { say: 'A két ablak együtt 3,6 négyzetméter.', show: SZ(170, 360)('T<sub>ablakok</sub>', '2 · 1,5 · 1,2 = <b>3,6</b>') },
+      { say: 'Az ajtó 1-szer 2, plusz egy fél méter sugarú félkör, körülbelül 2,39.', show: [cs('w', { mutat: ['aj'] }), SZ(170, 360)('T<sub>ajtó</sub>', `1 · 2 + ${tort(`${N('0,5')}π`, 2)}`, '≈ <b>2,39</b>')] },
+    ] },
+    // 19
+    { kicker: '7. feladat', title: '7. megoldás: a festék', steps: [
+      { say: 'A festendő felület: 52 mínusz 3,6 mínusz 2,39, körülbelül 46,01 négyzetméter.', show: [lev('T', '52 − 3,6 − 2,39', null, { jel: '≈' }), lev('T', `46,01 ${M2}`, null, { jel: '≈' })] },
+      { say: 'Kétszer festik, ez 92,02 négyzetméter. Ha x liter kell, akkor 6x egyenlő 2-szer 46,01. Osztunk 6-tal: körülbelül 15,3 liter.',
+        show: [lev('6x', '2 · 46,01', null, { uj: true }), lev('6x', '92,02', ': 6'), lev('x', '15,3', 'liter', { jel: '≈' })] },
+      { say: 'Három vödörben csak 15 liter van, tehát 4 vödör kell!', show: [sor('blue', 'b', '15,3 : 5 ≈ 3,07'), valasz(`a) ≈ <b>46 ${M2}</b>      b) <b>4 vödör</b>`)] },
       { say: 'A tipikus hiba itt a kerekítés: 3,07 majdnem 3, de három vödör kevés. Vásárlásnál mindig felfelé kerekíts!', show: telj(jegyzet('3,07 ⟶ <b>4</b> vödör: vásárlásnál mindig <b>felfelé</b> kerekítünk!')) },
     ] },
-    // 18
+    // 20
     { kicker: '8. feladat', title: 'A sportpálya', steps: [
       KARTYA('A nyolcadik is gyakorló feladat, három részből. Egy sportpálya egy 100-szor 64 méteres téglalap, és a két 64 méteres oldalához kívülről egy-egy félkör csatlakozik. A pálya körül 5 méter széles futósáv van. Mekkora a pálya területe és kerülete? Mekkora a futósáv területe? Mennyivel hosszabb egy kör a sáv külső szélén, mint a belsőn?',
         8, 3, GYF, null, 'Egy sportpálya egy 100 m × 64 m-es téglalapból és a két 64 m-es oldalához kívülről csatlakozó félkörből áll. A pálya körül mindenhol 5 m széles futósáv van.\na) Mekkora a pálya területe és kerülete?\nb) Mekkora a futósáv területe?\nc) Mennyivel hosszabb egy kör a sáv külső szélén, mint a belső szélén?'),
       { say: 'Az ötlet: a két félkör együtt egy teljes kör. És a c) résznél gondolj a tananyagvideó fejtörőjére!', show: sor('blue', '💡', 'két félkör = <b>egy teljes kör</b>;   c) – emlékszel a tóra?') },
     ] },
-    // 19
-    { kicker: '8. feladat', title: '8. megoldás: pálya és futósáv', steps: [
-      { say: 'A félkörök sugara 64 fele, 32 méter. A pálya területe 6400 plusz 1024 pí, körülbelül 9617 négyzetméter.',
-        show: [F8, cs('s', { mutat: ['r'] }), sor('green', 'a', `T = 100 · 64 + ${N(32)}π ≈ <b>9617 ${M2}</b>`)] },
+    // 21
+    { kicker: '8. feladat', title: '8. megoldás: a pálya', steps: [
+      { say: 'A félkörök sugara 64 fele, 32 méter. A pálya területe 100-szor 64, plusz 32 négyzet pí. Ez 6400 plusz 1024 pí, körülbelül 9617 négyzetméter.',
+        show: [F8, cs('s', { mutat: ['r'] }), SZ(60, 270)('T', `100 · 64 + ${N(32)}π`), SZ(60, 270)('T', '6400 + 1024π', `≈ 9617 ${M2}`)] },
       { say: 'A kerülete két egyenes szakasz és egy teljes kör: 200 plusz 64 pí, körülbelül 401 méter. Az atlétikai pályák belső köre is nagyjából 400 méter!',
-        show: sor('green', '→', 'K = 2 · 100 + 2 · 32π ≈ <b>401,1 m</b>') },
-      { say: 'A futósáv két részből áll. Az egyenesek mentén két 100-szor 5 méteres téglalap, a végein pedig a két fél körgyűrű együtt egy teljes körgyűrű.',
-        show: [cs('s', { mutat: ['sav'] }), sor('red', 'b', `T = 2 · 100 · 5 + π(${N(37)} − ${N(32)})`)] },
-      { say: '1000 plusz 345 pí, körülbelül 2084 négyzetméter.', show: sor('red', '→', `= 1000 + 345π ≈ <b>2084 ${M2}</b>`) },
-      { say: 'A külső körön az egyenesek ugyanakkorák, csak a kör sugara nagyobb 5 méterrel. A különbség 2-szer 5 pí, 31,4 méter.',
-        show: telj(sor('purple', 'c', 'K<sub>külső</sub> − K<sub>belső</sub> = 2 · 37π − 2 · 32π = 10π ≈ <b>31,4 m</b>')) },
+        show: [SZ(60, 270)('K', '2 · 100 + 2 · 32π', null, { uj: true }), SZ(60, 270)('K', '200 + 64π', '≈ 401,1 m'), valasz(`a) T ≈ <b>9617 ${M2}</b>,   K ≈ <b>401 m</b>`)] },
     ] },
-    // 20
+    // 22
+    { kicker: '8. feladat', title: '8. megoldás: a futósáv', steps: [
+      { say: 'A futósáv két részből áll. Az egyenesek mentén két 100-szor 5 méteres téglalap, a végein pedig a két fél körgyűrű együtt egy teljes körgyűrű, 37 és 32 méteres sugárral.',
+        show: [F8, cs('s', { mutat: ['r', 'sav'] }), SZ(150, 400)('T', `2 · 100 · 5 + π(${N(37)} − ${N(32)})`)] },
+      { say: '1000 plusz 345 pí, körülbelül 2084 négyzetméter.', show: SZ(150, 400)('T', '1000 + 345π', `≈ 2084 ${M2}`) },
+      { say: 'A külső körön az egyenesek ugyanakkorák, csak a kör sugara nagyobb 5 méterrel. A különbség 2-szer 37 pí mínusz 2-szer 32 pí, az 10 pí, körülbelül 31,4 méter.',
+        show: [SZ(150, 400)('K<sub>2</sub> − K<sub>1</sub>', '2 · 37π − 2 · 32π', null, { uj: true }), SZ(150, 400)('K<sub>2</sub> − K<sub>1</sub>', '10π', '≈ 31,4 m')] },
+    ] },
+    // 23
     { kicker: '8. feladat', title: '8. megoldás: ellenőrzés', steps: [
       { say: 'Írjuk össze a válaszokat!', show: valasz(`a) ≈ <b>9617 ${M2}</b>, ≈ <b>401 m</b>      b) ≈ <b>2084 ${M2}</b>      c) ≈ <b>31,4 m</b>`) },
       { say: 'Ellenőrizzük a futósávot becsléssel! Egy átlagos kör hossza a 401 és a 432 méter közepe, körülbelül 416,8 méter. Ezt szorozd a sáv szélességével, 5-tel: 2084. Stimmel!',
@@ -286,7 +300,7 @@ module.exports = {
       { say: 'A második: a félkör sugarának 64-et veszel. A 64 az átmérő!', show: sor('red', '2', '64 m az <b>átmérő</b>, a sugár 32 m') },
       { say: 'És ezért indulnak eltolva a 400 méteres futók: a külső pályán hosszabb lenne egy kör.', show: jegyzet('Ezért indulnak eltolva a futók a 400 méteres síkfutásnál! 🏃') },
     ] },
-    // 21
+    // 24
     { kicker: 'Vizsgatipp', title: 'Mire figyelj?', steps: [
       { say: 'Nézzük, mit tanultunk! Minden feladatnál rajzolj, írd rá az adatokat, és csak utána keress képletet.', show: sor('blue', '1', 'ábra ⟶ adatok ⟶ összefüggés ⟶ számolás ⟶ válasz') },
       { say: 'Ha nincs kész képlet, bonts háromszögekre, vagy foglald téglalapba.', show: sor('purple', '2', 'nincs képlet? <b>háromszögek</b> vagy <b>befoglaló téglalap</b>') },
@@ -295,7 +309,7 @@ module.exports = {
       { say: 'További területes érettségi feladatokat más videókban oldottunk meg: a téglalap kerületét a másodfokú egyenleteknél, a telkeket az aránynál és az egyenletrendszereknél. A 2025 májusi négyszöghöz szögfüggvény kell, azt a 12. témakörben nézzük.',
         show: telj(jegyzet('Még: 2025. máj. 13. b) (6.3) · 2022. máj. 15. c) (7.1) · 2023. máj. 18. d) (6.2) · 2020. okt. 14. a) (11.2) · 2025. máj. 14. b) (12. témakör)')) },
     ] },
-    // 22
+    // 25
     { kicker: 'Zárás', title: 'Összegzés és házi kihívás', steps: [
       { say: 'Ügyes voltál: öt érettségi feladat, 24 pont, és három gyakorló feladat! Jöjjön a házi kihívás: egy 8 centi oldalú szabályos háromszögből kivágjuk a beírt kört. Mekkora a maradék területe?',
         show: { t: 'feladat', cim: '🏠 Házi kihívás', n: 0, szint: 3, forras: GYF, html: 'Egy 8 cm oldalú szabályos háromszögből kivágjuk a beírt kört.\nMekkora a megmaradó rész területe? (Két tizedesjegyre kerekíts!)' } },
