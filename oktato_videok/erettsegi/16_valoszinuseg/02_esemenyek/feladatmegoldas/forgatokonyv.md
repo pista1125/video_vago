@@ -330,14 +330,20 @@ Legalább hány sorsjegyet kell vennünk, hogy 0,5-nél nagyobb valószínűség
 
 🎙️ Hangfájl: **19**
 
-Megint legalább egy! Az ellentett: n sorsjegy közül egyik sem nyer. Ez 0,95 az n-ediken.
+Megint legalább egy! Az ellentett: n sorsjegy közül egyik sem nyer. Ennek az esélye 0,95 az n-ediken, a legalább egy nyerőé tehát 1 mínusz 0,95 az n-ediken.
 <sub>🖥️ képernyőn: P(legalább egy nyerő) = 1 − 0,95n</sub>
 
-▸ Ennek kell 0,5-nél nagyobbnak lennie, tehát 0,95 az n-ediken kisebb, mint 0,5.
-<sub>🖥️ képernyőn: 1 − 0,95n > 0,5   ⟶   0,95n < 0,5</sub>
+▸ Ennek kell 0,5-nél nagyobbnak lennie. Mindkét oldalból levonunk 1-et.
+<sub>🖥️ képernyőn: 1 − 0,95ⁿ &gt; 0,5   | − 1</sub>
 
-▸ Logaritmussal: a határ körülbelül 13,5. Próbálgatással is megy: 13-nál 0,513, 14-nél 0,488.
-<sub>🖥️ képernyőn: 0,9513 ≈ 0,513      0,9514 ≈ 0,488</sub>
+▸ Szorzunk mínusz 1-gyel. Negatív számmal szorzunk, ezért a relációjel megfordul: 0,95 az n-ediken kisebb, mint 0,5.
+<sub>🖥️ képernyőn: −0,95ⁿ &gt; −0,5   | · (−1),   a jel megfordul | 0,95ⁿ &lt; 0,5   | lg</sub>
+
+▸ Az ismeretlen a kitevőben van, ezért mindkét oldal logaritmusát vesszük. A lg 0,95 negatív, így az osztásnál a jel megint megfordul: n nagyobb, mint körülbelül 13,5.
+<sub>🖥️ képernyőn: n · lg 0,95 &lt; lg 0,5   | : lg 0,95,   a jel megfordul | n &gt; (lg 0,5)/(lg 0,95) ≈ 13,5</sub>
+
+▸ Próbálgatással is megy: 0,95 a tizenharmadikon 0,513, a tizennegyediken már csak 0,488.
+<sub>🖥️ képernyőn: Ellenőrzés: 0,9513 ≈ 0,513      0,9514 ≈ 0,488</sub>
 
 ▸ Tehát legalább 14 sorsjegy kell.
 <sub>🖥️ képernyőn: ✓ legalább 14 sorsjegy</sub>
@@ -401,4 +407,4 @@ Foglaljuk össze! A legalább egy sokszor el van rejtve, például a páros szor
 
 ---
 
-*Becsült hossz: kb. 10 perc.*
+*Becsült hossz: kb. 11 perc.*

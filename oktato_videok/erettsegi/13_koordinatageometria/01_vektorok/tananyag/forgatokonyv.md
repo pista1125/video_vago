@@ -269,8 +269,11 @@ Koordinátákkal szög sem kell! Szorozd össze az első koordinátákat, szoroz
 ▸ Merőleges-e a 6; 4 és a mínusz 2; 3? Mínusz 12 plusz 12 az nulla. Igen, merőlegesek.
 <sub>🖥️ képernyőn: (6; 4) · (−2; 3) = −12 + 12 = 0   ⟶   merőlegesek</sub>
 
-▸ Milyen k-ra merőleges a k; 6 és a 3; mínusz 2? 3k mínusz 12 legyen nulla, ebből k egyenlő 4.
-<sub>🖥️ képernyőn: (k; 6) ⊥ (3; −2):   3k − 12 = 0   ⟶   k = 4</sub>
+▸ Milyen k-ra merőleges a k; 6 és a 3; mínusz 2? A skaláris szorzat legyen nulla: k-szor 3 plusz 6-szor mínusz 2 egyenlő nulla.
+<sub>🖥️ képernyőn: (k; 6) ⊥ (3; −2),   k = ? | k · 3 + 6 · (−2) = 0   | összevonás</sub>
+
+▸ Vagyis 3k mínusz 12 egyenlő nulla. Mindkét oldalhoz hozzáadok 12-t: 3k egyenlő 12. Osztok 3-mal: k egyenlő 4.
+<sub>🖥️ képernyőn: 3k − 12 = 0   | + 12 | 3k = 12   | : 3 | k = 4</sub>
 
 ▸ Ne írj koordinátapárt eredménynek! A skaláris szorzat egyetlen szám, a két szorzat összege.
 <sub>🖥️ képernyőn: (5; 2) · (1; −3) = −1,   nem (5; −6)!</sub>
@@ -311,10 +314,10 @@ A skaláris szorzatot kétféleképpen tudod felírni: szöggel és koordinátá
 ▸ A skaláris szorzat 5-ször 2 plusz 1-szer 4, az 14. A hosszak gyök 26 és gyök 20.
 <sub>🖥️ képernyőn: 5 · 2 + 1 · 4 = 14;   √26 és √20</sub>
 
-▸ A koszinusz 14 per gyök 26-szor gyök 20, körülbelül 0,6139. A szög körülbelül 52,1 fok.
-<sub>🖥️ képernyőn: cos α = (14)/(√26 · √20) ≈ 0,6139</sub>
+▸ A koszinusz 14 per gyök 26-szor gyök 20, körülbelül 0,6139. Innen a szöget a számológép inverz koszinusz gombja adja meg.
+<sub>🖥️ képernyőn: cos α = (14)/(√26 · √20) | cos α ≈ 0,6139   | cos⁻¹</sub>
 
-▸ Ez az ábrán is hihető: egy kicsit több, mint a derékszög fele. A számológép fok módban legyen!
+▸ A szög körülbelül 52,1 fok. Ez az ábrán is hihető: egy kicsit több, mint a derékszög fele. A számológép fok módban legyen!
 <sub>🖥️ képernyőn: ✓ α ≈ 52,1°</sub>
 
 ---
@@ -323,7 +326,7 @@ A skaláris szorzatot kétféleképpen tudod felírni: szöggel és koordinátá
 
 🎙️ Hangfájl: **15**
 
-Most te jössz! Adott három pont: A mínusz 2; 1, B 2; 4, C 1; mínusz 3. a) Add meg az AB és az AC vektort és a hosszukat! b) Mekkora szöget zárnak be? c) Az ABDC négyszög négyzet. Hol van a D? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Adott három pont: A mínusz 2; 1, B 2; 4, C 1; mínusz 3. a) Add meg az AB és az AC vektort és a hosszukat! b) Mekkora szöget zárnak be? c) Az ABDC négyszög négyzet. Hol van a D? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: A(−2; 1),   B(2; 4),   C(1; −3)
 a)  AB⟶ = ?   AC⟶ = ?   Mekkora a hosszuk?
 b)  Mekkora szöget zárnak be?      c)  ABDC négyzet.   D = ? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>

@@ -152,8 +152,8 @@ Add meg mindkét hegyesszög szinuszát, koszinuszát és tangensét! | [⏸ Ál
 
 🎙️ Hangfájl: **07**
 
-Először kell az átfogó. Pitagorasz-tétellel: 81 plusz 144 az 225, a gyöke 15.
-<sub>🖥️ képernyőn: [ábra: derékszögű háromszög 9 és 12 cm-es befogóval] | [ábra: új rész megjelenik] | c = √(92 + 122) = √225 = 15 cm</sub>
+Először kell az átfogó. Pitagorasz-tétellel: c négyzet egyenlő 9 a négyzeten plusz 12 a négyzeten. 81 plusz 144, az 225. Gyököt vonok, és mivel c pozitív, c egyenlő 15.
+<sub>🖥️ képernyőn: [ábra: derékszögű háromszög 9 és 12 cm-es befogóval] | [ábra: új rész megjelenik] | c² = 9² + 12² | c² = 225   | √   (c &gt; 0) | c = 15 cm</sub>
 
 ▸ Az alfához a 9 a szemközti, a 12 a melletti. A szinusz 9 per 15, a koszinusz 12 per 15, a tangens 9 per 12.
 <sub>🖥️ képernyőn: sin α = (3)/(5)    cos α = (4)/(5)    tg α = (3)/(4)</sub>
@@ -242,11 +242,11 @@ Egy derékszögű háromszög egyik szöge 38 fok, a mellette lévő befogó 14 
 ▸ A recept: első lépés, nevezd meg az ismert és a keresett oldalt! Az ismert a melletti, az a oldal a szemközti.
 <sub>🖥️ képernyőn: ismert: melletti (14)    keresett: szemközti (a)</sub>
 
-▸ Második lépés: melyik szögfüggvényben van ez a kettő? A tangensben. Írd fel a törtet!
-<sub>🖥️ képernyőn: szemközti + melletti ⟶ tangens:   tg 38° = (a)/(14)</sub>
+▸ Második lépés: melyik szögfüggvényben van ez a kettő? A tangensben. Írd fel a törtet: a per 14 egyenlő tangens 38 fok.
+<sub>🖥️ képernyőn: szemközti + melletti   ⟶   tangens | (a)/(14) = tg 38°   | · 14</sub>
 
-▸ Harmadik lépés: rendezd! Az a a számlálóban van, tehát szorzol: 14-szer tangens 38 fok, körülbelül 10,94 centi.
-<sub>🖥️ képernyőn: a = 14 · tg 38° ≈ 10,94 cm</sub>
+▸ Harmadik lépés: rendezd! Az a a számlálóban van, tehát mindkét oldalt megszorzom 14-gyel: a egyenlő 14-szer tangens 38 fok. Ez körülbelül 10,94 centi.
+<sub>🖥️ képernyőn: a = 14 · tg 38° | a ≈ 10,94 cm</sub>
 
 ▸ Így választasz: szemközti és átfogó, szinusz. Melletti és átfogó, koszinusz. Szemközti és melletti, tangens.
 <sub>🖥️ képernyőn: Melyiket válaszd?: szemközti, átfogó: sin     melletti, átfogó: cos     a két befogó: tg</sub>
@@ -257,14 +257,14 @@ Egy derékszögű háromszög egyik szöge 38 fok, a mellette lévő befogó 14 
 
 🎙️ Hangfájl: **12**
 
-Maradt az átfogó. Az ismert a melletti, 14, a keresett az átfogó: ez a koszinusz.
-<sub>🖥️ képernyőn: [ábra: derékszögű háromszög, 38 fokos szög, melletti befogó 14 cm] | melletti + átfogó:   cos 38° = (14)/(c)</sub>
+Maradt az átfogó. Az ismert a melletti, 14, a keresett az átfogó: ez a koszinusz. Koszinusz 38 fok egyenlő 14 per c.
+<sub>🖥️ képernyőn: [ábra: derékszögű háromszög, 38 fokos szög, melletti befogó 14 cm] | melletti + átfogó   ⟶   koszinusz | cos 38° = (14)/(c)   | · c</sub>
 
-▸ Most a keresett oldal a nevezőben van! Szorozz c-vel, aztán ossz koszinusz 38 fokkal.
-<sub>🖥️ képernyőn: c · cos 38° = 14   ⟶   c = (14)/(cos 38°)</sub>
+▸ Most a keresett oldal a nevezőben van! Mindkét oldalt megszorzom c-vel: c-szer koszinusz 38 fok egyenlő 14.
+<sub>🖥️ képernyőn: c · cos 38° = 14   | : cos 38°</sub>
 
-▸ Ez körülbelül 17,77 centi.
-<sub>🖥️ képernyőn: c ≈ 17,77 cm</sub>
+▸ Aztán osztok koszinusz 38 fokkal: c egyenlő 14 per koszinusz 38 fok. Ez körülbelül 17,77 centi.
+<sub>🖥️ képernyőn: c = (14)/(cos 38°) | c ≈ 17,77 cm</sub>
 
 ▸ Ellenőrizz! Az átfogó a leghosszabb: 17,77 nagyobb, mint 14. És Pitagorasszal is kijön.
 <sub>🖥️ képernyőn: Ellenőrzés: √(142 + 10,942) ≈ 17,77 ✓</sub>
@@ -281,11 +281,11 @@ Maradt az átfogó. Az ismert a melletti, 14, a keresett az átfogó: ez a koszi
 Egy 6,5 méteres létra 5,8 méter magasra ér fel a falon. Mekkora szöget zár be a talajjal?
 <sub>🖥️ képernyőn: [ábra: falnak támasztott létra, hossza 6,5 m, a falon 5,8 m magasra ér]</sub>
 
-▸ A létra az átfogó, a fal a szemközti befogó: ez a szinusz. 5,8 osztva 6,5-del, körülbelül 0,8923.
-<sub>🖥️ képernyőn: sin α = (5,8)/(6,5) ≈ 0,8923</sub>
+▸ A létra az átfogó, a fal a szemközti befogó: ez a szinusz. Szinusz alfa egyenlő 5,8 per 6,5.
+<sub>🖥️ képernyőn: sin α = (5,8)/(6,5)</sub>
 
-▸ Melyik szögnek ennyi a szinusza? Ezt a számológép visszakereső gombja mondja meg: shift, aztán szinusz.
-<sub>🖥️ képernyőn: SHIFT + sin:   sin−1(0,8923)</sub>
+▸ Elosztva körülbelül 0,8923. Melyik szögnek ennyi a szinusza? Ezt a számológép visszakereső gombja mondja meg: shift, aztán szinusz.
+<sub>🖥️ képernyőn: sin α ≈ 0,8923   | SHIFT + sin</sub>
 
 ▸ Az eredmény körülbelül 63,2 fok.
 <sub>🖥️ képernyőn: α ≈ 63,2°</sub>
@@ -308,8 +308,11 @@ Egy torony aljától 45 méterre állsz, a szemed 1,7 méter magasan van.
 ▸ A torony tetejét 34 fokos emelkedési szögben látod. Az emelkedési szöget mindig a vízszinteshez mérjük, felfelé.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | emelkedési szög: a vízszinteshez mérve, felfelé</sub>
 
-▸ A szemmagasság fölötti rész x. Ez a szemközti befogó, a 45 a melletti: tangens. 45-ször tangens 34 fok, az 30,35 méter.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | tg 34° = (x)/(45)   ⟶   x ≈ 30,35 m</sub>
+▸ A szemmagasság fölötti rész x. Ez a szemközti befogó, a 45 a melletti: tangens. x per 45 egyenlő tangens 34 fok.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (x)/(45) = tg 34°   | · 45</sub>
+
+▸ Mindkét oldalt megszorzom 45-tel: x egyenlő 45-ször tangens 34 fok, az 30,35 méter.
+<sub>🖥️ képernyőn: x = 45 · tg 34° | x ≈ 30,35 m</sub>
 
 ▸ De ez még nem a torony! A szemmagasságot hozzá kell adni: 30,35 plusz 1,7, körülbelül 32,1 méter.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 30,35 + 1,7 = 32,05 m</sub>
@@ -332,8 +335,11 @@ Most te vagy fent! Egy 40 méter magas torony tetejéről lenézel egy autóra.
 ▸ Az autónál ugyanekkora szög van, mert a két vízszintes párhuzamos: ezek váltószögek.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | váltószögek ⟶ az autónál is 24°</sub>
 
-▸ A 40 a szemközti, a távolság a melletti befogó. A d a nevezőben van, tehát osztunk: 40 per tangens 24 fok, körülbelül 89,8 méter.
-<sub>🖥️ képernyőn: tg 24° = (40)/(d)   ⟶   d = (40)/(tg 24°) | ✓ d ≈ 89,8 m</sub>
+▸ A 40 a szemközti, a d távolság a melletti befogó: tangens 24 fok egyenlő 40 per d. A d a nevezőben van, ezért szorzok d-vel: d-szer tangens 24 fok egyenlő 40.
+<sub>🖥️ képernyőn: tg 24° = (40)/(d)   | · d | d · tg 24° = 40   | : tg 24°</sub>
+
+▸ Osztok tangens 24 fokkal: d egyenlő 40 per tangens 24 fok, körülbelül 89,8 méter.
+<sub>🖥️ képernyőn: d = (40)/(tg 24°) | ✓ d ≈ 89,8 m</sub>
 
 ▸ Vigyázz: a 24 fok nem a torony fala és a látósugár közötti szög! Az 90 mínusz 24, vagyis 66 fok.
 <sub>🖥️ képernyőn: A fal és a látósugár szöge 90° − 24° = 66°, nem 24°!</sub>
@@ -347,8 +353,8 @@ Most te vagy fent! Egy 40 méter magas torony tetejéről lenézel egy autóra.
 És itt a videó eleji kérdés! Mit jelent a 12 százalék? Amíg vízszintesen 100 métert haladsz, 12 métert emelkedsz.
 <sub>🖥️ képernyőn: [ábra: lejtő: vízszintesen 100 m, függőlegesen 12 m] | [ábra: új rész megjelenik] | 12% = (12 m)/(100 m)</sub>
 
-▸ A 12 a szemközti befogó, a 100 a melletti. A hányadosuk éppen a hajlásszög tangense!
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | tg α = (12)/(100) = 0,12</sub>
+▸ A 12 a szemközti befogó, a 100 a melletti. A hányadosuk éppen a hajlásszög tangense: 12 per 100, vagyis 0,12.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | tg α = (12)/(100) | tg α = 0,12   | SHIFT + tan</sub>
 
 ▸ Visszakeresve az alfa körülbelül 6,8 fok.
 <sub>🖥️ képernyőn: ✓ α ≈ 6,8°</sub>
@@ -371,11 +377,14 @@ Sokszor nincs is derékszögű háromszög az ábrán: neked kell behúznod. Egy
 ▸ A középpontból húzz merőlegest a húrra! Ez felezi a húrt is és a szöget is: 52 fok.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a merőleges felez: 104° : 2 = 52°</sub>
 
-▸ A sárga háromszögben az átfogó 15, a fél húr a szemközti: szinusz. A fél húr 11,82, a húr 23,6 centi.
-<sub>🖥️ képernyőn: (h)/(2) = 15 · sin 52° ≈ 11,82   ⟶   h ≈ 23,6 cm</sub>
+▸ Legyen a fél húr x. A sárga háromszögben az átfogó 15, az x a szemközti befogó: x per 15 egyenlő szinusz 52 fok. Szorzok 15-tel: x egyenlő 15-ször szinusz 52 fok, körülbelül 11,82 centi.
+<sub>🖥️ képernyőn: (x)/(15) = sin 52°   | · 15 | x = 15 · sin 52° | x ≈ 11,82 cm   | · 2</sub>
 
-▸ A húr távolsága a középponttól a melletti befogó: 15-ször koszinusz 52 fok, körülbelül 9,2 centi.
-<sub>🖥️ képernyőn: d = 15 · cos 52° ≈ 9,2 cm</sub>
+▸ Ez csak a fél húr! Megszorzom 2-vel: a teljes húr körülbelül 23,6 centi.
+<sub>🖥️ képernyőn: h = 2x ≈ 23,6 cm</sub>
+
+▸ A húr távolsága a középponttól a melletti befogó: d per 15 egyenlő koszinusz 52 fok. Szorzok 15-tel: d egyenlő 15-ször koszinusz 52 fok, körülbelül 9,2 centi.
+<sub>🖥️ képernyőn: (d)/(15) = cos 52°   | · 15 | d = 15 · cos 52° | d ≈ 9,2 cm</sub>
 
 ▸ Ugyanez a trükk működik az egyenlő szárú háromszögnél, a rombusznál és a trapéznál. A végén ne felejtsd el a kétszerezést!
 <sub>🖥️ képernyőn: háromszög, trapéz: magasság     rombusz: átlók     kör: merőleges a húrra</sub>
@@ -400,10 +409,13 @@ Milyen magas a tető (m), és milyen hosszú egy szarufa (s)? | [⏸ Állítsd m
 Húzd be a magasságot! Az alap fele 5 méter, és kész a derékszögű háromszög.
 <sub>🖥️ képernyőn: [ábra: egyenlő szárú háromszög alakú tető, alapja 10 m, hajlásszöge 35 fok] | [ábra: új rész megjelenik] | az alap fele: 5 m</sub>
 
-▸ A magasság a szemközti, az 5 a melletti: tangens. 5-ször tangens 35 fok, körülbelül 3,50 méter.
-<sub>🖥️ képernyőn: m = 5 · tg 35° ≈ 3,50 m</sub>
+▸ A magasság a szemközti, az 5 a melletti: tangens. m per 5 egyenlő tangens 35 fok. Szorzok 5-tel: m egyenlő 5-ször tangens 35 fok, körülbelül 3,50 méter.
+<sub>🖥️ képernyőn: (m)/(5) = tg 35°   | · 5 | m = 5 · tg 35° ≈ 3,50 m</sub>
 
-▸ A szarufa az átfogó: 5 per koszinusz 35 fok, körülbelül 6,10 méter.
+▸ A szarufa az átfogó: koszinusz 35 fok egyenlő 5 per s. Az s a nevezőben van, ezért szorzok s-sel: s-szer koszinusz 35 fok egyenlő 5.
+<sub>🖥️ képernyőn: cos 35° = (5)/(s)   | · s | s · cos 35° = 5   | : cos 35°</sub>
+
+▸ Osztok koszinusz 35 fokkal: s egyenlő 5 per koszinusz 35 fok, körülbelül 6,10 méter.
 <sub>🖥️ képernyőn: s = (5)/(cos 35°) ≈ 6,10 m</sub>
 
 ▸ Ellenőrzés Pitagorasszal: gyök alatt 25 plusz 12,26, az 6,10. Stimmel!
@@ -456,4 +468,4 @@ Foglaljuk össze! Szinusz: szemközti per átfogó. Koszinusz: melletti per átf
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

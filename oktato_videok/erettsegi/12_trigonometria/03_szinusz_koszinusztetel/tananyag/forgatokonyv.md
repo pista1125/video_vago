@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–17. dia)
+3. **A lecke** (02–18. dia)
 
 ---
 
@@ -99,8 +99,11 @@ A háromszög csúcsai A, B, C, az oldalai kis a, b, c, a szögei alfa, béta, g
 Egy háromszög két oldala 12 és 9 centi, a közbezárt szögük 40 fok. Mennyi a területe? A magasság hiányzik.
 <sub>🖥️ képernyőn: [ábra: háromszög 12 és 9 cm-es oldallal, köztük 40 fokos szög, behúzható magasság] | a = 12 cm,   b = 9 cm,   γ = 40°</sub>
 
-▸ Húzzuk be! Kaptál egy derékszögű háromszöget, az átfogója 9. A magasság a 40 fokkal szemközti befogó, ezért 9-szer szinusz 40 fok, körülbelül 5,79.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | sin 40° = (m)/(9)   ⟶   m = 9 · sin 40° ≈ 5,79</sub>
+▸ Húzzuk be! Kaptál egy derékszögű háromszöget, az átfogója 9. A magasság a 40 fokkal szemközti befogó, ezért szinusz 40 fok egyenlő m per 9. Mindkét oldalt szorozzuk 9-cel.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | sin 40° = (m)/(9)   | · 9</sub>
+
+▸ A magasság tehát 9-szer szinusz 40 fok, körülbelül 5,79 centi.
+<sub>🖥️ képernyőn: m = 9 · sin 40° | m ≈ 5,79 cm</sub>
 
 ▸ A terület alapszor magasság per kettő: 12-ször 9-szer szinusz 40 fok, per 2, körülbelül 34,7 négyzetcenti.
 <sub>🖥️ képernyőn: ✓ T = (12 · 9 · sin 40°)/(2) ≈ 34,7 cm²</sub>
@@ -138,14 +141,14 @@ Mi történik, ha a szög tompa? Legyen a két oldal 10 és 7, a szög 130 fok. 
 
 🎙️ Hangfájl: **06**
 
-Írjuk fel ugyanannak a háromszögnek a területét kétféleképpen! Egyszer b-vel, c-vel és alfával, egyszer a-val, c-vel és bétával.
-<sub>🖥️ képernyőn: T = (b · c · sin α)/(2) = (a · c · sin β)/(2)</sub>
+Írjuk fel ugyanannak a háromszögnek a területét kétféleképpen! Egyszer b-vel, c-vel és alfával, egyszer a-val, c-vel és bétával. A kettő egyenlő. Szorozzuk mindkét oldalt 2-vel!
+<sub>🖥️ képernyőn: (b · c · sin α)/(2) = (a · c · sin β)/(2)   | · 2</sub>
 
-▸ A kettő egyenlő. A 2 és a c kiesik, és marad: b szinusz alfa egyenlő a szinusz béta.
-<sub>🖥️ képernyőn: b · sin α = a · sin β</sub>
+▸ A c mindkét oldalon szorzó, osszunk vele! Marad: b szinusz alfa egyenlő a szinusz béta.
+<sub>🖥️ képernyőn: b · c · sin α = a · c · sin β   | : c | b · sin α = a · sin β   | : (sin α · sin β)</sub>
 
-▸ Átrendezve: a per szinusz alfa egyenlő b per szinusz béta. És ugyanez igaz a c-re és a gammára is. Ez a szinusztétel.
-<sub>🖥️ képernyőn: (a)/(sin α) = (b)/(sin β) = (c)/(sin γ)</sub>
+▸ Most osszunk mindkét szinusszal: b per szinusz béta egyenlő a per szinusz alfa. És ugyanez igaz a c-re és a gammára is. Ez a szinusztétel.
+<sub>🖥️ képernyőn: (b)/(sin β) = (a)/(sin α) | (a)/(sin α) = (b)/(sin β) = (c)/(sin γ)</sub>
 
 ▸ Szavakkal: minden oldal osztva a szemközti szög szinuszával ugyanannyi.
 <sub>🖥️ képernyőn: Szinusztétel: Az oldal és a vele szemközti szög szinuszának hányadosa mindhárom párnál ugyanannyi.</sub>
@@ -162,14 +165,17 @@ Mi történik, ha a szög tompa? Legyen a két oldal 10 és 7, a szög 130 fok. 
 Egy háromszög egyik oldala 14 centi, a szemközti szöge 50 fok, egy másik szöge 75 fok. Mekkora a többi oldal?
 <sub>🖥️ képernyőn: [ábra: háromszög 50 és 75 fokos szöggel, a 14 cm-es oldal az 50 fokossal szemben] | teljes pár:   14 cm ⟷ 50°</sub>
 
-▸ A b oldal a 75 fokkal van szemben. Az ismeretlent írd a számlálóba: b per szinusz 75 egyenlő 14 per szinusz 50.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (b)/(sin 75°) = (14)/(sin 50°)</sub>
+▸ A b oldal a 75 fokkal van szemben. Az ismeretlent írd a számlálóba: b per szinusz 75 egyenlő 14 per szinusz 50. Mindkét oldalt szorozzuk szinusz 75-tel.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (b)/(sin 75°) = (14)/(sin 50°)   | · sin 75°</sub>
 
-▸ Szorzunk szinusz 75-tel: b egyenlő 14-szer szinusz 75, per szinusz 50, körülbelül 17,7 centi.
-<sub>🖥️ képernyőn: b = (14 · sin 75°)/(sin 50°) ≈ 17,7 cm</sub>
+▸ A b egyenlő 14-szer szinusz 75, per szinusz 50, körülbelül 17,7 centi.
+<sub>🖥️ képernyőn: b = (14 · sin 75°)/(sin 50°) | b ≈ 17,7 cm</sub>
 
-▸ A c-hez a szemközti szög kell. A harmadik szög 180 mínusz 50 mínusz 75, vagyis 55 fok. Ebből c körülbelül 15 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | γ = 55°,   c = (14 · sin 55°)/(sin 50°) ≈ 15,0 cm</sub>
+▸ A c-hez a szemközti szög kell. A harmadik szög 180 mínusz 50 mínusz 75, vagyis 55 fok. Megint a teljes párral írjuk fel, és szorzunk szinusz 55-tel.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | γ = 180° − 50° − 75° = 55° | (c)/(sin 55°) = (14)/(sin 50°)   | · sin 55°</sub>
+
+▸ A c egyenlő 14-szer szinusz 55, per szinusz 50, körülbelül 15 centi.
+<sub>🖥️ képernyőn: c = (14 · sin 55°)/(sin 50°) | c ≈ 15,0 cm</sub>
 
 ▸ Ellenőrzés: a szögek sorrendje 50, 55, 75, az oldalaké 14, 15, 17,7. Nagyobb szöggel szemben nagyobb oldal, stimmel.
 <sub>🖥️ képernyőn: Ellenőrzés: 50° &lt; 55° &lt; 75°   és   14 &lt; 15,0 &lt; 17,7 ✓</sub>
@@ -180,11 +186,11 @@ Egy háromszög egyik oldala 14 centi, a szemközti szöge 50 fok, egy másik sz
 
 🎙️ Hangfájl: **08**
 
-Most szöget keresünk. Az egyik oldal 7 centi, a szemközti szög 40 fok, a másik oldal 10 centi. Mekkora a 10-essel szemközti béta?
-<sub>🖥️ képernyőn: [ábra: egy 40 fokos szög, a szárán 10 cm, a szemközti oldal 7 cm: két háromszög is megfelel] | (sin β)/(10) = (sin 40°)/(7)</sub>
+Most szöget keresünk. Az egyik oldal 7 centi, a szemközti szög 40 fok, a másik oldal 10 centi. Mekkora a 10-essel szemközti béta? A szinuszok legyenek felül, és szorozzunk 10-zel!
+<sub>🖥️ képernyőn: [ábra: egy 40 fokos szög, a szárán 10 cm, a szemközti oldal 7 cm: két háromszög is megfelel] | (sin β)/(10) = (sin 40°)/(7)   | · 10</sub>
 
-▸ Szinusz béta egyenlő 10-szer szinusz 40, per 7, körülbelül 0,9183. A számológép szerint béta 66,7 fok.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | sin β ≈ 0,9183   ⟶   β₁ ≈ 66,7°</sub>
+▸ Szinusz béta egyenlő 10-szer szinusz 40, per 7, körülbelül 0,9183. A szöget a szinusz visszakeresésével kapjuk: a számológép szerint béta 66,7 fok.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | sin β = (10 · sin 40°)/(7) | sin β ≈ 0,9183   | sin⁻¹ | β₁ ≈ 66,7°</sub>
 
 ▸ De van egy tompaszög is, aminek ugyanennyi a szinusza: 180 mínusz 66,7, vagyis 113,3 fok. Nézd: a 7 centis oldal átlendülhet a másik oldalra is!
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | β₂ ≈ 180° − 66,7° = 113,3°</sub>
@@ -206,11 +212,14 @@ Most te jössz! Az a) részben egy háromszög két oldala 6 és 9 centi, a köz
 b)  A 20 cm-es oldallal szemközti szög 80°.   Mekkora a 35°-os szöggel szemközti oldal? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben két oldal és a közbezárt szög van. 6-szor 9-szer szinusz 150, per 2. A szinusz 150 egyenlő 0,5, így a terület 13,5 négyzetcenti.
-<sub>🖥️ képernyőn: T = (6 · 9 · sin 150°)/(2) = 27 · 0,5 = 13,5 cm²</sub>
+▸ Az a) részben két oldal és a közbezárt szög van. A terület 6-szor 9-szer szinusz 150, per 2. A szinusz 150 egyenlő 0,5, így 27-szer 0,5, vagyis 13,5 négyzetcenti.
+<sub>🖥️ képernyőn: T = (6 · 9 · sin 150°)/(2) | T = 27 · 0,5 = 13,5 cm²</sub>
 
-▸ A b) részben megvan a teljes pár: 20 és 80 fok. A keresett oldal 20-szor szinusz 35, per szinusz 80, körülbelül 11,6 centi. A 35 fok kisebb a 80-nál, a 11,6 is kisebb a 20-nál: jó!
-<sub>🖥️ képernyőn: (a)/(sin 35°) = (20)/(sin 80°)   ⟶   a = (20 · sin 35°)/(sin 80°) ≈ 11,6 cm</sub>
+▸ A b) részben megvan a teljes pár: 20 és 80 fok. Felírjuk a szinusztételt, és mindkét oldalt szorozzuk szinusz 35-tel.
+<sub>🖥️ képernyőn: (a)/(sin 35°) = (20)/(sin 80°)   | · sin 35°</sub>
+
+▸ A keresett oldal 20-szor szinusz 35, per szinusz 80, körülbelül 11,6 centi. A 35 fok kisebb a 80-nál, a 11,6 is kisebb a 20-nál: jó!
+<sub>🖥️ képernyőn: a = (20 · sin 35°)/(sin 80°) | a ≈ 11,6 cm</sub>
 
 ▸ Ha az a) részben mínusz jött ki, vagy a b)-ben valami furcsa szám, a számológéped radián módban van!
 <sub>🖥️ képernyőn: Furcsa vagy negatív eredmény? Nézd meg: fok módban vagy?</sub>
@@ -224,11 +233,11 @@ b)  A 20 cm-es oldallal szemközti szög 80°.   Mekkora a 35°-os szöggel szem
 A szinusztételhez teljes pár kell. De mi van, ha csak két oldal és a közbezárt szög adott? Legyen a két oldal 10 és 6. Ha a szög 90 fok, jön a Pitagorasz-tétel: c négyzet egyenlő 136.
 <sub>🖥️ képernyőn: [ábra: három háromszög 10 és 6 cm-es oldallal: 60, 90 és 120 fokos közbezárt szöggel] | [ábra: új rész megjelenik] | c2 = 102 + 62 = 136</sub>
 
-▸ Csukjuk össze a két oldalt 60 fokra! A harmadik oldal rövidebb lesz, tehát a 136-ból le kell vonni valamit. Ez a valami: 2-szer a-szor b-szer koszinusz gamma, itt 60.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | c2 = 136 − 2 · 10 · 6 · cos 60° = 136 − 60 = 76</sub>
+▸ Csukjuk össze a két oldalt 60 fokra! A harmadik oldal rövidebb lesz, tehát a 136-ból le kell vonni valamit. Ez a valami: 2-szer a-szor b-szer koszinusz gamma. Itt 120-szor 0,5, vagyis 60, marad 76.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | c² = 136 − 2 · 10 · 6 · cos 60° | c² = 136 − 60 = 76</sub>
 
-▸ Most nyissuk ki 120 fokra! A koszinusz 120 mínusz 0,5, a levonásból hozzáadás lesz. 136 plusz 60 az 196, a harmadik oldal pontosan 14.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | c2 = 136 − 2 · 10 · 6 · (−0,5) = 136 + 60 = 196</sub>
+▸ Most nyissuk ki 120 fokra! A koszinusz 120 mínusz 0,5, a levonásból hozzáadás lesz. 136 plusz 60 az 196, ennek a gyöke 14: a harmadik oldal pontosan 14.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | c² = 136 − 2 · 10 · 6 · (−0,5) | c² = 136 + 60 = 196   | √ | c = 14</sub>
 
 ▸ Ez a koszinusztétel: a Pitagorasz-tétel egy javító taggal. 90 foknál a koszinusz nulla, a javító tag eltűnik.
 <sub>🖥️ képernyőn: c2 = a2 + b2 − 2ab · cos γ</sub>
@@ -243,13 +252,13 @@ A szinusztételhez teljes pár kell. De mi van, ha csak két oldal és a közbez
 <sub>🖥️ képernyőn: [ábra: tó, a két partján az A és a B fa, a C pontból 120 és 150 méter, 60 fokos szög] | két oldal + a közbezárt szög</sub>
 
 ▸ Nincs teljes pár, de van két oldal és a közbezárt szög. Ez a koszinusztétel.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AB2 = 1202 + 1502 − 2 · 120 · 150 · cos 60°</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AB² = 120² + 150² − 2 · 120 · 150 · cos 60°</sub>
 
 ▸ 14 400 plusz 22 500, mínusz 18 000, az 18 900.
-<sub>🖥️ képernyőn: AB2 = 14 400 + 22 500 − 18 000 = 18 900</sub>
+<sub>🖥️ képernyőn: AB² = 14 400 + 22 500 − 18 000 | AB² = 18 900   | √</sub>
 
 ▸ Gyököt vonunk: körülbelül 137,5 méter. Ennyi a két fa távolsága.
-<sub>🖥️ képernyőn: ✓ AB = √18 900 ≈ 137,5 m</sub>
+<sub>🖥️ képernyőn: ✓ AB ≈ 137,5 m</sub>
 
 ▸ Ellenőrzés: a szög 60 fok, ezért a szemközti oldal a másik kettő közé esik. 120, 137,5, 150: stimmel. A földmérők pontosan így mérnek ma is.
 <sub>🖥️ képernyőn: Ellenőrzés: 120 &lt; 137,5 &lt; 150 ✓   (60° a középső szög)</sub>
@@ -260,14 +269,17 @@ A szinusztételhez teljes pár kell. De mi van, ha csak két oldal és a közbez
 
 🎙️ Hangfájl: **12**
 
-A koszinusztétel visszafelé is működik: három oldalból szöget ad. Az oldalak 7, 9 és 12 centi. Mekkora a legnagyobb szög? A leghosszabb oldallal, a 12-vel szemben van.
-<sub>🖥️ képernyőn: [ábra: háromszög 7, 9 és 12 cm-es oldalakkal] | [ábra: új rész megjelenik] | 122 = 72 + 92 − 2 · 7 · 9 · cos γ</sub>
+A koszinusztétel visszafelé is működik: három oldalból szöget ad. Az oldalak 7, 9 és 12 centi. Mekkora a legnagyobb szög? A leghosszabb oldallal, a 12-vel szemben van. Írjuk fel a tételt a 12-re!
+<sub>🖥️ képernyőn: [ábra: háromszög 7, 9 és 12 cm-es oldalakkal] | [ábra: új rész megjelenik] | 12² = 7² + 9² − 2 · 7 · 9 · cos γ</sub>
 
-▸ 144 egyenlő 130 mínusz 126 koszinusz gamma. Vigyázz, a 130-ból nem vonhatod le a 126-ot, mert az a koszinusz szorzója!
-<sub>🖥️ képernyőn: 144 = 130 − 126 · cos γ   ⟶   14 = −126 · cos γ</sub>
+▸ 144 egyenlő 130 mínusz 126 koszinusz gamma. Vigyázz, a 130-ból nem vonhatod le a 126-ot, mert az a koszinusz szorzója! Mindkét oldalból levonjuk a 130-at.
+<sub>🖥️ képernyőn: 144 = 130 − 126 · cos γ   | − 130</sub>
 
-▸ Koszinusz gamma mínusz egy kilenced, gamma körülbelül 96,4 fok.
-<sub>🖥️ képernyőn: ✓ cos γ = −(14)/(126)   ⟶   γ ≈ 96,4°</sub>
+▸ Marad: 14 egyenlő mínusz 126 koszinusz gamma. Osztunk mínusz 126-tal.
+<sub>🖥️ képernyőn: 14 = −126 · cos γ   | : (−126)</sub>
+
+▸ Koszinusz gamma mínusz 14 százhuszonhatod, vagyis mínusz egy kilenced. Visszakeressük a szöget: gamma körülbelül 96,4 fok.
+<sub>🖥️ képernyőn: cos γ = −(14)/(126) = −(1)/(9)   | cos⁻¹ | ✓ γ ≈ 96,4°</sub>
 
 ▸ A koszinusz negatív, tehát a szög tompa. Itt nincs kétféle megoldás: a koszinusz egyértelműen megadja a szöget.
 <sub>🖥️ képernyőn: cos γ &lt; 0: tompaszög,   cos γ = 0: derékszög,   cos γ &gt; 0: hegyesszög – egyértelmű</sub>
@@ -305,13 +317,13 @@ Ez a videó legfontosabb diája. Nézd meg, mit ismersz! Ha derékszögű a hár
 Négyszögre nincs tétel, de egy átlóval két háromszöget kapsz! Az AB oldal 10, az AD 6, a BC 7 centi, az A csúcsnál 60 fok van, a DBC szög 50 fok. Mennyi a területe?
 <sub>🖥️ képernyőn: [ábra: ABCD négyszög, a BD átló két háromszögre bontja] | [ábra: új rész megjelenik] | a BD átló nem vágja ketté a 60°-ot</sub>
 
-▸ Az ABD háromszögben két oldal és a közbezárt szög van. A koszinusztétellel az átló négyzete 100 plusz 36 mínusz 60, az 76. Az átló körülbelül 8,72.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | e2 = 102 + 62 − 2 · 60 · cos 60° = 76,   e ≈ 8,72</sub>
+▸ Az ABD háromszögben két oldal és a közbezárt szög van. A koszinusztétellel az átló négyzete 100 plusz 36 mínusz 60, az 76. Gyököt vonunk: az átló körülbelül 8,72.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | e² = 10² + 6² − 2 · 10 · 6 · cos 60° | e² = 100 + 36 − 60 | e² = 76   | √ | e ≈ 8,72 cm</sub>
 
 ▸ Ennek a háromszögnek a területe 10-szer 6-szor szinusz 60, per 2, körülbelül 25,98.
 <sub>🖥️ képernyőn: T₁ = (10 · 6 · sin 60°)/(2) ≈ 25,98 cm²</sub>
 
-▸ A DBC háromszögben most már két oldal és a közbezárt szög van: 8,72, 7 és 50 fok. A területe körülbelül 23,37.
+▸ A DBC háromszögben most már két oldal és a közbezárt szög van: 8,72, 7 és 50 fok. A területe körülbelül 23,4.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T₂ = (8,72 · 7 · sin 50°)/(2) ≈ 23,4 cm²</sub>
 
 ▸ Együtt körülbelül 49,4 négyzetcenti. Azt az átlót húzd be, amelyik nem vág ketté ismert szöget!
@@ -328,20 +340,29 @@ Most te jössz! Az a) részben két hajó indul egy kikötőből, az útjuk 40 f
 b)  Egy háromszög oldalai 5, 6 és 7 cm. Mekkora a legkisebb szöge? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben két oldal és a közbezárt szög: koszinusztétel. 144 plusz 81, mínusz 216-szor koszinusz 40, körülbelül 59,5. A gyöke körülbelül 7,7 kilométer.
-<sub>🖥️ képernyőn: d2 = 122 + 92 − 2 · 12 · 9 · cos 40° ≈ 59,5   ⟶   d ≈ 7,7 km</sub>
+---
 
-▸ A b) részben a legkisebb szög a legrövidebb oldallal, az 5-tel van szemben. A két közrefogó oldal a 6 és a 7. Koszinusz alfa 60 per 84, az alfa körülbelül 44,4 fok.
-<sub>🖥️ képernyőn: cos α = (62 + 72 − 52)/(2 · 6 · 7) = (60)/(84) ≈ 0,7143   ⟶   α ≈ 44,4°</sub>
+## 16. dia – Megoldás: a két hajó és a legkisebb szög
+
+🎙️ Hangfájl: **16**
+
+Az a) részben két oldal és a közbezárt szög: koszinusztétel. 144 plusz 81, mínusz 216-szor koszinusz 40, körülbelül 59,5. A gyöke körülbelül 7,7 kilométer.
+<sub>🖥️ képernyőn: 12 km és 9 km, közte 40°;   d = ? | d² = 12² + 9² − 2 · 12 · 9 · cos 40° | d² ≈ 59,5   | √ | d ≈ 7,7 km</sub>
+
+▸ A b) részben a legkisebb szög a legrövidebb oldallal, az 5-tel van szemben. A két közrefogó oldal a 6 és a 7. 25 egyenlő 85 mínusz 84 koszinusz alfa. Levonjuk a 85-öt.
+<sub>🖥️ képernyőn: 5, 6 és 7 cm;   α az 5 cm-es oldallal szemben | 5² = 6² + 7² − 2 · 6 · 7 · cos α | 25 = 85 − 84 · cos α   | − 85</sub>
+
+▸ Mínusz 60 egyenlő mínusz 84 koszinusz alfa. Osztunk mínusz 84-gyel: koszinusz alfa 60 per 84, körülbelül 0,7143. Az alfa körülbelül 44,4 fok.
+<sub>🖥️ képernyőn: −60 = −84 · cos α   | : (−84) | cos α = (60)/(84) ≈ 0,7143   | cos⁻¹ | α ≈ 44,4°</sub>
 
 ▸ Ha a b) részben 78 fok körüli jött ki, a legnagyobb szöget számoltad ki. Előbb döntsd el, melyik oldallal van szemben a keresett szög!
 <sub>🖥️ képernyőn: A kivont négyzet mindig a szemközti oldalé!</sub>
 
 ---
 
-## 16. dia – Tipikus hibák
+## 17. dia – Tipikus hibák
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
 Öt hiba, amit kerülj el! Az első: rossz pár a szinusztételben. Az oldalt a szemközti szöggel párosítsd, ne a mellette lévővel!
 <sub>🖥️ képernyőn: szinusztétel: oldal a szemközti szöggel, nem a mellette lévővel</sub>
@@ -360,9 +381,9 @@ b)  Egy háromszög oldalai 5, 6 és 7 cm. Mekkora a legkisebb szöge? | [⏸ Á
 
 ---
 
-## 17. dia – Mit vigyél magaddal?
+## 18. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **18**
 
 Foglaljuk össze! A háromszög területe: két oldal szorzata, szorozva a közbezárt szög szinuszával, per 2.
 <sub>🖥️ képernyőn: T = (a · b · sin γ)/(2)   (két oldal és a közbezárt szög)</sub>
@@ -381,4 +402,4 @@ Foglaljuk össze! A háromszög területe: két oldal szorzata, szorozva a közb
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

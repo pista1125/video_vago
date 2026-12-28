@@ -1,8 +1,8 @@
 // Érettségi · 13. Vektorok és koordinátageometria · 13.4 A kör egyenlete, kör és egyenes · TANANYAG (középszint)
 // Forrás: skillup-academy/src/components/math/graduation/topics/13-koordinatageometria-vektorok/04-kor-egyenlete (theory.tsx, examples.tsx); weboldal-kulcs: e-kor-egyenlete.
 // Csak elmélet és kidolgozott minták; a hivatalos érettségi feladatok a párjában vannak: ../feladatmegoldas. Az érintő és a két kör helyzete: ../emelt_tananyag.
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17. Ábrák: ../abrak134.js és a közös ../../koordgeo.js.
-const { sor, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 21. Ábrák: ../abrak134.js és a közös ../../koordgeo.js.
+const { sor, lev, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
 const { koord, GR, kor, korR, pont, pontN, uton, sugar, KE, E, N, kk, pt } = require('../abrak134');
 
 const telj = (e) => ({ ...e, teljes: true });
@@ -54,6 +54,9 @@ const F16 = koord({ x: [-6, 6], y: [-5, 7], W: 560, kihagyY: [-4] }, [
   korR('kor', [0, 1], 5), { t: 'egyenes', k: 'e', r: true, n: [2, -1, 4], nev: 'e', ny: 6.4, nd: [22, 0] }, sugar([0, 1], [3, 5], 'r', { k: 'kor' }), pont([0, 1], 'K', 'b', { m: 30 }), pont([3, 5], 'P', 'fb', { m: 30 }),
   uton([0, -4], [4, 4], { k: 'h', w: 9 }), pont([4, 4], 'A', 'j', { k: 'm', szin: 'green', m: 28 }), pont([0, -4], 'B', 'fb', { k: 'm', szin: 'green', m: 28 })]);
 
+const bh = (s) => `<span style="white-space:nowrap;margin-left:-400px">${s}</span>`;   // hosszú bal, illetve jobb oldal egy sorban
+const jh = (s) => `<span style="white-space:nowrap;margin-right:-400px">${s}</span>`;
+
 module.exports = {
   id: 'erettsegi_13_4_kor_egyenlete',
   course: 'Érettségi · 13. Vektorok és koordinátageometria',
@@ -104,9 +107,10 @@ module.exports = {
         show: [GR('l', F4, 'egy kör a koordináta-rendszerben', 540), sor('blue', '❓', KE(4, -3, 16))] },
       { say: 'Kérdezd meg: melyik számnál lesz nulla a zárójel? Az x mínusz 4 a 4-nél, az y plusz 3 a mínusz 3-nál. A középpont tehát 4; mínusz 3.',
         show: [cs('l', { mutat: ['k'] }), sor('purple', '1', `x − 4 = 0,   y + 3 = 0\n⟶   ${pt('K', 4, -3)}`)] },
-      { say: 'A jobb oldalon a sugár négyzete áll. Az r négyzet 16, tehát a sugár 4.', show: [cs('l', { mutat: ['r'] }), sor('purple', '2', `${N('r')} = 16   ⟶   r = √16 = 4`)] },
+      { say: 'A jobb oldalon a sugár négyzete áll: r négyzet egyenlő 16. Gyököt vonok, és mivel a sugár pozitív, r egyenlő 4.',
+        show: [cs('l', { mutat: ['r'] }), lev(N('r'), '16', '√,  r &gt; 0'), lev('r', '√16 = 4')] },
       { say: 'Még egy: x plusz 1 a négyzeten, plusz y négyzet egyenlő 7. A középpont mínusz 1; 0, a sugár gyök 7.',
-        show: sor('green', '3', `${KE(-1, 0, 7)}\n⟶   ${pt('K', -1, 0)},   r = √7`) },
+        show: sor('green', '2', `${KE(-1, 0, 7)}\n⟶   ${pt('K', -1, 0)},   r = √7`) },
       { say: 'Ha a középpont az origó, akkor egészen rövid az alak: x négyzet plusz y négyzet egyenlő r négyzet.',
         show: telj(eredmeny(`Origó középpontú kör:   ${E(`${N('x')} + ${N('y')} = ${N('r')}`)}`)) },
     ] },
@@ -144,13 +148,14 @@ module.exports = {
     ] },
     // 8
     { kicker: 'Átalakítás', title: 'Teljes négyzetté alakítás', steps: [
-      { say: 'Néha kibontva kapod meg a kört: x négyzet plusz y négyzet, mínusz 6x, plusz 4y, mínusz 12 egyenlő 0. Így nem látszik a középpont.',
-        show: sor('blue', '❓', E(`${N('x')} + ${N('y')} − 6x + 4y − 12 = 0`)) },
-      { say: 'Tedd egymás mellé az x-es tagokat, aztán az y-osokat, a számot pedig vidd át a másik oldalra!',
-        show: sor('blue', '1', E(`(${N('x')} − 6x) + (${N('y')} + 4y) = 12`)) },
-      { say: 'Mindkét zárójelben felezd meg az x, illetve az y együtthatóját, és a fele négyzetét add hozzá! A mínusz 6 fele mínusz 3, a négyzete 9. A 4 fele 2, a négyzete 4. De mindkét oldalhoz hozzá kell adni!',
-        show: sor('purple', '2', E(`(${N('x')} − 6x + <b>9</b>) + (${N('y')} + 4y + <b>4</b>) = 12 + <b>9</b> + <b>4</b>`)) },
-      { say: 'És már ott is vannak a teljes négyzetek: x mínusz 3 a négyzeten, plusz y plusz 2 a négyzeten egyenlő 25.', show: sor('purple', '3', KE(3, -2, 25)) },
+      { say: 'Néha kibontva kapod meg a kört: x négyzet plusz y négyzet, mínusz 6x, plusz 4y, mínusz 12 egyenlő 0. Így nem látszik a középpont. Először a számot viszem át: mindkét oldalhoz hozzáadok 12-t.',
+        show: lev(bh(E(`${N('x')} + ${N('y')} − 6x + 4y − 12`)), '0', '+ 12') },
+      { say: 'Egymás mellé teszem az x-es tagokat, aztán az y-osokat. Most mindkét zárójelben felezd meg az x, illetve az y együtthatóját, és a fele négyzetét add hozzá! A mínusz 6 fele mínusz 3, a négyzete 9. A 4 fele 2, a négyzete 4.',
+        show: lev(bh(E(`(${N('x')} − 6x) + (${N('y')} + 4y)`)), '12', '+ 9,  + 4') },
+      { say: 'De mindkét oldalhoz hozzá kell adni! A bal oldalon így két teljes négyzet áll össze, a jobb oldalon 12 plusz 9 plusz 4.',
+        show: lev(bh('<span style="font-size:.84em">' + E(`(${N('x')} − 6x + <b>9</b>) + (${N('y')} + 4y + <b>4</b>)`) + '</span>'), E('12 + <b>9</b> + <b>4</b>')) },
+      { say: 'És már ott is vannak a teljes négyzetek: x mínusz 3 a négyzeten, plusz y plusz 2 a négyzeten egyenlő 25.',
+        show: lev(bh(KE(3, -2)), '25') },
       { say: 'A középpont 3; mínusz 2, a sugár 5.', show: valasz(`${pt('K', 3, -2)},   r = 5`) },
       { say: 'Tipikus hiba, hogy a 9-et és a 4-et csak a bal oldalhoz írod hozzá. Akkor a sugár gyök 12 lenne, és minden további lépés elromlik.',
         show: jegyzet('A 9 és a 4 a <b>jobb oldalhoz</b> is kell! (25, nem 12)') },
@@ -181,71 +186,102 @@ module.exports = {
         show: telj(eredmeny(`Körlap:   ${KE('u', 'v')} ≤ ${N('r')}`)) },
     ] },
     // 11
-    { kicker: 'Metszéspontok', title: 'Hol metszi a kör a tengelyeket?', steps: [
+    { kicker: 'Metszéspontok', title: 'Hol metszi a kör az x tengelyt?', steps: [
       { say: 'Hol metszi ez a kör a tengelyeket? A középpontja 2; mínusz 3, a sugara 5.',
         show: [GR('x', F11, 'a K(2; −3) középpontú, 5 sugarú kör', 560), sor('blue', '❓', KE(2, -3, 25))] },
-      { say: 'Az x tengely minden pontjának a második koordinátája nulla. Írd be: y egyenlő 0! x mínusz 2 a négyzeten plusz 9 egyenlő 25.',
-        show: sor('blue', '1', E(`y = 0:   ${N('(x − 2)')} + 9 = 25`)) },
-      { say: 'x mínusz 2 a négyzeten 16, tehát x mínusz 2 egyenlő 4 vagy mínusz 4. Két megoldás van: 6 és mínusz 2.',
-        show: [cs('x', { mutat: ['x'] }), sor('blue', '2', `x − 2 = ±4   ⟶   ${kk(6, 0)},   ${kk(-2, 0)}`)] },
-      { say: 'Az y tengelyen x egyenlő 0. 4 plusz y plusz 3 a négyzeten egyenlő 25, ebből y plusz 3 plusz-mínusz gyök 21. Az y körülbelül 1,58 és mínusz 7,58.',
-        show: [cs('x', { mutat: ['y'] }), sor('red', '3', E(`x = 0:   ${N('(y + 3)')} = 21`) + '\ny = −3 ± √21 ≈ 1,58 és −7,58')] },
-      { say: 'Ne felejtsd el a negatív gyököt! Ha csak a pluszt írod le, elveszíted a metszéspontok felét.', show: telj(jegyzet('x tengely: y = 0;   y tengely: x = 0.   És mindig <b>két</b> gyök: + és −!')) },
+      { say: 'Az x tengely minden pontjának a második koordinátája nulla. Írd be: y egyenlő 0! A 0 plusz 3 a négyzeten az 9, tehát x mínusz 2 a négyzeten plusz 9 egyenlő 25. Kivonok 9-et.',
+        show: [lev(E(`${N('(x − 2)')} + 9`), '25', '− 9'), lev(N('(x − 2)'), '16', '√,  2 eset')] },
+      { say: 'Gyökvonásnál két eset van. Az első: x mínusz 2 egyenlő 4. Hozzáadok 2-t: x egyenlő 6.',
+        show: [lev('x − 2', '4', '+ 2', { uj: true, tone: 'purple' }), lev('x', '6', null, { tone: 'purple' })] },
+      { say: 'A második: x mínusz 2 egyenlő mínusz 4, vagyis x egyenlő mínusz 2. A két metszéspont 6; 0 és mínusz 2; 0.',
+        show: [lev('x − 2', '−4', '+ 2', { uj: true, tone: 'green' }), lev('x', '−2', null, { tone: 'green' }), cs('x', { mutat: ['x'] }), valasz(`${kk(6, 0)},   ${kk(-2, 0)}`)] },
     ] },
     // 12
+    { kicker: 'Metszéspontok', title: 'Hol metszi a kör az y tengelyt?', steps: [
+      { say: 'Az y tengelyen x egyenlő 0. A 0 mínusz 2 négyzete 4, tehát 4 plusz y plusz 3 a négyzeten egyenlő 25. Kivonok 4-et: marad 21.',
+        show: [GR('x', F11, 'a K(2; −3) középpontú, 5 sugarú kör', 560), cs('x', { mutat: ['x'] }), lev(E(`4 + ${N('(y + 3)')}`), '25', '− 4'), lev(N('(y + 3)'), '21', '√,  2 eset')] },
+      { say: 'A gyökvonás után az egyik eset: y plusz 3 egyenlő gyök 21. Kivonok 3-at: y körülbelül 1,58.',
+        show: [lev('y + 3', '√21', '− 3', { uj: true, tone: 'purple' }), lev('y', '√21 − 3 ≈ 1,58', null, { tone: 'purple' })] },
+      { say: 'A másik: y plusz 3 egyenlő mínusz gyök 21, ebből y körülbelül mínusz 7,58.',
+        show: [lev('y + 3', '−√21', '− 3', { uj: true, tone: 'green' }), lev('y', jh('−√21 − 3 ≈ −7,58'), null, { tone: 'green' }), cs('x', { mutat: ['y'] })] },
+      { say: 'Ne felejtsd el a negatív gyököt! Ha csak a pluszt írod le, elveszíted a metszéspontok felét.', show: telj(jegyzet('x tengely: y = 0;   y tengely: x = 0.   És mindig <b>két</b> gyök: + és −!')) },
+    ] },
+    // 13
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: az adótorony', steps: [
       { say: 'És itt a videó eleji kérdés! A torony a 4; 3 pontban áll, a jele 5 kilométerre ér el. Ahol van térerő, az egy körlap.',
         show: [GR('t', F12, 'a torony a K(4; 3) pontban, az út az x tengely', 560), cs('t', { mutat: ['kor'] }), sor('blue', '1', `térerő:   ${KE(4, 3)} ≤ 25`)] },
-      { say: 'Az úton y egyenlő 0. Beírva: x mínusz 4 a négyzeten plusz 9 legfeljebb 25, vagyis x mínusz 4 a négyzeten legfeljebb 16.',
-        show: [cs('t', { mutat: ['r'] }), sor('blue', '2', `y = 0:   ${E(`${N('(x − 4)')} + 9 ≤ 25`)}\n${E(`${N('(x − 4)')} ≤ 16`)}`)] },
-      { say: 'Tehát x mínusz 4 legalább mínusz 4 és legfeljebb 4: az x 0 és 8 között van.', show: [cs('t', { mutat: ['ut'] }), sor('purple', '3', E('−4 ≤ x − 4 ≤ 4   ⟶   0 ≤ x ≤ 8'))] },
+      { say: 'Az úton y egyenlő 0. A 0 mínusz 3 négyzete 9, tehát x mínusz 4 a négyzeten plusz 9 legfeljebb 25. Kivonok 9-et: x mínusz 4 a négyzeten legfeljebb 16.',
+        show: [cs('t', { mutat: ['r'] }), lev(E(`${N('(x − 4)')} + 9`), '25', '− 9', { jel: '≤' }), lev(N('(x − 4)'), '16', '√', { jel: '≤' })] },
+      { say: 'Egy szám négyzete akkor legfeljebb 16, ha a szám mínusz 4 és 4 között van. Tehát x mínusz 4 legalább mínusz 4 és legfeljebb 4. Hozzáadok 4-et: az x 0 és 8 között van.',
+        show: [lev('−4 ≤ x − 4', '4', '+ 4', { jel: '≤' }), cs('t', { mutat: ['ut'] }), lev('0 ≤ x', '8', null, { jel: '≤' })] },
       { say: 'Az úton 8 kilométeren van térerő. Ha 10-et tippeltél, az az átmérő! Annyi csak akkor lenne, ha a torony az út mellett állna.', show: valasz('<b>8 km</b>-en van térerő') },
       { say: 'Ellenőrzés: a toronyból az útra bocsátott merőleges 3, a sugár 5, a fél szakasz Pitagorasz-tétellel 4. Kétszer 4 az 8.', show: ELL('2 · √(5² − 3²) = 2 · 4 = 8 ✓') },
     ] },
-    // 13
+    // 14
     { kicker: 'Kör és egyenes', title: 'Hány közös pontjuk lehet?', steps: [
       { say: 'Egy körnek és egy egyenesnek 2, 1 vagy 0 közös pontja lehet. A kör most x négyzet plusz y négyzet egyenlő 9.',
         show: [GR('n', F13, 'az origó középpontú, 3 sugarú kör', 560), sor('blue', '❓', `${E(`${N('x')} + ${N('y')} = 9`)}:   0, 1 vagy 2 közös pont`)] },
-      { say: 'Az e egyenes: x plusz y egyenlő 2. Kifejezed az y-t, beírod a körbe, és egy másodfokú egyenletet kapsz. A diszkrimináns 56, pozitív: két közös pont, az egyenes szelő.',
-        show: [cs('n', { mutat: ['a'] }), sor('green', 'e', `y = 2 − x:   ${E(`2${N('x')} − 4x − 5 = 0`)}\nD = 56 &gt; 0   ⟶   szelő`)] },
-      { say: 'Az f egyenes: y egyenlő 3. Beírva x négyzet egyenlő 0, ez egyetlen megoldás. Az egyenes érintő.',
-        show: [cs('n', { mutat: ['b'] }), sor('amber', 'f', `y = 3:   ${E(`${N('x')} = 0`)}   ⟶   érintő`)] },
-      { say: 'A g egyenes: x plusz y egyenlő 6. Itt a diszkrimináns mínusz 72, negatív. Nincs közös pont, az egyenes elkerüli a kört.',
-        show: [cs('n', { mutat: ['c'] }), sor('red', 'g', `y = 6 − x:   ${E(`2${N('x')} − 12x + 27 = 0`)}\nD = −72 &lt; 0   ⟶   nincs közös pont`)] },
+      { say: 'Az e egyenes: x plusz y egyenlő 2, vagyis y egyenlő 2 mínusz x. Ezt írom be a körbe az y helyére. Felbontom a zárójelet, és kivonok 9-et: 2x négyzet mínusz 4x mínusz 5 egyenlő 0.',
+        show: [cs('n', { mutat: ['a'] }), lev(E(`${N('x')} + ${N('(2 − x)')}`), '9', 'zárójelbontás', { tone: 'green' }), lev(E(`2${N('x')} − 4x + 4`), '9', '− 9', { tone: 'green' }), lev(E(`2${N('x')} − 4x − 5`), '0', null, { tone: 'green' })] },
+      { say: 'A diszkrimináns 16 plusz 40, vagyis 56. Pozitív: két közös pont van, az egyenes szelő.',
+        show: [lev('D', E(`${N('(−4)')} − 4 · 2 · (−5) = 56`), null, { tone: 'green' }), sor('green', 'e', 'D &gt; 0   ⟶   szelő')] },
+      { say: 'Az f egyenes: y egyenlő 3. Beírva x négyzet plusz 9 egyenlő 9, kivonok 9-et: x négyzet egyenlő 0. Ez egyetlen megoldás, az egyenes érintő.',
+        show: [cs('n', { mutat: ['b'] }), lev(E(`${N('x')} + ${N('3')}`), '9', '− 9', { tone: 'amber' }), lev(N('x'), '0', null, { tone: 'amber' }), sor('amber', 'f', 'egy megoldás   ⟶   érintő')] },
+    ] },
+    // 15
+    { kicker: 'Kör és egyenes', title: 'Amikor nincs közös pont', steps: [
+      { say: 'A g egyenes: x plusz y egyenlő 6, vagyis y egyenlő 6 mínusz x. Beírom a körbe, felbontom a zárójelet, és kivonok 9-et: 2x négyzet mínusz 12x plusz 27 egyenlő 0.',
+        show: [GR('n', F13, 'az origó középpontú, 3 sugarú kör', 560), cs('n', { mutat: ['a', 'b', 'c'] }), lev(E(`${N('x')} + ${N('(6 − x)')}`), '9', 'zárójelbontás', { tone: 'red' }), lev(E(`2${N('x')} − 12x + 36`), '9', '− 9', { tone: 'red' }), lev(E(`2${N('x')} − 12x + 27`), '0', null, { tone: 'red' })] },
+      { say: 'A diszkrimináns 144 mínusz 216, vagyis mínusz 72. Negatív: nincs közös pont, az egyenes elkerüli a kört.',
+        show: [lev('D', E(`${N('12')} − 4 · 2 · 27 = −72`), null, { tone: 'red' }), sor('red', 'g', 'D &lt; 0   ⟶   nincs közös pont')] },
       { say: 'Vagyis a behelyettesítés után a diszkrimináns előjele mondja meg, hány közös pont van.', show: telj(eredmeny('D &gt; 0: két pont     D = 0: egy pont     D &lt; 0: nincs')) },
     ] },
-    // 14
+    // 16
     { kicker: 'Kör és egyenes', title: 'A metszéspontok kiszámítása', steps: [
       { say: 'Jöjjön egy teljes példa! A kör középpontja 1; 2, a sugara 5, az egyenes y egyenlő x plusz 2.',
         show: [GR('m', F14, 'a kör és az y = x + 2 egyenes', 560), sor('blue', '❓', `${KE(1, 2, 25)}\ny = x + 2`)] },
       { say: 'Az y helyére írd be az x plusz 2-t! Az y mínusz 2-ből pont x lesz, így x mínusz 1 a négyzeten plusz x négyzet egyenlő 25.',
-        show: sor('blue', '1', E(`${N('(x − 1)')} + ${N('x')} = 25`)) },
-      { say: 'Kibontva, rendezve, és 2-vel osztva: x négyzet mínusz x mínusz 12 egyenlő 0. A gyökök 4 és mínusz 3.',
-        show: sor('purple', '2', `${E(`${N('x')} − x − 12 = 0`)}\n⟶   x = 4   vagy   x = −3`) },
-      { say: 'Az y-t mindig az egyenes egyenletéből számold: 4 plusz 2 az 6, mínusz 3 plusz 2 az mínusz 1. A metszéspontok A 4; 6 és B mínusz 3; mínusz 1.',
+        show: lev(E(`${N('(x − 1)')} + ${N('x')}`), '25', 'zárójelbontás') },
+      { say: 'Felbontom a zárójelet, és összevonok: 2x négyzet mínusz 2x plusz 1 egyenlő 25. Kivonok 25-öt, aztán osztok 2-vel: x négyzet mínusz x mínusz 12 egyenlő 0.',
+        show: [lev(E(`2${N('x')} − 2x + 1`), '25', '− 25'), lev(E(`2${N('x')} − 2x − 24`), '0', ': 2'), lev(E(`${N('x')} − x − 12`), '0', 'megoldóképlet')] },
+      { say: 'A megoldóképletben a gyökjel alatt 1 plusz 48, vagyis 49 áll, a gyöke 7.',
+        show: lev('x<sub>1,2</sub>', `${tort('1 ± √(1 + 48)', 2)} = ${tort('1 ± 7', 2)}`) },
+      { say: 'Az egyik gyök 8 fele, vagyis 4. A másik mínusz 6 fele, vagyis mínusz 3.',
+        show: [lev('x<sub>1</sub>', `${tort(8, 2)} = 4`, null, { uj: true, tone: 'purple' }), lev('x<sub>2</sub>', `${tort('−6', 2)} = −3`, null, { tone: 'purple' })] },
+    ] },
+    // 17
+    { kicker: 'Kör és egyenes', title: 'A metszéspontok és a húr', steps: [
+      { say: 'Az y-t mindig az egyenes egyenletéből számold, vagyis y egyenlő x plusz 2! 4 plusz 2 az 6, mínusz 3 plusz 2 az mínusz 1.',
+        show: [GR('m', F14, 'a kör és az y = x + 2 egyenes', 560), lev('y<sub>1</sub>', '4 + 2 = 6'), lev('y<sub>2</sub>', '−3 + 2 = −1')] },
+      { say: 'A metszéspontok tehát A 4; 6 és B mínusz 3; mínusz 1.',
         show: [cs('m', { mutat: ['m'] }), valasz(`${pt('A', 4, 6)},   ${pt('B', -3, -1)}`)] },
       { say: 'A húr hossza a két pont távolsága: 7 négyzet plusz 7 négyzet, gyök 98, körülbelül 9,90. Az átmérő 10, a húr ennél rövidebb, tehát hihető.',
-        show: [cs('m', { mutat: ['h'] }), sor('green', '3', 'AB = √(7² + 7²) = √98 ≈ 9,90')] },
+        show: [cs('m', { mutat: ['h'] }), sor('green', '•', 'AB = √(7² + 7²) = √98 ≈ 9,90')] },
       { say: 'Ha az x-et a kör egyenletébe írnád vissza, két y-t kapnál, és az egyik hamis lenne.', show: telj(jegyzet('Az y-t az <b>egyenes</b> egyenletéből számold vissza, ne a körből!')) },
     ] },
-    // 15
+    // 18
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Egy kör középpontja a K 0; 1 pont, és a kör átmegy a P 3; 5 ponton. a) Írd fel a kör egyenletét! b) Hol metszi a kört az y egyenlő 2x mínusz 4 egyenes? c) Milyen hosszú a húr? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Egy kör középpontja a K 0; 1 pont, és a kör átmegy a P 3; 5 ponton. a) Írd fel a kör egyenletét! b) Hol metszi a kört az y egyenlő 2x mínusz 4 egyenes? c) Milyen hosszú a húr? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: `Egy kör középpontja ${pt('K', 0, 1)}, és átmegy a ${pt('P', 3, 5)} ponton.\na)  Írd fel a kör egyenletét!\nb)  Hol metszi a kört az   ${E('y = 2x − 4')}   egyenes?\nc)  Milyen hosszú a körből kimetszett húr?` }), telj(SZUNET().show)], pause: 5 },
     ] },
-    // 16
+    // 19
     { kicker: 'Gyakorlás', title: 'Megoldás: kör, egyenes, húr', steps: [
       { say: 'A sugár négyzete a KP távolság négyzete: 3 négyzet plusz 4 négyzet, 25.',
-        show: [GR('s', F16, 'a K(0; 1) és a P(3; 5) pont', 560), cs('s', { mutat: ['kor'] }), sor('blue', 'a', `${N('r')} = ${N('3')} + ${N('4')} = 25\n${KE(0, 1, 25)}`)] },
-      { say: 'Beírod az y helyére a 2x mínusz 4-et. Az y mínusz 1-ből 2x mínusz 5 lesz.',
-        show: [cs('s', { mutat: ['e'] }), sor('purple', 'b', E(`${N('x')} + ${N('(2x − 5)')} = 25`))] },
-      { say: 'Kibontva 5x négyzet mínusz 20x egyenlő 0. Emelj ki 5x-et: x egyenlő 0 vagy x egyenlő 4.',
-        show: sor('purple', 'b', `${E(`5${N('x')} − 20x = 0`)}   ⟶   x = 0,   x = 4`) },
-      { say: 'Az egyenesből az y: mínusz 4, illetve 4. A metszéspontok 4; 4 és 0; mínusz 4.', show: [cs('s', { mutat: ['m'] }), valasz(`${pt('A', 4, 4)},   ${pt('B', 0, -4)}`)] },
+        show: [GR('s', F16, 'a K(0; 1) és a P(3; 5) pont', 560), cs('s', { mutat: ['kor'] }), sor('blue', 'a', `${N('r')} = 25:   ${KE(0, 1, 25)}`)] },
+      { say: 'Beírom az y helyére a 2x mínusz 4-et. Az y mínusz 1-ből 2x mínusz 5 lesz. Felbontom a zárójelet, és összevonok: 5x négyzet mínusz 20x plusz 25 egyenlő 25.',
+        show: [cs('s', { mutat: ['e'] }), lev(E(`${N('x')} + ${N('(2x − 5)')}`), '25', 'zárójelbontás'), lev(E(`5${N('x')} − 20x + 25`), '25', '− 25')] },
+      { say: 'Kivonok 25-öt: 5x négyzet mínusz 20x egyenlő 0. Kiemelek 5x-et. A szorzat akkor nulla, ha valamelyik tényezője nulla: x egyenlő 0, vagy x egyenlő 4.',
+        show: [lev(E(`5${N('x')} − 20x`), '0', 'kiemelés'), lev('5x(x − 4)', '0'), lev('x<sub>1</sub>', '0', null, { uj: true, tone: 'purple' }), lev('x<sub>2</sub>', '4', null, { tone: 'purple' })] },
+    ] },
+    // 20
+    { kicker: 'Gyakorlás', title: 'Megoldás: a metszéspontok és a húr', steps: [
+      { say: 'Az y-t az egyenesből számolom, vagyis y egyenlő 2x mínusz 4. Ha x egyenlő 0, akkor y mínusz 4, ha x egyenlő 4, akkor y 8 mínusz 4, az 4.',
+        show: [GR('s', F16, 'a K(0; 1) és a P(3; 5) pont', 560), cs('s', { mutat: ['kor', 'e'] }), lev('y<sub>1</sub>', '2 · 0 − 4 = −4'), lev('y<sub>2</sub>', '2 · 4 − 4 = 4')] },
+      { say: 'A metszéspontok tehát 4; 4 és 0; mínusz 4.', show: [cs('s', { mutat: ['m'] }), valasz(`${pt('A', 4, 4)},   ${pt('B', 0, -4)}`)] },
       { say: 'A húr hossza gyök 16 plusz 64, gyök 80, körülbelül 8,94.', show: [cs('s', { mutat: ['h'] }), sor('green', 'c', 'AB = √(4² + 8²) = √80 ≈ 8,94')] },
       { say: 'Ha az 5x négyzet mínusz 20x-et x-szel osztottad, elveszett az x egyenlő 0 megoldás. Osztás helyett emelj ki!', show: telj(jegyzet('x-szel osztani tilos: elveszik az x = 0 gyök!')) },
     ] },
-    // 17
+    // 21
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! A kör egyenletéhez két adat kell: a középpont és a sugár négyzete.', show: sor('blue', '1', `${KE('u', 'v', N('r'))},      középpont: ${pt('K', 'u', 'v')}`) },
       { say: 'Leolvasásnál kérdezd meg, melyik számnál nulla a zárójel, és a jobb oldalból vonj gyököt!', show: sor('purple', '2', `leolvasás: ${KE(-3, 5, 16)}   ⟶   ${pt('K', -3, 5)},   r = 4`) },

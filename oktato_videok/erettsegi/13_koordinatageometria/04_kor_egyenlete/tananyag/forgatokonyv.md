@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–17. dia)
+3. **A lecke** (02–21. dia)
 
 ---
 
@@ -105,8 +105,8 @@ Most fordítva: adott az egyenlet, x mínusz 4 a négyzeten, plusz y plusz 3 a n
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x − 4 = 0,   y + 3 = 0
 ⟶   K(4; −3)</sub>
 
-▸ A jobb oldalon a sugár négyzete áll. Az r négyzet 16, tehát a sugár 4.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | r2 = 16   ⟶   r = √16 = 4</sub>
+▸ A jobb oldalon a sugár négyzete áll: r négyzet egyenlő 16. Gyököt vonok, és mivel a sugár pozitív, r egyenlő 4.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | r² = 16   | √,  r &gt; 0 | r = √16 = 4</sub>
 
 ▸ Még egy: x plusz 1 a négyzeten, plusz y négyzet egyenlő 7. A középpont mínusz 1; 0, a sugár gyök 7.
 <sub>🖥️ képernyőn: (x + 1)2 + y2 = 7
@@ -183,17 +183,17 @@ Előfordul, hogy a sugár helyett ennyit mondanak: a kör érinti az x tengelyt.
 
 🎙️ Hangfájl: **08**
 
-Néha kibontva kapod meg a kört: x négyzet plusz y négyzet, mínusz 6x, plusz 4y, mínusz 12 egyenlő 0. Így nem látszik a középpont.
-<sub>🖥️ képernyőn: x2 + y2 − 6x + 4y − 12 = 0</sub>
+Néha kibontva kapod meg a kört: x négyzet plusz y négyzet, mínusz 6x, plusz 4y, mínusz 12 egyenlő 0. Így nem látszik a középpont. Először a számot viszem át: mindkét oldalhoz hozzáadok 12-t.
+<sub>🖥️ képernyőn: x² + y² − 6x + 4y − 12 = 0   | + 12</sub>
 
-▸ Tedd egymás mellé az x-es tagokat, aztán az y-osokat, a számot pedig vidd át a másik oldalra!
-<sub>🖥️ képernyőn: (x2 − 6x) + (y2 + 4y) = 12</sub>
+▸ Egymás mellé teszem az x-es tagokat, aztán az y-osokat. Most mindkét zárójelben felezd meg az x, illetve az y együtthatóját, és a fele négyzetét add hozzá! A mínusz 6 fele mínusz 3, a négyzete 9. A 4 fele 2, a négyzete 4.
+<sub>🖥️ képernyőn: (x² − 6x) + (y² + 4y) = 12   | + 9,  + 4</sub>
 
-▸ Mindkét zárójelben felezd meg az x, illetve az y együtthatóját, és a fele négyzetét add hozzá! A mínusz 6 fele mínusz 3, a négyzete 9. A 4 fele 2, a négyzete 4. De mindkét oldalhoz hozzá kell adni!
-<sub>🖥️ képernyőn: (x2 − 6x + 9) + (y2 + 4y + 4) = 12 + 9 + 4</sub>
+▸ De mindkét oldalhoz hozzá kell adni! A bal oldalon így két teljes négyzet áll össze, a jobb oldalon 12 plusz 9 plusz 4.
+<sub>🖥️ képernyőn: (x² − 6x + 9) + (y² + 4y + 4) = 12 + 9 + 4</sub>
 
 ▸ És már ott is vannak a teljes négyzetek: x mínusz 3 a négyzeten, plusz y plusz 2 a négyzeten egyenlő 25.
-<sub>🖥️ képernyőn: (x − 3)2 + (y + 2)2 = 25</sub>
+<sub>🖥️ képernyőn: (x − 3)² + (y + 2)² = 25</sub>
 
 ▸ A középpont 3; mínusz 2, a sugár 5.
 <sub>🖥️ képernyőn: ✓ K(3; −2),   r = 5</sub>
@@ -245,41 +245,54 @@ Adott egy kör és három pont. Az ábráról sejthető, de számolással kell e
 
 ---
 
-## 11. dia – Hol metszi a kör a tengelyeket?
+## 11. dia – Hol metszi a kör az x tengelyt?
 
 🎙️ Hangfájl: **11**
 
 Hol metszi ez a kör a tengelyeket? A középpontja 2; mínusz 3, a sugara 5.
 <sub>🖥️ képernyőn: [ábra: a K(2; −3) középpontú, 5 sugarú kör] | (x − 2)2 + (y + 3)2 = 25</sub>
 
-▸ Az x tengely minden pontjának a második koordinátája nulla. Írd be: y egyenlő 0! x mínusz 2 a négyzeten plusz 9 egyenlő 25.
-<sub>🖥️ képernyőn: y = 0:   (x − 2)2 + 9 = 25</sub>
+▸ Az x tengely minden pontjának a második koordinátája nulla. Írd be: y egyenlő 0! A 0 plusz 3 a négyzeten az 9, tehát x mínusz 2 a négyzeten plusz 9 egyenlő 25. Kivonok 9-et.
+<sub>🖥️ képernyőn: (x − 2)² + 9 = 25   | − 9 | (x − 2)² = 16   | √,  2 eset</sub>
 
-▸ x mínusz 2 a négyzeten 16, tehát x mínusz 2 egyenlő 4 vagy mínusz 4. Két megoldás van: 6 és mínusz 2.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x − 2 = ±4   ⟶   (6; 0),   (−2; 0)</sub>
+▸ Gyökvonásnál két eset van. Az első: x mínusz 2 egyenlő 4. Hozzáadok 2-t: x egyenlő 6.
+<sub>🖥️ képernyőn: x − 2 = 4   | + 2 | x = 6</sub>
 
-▸ Az y tengelyen x egyenlő 0. 4 plusz y plusz 3 a négyzeten egyenlő 25, ebből y plusz 3 plusz-mínusz gyök 21. Az y körülbelül 1,58 és mínusz 7,58.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x = 0:   (y + 3)2 = 21
-y = −3 ± √21 ≈ 1,58 és −7,58</sub>
+▸ A második: x mínusz 2 egyenlő mínusz 4, vagyis x egyenlő mínusz 2. A két metszéspont 6; 0 és mínusz 2; 0.
+<sub>🖥️ képernyőn: x − 2 = −4   | + 2 | x = −2 | [ábra: új rész megjelenik] | ✓ (6; 0),   (−2; 0)</sub>
+
+---
+
+## 12. dia – Hol metszi a kör az y tengelyt?
+
+🎙️ Hangfájl: **12**
+
+Az y tengelyen x egyenlő 0. A 0 mínusz 2 négyzete 4, tehát 4 plusz y plusz 3 a négyzeten egyenlő 25. Kivonok 4-et: marad 21.
+<sub>🖥️ képernyőn: [ábra: a K(2; −3) középpontú, 5 sugarú kör] | [ábra: új rész megjelenik] | 4 + (y + 3)² = 25   | − 4 | (y + 3)² = 21   | √,  2 eset</sub>
+
+▸ A gyökvonás után az egyik eset: y plusz 3 egyenlő gyök 21. Kivonok 3-at: y körülbelül 1,58.
+<sub>🖥️ képernyőn: y + 3 = √21   | − 3 | y = √21 − 3 ≈ 1,58</sub>
+
+▸ A másik: y plusz 3 egyenlő mínusz gyök 21, ebből y körülbelül mínusz 7,58.
+<sub>🖥️ képernyőn: y + 3 = −√21   | − 3 | y = −√21 − 3 ≈ −7,58 | [ábra: új rész megjelenik]</sub>
 
 ▸ Ne felejtsd el a negatív gyököt! Ha csak a pluszt írod le, elveszíted a metszéspontok felét.
 <sub>🖥️ képernyőn: x tengely: y = 0;   y tengely: x = 0.   És mindig két gyök: + és −!</sub>
 
 ---
 
-## 12. dia – A videó eleji fejtörő: az adótorony
+## 13. dia – A videó eleji fejtörő: az adótorony
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **13**
 
 És itt a videó eleji kérdés! A torony a 4; 3 pontban áll, a jele 5 kilométerre ér el. Ahol van térerő, az egy körlap.
 <sub>🖥️ képernyőn: [ábra: a torony a K(4; 3) pontban, az út az x tengely] | [ábra: új rész megjelenik] | térerő:   (x − 4)2 + (y − 3)2 ≤ 25</sub>
 
-▸ Az úton y egyenlő 0. Beírva: x mínusz 4 a négyzeten plusz 9 legfeljebb 25, vagyis x mínusz 4 a négyzeten legfeljebb 16.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | y = 0:   (x − 4)2 + 9 ≤ 25
-(x − 4)2 ≤ 16</sub>
+▸ Az úton y egyenlő 0. A 0 mínusz 3 négyzete 9, tehát x mínusz 4 a négyzeten plusz 9 legfeljebb 25. Kivonok 9-et: x mínusz 4 a négyzeten legfeljebb 16.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (x − 4)² + 9 ≤ 25   | − 9 | (x − 4)² ≤ 16   | √</sub>
 
-▸ Tehát x mínusz 4 legalább mínusz 4 és legfeljebb 4: az x 0 és 8 között van.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | −4 ≤ x − 4 ≤ 4   ⟶   0 ≤ x ≤ 8</sub>
+▸ Egy szám négyzete akkor legfeljebb 16, ha a szám mínusz 4 és 4 között van. Tehát x mínusz 4 legalább mínusz 4 és legfeljebb 4. Hozzáadok 4-et: az x 0 és 8 között van.
+<sub>🖥️ képernyőn: −4 ≤ x − 4 ≤ 4   | + 4 | [ábra: új rész megjelenik] | 0 ≤ x ≤ 8</sub>
 
 ▸ Az úton 8 kilométeren van térerő. Ha 10-et tippeltél, az az átmérő! Annyi csak akkor lenne, ha a torony az út mellett állna.
 <sub>🖥️ képernyőn: ✓ 8 km-en van térerő</sub>
@@ -289,45 +302,69 @@ y = −3 ± √21 ≈ 1,58 és −7,58</sub>
 
 ---
 
-## 13. dia – Hány közös pontjuk lehet?
+## 14. dia – Hány közös pontjuk lehet?
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **14**
 
 Egy körnek és egy egyenesnek 2, 1 vagy 0 közös pontja lehet. A kör most x négyzet plusz y négyzet egyenlő 9.
 <sub>🖥️ képernyőn: [ábra: az origó középpontú, 3 sugarú kör] | x2 + y2 = 9:   0, 1 vagy 2 közös pont</sub>
 
-▸ Az e egyenes: x plusz y egyenlő 2. Kifejezed az y-t, beírod a körbe, és egy másodfokú egyenletet kapsz. A diszkrimináns 56, pozitív: két közös pont, az egyenes szelő.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | y = 2 − x:   2x2 − 4x − 5 = 0
-D = 56 &gt; 0   ⟶   szelő</sub>
+▸ Az e egyenes: x plusz y egyenlő 2, vagyis y egyenlő 2 mínusz x. Ezt írom be a körbe az y helyére. Felbontom a zárójelet, és kivonok 9-et: 2x négyzet mínusz 4x mínusz 5 egyenlő 0.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x² + (2 − x)² = 9   | zárójelbontás | 2x² − 4x + 4 = 9   | − 9 | 2x² − 4x − 5 = 0</sub>
 
-▸ Az f egyenes: y egyenlő 3. Beírva x négyzet egyenlő 0, ez egyetlen megoldás. Az egyenes érintő.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | y = 3:   x2 = 0   ⟶   érintő</sub>
+▸ A diszkrimináns 16 plusz 40, vagyis 56. Pozitív: két közös pont van, az egyenes szelő.
+<sub>🖥️ képernyőn: D = (−4)² − 4 · 2 · (−5) = 56 | D &gt; 0   ⟶   szelő</sub>
 
-▸ A g egyenes: x plusz y egyenlő 6. Itt a diszkrimináns mínusz 72, negatív. Nincs közös pont, az egyenes elkerüli a kört.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | y = 6 − x:   2x2 − 12x + 27 = 0
-D = −72 &lt; 0   ⟶   nincs közös pont</sub>
+▸ Az f egyenes: y egyenlő 3. Beírva x négyzet plusz 9 egyenlő 9, kivonok 9-et: x négyzet egyenlő 0. Ez egyetlen megoldás, az egyenes érintő.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x² + 3² = 9   | − 9 | x² = 0 | egy megoldás   ⟶   érintő</sub>
+
+---
+
+## 15. dia – Amikor nincs közös pont
+
+🎙️ Hangfájl: **15**
+
+A g egyenes: x plusz y egyenlő 6, vagyis y egyenlő 6 mínusz x. Beírom a körbe, felbontom a zárójelet, és kivonok 9-et: 2x négyzet mínusz 12x plusz 27 egyenlő 0.
+<sub>🖥️ képernyőn: [ábra: az origó középpontú, 3 sugarú kör] | [ábra: új rész megjelenik] | x² + (6 − x)² = 9   | zárójelbontás | 2x² − 12x + 36 = 9   | − 9 | 2x² − 12x + 27 = 0</sub>
+
+▸ A diszkrimináns 144 mínusz 216, vagyis mínusz 72. Negatív: nincs közös pont, az egyenes elkerüli a kört.
+<sub>🖥️ képernyőn: D = 12² − 4 · 2 · 27 = −72 | D &lt; 0   ⟶   nincs közös pont</sub>
 
 ▸ Vagyis a behelyettesítés után a diszkrimináns előjele mondja meg, hány közös pont van.
 <sub>🖥️ képernyőn: D &gt; 0: két pont     D = 0: egy pont     D &lt; 0: nincs</sub>
 
 ---
 
-## 14. dia – A metszéspontok kiszámítása
+## 16. dia – A metszéspontok kiszámítása
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **16**
 
 Jöjjön egy teljes példa! A kör középpontja 1; 2, a sugara 5, az egyenes y egyenlő x plusz 2.
 <sub>🖥️ képernyőn: [ábra: a kör és az y = x + 2 egyenes] | (x − 1)2 + (y − 2)2 = 25
 y = x + 2</sub>
 
 ▸ Az y helyére írd be az x plusz 2-t! Az y mínusz 2-ből pont x lesz, így x mínusz 1 a négyzeten plusz x négyzet egyenlő 25.
-<sub>🖥️ képernyőn: (x − 1)2 + x2 = 25</sub>
+<sub>🖥️ képernyőn: (x − 1)² + x² = 25   | zárójelbontás</sub>
 
-▸ Kibontva, rendezve, és 2-vel osztva: x négyzet mínusz x mínusz 12 egyenlő 0. A gyökök 4 és mínusz 3.
-<sub>🖥️ képernyőn: x2 − x − 12 = 0
-⟶   x = 4   vagy   x = −3</sub>
+▸ Felbontom a zárójelet, és összevonok: 2x négyzet mínusz 2x plusz 1 egyenlő 25. Kivonok 25-öt, aztán osztok 2-vel: x négyzet mínusz x mínusz 12 egyenlő 0.
+<sub>🖥️ képernyőn: 2x² − 2x + 1 = 25   | − 25 | 2x² − 2x − 24 = 0   | : 2 | x² − x − 12 = 0   | megoldóképlet</sub>
 
-▸ Az y-t mindig az egyenes egyenletéből számold: 4 plusz 2 az 6, mínusz 3 plusz 2 az mínusz 1. A metszéspontok A 4; 6 és B mínusz 3; mínusz 1.
+▸ A megoldóképletben a gyökjel alatt 1 plusz 48, vagyis 49 áll, a gyöke 7.
+<sub>🖥️ képernyőn: x1,2 = (1 ± √(1 + 48))/(2) = (1 ± 7)/(2)</sub>
+
+▸ Az egyik gyök 8 fele, vagyis 4. A másik mínusz 6 fele, vagyis mínusz 3.
+<sub>🖥️ képernyőn: x1 = (8)/(2) = 4 | x2 = (−6)/(2) = −3</sub>
+
+---
+
+## 17. dia – A metszéspontok és a húr
+
+🎙️ Hangfájl: **17**
+
+Az y-t mindig az egyenes egyenletéből számold, vagyis y egyenlő x plusz 2! 4 plusz 2 az 6, mínusz 3 plusz 2 az mínusz 1.
+<sub>🖥️ képernyőn: [ábra: a kör és az y = x + 2 egyenes] | y1 = 4 + 2 = 6 | y2 = −3 + 2 = −1</sub>
+
+▸ A metszéspontok tehát A 4; 6 és B mínusz 3; mínusz 1.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ A(4; 6),   B(−3; −1)</sub>
 
 ▸ A húr hossza a két pont távolsága: 7 négyzet plusz 7 négyzet, gyök 98, körülbelül 9,90. Az átmérő 10, a húr ennél rövidebb, tehát hihető.
@@ -338,11 +375,11 @@ y = x + 2</sub>
 
 ---
 
-## 15. dia – Most te jössz!
+## 18. dia – Most te jössz!
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **18**
 
-Most te jössz! Egy kör középpontja a K 0; 1 pont, és a kör átmegy a P 3; 5 ponton. a) Írd fel a kör egyenletét! b) Hol metszi a kört az y egyenlő 2x mínusz 4 egyenes? c) Milyen hosszú a húr? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Egy kör középpontja a K 0; 1 pont, és a kör átmegy a P 3; 5 ponton. a) Írd fel a kör egyenletét! b) Hol metszi a kört az y egyenlő 2x mínusz 4 egyenes? c) Milyen hosszú a húr? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Egy kör középpontja K(0; 1), és átmegy a P(3; 5) ponton.
 a)  Írd fel a kör egyenletét!
 b)  Hol metszi a kört az   y = 2x − 4   egyenes?
@@ -351,21 +388,29 @@ c)  Milyen hosszú a körből kimetszett húr? | [⏸ Állítsd meg a videót! �
 
 ---
 
-## 16. dia – Megoldás: kör, egyenes, húr
+## 19. dia – Megoldás: kör, egyenes, húr
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **19**
 
 A sugár négyzete a KP távolság négyzete: 3 négyzet plusz 4 négyzet, 25.
-<sub>🖥️ képernyőn: [ábra: a K(0; 1) és a P(3; 5) pont] | [ábra: új rész megjelenik] | r2 = 32 + 42 = 25
-x2 + (y − 1)2 = 25</sub>
+<sub>🖥️ képernyőn: [ábra: a K(0; 1) és a P(3; 5) pont] | [ábra: új rész megjelenik] | r2 = 25:   x2 + (y − 1)2 = 25</sub>
 
-▸ Beírod az y helyére a 2x mínusz 4-et. Az y mínusz 1-ből 2x mínusz 5 lesz.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x2 + (2x − 5)2 = 25</sub>
+▸ Beírom az y helyére a 2x mínusz 4-et. Az y mínusz 1-ből 2x mínusz 5 lesz. Felbontom a zárójelet, és összevonok: 5x négyzet mínusz 20x plusz 25 egyenlő 25.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x² + (2x − 5)² = 25   | zárójelbontás | 5x² − 20x + 25 = 25   | − 25</sub>
 
-▸ Kibontva 5x négyzet mínusz 20x egyenlő 0. Emelj ki 5x-et: x egyenlő 0 vagy x egyenlő 4.
-<sub>🖥️ képernyőn: 5x2 − 20x = 0   ⟶   x = 0,   x = 4</sub>
+▸ Kivonok 25-öt: 5x négyzet mínusz 20x egyenlő 0. Kiemelek 5x-et. A szorzat akkor nulla, ha valamelyik tényezője nulla: x egyenlő 0, vagy x egyenlő 4.
+<sub>🖥️ képernyőn: 5x² − 20x = 0   | kiemelés | 5x(x − 4) = 0 | x1 = 0 | x2 = 4</sub>
 
-▸ Az egyenesből az y: mínusz 4, illetve 4. A metszéspontok 4; 4 és 0; mínusz 4.
+---
+
+## 20. dia – Megoldás: a metszéspontok és a húr
+
+🎙️ Hangfájl: **20**
+
+Az y-t az egyenesből számolom, vagyis y egyenlő 2x mínusz 4. Ha x egyenlő 0, akkor y mínusz 4, ha x egyenlő 4, akkor y 8 mínusz 4, az 4.
+<sub>🖥️ képernyőn: [ábra: a K(0; 1) és a P(3; 5) pont] | [ábra: új rész megjelenik] | y1 = 2 · 0 − 4 = −4 | y2 = 2 · 4 − 4 = 4</sub>
+
+▸ A metszéspontok tehát 4; 4 és 0; mínusz 4.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ A(4; 4),   B(0; −4)</sub>
 
 ▸ A húr hossza gyök 16 plusz 64, gyök 80, körülbelül 8,94.
@@ -376,9 +421,9 @@ x2 + (y − 1)2 = 25</sub>
 
 ---
 
-## 17. dia – Mit vigyél magaddal?
+## 21. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **21**
 
 Foglaljuk össze! A kör egyenletéhez két adat kell: a középpont és a sugár négyzete.
 <sub>🖥️ képernyőn: (x − u)2 + (y − v)2 = r2,      középpont: K(u; v)</sub>
@@ -397,4 +442,4 @@ Foglaljuk össze! A kör egyenletéhez két adat kell: a középpont és a sugá
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 13 perc.*

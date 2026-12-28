@@ -274,8 +274,11 @@ Hány radián egy félkör? Rakjunk egymás után sugárnyi íveket! Egy, kettő
 ▸ Radiánból fokba még könnyebb: a pí helyére írj 180 fokot! A 3 pí per 4: 3-szor 180 per 4, az 135 fok.
 <sub>🖥️ képernyőn: (3π)/(4) = (3 · 180°)/(4) = 135°</sub>
 
-▸ És 1 radián fokban: 180 per pí, körülbelül 57,3 fok. Ha a szög mellett nincs fokjel, akkor radián!
-<sub>🖥️ képernyőn: 1 rad = (180°)/(π) ≈ 57,3° | Nincs fokjel? Akkor radián!</sub>
+▸ És mennyi 1 radián fokban? Pí radián 180 fok. Mindkét oldalt elosztom pível: 1 radián 180 per pí, körülbelül 57,3 fok.
+<sub>🖥️ képernyőn: π rad = 180°   | : π | 1 rad = (180°)/(π) ≈ 57,3°</sub>
+
+▸ Ha a szög mellett nincs fokjel, akkor radián!
+<sub>🖥️ képernyőn: Nincs fokjel? Akkor radián!</sub>
 
 ---
 
@@ -292,8 +295,8 @@ A nevezetes szögeket radiánban is ismerd fel! A 30 fok pí hatod, a 45 pí neg
 ▸ Az ívhossz radiánban csak egy szorzás: sugár szorozva szöggel. A körcikk területe pedig a sugár négyzete szorozva a szöggel, osztva 2-vel. Ezt a 11.4-es videóban már láttad.
 <sub>🖥️ képernyőn: i = r · α,   T = (r2 · α)/(2)</sub>
 
-▸ Például ha a sugár 12 centi, és a szög 0,8 radián, akkor az ív 9,6 centi, a körcikk területe 144-szer 0,8 per 2, az 57,6 négyzetcenti.
-<sub>🖥️ képernyőn: r = 12 cm, α = 0,8:   i = 9,6 cm,  T = 57,6 cm²</sub>
+▸ Például ha a sugár 12 centi, és a szög 0,8 radián, akkor az ív 12-ször 0,8, vagyis 9,6 centi. A körcikk területe 144-szer 0,8 per 2, az 57,6 négyzetcenti.
+<sub>🖥️ képernyőn: i = 12 · 0,8   | r = 12 cm,  α = 0,8 | i = 9,6 cm | T = (144 · 0,8)/(2) = 57,6 cm²</sub>
 
 ▸ Ez a két képlet csak radiánban igaz! Ha fokban írod be a szöget, több mint ötvenszeres eredményt kapsz.
 <sub>🖥️ képernyőn: Csak radiánban igaz! Fokot ne írj bele.</sub>
@@ -328,14 +331,14 @@ Nézd meg újra a derékszögű háromszöget az egységkörben! Az átfogója 1
 Tudjuk, hogy alfa tompaszög, és a szinusza 20 huszonkilenced. Mennyi a koszinusza és a tangense? Először rajzolj: a pont a második negyedben van.
 <sub>🖥️ képernyőn: [ábra: egységkör, tompaszög, a szinusza 20/29] | [ábra: a sugár a tompaszögig fordul] | 90° &lt; α &lt; 180°,   sin α = (20)/(29)</sub>
 
-▸ Az első alapösszefüggésből a koszinusz négyzete 1 mínusz 400 per 841, vagyis 441 per 841.
-<sub>🖥️ képernyőn: cos2 α = 1 − (400)/(841) = (441)/(841)</sub>
+▸ Az első alapösszefüggésbe beírom a szinuszt: 20 huszonkilenced a négyzeten, az 400 per 841, plusz koszinusz négyzet alfa egyenlő 1. Kivonok 400 per 841-et: a koszinusz négyzete 441 per 841.
+<sub>🖥️ képernyőn: (400)/(841) + cos² α = 1   | − (400)/(841) | cos² α = (441)/(841)   | √,  II. negyed: cos α &lt; 0</sub>
 
 ▸ Ennek a gyöke 21 huszonkilenced. De vigyázz! Tompaszögnél a koszinusz negatív, ezért a mínuszos érték kell.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | II. negyed: cos α &lt; 0   ⟶   cos α = −(21)/(29)</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | cos α = −(21)/(29)</sub>
 
 ▸ A tangens a kettő hányadosa: 20 huszonkilenced osztva mínusz 21 huszonkilenceddel, az mínusz 20 huszonegyed.
-<sub>🖥️ képernyőn: ✓ cos α = −(21)/(29),   tg α = −(20)/(21)</sub>
+<sub>🖥️ képernyőn: tg α = (20)/(29) : (−(21)/(29)) = −(20)/(21) | ✓ cos α = −(21)/(29),   tg α = −(20)/(21)</sub>
 
 ▸ Ellenőrzés: a szög körülbelül 136,4 fok. A számológép a mínusz 21 huszonkilencedből rögtön ezt adja. A 20 huszonkilenced szinuszából viszont 43,6 fokot, azt még ki kell vonnod 180-ból!
 <sub>🖥️ képernyőn: Ellenőrzés: cos⁻¹(−21/29) ≈ 136,4° ✓      (sin⁻¹-ből: 180° − 43,6°)</sub>
@@ -346,13 +349,16 @@ Tudjuk, hogy alfa tompaszög, és a szinusza 20 huszonkilenced. Mennyi a koszinu
 
 🎙️ Hangfájl: **16**
 
-Most te jössz! Az a) részben alfa 180 és 270 fok között van, a koszinusza mínusz 0,6. Mennyi a szinusza és a tangense? A b) részben váltsd át: 75 fok radiánban, és 7 pí negyed fokban. Állítsd meg a videót!
+Most te jössz! Az a) részben alfa 180 és 270 fok között van, a koszinusza mínusz 0,6. Mennyi a szinusza és a tangense? A b) részben váltsd át: 75 fok radiánban, és 7 pí negyed fokban. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  180° &lt; α &lt; 270°, cos α = −0,6.   sin α = ?   tg α = ?
 b)  75° = ? radián,      7π/4 = ? fok | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben a szinusz négyzete 1 mínusz 0,36, vagyis 0,64. A harmadik negyedben lent vagyunk, ezért a szinusz mínusz 0,8. A tangens a hányadosuk, plusz négy harmad.
-<sub>🖥️ képernyőn: sin2 α = 0,64;   III. negyed ⟶ sin α = −0,8,   tg α = (−0,8)/(−0,6) = (4)/(3)</sub>
+▸ Az a) részben beírom a koszinuszt: szinusz négyzet alfa plusz 0,36 egyenlő 1. Kivonok 0,36-ot: a szinusz négyzete 0,64.
+<sub>🖥️ képernyőn: sin² α + 0,36 = 1   | − 0,36 | sin² α = 0,64   | √,  III. negyed: sin α &lt; 0</sub>
+
+▸ Gyököt vonok. A harmadik negyedben lent vagyunk, ezért a szinusz negatív: mínusz 0,8. A tangens a hányadosuk, plusz négy harmad.
+<sub>🖥️ képernyőn: sin α = −0,8 | tg α = (−0,8)/(−0,6) = (4)/(3)</sub>
 
 ▸ A b) részben 75 per 180 egyszerűsítve öt tizenketted, tehát 5 pí per 12. A 7 pí negyed pedig 7-szer 45, vagyis 315 fok.
 <sub>🖥️ képernyőn: 75° = (75)/(180)π = (5π)/(12)      (7π)/(4) = 7 · 45° = 315°</sub>

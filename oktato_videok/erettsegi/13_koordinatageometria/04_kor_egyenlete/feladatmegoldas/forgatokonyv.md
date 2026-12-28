@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–20. dia)
+3. **A lecke** (02–21. dia)
 
 ---
 
@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. A kör egyenletét már ismered. Most n�
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2023 októberéből, 2 pontért. Egy kör egyenlete: x mínusz 2 a négyzeten plusz y mínusz 4 a négyzeten egyenlő 25. Add meg a kör középpontját és sugarát! Állítsd meg a videót, és próbáld meg!
+Az első feladat 2023 októberéből, 2 pontért. Egy kör egyenlete: x mínusz 2 a négyzeten plusz y mínusz 4 a négyzeten egyenlő 25. Add meg a kör középpontját és sugarát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2023. október · I. rész, 10. feladat, 2 pont): Egy kör egyenlete:   (x − 2)2 + (y − 4)2 = 25.
 Adja meg a kör középpontjának koordinátáit és a kör sugarát! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -71,8 +71,8 @@ Adja meg a kör középpontjának koordinátáit és a kör sugarát! | [⏸ Ál
 Az x mínusz 2 a 2-nél nulla, az y mínusz 4 a 4-nél. A középpont a 2; 4 pont.
 <sub>🖥️ képernyőn: [ábra: koordináta-rendszer, benne lépésenként a kör] | [ábra: új rész megjelenik] | x = 2,   y = 4   ⟶   K(2; 4)</sub>
 
-▸ A 25 az 5 négyzete, tehát a sugár 5.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | r2 = 25   ⟶   r = 5</sub>
+▸ A jobb oldalon a sugár négyzete áll: r négyzet egyenlő 25. Gyököt vonok, a sugár pozitív, tehát r egyenlő 5.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | r² = 25   | √,  r &gt; 0 | r = 5</sub>
 
 ▸ Ez a két válasz 1-1 pontot ér.
 <sub>🖥️ képernyőn: ✓ K(2; 4),   r = 5 | Pontozás: középpont: 1 + sugár: 1</sub>
@@ -86,7 +86,7 @@ Az x mínusz 2 a 2-nél nulla, az y mínusz 4 a 4-nél. A középpont a 2; 4 pon
 
 🎙️ Hangfájl: **04**
 
-A második 2026 májusából, szintén 2 pontért. Írd fel annak a körnek az egyenletét, amelynek a középpontja a mínusz 3; 0 pont, a sugara pedig 4 egység! Állítsd meg a videót, és próbáld meg!
+A második 2026 májusából, szintén 2 pontért. Írd fel annak a körnek az egyenletét, amelynek a középpontja a mínusz 3; 0 pont, a sugara pedig 4 egység! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2026. május · I. rész, 8. feladat, 2 pont): Írja fel annak a körnek az egyenletét, melynek középpontja a (–3; 0) pont, sugara pedig 4 egység hosszú! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -117,7 +117,7 @@ x mínusz mínusz 3, az x plusz 3. Az y mínusz 0 pedig egyszerűen y.
 
 🎙️ Hangfájl: **06**
 
-A harmadik 2021 októberéből, 4 pontért. Egy kör középpontja a K 3; 2 pont, a kör átmegy a P mínusz 1; 5 ponton. Add meg a kör sugarának hosszát, és írd fel a kör egyenletét! Állítsd meg a videót, és próbáld meg!
+A harmadik 2021 októberéből, 4 pontért. Egy kör középpontja a K 3; 2 pont, a kör átmegy a P mínusz 1; 5 ponton. Add meg a kör sugarának hosszát, és írd fel a kör egyenletét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (2021. október · I. rész, 11. feladat, 4 pont): Egy kör középpontja a K(3; 2) pont, a kör átmegy a P(–1; 5) ponton.
 Adja meg a kör sugarának hosszát, és írja fel a kör egyenletét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -134,8 +134,8 @@ Adja meg a kör sugarának hosszát, és írja fel a kör egyenletét! | [⏸ Á
 A K-tól a P-ig vízszintesen mínusz 1 mínusz 3, vagyis mínusz 4, függőlegesen 5 mínusz 2, vagyis 3 a különbség.
 <sub>🖥️ képernyőn: [ábra: a K(3; 2) és a P(−1; 5) pont] | [ábra: új rész megjelenik] | −1 − 3 = −4,   5 − 2 = 3</sub>
 
-▸ Pitagorasz-tétellel a sugár gyök 16 plusz 9, az 5.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | r = √((−4)² + 3²) = √25 = 5</sub>
+▸ Pitagorasz-tétellel a sugár gyök alatt mínusz 4 a négyzeten plusz 3 a négyzeten. Ez gyök 25, vagyis 5.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | r = √((−4)² + 3²) | r = √25 = 5</sub>
 
 ▸ Az egyenlet: x mínusz 3 a négyzeten plusz y mínusz 2 a négyzeten egyenlő 25.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ r = 5,   (x − 3)2 + (y − 2)2 = 25 | Pontozás: sugár: 2 + egyenlet: 2</sub>
@@ -149,7 +149,7 @@ A K-tól a P-ig vízszintesen mínusz 1 mínusz 3, vagyis mínusz 4, függőlege
 
 🎙️ Hangfájl: **08**
 
-A negyedik egy gyakorló feladat. Egy kör egyenlete: x négyzet plusz y négyzet plusz 4x mínusz 6y mínusz 3 egyenlő 0. a) Add meg a középpontját és a sugarát! b) Hol van a P 1; 5 pont: a körön, belül vagy kívül? Állítsd meg a videót, és próbáld meg!
+A negyedik egy gyakorló feladat. Egy kör egyenlete: x négyzet plusz y négyzet plusz 4x mínusz 6y mínusz 3 egyenlő 0. a) Add meg a középpontját és a sugarát! b) Hol van a P 1; 5 pont: a körön, belül vagy kívül? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Egy kör egyenlete:   x2 + y2 + 4x − 6y − 3 = 0.
 a)  Add meg a középpontját és a sugarát!
 b)  Számítással döntsd el, hogy a P(1; 5) pont a körön, a körön belül vagy kívül van! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -164,13 +164,14 @@ b)  Számítással döntsd el, hogy a P(1; 5) pont a körön, a körön belül 
 
 🎙️ Hangfájl: **09**
 
-A 3 átmegy a jobb oldalra, és mindkét oldalhoz hozzáadsz 4-et és 9-et.
-<sub>🖥️ képernyőn: [ábra: koordináta-rendszer, benne lépésenként a kör és a P pont] | (x2 + 4x + 4) + (y2 − 6y + 9)
-= 3 + 4 + 9</sub>
+A mínusz 3-at átviszem a jobb oldalra, vagyis mindkét oldalhoz hozzáadok 3-at. Egymás mellé teszem az x-es és az y-os tagokat. Aztán jön a kiegészítés: a 4x-hez 4 kell, a mínusz 6y-hoz 9, és mindkettőt mindkét oldalhoz hozzáadom.
+<sub>🖥️ képernyőn: [ábra: koordináta-rendszer, benne lépésenként a kör és a P pont] | x² + 4x + y² − 6y = 3   | + 4,  + 9</sub>
 
-▸ Tehát x plusz 2 a négyzeten plusz y mínusz 3 a négyzeten egyenlő 16. A középpont mínusz 2; 3, a sugár 4.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (x + 2)2 + (y − 3)2 = 16
-K(−2; 3),   r = 4</sub>
+▸ A bal oldalon két teljes négyzet lett, a jobb oldalon 3 plusz 4 plusz 9, vagyis 16.
+<sub>🖥️ képernyőn: (x + 2)² + (y − 3)² = 3 + 4 + 9 | (x + 2)² + (y − 3)² = 16</sub>
+
+▸ A középpont mínusz 2; 3, a sugár gyök 16, vagyis 4.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | K(−2; 3),   r = 4</sub>
 
 ▸ A P-t beírva: 1 plusz 2 a négyzeten 9, 5 mínusz 3 a négyzeten 4, összesen 13. Ez kisebb 16-nál, tehát a P belül van.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | P:   32 + 22 = 13 &lt; 16</sub>
@@ -205,7 +206,7 @@ K(−2; 3),   r = 4</sub>
 
 🎙️ Hangfájl: **11**
 
-Az ötödik gyakorló feladat. Egy kör átmérőjének végpontjai A mínusz 1; 4 és B 5; mínusz 2. a) Írd fel a kör egyenletét! b) Igazold, hogy a C 5; 4 pont rajta van a körön! c) Mekkora az ACB szög? Állítsd meg a videót, és próbáld meg!
+Az ötödik gyakorló feladat. Egy kör átmérőjének végpontjai A mínusz 1; 4 és B 5; mínusz 2. a) Írd fel a kör egyenletét! b) Igazold, hogy a C 5; 4 pont rajta van a körön! c) Mekkora az ACB szög? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Egy kör átmérőjének két végpontja A(−1; 4) és B(5; −2).
 a)  Írd fel a kör egyenletét!
 b)  Igazold, hogy a C(5; 4) pont rajta van a körön!
@@ -244,7 +245,7 @@ ACB szög = 90°</sub>
 
 🎙️ Hangfájl: **13**
 
-A hatodik 2024 májusából, 8 pontért. Írd fel a 12; 7 középpontú, 15 egység sugarú kör egyenletét, és számítsd ki a kör és az y tengely metszéspontjainak koordinátáit! Állítsd meg a videót, és próbáld meg!
+A hatodik 2024 májusából, 8 pontért. Írd fel a 12; 7 középpontú, 15 egység sugarú kör egyenletét, és számítsd ki a kör és az y tengely metszéspontjainak koordinátáit! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (2024. május · II. rész, 16. c), 8 pont): Írja fel a (12; 7) középpontú, 15 egység sugarú kör egyenletét, és számítsa ki a kör és az y tengely metszéspontjainak koordinátáit! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -263,13 +264,16 @@ A hatodik 2024 májusából, 8 pontért. Írd fel a 12; 7 középpontú, 15 egys
 Az egyenlet: x mínusz 12 a négyzeten plusz y mínusz 7 a négyzeten egyenlő 225.
 <sub>🖥️ képernyőn: [ábra: a K(12; 7) pont] | [ábra: új rész megjelenik] | (x − 12)2 + (y − 7)2 = 225</sub>
 
-▸ Az y tengelyen x egyenlő 0, így 144 plusz y mínusz 7 a négyzeten egyenlő 225.
-<sub>🖥️ képernyőn: x = 0:   144 + (y − 7)2 = 225</sub>
+▸ Az y tengelyen x egyenlő 0. A 0 mínusz 12 négyzete 144, így 144 plusz y mínusz 7 a négyzeten egyenlő 225. Ne bontsd ki, így gyorsabb! Kivonok 144-et: y mínusz 7 a négyzeten egyenlő 81.
+<sub>🖥️ képernyőn: 144 + (y − 7)² = 225   | − 144 | (y − 7)² = 81   | √,  2 eset</sub>
 
-▸ Ne bontsd ki, így gyorsabb! y mínusz 7 a négyzeten egyenlő 81, tehát y mínusz 7 plusz 9 vagy mínusz 9.
-<sub>🖥️ képernyőn: (y − 7)2 = 81   ⟶   y − 7 = ±9</sub>
+▸ Gyökvonásnál két eset van. Az első: y mínusz 7 egyenlő 9. Hozzáadok 7-et: y egyenlő 16.
+<sub>🖥️ képernyőn: y − 7 = 9   | + 7 | y = 16</sub>
 
-▸ Az y 16 vagy mínusz 2. A két metszéspont 0; 16 és 0; mínusz 2.
+▸ A második: y mínusz 7 egyenlő mínusz 9, vagyis y egyenlő mínusz 2.
+<sub>🖥️ képernyőn: y − 7 = −9   | + 7 | y = −2</sub>
+
+▸ A két metszéspont 0; 16 és 0; mínusz 2.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ (0; 16)   és   (0; −2)</sub>
 
 ▸ Ellenőrzés: mindkét pont a középponttól vízszintesen 12-re, függőlegesen 9-re van, és 12 négyzet plusz 9 négyzet pont 225.
@@ -284,8 +288,11 @@ Az egyenlet: x mínusz 12 a négyzeten plusz y mínusz 7 a négyzeten egyenlő 2
 A pontozás: a kör egyenlete 2, az x egyenlő 0 gondolat 1, a behelyettesített egyenlet 1, a rendezés 1, a két gyök 2, és a két pont megadása 1 pont.
 <sub>🖥️ képernyőn: Pontozás: egyenlet: 2 + x = 0: 1 + behelyettesítés: 1 + rendezés: 1 + két gyök: 2 + a pontok: 1</sub>
 
-▸ Ha inkább kibontod: y négyzet mínusz 14y mínusz 32 egyenlő 0. A megoldóképlet ugyanazt adja, 16-ot és mínusz 2-t.
-<sub>🖥️ képernyőn: Kibontva:   y2 − 14y − 32 = 0   ⟶   y = 16,   y = −2</sub>
+▸ Ha inkább kibontod: 144 plusz y négyzet mínusz 14y plusz 49 egyenlő 225. Összevonok, és kivonok 225-öt: y négyzet mínusz 14y mínusz 32 egyenlő 0.
+<sub>🖥️ képernyőn: 144 + y² − 14y + 49 = 225   | − 225 | y² − 14y − 32 = 0   | megoldóképlet</sub>
+
+▸ A megoldóképlet ugyanazt adja: 14 plusz-mínusz 18 per 2. Az egyik gyök 16, a másik mínusz 2.
+<sub>🖥️ képernyőn: y1,2 = (14 ± √(196 + 128))/(2) = (14 ± 18)/(2) | y1 = 16 | y2 = −2</sub>
 
 ▸ Vigyázz az utolsó pontra! A feladat a metszéspontok koordinátáit kéri. Ha megállsz az y egyenlő 16-nál és mínusz 2-nél, elúszik 1 pont.
 <sub>🖥️ képernyőn: Pontot kérnek: (0; 16) és (0; −2), nem csak y = 16 és y = −2!</sub>
@@ -299,7 +306,7 @@ A pontozás: a kör egyenlete 2, az x egyenlő 0 gondolat 1, a behelyettesített
 
 🎙️ Hangfájl: **16**
 
-A hetedik gyakorló feladat, egy teljes második részes kérdéssor. Egy kör középpontja K 2; mínusz 1, és átmegy a P 5; 3 ponton. Az e egyenes egyenlete x plusz y egyenlő 6. a) Írd fel a kör egyenletét! b) Számítsd ki a kör és az e egyenes A és B metszéspontját! c) Mekkora a KAB háromszög területe? Állítsd meg a videót, és próbáld meg!
+A hetedik gyakorló feladat, egy teljes második részes kérdéssor. Egy kör középpontja K 2; mínusz 1, és átmegy a P 5; 3 ponton. Az e egyenes egyenlete x plusz y egyenlő 6. a) Írd fel a kör egyenletét! b) Számítsd ki a kör és az e egyenes A és B metszéspontját! c) Mekkora a KAB háromszög területe? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Egy kör középpontja K(2; −1), és átmegy a P(5; 3) ponton. Az e egyenes egyenlete x + y = 6.
 a)  Írd fel a kör egyenletét!
 b)  Számítsd ki a kör és az e egyenes A és B metszéspontját!
@@ -311,19 +318,30 @@ c)  Mekkora a KAB háromszög területe? | [⏸ Állítsd meg a videót! – 5 m
 
 ---
 
-## 17. dia – 7. megoldás: metszéspontok és terület
+## 17. dia – 7. megoldás: a) és b) rész
 
 🎙️ Hangfájl: **17**
 
 A sugár négyzete 3 négyzet plusz 4 négyzet, 25. A kör: x mínusz 2 a négyzeten plusz y plusz 1 a négyzeten egyenlő 25.
 <sub>🖥️ képernyőn: [ábra: a K(2; −1) és a P(5; 3) pont] | [ábra: új rész megjelenik] | (x − 2)2 + (y + 1)2 = 25</sub>
 
-▸ Az y helyére 6 mínusz x-et írsz. Az y plusz 1-ből 7 mínusz x lesz.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (x − 2)2 + (7 − x)2 = 25</sub>
+▸ Az e egyenesből kivonok x-et: y egyenlő 6 mínusz x. Ezt írom a körbe az y helyére. Az y plusz 1-ből 7 mínusz x lesz.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (x − 2)² + (7 − x)² = 25   | zárójelbontás</sub>
 
-▸ Kibontva, rendezve, 2-vel osztva: x négyzet mínusz 9x plusz 14 egyenlő 0. A gyökök 2 és 7, a hozzájuk tartozó y 4 és mínusz 1.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x2 − 9x + 14 = 0   ⟶   x = 2,   x = 7
-A(2; 4),   B(7; −1)</sub>
+▸ Felbontom a két zárójelet, és összevonok: 2x négyzet mínusz 18x plusz 53 egyenlő 25. Kivonok 25-öt, és osztok 2-vel: x négyzet mínusz 9x plusz 14 egyenlő 0.
+<sub>🖥️ képernyőn: 2x² − 18x + 53 = 25   | − 25 | 2x² − 18x + 28 = 0   | : 2 | x² − 9x + 14 = 0   | megoldóképlet</sub>
+
+▸ A gyökjel alatt 81 mínusz 56, vagyis 25 áll. Az egyik gyök 14 fele, az 7, a másik 4 fele, az 2.
+<sub>🖥️ képernyőn: x1,2 = (9 ± √(81 − 56))/(2) = (9 ± 5)/(2) | x1 = 7 | x2 = 2</sub>
+
+---
+
+## 18. dia – 7. megoldás: a pontok és a terület
+
+🎙️ Hangfájl: **18**
+
+Az y-t az egyenesből számolom: 6 mínusz 2 az 4, 6 mínusz 7 az mínusz 1. A két metszéspont A 2; 4 és B 7; mínusz 1.
+<sub>🖥️ képernyőn: [ábra: a K(2; −1) és a P(5; 3) pont] | [ábra: új rész megjelenik] | y = 6 − 2 = 4   | x = 2 | y = 6 − 7 = −1   | x = 7 | [ábra: új rész megjelenik] | A(2; 4),   B(7; −1)</sub>
 
 ▸ A KA függőleges, a KB vízszintes, mindkettő 5. Derékszögű a háromszög! A területe 5-ször 5 per 2, vagyis 12,5.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | KA ⊥ KB, mindkettő 5:   T = (5 · 5)/(2)</sub>
@@ -333,11 +351,11 @@ A(2; 4),   B(7; −1)</sub>
 
 ---
 
-## 18. dia – Hol lehet a középpont?
+## 19. dia – Hol lehet a középpont?
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **19**
 
-A nyolcadik gyakorló feladat. Egy 5 egység sugarú kör középpontja az x tengelyen van, és a kör átmegy a P 1; 4 ponton. Írd fel a kör egyenletét! Vigyázz, gondold végig, hány ilyen kör van! Állítsd meg a videót, és próbáld meg!
+A nyolcadik gyakorló feladat. Egy 5 egység sugarú kör középpontja az x tengelyen van, és a kör átmegy a P 1; 4 ponton. Írd fel a kör egyenletét! Vigyázz, gondold végig, hány ilyen kör van! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Egy 5 egység sugarú kör középpontja az x tengelyen van, és a kör átmegy a P(1; 4) ponton.
 Írd fel az összes ilyen kör egyenletét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -347,18 +365,18 @@ A nyolcadik gyakorló feladat. Egy 5 egység sugarú kör középpontja az x ten
 
 ---
 
-## 19. dia – 8. megoldás: két kör is jó
+## 20. dia – 8. megoldás: két kör is jó
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **20**
 
-A P rajta van a körön, tehát beírhatod: 1 mínusz u a négyzeten plusz 16 egyenlő 25.
-<sub>🖥️ képernyőn: [ábra: a P(1; 4) pont] | (1 − u)2 + 16 = 25</sub>
+A P rajta van a körön, tehát beírhatod: 1 mínusz u a négyzeten plusz 4 a négyzeten, az 16, egyenlő 25. Kivonok 16-ot: 1 mínusz u a négyzeten egyenlő 9.
+<sub>🖥️ képernyőn: [ábra: a P(1; 4) pont] | (1 − u)² + 16 = 25   | − 16 | (1 − u)² = 9   | √,  2 eset</sub>
 
-▸ 1 mínusz u a négyzeten 9, vagyis 1 mínusz u egyenlő 3 vagy mínusz 3.
-<sub>🖥️ képernyőn: (1 − u)2 = 9   ⟶   1 − u = ±3</sub>
+▸ Az egyik eset: 1 mínusz u egyenlő 3. Kivonok 1-et: mínusz u egyenlő 2, tehát u egyenlő mínusz 2.
+<sub>🖥️ képernyőn: 1 − u = 3   | − 1 | −u = 2   | · (−1) | u = −2</sub>
 
-▸ Az u mínusz 2 vagy 4. Két középpont van, tehát két kör.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | K(4; 0)   vagy   L(−2; 0)</sub>
+▸ A másik eset: 1 mínusz u egyenlő mínusz 3. Ebből mínusz u egyenlő mínusz 4, vagyis u egyenlő 4. Két középpont van, tehát két kör.
+<sub>🖥️ képernyőn: 1 − u = −3   | − 1 | −u = −4   | · (−1) | u = 4 | [ábra: új rész megjelenik] | K(4; 0)   vagy   L(−2; 0)</sub>
 
 ▸ Az egyik kör: x mínusz 4 a négyzeten plusz y négyzet egyenlő 25. A másik: x plusz 2 a négyzeten plusz y négyzet egyenlő 25.
 <sub>🖥️ képernyőn: ✓ (x − 4)2 + y2 = 25      vagy      (x + 2)2 + y2 = 25</sub>
@@ -368,9 +386,9 @@ A P rajta van a körön, tehát beírhatod: 1 mínusz u a négyzeten plusz 16 eg
 
 ---
 
-## 20. dia – Összegzés és házi kihívás
+## 21. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **20**
+🎙️ Hangfájl: **21**
 
 Ügyes voltál! Nézzük, mi volt a kulcs: a két adat, a középpont és a sugár négyzete.
 <sub>🖥️ képernyőn: középpont és r2   ⟶   (x − u)2 + (y − v)2 = r2</sub>
@@ -390,4 +408,4 @@ Hol metszi a kör a két tengelyt? Mit veszel észre az y tengelynél?</sub>
 
 ---
 
-*Becsült hossz: kb. 10 perc.*
+*Becsült hossz: kb. 12 perc.*

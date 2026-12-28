@@ -5,11 +5,12 @@
 // Csak visszautalás: ugyanezen feladatok derékszögű háromszöges részei – 12.1 (2021. máj. 14. a), 2022. okt. 14. a), 2023. okt. 14. c), 2025. máj. 14. a)).
 // További gyakorlásra (22. dia): 2020. máj. I. 10., 2022. okt. I. 10.
 // Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 23. Ábrák: ../abrak123.js.
-const { sor, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, SZUNET } = require('../../../../engine/elemek');
+const { sor, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const H = require('../abrak123');
 
 const telj = (e) => ({ ...e, teljes: true });
+const EGY = (s) => `<span style="display:inline-block;width:0;white-space:nowrap">${s}</span>`;   // hosszú jobb oldal egy sorban, az egyenlőségjelek maradnak egymás alatt
 const N = (x) => `${x}<sup>2</sup>`;
 const GR = (id, svg, leiras, w = 600) => ({ ...A.abra(id, svg, leiras), bal: true, w });
 const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
@@ -80,8 +81,8 @@ module.exports = {
     { kicker: '1. feladat', title: '1. megoldás', steps: [
       { say: 'Rajzold le! A keresett c oldal a 60 fokkal van szemben.', show: [GR('f', F1, 'háromszög 5 és 8 cm-es oldallal, köztük 60 fok'), cs('f', { mutat: ['ker'] }), sor('blue', '1', '5 cm, 8 cm, közte 60°;   c = ?')] },
       { say: 'c négyzet egyenlő 5 négyzet plusz 8 négyzet, mínusz 2-ször 5-ször 8-szor koszinusz 60. Ez 25 plusz 64 mínusz 40, vagyis 49.',
-        show: [sor('purple', '2', `${N('c')} = ${N(5)} + ${N(8)} − 2 · 5 · 8 · cos 60°`), sor('purple', '3', `${N('c')} = 25 + 64 − 40 = 49`)] },
-      { say: 'A harmadik oldal 7 centiméter.', show: valasz('a harmadik oldal <b>7 cm</b>') },
+          show: [lev(N('c'), EGY(`${N(5)} + ${N(8)} − 2 · 5 · 8 · cos 60°`)), lev(N('c'), '25 + 64 − 40'), lev(N('c'), '49', '√')] },
+      { say: 'Gyököt vonunk: a harmadik oldal 7 centiméter.', show: valasz('c = <b>7 cm</b>') },
       { say: 'A felírás 2 pont, az eredmény 1. A tipikus hiba: a 89-ből levonják a 80-at, és a 9-et szorozzák koszinusz 60-nal. Előbb a szorzás, utána a kivonás!',
         show: [telj(pontok('koszinusztétel felírása és 49: 2 + c = 7: 1')), telj(jegyzet('89 − 80 · cos 60° = 89 − 40,   <b>nem</b> 9 · cos 60°'))] },
     ] },
@@ -95,8 +96,8 @@ module.exports = {
     { kicker: '2. feladat', title: '2. megoldás', steps: [
       { say: 'A két szög a 6 centis oldal két végén van. A harmadik szög 180 mínusz 45 mínusz 70, vagyis 65 fok.',
         show: [GR('f', F2, 'háromszög 6 cm-es oldallal, rajta 45 és 70 fokos szög'), cs('f', { mutat: ['g'] }), sor('blue', '1', '180° − 45° − 70° = 65°   (a 6 cm-rel szemben)')] },
-      { say: 'A keresett oldal a 45 fokkal van szemben. x per szinusz 45 egyenlő 6 per szinusz 65.', show: [cs('f', { mutat: ['ker'] }), sor('purple', '2', `${tort('x', 'sin 45°')} = ${tort(6, 'sin 65°')}`)] },
-      { say: 'Ebből x egyenlő 6-szor szinusz 45, per szinusz 65, körülbelül 4,68 centi.', show: valasz(`x = ${tort('6 · sin 45°', 'sin 65°')} ≈ <b>4,68 cm</b>`) },
+      { say: 'A keresett oldal a 45 fokkal van szemben. x per szinusz 45 egyenlő 6 per szinusz 65. Szorzunk szinusz 45-tel.', show: [cs('f', { mutat: ['ker'] }), lev(tort('x', 'sin 45°'), tort(6, 'sin 65°'), '· sin 45°')] },
+      { say: 'Ebből x egyenlő 6-szor szinusz 45, per szinusz 65, körülbelül 4,68 centi.', show: [lev('x', tort('6 · sin 45°', 'sin 65°')), valasz('x ≈ <b>4,68 cm</b>')] },
       { say: 'Ellenőrzés: a 45 fok kisebb a 65-nél, a 4,68 kisebb a 6-nál. A lépések 1-1 pontot érnek.', show: [telj(ELL('45° &lt; 65°   és   4,68 &lt; 6 ✓')), telj(pontok('65°: 1 + szinusztétel: 1 + 4,68: 1'))] },
       { say: 'A tipikus hiba: a 6 centit a 70 fokkal párosítják, mert az van mellette. A párod mindig a szemközti szög!', show: telj(jegyzet('6 cm ⟷ 65°, nem 70°! A 70° csak <b>mellette</b> van.')) },
     ] },
@@ -110,8 +111,8 @@ module.exports = {
     { kicker: '3. feladat', title: '3. megoldás', steps: [
       { say: 'Az ábrán a 6 centis oldal alul van, vele szemben, a felső csúcsnál a 60 fok. Az 5 centis oldallal a jobb alsó szög van szemben.',
         show: [GR('f', F3, 'hegyesszögű háromszög, a 6 cm-es oldallal szemben 60 fok, az 5 cm-essel szemben alfa', 560), cs('f', { mutat: ['p1', 'p2'] }), sor('blue', '1', '6 cm ⟷ 60°      5 cm ⟷ α')] },
-      { say: 'Szinusz alfa per 5 egyenlő szinusz 60 per 6. Szinusz alfa tehát 5-ször szinusz 60, per 6, körülbelül 0,7217.',
-        show: sor('purple', '2', `sin α = ${tort('5 · sin 60°', 6)} ≈ 0,7217`) },
+      { say: 'Szinusz alfa per 5 egyenlő szinusz 60 per 6. Mindkét oldalt szorozzuk 5-tel.', show: lev(tort('sin α', 5), tort('sin 60°', 6), '· 5') },
+      { say: 'Szinusz alfa tehát 5-ször szinusz 60, per 6, körülbelül 0,7217. Ebből keressük vissza a szöget.', show: [lev('sin α', tort('5 · sin 60°', 6)), lev('sin α', '0,7217', 'sin⁻¹', { jel: '≈' })] },
       { say: 'Alfa körülbelül 46,2 fok.', show: valasz('α ≈ <b>46,2°</b>') },
       { say: 'És a 133,8 fok? A feladat szerint a háromszög hegyesszögű, tehát nem jó. Anélkül sem lenne jó: 133,8 meg 60 már több mint 180. Ezt írd oda!',
         show: telj(sor('amber', '!', '180° − 46,2° = 133,8° nem lehet: a háromszög hegyesszögű')) },
@@ -126,10 +127,10 @@ module.exports = {
     // 9
     { kicker: '4. feladat', title: '4. megoldás', steps: [
       { say: 'Az ábrán az ABC háromszög: AB 8, AC 11, köztük 32 fok.', show: [GR('f', F4, 'paralelogramma az AC átlóval, az ABC háromszög kiemelve', 640), cs('f', { mutat: ['h', 'ker'] }), sor('blue', 'a', 'ABC△: koszinusztétel a BC oldalra')] },
-      { say: 'BC négyzet egyenlő 121 plusz 64, mínusz 2-szer 11-szer 8-szor koszinusz 32. Ez körülbelül 35,74. BC tehát körülbelül 6 centi.',
-        show: sor('blue', '→', `${N('BC')} = ${N(11)} + ${N(8)} − 2 · 11 · 8 · cos 32° ≈ 35,74<br>BC ≈ 5,98 cm`) },
-      { say: 'A terület kétszer az ABC háromszög területe: 2-szer 8-szor 11-szer szinusz 32, per 2. A 2 kiesik, marad körülbelül 46,6 négyzetcenti.',
-        show: [cs('f', { mutat: ['h2'] }), sor('green', 'b', `T = 2 · ${tort('8 · 11 · sin 32°', 2)} = 88 · sin 32° ≈ 46,6`)] },
+      { say: 'BC négyzet egyenlő 121 plusz 64, mínusz 2-szer 11-szer 8-szor koszinusz 32. Ez körülbelül 35,74. Gyököt vonunk: BC körülbelül 5,98, kerekítve 6 centi.',
+          show: [lev(N('BC'), EGY(`${N(11)} + ${N(8)} − 2 · 11 · 8 · cos 32°`)), lev(N('BC'), '35,74', '√', { jel: '≈' }), lev('BC', '5,98 cm', null, { jel: '≈' })] },
+      { say: 'A terület kétszer az ABC háromszög területe: 2-szer 8-szor 11-szer szinusz 32, per 2. A 2 kiesik, marad 88-szor szinusz 32, körülbelül 46,6 négyzetcenti.',
+          show: [cs('f', { mutat: ['h2'] }), lev('T', EGY(`2 · ${tort('8 · 11 · sin 32°', 2)}`), null, { uj: true, tone: 'green' }), lev('T', EGY('88 · sin 32° ≈ 46,6 cm²'), null, { tone: 'green' })] },
       { say: 'A válasz: BC körülbelül 6 centi, a terület körülbelül 46,6 négyzetcenti.', show: telj(valasz('a) BC ≈ <b>6 cm</b>      b) T ≈ <b>46,6 cm²</b>')) },
       { say: 'Az a) részben a felírás 2, az eredmény 1 pont. A b) részben a kétszerezés, a képlet és az eredmény 1-1 pont. A tipikus hiba: csak az egyik háromszög területét adják meg.',
         show: [telj(pontok('a) koszinusztétel: 2 + BC: 1      b) kétszeres terület: 1 + képlet: 1 + 46,6: 1')), telj(jegyzet('23,3 cm²? Az csak az egyik háromszög!'))] },
@@ -145,9 +146,9 @@ module.exports = {
       { say: 'Az ábrán az e a rövidebb átló: a bal felső csúcsból a jobb alsóba megy. A vízszintes és az alsó oldal szöge 23 fok.',
         show: [GR('f', F5, 'a lépcsőkorlát paralelogrammája az e átlóval'), cs('f', { mutat: ['ker'] }), sor('blue', '1', 'oldalak: 80 és 125,   φ = 23°')] },
       { say: 'A függőleges oldal a vízszintesre merőleges, ezért a paralelogramma szöge 90 mínusz 23, vagyis 67 fok.', show: [cs('f', { mutat: ['h', 'g'] }), sor('purple', '2', '90° − 23° = 67°')] },
-      { say: 'Koszinusztétel: e négyzet egyenlő 125 négyzet plusz 80 négyzet, mínusz 2-szer 125-ször 80-szor koszinusz 67.',
-        show: sor('purple', '3', `${N('e')} = ${N(125)} + ${N(80)} − 2 · 125 · 80 · cos 67°`) },
-      { say: 'Az e átló körülbelül 119 centiméter.', show: valasz('e ≈ <b>119 cm</b>') },
+      { say: 'Koszinusztétel: e négyzet egyenlő 125 négyzet plusz 80 négyzet, mínusz 2-szer 125-ször 80-szor koszinusz 67. Ez körülbelül 14 210.',
+          show: [lev(N('e'), EGY(`${N(125)} + ${N(80)} − 2 · 125 · 80 · cos 67°`)), lev(N('e'), '14 210', '√', { jel: '≈' })] },
+      { say: 'Gyököt vonunk: az e átló körülbelül 119 centiméter.', show: valasz('e ≈ <b>119 cm</b>') },
       { say: 'Ellenőrzés Pitagorasszal: a jobb alsó csúcs 49 centivel van feljebb, 80 mínusz 49 az 31. 31 négyzet plusz 115 négyzet gyöke is 119. A szög 1 pont, a felírás 1, az eredmény 2.',
         show: [telj(ELL('√(125² − 115²) ≈ 49,   √(31² + 115²) ≈ 119 ✓')), telj(pontok('67°: 1 + koszinusztétel: 1 + e ≈ 119 cm: 2'))] },
       { say: 'A tipikus hiba: 23 fokkal számolnak. Az nem a két oldal szöge, csak a vízszintessel bezárt szög!', show: telj(jegyzet('A 23° nem a paralelogramma szöge!')) },
@@ -163,15 +164,16 @@ module.exports = {
       { say: 'Rajzold le, és színezd ki az ABD háromszöget!', show: [GR('f', F6, 'ABCD paralelogramma a BD átlóval, béta és gamma szöggel', 640), cs('f', { mutat: ['h'] }), sor('blue', '1', 'AB = 6,   AD = 5,   közte 70°')] },
       { say: 'A paralelogramma területe két oldal szorzata, szorozva a szög szinuszával: 5-ször 6-szor szinusz 70, körülbelül 28,2 négyzetcenti.', show: sor('green', 'a', 'T = 5 · 6 · sin 70° ≈ <b>28,2 cm²</b>') },
       { say: 'A BD átló koszinusztétellel: 25 plusz 36, mínusz 60-szor koszinusz 70, körülbelül 40,48. Gyököt vonva 6,36 centi.',
-        show: [cs('f', { mutat: ['ker'] }), sor('purple', 'b', `${N('BD')} = ${N(5)} + ${N(6)} − 2 · 5 · 6 · cos 70° ≈ 40,48`), sor('purple', '→', 'BD ≈ <b>6,36 cm</b>')] },
+          show: [cs('f', { mutat: ['ker'] }), lev(N('BD'), EGY(`${N(5)} + ${N(6)} − 2 · 5 · 6 · cos 70°`), null, { uj: true, tone: 'purple' }), lev(N('BD'), '40,48', '√', { jel: '≈', tone: 'purple' }), lev('BD', '<b>6,36 cm</b>', null, { jel: '≈', tone: 'purple' })] },
       { say: 'Tartsd meg a számológépben a pontos értéket, mert a szögekhez még kell!', show: telj(jegyzet('Ne kerekíts túl korán: BD-vel tovább számolunk!')) },
     ] },
     // 14
     { kicker: '6. feladat', title: '6. megoldás: a két szög', steps: [
-      { say: 'Béta az 5 centis oldallal van szemben. A teljes pár a BD és a 70 fok. Szinusz béta egyenlő 5-ször szinusz 70, per 6,36, körülbelül 0,7388.',
-        show: sor('blue', '1', `${tort('sin β', 5)} = ${tort('sin 70°', '6,36')}   ⟶   sin β ≈ 0,7388`) },
-      { say: 'Béta körülbelül 47,6 fok. A 132,4 fok nem lehet, mert 70-nel együtt több lenne 180-nál.', show: sor('blue', '2', 'β ≈ 47,6°   (132,4° nem lehet: 132,4° + 70° &gt; 180°)') },
-      { say: 'Gamma a szögösszegből: 180 mínusz 70 mínusz 47,6, vagyis 62,4 fok.', show: sor('blue', '3', 'γ = 180° − 70° − 47,6° = 62,4°') },
+      { say: 'Béta az 5 centis oldallal van szemben. A teljes pár a BD és a 70 fok. Felírjuk a szinusztételt, és szorzunk 5-tel.',
+          show: lev(tort('sin β', 5), tort('sin 70°', '6,36'), '· 5') },
+      { say: 'Szinusz béta egyenlő 5-ször szinusz 70, per 6,36, körülbelül 0,7388.', show: [lev('sin β', tort('5 · sin 70°', '6,36')), lev('sin β', '0,7388', 'sin⁻¹', { jel: '≈' })] },
+      { say: 'Béta körülbelül 47,6 fok. A 132,4 fok nem lehet, mert 70-nel együtt több lenne 180-nál.', show: [lev('β', '47,6°', null, { jel: '≈' }), sor('amber', '!', '132,4° nem lehet: 132,4° + 70° &gt; 180°')] },
+      { say: 'Gamma a szögösszegből: 180 mínusz 70 mínusz 47,6, vagyis 62,4 fok.', show: lev('γ', EGY('180° − 70° − 47,6° = 62,4°'), null, { jel: '≈', uj: true }) },
       { say: 'A válaszok: a terület 28,2 négyzetcenti, a BD 6,36 centi, béta 47,6, gamma 62,4 fok.', show: valasz('T ≈ <b>28,2 cm²</b>,   BD ≈ <b>6,36 cm</b>,   β ≈ <b>47,6°</b>,   γ ≈ <b>62,4°</b>') },
       { say: 'Az a) rész 2 pont, a b) rész minden lépése 1 pont. A 132,4 fok kizárásáért külön pont jár, ezért mindig írd oda!',
         show: pontok('a) 2   b) felírás, BD, szinusztétel, sin β, β (kizárással), γ: 1-1') },
@@ -184,10 +186,12 @@ module.exports = {
     ] },
     // 16
     { kicker: '7. feladat', title: '7. megoldás', steps: [
-      { say: 'A 110 fok a C csúcsnál van, a 12 és a 6 centis oldal között. BD ezzel szemben van.', show: [GR('f', F7, 'derékszögű trapéz a BD átlóval, a BCD háromszög kiemelve', 660), cs('f', { mutat: ['h', 'ker'] }), sor('blue', '1', `${N('BD')} = ${N(12)} + ${N(6)} − 2 · 12 · 6 · cos 110°`)] },
-      { say: 'Koszinusz 110 negatív, ezért hozzáadunk. BD négyzete körülbelül 229,25, BD körülbelül 15,14 centi.', show: sor('blue', '2', `${N('BD')} ≈ 229,25   ⟶   BD ≈ 15,14 cm`) },
-      { say: 'Delta, a D-nél lévő szög a 6 centis oldallal van szemben. Szinusz delta egyenlő 6-szor szinusz 110, per 15,14, körülbelül 0,3724. Delta 21,9 fok. Tompaszög nem lehet, mert egy már van.',
-        show: [cs('f', { mutat: ['d'] }), sor('green', '3', `sin δ = ${tort('6 · sin 110°', '15,14')} ≈ 0,3724   ⟶   δ ≈ 21,9°`)] },
+      { say: 'A 110 fok a C csúcsnál van, a 12 és a 6 centis oldal között. BD ezzel szemben van, koszinusztétellel számoljuk.', show: [GR('f', F7, 'derékszögű trapéz a BD átlóval, a BCD háromszög kiemelve', 660), cs('f', { mutat: ['h', 'ker'] }), lev(N('BD'), EGY(`${N(12)} + ${N(6)} − 2 · 12 · 6 · cos 110°`))] },
+      { say: 'Koszinusz 110 negatív, ezért hozzáadunk. BD négyzete körülbelül 229,25, gyököt vonva BD körülbelül 15,14 centi.', show: [lev(N('BD'), '229,25', '√', { jel: '≈' }), lev('BD', '15,14 cm', null, { jel: '≈' })] },
+      { say: 'Delta, a D-nél lévő szög a 6 centis oldallal van szemben. Szinusztétel: szinusz delta per 6 egyenlő szinusz 110 per 15,14. Szorzunk 6-tal.',
+          show: [cs('f', { mutat: ['d'] }), lev(tort('sin δ', 6), tort('sin 110°', '15,14'), '· 6', { uj: true, tone: 'green' })] },
+      { say: 'Szinusz delta körülbelül 0,3724, delta 21,9 fok. Tompaszög nem lehet, mert egy már van.',
+          show: [lev('sin δ', '0,3724', 'sin⁻¹', { jel: '≈', tone: 'green' }), lev('δ', '21,9°', null, { jel: '≈', tone: 'green' })] },
       { say: 'Béta a maradék: 180 mínusz 110 mínusz 21,9, vagyis 48,1 fok.', show: telj(valasz('BD ≈ <b>15,14 cm</b>,   δ ≈ <b>21,9°</b>,   β ≈ <b>48,1°</b>')) },
       { say: 'Mind a 6 lépés 1 pont. A tipikus hiba: a negatív koszinusznál is kivonnak, és 11,4 centi jön ki. De a tompaszöggel szemben van a leghosszabb oldal, az nem lehet kisebb 12-nél!',
         show: [telj(pontok('koszinusztétel: 1 + BD: 1 + szinusztétel: 1 + sin δ: 1 + δ: 1 + β: 1')), telj(jegyzet('BD ≈ 11,4? A 110°-kal szemben kell lennie a leghosszabb oldalnak!'))] },
@@ -201,9 +205,10 @@ module.exports = {
     // 18
     { kicker: '8. feladat', title: '8. megoldás: a két oldal', steps: [
       { say: 'Az ábrán a sárga háromszög derékszögű, a kékben 63 fok van a B csúcsnál.', show: [GR('f', F8, 'ABCD négyszög a BD átlóval: egy derékszögű és egy általános háromszög'), cs('f', { mutat: ['h1', 'h2'] }), sor('blue', '1', 'BD = 20: átfogó a sárgában, oldal a kékben')] },
-      { say: 'AD Pitagorasz-tétellel: 400 mínusz 144 az 256, ennek a gyöke 16.', show: [cs('f', { mutat: ['ad'] }), sor('amber', '2', 'AD = √(20² − 12²) = √256 = <b>16 cm</b>')] },
-      { say: 'CD koszinusztétellel: 400 plusz 225, mínusz 600-szor koszinusz 63, körülbelül 352,6.', show: [cs('f', { mutat: ['cd'] }), sor('blue', '3', `${N('CD')} = ${N(20)} + ${N(15)} − 2 · 20 · 15 · cos 63° ≈ 352,6`)] },
-      { say: 'CD tehát körülbelül 18,8 centi.', show: sor('blue', '→', 'CD ≈ <b>18,8 cm</b>') },
+      { say: 'AD Pitagorasz-tétellel: AD négyzet plusz 12 négyzet egyenlő 20 négyzet. Levonjuk a 144-et: 400 mínusz 144 az 256, ennek a gyöke 16.',
+          show: [cs('f', { mutat: ['ad'] }), lev(`${N('AD')} + 144`, '400', '− 144', { tone: 'amber' }), lev(N('AD'), '256', '√', { tone: 'amber' }), lev('AD', '<b>16 cm</b>', null, { tone: 'amber' })] },
+      { say: 'CD koszinusztétellel: 400 plusz 225, mínusz 600-szor koszinusz 63, körülbelül 352,6.', show: [cs('f', { mutat: ['cd'] }), lev(N('CD'), EGY(`${N(20)} + ${N(15)} − 2 · 20 · 15 · cos 63°`), null, { uj: true }), lev(N('CD'), '352,6', '√', { jel: '≈' })] },
+      { say: 'Gyököt vonunk: CD körülbelül 18,8 centi.', show: lev('CD', '<b>18,8 cm</b>', null, { jel: '≈' }) },
     ] },
     // 19
     { kicker: '8. feladat', title: '8. megoldás: a terület', steps: [
@@ -216,9 +221,9 @@ module.exports = {
     // 20
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: az óra mutatói', steps: [
       { say: 'És itt a videó eleji kérdés! Két órakor a két mutató 60 fokos szöget zár be. A végük és a tengely egy háromszög: két oldal és a közbezárt szög.',
-        show: [GR('o', H.ora(), 'óra: 12 cm-es nagymutató, 8 cm-es kismutató kettőkor és négykor', 540), sor('blue', '2', `2 óra:   ${N('d')} = ${N(8)} + ${N(12)} − 2 · 8 · 12 · cos 60°`)] },
-      { say: '64 plusz 144 mínusz 96 az 112, a gyöke körülbelül 10,6 centi.', show: [cs('o', { mutat: ['t2'] }), sor('blue', '→', 'd = √112 ≈ 10,6 cm')] },
-      { say: 'Négy órakor a szög 120 fok. A koszinusz negatív: 64 plusz 144 plusz 96 az 304, a gyöke körülbelül 17,4 centi.', show: [cs('o', { mutat: ['o4', 't4'] }), sor('purple', '4', '4 óra:   d = √(64 + 144 + 96) = √304 ≈ 17,4 cm')] },
+          show: [GR('o', H.ora(), 'óra: 12 cm-es nagymutató, 8 cm-es kismutató kettőkor és négykor', 540), sor('blue', '•', '2 óra: a szög 60°'), lev(N('d'), EGY(`${N(8)} + ${N(12)} − 2 · 8 · 12 · cos 60°`))] },
+      { say: '64 plusz 144 mínusz 96 az 112, a gyöke körülbelül 10,6 centi.', show: [cs('o', { mutat: ['t2'] }), lev(N('d'), '64 + 144 − 96 = 112', '√'), lev('d', '10,6 cm', null, { jel: '≈' })] },
+      { say: 'Négy órakor a szög 120 fok. A koszinusz negatív: 64 plusz 144 plusz 96 az 304, a gyöke körülbelül 17,4 centi.', show: [cs('o', { mutat: ['o4', 't4'] }), sor('purple', '•', '4 óra: a szög 120°'), lev(N('d'), '64 + 144 + 96 = 304', '√', { tone: 'purple' }), lev('d', '17,4 cm', null, { jel: '≈', tone: 'purple' })] },
       { say: 'Tehát nem kétszer, csak körülbelül 1,65-ször olyan messze vannak.', show: valasz('<b>nem</b>: csak kb. 1,65-szörös') },
       { say: 'A tanulság: ha a szög kétszeres, a szemközti oldal nem lesz kétszeres! Hatkor lenne a legnagyobb: 8 plusz 12, vagyis 20 centi.', show: telj(jegyzet('A szög és a szemközti oldal <b>nem</b> egyenesen arányos!')) },
     ] },

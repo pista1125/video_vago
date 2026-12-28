@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Most a vektorokat gyakoroljuk: hat igazi
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2023 májusából való, 2 pontért. Adott az A 2; 4 és a B 3; mínusz 1 pont. Írd fel az AB vektort a koordinátáival! Állítsd meg a videót, és próbáld meg!
+Az első feladat 2023 májusából való, 2 pontért. Adott az A 2; 4 és a B 3; mínusz 1 pont. Írd fel az AB vektort a koordinátáival! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2023. május · I. rész, 6. feladat, 2 pont): Adott az A(2; 4) és a B(3; −1) pont a koordináta-rendszerben. Írja fel az AB⟶ vektort a koordinátáival! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -85,7 +85,7 @@ Az AB vektor az A-ból indul, és a B-be mutat. A végpont a B, a kezdőpont az 
 
 🎙️ Hangfájl: **04**
 
-A második 2022 májusából, szintén 2 pont. Az ábrán látható kocka A csúcsából kiinduló élvektorok p, q és r. Fejezd ki a segítségükkel a BH vektort! Állítsd meg a videót, és próbáld meg!
+A második 2022 májusából, szintén 2 pont. Az ábrán látható kocka A csúcsából kiinduló élvektorok p, q és r. Fejezd ki a segítségükkel a BH vektort! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: az ABCDEFGH kocka, p = AB, q = AD, r = AE] | 2. feladat ★ (2022. május · I. rész, 9. feladat, 2 pont): Az ábrán látható kocka A csúcsából kiinduló élvektorai p, q és r. Fejezze ki p, q és r segítségével a BH⟶ vektort! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -119,7 +119,7 @@ A B-ből kell eljutnod a H-ba. Az ötlet: csak az éleken menj, mert azokat isme
 
 🎙️ Hangfájl: **06**
 
-A harmadik 2025 májusából, 3 pontért. Az ABCDEF szabályos hatszögben a egyenlő BA, c egyenlő BC. Fejezd ki az a és a c segítségével a CA és a BE vektort! Állítsd meg a videót, és próbáld meg!
+A harmadik 2025 májusából, 3 pontért. Az ABCDEF szabályos hatszögben a egyenlő BA, c egyenlő BC. Fejezd ki az a és a c segítségével a CA és a BE vektort! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: szabályos hatszög, a = BA, c = BC] | 3. feladat ★★ (2025. május · I. rész, 9. feladat, 3 pont): Az ábrán látható ABCDEF szabályos hatszögben a = BA⟶ és c = BC⟶. Fejezze ki a és c vektorok segítségével a CA⟶ és BE⟶ vektorokat! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -171,7 +171,7 @@ A CA vektorhoz menj C-ből B-be, aztán A-ba. C-ből B-be a c visszafelé, mínu
 
 🎙️ Hangfájl: **09**
 
-A negyedik 2020 októberéből, 3 pontért. Az ABCD paralelogramma átlóinak metszéspontja E. Fejezd ki az AB vektort a DA és a DE vektor segítségével! Állítsd meg a videót, és próbáld meg!
+A negyedik 2020 októberéből, 3 pontért. Az ABCD paralelogramma átlóinak metszéspontja E. Fejezd ki az AB vektort a DA és a DE vektor segítségével! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2020. október · II. rész, 17. c), 3 pont): Az A, B, C, D pontok egy paralelogrammát alkotnak, az E pont az átlók metszéspontja.
 c) Fejezze ki az AB⟶ vektort a DA⟶ és DE⟶ vektorok segítségével! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -203,7 +203,7 @@ Az OH-lapon nincs ábra, ezért az első lépés mindig a vázlat. Rajzold be a 
 
 🎙️ Hangfájl: **11**
 
-Az ötödik 2020 májusából, 4 pontért. Egy háromszög csúcsai: A mínusz 8; mínusz 12, B 8; 0 és C mínusz 1; 12. Igazold, hogy a háromszög B csúcsánál derékszög van! Állítsd meg a videót, és próbáld meg!
+Az ötödik 2020 májusából, 4 pontért. Egy háromszög csúcsai: A mínusz 8; mínusz 12, B 8; 0 és C mínusz 1; 12. Igazold, hogy a háromszög B csúcsánál derékszög van! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2020. május · II. rész, 16. c), 4 pont): Egy háromszög csúcsai a koordináta-rendszerben A(−8; −12), B(8; 0) és C(−1; 12).
 c) Igazolja, hogy az ABC háromszög B csúcsánál derékszög van! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -239,7 +239,7 @@ Derékszögnél a skaláris szorzat nulla. A B csúcsnál vagyunk, ezért mindk�
 
 🎙️ Hangfájl: **13**
 
-A hatodik 2021 májusából, szintén 4 pont. Egy háromszög csúcsai: K mínusz 1; 5, L 1; 1, M 5; 3. Igazold, hogy a háromszög L-nél lévő szöge derékszög! Állítsd meg a videót, és próbáld meg!
+A hatodik 2021 májusából, szintén 4 pont. Egy háromszög csúcsai: K mínusz 1; 5, L 1; 1, M 5; 3. Igazold, hogy a háromszög L-nél lévő szöge derékszög! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (2021. május · II. rész, 18. c), 4 pont): Egy háromszög csúcsai: K(−1; 5), L(1; 1), M(5; 3).
 c) Igazolja, hogy a háromszög L-nél lévő szöge derékszög! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -272,7 +272,7 @@ LM⟶ = (5 − 1; 3 − 1) = (4; 2)</sub>
 
 🎙️ Hangfájl: **15**
 
-A hetedik gyakorló feladat. Adott az a 4; 2 és a b t; 6 vektor. a) Milyen t-re párhuzamosak? b) Milyen t-re merőlegesek? c) Mekkora a szögük, ha t egyenlő 2? Állítsd meg a videót, és próbáld meg!
+A hetedik gyakorló feladat. Adott az a 4; 2 és a b t; 6 vektor. a) Milyen t-re párhuzamosak? b) Milyen t-re merőlegesek? c) Mekkora a szögük, ha t egyenlő 2? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (Gyakorló feladat): Adott az a(4; 2) és a b(t; 6) vektor, ahol t valós szám.
 a) Milyen t esetén párhuzamos a két vektor?
 b) Milyen t esetén merőlegesek egymásra?
@@ -288,11 +288,17 @@ c) Mekkora szöget zárnak be, ha t = 2? | [⏸ Állítsd meg a videót! – 5 m
 A b vektor végpontja mindig a 6 magasságú vízszintes vonalon van. A t mondja meg, hogy hol.
 <sub>🖥️ képernyőn: [ábra: az a(4; 2) vektor, a b végpontja az y = 6 egyenesen] | b végpontja a piros vonalon mozog</sub>
 
-▸ a) Párhuzamosak, ha a b az a számszorosa. A második koordináta 2-ről 6-ra háromszorozódik, tehát az első is: 3-szor 4 az 12.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 6 = 3 · 2   ⟶   t = 3 · 4 = 12</sub>
+▸ a) Párhuzamosak, ha a b az a számszorosa. Legyen k-szoros! A második koordinátákból 2k egyenlő 6. Osztok 2-vel: k egyenlő 3.
+<sub>🖥️ képernyőn: 2k = 6   | : 2 | k = 3</sub>
 
-▸ b) Merőlegesek, ha a skaláris szorzat nulla: 4t plusz 12 egyenlő nulla, ebből t egyenlő mínusz 3.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 4t + 2 · 6 = 0   ⟶   t = −3</sub>
+▸ Az első koordináta is háromszorozódik: t egyenlő 4-szer 3, az 12.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | t = 4 · 3 = 12</sub>
+
+▸ b) Merőlegesek, ha a skaláris szorzat nulla: 4-szer t plusz 2-ször 6 egyenlő nulla.
+<sub>🖥️ képernyőn: 4t + 2 · 6 = 0   | − 12</sub>
+
+▸ Kivonok 12-t: 4t egyenlő mínusz 12. Osztok 4-gyel: t egyenlő mínusz 3.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 4t = −12   | : 4 | t = −3</sub>
 
 ▸ Ellenőrzés az ábrán: 12-nél egy egyenesbe esnek, mínusz 3-nál derékszög látszik.
 <sub>🖥️ képernyőn: Ellenőrzés: (12; 6) = 3 · (4; 2),      (4; 2) · (−3; 6) = −12 + 12 = 0</sub>
@@ -313,7 +319,7 @@ c) Ha t egyenlő 2, a b vektor 2; 6. A skaláris szorzat 4-szer 2 plusz 2-szer 6
 <sub>🖥️ képernyőn: |a| = √20,   |b| = √40</sub>
 
 ▸ A koszinusz 20 per gyök 20-szor gyök 40, ez körülbelül 0,7071.
-<sub>🖥️ képernyőn: cos γ = (20)/(√20 · √40) ≈ 0,7071</sub>
+<sub>🖥️ képernyőn: cos γ = (20)/(√20 · √40) | cos γ ≈ 0,7071   | cos⁻¹</sub>
 
 ▸ A szög 45 fok, méghozzá pontosan, mert a gyök 20 per gyök 40 éppen 1 per gyök 2.
 <sub>🖥️ képernyőn: ✓ γ = 45°</sub>
@@ -327,7 +333,7 @@ c) Ha t egyenlő 2, a b vektor 2; 6. A skaláris szorzat 4-szer 2 plusz 2-szer 6
 
 🎙️ Hangfájl: **18**
 
-A nyolcadik is gyakorló feladat. Egy háromszög csúcsai: A mínusz 2; mínusz 1, B 4; 1 és C 1; 5. Számítsd ki a háromszög szögeit tizedfokra kerekítve! Állítsd meg a videót, és próbáld meg!
+A nyolcadik is gyakorló feladat. Egy háromszög csúcsai: A mínusz 2; mínusz 1, B 4; 1 és C 1; 5. Számítsd ki a háromszög szögeit tizedfokra kerekítve! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Egy háromszög csúcsai: A(−2; −1), B(4; 1) és C(1; 5).
 Számítsd ki a háromszög szögeit tizedfokra kerekítve! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -345,7 +351,7 @@ A terv: két szöget skaláris szorzattal, a harmadikat a 180 fokos szögösszeg
 <sub>🖥️ képernyőn: 6 · 3 + 2 · 6 = 30;   √40 és √45</sub>
 
 ▸ A koszinusz 30 per gyök 40-szer gyök 45, körülbelül 0,7071.
-<sub>🖥️ képernyőn: cos α = (30)/(√40 · √45) ≈ 0,7071</sub>
+<sub>🖥️ képernyőn: cos α = (30)/(√40 · √45) | cos α ≈ 0,7071   | cos⁻¹</sub>
 
 ▸ Az alfa tehát 45 fok.
 <sub>🖥️ képernyőn: ✓ α = 45°</sub>
@@ -362,12 +368,14 @@ A terv: két szöget skaláris szorzattal, a harmadikat a 180 fokos szögösszeg
 A B csúcsnál a vektorok a B-ből indulnak. BA mínusz 6; mínusz 2, BC mínusz 3; 4.
 <sub>🖥️ képernyőn: [ábra: az A(−2; −1), B(4; 1), C(1; 5) háromszög] | [ábra: új rész megjelenik] | BA⟶ = (−6; −2),   BC⟶ = (−3; 4)</sub>
 
-▸ A skaláris szorzat 18 mínusz 8, az 10. A hosszak gyök 40 és 5. A koszinusz körülbelül 0,3162, a béta 71,6 fok.
-<sub>🖥️ képernyőn: cos β = (10)/(√40 · 5) ≈ 0,3162
-β ≈ 71,6°</sub>
+▸ A skaláris szorzat 18 mínusz 8, az 10. A hosszak gyök 40 és 5. A koszinusz 10 per gyök 40-szer 5, körülbelül 0,3162.
+<sub>🖥️ képernyőn: cos β = (10)/(√40 · 5) | cos β ≈ 0,3162   | cos⁻¹</sub>
+
+▸ A béta tehát körülbelül 71,6 fok.
+<sub>🖥️ képernyőn: β ≈ 71,6°</sub>
 
 ▸ A gamma a maradék: 180 mínusz 45 mínusz 71,6, az 63,4 fok.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | γ ≈ 180° − 45° − 71,6° = 63,4°</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | γ ≈ 180° − 45° − 71,6° | γ ≈ 63,4°</sub>
 
 ▸ Ellenőrzés a C csúcsnál: a mínusz 3; mínusz 6 és a 3; mínusz 4 skaláris szorzata 15, a koszinusz 15 per gyök 45-ször 5, ebből is 63,4 fok jön ki.
 <sub>🖥️ képernyőn: Ellenőrzés: cos γ = (15)/(√45 · 5) ≈ 0,4472</sub>

@@ -1,7 +1,7 @@
 // Érettségi · 16. Valószínűség · 16.2 Események, „legalább egy”, függetlenség · FELADATMEGOLDÁS (középszint)
 // Hivatalos (OH): 2020. okt. 16. d), 2023. okt. 18. c), 2024. máj. 17. c); a többi saját gyakorló feladat.
 // Párja: ../tananyag, a példáit nem ismétli. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 22.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, pontok, V, telj, S, KARTYA, GY, TR, M, SZIN, OSSZ, KEDV, MODELL, P, ELL, OTLET, MIT, KEZD } = require('../../kozos16');
+const { sor, lev, kiemelt, jegyzet, eredmeny, valasz, pontok, V, telj, S, KARTYA, GY, TR, M, SZIN, OSSZ, KEDV, MODELL, P, ELL, OTLET, MIT, KEZD } = require('../../kozos16');
 const { venn2 } = require('../abrak162');
 
 const F1 = V.fa({ dx: 190, gyerek: [
@@ -143,9 +143,11 @@ module.exports = {
     ] },
     // 19
     { kicker: '8. feladat', title: '8. megoldás: ismeretlen a kitevőben', steps: [
-      S('Megint legalább egy! Az ellentett: n sorsjegy közül egyik sem nyer. Ez 0,95 az n-ediken.', sor('blue', '1', 'P(legalább egy nyerő) = 1 − 0,95<sup>n</sup>')),
-      S('Ennek kell 0,5-nél nagyobbnak lennie, tehát 0,95 az n-ediken kisebb, mint 0,5.', sor('purple', '2', '1 − 0,95<sup>n</sup> > 0,5   ⟶   0,95<sup>n</sup> < 0,5')),
-      S('Logaritmussal: a határ körülbelül 13,5. Próbálgatással is megy: 13-nál 0,513, 14-nél 0,488.', sor('amber', '3', '0,95<sup>13</sup> ≈ 0,513      0,95<sup>14</sup> ≈ 0,488')),
+      S('Megint legalább egy! Az ellentett: n sorsjegy közül egyik sem nyer. Ennek az esélye 0,95 az n-ediken, a legalább egy nyerőé tehát 1 mínusz 0,95 az n-ediken.', sor('blue', '1', 'P(legalább egy nyerő) = 1 − 0,95<sup>n</sup>')),
+      S('Ennek kell 0,5-nél nagyobbnak lennie. Mindkét oldalból levonunk 1-et.', lev('1 − 0,95<sup>n</sup>', '0,5', '− 1', { jel: '&gt;' })),
+      S('Szorzunk mínusz 1-gyel. Negatív számmal szorzunk, ezért a relációjel megfordul: 0,95 az n-ediken kisebb, mint 0,5.', lev('−0,95<sup>n</sup>', '−0,5', '· (−1),   a jel megfordul', { jel: '&gt;' }), lev('0,95<sup>n</sup>', '0,5', 'lg', { jel: '&lt;' })),
+      S('Az ismeretlen a kitevőben van, ezért mindkét oldal logaritmusát vesszük. A lg 0,95 negatív, így az osztásnál a jel megint megfordul: n nagyobb, mint körülbelül 13,5.', lev('n · lg 0,95', 'lg 0,5', ': lg 0,95,   a jel megfordul', { jel: '&lt;' }), lev('n', `${P('lg 0,5', 'lg 0,95')} ≈ 13,5`, null, { jel: '&gt;' })),
+      S('Próbálgatással is megy: 0,95 a tizenharmadikon 0,513, a tizennegyediken már csak 0,488.', ELL('0,95<sup>13</sup> ≈ 0,513      0,95<sup>14</sup> ≈ 0,488')),
       S('Tehát legalább 14 sorsjegy kell.', valasz('legalább <b>14 sorsjegy</b>')),
       S('Tipikus hiba: 10-szer 0,05 az 0,5, tehát 10 vagy 11 elég. Tíznél valójában csak 0,401 az esély!', jegyzet('10 · 0,05 = 0,5? Nem! 1 − 0,95<sup>10</sup> ≈ 0,401')),
     ] },

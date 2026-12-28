@@ -54,7 +54,7 @@ Szia! István vagyok. Az előző videóban megtanultad a távolság és a felez�
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2022 májusából, 2 pontért. Számítsd ki az A 5; mínusz 3 és B 1; 0 pontok távolságát! Állítsd meg a videót, és próbáld meg!
+Az első feladat 2022 májusából, 2 pontért. Számítsd ki az A 5; mínusz 3 és B 1; 0 pontok távolságát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2022. május · I. rész, 8. feladat, 2 pont): Számítsa ki az A(5; –3) és B(1; 0) pontok távolságát! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -74,7 +74,7 @@ Rajzolj vázlatot! A két pont között 4 a vízszintes különbség.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | y: −3 − 0 = −3</sub>
 
 ▸ Gyök 16 plusz 9, az gyök 25, tehát 5.
-<sub>🖥️ képernyőn: AB = √(4² + (−3)²) = √25 = 5</sub>
+<sub>🖥️ képernyőn: AB = √(4² + (−3)²) | AB = √25 | AB = 5</sub>
 
 ▸ A távolság 5 egység. Ez 2 pont.
 <sub>🖥️ képernyőn: ✓ AB = 5   (2 pont)</sub>
@@ -88,7 +88,7 @@ Rajzolj vázlatot! A két pont között 4 a vízszintes különbség.
 
 🎙️ Hangfájl: **04**
 
-A második 2024 októberéből, 2 pontért. Egy másodfokú függvény grafikonjára illeszkedik a P 2; mínusz 3 és a Q 6; 5 pont. Számítsd ki a P és a Q pont távolságát! Állítsd meg a videót, és próbáld meg!
+A második 2024 októberéből, 2 pontért. Egy másodfokú függvény grafikonjára illeszkedik a P 2; mínusz 3 és a Q 6; 5 pont. Számítsd ki a P és a Q pont távolságát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2024. október · II. rész, 14. c), 2 pont): Adott az f: ℝ → ℝ, f(x) = (x − 3)² − 4 függvény. (…)
 Az f függvény grafikonjára illeszkedik a P(2; –3) és a Q(6; 5) pont.
 c) Számítsa ki a P és a Q pont távolságát! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -110,7 +110,7 @@ Az x-ek különbsége 6 mínusz 2, az 4.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | y: 5 − (−3) = 8</sub>
 
 ▸ Gyök 16 plusz 64, vagyis gyök 80. Ez körülbelül 8,94.
-<sub>🖥️ képernyőn: PQ = √(4² + 8²) = √80 ≈ 8,94</sub>
+<sub>🖥️ képernyőn: PQ = √(4² + 8²) | PQ = √80 | PQ ≈ 8,94</sub>
 
 ▸ Ez 2 pont.
 <sub>🖥️ képernyőn: ✓ PQ = √80 ≈ 8,94   (2 pont)</sub>
@@ -124,7 +124,7 @@ Az x-ek különbsége 6 mínusz 2, az 4.
 
 🎙️ Hangfájl: **06**
 
-A harmadik 2020 májusából, 3 pontért. Egy háromszög csúcsai A mínusz 8; mínusz 12, B 8; 0 és C mínusz 1; 12. Az A pontnak a B pontra vonatkozó tükörképe a D pont. Számítsd ki a D pont koordinátáit! Állítsd meg a videót, és próbáld meg!
+A harmadik 2020 májusából, 3 pontért. Egy háromszög csúcsai A mínusz 8; mínusz 12, B 8; 0 és C mínusz 1; 12. Az A pontnak a B pontra vonatkozó tükörképe a D pont. Számítsd ki a D pont koordinátáit! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (2020. május · II. rész, 16. a), 3 pont): Egy háromszög csúcsai a koordináta-rendszerben A(–8; –12), B(8; 0) és C(–1; 12).
 Az A pontnak a B pontra vonatkozó tükörképe a D pont.
 a) Számítsa ki a D pont koordinátáit! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -160,7 +160,7 @@ A-ból B-be 16-ot lépsz jobbra és 12-t felfelé.
 
 🎙️ Hangfájl: **08**
 
-A negyedik 2022 októberéből, 3 pontért. Adott egy háromszög három csúcsa: A 1; 2, B 5; 0 és C 6; 7. Igazold, hogy az ABC háromszög egyenlő szárú! Állítsd meg a videót, és próbáld meg!
+A negyedik 2022 októberéből, 3 pontért. Adott egy háromszög három csúcsa: A 1; 2, B 5; 0 és C 6; 7. Igazold, hogy az ABC háromszög egyenlő szárú! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★ (2022. október · II. rész, 18. c), 3 pont): Adott egy háromszög három csúcsa a koordinátasíkon: A(1; 2), B(5; 0) és C(6; 7).
 c) Igazolja, hogy az ABC háromszög egyenlő szárú! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -213,7 +213,7 @@ Az ábrán az AC és a BC tűnik egyformának. De az ábra nem bizonyíték, sz�
 
 🎙️ Hangfájl: **11**
 
-Az ötödik feladat. A térképen az A falu a mínusz 7; 2, a B falu az 5; 8 pontban van, egy egység 1 kilométer. A két falut egyenes út köti össze, és két buszmegálló három egyenlő részre osztja. Hol vannak a megállók, és milyen messze van egymástól két szomszédos megálló? Állítsd meg a videót, és próbáld meg!
+Az ötödik feladat. A térképen az A falu a mínusz 7; 2, a B falu az 5; 8 pontban van, egy egység 1 kilométer. A két falut egyenes út köti össze, és két buszmegálló három egyenlő részre osztja. Hol vannak a megállók, és milyen messze van egymástól két szomszédos megálló? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Az A(−7; 2) és a B(5; 8) falut egyenes út köti össze (1 egység = 1 km). Az úton két buszmegálló van, ezek három egyenlő részre osztják az utat.
 Add meg a megállók koordinátáit! Hány km-re van egymástól a két megálló? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -248,7 +248,7 @@ Az AB vektor 12; 6. Egy lépés ennek a harmada: 4; 2.
 
 🎙️ Hangfájl: **13**
 
-A hatodik feladat visszafelé kérdez. Az A mínusz 3; 2 és a B 5; y pont távolsága 10 egység. Mennyi lehet az y? Állítsd meg a videót, és próbáld meg!
+A hatodik feladat visszafelé kérdez. Az A mínusz 3; 2 és a B 5; y pont távolsága 10 egység. Mennyi lehet az y? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (Gyakorló feladat): Az A(−3; 2) és a B(5; y) pont távolsága 10 egység.
 Mennyi lehet az y értéke? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -265,14 +265,14 @@ Mennyi lehet az y értéke? | [⏸ Állítsd meg a videót! – 5 mp-es visszasz
 A B pont valahol az x egyenlő 5 függőleges egyenesen van. Az A-tól ez vízszintesen 5 mínusz mínusz 3, vagyis 8 egység.
 <sub>🖥️ képernyőn: [ábra: az A(−3; 2) pont és az x = 5 függőleges egyenes] | [ábra: új rész megjelenik] | x: 5 − (−3) = 8</sub>
 
-▸ A távolság négyzete 100: 64 plusz y mínusz 2 a négyzeten egyenlő 100.
-<sub>🖥️ képernyőn: 8² + (y − 2)² = 10²   ⟶   (y − 2)² = 36</sub>
+▸ A távolság négyzete 10 a négyzeten, vagyis 100: 64 plusz y mínusz 2 a négyzeten egyenlő 100. Kivonok 64-et: y mínusz 2 a négyzeten egyenlő 36.
+<sub>🖥️ képernyőn: 8² + (y − 2)² = 10²   | − 64 | (y − 2)² = 36   | √</sub>
 
-▸ Az y mínusz 2 lehet 6, ekkor y egyenlő 8.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | y − 2 = 6   ⟶   y = 8</sub>
+▸ Gyököt vonok: az y mínusz 2 lehet 6. Hozzáadok 2-t: y egyenlő 8.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | y − 2 = 6   | + 2 | y = 8</sub>
 
-▸ De lehet mínusz 6 is, ekkor y egyenlő mínusz 4.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | y − 2 = −6   ⟶   y = −4</sub>
+▸ De lehet mínusz 6 is, hiszen annak is 36 a négyzete. Hozzáadok 2-t: y egyenlő mínusz 4.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | y − 2 = −6   | + 2 | y = −4</sub>
 
 ▸ Két megoldás van: 8 és mínusz 4.
 <sub>🖥️ képernyőn: ✓ y = 8   vagy   y = −4</sub>
@@ -286,7 +286,7 @@ A B pont valahol az x egyenlő 5 függőleges egyenesen van. Az A-tól ez vízsz
 
 🎙️ Hangfájl: **15**
 
-A hetedik feladat. Az ABCD paralelogramma három csúcsa: A mínusz 3; 2, B 2; mínusz 1, C 6; 3. a) Add meg a D csúcsot! b) Hol metszik egymást az átlók? c) Téglalap-e a négyszög? Állítsd meg a videót, és próbáld meg!
+A hetedik feladat. Az ABCD paralelogramma három csúcsa: A mínusz 3; 2, B 2; mínusz 1, C 6; 3. a) Add meg a D csúcsot! b) Hol metszik egymást az átlók? c) Téglalap-e a négyszög? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (Gyakorló feladat): Az ABCD paralelogramma három csúcsa A(−3; 2), B(2; −1) és C(6; 3).
 a)  Add meg a D csúcs koordinátáit!
 b)  Hol metszik egymást az átlók?
@@ -323,7 +323,7 @@ D egyenlő A plusz C mínusz B. Mínusz 3 plusz 6 mínusz 2 az 1, 2 plusz 3 plus
 
 🎙️ Hangfájl: **17**
 
-A nyolcadik a legösszetettebb. Az ABC háromszög két csúcsa A mínusz 3; mínusz 2 és B 5; 2, a súlypontja S 1; 2. a) Add meg a C csúcsot! b) Igazold, hogy a háromszög egyenlő szárú! c) Számítsd ki a területét! Állítsd meg a videót, és próbáld meg!
+A nyolcadik a legösszetettebb. Az ABC háromszög két csúcsa A mínusz 3; mínusz 2 és B 5; 2, a súlypontja S 1; 2. a) Add meg a C csúcsot! b) Igazold, hogy a háromszög egyenlő szárú! c) Számítsd ki a területét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Az ABC háromszög két csúcsa A(−3; −2) és B(5; 2), a súlypontja S(1; 2).
 a)  Add meg a C csúcs koordinátáit!
 b)  Igazold, hogy a háromszög egyenlő szárú!

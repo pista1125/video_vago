@@ -104,7 +104,7 @@ Milyen messze van egymástól az A mínusz 3; mínusz 1 és a B 5; 5 pont? A rá
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 5 − (−3) = 8,   5 − (−1) = 6</sub>
 
 ▸ Ez egy derékszögű háromszög, a keresett távolság az átfogója. Pitagorasz-tétel: gyök 64 plusz 36, vagyis gyök 100, az 10.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | d = √(8² + 6²) = √100 = 10</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | d = √(8² + 6²) | d = √100 | d = 10</sub>
 
 ▸ Általában is így megy: a két koordináta-különbség négyzetének összege, és ebből gyök. Ez éppen az AB vektor hossza az előző videóból.
 <sub>🖥️ képernyőn: Két pont távolsága: d = √((b₁ − a₁)² + (b₂ − a₂)²)</sub>
@@ -178,7 +178,7 @@ Tükrözd az A mínusz 2; 5 pontot a K 2; 3 pontra! Most nem a közepet keresed,
 
 🎙️ Hangfájl: **08**
 
-Most te jössz! Adott az A mínusz 2; 6 és a B 10; 1 pont. a) Milyen messze vannak egymástól? b) Hol van a szakasz felezőpontja? c) Hová kerül az A, ha a B-re tükrözöd? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Adott az A mínusz 2; 6 és a B 10; 1 pont. a) Milyen messze vannak egymástól? b) Hol van a szakasz felezőpontja? c) Hová kerül az A, ha a B-re tükrözöd? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: A(−2; 6),   B(10; 1)
 a)  AB = ?
 b)  Az AB szakasz felezőpontja: F = ?
@@ -260,8 +260,11 @@ A háromszög súlypontja a három súlyvonal közös pontja. A koordinátája m
 ▸ Miért? A súlypont a súlyvonalat a csúcstól mérve 2 az 1-hez arányban osztja, vagyis harmadolópont, az oldalfelezőhöz közelebbi.
 <sub>🖥️ képernyőn: AS : SF = 2 : 1,   az S harmadolópont</sub>
 
-▸ Ha az S és két csúcs adott, a harmadik csúcs a háromszoros S mínusz a másik kettő.
-<sub>🖥️ képernyőn: C = 3S − A − B</sub>
+▸ És ha a C csúcs hiányzik? Az S a három csúcs összegének a harmada. Mindkét oldalt megszorzom 3-mal: 3S egyenlő A plusz B plusz C.
+<sub>🖥️ képernyőn: S = (A + B + C)/(3)   | · 3 | 3S = A + B + C   | − A − B</sub>
+
+▸ Kivonom az A-t és a B-t: a C egyenlő 3S mínusz A mínusz B.
+<sub>🖥️ képernyőn: 3S − A − B = C</sub>
 
 ▸ Kettővel ne ossz: három pont átlaga hárommal osztva jön ki!
 <sub>🖥️ képernyőn: Súlypont: S = ((a₁ + b₁ + c₁)/(3); (a₂ + b₂ + c₂)/(3))</sub>
@@ -281,8 +284,11 @@ Az ABCD paralelogramma három csúcsa adott: A mínusz 2; 1, B 3; mínusz 1, C 6
 ▸ A második út: az átlók felezik egymást. Az AC közepe 2; 2, és a BD közepe is 2; 2.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | Ellenőrzés: AC közepe (2; 2),   BD közepe (2; 2)</sub>
 
-▸ Ebből jön a gyors képlet: a szemközti csúcsok összege egyenlő, tehát D egyenlő A plusz C mínusz B.
-<sub>🖥️ képernyőn: Szemközti csúcsok: A + C = B + D   ⟶   D = A + C − B</sub>
+▸ Ebből jön a gyors képlet: a szemközti csúcsok összege egyenlő. A plusz C egyenlő B plusz D.
+<sub>🖥️ képernyőn: A + C = B + D   | − B</sub>
+
+▸ Mindkét oldalból kivonom a B-t: a D egyenlő A plusz C mínusz B.
+<sub>🖥️ képernyőn: A + C − B = D</sub>
 
 ---
 
@@ -348,7 +354,7 @@ négyzet: 4 egyenlő oldal + egyenlő átlók</sub>
 
 🎙️ Hangfájl: **17**
 
-Most te jössz! Az ABCD paralelogramma három csúcsa: A mínusz 3; mínusz 1, B 1; mínusz 3, C 3; 1. a) Hol van a D? b) Igazold, hogy a négyszög négyzet! c) Mekkora a területe? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az ABCD paralelogramma három csúcsa: A mínusz 3; mínusz 1, B 1; mínusz 3, C 3; 1. a) Hol van a D? b) Igazold, hogy a négyszög négyzet! c) Mekkora a területe? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: ABCD paralelogramma:   A(−3; −1),   B(1; −3),   C(3; 1)
 a)  D = ?
 b)  Igazold, hogy ABCD négyzet!

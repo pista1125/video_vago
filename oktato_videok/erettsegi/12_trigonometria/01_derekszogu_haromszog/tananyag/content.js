@@ -2,7 +2,7 @@
 // Forrás: skillup-academy/src/components/math/graduation/topics/12-trigonometria/01-derekszogu-haromszog (theory.tsx, examples.tsx)
 // Csak elmélet és kidolgozott minták; a hivatalos érettségi feladatok a párjában vannak: ../feladatmegoldas.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 21. Ábrák: ../abrak121.js.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, fej, tabla, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, fej, tabla, SZUNET, lev } = require('../../../../engine/elemek');
 const D = require('../abrak121');
 
 const telj = (e) => ({ ...e, teljes: true });
@@ -83,8 +83,8 @@ module.exports = {
     ] },
     // 7
     { kicker: 'Gyakorlás', title: 'Megoldás: a 9, 12, 15-ös háromszög', steps: [
-      { say: 'Először kell az átfogó. Pitagorasz-tétellel: 81 plusz 144 az 225, a gyöke 15.',
-        show: [AB('k', F912, 'derékszögű háromszög 9 és 12 cm-es befogóval', 600), cs('k', { mutat: ['atfogo'] }), sor('blue', '1', `c = √(${N(9)} + ${N(12)}) = √225 = 15 cm`)] },
+      { say: 'Először kell az átfogó. Pitagorasz-tétellel: c négyzet egyenlő 9 a négyzeten plusz 12 a négyzeten. 81 plusz 144, az 225. Gyököt vonok, és mivel c pozitív, c egyenlő 15.',
+        show: [AB('k', F912, 'derékszögű háromszög 9 és 12 cm-es befogóval', 600), cs('k', { mutat: ['atfogo'] }), lev(N('c'), `${N(9)} + ${N(12)}`), lev(N('c'), '225', '√   (c &gt; 0)'), lev('c', '15 cm')] },
       { say: 'Az alfához a 9 a szemközti, a 12 a melletti. A szinusz 9 per 15, a koszinusz 12 per 15, a tangens 9 per 12.',
         show: sor('purple', 'α', `sin α = ${tort(3, 5)}    cos α = ${tort(4, 5)}    tg α = ${tort(3, 4)}`) },
       { say: 'A bétánál csere: a 12 a szemközti, és a 9 a melletti.', show: sor('green', 'β', `sin β = ${tort(4, 5)}    cos β = ${tort(3, 5)}    tg β = ${tort(4, 3)}`) },
@@ -122,16 +122,16 @@ module.exports = {
     { kicker: 'Recept', title: 'Oldal kiszámítása három lépésben', steps: [
       { say: 'Egy derékszögű háromszög egyik szöge 38 fok, a mellette lévő befogó 14 centi. Mekkora a másik két oldal?', show: AB('o', F38, 'derékszögű háromszög, 38 fokos szög, melletti befogó 14 cm', 600) },
       { say: 'A recept: első lépés, nevezd meg az ismert és a keresett oldalt! Az ismert a melletti, az a oldal a szemközti.', show: sor('blue', '1', 'ismert: <b>melletti</b> (14)    keresett: <b>szemközti</b> (a)') },
-      { say: 'Második lépés: melyik szögfüggvényben van ez a kettő? A tangensben. Írd fel a törtet!', show: sor('purple', '2', `szemközti + melletti ⟶ tangens:   tg 38° = ${tort('a', 14)}`) },
-      { say: 'Harmadik lépés: rendezd! Az a a számlálóban van, tehát szorzol: 14-szer tangens 38 fok, körülbelül 10,94 centi.', show: sor('green', '3', 'a = 14 · tg 38° ≈ <b>10,94 cm</b>') },
+      { say: 'Második lépés: melyik szögfüggvényben van ez a kettő? A tangensben. Írd fel a törtet: a per 14 egyenlő tangens 38 fok.', show: [sor('purple', '2', 'szemközti + melletti   ⟶   <b>tangens</b>'), lev(tort('a', 14), 'tg 38°', '· 14')] },
+      { say: 'Harmadik lépés: rendezd! Az a a számlálóban van, tehát mindkét oldalt megszorzom 14-gyel: a egyenlő 14-szer tangens 38 fok. Ez körülbelül 10,94 centi.', show: [lev('a', '14 · tg 38°'), lev('a', '10,94 cm', null, { jel: '≈' })] },
       { say: 'Így választasz: szemközti és átfogó, szinusz. Melletti és átfogó, koszinusz. Szemközti és melletti, tangens.',
         show: telj(kiemelt('amber', 'Melyiket válaszd?', 'szemközti, átfogó: <b>sin</b>     melletti, átfogó: <b>cos</b>     a két befogó: <b>tg</b>')) },
     ] },
     // 12
     { kicker: 'Recept', title: 'Ha a keresett oldal a nevezőben van', steps: [
-      { say: 'Maradt az átfogó. Az ismert a melletti, 14, a keresett az átfogó: ez a koszinusz.', show: [AB('o', F38, 'derékszögű háromszög, 38 fokos szög, melletti befogó 14 cm', 600), sor('blue', '1', `melletti + átfogó:   cos 38° = ${tort(14, 'c')}`)] },
-      { say: 'Most a keresett oldal a nevezőben van! Szorozz c-vel, aztán ossz koszinusz 38 fokkal.', show: sor('purple', '2', `c · cos 38° = 14   ⟶   c = ${tort(14, 'cos 38°')}`) },
-      { say: 'Ez körülbelül 17,77 centi.', show: sor('green', '3', 'c ≈ <b>17,77 cm</b>') },
+      { say: 'Maradt az átfogó. Az ismert a melletti, 14, a keresett az átfogó: ez a koszinusz. Koszinusz 38 fok egyenlő 14 per c.', show: [AB('o', F38, 'derékszögű háromszög, 38 fokos szög, melletti befogó 14 cm', 600), sor('blue', '•', 'melletti + átfogó   ⟶   <b>koszinusz</b>'), lev('cos 38°', tort(14, 'c'), '· c')] },
+      { say: 'Most a keresett oldal a nevezőben van! Mindkét oldalt megszorzom c-vel: c-szer koszinusz 38 fok egyenlő 14.', show: lev('c · cos 38°', '14', ': cos 38°') },
+      { say: 'Aztán osztok koszinusz 38 fokkal: c egyenlő 14 per koszinusz 38 fok. Ez körülbelül 17,77 centi.', show: [lev('c', tort(14, 'cos 38°')), lev('c', '17,77 cm', null, { jel: '≈' })] },
       { say: 'Ellenőrizz! Az átfogó a leghosszabb: 17,77 nagyobb, mint 14. És Pitagorasszal is kijön.', show: ELL(`√(${N(14)} + ${N('10,94')}) ≈ 17,77 ✓`) },
       { say: 'Ha szorzol osztás helyett, 11,03 jön ki: az átfogó rövidebb lenne a befogónál. Ez lehetetlen, tehát rögtön észreveszed a hibát.',
         show: telj(jegyzet('14 · cos 38° ≈ 11,03? Az átfogó nem lehet rövidebb a befogónál!')) },
@@ -140,9 +140,9 @@ module.exports = {
     { kicker: 'Visszafelé', title: 'Szög kiszámítása két oldalból', steps: [
       { say: 'Egy 6,5 méteres létra 5,8 méter magasra ér fel a falon. Mekkora szöget zár be a talajjal?',
         show: AB('l', D.letra({ l: 6.5, m: 5.8, hossz: '6,5 m', mag: '5,8 m', szog: 'α' }), 'falnak támasztott létra, hossza 6,5 m, a falon 5,8 m magasra ér', 520) },
-      { say: 'A létra az átfogó, a fal a szemközti befogó: ez a szinusz. 5,8 osztva 6,5-del, körülbelül 0,8923.', show: sor('blue', '1', `sin α = ${tort('5,8', '6,5')} ≈ 0,8923`) },
-      { say: 'Melyik szögnek ennyi a szinusza? Ezt a számológép visszakereső gombja mondja meg: shift, aztán szinusz.', show: sor('purple', '2', `SHIFT + sin:   sin<sup>−1</sup>(0,8923)`) },
-      { say: 'Az eredmény körülbelül 63,2 fok.', show: sor('green', '3', 'α ≈ <b>63,2°</b>') },
+      { say: 'A létra az átfogó, a fal a szemközti befogó: ez a szinusz. Szinusz alfa egyenlő 5,8 per 6,5.', show: lev('sin α', tort('5,8', '6,5')) },
+      { say: 'Elosztva körülbelül 0,8923. Melyik szögnek ennyi a szinusza? Ezt a számológép visszakereső gombja mondja meg: shift, aztán szinusz.', show: lev('sin α', '0,8923', 'SHIFT + sin', { jel: '≈' }) },
+      { say: 'Az eredmény körülbelül 63,2 fok.', show: lev('α', '63,2°', null, { jel: '≈' }) },
       { say: 'Előtte ellenőrizd a gépet: fok módban legyen, a kijelzőn D vagy DEG betűkkel. Próba: a 30 fok szinusza pontosan 0,5.',
         show: sor('amber', '🧮', 'próba: sin 30 = <b>0,5</b> ⟶ fok (DEG) mód') },
       { say: 'Ha mínusz 0,988 jön ki, a gép radiánban számol. Állítsd át!', show: telj(jegyzet('sin 30 = −0,988? A géped radián módban van!')) },
@@ -151,9 +151,10 @@ module.exports = {
     { kicker: 'Szöveges feladat', title: 'Emelkedési szög', steps: [
       { say: 'Egy torony aljától 45 méterre állsz, a szemed 1,7 méter magasan van.', show: AB('e', D.emelkedesi(), 'torony, tőle 45 méterre egy megfigyelő', 640) },
       { say: 'A torony tetejét 34 fokos emelkedési szögben látod. Az emelkedési szöget mindig a vízszinteshez mérjük, felfelé.', show: [cs('e', { mutat: ['latas'] }), sor('purple', '1', 'emelkedési szög: a <b>vízszinteshez</b> mérve, felfelé')] },
-      { say: 'A szemmagasság fölötti rész x. Ez a szemközti befogó, a 45 a melletti: tangens. 45-ször tangens 34 fok, az 30,35 méter.',
-        show: [cs('e', { mutat: ['h1'] }), sor('blue', '2', `tg 34° = ${tort('x', 45)}   ⟶   x ≈ 30,35 m`)] },
-      { say: 'De ez még nem a torony! A szemmagasságot hozzá kell adni: 30,35 plusz 1,7, körülbelül 32,1 méter.', show: [cs('e', { mutat: ['h2'] }), sor('green', '3', '30,35 + 1,7 = 32,05 m')] },
+      { say: 'A szemmagasság fölötti rész x. Ez a szemközti befogó, a 45 a melletti: tangens. x per 45 egyenlő tangens 34 fok.',
+        show: [cs('e', { mutat: ['h1'] }), lev(tort('x', 45), 'tg 34°', '· 45')] },
+      { say: 'Mindkét oldalt megszorzom 45-tel: x egyenlő 45-ször tangens 34 fok, az 30,35 méter.', show: [lev('x', '45 · tg 34°'), lev('x', '30,35 m', null, { jel: '≈' })] },
+      { say: 'De ez még nem a torony! A szemmagasságot hozzá kell adni: 30,35 plusz 1,7, körülbelül 32,1 méter.', show: [cs('e', { mutat: ['h2'] }), sor('green', '2', '30,35 + 1,7 = 32,05 m')] },
       { say: 'A torony tehát körülbelül 32,1 méter magas.', show: [valasz('a torony ≈ <b>32,1 m</b>'), telj(jegyzet('Ha a szemmagasságot megadják, a végén add hozzá!'))] },
     ] },
     // 15
@@ -161,15 +162,16 @@ module.exports = {
       { say: 'Most te vagy fent! Egy 40 méter magas torony tetejéről lenézel egy autóra.', show: AB('j', D.lejtesi(), '40 méter magas torony, lent egy autó', 640) },
       { say: 'A lejtési szög 24 fok. Ezt is a vízszinteshez mérjük, csak lefelé.', show: [cs('j', { mutat: ['lejt'] }), sor('purple', '1', 'lejtési szög: a vízszinteshez mérve, <b>lefelé</b>')] },
       { say: 'Az autónál ugyanekkora szög van, mert a két vízszintes párhuzamos: ezek váltószögek.', show: [cs('j', { mutat: ['valto'] }), sor('blue', '2', 'váltószögek ⟶ az autónál is 24°')] },
-      { say: 'A 40 a szemközti, a távolság a melletti befogó. A d a nevezőben van, tehát osztunk: 40 per tangens 24 fok, körülbelül 89,8 méter.',
-        show: [sor('green', '3', `tg 24° = ${tort(40, 'd')}   ⟶   d = ${tort(40, 'tg 24°')}`), valasz('d ≈ <b>89,8 m</b>')] },
+      { say: 'A 40 a szemközti, a d távolság a melletti befogó: tangens 24 fok egyenlő 40 per d. A d a nevezőben van, ezért szorzok d-vel: d-szer tangens 24 fok egyenlő 40.',
+        show: [lev('tg 24°', tort(40, 'd'), '· d'), lev('d · tg 24°', '40', ': tg 24°')] },
+      { say: 'Osztok tangens 24 fokkal: d egyenlő 40 per tangens 24 fok, körülbelül 89,8 méter.', show: [lev('d', tort(40, 'tg 24°')), valasz('d ≈ <b>89,8 m</b>')] },
       { say: 'Vigyázz: a 24 fok nem a torony fala és a látósugár közötti szög! Az 90 mínusz 24, vagyis 66 fok.', show: telj(jegyzet('A fal és a látósugár szöge 90° − 24° = 66°, nem 24°!')) },
     ] },
     // 16
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: a 12%-os emelkedő', steps: [
       { say: 'És itt a videó eleji kérdés! Mit jelent a 12 százalék? Amíg vízszintesen 100 métert haladsz, 12 métert emelkedsz.',
         show: [AB('f', D.emelkedo(), 'lejtő: vízszintesen 100 m, függőlegesen 12 m', 720), cs('f', { mutat: ['adat'] }), sor('blue', '1', `12% = ${tort('12 m', '100 m')}`)] },
-      { say: 'A 12 a szemközti befogó, a 100 a melletti. A hányadosuk éppen a hajlásszög tangense!', show: [cs('f', { mutat: ['szog'] }), sor('purple', '2', `tg α = ${tort(12, 100)} = 0,12`)] },
+      { say: 'A 12 a szemközti befogó, a 100 a melletti. A hányadosuk éppen a hajlásszög tangense: 12 per 100, vagyis 0,12.', show: [cs('f', { mutat: ['szog'] }), lev('tg α', tort(12, 100)), lev('tg α', '0,12', 'SHIFT + tan')] },
       { say: 'Visszakeresve az alfa körülbelül 6,8 fok.', show: valasz('α ≈ <b>6,8°</b>') },
       { say: 'Tehát nem 12 fok, és nem is a 90 fok 12 százaléka, ami 10,8 lenne. A százalék a tangens, nem a szög!', show: sor('red', '✗', 'nem 12°,   és nem 0,12 · 90° = 10,8°') },
       { say: 'Akkor hány fokos a 100 százalékos emelkedő? A tangense 1, tehát 45 fok, nem pedig függőleges fal.', show: telj(jegyzet('100%-os emelkedő: tg α = 1 ⟶ α = 45°, nem 90°!')) },
@@ -179,8 +181,9 @@ module.exports = {
       { say: 'Sokszor nincs is derékszögű háromszög az ábrán: neked kell behúznod. Egy 15 centi sugarú kör húrjához 104 fokos középponti szög tartozik. Milyen hosszú a húr?',
         show: AB('u', D.hur(), '15 cm sugarú kör egy húrral és a végpontjaihoz húzott sugarakkal', 560) },
       { say: 'A középpontból húzz merőlegest a húrra! Ez felezi a húrt is és a szöget is: 52 fok.', show: [cs('u', { mutat: ['m'] }), sor('purple', '1', 'a merőleges felez: 104° : 2 = 52°')] },
-      { say: 'A sárga háromszögben az átfogó 15, a fél húr a szemközti: szinusz. A fél húr 11,82, a húr 23,6 centi.', show: sor('blue', '2', `${tort('h', 2)} = 15 · sin 52° ≈ 11,82   ⟶   h ≈ <b>23,6 cm</b>`) },
-      { say: 'A húr távolsága a középponttól a melletti befogó: 15-ször koszinusz 52 fok, körülbelül 9,2 centi.', show: sor('green', '3', 'd = 15 · cos 52° ≈ <b>9,2 cm</b>') },
+      { say: 'Legyen a fél húr x. A sárga háromszögben az átfogó 15, az x a szemközti befogó: x per 15 egyenlő szinusz 52 fok. Szorzok 15-tel: x egyenlő 15-ször szinusz 52 fok, körülbelül 11,82 centi.', show: [lev(tort('x', 15), 'sin 52°', '· 15'), lev('x', '15 · sin 52°'), lev('x', '11,82 cm', '· 2', { jel: '≈' })] },
+      { say: 'Ez csak a fél húr! Megszorzom 2-vel: a teljes húr körülbelül 23,6 centi.', show: lev('h = 2x', '23,6 cm', null, { jel: '≈' }) },
+      { say: 'A húr távolsága a középponttól a melletti befogó: d per 15 egyenlő koszinusz 52 fok. Szorzok 15-tel: d egyenlő 15-ször koszinusz 52 fok, körülbelül 9,2 centi.', show: [lev(tort('d', 15), 'cos 52°', '· 15', { uj: true, tone: 'green' }), lev('d', '15 · cos 52°', null, { tone: 'green' }), lev('d', '9,2 cm', null, { jel: '≈', tone: 'green' })] },
       { say: 'Ugyanez a trükk működik az egyenlő szárú háromszögnél, a rombusznál és a trapéznál. A végén ne felejtsd el a kétszerezést!',
         show: telj(sor('amber', '💡', 'háromszög, trapéz: magasság     rombusz: átlók     kör: merőleges a húrra')) },
     ] },
@@ -192,8 +195,9 @@ module.exports = {
     // 19
     { kicker: 'Gyakorlás', title: 'Megoldás: a tető', steps: [
       { say: 'Húzd be a magasságot! Az alap fele 5 méter, és kész a derékszögű háromszög.', show: [AB('t', D.teto(), 'egyenlő szárú háromszög alakú tető, alapja 10 m, hajlásszöge 35 fok', 660), cs('t', { mutat: ['m', 'fel'] }), sor('blue', '1', 'az alap fele: 5 m')] },
-      { say: 'A magasság a szemközti, az 5 a melletti: tangens. 5-ször tangens 35 fok, körülbelül 3,50 méter.', show: sor('purple', '2', 'm = 5 · tg 35° ≈ <b>3,50 m</b>') },
-      { say: 'A szarufa az átfogó: 5 per koszinusz 35 fok, körülbelül 6,10 méter.', show: sor('green', '3', `s = ${tort(5, 'cos 35°')} ≈ <b>6,10 m</b>`) },
+      { say: 'A magasság a szemközti, az 5 a melletti: tangens. m per 5 egyenlő tangens 35 fok. Szorzok 5-tel: m egyenlő 5-ször tangens 35 fok, körülbelül 3,50 méter.', show: [lev(tort('m', 5), 'tg 35°', '· 5'), lev('m', '5 · tg 35° ≈ 3,50 m')] },
+      { say: 'A szarufa az átfogó: koszinusz 35 fok egyenlő 5 per s. Az s a nevezőben van, ezért szorzok s-sel: s-szer koszinusz 35 fok egyenlő 5.', show: [lev('cos 35°', tort(5, 's'), '· s', { uj: true, tone: 'green' }), lev('s · cos 35°', '5', ': cos 35°', { tone: 'green' })] },
+      { say: 'Osztok koszinusz 35 fokkal: s egyenlő 5 per koszinusz 35 fok, körülbelül 6,10 méter.', show: lev('s', `${tort(5, 'cos 35°')} ≈ 6,10 m`, null, { tone: 'green' }) },
       { say: 'Ellenőrzés Pitagorasszal: gyök alatt 25 plusz 12,26, az 6,10. Stimmel!', show: ELL(`√(${N(5)} + ${N('3,50')}) ≈ 6,10 ✓`) },
       { say: 'Ha 7 méter magas tető jött ki, a teljes 10 méterrel számoltál az 5 helyett.', show: telj(jegyzet('m ≈ 7,00 m? A teljes alappal számoltál a fele helyett!')) },
     ] },

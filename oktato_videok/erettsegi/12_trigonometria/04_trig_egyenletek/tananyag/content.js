@@ -2,7 +2,7 @@
 // Forrás: skillup-academy/src/components/math/graduation/topics/12-trigonometria/04-trig-fuggvenyek-egyenletek (theory.tsx, examples.tsx)
 // Csak elmélet és kidolgozott minták; a hivatalos érettségi feladat a párjában van: ../feladatmegoldas. Az egységkör és a radián: 12.2.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17. Ábrák: ../abrak124.js.
-const { sor, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, tort, cs, SZUNET } = require('../../../../engine/elemek');
+const { sor, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, tort, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const T = require('../abrak124');
 
@@ -32,6 +32,7 @@ const PER = T.graf({ from: -2 * PI - 0.2, to: 4 * PI + 1.4, w: 1500, h: 330, osz
   szint: [{ k: 'a', y: 0.5, nev: 'y = 1/2' }],
   pontok: [0, -1, 1].flatMap((k) => [{ k: 'p' + k, x: PI / 6 + 2 * PI * k, y: 0.5, szin: 'piros' }, { k: 'q' + k, x: 5 * PI / 6 + 2 * PI * k, y: 0.5, szin: 'kek' }]) });
 const KER = T.kerek();
+const EGY = (s) => `<span style="display:inline-block;width:0;white-space:nowrap">${s}</span>`;   // hosszú jobb oldal egy sorban, az egyenlőségjelek maradnak egymás alatt
 
 module.exports = {
   id: 'erettsegi_12_4_trig_egyenletek',
@@ -97,19 +98,20 @@ module.exports = {
     ] },
     // 6
     { kicker: 'Értékkészlet', title: 'Nyújtás és eltolás: 3 cos x − 1', steps: [
-      { say: 'Mi az értékkészlete a 3 koszinusz x mínusz 1 függvénynek? Induljunk a koszinuszból: az értékei mínusz 1 és 1 közt vannak.',
-        show: [GR('n', NYU, 'a cos x grafikonja, majd a 3 cos x − 1 grafikonja'), cs('n', { mutat: ['f'] }), sor('blue', '1', '−1 ≤ cos x ≤ 1')] },
-      { say: 'A 3-as szorzó függőlegesen háromszorosára nyújtja: mínusz 3 és 3 közé kerül.', show: [cs('n', { mutat: ['h'] }), sor('purple', '2', '−3 ≤ 3 cos x ≤ 3')] },
-      { say: 'A mínusz 1 az egészet eggyel lejjebb tolja: mínusz 4 és 2 közé.', show: [cs('n', { mutat: ['g', 'e'] }), sor('green', '3', '−4 ≤ 3 cos x − 1 ≤ 2')] },
+      { say: 'Mi az értékkészlete a 3 koszinusz x mínusz 1 függvénynek? Induljunk a koszinuszból: az értékei mínusz 1 és 1 közt vannak. Szorozzunk mindent 3-mal!',
+          show: [GR('n', NYU, 'a cos x grafikonja, majd a 3 cos x − 1 grafikonja'), cs('n', { mutat: ['f'] }), lev('−1', 'cos x ≤ 1', '· 3', { jel: '≤' })] },
+      { say: 'A 3-as szorzó függőlegesen háromszorosára nyújtja: mínusz 3 és 3 közé kerül. Most vonjunk ki 1-et!', show: [cs('n', { mutat: ['h'] }), lev('−3', '3 cos x ≤ 3', '− 1', { jel: '≤' })] },
+      { say: 'A mínusz 1 az egészet eggyel lejjebb tolja: mínusz 4 és 2 közé.', show: [cs('n', { mutat: ['g', 'e'] }), lev('−4', EGY('3 cos x − 1 ≤ 2'), null, { jel: '≤' })] },
       { say: 'Az értékkészlet a mínusz 4-től 2-ig tartó zárt intervallum. A maximum helye és a periódus nem változott, mert csak függőlegesen mozgattunk.', show: valasz('ÉK = <b>[−4; 2]</b>') },
       { say: 'Általánosan: b mínusz a és b plusz a között van, ha a pozitív.', show: telj(kiemelt('blue', '<span style="text-transform:none">a · sin x + b  és  a · cos x + b   (a &gt; 0)</span>', 'értékkészlet: [b − a; b + a]      periódus: 2π marad')) },
     ] },
     // 7
     { kicker: 'Gyakorlás', title: 'Most te jössz! – Értékek és helyek', steps: [
       { say: 'Most te jössz! Az f függvény 2 szinusz x plusz 3, a 0-tól 2 pí-ig tartó intervallumon. Mi az értékkészlete, és hol veszi fel a maximumát? Mennyi f a 7 pí per 6 helyen? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
-        show: [telj({ t: 'feladat', n: 0, szint: 1, html: 'f(x) = 2 sin x + 3,  x ∈ [0; 2π]:   a) ÉK = ?   b) maximumhely?   c) f(7π/6) = ?' }), telj(SZUNET().show)], pause: 5 },
-      { say: 'A kétszeres szinusz mínusz 2 és 2 közt van, hozzáadunk 3-at: 1 és 5 között. A legnagyobb érték ott van, ahol a szinusz 1: pí per 2-nél.', show: sor('blue', 'ab', '−2 ≤ 2 sin x ≤ 2   ⟶   ÉK = [1; 5]      maximum helye: x = π/2,   értéke: 5') },
-      { say: 'A 7 pí per 6 az 210 fok. A szinusza mínusz egy ketted, ezért a függvényérték mínusz 1 plusz 3, az 2.', show: sor('green', 'c', 'f(7π/6) = 2 · (−1/2) + 3 = 2') },
+          show: [telj({ t: 'feladat', n: 0, szint: 1, html: 'f(x) = 2 sin x + 3,  x ∈ [0; 2π]:   a) ÉK = ?   b) maximumhely?   c) f(7π/6) = ?' }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
+      { say: 'A szinusz mínusz 1 és 1 közt van, a kétszerese mínusz 2 és 2 közt. Hozzáadunk 3-at: 1 és 5 között.', show: [lev('−2', '2 sin x ≤ 2', '+ 3', { jel: '≤' }), lev('1', '2 sin x + 3 ≤ 5', null, { jel: '≤' })] },
+      { say: 'Az értékkészlet tehát 1-től 5-ig tart. A legnagyobb érték ott van, ahol a szinusz 1: pí per 2-nél.', show: sor('blue', 'ab', 'ÉK = [1; 5]      maximum helye: x = π/2,   értéke: 5') },
+      { say: 'A 7 pí per 6 az 210 fok. A szinusza mínusz egy ketted, ezért a függvényérték mínusz 1 plusz 3, az 2.', show: [lev('f(7π/6)', '2 · (−1/2) + 3', null, { tone: 'green' }), lev('f(7π/6)', '−1 + 3 = <b>2</b>', null, { tone: 'green' })] },
       { say: 'Ha a c) részben 3,13 jött ki, a számológéped fok módban volt. A pí-s szög radián!', show: jegyzet('3,13? A gép fok módban volt! A 7π/6 <b>radián</b> (= 210°).') },
     ] },
     // 8
@@ -124,9 +126,9 @@ module.exports = {
     { kicker: 'Szinuszos egyenlet', title: 'Recept, és egy nem nevezetes érték', steps: [
       { say: 'A recept: keress egy szöget, amelynek a szinusza a. Ez az alfa, fejből vagy számológéppel. A másik megoldás 180 fok mínusz alfa.',
         show: kiemelt('blue', '<span style="text-transform:none">sin x = a   (−1 &lt; a &lt; 1)</span>', 'x₁ = α      és      x₂ = 180° − α      (radiánban π − α)') },
-      { say: 'Próbáljuk ki: szinusz x egyenlő 0,6, a 0 és 360 fok között. Ez nem nevezetes érték, kell a számológép, fok módban.', show: sor('blue', '1', 'sin x = 0,6,   x ∈ [0°; 360°]') },
-      { say: 'A szinusz mínusz egyedik gomb 36,87 fokot ad. Ez az alfa.', show: sor('blue', '2', 'x₁ ≈ 36,87°   (sin⁻¹ gomb)') },
-      { say: 'A gép itt megáll, de te ne állj meg! A másik megoldás 180 mínusz 36,87, az 143,13 fok.', show: sor('purple', '3', 'x₂ ≈ 180° − 36,87° = 143,13°') },
+      { say: 'Próbáljuk ki: szinusz x egyenlő 0,6, a 0 és 360 fok között. Ez nem nevezetes érték, kell a számológép, fok módban: a szinusz mínusz egyedik gomb.', show: lev('sin x', '0,6', 'sin⁻¹') },
+      { say: 'A gép 36,87 fokot ad. Ez az alfa, egyben az első megoldás.', show: lev('x₁', '36,87°', null, { jel: '≈' }) },
+      { say: 'A gép itt megáll, de te ne állj meg! A másik megoldás 180 mínusz 36,87, az 143,13 fok.', show: lev('x₂', EGY('180° − 36,87° = 143,13°'), null, { jel: '≈', uj: true, tone: 'purple' }) },
       { say: 'Ellenőrizd a másodikat is: szinusz 143,13 fok tényleg 0,6.', show: ELL('sin 143,13° ≈ 0,6 ✓') },
     ] },
     // 10
@@ -159,9 +161,11 @@ module.exports = {
     // 13
     { kicker: 'Gyakorlás', title: 'Most te jössz! – Egyenletek', steps: [
       { say: 'Most te jössz! Az a) részben: 2 koszinusz x mínusz gyök 3 egyenlő 0, a 0-tól 2 pí-ig. A b) részben: szinusz x egyenlő mínusz 0,3, a 0 és 360 fok között, két tizedesre kerekítve. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
-        show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  2 cos x − √3 = 0,   x ∈ [0; 2π]\nb)  sin x = −0,3,   x ∈ [0°; 360°]' }), telj(SZUNET().show)], pause: 5 },
-      { say: 'Az a) részben először rendezd: koszinusz x egyenlő gyök 3 per 2. Az alfa 30 fok, vagyis pí per 6, a párja 360 mínusz 30: 11 pí per 6.', show: sor('blue', 'a', 'cos x = √3/2   ⟶   x₁ = π/6,   x₂ = 2π − π/6 = 11π/6') },
-      { say: 'A b) részben a gép mínusz 17,46 fokot ad. Lent keresünk: 180 plusz 17,46, és 360 mínusz 17,46.', show: sor('purple', 'b', 'x₁ ≈ 180° + 17,46° = 197,46°      x₂ ≈ 360° − 17,46° = 342,54°') },
+          show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  2 cos x − √3 = 0,   x ∈ [0; 2π]\nb)  sin x = −0,3,   x ∈ [0°; 360°]' }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
+      { say: 'Az a) részben először rendezd! Hozzáadunk gyök 3-at, aztán osztunk 2-vel: koszinusz x egyenlő gyök 3 per 2.', show: [lev('2 cos x − √3', '0', '+ √3'), lev('2 cos x', '√3', ': 2'), lev('cos x', tort('√3', 2))] },
+      { say: 'Az alfa 30 fok, vagyis pí per 6, a párja 360 mínusz 30, az 330 fok: 11 pí per 6.', show: [lev('x₁', 'π/6'), lev('x₂', '2π − π/6 = 11π/6')] },
+      { say: 'A b) részben a gép mínusz 17,46 fokot ad. Ez nincs az intervallumban, ezért lent keresünk: 180 plusz 17,46, és 360 mínusz 17,46.',
+          show: [lev('sin x', '−0,3', 'sin⁻¹:   −17,46°', { uj: true, tone: 'purple' }), lev('x₁', EGY('180° + 17,46° = 197,46°'), null, { jel: '≈', tone: 'purple' }), lev('x₂', EGY('360° − 17,46° = 342,54°'), null, { jel: '≈', tone: 'purple' })] },
       { say: 'Ha az a) részben 5 pí per 6 volt a másik megoldásod, a szinusz receptjét használtad a koszinuszra.', show: jegyzet('5π/6? Az a sin párja lenne: cos (5π/6) = −√3/2') },
     ] },
     // 14
@@ -179,12 +183,13 @@ module.exports = {
       { say: 'És itt a videó eleji kérdés! A kerék 60 méter magas, tehát a sugara 30 méter, a közepe 30 méter magasan van.',
         show: telj(A.abra('w', KER, 'óriáskerék, mellette a magasság az idő függvényében')) },
       { say: 'Az utas a legalsó pontról indul. A magassága 30 mínusz 30-szor koszinusz pí t per 5: ez egy lefelé fordított koszinuszhullám, a periódusa 10 perc.', show: [cs('w', { mutat: ['f'] }), sor('blue', '1', `h(t) = 30 − 30 · cos ${tort('2πt', '10')}      (t percben, h méterben)`)] },
-      { say: 'Hol van 45 méteren? Húzzuk be a vízszintes egyenest! A mínusz 30 koszinusz egyenlő 15, tehát a koszinusz mínusz egy ketted.', show: [cs('w', { mutat: ['v'] }), sor('purple', '2', `30 − 30 · cos ${tort('2πt', '10')} = 45   ⟶   cos ${tort('2πt', '10')} = −${tort(1, 2)}`)] },
+      { say: 'Hol van 45 méteren? Húzzuk be a vízszintes egyenest! A magasság 45, mindkét oldalból kivonunk 30-at.', show: [cs('w', { mutat: ['v'] }), lev(`30 − 30 · cos ${tort('2πt', '10')}`, '45', '− 30')] },
+      { say: 'Osztunk mínusz 30-cal, így a koszinusz mínusz egy ketted.', show: [lev(`−30 · cos ${tort('2πt', '10')}`, '15', ': (−30)'), lev(`cos ${tort('2πt', '10')}`, `−${tort(1, 2)}`)] },
       { say: 'Ezt már megoldottuk: a szög 120 és 240 fok. A kerék tetején tehát egy 120 fokos ív van 45 méter fölött, a teljes kör harmada.', show: [cs('w', { mutat: ['p', 'iv', 'g1+g2', 'ivg'] })] },
     ] },
     // 16
     { kicker: 'A fejtörő', title: 'A fejtörő válasza', steps: [
-      { say: 'Számoljuk ki az időket! 120 fok a teljes kör harmada: ezt 10 harmad perc alatt teszi meg. 240 fok a kétharmada: 20 harmad perc.', show: sor('blue', '1', `t₁ = ${tort(120, 360)} · 10 = ${tort(10, 3)} perc      t₂ = ${tort(240, 360)} · 10 = ${tort(20, 3)} perc`) },
+      { say: 'Számoljuk ki az időket! 120 fok a teljes kör harmada: ezt 10 harmad perc alatt teszi meg. 240 fok a kétharmada: 20 harmad perc.', show: [lev('t₁', `${tort(120, 360)} · 10 = ${tort(10, 3)} perc`), lev('t₂', `${tort(240, 360)} · 10 = ${tort(20, 3)} perc`)] },
       { say: 'A kettő között vagyunk 45 méter fölött. A különbség 10 harmad perc, körülbelül 3,3 perc, vagyis 3 perc 20 másodperc.', show: valasz(`${tort(20, 3)} − ${tort(10, 3)} = <b>${tort(10, 3)} ≈ 3,3 perc</b>   (3 perc 20 mp)`) },
       { say: 'Sokan két és fél percet tippelnek, mert a felső negyed magasságról van szó. De a kerék tetején a magasság lassan változik, ezért ott több időt töltesz.', show: jegyzet('A felső negyed <b>magasság</b> nem negyed <b>idő</b>, hanem harmad!') },
       { say: 'Ellenőrzés: 10 harmad percnél a magasság 30 mínusz 30-szor mínusz egy ketted, az 45 méter.', show: ELL('h(10/3) = 30 − 30 · cos 120° = 30 + 15 = 45 m ✓') },

@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–18. dia)
+3. **A lecke** (02–19. dia)
 
 ---
 
@@ -120,11 +120,14 @@ n(2; −3)</sub>
 Adott a P nulla 3; 1 pont és a 2; 3 normálvektor. Mikor van egy P pont az egyenesen?
 <sub>🖥️ képernyőn: [ábra: az egyenes, a P₀(3; 1) pont és az n(2; 3) normálvektor] | (3; 1),   n(2; 3)</sub>
 
-▸ Pontosan akkor, ha a P nulla P vektor merőleges a normálvektorra, vagyis a skaláris szorzatuk nulla.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2 · (x − 3) + 3 · (y − 1) = 0</sub>
+▸ Pontosan akkor, ha a P nulla P vektor merőleges a normálvektorra, vagyis a skaláris szorzatuk nulla: 2-szer x mínusz 3, plusz 3-szor y mínusz 1 egyenlő nulla.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2(x − 3) + 3(y − 1) = 0   | zárójelbontás</sub>
 
-▸ Bontsd fel a zárójelet, és rendezd! 2x plusz 3y egyenlő 2-szer 3 plusz 3-szor 1, vagyis 9.
-<sub>🖥️ képernyőn: 2x + 3y = 2 · 3 + 3 · 1 = 9</sub>
+▸ Felbontom a zárójeleket: 2x mínusz 6 plusz 3y mínusz 3 egyenlő nulla. A két számot átviszem a jobb oldalra, vagyis mindkettőt hozzáadom.
+<sub>🖥️ képernyőn: 2x − 6 + 3y − 3 = 0   | + 6,  + 3 | 2x + 3y = 6 + 3</sub>
+
+▸ A jobb oldal 9. Nézd meg, honnan jött a 6 és a 3! 2-szer 3 plusz 3-szor 1: a normálvektor és a pont koordinátáiból.
+<sub>🖥️ képernyőn: 2x + 3y = 9   | 2 · 3 + 3 · 1</sub>
 
 ▸ Ez a gyors recept: a bal oldalon az együtthatók a normálvektor koordinátái, a jobb oldalra a pontot helyettesíted be.
 <sub>🖥️ képernyőn: Normálvektoros egyenlet: n(A; B),   P₀(x₀; y₀):          Ax + By = Ax₀ + By₀</sub>
@@ -142,7 +145,7 @@ Most a P mínusz 1; 2 pont és a 3; mínusz 1 irányvektor adott. A kártya: a p
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | n(1; 3)</sub>
 
 ▸ Jöhet a recept: x plusz 3y egyenlő mínusz 1 plusz 3-szor 2, vagyis 5.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x + 3y = −1 + 3 · 2 = 5</sub>
+<sub>🖥️ képernyőn: x + 3y = −1 + 3 · 2 | [ábra: új rész megjelenik] | x + 3y = 5</sub>
 
 ▸ Ellenőrzés: a P-ből az irányvektorral a 2; 1 pontba jutsz. 2 plusz 3-szor 1, az 5. Jó.
 <sub>🖥️ képernyőn: Ellenőrzés: (2; 1):   2 + 3 · 1 = 5</sub>
@@ -165,8 +168,8 @@ Most a P mínusz 1; 2 pont és a 3; mínusz 1 irányvektor adott. A kártya: a p
 ▸ Ebből a normálvektor 1; 2.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | n(1; 2)</sub>
 
-▸ Helyettesítsd be az A pontot: x plusz 2y egyenlő mínusz 2 plusz 6, vagyis 4.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x + 2y = −2 + 2 · 3 = 4</sub>
+▸ Helyettesítsd be az A pontot: x plusz 2y egyenlő mínusz 2 plusz 2-ször 3, vagyis 4.
+<sub>🖥️ képernyőn: x + 2y = −2 + 2 · 3   | az A pont | [ábra: új rész megjelenik] | x + 2y = 4</sub>
 
 ▸ Az ellenőrzés a másik ponttal 5 másodperc: 2 plusz 2-szer 1, az 4. Jó!
 <sub>🖥️ képernyőn: Ellenőrzés: B-vel:   2 + 2 · 1 = 4</sub>
@@ -180,11 +183,11 @@ Most a P mínusz 1; 2 pont és a 3; mínusz 1 irányvektor adott. A kártya: a p
 És itt a videó eleji kérdés! A hajó az A 1; 2 pontból a B 4; 4 pont felé tart, a zátony a 13; 10 pontban van.
 <sub>🖥️ képernyőn: [ábra: a hajó útja A-ból B felé, és a zátony a (13; 10) pontban] | AB⟶ = (3; 2)   ⟶   n(2; −3)</sub>
 
-▸ Az egyenes egyenlete: 2x mínusz 3y egyenlő 2-szer 1 mínusz 3-szor 2, vagyis mínusz 4.
-<sub>🖥️ képernyőn: 2x − 3y = 2 · 1 − 3 · 2 = −4</sub>
+▸ Az egyenes egyenletéhez az A pontot helyettesítem be: 2x mínusz 3y egyenlő 2-szer 1 mínusz 3-szor 2, vagyis mínusz 4.
+<sub>🖥️ képernyőn: 2x − 3y = 2 · 1 − 3 · 2   | az A pont | 2x − 3y = −4</sub>
 
 ▸ Most teszteld a zátonyt! 2-szer 13 mínusz 3-szor 10, az 26 mínusz 30, vagyis mínusz 4. Pontosan kijött a jobb oldal.
-<sub>🖥️ képernyőn: 2 · 13 − 3 · 10 = 26 − 30 = −4</sub>
+<sub>🖥️ képernyőn: 2 · 13 − 3 · 10 = 26 − 30   | a zátony | = −4</sub>
 
 ▸ Tehát a zátony rajta van az egyenesen, és a B irányában. Ha a hajó nem fordul el, nekimegy.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ Igen, nekimegy!</sub>
@@ -223,10 +226,10 @@ A meredekség azt mondja meg, hogy ha 1-et lépsz jobbra, mennyit emelkedik az e
 <sub>🖥️ képernyőn: [ábra: egy emelkedő egyenes, amely a (0; −2) pontban metszi az y tengelyt] | [ábra: új rész megjelenik] | m = (fel)/(jobbra) = (3)/(2) = 1,5</sub>
 
 ▸ Az y tengelyt mínusz 2-nél metszi, ez a b. Az egyenlet y egyenlő 1,5x mínusz 2.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | b = −2   ⟶   y = 1,5x − 2</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | b = −2 | y = 1,5x − 2   | · 2</sub>
 
-▸ Szorozz 2-vel, és rendezd: 3x mínusz 2y egyenlő 4. Ez ugyanaz az egyenes, csak más alakban.
-<sub>🖥️ képernyőn: 2y = 3x − 4   ⟶   3x − 2y = 4</sub>
+▸ Átírom másik alakba. Szorzok 2-vel: 2y egyenlő 3x mínusz 4. Kivonok 2y-t, és hozzáadok 4-et: 4 egyenlő 3x mínusz 2y. Ez ugyanaz az egyenes, csak más alakban.
+<sub>🖥️ képernyőn: 2y = 3x − 4   | − 2y,  + 4 | 4 = 3x − 2y</sub>
 
 ▸ Az irányvektorból is megkapod a meredekséget: a második koordináta osztva az elsővel. Két pontból: az y-ok különbsége osztva az x-ek különbségével.
 <sub>🖥️ képernyőn: Meredekség: m = (v₂)/(v₁) = (y₂ − y₁)/(x₂ − x₁)          y = mx + b</sub>
@@ -264,11 +267,11 @@ Van két egyenes, amit fejből írj fel! A vízszintes egyenes minden pontjának
 Adott az e egyenes: 2x plusz 3y egyenlő 6, és a P 4; 2 pont. Írjuk fel a P-n átmenő párhuzamost és merőlegest!
 <sub>🖥️ képernyőn: [ábra: a 2x + 3y = 6 egyenes és a P(4; 2) pont] | 2x + 3y = 6,   P(4; 2)</sub>
 
-▸ A párhuzamosnak ugyanaz a normálvektora, ezért a bal oldal marad. A jobb oldal 2-szer 4 plusz 3-szor 2, az 14.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2x + 3y = 2 · 4 + 3 · 2 = 14</sub>
+▸ A párhuzamosnak ugyanaz a normálvektora, ezért a bal oldal marad. A P pontot beírva a jobb oldal 2-szer 4 plusz 3-szor 2, az 14.
+<sub>🖥️ képernyőn: 2x + 3y = 2 · 4 + 3 · 2   | párhuzamos | [ábra: új rész megjelenik] | 2x + 3y = 14</sub>
 
-▸ A merőlegesnél az e normálvektora irányvektor lesz. Csere és előjelváltás: 3; mínusz 2. Az egyenlet 3x mínusz 2y egyenlő 12 mínusz 4, vagyis 8.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 3x − 2y = 3 · 4 − 2 · 2 = 8</sub>
+▸ A merőlegesnél az e normálvektora irányvektor lesz. Csere és előjelváltás: 3; mínusz 2. A P pontot beírva 3x mínusz 2y egyenlő 3-szor 4 mínusz 2-ször 2, vagyis 8.
+<sub>🖥️ képernyőn: 3x − 2y = 3 · 4 − 2 · 2   | merőleges | [ábra: új rész megjelenik] | 3x − 2y = 8</sub>
 
 ▸ Nézd meg a meredekségeket is! Az e-é mínusz 2 harmad, a merőlegesé 3 ketted. A szorzatuk mínusz 1.
 <sub>🖥️ képernyőn: −(2)/(3) · (3)/(2) = −1</sub>
@@ -282,15 +285,14 @@ Adott az e egyenes: 2x plusz 3y egyenlő 6, és a P 4; 2 pont. Írjuk fel a P-n 
 
 🎙️ Hangfájl: **13**
 
-A metszéspont mindkét egyenesen rajta van, tehát mindkét egyenletet teljesíti. Ez egy egyenletrendszer!
-<sub>🖥️ képernyőn: [ábra: az x + y = 5 és a 2x − y = 4 egyenes] | x + y = 5
-2x − y = 4</sub>
+A metszéspont mindkét egyenesen rajta van, tehát mindkét egyenletet teljesíti. Ez egy egyenletrendszer: x plusz y egyenlő 5, és 2x mínusz y egyenlő 4.
+<sub>🖥️ képernyőn: [ábra: az x + y = 5 és a 2x − y = 4 egyenes] | x + y = 5 | 2x − y = 4   | összeadás</sub>
 
-▸ Add össze a két egyenletet! Az y kiesik: 3x egyenlő 9, tehát x egyenlő 3.
-<sub>🖥️ képernyőn: összeadva:   3x = 9   ⟶   x = 3</sub>
+▸ Összeadom a két egyenletet, az y kiesik: 3x egyenlő 9. Osztok 3-mal: x egyenlő 3.
+<sub>🖥️ képernyőn: 3x = 9   | : 3 | x = 3</sub>
 
-▸ Visszahelyettesítve 3 plusz y egyenlő 5, tehát y egyenlő 2.
-<sub>🖥️ képernyőn: 3 + y = 5   ⟶   y = 2</sub>
+▸ Visszaírom az elsőbe: 3 plusz y egyenlő 5. Kivonok 3-at: y egyenlő 2.
+<sub>🖥️ képernyőn: 3 + y = 5   | − 3 | y = 2</sub>
 
 ▸ A metszéspont a 3; 2 pont. Ellenőrzés a másik egyenlettel: 6 mínusz 2, az 4. Jó.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ M(3; 2) | Ellenőrzés: 2 · 3 − 2 = 4</sub>
@@ -304,14 +306,14 @@ A metszéspont mindkét egyenesen rajta van, tehát mindkét egyenletet teljesí
 
 🎙️ Hangfájl: **14**
 
-Az x tengely pontjainak a második koordinátája nulla. Ezért az x tengellyel vett metszésponthoz az y helyére írj nullát!
-<sub>🖥️ képernyőn: [ábra: a 3x + 4y = 12 egyenes] | 3x + 4y = 12</sub>
+Az x tengely pontjainak a második koordinátája nulla. Ezért az x tengellyel vett metszésponthoz az y helyére írj nullát! 3x plusz 4-szer 0 egyenlő 12.
+<sub>🖥️ képernyőn: [ábra: a 3x + 4y = 12 egyenes] | 3x + 4y = 12 | 3x + 4 · 0 = 12   | y = 0</sub>
 
-▸ 3x egyenlő 12, tehát x egyenlő 4. A metszéspont a 4; 0.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | y = 0:   3x = 12   ⟶   (4; 0)</sub>
+▸ Vagyis 3x egyenlő 12. Osztok 3-mal: x egyenlő 4. A metszéspont a 4; 0.
+<sub>🖥️ képernyőn: 3x = 12   | : 3 | [ábra: új rész megjelenik] | x = 4   | (4; 0)</sub>
 
-▸ Az y tengelynél az x a nulla. 4y egyenlő 12, y egyenlő 3. A metszéspont a 0; 3.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x = 0:   4y = 12   ⟶   (0; 3)</sub>
+▸ Az y tengelynél az x a nulla: 4y egyenlő 12. Osztok 4-gyel: y egyenlő 3. A metszéspont a 0; 3.
+<sub>🖥️ képernyőn: 3 · 0 + 4y = 12   | x = 0 | 4y = 12   | : 4 | [ábra: új rész megjelenik] | y = 3   | (0; 3)</sub>
 
 ▸ Gyakori ráadás: mekkora háromszöget vág le az egyenes a tengelyekből? A két befogó 4 és 3, a terület 6.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T = (4 · 3)/(2) = 6</sub>
@@ -328,14 +330,14 @@ Az x tengely pontjainak a második koordinátája nulla. Ezért az x tengellyel 
 A háromszög csúcsai A 1; 1, B 7; 3 és C 3; 7. Az AB vektor 6; 2, egyszerűsítve 3; 1.
 <sub>🖥️ képernyőn: [ábra: az A(1; 1), B(7; 3), C(3; 7) háromszög] | AB⟶ = (6; 2)   ⟶   (3; 1)</sub>
 
-▸ A C-ből induló magasságvonal merőleges az AB-re. Ezért az AB vektor rögtön a normálvektora! A pont a C: 3x plusz y egyenlő 9 plusz 7, az 16.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | C + normálvektor:   3x + y = 16</sub>
+▸ A C-ből induló magasságvonal merőleges az AB-re. Ezért az AB vektor rögtön a normálvektora! A pont a C: 3x plusz y egyenlő 3-szor 3 plusz 7, az 16.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 3x + y = 3 · 3 + 7   | magasságvonal | 3x + y = 16</sub>
 
-▸ Az AB oldalfelező merőlegese is merőleges az AB-re, csak a felezőponton megy át. A felezőpont 4; 2, az egyenlet 3x plusz y egyenlő 14.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | F(4; 2):   3x + y = 14</sub>
+▸ Az AB oldalfelező merőlegese is merőleges az AB-re, csak a felezőponton megy át. A felezőpont 4; 2, az egyenlet 3x plusz y egyenlő 3-szor 4 plusz 2, az 14.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 3x + y = 3 · 4 + 2   | felezőmerőleges | 3x + y = 14</sub>
 
-▸ A súlyvonal két ponton megy át: a C-n és az F-en. A CF vektor 1; mínusz 5, ez irányvektor. A normálvektor 5; 1, az egyenlet 5x plusz y egyenlő 22.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | CF⟶ = (1; −5):   5x + y = 22</sub>
+▸ A súlyvonal két ponton megy át: a C-n és az F-en. A CF vektor 1; mínusz 5, ez irányvektor. A normálvektor 5; 1. A C-t beírva 5x plusz y egyenlő 5-ször 3 plusz 7, az 22.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 5x + y = 5 · 3 + 7   | súlyvonal, n(5; 1) | 5x + y = 22</sub>
 
 ▸ Tehát a magasságvonalhoz nem kell kiszámolnod az AB egyenes egyenletét. Elég az AB vektor.
 <sub>🖥️ képernyőn: Magasságvonal, felezőmerőleges:   n = AB⟶</sub>
@@ -346,7 +348,7 @@ A háromszög csúcsai A 1; 1, B 7; 3 és C 3; 7. Az AB vektor 6; 2, egyszerűs�
 
 🎙️ Hangfájl: **16**
 
-Most te jössz! Egy háromszög csúcsai: A mínusz 3; 1, B 3; 4, C 3; mínusz 1. a) Írd fel az AB egyenes egyenletét! b) Írd fel a C-ből induló magasságvonal egyenletét! c) Hol metszi ez az AB egyenest? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Egy háromszög csúcsai: A mínusz 3; 1, B 3; 4, C 3; mínusz 1. a) Írd fel az AB egyenes egyenletét! b) Írd fel a C-ből induló magasságvonal egyenletét! c) Hol metszi ez az AB egyenest? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: A(−3; 1),   B(3; 4),   C(3; −1)
 a)  Az AB egyenes egyenlete?
 b)  A C-ből induló magasságvonal egyenlete?
@@ -355,20 +357,30 @@ c)  A magasság T talppontja? | [⏸ Állítsd meg a videót! – 5 mp-es vissza
 
 ---
 
-## 17. dia – Megoldás: oldalegyenes, magasság, talppont
+## 17. dia – Megoldás: oldalegyenes és magasság
 
 🎙️ Hangfájl: **17**
 
-Az AB vektor 6; 3, egyszerűsítve 2; 1. A normálvektor 1; mínusz 2, az egyenlet x mínusz 2y egyenlő mínusz 3 mínusz 2, vagyis mínusz 5.
-<sub>🖥️ képernyőn: [ábra: az A, B, C háromszög] | [ábra: új rész megjelenik] | AB⟶ = (6; 3) ⟶ v(2; 1)
-x − 2y = −3 − 2 = −5</sub>
+Az AB vektor 6; 3, egyszerűsítve 2; 1. A normálvektor 1; mínusz 2. Az A pontot beírva x mínusz 2y egyenlő mínusz 3 mínusz 2-ször 1, vagyis mínusz 5.
+<sub>🖥️ képernyőn: [ábra: az A, B, C háromszög] | [ábra: új rész megjelenik] | AB⟶ = (6; 3) ⟶ v(2; 1) ⟶ n(1; −2) | x − 2y = −3 − 2 · 1 | x − 2y = −5</sub>
 
-▸ A magasságvonal normálvektora maga a 2; 1 vektor. A C-t helyettesítve 2x plusz y egyenlő 6 mínusz 1, vagyis 5.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2x + y = 2 · 3 − 1 = 5</sub>
+▸ A magasságvonal normálvektora maga a 2; 1 vektor. A C-t helyettesítve 2x plusz y egyenlő 2-szer 3 mínusz 1, vagyis 5.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | n(2; 1),   C(3; −1) | 2x + y = 2 · 3 − 1 | 2x + y = 5</sub>
 
-▸ A talppont a két egyenes metszéspontja. A másodikból y egyenlő 5 mínusz 2x. Az elsőbe írva x mínusz 10 plusz 4x egyenlő mínusz 5, vagyis x egyenlő 1, y egyenlő 3.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | y = 5 − 2x:   5x − 10 = −5
-x = 1,   y = 3</sub>
+---
+
+## 18. dia – Megoldás: a talppont
+
+🎙️ Hangfájl: **18**
+
+c) A talppont a két egyenes metszéspontja. A második egyenletből kivonok 2x-et: y egyenlő 5 mínusz 2x.
+<sub>🖥️ képernyőn: [ábra: az A, B, C háromszög] | [ábra: új rész megjelenik] | 2x + y = 5   | − 2x | y = 5 − 2x</sub>
+
+▸ Ezt beírom az elsőbe, zárójelben: x mínusz 2-ször 5 mínusz 2x egyenlő mínusz 5. A zárójelet felbontva és összevonva 5x mínusz 10 egyenlő mínusz 5.
+<sub>🖥️ képernyőn: x − 2(5 − 2x) = −5   | zárójelbontás | 5x − 10 = −5   | + 10</sub>
+
+▸ Hozzáadok 10-et: 5x egyenlő 5, x egyenlő 1. Az y pedig 5 mínusz 2-ször 1, az 3.
+<sub>🖥️ képernyőn: 5x = 5   | : 5 | x = 1 | [ábra: új rész megjelenik] | y = 5 − 2 · 1 = 3</sub>
 
 ▸ Ellenőrzés: 1 mínusz 6 az mínusz 5, és 2 plusz 3 az 5. Mindkettő jó.
 <sub>🖥️ képernyőn: Ellenőrzés: 1 − 2 · 3 = −5,   2 · 1 + 3 = 5</sub>
@@ -378,9 +390,9 @@ x = 1,   y = 3</sub>
 
 ---
 
-## 18. dia – Mit vigyél magaddal?
+## 19. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **19**
 
 Foglaljuk össze! Az egyeneshez egy pont és egy irány kell. A normálvektor kerül az x és az y elé, a jobb oldalra pedig a pontot helyettesíted be.
 <sub>🖥️ képernyőn: A recept: n(A; B),   P₀(x₀; y₀):          Ax + By = Ax₀ + By₀</sub>
@@ -399,4 +411,4 @@ Foglaljuk össze! Az egyeneshez egy pont és egy irány kell. A normálvektor ke
 
 ---
 
-*Becsült hossz: kb. 10 perc.*
+*Becsült hossz: kb. 11 perc.*

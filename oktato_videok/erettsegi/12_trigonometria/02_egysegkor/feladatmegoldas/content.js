@@ -3,12 +3,13 @@
 // és a házi kihívás. Csak visszautalás: 2021. máj. 11. (eltolt szinuszfüggvény helyettesítési értéke) – 12.4.
 // A 6. feladat a fejtörő (Eratoszthenész és a Föld sugara). A tananyag példáit nem ismétli.
 // Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 21. Ábrák: ../abrak122.js; hinta, Föld: 11.4 abrak114.js (rajz).
-const { sor, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, feladat, tort, cs, SZUNET } = require('../../../../engine/elemek');
+const { sor, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, feladat, tort, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const V = require('../abrak122');
 const K = require('../../../11_sikgeometria/04_kor/abrak114');
 
 const telj = (e) => ({ ...e, teljes: true });
+const EGY = (s) => `<span style="display:inline-block;width:0;white-space:nowrap">${s}</span>`;   // hosszú jobb oldal egy sorban, az egyenlőségjelek maradnak egymás alatt
 const N = (x) => `${x}<sup>2</sup>`;
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const GR = (id, svg, leiras, w) => ({ ...A.abra(id, svg, leiras), bal: true, w: w || 640 });
@@ -112,8 +113,8 @@ module.exports = {
       { say: 'Az ábrán a P pont balra és fent van, vagyis a második negyedben. Alfa tehát tompaszög.',
         show: [GR('a', F2, 'egységkör a P ponttal, a sugár odafordul', 600), cs('a', { mutat: a2.keys, leir: 'a sugár a P pontig fordul' }), sor('blue', '1', 'II. negyed ⟶ α tompaszög')] },
       { say: 'Az első koordináta a koszinusz, mínusz 0,8. A második a szinusz, 0,6.', show: [cs('a', { mutat: ['f'] }), sor('green', '2', 'cos α = <b>−0,8</b>,   sin α = <b>0,6</b>')] },
-      { say: 'A tangens a hányadosuk: 0,6 osztva mínusz 0,8-del, az mínusz 0,75.', show: sor('purple', '3', `tg α = ${tort('0,6', '−0,8')} = <b>−0,75</b>`) },
-      { say: 'A szöget a koszinuszból érdemes visszakeresni, mert a gép tompaszögre is jót ad: 143,1 fok.', show: valasz('α ≈ <b>143,1°</b>') },
+      { say: 'A tangens a hányadosuk: 0,6 osztva mínusz 0,8-del, az mínusz 0,75.', show: [lev('tg α', tort('0,6', '−0,8')), lev('tg α', '−0,75')] },
+      { say: 'A szöget a koszinuszból érdemes visszakeresni, mert a gép tompaszögre is jót ad: koszinusz alfa egyenlő mínusz 0,8, ebből alfa körülbelül 143,1 fok.', show: [lev('cos α', '−0,8', 'cos⁻¹', { uj: true }), valasz('α ≈ <b>143,1°</b>')] },
       { say: 'A tipikus hiba: a szinuszból keresed vissza, és elfogadod a 36,9 fokot. Az az első negyedben van! A helyes szög 180 mínusz 36,9.',
         show: telj(jegyzet('sin⁻¹(0,6) ≈ 36,9° nem jó: az az I. negyed!   180° − 36,9° = 143,1°')) },
     ] },
@@ -156,10 +157,10 @@ module.exports = {
     // 12
     { kicker: '5. feladat', title: '5. megoldás: ív osztva sugárral', steps: [
       { say: 'Az ábrán a kötél két szélső helyzete és az ív. A sugár 2,5, az ív 2 méter.', show: [GR('a', F5, 'hinta a két szélső helyzetben', 520), cs('a', { mutat: ['iv', 'a'] }), sor('blue', '1', 'r = 2,5 m,   i = 2 m')] },
-      { say: 'A szög az ív osztva a sugárral: 0,8 radián.', show: sor('green', '2', `α = ${tort('i', 'r')} = ${tort(2, '2,5')} = <b>0,8 rad</b>`) },
-      { say: 'Fokban: 0,8 szorozva 180 per pível, körülbelül 45,8 fok.', show: sor('purple', '3', `0,8 · ${tort('180°', 'π')} ≈ <b>45,8°</b>`) },
+      { say: 'A szög az ív osztva a sugárral: 2 per 2,5, vagyis 0,8 radián.', show: [lev('α', `${tort('i', 'r')} = ${tort(2, '2,5')}`), lev('α', '0,8 rad')] },
+      { say: 'Fokban: 0,8 szorozva 180 per pível, körülbelül 45,8 fok.', show: lev('α', `0,8 · ${tort('180°', 'π')} ≈ 45,8°`) },
       { say: 'A kötél egy körcikket söpör végig. A területe a sugár négyzete szorozva a szöggel, osztva 2-vel: 6,25-ször 0,8 per 2, az pontosan 2 és fél négyzetméter.',
-        show: [cs('a', { mutat: ['cikk'] }), sor('amber', '4', `T = ${tort(`${N('r')} · α`, 2)} = ${tort('6,25 · 0,8', 2)} = 2,5`), valasz('α = <b>0,8 rad ≈ 45,8°</b>,   T = <b>2,5 m²</b>')] },
+        show: [cs('a', { mutat: ['cikk'] }), lev('T', tort(`${N('r')} · α`, 2), null, { uj: true, tone: 'amber' }), lev('T', `${tort('6,25 · 0,8', 2)} = 2,5 m²`, null, { tone: 'amber' }), valasz('α = <b>0,8 rad ≈ 45,8°</b>,   T = <b>2,5 m²</b>')] },
       { say: 'A tipikus hiba: a képletbe a 45,8-at írod be, és 143 négyzetméter jön ki. Egy hintánál ez gyanús!', show: telj(jegyzet('i = r · α és T = r²α / 2: az α itt <b>radián</b> (0,8), nem 45,8!')) },
     ] },
     // 13
@@ -172,8 +173,9 @@ module.exports = {
     { kicker: '6. feladat', title: '6. megoldás: egy rúd és egy ív', steps: [
       { say: 'Az ábra most arányos: ennyire kicsi a 7,2 fok. Kösd össze a két várost a Föld középpontjával!', show: [GR('a', F6, 'a Föld köríve, két város, függőleges rúd, párhuzamos napsugarak', 500), cs('a', { mutat: ['sug', 'sz', 'iv', 'r'] }), sor('blue', '1', 'középponti szög: 7,2°,   ív: 800 km')] },
       { say: 'Váltsd át radiánba: 7,2 per 180 az egy huszonötöd, tehát pí per 25.', show: sor('purple', '2', `7,2° = ${tort('7,2', 180)}π = ${tort('π', 25)} ≈ 0,1257 rad`) },
-      { say: 'A sugár az ív osztva a szöggel: 800 osztva pí per 25-tel, az 20 000 per pí, körülbelül 6366 kilométer.', show: sor('green', '3', `r = ${tort('i', 'α')} = 800 · ${tort(25, 'π')} = ${tort('20 000', 'π')} ≈ 6366 km`) },
-      { say: 'A kerület még egyszerűbb: a 7,2 fok a teljes kör ötvened része, tehát 50-szer 800, az 40 000 kilométer.', show: [sor('amber', '4', '360° : 7,2° = 50   ⟶   K = 50 · 800 km'), valasz('r ≈ <b>6366 km</b>,   K = <b>40 000 km</b>')] },
+      { say: 'A sugár az ív osztva a szöggel: 800 osztva pí per 25-tel. Törttel úgy osztunk, hogy a reciprokával szorzunk: 800-szor 25 per pí.', show: [lev('r', `${tort('i', 'α')} = 800 : ${tort('π', 25)}`, 'szorzás a reciprokkal'), lev('r', `800 · ${tort(25, 'π')}`)] },
+      { say: 'Ez 20 000 per pí, körülbelül 6366 kilométer.', show: lev('r', `${tort('20 000', 'π')} ≈ 6366 km`) },
+      { say: 'A kerület még egyszerűbb: a 7,2 fok a teljes kör ötvened része, tehát 50-szer 800, az 40 000 kilométer.', show: [sor('amber', '3', '360° : 7,2° = 50   ⟶   K = 50 · 800 km'), valasz('r ≈ <b>6366 km</b>,   K = <b>40 000 km</b>')] },
       { say: 'A Föld valódi közepes sugara 6371 kilométer. Egy rúd, egy árnyék és egy szög: több mint 2200 éve!', show: telj(ELL('a Föld közepes sugara valójában kb. 6371 km ✓')) },
     ] },
     // 15
@@ -185,8 +187,9 @@ module.exports = {
     // 16
     { kicker: '7. feladat', title: '7. megoldás: az előjelen múlik', steps: [
       { say: 'Rajzolj! A pont a második negyedben van, alacsonyan, mert a szinusz csak 0,28.', show: [GR('a', F7, 'egységkör, lapos tompaszög', 600), cs('a', { mutat: [...a7.keys, 'f0'], leir: 'a sugár a tompaszögig fordul' }), sor('blue', '1', `sin α = ${tort(7, 25)} = 0,28,   II. negyed`)] },
-      { say: 'A koszinusz négyzete 1 mínusz 49 per 625, az 576 per 625. Ennek a gyöke 24 huszonötöd.', show: sor('purple', '2', `cos<sup>2</sup> α = 1 − ${tort(49, 625)} = ${tort(576, 625)}`) },
-      { say: 'A második negyedben a koszinusz negatív: mínusz 24 huszonötöd. A tangens a hányados: mínusz 7 huszonnegyed.', show: [cs('a', { mutat: ['f'] }), valasz(`cos α = −${tort(24, 25)},   tg α = −${tort(7, 24)}`)] },
+      { say: 'Az alapösszefüggésbe beírom a szinuszt: 7 huszonötöd négyzete 49 per 625, plusz koszinusz négyzet alfa egyenlő 1. Kivonok 49 per 625-öt: a koszinusz négyzete 576 per 625.', show: [lev(`${tort(49, 625)} + cos<sup>2</sup> α`, '1', `− ${tort(49, 625)}`), lev('cos<sup>2</sup> α', tort(576, 625), '√,  II. negyed: cos α &lt; 0')] },
+      { say: 'Gyököt vonok. A második negyedben a koszinusz negatív: mínusz 24 huszonötöd.', show: [cs('a', { mutat: ['f'] }), lev('cos α', `−${tort(24, 25)}`)] },
+      { say: 'A tangens a hányados: 7 huszonötöd osztva mínusz 24 huszonötöddel, az mínusz 7 huszonnegyed.', show: [lev('tg α', `${tort(7, 25)} : (−${tort(24, 25)}) = −${tort(7, 24)}`, null, { uj: true }), valasz(`cos α = −${tort(24, 25)},   tg α = −${tort(7, 24)}`)] },
       { say: 'A szög a koszinuszból: körülbelül 163,7 fok.', show: valasz('α ≈ <b>163,7°</b>') },
       { say: 'A tipikus hiba: elmarad a mínusz. Tompaszögnél a koszinusz és a tangens mindig negatív, erre fél másodperc alatt rá tudsz nézni.', show: telj(jegyzet('Tompaszög: cos és tg <b>mindig negatív</b>. Nézz rá, mielőtt továbbmész!')) },
     ] },
@@ -199,9 +202,9 @@ module.exports = {
     // 18
     { kicker: '8. feladat', title: '8. megoldás: felnagyított egységkör', steps: [
       { say: 'Az első fordulás után 130 foknál vagyunk. A pont balra és fent: az x negatív, az y pozitív lesz.', show: [GR('a', F8, '50 cm sugarú kör, a kar elfordul'), cs('a', { mutat: [...a8.keys, 'f1'], leir: 'a kar 130 fokig fordul' }), sor('blue', '1', '130°: x &lt; 0, y &gt; 0')] },
-      { say: 'Az x: 50-szer koszinusz 130 fok, körülbelül mínusz 32,1. Az y: 50-szer szinusz 130 fok, körülbelül 38,3.', show: [sor('green', '2', '50 · cos 130° ≈ −32,1;   50 · sin 130° ≈ 38,3'), valasz('P(<b>−32,1</b>; <b>38,3</b>)')] },
-      { say: 'Még 90 fok, összesen 220. Most balra és lent vagyunk, mindkét koordináta negatív.', show: [cs('a', { rejt: ['f1'], mutat: [...b8.keys, 'f2'], leir: 'a kar 220 fokig fordul' }), sor('blue', '3', '130° + 90° = 220°: x &lt; 0, y &lt; 0')] },
-      { say: 'Az x körülbelül mínusz 38,3, az y mínusz 32,1.', show: valasz('Q(<b>−38,3</b>; <b>−32,1</b>)') },
+      { say: 'Az x: 50-szer koszinusz 130 fok, körülbelül mínusz 32,1. Az y: 50-szer szinusz 130 fok, körülbelül 38,3. Ez a P pont.', show: [lev('x', EGY('50 · cos 130° ≈ <b>−32,1</b>')), lev('y', EGY('50 · sin 130° ≈ <b>38,3</b>'))] },
+      { say: 'Még 90 fok, összesen 220. Most balra és lent vagyunk, mindkét koordináta negatív.', show: [cs('a', { rejt: ['f1'], mutat: [...b8.keys, 'f2'], leir: 'a kar 220 fokig fordul' }), sor('blue', '2', '130° + 90° = 220°: x &lt; 0, y &lt; 0')] },
+      { say: 'Az x: 50-szer koszinusz 220 fok, körülbelül mínusz 38,3. Az y: 50-szer szinusz 220 fok, körülbelül mínusz 32,1. Ez a Q pont.', show: [lev('x', EGY('50 · cos 220° ≈ <b>−38,3</b>')), lev('y', EGY('50 · sin 220° ≈ <b>−32,1</b>')), valasz('P(<b>−32,1</b>; <b>38,3</b>)      Q(<b>−38,3</b>; <b>−32,1</b>)')] },
       { say: 'Vedd észre: ugyanaz a két szám jött ki, csak helyet cseréltek, és az egyik előjelet váltott. 90 fokos forgatásnál ez mindig így van!', show: telj(ELL('90°-os fordulás: (x; y) ⟶ (−y; x) ✓')) },
     ] },
     // 19

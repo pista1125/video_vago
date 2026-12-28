@@ -1,12 +1,13 @@
 // Érettségi · 12. Trigonometria · 12.4 Trigonometrikus függvények és egyenletek · FELADATMEGOLDÁS (középszint)
 // Hivatalos (OH) középszintű feladat 2020–2026 között csak egy van: 2021. máj. I. rész, 11. (2 p); a többi saját, érettségi szintű
 // „Gyakorló feladat” (forrás és pont nélkül). Párja: ../tananyag. A tananyag példáit nem ismétli.
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 21. Ábrák: ../abrak124.js.
-const { sor, igaz, hamis, feladat, pontok, kiemelt, jegyzet, eredmeny, valasz, tort, cs, SZUNET } = require('../../../../engine/elemek');
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 22. Ábrák: ../abrak124.js.
+const { sor, igaz, hamis, feladat, pontok, kiemelt, jegyzet, eredmeny, valasz, tort, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const T = require('../abrak124');
 
 const PI = Math.PI, RAD = T.RAD, telj = (e) => ({ ...e, teljes: true });
+const EGY = (s) => `<span style="display:inline-block;width:0;white-space:nowrap">${s}</span>`;   // hosszú jobb oldal egy sorban, az egyenlőségjelek maradnak egymás alatt
 const N = (x) => `${x}<sup>2</sup>`;
 const GR = (id, svg, leiras, w) => ({ ...A.abra(id, svg, leiras), bal: true, w: w || 760 });
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
@@ -71,10 +72,10 @@ module.exports = {
     ] },
     // 3
     { kicker: '1. feladat', title: '1. megoldás', steps: [
-      { say: 'Rajzoljuk is le! A halvány görbe a szinusz x. A plusz pí a zárójelben balra tolja pí-vel, a 2-es szorzó kétszeresére nyújtja.',
-        show: [GR('a', F1, 'a szinuszgörbe, az eltolt és a kétszeresére nyújtott görbe'), cs('a', { mutat: ['s', 'e', 'f'] }), sor('blue', '1', 'π/2 + π = 3π/2   (270°)')] },
-      { say: 'A zárójelben 3 pí per 2 van, ez 270 fok. Ott a pont az egységkör alján van, a szinusz mínusz 1. A kétszerese mínusz 2.', show: [cs('a', { mutat: ['p'] }), sor('purple', '2', 'sin (3π/2) = −1')] },
-      { say: 'A helyettesítési érték mínusz 2.', show: valasz('f(π/2) = 2 · (−1) = <b>−2</b>') },
+      { say: 'Rajzoljuk is le! A halvány görbe a szinusz x. A plusz pí a zárójelben balra tolja pí-vel, a 2-es szorzó kétszeresére nyújtja. Írjuk be a pí per 2-t!',
+          show: [GR('a', F1, 'a szinuszgörbe, az eltolt és a kétszeresére nyújtott görbe'), cs('a', { mutat: ['s', 'e', 'f'] }), lev('f(π/2)', EGY('2 · sin (π/2 + π)'))] },
+      { say: 'A zárójelben 3 pí per 2 van, ez 270 fok. Ott a pont az egységkör alján van, a szinusz mínusz 1.', show: [cs('a', { mutat: ['p'] }), lev('f(π/2)', EGY('2 · sin (3π/2)')), lev('f(π/2)', '2 · (−1)')] },
+      { say: 'A kétszerese mínusz 2, ez a helyettesítési érték.', show: valasz('f(π/2) = <b>−2</b>') },
       { say: 'Ez 2 pont. Az első részben csak a végeredményt kell beírni, de a lépéseket azért írd le magadnak!', show: pontok('összesen 2 pont') },
       { say: 'A tipikus hiba: a számológép fok módban van. Ilyenkor a szinusz 4,71 fokot számolja, és 0,16 jön ki. Radián módba kell kapcsolni!', show: telj(jegyzet('0,16 jött ki? A géped fok módban van: a 3π/2 ≈ 4,71 itt radián!')) },
     ] },
@@ -123,12 +124,13 @@ module.exports = {
     ] },
     // 10
     { kicker: '4. feladat', title: '4. megoldás: a) rész', steps: [
-      { say: 'Az a) részben 2-vel osztunk: szinusz x egyenlő gyök 3 per 2. Húzzuk be ezt a magasságot!', show: [telj(A.abra('e', E5A, 'egységkör és szinuszgörbe, vízszintes egyenes')), cs('e', { mutat: ['f', 'a'] }), sor('blue', '1', 'sin x = √3/2')] },
+      { say: 'Az a) részben 2-vel osztunk: szinusz x egyenlő gyök 3 per 2. Húzzuk be ezt a magasságot!', show: [telj(A.abra('e', E5A, 'egységkör és szinuszgörbe, vízszintes egyenes')), cs('e', { mutat: ['f', 'a'] }), lev('2 sin x', '√3', ': 2'), lev('sin x', tort('√3', 2))] },
       { say: 'Az első szög 60 fok, vagyis pí per 3. A párja 180 mínusz 60, az 120 fok: 2 pí per 3.', show: [cs('e', { mutat: ['p1+g1', 'p2+g2'] }), valasz('a)   x₁ = <b>π/3</b>,      x₂ = π − π/3 = <b>2π/3</b>')] },
     ] },
     // 11
     { kicker: '4. feladat', title: '4. megoldás: b) rész', steps: [
-      { say: 'A b) részben koszinusz x egyenlő mínusz 1 per gyök 2, ami mínusz gyök 2 per 2.', show: [telj(A.abra('k', E5B, 'egységkör és koszinuszgörbe')), cs('k', { mutat: ['f', 'a'] }), sor('blue', '1', 'cos x = −1/√2 = −√2/2')] },
+      { say: 'A b) részben kivonunk 1-et, aztán osztunk gyök 2-vel.', show: [telj(A.abra('k', E5B, 'egységkör és koszinuszgörbe')), lev('√2 · cos x + 1', '0', '− 1'), lev('√2 · cos x', '−1', ': √2')] },
+      { say: 'Koszinusz x egyenlő mínusz 1 per gyök 2, ami gyöktelenítve mínusz gyök 2 per 2.', show: [cs('k', { mutat: ['f', 'a'] }), lev('cos x', `−${tort(1, '√2')} = −${tort('√2', 2)}`)] },
       { say: 'A 45 fok párja a második negyedben 135 fok, vagyis 3 pí per 4. A másik megoldás 360 mínusz 135, az 225 fok: 5 pí per 4.', show: [cs('k', { mutat: ['p1+g1', 'p2+g2'] }), valasz('b)   x₁ = <b>3π/4</b>,      x₂ = 2π − 3π/4 = <b>5π/4</b>')] },
       { say: 'A tipikus hiba: a koszinuszra is a 180 mínusz alfa receptet használják. Mindig nézz rá az egységkörre!', show: jegyzet('cos-nál a pár 2π − α:   π − 3π/4 = π/4 rossz lenne, mert cos (π/4) &gt; 0') },
     ] },
@@ -141,8 +143,8 @@ module.exports = {
     { kicker: '5. feladat', title: '5. megoldás', steps: [
       { say: 'A 2 koszinusz x mínusz 2 és 2 közé esik. Ha ezt 3-ból kivonjuk, 1 és 5 közötti értékeket kapunk.',
         show: [GR('f', F6, 'a 3 − 2 cos x függvény grafikonja'), cs('f', { mutat: ['f', 'min', 'max'] }), sor('blue', 'a', '−2 ≤ 2 cos x ≤ 2\nÉK = [1; 5]')] },
-      { say: 'A b) részben 3 mínusz 2 koszinusz x egyenlő 4. Ebből mínusz 2 koszinusz x egyenlő 1, vagyis koszinusz x mínusz egy ketted.', show: [cs('f', { mutat: ['a'] }), sor('purple', 'b', '3 − 2 cos x = 4\ncos x = −1/2')] },
-      { say: 'Ezt már ismered: 120 fok és 240 fok.', show: [cs('f', { mutat: ['g'] }), sor('purple', '→', 'x₁ = 120°,   x₂ = 240°')] },
+      { say: 'A b) részben 3 mínusz 2 koszinusz x egyenlő 4. Kivonunk 3-at, aztán osztunk mínusz 2-vel: koszinusz x mínusz egy ketted.', show: [cs('f', { mutat: ['a'] }), lev('3 − 2 cos x', '4', '− 3', { tone: 'purple' }), lev('−2 cos x', '1', ': (−2)', { tone: 'purple' }), lev('cos x', `−${tort(1, 2)}`, null, { tone: 'purple' })] },
+      { say: 'Ezt már ismered: 120 fok és 240 fok.', show: [cs('f', { mutat: ['g'] }), lev('x₁', EGY('120°,   x₂ = 240°'), null, { tone: 'purple' })] },
       { say: 'A c) részben a 6 nincs benne az értékkészletben, tehát nincs ilyen x.', show: telj(valasz('a) <b>[1; 5]</b>      b) <b>120°</b> és <b>240°</b>      c) <b>nincs</b>, mert 6 ∉ [1; 5]')) },
       { say: 'A tipikus hiba: a mínusz jel miatt a maximumot rossz helyre teszik. Itt ott a legnagyobb a függvény, ahol a koszinusz a legkisebb: 180 foknál.', show: telj(jegyzet('A −2 megfordítja a hullámot: a maximum 180°-nál van, nem 0°-nál!')) },
     ] },
@@ -157,7 +159,8 @@ module.exports = {
       { say: 'A középvonal a két szélső érték átlaga: 3 plusz mínusz 1, osztva 2-vel, az 1. Tehát b egyenlő 1.',
         show: [GR('h', F7, 'a szinuszhullám és a középvonala'), cs('h', { mutat: ['k'] }), sor('blue', '1', `b = ${tort('3 + (−1)', 2)} = 1`)] },
       { say: 'A középvonaltól a tetejéig 2 egység van, tehát a egyenlő 2.', show: sor('blue', '2', 'a = 3 − 1 = 2') },
-      { say: 'A zérushelyekhez: 2 szinusz x plusz 1 egyenlő 0, vagyis szinusz x mínusz egy ketted. Lent keressük, 30 fokra a vízszintestől: 210 és 330 fok.', show: [cs('h', { mutat: ['z'] }), sor('purple', '3', 'sin x = −1/2:   210° és 330°')] },
+      { say: 'A zérushelyekhez: 2 szinusz x plusz 1 egyenlő 0. Kivonunk 1-et, és osztunk 2-vel: szinusz x mínusz egy ketted.', show: [lev('2 sin x + 1', '0', '− 1', { tone: 'purple' }), lev('2 sin x', '−1', ': 2', { tone: 'purple' }), lev('sin x', `−${tort(1, 2)}`, null, { tone: 'purple' })] },
+      { say: 'Lent keressük, 30 fokra a vízszintestől: 210 és 330 fok.', show: [cs('h', { mutat: ['z'] }), lev('x₁', EGY('210°,   x₂ = 330°'), null, { tone: 'purple' })] },
       { say: 'Kész is.', show: telj(valasz('a) <b>a = 2,  b = 1</b>            b) <b>210°</b> és <b>330°</b>')) },
       { say: 'Ellenőrzés: 270 foknál 2-szer mínusz 1, plusz 1, az mínusz 1. Megegyezik a rajzzal.', show: telj(ELL('f(90°) = 2 + 1 = 3 ✓      f(270°) = −2 + 1 = −1 ✓')) },
     ] },
@@ -167,38 +170,46 @@ module.exports = {
         7, 3, GY, null, 'Egy kikötőben a víz mélysége (méterben)   m(t) = 5 + 2 · sin (30° · t),   ahol t az éjfél óta eltelt órák száma (0 ≤ t ≤ 24).\na)  Mennyi a legnagyobb és a legkisebb vízmélység?\nb)  Éjfél és dél között mikor 6 m mély a víz?\nc)  Egy hajó csak legalább 6 m mély vízben mozoghat. Naponta hány órán át teheti ezt meg?'),
     ] },
     // 17
-    { kicker: '7. feladat', title: '7. megoldás: a) és b) rész', steps: [
+    { kicker: '7. feladat', title: '7. megoldás: a) rész', steps: [
       { say: 'Rajzoljuk le az éjféltől délig tartó 12 órát! A szinusz mínusz 1 és 1 között van, a mélység tehát 3 és 7 méter között.',
         show: [GR('i', KIK, 'a vízmélység az idő függvényében, éjféltől délig', 800), cs('i', { mutat: ['f', 'max', 'min'] }), sor('blue', 'a', '5 + 2 = 7 m,   5 − 2 = 3 m')] },
-      { say: 'A b) részben a mélység 6. Kivonunk 5-öt, osztunk 2-vel: a szinusz egy ketted.', show: [cs('i', { mutat: ['a'] }), sor('purple', 'b', '5 + 2 · sin (30° · t) = 6\nsin (30° · t) = 1/2')] },
-      { say: 'A szög, vagyis a 30 fokszor t, 30 fok vagy 150 fok. Ebből t egyenlő 1 vagy 5: hajnali 1-kor és 5-kor.', show: [cs('i', { mutat: ['g'] }), sor('purple', '→', '30° · t = 30°   ⟶   t = 1\n30° · t = 150°   ⟶   t = 5')] },
-      { say: 'Figyelj: itt nem x az ismeretlen szög, hanem a 30 fokszor t. Először a szöget keresd meg, utána az időt!', show: telj(jegyzet('Előbb a <b>teljes szöget</b> keresd (30° · t), utána oszd 30°-kal!')) },
+      { say: 'A b) részben a mélység 6 méter. Húzzuk be a 6 méteres vízszintes egyenest: két helyen metszi a görbét. Számoljuk ki, mikor!', show: [cs('i', { mutat: ['a'] }), sor('purple', 'b', 'm(t) = 6:   két metszéspont')] },
+      { say: 'A legmélyebb víz tehát 7, a legsekélyebb 3 méteres.', show: telj(valasz('a) legnagyobb: <b>7 m</b>,   legkisebb: <b>3 m</b>')) },
     ] },
     // 18
+    { kicker: '7. feladat', title: '7. megoldás: b) rész', steps: [
+      { say: 'Írjuk fel az egyenletet! A mélység 6. Kivonunk 5-öt, aztán osztunk 2-vel.', show: [lev('5 + 2 · sin (30° · t)', '6', '− 5'), lev('2 · sin (30° · t)', '1', ': 2')] },
+      { say: 'A szinusz egy ketted. Ilyen szöget kettőt ismersz: a 30 és a 150 fokot.', show: lev('sin (30° · t)', tort(1, 2)) },
+      { say: 'Az első esetben a szög, vagyis a 30 fokszor t, egyenlő 30 fokkal. Osztunk 30 fokkal: t egyenlő 1, hajnali 1 óra.', show: [lev('30° · t', '30°', ': 30°', { uj: true, tone: 'green' }), lev('t', '<b>1</b>', null, { tone: 'green' })] },
+      { say: 'A második esetben 30 fokszor t egyenlő 150 fok. Megint osztunk: t egyenlő 5, hajnali 5 óra.', show: [lev('30° · t', '150°', ': 30°', { uj: true, tone: 'purple' }), lev('t', '<b>5</b>', null, { tone: 'purple' })] },
+      { say: 'Figyelj: itt nem x az ismeretlen szög, hanem a 30 fokszor t. Először a szöget keresd meg, utána az időt!', show: telj(jegyzet('Előbb a <b>teljes szöget</b> keresd (30° · t), utána oszd 30°-kal!')) },
+    ] },
+    // 19
     { kicker: '7. feladat', title: '7. megoldás: c) rész', steps: [
       { say: 'A c) részben a grafikonnak az a darabja kell, amely a 6 méteres egyenes fölött van. Ez 1 órától 5 óráig tart, 4 óra.',
         show: [GR('j', KIK, 'a 6 méternél mélyebb víz időszaka kiemelve', 800), cs('j', { mutat: ['f', 'a', 'g', 'iv'] }), sor('blue', 'c', '1 órától 5 óráig: 4 óra')] },
-      { say: 'Mennyi a periódus? Akkor ér körbe a szög, ha 30 fokszor t egyenlő 360 fok, vagyis 12 óránként.', show: sor('purple', '→', 'periódus: 360° : 30° = 12 óra') },
+      { say: 'Mennyi a periódus? Akkor ér körbe a szög, ha 30 fokszor t egyenlő 360 fok. Osztunk 30 fokkal: 12 óránként.', show: [lev('30° · t', '360°', ': 30°', { tone: 'purple' }), lev('t', '12 óra', null, { tone: 'purple' })] },
       { say: 'Egy napban két ilyen hullám van, tehát kétszer 4, az 8 óra.', show: sor('purple', '→', '2 · 4 óra = 8 óra') },
       { say: 'A válaszok.', show: telj(valasz('a) <b>7 m</b>, <b>3 m</b>      b) <b>1</b> és <b>5 órakor</b>      c) naponta <b>8 óra</b>')) },
       { say: 'Ellenőrzés: 3 órakor, a két időpont között középen a víz 7 méter, tehát tényleg ez a mélyebb szakasz.', show: telj(ELL('m(1) = 5 + 2 · 0,5 = 6 ✓      m(3) = 5 + 2 · 1 = 7 ≥ 6 ✓')) },
     ] },
-    // 19
+    // 20
     { kicker: '8. feladat', title: 'Szinusz a négyzeten', steps: [
       KARTYA('A nyolcadik, a legnehezebb gyakorló feladat. Oldd meg a 0 és 360 fok közötti intervallumon: 2 szinusz négyzet x egyenlő szinusz x!',
         8, 3, GY, null, `Oldd meg az egyenletet a [0°; 360°] intervallumon!      2 ${N('sin')} x = sin x`),
       { say: 'Az ötlet: ez a szinuszra nézve másodfokú egyenlet. Rendezd nullára, és emelj ki szinusz x-et!', show: kiemelt('amber', 'Ötlet', 'Olyan, mint a 2y² = y:   rendezd nullára, és emelj ki!') },
     ] },
-    // 20
+    // 21
     { kicker: '8. feladat', title: '8. megoldás', steps: [
-      { say: 'Nullára rendezve és kiemelve: szinusz x szorozva 2 szinusz x mínusz 1, egyenlő 0.',
-        show: [GR('l', F9, 'a szinuszgörbe a két vízszintes egyenessel'), cs('l', { mutat: ['f'] }), sor('blue', '1', `2 ${N('sin')} x − sin x = 0\nsin x · (2 sin x − 1) = 0`)] },
-      { say: 'Egy szorzat akkor 0, ha valamelyik tényezője 0. Az első eset: szinusz x egyenlő 0. Ez 0, 180 és 360 fok.', show: [cs('l', { mutat: ['z'] }), sor('blue', '2', 'sin x = 0:   0°, 180°, 360°')] },
-      { say: 'A második eset: szinusz x egyenlő egy ketted. Ez 30 és 150 fok.', show: [cs('l', { mutat: ['b', 'g'] }), sor('purple', '3', 'sin x = 1/2:   30°, 150°')] },
+      { say: 'Nullára rendezünk: kivonunk szinusz x-et, aztán kiemeljük. Szinusz x szorozva 2 szinusz x mínusz 1, egyenlő 0.',
+          show: [telj(lev(`2 ${N('sin')} x`, 'sin x', '− sin x')), telj(lev(`2 ${N('sin')} x − sin x`, '0', 'kiemelés')), telj(lev('sin x · (2 sin x − 1)', '0'))] },
+      { say: 'Egy szorzat akkor 0, ha valamelyik tényezője 0. Az első eset: szinusz x egyenlő 0. Ez 0, 180 és 360 fok.', show: [GR('l', F9, 'a szinuszgörbe a két vízszintes egyenessel'), cs('l', { mutat: ['f', 'z'] }), sor('blue', '1', 'sin x = 0:   0°, 180°, 360°')] },
+      { say: 'A második eset: 2 szinusz x mínusz 1 egyenlő 0. Hozzáadunk 1-et, osztunk 2-vel: szinusz x egyenlő egy ketted.', show: [cs('l', { mutat: ['b'] }), lev('2 sin x − 1', '0', '+ 1', { tone: 'purple' }), lev('2 sin x', '1', ': 2', { tone: 'purple' }), lev('sin x', tort(1, 2), null, { tone: 'purple' })] },
+      { say: 'Ez 30 és 150 fok.', show: [cs('l', { mutat: ['g'] }), sor('purple', '2', 'sin x = 1/2:   30°, 150°')] },
       { say: 'Összesen öt megoldás van.', show: telj(valasz('x ∈ { <b>0°;  30°;  150°;  180°;  360°</b> }')) },
       { say: 'A tipikus hiba: elosztják az egyenletet szinusz x-szel. Akkor elvész a szinusz x egyenlő 0 eset, vagyis három megoldás!', show: telj(jegyzet('Szinusz x-szel <b>ne ossz</b>: elveszne a 0°, a 180° és a 360°!')) },
     ] },
-    // 21
+    // 22
     { kicker: 'Zárás', title: 'Vizsgatipp és házi kihívás', steps: [
       { say: 'Ügyes voltál! Három dolgot jegyezz meg: fok vagy radián, van-e másik megoldás, és benne van-e az intervallumban.', show: sor('green', '✓', 'fok vagy radián?  ·  van másik megoldás?  ·  jó az intervallum?') },
       { say: 'És itt a házi kihívás! Egy nyári napon a hőmérséklet Celsius-fokban 18 plusz 6-szor szinusz 15 fokszor t mínusz 9, ahol t az éjfél óta eltelt órák száma. Mikor volt a leghidegebb, mikor a legmelegebb, és mikor volt 21 fok?',

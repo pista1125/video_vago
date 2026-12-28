@@ -132,10 +132,10 @@ Az ábrán a P pont balra és fent van, vagyis a második negyedben. Alfa tehát
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | cos α = −0,8,   sin α = 0,6</sub>
 
 ▸ A tangens a hányadosuk: 0,6 osztva mínusz 0,8-del, az mínusz 0,75.
-<sub>🖥️ képernyőn: tg α = (0,6)/(−0,8) = −0,75</sub>
+<sub>🖥️ képernyőn: tg α = (0,6)/(−0,8) | tg α = −0,75</sub>
 
-▸ A szöget a koszinuszból érdemes visszakeresni, mert a gép tompaszögre is jót ad: 143,1 fok.
-<sub>🖥️ képernyőn: ✓ α ≈ 143,1°</sub>
+▸ A szöget a koszinuszból érdemes visszakeresni, mert a gép tompaszögre is jót ad: koszinusz alfa egyenlő mínusz 0,8, ebből alfa körülbelül 143,1 fok.
+<sub>🖥️ képernyőn: cos α = −0,8   | cos⁻¹ | ✓ α ≈ 143,1°</sub>
 
 ▸ A tipikus hiba: a szinuszból keresed vissza, és elfogadod a 36,9 fokot. Az az első negyedben van! A helyes szög 180 mínusz 36,9.
 <sub>🖥️ képernyőn: sin⁻¹(0,6) ≈ 36,9° nem jó: az az I. negyed!   180° − 36,9° = 143,1°</sub>
@@ -243,14 +243,14 @@ b) Mekkora területet söpör végig a kötél? | [⏸ Állítsd meg a videót! 
 Az ábrán a kötél két szélső helyzete és az ív. A sugár 2,5, az ív 2 méter.
 <sub>🖥️ képernyőn: [ábra: hinta a két szélső helyzetben] | [ábra: új rész megjelenik] | r = 2,5 m,   i = 2 m</sub>
 
-▸ A szög az ív osztva a sugárral: 0,8 radián.
-<sub>🖥️ képernyőn: α = (i)/(r) = (2)/(2,5) = 0,8 rad</sub>
+▸ A szög az ív osztva a sugárral: 2 per 2,5, vagyis 0,8 radián.
+<sub>🖥️ képernyőn: α = (i)/(r) = (2)/(2,5) | α = 0,8 rad</sub>
 
 ▸ Fokban: 0,8 szorozva 180 per pível, körülbelül 45,8 fok.
-<sub>🖥️ képernyőn: 0,8 · (180°)/(π) ≈ 45,8°</sub>
+<sub>🖥️ képernyőn: α = 0,8 · (180°)/(π) ≈ 45,8°</sub>
 
 ▸ A kötél egy körcikket söpör végig. A területe a sugár négyzete szorozva a szöggel, osztva 2-vel: 6,25-ször 0,8 per 2, az pontosan 2 és fél négyzetméter.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T = (r2 · α)/(2) = (6,25 · 0,8)/(2) = 2,5 | ✓ α = 0,8 rad ≈ 45,8°,   T = 2,5 m²</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T = (r² · α)/(2) | T = (6,25 · 0,8)/(2) = 2,5 m² | ✓ α = 0,8 rad ≈ 45,8°,   T = 2,5 m²</sub>
 
 ▸ A tipikus hiba: a képletbe a 45,8-at írod be, és 143 négyzetméter jön ki. Egy hintánál ez gyanús!
 <sub>🖥️ képernyőn: i = r · α és T = r²α / 2: az α itt radián (0,8), nem 45,8!</sub>
@@ -282,8 +282,11 @@ Az ábra most arányos: ennyire kicsi a 7,2 fok. Kösd össze a két várost a F
 ▸ Váltsd át radiánba: 7,2 per 180 az egy huszonötöd, tehát pí per 25.
 <sub>🖥️ képernyőn: 7,2° = (7,2)/(180)π = (π)/(25) ≈ 0,1257 rad</sub>
 
-▸ A sugár az ív osztva a szöggel: 800 osztva pí per 25-tel, az 20 000 per pí, körülbelül 6366 kilométer.
-<sub>🖥️ képernyőn: r = (i)/(α) = 800 · (25)/(π) = (20 000)/(π) ≈ 6366 km</sub>
+▸ A sugár az ív osztva a szöggel: 800 osztva pí per 25-tel. Törttel úgy osztunk, hogy a reciprokával szorzunk: 800-szor 25 per pí.
+<sub>🖥️ képernyőn: r = (i)/(α) = 800 : (π)/(25)   | szorzás a reciprokkal | r = 800 · (25)/(π)</sub>
+
+▸ Ez 20 000 per pí, körülbelül 6366 kilométer.
+<sub>🖥️ képernyőn: r = (20 000)/(π) ≈ 6366 km</sub>
 
 ▸ A kerület még egyszerűbb: a 7,2 fok a teljes kör ötvened része, tehát 50-szer 800, az 40 000 kilométer.
 <sub>🖥️ képernyőn: 360° : 7,2° = 50   ⟶   K = 50 · 800 km | ✓ r ≈ 6366 km,   K = 40 000 km</sub>
@@ -314,11 +317,14 @@ Add meg cos α és tg α pontos értékét, és az α szöget tized fokra kerek�
 Rajzolj! A pont a második negyedben van, alacsonyan, mert a szinusz csak 0,28.
 <sub>🖥️ képernyőn: [ábra: egységkör, lapos tompaszög] | [ábra: a sugár a tompaszögig fordul] | sin α = (7)/(25) = 0,28,   II. negyed</sub>
 
-▸ A koszinusz négyzete 1 mínusz 49 per 625, az 576 per 625. Ennek a gyöke 24 huszonötöd.
-<sub>🖥️ képernyőn: cos2 α = 1 − (49)/(625) = (576)/(625)</sub>
+▸ Az alapösszefüggésbe beírom a szinuszt: 7 huszonötöd négyzete 49 per 625, plusz koszinusz négyzet alfa egyenlő 1. Kivonok 49 per 625-öt: a koszinusz négyzete 576 per 625.
+<sub>🖥️ képernyőn: (49)/(625) + cos² α = 1   | − (49)/(625) | cos² α = (576)/(625)   | √,  II. negyed: cos α &lt; 0</sub>
 
-▸ A második negyedben a koszinusz negatív: mínusz 24 huszonötöd. A tangens a hányados: mínusz 7 huszonnegyed.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ cos α = −(24)/(25),   tg α = −(7)/(24)</sub>
+▸ Gyököt vonok. A második negyedben a koszinusz negatív: mínusz 24 huszonötöd.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | cos α = −(24)/(25)</sub>
+
+▸ A tangens a hányados: 7 huszonötöd osztva mínusz 24 huszonötöddel, az mínusz 7 huszonnegyed.
+<sub>🖥️ képernyőn: tg α = (7)/(25) : (−(24)/(25)) = −(7)/(24) | ✓ cos α = −(24)/(25),   tg α = −(7)/(24)</sub>
 
 ▸ A szög a koszinuszból: körülbelül 163,7 fok.
 <sub>🖥️ képernyőn: ✓ α ≈ 163,7°</sub>
@@ -350,14 +356,14 @@ Melyik pontban van a kar vége az első, illetve a második fordulás után?
 Az első fordulás után 130 foknál vagyunk. A pont balra és fent: az x negatív, az y pozitív lesz.
 <sub>🖥️ képernyőn: [ábra: 50 cm sugarú kör, a kar elfordul] | [ábra: a kar 130 fokig fordul] | 130°: x &lt; 0, y &gt; 0</sub>
 
-▸ Az x: 50-szer koszinusz 130 fok, körülbelül mínusz 32,1. Az y: 50-szer szinusz 130 fok, körülbelül 38,3.
-<sub>🖥️ képernyőn: 50 · cos 130° ≈ −32,1;   50 · sin 130° ≈ 38,3 | ✓ P(−32,1; 38,3)</sub>
+▸ Az x: 50-szer koszinusz 130 fok, körülbelül mínusz 32,1. Az y: 50-szer szinusz 130 fok, körülbelül 38,3. Ez a P pont.
+<sub>🖥️ képernyőn: x = 50 · cos 130° ≈ −32,1 | y = 50 · sin 130° ≈ 38,3</sub>
 
 ▸ Még 90 fok, összesen 220. Most balra és lent vagyunk, mindkét koordináta negatív.
 <sub>🖥️ képernyőn: [ábra: a kar 220 fokig fordul] | 130° + 90° = 220°: x &lt; 0, y &lt; 0</sub>
 
-▸ Az x körülbelül mínusz 38,3, az y mínusz 32,1.
-<sub>🖥️ képernyőn: ✓ Q(−38,3; −32,1)</sub>
+▸ Az x: 50-szer koszinusz 220 fok, körülbelül mínusz 38,3. Az y: 50-szer szinusz 220 fok, körülbelül mínusz 32,1. Ez a Q pont.
+<sub>🖥️ képernyőn: x = 50 · cos 220° ≈ −38,3 | y = 50 · sin 220° ≈ −32,1 | ✓ P(−32,1; 38,3)      Q(−38,3; −32,1)</sub>
 
 ▸ Vedd észre: ugyanaz a két szám jött ki, csak helyet cseréltek, és az egyik előjelet váltott. 90 fokos forgatásnál ez mindig így van!
 <sub>🖥️ képernyőn: Ellenőrzés: 90°-os fordulás: (x; y) ⟶ (−y; x) ✓</sub>

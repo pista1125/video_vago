@@ -2,7 +2,7 @@
 // Forrás: skillup-academy/src/components/math/graduation/topics/13-koordinatageometria-vektorok/02-pontok-tavolsag (theory.tsx, examples.tsx); weboldal-kulcs: e-pontok-tavolsag.
 // Csak elmélet és kidolgozott minták; a hivatalos érettségi feladatok a párjában vannak: ../feladatmegoldas.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 19. Ábrák: ../abrak132.js és a közös ../../koordgeo.js.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const { HP, telj, ELL, GR, AV, kk, pt, G } = require('../abrak132');
 
 const szak = (a, b, o) => ({ t: 'szak', a, b, ...o });
@@ -116,7 +116,7 @@ module.exports = {
       { say: 'De vízszintesen és függőlegesen igen! Jobbra 5 mínusz mínusz 3, az 8 lépés. Felfelé 5 mínusz mínusz 1, az 6 lépés.',
         show: [cs('d', { mutat: ['bf'] }), sor('red', '2', '5 − (−3) = 8,   5 − (−1) = 6')] },
       { say: 'Ez egy derékszögű háromszög, a keresett távolság az átfogója. Pitagorasz-tétel: gyök 64 plusz 36, vagyis gyök 100, az 10.',
-        show: [cs('d', { mutat: ['d'] }), sor('purple', '3', 'd = √(8² + 6²) = √100 = <b>10</b>')] },
+        show: [cs('d', { mutat: ['d'] }), lev('d', '√(8² + 6²)'), lev('d', '√100'), lev('d', '10')] },
       { say: 'Általában is így megy: a két koordináta-különbség négyzetének összege, és ebből gyök. Ez éppen az AB vektor hossza az előző videóból.',
         show: telj(kiemelt('blue', 'Két pont távolsága', 'd = √((b₁ − a₁)² + (b₂ − a₂)²)')) },
     ] },
@@ -149,7 +149,7 @@ module.exports = {
     ] },
     // 8
     { kicker: 'Gyakorlás', title: 'Most te jössz! 1.', steps: [
-      { say: 'Most te jössz! Adott az A mínusz 2; 6 és a B 10; 1 pont. a) Milyen messze vannak egymástól? b) Hol van a szakasz felezőpontja? c) Hová kerül az A, ha a B-re tükrözöd? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Adott az A mínusz 2; 6 és a B 10; 1 pont. a) Milyen messze vannak egymástól? b) Hol van a szakasz felezőpontja? c) Hová kerül az A, ha a B-re tükrözöd? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 1, html: `${pt('A', -2, 6)},   ${pt('B', 10, 1)}\na)  AB = ?\nb)  Az AB szakasz felezőpontja: F = ?\nc)  Az A tükörképe a B pontra: A’ = ?` }), telj(SZUNET().show)], pause: 5 },
     ] },
     // 9
@@ -185,7 +185,8 @@ module.exports = {
       { say: 'Itt az x koordináták összege 1 mínusz 2 plusz 7, az 6, osztva 3-mal 2. Az y-oké 6 mínusz 1 plusz 1, az is 6, osztva 3-mal 2.',
         show: [cs('s', { mutat: ['s'] }), sor('purple', '2', `S = ${kk(tort('1 − 2 + 7', 3), tort('6 − 1 + 1', 3))} = <b>${kk(2, 2)}</b>`)] },
       { say: 'Miért? A súlypont a súlyvonalat a csúcstól mérve 2 az 1-hez arányban osztja, vagyis harmadolópont, az oldalfelezőhöz közelebbi.', show: sor('blue', '3', 'AS : SF = 2 : 1,   az S harmadolópont') },
-      { say: 'Ha az S és két csúcs adott, a harmadik csúcs a háromszoros S mínusz a másik kettő.', show: sor('green', '4', 'C = 3S − A − B') },
+      { say: 'És ha a C csúcs hiányzik? Az S a három csúcs összegének a harmada. Mindkét oldalt megszorzom 3-mal: 3S egyenlő A plusz B plusz C.', show: [lev('S', tort('A + B + C', 3), '· 3'), lev('3S', 'A + B + C', '− A − B')] },
+      { say: 'Kivonom az A-t és a B-t: a C egyenlő 3S mínusz A mínusz B.', show: lev('3S − A − B', 'C') },
       { say: 'Kettővel ne ossz: három pont átlaga hárommal osztva jön ki!', show: telj(kiemelt('purple', 'Súlypont', `S = ${kk(tort('a₁ + b₁ + c₁', 3), tort('a₂ + b₂ + c₂', 3))}`)) },
     ] },
     // 13
@@ -194,8 +195,9 @@ module.exports = {
       { say: 'Az első út: az AD oldal ugyanaz a vektor, mint a BC. A BC vektor 3; 4. Az A-ból ennyit lépve az 1; 5 pontba jutsz.',
         show: [cs('p', { mutat: ['d'] }), sor('purple', '2', `${AV('BC')} = ${kk(3, 4)}   ⟶   D = ${kk('−2 + 3', '1 + 4')} = <b>${kk(1, 5)}</b>`)] },
       { say: 'A második út: az átlók felezik egymást. Az AC közepe 2; 2, és a BD közepe is 2; 2.', show: [cs('p', { mutat: ['atl'] }), ELL(`AC közepe ${kk(2, 2)},   BD közepe ${kk(2, 2)}`)] },
-      { say: 'Ebből jön a gyors képlet: a szemközti csúcsok összege egyenlő, tehát D egyenlő A plusz C mínusz B.',
-        show: telj(kiemelt('blue', 'Szemközti csúcsok', 'A + C = B + D   ⟶   D = A + C − B')) },
+      { say: 'Ebből jön a gyors képlet: a szemközti csúcsok összege egyenlő. A plusz C egyenlő B plusz D.',
+        show: lev('A + C', 'B + D', '− B') },
+      { say: 'Mindkét oldalból kivonom a B-t: a D egyenlő A plusz C mínusz B.', show: lev('A + C − B', 'D') },
     ] },
     // 14
     { kicker: 'Paralelogramma', title: 'Egy vagy három megoldás?', steps: [
@@ -230,7 +232,7 @@ module.exports = {
     ] },
     // 17
     { kicker: 'Gyakorlás', title: 'Most te jössz! 2.', steps: [
-      { say: 'Most te jössz! Az ABCD paralelogramma három csúcsa: A mínusz 3; mínusz 1, B 1; mínusz 3, C 3; 1. a) Hol van a D? b) Igazold, hogy a négyszög négyzet! c) Mekkora a területe? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az ABCD paralelogramma három csúcsa: A mínusz 3; mínusz 1, B 1; mínusz 3, C 3; 1. a) Hol van a D? b) Igazold, hogy a négyszög négyzet! c) Mekkora a területe? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: `ABCD paralelogramma:   ${pt('A', -3, -1)},   ${pt('B', 1, -3)},   ${pt('C', 3, 1)}\na)  D = ?\nb)  Igazold, hogy ABCD négyzet!\nc)  T = ?` }), telj(SZUNET().show)], pause: 5 },
     ] },
     // 18

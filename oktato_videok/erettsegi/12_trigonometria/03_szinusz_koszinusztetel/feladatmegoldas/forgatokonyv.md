@@ -71,10 +71,10 @@ Rajzold le! A keresett c oldal a 60 fokkal van szemben.
 <sub>🖥️ képernyőn: [ábra: háromszög 5 és 8 cm-es oldallal, köztük 60 fok] | [ábra: új rész megjelenik] | 5 cm, 8 cm, közte 60°;   c = ?</sub>
 
 ▸ c négyzet egyenlő 5 négyzet plusz 8 négyzet, mínusz 2-ször 5-ször 8-szor koszinusz 60. Ez 25 plusz 64 mínusz 40, vagyis 49.
-<sub>🖥️ képernyőn: c2 = 52 + 82 − 2 · 5 · 8 · cos 60° | c2 = 25 + 64 − 40 = 49</sub>
+<sub>🖥️ képernyőn: c² = 5² + 8² − 2 · 5 · 8 · cos 60° | c² = 25 + 64 − 40 | c² = 49   | √</sub>
 
-▸ A harmadik oldal 7 centiméter.
-<sub>🖥️ képernyőn: ✓ a harmadik oldal 7 cm</sub>
+▸ Gyököt vonunk: a harmadik oldal 7 centiméter.
+<sub>🖥️ képernyőn: ✓ c = 7 cm</sub>
 
 ▸ A felírás 2 pont, az eredmény 1. A tipikus hiba: a 89-ből levonják a 80-at, és a 9-et szorozzák koszinusz 60-nal. Előbb a szorzás, utána a kivonás!
 <sub>🖥️ képernyőn: Pontozás: koszinusztétel felírása és 49: 2 + c = 7: 1 | 89 − 80 · cos 60° = 89 − 40,   nem 9 · cos 60°</sub>
@@ -101,11 +101,11 @@ A második feladat 2026 májusából. Egy háromszög egyik oldala 6 centi, az o
 A két szög a 6 centis oldal két végén van. A harmadik szög 180 mínusz 45 mínusz 70, vagyis 65 fok.
 <sub>🖥️ képernyőn: [ábra: háromszög 6 cm-es oldallal, rajta 45 és 70 fokos szög] | [ábra: új rész megjelenik] | 180° − 45° − 70° = 65°   (a 6 cm-rel szemben)</sub>
 
-▸ A keresett oldal a 45 fokkal van szemben. x per szinusz 45 egyenlő 6 per szinusz 65.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (x)/(sin 45°) = (6)/(sin 65°)</sub>
+▸ A keresett oldal a 45 fokkal van szemben. x per szinusz 45 egyenlő 6 per szinusz 65. Szorzunk szinusz 45-tel.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (x)/(sin 45°) = (6)/(sin 65°)   | · sin 45°</sub>
 
 ▸ Ebből x egyenlő 6-szor szinusz 45, per szinusz 65, körülbelül 4,68 centi.
-<sub>🖥️ képernyőn: ✓ x = (6 · sin 45°)/(sin 65°) ≈ 4,68 cm</sub>
+<sub>🖥️ képernyőn: x = (6 · sin 45°)/(sin 65°) | ✓ x ≈ 4,68 cm</sub>
 
 ▸ Ellenőrzés: a 45 fok kisebb a 65-nél, a 4,68 kisebb a 6-nál. A lépések 1-1 pontot érnek.
 <sub>🖥️ képernyőn: Ellenőrzés: 45° &lt; 65°   és   4,68 &lt; 6 ✓ | Pontozás: 65°: 1 + szinusztétel: 1 + 4,68: 1</sub>
@@ -135,8 +135,11 @@ A harmadik feladat 2025 májusából. Az ábrán látható hegyesszögű hároms
 Az ábrán a 6 centis oldal alul van, vele szemben, a felső csúcsnál a 60 fok. Az 5 centis oldallal a jobb alsó szög van szemben.
 <sub>🖥️ képernyőn: [ábra: hegyesszögű háromszög, a 6 cm-es oldallal szemben 60 fok, az 5 cm-essel szemben alfa] | [ábra: új rész megjelenik] | 6 cm ⟷ 60°      5 cm ⟷ α</sub>
 
-▸ Szinusz alfa per 5 egyenlő szinusz 60 per 6. Szinusz alfa tehát 5-ször szinusz 60, per 6, körülbelül 0,7217.
-<sub>🖥️ képernyőn: sin α = (5 · sin 60°)/(6) ≈ 0,7217</sub>
+▸ Szinusz alfa per 5 egyenlő szinusz 60 per 6. Mindkét oldalt szorozzuk 5-tel.
+<sub>🖥️ képernyőn: (sin α)/(5) = (sin 60°)/(6)   | · 5</sub>
+
+▸ Szinusz alfa tehát 5-ször szinusz 60, per 6, körülbelül 0,7217. Ebből keressük vissza a szöget.
+<sub>🖥️ képernyőn: sin α = (5 · sin 60°)/(6) | sin α ≈ 0,7217   | sin⁻¹</sub>
 
 ▸ Alfa körülbelül 46,2 fok.
 <sub>🖥️ képernyőn: ✓ α ≈ 46,2°</sub>
@@ -171,11 +174,11 @@ b) Számítsa ki a paralelogramma területét!   (3 pont) | [⏸ Állítsd meg a
 Az ábrán az ABC háromszög: AB 8, AC 11, köztük 32 fok.
 <sub>🖥️ képernyőn: [ábra: paralelogramma az AC átlóval, az ABC háromszög kiemelve] | [ábra: új rész megjelenik] | ABC△: koszinusztétel a BC oldalra</sub>
 
-▸ BC négyzet egyenlő 121 plusz 64, mínusz 2-szer 11-szer 8-szor koszinusz 32. Ez körülbelül 35,74. BC tehát körülbelül 6 centi.
-<sub>🖥️ képernyőn: BC2 = 112 + 82 − 2 · 11 · 8 · cos 32° ≈ 35,74 / BC ≈ 5,98 cm</sub>
+▸ BC négyzet egyenlő 121 plusz 64, mínusz 2-szer 11-szer 8-szor koszinusz 32. Ez körülbelül 35,74. Gyököt vonunk: BC körülbelül 5,98, kerekítve 6 centi.
+<sub>🖥️ képernyőn: BC² = 11² + 8² − 2 · 11 · 8 · cos 32° | BC² ≈ 35,74   | √ | BC ≈ 5,98 cm</sub>
 
-▸ A terület kétszer az ABC háromszög területe: 2-szer 8-szor 11-szer szinusz 32, per 2. A 2 kiesik, marad körülbelül 46,6 négyzetcenti.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T = 2 · (8 · 11 · sin 32°)/(2) = 88 · sin 32° ≈ 46,6</sub>
+▸ A terület kétszer az ABC háromszög területe: 2-szer 8-szor 11-szer szinusz 32, per 2. A 2 kiesik, marad 88-szor szinusz 32, körülbelül 46,6 négyzetcenti.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T = 2 · (8 · 11 · sin 32°)/(2) | T = 88 · sin 32° ≈ 46,6 cm²</sub>
 
 ▸ A válasz: BC körülbelül 6 centi, a terület körülbelül 46,6 négyzetcenti.
 <sub>🖥️ képernyőn: ✓ a) BC ≈ 6 cm      b) T ≈ 46,6 cm²</sub>
@@ -209,10 +212,10 @@ Az ábrán az e a rövidebb átló: a bal felső csúcsból a jobb alsóba megy.
 ▸ A függőleges oldal a vízszintesre merőleges, ezért a paralelogramma szöge 90 mínusz 23, vagyis 67 fok.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 90° − 23° = 67°</sub>
 
-▸ Koszinusztétel: e négyzet egyenlő 125 négyzet plusz 80 négyzet, mínusz 2-szer 125-ször 80-szor koszinusz 67.
-<sub>🖥️ képernyőn: e2 = 1252 + 802 − 2 · 125 · 80 · cos 67°</sub>
+▸ Koszinusztétel: e négyzet egyenlő 125 négyzet plusz 80 négyzet, mínusz 2-szer 125-ször 80-szor koszinusz 67. Ez körülbelül 14 210.
+<sub>🖥️ képernyőn: e² = 125² + 80² − 2 · 125 · 80 · cos 67° | e² ≈ 14 210   | √</sub>
 
-▸ Az e átló körülbelül 119 centiméter.
+▸ Gyököt vonunk: az e átló körülbelül 119 centiméter.
 <sub>🖥️ képernyőn: ✓ e ≈ 119 cm</sub>
 
 ▸ Ellenőrzés Pitagorasszal: a jobb alsó csúcs 49 centivel van feljebb, 80 mínusz 49 az 31. 31 négyzet plusz 115 négyzet gyöke is 119. A szög 1 pont, a felírás 1, az eredmény 2.
@@ -249,7 +252,7 @@ Rajzold le, és színezd ki az ABD háromszöget!
 <sub>🖥️ képernyőn: T = 5 · 6 · sin 70° ≈ 28,2 cm²</sub>
 
 ▸ A BD átló koszinusztétellel: 25 plusz 36, mínusz 60-szor koszinusz 70, körülbelül 40,48. Gyököt vonva 6,36 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | BD2 = 52 + 62 − 2 · 5 · 6 · cos 70° ≈ 40,48 | BD ≈ 6,36 cm</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | BD² = 5² + 6² − 2 · 5 · 6 · cos 70° | BD² ≈ 40,48   | √ | BD ≈ 6,36 cm</sub>
 
 ▸ Tartsd meg a számológépben a pontos értéket, mert a szögekhez még kell!
 <sub>🖥️ képernyőn: Ne kerekíts túl korán: BD-vel tovább számolunk!</sub>
@@ -260,14 +263,17 @@ Rajzold le, és színezd ki az ABD háromszöget!
 
 🎙️ Hangfájl: **14**
 
-Béta az 5 centis oldallal van szemben. A teljes pár a BD és a 70 fok. Szinusz béta egyenlő 5-ször szinusz 70, per 6,36, körülbelül 0,7388.
-<sub>🖥️ képernyőn: (sin β)/(5) = (sin 70°)/(6,36)   ⟶   sin β ≈ 0,7388</sub>
+Béta az 5 centis oldallal van szemben. A teljes pár a BD és a 70 fok. Felírjuk a szinusztételt, és szorzunk 5-tel.
+<sub>🖥️ képernyőn: (sin β)/(5) = (sin 70°)/(6,36)   | · 5</sub>
+
+▸ Szinusz béta egyenlő 5-ször szinusz 70, per 6,36, körülbelül 0,7388.
+<sub>🖥️ képernyőn: sin β = (5 · sin 70°)/(6,36) | sin β ≈ 0,7388   | sin⁻¹</sub>
 
 ▸ Béta körülbelül 47,6 fok. A 132,4 fok nem lehet, mert 70-nel együtt több lenne 180-nál.
-<sub>🖥️ képernyőn: β ≈ 47,6°   (132,4° nem lehet: 132,4° + 70° &gt; 180°)</sub>
+<sub>🖥️ képernyőn: β ≈ 47,6° | 132,4° nem lehet: 132,4° + 70° &gt; 180°</sub>
 
 ▸ Gamma a szögösszegből: 180 mínusz 70 mínusz 47,6, vagyis 62,4 fok.
-<sub>🖥️ képernyőn: γ = 180° − 70° − 47,6° = 62,4°</sub>
+<sub>🖥️ képernyőn: γ ≈ 180° − 70° − 47,6° = 62,4°</sub>
 
 ▸ A válaszok: a terület 28,2 négyzetcenti, a BD 6,36 centi, béta 47,6, gamma 62,4 fok.
 <sub>🖥️ képernyőn: ✓ T ≈ 28,2 cm²,   BD ≈ 6,36 cm,   β ≈ 47,6°,   γ ≈ 62,4°</sub>
@@ -295,14 +301,17 @@ b) Számítsa ki a BCD háromszög BD oldalának hosszát és ismeretlen szögei
 
 🎙️ Hangfájl: **16**
 
-A 110 fok a C csúcsnál van, a 12 és a 6 centis oldal között. BD ezzel szemben van.
-<sub>🖥️ képernyőn: [ábra: derékszögű trapéz a BD átlóval, a BCD háromszög kiemelve] | [ábra: új rész megjelenik] | BD2 = 122 + 62 − 2 · 12 · 6 · cos 110°</sub>
+A 110 fok a C csúcsnál van, a 12 és a 6 centis oldal között. BD ezzel szemben van, koszinusztétellel számoljuk.
+<sub>🖥️ képernyőn: [ábra: derékszögű trapéz a BD átlóval, a BCD háromszög kiemelve] | [ábra: új rész megjelenik] | BD² = 12² + 6² − 2 · 12 · 6 · cos 110°</sub>
 
-▸ Koszinusz 110 negatív, ezért hozzáadunk. BD négyzete körülbelül 229,25, BD körülbelül 15,14 centi.
-<sub>🖥️ képernyőn: BD2 ≈ 229,25   ⟶   BD ≈ 15,14 cm</sub>
+▸ Koszinusz 110 negatív, ezért hozzáadunk. BD négyzete körülbelül 229,25, gyököt vonva BD körülbelül 15,14 centi.
+<sub>🖥️ képernyőn: BD² ≈ 229,25   | √ | BD ≈ 15,14 cm</sub>
 
-▸ Delta, a D-nél lévő szög a 6 centis oldallal van szemben. Szinusz delta egyenlő 6-szor szinusz 110, per 15,14, körülbelül 0,3724. Delta 21,9 fok. Tompaszög nem lehet, mert egy már van.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | sin δ = (6 · sin 110°)/(15,14) ≈ 0,3724   ⟶   δ ≈ 21,9°</sub>
+▸ Delta, a D-nél lévő szög a 6 centis oldallal van szemben. Szinusztétel: szinusz delta per 6 egyenlő szinusz 110 per 15,14. Szorzunk 6-tal.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (sin δ)/(6) = (sin 110°)/(15,14)   | · 6</sub>
+
+▸ Szinusz delta körülbelül 0,3724, delta 21,9 fok. Tompaszög nem lehet, mert egy már van.
+<sub>🖥️ képernyőn: sin δ ≈ 0,3724   | sin⁻¹ | δ ≈ 21,9°</sub>
 
 ▸ Béta a maradék: 180 mínusz 110 mínusz 21,9, vagyis 48,1 fok.
 <sub>🖥️ képernyőn: ✓ BD ≈ 15,14 cm,   δ ≈ 21,9°,   β ≈ 48,1°</sub>
@@ -333,13 +342,13 @@ b) Számítsa ki a négyszög AD és CD oldalának hosszát, valamint a négysz�
 Az ábrán a sárga háromszög derékszögű, a kékben 63 fok van a B csúcsnál.
 <sub>🖥️ képernyőn: [ábra: ABCD négyszög a BD átlóval: egy derékszögű és egy általános háromszög] | [ábra: új rész megjelenik] | BD = 20: átfogó a sárgában, oldal a kékben</sub>
 
-▸ AD Pitagorasz-tétellel: 400 mínusz 144 az 256, ennek a gyöke 16.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AD = √(20² − 12²) = √256 = 16 cm</sub>
+▸ AD Pitagorasz-tétellel: AD négyzet plusz 12 négyzet egyenlő 20 négyzet. Levonjuk a 144-et: 400 mínusz 144 az 256, ennek a gyöke 16.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AD² + 144 = 400   | − 144 | AD² = 256   | √ | AD = 16 cm</sub>
 
 ▸ CD koszinusztétellel: 400 plusz 225, mínusz 600-szor koszinusz 63, körülbelül 352,6.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | CD2 = 202 + 152 − 2 · 20 · 15 · cos 63° ≈ 352,6</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | CD² = 20² + 15² − 2 · 20 · 15 · cos 63° | CD² ≈ 352,6   | √</sub>
 
-▸ CD tehát körülbelül 18,8 centi.
+▸ Gyököt vonunk: CD körülbelül 18,8 centi.
 <sub>🖥️ képernyőn: CD ≈ 18,8 cm</sub>
 
 ---
@@ -370,13 +379,13 @@ A derékszögű háromszög területe a két befogó szorzatának a fele: 12-sze
 🎙️ Hangfájl: **20**
 
 És itt a videó eleji kérdés! Két órakor a két mutató 60 fokos szöget zár be. A végük és a tengely egy háromszög: két oldal és a közbezárt szög.
-<sub>🖥️ képernyőn: [ábra: óra: 12 cm-es nagymutató, 8 cm-es kismutató kettőkor és négykor] | 2 óra:   d2 = 82 + 122 − 2 · 8 · 12 · cos 60°</sub>
+<sub>🖥️ képernyőn: [ábra: óra: 12 cm-es nagymutató, 8 cm-es kismutató kettőkor és négykor] | 2 óra: a szög 60° | d² = 8² + 12² − 2 · 8 · 12 · cos 60°</sub>
 
 ▸ 64 plusz 144 mínusz 96 az 112, a gyöke körülbelül 10,6 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | d = √112 ≈ 10,6 cm</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | d² = 64 + 144 − 96 = 112   | √ | d ≈ 10,6 cm</sub>
 
 ▸ Négy órakor a szög 120 fok. A koszinusz negatív: 64 plusz 144 plusz 96 az 304, a gyöke körülbelül 17,4 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 4 óra:   d = √(64 + 144 + 96) = √304 ≈ 17,4 cm</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 4 óra: a szög 120° | d² = 64 + 144 + 96 = 304   | √ | d ≈ 17,4 cm</sub>
 
 ▸ Tehát nem kétszer, csak körülbelül 1,65-ször olyan messze vannak.
 <sub>🖥️ képernyőn: ✓ nem: csak kb. 1,65-szörös</sub>

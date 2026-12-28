@@ -144,11 +144,11 @@ A koszinusz ugyanilyen hullám, csak máshol indul. A 0 szögnél a pont jobb sz
 
 🎙️ Hangfájl: **06**
 
-Mi az értékkészlete a 3 koszinusz x mínusz 1 függvénynek? Induljunk a koszinuszból: az értékei mínusz 1 és 1 közt vannak.
-<sub>🖥️ képernyőn: [ábra: a cos x grafikonja, majd a 3 cos x − 1 grafikonja] | [ábra: új rész megjelenik] | −1 ≤ cos x ≤ 1</sub>
+Mi az értékkészlete a 3 koszinusz x mínusz 1 függvénynek? Induljunk a koszinuszból: az értékei mínusz 1 és 1 közt vannak. Szorozzunk mindent 3-mal!
+<sub>🖥️ képernyőn: [ábra: a cos x grafikonja, majd a 3 cos x − 1 grafikonja] | [ábra: új rész megjelenik] | −1 ≤ cos x ≤ 1   | · 3</sub>
 
-▸ A 3-as szorzó függőlegesen háromszorosára nyújtja: mínusz 3 és 3 közé kerül.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | −3 ≤ 3 cos x ≤ 3</sub>
+▸ A 3-as szorzó függőlegesen háromszorosára nyújtja: mínusz 3 és 3 közé kerül. Most vonjunk ki 1-et!
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | −3 ≤ 3 cos x ≤ 3   | − 1</sub>
 
 ▸ A mínusz 1 az egészet eggyel lejjebb tolja: mínusz 4 és 2 közé.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | −4 ≤ 3 cos x − 1 ≤ 2</sub>
@@ -169,11 +169,14 @@ Most te jössz! Az f függvény 2 szinusz x plusz 3, a 0-tól 2 pí-ig tartó in
 <sub>🖥️ képernyőn: Feladat ★: f(x) = 2 sin x + 3,  x ∈ [0; 2π]:   a) ÉK = ?   b) maximumhely?   c) f(7π/6) = ? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ A kétszeres szinusz mínusz 2 és 2 közt van, hozzáadunk 3-at: 1 és 5 között. A legnagyobb érték ott van, ahol a szinusz 1: pí per 2-nél.
-<sub>🖥️ képernyőn: −2 ≤ 2 sin x ≤ 2   ⟶   ÉK = [1; 5]      maximum helye: x = π/2,   értéke: 5</sub>
+▸ A szinusz mínusz 1 és 1 közt van, a kétszerese mínusz 2 és 2 közt. Hozzáadunk 3-at: 1 és 5 között.
+<sub>🖥️ képernyőn: −2 ≤ 2 sin x ≤ 2   | + 3 | 1 ≤ 2 sin x + 3 ≤ 5</sub>
+
+▸ Az értékkészlet tehát 1-től 5-ig tart. A legnagyobb érték ott van, ahol a szinusz 1: pí per 2-nél.
+<sub>🖥️ képernyőn: ÉK = [1; 5]      maximum helye: x = π/2,   értéke: 5</sub>
 
 ▸ A 7 pí per 6 az 210 fok. A szinusza mínusz egy ketted, ezért a függvényérték mínusz 1 plusz 3, az 2.
-<sub>🖥️ képernyőn: f(7π/6) = 2 · (−1/2) + 3 = 2</sub>
+<sub>🖥️ képernyőn: f(7π/6) = 2 · (−1/2) + 3 | f(7π/6) = −1 + 3 = 2</sub>
 
 ▸ Ha a c) részben 3,13 jött ki, a számológéped fok módban volt. A pí-s szög radián!
 <sub>🖥️ képernyőn: 3,13? A gép fok módban volt! A 7π/6 radián (= 210°).</sub>
@@ -205,11 +208,11 @@ Oldjuk meg: szinusz x egyenlő egy ketted, a 0 és 2 pí közötti intervallumon
 A recept: keress egy szöget, amelynek a szinusza a. Ez az alfa, fejből vagy számológéppel. A másik megoldás 180 fok mínusz alfa.
 <sub>🖥️ képernyőn: sin x = a   (−1 &lt; a &lt; 1): x₁ = α      és      x₂ = 180° − α      (radiánban π − α)</sub>
 
-▸ Próbáljuk ki: szinusz x egyenlő 0,6, a 0 és 360 fok között. Ez nem nevezetes érték, kell a számológép, fok módban.
-<sub>🖥️ képernyőn: sin x = 0,6,   x ∈ [0°; 360°]</sub>
+▸ Próbáljuk ki: szinusz x egyenlő 0,6, a 0 és 360 fok között. Ez nem nevezetes érték, kell a számológép, fok módban: a szinusz mínusz egyedik gomb.
+<sub>🖥️ képernyőn: sin x = 0,6   | sin⁻¹</sub>
 
-▸ A szinusz mínusz egyedik gomb 36,87 fokot ad. Ez az alfa.
-<sub>🖥️ képernyőn: x₁ ≈ 36,87°   (sin⁻¹ gomb)</sub>
+▸ A gép 36,87 fokot ad. Ez az alfa, egyben az első megoldás.
+<sub>🖥️ képernyőn: x₁ ≈ 36,87°</sub>
 
 ▸ A gép itt megáll, de te ne állj meg! A másik megoldás 180 mínusz 36,87, az 143,13 fok.
 <sub>🖥️ képernyőn: x₂ ≈ 180° − 36,87° = 143,13°</sub>
@@ -288,11 +291,14 @@ Most te jössz! Az a) részben: 2 koszinusz x mínusz gyök 3 egyenlő 0, a 0-t�
 b)  sin x = −0,3,   x ∈ [0°; 360°] | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben először rendezd: koszinusz x egyenlő gyök 3 per 2. Az alfa 30 fok, vagyis pí per 6, a párja 360 mínusz 30: 11 pí per 6.
-<sub>🖥️ képernyőn: cos x = √3/2   ⟶   x₁ = π/6,   x₂ = 2π − π/6 = 11π/6</sub>
+▸ Az a) részben először rendezd! Hozzáadunk gyök 3-at, aztán osztunk 2-vel: koszinusz x egyenlő gyök 3 per 2.
+<sub>🖥️ képernyőn: 2 cos x − √3 = 0   | + √3 | 2 cos x = √3   | : 2 | cos x = (√3)/(2)</sub>
 
-▸ A b) részben a gép mínusz 17,46 fokot ad. Lent keresünk: 180 plusz 17,46, és 360 mínusz 17,46.
-<sub>🖥️ képernyőn: x₁ ≈ 180° + 17,46° = 197,46°      x₂ ≈ 360° − 17,46° = 342,54°</sub>
+▸ Az alfa 30 fok, vagyis pí per 6, a párja 360 mínusz 30, az 330 fok: 11 pí per 6.
+<sub>🖥️ képernyőn: x₁ = π/6 | x₂ = 2π − π/6 = 11π/6</sub>
+
+▸ A b) részben a gép mínusz 17,46 fokot ad. Ez nincs az intervallumban, ezért lent keresünk: 180 plusz 17,46, és 360 mínusz 17,46.
+<sub>🖥️ képernyőn: sin x = −0,3   | sin⁻¹:   −17,46° | x₁ ≈ 180° + 17,46° = 197,46° | x₂ ≈ 360° − 17,46° = 342,54°</sub>
 
 ▸ Ha az a) részben 5 pí per 6 volt a másik megoldásod, a szinusz receptjét használtad a koszinuszra.
 <sub>🖥️ képernyőn: 5π/6? Az a sin párja lenne: cos (5π/6) = −√3/2</sub>
@@ -333,8 +339,11 @@ Mi történik, ha a szinusz x egyenlő egy ketted egyenletet a valós számok ha
 ▸ Az utas a legalsó pontról indul. A magassága 30 mínusz 30-szor koszinusz pí t per 5: ez egy lefelé fordított koszinuszhullám, a periódusa 10 perc.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | h(t) = 30 − 30 · cos (2πt)/(10)      (t percben, h méterben)</sub>
 
-▸ Hol van 45 méteren? Húzzuk be a vízszintes egyenest! A mínusz 30 koszinusz egyenlő 15, tehát a koszinusz mínusz egy ketted.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 30 − 30 · cos (2πt)/(10) = 45   ⟶   cos (2πt)/(10) = −(1)/(2)</sub>
+▸ Hol van 45 méteren? Húzzuk be a vízszintes egyenest! A magasság 45, mindkét oldalból kivonunk 30-at.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 30 − 30 · cos (2πt)/(10) = 45   | − 30</sub>
+
+▸ Osztunk mínusz 30-cal, így a koszinusz mínusz egy ketted.
+<sub>🖥️ képernyőn: −30 · cos (2πt)/(10) = 15   | : (−30) | cos (2πt)/(10) = −(1)/(2)</sub>
 
 ▸ Ezt már megoldottuk: a szög 120 és 240 fok. A kerék tetején tehát egy 120 fokos ív van 45 méter fölött, a teljes kör harmada.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik]</sub>
@@ -346,7 +355,7 @@ Mi történik, ha a szinusz x egyenlő egy ketted egyenletet a valós számok ha
 🎙️ Hangfájl: **16**
 
 Számoljuk ki az időket! 120 fok a teljes kör harmada: ezt 10 harmad perc alatt teszi meg. 240 fok a kétharmada: 20 harmad perc.
-<sub>🖥️ képernyőn: t₁ = (120)/(360) · 10 = (10)/(3) perc      t₂ = (240)/(360) · 10 = (20)/(3) perc</sub>
+<sub>🖥️ képernyőn: t₁ = (120)/(360) · 10 = (10)/(3) perc | t₂ = (240)/(360) · 10 = (20)/(3) perc</sub>
 
 ▸ A kettő között vagyunk 45 méter fölött. A különbség 10 harmad perc, körülbelül 3,3 perc, vagyis 3 perc 20 másodperc.
 <sub>🖥️ képernyőn: ✓ (20)/(3) − (10)/(3) = (10)/(3) ≈ 3,3 perc   (3 perc 20 mp)</sub>

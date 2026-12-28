@@ -3,7 +3,7 @@
 // a pontozás a javítási-értékelési útmutatókból; mellette négy saját, érettségi szintű gyakorló feladat és a házi kihívás.
 // Már más videóban szerepel (csak visszautalás): 2021. okt. 16. a) (12.1), 2022. okt. 18. d) (11.7), 2026. máj. 15. d) (8.1). A 2021. okt. 11. a 13.4-é.
 // A tananyag példáit nem ismétli. Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 20. Ábrák: ../abrak132.js, ../../koordgeo.js.
-const { sor, jegyzet, eredmeny, valasz, pontok, tort, cs } = require('../../../../engine/elemek');
+const { sor, lev, jegyzet, eredmeny, valasz, pontok, tort, cs } = require('../../../../engine/elemek');
 const { KARTYA, telj, ELL, GR, GY, AV, kk, pt, G } = require('../abrak132');
 
 const szak = (a, b, o) => ({ t: 'szak', a, b, ...o });
@@ -81,7 +81,7 @@ module.exports = {
     { kicker: '1. feladat', title: '1. megoldás: a derékszögű háromszög', steps: [
       { say: 'Rajzolj vázlatot! A két pont között 4 a vízszintes különbség.', show: [GR('a', F1, 'az A(5; −3) és a B(1; 0) pont', 560), sor('blue', '1', 'x: 5 − 1 = 4')] },
       { say: 'A függőleges mínusz 3 mínusz 0, vagyis mínusz 3. A négyzete 9.', show: [cs('a', { mutat: ['b'] }), sor('red', '2', 'y: −3 − 0 = −3')] },
-      { say: 'Gyök 16 plusz 9, az gyök 25, tehát 5.', show: sor('purple', '3', 'AB = √(4² + (−3)²) = √25 = 5') },
+      { say: 'Gyök 16 plusz 9, az gyök 25, tehát 5.', show: [lev('AB', '√(4² + (−3)²)'), lev('AB', '√25'), lev('AB', '5')] },
       { say: 'A távolság 5 egység. Ez 2 pont.', show: valasz('AB = <b>5</b>   (2\u00a0pont)') },
       { say: 'A tipikus hiba: a mínusz 3 négyzetére mínusz 9-et írnak, és gyök 7 jön ki. A négyzet sosem negatív!', show: telj(jegyzet('(−3)² = 9,   nem −9!   A számológépbe is zárójellel írd be.')) },
     ] },
@@ -95,7 +95,7 @@ module.exports = {
     { kicker: '2. feladat', title: '2. megoldás: ne ijedj meg a gyöktől', steps: [
       { say: 'Az x-ek különbsége 6 mínusz 2, az 4.', show: [GR('a', F2, 'a P(2; −3) és a Q(6; 5) pont', 470), sor('blue', '1', 'x: 6 − 2 = 4')] },
       { say: 'Az y-oké 5 mínusz mínusz 3, az 8. Itt lehet elrontani: nem 2!', show: [cs('a', { mutat: ['b'] }), sor('red', '2', 'y: 5 − (−3) = 8')] },
-      { say: 'Gyök 16 plusz 64, vagyis gyök 80. Ez körülbelül 8,94.', show: sor('purple', '3', 'PQ = √(4² + 8²) = √80 ≈ 8,94') },
+      { say: 'Gyök 16 plusz 64, vagyis gyök 80. Ez körülbelül 8,94.', show: [lev('PQ', '√(4² + 8²)'), lev('PQ', '√80'), lev('PQ', '8,94', null, { jel: '≈' })] },
       { say: 'Ez 2 pont.', show: valasz('PQ = √80 ≈ <b>8,94</b>   (2\u00a0pont)') },
       { say: 'Nem baj, ha nem egész szám jön ki! Ellenőrzésnek: az átfogó legyen hosszabb a nagyobbik befogónál, de rövidebb a kettő összegénél.', show: ELL('8 &lt; 8,94 &lt; 8 + 4') },
     ] },
@@ -160,10 +160,13 @@ module.exports = {
     // 14
     { kicker: '6. feladat', title: '6. megoldás: egyenlet a távolságból', steps: [
       { say: 'A B pont valahol az x egyenlő 5 függőleges egyenesen van. Az A-tól ez vízszintesen 5 mínusz mínusz 3, vagyis 8 egység.',
-        show: [GR('a', F6, 'az A(−3; 2) pont és az x = 5 függőleges egyenes', 450), cs('a', { mutat: ['v'] }), sor('blue', '1', 'x: 5 − (−3) = 8')] },
-      { say: 'A távolság négyzete 100: 64 plusz y mínusz 2 a négyzeten egyenlő 100.', show: sor('purple', '2', '8² + (y − 2)² = 10²   ⟶   (y − 2)² = 36') },
-      { say: 'Az y mínusz 2 lehet 6, ekkor y egyenlő 8.', show: [cs('a', { mutat: ['f'] }), sor('red', '3', 'y − 2 = 6   ⟶   y = 8')] },
-      { say: 'De lehet mínusz 6 is, ekkor y egyenlő mínusz 4.', show: [cs('a', { mutat: ['l'] }), sor('purple', '4', 'y − 2 = −6   ⟶   y = −4')] },
+        show: [GR('a', F6, 'az A(−3; 2) pont és az x = 5 függőleges egyenes', 450), cs('a', { mutat: ['v'] }), sor('blue', '•', 'x: 5 − (−3) = 8')] },
+      { say: 'A távolság négyzete 10 a négyzeten, vagyis 100: 64 plusz y mínusz 2 a négyzeten egyenlő 100. Kivonok 64-et: y mínusz 2 a négyzeten egyenlő 36.',
+        show: [lev('8² + (y − 2)²', '10²', '− 64'), lev('(y − 2)²', '36', '√')] },
+      { say: 'Gyököt vonok: az y mínusz 2 lehet 6. Hozzáadok 2-t: y egyenlő 8.',
+        show: [cs('a', { mutat: ['f'] }), lev('y − 2', '6', '+ 2', { uj: true }), lev('y', '8')] },
+      { say: 'De lehet mínusz 6 is, hiszen annak is 36 a négyzete. Hozzáadok 2-t: y egyenlő mínusz 4.',
+        show: [cs('a', { mutat: ['l'] }), lev('y − 2', '−6', '+ 2', { uj: true, tone: 'purple' }), lev('y', '−4', null, { tone: 'purple' })] },
       { say: 'Két megoldás van: 8 és mínusz 4.', show: valasz('y = <b>8</b>   vagy   y = <b>−4</b>') },
       { say: 'A tipikus hiba: gyökvonáskor elfelejtik a mínusz 6-ot, és elveszik a másik pont. Az ábrán is látszik, hogy felfelé és lefelé is van egy megoldás.', show: telj(jegyzet('(y − 2)² = 36 ⟶ <b>két</b> megoldás: y − 2 = 6 vagy y − 2 = −6!')) },
     ] },

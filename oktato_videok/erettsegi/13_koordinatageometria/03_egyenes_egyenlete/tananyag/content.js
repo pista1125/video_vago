@@ -1,8 +1,8 @@
 // Érettségi · 13. Vektorok és koordinátageometria · 13.3 Az egyenes egyenlete · TANANYAG (középszint)
 // Forrás: skillup-academy/src/components/math/graduation/topics/13-koordinatageometria-vektorok/03-egyenes-egyenlete (theory.tsx, examples.tsx); weboldal-kulcs: e-egyenes-egyenlete.
 // Csak elmélet és kidolgozott minták; a hivatalos érettségi feladatok a párjában vannak: ../feladatmegoldas.
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 18. Ábrák: ../../koordgeo.js, rövid írásmód: ../abrak133.js.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, fej, tabla, cs, tort, SZUNET } = require('../../../../engine/elemek');
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 19. Ábrák: ../../koordgeo.js, rövid írásmód: ../abrak133.js.
+const { sor, lev, kiemelt, jegyzet, eredmeny, valasz, fej, tabla, cs, tort, SZUNET } = require('../../../../engine/elemek');
 const G = require('../../koordgeo');
 const { telj, ELL, MIKELL, nv, iv, AV, V, kk, pt } = require('../abrak133');
 
@@ -79,6 +79,8 @@ const F17 = G.koord({ x: [-4, 5], y: [-2, 6], W: 580, P: P17, kihagyY: [5] }, [
   { t: 'pont', k: 't', r: true, p: 'T', nev: 'T', d: 'f', szin: 'purple' },
   { t: 'pont', p: 'A', nev: 'A', d: 'f' }, { t: 'pont', p: 'B', nev: 'B', d: 'f' }, { t: 'pont', p: 'C', nev: 'C', d: 'j' }]);
 
+const bh = (s) => `<span style="white-space:nowrap;margin-left:-400px">${s}</span>`;   // hosszú bal, illetve jobb oldal egy sorban
+
 module.exports = {
   id: 'erettsegi_13_3_egyenes_egyenlete',
   course: 'Érettségi · 13. Vektorok és koordinátageometria',
@@ -134,9 +136,12 @@ module.exports = {
     { kicker: 'Az egyenlet', title: 'Egyenlet egy pontból és normálvektorból', steps: [
       { say: 'Adott a P nulla 3; 1 pont és a 2; 3 normálvektor. Mikor van egy P pont az egyenesen?',
         show: [GR('l', F5, 'az egyenes, a P₀(3; 1) pont és az n(2; 3) normálvektor', 580), sor('blue', '1', `${kk(3, 1)},   ${V('n')}${kk(2, 3)}`)] },
-      { say: 'Pontosan akkor, ha a P nulla P vektor merőleges a normálvektorra, vagyis a skaláris szorzatuk nulla.',
-        show: [cs('l', { mutat: ['p'] }), sor('purple', '2', '2 · (x − 3) + 3 · (y − 1) = 0')] },
-      { say: 'Bontsd fel a zárójelet, és rendezd! 2x plusz 3y egyenlő 2-szer 3 plusz 3-szor 1, vagyis 9.', show: sor('purple', '3', '2x + 3y = 2 · 3 + 3 · 1 = 9') },
+      { say: 'Pontosan akkor, ha a P nulla P vektor merőleges a normálvektorra, vagyis a skaláris szorzatuk nulla: 2-szer x mínusz 3, plusz 3-szor y mínusz 1 egyenlő nulla.',
+        show: [cs('l', { mutat: ['p'] }), lev(bh('<span style="font-size:.82em">2(x − 3) + 3(y − 1)</span>'), '0', 'zárójelbontás')] },
+      { say: 'Felbontom a zárójeleket: 2x mínusz 6 plusz 3y mínusz 3 egyenlő nulla. A két számot átviszem a jobb oldalra, vagyis mindkettőt hozzáadom.',
+        show: [lev(bh('2x − 6 + 3y − 3'), '0', '+ 6,  + 3'), lev('2x + 3y', '6 + 3')] },
+      { say: 'A jobb oldal 9. Nézd meg, honnan jött a 6 és a 3! 2-szer 3 plusz 3-szor 1: a normálvektor és a pont koordinátáiból.',
+        show: [lev('2x + 3y', '9', '2 · 3 + 3 · 1')] },
       { say: 'Ez a gyors recept: a bal oldalon az együtthatók a normálvektor koordinátái, a jobb oldalra a pontot helyettesíted be.',
         show: telj(kiemelt('blue', 'Normálvektoros egyenlet', `${V('n')}(A; B),   P₀(x₀; y₀):          <b>Ax + By = Ax₀ + By₀</b>`)) },
     ] },
@@ -145,7 +150,8 @@ module.exports = {
       { say: 'Most a P mínusz 1; 2 pont és a 3; mínusz 1 irányvektor adott. A kártya: a pont megvan, az irány is.',
         show: [GR('i', F6, 'a P(−1; 2) pont és a v(3; −1) irányvektor', 580), sor('blue', '1', `${pt('P', -1, 2)},   ${V('v')}${kk(3, -1)}`)] },
       { say: 'Az irányvektorból először csinálj normálvektort! Csere és előjelváltás: 1; 3.', show: [cs('i', { mutat: ['n'] }), sor('green', '2', `${V('n')}${kk(1, 3)}`)] },
-      { say: 'Jöhet a recept: x plusz 3y egyenlő mínusz 1 plusz 3-szor 2, vagyis 5.', show: [cs('i', { mutat: ['e'] }), sor('purple', '3', 'x + 3y = −1 + 3 · 2 = 5')] },
+      { say: 'Jöhet a recept: x plusz 3y egyenlő mínusz 1 plusz 3-szor 2, vagyis 5.',
+        show: [lev('x + 3y', '−1 + 3 · 2'), cs('i', { mutat: ['e'] }), lev('x + 3y', '5')] },
       { say: 'Ellenőrzés: a P-ből az irányvektorral a 2; 1 pontba jutsz. 2 plusz 3-szor 1, az 5. Jó.', show: ELL(`${kk(2, 1)}:   2 + 3 · 1 = 5`) },
       { say: 'A tipikus hiba: az irányvektor számait írják az x és az y elé. Oda mindig a normálvektor kell!', show: telj(jegyzet('Az x és az y elé a <b>normálvektor</b> kerül, nem az irányvektor!')) },
     ] },
@@ -155,16 +161,18 @@ module.exports = {
       { say: 'Az irányvektor maga az AB vektor: végpont mínusz kezdőpont, 4; mínusz 2. Egyszerűsítve 2; mínusz 1.',
         show: [cs('k', { mutat: ['v'] }), sor('red', '2', `${AV('AB')} = ${kk(4, -2)}   ⟶   ${V('v')}${kk(2, -1)}`)] },
       { say: 'Ebből a normálvektor 1; 2.', show: [cs('k', { mutat: ['n'] }), sor('green', '3', `${V('n')}${kk(1, 2)}`)] },
-      { say: 'Helyettesítsd be az A pontot: x plusz 2y egyenlő mínusz 2 plusz 6, vagyis 4.', show: [cs('k', { mutat: ['e'] }), sor('purple', '4', 'x + 2y = −2 + 2 · 3 = 4')] },
+      { say: 'Helyettesítsd be az A pontot: x plusz 2y egyenlő mínusz 2 plusz 2-ször 3, vagyis 4.',
+        show: [lev('x + 2y', '−2 + 2 · 3', 'az A pont'), cs('k', { mutat: ['e'] }), lev('x + 2y', '4')] },
       { say: 'Az ellenőrzés a másik ponttal 5 másodperc: 2 plusz 2-szer 1, az 4. Jó!', show: ELL('B-vel:   2 + 2 · 1 = 4') },
     ] },
     // 8
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: a hajó és a zátony', steps: [
       { say: 'És itt a videó eleji kérdés! A hajó az A 1; 2 pontból a B 4; 4 pont felé tart, a zátony a 13; 10 pontban van.',
         show: [GR('h', F8, 'a hajó útja A-ból B felé, és a zátony a (13; 10) pontban', 640), sor('blue', '1', `${AV('AB')} = ${kk(3, 2)}   ⟶   ${V('n')}${kk(2, -3)}`)] },
-      { say: 'Az egyenes egyenlete: 2x mínusz 3y egyenlő 2-szer 1 mínusz 3-szor 2, vagyis mínusz 4.', show: sor('purple', '2', '2x − 3y = 2 · 1 − 3 · 2 = −4') },
+      { say: 'Az egyenes egyenletéhez az A pontot helyettesítem be: 2x mínusz 3y egyenlő 2-szer 1 mínusz 3-szor 2, vagyis mínusz 4.',
+        show: [lev('2x − 3y', '2 · 1 − 3 · 2', 'az A pont'), lev('2x − 3y', '−4')] },
       { say: 'Most teszteld a zátonyt! 2-szer 13 mínusz 3-szor 10, az 26 mínusz 30, vagyis mínusz 4. Pontosan kijött a jobb oldal.',
-        show: sor('red', '3', '2 · 13 − 3 · 10 = 26 − 30 = −4') },
+        show: [lev('2 · 13 − 3 · 10', '26 − 30', 'a zátony', { uj: true, tone: 'red' }), lev('', '−4', null, { tone: 'red' })] },
       { say: 'Tehát a zátony rajta van az egyenesen, és a B irányában. Ha a hajó nem fordul el, nekimegy.', show: [cs('h', { mutat: ['e'] }), valasz('<b>Igen</b>, nekimegy!')] },
       { say: 'Az ábra csak sejtet, a számolás bizonyít. Az érettségin is a számolásért jár a pont.', show: telj(jegyzet('Az ábráról leolvasni kevés: az egyenlet a bizonyíték!')) },
     ] },
@@ -180,8 +188,10 @@ module.exports = {
     { kicker: 'Meredekség', title: 'A meredekség és az y = mx + b alak', steps: [
       { say: 'A meredekség azt mondja meg, hogy ha 1-et lépsz jobbra, mennyit emelkedik az egyenes. Itt 2-t jobbra, 3-at fel: a meredekség 3 ketted, vagyis 1,5.',
         show: [GR('m', F10, 'egy emelkedő egyenes, amely a (0; −2) pontban metszi az y tengelyt', 440), cs('m', { mutat: ['m'] }), sor('blue', 'm', `m = ${tort('fel', 'jobbra')} = ${tort(3, 2)} = 1,5`)] },
-      { say: 'Az y tengelyt mínusz 2-nél metszi, ez a b. Az egyenlet y egyenlő 1,5x mínusz 2.', show: [cs('m', { mutat: ['b'] }), sor('purple', 'b', 'b = −2   ⟶   y = 1,5x − 2')] },
-      { say: 'Szorozz 2-vel, és rendezd: 3x mínusz 2y egyenlő 4. Ez ugyanaz az egyenes, csak más alakban.', show: sor('green', '=', '2y = 3x − 4   ⟶   3x − 2y = 4') },
+      { say: 'Az y tengelyt mínusz 2-nél metszi, ez a b. Az egyenlet y egyenlő 1,5x mínusz 2.',
+        show: [cs('m', { mutat: ['b'] }), sor('purple', 'b', 'b = −2'), lev('y', '1,5x − 2', '· 2')] },
+      { say: 'Átírom másik alakba. Szorzok 2-vel: 2y egyenlő 3x mínusz 4. Kivonok 2y-t, és hozzáadok 4-et: 4 egyenlő 3x mínusz 2y. Ez ugyanaz az egyenes, csak más alakban.',
+        show: [lev('2y', '3x − 4', '− 2y,  + 4'), lev('4', '3x − 2y')] },
       { say: 'Az irányvektorból is megkapod a meredekséget: a második koordináta osztva az elsővel. Két pontból: az y-ok különbsége osztva az x-ek különbségével.',
         show: telj(kiemelt('blue', 'Meredekség', `m = ${tort('v₂', 'v₁')} = ${tort('y₂ − y₁', 'x₂ − x₁')}          y = mx + b`)) },
       { say: 'Ha pozitív, emelkedik, ha negatív, süllyed az egyenes. A lineáris függvénynél, a 8.2-es videóban pontosan ezt láttad.', show: telj(jegyzet('m &gt; 0: emelkedik      m &lt; 0: süllyed      m = 0: vízszintes')) },
@@ -200,29 +210,33 @@ module.exports = {
     { kicker: 'Két egyenes', title: 'Párhuzamos és merőleges egyenes', steps: [
       { say: 'Adott az e egyenes: 2x plusz 3y egyenlő 6, és a P 4; 2 pont. Írjuk fel a P-n átmenő párhuzamost és merőlegest!',
         show: [GR('p', F12, 'a 2x + 3y = 6 egyenes és a P(4; 2) pont', 540), sor('blue', 'e', `2x + 3y = 6,   ${pt('P', 4, 2)}`)] },
-      { say: 'A párhuzamosnak ugyanaz a normálvektora, ezért a bal oldal marad. A jobb oldal 2-szer 4 plusz 3-szor 2, az 14.',
-        show: [cs('p', { mutat: ['p'] }), sor('green', '∥', '2x + 3y = 2 · 4 + 3 · 2 = 14')] },
-      { say: 'A merőlegesnél az e normálvektora irányvektor lesz. Csere és előjelváltás: 3; mínusz 2. Az egyenlet 3x mínusz 2y egyenlő 12 mínusz 4, vagyis 8.',
-        show: [cs('p', { mutat: ['m'] }), sor('red', '⊥', '3x − 2y = 3 · 4 − 2 · 2 = 8')] },
+      { say: 'A párhuzamosnak ugyanaz a normálvektora, ezért a bal oldal marad. A P pontot beírva a jobb oldal 2-szer 4 plusz 3-szor 2, az 14.',
+        show: [lev('2x + 3y', '2 · 4 + 3 · 2', 'párhuzamos', { tone: 'green' }), cs('p', { mutat: ['p'] }), lev('2x + 3y', '14', null, { tone: 'green' })] },
+      { say: 'A merőlegesnél az e normálvektora irányvektor lesz. Csere és előjelváltás: 3; mínusz 2. A P pontot beírva 3x mínusz 2y egyenlő 3-szor 4 mínusz 2-ször 2, vagyis 8.',
+        show: [lev('3x − 2y', '3 · 4 − 2 · 2', 'merőleges', { uj: true, tone: 'red' }), cs('p', { mutat: ['m'] }), lev('3x − 2y', '8', null, { tone: 'red' })] },
       { say: 'Nézd meg a meredekségeket is! Az e-é mínusz 2 harmad, a merőlegesé 3 ketted. A szorzatuk mínusz 1.', show: sor('purple', 'm', `−${tort(2, 3)} · ${tort(3, 2)} = −1`) },
       { say: 'Ez a szabály: párhuzamosnál a meredekség egyenlő, merőlegesnél a szorzatuk mínusz 1, ha mindkettőnek van meredeksége.',
         show: telj(kiemelt('blue', 'Párhuzamos és merőleges', 'párhuzamos: m₁ = m₂          merőleges: m₁ · m₂ = −1')) },
     ] },
     // 13
     { kicker: 'Két egyenes', title: 'Két egyenes metszéspontja', steps: [
-      { say: 'A metszéspont mindkét egyenesen rajta van, tehát mindkét egyenletet teljesíti. Ez egy egyenletrendszer!',
-        show: [GR('x', F13, 'az x + y = 5 és a 2x − y = 4 egyenes', 500), sor('blue', '1', 'x + y = 5\n2x − y = 4')] },
-      { say: 'Add össze a két egyenletet! Az y kiesik: 3x egyenlő 9, tehát x egyenlő 3.', show: sor('purple', '2', 'összeadva:   3x = 9   ⟶   x = 3') },
-      { say: 'Visszahelyettesítve 3 plusz y egyenlő 5, tehát y egyenlő 2.', show: sor('purple', '3', '3 + y = 5   ⟶   y = 2') },
+      { say: 'A metszéspont mindkét egyenesen rajta van, tehát mindkét egyenletet teljesíti. Ez egy egyenletrendszer: x plusz y egyenlő 5, és 2x mínusz y egyenlő 4.',
+        show: [GR('x', F13, 'az x + y = 5 és a 2x − y = 4 egyenes', 500), lev('x + y', '5'), lev('2x − y', '4', 'összeadás')] },
+      { say: 'Összeadom a két egyenletet, az y kiesik: 3x egyenlő 9. Osztok 3-mal: x egyenlő 3.',
+        show: [lev('3x', '9', ': 3', { uj: true, tone: 'purple' }), lev('x', '3', null, { tone: 'purple' })] },
+      { say: 'Visszaírom az elsőbe: 3 plusz y egyenlő 5. Kivonok 3-at: y egyenlő 2.',
+        show: [lev('3 + y', '5', '− 3', { uj: true }), lev('y', '2')] },
       { say: 'A metszéspont a 3; 2 pont. Ellenőrzés a másik egyenlettel: 6 mínusz 2, az 4. Jó.', show: [cs('x', { mutat: ['m'] }), valasz(`<b>${pt('M', 3, 2)}</b>`), ELL('2 · 3 − 2 = 4')] },
       { say: 'Ha ellentmondást kapsz, például nulla egyenlő 5, akkor nincs közös pont: a két egyenes párhuzamos.', show: telj(jegyzet('0 = 5 jött ki? Nincs közös pont: párhuzamosak.')) },
     ] },
     // 14
     { kicker: 'Tengelyek', title: 'Hol metszi a tengelyeket?', steps: [
-      { say: 'Az x tengely pontjainak a második koordinátája nulla. Ezért az x tengellyel vett metszésponthoz az y helyére írj nullát!',
-        show: [GR('t', F14, 'a 3x + 4y = 12 egyenes', 580), sor('blue', 'e', '3x + 4y = 12')] },
-      { say: '3x egyenlő 12, tehát x egyenlő 4. A metszéspont a 4; 0.', show: [cs('t', { mutat: ['x'] }), sor('red', 'x', `y = 0:   3x = 12   ⟶   ${kk(4, 0)}`)] },
-      { say: 'Az y tengelynél az x a nulla. 4y egyenlő 12, y egyenlő 3. A metszéspont a 0; 3.', show: [cs('t', { mutat: ['y'] }), sor('green', 'y', `x = 0:   4y = 12   ⟶   ${kk(0, 3)}`)] },
+      { say: 'Az x tengely pontjainak a második koordinátája nulla. Ezért az x tengellyel vett metszésponthoz az y helyére írj nullát! 3x plusz 4-szer 0 egyenlő 12.',
+        show: [GR('t', F14, 'a 3x + 4y = 12 egyenes', 580), sor('blue', 'e', '3x + 4y = 12'), lev('3x + 4 · 0', '12', 'y = 0', { tone: 'red' })] },
+      { say: 'Vagyis 3x egyenlő 12. Osztok 3-mal: x egyenlő 4. A metszéspont a 4; 0.',
+        show: [lev('3x', '12', ': 3', { tone: 'red' }), cs('t', { mutat: ['x'] }), lev('x', '4', `${kk(4, 0)}`, { tone: 'red' })] },
+      { say: 'Az y tengelynél az x a nulla: 4y egyenlő 12. Osztok 4-gyel: y egyenlő 3. A metszéspont a 0; 3.',
+        show: [lev('3 · 0 + 4y', '12', 'x = 0', { uj: true, tone: 'green' }), lev('4y', '12', ': 4', { tone: 'green' }), cs('t', { mutat: ['y'] }), lev('y', '3', `${kk(0, 3)}`, { tone: 'green' })] },
       { say: 'Gyakori ráadás: mekkora háromszöget vág le az egyenes a tengelyekből? A két befogó 4 és 3, a terület 6.',
         show: [cs('t', { mutat: ['t'] }), sor('amber', 'T', `T = ${tort('4 · 3', 2)} = 6`)] },
       { say: 'Ne cseréld fel: az x tengelyen az y a nulla!', show: telj(jegyzet('Az <b>x</b> tengelyen <b>y</b> = 0, az <b>y</b> tengelyen <b>x</b> = 0.')) },
@@ -231,32 +245,39 @@ module.exports = {
     { kicker: 'Háromszögben', title: 'Magasságvonal, felezőmerőleges, súlyvonal', steps: [
       { say: 'A háromszög csúcsai A 1; 1, B 7; 3 és C 3; 7. Az AB vektor 6; 2, egyszerűsítve 3; 1.',
         show: [GR('h', F15, 'az A(1; 1), B(7; 3), C(3; 7) háromszög'), sor('blue', '1', `${AV('AB')} = ${kk(6, 2)}   ⟶   ${kk(3, 1)}`)] },
-      { say: 'A C-ből induló magasságvonal merőleges az AB-re. Ezért az AB vektor rögtön a normálvektora! A pont a C: 3x plusz y egyenlő 9 plusz 7, az 16.',
-        show: [cs('h', { mutat: ['m'] }), sor('red', 'm', 'C + normálvektor:   3x + y = 16')] },
-      { say: 'Az AB oldalfelező merőlegese is merőleges az AB-re, csak a felezőponton megy át. A felezőpont 4; 2, az egyenlet 3x plusz y egyenlő 14.',
-        show: [cs('h', { mutat: ['F', 'f'] }), sor('green', 'f', `${pt('F', 4, 2)}:   3x + y = 14`)] },
-      { say: 'A súlyvonal két ponton megy át: a C-n és az F-en. A CF vektor 1; mínusz 5, ez irányvektor. A normálvektor 5; 1, az egyenlet 5x plusz y egyenlő 22.',
-        show: [cs('h', { mutat: ['s'] }), sor('purple', 's', `${AV('CF')} = ${kk(1, -5)}:   5x + y = 22`)] },
+      { say: 'A C-ből induló magasságvonal merőleges az AB-re. Ezért az AB vektor rögtön a normálvektora! A pont a C: 3x plusz y egyenlő 3-szor 3 plusz 7, az 16.',
+        show: [cs('h', { mutat: ['m'] }), lev('3x + y', '3 · 3 + 7', 'magasságvonal', { tone: 'red' }), lev('3x + y', '16', null, { tone: 'red' })] },
+      { say: 'Az AB oldalfelező merőlegese is merőleges az AB-re, csak a felezőponton megy át. A felezőpont 4; 2, az egyenlet 3x plusz y egyenlő 3-szor 4 plusz 2, az 14.',
+        show: [cs('h', { mutat: ['F', 'f'] }), lev('3x + y', '3 · 4 + 2', 'felezőmerőleges', { uj: true, tone: 'green' }), lev('3x + y', '14', null, { tone: 'green' })] },
+      { say: 'A súlyvonal két ponton megy át: a C-n és az F-en. A CF vektor 1; mínusz 5, ez irányvektor. A normálvektor 5; 1. A C-t beírva 5x plusz y egyenlő 5-ször 3 plusz 7, az 22.',
+        show: [cs('h', { mutat: ['s'] }), lev('5x + y', '5 · 3 + 7', `súlyvonal, ${V('n')}${kk(5, 1)}`, { uj: true, tone: 'purple' }), lev('5x + y', '22', null, { tone: 'purple' })] },
       { say: 'Tehát a magasságvonalhoz nem kell kiszámolnod az AB egyenes egyenletét. Elég az AB vektor.', show: telj(eredmeny(`Magasságvonal, felezőmerőleges:   ${V('n')} = ${AV('AB')}`)) },
     ] },
     // 16
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Egy háromszög csúcsai: A mínusz 3; 1, B 3; 4, C 3; mínusz 1. a) Írd fel az AB egyenes egyenletét! b) Írd fel a C-ből induló magasságvonal egyenletét! c) Hol metszi ez az AB egyenest? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Egy háromszög csúcsai: A mínusz 3; 1, B 3; 4, C 3; mínusz 1. a) Írd fel az AB egyenes egyenletét! b) Írd fel a C-ből induló magasságvonal egyenletét! c) Hol metszi ez az AB egyenest? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: `${pt('A', -3, 1)},   ${pt('B', 3, 4)},   ${pt('C', 3, -1)}\na)  Az AB egyenes egyenlete?\nb)  A C-ből induló magasságvonal egyenlete?\nc)  A magasság T talppontja?` }), telj(SZUNET().show)], pause: 5 },
     ] },
     // 17
-    { kicker: 'Gyakorlás', title: 'Megoldás: oldalegyenes, magasság, talppont', steps: [
-      { say: 'Az AB vektor 6; 3, egyszerűsítve 2; 1. A normálvektor 1; mínusz 2, az egyenlet x mínusz 2y egyenlő mínusz 3 mínusz 2, vagyis mínusz 5.',
-        show: [GR('n', F17, 'az A, B, C háromszög', 580), cs('n', { mutat: ['e'] }), sor('blue', 'a', `${AV('AB')} = ${kk(6, 3)} ⟶ ${V('v')}${kk(2, 1)}\nx − 2y = −3 − 2 = −5`)] },
-      { say: 'A magasságvonal normálvektora maga a 2; 1 vektor. A C-t helyettesítve 2x plusz y egyenlő 6 mínusz 1, vagyis 5.',
-        show: [cs('n', { mutat: ['m'] }), sor('red', 'b', '2x + y = 2 · 3 − 1 = 5')] },
-      { say: 'A talppont a két egyenes metszéspontja. A másodikból y egyenlő 5 mínusz 2x. Az elsőbe írva x mínusz 10 plusz 4x egyenlő mínusz 5, vagyis x egyenlő 1, y egyenlő 3.',
-        show: [cs('n', { mutat: ['t'] }), sor('purple', 'c', 'y = 5 − 2x:   5x − 10 = −5\nx = 1,   y = 3')] },
+    { kicker: 'Gyakorlás', title: 'Megoldás: oldalegyenes és magasság', steps: [
+      { say: 'Az AB vektor 6; 3, egyszerűsítve 2; 1. A normálvektor 1; mínusz 2. Az A pontot beírva x mínusz 2y egyenlő mínusz 3 mínusz 2-ször 1, vagyis mínusz 5.',
+        show: [GR('n', F17, 'az A, B, C háromszög', 580), cs('n', { mutat: ['e'] }), sor('blue', 'a', `${AV('AB')} = ${kk(6, 3)} ⟶ ${V('v')}${kk(2, 1)} ⟶ ${V('n')}${kk(1, -2)}`), lev('x − 2y', '−3 − 2 · 1'), lev('x − 2y', '−5')] },
+      { say: 'A magasságvonal normálvektora maga a 2; 1 vektor. A C-t helyettesítve 2x plusz y egyenlő 2-szer 3 mínusz 1, vagyis 5.',
+        show: [cs('n', { mutat: ['m'] }), sor('red', 'b', `${V('n')}${kk(2, 1)},   ${pt('C', 3, -1)}`), lev('2x + y', '2 · 3 − 1', null, { tone: 'red' }), lev('2x + y', '5', null, { tone: 'red' })] },
+    ] },
+    // 18
+    { kicker: 'Gyakorlás', title: 'Megoldás: a talppont', steps: [
+      { say: 'c) A talppont a két egyenes metszéspontja. A második egyenletből kivonok 2x-et: y egyenlő 5 mínusz 2x.',
+        show: [GR('n', F17, 'az A, B, C háromszög', 580), cs('n', { mutat: ['e', 'm'] }), lev('2x + y', '5', '− 2x'), lev('y', '5 − 2x')] },
+      { say: 'Ezt beírom az elsőbe, zárójelben: x mínusz 2-ször 5 mínusz 2x egyenlő mínusz 5. A zárójelet felbontva és összevonva 5x mínusz 10 egyenlő mínusz 5.',
+        show: [lev('x − 2(5 − 2x)', '−5', 'zárójelbontás', { uj: true, tone: 'purple' }), lev('5x − 10', '−5', '+ 10', { tone: 'purple' })] },
+      { say: 'Hozzáadok 10-et: 5x egyenlő 5, x egyenlő 1. Az y pedig 5 mínusz 2-ször 1, az 3.',
+        show: [lev('5x', '5', ': 5', { tone: 'purple' }), lev('x', '1', null, { tone: 'purple' }), cs('n', { mutat: ['t'] }), lev('y', '5 − 2 · 1 = 3', null, { uj: true })] },
       { say: 'Ellenőrzés: 1 mínusz 6 az mínusz 5, és 2 plusz 3 az 5. Mindkettő jó.', show: ELL('1 − 2 · 3 = −5,   2 · 1 + 3 = 5') },
       { say: 'A talppont az 1; 3. Ha neked az a) részben 2x plusz y jött ki, akkor az irányvektort írtad az x és az y elé.',
         show: telj(valasz(`x − 2y = −5,      2x + y = 5,      ${pt('T', 1, 3)}`)) },
     ] },
-    // 18
+    // 19
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! Az egyeneshez egy pont és egy irány kell. A normálvektor kerül az x és az y elé, a jobb oldalra pedig a pontot helyettesíted be.',
         show: kiemelt('blue', 'A recept', `${V('n')}(A; B),   P₀(x₀; y₀):          Ax + By = Ax₀ + By₀`) },

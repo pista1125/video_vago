@@ -3,7 +3,7 @@
 // Csak elmélet és kidolgozott minták; a gyakorló feladatok a párjában: ../feladatmegoldas.
 // Előzmény: a hegyesszögek szögfüggvényei – 12.1; körív, körcikk – 11.4. A grafikonok és a trigonometrikus egyenletek a 12.4-ben.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17. Ábrák: ../abrak122.js (a cos a vízszintes kék, a sin a függőleges piros vetület).
-const { sor, kiemelt, jegyzet, eredmeny, valasz, fej, tabla, tort, cs, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, fej, tabla, tort, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const V = require('../abrak122');
 
@@ -155,7 +155,7 @@ module.exports = {
     // 10
     { kicker: 'Gyakorlás', title: 'Most te jössz! – Pontos értékek', steps: [
       { say: 'Most te jössz! Mennyi a koszinusz 120 fok, a szinusz 135 fok, a tangens 150 fok és a szinusz 300 fok pontos értéke? Számológép nélkül! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
-        show: [telj({ t: 'feladat', n: 0, szint: 1, html: 'Add meg számológép nélkül:   cos 120°,   sin 135°,   tg 150°,   sin 300°' }), telj(SZUNET().show)], pause: 5 },
+        show: [telj({ t: 'feladat', n: 0, szint: 1, html: 'Add meg számológép nélkül:   cos 120°,   sin 135°,   tg 150°,   sin 300°' }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
       { say: 'A 120 fok a 60 fok párja, balra van, ezért a koszinusz negatív: mínusz egy ketted. A 135 fok a 45 fok párja, a szinusz fent pozitív: gyök 2 per 2.',
         show: sor('blue', '1', `cos 120° = −cos 60° = <b>−${tort(1, 2)}</b>      sin 135° = sin 45° = <b>${tort('√2', 2)}</b>`) },
       { say: 'A 150 fok a 30 fok párja. A tangens a második negyedben negatív: mínusz gyök 3 per 3. A 300 fok 60 fokkal kevesebb a 360-nál, lent van, a szinusz negatív: mínusz gyök 3 per 2.',
@@ -181,7 +181,8 @@ module.exports = {
         show: [cs('r', { mutat: ['pi'] }), eredmeny('180° = π radián,   360° = 2π')] },
       { say: 'Fokból radiánba: oszd el 180-nal, és szorozd pível! A 150 fok: 150 per 180, egyszerűsítve öt hatod, tehát 5 pí per 6.', show: sor('purple', '2', `150° = ${tort(150, 180)}π = <b>${tort('5π', 6)}</b>`) },
       { say: 'Radiánból fokba még könnyebb: a pí helyére írj 180 fokot! A 3 pí per 4: 3-szor 180 per 4, az 135 fok.', show: sor('green', '3', `${tort('3π', 4)} = ${tort('3 · 180°', 4)} = <b>135°</b>`) },
-      { say: 'És 1 radián fokban: 180 per pí, körülbelül 57,3 fok. Ha a szög mellett nincs fokjel, akkor radián!', show: [sor('amber', '4', `1 rad = ${tort('180°', 'π')} ≈ <b>57,3°</b>`), jegyzet('Nincs fokjel? Akkor <b>radián</b>!')] },
+      { say: 'És mennyi 1 radián fokban? Pí radián 180 fok. Mindkét oldalt elosztom pível: 1 radián 180 per pí, körülbelül 57,3 fok.', show: [lev('π rad', '180°', ': π'), lev('1 rad', `${tort('180°', 'π')} ≈ 57,3°`)] },
+      { say: 'Ha a szög mellett nincs fokjel, akkor radián!', show: [jegyzet('Nincs fokjel? Akkor <b>radián</b>!')] },
     ] },
     // 13
     { kicker: 'Ívmérték', title: 'Radiánban minden rövidebb', steps: [
@@ -191,8 +192,8 @@ module.exports = {
         show: [cs('n', { mutat: ['n2', 'n3', 'n4'] }), sor('blue', '2', `${tort('2π', 3)} = 2 · 60° = 120°,   ${tort('7π', 6)} = 7 · 30° = 210°`)] },
       { say: 'Az ívhossz radiánban csak egy szorzás: sugár szorozva szöggel. A körcikk területe pedig a sugár négyzete szorozva a szöggel, osztva 2-vel. Ezt a 11.4-es videóban már láttad.',
         show: eredmeny(`i = r · α,   T = ${tort(`${N('r')} · α`, 2)}`) },
-      { say: 'Például ha a sugár 12 centi, és a szög 0,8 radián, akkor az ív 9,6 centi, a körcikk területe 144-szer 0,8 per 2, az 57,6 négyzetcenti.',
-        show: sor('purple', '3', 'r = 12 cm, α = 0,8:   i = <b>9,6 cm</b>,  T = <b>57,6 cm²</b>') },
+      { say: 'Például ha a sugár 12 centi, és a szög 0,8 radián, akkor az ív 12-ször 0,8, vagyis 9,6 centi. A körcikk területe 144-szer 0,8 per 2, az 57,6 négyzetcenti.',
+        show: [lev('i', '12 · 0,8', 'r = 12 cm,  α = 0,8'), lev('i', '9,6 cm'), lev('T', `<span style="display:inline-block;width:0;white-space:nowrap">${tort('144 · 0,8', 2)} = 57,6 cm²</span>`)] },
       { say: 'Ez a két képlet csak radiánban igaz! Ha fokban írod be a szöget, több mint ötvenszeres eredményt kapsz.', show: jegyzet('Csak <b>radiánban</b> igaz! Fokot ne írj bele.') },
     ] },
     // 14
@@ -208,18 +209,20 @@ module.exports = {
     { kicker: 'Alapösszefüggések', title: 'Egyik szögfüggvényből a többi', steps: [
       { say: 'Tudjuk, hogy alfa tompaszög, és a szinusza 20 huszonkilenced. Mennyi a koszinusza és a tangense? Először rajzolj: a pont a második negyedben van.',
         show: [GR('t', TOMPA, 'egységkör, tompaszög, a szinusza 20/29', 600), cs('t', { mutat: [...a15.keys], leir: 'a sugár a tompaszögig fordul' }), sor('blue', '1', `90° &lt; α &lt; 180°,   sin α = ${tort(20, 29)}`)] },
-      { say: 'Az első alapösszefüggésből a koszinusz négyzete 1 mínusz 400 per 841, vagyis 441 per 841.', show: sor('purple', '2', `cos<sup>2</sup> α = 1 − ${tort(400, 841)} = ${tort(441, 841)}`) },
-      { say: 'Ennek a gyöke 21 huszonkilenced. De vigyázz! Tompaszögnél a koszinusz negatív, ezért a mínuszos érték kell.', show: [cs('t', { mutat: ['f'] }), sor('red', '3', `II. negyed: cos α &lt; 0   ⟶   cos α = <b>−${tort(21, 29)}</b>`)] },
-      { say: 'A tangens a kettő hányadosa: 20 huszonkilenced osztva mínusz 21 huszonkilenceddel, az mínusz 20 huszonegyed.', show: valasz(`cos α = −${tort(21, 29)},   tg α = −${tort(20, 21)}`) },
+      { say: 'Az első alapösszefüggésbe beírom a szinuszt: 20 huszonkilenced a négyzeten, az 400 per 841, plusz koszinusz négyzet alfa egyenlő 1. Kivonok 400 per 841-et: a koszinusz négyzete 441 per 841.', show: [lev(`${tort(400, 841)} + cos<sup>2</sup> α`, '1', `− ${tort(400, 841)}`), lev('cos<sup>2</sup> α', tort(441, 841), '√,  II. negyed: cos α &lt; 0')] },
+      { say: 'Ennek a gyöke 21 huszonkilenced. De vigyázz! Tompaszögnél a koszinusz negatív, ezért a mínuszos érték kell.', show: [cs('t', { mutat: ['f'] }), lev('cos α', `−${tort(21, 29)}`)] },
+      { say: 'A tangens a kettő hányadosa: 20 huszonkilenced osztva mínusz 21 huszonkilenceddel, az mínusz 20 huszonegyed.', show: [lev('tg α', `${tort(20, 29)} : (−${tort(21, 29)}) = −${tort(20, 21)}`, null, { uj: true }), valasz(`cos α = −${tort(21, 29)},   tg α = −${tort(20, 21)}`)] },
       { say: 'Ellenőrzés: a szög körülbelül 136,4 fok. A számológép a mínusz 21 huszonkilencedből rögtön ezt adja. A 20 huszonkilenced szinuszából viszont 43,6 fokot, azt még ki kell vonnod 180-ból!',
         show: telj(ELL('cos⁻¹(−21/29) ≈ 136,4° ✓      (sin⁻¹-ből: 180° − 43,6°)')) },
     ] },
     // 16
     { kicker: 'Gyakorlás', title: 'Most te jössz! – Radián és negyedek', steps: [
-      { say: 'Most te jössz! Az a) részben alfa 180 és 270 fok között van, a koszinusza mínusz 0,6. Mennyi a szinusza és a tangense? A b) részben váltsd át: 75 fok radiánban, és 7 pí negyed fokban. Állítsd meg a videót!',
-        show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  180° &lt; α &lt; 270°, cos α = −0,6.   sin α = ?   tg α = ?\nb)  75° = ? radián,      7π/4 = ? fok' }), telj(SZUNET().show)], pause: 5 },
-      { say: 'Az a) részben a szinusz négyzete 1 mínusz 0,36, vagyis 0,64. A harmadik negyedben lent vagyunk, ezért a szinusz mínusz 0,8. A tangens a hányadosuk, plusz négy harmad.',
-        show: sor('red', 'a', `sin<sup>2</sup> α = 0,64;   III. negyed ⟶ sin α = <b>−0,8</b>,   tg α = ${tort('−0,8', '−0,6')} = <b>${tort(4, 3)}</b>`) },
+      { say: 'Most te jössz! Az a) részben alfa 180 és 270 fok között van, a koszinusza mínusz 0,6. Mennyi a szinusza és a tangense? A b) részben váltsd át: 75 fok radiánban, és 7 pí negyed fokban. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
+        show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  180° &lt; α &lt; 270°, cos α = −0,6.   sin α = ?   tg α = ?\nb)  75° = ? radián,      7π/4 = ? fok' }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
+      { say: 'Az a) részben beírom a koszinuszt: szinusz négyzet alfa plusz 0,36 egyenlő 1. Kivonok 0,36-ot: a szinusz négyzete 0,64.',
+        show: [lev('sin<sup>2</sup> α + 0,36', '1', '− 0,36', { tone: 'red' }), lev('sin<sup>2</sup> α', '0,64', '√,  III. negyed: sin α &lt; 0', { tone: 'red' })] },
+      { say: 'Gyököt vonok. A harmadik negyedben lent vagyunk, ezért a szinusz negatív: mínusz 0,8. A tangens a hányadosuk, plusz négy harmad.',
+        show: [lev('sin α', '−0,8', null, { tone: 'red' }), lev('tg α', `${tort('−0,8', '−0,6')} = ${tort(4, 3)}`, null, { uj: true, tone: 'red' })] },
       { say: 'A b) részben 75 per 180 egyszerűsítve öt tizenketted, tehát 5 pí per 12. A 7 pí negyed pedig 7-szer 45, vagyis 315 fok.',
         show: sor('green', 'b', `75° = ${tort(75, 180)}π = <b>${tort('5π', 12)}</b>      ${tort('7π', 4)} = 7 · 45° = <b>315°</b>`) },
     ] },

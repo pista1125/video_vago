@@ -2,7 +2,7 @@
 // Forrás: skillup-academy/src/components/math/graduation/topics/13-koordinatageometria-vektorok/01-vektorok (theory.tsx, examples.tsx); weboldal-kulcs: e-vektorok.
 // Csak elmélet és kidolgozott minták; a hivatalos érettségi feladatok a párjában vannak: ../feladatmegoldas.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17. Ábrák: ../abrak131.js és a közös ../../koordgeo.js.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
+const { sor, lev, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
 const G = require('../../koordgeo');
 const { sik, AV, V, kk, pt } = require('../abrak131');
 
@@ -222,8 +222,10 @@ module.exports = {
         show: sor('purple', '1', `${kk(5, 2)} · ${kk(1, -3)} = 5 · 1 + 2 · (−3) = −1   ⟶   tompaszög`) },
       { say: 'Merőleges-e a 6; 4 és a mínusz 2; 3? Mínusz 12 plusz 12 az nulla. Igen, merőlegesek.',
         show: sor('green', '2', `${kk(6, 4)} · ${kk(-2, 3)} = −12 + 12 = 0   ⟶   merőlegesek`) },
-      { say: 'Milyen k-ra merőleges a k; 6 és a 3; mínusz 2? 3k mínusz 12 legyen nulla, ebből k egyenlő 4.',
-        show: sor('blue', '3', `${kk('k', 6)} ⊥ ${kk(3, -2)}:   3k − 12 = 0   ⟶   k = 4`) },
+      { say: 'Milyen k-ra merőleges a k; 6 és a 3; mínusz 2? A skaláris szorzat legyen nulla: k-szor 3 plusz 6-szor mínusz 2 egyenlő nulla.',
+        show: [sor('blue', '3', `${kk('k', 6)} ⊥ ${kk(3, -2)},   k = ?`), lev('k · 3 + 6 · (−2)', '0', 'összevonás')] },
+      { say: 'Vagyis 3k mínusz 12 egyenlő nulla. Mindkét oldalhoz hozzáadok 12-t: 3k egyenlő 12. Osztok 3-mal: k egyenlő 4.',
+        show: [lev('3k − 12', '0', '+ 12'), lev('3k', '12', ': 3'), lev('k', '4')] },
       { say: 'Ne írj koordinátapárt eredménynek! A skaláris szorzat egyetlen szám, a két szorzat összege.',
         show: jegyzet(`${kk(5, 2)} · ${kk(1, -3)} = −1,   <b>nem</b> ${kk(5, -6)}!`) },
     ] },
@@ -243,14 +245,16 @@ module.exports = {
       { say: 'A skaláris szorzatot kétféleképpen tudod felírni: szöggel és koordinátákkal. Ebből a szög koszinusza kiszámolható.',
         show: telj(kiemelt('purple', 'Két vektor szöge', `cos γ = ${tort(`${V('a')} · ${V('b')}`, `|${V('a')}| · |${V('b')}|`)}`)) },
       { say: 'Mekkora az ABC háromszög szöge az A csúcsnál? A lényeg: mindkét vektor az A csúcsból induljon!',
-        show: [GR('h', F14, 'az A(1; 1), B(6; 2), C(3; 5) háromszög', 580), cs('h', { mutat: ['v', 'al'] }), sor('blue', '1', `${AV('AB')} = ${kk(5, 1)},   ${AV('AC')} = ${kk(2, 4)}`)] },
+        show: [GR('h', F14, 'az A(1; 1), B(6; 2), C(3; 5) háromszög', 640), cs('h', { mutat: ['v', 'al'] }), sor('blue', '1', `${AV('AB')} = ${kk(5, 1)},   ${AV('AC')} = ${kk(2, 4)}`)] },
       { say: 'A skaláris szorzat 5-ször 2 plusz 1-szer 4, az 14. A hosszak gyök 26 és gyök 20.', show: sor('blue', '2', `5 · 2 + 1 · 4 = 14;   √26 és √20`) },
-      { say: 'A koszinusz 14 per gyök 26-szor gyök 20, körülbelül 0,6139. A szög körülbelül 52,1 fok.', show: sor('purple', '3', `cos α = ${tort(14, '√26 · √20')} ≈ 0,6139`) },
-      { say: 'Ez az ábrán is hihető: egy kicsit több, mint a derékszög fele. A számológép fok módban legyen!', show: valasz('α ≈ <b>52,1°</b>') },
+      { say: 'A koszinusz 14 per gyök 26-szor gyök 20, körülbelül 0,6139. Innen a szöget a számológép inverz koszinusz gombja adja meg.',
+        show: [lev('cos α', tort(14, '√26 · √20')), lev('cos α', '0,6139', 'cos⁻¹', { jel: '≈' })] },
+      { say: 'A szög körülbelül 52,1 fok. Ez az ábrán is hihető: egy kicsit több, mint a derékszög fele. A számológép fok módban legyen!',
+        show: valasz('α ≈ <b>52,1°</b>') },
     ] },
     // 15
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Adott három pont: A mínusz 2; 1, B 2; 4, C 1; mínusz 3. a) Add meg az AB és az AC vektort és a hosszukat! b) Mekkora szöget zárnak be? c) Az ABDC négyszög négyzet. Hol van a D? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Adott három pont: A mínusz 2; 1, B 2; 4, C 1; mínusz 3. a) Add meg az AB és az AC vektort és a hosszukat! b) Mekkora szöget zárnak be? c) Az ABDC négyszög négyzet. Hol van a D? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: `${pt('A', -2, 1)},   ${pt('B', 2, 4)},   ${pt('C', 1, -3)}\na)  ${AV('AB')} = ?   ${AV('AC')} = ?   Mekkora a hosszuk?\nb)  Mekkora szöget zárnak be?      c)  ABDC négyzet.   D = ?` }), telj(SZUNET().show)], pause: 5 },
     ] },
     // 16

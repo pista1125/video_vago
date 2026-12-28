@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–21. dia)
+3. **A lecke** (02–22. dia)
 
 ---
 
@@ -67,14 +67,14 @@ Az első feladat 2021 májusából való, 2 pontért. Add meg az f x egyenlő 2-
 
 🎙️ Hangfájl: **03**
 
-Rajzoljuk is le! A halvány görbe a szinusz x. A plusz pí a zárójelben balra tolja pí-vel, a 2-es szorzó kétszeresére nyújtja.
-<sub>🖥️ képernyőn: [ábra: a szinuszgörbe, az eltolt és a kétszeresére nyújtott görbe] | [ábra: új rész megjelenik] | π/2 + π = 3π/2   (270°)</sub>
+Rajzoljuk is le! A halvány görbe a szinusz x. A plusz pí a zárójelben balra tolja pí-vel, a 2-es szorzó kétszeresére nyújtja. Írjuk be a pí per 2-t!
+<sub>🖥️ képernyőn: [ábra: a szinuszgörbe, az eltolt és a kétszeresére nyújtott görbe] | [ábra: új rész megjelenik] | f(π/2) = 2 · sin (π/2 + π)</sub>
 
-▸ A zárójelben 3 pí per 2 van, ez 270 fok. Ott a pont az egységkör alján van, a szinusz mínusz 1. A kétszerese mínusz 2.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | sin (3π/2) = −1</sub>
+▸ A zárójelben 3 pí per 2 van, ez 270 fok. Ott a pont az egységkör alján van, a szinusz mínusz 1.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | f(π/2) = 2 · sin (3π/2) | f(π/2) = 2 · (−1)</sub>
 
-▸ A helyettesítési érték mínusz 2.
-<sub>🖥️ képernyőn: ✓ f(π/2) = 2 · (−1) = −2</sub>
+▸ A kétszerese mínusz 2, ez a helyettesítési érték.
+<sub>🖥️ képernyőn: ✓ f(π/2) = −2</sub>
 
 ▸ Ez 2 pont. Az első részben csak a végeredményt kell beírni, de a lépéseket azért írd le magadnak!
 <sub>🖥️ képernyőn: Pontozás: összesen 2 pont</sub>
@@ -193,7 +193,7 @@ a)  2 sin x = √3            b)  √2 · cos x + 1 = 0 | [⏸ Állítsd meg a v
 🎙️ Hangfájl: **10**
 
 Az a) részben 2-vel osztunk: szinusz x egyenlő gyök 3 per 2. Húzzuk be ezt a magasságot!
-<sub>🖥️ képernyőn: [ábra: egységkör és szinuszgörbe, vízszintes egyenes] | [ábra: új rész megjelenik] | sin x = √3/2</sub>
+<sub>🖥️ képernyőn: [ábra: egységkör és szinuszgörbe, vízszintes egyenes] | [ábra: új rész megjelenik] | 2 sin x = √3   | : 2 | sin x = (√3)/(2)</sub>
 
 ▸ Az első szög 60 fok, vagyis pí per 3. A párja 180 mínusz 60, az 120 fok: 2 pí per 3.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ a)   x₁ = π/3,      x₂ = π − π/3 = 2π/3</sub>
@@ -204,8 +204,11 @@ Az a) részben 2-vel osztunk: szinusz x egyenlő gyök 3 per 2. Húzzuk be ezt a
 
 🎙️ Hangfájl: **11**
 
-A b) részben koszinusz x egyenlő mínusz 1 per gyök 2, ami mínusz gyök 2 per 2.
-<sub>🖥️ képernyőn: [ábra: egységkör és koszinuszgörbe] | [ábra: új rész megjelenik] | cos x = −1/√2 = −√2/2</sub>
+A b) részben kivonunk 1-et, aztán osztunk gyök 2-vel.
+<sub>🖥️ képernyőn: [ábra: egységkör és koszinuszgörbe] | √2 · cos x + 1 = 0   | − 1 | √2 · cos x = −1   | : √2</sub>
+
+▸ Koszinusz x egyenlő mínusz 1 per gyök 2, ami gyöktelenítve mínusz gyök 2 per 2.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | cos x = −(1)/(√2) = −(√2)/(2)</sub>
 
 ▸ A 45 fok párja a második negyedben 135 fok, vagyis 3 pí per 4. A másik megoldás 360 mínusz 135, az 225 fok: 5 pí per 4.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ b)   x₁ = 3π/4,      x₂ = 2π − 3π/4 = 5π/4</sub>
@@ -235,9 +238,8 @@ A 2 koszinusz x mínusz 2 és 2 közé esik. Ha ezt 3-ból kivonjuk, 1 és 5 kö
 <sub>🖥️ képernyőn: [ábra: a 3 − 2 cos x függvény grafikonja] | [ábra: új rész megjelenik] | −2 ≤ 2 cos x ≤ 2
 ÉK = [1; 5]</sub>
 
-▸ A b) részben 3 mínusz 2 koszinusz x egyenlő 4. Ebből mínusz 2 koszinusz x egyenlő 1, vagyis koszinusz x mínusz egy ketted.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 3 − 2 cos x = 4
-cos x = −1/2</sub>
+▸ A b) részben 3 mínusz 2 koszinusz x egyenlő 4. Kivonunk 3-at, aztán osztunk mínusz 2-vel: koszinusz x mínusz egy ketted.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 3 − 2 cos x = 4   | − 3 | −2 cos x = 1   | : (−2) | cos x = −(1)/(2)</sub>
 
 ▸ Ezt már ismered: 120 fok és 240 fok.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x₁ = 120°,   x₂ = 240°</sub>
@@ -274,8 +276,11 @@ A középvonal a két szélső érték átlaga: 3 plusz mínusz 1, osztva 2-vel,
 ▸ A középvonaltól a tetejéig 2 egység van, tehát a egyenlő 2.
 <sub>🖥️ képernyőn: a = 3 − 1 = 2</sub>
 
-▸ A zérushelyekhez: 2 szinusz x plusz 1 egyenlő 0, vagyis szinusz x mínusz egy ketted. Lent keressük, 30 fokra a vízszintestől: 210 és 330 fok.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | sin x = −1/2:   210° és 330°</sub>
+▸ A zérushelyekhez: 2 szinusz x plusz 1 egyenlő 0. Kivonunk 1-et, és osztunk 2-vel: szinusz x mínusz egy ketted.
+<sub>🖥️ képernyőn: 2 sin x + 1 = 0   | − 1 | 2 sin x = −1   | : 2 | sin x = −(1)/(2)</sub>
+
+▸ Lent keressük, 30 fokra a vízszintestől: 210 és 330 fok.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x₁ = 210°,   x₂ = 330°</sub>
 
 ▸ Kész is.
 <sub>🖥️ képernyőn: ✓ a) a = 2,  b = 1            b) 210° és 330°</sub>
@@ -298,35 +303,51 @@ c)  Egy hajó csak legalább 6 m mély vízben mozoghat. Naponta hány órán á
 
 ---
 
-## 17. dia – 7. megoldás: a) és b) rész
+## 17. dia – 7. megoldás: a) rész
 
 🎙️ Hangfájl: **17**
 
 Rajzoljuk le az éjféltől délig tartó 12 órát! A szinusz mínusz 1 és 1 között van, a mélység tehát 3 és 7 méter között.
 <sub>🖥️ képernyőn: [ábra: a vízmélység az idő függvényében, éjféltől délig] | [ábra: új rész megjelenik] | 5 + 2 = 7 m,   5 − 2 = 3 m</sub>
 
-▸ A b) részben a mélység 6. Kivonunk 5-öt, osztunk 2-vel: a szinusz egy ketted.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 5 + 2 · sin (30° · t) = 6
-sin (30° · t) = 1/2</sub>
+▸ A b) részben a mélység 6 méter. Húzzuk be a 6 méteres vízszintes egyenest: két helyen metszi a görbét. Számoljuk ki, mikor!
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | m(t) = 6:   két metszéspont</sub>
 
-▸ A szög, vagyis a 30 fokszor t, 30 fok vagy 150 fok. Ebből t egyenlő 1 vagy 5: hajnali 1-kor és 5-kor.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 30° · t = 30°   ⟶   t = 1
-30° · t = 150°   ⟶   t = 5</sub>
+▸ A legmélyebb víz tehát 7, a legsekélyebb 3 méteres.
+<sub>🖥️ képernyőn: ✓ a) legnagyobb: 7 m,   legkisebb: 3 m</sub>
+
+---
+
+## 18. dia – 7. megoldás: b) rész
+
+🎙️ Hangfájl: **18**
+
+Írjuk fel az egyenletet! A mélység 6. Kivonunk 5-öt, aztán osztunk 2-vel.
+<sub>🖥️ képernyőn: 5 + 2 · sin (30° · t) = 6   | − 5 | 2 · sin (30° · t) = 1   | : 2</sub>
+
+▸ A szinusz egy ketted. Ilyen szöget kettőt ismersz: a 30 és a 150 fokot.
+<sub>🖥️ képernyőn: sin (30° · t) = (1)/(2)</sub>
+
+▸ Az első esetben a szög, vagyis a 30 fokszor t, egyenlő 30 fokkal. Osztunk 30 fokkal: t egyenlő 1, hajnali 1 óra.
+<sub>🖥️ képernyőn: 30° · t = 30°   | : 30° | t = 1</sub>
+
+▸ A második esetben 30 fokszor t egyenlő 150 fok. Megint osztunk: t egyenlő 5, hajnali 5 óra.
+<sub>🖥️ képernyőn: 30° · t = 150°   | : 30° | t = 5</sub>
 
 ▸ Figyelj: itt nem x az ismeretlen szög, hanem a 30 fokszor t. Először a szöget keresd meg, utána az időt!
 <sub>🖥️ képernyőn: Előbb a teljes szöget keresd (30° · t), utána oszd 30°-kal!</sub>
 
 ---
 
-## 18. dia – 7. megoldás: c) rész
+## 19. dia – 7. megoldás: c) rész
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **19**
 
 A c) részben a grafikonnak az a darabja kell, amely a 6 méteres egyenes fölött van. Ez 1 órától 5 óráig tart, 4 óra.
 <sub>🖥️ képernyőn: [ábra: a 6 méternél mélyebb víz időszaka kiemelve] | [ábra: új rész megjelenik] | 1 órától 5 óráig: 4 óra</sub>
 
-▸ Mennyi a periódus? Akkor ér körbe a szög, ha 30 fokszor t egyenlő 360 fok, vagyis 12 óránként.
-<sub>🖥️ képernyőn: periódus: 360° : 30° = 12 óra</sub>
+▸ Mennyi a periódus? Akkor ér körbe a szög, ha 30 fokszor t egyenlő 360 fok. Osztunk 30 fokkal: 12 óránként.
+<sub>🖥️ képernyőn: 30° · t = 360°   | : 30° | t = 12 óra</sub>
 
 ▸ Egy napban két ilyen hullám van, tehát kétszer 4, az 8 óra.
 <sub>🖥️ képernyőn: 2 · 4 óra = 8 óra</sub>
@@ -339,9 +360,9 @@ A c) részben a grafikonnak az a darabja kell, amely a 6 méteres egyenes fölö
 
 ---
 
-## 19. dia – Szinusz a négyzeten
+## 20. dia – Szinusz a négyzeten
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **20**
 
 A nyolcadik, a legnehezebb gyakorló feladat. Oldd meg a 0 és 360 fok közötti intervallumon: 2 szinusz négyzet x egyenlő szinusz x! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Oldd meg az egyenletet a [0°; 360°] intervallumon!      2 sin2 x = sin x | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -352,18 +373,20 @@ A nyolcadik, a legnehezebb gyakorló feladat. Oldd meg a 0 és 360 fok közötti
 
 ---
 
-## 20. dia – 8. megoldás
+## 21. dia – 8. megoldás
 
-🎙️ Hangfájl: **20**
+🎙️ Hangfájl: **21**
 
-Nullára rendezve és kiemelve: szinusz x szorozva 2 szinusz x mínusz 1, egyenlő 0.
-<sub>🖥️ képernyőn: [ábra: a szinuszgörbe a két vízszintes egyenessel] | [ábra: új rész megjelenik] | 2 sin2 x − sin x = 0
-sin x · (2 sin x − 1) = 0</sub>
+Nullára rendezünk: kivonunk szinusz x-et, aztán kiemeljük. Szinusz x szorozva 2 szinusz x mínusz 1, egyenlő 0.
+<sub>🖥️ képernyőn: 2 sin² x = sin x   | − sin x | 2 sin² x − sin x = 0   | kiemelés | sin x · (2 sin x − 1) = 0</sub>
 
 ▸ Egy szorzat akkor 0, ha valamelyik tényezője 0. Az első eset: szinusz x egyenlő 0. Ez 0, 180 és 360 fok.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | sin x = 0:   0°, 180°, 360°</sub>
+<sub>🖥️ képernyőn: [ábra: a szinuszgörbe a két vízszintes egyenessel] | [ábra: új rész megjelenik] | sin x = 0:   0°, 180°, 360°</sub>
 
-▸ A második eset: szinusz x egyenlő egy ketted. Ez 30 és 150 fok.
+▸ A második eset: 2 szinusz x mínusz 1 egyenlő 0. Hozzáadunk 1-et, osztunk 2-vel: szinusz x egyenlő egy ketted.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2 sin x − 1 = 0   | + 1 | 2 sin x = 1   | : 2 | sin x = (1)/(2)</sub>
+
+▸ Ez 30 és 150 fok.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | sin x = 1/2:   30°, 150°</sub>
 
 ▸ Összesen öt megoldás van.
@@ -374,9 +397,9 @@ sin x · (2 sin x − 1) = 0</sub>
 
 ---
 
-## 21. dia – Vizsgatipp és házi kihívás
+## 22. dia – Vizsgatipp és házi kihívás
 
-🎙️ Hangfájl: **21**
+🎙️ Hangfájl: **22**
 
 Ügyes voltál! Három dolgot jegyezz meg: fok vagy radián, van-e másik megoldás, és benne van-e az intervallumban.
 <sub>🖥️ képernyőn: fok vagy radián?  ·  van másik megoldás?  ·  jó az intervallum?</sub>

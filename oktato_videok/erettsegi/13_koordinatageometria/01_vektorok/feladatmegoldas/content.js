@@ -3,7 +3,7 @@
 // 2020. máj. 16. c) (4 p), 2021. máj. 18. c) (4 p) – összesen 18 pont, a pontozás a javítási-értékelési útmutatókból; két saját gyakorló feladat és házi kihívás.
 // Már más videóban szerepel (csak visszautalás): 2021. okt. 16. a) – 12.1, 2021. okt. 16. c) – 11.6. A tananyag példáit nem ismétli.
 // Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 22. Ábrák: ../abrak131.js és a közös ../../koordgeo.js.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, SZUNET } = require('../../../../engine/elemek');
+const { sor, lev, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, SZUNET } = require('../../../../engine/elemek');
 const G = require('../../koordgeo');
 const { sik, kocka, AV, V, kk, pt } = require('../abrak131');
 
@@ -12,7 +12,7 @@ const GY = 'Gyakorló feladat';
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const OTLET = (html) => sor('amber', '💡', html);
 const GR = (id, svg, leiras, w = 560) => G.GR(id, svg, leiras, w);
-const ALLJ = ' Állítsd meg a videót, és próbáld meg!';
+const ALLJ = ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!';
 const KARTYA = (say, n, szint, forras, pont, html, abra) => ({ say: say + ALLJ, pause: 5,
   show: [...(abra ? [abra, feladat(n, szint, forras, pont, html)] : [telj(feladat(n, szint, forras, pont, html))]), telj(SZUNET().show)] });
 
@@ -210,10 +210,14 @@ module.exports = {
     { kicker: '7. feladat', title: '7. megoldás: párhuzamos és merőleges', steps: [
       { say: 'A b vektor végpontja mindig a 6 magasságú vízszintes vonalon van. A t mondja meg, hogy hol.',
         show: [GR('t', F7, 'az a(4; 2) vektor, a b végpontja az y = 6 egyenesen', 640), OTLET('b végpontja a piros vonalon mozog')] },
-      { say: 'a) Párhuzamosak, ha a b az a számszorosa. A második koordináta 2-ről 6-ra háromszorozódik, tehát az első is: 3-szor 4 az 12.',
-        show: [cs('t', { mutat: ['p'] }), sor('green', 'a', `6 = 3 · 2   ⟶   t = 3 · 4 = 12`)] },
-      { say: 'b) Merőlegesek, ha a skaláris szorzat nulla: 4t plusz 12 egyenlő nulla, ebből t egyenlő mínusz 3.',
-        show: [cs('t', { mutat: ['m'] }), sor('purple', 'b', '4t + 2 · 6 = 0   ⟶   t = −3')] },
+      { say: 'a) Párhuzamosak, ha a b az a számszorosa. Legyen k-szoros! A második koordinátákból 2k egyenlő 6. Osztok 2-vel: k egyenlő 3.',
+        show: [lev('2k', '6', ': 2'), lev('k', '3')] },
+      { say: 'Az első koordináta is háromszorozódik: t egyenlő 4-szer 3, az 12.',
+        show: [cs('t', { mutat: ['p'] }), lev('t', '4 · 3 = 12')] },
+      { say: 'b) Merőlegesek, ha a skaláris szorzat nulla: 4-szer t plusz 2-ször 6 egyenlő nulla.',
+        show: lev('4t + 2 · 6', '0', '− 12', { uj: true, tone: 'purple' }) },
+      { say: 'Kivonok 12-t: 4t egyenlő mínusz 12. Osztok 4-gyel: t egyenlő mínusz 3.',
+        show: [cs('t', { mutat: ['m'] }), lev('4t', '−12', ': 4', { tone: 'purple' }), lev('t', '−3', null, { tone: 'purple' })] },
       { say: 'Ellenőrzés az ábrán: 12-nél egy egyenesbe esnek, mínusz 3-nál derékszög látszik.', show: telj(ELL(`${kk(12, 6)} = 3 · ${kk(4, 2)},      ${kk(4, 2)} · ${kk(-3, 6)} = −12 + 12 = 0`)) },
       { say: 'A tipikus hiba a két feltétel felcserélése. Merőleges: a skaláris szorzat nulla. Párhuzamos: az egyik a másik számszorosa.', show: telj(jegyzet('merőleges: skaláris szorzat 0      párhuzamos: számszoros')) },
     ] },
@@ -222,7 +226,8 @@ module.exports = {
       { say: 'c) Ha t egyenlő 2, a b vektor 2; 6. A skaláris szorzat 4-szer 2 plusz 2-szer 6, az 20.',
         show: [GR('t', F7, 'az a(4; 2) és a b(2; 6) vektor', 640), cs('t', { mutat: ['c'] }), sor('blue', '1', `${V('a')} · ${V('b')} = 4 · 2 + 2 · 6 = 20`)] },
       { say: 'A hosszak: gyök 16 plusz 4, azaz gyök 20, és gyök 4 plusz 36, azaz gyök 40.', show: sor('blue', '2', `|${V('a')}| = √20,   |${V('b')}| = √40`) },
-      { say: 'A koszinusz 20 per gyök 20-szor gyök 40, ez körülbelül 0,7071.', show: sor('purple', '3', `cos γ = ${tort(20, '√20 · √40')} ≈ 0,7071`) },
+      { say: 'A koszinusz 20 per gyök 20-szor gyök 40, ez körülbelül 0,7071.',
+        show: [lev('cos γ', tort(20, '√20 · √40')), lev('cos γ', '0,7071', 'cos⁻¹', { jel: '≈' })] },
       { say: 'A szög 45 fok, méghozzá pontosan, mert a gyök 20 per gyök 40 éppen 1 per gyök 2.', show: valasz('γ = <b>45°</b>') },
       { say: 'A válaszok együtt: 12, mínusz 3 és 45 fok.', show: telj(valasz('a) t = <b>12</b>      b) t = <b>−3</b>      c) <b>45°</b>')) },
     ] },
@@ -236,17 +241,21 @@ module.exports = {
       { say: 'A terv: két szöget skaláris szorzattal, a harmadikat a 180 fokos szögösszegből. Az A csúcsból induló vektorok: AB 6; 2 és AC 3; 6.',
         show: [GR('n', F8, 'az A(−2; −1), B(4; 1), C(1; 5) háromszög', 500), cs('n', { mutat: ['v1', 'al'] }), sor('blue', '1', `${AV('AB')} = ${kk(6, 2)},   ${AV('AC')} = ${kk(3, 6)}`)] },
       { say: 'A skaláris szorzat 18 plusz 12, az 30. A hosszak gyök 40 és gyök 45.', show: sor('blue', '2', '6 · 3 + 2 · 6 = 30;   √40 és √45') },
-      { say: 'A koszinusz 30 per gyök 40-szer gyök 45, körülbelül 0,7071.', show: sor('purple', '3', `cos α = ${tort(30, '√40 · √45')} ≈ 0,7071`) },
+      { say: 'A koszinusz 30 per gyök 40-szer gyök 45, körülbelül 0,7071.',
+        show: [lev('cos α', tort(30, '√40 · √45')), lev('cos α', '0,7071', 'cos⁻¹', { jel: '≈' })] },
       { say: 'Az alfa tehát 45 fok.', show: valasz('α = <b>45°</b>') },
       { say: 'A gyököket ne kerekítsd menet közben, írd be a számológépbe egyben az egészet!', show: telj(jegyzet('Csak a legvégén kerekíts!   30 : (√40 · √45), majd cos⁻¹')) },
     ] },
     // 20
     { kicker: '8. feladat', title: '8. megoldás: a másik két szög', steps: [
       { say: 'A B csúcsnál a vektorok a B-ből indulnak. BA mínusz 6; mínusz 2, BC mínusz 3; 4.',
-        show: [GR('n', F8, 'az A(−2; −1), B(4; 1), C(1; 5) háromszög', 500), cs('n', { mutat: ['v2', 'be'] }), sor('blue', '4', `${AV('BA')} = ${kk(-6, -2)},   ${AV('BC')} = ${kk(-3, 4)}`)] },
-      { say: 'A skaláris szorzat 18 mínusz 8, az 10. A hosszak gyök 40 és 5. A koszinusz körülbelül 0,3162, a béta 71,6 fok.',
-        show: sor('purple', '5', `cos β = ${tort(10, '√40 · 5')} ≈ 0,3162\nβ ≈ 71,6°`) },
-      { say: 'A gamma a maradék: 180 mínusz 45 mínusz 71,6, az 63,4 fok.', show: [cs('n', { mutat: ['al', 'ga'] }), sor('green', '6', 'γ ≈ 180° − 45° − 71,6° = 63,4°')] },
+        show: [GR('n', F8, 'az A(−2; −1), B(4; 1), C(1; 5) háromszög', 500), cs('n', { mutat: ['v2', 'be'] }), sor('blue', '1', `${AV('BA')} = ${kk(-6, -2)},   ${AV('BC')} = ${kk(-3, 4)}`)] },
+      { say: 'A skaláris szorzat 18 mínusz 8, az 10. A hosszak gyök 40 és 5. A koszinusz 10 per gyök 40-szer 5, körülbelül 0,3162.',
+        show: [lev('cos β', tort(10, '√40 · 5')), lev('cos β', '0,3162', 'cos⁻¹', { jel: '≈' })] },
+      { say: 'A béta tehát körülbelül 71,6 fok.',
+        show: lev('β', '71,6°', null, { jel: '≈' }) },
+      { say: 'A gamma a maradék: 180 mínusz 45 mínusz 71,6, az 63,4 fok.',
+        show: [cs('n', { mutat: ['al', 'ga'] }), lev('γ', '180° − 45° − 71,6°', null, { jel: '≈', uj: true, tone: 'green' }), lev('γ', '63,4°', null, { jel: '≈', tone: 'green' })] },
       { say: 'Ellenőrzés a C csúcsnál: a mínusz 3; mínusz 6 és a 3; mínusz 4 skaláris szorzata 15, a koszinusz 15 per gyök 45-ször 5, ebből is 63,4 fok jön ki.',
         show: ELL(`cos γ = ${tort(15, '√45 · 5')} ≈ 0,4472`) },
       { say: 'A szögek: 45, 71,6 és 63,4 fok. A tipikus hiba: AB-vel számolnak BA helyett. Akkor a B-nél 108,4 fok, a külső szög jön ki!',
