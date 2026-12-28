@@ -213,8 +213,11 @@ Melyik számrendszerben írjuk a tízes 22-t 3, 1 alakban? Állítsd meg a vide�
 ▸ Legyen az alap a. A 3, 1 az a-as számrendszerben 3-szor a, meg 1.
 <sub>🖥️ képernyőn: 31a = 3 · a + 1</sub>
 
-▸ Ez egyenlő 22-vel: 3a meg 1 az 22, tehát 3a az 21, és a az 7.
-<sub>🖥️ képernyőn: 3a + 1 = 22   ⟶   3a = 21   ⟶   a = 7</sub>
+▸ Ez egyenlő 22-vel, tehát az egyenlet: 3a plusz 1 egyenlő 22. Mindkét oldalból kivonok 1-et: 3a egyenlő 21.
+<sub>🖥️ képernyőn: 3a + 1 = 22   | − 1 | 3a = 21   | : 3</sub>
+
+▸ Osztok 3-mal: a egyenlő 7. Tehát a hetes számrendszerről van szó.
+<sub>🖥️ képernyőn: a = 7</sub>
 
 ▸ Még egy ellenőrzés: a hetes számrendszerben a 3-as jegy használható, mert a jegyek 0-tól 6-ig mennek.
 <sub>🖥️ képernyőn: ✓ a = 7      317 = 21 + 1 = 22 ✓</sub>

@@ -72,7 +72,7 @@ Mielőtt belevágunk: grafikonválasztásnál ne a teljes képet nézd, hanem eg
 
 🎙️ Hangfájl: **03**
 
-Válaszd ki az f x egyenlő 2 az x-ediken függvény grafikonját! Állítsd meg a videót, és próbáld meg!
+Válaszd ki az f x egyenlő 2 az x-ediken függvény grafikonját! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2026. május · I. rész, 5. feladat, 2 pont): Válassza ki az alábbiak közül az f: ℝ → ℝ,  f(x) = 2x  függvény grafikonját! | [ábra: négy grafikon: A, B, C, D] | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -103,7 +103,7 @@ Nézzük! Itt a négy grafikon még egyszer.
 
 🎙️ Hangfájl: **05**
 
-Válaszd ki az f x egyenlő egyketted x mínusz 3 függvény grafikonját! Állítsd meg a videót, és próbáld meg!
+Válaszd ki az f x egyenlő egyketted x mínusz 3 függvény grafikonját! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2024. október · I. rész, 5. feladat, 2 pont): Válassza ki az alábbi ábrák közül a valós számok halmazán értelmezett  f(x) = ½x − 3  függvény grafikonját! | [ábra: négy egyenes: A, B, C, D] | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -134,7 +134,7 @@ Lineáris függvény, tehát mind a négy egyenes. Két adatot nézünk: a tenge
 
 🎙️ Hangfájl: **07**
 
-Melyik függvény nem vesz fel negatív értéket: x plusz 3, x négyzet mínusz 3, vagy x mínusz 3 abszolútértéke? Állítsd meg a videót, és próbáld meg!
+Melyik függvény nem vesz fel negatív értéket: x plusz 3, x négyzet mínusz 3, vagy x mínusz 3 abszolútértéke? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (2023. október · I. rész, 4. feladat, 2 pont): Válassza ki az alábbi, a valós számok halmazán értelmezett függvények közül azt, amelyik nem vesz fel negatív értéket!
 A)  x ↦ x + 3          B)  x ↦ x2 − 3          C)  x ↦ |x − 3| | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -166,7 +166,7 @@ Elég egy-egy ellenpélda! Az A egy egyenes, bármilyen negatív értéket felve
 
 🎙️ Hangfájl: **09**
 
-Adj meg egy pontot a koordinátáival, amely rajta van a kétötöd x plusz nyolcötöd függvény grafikonján! Állítsd meg a videót, és próbáld meg!
+Adj meg egy pontot a koordinátáival, amely rajta van a kétötöd x plusz nyolcötöd függvény grafikonján! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★ (2021. május · I. rész, 8. feladat, 2 pont): A derékszögű koordináta-rendszerben ábrázoltuk a valós számok halmazán értelmezett  f: x ↦ (2)/(5)x + (8)/(5)  függvényt.
 Adjon meg egy olyan pontot a koordinátáival, amely illeszkedik a függvény grafikonjára! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -198,7 +198,7 @@ Egy pont akkor van a grafikonon, ha a második koordinátája éppen a függvén
 
 🎙️ Hangfájl: **11**
 
-Egy lineáris függvény grafikonja átmegy a 12; 7 és a 13; 9 pontokon. Add meg a hozzárendelési szabályát! Állítsd meg a videót, és próbáld meg!
+Egy lineáris függvény grafikonja átmegy a 12; 7 és a 13; 9 pontokon. Add meg a hozzárendelési szabályát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2024. május · II. rész, 16. b), 4 pont): Egy (a derékszögű koordináta-rendszerben ábrázolt) lineáris függvény grafikonja átmegy a (12; 7) és a (13; 9) pontokon.
 Adja meg a lineáris függvény hozzárendelési szabályát  x ↦ mx + b  alakban! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -210,10 +210,10 @@ Adja meg a lineáris függvény hozzárendelési szabályát  x ↦ mx + b  alak
 🎙️ Hangfájl: **12**
 
 Először a meredekség. A két pont között x 1-gyel nő, y 7-ről 9-re, vagyis 2-vel.
-<sub>🖥️ képernyőn: [ábra: a (12; 7) és (13; 9) pontokon átmenő egyenes] | [ábra: új rész megjelenik] | m = (9 − 7)/(13 − 12) = 2</sub>
+<sub>🖥️ képernyőn: [ábra: a (12; 7) és (13; 9) pontokon átmenő egyenes] | [ábra: új rész megjelenik] | m = (9 − 7)/(13 − 12)   | függőleges : vízszintes | = 2</sub>
 
-▸ Most a b. Helyettesítsük be az egyik pontot: 7 egyenlő 2-szer 12 plusz b, vagyis 24 plusz b. Ebből b egyenlő mínusz 17.
-<sub>🖥️ képernyőn: 7 = 2 · 12 + b   ⟶   b = −17</sub>
+▸ Most a b. Az mx plusz b egyenlő y képletbe behelyettesítem az egyik pontot, a 12; 7-et: 2-szer 12 plusz b egyenlő 7. Elvégzem a szorzást: 24 plusz b egyenlő 7. Kivonok 24-et: b egyenlő mínusz 17.
+<sub>🖥️ képernyőn: 2 · 12 + b = 7   | szorzás | 24 + b = 7   | − 24 | b = −17</sub>
 
 ▸ A szabály: x-hez 2x mínusz 17-et rendelünk. Ellenőrzés a másik ponttal: 2-szer 13 mínusz 17, az 9. Stimmel.
 <sub>🖥️ képernyőn: x ↦ 2x − 17 | Ellenőrzés: 13 ↦ 26 − 17 = 9 ✓</sub>
@@ -230,7 +230,7 @@ Először a meredekség. A két pont között x 1-gyel nő, y 7-ről 9-re, vagyi
 
 🎙️ Hangfájl: **13**
 
-Az mx plusz b lineáris függvény 1-hez 200-at, 21-hez 5200-at rendel. Add meg m és b értékét! Állítsd meg a videót, és próbáld meg!
+Az mx plusz b lineáris függvény 1-hez 200-at, 21-hez 5200-at rendel. Add meg m és b értékét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (2021. május · II. rész, 17. a), 5 pont): Az  x ↦ mx + b  lineáris függvény 1-hez 200-at, 21-hez pedig 5200-at rendel.
 Adja meg m és b értékét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -241,14 +241,14 @@ Adja meg m és b értékét! | [⏸ Állítsd meg a videót! – 5 mp-es visszas
 
 🎙️ Hangfájl: **14**
 
-A két adatból két egyenlet: m plusz b egyenlő 200, és 21m plusz b egyenlő 5200.
-<sub>🖥️ képernyőn: m + b = 200          21m + b = 5200</sub>
+A két adatból két egyenlet lesz. 1-hez 200 tartozik: m plusz b egyenlő 200. 21-hez 5200: 21m plusz b egyenlő 5200.
+<sub>🖥️ képernyőn: m + b = 200   | I. egyenlet | 21m + b = 5200   | II. egyenlet,   II. − I.</sub>
 
-▸ Vonjuk ki a második egyenletből az elsőt! A b kiesik: 20m egyenlő 5000.
-<sub>🖥️ képernyőn: 20m = 5000</sub>
+▸ Vonjuk ki a második egyenletből az elsőt! A b kiesik: 20m egyenlő 5000. Osztok 20-szal: m egyenlő 250.
+<sub>🖥️ képernyőn: 20m = 5000   | : 20 | m = 250</sub>
 
-▸ Ebből m egyenlő 250, és b egyenlő 200 mínusz 250, vagyis mínusz 50.
-<sub>🖥️ képernyőn: m = 250,      b = 200 − 250 = −50</sub>
+▸ Az m-et visszaírom az első egyenletbe: 250 plusz b egyenlő 200. Kivonok 250-et: b egyenlő mínusz 50.
+<sub>🖥️ képernyőn: 250 + b = 200   | − 250          (m = 250 az I. egyenletbe) | b = −50</sub>
 
 ▸ Ellenőrzés: 21-szer 250 az 5250, mínusz 50, az 5200. Stimmel.
 <sub>🖥️ képernyőn: Ellenőrzés: 21 · 250 − 50 = 5200 ✓ | ✓ m = 250,   b = −50</sub>
@@ -262,7 +262,7 @@ A két adatból két egyenlet: m plusz b egyenlő 200, és 21m plusz b egyenlő 
 
 🎙️ Hangfájl: **15**
 
-Egy kisvárosban a taxi alapdíja 700 forint, a kilométerdíj kilométerenként 300 forint. Ábrázold a viteldíjat a megtett út függvényében 0 és 5 kilométer között! Állítsd meg a videót, és próbáld meg!
+Egy kisvárosban a taxi alapdíja 700 forint, a kilométerdíj kilométerenként 300 forint. Ábrázold a viteldíjat a megtett út függvényében 0 és 5 kilométer között! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (2021. október · II. rész, 13. c), 3 pont): Egy kisvárosban, ha taxival utazunk, a viteldíj az alapdíj és a kilométerdíj összege. Az út hosszától független alapdíj 700 Ft, a megtett út hosszával egyenesen arányos kilométerdíj kilométerenként 300 Ft. (A taxióra folyamatosan pörög, nemcsak egész kilométerenként mér.)
 Ábrázolja a viteldíjat a megtett út függvényében 0 és 5 kilométer között! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -297,8 +297,11 @@ Egy kisvárosban a taxi alapdíja 700 forint, a kilométerdíj kilométerenként
 És itt a videó eleji kérdés! Az A tarifa 2000 forint plusz percenként 10, a B percenként 30 forint. Ez két lineáris függvény.
 <sub>🖥️ képernyőn: [ábra: koordináta-rendszer: az A és a B tarifa havi költsége] | [ábra: új rész megjelenik] | A: 2000 + 10x          B: 30x</sub>
 
-▸ Ahol a két egyenes metszi egymást, ott ugyanannyiba kerülnek: 2000 plusz 10x egyenlő 30x. Ebből 20x egyenlő 2000, x egyenlő 100.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2000 + 10x = 30x   ⟶   x = 100</sub>
+▸ Ahol a két egyenes metszi egymást, ott ugyanannyiba kerülnek: 2000 plusz 10x egyenlő 30x. Kivonok 10x-et: 2000 egyenlő 20x.
+<sub>🖥️ képernyőn: 2000 + 10x = 30x   | − 10x | 2000 = 20x   | : 20</sub>
+
+▸ Osztok 20-szal: 100 egyenlő x. Tehát 100 percnél van a metszéspont.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 100 = x</sub>
 
 ▸ Ellenőrzés: 100 percnél mindkettő 3000 forint.
 <sub>🖥️ képernyőn: Ellenőrzés: A: 2000 + 1000 = 3000,   B: 3000 ✓</sub>
@@ -312,7 +315,7 @@ Egy kisvárosban a taxi alapdíja 700 forint, a kilométerdíj kilométerenként
 
 🎙️ Hangfájl: **18**
 
-Az f x egyenlő c per x függvény grafikonja átmegy a 2; mínusz 5 ponton. Mennyi c? Mennyi f 5-ben? Melyik x-hez rendel 4-et? Mely síknegyedekben halad a grafikon? Állítsd meg a videót, és próbáld meg!
+Az f x egyenlő c per x függvény grafikonja átmegy a 2; mínusz 5 ponton. Mennyi c? Mennyi f 5-ben? Melyik x-hez rendel 4-et? Mely síknegyedekben halad a grafikon? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★ (Gyakorló feladat): Az  f(x) = c / x  (c ≠ 0, x ≠ 0) függvény grafikonja átmegy a (2; −5) ponton.
 a) Határozza meg c értékét!   b) Számítsa ki f(5) értékét!   c) Melyik x-hez rendel a függvény 4-et?   d) Mely síknegyedekben halad a grafikon? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -323,20 +326,23 @@ a) Határozza meg c értékét!   b) Számítsa ki f(5) értékét!   c) Melyik 
 
 🎙️ Hangfájl: **19**
 
-Az a) részben behelyettesítjük a pontot: mínusz 5 egyenlő c per 2. Ebből c egyenlő mínusz 10.
-<sub>🖥️ képernyőn: [ábra: koordináta-rendszer: az f(x) = −10/x hiperbola] | [ábra: új rész megjelenik] | −5 = c / 2   ⟶   c = −10</sub>
+Az a) részben behelyettesítjük a pontot: x helyére 2-t, f x helyére mínusz 5-öt. Mínusz 5 egyenlő c per 2. Szorzok 2-vel: mínusz 10 egyenlő c.
+<sub>🖥️ képernyőn: [ábra: koordináta-rendszer: az f(x) = −10/x hiperbola] | [ábra: új rész megjelenik] | −5 = (c)/(2)   | · 2      (a) | −10 = c</sub>
 
-▸ A b) részben: mínusz 10 per 5, az mínusz 2.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | f(5) = −10 / 5 = −2</sub>
+▸ A b) részben az x helyére 5-öt írok: mínusz 10 per 5, az mínusz 2.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | f(5) = (−10)/(5) = −2   | x = 5      (b)</sub>
 
-▸ A c) részben: mínusz 10 per x egyenlő 4. Szorozzunk x-szel: 4x egyenlő mínusz 10, x egyenlő mínusz 2,5. Ellenőrzés: mínusz 10 osztva mínusz 2,5-del az 4.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | −10 / x = 4   ⟶   x = −2,5 | Ellenőrzés: −10 / (−2,5) = 4 ✓</sub>
+▸ A c) részben f x egyenlő 4: mínusz 10 per x egyenlő 4. Szorzok x-szel: mínusz 10 egyenlő 4x. Osztok 4-gyel: mínusz 2,5 egyenlő x.
+<sub>🖥️ képernyőn: (−10)/(x) = 4   | · x      (c) | −10 = 4x   | : 4 | −2,5 = x | [ábra: új rész megjelenik]</sub>
+
+▸ Ellenőrzés: mínusz 10 osztva mínusz 2,5-del az 4. Stimmel.
+<sub>🖥️ képernyőn: Ellenőrzés: −10 / (−2,5) = 4 ✓</sub>
 
 ▸ A d) részben: c negatív, ezért az ágak a második és a negyedik síknegyedben vannak.
 <sub>🖥️ képernyőn: c = −10 &lt; 0   ⟶   II. és IV. síknegyed</sub>
 
 ▸ Összefoglalva: c egyenlő mínusz 10, f 5-ben mínusz 2, a 4-et a mínusz 2,5-höz rendeli.
-<sub>🖥️ képernyőn: ✓ c = −10,   f(5) = −2,   x = −2,5</sub>
+<sub>🖥️ képernyőn: ✓ c = −10,   f(5) = −2,   x = −2,5,   II. és IV. síknegyed</sub>
 
 ---
 
@@ -344,7 +350,7 @@ Az a) részben behelyettesítjük a pontot: mínusz 5 egyenlő c per 2. Ebből c
 
 🎙️ Hangfájl: **20**
 
-Ábrázold közös koordináta-rendszerben a 2 az x-ediken és a 3 mínusz x függvényt, és ennek segítségével oldd meg a 2 az x-ediken egyenlő 3 mínusz x egyenletet! Indokold, hogy nincs több megoldás! Állítsd meg a videót, és próbáld meg!
+Ábrázold közös koordináta-rendszerben a 2 az x-ediken és a 3 mínusz x függvényt, és ennek segítségével oldd meg a 2 az x-ediken egyenlő 3 mínusz x egyenletet! Indokold, hogy nincs több megoldás! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 9. feladat ★★★ (Gyakorló feladat): Ábrázolja közös koordináta-rendszerben az  f(x) = 2x  és a  g(x) = 3 − x  függvényt (x ∈ ℝ)!
 A grafikonok segítségével oldja meg a  2x = 3 − x  egyenletet! Indokolja, hogy nincs több megoldás! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -405,4 +411,4 @@ Nézzük, mit tanultunk! Grafikonválasztásnál számolj ki egy-két pontot, le
 
 ---
 
-*Becsült hossz: kb. 10 perc.*
+*Becsült hossz: kb. 11 perc.*

@@ -1,7 +1,7 @@
 // Érettségi · 3. Számok és számelmélet · 3.4 Normálalak, kerekítés, becslés · TANANYAG (középszint)
 // Forrás: skillup-academy/src/components/math/graduation/topics/03-szamok-szamelmelet/04-normalalak-kerekites (theory.tsx)
 // Párja: ../feladatmegoldas. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, cs, tort, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, cs, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const telj = (e) => ({ ...e, teljes: true });
@@ -107,12 +107,12 @@ module.exports = {
     ] },
     // 7
     { kicker: 'Műveletek', title: 'Szorzás, osztás normálalakban', steps: [
-      { say: 'Szorozzuk össze: 3-szor 10 az ötödiken, és 4-szer 10 a hetediken! Az elöl álló számokat összeszorzom: 12. A tízhatványokat is: a kitevők összeadódnak, 12.',
-        show: sor('blue', '1', `(3 · ${T(5)}) · (4 · ${T(7)}) = 12 · ${T(12)}`) },
-      { say: 'Kész? Még nem! A 12 nagyobb, mint 10, ez még nem normálalak. A 12 az 1,2-szer 10, így a kitevő eggyel nő.', show: sor('purple', '2', `12 · ${T(12)} = 1,2 · 10 · ${T(12)} = <b>1,2 · ${T(13)}</b>`) },
-      { say: 'Osztásnál a kitevőket kivonjuk: 6-szor 10 a nyolcadikon osztva 3-szor 10 a tizenegyediken, az 2-szer 10 a mínusz harmadikon.', show: sor('green', '3', `(6 · ${T(8)}) : (3 · ${T(11)}) = 2 · ${T('−3')}`) },
+      { say: 'Szorozzuk össze: 3-szor 10 az ötödiken, és 4-szer 10 a hetediken! Az elöl álló számokat összeszorzom: 12. A tízhatványokat is: a kitevők összeadódnak, 5 meg 7, az 12.',
+        show: lev(`(3 · ${T(5)}) · (4 · ${T(7)})`, `12 · ${T(12)}`, '3 · 4 = 12,   5 + 7 = 12') },
+      { say: 'Kész? Még nem! A 12 nagyobb, mint 10, ez még nem normálalak. A 12 az 1,2-szer 10, így a kitevő eggyel nő.', show: [lev('', `1,2 · 10 · ${T(12)}`, '12 = 1,2 · 10'), lev('', `<b>1,2 · ${T(13)}</b>`)] },
+      { say: 'Osztásnál a kitevőket kivonjuk: 6-szor 10 a nyolcadikon osztva 3-szor 10 a tizenegyediken, az 2-szer 10 a mínusz harmadikon.', show: lev(`(6 · ${T(8)}) : (3 · ${T(11)})`, `<b>2 · ${T('−3')}</b>`, '6 : 3 = 2,   8 − 11 = −3', { uj: true }) },
       { say: 'Összeadásnál vigyázz! Ott a kitevőket nem adjuk össze. Előbb közös tízhatványra hozzuk őket: 6-szor 10 a negyediken, meg 0,3-szor 10 a negyediken, az 6,3-szer 10 a negyediken.',
-        show: sor('red', '4', `6 · ${T(4)} + 3 · ${T(3)} = 6 · ${T(4)} + 0,3 · ${T(4)} = 6,3 · ${T(4)}`) },
+        show: [lev(`6 · ${T(4)} + 3 · ${T(3)}`, `6 · ${T(4)} + 0,3 · ${T(4)}`, 'közös tízhatvány', { uj: true }), lev('', `<b>6,3 · ${T(4)}</b>`)] },
       { say: 'Szorzásnál összeadod a kitevőket, osztásnál kivonod. A végén mindig nézd meg, hogy az elöl álló szám 1 és 10 között van-e!', show: eredmeny('szorzás: kitevők <b>+</b>   ·   osztás: kitevők <b>−</b>   ·   a végén: 1 ≤ a &lt; 10?') },
     ] },
     // 8
@@ -121,9 +121,9 @@ module.exports = {
       { say: 'Mekkora ez kb.? Egy becslő trükk: 2 a tizediken 1024, ez kb. ezer, vagyis 10 a harmadikon. Akkor 2 a negyvenediken kb. 10 a tizenkettediken.', show: sor('purple', '2', `2<sup>10</sup> = 1024 ≈ ${T(3)}   ⟶   2<sup>40</sup> ≈ ${T(12)}`) },
       { say: 'Számológéppel pontosabban: 2 a negyvenkettediken kb. 4,4-szer 10 a tizenkettediken.', show: sor('purple', '3', `2<sup>42</sup> ≈ 4,4 · ${T(12)}`) },
       { say: 'Egy réteg 0,1 milliméter, tehát a köteg 4,4-szer 10 a tizenegyediken milliméter. Váltsuk át kilométerre! Egy kilométer ezerszer ezer, vagyis 10 a hatodikon milliméter.',
-        show: sor('green', '4', `0,1 · 4,4 · ${T(12)} = 4,4 · ${T(11)} mm   ·   1 km = ${T(6)} mm`) },
+        show: lev(`0,1 · 4,4 · ${T(12)} mm`, `4,4 · ${T(11)} mm`, `1 km = ${T(6)} mm`) },
       { say: 'Osztunk 10 a hatodikonnal: 4,4-szer 10 az ötödiken, vagyis 440 ezer kilométer. Emlékszel? A Hold 384 ezer kilométerre van. A papírköteg túlérne a Holdon!',
-        show: telj(valasz(`4,4 · ${T(5)} km = 440 000 km   &gt;   384 000 km   🌕 túlér a Holdon!`)) },
+        show: [lev(`4,4 · ${T(11)} : ${T(6)} km`, `4,4 · ${T(5)} km`, '11 − 6 = 5'), telj(valasz(`440 000 km   &gt;   384 000 km   🌕 túlér a Holdon!`))] },
     ] },
     // 9
     { kicker: 'Mértékegységek', title: 'Az előtagok tízhatványok', steps: [
@@ -173,7 +173,8 @@ module.exports = {
     { kicker: 'Kerekítés', title: 'Kerekíts a legvégén!', steps: [
       { say: 'Egy autó 3 óra 20 perc alatt tesz meg 250 kilométert. Mennyi az átlagsebessége?', show: sor('blue', '🚗', '250 km,   3 óra 20 perc = ? óra') },
       { say: '20 perc az egyharmad óra. Ha ezt 3,3 órára kerekítem, és azzal osztok, 75,8 jön ki.', show: sor('red', '✗', '250 : 3,3 ≈ 75,8 km/h') },
-      { say: 'Ha viszont a pontos értékkel számolok, 10 harmad órával, akkor pontosan 75.', show: sor('green', '✓', `250 : ${tort(10, 3)} = <b>75</b> km/h`) },
+      { say: 'Számoljunk inkább a pontos értékkel! Az átlagsebesség az út osztva az idővel. 3 egész egyharmad óra az 10 harmad óra, ezzel osztom a 250-et.', show: [lev('v', tort('s', 't'), 'út : idő'), lev('', `250 : ${tort(10, 3)}`, `3 óra 20 perc = ${tort(10, 3)} óra`)] },
+      { say: 'Törttel úgy osztunk, hogy a reciprokával szorzunk: 250-szer 3 tized. Ez pontosan 75 kilométer per óra.', show: [lev('', `250 · ${tort(3, 10)}`, 'szorzás a reciprokkal'), lev('', '<b>75</b> km/h')] },
       { say: 'A részeredményt hagyd a számológépben, vagy tört alakban, és csak a legvégén kerekíts!', show: kiemelt('amber', 'Szabály', 'A részeredményt hagyd a gépben (vagy tört alakban). <b>Csak a végeredményt</b> kerekítsd!') },
       { say: 'Becsülni viszont előtte is érdemes. 250 kilométer, kicsit több mint 3 óra: kb. 80 lesz. A 75 ehhez közel van, tehát nem ütöttem el semmit.', show: jegyzet('Becslés előtte: 250 : 3 ≈ 80 ⟶ a 75 rendben van.') },
     ] },
@@ -188,9 +189,10 @@ module.exports = {
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
       { say: 'Most te jössz! Egy légitársaságnál a téglatest alakú kézipoggyász mérete 55-ször 40-szer 23 centiméter. Hány literesnek tekintik, ha tíz literre kerekítve adják meg?',
         show: [telj(feladat(0, 1, '2026. május · II. rész, 18. a)', 2, 'Egy légitársaságnál a (téglatest alakú) szabványos kézipoggyász méretei: <b>55 cm × 40 cm × 23 cm</b>. Hány literesnek tekinti ezt a kézipoggyászt a légitársaság, ha <b>tíz literre kerekítve</b> adják meg az értéket?'))] },
-      SZUNET(),
-      { say: 'Becslés előtte: kb. 5,5-ször 4-szer 2,3 deciméter, ez 50 körül lesz. A pontos térfogat: 55-ször 40-szer 23, az 50 600 köbcentiméter.', show: sor('indigo', '1', 'V = 55 · 40 · 23 = 50 600 cm³ = 50,6 dm³') },
-      { say: 'Ez 50,6 liter. Tíz literre kerekítve: 50 liter.', show: valasz('50,6 liter ≈ <b>50 liter</b>') },
+      { ...SZUNET(), show: { ...SZUNET().show, eltunik: true } },
+      { say: 'Becslés előtte: kb. 5,5-ször 4-szer 2,3 deciméter, ez 50 körül lesz. A pontos térfogat: 55-ször 40-szer 23, az 50 600 köbcentiméter.', show: [lev('V', '55 · 40 · 23', 'V = a · b · c'), lev('', '50 600 cm³', ': 1000   (1 dm³ = 1000 cm³)')] },
+      { say: 'Ezer köbcentiméter egy köbdeciméter, vagyis 1 liter. Osztok ezerrel: 50,6 köbdeciméter, ez 50,6 liter.', show: lev('', '50,6 dm³ = 50,6 liter') },
+      { say: 'Tíz literre kerekítve: 50 liter.', show: valasz('50,6 liter ≈ <b>50 liter</b>') },
       { say: 'Az első pont a térfogatért jár, a második a kerekítésért. Ha 51 litert írsz, vagy nem kerekítesz, az a pont elveszett!', show: pontok('térfogat: 1 pont + tíz literre kerekítve: 1 pont') },
     ] },
     // 17

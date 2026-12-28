@@ -2,7 +2,7 @@
 // Középszinten 2020 óta nem volt önálló számrendszeres érettségi feladat, ezért ezek saját, érettségi szintű gyakorló feladatok.
 // Az 1–3. feladat a tananyagvideó végéről került ide (2026 kettesben, 212₃, 100₇ vagy 1000₃). Párja: ../tananyag.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 14.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, cs, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const telj = (e) => ({ ...e, teljes: true });
@@ -11,7 +11,7 @@ const GY = 'Gyakorló feladat';
 // egy feladat két dián: az elsőn a kártya és a megállás, a másodikon a megoldás
 const ket = (d) => [{ ...d, steps: [d.steps[0]] }, { kicker: d.kicker, title: d.title + ' – megoldás', steps: d.steps.slice(1) }];
 const KARTYA = (say, n, szint, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
-  show: [telj(feladat(n, szint, GY, null, html)), telj(SZUNET().show)] });
+  show: [telj(feladat(n, szint, GY, null, html)), telj({ ...SZUNET().show, eltunik: true })] });
 
 module.exports = {
   id: 'erettsegi_3_2_szamrendszerek_feladatmegoldas',
@@ -115,9 +115,11 @@ module.exports = {
     { kicker: '7. feladat', title: 'Melyik alapban?', steps: [
       KARTYA('Melyik számrendszerben írjuk a tízes 22-t 3, 1 alakban?', 7, 2, 'Melyik alapú számrendszerben igaz, hogy a tízes számrendszerbeli <b>22</b> alakja <b>31</b>?'),
       { say: 'Legyen az alap a. A 3, 1 az a-as számrendszerben 3-szor a, meg 1.',
-        show: sor('blue', '1', '31<sub>a</sub> = 3 · a + 1') },
-      { say: 'Ez egyenlő 22-vel: 3a meg 1 az 22, tehát 3a az 21, és a az 7.',
-        show: sor('blue', '2', '3a + 1 = 22   ⟶   3a = 21   ⟶   a = 7') },
+        show: sor('blue', '•', '31<sub>a</sub> = 3 · a + 1') },
+      { say: 'Ez egyenlő 22-vel, tehát az egyenlet: 3a plusz 1 egyenlő 22. Mindkét oldalból kivonok 1-et: 3a egyenlő 21.',
+        show: [lev('3a + 1', '22', '− 1'), lev('3a', '21', ': 3')] },
+      { say: 'Osztok 3-mal: a egyenlő 7. Tehát a hetes számrendszerről van szó.',
+        show: lev('a', '7') },
       { say: 'Még egy ellenőrzés: a hetes számrendszerben a 3-as jegy használható, mert a jegyek 0-tól 6-ig mennek.',
         show: valasz('a = <b>7</b>      31<sub>7</sub> = 21 + 1 = 22 ✓') },
       { say: 'Ha az egyenletnek nem egész szám, vagy túl kicsi alap lenne a megoldása, akkor nincs ilyen számrendszer. Ezt mindig nézd meg!',

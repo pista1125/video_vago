@@ -204,10 +204,10 @@ Egy sífelvonó egyenes kötele 650 méter hosszú, a két végpontja között 2
 <sub>🖥️ képernyőn: a szintkülönbség ⊥ a vízszintesre</sub>
 
 ▸ A szöggel szemben a 250 van, az átfogó 650. A szinusz 250 per 650, a szög körülbelül 22,6 fok.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | sin φ = (250)/(650) ≈ 0,3846 | ✓ φ ≈ 22,6°</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | sin φ = (250)/(650)   | szemközti : átfogó | ≈ 0,3846 | ✓ φ ≈ 22,6°</sub>
 
-▸ És milyen hosszú a kötél a térképen? Pitagorasz-tétellel: gyök 650 a négyzeten mínusz 250 a négyzeten, az pontosan 600 méter. A térkép tehát a vetületet mutatja, nem a valódi hosszt.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a vetület: √(650² − 250²) = √360 000 = 600 m</sub>
+▸ És milyen hosszú a kötél a térképen? Pitagorasz-tétellel: 650 a négyzeten mínusz 250 a négyzeten, az 360 ezer. Gyököt vonunk: pontosan 600 méter. A térkép tehát a vetületet mutatja, nem a valódi hosszt.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AC² = 650² − 250²   | Pitagorasz-tétel | = 360 000   | √ | AC = 600 m   | a vetület</sub>
 
 ---
 
@@ -219,13 +219,16 @@ Egy téglatest élei 6, 3 és 2 centiméter. Milyen hosszú a testátlója, vagy
 <sub>🖥️ képernyőn: [ábra: az ABCDEFGH téglatest: AB = 6, BC = 3, CG = 2] | két lépés: lapátló, aztán testátló</sub>
 
 ▸ Először az alaplap átlója. Az ABC háromszög derékszögű, az AC négyzete 36 plusz 9, az 45. A gyököt ne kerekítsd!
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AC2 = 6² + 3² = 45</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AC² = 6² + 3²   | ABC háromszög | = 36 + 9 = 45</sub>
 
 ▸ Most az ACG háromszög. A CG él merőleges az alaplapra, ezért az AC-re is: a C-nél derékszög van.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | CG ⊥ alaplap ⟶ CG ⊥ AC</sub>
 
-▸ AG négyzet egyenlő 45 plusz 4, az 49. A testátló pontosan 7 centiméter.
-<sub>🖥️ képernyőn: AG2 = 45 + 2² = 49 | ✓ AG = 7 cm</sub>
+▸ Újra Pitagorasz-tétel: AG négyzet egyenlő AC négyzet plusz CG négyzet, vagyis 45 plusz 4, az 49.
+<sub>🖥️ képernyőn: AG² = 45 + 2²   | ACG háromszög | = 45 + 4 = 49   | √</sub>
+
+▸ Gyököt vonunk: a testátló pontosan 7 centiméter.
+<sub>🖥️ képernyőn: ✓ AG = 7 cm</sub>
 
 ▸ Ha a két lépést összerakod, megkapod a képletet: a testátló a három él négyzetösszegének gyöke.
 <sub>🖥️ képernyőn: Téglatest átlói: lapátló: √(a² + b²)               testátló: √(a² + b² + c²)</sub>
@@ -239,11 +242,11 @@ Egy téglatest élei 6, 3 és 2 centiméter. Milyen hosszú a testátlója, vagy
 És itt a videó eleji kérdés! 2,7 méteres a léc, a lift 1,1-szer 1,4-szer 2,2 méteres. Függőlegesen nem áll meg.
 <sub>🖥️ képernyőn: [ábra: a lift mint téglatest: 1,1 × 1,4 × 2,2 méter] | magasság: 2,2 m &lt; 2,7 m</sub>
 
-▸ Próbáld egy fal mentén, átlósan! A legnagyobb lapátló: gyök 1,4 a négyzeten plusz 2,2 a négyzeten, ez 2,61 méter. Ez is kevés.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | √(1,4² + 2,2²) = √6,8 ≈ 2,61 m</sub>
+▸ Próbáld egy fal mentén, átlósan! A legnagyobb lapátló: gyök alatt 1,4 a négyzeten plusz 2,2 a négyzeten, az gyök 6,8. Ez körülbelül 2,61 méter. Ez is kevés.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | lapátló = √(1,4² + 2,2²) | = √6,8 | ≈ 2,61 m   | &lt; 2,7 m</sub>
 
-▸ De ott van még a testátló, a lift egyik alsó sarkából a szemközti felső sarokba! Gyök 8,01, ez körülbelül 2,83 méter.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | √(1,1² + 1,4² + 2,2²) = √8,01 ≈ 2,83 m</sub>
+▸ De ott van még a testátló, a lift egyik alsó sarkából a szemközti felső sarokba! Most mindhárom él négyzete kell a gyök alá: gyök 8,01, ez körülbelül 2,83 méter.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | testátló = √(1,1² + 1,4² + 2,2²) | = √8,01 | ≈ 2,83 m   | &gt; 2,7 m</sub>
 
 ▸ Ez több, mint 2,7, tehát a léc befér, ha ferdén, sarokból sarokba teszed.
 <sub>🖥️ képernyőn: ✓ igen, a testátló mentén</sub>
@@ -263,11 +266,11 @@ Maradjunk a 6-szor 3-szor 2-es téglatestnél. Mekkora szöget zár be a 7 centi
 ▸ Vetítsd le a G-t: a C-be érkezik. A testátló vetülete az AC lapátló, a szög az A csúcsnál van.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | az alaplapon a vetület: AC</sub>
 
-▸ A szinusz 2 per 7, a szög 16,6 fok.
-<sub>🖥️ képernyőn: sin α = (CG)/(AG) = (2)/(7)   ⟶   α ≈ 16,6°</sub>
+▸ A szinusz a szemközti befogó per az átfogó, vagyis CG per AG. Ez 2 per 7, a szög 16,6 fok.
+<sub>🖥️ képernyőn: sin α = (CG)/(AG) | = (2)/(7) | α ≈ 16,6°</sub>
 
-▸ És az elülső, ABFE lappal? Most a G vetülete az F, mert a GF merőleges az elülső lapra. A szinusz 3 per 7, a szög 25,4 fok.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | sin β = (FG)/(AG) = (3)/(7)   ⟶   β ≈ 25,4°</sub>
+▸ És az elülső, ABFE lappal? Most a G vetülete az F, mert a GF merőleges az elülső lapra. A szinusz itt FG per AG, az 3 per 7, a szög 25,4 fok.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | sin β = (FG)/(AG) | = (3)/(7) | β ≈ 25,4°</sub>
 
 ▸ Látod a szabályt? A szögnél annak az élnek a hossza áll, amelyik merőleges a választott lapra. Az átfogó mindig a testátló.
 <sub>🖥️ képernyőn: sin (hajlásszög) = (a lapra merőleges él)/(testátló)</sub>
@@ -279,19 +282,19 @@ Maradjunk a 6-szor 3-szor 2-es téglatestnél. Mekkora szöget zár be a 7 centi
 🎙️ Hangfájl: **13**
 
 A kocka is téglatest, csak minden éle a. A lapátló: gyök a négyzet plusz a négyzet, tehát a-szor gyök 2.
-<sub>🖥️ képernyőn: [ábra: a élű kocka] | [ábra: új rész megjelenik] | lapátló: √(a² + a²) = a√2 ≈ 1,41a</sub>
+<sub>🖥️ képernyőn: [ábra: a élű kocka] | [ábra: új rész megjelenik] | lapátló = √(a² + a²) | = a√2 ≈ 1,41a</sub>
 
-▸ A testátló három a négyzet gyöke: a-szor gyök 3.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | testátló: √(3a²) = a√3 ≈ 1,73a</sub>
+▸ A testátlónál már három a négyzet van a gyök alatt: a-szor gyök 3.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | testátló = √(a² + a² + a²) | = a√3 ≈ 1,73a</sub>
 
 ▸ Mekkora szöget zár be a testátló az alaplappal? Sokan rávágják, hogy 45 fokot. Számold ki! A szinusz a per a gyök 3, tehát 1 per gyök 3.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | sin φ = (a)/(a√3) = (1)/(√3) ≈ 0,5774</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | sin φ = (a)/(a√3)   | egyszerűsítés a-val | = (1)/(√3) ≈ 0,5774</sub>
 
 ▸ Ez 35,3 fok, nem 45! Az alsó befogó ugyanis a lapátló, és az hosszabb, mint az él. Az oldallapok átlója zár be 45 fokot az alaplappal.
 <sub>🖥️ képernyőn: ✓ φ ≈ 35,3° | Az oldallap átlója 45°-os, a testátló csak 35,3°-os!</sub>
 
-▸ Visszafelé is megy. Ha a testátló 12 centi, az él 12 osztva gyök 3-mal, körülbelül 6,93 centiméter.
-<sub>🖥️ képernyőn: a testátló 12 cm:   a = (12)/(√3) ≈ 6,93 cm</sub>
+▸ Visszafelé is megy. Ha a testátló 12 centi, akkor a gyök 3 egyenlő 12. Osztunk gyök 3-mal: az él körülbelül 6,93 centiméter.
+<sub>🖥️ képernyőn: a√3 = 12   | : √3 | a = (12)/(√3) ≈ 6,93 cm</sub>
 
 ---
 
@@ -303,13 +306,13 @@ Egy szabályos négyoldalú gúla alapéle 8, magassága 7 centiméter. Szabály
 <sub>🖥️ képernyőn: [ábra: szabályos négyoldalú gúla, alapél 8, magasság 7] | SO ⊥ alaplap,   SO = 7 cm</sub>
 
 ▸ Az SA oldalél vetülete az AO szakasz. Ez a négyzet átlójának a fele: 8 gyök 2 osztva 2-vel, tehát 4 gyök 2, körülbelül 5,66.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AO = (8√2)/(2) = 4√2 ≈ 5,66 cm</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AO = (8√2)/(2)   | az átló fele | = 4√2 ≈ 5,66 cm</sub>
 
-▸ Az AOS háromszög derékszögű. Az oldalél négyzete 32 plusz 49, az 81, tehát az oldalél pontosan 9 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AS = √(32 + 49) = √81 = 9 cm</sub>
+▸ Az AOS háromszög derékszögű. Az oldalél négyzete 4 gyök 2 a négyzeten plusz 7 a négyzeten. Ez 32 plusz 49, az 81, tehát az oldalél pontosan 9 centi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AS² = (4√2)² + 7²   | AOS háromszög | = 32 + 49 = 81   | √ | AS = 9 cm</sub>
 
 ▸ A hajlásszög szinusza 7 per 9, a szög 51,1 fok.
-<sub>🖥️ képernyőn: sin α = (SO)/(AS) = (7)/(9)</sub>
+<sub>🖥️ képernyőn: sin α = (SO)/(AS) = (7)/(9) | α ≈ 51,1°</sub>
 
 ▸ Az oldalél tehát 9 centi, és 51,1 fokos szöget zár be az alaplappal. A tipikus hiba: az AO helyett az alapél felét, 4-et írnak. Az az oldallaphoz kell, nem az oldalélhez!
 <sub>🖥️ képernyőn: ✓ AS = 9 cm,      α ≈ 51,1° | Oldalélhez a fél átló kell, nem a fél alapél!</sub>
@@ -336,11 +339,11 @@ c) Mekkora szöget zár be az AG az alaplappal? | [⏸ Állítsd meg a videót! 
 a) A BC-t metszi a B-ből és a C-ből induló négy él, párhuzamos vele az AD, az EH és az FG. Marad négy él: az AE, a DH, az EF és a HG.
 <sub>🖥️ képernyőn: [ábra: az ABCDEFGH téglatest] | [ábra: új rész megjelenik] | kitérő: AE, DH, EF, HG</sub>
 
-▸ b) A testátló: gyök 100 plusz 25 plusz 100, az gyök 225, vagyis 15 centiméter.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AG = √(100 + 25 + 100) = 15 cm</sub>
+▸ b) A testátló: a három él négyzetösszegének gyöke. 100 plusz 25 plusz 100, az gyök 225, vagyis 15 centiméter.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | b)   AG = √(10² + 5² + 10²) | = √225 = 15 cm</sub>
 
 ▸ c) Az alaplapra a CG él merőleges, ez 10. A szinusz 10 per 15, a szög 41,8 fok.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | sin φ = (10)/(15) ≈ 0,6667   ⟶   φ ≈ 41,8°</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | c)   sin φ = (10)/(15) ≈ 0,6667   | CG : AG | φ ≈ 41,8°</sub>
 
 ▸ Ellenőrzés tangenssel: az AC gyök 125, körülbelül 11,18. 10 osztva 11,18 az 0,894, ennek is 41,8 fok a szöge.
 <sub>🖥️ képernyőn: Ellenőrzés: tg φ = (10)/(√125) ≈ 0,894</sub>

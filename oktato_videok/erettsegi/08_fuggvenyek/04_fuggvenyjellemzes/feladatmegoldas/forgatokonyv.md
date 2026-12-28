@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–20. dia)
+3. **A lecke** (02–23. dia)
 
 ---
 
@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Az előző videóban megtanultad, hogyan
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2024 májusából való, 3 pontért. Öt függvény: x négyzet, 2 az x-ediken, 2x plusz 3, x abszolút értéke, és az állandó 5. Melyiknek van zérushelye? Állítsd meg a videót, és próbáld meg!
+Az első feladat 2024 májusából való, 3 pontért. Öt függvény: x négyzet, 2 az x-ediken, 2x plusz 3, x abszolút értéke, és az állandó 5. Melyiknek van zérushelye? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2024. május · I. rész, 10. feladat, 3 pont): Adott az alábbi (a valós számok halmazán értelmezett) öt függvény. Adja meg közülük azoknak a betűjelét, amelyeknek van zérushelye!
 f: x ↦ x2      g: x ↦ 2x      h: x ↦ 2x + 3      i: x ↦ |x|      j: x ↦ 5 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -68,16 +68,16 @@ f: x ↦ x2      g: x ↦ 2x      h: x ↦ 2x + 3      i: x ↦ |x|      j: x �
 ▸ 2 az x-ediken mindig pozitív, sosem nulla: a g-nek nincs zérushelye.
 <sub>🖥️ képernyőn: g: 2x &gt; 0 minden x-re [nincs zérushelye]</sub>
 
-▸ 2x plusz 3 nulla, ha x egyenlő mínusz 1,5: a h-nak van zérushelye.
-<sub>🖥️ képernyőn: h: 2x + 3 = 0 ⟶ x = −1,5 [van zérushelye]</sub>
-
 ---
 
 ## 03. dia – 1. megoldás
 
 🎙️ Hangfájl: **03**
 
-x abszolút értéke nulla, ha x egyenlő 0: az i-nek is van zérushelye.
+A h-nál megoldjuk a 2x plusz 3 egyenlő 0 egyenletet. Kivonok 3-at: 2x egyenlő mínusz 3. Osztok 2-vel: x egyenlő mínusz 1,5. A h-nak tehát van zérushelye.
+<sub>🖥️ képernyőn: 2x + 3 = 0   | − 3 | 2x = −3   | : 2 | x = −1,5 | h: x = −1,5 [van zérushelye]</sub>
+
+▸ x abszolút értéke nulla, ha x egyenlő 0: az i-nek is van zérushelye.
 <sub>🖥️ képernyőn: i: |x| = 0 ⟶ x = 0 [van zérushelye]</sub>
 
 ▸ Az állandó 5 sosem nulla: a j-nek nincs zérushelye.
@@ -116,15 +116,15 @@ x abszolút értéke nulla, ha x egyenlő 0: az i-nek is van zérushelye.
 
 🎙️ Hangfájl: **05**
 
-A második feladat 2023 októberéből való, 2 pontért. A nemnegatív valós számokon értelmezett gyök x mínusz 3 függvény zérushelyét kell megadni. Állítsd meg a videót, és próbáld meg!
+A második feladat 2023 októberéből való, 2 pontért. A nemnegatív valós számokon értelmezett gyök x mínusz 3 függvény zérushelyét kell megadni. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2023. október · I. rész, 11. feladat, 2 pont): Adja meg a nemnegatív valós számok halmazán értelmezett x ↦ √x − 3 függvény zérushelyét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ A zérushely ott van, ahol a függvény értéke nulla: gyök x mínusz 3 egyenlő 0, vagyis gyök x egyenlő 3.
-<sub>🖥️ képernyőn: √x − 3 = 0   ⟶   √x = 3</sub>
+▸ A zérushely ott van, ahol a függvény értéke nulla: gyök x mínusz 3 egyenlő 0. Hozzáadok 3-at: gyök x egyenlő 3.
+<sub>🖥️ képernyőn: √x − 3 = 0   | + 3 | √x = 3   | négyzetre emelés</sub>
 
 ▸ Négyzetre emelve x egyenlő 9. Ez nemnegatív, tehát benne van az értelmezési tartományban.
-<sub>🖥️ képernyőn: x = 9 ≥ 0   ✓ (benne van az értelmezési tartományban) | Ellenőrzés: √9 − 3 = 3 − 3 = 0 ✓</sub>
+<sub>🖥️ képernyőn: x = 9   | 9 ≥ 0, benne van az ért. tartományban | Ellenőrzés: √9 − 3 = 3 − 3 = 0 ✓</sub>
 
 ▸ A zérushely a 9. Ez 2 pont.
 <sub>🖥️ képernyőn: ✓ A zérushely: x = 9 | Pontozás: x = 9: 2 pont</sub>
@@ -138,7 +138,7 @@ A második feladat 2023 októberéből való, 2 pontért. A nemnegatív valós s
 
 🎙️ Hangfájl: **06**
 
-A harmadik feladat 2026 májusából való, 2 pontért. f x egyenlő x mínusz 1 a négyzeten, mínusz 4. Igaz vagy hamis a három állítás? Állítsd meg a videót, és próbáld meg!
+A harmadik feladat 2026 májusából való, 2 pontért. f x egyenlő x mínusz 1 a négyzeten, mínusz 4. Igaz vagy hamis a három állítás? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (2026. május · II. rész, 15. a), 2 pont): Adott az f: ℝ → ℝ, f(x) = (x − 1)2 − 4 függvény.
 Határozza meg az alábbi állítások logikai értékét (igaz vagy hamis)! Válaszait itt nem kell indokolnia.
 I. Az f függvény minimumhelye az 1.
@@ -173,7 +173,7 @@ Rajzoljuk fel! Egy felfelé nyíló parabola, a csúcsa az 1; mínusz 4 pont. A 
 
 🎙️ Hangfájl: **08**
 
-A negyedik feladat 2022 májusából való, 4 pontért. Az egy ketted x plusz 3 függvény a mínusz 8-tól a 4-ig tartó zárt intervallumon értelmezett. Add meg a zérushelyét és az értékkészletét! Állítsd meg a videót, és próbáld meg!
+A negyedik feladat 2022 májusából való, 4 pontért. Az egy ketted x plusz 3 függvény a mínusz 8-tól a 4-ig tartó zárt intervallumon értelmezett. Add meg a zérushelyét és az értékkészletét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2022. május · I. rész, 10. feladat, 4 pont): Adott a [−8; 4] zárt intervallumon értelmezett x ↦ (1)/(2)x + 3 függvény.
 Adja meg a függvény zérushelyét és értékkészletét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -184,13 +184,19 @@ Adja meg a függvény zérushelyét és értékkészletét! | [⏸ Állítsd meg
 
 🎙️ Hangfájl: **09**
 
-A zérushely: egy ketted x plusz 3 egyenlő 0, tehát egy ketted x egyenlő mínusz 3, x egyenlő mínusz 6. Ez benne van az intervallumban.
-<sub>🖥️ képernyőn: [ábra: az ½x + 3 egyenes szakasza a [−8; 4] intervallumon] | [ábra: új rész megjelenik] | (1)/(2)x + 3 = 0  ⟶  x = −6 ∈ [−8; 4]</sub>
+A zérushelynél a függvény értéke 0: egy ketted x plusz 3 egyenlő 0. Kivonok 3-at: egy ketted x egyenlő mínusz 3. Szorzok 2-vel: x egyenlő mínusz 6. Ez benne van az intervallumban.
+<sub>🖥️ képernyőn: [ábra: az ½x + 3 egyenes szakasza a [−8; 4] intervallumon] | [ábra: új rész megjelenik] | (1)/(2)x + 3 = 0   | − 3 | (1)/(2)x = −3   | · 2 | x = −6   | −6 ∈ [−8; 4] ✓</sub>
 
 ▸ Az értékkészlet: a függvény szigorúan nő, ezért a legkisebb értéket a bal végpontban, a legnagyobbat a jobb végpontban veszi fel. f mínusz 8 egyenlő mínusz 4 plusz 3, az mínusz 1. f 4 egyenlő 2 plusz 3, az 5.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | f(−8) = −4 + 3 = −1,      f(4) = 2 + 3 = 5   ⟶   értékkészlet: [−1; 5]</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | f(−8) = −4 + 3 = −1   | legkisebb érték | f(4) = 2 + 3 = 5   | legnagyobb érték</sub>
 
-▸ Ellenőrzés: egy ketted-szer mínusz 6 az mínusz 3, plusz 3, az 0.
+---
+
+## 10. dia – 4. válasz és pontozás
+
+🎙️ Hangfájl: **10**
+
+Ellenőrzés: egy ketted-szer mínusz 6 az mínusz 3, plusz 3, az 0.
 <sub>🖥️ képernyőn: Ellenőrzés: (1)/(2) · (−6) + 3 = −3 + 3 = 0 ✓</sub>
 
 ▸ A zérushely mínusz 6, az értékkészlet a mínusz 1-től 5-ig tartó zárt intervallum. Ez 2 plusz 2 pont.
@@ -201,39 +207,48 @@ A zérushely: egy ketted x plusz 3 egyenlő 0, tehát egy ketted x egyenlő mín
 
 ---
 
-## 10. dia – Függvényérték és zérushelyek
+## 11. dia – Függvényérték és zérushelyek
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **11**
 
-Az ötödik feladat 2024 októberéből való, 6 pontért. f x egyenlő x mínusz 3 a négyzeten, mínusz 4. Melyik számot rendeli a 2,5-hez, és mik a zérushelyei? Állítsd meg a videót, és próbáld meg!
+Az ötödik feladat 2024 októberéből való, 6 pontért. f x egyenlő x mínusz 3 a négyzeten, mínusz 4. Melyik számot rendeli a 2,5-hez, és mik a zérushelyei? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2024. október · II. rész, 14. a), b), 6 pont): Adott az f: ℝ → ℝ, f(x) = (x − 3)2 − 4 függvény.
 a) Melyik számot rendeli az f függvény az x = 2,5-hez?   (2 pont)
 b) Határozza meg az f függvény zérushelyeit!   (4 pont) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben behelyettesítünk, zárójellel: 2,5 mínusz 3 az mínusz 0,5, a négyzete 0,25. Mínusz 4: az eredmény mínusz 3,75.
-<sub>🖥️ képernyőn: f(2,5) = (2,5 − 3)2 − 4 = 0,25 − 4 = −3,75</sub>
+▸ Az a) részben behelyettesítünk, zárójellel: 2,5 mínusz 3 a négyzeten, mínusz 4. A zárójelben mínusz 0,5 van, a négyzete 0,25. Mínusz 4: az eredmény mínusz 3,75.
+<sub>🖥️ képernyőn: f(2,5) = (2,5 − 3)² − 4 | = 0,25 − 4 | = −3,75</sub>
 
-▸ A b) részben megoldjuk az f x egyenlő 0 egyenletet. Kibontva és nullára rendezve: x négyzet mínusz 6x plusz 5 egyenlő 0.
-<sub>🖥️ képernyőn: (x − 3)2 − 4 = 0   ⟶   x2 − 6x + 5 = 0</sub>
+---
 
-▸ Gyorsabb út: x mínusz 3 a négyzeten egyenlő 4, tehát x mínusz 3 egyenlő 2 vagy mínusz 2. Így x egyenlő 5 vagy 1.
-<sub>🖥️ képernyőn: x − 3 = 2   vagy   x − 3 = −2   ⟶   x = 5   vagy   x = 1</sub>
+## 12. dia – 5. megoldás: a zérushelyek
+
+🎙️ Hangfájl: **12**
+
+A b) részben megoldjuk az f x egyenlő 0 egyenletet: x mínusz 3 a négyzeten mínusz 4 egyenlő 0. Kibontom a négyzetet, és összevonok: x négyzet mínusz 6x plusz 5 egyenlő 0.
+<sub>🖥️ képernyőn: (x − 3)² − 4 = 0   | négyzetre emelés | x² − 6x + 9 − 4 = 0   | összevonás | x² − 6x + 5 = 0</sub>
+
+▸ Megoldóképlet: 6 plusz-mínusz gyök alatt 36 mínusz 20, per 2. A gyök alatt 16, a gyöke 4. Az egyik megoldás 10 per 2, vagyis 5, a másik 2 per 2, vagyis 1.
+<sub>🖥️ képernyőn: x1,2 = (6 ± √(36 − 20))/(2) | x1,2 = (6 ± 4)/(2)   | x1 = 5,   x2 = 1</sub>
+
+▸ Van egy gyorsabb út is, kibontás nélkül. Hozzáadok 4-et: x mínusz 3 a négyzeten egyenlő 4. Gyököt vonok, két előjellel: x mínusz 3 egyenlő plusz-mínusz 2. Hozzáadok 3-at: megint 5 és 1.
+<sub>🖥️ képernyőn: (x − 3)² − 4 = 0   | + 4      (gyorsabb út) | (x − 3)² = 4   | √   (két előjel: ±) | x − 3 = ±2   | + 3 | x = 3 ± 2   | x1 = 5,   x2 = 1</sub>
 
 ▸ Ellenőrzés: 5 mínusz 3 az 2, a négyzete 4, mínusz 4, az 0. 1 mínusz 3 az mínusz 2, a négyzete szintén 4.
 <sub>🖥️ képernyőn: Ellenőrzés: f(5) = 22 − 4 = 0 ✓,   f(1) = (−2)2 − 4 = 0 ✓</sub>
 
 ---
 
-## 11. dia – 5. megoldás: a grafikonon
+## 13. dia – 5. megoldás: a grafikonon
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **13**
 
 A grafikonon: felfelé nyíló parabola, a csúcsa a 3; mínusz 4 pont. A két zérushely a csúcstól 2-2 egységre van, az 1-nél és az 5-nél.
 <sub>🖥️ képernyőn: [ábra: az (x − 3)² − 4 parabola] | [ábra: új rész megjelenik] | csúcs: (3; −4);   zérushelyek: 1 és 5;   f(2,5) = −3,75</sub>
 
 ▸ Az eredmények: a) mínusz 3,75; b) az 1 és az 5.
-<sub>🖥️ képernyőn: ✓ a) f(2,5) = −3,75    b) zérushelyek: x = 1 és x = 5</sub>
+<sub>🖥️ képernyőn: ✓ a) f(2,5) = −3,75      b) 1 és 5</sub>
 
 ▸ Ez 2 plusz 4 pont. A b) részben az egyenlet felírása 1, a nullára rendezés 1, a két gyök 2 pont.
 <sub>🖥️ képernyőn: Pontozás: a) 2 pont;   b) egyenlet: 1 + nullára rendezés: 1 + két gyök: 2 pont</sub>
@@ -246,20 +261,20 @@ A grafikonon: felfelé nyíló parabola, a csúcsa a 3; mínusz 4 pont. A két z
 
 ---
 
-## 12. dia – Teljes leolvasás a grafikonról
+## 14. dia – Teljes leolvasás a grafikonról
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **14**
 
-A hatodik egy gyakorló feladat. Az ábrán egy függvény grafikonja látható. Add meg az értelmezési tartományát, az értékkészletét, a zérushelyeit, a monotonitását és a szélsőértékeit! Állítsd meg a videót, és próbáld meg!
+A hatodik egy gyakorló feladat. Az ábrán egy függvény grafikonja látható. Add meg az értelmezési tartományát, az értékkészletét, a zérushelyeit, a monotonitását és a szélsőértékeit! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (Gyakorló feladat): Az ábrán az f függvény grafikonja látható.
 Add meg az f értelmezési tartományát, értékkészletét, zérushelyeit, monotonitását, valamint szélsőértékeinek helyét és értékét! | [ábra: szakaszonként lineáris függvény a [−5; 5[ intervallumon] | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ---
 
-## 13. dia – 6. megoldás: értelmezési tartomány, értékkészlet, zérushelyek
+## 15. dia – 6. megoldás: értelmezési tartomány, értékkészlet, zérushelyek
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **15**
 
 Itt a grafikon. A mínusz 5-nél teli karika, az 5-nél üres karika van. Az értelmezési tartomány a mínusz 5-től 5-ig tart, és az 5 már nincs benne.
 <sub>🖥️ képernyőn: [ábra: szakaszonként lineáris függvény a [−5; 5[ intervallumon] | [ábra: új rész megjelenik] | Df = [−5; 5[</sub>
@@ -275,9 +290,9 @@ Itt a grafikon. A mínusz 5-nél teli karika, az 5-nél üres karika van. Az ér
 
 ---
 
-## 14. dia – 6. megoldás: monotonitás és szélsőérték
+## 16. dia – 6. megoldás: monotonitás és szélsőérték
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **16**
 
 A monotonitás, színekkel: a mínusz 5-től mínusz 3-ig csökken, a mínusz 3-tól 0-ig nő, a 0-tól 2-ig állandó, a 2-től 5-ig újra csökken.
 <sub>🖥️ képernyőn: [ábra: a grafikon monoton szakaszai színezve] | [−5; −3]   és   [2; 5[ | [−3; 0] | állandó (konstans):   [0; 2]</sub>
@@ -296,11 +311,11 @@ A monotonitás, színekkel: a mínusz 5-től mínusz 3-ig csökken, a mínusz 3-
 
 ---
 
-## 15. dia – Táblázat igaz-hamis állításokkal
+## 17. dia – Táblázat igaz-hamis állításokkal
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **17**
 
-A hetedik feladat 2025 májusából való, 5 pontért. Három függvény: 2x mínusz 3, mínusz x négyzet, és 2 az x-ediken plusz 1. Mindháromnál döntsd el: van-e zérushelye, van-e maximuma, és szigorúan monoton növekvő-e! Állítsd meg a videót, és próbáld meg!
+A hetedik feladat 2025 májusából való, 5 pontért. Három függvény: 2x mínusz 3, mínusz x négyzet, és 2 az x-ediken plusz 1. Mindháromnál döntsd el: van-e zérushelye, van-e maximuma, és szigorúan monoton növekvő-e! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (2025. május · II. rész, 15. a), 5 pont): Adott három, a valós számok halmazán értelmezett függvény:
 f: x ↦ 2x − 3      g: x ↦ −x2      h: x ↦ 2x + 1
 Határozza meg mindhárom függvény esetén a megadott állítások logikai értékét! Írja a táblázat celláiba az IGAZ, illetve a HAMIS szavak közül a megfelelőt!
@@ -309,9 +324,9 @@ Határozza meg mindhárom függvény esetén a megadott állítások logikai ér
 
 ---
 
-## 16. dia – 7. megoldás
+## 18. dia – 7. megoldás
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **18**
 
 Készítsük el a táblázatot! Soronként egy függvény, oszloponként egy állítás.
 <sub>🖥️ képernyőn:  · van zérushelye · van maximuma · szig. mon. nő</sub>
@@ -330,11 +345,11 @@ Készítsük el a táblázatot! Soronként egy függvény, oszloponként egy ál
 
 ---
 
-## 17. dia – Teljes négyzetes alak: érték és zérushelyek
+## 19. dia – Teljes négyzetes alak: érték és zérushelyek
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **19**
 
-Az utolsó, nyolcadik feladat 2023 májusából való, 9 pontért. f x egyenlő x plusz 3 a négyzeten mínusz 2,25. Mit rendel az 1-hez? Mik a zérushelyei? És hol van a szélsőértéke, mennyi az? Állítsd meg a videót, és próbáld meg!
+Az utolsó, nyolcadik feladat 2023 májusából való, 9 pontért. f x egyenlő x plusz 3 a négyzeten mínusz 2,25. Mit rendel az 1-hez? Mik a zérushelyei? És hol van a szélsőértéke, mennyi az? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (2023. május · II. rész, 13. a)–c), 9 pont): Adott a valós számok halmazán értelmezett f függvény: x ↦ (x + 3)2 − 2,25.
 a) Mit rendel az f függvény az x = 1-hez?   (2 pont)
 b) Adja meg az f függvény zérushelyeit!   (4 pont)
@@ -343,13 +358,22 @@ c) Húzza alá a megfelelő szót (maximuma vagy minimuma), és egészítse ki a
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ Az a) részben behelyettesítünk: 1 plusz 3 az 4, a négyzete 16, mínusz 2,25, az 13,75.
-<sub>🖥️ képernyőn: f(1) = (1 + 3)2 − 2,25 = 16 − 2,25 = 13,75</sub>
+<sub>🖥️ képernyőn: f(1) = (1 + 3)² − 2,25 | = 16 − 2,25 | = 13,75</sub>
 
-▸ A b) részben megoldjuk az f x egyenlő 0 egyenletet. A legrövidebb út: x plusz 3 a négyzeten egyenlő 2,25, és a 2,25 az 1,5 négyzete.
-<sub>🖥️ képernyőn: (x + 3)2 − 2,25 = 0   ⟶   (x + 3)2 = 2,25</sub>
+---
 
-▸ Ezért x plusz 3 egyenlő 1,5, vagy x plusz 3 egyenlő mínusz 1,5. Így x egyenlő mínusz 1,5, vagy x egyenlő mínusz 4,5.
-<sub>🖥️ képernyőn: x + 3 = 1,5   vagy   x + 3 = −1,5   ⟶   x = −1,5   vagy   x = −4,5</sub>
+## 20. dia – 8. megoldás: a zérushelyek
+
+🎙️ Hangfájl: **20**
+
+A b) részben megoldjuk az f x egyenlő 0 egyenletet: x plusz 3 a négyzeten mínusz 2,25 egyenlő 0. Hozzáadok 2,25-ot: x plusz 3 a négyzeten egyenlő 2,25. A 2,25 az 1,5 négyzete, gyököt vonok, két előjellel.
+<sub>🖥️ képernyőn: (x + 3)² − 2,25 = 0   | + 2,25 | (x + 3)² = 2,25   | √   (két előjel: ±),   √2,25 = 1,5</sub>
+
+▸ Az első eset: x plusz 3 egyenlő 1,5. Kivonok 3-at: x egyenlő mínusz 1,5.
+<sub>🖥️ képernyőn: x + 3 = 1,5   | − 3 | x1 = −1,5</sub>
+
+▸ A második eset: x plusz 3 egyenlő mínusz 1,5. Itt is kivonok 3-at: x egyenlő mínusz 4,5.
+<sub>🖥️ képernyőn: x + 3 = −1,5   | − 3 | x2 = −4,5</sub>
 
 ▸ Ellenőrzés: mínusz 1,5 plusz 3 az 1,5, a négyzete 2,25, mínusz 2,25, az 0. Mínusz 4,5 plusz 3 az mínusz 1,5, a négyzete szintén 2,25.
 <sub>🖥️ képernyőn: Ellenőrzés: f(−1,5) = 1,52 − 2,25 = 0 ✓,   f(−4,5) = (−1,5)2 − 2,25 = 0 ✓</sub>
@@ -359,15 +383,15 @@ c) Húzza alá a megfelelő szót (maximuma vagy minimuma), és egészítse ki a
 
 ---
 
-## 18. dia – 8. megoldás: a szélsőérték
+## 21. dia – 8. megoldás: a szélsőérték
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **21**
 
 A c) részhez nézzük a grafikont! Felfelé nyíló parabola, mert a négyzet előtt pozitív szám áll. Ezért minimuma van.
 <sub>🖥️ képernyőn: [ábra: az (x + 3)² − 2,25 parabola] | [ábra: új rész megjelenik] | a négyzet előtt + áll  ⟶  felfelé nyílik  ⟶  minimuma van</sub>
 
-▸ A csúcs ott van, ahol a zárójel nulla, vagyis x egyenlő mínusz 3-nál. Az értéke mínusz 2,25.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x + 3 = 0  ⟶  x = −3;      f(−3) = 0 − 2,25 = −2,25</sub>
+▸ A csúcs ott van, ahol a zárójel nulla: x plusz 3 egyenlő 0. Kivonok 3-at: x egyenlő mínusz 3. Az értéke: 0 a négyzeten, mínusz 2,25, vagyis mínusz 2,25.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x + 3 = 0   | − 3 | x = −3   | a minimum helye | f(−3) = −2,25   | 0² − 2,25,   a minimum értéke</sub>
 
 ▸ Figyeld meg: a csúcs pont a két zérushely között félúton van. Mínusz 4,5 és mínusz 1,5 átlaga mínusz 3. Ez jó ellenőrzés!
 <sub>🖥️ képernyőn: Ellenőrzés: a csúcs a zérushelyek felezőpontja:  (−4,5 + (−1,5)) : 2 = −3 ✓</sub>
@@ -380,9 +404,9 @@ A c) részhez nézzük a grafikont! Felfelé nyíló parabola, mert a négyzet e
 
 ---
 
-## 19. dia – Mire figyelj?
+## 22. dia – Mire figyelj?
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **22**
 
 Nézzük, mit tanultunk! Teljes négyzetes alaknál a szélsőérték helye ott van, ahol a zárójel nulla, az értéke a hozzáadott szám.
 <sub>🖥️ képernyőn: (x − u)2 + v:   hely u,   érték v   (vigyázz az előjelre!)</sub>
@@ -398,9 +422,9 @@ Nézzük, mit tanultunk! Teljes négyzetes alaknál a szélsőérték helye ott 
 
 ---
 
-## 20. dia – Összegzés és házi kihívás
+## 23. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **20**
+🎙️ Hangfájl: **23**
 
 Ügyes voltál: hét érettségi feladat, 31 pont, és egy gyakorló feladat! Jöjjön a házi kihívás: jellemezd a mínusz 2-szer x mínusz 1 a négyzeten, plusz 8 függvényt a mínusz 2-től 3-ig tartó zárt intervallumon!
 <sub>🖥️ képernyőn: Feladat ★★★ (Gyakorló feladat): Jellemezd a h: [−2; 3] → ℝ,  h(x) = −2(x − 1)2 + 8 függvényt!
@@ -414,4 +438,4 @@ Add meg az értékkészletét, a zérushelyeit, a monotonitását, valamint a sz
 
 ---
 
-*Becsült hossz: kb. 13 perc.*
+*Becsült hossz: kb. 14 perc.*

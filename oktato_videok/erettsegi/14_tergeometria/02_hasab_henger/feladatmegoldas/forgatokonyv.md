@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–22. dia)
+3. **A lecke** (02–25. dia)
 
 ---
 
@@ -75,7 +75,7 @@ A téglatestnek hat lapja van, páronként egyformák. Az alja és a teteje 3-sz
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | két oldalt: 2 · 2,5 = 5</sub>
 
 ▸ Az összeg 18,5, és mindegyikből kettő van: 37 négyzetdeciméter.
-<sub>🖥️ képernyőn: ✓ A = 2 · (6 + 7,5 + 5) = 37 dm²</sub>
+<sub>🖥️ képernyőn: A = 2 · (6 + 7,5 + 5) | = 2 · 18,5 | ✓ A = 37 dm²</sub>
 
 ▸ Tipikus hiba: lemarad a kétszeres, és 18,5 a válasz. Vagy a térfogatot számolják ki, ami 15 köbdeciméter. A kérdésben a mértékegység is súg: négyzetdeciméter, tehát terület.
 <sub>🖥️ képernyőn: 18,5? Csak három lap!      15 dm³? Az a térfogat!</sub>
@@ -110,7 +110,7 @@ Itt nem kell mind a hat lap! Elöl jön be a labda, alul pedig a fű van. Marad 
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | oldalt: 2 · 2,44 · 1,5 = 7,32</sub>
 
 ▸ Az összeg körülbelül 36,2 négyzetméter. A négy lap összege 2 pont, az eredmény 1 pont. Írd oda mindig, melyik lapokat számolod!
-<sub>🖥️ képernyőn: ✓ A ≈ 36,2 m² | Pontozás: a négy lap területösszege: 2 + eredmény: 1</sub>
+<sub>🖥️ képernyőn: A ≈ 17,86 + 10,98 + 7,32 | ✓ A ≈ 36,2 m² | Pontozás: a négy lap területösszege: 2 + eredmény: 1</sub>
 
 ---
 
@@ -131,15 +131,13 @@ b) Hány cm a két tésztalap közötti, habbal kitöltött hengeres rész átm�
 🎙️ Hangfájl: **07**
 
 a) Az átmérő 6 centi, tehát a sugár 3. Két egyforma, lapos henger van: 2-ször 9 pi-szer 0,5, az 9 pi, körülbelül 28,3 köbcentiméter.
-<sub>🖥️ képernyőn: [ábra: az isler: két lapos henger, közöttük a hab] | [ábra: új rész megjelenik] | r = 3 cm
-2 · 3²π · 0,5 = 9π ≈ 28,3 cm³</sub>
+<sub>🖥️ képernyőn: [ábra: az isler: két lapos henger, közöttük a hab] | [ábra: új rész megjelenik] | a)   r = 6 : 2 = 3 cm | V = 2 · 3²π · 0,5   | 2 · r²π · m | = 9π ≈ 28,3 cm³</sub>
 
 ▸ b) Mennyi a hab magassága? Az 5 centiből le kell vonni a két tésztalapot, marad 4 centi. A 90 milliliter pedig pontosan 90 köbcentiméter.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | magasság: 5 − 2 · 0,5 = 4 cm
-90 ml = 90 cm³</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | b)   m = 5 − 2 · 0,5 = 4 cm   | 90 ml = 90 cm³</sub>
 
-▸ A térfogat visszafelé: r négyzet pi-szer 4 egyenlő 90. Ebből r négyzet körülbelül 7,16, és r körülbelül 2,68.
-<sub>🖥️ képernyőn: r² = (90)/(4π) ≈ 7,16   ⟶   r ≈ 2,68 cm</sub>
+▸ A térfogat visszafelé: r négyzet pi-szer 4 egyenlő 90. Osztunk 4 pivel: r négyzet körülbelül 7,16. Gyököt vonunk, és r körülbelül 2,68.
+<sub>🖥️ képernyőn: r²π · 4 = 90   | : 4π | r² = (90)/(4π) ≈ 7,16   | √ | r ≈ 2,68 cm</sub>
 
 ▸ De az átmérő a kérdés! Ez a sugár kétszerese, körülbelül 5,4 centi.
 <sub>🖥️ képernyőn: ✓ a) 28,3 cm³      b) 5,4 cm</sub>
@@ -170,12 +168,11 @@ a) Összesen hány méter hosszú ceruzabélszál készül egy hengerből? | [�
 ▸ Előbb a mértékegység és a sugár! A nagy hengeré 10 centi. A szál átmérője 2 milliméter, a sugara 1 milliméter, vagyis 0,1 centi.
 <sub>🖥️ képernyőn: R = 10 cm,   r = 1 mm = 0,1 cm</sub>
 
-▸ A nagy henger térfogata 100 pi-szer 25, az 2500 pi. A szálé 0,01 pi-szer h. Ne számold ki a pít, mert ki fog esni!
-<sub>🖥️ képernyőn: 0,1² · π · h = 10² · π · 25
-0,01 · h = 2500</sub>
+▸ A nagy henger térfogata 100 pi-szer 25, az 2500 pi. A szálé 0,01 pi-szer h. Ne számold ki a pít, mert ki fog esni! Osztunk pivel: 0,01-szer h egyenlő 2500.
+<sub>🖥️ képernyőn: 0,1² · π · h = 10² · π · 25   | : π | 0,01 · h = 2500   | : 0,01</sub>
 
-▸ Ebből h egyenlő 250 ezer centi. A kérdés viszont méterben van: ez 2500 méter, vagyis két és fél kilométer!
-<sub>🖥️ képernyőn: ✓ h = 250 000 cm = 2500 m</sub>
+▸ Osztunk 0,01-dal, ez ugyanaz, mint százzal szorozni. Ebből h egyenlő 250 ezer centi. A kérdés viszont méterben van: ez 2500 méter, vagyis két és fél kilométer!
+<sub>🖥️ képernyőn: h = 250 000 cm   | : 100 | ✓ h = 2500 m</sub>
 
 ▸ Más úton: az átmérő századrésze, tehát az alapterület tízezred része. Akkor a hossz tízezerszeres, 25 centiből 250 ezer centi. Tipikus hiba: 0,1 helyett 1-gyel vagy 2-vel számolnak, mert kimarad az átváltás.
 <sub>🖥️ képernyőn: Ellenőrzés: átmérő 100-ad része   ⟶   alapterület 10 000-ed része   ⟶   hossz 10 000-szeres | Pontozás: R és V: 2 + r és V: 2 + egyenlet: 1 + 2500 m: 1</sub>
@@ -190,10 +187,10 @@ a) Összesen hány méter hosszú ceruzabélszál készül egy hengerből? | [�
 <sub>🖥️ képernyőn: [ábra: az 1 méter élű kocka beosztva (a valóságban 1000 × 1000 × 1000 részre)] | 1 m = 1000 mm</sub>
 
 ▸ Egy él mentén 1000 fér el, tehát összesen 1000-szer 1000-szer 1000. Ez egymilliárd kis kocka.
-<sub>🖥️ képernyőn: 1000³ = 10⁹ darab</sub>
+<sub>🖥️ képernyőn: darabszám = 1000³ | = 10⁹</sub>
 
 ▸ Egymásra rakva a torony egymilliárd milliméter magas. Ez egymillió méter, vagyis 1000 kilométer!
-<sub>🖥️ képernyőn: 10⁹ mm = 10⁶ m = 1000 km</sub>
+<sub>🖥️ képernyőn: a torony = 10⁹ mm   | 1000 mm = 1 m | = 10⁶ m   | 1000 m = 1 km | = 1000 km</sub>
 
 ▸ A Nemzetközi Űrállomás nagyjából 400 kilométer magasan kering. A torony jóval túlérne rajta!
 <sub>🖥️ képernyőn: ✓ 1000 km magas! 🛰️</sub>
@@ -223,13 +220,13 @@ Először a sugarak: 42 fele 21, 18 fele 9. A párna egy nagy henger, amiből hi
 <sub>🖥️ képernyőn: [ábra: a lyukas párna és a felülnézete] | R = 21 cm,   r = 9 cm,   m = 7 cm</sub>
 
 ▸ A nagy henger térfogata 441 pi-szer 7, körülbelül 9698 köbcentiméter.
-<sub>🖥️ képernyőn: 21² · π · 7 ≈ 9698 cm³</sub>
+<sub>🖥️ képernyőn: Vnagy = 21² · π · 7   | R²π · m | ≈ 9698 cm³</sub>
 
 ▸ A kicsié 81 pi-szer 7, körülbelül 1781.
-<sub>🖥️ képernyőn: 9² · π · 7 ≈ 1781 cm³</sub>
+<sub>🖥️ képernyőn: Vkis = 9² · π · 7   | r²π · m | ≈ 1781 cm³</sub>
 
-▸ A különbség 7917 köbcentiméter, közel 8 liter.
-<sub>🖥️ képernyőn: ✓ V ≈ 7917 cm³</sub>
+▸ A nagyból kivonjuk a kicsit. A különbség 7917 köbcentiméter, közel 8 liter.
+<sub>🖥️ képernyőn: V ≈ 9698 − 1781   | nagy − kis | ✓ V ≈ 7917 cm³</sub>
 
 ▸ Négy lépés, négy pont. Ha 21 mínusz 9-et emeltél négyzetre, 3167-et kaptál. Az nem ez a test, hanem egy 12 centi sugarú tömör henger!
 <sub>🖥️ képernyőn: Pontozás: sugarak: 1 + nagy: 1 + kis henger: 1 + különbség: 1 | (21 − 9)²π · 7 ≈ 3167? Előbb négyzet, aztán kivonás!</sub>
@@ -240,26 +237,35 @@ Először a sugarak: 42 fele 21, 18 fele 9. A párna egy nagy henger, amiből hi
 
 🎙️ Hangfájl: **13**
 
-Milyen darabokból varrnád össze a huzatot? Fent és lent egy-egy körgyűrű. Egy ilyen területe 441 pi mínusz 81 pi, körülbelül 1131 négyzetcentiméter.
-<sub>🖥️ képernyőn: [ábra: a lyukas párna és a felülnézete] | [ábra: új rész megjelenik] | 2 körgyűrű: 2 · (21² − 9²)π ≈ 2262</sub>
+Milyen darabokból varrnád össze a huzatot? Fent és lent egy-egy körgyűrű. Egy ilyen területe 441 pi mínusz 81 pi, az 360 pi, a kettőé együtt 720 pi, körülbelül 2262 négyzetcentiméter.
+<sub>🖥️ képernyőn: [ábra: a lyukas párna és a felülnézete] | [ábra: új rész megjelenik] | 2 körgyűrű = 2 · (21² − 9²)π | = 720π ≈ 2262 cm²</sub>
 
-▸ Kívül körben a külső palást: 2-ször 21 pi-szer 7, körülbelül 924.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | külső palást: 2 · 21π · 7 ≈ 924</sub>
+▸ Kívül körben a külső palást: 2-ször 21 pi-szer 7, az 294 pi, körülbelül 924.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | külső palást = 2 · 21π · 7   | 2Rπ · m | = 294π ≈ 924 cm²</sub>
 
-▸ És a lyuk belsejét is be kell vonni! A belső palást 2-ször 9 pi-szer 7, körülbelül 396.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | belső palást: 2 · 9π · 7 ≈ 396</sub>
+▸ És a lyuk belsejét is be kell vonni! A belső palást 2-ször 9 pi-szer 7, az 126 pi, körülbelül 396.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | belső palást = 2 · 9π · 7   | 2rπ · m | = 126π ≈ 396 cm²</sub>
 
-▸ Egy párna körülbelül 3582 négyzetcentiméter, 30 párna 107 460. Osztunk 10 ezerrel, mert területet váltunk: 10,7 négyzetméter, kerekítve 11.
-<sub>🖥️ képernyőn: 30 · 3582 = 107 460 cm² ≈ 10,7 m² | ✓ 11 m² szövet</sub>
+---
+
+## 14. dia – 5. megoldás: egy párnától harmincig
+
+🎙️ Hangfájl: **14**
+
+Megvan mind a három rész: a két körgyűrű, a külső és a belső palást. Ezeket összeadjuk. Egy párna körülbelül 3582 négyzetcentiméter.
+<sub>🖥️ képernyőn: [ábra: a lyukas párna és a felülnézete] | [ábra: új rész megjelenik] | egy párna ≈ 2262 + 924 + 396 | = 3582 cm²</sub>
+
+▸ 30 párna 107 460. Osztunk 10 ezerrel, mert területet váltunk: 10,7 négyzetméter, kerekítve 11.
+<sub>🖥️ képernyőn: 30 párna ≈ 30 · 3582 | = 107 460 cm²   | : 10 000 | ≈ 10,7 m² | ✓ 11 m² szövet</sub>
 
 ▸ Tipikus hiba: kimarad a belső palást, vagy százzal osztanak tízezer helyett. A kerekítésért külön pont jár, tehát a 10,7 nem elég!
 <sub>🖥️ képernyőn: Pontozás: a felszín részei: 1 + körgyűrű: 2 + két palást: 2 + egy párna: 1 + 30 párna: 1 + kerekítés: 1</sub>
 
 ---
 
-## 14. dia – Mennyi csoki van rajta?
+## 15. dia – Mennyi csoki van rajta?
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
 
 A hatodik 2025 májusából, 7 pontért. Egy 18 milliméter átmérőjű, 100 milliméter hosszú túróhenger köré csokoládét dermesztenek. A kész desszert egy 20-szor 10-szer 102 milliméteres téglatest és egy 20 milliméter átmérőjű, 102 milliméter hosszú félhenger egyesítése. Hány köbcentiméter csokoládé kerül rá? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (2025. május · II. rész, 17. c), 7 pont): A desszert készítésekor egy 18 mm átmérőjű, 100 mm hosszúságú lehűtött túróhenger köré csokoládébevonatot dermesztenek. A kész desszert alakja egy 20 mm × 10 mm × 102 mm méretű téglatest és egy 20 mm átmérőjű, 102 mm hosszúságú félhenger egyesítésének tekinthető.
@@ -268,31 +274,39 @@ c) Hány cm³ csokoládé kerül egy desszertbe? | [⏸ Állítsd meg a videót!
 
 ---
 
-## 15. dia – 6. megoldás: az egész mínusz a túró
+## 16. dia – 6. megoldás: az egész mínusz a túró
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **16**
 
 A csokit közvetlenül nehéz számolni. De a csoki az, ami a kész desszertből marad, ha kiveszed a túrót!
 <sub>🖥️ képernyőn: [ábra: a desszert és a keresztmetszete] | [ábra: új rész megjelenik] | csoki = kész desszert − túró</sub>
 
 ▸ A túró henger: a sugara 9, a hossza 100 milliméter. 8100 pi, körülbelül 25 447 köbmilliméter.
-<sub>🖥️ képernyőn: túró: 9² · π · 100 ≈ 25 447 mm³</sub>
+<sub>🖥️ képernyőn: túró = 9² · π · 100   | r²π · m | = 8100π ≈ 25 447 mm³</sub>
 
-▸ A kész desszert alja a téglatest, 20-szor 10-szer 102, az 20 400. A teteje félhenger 10-es sugárral: fél, szorozva 100 pi-vel és 102-vel, körülbelül 16 022.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | téglatest: 20 · 10 · 102 = 20 400
-félhenger: 0,5 · 10²π · 102 ≈ 16 022</sub>
+▸ A kész desszert alja a téglatest, 20-szor 10-szer 102, az 20 400. A teteje félhenger 10-es sugárral: fél, szorozva 100 pi-vel és 102-vel, az 5100 pi, körülbelül 16 022.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | téglatest = 20 · 10 · 102 = 20 400 mm³ | félhenger = 0,5 · 10²π · 102 | = 5100π ≈ 16 022 mm³</sub>
 
-▸ Együtt 36 422, mínusz a túró, marad körülbelül 10 975 köbmilliméter.
-<sub>🖥️ képernyőn: 36 422 − 25 447 ≈ 10 975 mm³</sub>
+---
+
+## 17. dia – 6. megoldás: mennyi a csokoládé?
+
+🎙️ Hangfájl: **17**
+
+Az egész desszert a téglatest és a félhenger együtt, körülbelül 36 422 köbmilliméter.
+<sub>🖥️ képernyőn: [ábra: a desszert és a keresztmetszete] | [ábra: új rész megjelenik] | egész ≈ 20 400 + 16 022   | téglatest + félhenger | = 36 422 mm³</sub>
+
+▸ Ebből kivonod a túrót, a 25 447-et. Marad körülbelül 10 975 köbmilliméter.
+<sub>🖥️ képernyőn: csoki ≈ 36 422 − 25 447   | egész − túró | = 10 975 mm³   | : 1000</sub>
 
 ▸ Köbcentiméter a kérdés, tehát osztunk 1000-rel: körülbelül 11 köbcentiméter. Két buktató van: a félhenger előtt a fél, és a végén az ezres váltószám. Minden lépés 1 pontot ér.
 <sub>🖥️ képernyőn: ✓ ≈ 11 cm³ csokoládé | Pontozás: sugarak: 1 + három térfogat: 3 + összeg: 1 + különbség: 1 + cm³: 1</sub>
 
 ---
 
-## 16. dia – Üvegkockák a vázában
+## 18. dia – Üvegkockák a vázában
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **18**
 
 A hetedik gyakorló feladat. Egy henger alakú váza belső átmérője 12 centi, a belső magassága 25 centi. 20 centi magasan áll benne a víz. Beleteszünk 30 darab 2 centi élű, tömör üvegkockát, és a víz ellepi őket. a) Milyen magasra emelkedik a víz? b) Legfeljebb hány ilyen kockát tehetünk az eredeti vízbe, hogy ne folyjon ki? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (Gyakorló feladat): Egy henger alakú váza belső átmérője 12 cm, belső magassága 25 cm. A vázában 20 cm magasan áll a víz. Beleteszünk 30 darab 2 cm élű, tömör üvegkockát, amelyeket a víz ellep.
@@ -302,32 +316,30 @@ b) Legfeljebb hány ilyen kockát tehetünk a 20 cm magasan álló vízbe, hogy 
 
 ---
 
-## 17. dia – 7. megoldás: a kiszorított víz
+## 19. dia – 7. megoldás: a kiszorított víz
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **19**
 
 A kockák helyet foglalnak a vízben, és pontosan ennyi víz kerül feljebb. A megemelkedett rész egy lapos henger, a térfogata a kockák térfogata.
 <sub>🖥️ képernyőn: [ábra: a váza a vízzel] | emelkedés: egy lapos vízhenger</sub>
 
 ▸ 30-szor 2 a köbön, az 240 köbcentiméter. Az alapterület 36 pi, körülbelül 113,1.
-<sub>🖥️ képernyőn: 30 · 2³ = 240 cm³
-T = 6²π ≈ 113,1 cm²</sub>
+<sub>🖥️ képernyőn: 30 kocka = 30 · 2³ = 240 cm³ | T = 6²π = 36π   | r²π | ≈ 113,1 cm²</sub>
 
-▸ a) Az emelkedés 240 per 36 pi, körülbelül 2,1 centi. A víz tehát 22,1 centi magasan áll.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (240)/(36π) ≈ 2,1 cm   ⟶   22,1 cm</sub>
+▸ a) A lapos henger térfogata 36 pi szorozva x-szel, ez egyenlő 240-nel. Osztunk 36 pivel: az emelkedés körülbelül 2,1 centi. A víz tehát 22,1 centi magasan áll.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a)   36π · x = 240   | : 36π | x = (240)/(36π) ≈ 2,1 cm | vízszint ≈ 20 + 2,1 = 22,1 cm</sub>
 
 ▸ b) A víz fölött 5 centi üres hely van. Ennek a térfogata 36 pi-szer 5, körülbelül 565,5 köbcentiméter. Osztva 8-cal 70,7.
-<sub>🖥️ képernyőn: 36π · 5 ≈ 565,5 cm³
-565,5 : 8 ≈ 70,7</sub>
+<sub>🖥️ képernyőn: b)   üres hely = 36π · 5   | 25 − 20 = 5 cm | ≈ 565,5 cm³ | darabszám = 565,5 : 8 ≈ 70,7   | egy kocka: 8 cm³</sub>
 
 ▸ Itt lefelé kerekítünk, mert a 71. kockánál már kifolyna. Legfeljebb 70 kocka. Ennyi el is fér a víz alatt: ez csak 560 köbcentiméter a 25 centis vázában.
 <sub>🖥️ képernyőn: ✓ a) ≈ 22,1 cm      b) legfeljebb 70 kocka | „Legfeljebb hány fér?” ⟶ mindig lefelé kerekíts!</sub>
 
 ---
 
-## 18. dia – A sátor
+## 20. dia – A sátor
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **20**
 
 A nyolcadik is gyakorló feladat. Egy sátor olyan egyenes hasáb, amelynek az alaplapja egyenlő szárú háromszög. A bejárata 1,8 méter széles és 1,2 méter magas, a sátor 2,2 méter hosszú. a) Hány köbméter a légtere? b) Hány négyzetméter anyag kell hozzá, ha a padlója is ebből készül? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Egy sátor olyan háromszög alapú egyenes hasáb, amelynek a bejárata egyenlő szárú háromszög: 1,8 m széles és 1,2 m magas. A sátor 2,2 m hosszú.
@@ -337,32 +349,36 @@ b) Hány m² anyag kell hozzá, ha elöl és hátul is zárható, és a padlója
 
 ---
 
-## 19. dia – 8. megoldás: fekvő hasáb
+## 21. dia – 8. megoldás: fekvő hasáb
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **21**
 
 Ez egy fekvő hasáb. Az alaplapja a bejárat háromszöge, a magassága a sátor hossza.
 <sub>🖥️ képernyőn: [ábra: a sátor és a bejárat háromszöge] | [ábra: új rész megjelenik] | alaplap: a bejárat háromszöge</sub>
 
 ▸ a) A háromszög területe 1,8-szer 1,2 per 2, az 1,08. Szorozva 2,2-del körülbelül 2,38 köbméter.
-<sub>🖥️ képernyőn: T = (1,8 · 1,2)/(2) = 1,08 m²
-V = 1,08 · 2,2 ≈ 2,38 m³</sub>
+<sub>🖥️ képernyőn: a)   T = (1,8 · 1,2)/(2)   | alap · magasság : 2 | = 1,08 m² | V = 1,08 · 2,2   | T · hossz | ✓ a) V ≈ 2,38 m³</sub>
 
-▸ b) A ferde lapokhoz kell a háromszög szára. A magasság felezi az alapot, így a derékszögű háromszög befogói 0,9 és 1,2. A szár 1,5 méter.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | szár: √(0,9² + 1,2²) = 1,5 m</sub>
+---
+
+## 22. dia – 8. megoldás: mennyi anyag kell?
+
+🎙️ Hangfájl: **22**
+
+b) A ferde lapokhoz kell a háromszög szára. A magasság felezi az alapot, így a derékszögű háromszög befogói 0,9 és 1,2. A négyzetösszeg 0,81 plusz 1,44, az 2,25. A szár 1,5 méter.
+<sub>🖥️ képernyőn: [ábra: a sátor és a bejárat háromszöge] | [ábra: új rész megjelenik] | b)   szár² = 0,9² + 1,2²   | Pitagorasz-tétel | = 0,81 + 1,44 | = 2,25   | √ | szár = 1,5 m</sub>
 
 ▸ A felszín két háromszög, meg a palást: a kerület 4,8, szorozva 2,2-del. Összesen 2,16 plusz 10,56, az 12,72 négyzetméter.
-<sub>🖥️ képernyőn: 2 · 1,08 + (1,8 + 2 · 1,5) · 2,2
-= 2,16 + 10,56 = 12,72 m²</sub>
+<sub>🖥️ képernyőn: k = 1,8 + 2 · 1,5 = 4,8 m | A = 2T + k · m | = 2 · 1,08 + 4,8 · 2,2 | = 2,16 + 10,56</sub>
 
 ▸ A tipikus hiba: a ferde lapnál a sátor 1,2 méteres magasságával számolnak a szár helyett. A ferde oldal mindig hosszabb!
 <sub>🖥️ képernyőn: ✓ a) ≈ 2,38 m³      b) 12,72 m² | ferde lap: a szár (1,5 m) kell, nem a magasság (1,2 m)!</sub>
 
 ---
 
-## 20. dia – Mire figyelj?
+## 23. dia – Mire figyelj?
 
-🎙️ Hangfájl: **20**
+🎙️ Hangfájl: **23**
 
 Mit tanultunk? Az első mozdulat: írd ki a sugarat, és hozd közös mértékegységre az adatokat.
 <sub>🖥️ képernyőn: először: sugár az átmérőből, közös mértékegység</sub>
@@ -381,9 +397,9 @@ Mit tanultunk? Az első mozdulat: írd ki a sugarat, és hozd közös mértékeg
 
 ---
 
-## 21. dia – További gyakorlásra
+## 24. dia – További gyakorlásra
 
-🎙️ Hangfájl: **21**
+🎙️ Hangfájl: **24**
 
 Van még néhány hivatalos feladat ebben a témában, amit más videóban már megoldottunk. 2021 októberében egy téglatesttel egyenlő térfogatú kocka élét kérdezték: ezt a 4.2-es feladatvideóban találod.
 <sub>🖥️ képernyőn: 2021. október, 6. (kocka éle, 2 p) – a 4.2-es feladatvideóban</sub>
@@ -402,9 +418,9 @@ Van még néhány hivatalos feladat ebben a témában, amit más videóban már 
 
 ---
 
-## 22. dia – Összegzés és házi kihívás
+## 25. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **22**
+🎙️ Hangfájl: **25**
 
 Ügyes voltál: hat érettségi feladat, 38 pont! Jöjjön a házi kihívás. Egy 5 méter hosszú betoncső külső átmérője 60 centi, a fala 10 centi vastag. A beton sűrűsége 2400 kilogramm per köbméter. Hány ilyen csövet vihet egyszerre egy 5 tonna teherbírású teherautó?
 <sub>🖥️ képernyőn: Feladat ★★ (Gyakorló feladat): Egy 5 m hosszú betoncső külső átmérője 60 cm, a fala 10 cm vastag. A beton sűrűsége 2400 kg/m³.
@@ -418,4 +434,4 @@ Legfeljebb hány ilyen csövet vihet egyszerre egy 5 tonna teherbírású tehera
 
 ---
 
-*Becsült hossz: kb. 13 perc.*
+*Becsült hossz: kb. 14 perc.*

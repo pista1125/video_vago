@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–18. dia)
+3. **A lecke** (02–21. dia)
 
 ---
 
@@ -182,33 +182,60 @@ Az értelmezési tartományt és az értékkészletet legtöbbször intervallumm
 
 ---
 
-## 08. dia – Helyettesítési érték: két irány
+## 08. dia – Helyettesítési érték
 
 🎙️ Hangfájl: **08**
 
-Legyen f x egyenlő x négyzet mínusz 3x. Mit rendel a függvény a mínusz 2-höz? Ez a helyettesítési érték: x helyére mínusz 2-t írunk, zárójelben!
-<sub>🖥️ képernyőn: f(x) = x2 − 3x:      f(−2) = (−2)2 − 3 · (−2) = 4 + 6 = 10</sub>
+Legyen f x egyenlő x négyzet mínusz 3x. Mit rendel a függvény a mínusz 2-höz? Ez a helyettesítési érték. Az x helyére mínusz 2-t írunk, zárójelben: mínusz 2 a négyzeten, mínusz 3-szor mínusz 2.
+<sub>🖥️ képernyőn: f(x) = x2 − 3x      f(−2) = ? | f(−2) = (−2)² − 3 · (−2)   | szorzás</sub>
+
+▸ Mínusz 2 a négyzeten az 4. Mínusz 3-szor mínusz 2 az plusz 6. Összesen 10.
+<sub>🖥️ képernyőn: = 4 + 6   | összevonás | = 10</sub>
 
 ▸ A mínusz 2 a hely, az x tengelyen. A 10 az érték, az y tengelyen.
 <sub>🖥️ képernyőn: −2: a hely (x tengely)      10: az érték (y tengely)</sub>
 
-▸ A fordított kérdés: melyik x-hez rendeli a 4-et? Ez egy egyenlet: x négyzet mínusz 3x egyenlő 4.
-<sub>🖥️ képernyőn: f(x) = 4:   x2 − 3x − 4 = 0   ⟶   (x − 4)(x + 1) = 0   ⟶   x = 4  vagy  x = −1</sub>
+---
+
+## 09. dia – Fordítva: hol lesz az érték 4?
+
+🎙️ Hangfájl: **09**
+
+A fordított kérdés: melyik x-hez rendeli a függvény a 4-et? Ez egy egyenlet: x négyzet mínusz 3x egyenlő 4. Kivonok 4-et: x négyzet mínusz 3x mínusz 4 egyenlő nulla.
+<sub>🖥️ képernyőn: f(x) = x2 − 3x      f(x) = 4,   x = ? | x² − 3x = 4   | − 4 | x² − 3x − 4 = 0</sub>
+
+▸ Megoldóképlet: 3 plusz-mínusz gyök alatt 9 plusz 16, per 2. A gyök alatt 25, a gyöke 5.
+<sub>🖥️ képernyőn: x1,2 = (3 ± √(9 + 16))/(2) | x1,2 = (3 ± 5)/(2)</sub>
+
+▸ A plusz ággal 8 per 2, az 4. A mínusz ággal mínusz 2 per 2, az mínusz 1.
+<sub>🖥️ képernyőn: x1 = 4 | x2 = −1</sub>
 
 ▸ Ellenőrzés: 16 mínusz 12, az 4. És 1 plusz 3, az is 4. Két hely is van, ahol a függvény értéke 4.
 <sub>🖥️ képernyőn: Ellenőrzés: f(4) = 16 − 12 = 4 ✓      f(−1) = 1 + 3 = 4 ✓</sub>
 
-▸ Ugyanez kell ahhoz, hogy egy pont rajta van-e a grafikonon. A P pont mínusz 2; 10. Az f mínusz 2 éppen 10, tehát rajta van. A Q 1; 2 nincs rajta, mert f 1 mínusz 2.
-<sub>🖥️ képernyőn: P(−2; 10): f(−2) = 10 ⟶ rajta van ✓      Q(1; 2): f(1) = −2 ≠ 2 ⟶ nincs rajta ✗</sub>
+---
 
-▸ Negatív számnál mindig tegyél zárójelet! Az f x egyenlő mínusz x négyzet plusz 2x-nél f mínusz 3 nem 9 mínusz 6, hanem mínusz 9 mínusz 6, vagyis mínusz 15.
-<sub>🖥️ képernyőn: g(x) = −x2 + 2x:   g(−3) = −(−3)2 + 2 · (−3) = −9 − 6 = −15</sub>
+## 10. dia – Rajta van a pont a grafikonon?
+
+🎙️ Hangfájl: **10**
+
+Behelyettesítés kell ahhoz is, hogy egy pont rajta van-e a grafikonon. Maradunk az x négyzet mínusz 3x függvénynél. A P pont mínusz 2; 10. Az f mínusz 2 éppen 10, tehát rajta van.
+<sub>🖥️ képernyőn: f(x) = x2 − 3x | P(−2; 10):   f(−2) = 10   ⟶   rajta van</sub>
+
+▸ A Q pont 1; 2. Az f 1 az 1 mínusz 3, vagyis mínusz 2. Ez nem 2, tehát a Q nincs rajta.
+<sub>🖥️ képernyőn: Q(1; 2):   f(1) = 1 − 3 = −2 ≠ 2   ⟶   nincs rajta</sub>
+
+▸ És egy fontos tanács: negatív számnál mindig tegyél zárójelet! Legyen g x egyenlő mínusz x négyzet plusz 2x. A g mínusz 3: mínusz, mínusz 3 a négyzeten, plusz 2-szer mínusz 3.
+<sub>🖥️ képernyőn: g(x) = −x2 + 2x      g(−3) = ? | g(−3) = −(−3)² + 2 · (−3)   | szorzás</sub>
+
+▸ Előbb a négyzet: 9, és előtte ott marad a mínusz. Tehát nem 9 mínusz 6, hanem mínusz 9 mínusz 6, vagyis mínusz 15.
+<sub>🖥️ képernyőn: = −9 − 6   | összevonás | = −15</sub>
 
 ---
 
-## 09. dia – A függvény négy arca
+## 11. dia – A függvény négy arca
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **11**
 
 Egy függvényt többféleképpen adhatunk meg. Az első a képlet, vagyis a hozzárendelési szabály: f x egyenlő 2x mínusz 1.
 <sub>🖥️ képernyőn: [ábra: az y = 2x − 1 egyenes] | képlet:   f(x) = 2x − 1</sub>
@@ -227,9 +254,9 @@ Egy függvényt többféleképpen adhatunk meg. Az első a képlet, vagyis a hoz
 
 ---
 
-## 10. dia – Szakaszosan megadott függvény
+## 12. dia – Szakaszosan megadott függvény
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **12**
 
 Néha a függvény képlete attól függ, hol jársz. Ha x negatív, akkor 2x plusz 3, ha x legalább 0, akkor x négyzet mínusz 1.
 <sub>🖥️ képernyőn: [ábra: szakaszosan megadott függvény grafikonja] | f(x) = 2x + 3,  ha x &lt; 0;      f(x) = x2 − 1,  ha x ≥ 0</sub>
@@ -251,9 +278,9 @@ Néha a függvény képlete attól függ, hol jársz. Ha x negatív, akkor 2x pl
 
 ---
 
-## 11. dia – A függőleges egyenes próbája
+## 13. dia – A függőleges egyenes próbája
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **13**
 
 Egy függvény grafikonja azoknak a pontoknak a halmaza, amelyeknek az első koordinátája x, a második f x. Mivel minden x-hez egyetlen érték tartozik, nem lehet két pont egymás fölött.
 <sub>🖥️ képernyőn: [ábra: parabola és kör, függőleges egyenessel] | Függőleges egyenes próbája: Függvény grafikonja, ha minden függőleges egyenes legfeljebb egy pontban metszi.</sub>
@@ -275,9 +302,9 @@ Egy függvény grafikonja azoknak a pontoknak a halmaza, amelyeknek az első koo
 
 ---
 
-## 12. dia – Értelmezési tartomány és értékkészlet a grafikonról
+## 14. dia – Értelmezési tartomány és értékkészlet a grafikonról
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **14**
 
 Itt egy függvény grafikonja. A bal végén teli pont, a jobb végén üres karika.
 <sub>🖥️ képernyőn: [ábra: töröttvonal grafikon teli és üres végponttal] | [ábra: új rész megjelenik]</sub>
@@ -299,9 +326,9 @@ Itt egy függvény grafikonja. A bal végén teli pont, a jobb végén üres kar
 
 ---
 
-## 13. dia – Függvényérték és egyenlet a grafikonról
+## 15. dia – Függvényérték és egyenlet a grafikonról
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **15**
 
 Ugyanerről a grafikonról a függvényértéket is leolvashatod. Mennyi f mínusz 1? Az x tengelyen a mínusz 1-hez megyek, onnan a grafikonig.
 <sub>🖥️ képernyőn: [ábra: töröttvonal grafikon] | [ábra: új rész megjelenik] | f(−1) = −2      f(2) = 3</sub>
@@ -320,9 +347,9 @@ Ugyanerről a grafikonról a függvényértéket is leolvashatod. Mennyi f mínu
 
 ---
 
-## 14. dia – A legbővebb értelmezési tartomány
+## 16. dia – A legbővebb értelmezési tartomány
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **16**
 
 Ha csak a képletet adják meg, a legbővebb értelmezési tartományt keressük: azokat a valós számokat, amelyekre a képlet minden művelete elvégezhető.
 <sub>🖥️ képernyőn: Legbővebb értelmezési tartomány: Azok a valós számok, amelyekre a képlet minden művelete elvégezhető.</sub>
@@ -344,41 +371,56 @@ Ha csak a képletet adják meg, a legbővebb értelmezési tartományt keressük
 
 ---
 
-## 15. dia – Kikötések a gyakorlatban
+## 17. dia – Kikötések a gyakorlatban
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **17**
 
-Nézzük meg a gyakorlatban! Gyök alatt 2x mínusz 6. A gyök alatt legalább 0 kell: 2x legalább 6, x legalább 3.
-<sub>🖥️ képernyőn: f(x) = √(2x − 6):      2x − 6 ≥ 0  ⟶  x ≥ 3      Df = [3; ∞[</sub>
+Nézzük meg a gyakorlatban! Gyök alatt 2x mínusz 6. A gyök alatt legalább 0 kell: 2x mínusz 6 nagyobb vagy egyenlő, mint 0.
+<sub>🖥️ képernyőn: f(x) = √(2x − 6) | 2x − 6 ≥ 0   | + 6</sub>
 
-▸ Ha a gyök a nevezőben van, a nulla sem jó, hiszen nullával nem oszthatunk. Ilyenkor a gyök alatt szigorúan pozitív kell.
-<sub>🖥️ képernyőn: g(x) = (1)/(√(x − 3)):      x − 3 &gt; 0  ⟶  x &gt; 3      Dg = ]3; ∞[</sub>
+▸ Hozzáadok 6-ot: 2x legalább 6. Osztok 2-vel: x legalább 3. Az értelmezési tartomány 3-tól végtelenig tart, és a 3 is benne van.
+<sub>🖥️ képernyőn: 2x ≥ 6   | : 2 | x ≥ 3   | tehát  Df = [3; ∞[</sub>
 
-▸ Logaritmus: 8 mínusz 2x pozitív, tehát x kisebb 4-nél.
-<sub>🖥️ képernyőn: h(x) = lg(8 − 2x):      8 − 2x &gt; 0  ⟶  x &lt; 4      Dh = ]−∞; 4[</sub>
+▸ Ha a gyök a nevezőben van, a nulla sem jó, hiszen nullával nem oszthatunk. Ilyenkor a gyök alatt szigorúan pozitív kell: x mínusz 3 nagyobb, mint 0.
+<sub>🖥️ képernyőn: g(x) = (1)/(√(x − 3)) | x − 3 &gt; 0   | + 3</sub>
 
-▸ Végül egy csapda. Az x négyzet mínusz 4 per x mínusz 2 egyszerűsítve x plusz 2. Mégis ki kell venni a 2-t, mert az eredeti törtben ott nulla lenne a nevező!
-<sub>🖥️ képernyőn: k(x) = (x2 − 4)/(x − 2):      x − 2 ≠ 0  ⟶  x ≠ 2      Dk = ℝ \ {2}</sub>
+▸ Hozzáadok 3-at: x nagyobb 3-nál. A 3 itt már nincs benne.
+<sub>🖥️ képernyőn: x &gt; 3   | tehát  Dg = ]3; ∞[</sub>
+
+---
+
+## 18. dia – Kikötések: logaritmus és tört
+
+🎙️ Hangfájl: **18**
+
+Logaritmus következik: a 8 mínusz 2x legyen pozitív.
+<sub>🖥️ képernyőn: h(x) = lg(8 − 2x) | 8 − 2x &gt; 0   | + 2x</sub>
+
+▸ Hozzáadok 2x-et: 8 nagyobb, mint 2x. Osztok 2-vel: 4 nagyobb, mint x, vagyis x kisebb 4-nél.
+<sub>🖥️ képernyőn: 8 &gt; 2x   | : 2 | 4 &gt; x   | tehát  Dh = ]−∞; 4[</sub>
+
+▸ Végül egy csapda. Az x négyzet mínusz 4 per x mínusz 2 egyszerűsítve x plusz 2. Mégis ki kell venni a 2-t, mert az eredeti törtben ott nulla lenne a nevező! x mínusz 2 nem lehet nulla, hozzáadok 2-t: x nem lehet 2.
+<sub>🖥️ képernyőn: k(x) = (x2 − 4)/(x − 2) | x − 2 ≠ 0   | + 2 | x ≠ 2   | tehát  Dk = ℝ \ {2}</sub>
 
 ▸ A kikötést mindig az eredeti képletből írd fel, még az egyszerűsítés előtt!
 <sub>🖥️ képernyőn: A kikötést mindig az eredeti képletből írd fel!</sub>
 
 ---
 
-## 16. dia – Most te jössz!
+## 19. dia – Most te jössz!
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **19**
 
-Most te jössz! Add meg a három függvény legbővebb értelmezési tartományát! Állítsd meg a videót, és próbáld meg!
+Most te jössz! Add meg a három függvény legbővebb értelmezési tartományát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Add meg a legbővebb értelmezési tartományt!
 a)  f(x) = (5)/(√(4 − x))          b)  g(x) = ∛(x − 5) + lg(x + 2)          c)  h(x) = (1)/(x2 + 4) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben a gyök a nevezőben van, ezért 4 mínusz x szigorúan pozitív: x kisebb 4-nél.
-<sub>🖥️ képernyőn: 4 − x &gt; 0  ⟶  x &lt; 4      Df = ]−∞; 4[</sub>
+▸ Az a) részben a gyök a nevezőben van, ezért 4 mínusz x szigorúan pozitív. Hozzáadok x-et: 4 nagyobb, mint x, vagyis x kisebb 4-nél.
+<sub>🖥️ képernyőn: 4 − x &gt; 0   | + x          (a) rész) | 4 &gt; x   | tehát  Df = ]−∞; 4[</sub>
 
-▸ A b) részben a köbgyök nem ad kikötést, negatív számnak is van köbgyöke. Csak a logaritmus számít: x plusz 2 pozitív.
-<sub>🖥️ képernyőn: köbgyök: nincs kikötés;   x + 2 &gt; 0  ⟶  Dg = ]−2; ∞[</sub>
+▸ A b) részben a köbgyök nem ad kikötést, negatív számnak is van köbgyöke. Csak a logaritmus számít: x plusz 2 pozitív. Kivonok 2-t: x nagyobb mínusz 2-nél.
+<sub>🖥️ képernyőn: x + 2 &gt; 0   | − 2          (b) rész, köbgyök: nincs kikötés) | x &gt; −2   | tehát  Dg = ]−2; ∞[</sub>
 
 ▸ A c) részben a nevező x négyzet plusz 4. Ez legalább 4, sosem nulla. Nincs kikötés!
 <sub>🖥️ képernyőn: x2 + 4 ≥ 4 &gt; 0   ⟶   Dh = ℝ</sub>
@@ -388,9 +430,9 @@ a)  f(x) = (5)/(√(4 − x))          b)  g(x) = ∛(x − 5) + lg(x + 2)      
 
 ---
 
-## 17. dia – Tipikus hibák
+## 20. dia – Tipikus hibák
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **20**
 
 Öt hiba, amit kerülj el! Az első: azt hinni, hogy két x-hez nem tartozhat ugyanaz az y. De igen, az x négyzetnél a 2 és a mínusz 2 képe is 4.
 <sub>🖥️ képernyőn: két x-hez ugyanaz az y: szabad  (22 = (−2)2 = 4)</sub>
@@ -409,9 +451,9 @@ a)  f(x) = (5)/(√(4 − x))          b)  g(x) = ∛(x − 5) + lg(x + 2)      
 
 ---
 
-## 18. dia – Mit vigyél magaddal?
+## 21. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **21**
 
 Foglaljuk össze! A függvény minden elemhez pontosan egy értéket rendel. Grafikonon ezt a függőleges egyenes próbája mutatja.
 <sub>🖥️ képernyőn: függvény: minden x-hez pontosan egy y   –   függőleges egyenes próbája</sub>
@@ -430,4 +472,4 @@ Foglaljuk össze! A függvény minden elemhez pontosan egy értéket rendel. Gra
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 14 perc.*

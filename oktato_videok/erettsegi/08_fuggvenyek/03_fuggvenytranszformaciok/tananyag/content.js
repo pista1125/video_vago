@@ -1,15 +1,16 @@
 // Érettségi · 8. Függvények · 8.3 Függvénytranszformációk · TANANYAG (középszint)
 // Forrás: skillup-academy/src/components/math/graduation/topics/08-fuggvenyek/03-fuggvenytranszformaciok (theory.tsx, examples.tsx)
-// Párja: ../feladatmegoldas. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17.
+// Párja: ../feladatmegoldas. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 18.
 // Grafikonok: a közös ../../grafikon.js (G.koord) a ../abrak83.js kiegészítésével (szaggatott elmozdulás-nyíl).
 // Minden transzformációnál: az eredeti grafikon szürkén, szaggatottan látszik, az új rajzolódik, a kiemelt pont mindkettőn ott van, köztük nyíl.
 // Az alapfüggvények bemutatása a 8.2-é: itt csak építünk rájuk.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const T = require('../abrak83');
 
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
+const XI = (i) => `x<sub>${i}</sub>`;
 const SZ = '#8a94ad';                       // az eredeti (szaggatott) grafikon színe
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 // négyzetrácsos koordináta-rendszer bal hasábba: a magasság a tartományból jön, hogy a rács négyzetes legyen
@@ -153,12 +154,11 @@ module.exports = {
     { kicker: 'A fejtörő', title: 'Vízszintes eltolás: miért fordítva?', steps: [
       { say: 'És itt a videó eleji kérdés! Ha a parabolát 3-mal jobbra toljuk, miért x mínusz 3 a négyzeten lesz a képlet?',
         show: [VIZ, sor('indigo', '❓', `jobbra 3-mal:   ${N('(x − 3)')}  és nem  ${N('(x + 3)')}?`)] },
-      { say: 'Kérdezd meg: hol lesz a csúcs? Az x négyzet ott a legkisebb, ahol a négyzetre emelt szám nulla. Az x mínusz 3 a négyzeten akkor nulla, ha x egyenlő 3.',
-        show: sor('blue', '1', `${N('(x − 3)')} = 0   ⟺   x − 3 = 0   ⟺   x = 3`) },
-      { say: 'A csúcs tehát az x egyenlő 3-hoz került: 3-mal jobbra.', show: [cs('viz', { mutat: ['g1', 'n1+p1'] }), sor('blue', '2', 'csúcs: (0; 0) ⟶ (3; 0),   jobbra 3-mal')] },
+      { say: 'Kérdezd meg: hol lesz a csúcs? Az x négyzet ott a legkisebb, ahol a négyzetre emelt szám nulla. Az x mínusz 3 a négyzeten akkor nulla, ha x mínusz 3 egyenlő 0. Hozzáadok 3-at: x egyenlő 3.', show: [lev(N('(x − 3)'), '0', 'csak a 0 négyzete 0'), lev('x − 3', '0', '+ 3'), lev('x', '3')] },
+      { say: 'A csúcs tehát az x egyenlő 3-hoz került: 3-mal jobbra.', show: [cs('viz', { mutat: ['g1', 'n1+p1'] }), sor('blue', '1', 'csúcs: (0; 0) ⟶ (3; 0),   jobbra 3-mal')] },
       { say: 'És minden más pont is: az x négyzet a 2-nél 4-et ad. Az új függvény ugyanezt a 4-et az 5-nél adja, mert 5 mínusz 3 az 2. Mindent 3-mal később ér el.',
-        show: [cs('viz', { mutat: ['nq+q1'] }), sor('blue', '3', `${N('(5 − 3)')} = ${N('2')} = 4:   (2; 4) ⟶ (5; 4)`)] },
-      { say: 'Az x plusz 3 a négyzeten a mínusz 3-nál lesz nulla, ezért az a parabola 3-mal balra kerül.', show: [cs('viz', { mutat: ['g2', 'n2+p2'] }), sor('red', '4', `${N('(x + 3)')}:   x = −3-nál nulla   ⟶   balra 3-mal`)] },
+        show: [cs('viz', { mutat: ['nq+q1'] }), sor('blue', '2', `${N('(5 − 3)')} = ${N('2')} = 4:   (2; 4) ⟶ (5; 4)`)] },
+      { say: 'Az x plusz 3 a négyzeten a mínusz 3-nál lesz nulla, ezért az a parabola 3-mal balra kerül.', show: [cs('viz', { mutat: ['g2', 'n2+p2'] }), sor('red', '3', `${N('(x + 3)')}:   x = −3-nál nulla   ⟶   balra 3-mal`)] },
       { say: 'Ez a válasz a fejtörőre: a belső változás fordítva hat. Mínusz u esetén jobbra, plusz u esetén balra tolódik a grafikon.',
         show: valasz('f(x − u): jobbra u-val      f(x + u): balra u-val') },
     ] },
@@ -166,10 +166,9 @@ module.exports = {
     { kicker: 'Belső művelet', title: 'Mitől lesz nulla a zárójel?', steps: [
       { say: 'Hogy ne kelljen találgatni az előjellel, mindig ezt kérdezd: milyen x-re lesz nulla a zárójel belseje? Oda kerül a kiemelt pont.',
         show: [GYOK, kiemelt('purple', 'A kérdés', 'Milyen x-re lesz <b>nulla</b> a zárójel belseje?')] },
-      { say: 'A gyök x a 0-ból indul. A gyök alatt x plusz 4 a mínusz 4-nél nulla, tehát a görbe a mínusz 4-ből indul: 4-gyel balra tolódott.',
-        show: [cs('gyok', { mutat: ['g', 'n+p'] }), sor('blue', '1', '√(x + 4):   x + 4 = 0  ⟶  x = −4,   balra 4-gyel')] },
-      { say: 'Egy példa még: x mínusz 5 a négyzeten. A zárójel az 5-nél nulla: a csúcs az 5; 0 pont, jobbra 5-tel.', show: sor('blue', '2', `${N('(x − 5)')}:   x = 5   ⟶   jobbra 5-tel`) },
-      { say: 'Az 1 per x mínusz 1 függvénynél a nevező az 1-nél nulla. Ott van a függőleges aszimptota: az x egyenlő 1 egyenes.', show: sor('purple', '3', '1 / (x − 1):   x = 1   ⟶   függőleges aszimptota: x = 1') },
+      { say: 'A gyök x a 0-ból indul. Mitől lesz nulla a gyök alatt az x plusz 4? x plusz 4 egyenlő 0. Kivonok 4-et: x egyenlő mínusz 4. A görbe tehát a mínusz 4-ből indul: 4-gyel balra tolódott.', show: [lev('x + 4', '0', '− 4'), lev('x', '−4', 'balra 4-gyel'), cs('gyok', { mutat: ['g', 'n+p'] })] },
+      { say: 'Egy példa még: x mínusz 5 a négyzeten. A zárójel az 5-nél nulla: a csúcs az 5; 0 pont, jobbra 5-tel.', show: sor('blue', '•', `${N('(x − 5)')}:   nulla, ha x = 5   ⟶   jobbra 5-tel`) },
+      { say: 'Az 1 per x mínusz 1 függvénynél a nevező az 1-nél nulla. Ott van a függőleges aszimptota: az x egyenlő 1 egyenes.', show: sor('purple', '•', '1 / (x − 1):   függőleges aszimptota: x = 1') },
       { say: 'Ellenőrzés a gyökre: a mínusz 4-et beírva gyök 0, az 0. Tényleg itt kezdődik a görbe.', show: ELL('√(−4 + 4) = √0 = 0 ✓') },
     ] },
     // 8
@@ -218,26 +217,30 @@ module.exports = {
     ] },
     // 12
     { kicker: 'Több transzformáció', title: 'Általános alakból csúcspontos alakba', steps: [
-      { say: 'Mi van, ha a parabolát x négyzet mínusz 6x plusz 5 alakban kapod? Teljes négyzetté alakítjuk.', show: [ALT, sor('indigo', '❓', `f(x) = ${N('x')} − 6x + 5`)] },
-      { say: 'Az x négyzet mínusz 6x az x mínusz 3 a négyzetéből jön, csak abban van még egy plusz 9. Ezt levonjuk.', show: sor('blue', '1', `${N('x')} − 6x = ${N('(x − 3)')} − 9`) },
-      { say: 'A plusz 5-tel együtt: x mínusz 3 a négyzeten mínusz 4.', show: sor('blue', '2', `f(x) = ${N('(x − 3)')} − 9 + 5 = ${N('(x − 3)')} − 4`) },
-      { say: 'A csúcs: 3; mínusz 4. Jobbra 3, lefelé 4.', show: [cs('alt', { mutat: ['g', 'n+c'] }), sor('green', '3', 'csúcs: (3; −4),   minimum: −4')] },
-      { say: 'A zérushelyek is kijönnek: x mínusz 3 a négyzeten egyenlő 4, vagyis x mínusz 3 egyenlő plusz-mínusz 2. Az x egyenlő 1 vagy 5.',
-        show: [cs('alt', { mutat: ['z1+z2'] }), sor('purple', '4', `${N('(x − 3)')} = 4  ⟶  x − 3 = ±2  ⟶  x = 1  vagy  x = 5`)] },
-      { say: 'Ellenőrzés az eredeti alakban: f 1 egyenlő 1 mínusz 6 plusz 5, az 0. f 3 egyenlő 9 mínusz 18 plusz 5, az mínusz 4.', show: ELL('f(1) = 1 − 6 + 5 = 0 ✓      f(3) = 9 − 18 + 5 = −4 ✓') },
+      { say: 'Mi van, ha a parabolát x négyzet mínusz 6x plusz 5 alakban kapod? Teljes négyzetté alakítjuk.', show: [ALT, lev('f(x)', `${N('x')} − 6x + 5`, 'teljes négyzet')] },
+      { say: 'Az x négyzet mínusz 6x az x mínusz 3 a négyzetéből jön, csak abban van még egy plusz 9. Ezt levonjuk: x mínusz 3 a négyzeten, mínusz 9, plusz 5.', show: lev('', `${N('(x − 3)')} − 9 + 5`, 'összevonás') },
+      { say: 'Mínusz 9 plusz 5 az mínusz 4. Tehát f x egyenlő x mínusz 3 a négyzeten, mínusz 4.', show: lev('', `${N('(x − 3)')} − 4`) },
+      { say: 'A csúcs: 3; mínusz 4. Jobbra 3, lefelé 4.', show: [cs('alt', { mutat: ['g', 'n+c'] }), sor('green', '•', 'csúcs: (3; −4),   minimum: −4')] },
     ] },
     // 13
+    { kicker: 'Több transzformáció', title: 'Zérushelyek a csúcspontos alakból', steps: [
+      { say: 'A zérushelyek is kijönnek ebből az alakból. x mínusz 3 a négyzeten mínusz 4 egyenlő 0. Hozzáadok 4-et: x mínusz 3 a négyzeten egyenlő 4.', show: [ALT, cs('alt', { mutat: ['g', 'c'] }), lev(`${N('(x − 3)')} − 4`, '0', '+ 4'), lev(N('(x − 3)'), '4', '√   (két előjel: ±)')] },
+      { say: 'Gyököt vonok, két előjellel. Az első ág: x mínusz 3 egyenlő 2. Hozzáadok 3-at: x egyenlő 5.', show: [lev('x − 3', '2', '+ 3', { uj: true }), lev(XI(1), '5')] },
+      { say: 'A második ág: x mínusz 3 egyenlő mínusz 2. Itt is hozzáadok 3-at: x egyenlő 1.', show: [lev('x − 3', '−2', '+ 3', { uj: true }), lev(XI(2), '1'), cs('alt', { mutat: ['z1+z2'] })] },
+      { say: 'Ellenőrzés az eredeti alakban: f 1 egyenlő 1 mínusz 6 plusz 5, az 0. f 3 egyenlő 9 mínusz 18 plusz 5, az mínusz 4.', show: ELL('f(1) = 1 − 6 + 5 = 0 ✓      f(3) = 9 − 18 + 5 = −4 ✓') },
+    ] },
+    // 14
     { kicker: 'Fordított irány', title: 'Képlet a grafikonról', steps: [
       { say: 'Most fordítva: adott a grafikon, írd fel a képletét! Három lépés. Először: melyik család? Ez V alakú, tehát abszolútérték: a-szor abszolútérték x mínusz u, plusz v.',
         show: [LEOLV, sor('indigo', '1', 'V alak   ⟶   g(x) = a|x − u| + v')] },
       { say: 'Másodszor: a töréspont adja az eltolást. A töréspont az 1; mínusz 2, tehát u egyenlő 1, v egyenlő mínusz 2.',
         show: [cs('leolv', { mutat: ['t'] }), sor('blue', '2', 'töréspont (1; −2)   ⟶   u = 1,   v = −2')] },
-      { say: 'Harmadszor: egy rácspont adja az a-t. A grafikon átmegy a 3; 2 ponton. Behelyettesítve: 2 egyenlő a-szor 2, mínusz 2, ebből a egyenlő 2.',
-        show: [cs('leolv', { mutat: ['p', 'l1', 'l2'] }), sor('green', '3', '(3; 2):   2 = a · |3 − 1| − 2   ⟶   a = 2')] },
+      { say: 'Harmadszor: egy rácspont adja az a-t. A grafikon átmegy a 3; 2 ponton. Behelyettesítek: a-szor abszolútérték 3 mínusz 1, mínusz 2, egyenlő 2. A 3 mínusz 1 az 2, tehát 2a mínusz 2 egyenlő 2.', show: [cs('leolv', { mutat: ['p', 'l1', 'l2'] }), lev('a · |3 − 1| − 2', '2', '(3; 2) pont'), lev('2a − 2', '2', '+ 2')] },
+      { say: 'Hozzáadok 2-t: 2a egyenlő 4. Osztok 2-vel: a egyenlő 2.', show: [lev('2a', '4', ': 2'), lev('a', '2')] },
       { say: 'A függvény: g x egyenlő 2-szer abszolútérték x mínusz 1, mínusz 2.', show: valasz('g(x) = 2|x − 1| − 2') },
       { say: 'Ellenőrzés egy harmadik ponttal: a grafikon átmegy az origón. g 0 egyenlő 2-szer 1, mínusz 2, az 0. Stimmel.', show: [cs('leolv', { mutat: ['o'] }), ELL('g(0) = 2 · |0 − 1| − 2 = 0 ✓')] },
     ] },
-    // 14
+    // 15
     { kicker: 'Fordított irány', title: 'Minden alapfüggvénynek van egy névjegye', steps: [
       { say: 'Minden alapfüggvénynek van egy jellegzetes pontja vagy egyenese. Ebből olvasod le az eltolást.', show: kiemelt('blue', 'A névjegy', 'Ebből a pontból vagy egyenesből olvasod le az (u; v) eltolást.') },
       { say: 'A parabolánál a csúcs, az abszolútértéknél a töréspont: mindkettő az u; v pont.', show: sor('blue', '1', `a${N('(x − u)')} + v:   csúcs (u; v)        a|x − u| + v:   töréspont (u; v)`) },
@@ -246,18 +249,19 @@ module.exports = {
       { say: 'A fordított arányosságnál a két aszimptota metszéspontja az u; v.', show: sor('indigo', '4', 'a / (x − u) + v:   aszimptoták: x = u,   y = v') },
       { say: 'Az a-t mindig egy további, rácsponton átmenő pont adja.', show: jegyzet('Az a szorzót egy további rácspont behelyettesítése adja.') },
     ] },
-    // 15
+    // 16
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! a) Add meg az f x egyenlő x plusz 1 a négyzeten mínusz 4 függvény csúcspontját, értékkészletét és zérushelyeit! b) A gyök x grafikonját 2-vel jobbra és 1-gyel felfelé toljuk. Mi az új képlet? Állítsd meg a videót, és próbáld meg!',
-        show: [telj({ t: 'feladat', n: 0, szint: 1, html: `a)  f(x) = ${N('(x + 1)')} − 4:   csúcspont, értékkészlet, zérushelyek?\nb)  A √x grafikonját 2-vel jobbra és 1-gyel felfelé toljuk. Mi az új függvény képlete?` }), telj(SZUNET().show)], pause: 5 },
+      { say: 'Most te jössz! a) Add meg az f x egyenlő x plusz 1 a négyzeten mínusz 4 függvény csúcspontját, értékkészletét és zérushelyeit! b) A gyök x grafikonját 2-vel jobbra és 1-gyel felfelé toljuk. Mi az új képlet? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
+        show: [telj({ t: 'feladat', n: 0, szint: 1, html: `a)  f(x) = ${N('(x + 1)')} − 4:   csúcspont, értékkészlet, zérushelyek?\nb)  A √x grafikonját 2-vel jobbra és 1-gyel felfelé toljuk. Mi az új függvény képlete?` }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
       { say: 'Az a) részben a zárójel a mínusz 1-nél nulla, kívül mínusz 4 áll: a csúcs a mínusz 1; mínusz 4. A parabola felfelé nyílik, az értékkészlet a mínusz 4-től végtelenig.',
         show: sor('blue', 'a', 'csúcs: (−1; −4),   értékkészlet: [−4; ∞[') },
-      { say: 'A zérushelyek: x plusz 1 a négyzeten egyenlő 4, vagyis x plusz 1 egyenlő plusz-mínusz 2. Az x egyenlő 1 vagy mínusz 3.', show: sor('blue', '', `${N('(x + 1)')} = 4  ⟶  x + 1 = ±2  ⟶  x = 1  vagy  x = −3`) },
+      { say: 'A zérushelyeknél a függvény értéke 0: x plusz 1 a négyzeten mínusz 4 egyenlő 0. Hozzáadok 4-et: x plusz 1 a négyzeten egyenlő 4.', show: [lev(`${N('(x + 1)')} − 4`, '0', '+ 4'), lev(N('(x + 1)'), '4', '√   (két előjel: ±)')] },
+      { say: 'Gyököt vonok, két előjellel: x plusz 1 egyenlő plusz-mínusz 2. Kivonok 1-et. 2 mínusz 1 az 1, mínusz 2 mínusz 1 az mínusz 3.', show: [lev('x + 1', '±2', '− 1'), lev('x', '−1 ± 2', `${XI(1)} = 1,   ${XI(2)} = −3`)] },
       { say: 'Ellenőrzés: f 1 egyenlő 4 mínusz 4, az 0, és f mínusz 3 egyenlő 4 mínusz 4, az is 0.', show: ELL('f(1) = 4 − 4 = 0 ✓      f(−3) = 4 − 4 = 0 ✓') },
       { say: 'A b) részben a jobbra 2 belül mínusz 2, a felfelé 1 kívül plusz 1: gyök alatt x mínusz 2, plusz 1. A kezdőpont a 2; 1, és tényleg: gyök 0 plusz 1 az 1.',
         show: sor('purple', 'b', 'g(x) = √(x − 2) + 1,      g(2) = √0 + 1 = 1 ✓') },
     ] },
-    // 16
+    // 17
     { kicker: 'Csapdák', title: 'Tipikus hibák', steps: [
       { say: 'Öt hiba, amit kerülj el! Az első: az f x mínusz 3-at balra tolják. Pedig jobbra kerül, mert a zárójel a 3-nál nulla.', show: sor('red', '1', 'f(x − 3): <b>jobbra</b> 3-mal, nem balra') },
       { say: 'A második: az x plusz 2 a négyzeten mínusz 1 csúcsát 2; mínusz 1-nek írják. A helyes: mínusz 2; mínusz 1.', show: sor('red', '2', `${N('(x + 2)')} − 1:   csúcs (<b>−2</b>; −1),   nem (2; −1)`) },
@@ -266,7 +270,7 @@ module.exports = {
       { say: 'Az ötödik: intervallumon ábrázolásnál túlrajzolják a grafikont, vagy nem számolják ki a végpontokat. Csak az adott intervallumon rajzolj!', show: sor('red', '5', 'intervallumon: a végpontokat is számold ki, és ne rajzolj túl!') },
       { say: 'Mindegyiket elkapja egy pont behelyettesítése!', show: jegyzet('Mindegyik hibát elkapja egy pont behelyettesítése!') },
     ] },
-    // 17
+    // 18
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! Külső művelet: függőleges, egyenesen. f x plusz c felfelé tol, c-szer f x nyújt.', show: sor('blue', '1', 'külső:   f(x) + c ⟶ fel/le,      c · f(x) ⟶ nyújtás (c &lt; 0: tükrözés is)') },
       { say: 'Belső művelet: vízszintes, fordítva. f x mínusz u jobbra tol. Kérdezd meg: mitől lesz nulla a zárójel?', show: sor('purple', '2', 'belső:   f(x − u) ⟶ jobbra u-val   (mitől nulla a zárójel?)') },

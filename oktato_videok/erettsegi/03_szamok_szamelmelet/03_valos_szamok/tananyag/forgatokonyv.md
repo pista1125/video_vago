@@ -151,10 +151,10 @@ Ha nem véges, akkor mindig szakaszos. Nézzük az egyhetedet! 1 osztva 7-tel: 0
 🎙️ Hangfájl: **07**
 
 És itt a videó eleji kérdés! Kisebb-e 1-nél a 0,999 és így tovább? Induljunk az egyharmadból: az 0,333 és így tovább.
-<sub>🖥️ képernyőn: (1)/(3) = 0,3̇ = 0,333…</sub>
+<sub>🖥️ képernyőn: (1)/(3) = 0,3̇ = 0,333…   | · 3</sub>
 
 ▸ Szorozzuk meg mindkét oldalt 3-mal! Bal oldalon háromharmad, az 1. Jobb oldalon 0,999 és így tovább.
-<sub>🖥️ képernyőn: 3 · (1)/(3) = 3 · 0,333…   ⟶   1 = 0,999…</sub>
+<sub>🖥️ képernyőn: (3)/(3) = 3 · 0,333…   | szorzás | 1 = 0,999…</sub>
 
 ▸ Tehát nem kisebb 1-nél. Pontosan egyenlő vele! Csak két különböző írásmód ugyanarra a számra.
 <sub>🖥️ képernyőn: ✓ 0,9 = 0,999… = 1</sub>
@@ -252,11 +252,14 @@ Oldjuk meg: az x mínusz 3 abszolútértéke 5. Mondjuk ki szavakkal: az x ponto
 ▸ Balra 5 lépés: mínusz 2.
 <sub>🖥️ képernyőn: [ábra: „−5”]</sub>
 
+▸ Algebrával ugyanez két egyenlet, mert az x mínusz 3 vagy 5, vagy mínusz 5. Az első eset: x mínusz 3 egyenlő 5. Hozzáadok 3-at: x egyenlő 8.
+<sub>🖥️ képernyőn: x − 3 = 5   | + 3          (1. eset) | x1 = 8</sub>
+
+▸ A második eset: x mínusz 3 egyenlő mínusz 5. Itt is hozzáadok 3-at: x egyenlő mínusz 2.
+<sub>🖥️ képernyőn: x − 3 = −5   | + 3          (2. eset) | x2 = −2</sub>
+
 ▸ Két megoldás van: 8 és mínusz 2. Ellenőrzés: 8 mínusz 3 az 5, mínusz 2 mínusz 3 az mínusz 5, és ennek is 5 az abszolútértéke.
 <sub>🖥️ képernyőn: ✓ x = 8   vagy   x = −2</sub>
-
-▸ Algebrával ugyanez: az x mínusz 3 vagy 5, vagy mínusz 5.
-<sub>🖥️ képernyőn: x − 3 = 5   vagy   x − 3 = −5</sub>
 
 ---
 
@@ -307,8 +310,17 @@ Most te jössz! Oldd meg: az x plusz 1 abszolútértéke egyenlő 4. Gondolj a t
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az x plusz 1 az x mínusz mínusz 1. Tehát az x a mínusz 1-től 4 egységre van: jobbra 3, balra mínusz 5.
-<sub>🖥️ képernyőn: ✓ |x − (−1)| = 4   ⟶   x = 3   vagy   x = −5</sub>
+▸ Az x plusz 1 az x mínusz mínusz 1. Tehát az x a mínusz 1-től 4 egységre van, jobbra vagy balra. Ez két eset.
+<sub>🖥️ képernyőn: |x − (−1)| = 4   ⟺   x távolsága a −1-től: 4</sub>
+
+▸ Az első eset: x plusz 1 egyenlő 4. Kivonok 1-et: x egyenlő 3.
+<sub>🖥️ képernyőn: x + 1 = 4   | − 1          (1. eset) | x1 = 3</sub>
+
+▸ A második eset: x plusz 1 egyenlő mínusz 4. Kivonok 1-et: x egyenlő mínusz 5.
+<sub>🖥️ képernyőn: x + 1 = −4   | − 1          (2. eset) | x2 = −5</sub>
+
+▸ Ellenőrzés: 3 plusz 1 az 4, mínusz 5 plusz 1 az mínusz 4, és mindkettő abszolútértéke 4.
+<sub>🖥️ képernyőn: ✓ x = 3   vagy   x = −5      |3 + 1| = |−5 + 1| = 4 ✓</sub>
 
 ▸ Az érettségi feladatokat a következő, feladatmegoldó videóban oldjuk meg, további gyakorló feladatokkal együtt.
 <sub>🖥️ képernyőn: Érettségi feladatok: a feladatmegoldó videóban!</sub>
@@ -336,4 +348,4 @@ Foglaljuk össze! Egy tört tizedes alakja véges, ha egyszerűsítés után a n
 
 ---
 
-*Becsült hossz: kb. 8 perc.*
+*Becsült hossz: kb. 9 perc.*

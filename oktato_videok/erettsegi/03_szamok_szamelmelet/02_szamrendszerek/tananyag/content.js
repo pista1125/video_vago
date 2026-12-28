@@ -2,7 +2,7 @@
 // Forrás: skillup-academy/src/components/math/graduation/topics/03-szamok-szamelmelet/02-szamrendszerek (theory.tsx)
 // A gyakorló feladatok (2026 kettesben, 212₃, 100₇ vagy 1000₃ és továbbiak) a ../feladatmegoldas videóban vannak. Emelt párja: ../emelt_tananyag.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 12.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 // két hasáb: az ábra balra
@@ -72,9 +72,10 @@ module.exports = {
       { say: 'Ugyanez működik bármilyen alappal. Hármas számrendszerben a helyiértékek: 1, 3, 9, 27. Mennyi az 1201 hármas számrendszerben?',
         show: A.abra('h', A.helyiertek('1201', 3, { ertek: true, szorzat: true, osszeg: '27 + 18 + 0 + 1 = 46', latszik: ['h', 'e', 'j'] }), 'helyiérték-táblázat hármas számrendszerben: 27, 9, 3, 1') },
       { say: 'Egyszer 27, kétszer 9, nullaszor 3 és egyszer 1. Ez 27 meg 18 meg 1, vagyis 46.',
-        show: [cs('h', { mutat: ['p0', 'p1', 'p2', 'p3', 'ossz'] }), sor('blue', '1', '1201<sub>3</sub> = <b>46</b>')] },
-      { say: 'Ötös számrendszerben a helyiértékek 1, 5, 25. A 243 ötös számrendszerben: kétszer 25, négyszer 5 és 3, az 50 meg 20 meg 3, vagyis 73.',
-        show: sor('green', '2', '243<sub>5</sub> = 2 · 25 + 4 · 5 + 3 · 1 = 50 + 20 + 3 = <b>73</b>') },
+        show: [cs('h', { mutat: ['p0', 'p1', 'p2', 'p3', 'ossz'] }), sor('blue', '•', '1201<sub>3</sub> = <b>46</b>')] },
+      { say: 'Ötös számrendszerben a helyiértékek 1, 5, 25. A 243 ötös számrendszerben: kétszer 25, négyszer 5 és háromszor 1.',
+        show: lev('243<sub>5</sub>', '2 · 25 + 4 · 5 + 3 · 1', 'jegy · helyiérték') },
+      { say: 'Ez 50 meg 20 meg 3, vagyis 73.', show: lev('', '50 + 20 + 3 = <b>73</b>') },
       { say: 'Fontos szabály: az a-as számrendszerben a jegyek 0-tól a mínusz 1-ig mennek. Ötösben tehát 0, 1, 2, 3, 4. Ötös jegy ott nincs!',
         show: { ...kiemelt('purple', 'Melyik jegyek használhatók?', 'a-as számrendszerben: <b>0, 1, …, a − 1</b>      ötösben: 0, 1, 2, 3, 4'), teljes: true } },
       { say: 'Az alapszám maga mindig így néz ki: 1, 0. Az 5 ötösben 10, a 2 kettesben 10.',

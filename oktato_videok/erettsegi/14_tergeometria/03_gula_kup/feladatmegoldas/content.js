@@ -2,22 +2,23 @@
 // Öt hivatalos (OH) középszintű feladat: 2024. máj. 7. (3 p), 2021. okt. 14. a) (5 p), 2026. okt. 16. d) (6 p), 2023. máj. 17. c) (4 p), 2024. okt. 18. c) (5 p)
 // – összesen 23 pont, a pontozás a javítási-értékelési útmutatókból; három saját gyakorló feladat és házi kihívás. A tananyag példáit nem ismétli.
 // A 14.4 dolgozza fel: 2021. okt. 14. b), 2022. máj. 17. a)–b), 2020. okt. 18. b).
-// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 21. Ábrák: ../abrak143.js és a közös ../../ter.js.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, SZUNET } = require('../../../../engine/elemek');
+// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 23. Ábrák: ../abrak143.js és a közös ../../ter.js.
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, SZUNET, lev: lev0 } = require('../../../../engine/elemek');
 const T = require('../../ter');
 const { alatta, gula4, kupA, csonkaA, dh, trap } = require('../abrak143');
+// a levezetés jobb oldala ne törjön két sorba, és az egyenlőségjelek maradjanak egymás alatt
+const lev = (bal, jobb, muv, o) => lev0(bal, `<span style="display:inline-block;width:0;white-space:nowrap">${jobb}</span>`, muv, o);
 
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
 const mo = 'm<sub>o</sub>';
 const GY = 'Gyakorló feladat';
-const nt = (x) => `<span style="white-space:nowrap">${x}</span>`;
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const ME = (html) => sor('green', '✓', 'Mértékegység: ' + html);
 const OTLET = (html) => sor('amber', '💡', html);
 const TR = (id, svg, leiras, w) => T.TR(id, svg, leiras, w);
 const KARTYA = (say, n, szint, forras, pont, html, abra) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
-  show: [...(abra ? [abra, feladat(n, szint, forras, pont, html)] : [telj(feladat(n, szint, forras, pont, html))]), telj(SZUNET().show)] });
+  show: [...(abra ? [abra, feladat(n, szint, forras, pont, html)] : [telj(feladat(n, szint, forras, pont, html))]), telj({ ...SZUNET().show, eltunik: true })] });
 
 // 1. hatszög alapú gúla
 const X1 = T.szabalyosGula(6, 3, 5.5), h6 = ['A', 'B', 'C', 'D', 'E', 'F'];
@@ -106,117 +107,123 @@ module.exports = alatta({
     // 5
     { kicker: '2. feladat', title: '2. megoldás: előbb az oldallap magassága', steps: [
       { say: 'A felszínhez az oldallapok területe kell, ahhoz pedig az oldallap magassága. Ezt még nem ismered.', show: [TR('g', F2, 'gúla, alapéle 66, magassága 56', 460), OTLET(`hiányzik: ${mo}`)] },
-      { say: 'Keresd a derékszögű háromszöget! A befogói a magasság, 56, és az alapél fele, 33.', show: [cs('g', { mutat: ['mag', 'f', 'F'] }), TR('s', F2s, 'derékszögű háromszög, befogói 33 és 56', 460), sor('amber', '1', 'befogók: 56 és 66 : 2 = 33')] },
-      { say: 'Az átfogó gyök 33 négyzet plusz 56 négyzet, gyök 4225, vagyis 65 centi.', show: [cs('s', { rejt: ['q'], mutat: ['v'] }), sor('amber', '2', `${mo} = √(${N(33)} + ${N(56)}) = √4225 = 65 cm`)] },
-      { say: 'Egy oldallap területe 66-szor 65 per 2, az 2145 négyzetcenti.', show: sor('blue', '3', `egy oldallap: ${tort('66 · 65', 2)} = 2145 cm²`) },
-      { say: 'A felszín 66 a négyzeten plusz 4-szer 2145, az 12 936 négyzetcenti.', show: valasz(`A = ${N(66)} + 4 · 2145 = <b>12 936 cm²</b>`) },
+      { say: 'Keresd a derékszögű háromszöget! A befogói a magasság, 56, és az alapél fele, 33.', show: [cs('g', { mutat: ['mag', 'f', 'F'] }), TR('s', F2s, 'derékszögű háromszög, befogói 33 és 56', 460), sor('amber', '•', 'befogók: 56 és 66 : 2 = 33')] },
+      { say: 'Az átfogó négyzete 33 a négyzeten plusz 56 a négyzeten, az 4225. A gyöke 65 centi.', show: [cs('s', { rejt: ['q'], mutat: ['v'] }), lev(`${mo}²`, `${N(33)} + ${N(56)}`, 'Pitagorasz-tétel'), lev('', '1089 + 3136'), lev('', '4225', '√'), lev(mo, '65 cm')] },
+    ] },
+    // 6
+    { kicker: '2. feladat', title: '2. megoldás: a felszín', steps: [
+      { say: 'Most már megvan az oldallap magassága. Egy oldallap területe 66-szor 65 per 2, az 2145 négyzetcenti.', show: [TR('g2', F2, 'gúla, alapéle 66, magassága 56', 460), cs('g2', { mutat: ['mag', 'f', 'F'] }), sor('amber', '•', `${mo} = 65 cm`), lev('egy oldallap', `${tort('66 · 65', 2)}`, 'háromszög'), lev('', '2145 cm²')] },
+      { say: 'A felszín 66 a négyzeten plusz 4-szer 2145. Ez 4356 plusz 8580, az 12 936 négyzetcenti.', show: [lev('A', `${N(66)} + 4 · 2145`, 'alaplap + 4 oldallap', { uj: true }), lev('', '4356 + 8580'), valasz('A = <b>12 936 cm²</b>')] },
       { say: 'Az oldallap magassága 2 pont, egy oldallap területe 1, a felszín 2 pont. A tipikus hiba: a 33 helyett 66-tal írják fel a Pitagorasz-tételt. A magasság a négyzet közepébe érkezik!',
         show: [telj(pontok(`${mo}: 2 + egy oldallap: 1 + felszín: 2`)), telj(jegyzet('A befogó az alapél <b>fele</b>, mert a magasság talppontja középen van!'))] },
     ] },
-    // 6
+    // 7
     { kicker: '3. feladat', title: 'Vászon a sátorhoz', steps: [
       KARTYA('A harmadik gyakorló feladat. Egy kúp alakú indiánsátor alapkörének átmérője 6, a magassága 4 méter. a) Hány négyzetméter vászon kell hozzá, ha a varrás miatt 10 százalékkal többet kell venni? Alja nincs a sátornak. b) Hány köbméter levegő van a sátorban?',
         3, 2, GY, undefined, 'Egy forgáskúp alakú indiánsátor alapkörének átmérője 6 m, magassága 4 m. A sátornak nincs alja.\na) Hány négyzetméter vásznat kell venni, ha a varrás miatt 10%-kal több kell a sátor palástjának területénél?\nb) Hány köbméter levegő van a sátorban?'),
     ] },
-    // 7
+    // 8
     { kicker: '3. feladat', title: '3. megoldás: csak a palást kell', steps: [
       { say: 'Átmérőt adtak meg, a sugár tehát 3 méter. A sátornak nincs alja, ezért csak a palást kell, ahhoz pedig az alkotó.', show: [TR('k', F3, 'kúp alakú sátor, átmérője 6, magassága 4 méter', 480), OTLET('r = 6 : 2 = 3 m,   kell: a')] },
-      { say: 'Az alkotó gyök 9 plusz 16, az 5 méter.', show: [cs('k', { mutat: ['h'] }), sor('red', '1', `a = √(${N(3)} + ${N(4)}) = 5 m`)] },
-      { say: 'A palást r pí a, tehát 15 pí, körülbelül 47,1 négyzetméter.', show: sor('blue', '2', 'rπa = 3 · 5 · π = 15π ≈ 47,1 m²') },
-      { say: '10 százalékkal több: szorozd meg 1,1-del! 51,8 négyzetméter.', show: valasz('a) 15π · 1,1 ≈ <b>51,8 m²</b>') },
-      { say: 'A térfogat 9 pí-szer 4 per 3, az 12 pí, körülbelül 37,7 köbméter.', show: valasz(`b) V = ${tort('9π · 4', 3)} = 12π ≈ <b>37,7 m³</b>`) },
+      { say: 'Az alkotó négyzete 9 plusz 16, az 25. Az alkotó 5 méter.', show: [cs('k', { mutat: ['h'] }), lev(N('a'), `${N(3)} + ${N(4)} = 25`, '√'), lev('a', '5 m')] },
+      { say: 'A palást r pí a, tehát 15 pí, körülbelül 47,1 négyzetméter.', show: [lev('palást', '3 · π · 5', 'rπa', { uj: true }), lev('', '15π ≈ 47,1 m²', '· 1,1')] },
+      { say: '10 százalékkal több: szorozd meg 1,1-del! 51,8 négyzetméter.', show: valasz('a) ≈ <b>51,8 m²</b>') },
+      { say: 'A térfogat 9 pí-szer 4 per 3, az 12 pí, körülbelül 37,7 köbméter.', show: [lev('V', tort(`${N(3)}π · 4`, 3), tort(`${N('r')}π · m`, 3), { uj: true }), lev('', '12π'), valasz('b) ≈ <b>37,7 m³</b>')] },
       { say: 'A tipikus hiba: a 6-ot sugárnak nézik, vagy hozzáadják a talaj területét is.', show: telj(jegyzet('Sugár vagy átmérő?   Van alja vagy nincs?   Mindig ezzel kezdd!')) },
     ] },
-    // 8
+    // 9
     { kicker: '4. feladat', title: 'Forgatás a koordináta-rendszerben', steps: [
       KARTYA('A negyedik egészen friss, 2026 októberéből való, 6 pontért. Az ABO háromszög csúcsai A 8; 0, B 0; 6 és az origó. A C 0; 3 ponton át párhuzamost húzunk az x tengellyel, ez az AB szakaszt D-ben metszi. Az OADC derékszögű trapézt megforgatjuk az x tengely körül. Mekkora a kapott test térfogata?',
-        4, 2, '2026. október · II. rész, 16. d)', 6, `Az ABO háromszög csúcsai a koordináta-rendszerben: ${nt('A(8; 0)')}, ${nt('B(0; 6)')}, az O csúcs pedig az origó. […]\nA ${nt('C(0; 3)')} ponton keresztül párhuzamost húzunk az x tengellyel. Ez az egyenes az AB szakaszt a D pontban metszi. Az OADC derékszögű trapézt megforgatjuk az x tengely körül.\nd) Számítsa ki az így kapott forgástest térfogatát!`),
+        4, 2, '2026. október · II. rész, 16. d)', 6, `Az ABO háromszög csúcsai a koordináta-rendszerben: ${'A(8; 0)'}, ${'B(0; 6)'}, az O csúcs pedig az origó. […]\nA ${'C(0; 3)'} ponton keresztül párhuzamost húzunk az x tengellyel. Ez az egyenes az AB szakaszt a D pontban metszi. Az OADC derékszögű trapézt megforgatjuk az x tengely körül.\nd) Számítsa ki az így kapott forgástest térfogatát!`),
     ] },
-    // 9
+    // 10
     { kicker: '4. feladat', title: '4. megoldás: milyen test keletkezik?', steps: [
       { say: 'Rajzold le a trapézt! A CD párhuzamos az OA-val, és a C az OB felezőpontja. Ezért CD középvonal, a hossza 8 fele, 4.',
         show: [TR('s', F4, 'az ABO háromszög a koordináta-rendszerben, C(0; 3)', 500), cs('s', { mutat: ['tr'] }), sor('blue', '1', 'CD középvonal: 8 : 2 = 4')] },
       { say: 'Az x tengely körül forog! A CD szakasz 3 távolságra marad a tengelytől: ez egy hengert ad. A DA ferde szakasz egy kúpot.',
         show: [cs('s', { mutat: ['ket'] }), TR('t', F4t, 'a forgástest: henger és kúp közös tengellyel', 500), OTLET('henger + kúp, közös sugár: 3')] },
-      { say: 'A henger sugara 3, a magassága 4. A térfogata 9-szer 4 pí, az 36 pí.', show: sor('purple', '2', `V<sub>henger</sub> = ${N(3)}π · 4 = 36π`) },
-      { say: 'A kúp magassága 8 mínusz 4, szintén 4. A térfogata 9-szer 4 pí per 3, az 12 pí.', show: sor('red', '3', `V<sub>kúp</sub> = ${tort(`${N(3)}π · 4`, 3)} = 12π`) },
-      { say: 'Összesen 48 pí, körülbelül 151 térfogategység.', show: valasz('V = 36π + 12π = 48π ≈ <b>151</b>') },
+      { say: 'A henger sugara 3, a magassága 4. A térfogata 9-szer 4 pí, az 36 pí.', show: [lev('V<sub>henger</sub>', `${N(3)}π · 4`, `${N('r')}π · m`), lev('', '36π')] },
+      { say: 'A kúp magassága 8 mínusz 4, szintén 4. A térfogata 9-szer 4 pí per 3, az 12 pí.', show: [lev('V<sub>kúp</sub>', tort(`${N(3)}π · 4`, 3), 'm = 8 − 4 = 4', { uj: true }), lev('', '12π')] },
+      { say: 'Összesen 48 pí, körülbelül 151 térfogategység.', show: [lev('V', '36π + 12π = 48π', '', { uj: true }), valasz('V ≈ <b>151</b>')] },
       { say: 'Hat lépés, hat pont: a test felismerése, a középvonal, a két térfogat a magasságokkal, és az összeg. A tipikus hiba: csonka kúpnak nézik, mert trapéz forog. Az csak akkor jönne ki, ha a merőleges szár körül forgatnád!',
         show: telj(jegyzet('Trapéz, de nem csonka kúp: a <b>hosszabb alapja</b> körül forog!')) },
     ] },
-    // 10
+    // 11
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: tölcsér félkörből', steps: [
       { say: 'És itt a videó eleji kérdés! A félkör sugara legyen R. Amikor összeragasztod, ez lesz a kúp alkotója.', show: [TR('f', FF, 'félkör alakú papírlap, sugara R', 440), sor('red', '1', 'alkotó: a = R')] },
-      { say: 'A félkör íve R pí. Ez veszi körül a kúp nyílását, tehát 2 r pí egyenlő R pí.', show: [cs('f', { mutat: ['i'] }), sor('green', '2', '2rπ = Rπ')] },
-      { say: 'Ebből a nyílás átmérője, a 2 r, éppen R.', show: sor('green', '3', 'a nyílás átmérője: 2r = R') },
-      { say: 'Oldalról nézve a tölcsér egy háromszög. Két szára R, az alapja is R. Ez szabályos háromszög!', show: [TR('h', FFh, 'a tölcsér tengelymetszete: háromszög', 440), cs('h', { mutat: ['at'] }), sor('purple', '4', 'mindhárom oldal R: szabályos')] },
+      { say: 'A félkör íve R pí. Ez veszi körül a kúp nyílását, tehát 2 r pí egyenlő R pí.', show: [cs('f', { mutat: ['i'] }), lev('2rπ', 'Rπ', ': π')] },
+      { say: 'Osztunk pível. A nyílás átmérője, a 2 r, éppen R.', show: lev('2r', 'R', 'a nyílás átmérője') },
+      { say: 'Oldalról nézve a tölcsér egy háromszög. Két szára R, az alapja is R. Ez szabályos háromszög!', show: [TR('h', FFh, 'a tölcsér tengelymetszete: háromszög', 440), cs('h', { mutat: ['at'] }), sor('purple', '2', 'mindhárom oldal R: szabályos')] },
       { say: 'A tölcsér tehát pontosan 60 fokos szögben nyílik, és ez a papír méretétől nem függ.', show: [cs('h', { mutat: ['sz'] }), valasz('<b>60°</b>, bármekkora a papír')] },
     ] },
-    // 11
+    // 12
     { kicker: '5. feladat', title: 'Papírtölcsér szörpnek', steps: [
       KARTYA('Az ötödik gyakorló feladat. Egy 12 centi sugarú, 240 fokos körcikkből tölcsért készítünk. a) Milyen széles és milyen mély a tölcsér? b) Hány deciliter fér bele? c) Mekkora szöget zár be a tölcsér alkotója a nyílás síkjával?',
         5, 2, GY, undefined, 'Egy 12 cm sugarú, 240°-os középponti szögű körcikkből kúp alakú papírtölcsért ragasztunk.\na) Mekkora a tölcsér nyílásának átmérője, és milyen mély a tölcsér?\nb) Hány deciliter fér bele?\nc) Mekkora szöget zár be a tölcsér alkotója a nyílás síkjával?'),
     ] },
-    // 12
+    // 13
     { kicker: '5. feladat', title: '5. megoldás: a papír sugara az alkotó', steps: [
       { say: 'A papír sugara az alkotó: a egyenlő 12. A 240 fok a teljes kör kétharmada, ezért a sugár 12-ször kétharmad, az 8. A nyílás átmérője 16 centi.',
-        show: [TR('c', F5, 'körcikk, sugara 12, szöge 240 fok', 380), sor('green', '1', `r = 12 · ${tort('240°', '360°')} = 8 cm   ⟶   átmérő: 16 cm`)] },
-      { say: 'A mélység Pitagorasszal gyök 144 mínusz 64, vagyis gyök 80, körülbelül 8,94 centi.',
-        show: [TR('k', F5k, 'a tölcsér: kúp a csúcsával lefelé', 380), cs('k', { mutat: ['h'] }), sor('purple', '2', `m = √(${N(12)} − ${N(8)}) = √80 ≈ 8,94 cm`)] },
+        show: [TR('c', F5, 'körcikk, sugara 12, szöge 240 fok', 380), lev('r', `12 · ${tort('240°', '360°')} = 8 cm`), lev('átmérő', '2 · 8 = <b>16 cm</b>')] },
+      { say: 'A mélység Pitagorasszal: 144 mínusz 64, az 80. Ennek a gyöke körülbelül 8,94 centi.',
+        show: [TR('k', F5k, 'a tölcsér: kúp a csúcsával lefelé', 380), cs('k', { mutat: ['h'] }), lev(N('m'), `${N(12)} − ${N(8)} = 80`, '√', { uj: true }), lev('m', '√80 ≈ <b>8,94 cm</b>')] },
       { say: 'A térfogat 64 pí-szer gyök 80 per 3, körülbelül 599,5 köbcenti. Az 0,6 liter, vagyis nagyjából 6 deciliter.',
-        show: sor('blue', '3', `V = ${tort('64π · √80', 3)} ≈ 599,5 cm³ ≈ 6 dl`) },
-      { say: 'A szög a derékszögű háromszögből: a koszinusza 8 per 12, a szög körülbelül 48,2 fok.', show: [cs('k', { mutat: ['sz'] }), sor('amber', '4', `cos α = ${tort(8, 12)}   ⟶   α ≈ 48,2°`)] },
+        show: [lev('V', tort(`${N(8)}π · √80`, 3), tort(`${N('r')}π · m`, 3), { uj: true }), lev('', '599,5 cm³ ≈ <b>6 dl</b>', '', { jel: '≈' })] },
+      { say: 'A szög a derékszögű háromszögből: a koszinusza 8 per 12, a szög körülbelül 48,2 fok.', show: [cs('k', { mutat: ['sz'] }), lev('cos α', `${tort(8, 12)} ≈ 0,6667`, 'r : a', { uj: true }), lev('α', '<b>48,2°</b>', '', { jel: '≈' })] },
       { say: 'A válasz: 16 centi széles, 8,94 centi mély, körülbelül 6 deciliter, és 48,2 fok.', show: telj(valasz('a) <b>16 cm</b>, <b>8,94 cm</b>      b) ≈ <b>6 dl</b>      c) ≈ <b>48,2°</b>')) },
       { say: 'Mértékegység-ellenőrzés: 1 deciliter az 100 köbcenti. A térfogatnál a gyök 80-nal számolj tovább, ne a kerekített 8,94-dal!', show: telj(ME('1 dl = 100 cm³;   gyökkel számolj tovább, a végén kerekíts!')) },
     ] },
-    // 13
+    // 14
     { kicker: '6. feladat', title: 'Trapéz a szimmetriatengelye körül', steps: [
       KARTYA('A hatodik 2023 májusából, 4 pontért. Az ABCD trapéz AB alapja 24 centi, a többi oldala 12 centi. A trapézt megforgatjuk a szimmetriatengelye körül. Számítsd ki a keletkező forgástest térfogatát!',
         6, 2, '2023. május · II. rész, 17. c)', 4, 'Az ABCD trapéz AB alapja 24 cm, a többi oldala 12 cm hosszú. […]\nA trapézt megforgatjuk a szimmetriatengelye körül.\nc) Számítsa ki a keletkező forgástest térfogatát!'),
     ] },
-    // 14
+    // 15
     { kicker: '6. feladat', title: '6. megoldás: ez már csonka kúp', steps: [
       { say: 'A szimmetriatengely az alapok felezőpontján megy át. Az alapok fele írja le a két kört: a sugarak 12 és 6.', show: [TR('s', F6, 'húrtrapéz: alapjai 24 és 12, szárai 12', 440), sor('blue', '1', 'csonka kúp:   R = 12,   r = 6 cm')] },
-      { say: 'A magassághoz a szélső derékszögű háromszög kell: az átfogója 12, a vízszintes befogója 12 mínusz 6, vagyis 6.',
-        show: [cs('s', { mutat: ['h'] }), sor('amber', '2', `m = √(${N(12)} − ${N(6)}) = √108 ≈ 10,4 cm`)] },
-      { say: 'A csonka kúp térfogata gyök 108 pí per 3, szorozva 144 plusz 72 plusz 36-tal.', show: [TR('t', F6t, 'a forgástest: csonka kúp', 440), cs('t', { mutat: ['s', 'm'] }), sor('purple', '3', `V = ${tort('√108 · π', 3)} · (${N(12)} + 12 · 6 + ${N(6)})`)] },
+      { say: 'A magassághoz a szélső derékszögű háromszög kell: az átfogója 12, a vízszintes befogója 12 mínusz 6, vagyis 6. A magasság négyzete 144 mínusz 36, az 108, a gyöke körülbelül 10,4 centi.',
+        show: [cs('s', { mutat: ['h'] }), lev(N('m'), `${N(12)} − ${N(6)}`, 'Pitagorasz-tétel'), lev('', '144 − 36 = 108', '√'), lev('m', '√108 ≈ 10,4 cm')] },
+      { say: 'A csonka kúp térfogata gyök 108 pí per 3, szorozva 144 plusz 72 plusz 36-tal, vagyis 252-vel.', show: [TR('t', F6t, 'a forgástest: csonka kúp', 440), cs('t', { mutat: ['s', 'm'] }), lev('V', `${tort('√108 · π', 3)} · (${N(12)} + 12 · 6 + ${N(6)})`, '', { uj: true }), lev('', `${tort('√108 · π', 3)} · 252`)] },
       { say: 'Ez körülbelül 2742 köbcenti.', show: valasz('V ≈ <b>2742 cm³</b>') },
       { say: 'A test és a sugarak 1 pont, a magasság 1, a térfogat 2 pont. A tipikus hiba: a 24-et és a 12-t írják sugárnak, mert azok az alapok. Akkor négyszeres térfogat jön ki.',
         show: [telj(pontok('test és sugarak: 1 + magasság: 1 + térfogat: 2')), telj(jegyzet('24 és 12 az <b>átmérők</b>! A sugár az alapok fele.'))] },
     ] },
-    // 15
+    // 16
     { kicker: '7. feladat', title: 'Virágláda föld nélkül', steps: [
       KARTYA('A hetedik gyakorló feladat. Egy felül nyitott virágláda szabályos négyoldalú csonkagúla alakú. Az alsó négyzet oldala 30, a felsőé 50, a mélysége 24 centi. a) Hány liter föld fér bele? b) Hány négyzetcenti lemez kell az elkészítéséhez?',
         7, 2, GY, undefined, 'Egy felül nyitott virágláda szabályos négyoldalú csonkagúla alakú. Az alsó négyzet oldala 30 cm, a felsőé 50 cm, a láda mélysége 24 cm.\na) Hány liter föld fér a ládába?\nb) Hány négyzetcentiméter lemez kell az elkészítéséhez? (A lemez vastagsága elhanyagolható.)'),
     ] },
-    // 16
+    // 17
     { kicker: '7. feladat', title: '7. megoldás: két alap, négy trapéz', steps: [
       { say: 'A két alap 900 és 2500, a szorzatuk gyöke 30-szor 50, vagyis 1500. A térfogat 24 per 3, szorozva az összegükkel: 8-szor 4900, az 39 200 köbcenti.',
-        show: [TR('l', F7, 'csonkagúla alakú láda, lent 30, fent 50 centi', 460), sor('purple', '1', `V = ${tort(24, 3)} · (900 + 1500 + 2500)<br>= 8 · 4900 = 39 200 cm³`)] },
+        show: [TR('l', F7, 'csonkagúla alakú láda, lent 30, fent 50 centi', 460), lev('V', `${tort(24, 3)} · (900 + 1500 + 2500)`), lev('', '8 · 4900'), lev('', '39 200 cm³', ': 1000')] },
       { say: 'Osztva ezerrel 39,2 köbdeciméter, tehát 39,2 liter.', show: valasz('a) <b>39,2 liter</b>') },
-      { say: 'A lemezhez az oldallap magassága kell. A metszeten a befogók 24 és 50 mínusz 30 fele, vagyis 10. Az átfogó 26 centi.',
-        show: [cs('l', { mutat: ['mo'] }), TR('s', F7s, 'a láda metszete: húrtrapéz', 460), cs('s', { mutat: ['h'] }), sor('amber', '2', `${mo} = √(${N(24)} + ${N(10)}) = 26 cm`)] },
-      { say: 'Egy oldallap trapéz: 30 plusz 50 per 2, szorozva 26-tal, az 1040. Négy ilyen van, és csak egy négyzet, a 900-as alj.',
-        show: sor('blue', '3', `egy oldallap: ${tort('30 + 50', 2)} · 26 = 1040 cm²`) },
-      { say: 'Összesen 900 plusz 4160, az 5060 négyzetcenti.', show: valasz('b) 900 + 4 · 1040 = <b>5060 cm²</b>') },
-      { say: 'A tipikus hiba: 24-gyel számolják a trapéz területét, vagy hozzáadják a 2500-as tetőt is.', show: telj(jegyzet('A ferde oldal magassága 26, nem 24!   Felül nyitott: a 2500 nem kell.')) },
-    ] },
-    // 17
-    { kicker: '8. feladat', title: 'Mekkora a Badacsony?', steps: [
-      KARTYA('A nyolcadik 2024 októberéből, 5 pontért. A Badacsony hegy közelíthető egy csonka kúppal. Az alapkör kerülete 11 kilométer, a fedőkör sugara 0,6 kilométer, a magassága 330 méter. Igaz-e, hogy a hegy térfogata nagyobb, mint 1,5 köbkilométer?',
-        8, 3, '2024. október · II. rész, 18. c)', 5, `A Badacsony hegy térfogatának becsléséhez a hegy közelíthető egy olyan csonkakúppal, melynek alapköre 11 km kerületű, fedőkörének sugara 0,6 km, magassága pedig 330 méter.\nc) Igaz-e, hogy (a becslés alapján) a hegy térfogata nagyobb, mint ${nt('1,5 km³')}?`),
     ] },
     // 18
+    { kicker: '7. feladat', title: '7. megoldás: a lemez', steps: [
+      { say: 'A lemezhez az oldallap magassága kell. A metszeten a befogók 24 és 50 mínusz 30 fele, vagyis 10. A négyzetösszeg 576 plusz 100, az 676. Az átfogó 26 centi.',
+        show: [TR('l2', F7, 'csonkagúla alakú láda, lent 30, fent 50 centi', 460), cs('l2', { mutat: ['mo'] }), TR('s', F7s, 'a láda metszete: húrtrapéz', 460), cs('s', { mutat: ['h'] }), lev(`${mo}²`, `${N(24)} + ${N(10)} = 676`, '√'), lev(mo, '26 cm')] },
+      { say: 'Egy oldallap trapéz: 30 plusz 50 per 2, szorozva 26-tal, az 1040. Négy ilyen van, és csak egy négyzet, a 900-as alj.',
+        show: lev('egy oldallap', `${tort('30 + 50', 2)} · 26 = 1040 cm²`) },
+      { say: 'Összesen 900 plusz 4160, az 5060 négyzetcenti.', show: [lev('lemez', '900 + 4 · 1040', 'alj + 4 oldallap', { uj: true }), lev('', '900 + 4160'), valasz('b) <b>5060 cm²</b>')] },
+      { say: 'A tipikus hiba: 24-gyel számolják a trapéz területét, vagy hozzáadják a 2500-as tetőt is.', show: telj(jegyzet('A ferde oldal magassága 26, nem 24!   Felül nyitott: a 2500 nem kell.')) },
+    ] },
+    // 19
+    { kicker: '8. feladat', title: 'Mekkora a Badacsony?', steps: [
+      KARTYA('A nyolcadik 2024 októberéből, 5 pontért. A Badacsony hegy közelíthető egy csonka kúppal. Az alapkör kerülete 11 kilométer, a fedőkör sugara 0,6 kilométer, a magassága 330 méter. Igaz-e, hogy a hegy térfogata nagyobb, mint 1,5 köbkilométer?',
+        8, 3, '2024. október · II. rész, 18. c)', 5, `A Badacsony hegy térfogatának becsléséhez a hegy közelíthető egy olyan csonkakúppal, melynek alapköre 11 km kerületű, fedőkörének sugara 0,6 km, magassága pedig 330 méter.\nc) Igaz-e, hogy (a becslés alapján) a hegy térfogata nagyobb, mint ${'1,5 km³'}?`),
+    ] },
+    // 20
     { kicker: '8. feladat', title: '8. megoldás: kerületből sugár', steps: [
       { say: 'Itt két csapda is van. A kerületet adták meg, nem a sugarat, és keverednek a méterek a kilométerekkel. Számoljunk végig kilométerben!',
         show: [TR('h', F8, 'a hegy vázlata: csonka kúp', 540), OTLET('minden km-ben: 330 m = 0,33 km')] },
-      { say: 'A kerület 2 R pí, ez 11. A sugár 11 per 2 pí, körülbelül 1,751 kilométer.', show: [cs('h', { mutat: ['s', 'm'] }), sor('green', '1', `R = ${tort(11, '2π')} ≈ 1,751 km`)] },
+      { say: 'A kerület 2 R pí, ez 11. Osztunk 2 pível: a sugár 11 per 2 pí, körülbelül 1,751 kilométer.', show: [cs('h', { mutat: ['s', 'm'] }), lev('2Rπ', '11', ': 2π'), lev('R', `${tort(11, '2π')} ≈ 1,751 km`)] },
       { say: 'Írd be a képletbe: 0,33 pí per 3, szorozva 1,751 négyzet plusz 1,751-szer 0,6 plusz 0,6 négyzettel.',
-        show: sor('purple', '2', `V ≈ ${tort('0,33π', 3)} · (${N('1,751')} + 1,751 · 0,6 + ${N('0,6')})`) },
-      { say: 'Ez körülbelül 1,547 köbkilométer.', show: sor('purple', '3', 'V ≈ 1,547 km³ &gt; 1,5 km³') },
+        show: lev('V', `${tort('0,33π', 3)} · (${N('1,751')} + 1,751 · 0,6 + ${N('0,6')})`, '', { jel: '≈', uj: true }) },
+      { say: 'Ez körülbelül 1,547 köbkilométer.', show: lev('', '1,547 km³ &gt; 1,5 km³', '', { jel: '≈' }) },
       { say: 'A becslés szerint tehát az állítás igaz.', show: valasz('V ≈ <b>1,55 km³</b>, az állítás <b>igaz</b>') },
     ] },
-    // 19
+    // 21
     { kicker: '8. feladat', title: '8. feladat: mértékegység és pontozás', steps: [
       { say: 'Az útmutató méterben számol: 1751, 600 és 330 méterrel. Így 1 milliárd 547 millió köbméter jön ki.', show: sor('blue', '1', 'méterben: V ≈ 1 547 000 000 m³') },
       { say: 'Hány köbméter egy köbkilométer? 1000-szer 1000-szer 1000, vagyis egymilliárd. Tehát ez is 1,547 köbkilométer.', show: ME('1 km³ = 1000 · 1000 · 1000 m³ = 1 000 000 000 m³') },
@@ -224,7 +231,7 @@ module.exports = alatta({
       { say: 'A tipikus hiba: ezerrel osztanak egymilliárd helyett. Ha 1,5 millió köbkilométeres hegyet kapsz, az gyanús: az már kontinensnyi lenne!', show: jegyzet('Térfogatnál az átváltás is köbösödik: nem 1000, hanem 1000<sup>3</sup>!') },
       { say: 'Ha igaz-hamis kérdést kapsz, ne felejtsd el a végén leírni, hogy igaz!', show: eredmeny('A válasz mondata is pontot ér!') },
     ] },
-    // 20
+    // 22
     { kicker: 'Vizsgatipp', title: 'Mire figyelj?', steps: [
       { say: 'Nézzük, mit tanultunk! Az első lépés: rajz, és rajta a derékszögű háromszög.', show: sor('blue', '1', `először rajz: hol a derékszögű háromszög? (${mo}, a, m)`) },
       { say: 'A második: sugár, átmérő vagy kerület az adat? Mindhármat láttad ma.', show: sor('red', '2', 'az adat: sugár, átmérő vagy kerület?') },
@@ -233,7 +240,7 @@ module.exports = alatta({
       { say: 'Van még néhány hivatalos feladat ebben a témában. A 2. feladat gúlájából készült csonkagúlát és a 2020 októberi acélszöget a 14.4-es feladatvideóban nézzük meg. A 2022 májusi, csonka kúp alakú edényt pedig próbáld ki egyedül!',
         show: sor('indigo', '↺', 'A 14.4-es feladatvideóban: 2021. október 14. b), 2020. október 18. b)<br>Gyakorlásra: 2022. május 17. a)–b)') },
     ] },
-    // 21
+    // 23
     { kicker: 'Zárás', title: 'Összegzés és házi kihívás', steps: [
       { say: 'Ügyes voltál: öt érettségi feladat, 23 pont! Jöjjön a házi kihívás. Egy kúp sugara 6, a magassága 8 centi. A csúcsától 4 centire, az alappal párhuzamosan elvágjuk. Mekkora a keletkező csonka kúp térfogata, és mekkora a palástja?',
         show: { t: 'feladat', cim: '🏠 Házi kihívás', n: 0, szint: 2, forras: GY, html: 'Egy forgáskúp alapkörének sugara 6 cm, magassága 8 cm. A kúpot a csúcsától 4 cm távolságra, az alaplappal párhuzamosan elvágjuk.\nMekkora a keletkező csonka kúp térfogata és palástjának területe?' } },

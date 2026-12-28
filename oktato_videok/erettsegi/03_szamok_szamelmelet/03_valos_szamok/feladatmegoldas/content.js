@@ -1,7 +1,7 @@
 // Érettségi · 3. Számok és számelmélet · 3.3 Tizedes törtek, irracionális számok, abszolútérték · FELADATMEGOLDÁS (középszint)
 // Hivatalos (OH) érettségi feladatok (a tananyagvideó végéről áthelyezve): 2020. máj. 8. és 9., 2022. máj. 3., 2026. máj. 10. – 9 pont,
-// a pontozás a javítási-értékelési útmutatókból; mellettük saját gyakorló feladatok. Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 15.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, cs, tort, SZUNET } = require('../../../../engine/elemek');
+// a pontozás a javítási-értékelési útmutatókból; mellettük saját gyakorló feladatok. Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17.
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, cs, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const telj = (e) => ({ ...e, teljes: true });
@@ -11,7 +11,7 @@ const VONAL = (id, from, to, big, o) => ({ t: 'szamegyenes', id, from, to, h: 30
 // egy feladat két dián: az elsőn a kártya és a megállás, a másodikon a megoldás
 const ket = (d) => [{ ...d, steps: [d.steps[0]] }, { kicker: d.kicker, title: d.title + ' – megoldás', steps: d.steps.slice(1) }];
 const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
-  show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
+  show: [telj(feladat(n, szint, forras, pont, html)), telj({ ...SZUNET().show, eltunik: true })] });
 // az 5/7 szakaszának jegyei a 97–102. helyen (kulcs: b0 … b5)
 const JEGYEK = A.svg(570, 190, ['7', '1', '4', '2', '8', '5'].map((c, i) => A.resz('b' + i, `<rect data-sz="" x="${8 + i * 92}" y="10" width="80" height="100" rx="14" fill="#fff" stroke="${A.VON}" stroke-width="5"/>`
   + A.tx(48 + i * 92, 62, c, 64)) + A.tx(48 + i * 92, 150, (97 + i) + '.', 34, { c: '#5a6788' })).join(''));
@@ -51,9 +51,9 @@ module.exports = {
     { kicker: '2. feladat', title: '10-zel kisebb az ellentettjénél', steps: [
       KARTYA('A második szintén 2 pontos: melyik az a szám, amely 10-zel kisebb az ellentettjénél?', 2, 1, '2022. május · I. rész, 3. feladat', 2, 'Melyik az a szám, amely 10-zel kisebb az ellentettjénél?'),
       { say: 'Legyen a szám x. Az ellentettje mínusz x. A szám 10-zel kisebb ennél, tehát x egyenlő mínusz x mínusz 10.',
-        show: sor('blue', '1', 'x = −x − 10') },
-      { say: 'Rendezve: 2x egyenlő mínusz 10, vagyis x mínusz 5.',
-        show: sor('blue', '2', '2x = −10   ⟶   x = −5') },
+        show: lev('x', '−x − 10', '+ x') },
+      { say: 'Mindkét oldalhoz hozzáadok x-et: 2x egyenlő mínusz 10.', show: lev('2x', '−10', ': 2') },
+      { say: 'Osztok 2-vel: x egyenlő mínusz 5.', show: lev('x', '−5') },
       { say: 'Ellenőrzés: a mínusz 5 ellentettje 5, és 5 mínusz 10 tényleg mínusz 5.',
         show: valasz('x = <b>−5</b>      ellenőrzés: 5 − 10 = −5 ✓') },
       { say: 'A tipikus hiba: az ellentettet a reciprokkal összekeverni. Az ellentett az előjelváltás!',
@@ -91,21 +91,23 @@ module.exports = {
         show: sor('green', '3', `${tort('21', '28')} = ${tort('3', '4')}   ⟶   0,75`, 'Véges') },
       { say: 'A tipikus hiba itt is az, hogy valaki egyszerűsítés előtt dönt.', show: jegyzet('Előbb egyszerűsíts, utána nézd a nevezőt!') },
     ] },
-    // 7
-    { kicker: '6. feladat', title: 'Szakaszos tizedes tört törtként', steps: [
+    // 7–8
+    ...ket({ kicker: '6. feladat', title: 'Szakaszos tizedes tört törtként', steps: [
       KARTYA('Írd fel két egész szám hányadosaként a 0,4 szakaszost és a 0,27 szakaszost!', 6, 2, GY, null,
         `Írja fel két egész szám hányadosaként!\na) 0,${SZ('4')}      b) 0,${SZ('27')}`),
-      { say: 'Legyen x a 0,444 és így tovább. Tízszerese 4,444 és így tovább. A kettő farka ugyanaz.',
-        show: sor('blue', '1', `x = 0,444…      10x = 4,444…`) },
-      { say: 'Kivonva a farok kiesik: 9x egyenlő 4, tehát x négykilenced.',
-        show: valasz(`a)   10x − x = 4   ⟶   x = <b>${tort('4', '9')}</b>`) },
-      { say: 'A 0,27 szakaszosnál a szakasz két jegyű, ezért 100-zal szorzunk: 100x egyenlő 27,27 és így tovább. Kivonva 99x egyenlő 27.',
-        show: sor('blue', '2', `100x = 27,2727…   ⟶   99x = 27`) },
-      { say: 'x egyenlő 27 per 99, ez egyszerűsítve három tizenegyed.',
-        show: valasz(`b)   x = ${tort('27', '99')} = <b>${tort('3', '11')}</b>`) },
+      { say: 'Az a) rész: legyen x a 0,444 és így tovább. Mindkét oldalt megszorzom 10-zel: 10x egyenlő 4,444 és így tovább. A tizedesvessző utáni rész ugyanaz maradt.',
+        show: [lev('x', '0,444…', '· 10'), lev('10x', '4,444…', '− x          (x = 0,444…)')] },
+      { say: 'Most kivonok x-et, vagyis 0,444-et és így tovább. A végtelen rész kiesik: 9x egyenlő 4. Osztok 9-cel: x egyenlő négykilenced.',
+        show: [lev('9x', '4', ': 9'), lev('x', tort('4', '9'))] },
+      { say: 'A b) részben a szakasz két jegyű, ezért 100-zal szorzok: 100x egyenlő 27,2727 és így tovább.',
+        show: [lev('x', '0,2727…', '· 100', { uj: true, tone: 'purple' }), lev('100x', '27,2727…', '− x          (x = 0,2727…)', { tone: 'purple' })] },
+      { say: 'Kivonok x-et: 99x egyenlő 27. Osztok 99-cel: x egyenlő 27 per 99. Ezt 9-cel egyszerűsítem: három tizenegyed.',
+        show: [lev('99x', '27', ': 99', { tone: 'purple' }), lev('x', `${tort('27', '99')} = ${tort('3', '11')}`, 'egyszerűsítés 9-cel', { tone: 'purple' })] },
+      { say: 'A két válasz: négykilenced és három tizenegyed.',
+        show: valasz(`a)   <b>${tort('4', '9')}</b>          b)   <b>${tort('3', '11')}</b>`) },
       { say: 'Ellenőrizd számológéppel: 3 osztva 11-gyel tényleg 0,2727.', show: jegyzet(`Ellenőrzés: 3 : 11 = 0,2727…  ✓   (A módszer részletesen: az emelt videóban.)`) },
-    ] },
-    // 8–9
+    ] }),
+    // 9–10
     ...ket({ kicker: '7. feladat', title: 'Gyökök a számegyenesen', steps: [
       KARTYA('Melyik két szomszédos egész szám között van a gyök 90, és melyik között a mínusz gyök 30? És melyik nagyobb: a 3-szor gyök 5 vagy a 7?', 7, 2, GY, null,
         'a) Melyik két szomszédos egész szám között van a <b>√90</b>, illetve a <b>−√30</b>?\nb) Melyik nagyobb: <b>3√5</b> vagy <b>7</b>?'),
@@ -122,21 +124,30 @@ module.exports = {
       { say: 'A 45 kisebb, mint a 49, tehát a 7 a nagyobb.',
         show: valasz('a) 9 &lt; √90 &lt; 10,   −6 &lt; −√30 &lt; −5      b) √45 &lt; √49, tehát <b>7 &gt; 3√5</b>') },
     ] }),
-    // 10–11
+    // 11–13
     ...ket({ kicker: '8. feladat', title: 'Abszolútértékes egyenlet és egyenlőtlenség', steps: [
       KARTYA('Oldd meg az x plusz 2 abszolútértéke egyenlő 7 egyenletet! És hány egész szám elégíti ki az x mínusz 1 abszolútértéke legfeljebb 3 egyenlőtlenséget?', 8, 2, GY, null,
         'a) Oldja meg az egyenletet:   |x + 2| = 7\nb) Hány egész szám elégíti ki az   |x − 1| ≤ 3   egyenlőtlenséget?'),
       { say: 'Az x plusz 2 az x mínusz mínusz 2. Tehát az x a mínusz 2-től 7 egységre van.',
-        show: [VONAL('e', -10, 7, [-9, -2, 5]), sor('blue', '1', '|x − (−2)| = 7   ⟺   x távolsága a −2-től: 7')] },
+        show: [VONAL('e', -10, 7, [-9, -2, 5], { h: 270, axisY: 185 }), sor('blue', '•', '|x − (−2)| = 7   ⟺   x távolsága a −2-től: 7')] },
       { say: 'Jobbra 7: 5. Balra 7: mínusz 9.',
-        show: [{ t: 'do', id: 'e', szakasz: [{ a: -2, b: 5, za: true, zb: true, tone: 'green', szint: 1 }, { a: -9, b: -2, za: true, zb: true, tone: 'purple', szint: 2 }] },
-          valasz('a)   x = <b>5</b>   vagy   x = <b>−9</b>')] },
-      { say: 'A b) részben: az x az 1-től legfeljebb 3 egységre van. Ez a mínusz 2-től a 4-ig tart, és most a végpontok is jók, mert legfeljebb.',
-        show: [VONAL('f', -4, 6, [-2, 1, 4]), { t: 'do', id: 'f', szakasz: [{ a: -2, b: 4, za: true, zb: true, tone: 'green', szint: 1 }] }, sor('green', '2', '|x − 1| ≤ 3   ⟺   −2 ≤ x ≤ 4')] },
+        show: [{ t: 'do', id: 'e', szakasz: [{ a: -2, b: 5, za: true, zb: true, tone: 'green', szint: 1 }, { a: -9, b: -2, za: true, zb: true, tone: 'purple', szint: 2 }] }] },
+      { say: 'Algebrával is megy, ez két egyenlet. Az első eset: x plusz 2 egyenlő 7. Kivonok 2-t: x egyenlő 5.',
+        show: [lev('x + 2', '7', '− 2          (1. eset)'), lev('x<sub>1</sub>', '5')] },
+      { say: 'A második eset: x plusz 2 egyenlő mínusz 7. Kivonok 2-t: x egyenlő mínusz 9.',
+        show: [lev('x + 2', '−7', '− 2          (2. eset)', { uj: true }), lev('x<sub>2</sub>', '−9')] },
+      { say: 'Ellenőrzés: 5 plusz 2 az 7, mínusz 9 plusz 2 az mínusz 7, és mindkettő abszolútértéke 7.',
+        show: valasz('a)   x = <b>5</b>   vagy   x = <b>−9</b>') },
+    ] }),
+    { kicker: '8. feladat', title: 'Az egyenlőtlenség – megoldás', steps: [
+      { say: 'A b) részben: az x mínusz 1 abszolútértéke legfeljebb 3. Vagyis az x az 1-től legfeljebb 3 egységre van, és most a végpontok is jók, mert legfeljebb.',
+        show: [sor('blue', '•', '|x − 1| ≤ 3   ⟺   x távolsága az 1-től legfeljebb 3'), VONAL('f', -4, 6, [-2, 1, 4]), { t: 'do', id: 'f', szakasz: [{ a: -2, b: 4, za: true, zb: true, tone: 'green', szint: 1 }] }] },
+      { say: 'Algebrával: az x mínusz 1 mínusz 3 és 3 között van. Mindhárom részhez hozzáadok 1-et: x mínusz 2 és 4 között van, a végpontokkal együtt.',
+        show: [lev('−3 ≤ x − 1', '3', '+ 1', { jel: '≤' }), lev('−2 ≤ x', '4', null, { jel: '≤' })] },
       { say: 'Az egészek: mínusz 2, mínusz 1, 0, 1, 2, 3, 4. Ez 7 darab.',
         show: valasz('b)   −2, −1, 0, 1, 2, 3, 4   ⟶   <b>7</b> egész szám') },
-    ] }),
-    // 12–13
+    ] },
+    // 14–15
     ...ket({ kicker: '9. feladat', title: 'A videó eleji fejtörő: az 5/7 századik jegye', steps: [
       KARTYA('És itt a videó eleji kérdés, 3 pontért! Az öthetedről tudjuk, hogy 0,714285 szakaszos tizedes tört. Mi a tizedesvessző utáni századik jegy? Az indoklás is kell!', 9, 3, '2020. május · I. rész, 9. feladat', 3,
         `Tudjuk, hogy az ${tort('5', '7')} = 0,${SZ('714285')} végtelen szakaszos tizedes tört. Adja meg a tizedesvessző utáni <b>századik</b> számjegyet! Válaszát indokolja!`),
@@ -149,14 +160,14 @@ module.exports = {
       { say: 'A pontozás: 1 pont, hogy a szakasz 6 jegyű, 1 pont a maradékos osztásért, és 1 pont a válaszért. Ha a maradék 0 lenne, a szakasz utolsó jegye jönne, nem az első!',
         show: telj(pontok('szakaszhossz 6: 1 + 100 = 6 · 16 + 4: 1 + a 100. jegy a 2: 1')) },
     ] }),
-    // 14
+    // 16
     { kicker: 'Vizsgatipp', title: 'Mire figyelj?', steps: [
       { say: 'Nézzük, mit tanultunk! Az abszolútérték távolság: rajzold fel a számegyenesre.', show: sor('blue', '1', '|x − a| = távolság az a-tól   ⟶   számegyenes') },
       { say: 'A nulla is egész szám, és a nulla abszolútértéke 0. Ne hagyd ki!', show: sor('red', '2', 'a 0-t ne hagyd ki!') },
       { say: 'Véges vagy szakaszos: előbb egyszerűsíts, aztán nézd a nevezőt.', show: sor('green', '3', 'egyszerűsítés után csak 2 és 5 ⟶ véges') },
       { say: 'Gyök helye: a szomszédos négyzetszámok közé zárod. Szakaszos jegyeknél pedig maradékos osztás.', show: sor('purple', '4', 'gyök: négyzetszámok közé      n. jegy: n osztva a szakasz hosszával') },
     ] },
-    // 15
+    // 17
     { kicker: 'Zárás', title: 'Összegzés és házi kihívás', steps: [
       { say: 'Ügyes voltál, kilenc feladat! Jöjjön a házi kihívás: oldd meg az x mínusz 4 abszolútértéke egyenlő x plusz 2 abszolútértéke egyenletet!',
         show: { t: 'feladat', cim: '🏠 Házi kihívás', n: 0, szint: 2, forras: GY, html: 'Oldja meg az egyenletet a valós számok halmazán:   |x − 4| = |x + 2|' } },

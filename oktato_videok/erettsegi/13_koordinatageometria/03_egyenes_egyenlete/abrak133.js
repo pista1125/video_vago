@@ -12,7 +12,7 @@ const N = (x) => `${x}<sup>2</sup>`;
 const S = (x, i) => `${x}<sub>${i}</sub>`;
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const MIKELL = (pont, irany, tone = 'amber') => kiemelt(tone, 'Mi kell az egyeneshez?', `egy pont: ${pont}   +   egy irány: ${irany}`);
-const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
+const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
   show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
 const egy = ([a, b, c]) => {
   const t = (k, x) => (k === 1 ? x : k === -1 ? '−' + x : G.koz(k) + x), m = (k) => (Math.abs(k) === 1 ? 'y' : G.koz(Math.abs(k)) + 'y');

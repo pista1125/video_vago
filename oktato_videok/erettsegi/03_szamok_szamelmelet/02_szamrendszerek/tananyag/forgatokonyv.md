@@ -117,8 +117,11 @@ Ugyanez működik bármilyen alappal. Hármas számrendszerben a helyiértékek:
 ▸ Egyszer 27, kétszer 9, nullaszor 3 és egyszer 1. Ez 27 meg 18 meg 1, vagyis 46.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 12013 = 46</sub>
 
-▸ Ötös számrendszerben a helyiértékek 1, 5, 25. A 243 ötös számrendszerben: kétszer 25, négyszer 5 és 3, az 50 meg 20 meg 3, vagyis 73.
-<sub>🖥️ képernyőn: 2435 = 2 · 25 + 4 · 5 + 3 · 1 = 50 + 20 + 3 = 73</sub>
+▸ Ötös számrendszerben a helyiértékek 1, 5, 25. A 243 ötös számrendszerben: kétszer 25, négyszer 5 és háromszor 1.
+<sub>🖥️ képernyőn: 2435 = 2 · 25 + 4 · 5 + 3 · 1   | jegy · helyiérték</sub>
+
+▸ Ez 50 meg 20 meg 3, vagyis 73.
+<sub>🖥️ képernyőn: = 50 + 20 + 3 = 73</sub>
 
 ▸ Fontos szabály: az a-as számrendszerben a jegyek 0-tól a mínusz 1-ig mennek. Ötösben tehát 0, 1, 2, 3, 4. Ötös jegy ott nincs!
 <sub>🖥️ képernyőn: Melyik jegyek használhatók?: a-as számrendszerben: 0, 1, …, a − 1      ötösben: 0, 1, 2, 3, 4</sub>

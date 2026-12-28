@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–24. dia)
+3. **A lecke** (02–25. dia)
 
 ---
 
@@ -65,10 +65,10 @@ Az első feladat 2025 májusából való, 2 pontért. Hány köbcentiméter egy 
 🎙️ Hangfájl: **03**
 
 A félgömb a gömb fele. A gömb képlete négyharmad r köb pi, ennek a felét veszed.
-<sub>🖥️ képernyőn: [ábra: félgömb, a sugara 3 cm] | V = (1)/(2) · (4)/(3) · 33 · π</sub>
+<sub>🖥️ képernyőn: [ábra: félgömb, a sugara 3 cm] | V = (1)/(2) · (4)/(3) · 3³ · π   | (1)/(2) · (4)/(3)r³π</sub>
 
 ▸ Négyharmadszor 27 az 36, a fele 18. A térfogat 18 pi, körülbelül 56,5 köbcentiméter.
-<sub>🖥️ képernyőn: ✓ V = 18π ≈ 56,5 cm³</sub>
+<sub>🖥️ képernyőn: = (1)/(2) · 36π = 18π | ✓ V ≈ 56,5 cm³</sub>
 
 ▸ A tipikus hiba: elfelejtik a felezést, és 113-at írnak. Aláhúzod a „félgömb” szót, és nem fordul elő.
 <sub>🖥️ képernyőn: 113 cm³? Az az egész gömb!</sub>
@@ -89,11 +89,11 @@ A második 2023 májusából, szintén 2 pont. Számítsd ki az 1989 köbcentim�
 
 🎙️ Hangfájl: **05**
 
-Írd fel a képletet, és fejezd ki belőle r köböt! Háromszor 1989 osztva 4 pivel.
-<sub>🖥️ képernyőn: [ábra: gömb, a térfogata 1989 köbcentiméter] | (4)/(3)r3π = 1989   ⟶   r3 = (3 · 1989)/(4π)</sub>
+Írd fel a képletet: négyharmad r köb pi egyenlő 1989. Szorozz 3-mal: 4 r köb pi egyenlő 5967.
+<sub>🖥️ képernyőn: [ábra: gömb, a térfogata 1989 köbcentiméter] | (4)/(3)r³π = 1989   | · 3 | 4r³π = 5967   | : 4π</sub>
 
-▸ Ez körülbelül 474,8. A köbgyöke 7,8.
-<sub>🖥️ képernyőn: ✓ r ≈ ∛(474,8) ≈ 7,8 cm</sub>
+▸ Osztunk 4 pivel: r köb körülbelül 474,8. A köbgyöke 7,8.
+<sub>🖥️ képernyőn: r³ = (5967)/(4π) ≈ 474,8   | ∛ | ✓ r ≈ 7,8 cm</sub>
 
 ▸ Ellenőrzés: négyharmadszor 7,8 a köbön szor pi körülbelül 1988. Rendben, a kerekítés miatt nem pontosan 1989.
 <sub>🖥️ képernyőn: Ellenőrzés: (4)/(3) · 7,83 · π ≈ 1988</sub>
@@ -126,10 +126,10 @@ Bármely két kocka hasonló. Itt a hosszak aránya 2.
 <sub>🖥️ képernyőn: felszínek aránya: 22 = 4</sub>
 
 ▸ A nagy kocka felszíne 4-szer 13,5, az 54 négyzetcentiméter.
-<sub>🖥️ képernyőn: ✓ 4 · 13,5 = 54 cm²</sub>
+<sub>🖥️ képernyőn: Anagy = 4 · 13,5 | ✓ 54 cm²</sub>
 
-▸ Ellenőrzés az éllel: 6 b négyzet egyenlő 13,5, ebből b egyenlő 1,5. A nagy éle 3, a felszíne 6-szor 9, az 54. Ez is teljes értékű megoldás.
-<sub>🖥️ képernyőn: Ellenőrzés: 6b2 = 13,5   ⟶   b = 1,5   ⟶   6 · 32 = 54</sub>
+▸ Ellenőrzés az éllel: 6 b négyzet egyenlő 13,5. Osztunk 6-tal, b négyzet 2,25, ebből b egyenlő 1,5. A nagy éle 3, a felszíne 6-szor 9, az 54. Ez is teljes értékű megoldás.
+<sub>🖥️ képernyőn: 6b² = 13,5   | : 6 | b² = 2,25   | √ | b = 1,5 cm | Ellenőrzés: a nagy kocka éle 3 cm:   6 · 32 = 54</sub>
 
 ▸ A tipikus hiba a 27: csak kétszerezik a felszínt. A pontozás: a hasonlóság 1, a négyzetes arány 1, az eredmény 1 pont.
 <sub>🖥️ képernyőn: Pontozás: hasonlóság aránya: 1 + felszín négyzetes: 1 + 54 cm²: 1 | 27 cm²? A felszín nem 2-szeres, hanem 4-szeres!</sub>
@@ -152,10 +152,10 @@ a) Hány százalékkal nagyobb az 5-ös méretű labda térfogata a 3-as méret�
 🎙️ Hangfájl: **09**
 
 Kiszámolhatod mindkét térfogatot is, de van gyorsabb út. Bármely két gömb hasonló, az arány az átmérők hányadosa: 21,5 osztva 18-cal, körülbelül 1,194.
-<sub>🖥️ képernyőn: [ábra: a 18 cm és a 21,5 cm átmérőjű labda] | λ = (21,5)/(18) ≈ 1,194</sub>
+<sub>🖥️ képernyőn: [ábra: a 18 cm és a 21,5 cm átmérőjű labda] | λ = (21,5)/(18) ≈ 1,194   | átmérők aránya</sub>
 
 ▸ A térfogatok aránya a köbe. Ez körülbelül 1,704.
-<sub>🖥️ képernyőn: térfogatok aránya: λ3 ≈ 1,704</sub>
+<sub>🖥️ képernyőn: λ³ = ((21,5)/(18))³ ≈ 1,704   | térfogatok aránya</sub>
 
 ▸ Az 1,7-szeres azt jelenti, hogy 170 százalék. A kérdés az volt, mennyivel nagyobb: tehát 70 százalékkal.
 <sub>🖥️ képernyőn: ✓ kb. 70%-kal nagyobb</sub>
@@ -176,10 +176,10 @@ Kiszámolhatod mindkét térfogatot is, de van gyorsabb út. Bármely két gömb
 <sub>🖥️ képernyőn: [ábra: egy 30 cm-es és két 22 cm-es dinnye] | gömbök: a térfogat az átmérő köbével nő</sub>
 
 ▸ Elég az átmérők köbét összehasonlítani, mert a négyharmad és a pi mindenhol ugyanaz. 30 a köbön az 27 000.
-<sub>🖥️ képernyőn: egy nagy: 303 = 27 000</sub>
+<sub>🖥️ képernyőn: egy nagy = 30³ = 27 000</sub>
 
-▸ Kétszer 22 a köbön az 21 296.
-<sub>🖥️ képernyőn: két kicsi: 2 · 223 = 21 296</sub>
+▸ 22 a köbön az 10 648. Ennek a kétszerese 21 296.
+<sub>🖥️ képernyőn: két kicsi = 2 · 22³ | = 2 · 10 648 | = 21 296</sub>
 
 ▸ Az egy nagy dinnyével jársz jobban: körülbelül 27 százalékkal több. Ráadásul kevesebb rajta a héj is.
 <sub>🖥️ képernyőn: ✓ Az egy nagy a jobb: kb. 27%-kal több</sub>
@@ -209,10 +209,10 @@ A sík levág egy kis gúlát a tetejéről. Ez hasonló az eredetihez, a magass
 <sub>🖥️ képernyőn: (1)/(8) levágva,   (7)/(8) marad</sub>
 
 ▸ Az eredeti gúla térfogata 66 a négyzeten szor 56 osztva 3-mal, az 81 312 köbcentiméter.
-<sub>🖥️ képernyőn: V = (662 · 56)/(3) = 81 312 cm³</sub>
+<sub>🖥️ képernyőn: Vgúla = (66² · 56)/(3)   | (Talap · m)/(3) | = 81 312 cm³</sub>
 
-▸ A hétnyolcada 71 148 köbcentiméter.
-<sub>🖥️ képernyőn: ✓ (7)/(8) · 81 312 = 71 148 cm³</sub>
+▸ A csonkagúla ennek a hétnyolcada: 71 148 köbcentiméter.
+<sub>🖥️ képernyőn: Vcsonka = (7)/(8) · 81 312 | ✓ 71 148 cm³</sub>
 
 ▸ Ellenőrzés a csonkagúla képletével: 28 harmadszor 66 a négyzeten plusz 66-szor 33 plusz 33 a négyzeten, ez is 71 148. A gúla felszíne, az a) rész, a 14.3-as altémához tartozik.
 <sub>🖥️ képernyőn: Ellenőrzés: (28)/(3) · (662 + 66 · 33 + 332) = 71 148</sub>
@@ -241,13 +241,19 @@ Mértékegység-ellenőrzés: a kicsi centiben van, a nagy köbméterben. Egy k�
 <sub>🖥️ képernyőn: [ábra: a szabványos és a nagyméretű jégkorong (nem méretarányos)] | 1 m³ = 1 000 000 cm³,   r = 3,81 cm</sub>
 
 ▸ A kis korong térfogata 3,81 a négyzeten szor pi szor 2,54, körülbelül 115,8 köbcentiméter.
-<sub>🖥️ képernyőn: V = 3,812 · π · 2,54 ≈ 115,8 cm³</sub>
+<sub>🖥️ képernyőn: Vkicsi = 3,81² · π · 2,54   | r²π · m | ≈ 115,8 cm³</sub>
 
 ▸ A térfogatok aránya körülbelül 8636, ez lambda a köbön. A köbgyöke 20,5.
-<sub>🖥️ képernyőn: λ3 = (1 000 000)/(115,8) ≈ 8636   ⟶   λ ≈ 20,5</sub>
+<sub>🖥️ képernyőn: λ³ = (1 000 000)/(115,8)   | térfogatok aránya | ≈ 8636   | ∛ | λ ≈ 20,5</sub>
 
-▸ Minden méret 20,5-szeres. A magasság 52 centi, az átmérő 156 centi.
-<sub>🖥️ képernyőn: 20,5 · 2,54 ≈ 52      20,5 · 7,62 ≈ 156 | ✓ magasság ≈ 52 cm,   átmérő ≈ 156 cm</sub>
+---
+
+## 15. dia – 6. megoldás: a két méret
+
+🎙️ Hangfájl: **15**
+
+Minden méret 20,5-szeres. A magasság 52 centi, az átmérő 156 centi.
+<sub>🖥️ képernyőn: [ábra: a szabványos és a nagyméretű jégkorong (nem méretarányos)] | magasság = 20,5 · 2,54 | ≈ 52 cm | átmérő = 20,5 · 7,62 | ≈ 156 cm | ✓ magasság ≈ 52 cm,   átmérő ≈ 156 cm</sub>
 
 ▸ Ellenőrzés: az átmérő mindkét korongnál a magasság háromszorosa. 3-szor 52 tényleg 156.
 <sub>🖥️ képernyőn: Ellenőrzés: 3 · 52 = 156   (a kicsinél is: 3 · 2,54 = 7,62)</sub>
@@ -257,9 +263,9 @@ Mértékegység-ellenőrzés: a kicsi centiben van, a nagy köbméterben. Egy k�
 
 ---
 
-## 15. dia – Az acélszög
+## 16. dia – Az acélszög
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **16**
 
 A hetedik 2020 októberéből, összesen 10 pontért. Egy acélszög három forgástestből áll. A feje csonkakúp, az alapköre 5, a fedőköre 2 milliméter átmérőjű, a magassága 1 milliméter. A hengeres része 25 milliméter hosszú, az átmérője 2 milliméter. A hegye 2,5 milliméter magas kúp. a) Milyen hosszú a szög? b) Körülbelül hány darab szög van 10 dekagrammban, ha az acél sűrűsége 7,8 gramm per köbcentiméter? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (2020. október · II. rész, 18. a)–b), 10 pont): Egy huszonnyolcas acélszög három forgástestre bontható. A feje egy olyan csonkakúp, amelynek alapköre 5 mm, fedőköre 2 mm átmérőjű, magassága pedig 1 mm. A szög hengeres része 25 mm hosszú, átmérője szintén 2 mm. Végül a szög hegye egy olyan forgáskúpnak tekinthető, melynek magassága 2,5 mm, alapkörének átmérője pedig 2 mm.
@@ -270,15 +276,15 @@ b) Körülbelül hány darab szöget kapunk, ha a szög anyagának sűrűsége 7
 
 ---
 
-## 16. dia – 7. megoldás: hossz és vázlat
+## 17. dia – 7. megoldás: hossz és vázlat
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
 Az eredeti lapon nincs ábra, ezért rajzolj! Bal oldalon a fej, középen a hosszú szár, jobbra a hegy.
 <sub>🖥️ képernyőn: [ábra: az acélszög tengelymetszete] | vázlat oldalnézetben, méretekkel</sub>
 
 ▸ Az a) rész csak összeadás: 1 plusz 25 plusz 2,5, az 28,5 milliméter. Ez 2 pont.
-<sub>🖥️ képernyőn: ✓ a) 1 + 25 + 2,5 = 28,5 mm</sub>
+<sub>🖥️ képernyőn: hossz = 1 + 25 + 2,5 | ✓ a) 28,5 mm</sub>
 
 ▸ A b) részhez írd ki a sugarakat, mert átmérőket adtak meg! A fejnél 2,5 és 1, a szárnál és a hegynél 1 milliméter.
 <sub>🖥️ képernyőn: sugarak:   fej: 2,5 és 1 mm      szár: 1 mm      hegy: 1 mm</sub>
@@ -288,39 +294,39 @@ Az eredeti lapon nincs ábra, ezért rajzolj! Bal oldalon a fej, középen a hos
 
 ---
 
-## 17. dia – 7. megoldás: egy szög térfogata
+## 18. dia – 7. megoldás: egy szög térfogata
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **18**
 
-A fej csonkakúp: a magasság pi harmada szor a két sugár négyzete és a szorzatuk összege. Körülbelül 10,21 köbmilliméter.
-<sub>🖥️ képernyőn: [ábra: a szög három része: csonkakúp, henger, kúp] | fej: (1 · π)/(3)(2,52 + 2,5 · 1 + 12) ≈ 10,21</sub>
+A fej csonkakúp: a magasság pi harmada szor a két sugár négyzete és a szorzatuk összege. A zárójelben 6,25 plusz 2,5 plusz 1, az 9,75. Körülbelül 10,21 köbmilliméter.
+<sub>🖥️ képernyőn: [ábra: a szög három része: csonkakúp, henger, kúp] | fej = (1 · π)/(3) · (2,5² + 2,5 · 1 + 1²) | = (π)/(3) · 9,75 ≈ 10,21 mm³</sub>
 
 ▸ A szár henger: 1 a négyzeten szor pi szor 25, az 25 pi, körülbelül 78,54.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | szár: 12 · π · 25 ≈ 78,54</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | szár = 1² · π · 25   | r²π · m | ≈ 78,54 mm³</sub>
 
 ▸ A hegy kúp: 1 a négyzeten szor pi szor 2,5 osztva 3-mal, körülbelül 2,62.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | hegy: (12 · π · 2,5)/(3) ≈ 2,62</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | hegy = (1² · π · 2,5)/(3)   | (r²π · m)/(3) | ≈ 2,62 mm³</sub>
 
-▸ Összesen körülbelül 91,37 köbmilliméter.
-<sub>🖥️ képernyőn: ✓ V ≈ 10,21 + 78,54 + 2,62 = 91,37 mm³</sub>
+▸ Összeadjuk a hármat: összesen körülbelül 91,37 köbmilliméter.
+<sub>🖥️ képernyőn: V ≈ 10,21 + 78,54 + 2,62 | ✓ V ≈ 91,37 mm³</sub>
 
 ▸ Hihető? Igen: a szár adja a legnagyobb részt, a fej és a hegy csak keveset tesz hozzá.
 <sub>🖥️ képernyőn: Itt csak térfogat kell, ezért a közös körlapokkal nincs dolgod.</sub>
 
 ---
 
-## 18. dia – 7. megoldás: hány darab?
+## 19. dia – 7. megoldás: hány darab?
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **19**
 
 Mértékegység-ellenőrzés! A sűrűség gramm per köbcentiméter, a térfogat köbmilliméter. Egy köbcentiméter 1000 köbmilliméter, tehát a térfogat 0,09137 köbcentiméter.
-<sub>🖥️ képernyőn: 1 cm³ = 1000 mm³   ⟶   V ≈ 0,09137 cm³</sub>
+<sub>🖥️ képernyőn: 1 cm³ = 1000 mm³ | V ≈ 91,37 mm³   | : 1000 | ≈ 0,09137 cm³</sub>
 
 ▸ Egy szög tömege 7,8-szor 0,09137, körülbelül 0,713 gramm.
-<sub>🖥️ képernyőn: tömeg = 7,8 · 0,09137 ≈ 0,713 g</sub>
+<sub>🖥️ képernyőn: egy szög tömege = 7,8 · 0,09137   | sűrűség · térfogat | ≈ 0,713 g</sub>
 
 ▸ 10 dekagramm az 100 gramm. 100 osztva 0,713-mal körülbelül 140.
-<sub>🖥️ képernyőn: 10 dkg = 100 g,      100 : 0,713 ≈ 140,3</sub>
+<sub>🖥️ képernyőn: darabszám = 100 : 0,713   | 10 dkg = 100 g | ≈ 140,3</sub>
 
 ▸ Tehát körülbelül 140 szöget kapunk.
 <sub>🖥️ képernyőn: ✓ b) kb. 140 darab</sub>
@@ -333,9 +339,9 @@ Mértékegység-ellenőrzés! A sűrűség gramm per köbcentiméter, a térfoga
 
 ---
 
-## 19. dia – Bonbonok a hatszögletű dobozban
+## 20. dia – Bonbonok a hatszögletű dobozban
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **20**
 
 A nyolcadik 2026 októberéből, 9 pontért. Egy bonbonos dobozban 15 darab 2,5 centi átmérőjű, gömb alakú csokigolyó van. A doboz hatszög alapú egyenes hasáb, a magassága 15 centi. Az alaplap méreteit az ábrán látod. A doboz térfogatának hány százalékát tölti ki a 15 csokigolyó? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: a hatszög alaplap: 6,6; 3,4 és 9,8 cm] | 8. feladat ★★★ (2026. október · II. rész, 18. a), 9 pont): Andrea vásárolt egy doboz bonbont, amelyben 15 darab 2,5 cm átmérőjű, gömb alakú csokigolyó van. A bonbonos doboz alakja hatszög alapú egyenes hasáb, melynek magassága 15 cm. A hasáb alaplapjának méretei az ábrán láthatók. A hatszög a t tengelyre szimmetrikus.
@@ -344,9 +350,9 @@ a) A doboz térfogatának hány százalékát tölti ki a 15 csokigolyó összt�
 
 ---
 
-## 20. dia – 8. megoldás: a doboz térfogata
+## 21. dia – 8. megoldás: a doboz térfogata
 
-🎙️ Hangfájl: **20**
+🎙️ Hangfájl: **21**
 
 Az alaplap nem szabályos hatszög! A 9,8 centis átló két egyforma húrtrapézra vágja.
 <sub>🖥️ képernyőn: [ábra: a hatszög alaplap, két trapézra vágva] | 2 egybevágó húrtrapéz</sub>
@@ -354,32 +360,32 @@ Az alaplap nem szabályos hatszög! A 9,8 centis átló két egyforma húrtrapé
 ▸ A trapéz magassága egy derékszögű háromszögből jön. Az x a két alap különbségének a fele: 9,8 mínusz 6,6 az 3,2, a fele 1,6.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x = (9,8 − 6,6)/(2) = 1,6 cm</sub>
 
-▸ Pitagorasz-tétellel m egyenlő gyök 3,4 a négyzeten mínusz 1,6 a négyzeten, ez pontosan 3 centi.
-<sub>🖥️ képernyőn: m = √(3,42 − 1,62) = √9 = 3 cm</sub>
+▸ Pitagorasz-tétellel m négyzet egyenlő 3,4 a négyzeten mínusz 1,6 a négyzeten. Ez 11,56 mínusz 2,56, az 9, tehát m pontosan 3 centi.
+<sub>🖥️ képernyőn: m² = 3,4² − 1,6²   | Pitagorasz-tétel | = 11,56 − 2,56 = 9   | √ | m = 3 cm</sub>
 
 ▸ Az alapterület kétszer a trapéz: 9,8 plusz 6,6 osztva 2-vel, szorozva 3-mal, és ennek a duplája. Az 49,2 négyzetcentiméter.
-<sub>🖥️ képernyőn: T = 2 · (9,8 + 6,6)/(2) · 3 = 49,2 cm²</sub>
+<sub>🖥️ képernyőn: T = 2 · (9,8 + 6,6)/(2) · 3   | 2 trapéz | = 49,2 cm²</sub>
 
 ▸ A doboz térfogata 49,2-szer 15, az 738 köbcentiméter.
-<sub>🖥️ képernyőn: ✓ V = 49,2 · 15 = 738 cm³</sub>
+<sub>🖥️ képernyőn: V = 49,2 · 15   | T · m | ✓ V = 738 cm³</sub>
 
 ---
 
-## 21. dia – 8. megoldás: hány százalék?
+## 22. dia – 8. megoldás: hány százalék?
 
-🎙️ Hangfájl: **21**
+🎙️ Hangfájl: **22**
 
 Most a golyók. Az átmérő 2,5, a sugár 1,25 centi.
 <sub>🖥️ képernyőn: [ábra: a hatszög alapú hasáb, magassága 15 cm] | r = 2,5 : 2 = 1,25 cm</sub>
 
 ▸ Egy golyó térfogata négyharmadszor 1,25 a köbön szor pi, körülbelül 8,18 köbcentiméter.
-<sub>🖥️ képernyőn: egy golyó: (4)/(3) · 1,253 · π ≈ 8,18 cm³</sub>
+<sub>🖥️ képernyőn: egy golyó = (4)/(3) · 1,25³ · π   | (4)/(3)r³π | ≈ 8,18 cm³</sub>
 
 ▸ A 15 golyó együtt körülbelül 123 köbcentiméter.
-<sub>🖥️ képernyőn: 15 · 8,18 ≈ 123 cm³</sub>
+<sub>🖥️ képernyőn: 15 golyó = 15 · 8,18 ≈ 123 cm³</sub>
 
 ▸ Az arány 123 osztva 738-cal, körülbelül 0,167. Tehát 17 százalék.
-<sub>🖥️ képernyőn: ✓ 123 : 738 ≈ 0,167   ⟶   kb. 17%</sub>
+<sub>🖥️ képernyőn: arány = 123 : 738 ≈ 0,167   | golyók : doboz | ✓ kb. 17%</sub>
 
 ▸ Kevésnek hangzik, de a doboz tényleg jó nagy: a golyók fölött még rengeteg a levegő.
 <sub>🖥️ képernyőn: Ha 133% jött ki, átmérővel számoltál. 100% fölé sosem mehet!</sub>
@@ -389,9 +395,9 @@ Most a golyók. Az átmérő 2,5, a sugár 1,25 centi.
 
 ---
 
-## 22. dia – Mire figyelj?
+## 23. dia – Mire figyelj?
 
-🎙️ Hangfájl: **22**
+🎙️ Hangfájl: **23**
 
 Nézzük, mit tanultunk! Az első: a feladatok többsége átmérőt ad meg. Írd fel a sugarat rögtön az elején!
 <sub>🖥️ képernyőn: átmérőt adtak? Az első sorod legyen: r = …</sub>
@@ -410,9 +416,9 @@ Nézzük, mit tanultunk! Az első: a feladatok többsége átmérőt ad meg. Ír
 
 ---
 
-## 23. dia – További gyakorlásra
+## 24. dia – További gyakorlásra
 
-🎙️ Hangfájl: **23**
+🎙️ Hangfájl: **24**
 
 Maradt még egy hivatalos feladat, ezt önállóan oldd meg! 2022 májusából való, 12 pont. Egy edény belseje alul csonkakúp, fölül ugyanolyan magas henger.
 <sub>🖥️ képernyőn: Feladat ★★★ (2022. május · II. rész, 17. a)–b), 12 pont): Az edény belseje egy csonkakúp alakú és egy ugyanolyan magasságú forgáshenger alakú részből áll. Az edény belső méretei: alapkörének átmérője 14 cm, a hengeres rész átmérője 11 cm, az edény teljes magassága 21 cm.
@@ -430,9 +436,9 @@ b) Számítsa ki, hogy egy edényen hány cm²-es a zománcozott (belső) felül
 
 ---
 
-## 24. dia – Összegzés és házi kihívás
+## 25. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **24**
+🎙️ Hangfájl: **25**
 
 Ügyes voltál: nyolc feladat, 42 pont! Jöjjön a házi kihívás, ez is igazi érettségi feladat, 2020 májusából, 6 pontért. Hány centiméter a 4 kilós sárgaréz súlygolyó átmérője, ha egy köbcentiméter sárgaréz tömege 8,73 gramm?
 <sub>🖥️ képernyőn: Feladat ★★ (2020. május · II. rész, 14. c), 6 pont): c) Hány centiméter a sárgarézből készülő 4 kg-os golyó átmérője, ha 1 cm³ sárgaréz tömege 8,73 gramm?</sub>

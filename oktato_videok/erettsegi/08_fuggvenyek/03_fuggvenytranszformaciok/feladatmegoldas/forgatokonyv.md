@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–22. dia)
+3. **A lecke** (02–24. dia)
 
 ---
 
@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Az előző videóban megismerted a függ
 
 🎙️ Hangfájl: **02**
 
-Az első 2022 májusából való, 2 pontért. Válaszd ki az x mínusz 2 a négyzeten függvény grafikonját! Állítsd meg a videót, és próbáld meg!
+Az első 2022 májusából való, 2 pontért. Válaszd ki az x mínusz 2 a négyzeten függvény grafikonját! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2022. május · I. rész, 4. feladat, 2 pont): Válassza ki az alábbiak közül a valós számok halmazán értelmezett x ↦ (x − 2)2 függvény grafikonját! | [ábra: négy parabola: A, B, C és D] | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -85,7 +85,7 @@ Mind a négy grafikon egy eltolt normálparabola. Elég a csúcsot megkeresni! A
 
 🎙️ Hangfájl: **04**
 
-A második 2026 októberéből való, 2 pontért. Válaszd ki az abszolútérték x mínusz 1 függvény grafikonját! Állítsd meg a videót, és próbáld meg!
+A második 2026 októberéből való, 2 pontért. Válaszd ki az abszolútérték x mínusz 1 függvény grafikonját! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2026. október · I. rész, 8. feladat, 2 pont): Az alábbi ábrák közül válassza ki az x ↦ |x − 1| függvény grafikonját! | [ábra: négy grafikon: A, B, C és D] | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -116,7 +116,7 @@ Az abszolútérték-függvény grafikonja V alakú. A C és a D egyenes, azok ki
 
 🎙️ Hangfájl: **06**
 
-A harmadik 2021 októberéből való, 2 pontért. Add meg az f x egyenlő x mínusz 3 a négyzeten mínusz 1 függvény minimumának helyét és értékét! Állítsd meg a videót, és próbáld meg!
+A harmadik 2021 októberéből való, 2 pontért. Add meg az f x egyenlő x mínusz 3 a négyzeten mínusz 1 függvény minimumának helyét és értékét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (2021. október · I. rész, 5. feladat, 2 pont): Adott a valós számok halmazán értelmezett f(x) = (x − 3)2 − 1 függvény.
 Adja meg az f minimumának helyét és értékét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -157,8 +157,11 @@ Ez csúcspontos alak. A zárójel a 3-nál nulla: jobbra 3. Kívül mínusz 1: l
 ▸ Tehát 2 másodperc múlva van a legmagasabban, 20 méteren.
 <sub>🖥️ képernyőn: ✓ t = 2 s-nál,   20 m magasan</sub>
 
-▸ Bónusz: mikor ér földet? Ha a magasság 0: t mínusz 2 a négyzeten egyenlő 4, t egyenlő 4. 4 másodperc múlva.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | −5(t − 2)2 + 20 = 0  ⟶  (t − 2)2 = 4  ⟶  t = 4 s</sub>
+▸ Bónusz: mikor ér földet? Amikor a magasság 0. Mínusz 5-ször t mínusz 2 a négyzeten, plusz 20 egyenlő 0. Kivonok 20-at, és osztok mínusz 5-tel: t mínusz 2 a négyzeten egyenlő 4.
+<sub>🖥️ képernyőn: −5(t − 2)² + 20 = 0   | − 20 | −5(t − 2)² = −20   | : (−5) | (t − 2)² = 4   | √   (két előjel: ±)</sub>
+
+▸ Gyököt vonok: t mínusz 2 egyenlő 2 vagy mínusz 2. Hozzáadok 2-t: t egyenlő 4 vagy 0. A 0 az indulás, tehát a labda 4 másodperc múlva ér földet.
+<sub>🖥️ képernyőn: t − 2 = ±2   | + 2 | t = 2 ± 2   | 4 vagy 0  (0: az indulás) | [ábra: új rész megjelenik]</sub>
 
 ---
 
@@ -166,7 +169,7 @@ Ez csúcspontos alak. A zárójel a 3-nál nulla: jobbra 3. Kívül mínusz 1: l
 
 🎙️ Hangfájl: **09**
 
-A negyedik 2023 májusából való, 2 pontért. Ábrázold a nemnegatív valós számokon értelmezett gyök x mínusz 1 függvényt! Állítsd meg a videót, és próbáld meg!
+A negyedik 2023 májusából való, 2 pontért. Ábrázold a nemnegatív valós számokon értelmezett gyök x mínusz 1 függvényt! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2023. május · I. rész, 4. feladat, 2 pont): Ábrázolja a nemnegatív valós számok halmazán értelmezett x ↦ √x − 1 függvényt! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -197,7 +200,7 @@ Az alapfüggvény a gyök x. A mínusz 1 a gyökjelen kívül áll: külső műv
 
 🎙️ Hangfájl: **11**
 
-Az ötödik 2020 májusából való, 3 pontért. Ábrázold a mínusz 1-től 2-ig terjedő intervallumon értelmezett x mínusz 1 a négyzeten függvényt! Állítsd meg a videót, és próbáld meg!
+Az ötödik 2020 májusából való, 3 pontért. Ábrázold a mínusz 1-től 2-ig terjedő intervallumon értelmezett x mínusz 1 a négyzeten függvényt! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2020. május · I. rész, 6. feladat, 3 pont): Ábrázolja a [−1; 2] intervallumon értelmezett x ↦ (x − 1)2 függvényt! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -231,7 +234,7 @@ Az alapfüggvény az x négyzet. A zárójel az 1-nél nulla: 1-gyel jobbra tolu
 
 🎙️ Hangfájl: **13**
 
-A hatodik 2025 májusából való, egy második részes feladat c) része, 4 pontért. Ábrázold a j x egyenlő x mínusz 1 a négyzeten plusz 2 függvényt a mínusz 1-től 4-ig terjedő intervallumon! Állítsd meg a videót, és próbáld meg!
+A hatodik 2025 májusából való, egy második részes feladat c) része, 4 pontért. Ábrázold a j x egyenlő x mínusz 1 a négyzeten plusz 2 függvényt a mínusz 1-től 4-ig terjedő intervallumon! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (2025. május · II. rész, 15. c), 4 pont): Adott a valós számok halmazán értelmezett j: x ↦ (x − 1)2 + 2 függvény.
 c) Ábrázolja a j függvényt a [−1; 4] intervallumon! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -263,7 +266,7 @@ A zárójel az 1-nél nulla: jobbra 1. Kívül plusz 2: felfelé 2. A csúcs az 
 
 🎙️ Hangfájl: **15**
 
-A hetedik 2022 októberéből való, 3 pontért. Az ábrán a mínusz 3-tól 2-ig értelmezett mínusz x plusz 1 a négyzeten plusz 5 függvény grafikonja látható. Add meg az értékkészletét és a maximumának helyét! Állítsd meg a videót, és próbáld meg!
+A hetedik 2022 októberéből való, 3 pontért. Az ábrán a mínusz 3-tól 2-ig értelmezett mínusz x plusz 1 a négyzeten plusz 5 függvény grafikonja látható. Add meg az értékkészletét és a maximumának helyét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (2022. október · I. rész, 5. feladat, 3 pont): Az alábbi ábrán a [−3; 2] zárt intervallumon értelmezett x ↦ −(x + 1)2 + 5 függvény grafikonja látható. Adja meg a függvény értékkészletét és maximumának helyét! | [ábra: a mínusz x plusz 1 a négyzeten plusz 5 függvény grafikonja a mínusz 3-tól 2-ig] | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -294,7 +297,7 @@ A zárójel a mínusz 1-nél nulla, kívül plusz 5. A mínusz előjel miatt lef
 
 🎙️ Hangfájl: **17**
 
-A nyolcadik egy gyakorló feladat. Az ábrán a g x egyenlő a-szor abszolútérték x mínusz u, plusz v függvény grafikonja látható. Add meg a hozzárendelési szabályt, és számold ki a zérushelyeket! Állítsd meg a videót, és próbáld meg!
+A nyolcadik egy gyakorló feladat. Az ábrán a g x egyenlő a-szor abszolútérték x mínusz u, plusz v függvény grafikonja látható. Add meg a hozzárendelési szabályt, és számold ki a zérushelyeket! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★ (Gyakorló feladat): Az ábrán a g(x) = a · |x − u| + v függvény grafikonja látható (a, u, v valós számok).
 Add meg g hozzárendelési szabályát, és számítsd ki g zérushelyeit! | [ábra: egy fordított V alakú grafikon, töréspontja a mínusz 1; 3 pont, átmegy a 0; 1 ponton] | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -308,28 +311,43 @@ Add meg g hozzárendelési szabályát, és számítsd ki g zérushelyeit! | [á
 A töréspont a mínusz 1; 3. Ebből u egyenlő mínusz 1, v egyenlő 3: g x egyenlő a-szor abszolútérték x plusz 1, plusz 3.
 <sub>🖥️ képernyőn: [ábra: egy fordított V alakú grafikon, töréspontja a mínusz 1; 3 pont, átmegy a 0; 1 ponton] | [ábra: új rész megjelenik] | töréspont (−1; 3)   ⟶   g(x) = a|x + 1| + 3</sub>
 
-▸ A grafikon átmegy a 0; 1 rácsponton. Behelyettesítve: 1 egyenlő a-szor 1, plusz 3, vagyis a egyenlő mínusz 2. Negatív, ezért fordított a V.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (0; 1):   1 = a · |0 + 1| + 3   ⟶   a = −2</sub>
+▸ A grafikon átmegy a 0; 1 rácsponton. Behelyettesítek: a-szor abszolútérték 0 plusz 1, plusz 3, egyenlő 1. Az abszolútérték 1, tehát a plusz 3 egyenlő 1.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a·|0 + 1| + 3 = 1   | (0; 1) pont | a + 3 = 1   | − 3</sub>
+
+▸ Kivonok 3-at: a egyenlő mínusz 2. Negatív, ezért fordított a V.
+<sub>🖥️ képernyőn: a = −2   | fordított V</sub>
 
 ▸ A szabály: g x egyenlő mínusz 2-szer abszolútérték x plusz 1, plusz 3.
 <sub>🖥️ képernyőn: ✓ g(x) = −2|x + 1| + 3</sub>
 
-▸ A zérushelyek: abszolútérték x plusz 1 egyenlő 1,5. Az x plusz 1 lehet 1,5 vagy mínusz 1,5, tehát x egyenlő 0,5 vagy mínusz 2,5.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | |x + 1| = 1,5  ⟶  x = 0,5   vagy   x = −2,5</sub>
+---
+
+## 19. dia – 8. megoldás: a zérushelyek
+
+🎙️ Hangfájl: **19**
+
+A zérushelyeknél g x egyenlő 0. Mínusz 2-szer abszolútérték x plusz 1, plusz 3 egyenlő 0. Kivonok 3-at, és osztok mínusz 2-vel: abszolútérték x plusz 1 egyenlő 1,5.
+<sub>🖥️ képernyőn: [ábra: egy fordított V alakú grafikon, töréspontja a mínusz 1; 3 pont, átmegy a 0; 1 ponton] | [ábra: új rész megjelenik] | −2|x + 1| + 3 = 0   | − 3 | −2|x + 1| = −3   | : (−2) | |x + 1| = 1,5   | két eset</sub>
+
+▸ Két eset van. Ha x plusz 1 egyenlő 1,5, kivonok 1-et: x egyenlő 0,5.
+<sub>🖥️ képernyőn: x + 1 = 1,5   | − 1 | x1 = 0,5</sub>
+
+▸ Ha x plusz 1 egyenlő mínusz 1,5, megint kivonok 1-et: x egyenlő mínusz 2,5.
+<sub>🖥️ képernyőn: x + 1 = −1,5   | − 1 | x2 = −2,5 | [ábra: új rész megjelenik]</sub>
 
 ▸ Ellenőrzés: g 0,5 egyenlő mínusz 2-szer 1,5, plusz 3, az 0. g mínusz 2,5 ugyanígy 0.
-<sub>🖥️ képernyőn: Ellenőrzés: g(0,5) = −3 + 3 = 0 ✓      g(−2,5) = −3 + 3 = 0 ✓</sub>
+<sub>🖥️ képernyőn: Ellenőrzés: g(0,5) = 0 ✓      g(−2,5) = 0 ✓</sub>
 
 ▸ A tipikus hiba: a töréspontból u egyenlő 1-et olvasnak le. Pedig a mínusz 1-hez az x plusz 1 tartozik.
 <sub>🖥️ képernyőn: Töréspont x = −1  ⟶  |x + 1|, nem |x − 1|!</sub>
 
 ---
 
-## 19. dia – Transzformációk sorban
+## 20. dia – Transzformációk sorban
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **20**
 
-A kilencedik is gyakorló feladat. Milyen transzformációkkal kapjuk a gyök x grafikonjából a h x egyenlő 2-szer gyök alatt x plusz 3, mínusz 4 grafikonját? Add meg az értelmezési tartományát, az értékkészletét és a zérushelyét! Állítsd meg a videót, és próbáld meg!
+A kilencedik is gyakorló feladat. Milyen transzformációkkal kapjuk a gyök x grafikonjából a h x egyenlő 2-szer gyök alatt x plusz 3, mínusz 4 grafikonját? Add meg az értelmezési tartományát, az értékkészletét és a zérushelyét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 9. feladat ★★★ (Gyakorló feladat): Adott a h(x) = 2√(x + 3) − 4 függvény.
 a) Milyen transzformációkkal kapjuk a grafikonját az x ↦ √x grafikonjából?
 b) Add meg h értelmezési tartományát és értékkészletét!      c) Számítsd ki h zérushelyét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -337,9 +355,9 @@ b) Add meg h értelmezési tartományát és értékkészletét!      c) Számí
 
 ---
 
-## 20. dia – 9. megoldás
+## 21. dia – 9. megoldás
 
-🎙️ Hangfájl: **20**
+🎙️ Hangfájl: **21**
 
 Az a) rész: a gyök alatt x plusz 3 a mínusz 3-nál nulla: 3-mal balra. A 2-es szorzó kívül van: függőleges nyújtás 2-szeresére. Végül a mínusz 4: 4-gyel lefelé.
 <sub>🖥️ képernyőn: [ábra: a négyzetgyök x görbéje szaggatottan, és a 2-szer gyök alatt x plusz 3, mínusz 4 görbe] | balra 3   ⟶   nyújtás 2-szeresére   ⟶   lefelé 4</sub>
@@ -348,22 +366,31 @@ Az a) rész: a gyök alatt x plusz 3 a mínusz 3-nál nulla: 3-mal balra. A 2-es
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | kezdőpont: (0; 0) ⟶ (−3; −4)</sub>
 
 ▸ A b) rész: a gyök alatt nem állhat negatív szám, ezért x legalább mínusz 3. Az értékkészlet a kezdőpont y-jától, a mínusz 4-től végtelenig tart.
-<sub>🖥️ képernyőn: értelmezési tartomány: [−3; ∞[      értékkészlet: [−4; ∞[</sub>
+<sub>🖥️ képernyőn: értelmezési tartomány: [−3; ∞[ / értékkészlet: [−4; ∞[</sub>
 
-▸ A c) rész: 2-szer gyök alatt x plusz 3 egyenlő 4, a gyök egyenlő 2, x plusz 3 egyenlő 4, x egyenlő 1.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2√(x + 3) = 4  ⟶  √(x + 3) = 2  ⟶  x + 3 = 4  ⟶  x = 1</sub>
+---
+
+## 22. dia – 9. megoldás: a zérushely
+
+🎙️ Hangfájl: **22**
+
+A c) rész a zérushely: 2-szer gyök alatt x plusz 3, mínusz 4 egyenlő 0. Hozzáadok 4-et, és osztok 2-vel: gyök alatt x plusz 3 egyenlő 2.
+<sub>🖥️ képernyőn: [ábra: a négyzetgyök x görbéje szaggatottan, és a 2-szer gyök alatt x plusz 3, mínusz 4 görbe] | [ábra: új rész megjelenik] | 2√(x + 3) − 4 = 0   | + 4 | 2√(x + 3) = 4   | : 2 | √(x + 3) = 2   | négyzetre emelés</sub>
+
+▸ Négyzetre emelek: x plusz 3 egyenlő 4. Kivonok 3-at: x egyenlő 1.
+<sub>🖥️ képernyőn: x + 3 = 4   | − 3 | x = 1 | [ábra: új rész megjelenik]</sub>
 
 ▸ Ellenőrzés: h 1 egyenlő 2-szer gyök 4, mínusz 4, az 2-szer 2 mínusz 4, az 0.
 <sub>🖥️ képernyőn: Ellenőrzés: h(1) = 2 · √4 − 4 = 0 ✓</sub>
 
-▸ Figyelj a külső sorrendre: előbb nyújtunk, aztán tolunk lefelé. Fordítva 2-szer gyök mínusz 4 lenne, az mínusz 8-at jelentene.
-<sub>🖥️ képernyőn: Előbb nyújtás, aztán eltolás!   2(√(x + 3) − 4) = 2√(x + 3) − 8</sub>
+▸ Figyelj a külső sorrendre: előbb nyújtunk, aztán tolunk lefelé. Fordított sorrendben a mínusz 4-et is megdupláznánk, és mínusz 8 lenne belőle.
+<sub>🖥️ képernyőn: Előbb nyújtás, aztán eltolás! / 2(√(x + 3) − 4) = 2√(x + 3) − 8</sub>
 
 ---
 
-## 21. dia – Mire figyelj?
+## 23. dia – Mire figyelj?
 
-🎙️ Hangfájl: **21**
+🎙️ Hangfájl: **23**
 
 Nézzük, mit tanultunk! Választós feladatnál keresd meg a csúcsot vagy a töréspontot: mitől lesz nulla a zárójel?
 <sub>🖥️ képernyőn: választós feladat: csúcs / töréspont   ⟶   „mitől nulla a zárójel?”</sub>
@@ -379,9 +406,9 @@ Nézzük, mit tanultunk! Választós feladatnál keresd meg a csúcsot vagy a t�
 
 ---
 
-## 22. dia – Összegzés és házi kihívás
+## 24. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **22**
+🎙️ Hangfájl: **24**
 
 Ügyes voltál: hét érettségi feladat, 18 pont, és két gyakorló feladat! Jöjjön a házi kihívás: írd fel az x négyzet plusz 4x plusz 1 függvényt csúcspontos alakban, add meg a csúcsát és az értékkészletét, és ábrázold a mínusz 4-től 0-ig!
 <sub>🖥️ képernyőn: Feladat ★★★ (Gyakorló feladat): f(x) = x2 + 4x + 1
@@ -395,4 +422,4 @@ Nézzük, mit tanultunk! Választós feladatnál keresd meg a csúcsot vagy a t�
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 13 perc.*

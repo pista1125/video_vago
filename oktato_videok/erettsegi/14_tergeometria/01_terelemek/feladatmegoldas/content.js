@@ -2,8 +2,8 @@
 // Egy hivatalos (OH) középszintű részfeladat: 2026. máj. 18. b) (3 p), a pontozás a javítási-értékelési útmutatóból; hét saját, érettségi szintű
 // gyakorló feladat (helyzetek a kockában, kocka lapátlóból, szoba átlója, kifeszített torony, egyenlő élű gúla, téglatest visszafelé, háromszög a téglatestben),
 // fejtörő (hangya a kockán) és házi kihívás. A 2026. máj. 18. a) – 3.4 tananyag, c), d) – 9.2, e) – 2.3 feladatmegoldas (csak visszautalás).
-// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 22. Ábrák: ../abrak141.js és a közös ../../ter.js.
-const { sor, jegyzet, eredmeny, valasz, feladat, pontok, cs, tort, SZUNET } = require('../../../../engine/elemek');
+// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 23. Ábrák: ../abrak141.js és a közös ../../ter.js.
+const { sor, jegyzet, eredmeny, valasz, feladat, pontok, cs, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const { T, test, SZ, LAP, SZOG, DER, OLD, PT } = require('../abrak141');
 
 const telj = (e) => ({ ...e, teljes: true });
@@ -14,7 +14,7 @@ const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const OTLET = (html) => sor('amber', '💡', html);
 const TR = (id, svg, leiras, w = 540) => T.TR(id, svg, leiras, w);
 const KARTYA = (say, n, szint, forras, pont, html, abra) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
-  show: [...(abra ? [abra, feladat(n, szint, forras, pont, html)] : [telj(feladat(n, szint, forras, pont, html))]), telj(SZUNET().show)] });
+  show: [...(abra ? [abra, feladat(n, szint, forras, pont, html)] : [telj(feladat(n, szint, forras, pont, html))]), telj({ ...SZUNET().show, eltunik: true })] });
 
 // 1. feladat: helyzetek a kockában
 const K = T.kocka(4);
@@ -124,8 +124,8 @@ module.exports = {
     { kicker: '2. feladat', title: '2. megoldás: a leghosszabb szakasz', steps: [
       { say: 'A téglatest leghosszabb szakasza a testátló. Ha az is rövidebb 75-nél, akkor az esernyő sehogy sem fér be.',
         show: [TR('b', F2, 'a kézipoggyász téglatestként: 55 × 40 × 23 cm', 560), OTLET('elég a testátlót megnézni')] },
-      { say: 'Az 55-ször 40-es lap átlója: gyök 4625, körülbelül 68 centi.', show: [cs('b', { mutat: ['l'] }), sor('green', '1', nt('√(55² + 40²) = √4625 ≈ 68 cm'))] },
-      { say: 'A testátló: gyök 4625 plusz 23 a négyzeten, vagyis gyök 5154. Ez körülbelül 71,8 centi.', show: [cs('b', { mutat: ['h'] }), sor('purple', '2', nt('√(4625 + 23²) = √5154 ≈ 71,8 cm'))] },
+      { say: 'Az 55-ször 40-es lap átlója Pitagorasz-tétellel: 55 a négyzeten plusz 40 a négyzeten, a gyök alatt 4625. Ez körülbelül 68 centi.', show: [cs('b', { mutat: ['l'] }), lev('lapátló', '√(55² + 40²)'), lev('', '√4625 ≈ 68 cm')] },
+      { say: 'A testátló: gyök 4625 plusz 23 a négyzeten, vagyis gyök 5154. Ez körülbelül 71,8 centi.', show: [cs('b', { mutat: ['h'] }), lev('testátló', '√(4625 + 23²)', '', { uj: true }), lev('', '√5154 ≈ 71,8 cm')] },
       { say: '71,8 kisebb, mint 75, tehát az esernyő valóban nem fér el. Ezt a mondatot is írd le, mert igazolás volt a feladat!', show: valasz(nt('71,8 &lt; 75, <b>nem fér el</b>')) },
       { say: 'A pontozás: 1 pont a lapátló, 1 pont a testátló, 1 pont a következtetés. Egy lépésben, a testátló képletével is teljes a megoldás.',
         show: [telj(pontok('lapátló: 1 + testátló: 1 + következtetés: 1')), telj(jegyzet('Aki csak a lapátlót számolja ki, még nem igazolt semmit!'))] },
@@ -139,10 +139,10 @@ module.exports = {
     ] },
     // 7
     { kicker: '3. feladat', title: '3. megoldás: előbb az él', steps: [
-      { say: 'Az ABC háromszög derékszögű, mindkét befogója az a él, az átfogója 10. Tehát 2a négyzet egyenlő 100.',
-        show: [TR('k', F3, 'a élű kocka, az AC lapátló 10 cm', 480), cs('k', { mutat: ['l'] }), sor('green', '1', `${N('a')} + ${N('a')} = 10²   ⟶   ${N('a')} = 50`)] },
+      { say: 'Az ABC háromszög derékszögű, mindkét befogója az a él, az átfogója 10. A Pitagorasz-tétel szerint 2a négyzet egyenlő 100. Osztunk 2-vel: a négyzet egyenlő 50.',
+        show: [TR('k', F3, 'a élű kocka, az AC lapátló 10 cm', 480), cs('k', { mutat: ['l'] }), lev(`${N('a')} + ${N('a')}`, '10²', 'összevonás'), lev(`2${N('a')}`, '100', ': 2'), lev(N('a'), '50', '√')] },
       { say: 'Az él gyök 50, körülbelül 7,07 centi. A pontos értéket vidd tovább!', show: valasz(nt('a) a = √50 ≈ <b>7,07 cm</b>')) },
-      { say: 'A testátlónál az ACG háromszög kell: a befogók 10 és gyök 50, az átfogó négyzete 100 plusz 50.', show: [cs('k', { mutat: ['t'] }), sor('purple', '2', `${N('AG')} = 10² + 50 = 150`)] },
+      { say: 'A testátlónál az ACG háromszög kell: a befogók 10 és gyök 50, az átfogó négyzete 100 plusz 50.', show: [cs('k', { mutat: ['t'] }), lev(N('AG'), '10² + 50', 'ACG háromszög', { uj: true }), lev('', '150', '√')] },
       { say: 'A testátló gyök 150, körülbelül 12,25 centi.', show: valasz(nt('b) AG = √150 ≈ <b>12,25 cm</b>')) },
       { say: 'Ellenőrzés: a testátló az él gyök 3-szorosa. 7,07-szer 1,732 az 12,25. A tipikus hiba: a 10-et veszik élnek. Olvasd el még egyszer, mi volt adott!',
         show: [telj(ELL('7,071 · √3 ≈ 12,25')), telj(jegyzet('A 10 cm a <b>lapátló</b>, nem az él!'))] },
@@ -154,11 +154,11 @@ module.exports = {
     ] },
     // 9
     { kicker: '4. feladat', title: '4. megoldás: két lap, két vetület', steps: [
-      { say: 'a) A padló átlója 3, 4, 5-ös háromszögből pontosan 5 méter. A zsinór: gyök 25 plusz 6,76, körülbelül 5,64 méter.',
-        show: [TR('s', F4, 'a szoba: 4 × 3 × 2,6 méter, AG a zsinór', 560), cs('s', { mutat: ['v'] }), sor('purple', 'a', nt('AC = 5 m,   AG = √(25 + 2,6²) ≈ 5,64 m'))] },
-      { say: 'b) A padlón a zsinór vetülete az AC. A tangens 2,6 per 5, a szög 27,5 fok.', show: [cs('s', { mutat: ['a'] }), sor('amber', 'b', nt(`tg α = ${tort('2,6', 5)} = 0,52   ⟶   α ≈ 27,5°`))] },
+      { say: 'a) A padló átlója 3, 4, 5-ös háromszögből pontosan 5 méter. A zsinór négyzete 25 plusz 2,6 a négyzeten, az 31,76. Ennek a gyöke körülbelül 5,64 méter.',
+        show: [TR('s', F4, 'a szoba: 4 × 3 × 2,6 méter, AG a zsinór', 560), cs('s', { mutat: ['v'] }), lev('a)   AC', '√(4² + 3²) = 5 m'), lev(N('AG'), '5² + 2,6² = 31,76', '√'), lev('AG', '√31,76 ≈ <b>5,64 m</b>')] },
+      { say: 'b) A padlón a zsinór vetülete az AC. A tangens 2,6 per 5, a szög 27,5 fok.', show: [cs('s', { mutat: ['a'] }), lev('b)   tg α', `${tort('2,6', 5)} = 0,52`, 'CG : AC', { uj: true }), lev('α', '<b>27,5°</b>', '', { jel: '≈' })] },
       { say: 'c) A 4 méteres fal az elülső lap. Erre a 3 méteres él merőleges, ezért a G vetülete az F. A szinusz 3 per 5,64, a szög 32,2 fok.',
-        show: [cs('s', { rejt: ['a', 'v'], mutat: ['b'] }), sor('red', 'c', nt(`sin β = ${tort(3, '√31,76')} ≈ 0,5323   ⟶   β ≈ 32,2°`))] },
+        show: [cs('s', { rejt: ['a', 'v'], mutat: ['b'] }), lev('c)   sin β', `${tort(3, '√31,76')} ≈ 0,5323`, 'FG : AG', { uj: true }), lev('β', '<b>32,2°</b>', '', { jel: '≈' })] },
       { say: 'A válaszok: 5,64 méter, 27,5 fok és 32,2 fok.', show: telj(valasz('<b>5,64 m</b>;      <b>27,5°</b>;      <b>32,2°</b>')) },
       { say: 'A tipikus hiba: a falnál is a padló átlóját használják. Minden laphoz új vetület, új háromszög tartozik! Az átfogó viszont mindig a zsinór.', show: telj(jegyzet('Másik lap ⟶ másik vetület. Az átfogó marad a testátló.')) },
     ] },
@@ -166,9 +166,9 @@ module.exports = {
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: a hangya útja', steps: [
       { say: 'És itt a videó eleji kérdés! A 10 centis kockán az A csúcsból a G-be kell jutni, de csak a felületen. A testátló, a 17,3 centi, tehát nem járható.',
         show: [TR('h', FH, 'a kocka, a hangya az A csúcsban, a morzsa a G-ben', 420), sor('blue', '1', nt('testátló: 10√3 ≈ 17,3 cm, nem járható'))] },
-      { say: 'Sokan így mennének: végig egy élen, aztán a lap átlóján. Ez 10 plusz 14,14, összesen 24,1 centi.', show: [cs('h', { mutat: ['e'] }), sor('red', '2', nt('él + lapátló: 10 + 10√2 ≈ 24,1 cm'))] },
+      { say: 'Sokan így mennének: végig egy élen, aztán a lap átlóján. Ez 10 plusz 14,14, összesen 24,1 centi.', show: [cs('h', { mutat: ['e'] }), lev('él + lapátló', '10 + 10√2'), lev('', '24,1 cm', '', { jel: '≈' })] },
       { say: 'Van jobb! Hajtsd ki a két szomszédos lapot egy síkba, mint egy dobozt. Egy 20-szor 10-es téglalapot kapsz.', show: OTLET('hajtsd ki a két lapot egy síkba:\n20 × 10-es téglalap') },
-      { say: 'Ezen a legrövidebb út az egyenes, a téglalap átlója: gyök 500, körülbelül 22,4 centi.', show: [cs('h', { rejt: ['e'], mutat: ['u'] }), sor('green', '3', nt('√(20² + 10²) = √500 ≈ 22,4 cm'))] },
+      { say: 'Ezen a legrövidebb út az egyenes, a téglalap átlója: gyök 500, körülbelül 22,4 centi.', show: [cs('h', { rejt: ['e'], mutat: ['u'] }), lev('átló', '√(20² + 10²)', '', { uj: true }), lev('', '√500 ≈ 22,4 cm')] },
       { say: 'A hangya tehát egy él felezőpontján megy át, és 22,4 centit mászik.', show: valasz('kb. <b>22,4 cm</b>, egy él felezőpontján át') },
     ] },
     // 11
@@ -186,8 +186,9 @@ module.exports = {
     { kicker: '5. feladat', title: '5. megoldás: a torony és egy kötél', steps: [
       { say: 'A torony merőleges a talajra, tehát a talaj minden egyenesére is. A PTC háromszög derékszögű, az átfogója a 26 méteres kötél.',
         show: [TR('t', F5, 'a TC torony három kötéllel, a rögzítési pontok: P, Q, R', 460), cs('t', { mutat: ['h'] }), sor('blue', '1', 'TC ⊥ talaj ⟶ TC ⊥ PT')] },
-      { say: 'A torony magassága gyök 26 a négyzeten mínusz 10 a négyzeten, az gyök 576, vagyis 24 méter.', show: valasz(nt('a) √(26² − 10²) = √576 = <b>24 m</b>')) },
-      { say: 'A kötél vetülete a talajon a PT. A koszinusz 10 per 26, a szög 67,4 fok.', show: [cs('t', { mutat: ['f'] }), valasz(nt(`b) cos α = ${tort(10, 26)}   ⟶   α ≈ <b>67,4°</b>`))] },
+      { say: 'A torony befogó, ezért kivonunk: 26 a négyzeten mínusz 10 a négyzeten, az 676 mínusz 100, vagyis 576.', show: [lev(N('TC'), '26² − 10²', 'Pitagorasz-tétel'), lev('', '676 − 100 = 576', '√')] },
+      { say: 'Gyököt vonunk: a torony 24 méter magas.', show: valasz(nt('a) TC = <b>24 m</b>')) },
+      { say: 'A kötél vetülete a talajon a PT. A koszinusz 10 per 26, a szög 67,4 fok.', show: [cs('t', { mutat: ['f'] }), lev('cos α', `${tort(10, 26)} ≈ 0,3846`, 'PT : PC', { uj: true }), valasz(nt('b) α ≈ <b>67,4°</b>'))] },
       { say: 'Mindhárom kötélre ugyanaz a háromszög jön ki, ezért a szögek is egyenlők.', show: sor('green', '2', 'mindhárom kötélnél ugyanaz a háromszög') },
       { say: 'A tipikus hiba: a 10 métert két rögzítési pont távolságának veszik. Az a c) kérdés, nézzük!', show: telj(jegyzet('A 10 m a <b>talpponttól</b> mért távolság, nem két rögzítési ponté!')) },
     ] },
@@ -196,7 +197,7 @@ module.exports = {
       { say: 'c) Itt a talaj felülnézetben. A T a szabályos háromszög középpontja, tőle mindhárom csúcs 10 méterre van.',
         show: [TR('f', F5B, 'a PQR szabályos háromszög és a középpontja, T', 440), sor('blue', '3', 'TP = TQ = TR = 10 m')] },
       { say: 'A PTQ szög 120 fok, egyenlő szárú a háromszög. Felezd meg a T-ből induló magassággal: 60 fokos derékszögű háromszöget kapsz.', show: sor('amber', '4', 'PTQ szög = 360° : 3 = 120°, a fele 60°') },
-      { say: 'A PQ fele 10-szer szinusz 60 fok, az 8,66. A PQ ennek a kétszerese, 17,3 méter.', show: valasz(nt('c) PQ = 2 · 10 · sin 60° ≈ <b>17,3 m</b>')) },
+      { say: 'A PQ fele 10-szer szinusz 60 fok, az 8,66. A PQ ennek a kétszerese, 17,3 méter.', show: [lev(tort('PQ', 2), '10 · sin 60°', '· 2'), lev('PQ', '20 · sin 60°'), valasz(nt('c) PQ ≈ <b>17,3 m</b>'))] },
       { say: 'Ellenőrzés Pitagorasz-tétellel: a másik befogó 5. 5 a négyzeten plusz 8,66 a négyzeten az 100, vagyis 10 a négyzeten. Jó.', show: telj(ELL('5² + 8,66² ≈ 100 = 10²')) },
       { say: 'Jegyezd meg: ha egy sík részletet nézel, rajzold le külön, felülnézetben. Ott a szögek és a hosszak nem torzulnak.', show: telj(eredmeny('Felülnézetben semmi sem torzul')) },
     ] },
@@ -209,8 +210,8 @@ module.exports = {
     { kicker: '6. feladat', title: '6. megoldás: egy meglepő szög', steps: [
       { say: 'Az oldalélek egyenlők, ezért a csúcs az alapnégyzet középpontja fölött van. Az AOS háromszöget keressük.',
         show: [TR('g', F6, 'négyzet alapú gúla, minden éle 10 cm', 540), sor('blue', '1', 'SO ⊥ alaplap, AS = 10 cm')] },
-      { say: 'Az AO az átló fele: 10 gyök 2 osztva 2-vel, az 5 gyök 2, körülbelül 7,07.', show: [cs('g', { mutat: ['d'] }), sor('green', '2', nt(`AO = ${tort('10√2', 2)} = 5√2 ≈ 7,07 cm`))] },
-      { say: 'A magasság négyzete 100 mínusz 50, az 50. A magasság is gyök 50, vagyis 7,07 centi.', show: [cs('g', { mutat: ['h'] }), valasz(nt('a) SO = √(100 − 50) ≈ <b>7,07 cm</b>'))] },
+      { say: 'Az AO az átló fele: 10 gyök 2 osztva 2-vel, az 5 gyök 2, körülbelül 7,07.', show: [cs('g', { mutat: ['d'] }), lev('AO', tort('10√2', 2), 'az átló fele'), lev('', '5√2 ≈ 7,07 cm')] },
+      { say: 'A magasság négyzete 10 a négyzeten mínusz 5 gyök 2 a négyzeten: 100 mínusz 50, az 50. A magasság is gyök 50, vagyis 7,07 centi.', show: [cs('g', { mutat: ['h'] }), lev(N('SO'), '10² − (5√2)²', 'Pitagorasz-tétel', { uj: true }), lev('', '100 − 50 = 50', '√'), valasz(nt('a) SO = √50 ≈ <b>7,07 cm</b>'))] },
       { say: 'Nézd csak: a két befogó egyenlő! Számológép sem kell, a szög pontosan 45 fok.', show: valasz(nt('b) AO = SO   ⟶   α = <b>45°</b>')) },
       { say: 'A tipikus hiba a 60 fok. Az oldallapok valóban szabályos háromszögek, de az ő 60 fokuk az él és az alapél szöge, nem az él és az alaplap szöge.',
         show: telj(jegyzet('60° az oldalél és az <b>alapél</b> szöge. Az <b>alaplappal</b> 45°-ot zár be!')) },
@@ -224,9 +225,9 @@ module.exports = {
     { kicker: '7. feladat', title: '7. megoldás: a testátlóból az élek', steps: [
       { say: 'A testátló vetülete az alaplap átlója, az AC. A 60 fok tehát az ACG háromszög A csúcsánál van.',
         show: [TR('t', F7, 'négyzet alapú téglatest, AG = 12 cm, 60°-os hajlásszög', 400), cs('t', { mutat: ['h'] }), sor('blue', '1', 'átfogó: AG = 12 cm, szög: 60°')] },
-      { say: 'A magasság a szöggel szemben van: 12-szer szinusz 60 fok, 6 gyök 3, körülbelül 10,39 centi.', show: sor('red', '2', nt('CG = 12 · sin 60° = 6√3 ≈ 10,39 cm')) },
-      { say: 'Az alapátló a szög melletti befogó: 12-szer koszinusz 60 fok, az 6 centi.', show: sor('green', '3', nt('AC = 12 · cos 60° = 6 cm')) },
-      { say: 'Ez még nem az alapél! A négyzet oldala az átló osztva gyök 2-vel: 6 per gyök 2, körülbelül 4,24 centi.', show: [cs('t', { mutat: ['n'] }), sor('amber', '4', nt(`AB = ${tort(6, '√2')} = 3√2 ≈ 4,24 cm`))] },
+      { say: 'A magasság a szöggel szemben van: szinusz 60 fok egyenlő CG per 12. Szorzunk 12-vel: CG 6 gyök 3, körülbelül 10,39 centi.', show: [lev('sin 60°', tort('CG', 12), '· 12'), lev('CG', '12 · sin 60°'), lev('', '6√3 ≈ <b>10,39 cm</b>')] },
+      { say: 'Az alapátló a szög melletti befogó, ide a koszinusz kell. AC egyenlő 12-szer koszinusz 60 fok, az 6 centi.', show: [lev('cos 60°', tort('AC', 12), '· 12', { uj: true }), lev('AC', '12 · cos 60° = 6 cm')] },
+      { say: 'Ez még nem az alapél! A négyzet átlója az oldal gyök 2-szöröse, tehát osztunk gyök 2-vel: 6 per gyök 2, körülbelül 4,24 centi.', show: [cs('t', { mutat: ['n'] }), lev('AB · √2', '6', ': √2', { uj: true }), lev('AB', `${tort(6, '√2')} ≈ <b>4,24 cm</b>`)] },
       { say: 'Az élek tehát 4,24, 4,24 és 10,39 centiméteresek. Ellenőrzés: 18 plusz 18 plusz 108 az 144, ez 12 a négyzeten.',
         show: [telj(valasz('<b>4,24 cm</b>, <b>4,24 cm</b>, <b>10,39 cm</b>')), telj(ELL('18 + 18 + 108 = 144 = 12²'))] },
     ] },
@@ -238,23 +239,28 @@ module.exports = {
     // 20
     { kicker: '8. feladat', title: '8. megoldás: rajzold ki síkban!', steps: [
       { say: 'a) Minden oldal egy lap átlója. AC gyök 16 plusz 9, az 5. CF gyök 9 plusz 16, az is 5. Az AF gyök 16 plusz 16, vagyis gyök 32, körülbelül 5,66.',
-        show: [TR('s', F8B, 'az ACF háromszög síkban: 5, 5 és √32', 460), sor('blue', 'a', nt('AC = 5,   CF = 5,   AF = √32 ≈ 5,66 (cm)'))] },
+        show: [TR('s', F8B, 'az ACF háromszög síkban: 5, 5 és √32', 460), lev('a)   AC', '√(4² + 3²) = <b>5</b>'), lev('CF', '√(3² + 4²) = <b>5</b>'), lev('AF', '√(4² + 4²)'), lev('', '√32 ≈ <b>5,66</b>')] },
       { say: 'Egyenlő szárú! Húzd be a magasságot, ez felezi az alapot. Az alfa koszinusza gyök 32 fele osztva 5-tel, körülbelül 0,5657, ebből alfa 55,6 fok.',
-        show: [cs('s', { mutat: ['m', 'sz'] }), sor('amber', 'b', nt(`cos α = ${tort('√32 : 2', 5)} ≈ 0,5657   ⟶   α ≈ 55,6°`))] },
-      { say: 'Az F-nél is ennyi, a C-nél a maradék: 68,9 fok.', show: sor('amber', 'b', nt('γ = 180° − 2 · 55,55° ≈ 68,9°')) },
-      { say: 'c) A magasság gyök 25 mínusz 8, tehát gyök 17. A terület gyök 32-ször gyök 17 per 2, körülbelül 11,7 négyzetcenti.',
-        show: sor('purple', 'c', nt(`m = √(25 − 8) = √17,   t = ${tort('√32 · √17', 2)} ≈ 11,7`)) },
+        show: [cs('s', { mutat: ['m', 'sz'] }), lev('b)   cos α', `${tort('√32 : 2', 5)} ≈ 0,5657`, 'fél alap : szár', { uj: true }), lev('α', '<b>55,6°</b>', '', { jel: '≈' })] },
+      { say: 'Az F-nél is ennyi. A C-nél a maradék: 180-ból levonjuk a két egyenlő szöget, ez 68,9 fok.', show: [lev('γ', '180° − 2 · 55,55°', 'szögösszeg', { uj: true }), lev('', '<b>68,9°</b>', '', { jel: '≈' })] },
+    ] },
+    // 21
+    { kicker: '8. feladat', title: '8. megoldás: a háromszög területe', steps: [
+      { say: 'c) Ugyanez a rajz, a behúzott magassággal. A szár 5, az alap fele gyök 32 per 2, ennek a négyzete 8. Így a magasság négyzete 25 mínusz 8, az 17.',
+        show: [TR('s2', F8B, 'az ACF háromszög síkban: 5, 5 és √32, behúzott magassággal', 460), cs('s2', { mutat: ['m'] }), lev(N('m'), `5² − (${tort('√32', 2)})²`, 'Pitagorasz-tétel'), lev('', '25 − 8 = 17', '√'), lev('m', '√17 ≈ 4,12 cm')] },
+      { say: 'A terület alapszor magasság per 2: gyök 32-ször gyök 17 per 2, körülbelül 11,7 négyzetcenti.',
+        show: [lev('t', tort('√32 · √17', 2), 'alap · magasság : 2', { uj: true }), lev('', '<b>11,7 cm²</b>', '', { jel: '≈' })] },
       { say: 'A tipikus hiba: a B-nél lévő derékszögek miatt az ACF-et is derékszögűnek veszik. Nem az! Síkban kirajzolva ez rögtön látszik.',
         show: [telj(valasz('<b>5; 5; 5,66 cm</b>;    <b>55,6°; 55,6°; 68,9°</b>;    <b>11,7 cm²</b>')), telj(jegyzet('Az ACF háromszögben nincs derékszög: rajzold ki síkban!'))] },
     ] },
-    // 21
+    // 22
     { kicker: 'Vizsgatipp', title: 'Mire figyelj?', steps: [
       { say: 'Mit tanultunk? „Elfér-e” kérdésnél a leghosszabb szakaszt nézd, téglatestben ez a testátló.', show: sor('blue', '1', '„elfér-e?” ⟶ testátló, és a végén mondat') },
       { say: 'Hajlásszögnél előbb a vetületet nevezd meg, csak utána számolj.', show: sor('amber', '2', 'hajlásszög ⟶ nevezd meg a vetületet!') },
       { say: 'Gúlánál az oldalélhez a fél átló kell.', show: sor('green', '3', 'gúla oldaléle ⟶ fél átló, nem fél alapél') },
       { say: 'És a kiemelt háromszöget mindig rajzold le külön is, síkban. A gyököket pontosan vidd tovább, csak a végén kerekíts.', show: sor('purple', '4', 'a háromszöget rajzold ki síkban; kerekítés csak a végén') },
     ] },
-    // 22
+    // 23
     { kicker: 'Zárás', title: 'Összegzés és házi kihívás', steps: [
       { say: 'Ügyes voltál! Jöjjön a házi kihívás. Egy szabályos hatoldalú gúla alapéle 6, oldaléle 10 centiméter. Milyen magas a gúla, és mekkora szöget zárnak be az oldalélek az alaplappal?',
         show: [TR('g', F9, 'szabályos hatoldalú gúla, alapél 6, oldalél 10', 440), { t: 'feladat', cim: '🏠 Házi kihívás', n: 0, szint: 2, forras: GY, html: 'Egy szabályos hatoldalú gúla alapéle 6 cm, oldaléle 10 cm.\nMilyen magas a gúla, és mekkora szöget zárnak be az oldalélek az alaplappal?' }] },

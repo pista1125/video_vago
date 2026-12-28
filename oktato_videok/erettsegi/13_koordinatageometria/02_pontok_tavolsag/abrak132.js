@@ -11,7 +11,7 @@ const telj = (e) => ({ ...e, teljes: true });
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const GR = (id, svg, leiras, w = 600) => G.GR(id, svg, leiras, w);
 const GY = 'Gyakorló feladat';
-const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
+const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
   show: [telj(feladat(n, szint, forras, pont == null ? undefined : pont, html)), telj(SZUNET().show)] });
 const ELR = (p, v) => [p[0] + v[0], p[1] + v[1]];
 const OSZT = (a, b, t) => [a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1])];

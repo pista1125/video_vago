@@ -68,10 +68,10 @@ Becslés: ha egy liter egy kiló lenne, az 60 tonna lenne. Kicsit kevesebb, kb. 
 <sub>🖥️ képernyőn: Becslés: 60 000 l · ~1 kg ≈ 60 t,  kicsit kevesebb ⟶ összesen kb. 75 t</sub>
 
 ▸ Az üzemanyag tömege: 60 ezerszer 0,85, az 51 ezer kilogramm. Ez 51 tonna.
-<sub>🖥️ képernyőn: 60 000 · 0,85 = 51 000 kg = 51 t</sub>
+<sub>🖥️ képernyőn: üzemanyag = 60 000 · 0,85   | térfogat · 1 liter tömege | = 51 000 kg   | 1 t = 1000 kg | = 51 t</sub>
 
 ▸ Hozzáadjuk az üres kocsit: 51 meg 23,8, az 74,8 tonna.
-<sub>🖥️ képernyőn: ✓ 51 + 23,8 = 74,8 tonna</sub>
+<sub>🖥️ képernyőn: tele kocsi = 51 + 23,8   | üzemanyag + üres kocsi | = 74,8 t | ✓ 74,8 tonna</sub>
 
 ▸ A tipikus hiba: kilogrammot és tonnát összeadni. 51 ezer meg 23,8 nyilván nem lehet jó! Összeadás előtt hozd közös egységre!
 <sub>🖥️ képernyőn: Pontozás: 51 000 kg: 1 + 51 t: 1 + 74,8 t: 1</sub>
@@ -96,10 +96,10 @@ Becslés: ezer grammban kb. 35 uncia van, tehát egy uncia kb. 30 gramm. Öt unc
 <sub>🖥️ képernyőn: Becslés: 1000 g : 35 ≈ 30 g  ⟶  5 uncia ≈ 150 g</sub>
 
 ▸ Pontosan: egy uncia ezer osztva 35,3-mal, kb. 28,3 gramm.
-<sub>🖥️ képernyőn: 1 uncia = (1000)/(35,3) g ≈ 28,3 g</sub>
+<sub>🖥️ képernyőn: 1 uncia = (1000)/(35,3) g   | 1000 g = 35,3 uncia | ≈ 28,3 g</sub>
 
 ▸ Öt uncia ennek ötszöröse, kb. 141,5 gramm. Tíz grammra kerekítve: 140 gramm.
-<sub>🖥️ képernyőn: 5 uncia ≈ 141,5 g | ✓ tíz grammra kerekítve: 140 g</sub>
+<sub>🖥️ képernyőn: 5 uncia ≈ 5 · 28,3 g | = 141,5 g | ✓ tíz grammra kerekítve: 140 g</sub>
 
 ▸ Ha 176,5 jött ki, akkor szoroztál osztás helyett. Az uncia kisebb egység a kilogrammnál, ezért 5 uncia sokkal kevesebb egy kilónál! A harmadik pont pedig csak a jó kerekítésért jár.
 <sub>🖥️ képernyőn: Pontozás: 1 uncia ≈ 28,3 g: 1 + 141,5 g: 1 + 140 g: 1 (csak jó kerekítéssel)</sub>
@@ -152,10 +152,10 @@ Becslés: ha 1 kiló kellene literenként, 4700 liter lenne, abból 940 tasak. M
 <sub>🖥️ képernyőn: Becslés: 4700 l : 5 ≈ 940 tasak, de 1,3 kg/l ⟶ kevesebb, kb. 700</sub>
 
 ▸ Először egységesítünk: 4,7 tonna az 4700 kilogramm. Ebből 4700 osztva 1,3-mal, kb. 3615,4 liter szőlőlé lesz.
-<sub>🖥️ képernyőn: 4,7 t = 4700 kg | 4700 : 1,3 ≈ 3615,4 liter</sub>
+<sub>🖥️ képernyőn: szőlő = 4,7 t = 4700 kg   | 1 t = 1000 kg | szőlőlé = (4700)/(1,3)   | szőlő : 1,3 | ≈ 3615,4 liter</sub>
 
 ▸ Ezt osztjuk 5-tel: 723 egész valahány. Teli tasakot kérdeznek, tehát lefelé kerekítünk: 723 tasak. Itt akkor is lefelé kellene, ha 723,9 jönne ki!
-<sub>🖥️ képernyőn: ✓ 3615,4 : 5 ≈ 723,1   ⟶   723 teli tasak</sub>
+<sub>🖥️ képernyőn: tasakok = (3615,4)/(5)   | szőlőlé : 5 | ≈ 723,1   | csak a teli tasak számít: lefelé | ✓ 723 teli tasak</sub>
 
 ▸ A pontozás: egy pont az átváltásért, kettő a literekért, egy a tasakokért.
 <sub>🖥️ képernyőn: Pontozás: 4700 kg: 1 + 3615,4 liter: 2 + 723 tasak: 1</sub>
@@ -171,10 +171,10 @@ Az 5 literes tasakot téglatest alakú papírdobozba teszik. A doboz élei 12, 2
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ A térfogat: 12-szer 20-szor 25, az 6000 köbcentiméter.
-<sub>🖥️ képernyőn: V = 12 · 20 · 25 = 6000 cm³</sub>
+<sub>🖥️ képernyőn: V = 12 · 20 · 25   | V = a · b · c | = 6000 cm³   | : 1000   (1 dm³ = 1000 cm³)</sub>
 
 ▸ Ezer köbcentiméter egy liter, tehát a doboz 6 literes. Logikus is: az 5 literes tasak belefér.
-<sub>🖥️ képernyőn: ✓ 6000 cm³ = 6 dm³ = 6 liter</sub>
+<sub>🖥️ képernyőn: = 6 dm³   | 1 dm³ = 1 liter | ✓ 6 liter</sub>
 
 ▸ Egy trükk: ha rögtön deciméterben számolsz, 1,2-szer 2-szer 2,5, akkor egyből litert kapsz.
 <sub>🖥️ képernyőn: Deciméterben számolva rögtön liter: 1,2 · 2 · 2,5 = 6 dm³</sub>
@@ -199,13 +199,16 @@ A Föld Nap körüli pályájának hossza kb. 939 millió kilométer, és egy k�
 🎙️ Hangfájl: **12**
 
 Kilométer per órát kérdeznek, ezért az időt órában kell megadni. 365,25-ször 24, az 8766 óra.
-<sub>🖥️ képernyőn: 365,25 nap = 24 · 365,25 = 8766 óra</sub>
+<sub>🖥️ képernyőn: t = 365,25 · 24   | 1 nap = 24 óra | = 8766 óra</sub>
 
 ▸ Becslés normálalakkal: kb. 10 a kilencediken kilométer, osztva kb. 10 a negyedikennel óra. Ez kb. 10 az ötödiken, vagyis 100 ezer kilométer per óra körül lesz.
 <sub>🖥️ képernyőn: Becslés: 109 : 104 = 105 km/h körül</sub>
 
-▸ A sebesség út osztva idővel: 939 millió osztva 8766-tal, kb. 107 118 kilométer per óra. Óránként több mint százezer kilométer!
-<sub>🖥️ képernyőn: ✓ v = (939 000 000)/(8766) ≈ 107 118 km/h</sub>
+▸ A sebesség út osztva idővel: 939 millió osztva 8766-tal.
+<sub>🖥️ képernyőn: v = (s)/(t)   | út : idő | = (939 000 000)/(8766)   | s = 939 millió km</sub>
+
+▸ Ez kb. 107 118 kilométer per óra. Óránként több mint százezer kilométer!
+<sub>🖥️ képernyőn: ≈ 107 118 km/h | ✓ kb. 107 118 km/h</sub>
 
 ▸ Mindhárom lépés egy-egy pont: az óra, a képlet, és az eredmény.
 <sub>🖥️ képernyőn: Pontozás: 8766 óra: 1 + v = s : t: 1 + 107 118 km/h: 1</sub>
@@ -227,10 +230,10 @@ A Neptunusz kb. 4,2 fényóra távolságra van a Naptól. A fényóra az a távo
 🎙️ Hangfájl: **14**
 
 A sebesség másodpercben van, ezért az időt is másodpercben kell megadni: 4,2-szer 60-szor 60, az 15 120 másodperc.
-<sub>🖥️ képernyőn: 4,2 óra = 4,2 · 60 · 60 = 15 120 s</sub>
+<sub>🖥️ képernyőn: t = 4,2 · 60 · 60   | 1 óra = 3600 s | = 15 120 s</sub>
 
-▸ Szorozzuk: 15 120-szor 300 ezer. Normálalakban könnyebb: 1,512-szer 10 a negyediken, szorozva 3-szor 10 az ötödikennel, az 4,536-szor 10 a kilencediken.
-<sub>🖥️ képernyőn: 1,512 · 104 · 3 · 105 = 4,536 · 109</sub>
+▸ Az út sebesség szorozva idővel: 300 ezerszer 15 120. Normálalakban könnyebb: 3-szor 10 az ötödiken, szorozva 1,512-szer 10 a negyedikennel, az 4,536-szor 10 a kilencediken.
+<sub>🖥️ képernyőn: s = v · t   | sebesség · idő | = 3 · 10⁵ · 1,512 · 10⁴   | 3 · 1,512 = 4,536,   5 + 4 = 9 | = 4,536 · 10⁹ km</sub>
 
 ▸ Ha a gép kiírja, hogy 4 536 000 000, akkor a vesszőt kilenc hellyel kell balra tolni.
 <sub>🖥️ képernyőn: [ábra: a 4536000000 számjegyei, a vessző kilencet ugrik balra]</sub>
@@ -261,10 +264,10 @@ Rajzoljuk le! Egy négyszögöl egy négyzet, aminek az oldala 1 öl. Az oldalt 
 <sub>🖥️ képernyőn: [ábra: egy 1 öl oldalú négyzet, a területe 1 négyszögöl]</sub>
 
 ▸ Egy négyszögöl hány négyzetméter? 10 ezer osztva 2780-nal, kb. 3,597 négyzetméter.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 1 négyszögöl = (10 000)/(2780) ≈ 3,597 m²</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 1 négyszögöl = (10 000)/(2780) m² | ≈ 3,597 m²</sub>
 
-▸ Ez egy négyzet területe. Az oldala ennek a négyzetgyöke: kb. 1,9 méter.
-<sub>🖥️ képernyőn: ✓ 1 öl = √3,597 ≈ 1,9 m</sub>
+▸ Ez egy négyzet területe. Ha az oldala a, akkor a négyzet egyenlő 3,597. Gyököt vonok: a kb. 1,9 méter.
+<sub>🖥️ képernyőn: a² = 3,597   | √   (a > 0) | a ≈ 1,9 | ✓ 1 öl ≈ 1,9 m</sub>
 
 ▸ A tipikus hiba: megállni a 3,6-nál. Az terület, nem hosszúság! Becslésnek is jó: egy öl nagyjából egy kinyújtott karú ember fesztávja, kb. 2 méter.
 <sub>🖥️ képernyőn: Pontozás: 3,597 m²: 1 + √ ⟶ 1,9 m: 2</sub>
@@ -286,10 +289,10 @@ A Balaton középső medencéjére 2025-ben 115 alkalommal adtak ki másodfokú 
 🎙️ Hangfájl: **18**
 
 668 osztva 115-tel, kb. 5,81 óra. Ez 5 egész óra, és még 0,81 óra.
-<sub>🖥️ képernyőn: (668)/(115) ≈ 5,81 óra</sub>
+<sub>🖥️ képernyőn: átlag = (668)/(115) óra   | összes idő : darabszám | ≈ 5,81 óra   | 5 óra + 0,81 óra</sub>
 
 ▸ A 0,81 óra nem 81 perc! Egy óra 60 perc, tehát 0,81-szer 60, az 48,6 perc. Egész percre kerekítve 49.
-<sub>🖥️ képernyőn: 0,81 óra · 60 = 48,6 perc ≈ 49 perc</sub>
+<sub>🖥️ képernyőn: 0,81 óra = 0,81 · 60 perc   | 1 óra = 60 perc | = 48,6 perc ≈ 49 perc   | egész percre</sub>
 
 ▸ Az átlagos hossz tehát 5 óra 49 perc.
 <sub>🖥️ képernyőn: ✓ 5:49   (5 óra 49 perc)</sub>
@@ -317,13 +320,13 @@ Az első kérdés: mi a kapcsolat a három sor között? Az átlagos idő az ös
 <sub>🖥️ képernyőn: [ábra: ugyanaz a táblázat] | A kapcsolat: átlagos idő = időtartam : hívások száma</sub>
 
 ▸ 2012: 18 001 osztva 8045-tel, kb. 2,24 perc.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik, kiszíneződik]</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik, kiszíneződik] | 18 001 : 8045 ≈ 2,24 perc   | 2012: átlagos idő</sub>
 
 ▸ 2017-ben a hívások száma hiányzik. Akkor fordítva: 22 377 osztva 2,83-mal, kb. 7907 millió.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik, kiszíneződik]</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik, kiszíneződik] | 22 377 : 2,83 ≈ 7907 millió   | 2017: időtartam : átlagos idő</sub>
 
 ▸ 2022-ben az időtartam hiányzik: 8577-szer 3,31, kb. 28 390 millió perc.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik, kiszíneződik]</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik, kiszíneződik] | 8577 · 3,31 ≈ 28 390 millió perc   | 2022: hívások száma · átlagos idő</sub>
 
 ▸ Érdekes: az útmutató 7894 és 7921 között bármit elfogad. Miért? Mert a 2,83 kerekített érték, a valódi átlag bárhol lehetett 2,825 és 2,835 között. Ezt a kerekítési intervallumot az emelt szintű videó részletesen megmutatja.
 <sub>🖥️ képernyőn: 7894 és 7921 között bármi jó: a 2,83 maga is kerekített!</sub>

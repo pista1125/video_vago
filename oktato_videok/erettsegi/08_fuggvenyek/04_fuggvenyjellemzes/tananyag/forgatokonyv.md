@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–17. dia)
+3. **A lecke** (02–19. dia)
 
 ---
 
@@ -199,10 +199,10 @@ Ugyanez a függvény. Hol van a legnagyobb értéke? A legmagasabb pont a mínus
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | minimum helye:   x = 1,      minimum értéke:   −2</sub>
 
 ▸ A hely mindig az x tengelyen van: hol? Az érték az y tengelyen: mennyi? Ezt a kettőt soha ne cseréld össze!
-<sub>🖥️ képernyőn: HOL? és MENNYI?: HOL? ⟶ a szélsőérték helye (x)      MENNYI? ⟶ a szélsőérték értéke (y)</sub>
+<sub>🖥️ képernyőn: HOL? és MENNYI?: HOL? ⟶ a szélsőérték helye (x) / MENNYI? ⟶ a szélsőérték értéke (y)</sub>
 
 ▸ A 4-nél is van egy csúcs, ez helyi, más szóval lokális maximum: a környezetében ez a legnagyobb, de az egész függvénynek nem. A mínusz 2-nél lévő pedig globális, abszolút maximum.
-<sub>🖥️ képernyőn: lokális maximum: x = 4, értéke 2      globális maximum: x = −2, értéke 3</sub>
+<sub>🖥️ képernyőn: lokális maximum: x = 4, értéke 2 / globális maximum: x = −2, értéke 3</sub>
 
 ▸ Zárt intervallum végpontján is lehet szélsőérték! Ha az 5-nél a görbe mélyebbre menne, mint mínusz 2, ott lenne a minimum.
 <sub>🖥️ képernyőn: Zárt intervallumnál a végpontokat is nézd meg: ott is lehet szélsőérték!</sub>
@@ -234,10 +234,10 @@ Ugyanez a függvény. Hol van a legnagyobb értéke? A legmagasabb pont a mínus
 Grafikon nélkül, képletből is megkapod a szélsőértéket. Másodfokú függvénynél alakítsd teljes négyzetté: a-szor x mínusz u a négyzeten, plusz v.
 <sub>🖥️ képernyőn: a(x − u)2 + v: a &gt; 0: minimum,  a &lt; 0: maximum;   helye: x = u,   értéke: v</sub>
 
-▸ Például: x négyzet plusz 4x mínusz 1. A teljes négyzet: x plusz 2 a négyzeten, mínusz 4, mínusz 1, vagyis x plusz 2 a négyzeten mínusz 5.
-<sub>🖥️ képernyőn: x2 + 4x − 1 = (x + 2)2 − 4 − 1 = (x + 2)2 − 5</sub>
+▸ Például: x négyzet plusz 4x mínusz 1. Az x négyzet plusz 4x az x plusz 2 négyzetéből jön, csak abban van még egy plusz 4. Ezt levonjuk: x plusz 2 a négyzeten, mínusz 4, mínusz 1. Összevonva: x plusz 2 a négyzeten mínusz 5.
+<sub>🖥️ képernyőn: f(x) = x² + 4x − 1   | teljes négyzet | = (x + 2)² − 4 − 1   | összevonás | = (x + 2)² − 5</sub>
 
-▸ A négyzet sosem negatív, és ott nulla, ahol x egyenlő mínusz 2. Ezért a minimum helye mínusz 2, az értéke mínusz 5.
+▸ A négyzet sosem negatív, és ott nulla, ahol x plusz 2 egyenlő 0, vagyis x egyenlő mínusz 2. Ezért a minimum helye mínusz 2, az értéke mínusz 5.
 <sub>🖥️ képernyőn: (x + 2)2 ≥ 0   ⟶   minimum helye: x = −2,   értéke: −5</sub>
 
 ▸ Az értékkészlet ebből már jön: mínusz 5-től plusz végtelenig, zárt a mínusz 5-nél.
@@ -282,20 +282,35 @@ Most jellemezzünk egy függvényt elejétől a végéig! g x egyenlő x plusz 1
 ▸ Első lépés: az értelmezési tartomány. Ezt most a feladat megadja: a mínusz 4-től a 2-ig, zárt intervallum.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | Dg = [−4; 2]</sub>
 
-▸ Második: az értékkészlet. A legkisebb érték a csúcsban mínusz 2. A végpontokban g mínusz 4 egyenlő 3 mínusz 2, az 1, és g 2 is 1. Az értékkészlet tehát mínusz 2-től 1-ig.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | g(−4) = 1,   g(2) = 1,   csúcs: −2   ⟶   Rg = [−2; 1]</sub>
+▸ Második: az értékkészlet. A végpontokban behelyettesítek. g mínusz 4: mínusz 4 plusz 1 abszolút értéke 3, mínusz 2, az 1. g 2: 3 mínusz 2, az is 1.
+<sub>🖥️ képernyőn: g(−4) = 3 − 2 = 1   | |−4 + 1| = 3 | g(2) = 3 − 2 = 1   | |2 + 1| = 3</sub>
 
-▸ Harmadik: a zérushelyek. Megoldjuk a g x egyenlő 0 egyenletet: x plusz 1 abszolút értéke 2, tehát x plusz 1 egyenlő 2 vagy mínusz 2. Így x egyenlő 1 vagy mínusz 3.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | |x + 1| = 2   ⟶   x + 1 = 2  vagy  x + 1 = −2   ⟶   x = 1,   x = −3</sub>
-
-▸ Ellenőrzés: g 1 egyenlő 2 mínusz 2, az 0. g mínusz 3 egyenlő 2 mínusz 2, az is 0. Mindkettő benne van az intervallumban.
-<sub>🖥️ képernyőn: Ellenőrzés: g(1) = 2 − 2 = 0 ✓,   g(−3) = |−2| − 2 = 0 ✓,   mindkettő ∈ [−4; 2]</sub>
+▸ A legkisebb érték a csúcsban mínusz 2. Az értékkészlet tehát mínusz 2-től 1-ig.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | csúcs: −2,   végpontok: 1   ⟶   Rg = [−2; 1]</sub>
 
 ---
 
-## 14. dia – Teljes jellemzés lépésről lépésre – 2.
+## 14. dia – Teljes jellemzés – a zérushelyek
 
 🎙️ Hangfájl: **14**
+
+Harmadik lépés: a zérushelyek. Megoldjuk a g x egyenlő 0 egyenletet: x plusz 1 abszolút értéke mínusz 2 egyenlő 0. Hozzáadok 2-t: x plusz 1 abszolút értéke 2.
+<sub>🖥️ képernyőn: [ábra: g(x) = |x + 1| − 2 a [−4; 2] intervallumon] | [ábra: új rész megjelenik] | |x + 1| − 2 = 0   | + 2 | |x + 1| = 2   | két eset</sub>
+
+▸ Két eset van. Ha x plusz 1 egyenlő 2, kivonok 1-et: x egyenlő 1.
+<sub>🖥️ képernyőn: x + 1 = 2   | − 1 | x1 = 1</sub>
+
+▸ Ha x plusz 1 egyenlő mínusz 2, itt is kivonok 1-et: x egyenlő mínusz 3.
+<sub>🖥️ képernyőn: x + 1 = −2   | − 1 | x2 = −3 | [ábra: új rész megjelenik]</sub>
+
+▸ Ellenőrzés: g 1 egyenlő 2 mínusz 2, az 0. g mínusz 3 egyenlő 2 mínusz 2, az is 0. Mindkettő benne van az intervallumban.
+<sub>🖥️ képernyőn: Ellenőrzés: g(1) = 2 − 2 = 0 ✓,   g(−3) = |−2| − 2 = 0 ✓ | zérushelyek: 1 és −3,   mindkettő ∈ [−4; 2]</sub>
+
+---
+
+## 15. dia – Teljes jellemzés lépésről lépésre – 2.
+
+🎙️ Hangfájl: **15**
 
 Negyedik: az előjel. A zérushelyek között, a mínusz 3 és az 1 között a grafikon az x tengely alatt van: itt negatív. A két szélén pozitív.
 <sub>🖥️ képernyőn: [ábra: g(x) = |x + 1| − 2 a [−4; 2] intervallumon] | [ábra: új rész megjelenik] | g(x) &gt; 0:  [−4; −3[  és  ]1; 2];      g(x) &lt; 0:  ]−3; 1[</sub>
@@ -311,22 +326,31 @@ Negyedik: az előjel. A zérushelyek között, a mínusz 3 és az 1 között a g
 
 ---
 
-## 15. dia – Most te jössz!
+## 16. dia – Most te jössz!
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **16**
 
-Most te jössz! Jellemezd a valós számokon értelmezett f x egyenlő x plusz 1 a négyzeten mínusz 9 függvényt: add meg a zérushelyeit, a szélsőértékét, az értékkészletét és a monotonitását! Állítsd meg a videót, és próbáld meg!
+Most te jössz! Jellemezd a valós számokon értelmezett f x egyenlő x plusz 1 a négyzeten mínusz 9 függvényt: add meg a zérushelyeit, a szélsőértékét, az értékkészletét és a monotonitását! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Jellemezd az f: ℝ → ℝ,  f(x) = (x + 1)2 − 9 függvényt!
 Add meg a zérushelyeit, a szélsőértékét (helyét és értékét), az értékkészletét és a monotonitását! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Zérushelyek: x plusz 1 a négyzeten egyenlő 9, tehát x plusz 1 egyenlő 3 vagy mínusz 3. Így x egyenlő 2 vagy mínusz 4.
-<sub>🖥️ képernyőn: (x + 1)2 = 9   ⟶   x + 1 = ±3   ⟶   x = 2,   x = −4</sub>
+▸ Zérushelyek: x plusz 1 a négyzeten mínusz 9 egyenlő 0. Hozzáadok 9-et: x plusz 1 a négyzeten egyenlő 9.
+<sub>🖥️ képernyőn: (x + 1)² − 9 = 0   | + 9 | (x + 1)² = 9   | √   (két előjel: ±)</sub>
+
+▸ Gyököt vonok, két előjellel: x plusz 1 egyenlő plusz-mínusz 3. Kivonok 1-et: az egyik zérushely a 2, a másik a mínusz 4.
+<sub>🖥️ képernyőn: x + 1 = ±3   | − 1 | x = −1 ± 3   | x1 = 2,   x2 = −4</sub>
 
 ▸ Ellenőrzés: 2 plusz 1 a négyzeten 9, mínusz 9, az 0. Mínusz 4 plusz 1 az mínusz 3, a négyzete 9, mínusz 9, az is 0.
 <sub>🖥️ képernyőn: Ellenőrzés: f(2) = 32 − 9 = 0 ✓,   f(−4) = (−3)2 − 9 = 0 ✓</sub>
 
-▸ Szélsőérték: a teljes négyzetes alakból minimum, a helye mínusz 1, az értéke mínusz 9. Az értékkészlet mínusz 9-től plusz végtelenig.
+---
+
+## 17. dia – Most te jössz! – a többi tulajdonság
+
+🎙️ Hangfájl: **17**
+
+Szélsőérték: a teljes négyzetes alakból minimum, a helye mínusz 1, az értéke mínusz 9. Az értékkészlet mínusz 9-től plusz végtelenig.
 <sub>🖥️ képernyőn: minimum: helye x = −1, értéke −9;      Rf = [−9; +∞[</sub>
 
 ▸ Monotonitás: mínusz végtelentől mínusz 1-ig szigorúan csökken, mínusz 1-től plusz végtelenig szigorúan nő.
@@ -337,9 +361,9 @@ Add meg a zérushelyeit, a szélsőértékét (helyét és értékét), az ért�
 
 ---
 
-## 16. dia – Tipikus hibák
+## 18. dia – Tipikus hibák
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **18**
 
 Öt hiba, amit kerülj el! Az első: a szélsőérték helyét és értékét összecseréled.
 <sub>🖥️ képernyőn: hely ↔ érték csere: a hely x, az érték y!</sub>
@@ -358,9 +382,9 @@ Add meg a zérushelyeit, a szélsőértékét (helyét és értékét), az ért�
 
 ---
 
-## 17. dia – Mit vigyél magaddal?
+## 19. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **19**
 
 Foglaljuk össze! Az értelmezési tartományt az x tengelyre, az értékkészletet az y tengelyre vetítve olvasod le. Teli karika zárt, üres karika nyílt végpont.
 <sub>🖥️ képernyőn: Df: vetítés az x tengelyre,   Rf: vetítés az y tengelyre;   ● zárt, ○ nyílt</sub>

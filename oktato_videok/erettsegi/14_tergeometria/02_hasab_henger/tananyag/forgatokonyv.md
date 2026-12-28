@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–19. dia)
+3. **A lecke** (02–20. dia)
 
 ---
 
@@ -127,8 +127,8 @@ A felszín az összes határoló lap területe. Ezt a téglatestet szétvágjuk,
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | elöl, hátul: 2 · 5 · 4 = 40
 két oldalt: 2 · 3 · 4 = 24</sub>
 
-▸ Összesen 94 területegység.
-<sub>🖥️ képernyőn: ✓ A = 30 + 40 + 24 = 94</sub>
+▸ Összeadjuk a három párt: 30 plusz 40 plusz 24, az összesen 94 területegység.
+<sub>🖥️ képernyőn: A = 30 + 40 + 24 | ✓ A = 94</sub>
 
 ▸ Általában: kétszer ab plusz bc plusz ac. A térfogat pedig a három él szorzata.
 <sub>🖥️ képernyőn: Téglatest: A = 2(ab + bc + ac)          V = a · b · c</sub>
@@ -145,11 +145,11 @@ A kocka hat egyforma négyzetből áll. A felszíne 6-szor a négyzet, a térfog
 ▸ Gyakori kérdés: egy kocka felszíne 150 négyzetcentiméter. Mekkora a térfogata?
 <sub>🖥️ képernyőn: A = 150 cm²,   V = ?</sub>
 
-▸ A kapocs a két képlet között az él. Előbb azt számold ki! 6-szor a négyzet egyenlő 150, tehát a négyzet egyenlő 25, az él 5 centi.
-<sub>🖥️ képernyőn: 6a² = 150   ⟶   a² = 25   ⟶   a = 5 cm</sub>
+▸ A kapocs a két képlet között az él. Előbb azt számold ki! 6-szor a négyzet egyenlő 150. Osztunk 6-tal: a négyzet egyenlő 25. Gyököt vonunk, az él 5 centi.
+<sub>🖥️ képernyőn: 6a² = 150   | : 6 | a² = 25   | √ | a = 5 cm</sub>
 
 ▸ A térfogat 5 a köbön, 125 köbcentiméter.
-<sub>🖥️ képernyőn: ✓ V = 5³ = 125 cm³</sub>
+<sub>🖥️ képernyőn: V = a³ = 5³ | ✓ V = 125 cm³</sub>
 
 ▸ Ez a trükk máshol is működik: ha az egyik mennyiségből a másikat kérdezik, keresd meg az élt vagy a sugarat, ami összeköti őket!
 <sub>🖥️ képernyőn: Felszín ⟶ él ⟶ térfogat</sub>
@@ -161,17 +161,16 @@ A kocka hat egyforma négyzetből áll. A felszíne 6-szor a négyzet, a térfog
 🎙️ Hangfájl: **07**
 
 Az alaplap most egy derékszögű háromszög. A befogói 6 és 8 centi, az átfogója 10, a hasáb magassága 12 centi.
-<sub>🖥️ képernyőn: [ábra: derékszögű háromszög alapú egyenes hasáb] | [ábra: új rész megjelenik] | T = (6 · 8)/(2) = 24 cm²</sub>
+<sub>🖥️ képernyőn: [ábra: derékszögű háromszög alapú egyenes hasáb] | [ábra: új rész megjelenik] | T = (6 · 8)/(2) = 24 cm²   | befogók szorzata : 2</sub>
 
-▸ A palástot egyetlen téglalappá teríted ki. Az egyik oldala az alaplap kerülete, 24 centi, a másik a magasság.
-<sub>🖥️ képernyőn: palást: kerület · magasság
-(6 + 8 + 10) · 12 = 288 cm²</sub>
+▸ A palástot egyetlen téglalappá teríted ki. Az egyik oldala az alaplap kerülete, 24 centi, a másik a magasság. 24-szer 12, az 288 négyzetcentiméter.
+<sub>🖥️ képernyőn: palást = (6 + 8 + 10) · 12   | kerület · magasság | = 24 · 12 = 288 cm²</sub>
 
 ▸ A felszín a két alaplap meg a palást: 48 plusz 288, az 336 négyzetcentiméter.
-<sub>🖥️ képernyőn: A = 2 · 24 + 288 = 336 cm²</sub>
+<sub>🖥️ képernyőn: A = 2 · 24 + 288   | 2T + palást | = 48 + 288 = 336 cm²</sub>
 
 ▸ A térfogat alapterület szorozva a magassággal: 24-szer 12, az 288 köbcentiméter.
-<sub>🖥️ képernyőn: ✓ V = 24 · 12 = 288 cm³</sub>
+<sub>🖥️ képernyőn: V = 24 · 12   | T · m | = 288 cm³</sub>
 
 ▸ Vigyázz: a palást és a térfogat is 288, de az egyik négyzetcentiméter, a másik köbcentiméter! Ez csak véletlen egyezés.
 <sub>🖥️ képernyőn: Egyenes hasáb: A = 2T + k · m          V = T · m          (k: az alaplap kerülete)</sub>
@@ -189,13 +188,13 @@ Egy 50 méter hosszú árkot ásnak. A keresztmetszete trapéz: fent 2 méter, l
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | alaplap: a trapéz, nem az árok alja!</sub>
 
 ▸ A trapéz területe 2 plusz 1 per 2, szorozva 0,8-del, az 1,2 négyzetméter.
-<sub>🖥️ képernyőn: T = (2 + 1)/(2) · 0,8 = 1,2 m²</sub>
+<sub>🖥️ képernyőn: T = (2 + 1)/(2) · 0,8   | a trapéz területe | = 1,5 · 0,8 = 1,2 m²</sub>
 
 ▸ A hasáb magassága itt az árok hossza, 50 méter.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a hasáb magassága: 50 m</sub>
 
 ▸ A térfogat 1,2-szer 50, azaz 60 köbméter. A mélységet méterben írtuk be, mert minden adatnak egyforma mértékegységben kell lennie.
-<sub>🖥️ képernyőn: ✓ V = 1,2 · 50 = 60 m³ | 80 cm = 0,8 m. Előbb egyforma mértékegység, utána szorzás! 📏</sub>
+<sub>🖥️ képernyőn: V = 1,2 · 50   | T · hossz | ✓ V = 60 m³ | 80 cm = 0,8 m. Előbb egyforma mértékegység, utána szorzás! 📏</sub>
 
 ---
 
@@ -207,22 +206,34 @@ Egy szabályos hatszög alapú hasáb alapéle 4 centi, a magassága 10 centi. M
 <sub>🖥️ képernyőn: [ábra: szabályos hatszög alapú hasáb] | a = 4 cm,   m = 10 cm</sub>
 
 ▸ A szabályos hatszög hat egyforma szabályos háromszögből áll. Egy ilyen területe a négyzetszer gyök 3 per 4, itt 4 gyök 3.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | egy háromszög: (4² · √3)/(4) = 4√3 cm²</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | egy háromszög = (4² · √3)/(4) = 4√3 cm²</sub>
 
 ▸ Az alapterület ennek a hatszorosa, 24 gyök 3, körülbelül 41,57 négyzetcentiméter.
-<sub>🖥️ képernyőn: T = 6 · 4√3 = 24√3 ≈ 41,57 cm²</sub>
+<sub>🖥️ képernyőn: T = 6 · 4√3 | = 24√3 ≈ 41,57 cm²</sub>
 
 ▸ A térfogat ennek a tízszerese, körülbelül 415,7 köbcentiméter.
-<sub>🖥️ képernyőn: ✓ V = 240√3 ≈ 415,7 cm³</sub>
-
-▸ A felszínhez a kerület 24 centi, a palást 240 négyzetcentiméter. Ehhez jön a két alaplap, 83,1. Összesen körülbelül 323,1 négyzetcentiméter.
-<sub>🖥️ képernyőn: palást: 6 · 4 · 10 = 240 cm² | ✓ A = 48√3 + 240 ≈ 323,1 cm²</sub>
+<sub>🖥️ képernyőn: V = 24√3 · 10   | T · m | = 240√3 | ✓ V ≈ 415,7 cm³</sub>
 
 ---
 
-## 10. dia – A henger és a hálója
+## 10. dia – Hatszög alapú hasáb: a felszín
 
 🎙️ Hangfájl: **10**
+
+Nézzük a felszínt is! Az alapterületet már tudod: 24 gyök 3 négyzetcentiméter.
+<sub>🖥️ képernyőn: [ábra: szabályos hatszög alapú hasáb] | [ábra: új rész megjelenik] | a = 4 cm,   m = 10 cm,   T = 24√3 cm²</sub>
+
+▸ A palásthoz az alaplap kerülete kell: 6-szor 4, az 24 centi. Ezt szorzod a magassággal, így a palást 240 négyzetcentiméter.
+<sub>🖥️ képernyőn: k = 6 · 4 = 24 cm | palást = 24 · 10   | k · m | = 240 cm²</sub>
+
+▸ Ehhez jön a két alaplap, 48 gyök 3, vagyis 83,1. Összesen körülbelül 323,1 négyzetcentiméter.
+<sub>🖥️ képernyőn: A = 2 · 24√3 + 240   | 2T + palást | ≈ 83,1 + 240 | ✓ A ≈ 323,1 cm²</sub>
+
+---
+
+## 11. dia – A henger és a hálója
+
+🎙️ Hangfájl: **11**
 
 A henger ugyanúgy működik, csak az alaplapja kör. A sugara r, a magassága m.
 <sub>🖥️ képernyőn: [ábra: henger és a kiterített hálója] | az alaplap r sugarú kör</sub>
@@ -241,9 +252,9 @@ A henger ugyanúgy működik, csak az alaplapja kör. A sugara r, a magassága m
 
 ---
 
-## 11. dia – Konzervdoboz: sugár vagy átmérő?
+## 12. dia – Konzervdoboz: sugár vagy átmérő?
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **12**
 
 Egy konzervdoboz átmérője 8 centi, a magassága 12 centi. Mennyi fér bele, és mennyi lemez kell hozzá?
 <sub>🖥️ képernyőn: [ábra: henger, átmérője 8 cm, magassága 12 cm] | d = 8 cm,   m = 12 cm</sub>
@@ -251,41 +262,41 @@ Egy konzervdoboz átmérője 8 centi, a magassága 12 centi. Mennyi fér bele, �
 ▸ Az első lépés: felezd meg az átmérőt! A sugár 4 centi. A képletekben mindig sugár van.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | r = 8 : 2 = 4 cm</sub>
 
-▸ A térfogat 16 pi szorozva 12-vel, 192 pi, körülbelül 603,2 köbcentiméter. Ez 6 deci.
-<sub>🖥️ képernyőn: V = 4²π · 12 = 192π ≈ 603,2 cm³</sub>
+▸ A térfogat r négyzet pi szorozva m-mel. 16 pi szorozva 12-vel, az 192 pi, körülbelül 603,2 köbcentiméter. Ez 6 deci.
+<sub>🖥️ képernyőn: V = 4²π · 12   | r²π · m | = 192π ≈ 603,2 cm³</sub>
 
 ▸ A felszín a két kör, 32 pi, meg a palást, 96 pi. Összesen 128 pi, körülbelül 402,1 négyzetcentiméter.
-<sub>🖥️ képernyőn: A = 2 · 16π + 2 · 4 · 12π = 128π ≈ 402,1 cm²</sub>
+<sub>🖥️ képernyőn: A = 2r²π + 2rπ · m | = 2 · 4²π + 2 · 4π · 12 | = 32π + 96π | = 128π ≈ 402,1 cm²</sub>
 
 ▸ Ha az átmérőt írod be sugár helyett, négyszer akkora térfogatot kapsz, mert a sugár négyzeten van. Ez a leggyakoribb hiba!
 <sub>🖥️ képernyőn: ✓ V ≈ 603,2 cm³,      A ≈ 402,1 cm² | 8²π · 12 ≈ 2413 cm³? Négyszer annyi: átmérővel számoltál!</sub>
 
 ---
 
-## 12. dia – A videó eleji fejtörő: két henger egy lapból
+## 13. dia – A videó eleji fejtörő: két henger egy lapból
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **13**
 
-És itt a videó eleji kérdés! Az A4-es lap 21-szer 29,7 centis. Ha a rövidebb oldalát tekered körbe, az lesz az alapkör kerülete, és a henger 29,7 centi magas.
-<sub>🖥️ képernyőn: [ábra: az A4-es lap kétféle állásban, alatta a két henger] | [ábra: új rész megjelenik] | 2rπ = 21   ⟶   r ≈ 3,342 cm</sub>
+És itt a videó eleji kérdés! Az A4-es lap 21-szer 29,7 centis. Ha a rövidebb oldalát tekered körbe, az lesz az alapkör kerülete, és a henger 29,7 centi magas. 2r pi egyenlő 21, osztunk 2 pivel: a sugár 3,342 centi.
+<sub>🖥️ képernyőn: [ábra: az A4-es lap kétféle állásban, alatta a két henger] | [ábra: új rész megjelenik] | 2rπ = 21   | : 2π | r ≈ 3,342 cm</sub>
 
 ▸ A térfogata körülbelül 1042 köbcentiméter.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | V₁ = r²π · 29,7 ≈ 1042 cm³</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | V1 = 3,342² · π · 29,7 | ≈ 1042 cm³</sub>
 
 ▸ A másiknál a hosszabb oldal a kerület. A sugár 4,727 centi, a magasság 21.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2rπ = 29,7   ⟶   r ≈ 4,727 cm</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2rπ = 29,7   | : 2π | r ≈ 4,727 cm</sub>
 
 ▸ Ennek a térfogata körülbelül 1474 köbcentiméter. Tehát az alacsony, vastag hengerbe fér több, 41 százalékkal!
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | V₂ = r²π · 21 ≈ 1474 cm³</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | V2 = 4,727² · π · 21 | ≈ 1474 cm³</sub>
 
 ▸ Miért? A sugár négyzeten szerepel, a magasság csak az első hatványon. A térfogatban a sugár a fontosabb!
 <sub>🖥️ képernyőn: ✓ az alacsony, vastag hengerbe fér több | V = r² · π · m:  a sugár négyzeten van, ezért többet számít</sub>
 
 ---
 
-## 13. dia – Hány liter fér bele?
+## 14. dia – Hány liter fér bele?
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **14**
 
 Térfogatnál a váltószám 1000, mert három irányban váltasz: 10-szer 10-szer 10. És a legfontosabb: 1 köbdeciméter pontosan 1 liter.
 <sub>🖥️ képernyőn: Űrtartalom: 1 dm³ = 1 liter          1 m³ = 1000 liter          1 cm³ = 1 ml</sub>
@@ -297,16 +308,16 @@ Térfogatnál a váltószám 1000, mert három irányban váltasz: 10-szer 10-sz
 <sub>🖥️ képernyőn: 6 dm,   3 dm,   3,5 dm</sub>
 
 ▸ 6-szor 3-szor 3,5, az 63. Köbdeciméter, tehát 63 liter.
-<sub>🖥️ képernyőn: ✓ 6 · 3 · 3,5 = 63 dm³ = 63 liter</sub>
+<sub>🖥️ képernyőn: V = 6 · 3 · 3,5 | = 63 dm³   | 1 dm³ = 1 liter | ✓ 63 liter</sub>
 
 ▸ Ha centiben számolsz, 63 ezer köbcentimétert kapsz, és osztanod kell 1000-rel. Ugyanaz, csak könnyebb elrontani.
 <sub>🖥️ képernyőn: Ellenőrzés: 63 000 cm³ : 1000 = 63 dm³</sub>
 
 ---
 
-## 14. dia – Rézcső: sűrűségből tömeg
+## 15. dia – Rézcső: sűrűségből tömeg
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
 
 Egy 2 méteres rézcső külső átmérője 3 centi, a fala 3 milliméter vastag. A réz sűrűsége 8,9 gramm per köbcentiméter. Hány kiló a cső?
 <sub>🖥️ képernyőn: [ábra: rézcső és a körgyűrű keresztmetszete (nem méretarányos)] | R = 1,5 cm,   hossz: 200 cm</sub>
@@ -315,42 +326,40 @@ Egy 2 méteres rézcső külső átmérője 3 centi, a fala 3 milliméter vastag
 <sub>🖥️ képernyőn: r = 1,5 − 0,3 = 1,2 cm</sub>
 
 ▸ A cső egy nagy henger, amiből kivettek egy kisebbet. A keresztmetszete körgyűrű: 1,5 a négyzeten mínusz 1,2 a négyzeten, szorozva pivel, az 0,81 pi. Szorozva 200-zal 162 pi, körülbelül 508,9 köbcentiméter.
-<sub>🖥️ képernyőn: V = (1,5² − 1,2²)π · 200
-= 162π ≈ 508,9 cm³</sub>
+<sub>🖥️ képernyőn: V = (R² − r²)π · m | = (1,5² − 1,2²)π · 200 | = 0,81π · 200 = 162π | ≈ 508,9 cm³</sub>
 
 ▸ A tömeg sűrűség szorozva térfogattal. Gramm per köbcentiméterhez köbcentiméter kell, és grammot kapsz: 4530 gramm, vagyis körülbelül 4,53 kiló.
-<sub>🖥️ képernyőn: tömeg = sűrűség · térfogat
-8,9 · 508,9 ≈ 4530 g | ✓ m ≈ 4,53 kg</sub>
+<sub>🖥️ képernyőn: tömeg = 8,9 · 508,9   | sűrűség · térfogat | ≈ 4530 g   | : 1000 | ✓ m ≈ 4,53 kg</sub>
 
 ▸ Tipikus hiba: a sugarak különbségét emelik négyzetre. Előbb négyzet, aztán kivonás!
 <sub>🖥️ képernyőn: R² − r² = 0,81,   nem (R − r)² = 0,09!</sub>
 
 ---
 
-## 15. dia – Medence: van-e teteje?
+## 16. dia – Medence: van-e teteje?
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **16**
 
 Egy henger alakú kerti medence átmérője 4 méter, a mélysége 1,2 méter. Belül végig fóliával borítják. Mennyi fólia kell?
 <sub>🖥️ képernyőn: [ábra: felül nyitott, henger alakú medence] | r = 2 m,   m = 1,2 m</sub>
 
 ▸ Állj meg egy pillanatra: van ennek teteje? Nincs! Csak egy kör van, az alja.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | alja: 2²π = 4π m²   (csak egyszer!)</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | alja = 2²π = 4π m²   | r²π, csak egyszer!</sub>
 
-▸ A palást 2-ször 2-ször pi-szer 1,2, az 4,8 pi.
-<sub>🖥️ képernyőn: palást: 2 · 2 · π · 1,2 = 4,8π m²</sub>
+▸ A palást 2r pi szorozva m-mel: 2-ször 2-ször pi-szer 1,2, az 4,8 pi.
+<sub>🖥️ képernyőn: palást = 2 · 2π · 1,2   | 2rπ · m | = 4,8π m²</sub>
 
 ▸ Összesen 8,8 pi, körülbelül 27,6 négyzetméter.
-<sub>🖥️ képernyőn: ✓ A = 8,8π ≈ 27,6 m²</sub>
+<sub>🖥️ képernyőn: A = 4π + 4,8π = 8,8π | ✓ A ≈ 27,6 m²</sub>
 
 ▸ És hány liter fér bele, ha színültig töltöd? 4 pi-szer 1,2, az 4,8 pi köbméter, körülbelül 15,08. Ez több mint 15 ezer liter.
-<sub>🖥️ képernyőn: V = 4π · 1,2 = 4,8π ≈ 15,08 m³ ≈ 15 080 liter | Medence, pohár, vödör: egy alaplap. Cső: egy sem!</sub>
+<sub>🖥️ képernyőn: V = 4π · 1,2 = 4,8π   | r²π · m | ≈ 15,08 m³   | 1 m³ = 1000 liter | = 15 080 liter | Medence, pohár, vödör: egy alaplap. Cső: egy sem!</sub>
 
 ---
 
-## 16. dia – Négy állítás hasábról és hengerről
+## 17. dia – Négy állítás hasábról és hengerről
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
 Négy állítás jön. Mindegyiknél dönts te is, mielőtt kimondom! Az első: ha egy henger magasságát megduplázod, a térfogata is a duplája lesz. Két egyforma hengert teszel egymásra, tehát ez igaz.
 <sub>🖥️ képernyőn: kétszeres magasság   ⟶   kétszeres térfogat [Igaz]</sub>
@@ -369,9 +378,9 @@ Négy állítás jön. Mindegyiknél dönts te is, mielőtt kimondom! Az első: 
 
 ---
 
-## 17. dia – Most te jössz!
+## 18. dia – Most te jössz!
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **18**
 
 Most te jössz! Egy henger alakú gyertya átmérője 6 centi, a magassága 10 centi. A viasz sűrűsége 0,9 gramm per köbcentiméter. a) Hány gramm a gyertya? b) Éppen beleillik egy téglatest alakú, zárt dobozba. Mekkora a doboz felszíne? c) A doboz hány százalékát tölti ki? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Henger alakú gyertya: átmérője 6 cm, magassága 10 cm, a viasz sűrűsége 0,9 g/cm³.
@@ -382,28 +391,27 @@ c)  A doboz hány százalékát tölti ki a gyertya? | [⏸ Állítsd meg a vide
 
 ---
 
-## 18. dia – Megoldás: gyertya a dobozban
+## 19. dia – Megoldás: gyertya a dobozban
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **19**
 
 Nézzük! A sugár 3 centi. A térfogat 9 pi-szer 10, az 90 pi, körülbelül 282,7 köbcentiméter. Szorozva 0,9-del körülbelül 254 gramm.
-<sub>🖥️ képernyőn: [ábra: henger alakú gyertya a négyzet alapú dobozban] | V = 3²π · 10 = 90π ≈ 282,7 cm³
-0,9 · 282,7 ≈ 254 g</sub>
+<sub>🖥️ képernyőn: [ábra: henger alakú gyertya a négyzet alapú dobozban] | a)   V = 3²π · 10 = 90π   | r²π · m | ≈ 282,7 cm³ | tömeg = 0,9 · 282,7   | sűrűség · térfogat | ≈ 254 g</sub>
 
 ▸ A doboz 6-szor 6-szor 10-es. A felszíne 2-szer 36 plusz 4-szer 60, az 312 négyzetcentiméter.
-<sub>🖥️ képernyőn: A = 2 · 36 + 4 · 60 = 312 cm²</sub>
+<sub>🖥️ képernyőn: b)   A = 2 · 6² + 4 · 6 · 10 | = 72 + 240 = 312 cm²</sub>
 
 ▸ A doboz térfogata 360 köbcentiméter. 90 pi osztva 360-nal, az pi negyed, 78,5 százalék.
-<sub>🖥️ képernyőn: (90π)/(360) = (π)/(4) ≈ 0,785</sub>
+<sub>🖥️ képernyőn: c)   arány = (90π)/(360)   | gyertya : doboz | = (π)/(4) ≈ 0,785</sub>
 
 ▸ Érdekes: ez az arány bármilyen méretnél pi negyed. Ha neked 1018 gramm lett, az átmérővel számoltál.
 <sub>🖥️ képernyőn: ✓ 254 g,   312 cm²,   78,5%</sub>
 
 ---
 
-## 19. dia – Mit vigyél magaddal?
+## 20. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **20**
 
 Foglaljuk össze! A térfogat mindig alapterület szorozva magassággal, hasábnál és hengernél is.
 <sub>🖥️ képernyőn: V = T · m;      henger: V = r²π · m</sub>
@@ -422,4 +430,4 @@ Foglaljuk össze! A térfogat mindig alapterület szorozva magassággal, hasábn
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

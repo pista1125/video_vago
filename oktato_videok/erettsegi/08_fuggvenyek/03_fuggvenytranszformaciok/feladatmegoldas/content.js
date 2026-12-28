@@ -1,20 +1,21 @@
 // Érettségi · 8. Függvények · 8.3 Függvénytranszformációk · FELADATMEGOLDÁS (középszint)
 // Hét hivatalos (OH) érettségi feladat (18 pont; a feladatlap ábráit újrarajzolva, a pontozás a javítási-értékelési útmutatókból),
 // két saját, érettségi szintű gyakorló feladat (pont nélkül) és a házi kihívás. A tananyagvideó példáit nem ismétli.
-// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 22.
+// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 24.
 // Grafikonok: ../../grafikon.js (G.koord) + ../abrak83.js (elmozdulás-nyíl, négy kis grafikon a választós feladatokhoz).
-const { sor, jegyzet, eredmeny, valasz, feladat, pontok, cs, SZUNET } = require('../../../../engine/elemek');
+const { sor, jegyzet, eredmeny, valasz, feladat, pontok, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const T = require('../abrak83');
 
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
+const XI = (i) => `x<sub>${i}</sub>`;
 const SZ = '#8a94ad';
 const GY = 'Gyakorló feladat';
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 // kártya + megállás egy lépésben (az ábra, ha van, a kártya alá kerül)
-const KARTYA = (say, n, szint, forras, pont, html, abra) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
-  show: [telj(feladat(n, szint, forras, pont, html)), ...(abra ? [abra, SZUNET().show] : [telj(SZUNET().show)])] });
+const KARTYA = (say, n, szint, forras, pont, html, abra) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
+  show: [telj(feladat(n, szint, forras, pont, html)), ...(abra ? [abra, SZUNET().show] : [telj({ ...SZUNET().show, eltunik: true })])] });
 const K = (id, leiras, from, to, lo, hi, o) => {
   const h = Math.round(((hi - lo) * 680) / (to - from)) + 70, sz = o.sz || Math.min(680, Math.round((680 * 760) / h));
   return { ...A.abra(id, T.graf({ from, to, lo, hi, h, sz, ...o }), leiras), bal: true, w: sz };
@@ -155,10 +156,10 @@ module.exports = {
       { say: 'És itt a videó eleji kérdés! A labda magassága: mínusz 5-ször t mínusz 2 a négyzeten, plusz 20. Mikor van a legmagasabban?',
         show: [LABDA, sor('indigo', '❓', `h(t) = −5${N('(t − 2)')} + 20`)] },
       { say: 'Ez is csúcspontos alak! A zárójel a 2-nél nulla, kívül plusz 20 áll. A csúcs a 2; 20 pont. Mivel a szorzó mínusz 5, a parabola lefelé nyílik: a csúcs a maximum.',
-        show: [cs('labda', { mutat: ['g', 'c', 'v1+v2'] }), sor('blue', '1', 'csúcs: (2; 20),   a = −5 &lt; 0  ⟶  maximum')] },
+        show: [cs('labda', { mutat: ['g', 'c', 'v1+v2'] }), sor('blue', '•', 'csúcs: (2; 20),   a = −5 &lt; 0  ⟶  maximum')] },
       { say: 'Tehát 2 másodperc múlva van a legmagasabban, 20 méteren.', show: valasz('t = <b>2 s</b>-nál,   <b>20 m</b> magasan') },
-      { say: 'Bónusz: mikor ér földet? Ha a magasság 0: t mínusz 2 a négyzeten egyenlő 4, t egyenlő 4. 4 másodperc múlva.',
-        show: [cs('labda', { mutat: ['f'] }), sor('green', '2', `−5${N('(t − 2)')} + 20 = 0  ⟶  ${N('(t − 2)')} = 4  ⟶  t = 4 s`)] },
+      { say: 'Bónusz: mikor ér földet? Amikor a magasság 0. Mínusz 5-ször t mínusz 2 a négyzeten, plusz 20 egyenlő 0. Kivonok 20-at, és osztok mínusz 5-tel: t mínusz 2 a négyzeten egyenlő 4.', show: [lev(`−5${N('(t − 2)')} + 20`, '0', '− 20'), lev(`−5${N('(t − 2)')}`, '−20', ': (−5)'), lev(N('(t − 2)'), '4', '√   (két előjel: ±)')] },
+      { say: 'Gyököt vonok: t mínusz 2 egyenlő 2 vagy mínusz 2. Hozzáadok 2-t: t egyenlő 4 vagy 0. A 0 az indulás, tehát a labda 4 másodperc múlva ér földet.', show: [lev('t − 2', '±2', '+ 2'), lev('t', '2 ± 2', '4 vagy 0  (0: az indulás)'), cs('labda', { mutat: ['f'] })] },
     ] },
     // 9
     { kicker: '4. feladat', title: 'Ábrázolás: eltolt gyökfüggvény', steps: [
@@ -228,40 +229,47 @@ module.exports = {
     // 18
     { kicker: '8. feladat', title: '8. megoldás', steps: [
       { say: 'A töréspont a mínusz 1; 3. Ebből u egyenlő mínusz 1, v egyenlő 3: g x egyenlő a-szor abszolútérték x plusz 1, plusz 3.',
-        show: [VLE, cs('vle', { mutat: ['t'] }), sor('blue', '1', 'töréspont (−1; 3)   ⟶   g(x) = a|x + 1| + 3')] },
-      { say: 'A grafikon átmegy a 0; 1 rácsponton. Behelyettesítve: 1 egyenlő a-szor 1, plusz 3, vagyis a egyenlő mínusz 2. Negatív, ezért fordított a V.',
-        show: [cs('vle', { mutat: ['p', 'l1', 'l2'] }), sor('green', '2', '(0; 1):   1 = a · |0 + 1| + 3   ⟶   a = −2')] },
+        show: [VLE, cs('vle', { mutat: ['t'] }), sor('blue', '•', 'töréspont (−1; 3)   ⟶   g(x) = a|x + 1| + 3')] },
+      { say: 'A grafikon átmegy a 0; 1 rácsponton. Behelyettesítek: a-szor abszolútérték 0 plusz 1, plusz 3, egyenlő 1. Az abszolútérték 1, tehát a plusz 3 egyenlő 1.', show: [cs('vle', { mutat: ['p', 'l1', 'l2'] }), lev('a·|0 + 1| + 3', '1', '(0; 1) pont'), lev('a + 3', '1', '− 3')] },
+      { say: 'Kivonok 3-at: a egyenlő mínusz 2. Negatív, ezért fordított a V.', show: lev('a', '−2', 'fordított V') },
       { say: 'A szabály: g x egyenlő mínusz 2-szer abszolútérték x plusz 1, plusz 3.', show: valasz('g(x) = −2|x + 1| + 3') },
-      { say: 'A zérushelyek: abszolútérték x plusz 1 egyenlő 1,5. Az x plusz 1 lehet 1,5 vagy mínusz 1,5, tehát x egyenlő 0,5 vagy mínusz 2,5.',
-        show: [cs('vle', { mutat: ['z1+z2'] }), sor('purple', '3', '|x + 1| = 1,5  ⟶  x = 0,5   vagy   x = −2,5')] },
-      { say: 'Ellenőrzés: g 0,5 egyenlő mínusz 2-szer 1,5, plusz 3, az 0. g mínusz 2,5 ugyanígy 0.', show: ELL('g(0,5) = −3 + 3 = 0 ✓      g(−2,5) = −3 + 3 = 0 ✓') },
-      { say: 'A tipikus hiba: a töréspontból u egyenlő 1-et olvasnak le. Pedig a mínusz 1-hez az x plusz 1 tartozik.', show: jegyzet('Töréspont x = −1  ⟶  |x + 1|, nem |x − 1|!') },
     ] },
     // 19
+    { kicker: '8. feladat', title: '8. megoldás: a zérushelyek', steps: [
+      { say: 'A zérushelyeknél g x egyenlő 0. Mínusz 2-szer abszolútérték x plusz 1, plusz 3 egyenlő 0. Kivonok 3-at, és osztok mínusz 2-vel: abszolútérték x plusz 1 egyenlő 1,5.', show: [VLE, cs('vle', { mutat: ['t', 'p'] }), lev('−2|x + 1| + 3', '0', '− 3'), lev('−2|x + 1|', '−3', ': (−2)'), lev('|x + 1|', '1,5', 'két eset')] },
+      { say: 'Két eset van. Ha x plusz 1 egyenlő 1,5, kivonok 1-et: x egyenlő 0,5.', show: [lev('x + 1', '1,5', '− 1', { uj: true }), lev(XI(1), '0,5')] },
+      { say: 'Ha x plusz 1 egyenlő mínusz 1,5, megint kivonok 1-et: x egyenlő mínusz 2,5.', show: [lev('x + 1', '−1,5', '− 1', { uj: true }), lev(XI(2), '−2,5'), cs('vle', { mutat: ['z1+z2'] })] },
+      { say: 'Ellenőrzés: g 0,5 egyenlő mínusz 2-szer 1,5, plusz 3, az 0. g mínusz 2,5 ugyanígy 0.', show: ELL('g(0,5) = 0 ✓      g(−2,5) = 0 ✓') },
+      { say: 'A tipikus hiba: a töréspontból u egyenlő 1-et olvasnak le. Pedig a mínusz 1-hez az x plusz 1 tartozik.', show: jegyzet('Töréspont x = −1  ⟶  |x + 1|, nem |x − 1|!') },
+    ] },
+    // 20
     { kicker: '9. feladat', title: 'Transzformációk sorban', steps: [
       KARTYA('A kilencedik is gyakorló feladat. Milyen transzformációkkal kapjuk a gyök x grafikonjából a h x egyenlő 2-szer gyök alatt x plusz 3, mínusz 4 grafikonját? Add meg az értelmezési tartományát, az értékkészletét és a zérushelyét!', 9, 3, GY, null,
         'Adott a h(x) = 2√(x + 3) − 4 függvény.\na) Milyen transzformációkkal kapjuk a grafikonját az x ↦ √x grafikonjából?\nb) Add meg h értelmezési tartományát és értékkészletét!      c) Számítsd ki h zérushelyét!'),
     ] },
-    // 20
+    // 21
     { kicker: '9. feladat', title: '9. megoldás', steps: [
       { say: 'Az a) rész: a gyök alatt x plusz 3 a mínusz 3-nál nulla: 3-mal balra. A 2-es szorzó kívül van: függőleges nyújtás 2-szeresére. Végül a mínusz 4: 4-gyel lefelé.',
         show: [GY2, sor('blue', 'a', 'balra 3   ⟶   nyújtás 2-szeresére   ⟶   lefelé 4')] },
       { say: 'A kezdőpont: a 0; 0 a mínusz 3; mínusz 4 pontba kerül.', show: [cs('gy2', { mutat: ['g', 'n+k'] }), sor('blue', '', 'kezdőpont: (0; 0) ⟶ (−3; −4)')] },
       { say: 'A b) rész: a gyök alatt nem állhat negatív szám, ezért x legalább mínusz 3. Az értékkészlet a kezdőpont y-jától, a mínusz 4-től végtelenig tart.',
-        show: sor('purple', 'b', 'értelmezési tartomány: [−3; ∞[      értékkészlet: [−4; ∞[') },
-      { say: 'A c) rész: 2-szer gyök alatt x plusz 3 egyenlő 4, a gyök egyenlő 2, x plusz 3 egyenlő 4, x egyenlő 1.',
-        show: [cs('gy2', { mutat: ['z'] }), sor('green', 'c', '2√(x + 3) = 4  ⟶  √(x + 3) = 2  ⟶  x + 3 = 4  ⟶  x = 1')] },
-      { say: 'Ellenőrzés: h 1 egyenlő 2-szer gyök 4, mínusz 4, az 2-szer 2 mínusz 4, az 0.', show: ELL('h(1) = 2 · √4 − 4 = 0 ✓') },
-      { say: 'Figyelj a külső sorrendre: előbb nyújtunk, aztán tolunk lefelé. Fordítva 2-szer gyök mínusz 4 lenne, az mínusz 8-at jelentene.', show: jegyzet('Előbb nyújtás, aztán eltolás!   2(√(x + 3) − 4) = 2√(x + 3) − 8') },
+        show: sor('purple', 'b', 'értelmezési tartomány: [−3; ∞[<br>értékkészlet: [−4; ∞[') },
     ] },
-    // 21
+    // 22
+    { kicker: '9. feladat', title: '9. megoldás: a zérushely', steps: [
+      { say: 'A c) rész a zérushely: 2-szer gyök alatt x plusz 3, mínusz 4 egyenlő 0. Hozzáadok 4-et, és osztok 2-vel: gyök alatt x plusz 3 egyenlő 2.', show: [GY2, cs('gy2', { mutat: ['g'] }), lev('2√(x + 3) − 4', '0', '+ 4'), lev('2√(x + 3)', '4', ': 2'), lev('√(x + 3)', '2', 'négyzetre emelés')] },
+      { say: 'Négyzetre emelek: x plusz 3 egyenlő 4. Kivonok 3-at: x egyenlő 1.', show: [lev('x + 3', '4', '− 3'), lev('x', '1'), cs('gy2', { mutat: ['z'] })] },
+      { say: 'Ellenőrzés: h 1 egyenlő 2-szer gyök 4, mínusz 4, az 2-szer 2 mínusz 4, az 0.', show: ELL('h(1) = 2 · √4 − 4 = 0 ✓') },
+      { say: 'Figyelj a külső sorrendre: előbb nyújtunk, aztán tolunk lefelé. Fordított sorrendben a mínusz 4-et is megdupláznánk, és mínusz 8 lenne belőle.', show: jegyzet('Előbb nyújtás, aztán eltolás!<br>2(√(x + 3) − 4) = 2√(x + 3) − 8') },
+    ] },
+    // 23
     { kicker: 'Vizsgatipp', title: 'Mire figyelj?', steps: [
       { say: 'Nézzük, mit tanultunk! Választós feladatnál keresd meg a csúcsot vagy a töréspontot: mitől lesz nulla a zárójel?', show: sor('blue', '1', 'választós feladat: csúcs / töréspont   ⟶   „mitől nulla a zárójel?”') },
       { say: 'A szélsőérték helye az x-koordináta, az értéke az y-koordináta.', show: sor('purple', '2', 'szélsőérték: <b>hely = x</b>,   <b>érték = y</b>') },
       { say: 'Intervallumon: számold ki a végpontokat, és ne rajzolj túl. Az értékkészlethez a csúcsot és a távolabbi végpontot nézd!', show: sor('green', '3', 'intervallumon: végpontok kiszámítása, értékkészlet: csúcs + végpontok') },
       { say: 'Grafikonról képlet: eltolás a névjegypontból, az a egy további rácspontból, a végén ellenőrzés.', show: sor('indigo', '4', 'grafikon ⟶ képlet: (u; v) a névjegypontból, a egy rácspontból, ellenőrzés') },
     ] },
-    // 22
+    // 24
     { kicker: 'Zárás', title: 'Összegzés és házi kihívás', steps: [
       { say: 'Ügyes voltál: hét érettségi feladat, 18 pont, és két gyakorló feladat! Jöjjön a házi kihívás: írd fel az x négyzet plusz 4x plusz 1 függvényt csúcspontos alakban, add meg a csúcsát és az értékkészletét, és ábrázold a mínusz 4-től 0-ig!',
         show: { t: 'feladat', cim: '🏠 Házi kihívás', n: 0, szint: 3, forras: GY, html: `f(x) = ${N('x')} + 4x + 1\nÍrd fel csúcspontos alakban, add meg a csúcspontját és az értékkészletét, és ábrázold a [−4; 0] intervallumon!` } },

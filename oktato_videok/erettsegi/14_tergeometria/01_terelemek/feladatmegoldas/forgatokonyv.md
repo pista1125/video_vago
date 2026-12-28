@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–22. dia)
+3. **A lecke** (02–23. dia)
 
 ---
 
@@ -102,11 +102,11 @@ b) Igazolja, hogy egy 75 cm hosszú esernyő még átlósan sem fér el egy ilye
 A téglatest leghosszabb szakasza a testátló. Ha az is rövidebb 75-nél, akkor az esernyő sehogy sem fér be.
 <sub>🖥️ képernyőn: [ábra: a kézipoggyász téglatestként: 55 × 40 × 23 cm] | elég a testátlót megnézni</sub>
 
-▸ Az 55-ször 40-es lap átlója: gyök 4625, körülbelül 68 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | √(55² + 40²) = √4625 ≈ 68 cm</sub>
+▸ Az 55-ször 40-es lap átlója Pitagorasz-tétellel: 55 a négyzeten plusz 40 a négyzeten, a gyök alatt 4625. Ez körülbelül 68 centi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | lapátló = √(55² + 40²) | = √4625 ≈ 68 cm</sub>
 
 ▸ A testátló: gyök 4625 plusz 23 a négyzeten, vagyis gyök 5154. Ez körülbelül 71,8 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | √(4625 + 23²) = √5154 ≈ 71,8 cm</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | testátló = √(4625 + 23²) | = √5154 ≈ 71,8 cm</sub>
 
 ▸ 71,8 kisebb, mint 75, tehát az esernyő valóban nem fér el. Ezt a mondatot is írd le, mert igazolás volt a feladat!
 <sub>🖥️ képernyőn: ✓ 71,8 &lt; 75, nem fér el</sub>
@@ -135,14 +135,14 @@ b) a kocka testátlóját! | [⏸ Állítsd meg a videót! – 5 mp-es visszasz�
 
 🎙️ Hangfájl: **07**
 
-Az ABC háromszög derékszögű, mindkét befogója az a él, az átfogója 10. Tehát 2a négyzet egyenlő 100.
-<sub>🖥️ képernyőn: [ábra: a élű kocka, az AC lapátló 10 cm] | [ábra: új rész megjelenik] | a2 + a2 = 10²   ⟶   a2 = 50</sub>
+Az ABC háromszög derékszögű, mindkét befogója az a él, az átfogója 10. A Pitagorasz-tétel szerint 2a négyzet egyenlő 100. Osztunk 2-vel: a négyzet egyenlő 50.
+<sub>🖥️ képernyőn: [ábra: a élű kocka, az AC lapátló 10 cm] | [ábra: új rész megjelenik] | a² + a² = 10²   | összevonás | 2a² = 100   | : 2 | a² = 50   | √</sub>
 
 ▸ Az él gyök 50, körülbelül 7,07 centi. A pontos értéket vidd tovább!
 <sub>🖥️ képernyőn: ✓ a) a = √50 ≈ 7,07 cm</sub>
 
 ▸ A testátlónál az ACG háromszög kell: a befogók 10 és gyök 50, az átfogó négyzete 100 plusz 50.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AG2 = 10² + 50 = 150</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AG² = 10² + 50   | ACG háromszög | = 150   | √</sub>
 
 ▸ A testátló gyök 150, körülbelül 12,25 centi.
 <sub>🖥️ képernyőn: ✓ b) AG = √150 ≈ 12,25 cm</sub>
@@ -169,14 +169,14 @@ c) Mekkora szöget zár be a 4 m hosszú fallal? | [⏸ Állítsd meg a videót!
 
 🎙️ Hangfájl: **09**
 
-a) A padló átlója 3, 4, 5-ös háromszögből pontosan 5 méter. A zsinór: gyök 25 plusz 6,76, körülbelül 5,64 méter.
-<sub>🖥️ képernyőn: [ábra: a szoba: 4 × 3 × 2,6 méter, AG a zsinór] | [ábra: új rész megjelenik] | AC = 5 m,   AG = √(25 + 2,6²) ≈ 5,64 m</sub>
+a) A padló átlója 3, 4, 5-ös háromszögből pontosan 5 méter. A zsinór négyzete 25 plusz 2,6 a négyzeten, az 31,76. Ennek a gyöke körülbelül 5,64 méter.
+<sub>🖥️ képernyőn: [ábra: a szoba: 4 × 3 × 2,6 méter, AG a zsinór] | [ábra: új rész megjelenik] | a)   AC = √(4² + 3²) = 5 m | AG² = 5² + 2,6² = 31,76   | √ | AG = √31,76 ≈ 5,64 m</sub>
 
 ▸ b) A padlón a zsinór vetülete az AC. A tangens 2,6 per 5, a szög 27,5 fok.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | tg α = (2,6)/(5) = 0,52   ⟶   α ≈ 27,5°</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | b)   tg α = (2,6)/(5) = 0,52   | CG : AC | α ≈ 27,5°</sub>
 
 ▸ c) A 4 méteres fal az elülső lap. Erre a 3 méteres él merőleges, ezért a G vetülete az F. A szinusz 3 per 5,64, a szög 32,2 fok.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | sin β = (3)/(√31,76) ≈ 0,5323   ⟶   β ≈ 32,2°</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | c)   sin β = (3)/(√31,76) ≈ 0,5323   | FG : AG | β ≈ 32,2°</sub>
 
 ▸ A válaszok: 5,64 méter, 27,5 fok és 32,2 fok.
 <sub>🖥️ képernyőn: ✓ 5,64 m;      27,5°;      32,2°</sub>
@@ -194,14 +194,14 @@ a) A padló átlója 3, 4, 5-ös háromszögből pontosan 5 méter. A zsinór: g
 <sub>🖥️ képernyőn: [ábra: a kocka, a hangya az A csúcsban, a morzsa a G-ben] | testátló: 10√3 ≈ 17,3 cm, nem járható</sub>
 
 ▸ Sokan így mennének: végig egy élen, aztán a lap átlóján. Ez 10 plusz 14,14, összesen 24,1 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | él + lapátló: 10 + 10√2 ≈ 24,1 cm</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | él + lapátló = 10 + 10√2 | ≈ 24,1 cm</sub>
 
 ▸ Van jobb! Hajtsd ki a két szomszédos lapot egy síkba, mint egy dobozt. Egy 20-szor 10-es téglalapot kapsz.
 <sub>🖥️ képernyőn: hajtsd ki a két lapot egy síkba:
 20 × 10-es téglalap</sub>
 
 ▸ Ezen a legrövidebb út az egyenes, a téglalap átlója: gyök 500, körülbelül 22,4 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | √(20² + 10²) = √500 ≈ 22,4 cm</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | átló = √(20² + 10²) | = √500 ≈ 22,4 cm</sub>
 
 ▸ A hangya tehát egy él felezőpontján megy át, és 22,4 centit mászik.
 <sub>🖥️ képernyőn: ✓ kb. 22,4 cm, egy él felezőpontján át</sub>
@@ -243,11 +243,14 @@ c) Milyen messze van egymástól két rögzítési pont? | [⏸ Állítsd meg a 
 A torony merőleges a talajra, tehát a talaj minden egyenesére is. A PTC háromszög derékszögű, az átfogója a 26 méteres kötél.
 <sub>🖥️ képernyőn: [ábra: a TC torony három kötéllel, a rögzítési pontok: P, Q, R] | [ábra: új rész megjelenik] | TC ⊥ talaj ⟶ TC ⊥ PT</sub>
 
-▸ A torony magassága gyök 26 a négyzeten mínusz 10 a négyzeten, az gyök 576, vagyis 24 méter.
-<sub>🖥️ képernyőn: ✓ a) √(26² − 10²) = √576 = 24 m</sub>
+▸ A torony befogó, ezért kivonunk: 26 a négyzeten mínusz 10 a négyzeten, az 676 mínusz 100, vagyis 576.
+<sub>🖥️ képernyőn: TC² = 26² − 10²   | Pitagorasz-tétel | = 676 − 100 = 576   | √</sub>
+
+▸ Gyököt vonunk: a torony 24 méter magas.
+<sub>🖥️ képernyőn: ✓ a) TC = 24 m</sub>
 
 ▸ A kötél vetülete a talajon a PT. A koszinusz 10 per 26, a szög 67,4 fok.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ b) cos α = (10)/(26)   ⟶   α ≈ 67,4°</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | cos α = (10)/(26) ≈ 0,3846   | PT : PC | ✓ b) α ≈ 67,4°</sub>
 
 ▸ Mindhárom kötélre ugyanaz a háromszög jön ki, ezért a szögek is egyenlők.
 <sub>🖥️ képernyőn: mindhárom kötélnél ugyanaz a háromszög</sub>
@@ -268,7 +271,7 @@ c) Itt a talaj felülnézetben. A T a szabályos háromszög középpontja, től
 <sub>🖥️ képernyőn: PTQ szög = 360° : 3 = 120°, a fele 60°</sub>
 
 ▸ A PQ fele 10-szer szinusz 60 fok, az 8,66. A PQ ennek a kétszerese, 17,3 méter.
-<sub>🖥️ képernyőn: ✓ c) PQ = 2 · 10 · sin 60° ≈ 17,3 m</sub>
+<sub>🖥️ képernyőn: (PQ)/(2) = 10 · sin 60°   | · 2 | PQ = 20 · sin 60° | ✓ c) PQ ≈ 17,3 m</sub>
 
 ▸ Ellenőrzés Pitagorasz-tétellel: a másik befogó 5. 5 a négyzeten plusz 8,66 a négyzeten az 100, vagyis 10 a négyzeten. Jó.
 <sub>🖥️ képernyőn: Ellenőrzés: 5² + 8,66² ≈ 100 = 10²</sub>
@@ -298,10 +301,10 @@ Az oldalélek egyenlők, ezért a csúcs az alapnégyzet középpontja fölött 
 <sub>🖥️ képernyőn: [ábra: négyzet alapú gúla, minden éle 10 cm] | SO ⊥ alaplap, AS = 10 cm</sub>
 
 ▸ Az AO az átló fele: 10 gyök 2 osztva 2-vel, az 5 gyök 2, körülbelül 7,07.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AO = (10√2)/(2) = 5√2 ≈ 7,07 cm</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AO = (10√2)/(2)   | az átló fele | = 5√2 ≈ 7,07 cm</sub>
 
-▸ A magasság négyzete 100 mínusz 50, az 50. A magasság is gyök 50, vagyis 7,07 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ a) SO = √(100 − 50) ≈ 7,07 cm</sub>
+▸ A magasság négyzete 10 a négyzeten mínusz 5 gyök 2 a négyzeten: 100 mínusz 50, az 50. A magasság is gyök 50, vagyis 7,07 centi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | SO² = 10² − (5√2)²   | Pitagorasz-tétel | = 100 − 50 = 50   | √ | ✓ a) SO = √50 ≈ 7,07 cm</sub>
 
 ▸ Nézd csak: a két befogó egyenlő! Számológép sem kell, a szög pontosan 45 fok.
 <sub>🖥️ képernyőn: ✓ b) AO = SO   ⟶   α = 45°</sub>
@@ -329,14 +332,14 @@ Milyen hosszúak a téglatest élei? | [⏸ Állítsd meg a videót! – 5 mp-es
 A testátló vetülete az alaplap átlója, az AC. A 60 fok tehát az ACG háromszög A csúcsánál van.
 <sub>🖥️ képernyőn: [ábra: négyzet alapú téglatest, AG = 12 cm, 60°-os hajlásszög] | [ábra: új rész megjelenik] | átfogó: AG = 12 cm, szög: 60°</sub>
 
-▸ A magasság a szöggel szemben van: 12-szer szinusz 60 fok, 6 gyök 3, körülbelül 10,39 centi.
-<sub>🖥️ képernyőn: CG = 12 · sin 60° = 6√3 ≈ 10,39 cm</sub>
+▸ A magasság a szöggel szemben van: szinusz 60 fok egyenlő CG per 12. Szorzunk 12-vel: CG 6 gyök 3, körülbelül 10,39 centi.
+<sub>🖥️ képernyőn: sin 60° = (CG)/(12)   | · 12 | CG = 12 · sin 60° | = 6√3 ≈ 10,39 cm</sub>
 
-▸ Az alapátló a szög melletti befogó: 12-szer koszinusz 60 fok, az 6 centi.
-<sub>🖥️ képernyőn: AC = 12 · cos 60° = 6 cm</sub>
+▸ Az alapátló a szög melletti befogó, ide a koszinusz kell. AC egyenlő 12-szer koszinusz 60 fok, az 6 centi.
+<sub>🖥️ képernyőn: cos 60° = (AC)/(12)   | · 12 | AC = 12 · cos 60° = 6 cm</sub>
 
-▸ Ez még nem az alapél! A négyzet oldala az átló osztva gyök 2-vel: 6 per gyök 2, körülbelül 4,24 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AB = (6)/(√2) = 3√2 ≈ 4,24 cm</sub>
+▸ Ez még nem az alapél! A négyzet átlója az oldal gyök 2-szöröse, tehát osztunk gyök 2-vel: 6 per gyök 2, körülbelül 4,24 centi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AB · √2 = 6   | : √2 | AB = (6)/(√2) ≈ 4,24 cm</sub>
 
 ▸ Az élek tehát 4,24, 4,24 és 10,39 centiméteresek. Ellenőrzés: 18 plusz 18 plusz 108 az 144, ez 12 a négyzeten.
 <sub>🖥️ képernyőn: ✓ 4,24 cm, 4,24 cm, 10,39 cm | Ellenőrzés: 18 + 18 + 108 = 144 = 12²</sub>
@@ -362,25 +365,34 @@ c) Mekkora a területe? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszáml
 🎙️ Hangfájl: **20**
 
 a) Minden oldal egy lap átlója. AC gyök 16 plusz 9, az 5. CF gyök 9 plusz 16, az is 5. Az AF gyök 16 plusz 16, vagyis gyök 32, körülbelül 5,66.
-<sub>🖥️ képernyőn: [ábra: az ACF háromszög síkban: 5, 5 és √32] | AC = 5,   CF = 5,   AF = √32 ≈ 5,66 (cm)</sub>
+<sub>🖥️ képernyőn: [ábra: az ACF háromszög síkban: 5, 5 és √32] | a)   AC = √(4² + 3²) = 5 | CF = √(3² + 4²) = 5 | AF = √(4² + 4²) | = √32 ≈ 5,66</sub>
 
 ▸ Egyenlő szárú! Húzd be a magasságot, ez felezi az alapot. Az alfa koszinusza gyök 32 fele osztva 5-tel, körülbelül 0,5657, ebből alfa 55,6 fok.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | cos α = (√32 : 2)/(5) ≈ 0,5657   ⟶   α ≈ 55,6°</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | b)   cos α = (√32 : 2)/(5) ≈ 0,5657   | fél alap : szár | α ≈ 55,6°</sub>
 
-▸ Az F-nél is ennyi, a C-nél a maradék: 68,9 fok.
-<sub>🖥️ képernyőn: γ = 180° − 2 · 55,55° ≈ 68,9°</sub>
+▸ Az F-nél is ennyi. A C-nél a maradék: 180-ból levonjuk a két egyenlő szöget, ez 68,9 fok.
+<sub>🖥️ képernyőn: γ = 180° − 2 · 55,55°   | szögösszeg | ≈ 68,9°</sub>
 
-▸ c) A magasság gyök 25 mínusz 8, tehát gyök 17. A terület gyök 32-ször gyök 17 per 2, körülbelül 11,7 négyzetcenti.
-<sub>🖥️ képernyőn: m = √(25 − 8) = √17,   t = (√32 · √17)/(2) ≈ 11,7</sub>
+---
+
+## 21. dia – 8. megoldás: a háromszög területe
+
+🎙️ Hangfájl: **21**
+
+c) Ugyanez a rajz, a behúzott magassággal. A szár 5, az alap fele gyök 32 per 2, ennek a négyzete 8. Így a magasság négyzete 25 mínusz 8, az 17.
+<sub>🖥️ képernyőn: [ábra: az ACF háromszög síkban: 5, 5 és √32, behúzott magassággal] | [ábra: új rész megjelenik] | m² = 5² − ((√32)/(2))²   | Pitagorasz-tétel | = 25 − 8 = 17   | √ | m = √17 ≈ 4,12 cm</sub>
+
+▸ A terület alapszor magasság per 2: gyök 32-ször gyök 17 per 2, körülbelül 11,7 négyzetcenti.
+<sub>🖥️ képernyőn: t = (√32 · √17)/(2)   | alap · magasság : 2 | ≈ 11,7 cm²</sub>
 
 ▸ A tipikus hiba: a B-nél lévő derékszögek miatt az ACF-et is derékszögűnek veszik. Nem az! Síkban kirajzolva ez rögtön látszik.
 <sub>🖥️ képernyőn: ✓ 5; 5; 5,66 cm;    55,6°; 55,6°; 68,9°;    11,7 cm² | Az ACF háromszögben nincs derékszög: rajzold ki síkban!</sub>
 
 ---
 
-## 21. dia – Mire figyelj?
+## 22. dia – Mire figyelj?
 
-🎙️ Hangfájl: **21**
+🎙️ Hangfájl: **22**
 
 Mit tanultunk? „Elfér-e” kérdésnél a leghosszabb szakaszt nézd, téglatestben ez a testátló.
 <sub>🖥️ képernyőn: „elfér-e?” ⟶ testátló, és a végén mondat</sub>
@@ -396,9 +408,9 @@ Mit tanultunk? „Elfér-e” kérdésnél a leghosszabb szakaszt nézd, téglat
 
 ---
 
-## 22. dia – Összegzés és házi kihívás
+## 23. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **22**
+🎙️ Hangfájl: **23**
 
 Ügyes voltál! Jöjjön a házi kihívás. Egy szabályos hatoldalú gúla alapéle 6, oldaléle 10 centiméter. Milyen magas a gúla, és mekkora szöget zárnak be az oldalélek az alaplappal?
 <sub>🖥️ képernyőn: [ábra: szabályos hatoldalú gúla, alapél 6, oldalél 10] | Feladat ★★ (Gyakorló feladat): Egy szabályos hatoldalú gúla alapéle 6 cm, oldaléle 10 cm.
@@ -412,4 +424,4 @@ Milyen magas a gúla, és mekkora szöget zárnak be az oldalélek az alaplappal
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 13 perc.*

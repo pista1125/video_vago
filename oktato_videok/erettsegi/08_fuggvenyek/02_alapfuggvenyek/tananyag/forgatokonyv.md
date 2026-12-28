@@ -81,7 +81,10 @@ Az első a lineáris függvény: f x egyenlő m-szer x plusz b. A grafikonja egy
 ▸ Az m a meredekség: ha 1-et lépsz jobbra, 2-t lépsz fel. Így jön az 1; mínusz 2, a 2; 0 és a 3; 2 pont.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | m = 2:   1 jobbra, 2 fel</sub>
 
-▸ A zérushely ott van, ahol az egyenes metszi az x tengelyt: 2x mínusz 4 egyenlő 0, tehát x egyenlő 2.
+▸ A zérushely ott van, ahol az egyenes metszi az x tengelyt, vagyis ahol f x egyenlő 0. 2x mínusz 4 egyenlő 0. Hozzáadok 4-et: 2x egyenlő 4. Osztok 2-vel: x egyenlő 2.
+<sub>🖥️ képernyőn: 2x − 4 = 0   | + 4 | 2x = 4   | : 2 | x = 2</sub>
+
+▸ Ebből összeáll a névjegy: minden valós számra értelmezett, minden valós értéket felvesz, a zérushelye a 2.
 <sub>🖥️ képernyőn: Névjegy: 2x − 4: Df = ℝ      Rf = ℝ      zérushely: x = 2</sub>
 
 ▸ Ha m negatív, az egyenes balról jobbra lejt. Ilyen a mínusz x plusz 3. Ha m nulla, vízszintes egyenest kapsz: ez a konstans függvény.
@@ -108,8 +111,11 @@ Gyakori feladat: olvasd le a grafikonról a hozzárendelési szabályt! Itt egy 
 ▸ A szabály: f x egyenlő mínusz kétharmad x plusz 3. Ellenőrzés: x egyenlő 3-nál mínusz 2 plusz 3, az 1. Stimmel.
 <sub>🖥️ képernyőn: f(x) = −⅔x + 3 | Ellenőrzés: f(3) = −2 + 3 = 1 ✓</sub>
 
-▸ A zérushely: mínusz kétharmad x plusz 3 egyenlő 0, ebből x egyenlő 4,5. Ezt már nem rácspontról olvastuk le, hanem kiszámoltuk.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | zérushely:   −⅔x + 3 = 0   ⟶   x = 4,5</sub>
+▸ A zérushely: mínusz kétharmad x plusz 3 egyenlő 0. Hozzáadok kétharmad x-et: 3 egyenlő kétharmad x.
+<sub>🖥️ képernyőn: −⅔x + 3 = 0   | + ⅔x | 3 = ⅔x   | · 3</sub>
+
+▸ Szorzok 3-mal: 9 egyenlő 2x. Osztok 2-vel: x egyenlő 4,5. Ezt már nem rácspontról olvastuk le, hanem kiszámoltuk.
+<sub>🖥️ képernyőn: 9 = 2x   | : 2 | 4,5 = x | [ábra: új rész megjelenik]</sub>
 
 ---
 
@@ -243,7 +249,7 @@ A hetedik a logaritmus. A log 2 alapú x azt kérdezi: 2-t hányadik hatványra 
 
 🎙️ Hangfájl: **11**
 
-Most te jössz! Párosítsd a négy grafikont a négy képlettel: gyök x, 0,5 az x-ediken, mínusz 2 per x, mínusz x négyzet. Állítsd meg a videót, és próbáld meg!
+Most te jössz! Párosítsd a négy grafikont a négy képlettel: gyök x, 0,5 az x-ediken, mínusz 2 per x, mínusz x négyzet. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: Párosítsd a grafikonokat a képletekkel!      f(x) = √x      g(x) = 0,5x      h(x) = −2 / x      k(x) = −x2 | [ábra: négy kis grafikon: A, B, C, D] | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -402,4 +408,4 @@ Foglaljuk össze! Lineáris: egyenes, m a meredekség, b a tengelymetszet.
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

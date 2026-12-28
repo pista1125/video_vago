@@ -1,14 +1,15 @@
 // Érettségi · 8. Függvények · 8.4 Függvények jellemzése · TANANYAG (középszint)
 // Forrás: skillup-academy/src/components/math/graduation/topics/08-fuggvenyek/04-fuggvenyjellemzes (theory.tsx, examples.tsx)
-// Párja: ../feladatmegoldas. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17.
+// Párja: ../feladatmegoldas. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 19.
 // Grafikonok: ../../grafikon.js (G.koord) és ../abrak84.js (csomópontos görbe, vetület a tengelyen).
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, cs, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const G = require('../../grafikon');
 const J = require('../abrak84');
 
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
+const XI = (i) => `x<sub>${i}</sub>`;
 const D = 'D<sub>f</sub>', R = 'R<sub>f</sub>';
 const GR = (id, svg, leiras, w) => ({ ...A.abra(id, svg, leiras), bal: true, w: w || 620 });
 
@@ -170,8 +171,8 @@ module.exports = {
       { say: 'Ugyanez a függvény. Hol van a legnagyobb értéke? A legmagasabb pont a mínusz 2 fölött van, és 3 magasan.',
         show: [GR('g9', G7(false), 'függvény a −5-től az 5-ig'), cs('g9', { mutat: ['vmx', 'hmx'] }), sor('blue', 'max', 'maximum helye:   x = −2,      maximum értéke:   3')] },
       { say: 'A legkisebb értéke az 1-nél van, és ez mínusz 2.', show: [cs('g9', { mutat: ['vmn', 'hmn'] }), sor('purple', 'min', 'minimum helye:   x = 1,      minimum értéke:   −2')] },
-      { say: 'A hely mindig az x tengelyen van: hol? Az érték az y tengelyen: mennyi? Ezt a kettőt soha ne cseréld össze!', show: kiemelt('amber', 'HOL? és MENNYI?', 'HOL? ⟶ a szélsőérték <b>helye</b> (x)      MENNYI? ⟶ a szélsőérték <b>értéke</b> (y)') },
-      { say: 'A 4-nél is van egy csúcs, ez helyi, más szóval lokális maximum: a környezetében ez a legnagyobb, de az egész függvénynek nem. A mínusz 2-nél lévő pedig globális, abszolút maximum.', show: sor('green', '1', 'lokális maximum: x = 4, értéke 2      globális maximum: x = −2, értéke 3') },
+      { say: 'A hely mindig az x tengelyen van: hol? Az érték az y tengelyen: mennyi? Ezt a kettőt soha ne cseréld össze!', show: kiemelt('amber', 'HOL? és MENNYI?', 'HOL? ⟶ a szélsőérték <b>helye</b> (x)<br>MENNYI? ⟶ a szélsőérték <b>értéke</b> (y)') },
+      { say: 'A 4-nél is van egy csúcs, ez helyi, más szóval lokális maximum: a környezetében ez a legnagyobb, de az egész függvénynek nem. A mínusz 2-nél lévő pedig globális, abszolút maximum.', show: sor('green', '•', 'lokális maximum: x = 4, értéke 2<br>globális maximum: x = −2, értéke 3') },
       { say: 'Zárt intervallum végpontján is lehet szélsőérték! Ha az 5-nél a görbe mélyebbre menne, mint mínusz 2, ott lenne a minimum.', show: jegyzet('Zárt intervallumnál a <b>végpontokat</b> is nézd meg: ott is lehet szélsőérték!') },
     ] },
     // 10
@@ -186,12 +187,11 @@ module.exports = {
     // 11
     { kicker: 'Képletből', title: 'Szélsőérték képletből: teljes négyzet', steps: [
       { say: 'Grafikon nélkül, képletből is megkapod a szélsőértéket. Másodfokú függvénynél alakítsd teljes négyzetté: a-szor x mínusz u a négyzeten, plusz v.',
-        show: kiemelt('blue', 'a(x − u)<sup>2</sup> + v', 'a &gt; 0: <b>minimum</b>,  a &lt; 0: <b>maximum</b>;   helye: x = u,   értéke: v') },
-      { say: 'Például: x négyzet plusz 4x mínusz 1. A teljes négyzet: x plusz 2 a négyzeten, mínusz 4, mínusz 1, vagyis x plusz 2 a négyzeten mínusz 5.', show: sor('blue', '1', `${N('x')} + 4x − 1 = ${N('(x + 2)')} − 4 − 1 = ${N('(x + 2)')} − 5`) },
-      { say: 'A négyzet sosem negatív, és ott nulla, ahol x egyenlő mínusz 2. Ezért a minimum helye mínusz 2, az értéke mínusz 5.', show: sor('green', '2', `${N('(x + 2)')} ≥ 0   ⟶   minimum helye: x = −2,   értéke: −5`) },
-      { say: 'Az értékkészlet ebből már jön: mínusz 5-től plusz végtelenig, zárt a mínusz 5-nél.', show: sor('purple', '3', `${R} = [−5; +∞[`) },
-      { say: 'Ugyanígy működik az abszolútérték-függvény is, a-szor x mínusz u abszolút értéke, plusz v: a csúcs az u helyen van, az értéke v. A négyzetgyök-függvénynél a kezdőpontban van a minimum.',
-        show: sor('amber', '4', 'a|x − u| + v:  csúcs x = u-nál, értéke v;      √(x − u) + v:  minimum x = u-nál, értéke v') },
+        show: kiemelt('blue', '<span style="text-transform:none">a(x − u)<sup>2</sup> + v</span>', 'a &gt; 0: <b>minimum</b>,  a &lt; 0: <b>maximum</b>;   helye: x = u,   értéke: v') },
+      { say: 'Például: x négyzet plusz 4x mínusz 1. Az x négyzet plusz 4x az x plusz 2 négyzetéből jön, csak abban van még egy plusz 4. Ezt levonjuk: x plusz 2 a négyzeten, mínusz 4, mínusz 1. Összevonva: x plusz 2 a négyzeten mínusz 5.', show: [lev('f(x)', `${N('x')} + 4x − 1`, 'teljes négyzet'), lev('', `${N('(x + 2)')} − 4 − 1`, 'összevonás'), lev('', `${N('(x + 2)')} − 5`)] },
+      { say: 'A négyzet sosem negatív, és ott nulla, ahol x plusz 2 egyenlő 0, vagyis x egyenlő mínusz 2. Ezért a minimum helye mínusz 2, az értéke mínusz 5.', show: sor('green', '1', `${N('(x + 2)')} ≥ 0   ⟶   minimum helye: x = −2,   értéke: −5`) },
+      { say: 'Az értékkészlet ebből már jön: mínusz 5-től plusz végtelenig, zárt a mínusz 5-nél.', show: sor('purple', '2', `${R} = [−5; +∞[`) },
+      { say: 'Ugyanígy működik az abszolútérték-függvény is, a-szor x mínusz u abszolút értéke, plusz v: a csúcs az u helyen van, az értéke v. A négyzetgyök-függvénynél a kezdőpontban van a minimum.', show: sor('amber', '3', 'a|x − u| + v:  csúcs x = u-nál, értéke v;      √(x − u) + v:  minimum x = u-nál, értéke v') },
       { say: 'Figyelj az előjelre: x plusz 2 a négyzetben a csúcs a mínusz 2-nél van, nem a plusz 2-nél!', show: jegyzet(`${N('(x + 2)')}: a csúcs helye <b>−2</b>, nem +2!`) },
     ] },
     // 12
@@ -207,13 +207,17 @@ module.exports = {
       { say: 'Most jellemezzünk egy függvényt elejétől a végéig! g x egyenlő x plusz 1 abszolút értéke mínusz 2, a mínusz 4-től a 2-ig tartó zárt intervallumon. Ez egy eltolt abszolútérték-függvény, a csúcsa a mínusz 1; mínusz 2 pont.',
         show: [GR('g13', G13(1), 'g(x) = |x + 1| − 2 a [−4; 2] intervallumon', 600), cs('g13', { mutat: ['f', 'pa', 'pb', 'cs'] }), sor('blue', '📈', 'g(x) = |x + 1| − 2,   x ∈ [−4; 2];   csúcs: (−1; −2)')] },
       { say: 'Első lépés: az értelmezési tartomány. Ezt most a feladat megadja: a mínusz 4-től a 2-ig, zárt intervallum.', show: [cs('g13', { mutat: ['dx'] }), sor('blue', '1', 'D<sub>g</sub> = [−4; 2]')] },
-      { say: 'Második: az értékkészlet. A legkisebb érték a csúcsban mínusz 2. A végpontokban g mínusz 4 egyenlő 3 mínusz 2, az 1, és g 2 is 1. Az értékkészlet tehát mínusz 2-től 1-ig.',
-        show: [cs('g13', { mutat: ['ry'] }), sor('green', '2', 'g(−4) = 1,   g(2) = 1,   csúcs: −2   ⟶   R<sub>g</sub> = [−2; 1]')] },
-      { say: 'Harmadik: a zérushelyek. Megoldjuk a g x egyenlő 0 egyenletet: x plusz 1 abszolút értéke 2, tehát x plusz 1 egyenlő 2 vagy mínusz 2. Így x egyenlő 1 vagy mínusz 3.',
-        show: [cs('g13', { mutat: ['z1', 'z2'] }), sor('purple', '3', '|x + 1| = 2   ⟶   x + 1 = 2  vagy  x + 1 = −2   ⟶   x = 1,   x = −3')] },
-      { say: 'Ellenőrzés: g 1 egyenlő 2 mínusz 2, az 0. g mínusz 3 egyenlő 2 mínusz 2, az is 0. Mindkettő benne van az intervallumban.', show: sor('green', '✓', 'Ellenőrzés: g(1) = 2 − 2 = 0 ✓,   g(−3) = |−2| − 2 = 0 ✓,   mindkettő ∈ [−4; 2]') },
+      { say: 'Második: az értékkészlet. A végpontokban behelyettesítek. g mínusz 4: mínusz 4 plusz 1 abszolút értéke 3, mínusz 2, az 1. g 2: 3 mínusz 2, az is 1.', show: [lev('g(−4)', '3 − 2 = 1', '|−4 + 1| = 3'), lev('g(2)', '3 − 2 = 1', '|2 + 1| = 3')] },
+      { say: 'A legkisebb érték a csúcsban mínusz 2. Az értékkészlet tehát mínusz 2-től 1-ig.', show: [cs('g13', { mutat: ['ry'] }), sor('green', '2', 'csúcs: −2,   végpontok: 1   ⟶   R<sub>g</sub> = [−2; 1]')] },
     ] },
     // 14
+    { kicker: 'Teljes jellemzés', title: 'Teljes jellemzés – a zérushelyek', steps: [
+      { say: 'Harmadik lépés: a zérushelyek. Megoldjuk a g x egyenlő 0 egyenletet: x plusz 1 abszolút értéke mínusz 2 egyenlő 0. Hozzáadok 2-t: x plusz 1 abszolút értéke 2.', show: [GR('g13', G13(1), 'g(x) = |x + 1| − 2 a [−4; 2] intervallumon', 600), cs('g13', { mutat: ['f', 'pa', 'pb', 'cs'] }), lev('|x + 1| − 2', '0', '+ 2'), lev('|x + 1|', '2', 'két eset')] },
+      { say: 'Két eset van. Ha x plusz 1 egyenlő 2, kivonok 1-et: x egyenlő 1.', show: [lev('x + 1', '2', '− 1', { uj: true }), lev(XI(1), '1')] },
+      { say: 'Ha x plusz 1 egyenlő mínusz 2, itt is kivonok 1-et: x egyenlő mínusz 3.', show: [lev('x + 1', '−2', '− 1', { uj: true }), lev(XI(2), '−3'), cs('g13', { mutat: ['z1', 'z2'] })] },
+      { say: 'Ellenőrzés: g 1 egyenlő 2 mínusz 2, az 0. g mínusz 3 egyenlő 2 mínusz 2, az is 0. Mindkettő benne van az intervallumban.', show: [sor('green', '✓', 'Ellenőrzés: g(1) = 2 − 2 = 0 ✓,   g(−3) = |−2| − 2 = 0 ✓'), sor('purple', '3', 'zérushelyek: 1 és −3,   mindkettő ∈ [−4; 2]')] },
+    ] },
+    // 15
     { kicker: 'Teljes jellemzés', title: 'Teljes jellemzés lépésről lépésre – 2.', steps: [
       { say: 'Negyedik: az előjel. A zérushelyek között, a mínusz 3 és az 1 között a grafikon az x tengely alatt van: itt negatív. A két szélén pozitív.',
         show: [GR('g14', G13(2), 'g(x) = |x + 1| − 2 a [−4; 2] intervallumon', 600), cs('g14', { mutat: ['sp1', 'sp2', 'sn', 'z1', 'z2'] }), sor('green', '4', 'g(x) &gt; 0:  [−4; −3[  és  ]1; 2];      g(x) &lt; 0:  ]−3; 1[')] },
@@ -221,17 +225,21 @@ module.exports = {
       { say: 'Hatodik: a szélsőérték. A minimum helye mínusz 1, az értéke mínusz 2. A maximum értéke 1, és ezt két helyen is felveszi: a mínusz 4-nél és a 2-nél.', show: sor('amber', '6', 'minimum: helye −1, értéke −2;      maximum: helye −4 és 2, értéke 1') },
       { say: 'Kész a teljes jellemzés! Hat lépés, mindegyik egy-egy rövid sor.', show: eredmeny('D, R, zérushely, előjel, monotonitás, szélsőérték – kész! ✅') },
     ] },
-    // 15
+    // 16
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Jellemezd a valós számokon értelmezett f x egyenlő x plusz 1 a négyzeten mínusz 9 függvényt: add meg a zérushelyeit, a szélsőértékét, az értékkészletét és a monotonitását! Állítsd meg a videót, és próbáld meg!',
-        show: [telj(feladat(0, 2, null, null, `Jellemezd az f: ℝ → ℝ,  f(x) = ${N('(x + 1)')} − 9 függvényt!\nAdd meg a zérushelyeit, a szélsőértékét (helyét és értékét), az értékkészletét és a monotonitását!`)), telj(SZUNET().show)], pause: 5 },
-      { say: 'Zérushelyek: x plusz 1 a négyzeten egyenlő 9, tehát x plusz 1 egyenlő 3 vagy mínusz 3. Így x egyenlő 2 vagy mínusz 4.', show: sor('blue', '1', `${N('(x + 1)')} = 9   ⟶   x + 1 = ±3   ⟶   x = 2,   x = −4`) },
+      { say: 'Most te jössz! Jellemezd a valós számokon értelmezett f x egyenlő x plusz 1 a négyzeten mínusz 9 függvényt: add meg a zérushelyeit, a szélsőértékét, az értékkészletét és a monotonitását! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
+        show: [telj(feladat(0, 2, null, null, `Jellemezd az f: ℝ → ℝ,  f(x) = ${N('(x + 1)')} − 9 függvényt!\nAdd meg a zérushelyeit, a szélsőértékét (helyét és értékét), az értékkészletét és a monotonitását!`)), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
+      { say: 'Zérushelyek: x plusz 1 a négyzeten mínusz 9 egyenlő 0. Hozzáadok 9-et: x plusz 1 a négyzeten egyenlő 9.', show: [lev(`${N('(x + 1)')} − 9`, '0', '+ 9'), lev(N('(x + 1)'), '9', '√   (két előjel: ±)')] },
+      { say: 'Gyököt vonok, két előjellel: x plusz 1 egyenlő plusz-mínusz 3. Kivonok 1-et: az egyik zérushely a 2, a másik a mínusz 4.', show: [lev('x + 1', '±3', '− 1'), lev('x', '−1 ± 3', `${XI(1)} = 2,   ${XI(2)} = −4`)] },
       { say: 'Ellenőrzés: 2 plusz 1 a négyzeten 9, mínusz 9, az 0. Mínusz 4 plusz 1 az mínusz 3, a négyzete 9, mínusz 9, az is 0.', show: sor('green', '✓', `Ellenőrzés: f(2) = ${N('3')} − 9 = 0 ✓,   f(−4) = ${N('(−3)')} − 9 = 0 ✓`) },
-      { say: 'Szélsőérték: a teljes négyzetes alakból minimum, a helye mínusz 1, az értéke mínusz 9. Az értékkészlet mínusz 9-től plusz végtelenig.', show: sor('purple', '2', `minimum: helye x = −1, értéke −9;      ${R} = [−9; +∞[`) },
-      { say: 'Monotonitás: mínusz végtelentől mínusz 1-ig szigorúan csökken, mínusz 1-től plusz végtelenig szigorúan nő.', show: sor('amber', '3', '↘ ]−∞; −1],      ↗ [−1; +∞[') },
+    ] },
+    // 17
+    { kicker: 'Gyakorlás', title: 'Most te jössz! – a többi tulajdonság', steps: [
+      { say: 'Szélsőérték: a teljes négyzetes alakból minimum, a helye mínusz 1, az értéke mínusz 9. Az értékkészlet mínusz 9-től plusz végtelenig.', show: sor('purple', '•', `minimum: helye x = −1, értéke −9;      ${R} = [−9; +∞[`) },
+      { say: 'Monotonitás: mínusz végtelentől mínusz 1-ig szigorúan csökken, mínusz 1-től plusz végtelenig szigorúan nő.', show: sor('amber', '•', '↘ ]−∞; −1],      ↗ [−1; +∞[') },
       { say: 'Ha a minimum helyére 1-et írtál, az előjel csúszott el: a csúcs ott van, ahol a zárójel nulla.', show: jegyzet(`${N('(x + 1)')}: a minimum helye <b>−1</b>, ott nulla a zárójel.`) },
     ] },
-    // 16
+    // 18
     { kicker: 'Csapdák', title: 'Tipikus hibák', steps: [
       { say: 'Öt hiba, amit kerülj el! Az első: a szélsőérték helyét és értékét összecseréled.', show: sor('red', '1', 'hely ↔ érték csere: a hely x, az érték y!') },
       { say: 'A második: a monotonitást y-intervallummal adod meg. Mindig x-intervallum kell!', show: sor('red', '2', 'monotonitás: <b>x-intervallum</b>, nem „−1-től 3-ig nő” az y tengelyen') },
@@ -239,7 +247,7 @@ module.exports = {
       { say: 'A negyedik: a zérushelyet pontként adod meg. A zérushely szám!', show: sor('red', '4', 'zérushely: x = 3, nem (3; 0)') },
       { say: 'Az ötödik: zárt intervallumon elfelejted a végpontokat. Ott is lehet a legnagyobb vagy a legkisebb érték.', show: sor('red', '5', 'zárt intervallum: a végpontokban is számold ki az értéket!') },
     ] },
-    // 17
+    // 19
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! Az értelmezési tartományt az x tengelyre, az értékkészletet az y tengelyre vetítve olvasod le. Teli karika zárt, üres karika nyílt végpont.', show: sor('blue', '1', `${D}: vetítés az x tengelyre,   ${R}: vetítés az y tengelyre;   ● zárt, ○ nyílt`) },
       { say: 'A zérushely szám, az y-tengelymetszet pont. Az előjel csak a zérushelyeken válthat.', show: sor('green', '2', 'zérushely: szám;   y-tengelymetszet: (0; f(0)) pont') },

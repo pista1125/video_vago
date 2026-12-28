@@ -4,7 +4,7 @@
 // Minden alapfüggvény egységesen: a grafikon rajzolódik, 3–4 jellemző pont, és egy „névjegy” (értelmezési tartomány, értékkészlet, zérushely).
 // Az eltolás (transzformáció) a 8.3, a monotonitás és a szélsőérték részletes jellemzése a 8.4 videóé; itt felismerés, képlet ↔ grafikon,
 // leolvasás és grafikus egyenletmegoldás. A grafikonok a közös ../../grafikon (G.koord) segéddel, a kiegészítések: ../abrak82.js.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, cs, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const R = require('../abrak82');
 
@@ -12,7 +12,7 @@ const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
 const K = (x, k) => `${x}<sup>${k}</sup>`;
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
-const NJ = (nev, D, Rf, z) => kiemelt('purple', `Névjegy: ${nev}`, `D<sub>f</sub> = ${D}      R<sub>f</sub> = ${Rf}      zérushely: ${z}`);
+const NJ = (nev, D, Rf, z) => kiemelt('purple', `Névjegy: <span style="text-transform:none">${nev}</span>`, `D<sub>f</sub> = ${D}      R<sub>f</sub> = ${Rf}      zérushely: ${z}`);
 const BAL = (id, svg, leiras, w) => ({ ...A.abra(id, svg, leiras), bal: true, w: w || 640 });
 const f2 = (m) => A.fel(2, m), fx = (m) => A.fel('x', m);
 
@@ -143,7 +143,8 @@ module.exports = {
       { say: 'A b a tengelymetszet: x egyenlő 0-nál mínusz 4. Itt metszi az egyenes az y tengelyt.', show: [cs('l', { mutat: ['p0'] }), sor('blue', '2', 'b = −4:   tengelymetszet (0; −4)')] },
       { say: 'Az m a meredekség: ha 1-et lépsz jobbra, 2-t lépsz fel. Így jön az 1; mínusz 2, a 2; 0 és a 3; 2 pont.',
         show: [cs('l', { mutat: ['l1+l2+t1+t2', 'p1', 'p2', 'p3'] }), sor('green', '3', 'm = 2:   1 jobbra, 2 fel')] },
-      { say: 'A zérushely ott van, ahol az egyenes metszi az x tengelyt: 2x mínusz 4 egyenlő 0, tehát x egyenlő 2.', show: NJ('2x − 4', 'ℝ', 'ℝ', 'x = 2') },
+      { say: 'A zérushely ott van, ahol az egyenes metszi az x tengelyt, vagyis ahol f x egyenlő 0. 2x mínusz 4 egyenlő 0. Hozzáadok 4-et: 2x egyenlő 4. Osztok 2-vel: x egyenlő 2.', show: [lev('2x − 4', '0', '+ 4'), lev('2x', '4', ': 2'), lev('x', '2')] },
+      { say: 'Ebből összeáll a névjegy: minden valós számra értelmezett, minden valós értéket felvesz, a zérushelye a 2.', show: NJ('2x − 4', 'ℝ', 'ℝ', 'x = 2') },
       { say: 'Ha m negatív, az egyenes balról jobbra lejt. Ilyen a mínusz x plusz 3. Ha m nulla, vízszintes egyenest kapsz: ez a konstans függvény.',
         show: [cs('l', { mutat: ['g'] }), sor('amber', '4', 'm &lt; 0: lejt      m = 0: vízszintes (konstans)')] },
     ] },
@@ -158,8 +159,8 @@ module.exports = {
         show: sor('green', '3', 'm = Δy / Δx = −2 / 3') },
       { say: 'A szabály: f x egyenlő mínusz kétharmad x plusz 3. Ellenőrzés: x egyenlő 3-nál mínusz 2 plusz 3, az 1. Stimmel.',
         show: [eredmeny('f(x) = −⅔x + 3'), ELL('f(3) = −2 + 3 = 1 ✓')] },
-      { say: 'A zérushely: mínusz kétharmad x plusz 3 egyenlő 0, ebből x egyenlő 4,5. Ezt már nem rácspontról olvastuk le, hanem kiszámoltuk.',
-        show: [cs('k', { mutat: ['z'] }), sor('purple', '4', 'zérushely:   −⅔x + 3 = 0   ⟶   x = 4,5')] },
+      { say: 'A zérushely: mínusz kétharmad x plusz 3 egyenlő 0. Hozzáadok kétharmad x-et: 3 egyenlő kétharmad x.', show: [lev('−⅔x + 3', '0', '+ ⅔x'), lev('3', '⅔x', '· 3')] },
+      { say: 'Szorzok 3-mal: 9 egyenlő 2x. Osztok 2-vel: x egyenlő 4,5. Ezt már nem rácspontról olvastuk le, hanem kiszámoltuk.', show: [lev('9', '2x', ': 2'), lev('4,5', 'x'), cs('k', { mutat: ['z'] })] },
     ] },
     // 5
     { kicker: '2. Abszolútérték', title: 'Abszolútérték-függvény: f(x) = |x|', steps: [
@@ -224,9 +225,9 @@ module.exports = {
     ] },
     // 11
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Párosítsd a négy grafikont a négy képlettel: gyök x, 0,5 az x-ediken, mínusz 2 per x, mínusz x négyzet. Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Párosítsd a négy grafikont a négy képlettel: gyök x, 0,5 az x-ediken, mínusz 2 per x, mínusz x négyzet. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj(feladat(0, 1, null, null, `Párosítsd a grafikonokat a képletekkel!      f(x) = √x      g(x) = 0,5<sup>x</sup>      h(x) = −2 / x      k(x) = −${N('x')}`)),
-          telj(A.abra('m', NEGY(1400), 'négy kis grafikon: A, B, C, D')), telj(SZUNET().show)], pause: 5 },
+          telj(A.abra('m', NEGY(1400), 'négy kis grafikon: A, B, C, D')), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
     ] },
     // 12
     { kicker: 'Gyakorlás', title: 'Most te jössz! – megoldás', steps: [

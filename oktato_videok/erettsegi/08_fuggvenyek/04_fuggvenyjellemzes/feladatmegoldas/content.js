@@ -3,20 +3,21 @@
 // 2025. máj. 15. a), 2023. máj. 13. a)–c) (összesen 31 pont; a pontozás a javítási-értékelési útmutatókból), egy saját gyakorló feladat és a házi kihívás.
 // Más videóban már szerepel (csak visszautalás): 2026. máj. 15. b) – 6.3 FM, 15. c), d) – 8.1 FM; 2025. máj. 15. b) – 6.6 FM;
 // 2023. máj. 13. d) – 1.3 FM; 2020. okt. 10. és 2023. okt. 13. a), c) – 8.1 FM; 2021. okt. 5. és 2022. okt. 5. – 8.3 FM. A tananyag példáit nem ismétli.
-// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 20. Grafikonok: ../../grafikon.js, ../abrak84.js.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, igaz, hamis, fej, tabla, tort, cs, SZUNET } = require('../../../../engine/elemek');
+// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 23. Grafikonok: ../../grafikon.js, ../abrak84.js.
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, igaz, hamis, fej, tabla, tort, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const G = require('../../grafikon');
 const J = require('../abrak84');
 
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
+const XI = (i) => `x<sub>${i}</sub>`;
 const R = 'R<sub>f</sub>';
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const GY = 'Gyakorló feladat';
 const GR = (id, svg, leiras, w) => ({ ...A.abra(id, svg, leiras), bal: true, w: w || 600 });
-const KARTYA = (say, n, szint, forras, pont, html, abra) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
-  show: [telj(feladat(n, szint, forras, pont, html)), ...(abra ? [abra] : []), telj(SZUNET().show)] });
+const KARTYA = (say, n, szint, forras, pont, html, abra) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
+  show: [telj(feladat(n, szint, forras, pont, html)), ...(abra ? [abra] : []), telj({ ...SZUNET().show, eltunik: true })] });
 // a feladatlap ábrája a kártya alatt (középen, kisebb méretben)
 const KABRA = (id, svg, leiras, w) => ({ ...A.abra(id, svg, leiras), teljes: true, w: w || 440 });
 // szakaszonként lineáris függvény a csomópontokon át
@@ -98,10 +99,10 @@ module.exports = {
       { say: 'Az ötlet: zérushely ott van, ahol a függvény értéke nulla. Mindegyiknél megnézzük: lehet-e nulla az értéke?', show: kiemelt('amber', 'Ötlet', 'Van-e olyan x, amelyre f(x) = 0?') },
       { say: 'x négyzet nulla, ha x egyenlő 0: az f-nek van zérushelye.', show: sor('green', '✓', `f: ${N('x')} = 0 ⟶ x = 0`, 'van zérushelye') },
       { say: '2 az x-ediken mindig pozitív, sosem nulla: a g-nek nincs zérushelye.', show: sor('red', '✗', 'g: 2<sup>x</sup> &gt; 0 minden x-re', 'nincs zérushelye') },
-      { say: '2x plusz 3 nulla, ha x egyenlő mínusz 1,5: a h-nak van zérushelye.', show: sor('green', '✓', 'h: 2x + 3 = 0 ⟶ x = −1,5', 'van zérushelye') },
     ] },
     // 3
     { kicker: '1. feladat', title: '1. megoldás', steps: [
+      { say: 'A h-nál megoldjuk a 2x plusz 3 egyenlő 0 egyenletet. Kivonok 3-at: 2x egyenlő mínusz 3. Osztok 2-vel: x egyenlő mínusz 1,5. A h-nak tehát van zérushelye.', show: [lev('2x + 3', '0', '− 3'), lev('2x', '−3', ': 2'), lev('x', '−1,5'), sor('green', '✓', 'h: x = −1,5', 'van zérushelye')] },
       { say: 'x abszolút értéke nulla, ha x egyenlő 0: az i-nek is van zérushelye.', show: sor('green', '✓', 'i: |x| = 0 ⟶ x = 0', 'van zérushelye') },
       { say: 'Az állandó 5 sosem nulla: a j-nek nincs zérushelye.', show: sor('red', '✗', 'j: 5 ≠ 0', 'nincs zérushelye') },
       { say: 'A válasz tehát: f, h és i.', show: valasz('Zérushelye van: <b>f, h, i</b>') },
@@ -120,8 +121,8 @@ module.exports = {
       KARTYA('A második feladat 2023 októberéből való, 2 pontért. A nemnegatív valós számokon értelmezett gyök x mínusz 3 függvény zérushelyét kell megadni.', 2, 1,
         '2023. október · I. rész, 11. feladat', 2,
         'Adja meg a nemnegatív valós számok halmazán értelmezett x ↦ √x − 3 függvény zérushelyét!'),
-      { say: 'A zérushely ott van, ahol a függvény értéke nulla: gyök x mínusz 3 egyenlő 0, vagyis gyök x egyenlő 3.', show: sor('blue', '1', '√x − 3 = 0   ⟶   √x = 3') },
-      { say: 'Négyzetre emelve x egyenlő 9. Ez nemnegatív, tehát benne van az értelmezési tartományban.', show: [sor('purple', '2', 'x = 9 ≥ 0   ✓ (benne van az értelmezési tartományban)'), ELL('√9 − 3 = 3 − 3 = 0 ✓')] },
+      { say: 'A zérushely ott van, ahol a függvény értéke nulla: gyök x mínusz 3 egyenlő 0. Hozzáadok 3-at: gyök x egyenlő 3.', show: [lev('√x − 3', '0', '+ 3'), lev('√x', '3', 'négyzetre emelés')] },
+      { say: 'Négyzetre emelve x egyenlő 9. Ez nemnegatív, tehát benne van az értelmezési tartományban.', show: [lev('x', '9', '9 ≥ 0, benne van az ért. tartományban'), ELL('√9 − 3 = 3 − 3 = 0 ✓')] },
       { say: 'A zérushely a 9. Ez 2 pont.', show: [valasz('A zérushely: <b>x = 9</b>'), pontok('x = 9: 2 pont')] },
       { say: 'A tipikus hiba: a gyök x mínusz 3-at úgy olvasni, mintha gyök alatt x mínusz 3 lenne, és 3-at írni. Itt a 3 a gyökjelen kívül van! És ne írd, hogy 9; 0: a zérushely szám.', show: jegyzet('√x − 3 ≠ √(x − 3)!   A zérushely szám: x = 9, nem (9; 0).') },
     ] },
@@ -149,41 +150,46 @@ module.exports = {
     ] },
     // 9
     { kicker: '4. feladat', title: '4. megoldás', steps: [
-      { say: 'A zérushely: egy ketted x plusz 3 egyenlő 0, tehát egy ketted x egyenlő mínusz 3, x egyenlő mínusz 6. Ez benne van az intervallumban.',
-        show: [GR('g4', G4, 'az ½x + 3 egyenes szakasza a [−8; 4] intervallumon'), cs('g4', { mutat: ['f', 'pa', 'pb', 'z'] }), sor('blue', '1', `${tort('1', '2')}x + 3 = 0  ⟶  x = −6 ∈ [−8; 4]`)] },
-      { say: 'Az értékkészlet: a függvény szigorúan nő, ezért a legkisebb értéket a bal végpontban, a legnagyobbat a jobb végpontban veszi fel. f mínusz 8 egyenlő mínusz 4 plusz 3, az mínusz 1. f 4 egyenlő 2 plusz 3, az 5.',
-        show: [cs('g4', { mutat: ['ha', 'hb', 'ry'] }), sor('green', '2', 'f(−8) = −4 + 3 = −1,      f(4) = 2 + 3 = 5   ⟶   értékkészlet: [−1; 5]')] },
+      { say: 'A zérushelynél a függvény értéke 0: egy ketted x plusz 3 egyenlő 0. Kivonok 3-at: egy ketted x egyenlő mínusz 3. Szorzok 2-vel: x egyenlő mínusz 6. Ez benne van az intervallumban.', show: [GR('g4', G4, 'az ½x + 3 egyenes szakasza a [−8; 4] intervallumon'), cs('g4', { mutat: ['f', 'pa', 'pb', 'z'] }), lev(`${tort('1', '2')}x + 3`, '0', '− 3'), lev(`${tort('1', '2')}x`, '−3', '· 2'), lev('x', '−6', '−6 ∈ [−8; 4] ✓')] },
+      { say: 'Az értékkészlet: a függvény szigorúan nő, ezért a legkisebb értéket a bal végpontban, a legnagyobbat a jobb végpontban veszi fel. f mínusz 8 egyenlő mínusz 4 plusz 3, az mínusz 1. f 4 egyenlő 2 plusz 3, az 5.', show: [cs('g4', { mutat: ['ha', 'hb', 'ry'] }), lev('f(−8)', '−4 + 3 = −1', 'legkisebb érték', { uj: true }), lev('f(4)', '2 + 3 = 5', 'legnagyobb érték')] },
+    ] },
+    // 10
+    { kicker: '4. feladat', title: '4. válasz és pontozás', steps: [
       { say: 'Ellenőrzés: egy ketted-szer mínusz 6 az mínusz 3, plusz 3, az 0.', show: ELL(`${tort('1', '2')} · (−6) + 3 = −3 + 3 = 0 ✓`) },
       { say: 'A zérushely mínusz 6, az értékkészlet a mínusz 1-től 5-ig tartó zárt intervallum. Ez 2 plusz 2 pont.', show: [valasz('Zérushely: <b>x = −6</b>;   értékkészlet: <b>[−1; 5]</b>'), pontok('zérushely: 2 pont + értékkészlet: 2 pont')] },
       { say: 'A tipikus hiba: az értékkészlethez a mínusz 8-tól 4-ig tartó intervallumot írni. Az az értelmezési tartomány! 2026 októberében ugyanezt a függvényt kérdezték a valós számokon: a zérushely ott is mínusz 6.',
         show: jegyzet('[−8; 4] az értelmezési tartomány, nem az értékkészlet!   (2026. okt. 10.: ugyanez ℝ-en, zérushely: −6)') },
     ] },
-    // 10
+    // 11
     { kicker: '5. feladat', title: 'Függvényérték és zérushelyek', steps: [
       KARTYA('Az ötödik feladat 2024 októberéből való, 6 pontért. f x egyenlő x mínusz 3 a négyzeten, mínusz 4. Melyik számot rendeli a 2,5-hez, és mik a zérushelyei?', 5, 2,
         '2024. október · II. rész, 14. a), b)', 6,
         `Adott az f: ℝ → ℝ, f(x) = ${N('(x − 3)')} − 4 függvény.\na) Melyik számot rendeli az f függvény az x = 2,5-hez?   (2 pont)\nb) Határozza meg az f függvény zérushelyeit!   (4 pont)`),
-      { say: 'Az a) részben behelyettesítünk, zárójellel: 2,5 mínusz 3 az mínusz 0,5, a négyzete 0,25. Mínusz 4: az eredmény mínusz 3,75.', show: sor('blue', 'a', `f(2,5) = ${N('(2,5 − 3)')} − 4 = 0,25 − 4 = −3,75`) },
-      { say: 'A b) részben megoldjuk az f x egyenlő 0 egyenletet. Kibontva és nullára rendezve: x négyzet mínusz 6x plusz 5 egyenlő 0.', show: sor('purple', 'b', `${N('(x − 3)')} − 4 = 0   ⟶   ${N('x')} − 6x + 5 = 0`) },
-      { say: 'Gyorsabb út: x mínusz 3 a négyzeten egyenlő 4, tehát x mínusz 3 egyenlő 2 vagy mínusz 2. Így x egyenlő 5 vagy 1.', show: sor('purple', 'b', 'x − 3 = 2   vagy   x − 3 = −2   ⟶   x = 5   vagy   x = 1') },
+      { say: 'Az a) részben behelyettesítünk, zárójellel: 2,5 mínusz 3 a négyzeten, mínusz 4. A zárójelben mínusz 0,5 van, a négyzete 0,25. Mínusz 4: az eredmény mínusz 3,75.', show: [lev('f(2,5)', `${N('(2,5 − 3)')} − 4`), lev('', '0,25 − 4'), lev('', '−3,75')] },
+    ] },
+    // 12
+    { kicker: '5. feladat', title: '5. megoldás: a zérushelyek', steps: [
+      { say: 'A b) részben megoldjuk az f x egyenlő 0 egyenletet: x mínusz 3 a négyzeten mínusz 4 egyenlő 0. Kibontom a négyzetet, és összevonok: x négyzet mínusz 6x plusz 5 egyenlő 0.', show: [lev(`${N('(x − 3)')} − 4`, '0', 'négyzetre emelés'), lev(`${N('x')} − 6x + 9 − 4`, '0', 'összevonás'), lev(`${N('x')} − 6x + 5`, '0')] },
+      { say: 'Megoldóképlet: 6 plusz-mínusz gyök alatt 36 mínusz 20, per 2. A gyök alatt 16, a gyöke 4. Az egyik megoldás 10 per 2, vagyis 5, a másik 2 per 2, vagyis 1.', show: [lev(XI('1,2'), tort('6 ± √(36 − 20)', '2')), lev(XI('1,2'), tort('6 ± 4', '2'), `${XI(1)} = 5,   ${XI(2)} = 1`)] },
+      { say: 'Van egy gyorsabb út is, kibontás nélkül. Hozzáadok 4-et: x mínusz 3 a négyzeten egyenlő 4. Gyököt vonok, két előjellel: x mínusz 3 egyenlő plusz-mínusz 2. Hozzáadok 3-at: megint 5 és 1.', show: [lev(`${N('(x − 3)')} − 4`, '0', '+ 4      (gyorsabb út)', { uj: true, tone: 'purple' }), lev(N('(x − 3)'), '4', '√   (két előjel: ±)', { tone: 'purple' }), lev('x − 3', '±2', '+ 3', { tone: 'purple' }), lev('x', '3 ± 2', `${XI(1)} = 5,   ${XI(2)} = 1`, { tone: 'purple' })] },
       { say: 'Ellenőrzés: 5 mínusz 3 az 2, a négyzete 4, mínusz 4, az 0. 1 mínusz 3 az mínusz 2, a négyzete szintén 4.', show: ELL(`f(5) = ${N('2')} − 4 = 0 ✓,   f(1) = ${N('(−2)')} − 4 = 0 ✓`) },
     ] },
-    // 11
+    // 13
     { kicker: '5. feladat', title: '5. megoldás: a grafikonon', steps: [
       { say: 'A grafikonon: felfelé nyíló parabola, a csúcsa a 3; mínusz 4 pont. A két zérushely a csúcstól 2-2 egységre van, az 1-nél és az 5-nél.',
-        show: [GR('g5', G5, 'az (x − 3)² − 4 parabola', 560), cs('g5', { mutat: ['f', 'cs', 'z1', 'z2', 'p'] }), sor('blue', '1', 'csúcs: (3; −4);   zérushelyek: 1 és 5;   f(2,5) = −3,75')] },
-      { say: 'Az eredmények: a) mínusz 3,75; b) az 1 és az 5.', show: valasz('a) f(2,5) = <b>−3,75</b>    b) zérushelyek: <b>x = 1</b> és <b>x = 5</b>') },
+        show: [GR('g5', G5, 'az (x − 3)² − 4 parabola', 560), cs('g5', { mutat: ['f', 'cs', 'z1', 'z2', 'p'] }), sor('blue', '•', 'csúcs: (3; −4);   zérushelyek: 1 és 5;   f(2,5) = −3,75')] },
+      { say: 'Az eredmények: a) mínusz 3,75; b) az 1 és az 5.', show: valasz('a) f(2,5) = <b>−3,75</b>      b) <b>1</b> és <b>5</b>') },
       { say: 'Ez 2 plusz 4 pont. A b) részben az egyenlet felírása 1, a nullára rendezés 1, a két gyök 2 pont.', show: pontok('a) 2 pont;   b) egyenlet: 1 + nullára rendezés: 1 + két gyök: 2 pont') },
       { say: 'A tipikus hiba az a) részben: zárójel nélkül a mínusz 0,5 négyzetét mínusz 0,25-nek számolni. A negatív szám négyzete pozitív!', show: jegyzet(`${N('(−0,5)')} = +0,25, nem −0,25!`) },
       { say: 'Ennek a feladatnak a c) és d) része koordináta-geometria, azokat a koordináta-geometria témakörben oldjuk meg.', show: jegyzet('A c), d) rész (távolság, egyenes egyenlete): koordináta-geometria.') },
     ] },
-    // 12
+    // 14
     { kicker: '6. feladat', title: 'Teljes leolvasás a grafikonról', steps: [
       KARTYA('A hatodik egy gyakorló feladat. Az ábrán egy függvény grafikonja látható. Add meg az értelmezési tartományát, az értékkészletét, a zérushelyeit, a monotonitását és a szélsőértékeit!', 6, 2, GY, null,
         'Az ábrán az f függvény grafikonja látható.\nAdd meg az f értelmezési tartományát, értékkészletét, zérushelyeit, monotonitását, valamint szélsőértékeinek helyét és értékét!',
         KABRA('g6k', G6('feladat'), 'szakaszonként lineáris függvény a [−5; 5[ intervallumon', 480)),
     ] },
-    // 13
+    // 15
     { kicker: '6. feladat', title: '6. megoldás: értelmezési tartomány, értékkészlet, zérushelyek', steps: [
       { say: 'Itt a grafikon. A mínusz 5-nél teli karika, az 5-nél üres karika van. Az értelmezési tartomány a mínusz 5-től 5-ig tart, és az 5 már nincs benne.',
         show: [GR('g6', G6('feladat'), 'szakaszonként lineáris függvény a [−5; 5[ intervallumon', 620), cs('g6', { mutat: ['dx'] }), sor('blue', 'D', 'D<sub>f</sub> = [−5; 5[')] },
@@ -192,7 +198,7 @@ module.exports = {
       { say: 'A zérushelyek: a grafikon a mínusz 4,5-nél, a mínusz 1,5-nél és a 3,5-nél metszi az x tengelyt.', show: [cs('g6', { mutat: ['z1', 'z2', 'z3'] }), sor('purple', '0', 'zérushelyek:   x = −4,5;   x = −1,5;   x = 3,5')] },
       { say: 'Ellenőrzés a 3,5-re: a 2; 3 és az 5; mínusz 3 pont között az egyenes 3 egységenként 6-ot esik, egységenként 2-t. 1,5 egység alatt 3-at: 3 mínusz 3, az 0.', show: ELL('2-től 3,5-ig 1,5 egység, esés 1,5 · 2 = 3:  3 − 3 = 0 ✓') },
     ] },
-    // 14
+    // 16
     { kicker: '6. feladat', title: '6. megoldás: monotonitás és szélsőérték', steps: [
       { say: 'A monotonitás, színekkel: a mínusz 5-től mínusz 3-ig csökken, a mínusz 3-tól 0-ig nő, a 0-tól 2-ig állandó, a 2-től 5-ig újra csökken.',
         show: [GR('g6b', G6('szines'), 'a grafikon monoton szakaszai színezve', 620), sor('red', '↘', '[−5; −3]   és   [2; 5['), sor('green', '↗', '[−3; 0]'), sor('blue', '→', 'állandó (konstans):   [0; 2]')] },
@@ -201,13 +207,13 @@ module.exports = {
       { say: 'Összefoglalva a válasz:', show: valasz('D = [−5; 5[,  R = [−3; 3],  zérushelyek: −4,5; −1,5; 3,5;  min: −3-nál −3;  max: [0; 2]-n 3') },
       { say: 'A vízszintes szakaszon a függvény se nem nő, se nem csökken: állandó. Ezt ne hagyd ki, és ne írd egyik másik intervallumhoz se!', show: jegyzet('Vízszintes szakasz = <b>konstans</b>: se nem nő, se nem csökken!') },
     ] },
-    // 15
+    // 17
     { kicker: '7. feladat', title: 'Táblázat igaz-hamis állításokkal', steps: [
       KARTYA('A hetedik feladat 2025 májusából való, 5 pontért. Három függvény: 2x mínusz 3, mínusz x négyzet, és 2 az x-ediken plusz 1. Mindháromnál döntsd el: van-e zérushelye, van-e maximuma, és szigorúan monoton növekvő-e!', 7, 2,
         '2025. május · II. rész, 15. a)', 5,
         `Adott három, a valós számok halmazán értelmezett függvény:\nf: x ↦ 2x − 3      g: x ↦ −${N('x')}      h: x ↦ 2<sup>x</sup> + 1\nHatározza meg mindhárom függvény esetén a megadott állítások logikai értékét! Írja a táblázat celláiba az IGAZ, illetve a HAMIS szavak közül a megfelelőt!\n(A függvénynek van zérushelye.  A függvénynek van maximuma.  Szigorúan monoton növekvő függvény.)`),
     ] },
-    // 16
+    // 18
     { kicker: '7. feladat', title: '7. megoldás', steps: [
       { say: 'Készítsük el a táblázatot! Soronként egy függvény, oszloponként egy állítás.', show: fej(['', 'van zérushelye', 'van maximuma', 'szig. mon. nő'], T7) },
       { say: 'Az f egy pozitív meredekségű egyenes. Van zérushelye, a másfél. Szigorúan nő, ezért maximuma nincs, mert mindig van nagyobb értéke.', show: tabla(['f: 2x − 3', 'I', 'H', 'I'], T7) },
@@ -215,35 +221,39 @@ module.exports = {
       { say: 'A h a 2 az x-ediken, 1-gyel feljebb tolva. Mindig nagyobb 1-nél, ezért nincs zérushelye. Szigorúan nő, így maximuma sincs.', show: tabla(['h: 2ˣ + 1', 'H', 'H', 'I'], T7) },
       { say: 'Ez 5 pont: kilenc jó válasz 5 pont, nyolc jó 4, hét jó 3, hat jó 2, öt jó 1 pont. Öt alatt nem jár pont. A feladat b) részét a 6.6-os videóban oldottuk meg.', show: [pontok('9 jó: 5,  8 jó: 4,  7 jó: 3,  6 jó: 2,  5 jó: 1 pont'), jegyzet('A tipikus hiba: „a 2ˣ + 1 zérushelye 0”. De h(0) = 2, nem 0!')] },
     ] },
-    // 17
+    // 19
     { kicker: '8. feladat', title: 'Teljes négyzetes alak: érték és zérushelyek', steps: [
       KARTYA('Az utolsó, nyolcadik feladat 2023 májusából való, 9 pontért. f x egyenlő x plusz 3 a négyzeten mínusz 2,25. Mit rendel az 1-hez? Mik a zérushelyei? És hol van a szélsőértéke, mennyi az?', 8, 3,
         '2023. május · II. rész, 13. a)–c)', 9,
         `Adott a valós számok halmazán értelmezett f függvény: x ↦ ${N('(x + 3)')} − 2,25.\na) Mit rendel az f függvény az x = 1-hez?   (2 pont)\nb) Adja meg az f függvény zérushelyeit!   (4 pont)\nc) Húzza alá a megfelelő szót (maximuma vagy minimuma), és egészítse ki a mondatot:\n    „Az f függvénynek az x = …… helyen maximuma / minimuma van, melynek értéke …… .”   (3 pont)`),
-      { say: 'Az a) részben behelyettesítünk: 1 plusz 3 az 4, a négyzete 16, mínusz 2,25, az 13,75.', show: sor('blue', 'a', `f(1) = ${N('(1 + 3)')} − 2,25 = 16 − 2,25 = 13,75`) },
-      { say: 'A b) részben megoldjuk az f x egyenlő 0 egyenletet. A legrövidebb út: x plusz 3 a négyzeten egyenlő 2,25, és a 2,25 az 1,5 négyzete.', show: sor('purple', 'b', `${N('(x + 3)')} − 2,25 = 0   ⟶   ${N('(x + 3)')} = 2,25`) },
-      { say: 'Ezért x plusz 3 egyenlő 1,5, vagy x plusz 3 egyenlő mínusz 1,5. Így x egyenlő mínusz 1,5, vagy x egyenlő mínusz 4,5.', show: sor('purple', 'b', 'x + 3 = 1,5   vagy   x + 3 = −1,5   ⟶   x = −1,5   vagy   x = −4,5') },
+      { say: 'Az a) részben behelyettesítünk: 1 plusz 3 az 4, a négyzete 16, mínusz 2,25, az 13,75.', show: [lev('f(1)', `${N('(1 + 3)')} − 2,25`), lev('', '16 − 2,25'), lev('', '13,75')] },
+    ] },
+    // 20
+    { kicker: '8. feladat', title: '8. megoldás: a zérushelyek', steps: [
+      { say: 'A b) részben megoldjuk az f x egyenlő 0 egyenletet: x plusz 3 a négyzeten mínusz 2,25 egyenlő 0. Hozzáadok 2,25-ot: x plusz 3 a négyzeten egyenlő 2,25. A 2,25 az 1,5 négyzete, gyököt vonok, két előjellel.', show: [lev(`${N('(x + 3)')} − 2,25`, '0', '+ 2,25'), lev(N('(x + 3)'), '2,25', '√   (két előjel: ±),   √2,25 = 1,5')] },
+      { say: 'Az első eset: x plusz 3 egyenlő 1,5. Kivonok 3-at: x egyenlő mínusz 1,5.', show: [lev('x + 3', '1,5', '− 3', { uj: true }), lev(XI(1), '−1,5')] },
+      { say: 'A második eset: x plusz 3 egyenlő mínusz 1,5. Itt is kivonok 3-at: x egyenlő mínusz 4,5.', show: [lev('x + 3', '−1,5', '− 3', { uj: true }), lev(XI(2), '−4,5')] },
       { say: 'Ellenőrzés: mínusz 1,5 plusz 3 az 1,5, a négyzete 2,25, mínusz 2,25, az 0. Mínusz 4,5 plusz 3 az mínusz 1,5, a négyzete szintén 2,25.', show: ELL(`f(−1,5) = ${N('1,5')} − 2,25 = 0 ✓,   f(−4,5) = ${N('(−1,5)')} − 2,25 = 0 ✓`) },
       { say: 'A b) rész pontozása: az egyenlet felírása 1 pont, a rendezés vagy az abszolút értékes alak 1 pont, a két gyök 2 pont. A mínusz 1,5-ös ágat sokan elfelejtik!', show: pontok('a) 13,75: 2 pont;   b) egyenlet: 1 + átalakítás: 1 + két gyök: 2 pont') },
     ] },
-    // 18
+    // 21
     { kicker: '8. feladat', title: '8. megoldás: a szélsőérték', steps: [
       { say: 'A c) részhez nézzük a grafikont! Felfelé nyíló parabola, mert a négyzet előtt pozitív szám áll. Ezért minimuma van.',
-        show: [GR('g8', G8, 'az (x + 3)² − 2,25 parabola', 560), cs('g8', { mutat: ['f', 'z1', 'z2'] }), sor('blue', '1', 'a négyzet előtt + áll  ⟶  felfelé nyílik  ⟶  <b>minimuma</b> van')] },
-      { say: 'A csúcs ott van, ahol a zárójel nulla, vagyis x egyenlő mínusz 3-nál. Az értéke mínusz 2,25.', show: [cs('g8', { mutat: ['cs', 'v'] }), sor('purple', '2', `x + 3 = 0  ⟶  x = −3;      f(−3) = 0 − 2,25 = −2,25`)] },
+        show: [GR('g8', G8, 'az (x + 3)² − 2,25 parabola', 560), cs('g8', { mutat: ['f', 'z1', 'z2'] }), sor('blue', '•', 'a négyzet előtt + áll  ⟶  felfelé nyílik  ⟶  <b>minimuma</b> van')] },
+      { say: 'A csúcs ott van, ahol a zárójel nulla: x plusz 3 egyenlő 0. Kivonok 3-at: x egyenlő mínusz 3. Az értéke: 0 a négyzeten, mínusz 2,25, vagyis mínusz 2,25.', show: [cs('g8', { mutat: ['cs', 'v'] }), lev('x + 3', '0', '− 3'), lev('x', '−3', 'a minimum helye'), lev('f(−3)', '−2,25', `${N('0')} − 2,25,   a minimum értéke`)] },
       { say: 'Figyeld meg: a csúcs pont a két zérushely között félúton van. Mínusz 4,5 és mínusz 1,5 átlaga mínusz 3. Ez jó ellenőrzés!', show: ELL('a csúcs a zérushelyek felezőpontja:  (−4,5 + (−1,5)) : 2 = −3 ✓') },
       { say: 'A kiegészített mondat: az f függvénynek az x egyenlő mínusz 3 helyen minimuma van, melynek értéke mínusz 2,25. Ez 3 pont: a minimum szó aláhúzása, a hely és az érték 1-1 pont.',
-        show: [valasz('a) <b>13,75</b>   b) <b>−1,5</b> és <b>−4,5</b>   c) x = <b>−3</b> helyen <b>minimuma</b> van, értéke <b>−2,25</b>'), pontok('c) minimuma: 1 + hely: 1 + érték: 1 pont')] },
+        show: [telj(valasz('a) <b>13,75</b>   b) <b>−1,5</b> és <b>−4,5</b>   c) x = <b>−3</b> helyen <b>minimuma</b> van, értéke <b>−2,25</b>')), pontok('c) minimuma: 1 + hely: 1 + érték: 1 pont')] },
       { say: 'A feladat d) részét, hogy igaz-e, hogy az értékkészlet a valós számok halmaza, az 1.3-as logikai videóban oldottuk meg. A válasz: hamis, mert a minimum mínusz 2,25.', show: jegyzet('d) rész: 1.3 videó.  Értékkészlet: [−2,25; +∞[, nem ℝ.') },
     ] },
-    // 19
+    // 22
     { kicker: 'Vizsgatipp', title: 'Mire figyelj?', steps: [
       { say: 'Nézzük, mit tanultunk! Teljes négyzetes alaknál a szélsőérték helye ott van, ahol a zárójel nulla, az értéke a hozzáadott szám.', show: sor('blue', '1', `${N('(x − u)')} + v:   hely u,   érték v   (vigyázz az előjelre!)`) },
       { say: 'Zárt intervallumon mindkét végpontot számold ki: ott lehet a legnagyobb vagy a legkisebb érték.', show: sor('purple', '2', 'zárt intervallum: <b>mindkét végpont</b> értéke kell') },
       { say: 'Az értékkészlet az y tengelyen van, az értelmezési tartomány az x tengelyen. Ne keverd őket!', show: sor('green', '3', 'értékkészlet: y;   értelmezési tartomány: x') },
       { say: 'Igaz-hamis feladatnál a téves válasz is pontot vihet el. Rajzolj vázlatot, mielőtt döntesz!', show: sor('red', '4', 'igaz–hamis, betűjeles válasz: <b>vázlat</b>, aztán döntés') },
     ] },
-    // 20
+    // 23
     { kicker: 'Zárás', title: 'Összegzés és házi kihívás', steps: [
       { say: 'Ügyes voltál: hét érettségi feladat, 31 pont, és egy gyakorló feladat! Jöjjön a házi kihívás: jellemezd a mínusz 2-szer x mínusz 1 a négyzeten, plusz 8 függvényt a mínusz 2-től 3-ig tartó zárt intervallumon!',
         show: { t: 'feladat', cim: '🏠 Házi kihívás', n: 0, szint: 3, forras: GY, html: `Jellemezd a h: [−2; 3] → ℝ,  h(x) = −2${N('(x − 1)')} + 8 függvényt!\nAdd meg az értékkészletét, a zérushelyeit, a monotonitását, valamint a szélsőértékeinek helyét és értékét!` } },

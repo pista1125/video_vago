@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–15. dia)
+3. **A lecke** (02–17. dia)
 
 ---
 
@@ -78,10 +78,13 @@ A második szintén 2 pontos: melyik az a szám, amely 10-zel kisebb az ellentet
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ Legyen a szám x. Az ellentettje mínusz x. A szám 10-zel kisebb ennél, tehát x egyenlő mínusz x mínusz 10.
-<sub>🖥️ képernyőn: x = −x − 10</sub>
+<sub>🖥️ képernyőn: x = −x − 10   | + x</sub>
 
-▸ Rendezve: 2x egyenlő mínusz 10, vagyis x mínusz 5.
-<sub>🖥️ képernyőn: 2x = −10   ⟶   x = −5</sub>
+▸ Mindkét oldalhoz hozzáadok x-et: 2x egyenlő mínusz 10.
+<sub>🖥️ képernyőn: 2x = −10   | : 2</sub>
+
+▸ Osztok 2-vel: x egyenlő mínusz 5.
+<sub>🖥️ képernyőn: x = −5</sub>
 
 ▸ Ellenőrzés: a mínusz 5 ellentettje 5, és 5 mínusz 10 tényleg mínusz 5.
 <sub>🖥️ képernyőn: ✓ x = −5      ellenőrzés: 5 − 10 = −5 ✓</sub>
@@ -171,26 +174,35 @@ Még egy gyakorló feladat. Számolás nélkül döntsd el, hogy a három tört 
 a) 0,4      b) 0,27 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Legyen x a 0,444 és így tovább. Tízszerese 4,444 és így tovább. A kettő farka ugyanaz.
-<sub>🖥️ képernyőn: x = 0,444…      10x = 4,444…</sub>
+---
 
-▸ Kivonva a farok kiesik: 9x egyenlő 4, tehát x négykilenced.
-<sub>🖥️ képernyőn: ✓ a)   10x − x = 4   ⟶   x = (4)/(9)</sub>
+## 08. dia – Szakaszos tizedes tört törtként – megoldás
 
-▸ A 0,27 szakaszosnál a szakasz két jegyű, ezért 100-zal szorzunk: 100x egyenlő 27,27 és így tovább. Kivonva 99x egyenlő 27.
-<sub>🖥️ képernyőn: 100x = 27,2727…   ⟶   99x = 27</sub>
+🎙️ Hangfájl: **08**
 
-▸ x egyenlő 27 per 99, ez egyszerűsítve három tizenegyed.
-<sub>🖥️ képernyőn: ✓ b)   x = (27)/(99) = (3)/(11)</sub>
+Az a) rész: legyen x a 0,444 és így tovább. Mindkét oldalt megszorzom 10-zel: 10x egyenlő 4,444 és így tovább. A tizedesvessző utáni rész ugyanaz maradt.
+<sub>🖥️ képernyőn: x = 0,444…   | · 10 | 10x = 4,444…   | − x          (x = 0,444…)</sub>
+
+▸ Most kivonok x-et, vagyis 0,444-et és így tovább. A végtelen rész kiesik: 9x egyenlő 4. Osztok 9-cel: x egyenlő négykilenced.
+<sub>🖥️ képernyőn: 9x = 4   | : 9 | x = (4)/(9)</sub>
+
+▸ A b) részben a szakasz két jegyű, ezért 100-zal szorzok: 100x egyenlő 27,2727 és így tovább.
+<sub>🖥️ képernyőn: x = 0,2727…   | · 100 | 100x = 27,2727…   | − x          (x = 0,2727…)</sub>
+
+▸ Kivonok x-et: 99x egyenlő 27. Osztok 99-cel: x egyenlő 27 per 99. Ezt 9-cel egyszerűsítem: három tizenegyed.
+<sub>🖥️ képernyőn: 99x = 27   | : 99 | x = (27)/(99) = (3)/(11)   | egyszerűsítés 9-cel</sub>
+
+▸ A két válasz: négykilenced és három tizenegyed.
+<sub>🖥️ képernyőn: ✓ a)   (4)/(9)          b)   (3)/(11)</sub>
 
 ▸ Ellenőrizd számológéppel: 3 osztva 11-gyel tényleg 0,2727.
 <sub>🖥️ képernyőn: Ellenőrzés: 3 : 11 = 0,2727…  ✓   (A módszer részletesen: az emelt videóban.)</sub>
 
 ---
 
-## 08. dia – Gyökök a számegyenesen
+## 09. dia – Gyökök a számegyenesen
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
 
 Melyik két szomszédos egész szám között van a gyök 90, és melyik között a mínusz gyök 30? És melyik nagyobb: a 3-szor gyök 5 vagy a 7? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (Gyakorló feladat): a) Melyik két szomszédos egész szám között van a √90, illetve a −√30?
@@ -199,9 +211,9 @@ b) Melyik nagyobb: 3√5 vagy 7? | [⏸ Állítsd meg a videót! – 5 mp-es vis
 
 ---
 
-## 09. dia – Gyökök a számegyenesen – megoldás
+## 10. dia – Gyökök a számegyenesen – megoldás
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **10**
 
 A gyök 90-hez a szomszédos négyzetszámok: 81 és 100. Tehát a gyök 90 a 9 és a 10 között van.
 <sub>🖥️ képernyőn: [számegyenes -7-tól 11-ig] | [ábra: „√90”] | 81 &lt; 90 &lt; 100   ⟶   9 &lt; √90 &lt; 10</sub>
@@ -220,9 +232,9 @@ A gyök 90-hez a szomszédos négyzetszámok: 81 és 100. Tehát a gyök 90 a 9 
 
 ---
 
-## 10. dia – Abszolútértékes egyenlet és egyenlőtlenség
+## 11. dia – Abszolútértékes egyenlet és egyenlőtlenség
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **11**
 
 Oldd meg az x plusz 2 abszolútértéke egyenlő 7 egyenletet! És hány egész szám elégíti ki az x mínusz 1 abszolútértéke legfeljebb 3 egyenlőtlenséget? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★ (Gyakorló feladat): a) Oldja meg az egyenletet:   |x + 2| = 7
@@ -231,27 +243,45 @@ b) Hány egész szám elégíti ki az   |x − 1| ≤ 3   egyenlőtlenséget? | 
 
 ---
 
-## 11. dia – Abszolútértékes egyenlet és egyenlőtlenség – megoldás
+## 12. dia – Abszolútértékes egyenlet és egyenlőtlenség – megoldás
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **12**
 
 Az x plusz 2 az x mínusz mínusz 2. Tehát az x a mínusz 2-től 7 egységre van.
 <sub>🖥️ képernyőn: [számegyenes -10-tól 7-ig] | |x − (−2)| = 7   ⟺   x távolsága a −2-től: 7</sub>
 
 ▸ Jobbra 7: 5. Balra 7: mínusz 9.
-<sub>🖥️ képernyőn: [ábra: ] | ✓ a)   x = 5   vagy   x = −9</sub>
+<sub>🖥️ képernyőn: [ábra: ]</sub>
 
-▸ A b) részben: az x az 1-től legfeljebb 3 egységre van. Ez a mínusz 2-től a 4-ig tart, és most a végpontok is jók, mert legfeljebb.
-<sub>🖥️ képernyőn: [számegyenes -4-tól 6-ig] | [ábra: ] | |x − 1| ≤ 3   ⟺   −2 ≤ x ≤ 4</sub>
+▸ Algebrával is megy, ez két egyenlet. Az első eset: x plusz 2 egyenlő 7. Kivonok 2-t: x egyenlő 5.
+<sub>🖥️ képernyőn: x + 2 = 7   | − 2          (1. eset) | x1 = 5</sub>
+
+▸ A második eset: x plusz 2 egyenlő mínusz 7. Kivonok 2-t: x egyenlő mínusz 9.
+<sub>🖥️ képernyőn: x + 2 = −7   | − 2          (2. eset) | x2 = −9</sub>
+
+▸ Ellenőrzés: 5 plusz 2 az 7, mínusz 9 plusz 2 az mínusz 7, és mindkettő abszolútértéke 7.
+<sub>🖥️ képernyőn: ✓ a)   x = 5   vagy   x = −9</sub>
+
+---
+
+## 13. dia – Az egyenlőtlenség – megoldás
+
+🎙️ Hangfájl: **13**
+
+A b) részben: az x mínusz 1 abszolútértéke legfeljebb 3. Vagyis az x az 1-től legfeljebb 3 egységre van, és most a végpontok is jók, mert legfeljebb.
+<sub>🖥️ képernyőn: |x − 1| ≤ 3   ⟺   x távolsága az 1-től legfeljebb 3 | [számegyenes -4-tól 6-ig] | [ábra: ]</sub>
+
+▸ Algebrával: az x mínusz 1 mínusz 3 és 3 között van. Mindhárom részhez hozzáadok 1-et: x mínusz 2 és 4 között van, a végpontokkal együtt.
+<sub>🖥️ képernyőn: −3 ≤ x − 1 ≤ 3   | + 1 | −2 ≤ x ≤ 4</sub>
 
 ▸ Az egészek: mínusz 2, mínusz 1, 0, 1, 2, 3, 4. Ez 7 darab.
 <sub>🖥️ képernyőn: ✓ b)   −2, −1, 0, 1, 2, 3, 4   ⟶   7 egész szám</sub>
 
 ---
 
-## 12. dia – A videó eleji fejtörő: az 5/7 századik jegye
+## 14. dia – A videó eleji fejtörő: az 5/7 századik jegye
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **14**
 
 És itt a videó eleji kérdés, 3 pontért! Az öthetedről tudjuk, hogy 0,714285 szakaszos tizedes tört. Mi a tizedesvessző utáni századik jegy? Az indoklás is kell! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 9. feladat ★★★ (2020. május · I. rész, 9. feladat, 3 pont): Tudjuk, hogy az (5)/(7) = 0,714285 végtelen szakaszos tizedes tört. Adja meg a tizedesvessző utáni századik számjegyet! Válaszát indokolja! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -259,9 +289,9 @@ Az x plusz 2 az x mínusz mínusz 2. Tehát az x a mínusz 2-től 7 egységre va
 
 ---
 
-## 13. dia – A videó eleji fejtörő: az 5/7 századik jegye – megoldás
+## 15. dia – A videó eleji fejtörő: az 5/7 századik jegye – megoldás
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **15**
 
 Nem kell száz jegyet kiírni! A szakasz 6 jegy hosszú. Minden hatodik jegy után újra kezdődik: a 6., a 12., a 96. jegy mind 5-ös, a szakasz vége.
 <sub>🖥️ képernyőn: [ábra: 714285: a 97–102. jegy] | a szakasz hossza: 6 jegy</sub>
@@ -277,9 +307,9 @@ Nem kell száz jegyet kiírni! A szakasz 6 jegy hosszú. Minden hatodik jegy ut�
 
 ---
 
-## 14. dia – Mire figyelj?
+## 16. dia – Mire figyelj?
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **16**
 
 Nézzük, mit tanultunk! Az abszolútérték távolság: rajzold fel a számegyenesre.
 <sub>🖥️ képernyőn: |x − a| = távolság az a-tól   ⟶   számegyenes</sub>
@@ -295,9 +325,9 @@ Nézzük, mit tanultunk! Az abszolútérték távolság: rajzold fel a számegye
 
 ---
 
-## 15. dia – Összegzés és házi kihívás
+## 17. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **17**
 
 Ügyes voltál, kilenc feladat! Jöjjön a házi kihívás: oldd meg az x mínusz 4 abszolútértéke egyenlő x plusz 2 abszolútértéke egyenletet!
 <sub>🖥️ képernyőn: Feladat ★★ (Gyakorló feladat): Oldja meg az egyenletet a valós számok halmazán:   |x − 4| = |x + 2|</sub>
@@ -310,4 +340,4 @@ Nézzük, mit tanultunk! Az abszolútérték távolság: rajzold fel a számegye
 
 ---
 
-*Becsült hossz: kb. 8 perc.*
+*Becsült hossz: kb. 9 perc.*

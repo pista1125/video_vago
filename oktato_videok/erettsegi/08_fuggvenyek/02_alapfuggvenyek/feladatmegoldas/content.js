@@ -2,8 +2,8 @@
 // Hét hivatalos (OH) érettségi feladat (2026. máj. 5., 2024. okt. 5., 2023. okt. 4., 2021. máj. 8., 2024. máj. 16. b), 2021. máj. 17. a),
 // 2021. okt. 13. c); 20 pont, a pontozás a javítási-értékelési útmutatókból) és két saját, érettségi szintű gyakorló feladat (pont nélkül).
 // A tananyagvideó példáit nem ismétli; a 2021. okt. 13. b) és d) a 6.1, illetve a 6.2 feladatmegoldóban, a 2024. máj. 16. a) a 2.3 feladatmegoldóban szerepel.
-// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 20. A grafikonok: ../../grafikon (G.koord) és ../abrak82.js.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, SZUNET } = require('../../../../engine/elemek');
+// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 23. A grafikonok: ../../grafikon (G.koord) és ../abrak82.js.
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const R = require('../abrak82');
 
@@ -12,8 +12,8 @@ const N = (x) => `${x}<sup>2</sup>`;
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const GY = 'Gyakorló feladat';
 const BAL = (id, svg, leiras, w) => ({ ...A.abra(id, svg, leiras), bal: true, w: w || 640 });
-const KARTYA = (say, n, szint, forras, pont, html, abra) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
-  show: [telj(feladat(n, szint, forras, pont, html)), ...(abra ? [telj(abra)] : []), telj(SZUNET().show)] });
+const KARTYA = (say, n, szint, forras, pont, html, abra) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
+  show: [telj(feladat(n, szint, forras, pont, html)), ...(abra ? [telj(abra)] : []), telj({ ...SZUNET().show, eltunik: true })] });
 
 // ---- 1. feladat (2026. máj. 5.): A 2^x, B x², C 0,5^x, D log₂ x ----
 const kis = (f, o) => ({ from: -3, to: 3, lo: -2, hi: 4, gorbek: [{ k: 'f', f, latszik: true, w: 7, ...o }] });
@@ -156,9 +156,8 @@ module.exports = {
     ] },
     // 12
     { kicker: '5. feladat', title: '5. megoldás', steps: [
-      { say: 'Először a meredekség. A két pont között x 1-gyel nő, y 7-ről 9-re, vagyis 2-vel.',
-        show: [BAL('g', F5, 'a (12; 7) és (13; 9) pontokon átmenő egyenes'), cs('g', { mutat: ['p', 'q', 'f', 'l1+t1', 'l2+t2'] }), sor('blue', '1', `m = ${tort('9 − 7', '13 − 12')} = 2`)] },
-      { say: 'Most a b. Helyettesítsük be az egyik pontot: 7 egyenlő 2-szer 12 plusz b, vagyis 24 plusz b. Ebből b egyenlő mínusz 17.', show: sor('blue', '2', '7 = 2 · 12 + b   ⟶   b = −17') },
+      { say: 'Először a meredekség. A két pont között x 1-gyel nő, y 7-ről 9-re, vagyis 2-vel.', show: [BAL('g', F5, 'a (12; 7) és (13; 9) pontokon átmenő egyenes'), cs('g', { mutat: ['p', 'q', 'f', 'l1+t1', 'l2+t2'] }), lev('m', tort('9 − 7', '13 − 12'), 'függőleges : vízszintes'), lev('', '2')] },
+      { say: 'Most a b. Az mx plusz b egyenlő y képletbe behelyettesítem az egyik pontot, a 12; 7-et: 2-szer 12 plusz b egyenlő 7. Elvégzem a szorzást: 24 plusz b egyenlő 7. Kivonok 24-et: b egyenlő mínusz 17.', show: [lev('2 · 12 + b', '7', 'szorzás', { uj: true }), lev('24 + b', '7', '− 24'), lev('b', '−17')] },
       { say: 'A szabály: x-hez 2x mínusz 17-et rendelünk. Ellenőrzés a másik ponttal: 2-szer 13 mínusz 17, az 9. Stimmel.', show: [eredmeny('x ↦ 2x − 17'), ELL('13 ↦ 26 − 17 = 9 ✓')] },
       { say: 'Ez 4 pont: a meredekség 2, a b 1, a szabály felírása 1 pont.', show: pontok('meredekség: 2 pont + b: 1 pont + szabály: 1 pont') },
       { say: 'Itt a tengelymetszet nem látszik a rácson, ezért kell számolni. A 0; mínusz 17 pont messze lent van.', show: jegyzet('Ha a (0; b) nem látszik, a b-t behelyettesítéssel számold ki!') },
@@ -170,9 +169,9 @@ module.exports = {
     ] },
     // 14
     { kicker: '6. feladat', title: '6. megoldás', steps: [
-      { say: 'A két adatból két egyenlet: m plusz b egyenlő 200, és 21m plusz b egyenlő 5200.', show: sor('blue', '1', 'm + b = 200          21m + b = 5200') },
-      { say: 'Vonjuk ki a második egyenletből az elsőt! A b kiesik: 20m egyenlő 5000.', show: sor('blue', '2', '20m = 5000') },
-      { say: 'Ebből m egyenlő 250, és b egyenlő 200 mínusz 250, vagyis mínusz 50.', show: sor('green', '3', 'm = 250,      b = 200 − 250 = −50') },
+      { say: 'A két adatból két egyenlet lesz. 1-hez 200 tartozik: m plusz b egyenlő 200. 21-hez 5200: 21m plusz b egyenlő 5200.', show: [lev('m + b', '200', 'I. egyenlet'), lev('21m + b', '5200', 'II. egyenlet,   II. − I.')] },
+      { say: 'Vonjuk ki a második egyenletből az elsőt! A b kiesik: 20m egyenlő 5000. Osztok 20-szal: m egyenlő 250.', show: [lev('20m', '5000', ': 20'), lev('m', '250')] },
+      { say: 'Az m-et visszaírom az első egyenletbe: 250 plusz b egyenlő 200. Kivonok 250-et: b egyenlő mínusz 50.', show: [lev('250 + b', '200', '− 250          (m = 250 az I. egyenletbe)', { uj: true }), lev('b', '−50')] },
       { say: 'Ellenőrzés: 21-szer 250 az 5250, mínusz 50, az 5200. Stimmel.', show: [ELL('21 · 250 − 50 = 5200 ✓'), valasz('m = <b>250</b>,   b = <b>−50</b>')] },
       { say: 'Ez 5 pont: az egyenletrendszer felírása 2, a kivonás 1, az m 1 és a b 1 pont. Ugyanez a meredekségből is megy: 5000 osztva 20-szal.',
         show: pontok('egyenletrendszer 2 + 20m = 5000: 1 + m = 250: 1 + b = −50: 1') },
@@ -195,9 +194,9 @@ module.exports = {
     // 17
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: melyik tarifa?', steps: [
       { say: 'És itt a videó eleji kérdés! Az A tarifa 2000 forint plusz percenként 10, a B percenként 30 forint. Ez két lineáris függvény.',
-        show: [BAL('k', TARIFA, 'koordináta-rendszer: az A és a B tarifa havi költsége'), cs('k', { mutat: ['a', 'b'] }), sor('blue', '1', 'A: 2000 + 10x          B: 30x')] },
-      { say: 'Ahol a két egyenes metszi egymást, ott ugyanannyiba kerülnek: 2000 plusz 10x egyenlő 30x. Ebből 20x egyenlő 2000, x egyenlő 100.',
-        show: [cs('k', { mutat: ['M', 'v'] }), sor('green', '2', '2000 + 10x = 30x   ⟶   x = 100')] },
+        show: [BAL('k', TARIFA, 'koordináta-rendszer: az A és a B tarifa havi költsége'), cs('k', { mutat: ['a', 'b'] }), sor('blue', '•', 'A: 2000 + 10x          B: 30x')] },
+      { say: 'Ahol a két egyenes metszi egymást, ott ugyanannyiba kerülnek: 2000 plusz 10x egyenlő 30x. Kivonok 10x-et: 2000 egyenlő 20x.', show: [lev('2000 + 10x', '30x', '− 10x'), lev('2000', '20x', ': 20')] },
+      { say: 'Osztok 20-szal: 100 egyenlő x. Tehát 100 percnél van a metszéspont.', show: [cs('k', { mutat: ['M', 'v'] }), lev('100', 'x')] },
       { say: 'Ellenőrzés: 100 percnél mindkettő 3000 forint.', show: ELL('A: 2000 + 1000 = 3000,   B: 3000 ✓') },
       { say: 'A metszéspont után a kék egyenes van lejjebb. Tehát 100 percnél több beszélgetésnél az A az olcsóbb.', show: valasz('100 percnél több beszélgetésnél az <b>A</b> olcsóbb') },
     ] },
@@ -208,13 +207,12 @@ module.exports = {
     ] },
     // 19
     { kicker: '8. feladat', title: '8. megoldás', steps: [
-      { say: 'Az a) részben behelyettesítjük a pontot: mínusz 5 egyenlő c per 2. Ebből c egyenlő mínusz 10.',
-        show: [BAL('h', HIP, 'koordináta-rendszer: az f(x) = −10/x hiperbola'), cs('h', { mutat: ['P'] }), sor('blue', 'a', '−5 = c / 2   ⟶   c = −10')] },
-      { say: 'A b) részben: mínusz 10 per 5, az mínusz 2.', show: [cs('h', { mutat: ['f', 'Q'] }), sor('blue', 'b', 'f(5) = −10 / 5 = −2')] },
-      { say: 'A c) részben: mínusz 10 per x egyenlő 4. Szorozzunk x-szel: 4x egyenlő mínusz 10, x egyenlő mínusz 2,5. Ellenőrzés: mínusz 10 osztva mínusz 2,5-del az 4.',
-        show: [cs('h', { mutat: ['e4', 'S'] }), sor('green', 'c', '−10 / x = 4   ⟶   x = −2,5'), ELL('−10 / (−2,5) = 4 ✓')] },
+      { say: 'Az a) részben behelyettesítjük a pontot: x helyére 2-t, f x helyére mínusz 5-öt. Mínusz 5 egyenlő c per 2. Szorzok 2-vel: mínusz 10 egyenlő c.', show: [BAL('h', HIP, 'koordináta-rendszer: az f(x) = −10/x hiperbola'), cs('h', { mutat: ['P'] }), lev('−5', tort('c', '2'), '· 2      (a)'), lev('−10', 'c')] },
+      { say: 'A b) részben az x helyére 5-öt írok: mínusz 10 per 5, az mínusz 2.', show: [cs('h', { mutat: ['f', 'Q'] }), lev('f(5)', `${tort('−10', '5')} = −2`, 'x = 5      (b)', { uj: true })] },
+      { say: 'A c) részben f x egyenlő 4: mínusz 10 per x egyenlő 4. Szorzok x-szel: mínusz 10 egyenlő 4x. Osztok 4-gyel: mínusz 2,5 egyenlő x.', show: [lev(tort('−10', 'x'), '4', '· x      (c)', { uj: true }), lev('−10', '4x', ': 4'), lev('−2,5', 'x'), cs('h', { mutat: ['e4', 'S'] })] },
+      { say: 'Ellenőrzés: mínusz 10 osztva mínusz 2,5-del az 4. Stimmel.', show: ELL('−10 / (−2,5) = 4 ✓') },
       { say: 'A d) részben: c negatív, ezért az ágak a második és a negyedik síknegyedben vannak.', show: sor('purple', 'd', 'c = −10 &lt; 0   ⟶   II. és IV. síknegyed') },
-      { say: 'Összefoglalva: c egyenlő mínusz 10, f 5-ben mínusz 2, a 4-et a mínusz 2,5-höz rendeli.', show: valasz('c = <b>−10</b>,   f(5) = <b>−2</b>,   x = <b>−2,5</b>') },
+      { say: 'Összefoglalva: c egyenlő mínusz 10, f 5-ben mínusz 2, a 4-et a mínusz 2,5-höz rendeli.', show: telj(valasz('c = <b>−10</b>,   f(5) = <b>−2</b>,   x = <b>−2,5</b>,   II. és IV. síknegyed')) },
     ] },
     // 20
     { kicker: '9. feladat', title: 'Egyenlet grafikus megoldása', steps: [

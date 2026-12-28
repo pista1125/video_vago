@@ -159,17 +159,17 @@ A számológépen van erre egy külön gomb. Neve típustól függően: szor 10 
 
 🎙️ Hangfájl: **07**
 
-Szorozzuk össze: 3-szor 10 az ötödiken, és 4-szer 10 a hetediken! Az elöl álló számokat összeszorzom: 12. A tízhatványokat is: a kitevők összeadódnak, 12.
-<sub>🖥️ képernyőn: (3 · 105) · (4 · 107) = 12 · 1012</sub>
+Szorozzuk össze: 3-szor 10 az ötödiken, és 4-szer 10 a hetediken! Az elöl álló számokat összeszorzom: 12. A tízhatványokat is: a kitevők összeadódnak, 5 meg 7, az 12.
+<sub>🖥️ képernyőn: (3 · 10⁵) · (4 · 10⁷) = 12 · 10¹²   | 3 · 4 = 12,   5 + 7 = 12</sub>
 
 ▸ Kész? Még nem! A 12 nagyobb, mint 10, ez még nem normálalak. A 12 az 1,2-szer 10, így a kitevő eggyel nő.
-<sub>🖥️ képernyőn: 12 · 1012 = 1,2 · 10 · 1012 = 1,2 · 1013</sub>
+<sub>🖥️ képernyőn: = 1,2 · 10 · 10¹²   | 12 = 1,2 · 10 | = 1,2 · 10¹³</sub>
 
 ▸ Osztásnál a kitevőket kivonjuk: 6-szor 10 a nyolcadikon osztva 3-szor 10 a tizenegyediken, az 2-szer 10 a mínusz harmadikon.
-<sub>🖥️ képernyőn: (6 · 108) : (3 · 1011) = 2 · 10−3</sub>
+<sub>🖥️ képernyőn: (6 · 10⁸) : (3 · 10¹¹) = 2 · 10⁻³   | 6 : 3 = 2,   8 − 11 = −3</sub>
 
 ▸ Összeadásnál vigyázz! Ott a kitevőket nem adjuk össze. Előbb közös tízhatványra hozzuk őket: 6-szor 10 a negyediken, meg 0,3-szor 10 a negyediken, az 6,3-szer 10 a negyediken.
-<sub>🖥️ képernyőn: 6 · 104 + 3 · 103 = 6 · 104 + 0,3 · 104 = 6,3 · 104</sub>
+<sub>🖥️ képernyőn: 6 · 10⁴ + 3 · 10³ = 6 · 10⁴ + 0,3 · 10⁴   | közös tízhatvány | = 6,3 · 10⁴</sub>
 
 ▸ Szorzásnál összeadod a kitevőket, osztásnál kivonod. A végén mindig nézd meg, hogy az elöl álló szám 1 és 10 között van-e!
 <sub>🖥️ képernyőn: szorzás: kitevők +   ·   osztás: kitevők −   ·   a végén: 1 ≤ a &lt; 10?</sub>
@@ -190,10 +190,10 @@ Szorozzuk össze: 3-szor 10 az ötödiken, és 4-szer 10 a hetediken! Az elöl �
 <sub>🖥️ képernyőn: 242 ≈ 4,4 · 1012</sub>
 
 ▸ Egy réteg 0,1 milliméter, tehát a köteg 4,4-szer 10 a tizenegyediken milliméter. Váltsuk át kilométerre! Egy kilométer ezerszer ezer, vagyis 10 a hatodikon milliméter.
-<sub>🖥️ képernyőn: 0,1 · 4,4 · 1012 = 4,4 · 1011 mm   ·   1 km = 106 mm</sub>
+<sub>🖥️ képernyőn: 0,1 · 4,4 · 10¹² mm = 4,4 · 10¹¹ mm   | 1 km = 10⁶ mm</sub>
 
 ▸ Osztunk 10 a hatodikonnal: 4,4-szer 10 az ötödiken, vagyis 440 ezer kilométer. Emlékszel? A Hold 384 ezer kilométerre van. A papírköteg túlérne a Holdon!
-<sub>🖥️ képernyőn: ✓ 4,4 · 105 km = 440 000 km   &gt;   384 000 km   🌕 túlér a Holdon!</sub>
+<sub>🖥️ képernyőn: 4,4 · 10¹¹ : 10⁶ km = 4,4 · 10⁵ km   | 11 − 6 = 5 | ✓ 440 000 km   &gt;   384 000 km   🌕 túlér a Holdon!</sub>
 
 ---
 
@@ -312,8 +312,11 @@ Egy autó 3 óra 20 perc alatt tesz meg 250 kilométert. Mennyi az átlagsebess�
 ▸ 20 perc az egyharmad óra. Ha ezt 3,3 órára kerekítem, és azzal osztok, 75,8 jön ki.
 <sub>🖥️ képernyőn: 250 : 3,3 ≈ 75,8 km/h</sub>
 
-▸ Ha viszont a pontos értékkel számolok, 10 harmad órával, akkor pontosan 75.
-<sub>🖥️ képernyőn: 250 : (10)/(3) = 75 km/h</sub>
+▸ Számoljunk inkább a pontos értékkel! Az átlagsebesség az út osztva az idővel. 3 egész egyharmad óra az 10 harmad óra, ezzel osztom a 250-et.
+<sub>🖥️ képernyőn: v = (s)/(t)   | út : idő | = 250 : (10)/(3)   | 3 óra 20 perc = (10)/(3) óra</sub>
+
+▸ Törttel úgy osztunk, hogy a reciprokával szorzunk: 250-szer 3 tized. Ez pontosan 75 kilométer per óra.
+<sub>🖥️ képernyőn: = 250 · (3)/(10)   | szorzás a reciprokkal | = 75 km/h</sub>
 
 ▸ A részeredményt hagyd a számológépben, vagy tört alakban, és csak a legvégén kerekíts!
 <sub>🖥️ képernyőn: Szabály: A részeredményt hagyd a gépben (vagy tört alakban). Csak a végeredményt kerekítsd!</sub>
@@ -353,9 +356,12 @@ Most te jössz! Egy légitársaságnál a téglatest alakú kézipoggyász mére
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ Becslés előtte: kb. 5,5-ször 4-szer 2,3 deciméter, ez 50 körül lesz. A pontos térfogat: 55-ször 40-szer 23, az 50 600 köbcentiméter.
-<sub>🖥️ képernyőn: V = 55 · 40 · 23 = 50 600 cm³ = 50,6 dm³</sub>
+<sub>🖥️ képernyőn: V = 55 · 40 · 23   | V = a · b · c | = 50 600 cm³   | : 1000   (1 dm³ = 1000 cm³)</sub>
 
-▸ Ez 50,6 liter. Tíz literre kerekítve: 50 liter.
+▸ Ezer köbcentiméter egy köbdeciméter, vagyis 1 liter. Osztok ezerrel: 50,6 köbdeciméter, ez 50,6 liter.
+<sub>🖥️ képernyőn: = 50,6 dm³ = 50,6 liter</sub>
+
+▸ Tíz literre kerekítve: 50 liter.
 <sub>🖥️ képernyőn: ✓ 50,6 liter ≈ 50 liter</sub>
 
 ▸ Az első pont a térfogatért jár, a második a kerekítésért. Ha 51 litert írsz, vagy nem kerekítesz, az a pont elveszett!

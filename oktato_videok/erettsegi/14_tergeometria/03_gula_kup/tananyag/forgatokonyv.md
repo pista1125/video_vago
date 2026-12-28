@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–19. dia)
+3. **A lecke** (02–20. dia)
 
 ---
 
@@ -102,12 +102,11 @@ Legyen a négyzet alapú szabályos gúla alapéle 10, a magassága 12 centi. Me
 ▸ Az első háromszög a sárga. A befogói a magasság és az alapél fele, vagyis 5. Az átfogója az oldallap magassága.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | [ábra: új rész megjelenik] | oldallap magassága: befogók m és (a)/(2)</sub>
 
-▸ Pitagorasz-tétellel gyök 144 plusz 25, az 13 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | mo = √(122 + 52) = 13 cm</sub>
+▸ Pitagorasz-tétellel: 144 plusz 25, az 169. Gyököt vonunk: 13 centi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | mo² = 12² + 5² = 169   | √ | mo = 13 cm</sub>
 
-▸ A második a zöld. Ez a csúcshoz megy, ezért itt az alap átlójának a fele kell: 5 gyök 2. Az átfogó az oldalél: gyök 144 plusz 50, körülbelül 13,93 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | oldalél: befogók m és a fél átló, 5√2
-b = √(122 + 50) = √194 ≈ 13,93 cm</sub>
+▸ A második a zöld. Ez a csúcshoz megy, ezért itt az alap átlójának a fele kell: 5 gyök 2. Az átfogó az oldalél. A négyzete 144 plusz 50, az 194, a gyöke körülbelül 13,93 centi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | oldalél: befogók m és a fél átló, 5√2 | b² = 12² + (5√2)² | = 144 + 50 = 194   | √ | b ≈ 13,93 cm</sub>
 
 ▸ Jegyezd meg: az élfelezőbe a fél él megy, a csúcsba a fél átló. És az átfogó mindig a leghosszabb: a testmagasság kisebb az oldallap magasságánál.
 <sub>🖥️ képernyőn: Élfelező ⟶ fél alapél.   Csúcs ⟶ fél átló.   Mindig m &lt; mo &lt; b!</sub>
@@ -125,10 +124,10 @@ Vágd fel a gúlát az oldalélei mentén, és hajtsd ki! Egy négyzetet és né
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | alaplap: 10 · 10 = 100 cm²</sub>
 
 ▸ Egy oldallap háromszög: az alapja 10, a magassága 13. A területe 10-szer 13 per 2, az 65.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | egy oldallap: (10 · 13)/(2) = 65 cm²</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | egy oldallap = (10 · 13)/(2)   | (a · mo)/(2) | = 65 cm²</sub>
 
 ▸ A felszín 100 plusz 4-szer 65, az 360 négyzetcenti.
-<sub>🖥️ képernyőn: ✓ A = 100 + 4 · 65 = 360 cm²</sub>
+<sub>🖥️ képernyőn: A = 100 + 4 · 65 | ✓ A = 360 cm²</sub>
 
 ▸ A tipikus hiba: 13 helyett a testmagassággal, 12-vel számolnak. Az oldallap ferdén áll, ezért a saját magassága kell! És figyeld a szöveget: egy sátornál vagy egy tetőnél csak a palást a kérdés.
 <sub>🖥️ képernyőn: Oldallaphoz mo kell, nem m!   Tető, sátor: csak a palást.</sub>
@@ -149,7 +148,7 @@ Vegyél egy kockát! Kösd össze az egyik csúcsát azzal a három lappal, amel
 <sub>🖥️ képernyőn: A gúla térfogata: V = (Talap · m)/(3)</sub>
 
 ▸ Az előző gúlánk térfogata 100-szor 12 per 3, az 400 köbcenti. Itt a testmagasság kell, nem az oldallapé!
-<sub>🖥️ képernyőn: ✓ V = (100 · 12)/(3) = 400 cm³</sub>
+<sub>🖥️ képernyőn: V = (100 · 12)/(3)   | m = 12 cm | ✓ V = 400 cm³</sub>
 
 ▸ Felszínhez az oldallap magassága, térfogathoz a testmagasság. Ezt a kettőt cserélik fel a legtöbben.
 <sub>🖥️ képernyőn: felszín: mo      térfogat: m</sub>
@@ -164,16 +163,16 @@ Egy szabályos hatszög alapú gúla alapéle 6, a magassága 13 centi. Mekkora 
 <sub>🖥️ képernyőn: [ábra: szabályos hatszög alapú gúla, alapéle 6, magassága 13; alatta később: derékszögű háromszög, befogói 3√3 és 13] | a = 6 cm,   m = 13 cm</sub>
 
 ▸ A szabályos hatszög hat darab 6 centis szabályos háromszög. Egynek a magassága 3 gyök 3, a területe 9 gyök 3, a hatszögé 54 gyök 3.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | Talap = 6 · (6 · 3√3)/(2) = 54√3 ≈ 93,5 cm²</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | Talap = 6 · (6 · 3√3)/(2)   | 6 háromszög | = 6 · 9√3 = 54√3 cm²</sub>
 
-▸ Az oldallap magasságához megint derékszögű háromszög kell. A befogók 13 és 3 gyök 3, tehát gyök 169 plusz 27, vagyis gyök 196, az 14.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | [ábra: új rész megjelenik] | [ábra: új rész megjelenik] | mo = √(132 + (3√3)2) = √196 = 14 cm</sub>
+▸ Az oldallap magasságához megint derékszögű háromszög kell. A befogók 13 és 3 gyök 3. A négyzetösszeg 169 plusz 27, vagyis 196, a gyöke 14.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | [ábra: új rész megjelenik] | [ábra: új rész megjelenik] | mo² = 13² + (3√3)²   | Pitagorasz-tétel | = 169 + 27 = 196   | √ | mo = 14 cm</sub>
 
-▸ A felszín: az alaplap plusz hat oldallap. 54 gyök 3 plusz 6-szor 42, körülbelül 345,5 négyzetcenti.
-<sub>🖥️ képernyőn: ✓ A = 54√3 + 6 · (6 · 14)/(2) ≈ 345,5 cm²</sub>
+▸ A felszín: az alaplap plusz hat oldallap. 54 gyök 3 plusz 6-szor 42, vagyis plusz 252. Ez körülbelül 345,5 négyzetcenti.
+<sub>🖥️ képernyőn: A = 54√3 + 6 · (6 · 14)/(2) | = 54√3 + 252 ≈ 345,5 cm²</sub>
 
-▸ A térfogat 54 gyök 3-szor 13 per 3, körülbelül 405,3 köbcenti.
-<sub>🖥️ képernyőn: ✓ V = (54√3 · 13)/(3) ≈ 405,3 cm³</sub>
+▸ A térfogat 54 gyök 3-szor 13 per 3, az 234 gyök 3, körülbelül 405,3 köbcenti.
+<sub>🖥️ képernyőn: V = (54√3 · 13)/(3)   | (Talap · m)/(3) | = 234√3 ≈ 405,3 cm³</sub>
 
 ---
 
@@ -208,14 +207,14 @@ Egy kúp alapkörének átmérője 16, a magassága 15 centi. Mekkora a felszín
 ▸ Az első csapda: az átmérőt adták meg! A sugár 8.
 <sub>🖥️ képernyőn: átmérő 16 ⟶ r = 8 cm</sub>
 
-▸ Az alkotó gyök 64 plusz 225, vagyis gyök 289, az 17 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a = √(82 + 152) = √289 = 17 cm</sub>
+▸ Az alkotó négyzete 8 a négyzeten plusz 15 a négyzeten: 64 plusz 225, vagyis 289. A gyöke 17 centi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a² = 8² + 15²   | r² + m² | = 64 + 225 = 289   | √ | a = 17 cm</sub>
 
 ▸ A felszín 8 pí-szer 8 plusz 17, az 200 pí, körülbelül 628,3 négyzetcenti.
-<sub>🖥️ képernyőn: ✓ A = 8π · (8 + 17) = 200π ≈ 628,3 cm²</sub>
+<sub>🖥️ képernyőn: A = 8π · (8 + 17)   | rπ(r + a) | = 200π ≈ 628,3 cm²</sub>
 
 ▸ A térfogat 64 pí-szer 15 per 3, az 320 pí, körülbelül 1005,3 köbcenti.
-<sub>🖥️ képernyőn: ✓ V = (64π · 15)/(3) = 320π ≈ 1005,3 cm³</sub>
+<sub>🖥️ képernyőn: V = (8²π · 15)/(3)   | (r²π · m)/(3) | = 320π ≈ 1005,3 cm³</sub>
 
 ▸ Mértékegység-ellenőrzés: 1000 köbcenti egy köbdeciméter, az egy liter. Tehát éppen belefér.
 <sub>🖥️ képernyőn: Mértékegység: 1005,3 cm³ ≈ 1,005 dm³ = 1,005 liter,   tehát belefér</sub>
@@ -236,7 +235,7 @@ Vágd fel a kúp palástját egy alkotó mentén, és simítsd ki! Egy körcikke
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | az ív hossza: 2rπ</sub>
 
 ▸ A körcikk területe ív szorozva sugárral per 2, így a palást r pí a.
-<sub>🖥️ képernyőn: Tpalást = (2rπ · a)/(2) = rπa</sub>
+<sub>🖥️ képernyőn: Tpalást = (2rπ · a)/(2)   | ív · sugár : 2 | = rπa</sub>
 
 ▸ A középponti szög úgy aránylik a 360 fokhoz, mint az r az a-hoz. Ha például r 3, a 9, akkor a szög 360 harmada, 120 fok.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | A középponti szög: φ = (r)/(a) · 360°        r = 3, a = 9:   φ = 120°</sub>
@@ -254,13 +253,13 @@ Egy 15 centi sugarú, 216 fokos körcikkből tölcsért hajtasz. Mekkora a térf
 <sub>🖥️ képernyőn: a = 15 cm</sub>
 
 ▸ A második: a sugár a szög arányából jön. 216 a 360-nak a háromötöde, így r 15-ször háromötöd, az 9.
-<sub>🖥️ képernyőn: r = 15 · (216°)/(360°) = 9 cm</sub>
+<sub>🖥️ képernyőn: r = 15 · (216°)/(360°) | = 9 cm</sub>
 
-▸ A harmadik: a magasság Pitagorasszal, gyök 225 mínusz 81, az 12.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | [ábra: új rész megjelenik] | m = √(152 − 92) = √144 = 12 cm</sub>
+▸ A harmadik: a magasság Pitagorasszal. 225 mínusz 81, az 144, a gyöke 12.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | [ábra: új rész megjelenik] | m² = 15² − 9²   | Pitagorasz-tétel | = 225 − 81 = 144   | √ | m = 12 cm</sub>
 
 ▸ A térfogat 81 pí-szer 12 per 3, az 324 pí, körülbelül 1018 köbcenti.
-<sub>🖥️ képernyőn: ✓ V = (81π · 12)/(3) = 324π ≈ 1018 cm³</sub>
+<sub>🖥️ képernyőn: V = (9²π · 12)/(3)   | (r²π · m)/(3) | = 324π ≈ 1018 cm³</sub>
 
 ▸ A tipikus hiba: a 15-öt a kúp sugarának veszik. A papír sugara az alkotó lesz!
 <sub>🖥️ képernyőn: A körcikk sugara a kúp alkotója, nem az alapkör sugara!</sub>
@@ -278,7 +277,7 @@ Egy 15 centi sugarú, 216 fokos körcikkből tölcsért hajtasz. Mekkora a térf
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | víz sugara: (r)/(2)</sub>
 
 ▸ Írd fel a térfogatát: r per 2 a négyzeten, szorozva pível és m per 2-vel, osztva 3-mal. A négyzetből egynegyed jön, a magasságból egyketted.
-<sub>🖥️ képernyőn: Vvíz = (1)/(3) · ((r)/(2))2π · (m)/(2) = (1)/(8) · (r2πm)/(3)</sub>
+<sub>🖥️ képernyőn: Vvíz = (1)/(3) · ((r)/(2))²π · (m)/(2) | = (1)/(3) · (1)/(4) · (1)/(2) · r²πm | = (1)/(8) · (r²πm)/(3)</sub>
 
 ▸ Csak a pohár nyolcadát töltötted meg! A felső fél magasságban van a többi hétnyolcad.
 <sub>🖥️ képernyőn: ✓ a pohárnak csak az (1)/(8)-a van tele</sub>
@@ -317,16 +316,16 @@ Egy négyzet alapú szabályos csonkagúla alapéle 10, fedőéle 4, magassága 
 <sub>🖥️ képernyőn: [ábra: csonkagúla, alapéle 10, fedőéle 4, magassága 4; alatta később: a metszet húrtrapéz, a szélén 3–4–5 oldalú derékszögű háromszög] | V = (4)/(3) · (100 + √(100 · 16) + 16)</sub>
 
 ▸ Négyharmadszor 156, az 208 köbcenti.
-<sub>🖥️ képernyőn: ✓ V = (4)/(3) · 156 = 208 cm³</sub>
+<sub>🖥️ képernyőn: = (4)/(3) · 156 = 208 cm³</sub>
 
 ▸ A felszínhez az oldallap magassága kell. Vágd ketté középen: a metszet húrtrapéz. A szélén levágott háromszög befogói 4 és 10 mínusz 4 fele, vagyis 3. Az átfogó 5.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | [ábra: új rész megjelenik] | [ábra: új rész megjelenik] | mo = √(42 + 32) = 5 cm</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | [ábra: új rész megjelenik] | [ábra: új rész megjelenik] | mo² = 4² + 3² = 25   | √ | mo = 5 cm</sub>
 
 ▸ Egy trapéz területe 10 plusz 4 per 2, szorozva 5-tel, az 35. Négy ilyen van.
-<sub>🖥️ képernyőn: egy oldallap: (10 + 4)/(2) · 5 = 35 cm²</sub>
+<sub>🖥️ képernyőn: egy oldallap = (10 + 4)/(2) · 5   | trapéz | = 35 cm²</sub>
 
 ▸ A felszín 100 plusz 16 plusz 4-szer 35, összesen 256 négyzetcenti.
-<sub>🖥️ képernyőn: ✓ A = 100 + 16 + 4 · 35 = 256 cm²</sub>
+<sub>🖥️ képernyőn: A = 100 + 16 + 4 · 35 | = 256 cm²</sub>
 
 ---
 
@@ -359,25 +358,31 @@ Egy vödör alul 10, felül 17 centi sugarú, a magassága 24 centi. Hány liter
 <sub>🖥️ képernyőn: [ábra: felül nyitott, csonka kúp alakú vödör] | [ábra: új rész megjelenik] | r = 10,   R = 17,   m = 24 cm</sub>
 
 ▸ A térfogat 24 pí per 3, szorozva 289 plusz 170 plusz 100-zal, vagyis 8 pí-szer 559. Körülbelül 14 049 köbcenti.
-<sub>🖥️ képernyőn: V = (24π)/(3) · (289 + 170 + 100) / = 8π · 559 ≈ 14 049 cm³</sub>
+<sub>🖥️ képernyőn: V = (24π)/(3) · (17² + 17 · 10 + 10²) | = 8π · (289 + 170 + 100) | = 8π · 559 ≈ 14 049 cm³</sub>
 
 ▸ Az 14 köbdeciméter, tehát körülbelül 14 liter.
 <sub>🖥️ képernyőn: ✓ V ≈ 14 dm³ = 14 liter</sub>
 
-▸ Az alkotóhoz a sugarak különbsége 7, a magasság 24, így az alkotó 25.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a = √(242 + 72) = 25 cm</sub>
+---
 
-▸ A vödör felül nyitott, ezért csak a palást és az alsó kör kell. Pí-szer 27-szer 25, plusz 100 pí, az 775 pí, körülbelül 2435 négyzetcenti.
-<sub>🖥️ képernyőn: ✓ T = π · 27 · 25 + 100π ≈ 2435 cm²</sub>
+## 17. dia – Mennyi lemez kell a vödörhöz?
+
+🎙️ Hangfájl: **17**
+
+Az alkotóhoz a sugarak különbsége 7, a magasság 24. A négyzetösszeg 576 plusz 49, az 625, így az alkotó 25.
+<sub>🖥️ képernyőn: [ábra: felül nyitott, csonka kúp alakú vödör] | [ábra: új rész megjelenik] | a² = 24² + 7² = 625   | √ | a = 25 cm</sub>
+
+▸ A vödör felül nyitott, ezért csak a palást és az alsó kör kell. Pí-szer 27-szer 25, az 675 pí, plusz 100 pí, az 775 pí, körülbelül 2435 négyzetcenti.
+<sub>🖥️ képernyőn: T = palást + alsó kör | = π · (17 + 10) · 25 + 10²π | = 675π + 100π = 775π | ≈ 2435 cm²</sub>
 
 ▸ Mindig döntsd el, hogy zárt vagy nyitott a test! Itt a felső kör nem számít.
 <sub>🖥️ képernyőn: Nyitott edény: palást + egy kör!   A nagyobb kör itt nincs meg.</sub>
 
 ---
 
-## 17. dia – Most te jössz!
+## 18. dia – Most te jössz!
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **18**
 
 Most te jössz! Egy négyzet alapú szabályos gúla alapéle 16, az oldaléle 17 centi. a) Mekkora az oldallap magassága? b) Mekkora a felszíne? c) Mekkora a térfogata? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Egy négyzet alapú szabályos gúla alapéle 16 cm, oldaléle 17 cm.
@@ -387,30 +392,30 @@ b)  Mekkora a gúla felszíne?      c)  Mekkora a térfogata? | [⏸ Állítsd m
 
 ---
 
-## 18. dia – Megoldás: amikor az oldalél az adott
+## 19. dia – Megoldás: amikor az oldalél az adott
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **19**
 
-Az oldallap egyenlő szárú háromszög, a szárai 17, az alapja 16. A magassága megfelezi az alapot: gyök 289 mínusz 64, az 15.
-<sub>🖥️ képernyőn: [ábra: gúla, alapéle 16, oldaléle 17; alatta: az oldallap fele: befogója 8, átfogója 17] | [ábra: új rész megjelenik] | mo = √(172 − 82) = √225 = 15 cm</sub>
+Az oldallap egyenlő szárú háromszög, a szárai 17, az alapja 16. A magassága megfelezi az alapot. 17 a négyzeten mínusz 8 a négyzeten: 289 mínusz 64, az 225, a gyöke 15.
+<sub>🖥️ képernyőn: [ábra: gúla, alapéle 16, oldaléle 17; alatta: az oldallap fele: befogója 8, átfogója 17] | [ábra: új rész megjelenik] | a)   mo² = 17² − 8² | = 289 − 64 = 225   | √ | mo = 15 cm</sub>
 
 ▸ A felszín 256 plusz 4-szer 120, az 736 négyzetcenti.
-<sub>🖥️ képernyőn: A = 256 + 4 · (16 · 15)/(2) = 736 cm²</sub>
+<sub>🖥️ képernyőn: b)   A = 16² + 4 · (16 · 15)/(2) | = 256 + 480 = 736 cm²</sub>
 
-▸ A testmagassághoz a sárga háromszög kell: az átfogója 15, az egyik befogója 8. A magasság gyök 225 mínusz 64, vagyis gyök 161, körülbelül 12,69.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | m = √(152 − 82) = √161 ≈ 12,69 cm</sub>
+▸ A testmagassághoz a sárga háromszög kell: az átfogója 15, az egyik befogója 8. A magasság négyzete 225 mínusz 64, vagyis 161. A magasság gyök 161, körülbelül 12,69.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | c)   m² = 15² − 8² = 161   | √ | m = √161 ≈ 12,69 cm</sub>
 
 ▸ A térfogat 256-szor gyök 161 per 3, körülbelül 1082,8 köbcenti.
-<sub>🖥️ képernyőn: V = (256 · √161)/(3) ≈ 1082,8 cm³</sub>
+<sub>🖥️ képernyőn: V = (256 · √161)/(3)   | (Talap · m)/(3) | ≈ 1082,8 cm³</sub>
 
 ▸ Ha neked 1280 jött ki, akkor a 15-öt írtad testmagasságnak. Az az oldallapé!
 <sub>🖥️ képernyőn: ✓ mo = 15 cm,      A = 736 cm²,      V ≈ 1082,8 cm³ | 1280 cm³? Akkor az oldallap magasságával szoroztál!</sub>
 
 ---
 
-## 19. dia – Mit vigyél magaddal?
+## 20. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **20**
 
 Foglaljuk össze! A csúcsos testek térfogata az alapterület szorozva magassággal, osztva 3-mal.
 <sub>🖥️ képernyőn: gúla, kúp:   V = (Talap · m)/(3)</sub>
@@ -429,4 +434,4 @@ Foglaljuk össze! A csúcsos testek térfogata az alapterület szorozva magassá
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

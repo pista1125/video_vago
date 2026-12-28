@@ -2,7 +2,7 @@
 // Forrás: skillup-academy/src/components/math/graduation/topics/14-tergeometria/01-terelemek (theory.tsx, examples.tsx); weboldal-kulcs: e-terelemek.
 // Csak elmélet és kidolgozott minták; a hivatalos érettségi feladat (2026. máj. 18. b)) a párjában van: ../feladatmegoldas.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 18. Ábrák: ../abrak141.js és a közös ../../ter.js.
-const { sor, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, feladat, cs, tort, SZUNET } = require('../../../../engine/elemek');
+const { sor, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, feladat, cs, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const { T, test, SZ, LAP, SZOG, DER, OLD, PT, latszik, siklap } = require('../abrak141');
 
 const telj = (e) => ({ ...e, teljes: true });
@@ -178,19 +178,20 @@ module.exports = {
         show: [TR('d', F9, 'derékszögű háromszög: a 650 méteres kötél és a 250 méteres szintkülönbség', 600), sor('purple', '1', 'átfogó: 650 m, befogó: 250 m')] },
       { say: 'A szintkülönbség merőleges a vízszintes síkra, a kötél vetülete a térképen látszó távolság.', show: sor('blue', '2', 'a szintkülönbség ⊥ a vízszintesre') },
       { say: 'A szöggel szemben a 250 van, az átfogó 650. A szinusz 250 per 650, a szög körülbelül 22,6 fok.',
-        show: [cs('d', { mutat: ['f'] }), sor('amber', '3', nt(`sin φ = ${tort(250, 650)} ≈ 0,3846`)), valasz('φ ≈ <b>22,6°</b>')] },
-      { say: 'És milyen hosszú a kötél a térképen? Pitagorasz-tétellel: gyök 650 a négyzeten mínusz 250 a négyzeten, az pontosan 600 méter. A térkép tehát a vetületet mutatja, nem a valódi hosszt.',
-        show: [cs('d', { mutat: ['v'] }), telj(sor('green', '4', `a vetület: √(650² − 250²) = √360 000 = 600 m`))] },
+        show: [cs('d', { mutat: ['f'] }), lev('sin φ', tort(250, 650), 'szemközti : átfogó'), lev('', '0,3846', '', { jel: '≈' }), valasz('φ ≈ <b>22,6°</b>')] },
+      { say: 'És milyen hosszú a kötél a térképen? Pitagorasz-tétellel: 650 a négyzeten mínusz 250 a négyzeten, az 360 ezer. Gyököt vonunk: pontosan 600 méter. A térkép tehát a vetületet mutatja, nem a valódi hosszt.',
+        show: [cs('d', { mutat: ['v'] }), lev(N('AC'), '650² − 250²', 'Pitagorasz-tétel', { uj: true }), lev('', '360 000', '√'), lev('AC', '<b>600 m</b>', 'a vetület')] },
     ] },
     // 10
     { kicker: 'Téglatest', title: 'Lapátló és testátló', steps: [
       { say: 'Egy téglatest élei 6, 3 és 2 centiméter. Milyen hosszú a testátlója, vagyis az A-t a G-vel összekötő szakasz?',
         show: [TR('t', F10, 'az ABCDEFGH téglatest: AB = 6, BC = 3, CG = 2', 580), sor('blue', '1', 'két lépés: lapátló, aztán testátló')] },
       { say: 'Először az alaplap átlója. Az ABC háromszög derékszögű, az AC négyzete 36 plusz 9, az 45. A gyököt ne kerekítsd!',
-        show: [cs('t', { mutat: ['l'] }), sor('green', '2', `${N('AC')} = 6² + 3² = 45`)] },
+        show: [cs('t', { mutat: ['l'] }), lev(N('AC'), '6² + 3²', 'ABC háromszög'), lev('', '36 + 9 = 45')] },
       { say: 'Most az ACG háromszög. A CG él merőleges az alaplapra, ezért az AC-re is: a C-nél derékszög van.',
-        show: [cs('t', { mutat: ['h', 't'] }), sor('amber', '3', 'CG ⊥ alaplap ⟶ CG ⊥ AC')] },
-      { say: 'AG négyzet egyenlő 45 plusz 4, az 49. A testátló pontosan 7 centiméter.', show: [sor('purple', '4', `${N('AG')} = 45 + 2² = 49`), valasz('AG = <b>7 cm</b>')] },
+        show: [cs('t', { mutat: ['h', 't'] }), sor('amber', '2', 'CG ⊥ alaplap ⟶ CG ⊥ AC')] },
+      { say: 'Újra Pitagorasz-tétel: AG négyzet egyenlő AC négyzet plusz CG négyzet, vagyis 45 plusz 4, az 49.', show: [lev(N('AG'), '45 + 2²', 'ACG háromszög', { uj: true }), lev('', '45 + 4 = 49', '√')] },
+      { say: 'Gyököt vonunk: a testátló pontosan 7 centiméter.', show: valasz('AG = <b>7 cm</b>') },
       { say: 'Ha a két lépést összerakod, megkapod a képletet: a testátló a három él négyzetösszegének gyöke.',
         show: telj(kiemelt('purple', 'Téglatest átlói', nt('lapátló: √(a² + b²)') + '               ' + nt('testátló: √(a² + b² + c²)'))) },
     ] },
@@ -198,10 +199,10 @@ module.exports = {
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: léc a liftben', steps: [
       { say: 'És itt a videó eleji kérdés! 2,7 méteres a léc, a lift 1,1-szer 1,4-szer 2,2 méteres. Függőlegesen nem áll meg.',
         show: [TR('l', F11, 'a lift mint téglatest: 1,1 × 1,4 × 2,2 méter', 440), sor('blue', '1', 'magasság: 2,2 m &lt; 2,7 m')] },
-      { say: 'Próbáld egy fal mentén, átlósan! A legnagyobb lapátló: gyök 1,4 a négyzeten plusz 2,2 a négyzeten, ez 2,61 méter. Ez is kevés.',
-        show: [cs('l', { mutat: ['l'] }), sor('red', '2', nt('√(1,4² + 2,2²) = √6,8 ≈ 2,61 m'))] },
-      { say: 'De ott van még a testátló, a lift egyik alsó sarkából a szemközti felső sarokba! Gyök 8,01, ez körülbelül 2,83 méter.',
-        show: [cs('l', { rejt: ['l'], mutat: ['t'] }), sor('purple', '3', nt('√(1,1² + 1,4² + 2,2²) = √8,01 ≈ 2,83 m'))] },
+      { say: 'Próbáld egy fal mentén, átlósan! A legnagyobb lapátló: gyök alatt 1,4 a négyzeten plusz 2,2 a négyzeten, az gyök 6,8. Ez körülbelül 2,61 méter. Ez is kevés.',
+        show: [cs('l', { mutat: ['l'] }), lev('lapátló', '√(1,4² + 2,2²)'), lev('', '√6,8'), lev('', '2,61 m', '&lt; 2,7 m', { jel: '≈' })] },
+      { say: 'De ott van még a testátló, a lift egyik alsó sarkából a szemközti felső sarokba! Most mindhárom él négyzete kell a gyök alá: gyök 8,01, ez körülbelül 2,83 méter.',
+        show: [cs('l', { rejt: ['l'], mutat: ['t'] }), lev('testátló', '√(1,1² + 1,4² + 2,2²)', '', { uj: true }), lev('', '√8,01'), lev('', '2,83 m', '&gt; 2,7 m', { jel: '≈' })] },
       { say: 'Ez több, mint 2,7, tehát a léc befér, ha ferdén, sarokból sarokba teszed.', show: valasz('<b>igen</b>, a testátló mentén') },
       { say: 'Jegyezd meg: egy téglatestben a testátló a leghosszabb szakasz. Ha valami oda sem fér be, akkor sehogy. A valóságban persze a léc vastagsága is számít.',
         show: telj(eredmeny('A téglatest leghosszabb szakasza a testátló')) },
@@ -211,32 +212,32 @@ module.exports = {
       { say: 'Maradjunk a 6-szor 3-szor 2-es téglatestnél. Mekkora szöget zár be a 7 centis testátló az alaplappal?',
         show: [TR('t', F12, 'a 6 × 3 × 2-es téglatest az AG testátlóval', 580), sor('purple', '1', 'AG = 7 cm, vetület = ?')] },
       { say: 'Vetítsd le a G-t: a C-be érkezik. A testátló vetülete az AC lapátló, a szög az A csúcsnál van.', show: [cs('t', { mutat: ['a'] }), sor('green', '2', 'az alaplapon a vetület: AC')] },
-      { say: 'A szinusz 2 per 7, a szög 16,6 fok.', show: sor('amber', '3', nt(`sin α = ${tort('CG', 'AG')} = ${tort(2, 7)}   ⟶   α ≈ 16,6°`)) },
-      { say: 'És az elülső, ABFE lappal? Most a G vetülete az F, mert a GF merőleges az elülső lapra. A szinusz 3 per 7, a szög 25,4 fok.',
-        show: [cs('t', { rejt: ['a'], mutat: ['b'] }), sor('red', '4', nt(`sin β = ${tort('FG', 'AG')} = ${tort(3, 7)}   ⟶   β ≈ 25,4°`))] },
+      { say: 'A szinusz a szemközti befogó per az átfogó, vagyis CG per AG. Ez 2 per 7, a szög 16,6 fok.', show: [lev('sin α', tort('CG', 'AG')), lev('', tort(2, 7)), lev('α', '<b>16,6°</b>', '', { jel: '≈' })] },
+      { say: 'És az elülső, ABFE lappal? Most a G vetülete az F, mert a GF merőleges az elülső lapra. A szinusz itt FG per AG, az 3 per 7, a szög 25,4 fok.',
+        show: [cs('t', { rejt: ['a'], mutat: ['b'] }), lev('sin β', tort('FG', 'AG'), '', { uj: true }), lev('', tort(3, 7)), lev('β', '<b>25,4°</b>', '', { jel: '≈' })] },
       { say: 'Látod a szabályt? A szögnél annak az élnek a hossza áll, amelyik merőleges a választott lapra. Az átfogó mindig a testátló.',
         show: telj(eredmeny(nt(`sin (hajlásszög) = ${tort('a lapra merőleges él', 'testátló')}`))) },
     ] },
     // 13
     { kicker: 'Kocka', title: 'A kocka két híres átlója', steps: [
       { say: 'A kocka is téglatest, csak minden éle a. A lapátló: gyök a négyzet plusz a négyzet, tehát a-szor gyök 2.',
-        show: [TR('k', F13, 'a élű kocka', 480), cs('k', { mutat: ['l'] }), sor('green', '1', nt('lapátló: √(a² + a²) = a√2 ≈ 1,41a'))] },
-      { say: 'A testátló három a négyzet gyöke: a-szor gyök 3.', show: [cs('k', { mutat: ['t'] }), sor('purple', '2', nt('testátló: √(3a²) = a√3 ≈ 1,73a'))] },
+        show: [TR('k', F13, 'a élű kocka', 480), cs('k', { mutat: ['l'] }), lev('lapátló', '√(a² + a²)'), lev('', 'a√2 ≈ 1,41a')] },
+      { say: 'A testátlónál már három a négyzet van a gyök alatt: a-szor gyök 3.', show: [cs('k', { mutat: ['t'] }), lev('testátló', '√(a² + a² + a²)', '', { uj: true }), lev('', 'a√3 ≈ 1,73a')] },
       { say: 'Mekkora szöget zár be a testátló az alaplappal? Sokan rávágják, hogy 45 fokot. Számold ki! A szinusz a per a gyök 3, tehát 1 per gyök 3.',
-        show: [cs('k', { mutat: ['f'] }), sor('amber', '3', nt(`sin φ = ${tort('a', 'a√3')} = ${tort(1, '√3')} ≈ 0,5774`))] },
+        show: [cs('k', { mutat: ['f'] }), lev('sin φ', tort('a', 'a√3'), 'egyszerűsítés a-val', { uj: true }), lev('', `${tort(1, '√3')} ≈ 0,5774`)] },
       { say: 'Ez 35,3 fok, nem 45! Az alsó befogó ugyanis a lapátló, és az hosszabb, mint az él. Az oldallapok átlója zár be 45 fokot az alaplappal.',
         show: [valasz('φ ≈ <b>35,3°</b>'), telj(jegyzet('Az oldallap átlója 45°-os, a testátló csak 35,3°-os!'))] },
-      { say: 'Visszafelé is megy. Ha a testátló 12 centi, az él 12 osztva gyök 3-mal, körülbelül 6,93 centiméter.', show: telj(sor('blue', '4', nt(`a testátló 12 cm:   a = ${tort(12, '√3')} ≈ 6,93 cm`))) },
+      { say: 'Visszafelé is megy. Ha a testátló 12 centi, akkor a gyök 3 egyenlő 12. Osztunk gyök 3-mal: az él körülbelül 6,93 centiméter.', show: [lev('a√3', '12', ': √3', { uj: true }), lev('a', `${tort(12, '√3')} ≈ 6,93 cm`)] },
     ] },
     // 14
     { kicker: 'Gúla', title: 'A gúla oldalélének hajlásszöge', steps: [
       { say: 'Egy szabályos négyoldalú gúla alapéle 8, magassága 7 centiméter. Szabályos, tehát az alapja négyzet, és a csúcsa pontosan a négyzet középpontja fölött van.',
         show: [TR('g', F14, 'szabályos négyoldalú gúla, alapél 8, magasság 7', 520), sor('red', '1', 'SO ⊥ alaplap,   SO = 7 cm')] },
       { say: 'Az SA oldalél vetülete az AO szakasz. Ez a négyzet átlójának a fele: 8 gyök 2 osztva 2-vel, tehát 4 gyök 2, körülbelül 5,66.',
-        show: [cs('g', { mutat: ['d'] }), sor('green', '2', nt(`AO = ${tort('8√2', 2)} = 4√2 ≈ 5,66 cm`))] },
-      { say: 'Az AOS háromszög derékszögű. Az oldalél négyzete 32 plusz 49, az 81, tehát az oldalél pontosan 9 centi.',
-        show: [cs('g', { mutat: ['h', 'e'] }), sor('purple', '3', 'AS = √(32 + 49) = √81 = 9 cm')] },
-      { say: 'A hajlásszög szinusza 7 per 9, a szög 51,1 fok.', show: sor('amber', '4', nt(`sin α = ${tort('SO', 'AS')} = ${tort(7, 9)}`)) },
+        show: [cs('g', { mutat: ['d'] }), lev('AO', tort('8√2', 2), 'az átló fele'), lev('', '4√2 ≈ 5,66 cm')] },
+      { say: 'Az AOS háromszög derékszögű. Az oldalél négyzete 4 gyök 2 a négyzeten plusz 7 a négyzeten. Ez 32 plusz 49, az 81, tehát az oldalél pontosan 9 centi.',
+        show: [cs('g', { mutat: ['h', 'e'] }), lev(N('AS'), '(4√2)² + 7²', 'AOS háromszög', { uj: true }), lev('', '32 + 49 = 81', '√'), lev('AS', '9 cm')] },
+      { say: 'A hajlásszög szinusza 7 per 9, a szög 51,1 fok.', show: [lev('sin α', `${tort('SO', 'AS')} = ${tort(7, 9)}`, '', { uj: true }), lev('α', '51,1°', '', { jel: '≈' })] },
       { say: 'Az oldalél tehát 9 centi, és 51,1 fokos szöget zár be az alaplappal. A tipikus hiba: az AO helyett az alapél felét, 4-et írnak. Az az oldallaphoz kell, nem az oldalélhez!',
         show: [telj(valasz('AS = <b>9 cm</b>,      α ≈ <b>51,1°</b>')), telj(jegyzet('Oldalélhez a <b>fél átló</b> kell, nem a fél alapél!'))] },
     ] },
@@ -249,10 +250,10 @@ module.exports = {
     { kicker: 'Gyakorlás', title: 'Megoldás: élek, testátló, szög', steps: [
       { say: 'a) A BC-t metszi a B-ből és a C-ből induló négy él, párhuzamos vele az AD, az EH és az FG. Marad négy él: az AE, a DH, az EF és a HG.',
         show: [TR('m', F16, 'az ABCDEFGH téglatest', 500), cs('m', { mutat: ['k'] }), sor('red', 'a', 'kitérő: AE, DH, EF, HG')] },
-      { say: 'b) A testátló: gyök 100 plusz 25 plusz 100, az gyök 225, vagyis 15 centiméter.',
-        show: [cs('m', { rejt: ['k'], mutat: ['t'] }), sor('purple', 'b', nt('AG = √(100 + 25 + 100) = 15 cm'))] },
+      { say: 'b) A testátló: a három él négyzetösszegének gyöke. 100 plusz 25 plusz 100, az gyök 225, vagyis 15 centiméter.',
+        show: [cs('m', { rejt: ['k'], mutat: ['t'] }), lev('b)   AG', '√(10² + 5² + 10²)'), lev('', '√225 = <b>15 cm</b>')] },
       { say: 'c) Az alaplapra a CG él merőleges, ez 10. A szinusz 10 per 15, a szög 41,8 fok.',
-        show: [cs('m', { mutat: ['f'] }), sor('amber', 'c', nt(`sin φ = ${tort(10, 15)} ≈ 0,6667   ⟶   φ ≈ 41,8°`))] },
+        show: [cs('m', { mutat: ['f'] }), lev('c)   sin φ', `${tort(10, 15)} ≈ 0,6667`, 'CG : AG', { uj: true }), lev('φ', '<b>41,8°</b>', '', { jel: '≈' })] },
       { say: 'Ellenőrzés tangenssel: az AC gyök 125, körülbelül 11,18. 10 osztva 11,18 az 0,894, ennek is 41,8 fok a szöge.', show: ELL(nt(`tg φ = ${tort(10, '√125')} ≈ 0,894`)) },
       { say: 'Ha 45 fok jött ki, akkor az AB élt vetted vetületnek az AC helyett. Ügyes voltál, ha mindhárom megvan!',
         show: [telj(valasz('AE, DH, EF, HG;      <b>15 cm</b>;      <b>41,8°</b>')), telj(jegyzet('45°? Akkor az AB-vel számoltál, de a vetület az <b>AC</b>!'))] },

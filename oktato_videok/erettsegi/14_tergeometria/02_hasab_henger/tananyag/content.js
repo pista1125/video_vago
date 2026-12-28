@@ -1,10 +1,12 @@
 // Érettségi · 14. Térgeometria · 14.2 Hasáb és henger · TANANYAG (középszint)
 // Forrás: skillup-academy/src/components/math/graduation/topics/14-tergeometria/02-hasab-henger (theory.tsx, examples.tsx); weboldal-kulcs: e-hasab-henger.
 // Csak elmélet és kidolgozott minták; a hivatalos érettségi feladatok a párjában vannak: ../feladatmegoldas.
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 19. Ábrák: ../abrak142.js és a közös ../../ter.js.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, igaz, hamis, cs, tort, SZUNET } = require('../../../../engine/elemek');
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 20. Ábrák: ../abrak142.js és a közös ../../ter.js.
+const { sor, kiemelt, jegyzet, eredmeny, valasz, igaz, hamis, cs, tort, SZUNET, lev: lev0 } = require('../../../../engine/elemek');
 const T = require('../../ter');
 const { egyben, fekvo, cso, retegek, kv } = require('../abrak142');
+// a levezetés jobb oldala ne törjön két sorba, és az egyenlőségjelek maradjanak egymás alatt
+const lev = (bal, jobb, muv, o) => lev0(bal, `<span style="display:inline-block;width:0;white-space:nowrap">${jobb}</span>`, muv, o);
 
 const telj = (e) => ({ ...e, teljes: true });
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
@@ -122,24 +124,24 @@ module.exports = {
         show: [TR('n', F5, 'az 5, 3 és 4 egység élű téglatest és a hálója', 500), sor('blue', '1', 'felszín = a háló területe')] },
       { say: 'Az alja és a teteje 5-ször 3-as: 15 és 15.', show: [cs('n', { mutat: ['ab'] }), sor('amber', '2', 'alul, felül: 2 · 5 · 3 = 30')] },
       { say: 'Az eleje és a hátulja 5-ször 4-es: 20 és 20. A két oldala 3-szor 4-es: 12 és 12.', show: [cs('n', { mutat: ['ac', 'bc'] }), sor('green', '3', 'elöl, hátul: 2 · 5 · 4 = 40\nkét oldalt: 2 · 3 · 4 = 24')] },
-      { say: 'Összesen 94 területegység.', show: valasz('A = 30 + 40 + 24 = <b>94</b>') },
+      { say: 'Összeadjuk a három párt: 30 plusz 40 plusz 24, az összesen 94 területegység.', show: [lev('A', '30 + 40 + 24'), valasz('A = <b>94</b>')] },
       { say: 'Általában: kétszer ab plusz bc plusz ac. A térfogat pedig a három él szorzata.', show: telj(kiemelt('blue', 'Téglatest', 'A = 2(ab + bc + ac)          V = a · b · c')) },
     ] },
     // 6
     { kicker: 'Kocka', title: 'Kocka: felszínből térfogat', steps: [
       { say: 'A kocka hat egyforma négyzetből áll. A felszíne 6-szor a négyzet, a térfogata a a köbön.', show: kiemelt('blue', 'Kocka', 'A = 6a²          V = a³') },
       { say: 'Gyakori kérdés: egy kocka felszíne 150 négyzetcentiméter. Mekkora a térfogata?', show: sor('blue', '?', 'A = 150 cm²,   V = ?') },
-      { say: 'A kapocs a két képlet között az él. Előbb azt számold ki! 6-szor a négyzet egyenlő 150, tehát a négyzet egyenlő 25, az él 5 centi.', show: sor('purple', '1', '6a² = 150   ⟶   a² = 25   ⟶   a = 5 cm') },
-      { say: 'A térfogat 5 a köbön, 125 köbcentiméter.', show: valasz('V = 5³ = <b>125 cm³</b>') },
+      { say: 'A kapocs a két képlet között az él. Előbb azt számold ki! 6-szor a négyzet egyenlő 150. Osztunk 6-tal: a négyzet egyenlő 25. Gyököt vonunk, az él 5 centi.', show: [lev('6a²', '150', ': 6'), lev('a²', '25', '√'), lev('a', '5 cm')] },
+      { say: 'A térfogat 5 a köbön, 125 köbcentiméter.', show: [lev('V', 'a³ = 5³', '', { uj: true }), valasz('V = <b>125 cm³</b>')] },
       { say: 'Ez a trükk máshol is működik: ha az egyik mennyiségből a másikat kérdezik, keresd meg az élt vagy a sugarat, ami összeköti őket!', show: eredmeny('Felszín ⟶ él ⟶ térfogat') },
     ] },
     // 7
     { kicker: 'Felszín', title: 'Bármilyen hasáb: két alaplap és a palást', steps: [
       { say: 'Az alaplap most egy derékszögű háromszög. A befogói 6 és 8 centi, az átfogója 10, a hasáb magassága 12 centi.',
-        show: [TR('h', F7, 'derékszögű háromszög alapú egyenes hasáb', 520), cs('h', { mutat: ['al'] }), sor('amber', '1', `T = ${tort('6 · 8', 2)} = 24 cm²`)] },
-      { say: 'A palástot egyetlen téglalappá teríted ki. Az egyik oldala az alaplap kerülete, 24 centi, a másik a magasság.', show: sor('green', '2', 'palást: kerület · magasság\n(6 + 8 + 10) · 12 = 288 cm²') },
-      { say: 'A felszín a két alaplap meg a palást: 48 plusz 288, az 336 négyzetcentiméter.', show: sor('blue', '3', 'A = 2 · 24 + 288 = 336 cm²') },
-      { say: 'A térfogat alapterület szorozva a magassággal: 24-szer 12, az 288 köbcentiméter.', show: valasz('V = 24 · 12 = <b>288 cm³</b>') },
+        show: [TR('h', F7, 'derékszögű háromszög alapú egyenes hasáb', 520), cs('h', { mutat: ['al'] }), lev('T', `${tort('6 · 8', 2)} = 24 cm²`, 'befogók szorzata : 2')] },
+      { say: 'A palástot egyetlen téglalappá teríted ki. Az egyik oldala az alaplap kerülete, 24 centi, a másik a magasság. 24-szer 12, az 288 négyzetcentiméter.', show: [lev('palást', '(6 + 8 + 10) · 12', 'kerület · magasság', { uj: true }), lev('', '24 · 12 = 288 cm²')] },
+      { say: 'A felszín a két alaplap meg a palást: 48 plusz 288, az 336 négyzetcentiméter.', show: [lev('A', '2 · 24 + 288', '2T + palást', { uj: true }), lev('', '48 + 288 = <b>336 cm²</b>')] },
+      { say: 'A térfogat alapterület szorozva a magassággal: 24-szer 12, az 288 köbcentiméter.', show: [lev('V', '24 · 12', 'T · m', { uj: true }), lev('', '<b>288 cm³</b>')] },
       { say: 'Vigyázz: a palást és a térfogat is 288, de az egyik négyzetcentiméter, a másik köbcentiméter! Ez csak véletlen egyezés.', show: telj(kiemelt('blue', 'Egyenes hasáb', 'A = 2T + k · m          V = T · m          (k: az alaplap kerülete)')) },
     ] },
     // 8
@@ -147,21 +149,26 @@ module.exports = {
       { say: 'Egy 50 méter hosszú árkot ásnak. A keresztmetszete trapéz: fent 2 méter, lent 1 méter széles, és 80 centi mély. Hány köbméter földet termelnek ki?',
         show: [TR('a', F8, 'trapéz keresztmetszetű árok és a keresztmetszete', 540), sor('blue', '?', 'hány m³ föld?')] },
       { say: 'Ez egy fekvő hasáb. Az alaplapja nem az, amin fekszik, hanem a két egybevágó vége, vagyis a trapéz!', show: [cs('a', { mutat: ['k'] }), sor('amber', '💡', 'alaplap: a trapéz, nem az árok alja!')] },
-      { say: 'A trapéz területe 2 plusz 1 per 2, szorozva 0,8-del, az 1,2 négyzetméter.', show: sor('purple', '1', `T = ${tort('2 + 1', 2)} · 0,8 = 1,2 m²`) },
-      { say: 'A hasáb magassága itt az árok hossza, 50 méter.', show: [cs('a', { mutat: ['h'] }), sor('red', '2', 'a hasáb magassága: 50 m')] },
-      { say: 'A térfogat 1,2-szer 50, azaz 60 köbméter. A mélységet méterben írtuk be, mert minden adatnak egyforma mértékegységben kell lennie.', show: [valasz('V = 1,2 · 50 = <b>60 m³</b>'), telj(jegyzet('80 cm = 0,8 m. Előbb egyforma mértékegység, utána szorzás! 📏'))] },
+      { say: 'A trapéz területe 2 plusz 1 per 2, szorozva 0,8-del, az 1,2 négyzetméter.', show: [lev('T', `${tort('2 + 1', 2)} · 0,8`, 'a trapéz területe'), lev('', '1,5 · 0,8 = 1,2 m²')] },
+      { say: 'A hasáb magassága itt az árok hossza, 50 méter.', show: [cs('a', { mutat: ['h'] }), sor('red', '•', 'a hasáb magassága: 50 m')] },
+      { say: 'A térfogat 1,2-szer 50, azaz 60 köbméter. A mélységet méterben írtuk be, mert minden adatnak egyforma mértékegységben kell lennie.', show: [lev('V', '1,2 · 50', 'T · hossz', { uj: true }), valasz('V = <b>60 m³</b>'), telj(jegyzet('80 cm = 0,8 m. Előbb egyforma mértékegység, utána szorzás! 📏'))] },
     ] },
     // 9
     { kicker: 'Szabályos hasáb', title: 'Hatszög alapú hasáb', steps: [
       { say: 'Egy szabályos hatszög alapú hasáb alapéle 4 centi, a magassága 10 centi. Mekkora a térfogata és a felszíne?',
         show: [TR('h', F9, 'szabályos hatszög alapú hasáb', 460), sor('blue', '?', 'a = 4 cm,   m = 10 cm')] },
       { say: 'A szabályos hatszög hat egyforma szabályos háromszögből áll. Egy ilyen területe a négyzetszer gyök 3 per 4, itt 4 gyök 3.',
-        show: [cs('h', { mutat: ['h', 'e'] }), sor('amber', '1', `egy háromszög: ${tort('4² · √3', 4)} = 4√3 cm²`)] },
-      { say: 'Az alapterület ennek a hatszorosa, 24 gyök 3, körülbelül 41,57 négyzetcentiméter.', show: sor('amber', '2', 'T = 6 · 4√3 = 24√3 ≈ 41,57 cm²') },
-      { say: 'A térfogat ennek a tízszerese, körülbelül 415,7 köbcentiméter.', show: valasz('V = 240√3 ≈ <b>415,7 cm³</b>') },
-      { say: 'A felszínhez a kerület 24 centi, a palást 240 négyzetcentiméter. Ehhez jön a két alaplap, 83,1. Összesen körülbelül 323,1 négyzetcentiméter.', show: [sor('green', '3', 'palást: 6 · 4 · 10 = 240 cm²'), valasz('A = 48√3 + 240 ≈ <b>323,1 cm²</b>')] },
+        show: [cs('h', { mutat: ['h', 'e'] }), lev('egy háromszög', `${tort('4² · √3', 4)} = 4√3 cm²`)] },
+      { say: 'Az alapterület ennek a hatszorosa, 24 gyök 3, körülbelül 41,57 négyzetcentiméter.', show: [lev('T', '6 · 4√3'), lev('', '24√3 ≈ 41,57 cm²')] },
+      { say: 'A térfogat ennek a tízszerese, körülbelül 415,7 köbcentiméter.', show: [lev('V', '24√3 · 10', 'T · m', { uj: true }), lev('', '240√3'), valasz('V ≈ <b>415,7 cm³</b>')] },
     ] },
     // 10
+    { kicker: 'Szabályos hasáb', title: 'Hatszög alapú hasáb: a felszín', steps: [
+      { say: 'Nézzük a felszínt is! Az alapterületet már tudod: 24 gyök 3 négyzetcentiméter.', show: [TR('h2', F9, 'szabályos hatszög alapú hasáb', 460), cs('h2', { mutat: ['h', 'e'] }), sor('blue', '?', 'a = 4 cm,   m = 10 cm,   T = 24√3 cm²')] },
+      { say: 'A palásthoz az alaplap kerülete kell: 6-szor 4, az 24 centi. Ezt szorzod a magassággal, így a palást 240 négyzetcentiméter.', show: [lev('k', '6 · 4 = 24 cm'), lev('palást', '24 · 10', 'k · m'), lev('', '240 cm²')] },
+      { say: 'Ehhez jön a két alaplap, 48 gyök 3, vagyis 83,1. Összesen körülbelül 323,1 négyzetcentiméter.', show: [lev('A', '2 · 24√3 + 240', '2T + palást', { uj: true }), lev('', '83,1 + 240', '', { jel: '≈' }), valasz('A ≈ <b>323,1 cm²</b>')] },
+    ] },
+    // 11
     { kicker: 'Henger', title: 'A henger és a hálója', steps: [
       { say: 'A henger ugyanúgy működik, csak az alaplapja kör. A sugara r, a magassága m.', show: [TR('h', F10, 'henger és a kiterített hálója', 500), sor('blue', '1', 'az alaplap r sugarú kör')] },
       { say: 'Az alapterület r négyzet pi, ezért a térfogat r négyzet pi szorozva m-mel.', show: [cs('h', { mutat: ['al'] }), sor('amber', '2', 'T = r²π,   V = r²π · m')] },
@@ -170,55 +177,55 @@ module.exports = {
       { say: 'A felszín a két kör meg a palást.', show: telj(kiemelt('blue', 'Henger', 'V = r²π · m          A = 2r²π + 2rπ · m')) },
       { say: 'Ne keverd: a kör területe r négyzet pi, a kerülete 2r pi. A palásthoz a kerület kell.', show: jegyzet('kör területe: r²π   ·   kör kerülete: 2rπ') },
     ] },
-    // 11
+    // 12
     { kicker: 'Henger', title: 'Konzervdoboz: sugár vagy átmérő?', steps: [
       { say: 'Egy konzervdoboz átmérője 8 centi, a magassága 12 centi. Mennyi fér bele, és mennyi lemez kell hozzá?',
         show: [TR('k', F11, 'henger, átmérője 8 cm, magassága 12 cm', 420), sor('blue', '?', 'd = 8 cm,   m = 12 cm')] },
       { say: 'Az első lépés: felezd meg az átmérőt! A sugár 4 centi. A képletekben mindig sugár van.', show: [cs('k', { mutat: ['r'] }), sor('green', '1', 'r = 8 : 2 = 4 cm')] },
-      { say: 'A térfogat 16 pi szorozva 12-vel, 192 pi, körülbelül 603,2 köbcentiméter. Ez 6 deci.', show: sor('amber', '2', 'V = 4²π · 12 = 192π ≈ 603,2 cm³') },
-      { say: 'A felszín a két kör, 32 pi, meg a palást, 96 pi. Összesen 128 pi, körülbelül 402,1 négyzetcentiméter.', show: sor('purple', '3', 'A = 2 · 16π + 2 · 4 · 12π = 128π ≈ 402,1 cm²') },
+      { say: 'A térfogat r négyzet pi szorozva m-mel. 16 pi szorozva 12-vel, az 192 pi, körülbelül 603,2 köbcentiméter. Ez 6 deci.', show: [lev('V', '4²π · 12', 'r²π · m'), lev('', '192π ≈ 603,2 cm³')] },
+      { say: 'A felszín a két kör, 32 pi, meg a palást, 96 pi. Összesen 128 pi, körülbelül 402,1 négyzetcentiméter.', show: [lev('A', '2r²π + 2rπ · m', '', { uj: true }), lev('', '2 · 4²π + 2 · 4π · 12'), lev('', '32π + 96π'), lev('', '128π ≈ 402,1 cm²')] },
       { say: 'Ha az átmérőt írod be sugár helyett, négyszer akkora térfogatot kapsz, mert a sugár négyzeten van. Ez a leggyakoribb hiba!', show: [telj(valasz('V ≈ <b>603,2 cm³</b>,      A ≈ <b>402,1 cm²</b>')), telj(jegyzet('8²π · 12 ≈ 2413 cm³? Négyszer annyi: átmérővel számoltál!'))] },
     ] },
-    // 12
+    // 13
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: két henger egy lapból', steps: [
-      { say: 'És itt a videó eleji kérdés! Az A4-es lap 21-szer 29,7 centis. Ha a rövidebb oldalát tekered körbe, az lesz az alapkör kerülete, és a henger 29,7 centi magas.',
-        show: [TR('l', F12, 'az A4-es lap kétféle állásban, alatta a két henger', 540), cs('l', { mutat: ['h1'] }), sor('blue', '1', '2rπ = 21   ⟶   r ≈ 3,342 cm')] },
-      { say: 'A térfogata körülbelül 1042 köbcentiméter.', show: [cs('l', { mutat: ['v1'] }), sor('blue', '2', 'V₁ = r²π · 29,7 ≈ 1042 cm³')] },
-      { say: 'A másiknál a hosszabb oldal a kerület. A sugár 4,727 centi, a magasság 21.', show: [cs('l', { mutat: ['h2'] }), sor('green', '3', '2rπ = 29,7   ⟶   r ≈ 4,727 cm')] },
-      { say: 'Ennek a térfogata körülbelül 1474 köbcentiméter. Tehát az alacsony, vastag hengerbe fér több, 41 százalékkal!', show: [cs('l', { mutat: ['v2'] }), sor('green', '4', 'V₂ = r²π · 21 ≈ 1474 cm³')] },
+      { say: 'És itt a videó eleji kérdés! Az A4-es lap 21-szer 29,7 centis. Ha a rövidebb oldalát tekered körbe, az lesz az alapkör kerülete, és a henger 29,7 centi magas. 2r pi egyenlő 21, osztunk 2 pivel: a sugár 3,342 centi.',
+        show: [TR('l', F12, 'az A4-es lap kétféle állásban, alatta a két henger', 540), cs('l', { mutat: ['h1'] }), lev('2rπ', '21', ': 2π', { tone: 'blue' }), lev('r', '3,342 cm', '', { jel: '≈', tone: 'blue' })] },
+      { say: 'A térfogata körülbelül 1042 köbcentiméter.', show: [cs('l', { mutat: ['v1'] }), lev('V<sub>1</sub>', '3,342² · π · 29,7', '', { tone: 'blue' }), lev('', '<b>1042 cm³</b>', '', { jel: '≈', tone: 'blue' })] },
+      { say: 'A másiknál a hosszabb oldal a kerület. A sugár 4,727 centi, a magasság 21.', show: [cs('l', { mutat: ['h2'] }), lev('2rπ', '29,7', ': 2π', { uj: true, tone: 'green' }), lev('r', '4,727 cm', '', { jel: '≈', tone: 'green' })] },
+      { say: 'Ennek a térfogata körülbelül 1474 köbcentiméter. Tehát az alacsony, vastag hengerbe fér több, 41 százalékkal!', show: [cs('l', { mutat: ['v2'] }), lev('V<sub>2</sub>', '4,727² · π · 21', '', { tone: 'green' }), lev('', '<b>1474 cm³</b>', '', { jel: '≈', tone: 'green' })] },
       { say: 'Miért? A sugár négyzeten szerepel, a magasság csak az első hatványon. A térfogatban a sugár a fontosabb!', show: [telj(valasz('az <b>alacsony, vastag</b> hengerbe fér több')), telj(jegyzet('V = r² · π · m:  a sugár négyzeten van, ezért többet számít'))] },
     ] },
-    // 13
+    // 14
     { kicker: 'Űrtartalom', title: 'Hány liter fér bele?', steps: [
       { say: 'Térfogatnál a váltószám 1000, mert három irányban váltasz: 10-szer 10-szer 10. És a legfontosabb: 1 köbdeciméter pontosan 1 liter.',
         show: telj(kiemelt('blue', 'Űrtartalom', '1 dm³ = 1 liter          1 m³ = 1000 liter          1 cm³ = 1 ml')) },
       { say: 'Egy akvárium 60 centi hosszú, 30 széles és 40 magas. A víz 35 centi magasan áll benne. Hány liter víz van benne?',
         show: [TR('a', F13, 'téglatest alakú akvárium', 540), cs('a', { mutat: ['v'] }), sor('blue', '?', 'víz: 60 × 30 × 35 cm,   hány liter?')] },
       { say: 'Az aranyszabály: ha litert kérdeznek, válts deciméterre még a számolás előtt!', show: MERT('6 dm,   3 dm,   3,5 dm') },
-      { say: '6-szor 3-szor 3,5, az 63. Köbdeciméter, tehát 63 liter.', show: valasz('6 · 3 · 3,5 = 63 dm³ = <b>63 liter</b>') },
+      { say: '6-szor 3-szor 3,5, az 63. Köbdeciméter, tehát 63 liter.', show: [lev('V', '6 · 3 · 3,5'), lev('', '63 dm³', '1 dm³ = 1 liter'), valasz('<b>63 liter</b>')] },
       { say: 'Ha centiben számolsz, 63 ezer köbcentimétert kapsz, és osztanod kell 1000-rel. Ugyanaz, csak könnyebb elrontani.', show: ELL('63 000 cm³ : 1000 = 63 dm³') },
     ] },
-    // 14
+    // 15
     { kicker: 'Tömeg', title: 'Rézcső: sűrűségből tömeg', steps: [
       { say: 'Egy 2 méteres rézcső külső átmérője 3 centi, a fala 3 milliméter vastag. A réz sűrűsége 8,9 gramm per köbcentiméter. Hány kiló a cső?',
         show: [TR('c', F14, 'rézcső és a körgyűrű keresztmetszete (nem méretarányos)', 380), MERT('R = 1,5 cm,   hossz: 200 cm')] },
-      { say: 'A belső sugár: 1,5 mínusz 0,3, az 1,2 centi.', show: sor('blue', '1', 'r = 1,5 − 0,3 = 1,2 cm') },
+      { say: 'A belső sugár: 1,5 mínusz 0,3, az 1,2 centi.', show: lev('r', '1,5 − 0,3 = 1,2 cm') },
       { say: 'A cső egy nagy henger, amiből kivettek egy kisebbet. A keresztmetszete körgyűrű: 1,5 a négyzeten mínusz 1,2 a négyzeten, szorozva pivel, az 0,81 pi. Szorozva 200-zal 162 pi, körülbelül 508,9 köbcentiméter.',
-        show: sor('purple', '2', 'V = (1,5² − 1,2²)π · 200\n= 162π ≈ 508,9 cm³') },
+        show: [lev('V', '(R² − r²)π · m', '', { uj: true }), lev('', '(1,5² − 1,2²)π · 200'), lev('', '0,81π · 200 = 162π'), lev('', '508,9 cm³', '', { jel: '≈' })] },
       { say: 'A tömeg sűrűség szorozva térfogattal. Gramm per köbcentiméterhez köbcentiméter kell, és grammot kapsz: 4530 gramm, vagyis körülbelül 4,53 kiló.',
-        show: [sor('green', '3', 'tömeg = sűrűség · térfogat\n8,9 · 508,9 ≈ 4530 g'), valasz('m ≈ <b>4,53 kg</b>')] },
+        show: [lev('tömeg', '8,9 · 508,9', 'sűrűség · térfogat', { uj: true }), lev('', '4530 g', ': 1000', { jel: '≈' }), valasz('m ≈ <b>4,53 kg</b>')] },
       { say: 'Tipikus hiba: a sugarak különbségét emelik négyzetre. Előbb négyzet, aztán kivonás!', show: telj(jegyzet('R² − r² = 0,81,   nem (R − r)² = 0,09!')) },
     ] },
-    // 15
+    // 16
     { kicker: 'Nyitott tartály', title: 'Medence: van-e teteje?', steps: [
       { say: 'Egy henger alakú kerti medence átmérője 4 méter, a mélysége 1,2 méter. Belül végig fóliával borítják. Mennyi fólia kell?',
         show: [TR('m', F15, 'felül nyitott, henger alakú medence', 540), sor('blue', '1', 'r = 2 m,   m = 1,2 m')] },
-      { say: 'Állj meg egy pillanatra: van ennek teteje? Nincs! Csak egy kör van, az alja.', show: [cs('m', { mutat: ['al'] }), sor('amber', '2', 'alja: 2²π = 4π m²   (csak egyszer!)')] },
-      { say: 'A palást 2-ször 2-ször pi-szer 1,2, az 4,8 pi.', show: sor('green', '3', 'palást: 2 · 2 · π · 1,2 = 4,8π m²') },
-      { say: 'Összesen 8,8 pi, körülbelül 27,6 négyzetméter.', show: valasz('A = 8,8π ≈ <b>27,6 m²</b>') },
-      { say: 'És hány liter fér bele, ha színültig töltöd? 4 pi-szer 1,2, az 4,8 pi köbméter, körülbelül 15,08. Ez több mint 15 ezer liter.', show: [telj(sor('blue', '4', 'V = 4π · 1,2 = 4,8π ≈ 15,08 m³ ≈ 15 080 liter')), telj(jegyzet('Medence, pohár, vödör: egy alaplap. Cső: egy sem!'))] },
+      { say: 'Állj meg egy pillanatra: van ennek teteje? Nincs! Csak egy kör van, az alja.', show: [cs('m', { mutat: ['al'] }), lev('alja', '2²π = 4π m²', 'r²π, csak egyszer!')] },
+      { say: 'A palást 2r pi szorozva m-mel: 2-ször 2-ször pi-szer 1,2, az 4,8 pi.', show: [lev('palást', '2 · 2π · 1,2', '2rπ · m'), lev('', '4,8π m²')] },
+      { say: 'Összesen 8,8 pi, körülbelül 27,6 négyzetméter.', show: [lev('A', '4π + 4,8π = 8,8π', '', { uj: true }), valasz('A ≈ <b>27,6 m²</b>')] },
+      { say: 'És hány liter fér bele, ha színültig töltöd? 4 pi-szer 1,2, az 4,8 pi köbméter, körülbelül 15,08. Ez több mint 15 ezer liter.', show: [lev('V', '4π · 1,2 = 4,8π', 'r²π · m', { uj: true }), lev('', '15,08 m³', '1 m³ = 1000 liter', { jel: '≈' }), lev('', '15 080 liter'), telj(jegyzet('Medence, pohár, vödör: egy alaplap. Cső: egy sem!'))] },
     ] },
-    // 16
+    // 17
     { kicker: 'Döntsd el!', title: 'Négy állítás hasábról és hengerről', steps: [
       { say: 'Négy állítás jön. Mindegyiknél dönts te is, mielőtt kimondom! Az első: ha egy henger magasságát megduplázod, a térfogata is a duplája lesz. Két egyforma hengert teszel egymásra, tehát ez igaz.',
         show: igaz('kétszeres magasság   ⟶   kétszeres térfogat') },
@@ -227,20 +234,20 @@ module.exports = {
       { say: 'A negyedik: ha két téglatest térfogata egyenlő, akkor a felszínük is egyenlő. Nézd meg a 2-ször 2-ször 2-est és az 1-szer 2-ször 4-est! Mindkettő 8 egység. A felszínük viszont 24 és 28. Hamis.', show: hamis('egyenlő térfogat   ⟶   egyenlő felszín') },
       { say: 'Látod, a térfogat és a felszín két külön dolog. Ezért éri meg a kocka alakú csomagolás: ott kevesebb anyag kell ugyanahhoz a térfogathoz.', show: jegyzet('2 × 2 × 2: A = 24          1 × 2 × 4: A = 28') },
     ] },
-    // 17
+    // 18
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
       { say: 'Most te jössz! Egy henger alakú gyertya átmérője 6 centi, a magassága 10 centi. A viasz sűrűsége 0,9 gramm per köbcentiméter. a) Hány gramm a gyertya? b) Éppen beleillik egy téglatest alakú, zárt dobozba. Mekkora a doboz felszíne? c) A doboz hány százalékát tölti ki? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'Henger alakú gyertya: átmérője 6 cm, magassága 10 cm, a viasz sűrűsége 0,9 g/cm³.\na)  Hány gramm a gyertya?\nb)  Éppen beleillik egy téglatest alakú, zárt dobozba. Mekkora a doboz felszíne?\nc)  A doboz hány százalékát tölti ki a gyertya?' }), telj(SZUNET().show)], pause: 5 },
     ] },
-    // 18
+    // 19
     { kicker: 'Gyakorlás', title: 'Megoldás: gyertya a dobozban', steps: [
       { say: 'Nézzük! A sugár 3 centi. A térfogat 9 pi-szer 10, az 90 pi, körülbelül 282,7 köbcentiméter. Szorozva 0,9-del körülbelül 254 gramm.',
-        show: [TR('g', F16, 'henger alakú gyertya a négyzet alapú dobozban', 400), sor('amber', 'a', 'V = 3²π · 10 = 90π ≈ 282,7 cm³\n0,9 · 282,7 ≈ 254 g')] },
-      { say: 'A doboz 6-szor 6-szor 10-es. A felszíne 2-szer 36 plusz 4-szer 60, az 312 négyzetcentiméter.', show: sor('blue', 'b', 'A = 2 · 36 + 4 · 60 = 312 cm²') },
-      { say: 'A doboz térfogata 360 köbcentiméter. 90 pi osztva 360-nal, az pi negyed, 78,5 százalék.', show: sor('green', 'c', `${tort('90π', 360)} = ${tort('π', 4)} ≈ 0,785`) },
+        show: [TR('g', F16, 'henger alakú gyertya a négyzet alapú dobozban', 400), lev('a)   V', '3²π · 10 = 90π', 'r²π · m'), lev('', '282,7 cm³', '', { jel: '≈' }), lev('tömeg', '0,9 · 282,7', 'sűrűség · térfogat'), lev('', '<b>254 g</b>', '', { jel: '≈' })] },
+      { say: 'A doboz 6-szor 6-szor 10-es. A felszíne 2-szer 36 plusz 4-szer 60, az 312 négyzetcentiméter.', show: [lev('b)   A', '2 · 6² + 4 · 6 · 10', '', { uj: true }), lev('', '72 + 240 = <b>312 cm²</b>')] },
+      { say: 'A doboz térfogata 360 köbcentiméter. 90 pi osztva 360-nal, az pi negyed, 78,5 százalék.', show: [lev('c)   arány', tort('90π', 360), 'gyertya : doboz', { uj: true }), lev('', `${tort('π', 4)} ≈ <b>0,785</b>`)] },
       { say: 'Érdekes: ez az arány bármilyen méretnél pi negyed. Ha neked 1018 gramm lett, az átmérővel számoltál.', show: valasz('<b>254 g</b>,   <b>312 cm²</b>,   <b>78,5%</b>') },
     ] },
-    // 19
+    // 20
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! A térfogat mindig alapterület szorozva magassággal, hasábnál és hengernél is.', show: sor('blue', '1', 'V = T · m;      henger: V = r²π · m') },
       { say: 'A felszín a két alaplap és a palást. A palást kiterítve téglalap: kerület szorozva magassággal.', show: sor('green', '2', 'A = 2T + k · m;      henger: A = 2r²π + 2rπ · m') },

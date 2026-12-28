@@ -3,7 +3,7 @@
 // A számhalmazokat és a „racionális vagy irracionális?” kérdést az 1.2 videó tanítja (erettsegi/01_halmazok_logika/02_szamhalmazok), itt csak visszautalás.
 // Az érettségi feladatok (2020. máj. 8. és 9., 2022. máj. 3., 2026. máj. 10.) a ../feladatmegoldas videóba kerültek. Emelt párja: ../emelt_tananyag.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 16.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const SZ = (s) => `<span class="szak">${s}</span>`;
@@ -96,9 +96,9 @@ module.exports = {
     // 7
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: 0,999…', steps: [
       { say: 'És itt a videó eleji kérdés! Kisebb-e 1-nél a 0,999 és így tovább? Induljunk az egyharmadból: az 0,333 és így tovább.',
-        show: sor('blue', '1', `${tort('1', '3')} = 0,${SZ('3')} = 0,333…`) },
+        show: lev(tort('1', '3'), `0,${SZ('3')} = 0,333…`, '· 3') },
       { say: 'Szorozzuk meg mindkét oldalt 3-mal! Bal oldalon háromharmad, az 1. Jobb oldalon 0,999 és így tovább.',
-        show: sor('blue', '2', `3 · ${tort('1', '3')} = 3 · 0,333…   ⟶   1 = 0,999…`) },
+        show: [lev(tort('3', '3'), '3 · 0,333…', 'szorzás'), lev('1', '0,999…')] },
       { say: 'Tehát nem kisebb 1-nél. Pontosan egyenlő vele! Csak két különböző írásmód ugyanarra a számra.',
         show: valasz(`0,${SZ('9')} = 0,999… = <b>1</b>`) },
       { say: 'Ha még nem hiszed: ha kisebb lenne, kellene lennie egy számnak köztük. De melyik lenne az? Nincs ilyen.',
@@ -154,14 +154,17 @@ module.exports = {
     // 12
     { kicker: 'Abszolútérték', title: 'Abszolútértékes egyenlet', steps: [
       { say: 'Oldjuk meg: az x mínusz 3 abszolútértéke 5. Mondjuk ki szavakkal: az x pontosan 5 egységre van a 3-tól.',
-        show: [sor('blue', '1', '|x − 3| = 5   ⟺   x távolsága a 3-tól: 5'), VONAL('e', -4, 10, [-2, 3, 8])] },
+        show: [sor('blue', '•', '|x − 3| = 5   ⟺   x távolsága a 3-tól: 5'), VONAL('e', -4, 10, [-2, 3, 8], { h: 260, axisY: 170 })] },
       { say: 'A 3-tól indulok. Jobbra 5 lépés: 8.',
         show: { t: 'do', id: 'e', szakasz: [{ a: 3, b: 8, za: true, zb: true, tone: 'green', szint: 1 }], tags: [{ x: 5.5, text: '+5', szint: 1, tone: 'green' }] } },
       { say: 'Balra 5 lépés: mínusz 2.',
         show: { t: 'do', id: 'e', szakasz: [{ a: -2, b: 3, za: true, zb: true, tone: 'purple', szint: 1 }], tags: [{ x: 0.5, text: '−5', szint: 1, tone: 'purple' }] } },
+      { say: 'Algebrával ugyanez két egyenlet, mert az x mínusz 3 vagy 5, vagy mínusz 5. Az első eset: x mínusz 3 egyenlő 5. Hozzáadok 3-at: x egyenlő 8.',
+        show: [lev('x − 3', '5', '+ 3          (1. eset)'), lev('x<sub>1</sub>', '8')] },
+      { say: 'A második eset: x mínusz 3 egyenlő mínusz 5. Itt is hozzáadok 3-at: x egyenlő mínusz 2.',
+        show: [lev('x − 3', '−5', '+ 3          (2. eset)', { uj: true }), lev('x<sub>2</sub>', '−2')] },
       { say: 'Két megoldás van: 8 és mínusz 2. Ellenőrzés: 8 mínusz 3 az 5, mínusz 2 mínusz 3 az mínusz 5, és ennek is 5 az abszolútértéke.',
         show: valasz('x = <b>8</b>   vagy   x = <b>−2</b>') },
-      { say: 'Algebrával ugyanez: az x mínusz 3 vagy 5, vagy mínusz 5.', show: sor('indigo', '2', 'x − 3 = 5   vagy   x − 3 = −5') },
     ] },
     // 13
     { kicker: 'Abszolútérték', title: 'Abszolútértékes egyenlőtlenség', steps: [
@@ -187,9 +190,15 @@ module.exports = {
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
       { say: 'Most te jössz! Oldd meg: az x plusz 1 abszolútértéke egyenlő 4. Gondolj a távolságra!',
         show: { t: 'feladat', n: 0, szint: 1, html: 'Oldja meg az egyenletet:   |x + 1| = 4' } },
-      SZUNET(),
-      { say: 'Az x plusz 1 az x mínusz mínusz 1. Tehát az x a mínusz 1-től 4 egységre van: jobbra 3, balra mínusz 5.',
-        show: valasz('|x − (−1)| = 4   ⟶   x = <b>3</b>   vagy   x = <b>−5</b>') },
+      { ...SZUNET(), show: { ...SZUNET().show, eltunik: true } },
+      { say: 'Az x plusz 1 az x mínusz mínusz 1. Tehát az x a mínusz 1-től 4 egységre van, jobbra vagy balra. Ez két eset.',
+        show: sor('blue', '•', '|x − (−1)| = 4   ⟺   x távolsága a −1-től: 4') },
+      { say: 'Az első eset: x plusz 1 egyenlő 4. Kivonok 1-et: x egyenlő 3.',
+        show: [lev('x + 1', '4', '− 1          (1. eset)'), lev('x<sub>1</sub>', '3')] },
+      { say: 'A második eset: x plusz 1 egyenlő mínusz 4. Kivonok 1-et: x egyenlő mínusz 5.',
+        show: [lev('x + 1', '−4', '− 1          (2. eset)', { uj: true }), lev('x<sub>2</sub>', '−5')] },
+      { say: 'Ellenőrzés: 3 plusz 1 az 4, mínusz 5 plusz 1 az mínusz 4, és mindkettő abszolútértéke 4.',
+        show: valasz('x = <b>3</b>   vagy   x = <b>−5</b>      |3 + 1| = |−5 + 1| = 4 ✓') },
       { say: 'Az érettségi feladatokat a következő, feladatmegoldó videóban oldjuk meg, további gyakorló feladatokkal együtt.',
         show: jegyzet('Érettségi feladatok: a feladatmegoldó videóban!') },
     ] },

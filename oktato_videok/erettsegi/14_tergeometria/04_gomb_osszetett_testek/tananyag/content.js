@@ -2,9 +2,11 @@
 // Forrás: skillup-academy/src/components/math/graduation/topics/14-tergeometria/04-gomb-osszetett-testek (theory.tsx, examples.tsx); weboldal-kulcs: e-gomb-osszetett-testek.
 // Csak elmélet és kidolgozott minták; a hivatalos érettségi feladatok a párjában vannak: ../feladatmegoldas.
 // Visszautalás: a henger, a gúla és a kúp képletei – 14.2, 14.3; a területek aránya síkban – 11.6.
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 19. Ábrák: ../abrak144.js és a közös ../../ter.js.
-const { sor, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, fej, tabla, tort, cs, SZUNET } = require('../../../../engine/elemek');
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 20. Ábrák: ../abrak144.js és a közös ../../ter.js.
+const { sor, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, fej, tabla, tort, cs, SZUNET, lev: lev0 } = require('../../../../engine/elemek');
 const { T, J, felgomb, racsKocka, telj, N, K, KOB, ELL } = require('../abrak144');
+// a levezetés jobb oldala ne törjön két sorba, és az egyenlőségjelek maradjanak egymás alatt
+const lev = (bal, jobb, muv, o) => lev0(bal, `<span style="display:inline-block;width:0;white-space:nowrap">${jobb}</span>`, muv, o);
 const O = [0, 0, 0];
 
 // 3. síkmetszet: R = 10, d = 6, r = 8
@@ -102,8 +104,8 @@ module.exports = {
         show: [cs('g', { mutat: ['kor'] }), sor('amber', '2', 'síkmetszet: kör   (középen: főkör)')] },
       { say: 'És itt a kulcs-háromszög: a sík távolsága, a metszetkör sugara és a gömb sugara derékszögű háromszöget alkot. Az átfogó a gömb sugara.',
         show: [cs('g', { mutat: ['h'] }), sor('purple', '3', `${N('d')} + ${N('r')} = ${N('R')}`)] },
-      { say: 'Például egy 10 centi sugarú gömböt a középpontjától 6 centire vágsz el. A metszetkör sugara gyök 100 mínusz 36, vagyis 8 centi.',
-        show: sor('green', '4', `r = √(${N(10)} − ${N(6)}) = √64 = 8 cm`) },
+      { say: 'Például egy 10 centi sugarú gömböt a középpontjától 6 centire vágsz el. A metszetkör sugarának négyzete 100 mínusz 36, az 64, a sugár tehát 8 centi.',
+        show: [lev(N('r'), `${N(10)} − ${N(6)}`, `${N('R')} − ${N('d')}`), lev('', '100 − 36 = 64', '√'), lev('r', '8 cm')] },
       { say: 'Ha elakadsz, rajzold le oldalról! A gömbből kör lesz, a síkból egy húr, és máris síkbeli feladatod van.', show: telj(jegyzet('Oldalnézetben: a gömb egy kör, a sík egy húr. Innen már csak Pitagorasz-tétel.')) },
     ] },
     // 4
@@ -112,27 +114,28 @@ module.exports = {
         show: telj(kiemelt('blue', 'A gömb felszíne és térfogata', `A = 4${N('r')}π          V = ${tort(4, 3)}${K('r')}π`)) },
       { say: 'Így nem kevered össze őket: a felszín négyzetcentiméter, ezért benne r négyzet van. A térfogat köbcentiméter, ezért benne r köb van.',
         show: [T.TR('g', F4, 'gömb, a sugara 6 cm', 440), sor('amber', '💡', `felszín: cm², benne ${N('r')};   térfogat: cm³, benne ${K('r')}`)] },
-      { say: 'Példa: a sugár 6 centi. A felszín 4-szer 36 pi, vagyis 144 pi, körülbelül 452,4 négyzetcentiméter. Ez pontosan négy főkör területe.', show: sor('blue', '1', `A = 4 · ${N(6)} · π = 144π ≈ 452,4 cm²`) },
-      { say: 'A térfogat négyharmadszor 216 pi, vagyis 288 pi, körülbelül 904,8 köbcentiméter.', show: sor('purple', '2', `V = ${tort(4, 3)} · ${K(6)} · π = 288π ≈ 904,8 cm³`) },
+      { say: 'Példa: a sugár 6 centi. A felszín 4-szer 36 pi, vagyis 144 pi, körülbelül 452,4 négyzetcentiméter. Ez pontosan négy főkör területe.', show: [lev('A', `4 · ${N(6)} · π`, `4${N('r')}π`), lev('', '144π ≈ 452,4 cm²')] },
+      { say: 'A térfogat négyharmadszor 216 pi, vagyis 288 pi, körülbelül 904,8 köbcentiméter.', show: [lev('V', `${tort(4, 3)} · ${K(6)} · π`, `${tort(4, 3)}${K('r')}π`, { uj: true }), lev('', '288π ≈ 904,8 cm³')] },
       { say: 'Ha az átmérőt adják meg, először felezd el! Ha 12-vel számolnál 6 helyett, nyolcszor akkora térfogatot kapnál.', show: jegyzet('Átmérő 12 cm ⟶ a sugár 6 cm!') },
     ] },
     // 5
     { kicker: 'A gömb', title: 'Visszafelé: a sugár a térfogatból', steps: [
-      { say: 'Most fordítva: egy gömb térfogata 500 köbcentiméter. Mekkora a sugara és a felszíne?', show: [T.TR('g', F5, 'gömb, a térfogata 500 köbcentiméter', 400), sor('blue', '1', `${tort(4, 3)}${K('r')}π = 500`)] },
-      { say: 'Rendezd r köbre! Szorozz 3-mal, és ossz 4 pivel. Az r köb körülbelül 119,37.', show: sor('blue', '2', `${K('r')} = ${tort('3 · 500', '4π')} ≈ 119,37`) },
-      { say: 'Köbgyököt vonsz, nem négyzetgyököt! A sugár körülbelül 4,92 centi.', show: sor('purple', '3', `r = ${KOB(119.37.toString().replace('.', ','))} ≈ 4,92 cm`) },
-      { say: 'A felszínhez a pontos sugarat vidd tovább a számológépben. 4 r négyzet pi, körülbelül 304,6 négyzetcentiméter.', show: sor('purple', '4', `A = 4${N('r')}π ≈ 304,6 cm²`) },
+      { say: 'Most fordítva: egy gömb térfogata 500 köbcentiméter. Mekkora a sugara és a felszíne?', show: [T.TR('g', F5, 'gömb, a térfogata 500 köbcentiméter', 400), lev(`${tort(4, 3)}${K('r')}π`, '500', '· 3')] },
+      { say: 'Rendezd r köbre! Szorozz 3-mal: 4 r köb pi egyenlő 1500.', show: lev(`4${K('r')}π`, '1500', ': 4π') },
+      { say: 'Aztán ossz 4 pivel. Az r köb körülbelül 119,37.', show: lev(K('r'), `${tort(1500, '4π')} ≈ 119,37`, '∛') },
+      { say: 'Köbgyököt vonsz, nem négyzetgyököt! A sugár körülbelül 4,92 centi.', show: [lev('r', KOB('119,37'), '', { jel: '≈' }), lev('', '<b>4,92 cm</b>', '', { jel: '≈' })] },
+      { say: 'A felszínhez a pontos sugarat vidd tovább a számológépben. 4 r négyzet pi, körülbelül 304,6 négyzetcentiméter.', show: [lev('A', `4${N('r')}π`, 'a pontos r-rel', { uj: true }), lev('', '<b>304,6 cm²</b>', '', { jel: '≈' })] },
       { say: 'Figyelj a zárójelre a gépen! A nevezőben a 4 pi együtt legyen, különben a gép megszoroz pivel, ahelyett hogy osztana.', show: telj(jegyzet('A számológépen:   ∛( 3 · 500 : <b>( 4 · π )</b> )')) },
       { say: 'Ellenőrzés: négyharmadszor 4,92 a köbön szor pi körülbelül 499. Rendben, a kis eltérés a kerekítés.', show: telj(ELL(`${tort(4, 3)} · 4,92<sup>3</sup> · π ≈ 499 cm³`)) },
     ] },
     // 6
     { kicker: 'Félgömb', title: 'A félgömb: mire figyelj?', steps: [
       { say: 'Vágd ketté a gömböt egy főkör mentén! A félgömb térfogata a gömb térfogatának a fele: kétharmad r köb pi.',
-        show: [T.TR('f', F6, 'félgömb, a sugara 5 cm', 480), sor('blue', '1', `V = ${tort(2, 3)}${K('r')}π`)] },
-      { say: 'Ha a sugár 5 centi, ez kétharmadszor 125 pi, körülbelül 261,8 köbcentiméter.', show: sor('blue', '2', `V = ${tort(2, 3)} · 125 · π ≈ 261,8 cm³`) },
+        show: [T.TR('f', F6, 'félgömb, a sugara 5 cm', 480), lev('V', `${tort(2, 3)}${K('r')}π`, 'a gömb fele')] },
+      { say: 'Ha a sugár 5 centi, ez kétharmadszor 125 pi, körülbelül 261,8 köbcentiméter.', show: [lev('', `${tort(2, 3)} · ${K(5)} · π`, 'r = 5 cm'), lev('', '261,8 cm³', '', { jel: '≈' })] },
       { say: 'A felszín viszont nem a gömb felszínének a fele! A domború rész valóban a fele, 2 r négyzet pi. De ha a test tömör, a vágásnál ott van még a körlap is.',
-        show: [cs('f', { mutat: ['lap'] }), sor('amber', '3', `domború: 2${N('r')}π,   körlap: ${N('r')}π`)] },
-      { say: 'A tömör félgömb felszíne tehát 3 r négyzet pi. Itt 75 pi, körülbelül 235,6 négyzetcentiméter.', show: sor('purple', '4', `A = 3${N('r')}π = 75π ≈ 235,6 cm²`) },
+        show: [cs('f', { mutat: ['lap'] }), sor('amber', '•', `domború: 2${N('r')}π,   körlap: ${N('r')}π`)] },
+      { say: 'A tömör félgömb felszíne tehát 3 r négyzet pi. Itt 75 pi, körülbelül 235,6 négyzetcentiméter.', show: [lev('A', `2${N('r')}π + ${N('r')}π`), lev('', `3${N('r')}π`), lev('', `3 · ${N(5)} · π = 75π`), lev('', '235,6 cm²', '', { jel: '≈' })] },
       { say: 'Kérdezd meg magadtól: tömör, vagy nyitott? Egy félgömb alakú kupolának vagy tálnak csak a domború része számít.', show: telj(jegyzet(`tömör félgömb: 3${N('r')}π          nyitott kupola, tál: 2${N('r')}π`)) },
     ] },
     // 7
@@ -143,27 +146,27 @@ module.exports = {
       { say: 'A kerület 2 r pi. A 2 pi körülbelül 6,28, ez egy kicsivel több, mint 6.', show: [cs('t', { mutat: ['k'] }), sor('red', '3', 'kerület: 2rπ ≈ 6,28r')] },
       { say: 'Tehát a kerület a hosszabb! Pedig a doboz magasnak látszik. Otthon egy cérnával ki is próbálhatod.', show: valasz('a <b>kerület</b> hosszabb') },
       { say: 'És mennyire tele a doboz? A három labda 4 r köb pi, a doboz r négyzet pi szor 6r, az 6 r köb pi. A labdák a doboz kétharmadát töltik ki.',
-        show: sor('purple', '4', `labdák : doboz = 4${K('r')}π : 6${K('r')}π = ${tort(2, 3)}`) },
+        show: [lev('3 labda', `3 · ${tort(4, 3)}${K('r')}π = 4${K('r')}π`), lev('doboz', `${N('r')}π · 6r = 6${K('r')}π`), lev('labdák : doboz', `${tort(`4${K('r')}π`, `6${K('r')}π`)} = ${tort(2, 3)}`)] },
       { say: 'Ez bárhány labdára igaz: a gömb mindig a kétharmada annak a hengernek, amelyik éppen körbeveszi.', show: telj(jegyzet('A gömb a köré írt henger térfogatának mindig a <b>kétharmada</b>.')) },
     ] },
     // 8
     { kicker: 'Összetett testek', title: 'Összetett test térfogata', steps: [
       { say: 'Ez egy keljfeljancsi: alul félgömb, rajta egy kúp. A közös sugár 6 centi, a kúp magassága 8 centi. Mekkora a térfogata?',
         show: [T.TR('k', F8, 'keljfeljancsi: félgömb és rajta kúp, r = 6, m = 8', 420), sor('blue', '1', 'bontsd ismert testekre: félgömb + kúp')] },
-      { say: 'A félgömb térfogata kétharmadszor 216 pi, ez 144 pi.', show: sor('amber', '2', `félgömb: ${tort(2, 3)} · ${K(6)} · π = 144π`) },
-      { say: 'A kúpé egyharmadszor 36 pi szor 8, ez 96 pi.', show: sor('blue', '3', `kúp: ${tort(1, 3)} · ${N(6)} · π · 8 = 96π`) },
-      { say: 'A térfogatok egyszerűen összeadódnak: 240 pi, körülbelül 754 köbcentiméter.', show: valasz('V = 240π ≈ <b>754 cm³</b>') },
+      { say: 'A félgömb térfogata kétharmadszor 216 pi, ez 144 pi.', show: [lev('V<sub>félgömb</sub>', `${tort(2, 3)} · ${K(6)} · π`, `${tort(2, 3)}${K('r')}π`), lev('', '144π')] },
+      { say: 'A kúpé egyharmadszor 36 pi szor 8, ez 96 pi.', show: [lev('V<sub>kúp</sub>', `${tort(1, 3)} · ${N(6)} · π · 8`, `${tort(1, 3)}${N('r')}πm`, { uj: true }), lev('', '96π')] },
+      { say: 'A térfogatok egyszerűen összeadódnak: 240 pi, körülbelül 754 köbcentiméter.', show: [lev('V', '144π + 96π = 240π', '', { uj: true }), valasz('V ≈ <b>754 cm³</b>')] },
       { say: 'Hagyd bent a pit az utolsó lépésig! Így csak egyszer kerekítesz, és szebbek a számok is.', show: telj(jegyzet('Számolj π-vel, és csak a végén kerekíts!')) },
     ] },
     // 9
     { kicker: 'Összetett testek', title: 'Összetett test felszíne: a festékes szabály', steps: [
       { say: 'A felszínnél már nem adhatod össze a két felszínt! Képzeld el, hogy festékbe mártod a testet. Csak az számít, ami festékes lesz.',
         show: [T.TR('k', F9, 'keljfeljancsi: félgömb és kúp', 420), sor('amber', '💡', 'mi lesz festékes?   A közös körlap <b>nem</b>!')] },
-      { say: 'Festékes a félgömb domború része: 2-szer 36 pi, az 72 pi.', show: sor('amber', '1', `félgömb: 2 · ${N(6)} · π = 72π`) },
-      { say: 'És festékes a kúp palástja. Ehhez az alkotó kell: a sugár és a magasság derékszögű háromszögéből gyök 36 plusz 64, vagyis 10.',
-        show: [cs('k', { mutat: ['h'] }), sor('purple', '2', `a = √(${N(6)} + ${N(8)}) = 10 cm`)] },
-      { say: 'A palást r pi a, vagyis 6-szor 10 pi, az 60 pi.', show: sor('blue', '3', 'palást: rπa = 6 · 10 · π = 60π') },
-      { say: 'A felszín összesen 132 pi, körülbelül 414,7 négyzetcentiméter.', show: valasz('A = 132π ≈ <b>414,7 cm²</b>') },
+      { say: 'Festékes a félgömb domború része: 2-szer 36 pi, az 72 pi.', show: lev('félgömb', `2 · ${N(6)} · π = 72π`, `2${N('r')}π`) },
+      { say: 'És festékes a kúp palástja. Ehhez az alkotó kell: a sugár és a magasság derékszögű háromszögéből a négyzete 36 plusz 64, az 100. Az alkotó 10.',
+        show: [cs('k', { mutat: ['h'] }), lev(N('a'), `${N(6)} + ${N(8)} = 100`, '√', { uj: true }), lev('a', '10 cm')] },
+      { say: 'A palást r pi a, vagyis 6-szor 10 pi, az 60 pi.', show: lev('palást', '6 · 10 · π = 60π', 'rπa') },
+      { say: 'A felszín összesen 132 pi, körülbelül 414,7 négyzetcentiméter.', show: [lev('A', '72π + 60π', '', { uj: true }), lev('', '132π'), valasz('A ≈ <b>414,7 cm²</b>')] },
       { say: 'A közös körlap se az egyiknél, se a másiknál nem számít, mert belül van. Ez a leggyakoribb hiba az összetett testeknél.', show: telj(jegyzet('Összeillesztésnél: térfogat = összeg, felszín = csak a <b>külső</b> részek összege.')) },
     ] },
     // 10
@@ -171,13 +174,16 @@ module.exports = {
       { say: 'Ez egy fa mozsár: egy henger, a sugara 5, a magassága 12 centi. Felül kivájtak belőle egy 5 centi sugarú félgömböt.',
         show: [T.TR('m', F10, 'henger, a tetejéből kivájt félgömbbel', 420), cs('m', { mutat: ['f'] }), sor('blue', '1', 'henger, belőle félgömb kivájva')] },
       { say: 'A térfogat: a hengerből kivonod a félgömböt. 25-ször 12 pi az 300 pi, mínusz kétharmadszor 125 pi. Körülbelül 680,7 köbcentiméter.',
-        show: sor('blue', '2', `V = 300π − ${tort(2, 3)} · 125π ≈ 680,7 cm³`) },
-      { say: 'És a felszín? Mártsd festékbe! Alul egy körlap, 25 pi. Oldalt a palást, 2-szer 5-ször 12 pi, az 120 pi.', show: sor('purple', '3', 'alul 25π,   palást 120π') },
-      { say: 'Felül a körlap eltűnt, de megjelent a mélyedés belseje: 2-szer 25 pi, az 50 pi. Ezt hozzá kell adni!', show: sor('amber', '4', `a mélyedés belseje: 2 · ${N(5)} · π = 50π`) },
-      { say: 'Összesen 195 pi, körülbelül 612,6 négyzetcentiméter.', show: valasz('A = 195π ≈ <b>612,6 cm²</b>') },
-      { say: 'Érdekes: a kivájástól a térfogat csökken, a felszín viszont itt még nőtt is. A tömör henger felszíne csak 170 pi volt.', show: telj(jegyzet('Kivájásnál a térfogatot <b>kivonod</b>, a belső felületet <b>hozzáadod</b>!')) },
+        show: [lev('V', 'henger − félgömb'), lev('', `${N(5)}π · 12 − ${tort(2, 3)} · ${K(5)}π`), lev('', `300π − ${tort(2, 3)} · 125π`), lev('', '<b>680,7 cm³</b>', '', { jel: '≈' })] },
     ] },
     // 11
+    { kicker: 'Kivájt testek', title: 'Kivájt test: a felszín', steps: [
+      { say: 'És a felszín? Mártsd festékbe! Alul egy körlap, 25 pi. Oldalt a palást, 2-szer 5-ször 12 pi, az 120 pi.', show: [T.TR('m2', F10, 'henger, a tetejéből kivájt félgömbbel', 420), cs('m2', { mutat: ['f'] }), lev('alul', `${N(5)}π = 25π`), lev('palást', '2 · 5 · π · 12 = 120π')] },
+      { say: 'Felül a körlap eltűnt, de megjelent a mélyedés belseje: 2-szer 25 pi, az 50 pi. Ezt hozzá kell adni!', show: lev('mélyedés', `2 · ${N(5)} · π = 50π`) },
+      { say: 'Összesen 195 pi, körülbelül 612,6 négyzetcentiméter.', show: [lev('A', '25π + 120π + 50π', '', { uj: true }), lev('', '195π'), valasz('A ≈ <b>612,6 cm²</b>')] },
+      { say: 'Érdekes: a kivájástól a térfogat csökken, a felszín viszont itt még nőtt is. A tömör henger felszíne csak 170 pi volt.', show: telj(jegyzet('Kivájásnál a térfogatot <b>kivonod</b>, a belső felületet <b>hozzáadod</b>!')) },
+    ] },
+    // 12
     { kicker: 'Hasonló testek', title: 'Kétszer akkora él: hányszoros térfogat?', steps: [
       { say: 'Itt egy kis kocka. Nagyítsd az élét a kétszeresére! Hányszoros lesz a felszíne és a térfogata?',
         show: [T.TR('h', F11, 'egy 1 élű és egy 2 élű kocka', 560), cs('h', { mutat: ['n'] }), sor('blue', '1', 'az él 2-szeres')] },
@@ -187,7 +193,7 @@ module.exports = {
         show: telj(kiemelt('blue', 'Hasonló testek', `hossz: λ-szoros      felszín: ${N('λ')}-szeres      térfogat: ${K('λ')}-szörös`)) },
       { say: 'Ha azonos anyagból vannak, a tömegük is a köbbel nő, mert a tömeg a térfogattal arányos.', show: telj(jegyzet(`Azonos anyagnál a <b>tömeg</b> aránya is ${K('λ')}.`)) },
     ] },
-    // 12
+    // 13
     { kicker: 'Hasonló testek', title: 'Makett: 1 : 20', steps: [
       { say: 'Egy hajóról 1 a 20-hoz arányú makettet készítettek. A makett hossza 30 centi, a festett felülete 3 négyzetdeciméter, a térfogata fél liter. Mekkora az igazi hajó?',
         show: [fej(['', 'makett', 'arány', 'igazi hajó'], '1.1fr 1fr 1.2fr 1.5fr')] },
@@ -196,35 +202,35 @@ module.exports = {
       { say: 'A térfogat 20 a köbön, azaz 8000-szeres: 4000 liter. Egy köbméter 1000 liter, tehát ez 4 köbméter.', show: tabla(['térfogat', '0,5 liter', `· ${K(20)} = 8000`, '4000 liter = 4 m³'], '1.1fr 1fr 1.2fr 1.5fr') },
       { say: 'Jegyezd meg a váltószámokat is: egy négyzetméter 100 négyzetdeciméter, egy köbméter 1000 köbdeciméter, és egy köbdeciméter pontosan egy liter.', show: telj(kiemelt('green', 'Mértékegység-ellenőrzés', '1 m² = 100 dm²      1 m³ = 1000 dm³      1 dm³ = 1 liter')) },
     ] },
-    // 13
+    // 14
     { kicker: 'Hasonló testek', title: 'Visszafelé: a térfogatból a magasság', steps: [
       { say: 'Két hasonló váza. A kicsi 1 literes és 12 centi magas, a nagy 3,375 literes. Milyen magas a nagy váza?',
-        show: [T.TR('v', F13, 'két hasonló váza, 1 liter és 3,375 liter', 560), sor('blue', '1', `${K('λ')} = 3,375 : 1 = 3,375`)] },
-      { say: 'A térfogatok aránya a köb. Hogy a hosszak arányát megkapd, köbgyököt kell vonnod. Az eredmény 1,5.', show: sor('purple', '2', `λ = ${KOB('3,375')} = 1,5`) },
-      { say: 'A nagy váza tehát másfélszer olyan magas: 18 centi.', show: valasz('12 · 1,5 = <b>18 cm</b>') },
-      { say: 'És mennyivel több máz kell rá kívül? A felületek aránya 1,5 a négyzeten, az 2,25. Kétszer és negyedszer annyi.', show: sor('amber', '3', `felület: ${N('1,5')} = 2,25-szoros`) },
+        show: [T.TR('v', F13, 'két hasonló váza, 1 liter és 3,375 liter', 560), lev(K('λ'), '3,375 : 1', 'térfogatok aránya'), lev('', '3,375', '∛')] },
+      { say: 'A térfogatok aránya a köb. Hogy a hosszak arányát megkapd, köbgyököt kell vonnod. Az eredmény 1,5.', show: lev('λ', `${KOB('3,375')} = 1,5`) },
+      { say: 'A nagy váza tehát másfélszer olyan magas: 18 centi.', show: [lev('magasság', '12 · 1,5', '', { uj: true }), valasz('<b>18 cm</b>')] },
+      { say: 'És mennyivel több máz kell rá kívül? A felületek aránya 1,5 a négyzeten, az 2,25. Kétszer és negyedszer annyi.', show: sor('amber', '•', `felület: ${N('1,5')} = 2,25-szoros`) },
       { say: 'Az út tehát mindig a hossz arányán át vezet: térfogatból köbgyökkel vissza a hosszra, onnan négyzettel a felszínre.', show: telj(jegyzet(`térfogatarány  ⟶  ∛  ⟶  λ  ⟶  ${N('λ')}  ⟶  felszínarány`)) },
     ] },
-    // 14
+    // 15
     { kicker: 'Átöntés', title: 'Beolvasztás: a térfogat megmarad', steps: [
       { say: 'Beolvasztasz 8 darab 3 centi sugarú golyót, és egyetlen nagy golyót öntesz belőlük. Mekkora lesz a sugara?',
         show: [T.TR('b', F14, 'nyolc kis golyó, mellette egy nagy', 600), cs('b', { mutat: ['n'] }), sor('blue', '1', 'a térfogat megmarad: 8-szoros')] },
-      { say: 'Minden gömb hasonló minden gömbhöz. A térfogat 8-szoros, ezért a sugár köbgyök 8-szoros, vagyis kétszeres. A nagy golyó sugara 6 centi.', show: sor('purple', '2', 'λ = ∛8 = 2   ⟶   R = 6 cm') },
-      { say: 'A felszín viszont nem marad meg! A nagy golyóé négyszerese egy kicsiének, de előtte nyolc kicsi volt. Tehát a fele lett.', show: sor('amber', '3', 'felszín: 8 helyett 4 kis golyónyi') },
-      { say: 'Most a nagy golyóból öntsünk egy 4 centi sugarú hengert! A gömb térfogata 288 pi, a hengeré 16 pi szor m.', show: telj(sor('blue', '4', '288π = 16π · m')) },
-      { say: 'A pi kiesik, 288 osztva 16-tal az 18. A henger 18 centi magas lesz.', show: telj(valasz('m = 288 : 16 = <b>18 cm</b>')) },
+      { say: 'Minden gömb hasonló minden gömbhöz. A térfogat 8-szoros, ezért a sugár köbgyök 8-szoros, vagyis kétszeres. A nagy golyó sugara 6 centi.', show: [lev(K('λ'), '8', '∛'), lev('λ', '2'), lev('R', '2 · 3 = 6 cm')] },
+      { say: 'A felszín viszont nem marad meg! A nagy golyóé négyszerese egy kicsiének, de előtte nyolc kicsi volt. Tehát a fele lett.', show: sor('amber', '2', 'felszín: 8 helyett 4 kis golyónyi') },
+      { say: 'Most a nagy golyóból öntsünk egy 4 centi sugarú hengert! A gömb térfogata 288 pi, a hengeré 16 pi szor m.', show: lev('16π · m', '288π', ': 16π', { uj: true }) },
+      { say: 'Osztunk 16 pivel. A pi kiesik, 288 osztva 16-tal az 18. A henger 18 centi magas lesz.', show: [lev('m', '288 : 16'), valasz('m = <b>18 cm</b>')] },
     ] },
-    // 15
+    // 16
     { kicker: 'Átöntés', title: 'Golyó a vízben', steps: [
       { say: 'Egy 6 centi sugarú hengeres edényben 7 centi magasan áll a víz. Beleteszel egy 3 centi sugarú acélgolyót. Mennyivel emelkedik a víz?',
         show: [T.TR('w', F15, 'hengeres edény 7 cm magas vízzel', 420), cs('w', { mutat: ['v'] }), sor('amber', '💡', 'a golyó a saját térfogatát szorítja ki')] },
-      { say: 'A golyó térfogata négyharmadszor 27 pi, vagyis 36 pi. Ennyi víz kerül feljebb.', show: sor('blue', '1', `golyó: ${tort(4, 3)} · ${K(3)} · π = 36π`) },
-      { say: 'Ez a víz egy 6 centi sugarú, x magasságú hengert tölt meg: 36 pi x.', show: sor('blue', '2', `${N(6)} · π · x = 36π`) },
-      { say: 'Ebből x egyenlő 1: pontosan 1 centit emelkedik. A golyó 6 centi magas, a víz el is lepi.', show: valasz('x = <b>1 cm</b>') },
-      { say: 'És mennyi a golyó tömege, ha egy köbcentiméter acél 7,8 gramm? Tömeg egyenlő sűrűség szor térfogat: 7,8-szor 36 pi, körülbelül 882 gramm.', show: telj(sor('purple', '3', 'tömeg = sűrűség · térfogat = 7,8 · 36π ≈ 882 g')) },
+      { say: 'A golyó térfogata négyharmadszor 27 pi, vagyis 36 pi. Ennyi víz kerül feljebb.', show: lev('V<sub>golyó</sub>', `${tort(4, 3)} · ${K(3)} · π = 36π`) },
+      { say: 'Ez a víz egy 6 centi sugarú, x magasságú hengert tölt meg: 36 pi x.', show: [lev(`${N(6)} · π · x`, '36π', '', { uj: true }), lev('36π · x', '36π', ': 36π')] },
+      { say: 'Osztunk 36 pivel, és x egyenlő 1: pontosan 1 centit emelkedik. A golyó 6 centi magas, a víz el is lepi.', show: valasz('x = <b>1 cm</b>') },
+      { say: 'És mennyi a golyó tömege, ha egy köbcentiméter acél 7,8 gramm? Tömeg egyenlő sűrűség szor térfogat: 7,8-szor 36 pi, körülbelül 882 gramm.', show: [lev('tömeg', '7,8 · 36π', 'sűrűség · térfogat', { uj: true }), lev('', '882 g', '', { jel: '≈' })] },
       { say: 'Figyelj a mértékegységre! Ha a sűrűség gramm per köbcentiméter, akkor a térfogat köbcentiméterben kell.', show: telj(jegyzet('g/cm³ mellé cm³ kell. Ha mm-ben vagy dm-ben adták meg az adatot, előbb válts át!')) },
     ] },
-    // 16
+    // 17
     { kicker: 'Tipikus hibák', title: 'Igaz vagy hamis?', steps: [
       { say: 'Nézzünk négy állítást! Döntsd el magadban, mielőtt kimondom! Az első: ha egy gömb sugara háromszoros, a térfogata kilencszeres. Hamis. A felszíne kilencszeres, a térfogata 27-szeres.',
         show: hamis(`3-szoros sugár ⟶ 9-szeres térfogat   (felszín: 9, térfogat: ${K(3)} = 27)`) },
@@ -233,20 +239,20 @@ module.exports = {
       { say: 'A negyedik: ha egy hengerre ráillesztesz egy félgömböt, a felszíneket összeadod. Hamis, mert a közös körlapokat ki kell hagyni.', show: hamis('Összeillesztésnél a felszínek összeadódnak.   (a közös lap belül van)') },
       { say: 'Ha mind a négyet tudtad, a legtipikusabb hibákat már biztosan elkerülöd.', show: jegyzet('Három kérdés: sugár vagy átmérő? nyitott vagy zárt? négyzet vagy köb?') },
     ] },
-    // 17
+    // 18
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
       { say: 'Most te jössz! Egy gyógyszerkapszula hengeres része 12 milliméter hosszú, a sugara 4 milliméter, és mindkét végén egy félgömb van. Mekkora a térfogata és a felszíne? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [T.TR('k', F17, 'kapszula: 12 mm hosszú henger, két végén 4 mm sugarú félgömb', 380), { t: 'feladat', n: 0, szint: 2, html: 'Egy kapszula 12 mm hosszú, 4 mm sugarú hengerből és a két végén egy-egy félgömbből áll.\nMekkora a térfogata és a felszíne?' }, telj(SZUNET().show)] },
     ] },
-    // 18
+    // 19
     { kicker: 'Gyakorlás', title: 'Megoldás: a kapszula', steps: [
       { say: 'A trükk: a két félgömb együtt egy teljes gömb. Így csak egy hengert és egy gömböt kell számolnod.', show: [T.TR('k', F17, 'kapszula', 380), sor('amber', '💡', 'két félgömb = egy gömb')] },
-      { say: 'A henger térfogata 16-szor 12 pi, az 192 pi. A gömbé négyharmadszor 64 pi. Együtt körülbelül 871 köbmilliméter.', show: sor('blue', '1', `V = 192π + ${tort(4, 3)} · 64π ≈ 871,3 mm³`) },
-      { say: 'A felszín: a henger palástja 2-szer 4-szer 12 pi, az 96 pi. A gömb felszíne 4-szer 16 pi, az 64 pi.', show: sor('purple', '2', 'palást: 96π,   gömb: 64π') },
-      { say: 'A felszín tehát 160 pi, körülbelül 502,7 négyzetmilliméter. Körlap sehol nincs, mert mindkettő belül van.', show: valasz('A = 160π ≈ <b>502,7 mm²</b>') },
+      { say: 'A henger térfogata 16-szor 12 pi, az 192 pi. A gömbé négyharmadszor 64 pi. Együtt körülbelül 871 köbmilliméter.', show: [lev('V', 'henger + gömb'), lev('', `${N(4)}π · 12 + ${tort(4, 3)} · ${K(4)}π`), lev('', `192π + ${tort(4, 3)} · 64π`), lev('', '<b>871,3 mm³</b>', '', { jel: '≈' })] },
+      { say: 'A felszín: a henger palástja 2-szer 4-szer 12 pi, az 96 pi. A gömb felszíne 4-szer 16 pi, az 64 pi.', show: [lev('palást', '2 · 4π · 12 = 96π', '2rπ · m', { uj: true }), lev('gömb', `4 · ${N(4)}π = 64π`, `4${N('r')}π`)] },
+      { say: 'A felszín tehát 160 pi, körülbelül 502,7 négyzetmilliméter. Körlap sehol nincs, mert mindkettő belül van.', show: [lev('A', '96π + 64π = 160π'), valasz('A ≈ <b>502,7 mm²</b>')] },
       { say: 'Ha neked 603 körüli jött ki, akkor a két belső körlapot is hozzáadtad.', show: jegyzet('603 mm²? A két belső körlap nem kell!') },
     ] },
-    // 19
+    // 20
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! A gömb felszíne 4 r négyzet pi, a térfogata négyharmad r köb pi.', show: sor('blue', '1', `gömb:  A = 4${N('r')}π,   V = ${tort(4, 3)}${K('r')}π`) },
       { say: 'A tömör félgömb felszíne 3 r négyzet pi, mert a körlap is számít.', show: sor('amber', '2', `tömör félgömb:  A = 3${N('r')}π,   V = ${tort(2, 3)}${K('r')}π`) },

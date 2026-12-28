@@ -1,15 +1,17 @@
 // Érettségi · 8. Függvények · 8.1 A függvény fogalma, értelmezési tartomány, értékkészlet · TANANYAG (középszint)
 // Forrás: skillup-academy/src/components/math/graduation/topics/08-fuggvenyek/01-fuggveny-fogalma (theory.tsx, examples.tsx)
-// Párja: ../feladatmegoldas. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 18.
+// Párja: ../feladatmegoldas. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 21.
 // Grafikonok: a közös ../../grafikon.js (G.koord); a nyíldiagram és a tengelyre vetítés: ../abrak81.js.
 // Az 1.2 feladatmegoldó értelmezési tartomány példáit (√(x − 2), 1 : (x + 3), √(6 − 2x), √(x + 1) : (x − 4)) nem ismétli.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, fej, tabla, tort, cs, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, fej, tabla, tort, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const G = require('../../grafikon');
 const K = require('../abrak81');
 
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
+const XI = (i) => `x<sub>${i}</sub>`;
+const rel = (bal, jel, jobb, muv, o) => lev(bal, jobb, muv, { jel, ...o });   // levezetéssor más relációval: ≥, ≤, &lt;, &gt;, ≠
 const D = 'D<sub>f</sub>', R = 'R<sub>f</sub>';
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const GR = (id, svg, leiras, w) => ({ ...A.abra(id, svg, leiras), bal: true, w: w || 660 });
@@ -139,18 +141,26 @@ module.exports = {
       { say: 'Ha csak egy számot kell kivenni, így írjuk: a valós számok, a 2 kivételével.', show: sor('amber', '4', 'ℝ \\ {2}   =   ]−∞; 2[ ∪ ]2; ∞[') },
     ] },
     // 8
-    { kicker: 'Számolás', title: 'Helyettesítési érték: két irány', steps: [
-      { say: 'Legyen f x egyenlő x négyzet mínusz 3x. Mit rendel a függvény a mínusz 2-höz? Ez a helyettesítési érték: x helyére mínusz 2-t írunk, zárójelben!',
-        show: sor('blue', '1', `f(x) = ${N('x')} − 3x:      f(−2) = ${N('(−2)')} − 3 · (−2) = 4 + 6 = <b>10</b>`) },
+    { kicker: 'Számolás', title: 'Helyettesítési érték', steps: [
+      { say: 'Legyen f x egyenlő x négyzet mínusz 3x. Mit rendel a függvény a mínusz 2-höz? Ez a helyettesítési érték. Az x helyére mínusz 2-t írunk, zárójelben: mínusz 2 a négyzeten, mínusz 3-szor mínusz 2.', show: [sor('blue', 'f', `f(x) = ${N('x')} − 3x      f(−2) = ?`), lev('f(−2)', `${N('(−2)')} − 3 · (−2)`, 'szorzás')] },
+      { say: 'Mínusz 2 a négyzeten az 4. Mínusz 3-szor mínusz 2 az plusz 6. Összesen 10.', show: [lev('', '4 + 6', 'összevonás'), lev('', '<b>10</b>')] },
       { say: 'A mínusz 2 a hely, az x tengelyen. A 10 az érték, az y tengelyen.', show: sor('indigo', '💡', '−2: a <b>hely</b> (x tengely)      10: az <b>érték</b> (y tengely)') },
-      { say: 'A fordított kérdés: melyik x-hez rendeli a 4-et? Ez egy egyenlet: x négyzet mínusz 3x egyenlő 4.', show: sor('purple', '2', `f(x) = 4:   ${N('x')} − 3x − 4 = 0   ⟶   (x − 4)(x + 1) = 0   ⟶   x = 4  vagy  x = −1`) },
-      { say: 'Ellenőrzés: 16 mínusz 12, az 4. És 1 plusz 3, az is 4. Két hely is van, ahol a függvény értéke 4.', show: ELL('f(4) = 16 − 12 = 4 ✓      f(−1) = 1 + 3 = 4 ✓') },
-      { say: 'Ugyanez kell ahhoz, hogy egy pont rajta van-e a grafikonon. A P pont mínusz 2; 10. Az f mínusz 2 éppen 10, tehát rajta van. A Q 1; 2 nincs rajta, mert f 1 mínusz 2.',
-        show: sor('green', '3', 'P(−2; 10): f(−2) = 10 ⟶ rajta van ✓      Q(1; 2): f(1) = −2 ≠ 2 ⟶ nincs rajta ✗') },
-      { say: 'Negatív számnál mindig tegyél zárójelet! Az f x egyenlő mínusz x négyzet plusz 2x-nél f mínusz 3 nem 9 mínusz 6, hanem mínusz 9 mínusz 6, vagyis mínusz 15.',
-        show: jegyzet(`g(x) = −${N('x')} + 2x:   g(−3) = −${N('(−3)')} + 2 · (−3) = −9 − 6 = −15`) },
     ] },
     // 9
+    { kicker: 'Számolás', title: 'Fordítva: hol lesz az érték 4?', steps: [
+      { say: 'A fordított kérdés: melyik x-hez rendeli a függvény a 4-et? Ez egy egyenlet: x négyzet mínusz 3x egyenlő 4. Kivonok 4-et: x négyzet mínusz 3x mínusz 4 egyenlő nulla.', show: [sor('blue', 'f', `f(x) = ${N('x')} − 3x      f(x) = 4,   x = ?`), lev(`${N('x')} − 3x`, '4', '− 4'), lev(`${N('x')} − 3x − 4`, '0')] },
+      { say: 'Megoldóképlet: 3 plusz-mínusz gyök alatt 9 plusz 16, per 2. A gyök alatt 25, a gyöke 5.', show: [lev('x<sub>1,2</sub>', tort('3 ± √(9 + 16)', '2')), lev('x<sub>1,2</sub>', tort('3 ± 5', '2'))] },
+      { say: 'A plusz ággal 8 per 2, az 4. A mínusz ággal mínusz 2 per 2, az mínusz 1.', show: [lev(XI(1), '4'), lev(XI(2), '−1')] },
+      { say: 'Ellenőrzés: 16 mínusz 12, az 4. És 1 plusz 3, az is 4. Két hely is van, ahol a függvény értéke 4.', show: ELL('f(4) = 16 − 12 = 4 ✓      f(−1) = 1 + 3 = 4 ✓') },
+    ] },
+    // 10
+    { kicker: 'Számolás', title: 'Rajta van a pont a grafikonon?', steps: [
+      { say: 'Behelyettesítés kell ahhoz is, hogy egy pont rajta van-e a grafikonon. Maradunk az x négyzet mínusz 3x függvénynél. A P pont mínusz 2; 10. Az f mínusz 2 éppen 10, tehát rajta van.', show: [sor('blue', 'f', `f(x) = ${N('x')} − 3x`), sor('green', '✓', 'P(−2; 10):   f(−2) = 10   ⟶   rajta van')] },
+      { say: 'A Q pont 1; 2. Az f 1 az 1 mínusz 3, vagyis mínusz 2. Ez nem 2, tehát a Q nincs rajta.', show: sor('red', '✗', 'Q(1; 2):   f(1) = 1 − 3 = −2 ≠ 2   ⟶   nincs rajta') },
+      { say: 'És egy fontos tanács: negatív számnál mindig tegyél zárójelet! Legyen g x egyenlő mínusz x négyzet plusz 2x. A g mínusz 3: mínusz, mínusz 3 a négyzeten, plusz 2-szer mínusz 3.', show: [sor('purple', 'g', `g(x) = −${N('x')} + 2x      g(−3) = ?`), lev('g(−3)', `−${N('(−3)')} + 2 · (−3)`, 'szorzás')] },
+      { say: 'Előbb a négyzet: 9, és előtte ott marad a mínusz. Tehát nem 9 mínusz 6, hanem mínusz 9 mínusz 6, vagyis mínusz 15.', show: [lev('', '−9 − 6', 'összevonás'), lev('', '<b>−15</b>')] },
+    ] },
+    // 11
     { kicker: 'Megadás', title: 'A függvény négy arca', steps: [
       { say: 'Egy függvényt többféleképpen adhatunk meg. Az első a képlet, vagyis a hozzárendelési szabály: f x egyenlő 2x mínusz 1.',
         show: [GR('g', MOD, 'az y = 2x − 1 egyenes', 580), sor('blue', '1', 'képlet:   f(x) = 2x − 1')] },
@@ -159,7 +169,7 @@ module.exports = {
       { say: 'A negyedik a szöveg: minden számhoz a kétszeresénél 1-gyel kisebb számot rendeljük.', show: sor('purple', '4', 'szöveg:   „a kétszeresénél 1-gyel kisebb szám”') },
       { say: 'A feladat sokszor az, hogy egyikből a másikba válts: szövegből képletet írj, vagy képletből grafikont rajzolj.', show: jegyzet('Gyakori feladat: szöveg ⟶ képlet, képlet ⟶ táblázat ⟶ grafikon') },
     ] },
-    // 10
+    // 12
     { kicker: 'Megadás', title: 'Szakaszosan megadott függvény', steps: [
       { say: 'Néha a függvény képlete attól függ, hol jársz. Ha x negatív, akkor 2x plusz 3, ha x legalább 0, akkor x négyzet mínusz 1.',
         show: [GR('s', SZAK, 'szakaszosan megadott függvény grafikonja', 580), sor('blue', 'f', `f(x) = 2x + 3,  ha x &lt; 0;      f(x) = ${N('x')} − 1,  ha x ≥ 0`)] },
@@ -169,7 +179,7 @@ module.exports = {
       { say: 'A 2 pozitív, a második ág kell: 4 mínusz 1, az 3.', show: [cs('s', { mutat: ['q2'] }), sor('green', '2', `f(2):  2 ≥ 0 ⟶ ${N('2')} − 1 = 3`)] },
       { say: 'Ilyen a valóságban a parkolási díj, a postaköltség vagy az adósávok.', show: jegyzet('Szakaszos függvény a valóságban: parkolási díj, postaköltség, adósávok') },
     ] },
-    // 11
+    // 13
     { kicker: 'Grafikon', title: 'A függőleges egyenes próbája', steps: [
       { say: 'Egy függvény grafikonja azoknak a pontoknak a halmaza, amelyeknek az első koordinátája x, a második f x. Mivel minden x-hez egyetlen érték tartozik, nem lehet két pont egymás fölött.',
         show: [GR('p', PROBA, 'parabola és kör, függőleges egyenessel', 580), kiemelt('blue', 'Függőleges egyenes próbája', 'Függvény grafikonja, ha <b>minden</b> függőleges egyenes <b>legfeljebb egy</b> pontban metszi.')] },
@@ -179,7 +189,7 @@ module.exports = {
       { say: 'Itt az egyenes két pontban metszi a kört: egy x-hez két y tartozna. A kör nem függvény grafikonja.', show: [cs('p', { mozgat: { v: [4.5 * EGYS, 0] }, mutat: ['pk+pk2'] }), sor('red', '✗', 'kör: <b>2</b> metszéspont ⟶ nem függvény')] },
       { say: 'Ha egy függőleges egyenes nem metszi a görbét, az nem baj: az a szám egyszerűen nincs benne az értelmezési tartományban.', show: jegyzet('0 metszéspont nem baj: az az x nem eleme az értelmezési tartománynak.') },
     ] },
-    // 12
+    // 14
     { kicker: 'Grafikon', title: 'Értelmezési tartomány és értékkészlet a grafikonról', steps: [
       { say: 'Itt egy függvény grafikonja. A bal végén teli pont, a jobb végén üres karika.', show: [GR('l', LEOLV, 'töröttvonal grafikon teli és üres végponttal', 660), cs('l', { mutat: ['f', 'k1+k2'] })] },
       { say: 'Az értelmezési tartományt az x tengelyről olvasod le: képzeld el, hogy felülről rávilágítasz, és nézd az árnyékot.', show: cs('l', { mutat: ['vx+vx2', 'dx'] }) },
@@ -188,7 +198,7 @@ module.exports = {
       { say: 'Vigyázz: az 1-et a jobb végén nem veszi fel, de a bal végén igen, a teli pontban! Ezért az 1 benne van az értékkészletben.', show: jegyzet('Az üres karikánál kimaradó érték is benne lehet az értékkészletben, ha a görbe máshol felveszi!') },
       { say: 'Ne cseréld fel a két tengelyt! Értelmezési tartomány: vízszintes tengely. Értékkészlet: függőleges tengely.', show: eredmeny('Értelmezési tartomány ⟷ x tengely      Értékkészlet ⟷ y tengely') },
     ] },
-    // 13
+    // 15
     { kicker: 'Grafikon', title: 'Függvényérték és egyenlet a grafikonról', steps: [
       { say: 'Ugyanerről a grafikonról a függvényértéket is leolvashatod. Mennyi f mínusz 1? Az x tengelyen a mínusz 1-hez megyek, onnan a grafikonig.',
         show: [GR('l2', LEOLV, 'töröttvonal grafikon', 660), cs('l2', { mutat: ['f', 'k1+k2', 'p1'] }), sor('blue', '1', 'f(−1) = −2      f(2) = 3')] },
@@ -197,7 +207,7 @@ module.exports = {
       { say: 'És hol lesz az értéke mínusz 3? A mínusz 3-as magasságban húzott egyenes sehol sem metszi a grafikont, tehát ilyen x nincs. A mínusz 3 nincs az értékkészletben.', show: sor('red', '3', `f(x) = −3:  nincs metszéspont ⟶ −3 ∉ ${R}`) },
       { say: 'Az f x egyenlő c egyenletnek tehát pontosan akkor van megoldása, ha a c benne van az értékkészletben.', show: jegyzet(`f(x) = c megoldható   ⟺   c ∈ ${R}`) },
     ] },
-    // 14
+    // 16
     { kicker: 'Kikötések', title: 'A legbővebb értelmezési tartomány', steps: [
       { say: 'Ha csak a képletet adják meg, a legbővebb értelmezési tartományt keressük: azokat a valós számokat, amelyekre a képlet minden művelete elvégezhető.',
         show: kiemelt('blue', 'Legbővebb értelmezési tartomány', 'Azok a valós számok, amelyekre a képlet <b>minden</b> művelete elvégezhető.') },
@@ -207,27 +217,30 @@ module.exports = {
       { say: 'A tangensnél is van kikötés, azt a trigonometriánál nézzük meg.', show: sor('indigo', '4', 'tangens: a trigonometria témakörében') },
       { say: 'Ha a képletben csak összeadás, kivonás, szorzás, abszolút érték vagy köbgyök van, nincs kikötés: az értelmezési tartomány a valós számok halmaza.', show: jegyzet(`Polinom, |x|, köbgyök, 2<sup>x</sup>: nincs kikötés, ${D} = ℝ`) },
     ] },
-    // 15
+    // 17
     { kicker: 'Kikötések', title: 'Kikötések a gyakorlatban', steps: [
-      { say: 'Nézzük meg a gyakorlatban! Gyök alatt 2x mínusz 6. A gyök alatt legalább 0 kell: 2x legalább 6, x legalább 3.',
-        show: sor('blue', '1', 'f(x) = √(2x − 6):      2x − 6 ≥ 0  ⟶  x ≥ 3      ' + `${D} = [3; ∞[`) },
-      { say: 'Ha a gyök a nevezőben van, a nulla sem jó, hiszen nullával nem oszthatunk. Ilyenkor a gyök alatt szigorúan pozitív kell.',
-        show: sor('purple', '2', `g(x) = ${tort('1', '√(x − 3)')}:      x − 3 &gt; 0  ⟶  x &gt; 3      ` + 'D<sub>g</sub> = ]3; ∞[') },
-      { say: 'Logaritmus: 8 mínusz 2x pozitív, tehát x kisebb 4-nél.', show: sor('green', '3', 'h(x) = lg(8 − 2x):      8 − 2x &gt; 0  ⟶  x &lt; 4      D<sub>h</sub> = ]−∞; 4[') },
-      { say: 'Végül egy csapda. Az x négyzet mínusz 4 per x mínusz 2 egyszerűsítve x plusz 2. Mégis ki kell venni a 2-t, mert az eredeti törtben ott nulla lenne a nevező!',
-        show: sor('red', '4', `k(x) = ${tort(`${N('x')} − 4`, 'x − 2')}:      x − 2 ≠ 0  ⟶  x ≠ 2      D<sub>k</sub> = ℝ \\ {2}`) },
+      { say: 'Nézzük meg a gyakorlatban! Gyök alatt 2x mínusz 6. A gyök alatt legalább 0 kell: 2x mínusz 6 nagyobb vagy egyenlő, mint 0.', show: [sor('blue', '1', 'f(x) = √(2x − 6)'), rel('2x − 6', '≥', '0', '+ 6')] },
+      { say: 'Hozzáadok 6-ot: 2x legalább 6. Osztok 2-vel: x legalább 3. Az értelmezési tartomány 3-tól végtelenig tart, és a 3 is benne van.', show: [rel('2x', '≥', '6', ': 2'), rel('x', '≥', '3', `tehát  ${D} = [3; ∞[`)] },
+      { say: 'Ha a gyök a nevezőben van, a nulla sem jó, hiszen nullával nem oszthatunk. Ilyenkor a gyök alatt szigorúan pozitív kell: x mínusz 3 nagyobb, mint 0.', show: [sor('purple', '2', `g(x) = ${tort('1', '√(x − 3)')}`), rel('x − 3', '&gt;', '0', '+ 3')] },
+      { say: 'Hozzáadok 3-at: x nagyobb 3-nál. A 3 itt már nincs benne.', show: rel('x', '&gt;', '3', 'tehát  D<sub>g</sub> = ]3; ∞[') },
+    ] },
+    // 18
+    { kicker: 'Kikötések', title: 'Kikötések: logaritmus és tört', steps: [
+      { say: 'Logaritmus következik: a 8 mínusz 2x legyen pozitív.', show: [sor('green', '3', 'h(x) = lg(8 − 2x)'), rel('8 − 2x', '&gt;', '0', '+ 2x')] },
+      { say: 'Hozzáadok 2x-et: 8 nagyobb, mint 2x. Osztok 2-vel: 4 nagyobb, mint x, vagyis x kisebb 4-nél.', show: [rel('8', '&gt;', '2x', ': 2'), rel('4', '&gt;', 'x', 'tehát  D<sub>h</sub> = ]−∞; 4[')] },
+      { say: 'Végül egy csapda. Az x négyzet mínusz 4 per x mínusz 2 egyszerűsítve x plusz 2. Mégis ki kell venni a 2-t, mert az eredeti törtben ott nulla lenne a nevező! x mínusz 2 nem lehet nulla, hozzáadok 2-t: x nem lehet 2.', show: [sor('red', '4', `k(x) = ${tort(`${N('x')} − 4`, 'x − 2')}`), rel('x − 2', '≠', '0', '+ 2'), rel('x', '≠', '2', 'tehát  D<sub>k</sub> = ℝ \\ {2}')] },
       { say: 'A kikötést mindig az eredeti képletből írd fel, még az egyszerűsítés előtt!', show: eredmeny('A kikötést mindig az <b>eredeti</b> képletből írd fel!') },
     ] },
-    // 16
+    // 19
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Add meg a három függvény legbővebb értelmezési tartományát! Állítsd meg a videót, és próbáld meg!',
-        show: [telj({ t: 'feladat', n: 0, szint: 2, html: `Add meg a legbővebb értelmezési tartományt!\na)  f(x) = ${tort('5', '√(4 − x)')}          b)  g(x) = ∛(x − 5) + lg(x + 2)          c)  h(x) = ${tort('1', `${N('x')} + 4`)}` }), telj(SZUNET().show)], pause: 5 },
-      { say: 'Az a) részben a gyök a nevezőben van, ezért 4 mínusz x szigorúan pozitív: x kisebb 4-nél.', show: sor('blue', 'a', '4 − x &gt; 0  ⟶  x &lt; 4      ' + `${D} = ]−∞; 4[`) },
-      { say: 'A b) részben a köbgyök nem ad kikötést, negatív számnak is van köbgyöke. Csak a logaritmus számít: x plusz 2 pozitív.', show: sor('green', 'b', 'köbgyök: nincs kikötés;   x + 2 &gt; 0  ⟶  D<sub>g</sub> = ]−2; ∞[') },
+      { say: 'Most te jössz! Add meg a három függvény legbővebb értelmezési tartományát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
+        show: [telj({ t: 'feladat', n: 0, szint: 2, html: `Add meg a legbővebb értelmezési tartományt!\na)  f(x) = ${tort('5', '√(4 − x)')}          b)  g(x) = ∛(x − 5) + lg(x + 2)          c)  h(x) = ${tort('1', `${N('x')} + 4`)}` }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
+      { say: 'Az a) részben a gyök a nevezőben van, ezért 4 mínusz x szigorúan pozitív. Hozzáadok x-et: 4 nagyobb, mint x, vagyis x kisebb 4-nél.', show: [rel('4 − x', '&gt;', '0', '+ x          (a) rész)'), rel('4', '&gt;', 'x', `tehát  ${D} = ]−∞; 4[`)] },
+      { say: 'A b) részben a köbgyök nem ad kikötést, negatív számnak is van köbgyöke. Csak a logaritmus számít: x plusz 2 pozitív. Kivonok 2-t: x nagyobb mínusz 2-nél.', show: [rel('x + 2', '&gt;', '0', '− 2          (b) rész, köbgyök: nincs kikötés)', { uj: true }), rel('x', '&gt;', '−2', 'tehát  D<sub>g</sub> = ]−2; ∞[')] },
       { say: 'A c) részben a nevező x négyzet plusz 4. Ez legalább 4, sosem nulla. Nincs kikötés!', show: sor('purple', 'c', `${N('x')} + 4 ≥ 4 &gt; 0   ⟶   D<sub>h</sub> = ℝ`) },
       { say: 'Ha a c) részben x egyenlő plusz-mínusz 2-t zártál ki, a mínusz 4-gyel kevertél: x négyzet plusz 4 sosem nulla.', show: jegyzet(`${N('x')} + 4 ≠ ${N('x')} − 4:  az összeg sosem nulla!`) },
     ] },
-    // 17
+    // 20
     { kicker: 'Csapdák', title: 'Tipikus hibák', steps: [
       { say: 'Öt hiba, amit kerülj el! Az első: azt hinni, hogy két x-hez nem tartozhat ugyanaz az y. De igen, az x négyzetnél a 2 és a mínusz 2 képe is 4.', show: sor('red', '1', `két x-hez ugyanaz az y: <b>szabad</b>  (${N('2')} = ${N('(−2)')} = 4)`) },
       { say: 'A második: felcseréled a tengelyeket. Az értelmezési tartomány az x tengelyen van.', show: sor('red', '2', 'értelmezési tartomány: x tengely;   értékkészlet: y tengely') },
@@ -235,7 +248,7 @@ module.exports = {
       { say: 'A negyedik: az egyszerűsítés után írod fel a kikötést, és elveszítesz egy kizárt számot.', show: sor('red', '4', 'kikötés az <b>eredeti</b> képletből, egyszerűsítés előtt') },
       { say: 'Az ötödik: a logaritmusnál megengeded a nullát. A logaritmus mögött szigorúan pozitív szám áll.', show: sor('red', '5', 'lg A ⟶ A &gt; 0,   nem ≥ 0') },
     ] },
-    // 18
+    // 21
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! A függvény minden elemhez pontosan egy értéket rendel. Grafikonon ezt a függőleges egyenes próbája mutatja.', show: sor('blue', '1', 'függvény: minden x-hez <b>pontosan egy</b> y   –   függőleges egyenes próbája') },
       { say: 'Az értelmezési tartomány az x tengelyre, az értékkészlet az y tengelyre eső vetület. Teli pont: zárt végpont, üres karika: nyílt.', show: sor('purple', '2', `${D}: x tengely,  ${R}: y tengely;   teli ⟶ [ ],  üres ⟶ ] [`) },

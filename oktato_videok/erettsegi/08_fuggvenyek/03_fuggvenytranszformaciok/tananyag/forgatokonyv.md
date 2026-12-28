@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–17. dia)
+3. **A lecke** (02–18. dia)
 
 ---
 
@@ -144,8 +144,8 @@ Nézzük a 2 az x-ediken függvényt! A görbe a 0; 1 ponton megy át, és balra
 És itt a videó eleji kérdés! Ha a parabolát 3-mal jobbra toljuk, miért x mínusz 3 a négyzeten lesz a képlet?
 <sub>🖥️ képernyőn: [ábra: az x négyzet parabolája szaggatottan, a 3-mal jobbra és a 3-mal balra tolt parabola] | jobbra 3-mal:   (x − 3)2  és nem  (x + 3)2?</sub>
 
-▸ Kérdezd meg: hol lesz a csúcs? Az x négyzet ott a legkisebb, ahol a négyzetre emelt szám nulla. Az x mínusz 3 a négyzeten akkor nulla, ha x egyenlő 3.
-<sub>🖥️ képernyőn: (x − 3)2 = 0   ⟺   x − 3 = 0   ⟺   x = 3</sub>
+▸ Kérdezd meg: hol lesz a csúcs? Az x négyzet ott a legkisebb, ahol a négyzetre emelt szám nulla. Az x mínusz 3 a négyzeten akkor nulla, ha x mínusz 3 egyenlő 0. Hozzáadok 3-at: x egyenlő 3.
+<sub>🖥️ képernyőn: (x − 3)² = 0   | csak a 0 négyzete 0 | x − 3 = 0   | + 3 | x = 3</sub>
 
 ▸ A csúcs tehát az x egyenlő 3-hoz került: 3-mal jobbra.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | csúcs: (0; 0) ⟶ (3; 0),   jobbra 3-mal</sub>
@@ -168,14 +168,14 @@ Nézzük a 2 az x-ediken függvényt! A görbe a 0; 1 ponton megy át, és balra
 Hogy ne kelljen találgatni az előjellel, mindig ezt kérdezd: milyen x-re lesz nulla a zárójel belseje? Oda kerül a kiemelt pont.
 <sub>🖥️ képernyőn: [ábra: a négyzetgyök x görbéje szaggatottan, és a 4-gyel balra tolt görbe] | A kérdés: Milyen x-re lesz nulla a zárójel belseje?</sub>
 
-▸ A gyök x a 0-ból indul. A gyök alatt x plusz 4 a mínusz 4-nél nulla, tehát a görbe a mínusz 4-ből indul: 4-gyel balra tolódott.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | √(x + 4):   x + 4 = 0  ⟶  x = −4,   balra 4-gyel</sub>
+▸ A gyök x a 0-ból indul. Mitől lesz nulla a gyök alatt az x plusz 4? x plusz 4 egyenlő 0. Kivonok 4-et: x egyenlő mínusz 4. A görbe tehát a mínusz 4-ből indul: 4-gyel balra tolódott.
+<sub>🖥️ képernyőn: x + 4 = 0   | − 4 | x = −4   | balra 4-gyel | [ábra: új rész megjelenik]</sub>
 
 ▸ Egy példa még: x mínusz 5 a négyzeten. A zárójel az 5-nél nulla: a csúcs az 5; 0 pont, jobbra 5-tel.
-<sub>🖥️ képernyőn: (x − 5)2:   x = 5   ⟶   jobbra 5-tel</sub>
+<sub>🖥️ képernyőn: (x − 5)2:   nulla, ha x = 5   ⟶   jobbra 5-tel</sub>
 
 ▸ Az 1 per x mínusz 1 függvénynél a nevező az 1-nél nulla. Ott van a függőleges aszimptota: az x egyenlő 1 egyenes.
-<sub>🖥️ képernyőn: 1 / (x − 1):   x = 1   ⟶   függőleges aszimptota: x = 1</sub>
+<sub>🖥️ képernyőn: 1 / (x − 1):   függőleges aszimptota: x = 1</sub>
 
 ▸ Ellenőrzés a gyökre: a mínusz 4-et beírva gyök 0, az 0. Tényleg itt kezdődik a görbe.
 <sub>🖥️ képernyőn: Ellenőrzés: √(−4 + 4) = √0 = 0 ✓</sub>
@@ -274,28 +274,40 @@ Most egyszerre több transzformáció! Minden parabola felírható a-szor x mín
 🎙️ Hangfájl: **12**
 
 Mi van, ha a parabolát x négyzet mínusz 6x plusz 5 alakban kapod? Teljes négyzetté alakítjuk.
-<sub>🖥️ képernyőn: [ábra: az x négyzet mínusz 6x plusz 5 parabolája, csúcsa a 3; mínusz 4 pont, zérushelyei 1 és 5] | f(x) = x2 − 6x + 5</sub>
+<sub>🖥️ képernyőn: [ábra: az x négyzet mínusz 6x plusz 5 parabolája, csúcsa a 3; mínusz 4 pont, zérushelyei 1 és 5] | f(x) = x² − 6x + 5   | teljes négyzet</sub>
 
-▸ Az x négyzet mínusz 6x az x mínusz 3 a négyzetéből jön, csak abban van még egy plusz 9. Ezt levonjuk.
-<sub>🖥️ képernyőn: x2 − 6x = (x − 3)2 − 9</sub>
+▸ Az x négyzet mínusz 6x az x mínusz 3 a négyzetéből jön, csak abban van még egy plusz 9. Ezt levonjuk: x mínusz 3 a négyzeten, mínusz 9, plusz 5.
+<sub>🖥️ képernyőn: = (x − 3)² − 9 + 5   | összevonás</sub>
 
-▸ A plusz 5-tel együtt: x mínusz 3 a négyzeten mínusz 4.
-<sub>🖥️ képernyőn: f(x) = (x − 3)2 − 9 + 5 = (x − 3)2 − 4</sub>
+▸ Mínusz 9 plusz 5 az mínusz 4. Tehát f x egyenlő x mínusz 3 a négyzeten, mínusz 4.
+<sub>🖥️ képernyőn: = (x − 3)² − 4</sub>
 
 ▸ A csúcs: 3; mínusz 4. Jobbra 3, lefelé 4.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | csúcs: (3; −4),   minimum: −4</sub>
 
-▸ A zérushelyek is kijönnek: x mínusz 3 a négyzeten egyenlő 4, vagyis x mínusz 3 egyenlő plusz-mínusz 2. Az x egyenlő 1 vagy 5.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (x − 3)2 = 4  ⟶  x − 3 = ±2  ⟶  x = 1  vagy  x = 5</sub>
+---
+
+## 13. dia – Zérushelyek a csúcspontos alakból
+
+🎙️ Hangfájl: **13**
+
+A zérushelyek is kijönnek ebből az alakból. x mínusz 3 a négyzeten mínusz 4 egyenlő 0. Hozzáadok 4-et: x mínusz 3 a négyzeten egyenlő 4.
+<sub>🖥️ képernyőn: [ábra: az x négyzet mínusz 6x plusz 5 parabolája, csúcsa a 3; mínusz 4 pont, zérushelyei 1 és 5] | [ábra: új rész megjelenik] | (x − 3)² − 4 = 0   | + 4 | (x − 3)² = 4   | √   (két előjel: ±)</sub>
+
+▸ Gyököt vonok, két előjellel. Az első ág: x mínusz 3 egyenlő 2. Hozzáadok 3-at: x egyenlő 5.
+<sub>🖥️ képernyőn: x − 3 = 2   | + 3 | x1 = 5</sub>
+
+▸ A második ág: x mínusz 3 egyenlő mínusz 2. Itt is hozzáadok 3-at: x egyenlő 1.
+<sub>🖥️ képernyőn: x − 3 = −2   | + 3 | x2 = 1 | [ábra: új rész megjelenik]</sub>
 
 ▸ Ellenőrzés az eredeti alakban: f 1 egyenlő 1 mínusz 6 plusz 5, az 0. f 3 egyenlő 9 mínusz 18 plusz 5, az mínusz 4.
 <sub>🖥️ képernyőn: Ellenőrzés: f(1) = 1 − 6 + 5 = 0 ✓      f(3) = 9 − 18 + 5 = −4 ✓</sub>
 
 ---
 
-## 13. dia – Képlet a grafikonról
+## 14. dia – Képlet a grafikonról
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **14**
 
 Most fordítva: adott a grafikon, írd fel a képletét! Három lépés. Először: melyik család? Ez V alakú, tehát abszolútérték: a-szor abszolútérték x mínusz u, plusz v.
 <sub>🖥️ képernyőn: [ábra: egy V alakú grafikon, töréspontja az 1; mínusz 2 pont, és átmegy a 3; 2 ponton] | V alak   ⟶   g(x) = a|x − u| + v</sub>
@@ -303,8 +315,11 @@ Most fordítva: adott a grafikon, írd fel a képletét! Három lépés. Elősz�
 ▸ Másodszor: a töréspont adja az eltolást. A töréspont az 1; mínusz 2, tehát u egyenlő 1, v egyenlő mínusz 2.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | töréspont (1; −2)   ⟶   u = 1,   v = −2</sub>
 
-▸ Harmadszor: egy rácspont adja az a-t. A grafikon átmegy a 3; 2 ponton. Behelyettesítve: 2 egyenlő a-szor 2, mínusz 2, ebből a egyenlő 2.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (3; 2):   2 = a · |3 − 1| − 2   ⟶   a = 2</sub>
+▸ Harmadszor: egy rácspont adja az a-t. A grafikon átmegy a 3; 2 ponton. Behelyettesítek: a-szor abszolútérték 3 mínusz 1, mínusz 2, egyenlő 2. A 3 mínusz 1 az 2, tehát 2a mínusz 2 egyenlő 2.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a · |3 − 1| − 2 = 2   | (3; 2) pont | 2a − 2 = 2   | + 2</sub>
+
+▸ Hozzáadok 2-t: 2a egyenlő 4. Osztok 2-vel: a egyenlő 2.
+<sub>🖥️ képernyőn: 2a = 4   | : 2 | a = 2</sub>
 
 ▸ A függvény: g x egyenlő 2-szer abszolútérték x mínusz 1, mínusz 2.
 <sub>🖥️ képernyőn: ✓ g(x) = 2|x − 1| − 2</sub>
@@ -314,9 +329,9 @@ Most fordítva: adott a grafikon, írd fel a képletét! Három lépés. Elősz�
 
 ---
 
-## 14. dia – Minden alapfüggvénynek van egy névjegye
+## 15. dia – Minden alapfüggvénynek van egy névjegye
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
 
 Minden alapfüggvénynek van egy jellegzetes pontja vagy egyenese. Ebből olvasod le az eltolást.
 <sub>🖥️ képernyőn: A névjegy: Ebből a pontból vagy egyenesből olvasod le az (u; v) eltolást.</sub>
@@ -338,11 +353,11 @@ Minden alapfüggvénynek van egy jellegzetes pontja vagy egyenese. Ebből olvaso
 
 ---
 
-## 15. dia – Most te jössz!
+## 16. dia – Most te jössz!
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **16**
 
-Most te jössz! a) Add meg az f x egyenlő x plusz 1 a négyzeten mínusz 4 függvény csúcspontját, értékkészletét és zérushelyeit! b) A gyök x grafikonját 2-vel jobbra és 1-gyel felfelé toljuk. Mi az új képlet? Állítsd meg a videót, és próbáld meg!
+Most te jössz! a) Add meg az f x egyenlő x plusz 1 a négyzeten mínusz 4 függvény csúcspontját, értékkészletét és zérushelyeit! b) A gyök x grafikonját 2-vel jobbra és 1-gyel felfelé toljuk. Mi az új képlet? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: a)  f(x) = (x + 1)2 − 4:   csúcspont, értékkészlet, zérushelyek?
 b)  A √x grafikonját 2-vel jobbra és 1-gyel felfelé toljuk. Mi az új függvény képlete? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -350,8 +365,11 @@ b)  A √x grafikonját 2-vel jobbra és 1-gyel felfelé toljuk. Mi az új függ
 ▸ Az a) részben a zárójel a mínusz 1-nél nulla, kívül mínusz 4 áll: a csúcs a mínusz 1; mínusz 4. A parabola felfelé nyílik, az értékkészlet a mínusz 4-től végtelenig.
 <sub>🖥️ képernyőn: csúcs: (−1; −4),   értékkészlet: [−4; ∞[</sub>
 
-▸ A zérushelyek: x plusz 1 a négyzeten egyenlő 4, vagyis x plusz 1 egyenlő plusz-mínusz 2. Az x egyenlő 1 vagy mínusz 3.
-<sub>🖥️ képernyőn: (x + 1)2 = 4  ⟶  x + 1 = ±2  ⟶  x = 1  vagy  x = −3</sub>
+▸ A zérushelyeknél a függvény értéke 0: x plusz 1 a négyzeten mínusz 4 egyenlő 0. Hozzáadok 4-et: x plusz 1 a négyzeten egyenlő 4.
+<sub>🖥️ képernyőn: (x + 1)² − 4 = 0   | + 4 | (x + 1)² = 4   | √   (két előjel: ±)</sub>
+
+▸ Gyököt vonok, két előjellel: x plusz 1 egyenlő plusz-mínusz 2. Kivonok 1-et. 2 mínusz 1 az 1, mínusz 2 mínusz 1 az mínusz 3.
+<sub>🖥️ képernyőn: x + 1 = ±2   | − 1 | x = −1 ± 2   | x1 = 1,   x2 = −3</sub>
 
 ▸ Ellenőrzés: f 1 egyenlő 4 mínusz 4, az 0, és f mínusz 3 egyenlő 4 mínusz 4, az is 0.
 <sub>🖥️ képernyőn: Ellenőrzés: f(1) = 4 − 4 = 0 ✓      f(−3) = 4 − 4 = 0 ✓</sub>
@@ -361,9 +379,9 @@ b)  A √x grafikonját 2-vel jobbra és 1-gyel felfelé toljuk. Mi az új függ
 
 ---
 
-## 16. dia – Tipikus hibák
+## 17. dia – Tipikus hibák
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
 Öt hiba, amit kerülj el! Az első: az f x mínusz 3-at balra tolják. Pedig jobbra kerül, mert a zárójel a 3-nál nulla.
 <sub>🖥️ képernyőn: f(x − 3): jobbra 3-mal, nem balra</sub>
@@ -385,9 +403,9 @@ b)  A √x grafikonját 2-vel jobbra és 1-gyel felfelé toljuk. Mi az új függ
 
 ---
 
-## 17. dia – Mit vigyél magaddal?
+## 18. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **18**
 
 Foglaljuk össze! Külső művelet: függőleges, egyenesen. f x plusz c felfelé tol, c-szer f x nyújt.
 <sub>🖥️ képernyőn: külső:   f(x) + c ⟶ fel/le,      c · f(x) ⟶ nyújtás (c &lt; 0: tükrözés is)</sub>
