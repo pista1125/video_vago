@@ -277,7 +277,7 @@ module.exports = {
     ] },
     // 15
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! a) Két párhuzamos egyenes távolsága 3,5 centi. Milyen transzformáció a két tükrözés egymás után? b) Két egyenes 25 fokos szöget zár be. Mi lesz a két tükrözésből? c) Mekkora szöget zárjon be a két tengely, ha 120 fokos forgatást szeretnél? d) Lehet-e három tengelyes tükrözés eredménye eltolás? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! a) Két párhuzamos egyenes távolsága 3,5 centi. Milyen transzformáció a két tükrözés egymás után? b) Két egyenes 25 fokos szöget zár be. Mi lesz a két tükrözésből? c) Mekkora szöget zárjon be a két tengely, ha 120 fokos forgatást szeretnél? d) Lehet-e három tengelyes tükrözés eredménye eltolás? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a) Két párhuzamos tengely távolsága 3,5 cm. Mi a két tükrözés eredménye?\nb) Két tengely szöge 25°. Mi a két tükrözés eredménye?\nc) Mekkora szögű tengelyek adnak 120°-os forgatást?\nd) Lehet-e három tengelyes tükrözés eredménye eltolás?' }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a): eltolás, a tengelyekre merőlegesen, kétszer 3,5, vagyis 7 centivel.', show: sor('blue', 'a', 'eltolás a tengelyekre merőlegesen, 2 · 3,5 = <b>7 cm</b>-rel') },
       { say: 'A b): elforgatás a metszéspont körül 50 fokkal.', show: sor('green', 'b', 'elforgatás a metszéspont körül 2 · 25° = <b>50°</b>-kal') },

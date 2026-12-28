@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–16. dia)
+3. **A lecke** (02–22. dia)
 
 ---
 
@@ -54,16 +54,25 @@ Szia! István vagyok. Az előző videóban megtanultad az előjeltáblázatot é
 
 🎙️ Hangfájl: **02**
 
-Oldd meg a valós számok halmazán: 3x plusz 2 per x mínusz 1 kisebb, mint 2! Állítsd meg a videót, és próbáld meg!
+Oldd meg a valós számok halmazán: 3x plusz 2 per x mínusz 1 kisebb, mint 2! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (Gyakorló feladat): Oldd meg a valós számok halmazán!
 (3x + 2)/(x − 1) &lt; 2 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Kikötés: x nem lehet 1. Nem szorzunk be! Kivonok 2-t, és közös nevezőre hozok: a számlálóban 3x plusz 2 mínusz 2x plusz 2, az x plusz 4.
-<sub>🖥️ képernyőn: x ≠ 1:      (3x + 2 − 2(x − 1))/(x − 1) &lt; 0   ⟶   (x + 4)/(x − 1) &lt; 0</sub>
+▸ Kikötés: x nem lehet 1. Nem szorzunk be! Mindkét oldalból kivonok 2-t.
+<sub>🖥️ képernyőn: (3x + 2)/(x − 1) &lt; 2   | − 2      (x ≠ 1) | (3x + 2)/(x − 1) − 2 &lt; 0   | közös nevező</sub>
 
-▸ A tört akkor negatív, ha a számláló és a nevező ellentétes előjelű. A zérushelyek mínusz 4 és 1, és a tört a kettő között negatív.
-<sub>🖥️ képernyőn: zérushelyek: −4 és 1   ⟶   közöttük negatív   ⟶   −4 &lt; x &lt; 1</sub>
+▸ Közös nevezőre hozok: a számlálóban 3x plusz 2, mínusz 2-szer x mínusz 1. Kibontva 3x plusz 2 mínusz 2x plusz 2, az x plusz 4.
+<sub>🖥️ képernyőn: (3x + 2 − 2(x − 1))/(x − 1) &lt; 0   | összevonás | (x + 4)/(x − 1) &lt; 0</sub>
+
+---
+
+## 03. dia – 1. megoldás: a tört előjele
+
+🎙️ Hangfájl: **03**
+
+A tört akkor negatív, ha a számláló és a nevező ellentétes előjelű. A zérushelyek mínusz 4 és 1, és a tört a kettő között negatív.
+<sub>🖥️ képernyőn: (x + 4)/(x − 1) &lt; 0   | zérushelyek: −4 és 1 | a kettő között negatív:   −4 &lt; x &lt; 1</sub>
 
 ▸ Ellenőrzés az eredeti egyenlőtlenségben: a 0-nál 2 per mínusz 1, az mínusz 2, ez kisebb 2-nél. A 2-nél 8 per 1, az 8, és a 2 nincs is benne.
 <sub>🖥️ képernyőn: Ellenőrzés: x = 0 → (2)/(−1) = −2 &lt; 2 ✓      x = 2 → 8 &lt; 2 ✗ (nincs is benne)</sub>
@@ -76,30 +85,42 @@ Oldd meg a valós számok halmazán: 3x plusz 2 per x mínusz 1 kisebb, mint 2! 
 
 ---
 
-## 03. dia – Egyenlőtlenségrendszer
+## 04. dia – Egyenlőtlenségrendszer
 
-🎙️ Hangfájl: **03**
+🎙️ Hangfájl: **04**
 
-Oldd meg az egyenlőtlenségrendszert a valós számok halmazán! Az első: x négyzet mínusz 2x mínusz 15 kisebb vagy egyenlő x mínusz 2 a négyzeten. A második: 2x négyzet mínusz 9x mínusz 18 nagyobb vagy egyenlő nulla. Állítsd meg a videót, és próbáld meg!
+Oldd meg az egyenlőtlenségrendszert a valós számok halmazán! Az első: x négyzet mínusz 2x mínusz 15 kisebb vagy egyenlő x mínusz 2 a négyzeten. A második: 2x négyzet mínusz 9x mínusz 18 nagyobb vagy egyenlő nulla. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★ (2026. május · 1. a), 6 pont): Oldja meg az alábbi egyenlőtlenségrendszert a valós számok halmazán!
 x2 − 2x − 15 ≤ (x − 2)2
 2x2 − 9x − 18 ≥ 0 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az első egyenlőtlenségben kibontom a négyzetet: x négyzet mínusz 4x plusz 4. Az x négyzetek kiesnek! Marad 2x kisebb vagy egyenlő 19, vagyis x kisebb vagy egyenlő 9,5.
-<sub>🖥️ képernyőn: x2 − 2x − 15 ≤ x2 − 4x + 4   ⟶   2x ≤ 19   ⟶   x ≤ 9,5</sub>
+▸ Az első egyenlőtlenségben kibontom a négyzetet: x négyzet mínusz 4x plusz 4. Mindkét oldalból kivonok x négyzetet, az x négyzetek kiesnek! Hozzáadok 4x-et és 15-öt: 2x kisebb vagy egyenlő 19.
+<sub>🖥️ képernyőn: x² − 2x − 15 ≤ (x − 2)²   | zárójelbontás | x² − 2x − 15 ≤ x² − 4x + 4   | − x² + 4x + 15</sub>
 
-▸ A második másodfokú. A megoldóképlet: 9 plusz-mínusz gyök alatt 81 plusz 144, osztva 4-gyel. A gyök alatt 225, a gyöke 15. A gyökök: 6 és mínusz 1,5.
-<sub>🖥️ képernyőn: x = (9 ± √225) : 4 = (9 ± 15) : 4   ⟶   x₁ = −1,5,   x₂ = 6</sub>
-
-▸ A főegyüttható pozitív, a parabola felfelé nyílik, a nem negatív rész kívül van: x kisebb vagy egyenlő mínusz 1,5, vagy nagyobb vagy egyenlő 6.
-<sub>🖥️ képernyőn: a = 2 &gt; 0   ⟶   x ≤ −1,5   vagy   x ≥ 6</sub>
+▸ Osztok 2-vel: x kisebb vagy egyenlő 9,5.
+<sub>🖥️ képernyőn: 2x ≤ 19   | : 2 | x ≤ 9,5</sub>
 
 ---
 
-## 04. dia – 2. megoldás: a metszet
+## 05. dia – 2. megoldás: a második egyenlőtlenség
 
-🎙️ Hangfájl: **04**
+🎙️ Hangfájl: **05**
+
+A második másodfokú. A gyökök a megoldóképletből: 9 plusz-mínusz gyök alatt 81 plusz 144, osztva 4-gyel. A gyök alatt 225, a gyöke 15.
+<sub>🖥️ képernyőn: 2x² − 9x − 18 = 0 | x1,2 = (9 ± √(81 + 144))/(4) | x1,2 = (9 ± 15)/(4)</sub>
+
+▸ A gyökök: mínusz 6 per 4, az mínusz 1,5, és 24 per 4, az 6.
+<sub>🖥️ képernyőn: x1 = −1,5 | x2 = 6</sub>
+
+▸ A főegyüttható pozitív, a parabola felfelé nyílik, a nem negatív rész kívül van: x kisebb vagy egyenlő mínusz 1,5, vagy nagyobb vagy egyenlő 6.
+<sub>🖥️ képernyőn: a = 2 &gt; 0, ≥ 0: a gyökökön kívül:   x ≤ −1,5   vagy   x ≥ 6</sub>
+
+---
+
+## 06. dia – 2. megoldás: a metszet
+
+🎙️ Hangfájl: **06**
 
 A két megoldáshalmaz metszete a számegyenesen:
 <sub>🖥️ képernyőn: [számegyenes -3-tól 11-ig] | [ábra: ]</sub>
@@ -121,11 +142,11 @@ A két megoldáshalmaz metszete a számegyenesen:
 
 ---
 
-## 05. dia – Mikor nyereséges a termelés?
+## 07. dia – Mikor nyereséges a termelés?
 
-🎙️ Hangfájl: **05**
+🎙️ Hangfájl: **07**
 
-Egy cég x tonna lisztet állít elő naponta, x 0 és 5 között van. A napi nyereség tízezer tallérban: n egyenlő 0,8x négyzet-szer x mínusz 3-szor 1,5 mínusz x. Mutasd meg, hogy csak az 1,5 és 3 közötti x esetén nyereséges a napi termelés! Állítsd meg a videót, és próbáld meg!
+Egy cég x tonna lisztet állít elő naponta, x 0 és 5 között van. A napi nyereség tízezer tallérban: n egyenlő 0,8x négyzet-szer x mínusz 3-szor 1,5 mínusz x. Mutasd meg, hogy csak az 1,5 és 3 közötti x esetén nyereséges a napi termelés! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (2022. május · 7. b), 4 pont): Ha egy cég x tonna lisztet állít elő egy nap alatt (0 &lt; x &lt; 5), és ezt el is adja, akkor a napi nyereséget (tízezer tallérban) az
 n(x) = 0,8x2(x − 3)(1,5 − x)   képlet adja meg. (Negatív érték veszteséget jelent.)
 Mutassa meg, hogy csak 1,5 &lt; x &lt; 3 esetén nyereséges a napi termelés! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -139,9 +160,9 @@ Mutassa meg, hogy csak 1,5 &lt; x &lt; 3 esetén nyereséges a napi termelés! |
 
 ---
 
-## 06. dia – 3. megoldás: előjelvizsgálat
+## 08. dia – 3. megoldás: előjelvizsgálat
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **08**
 
 Nézzük a két tényező előjelét! Mindkettő pozitív nem lehet: akkor x nagyobb lenne 3-nál és kisebb 1,5-nél. Mindkettő negatív: x kisebb, mint 3, és nagyobb, mint 1,5. Ezzel beláttuk az állítást.
 <sub>🖥️ képernyőn: mindkettő pozitív: x &gt; 3 és x &lt; 1,5 – lehetetlen;      mindkettő negatív: 1,5 &lt; x &lt; 3 ✓</sub>
@@ -154,55 +175,73 @@ Nézzük a két tényező előjelét! Mindkettő pozitív nem lehet: akkor x nag
 
 ---
 
-## 07. dia – Valószínűség: legfeljebb 0,01
+## 09. dia – Valószínűség: legfeljebb 0,01
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **09**
 
-Egy játékban a tartományok közötti átjárók egymástól függetlenül p valószínűséggel vannak nyitva, p 0 és 1 között. Az a) részben kiderült: annak valószínűsége, hogy az A tartományból nem lehet kijutni, 1 mínusz 2p plusz p négyzet. Hogyan válasszuk meg p-t, hogy ez legfeljebb 0,01 legyen? Állítsd meg a videót, és próbáld meg!
-<sub>🖥️ képernyőn: 4. feladat ★★ (2023. október · 8. b), 3 pont): Az átjárók a többitől függetlenül p valószínűséggel vannak nyitva (0 &lt; p &lt; 1). Az E0 esemény (az A tartományból nem lehet másik tartományba eljutni) valószínűsége 1 − 2p + p2.
+Egy játékban a tartományok közötti átjárók egymástól függetlenül p valószínűséggel vannak nyitva, p 0 és 1 között. Az a) részben kiderült: annak valószínűsége, hogy az A tartományból nem lehet kijutni, 1 mínusz 2p plusz p négyzet. Hogyan válasszuk meg p-t, hogy ez legfeljebb 0,01 legyen? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
+<sub>🖥️ képernyőn: 4. feladat ★★ (2023. október · 8. b), 3 pont): Az átjárók a többitől függetlenül p valószínűséggel vannak nyitva (0 &lt; p &lt; 1). Az E0 esemény (az A tartományból nem lehet másik tartományba eljutni) valószínűsége 1&nbsp;−&nbsp;2p&nbsp;+&nbsp;p2.
 Hogyan kell megválasztani a p értékét úgy, hogy az E0 esemény valószínűsége legfeljebb 0,01 legyen? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az egyenlőtlenség: 1 mínusz 2p plusz p négyzet kisebb vagy egyenlő 0,01. Nullára rendezve: p négyzet mínusz 2p plusz 0,99 kisebb vagy egyenlő nulla.
-<sub>🖥️ képernyőn: 1 − 2p + p2 ≤ 0,01   ⟶   p2 − 2p + 0,99 ≤ 0</sub>
-
-▸ A gyökök: 2 plusz-mínusz gyök alatt 4 mínusz 3,96, osztva 2-vel. A gyök alatt 0,04, a gyöke 0,2. A gyökök: 0,9 és 1,1. A megoldás közöttük.
-<sub>🖥️ képernyőn: p = (2 ± √0,04) : 2 = (2 ± 0,2) : 2   ⟶   0,9 ≤ p ≤ 1,1</sub>
+▸ Az egyenlőtlenség: 1 mínusz 2p plusz p négyzet kisebb vagy egyenlő 0,01. Kivonok 0,01-et: p négyzet mínusz 2p plusz 0,99 kisebb vagy egyenlő nulla.
+<sub>🖥️ képernyőn: 1 − 2p + p² ≤ 0,01   | − 0,01 | p² − 2p + 0,99 ≤ 0</sub>
 
 ---
 
-## 08. dia – 4. megoldás: a valószínűség korlátja
+## 10. dia – 4. megoldás: a valószínűség korlátja
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **10**
 
-A gyökök között 0,9-től 1,1-ig kaptunk. Itt a csapda: p valószínűség, és a feladat szerint kisebb, mint 1. Ezt össze kell vetni!
+A gyökök: 2 plusz-mínusz gyök alatt 4 mínusz 3,96, osztva 2-vel. A gyök alatt 0,04, a gyöke 0,2.
+<sub>🖥️ képernyőn: p² − 2p + 0,99 = 0 | p1,2 = (2 ± √(4 − 3,96))/(2) | p1,2 = (2 ± 0,2)/(2)</sub>
+
+▸ A gyökök: 0,9 és 1,1. Felfelé nyíló parabola, kisebb vagy egyenlő nulla: a megoldás közöttük van, velük együtt.
+<sub>🖥️ képernyőn: p1 = 0,9 | p2 = 1,1 | a gyökök között:   0,9 ≤ p ≤ 1,1</sub>
+
+▸ Itt a csapda: p valószínűség, és a feladat szerint kisebb, mint 1. Ezt össze kell vetni!
 <sub>🖥️ képernyőn: ✓ 0,9 ≤ p &lt; 1</sub>
 
-▸ Gyorsabb út: az 1 mínusz 2p plusz p négyzet éppen 1 mínusz p a négyzeten. Ez legfeljebb 0,01, és az 1 mínusz p pozitív, tehát legfeljebb 0,1. Ellenőrzés: p egyenlő 0,9-nél 0,1 a négyzeten, az pont 0,01.
-<sub>🖥️ képernyőn: (1 − p)2 ≤ 0,01   ⟶   0 &lt; 1 − p ≤ 0,1 | Ellenőrzés: p = 0,9 → 0,12 = 0,01 ≤ 0,01 ✓</sub>
+---
+
+## 11. dia – 4. megoldás: egy gyorsabb út
+
+🎙️ Hangfájl: **11**
+
+Gyorsabb út: az 1 mínusz 2p plusz p négyzet éppen 1 mínusz p a négyzeten. Ez legfeljebb 0,01.
+<sub>🖥️ képernyőn: 1 − 2p + p² ≤ 0,01   | teljes négyzet | (1 − p)² ≤ 0,01   | √   (1 − p &gt; 0)</sub>
+
+▸ Az 1 mínusz p pozitív, ezért gyököt vonhatok: 1 mínusz p legfeljebb 0,1. Hozzáadok p-t, és kivonok 0,1-et: 0,9 kisebb vagy egyenlő p.
+<sub>🖥️ képernyőn: 1 − p ≤ 0,1   | + p − 0,1 | 0,9 ≤ p</sub>
+
+▸ Ellenőrzés: p egyenlő 0,9-nél 0,1 a négyzeten, az pont 0,01.
+<sub>🖥️ képernyőn: Ellenőrzés: p = 0,9 → 0,12 = 0,01 ≤ 0,01 ✓</sub>
 
 ▸ Ez 3 pont: a felírás 1, a gyökök vagy az 1 mínusz p korlátja 1, és a válasz a p kisebb, mint 1 feltétellel 1.
 <sub>🖥️ képernyőn: Pontozás: egyenlőtlenség felírása 1 + gyökök: 0,9 és 1,1 (vagy 1 − p ≤ 0,1) 1 + 0,9 ≤ p &lt; 1: 1</sub>
 
 ---
 
-## 09. dia – Négyzet a számlálóban
+## 12. dia – Négyzet a számlálóban
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **12**
 
-Oldd meg a valós számok halmazán: x négyzet mínusz 6x plusz 9, per x négyzet mínusz x mínusz 2, kisebb vagy egyenlő nulla! Állítsd meg a videót, és próbáld meg!
+Oldd meg a valós számok halmazán: x négyzet mínusz 6x plusz 9, per x négyzet mínusz x mínusz 2, kisebb vagy egyenlő nulla! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★★ (Gyakorló feladat): Oldd meg a valós számok halmazán!
 (x2 − 6x + 9)/(x2 − x − 2) ≤ 0 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ A számláló teljes négyzet: x mínusz 3 a négyzeten. A nevező gyökei mínusz 1 és 2. Kikötés: x nem lehet mínusz 1 és 2.
-<sub>🖥️ képernyőn: ((x − 3)2)/((x + 1)(x − 2)) ≤ 0,      x ≠ −1,   x ≠ 2</sub>
+▸ A számláló teljes négyzet: x mínusz 3 a négyzeten. A nevező gyökei mínusz 1 és 2, tehát x plusz 1-szer x mínusz 2.
+<sub>🖥️ képernyőn: x² − 6x + 9 = (x − 3)²   | teljes négyzet | x² − x − 2 = (x + 1)(x − 2)   | gyökök: −1 és 2</sub>
+
+▸ Így a tört: x mínusz 3 a négyzeten, per x plusz 1-szer x mínusz 2, kisebb vagy egyenlő nulla. Kikötés: x nem lehet mínusz 1 és 2.
+<sub>🖥️ képernyőn: ((x − 3)²)/((x + 1)(x − 2)) ≤ 0   | x ≠ −1,   x ≠ 2</sub>
 
 ---
 
-## 10. dia – 5. megoldás: előjeltáblázat
+## 13. dia – 5. megoldás: előjeltáblázat
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **13**
 
 Az előjeltáblázat három zérushellyel: mínusz 1, 2 és 3. A négyzet a 3-ban sem vált előjelet.
 <sub>🖥️ képernyőn: [ábra: előjeltáblázat: x mínusz 3 a négyzeten, x plusz 1, x mínusz 2, és a tört előjele]</sub>
@@ -218,15 +257,15 @@ Az előjeltáblázat három zérushellyel: mínusz 1, 2 és 3. A négyzet a 3-ba
 
 ---
 
-## 11. dia – A videó eleji fejtörő
+## 14. dia – A videó eleji fejtörő
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **14**
 
 És itt a videó eleji kérdés! Mikor kisebb x a negyediken, mint x négyzet?
 <sub>🖥️ képernyőn: x4 &lt; x2</sub>
 
-▸ Nullára rendezek, és kiemelem az x négyzetet: x négyzet-szer x négyzet mínusz 1 kisebb, mint nulla.
-<sub>🖥️ képernyőn: x4 − x2 &lt; 0   ⟶   x2(x − 1)(x + 1) &lt; 0</sub>
+▸ Nullára rendezek: kivonok x négyzetet, és kiemelem az x négyzetet: x négyzet-szer x négyzet mínusz 1 kisebb, mint nulla. A zárójel két négyzet különbsége: x mínusz 1-szer x plusz 1.
+<sub>🖥️ képernyőn: x⁴ &lt; x²   | − x² | x⁴ − x² &lt; 0   | x² kiemelése | x²(x² − 1) &lt; 0   | szorzattá alakítás | x²(x − 1)(x + 1) &lt; 0</sub>
 
 ▸ Az x négyzet páros kitevőjű tényező: a 0-ban nem vált előjelet, de ott nulla, és a nulla nem kisebb, mint nulla. A többi tényező mínusz 1 és 1 között negatív szorzatot ad.
 <sub>🖥️ képernyőn: [számegyenes -2-tól 2-ig] | [ábra: ]</sub>
@@ -236,23 +275,32 @@ Az előjeltáblázat három zérushellyel: mínusz 1, 2 és 3. A négyzet a 3-ba
 
 ---
 
-## 12. dia – Paraméter a főegyütthatóban
+## 15. dia – Paraméter a főegyütthatóban
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **15**
 
-Mely p valós számokra teljesül minden valós x-re, hogy p mínusz 3-szor x négyzet, plusz 2-szer p mínusz 3-szor x, plusz 2 nagyobb, mint nulla? Állítsd meg a videót, és próbáld meg!
+Mely p valós számokra teljesül minden valós x-re, hogy p mínusz 3-szor x négyzet, plusz 2-szer p mínusz 3-szor x, plusz 2 nagyobb, mint nulla? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): Mely p valós számokra teljesül minden valós x-re az alábbi egyenlőtlenség?
 (p − 3)x2 + 2(p − 3)x + 2 &gt; 0 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ Először az elfajuló eset: p egyenlő 3. Ekkor minden tag eltűnik, csak 2 nagyobb, mint nulla marad. Ez minden x-re igaz! Tehát a 3 jó.
-<sub>🖥️ képernyőn: p = 3:   0 + 0 + 2 &gt; 0   ⟶   minden x-re igaz   ⟶   p = 3 jó</sub>
+<sub>🖥️ képernyőn: p = 3:   0 + 0 + 2 &gt; 0,   minden x-re igaz:   p = 3 jó</sub>
 
 ▸ Ha p nem 3: a parabolának felfelé kell nyílnia, és nem lehet gyöke. p mínusz 3 pozitív, és a diszkrimináns negatív.
 <sub>🖥️ képernyőn: p ≠ 3:   p − 3 &gt; 0   és   D &lt; 0</sub>
 
-▸ A diszkrimináns: 4-szer p mínusz 3 a négyzeten, mínusz 8-szor p mínusz 3. Kiemelve 4-szer p mínusz 3-szor p mínusz 5. Ez akkor negatív, ha p 3 és 5 között van.
-<sub>🖥️ képernyőn: D = 4(p − 3)2 − 8(p − 3) = 4(p − 3)(p − 5) &lt; 0   ⟶   3 &lt; p &lt; 5</sub>
+---
+
+## 16. dia – 6. megoldás: a diszkrimináns
+
+🎙️ Hangfájl: **16**
+
+A diszkrimináns: 4-szer p mínusz 3 a négyzeten, mínusz 8-szor p mínusz 3. Kiemelek 4-szer p mínusz 3-at: a zárójelben p mínusz 3 mínusz 2, vagyis p mínusz 5 marad.
+<sub>🖥️ képernyőn: D = 4(p − 3)² − 8(p − 3)   | 4(p − 3) kiemelése | = 4(p − 3)(p − 5)</sub>
+
+▸ Ennek negatívnak kell lennie. Osztok 4-gyel, a jel marad. A gyökök 3 és 5, a szorzat a kettő között negatív.
+<sub>🖥️ képernyőn: 4(p − 3)(p − 5) &lt; 0   | : 4 | (p − 3)(p − 5) &lt; 0   | gyökök: 3 és 5 | a gyökök között:   3 &lt; p &lt; 5</sub>
 
 ▸ Ez a p nagyobb, mint 3 feltételt is teljesíti. A p egyenlő 3-mal együtt a megoldás: 3-tól 5-ig, a 3 benne van, az 5 nincs.
 <sub>🖥️ képernyőn: ✓ 3 ≤ p &lt; 5          [3; 5[</sub>
@@ -262,43 +310,58 @@ Mely p valós számokra teljesül minden valós x-re, hogy p mínusz 3-szor x n�
 
 ---
 
-## 13. dia – Az egyiptomi területképlet
+## 17. dia – Az egyiptomi területképlet
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **17**
 
-Az ókori egyiptomiak az egyenlő szárú háromszög területét úgy közelítették, hogy az alap és a szár szorzatának a felét vették. Egy egyenlő szárú háromszög alapja 18 centiméter. Mekkora lehet a szára, ha a módszer a valódi területet 25 százaléknál kisebb hibával adja meg? Állítsd meg a videót, és próbáld meg!
+Az ókori egyiptomiak az egyenlő szárú háromszög területét úgy közelítették, hogy az alap és a szár szorzatának a felét vették. Egy egyenlő szárú háromszög alapja 18 centiméter. Mekkora lehet a szára, ha a módszer a valódi területet 25 százaléknál kisebb hibával adja meg? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (2021. október · 6. a), 9 pont): Az ókori egyiptomiak az egyenlő szárú háromszög területét (közelítő módszerrel) úgy számolták ki, hogy az alap és a szár szorzatának a felét vették.
 Egy egyenlő szárú háromszög alapja 18 cm hosszú. Mekkora lehet a szára, ha az ókori egyiptomiak módszere e háromszög valódi területét 25%-nál kisebb hibával adja meg? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Legyen a szár b centiméter. Az egyiptomi közelítés: 18-szor b per 2, vagyis 9b.
-<sub>🖥️ képernyőn: [ábra: egyenlő szárú háromszög, alapja 18 cm, szárai b, a magassága m] | közelítő terület:   18 · b : 2 = 9b</sub>
+---
 
-▸ A valódi területhez a magasság kell. A magasság felezi az alapot, a Pitagorasz-tétellel: m egyenlő gyök alatt b négyzet mínusz 81.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | m = √(b2 − 92) = √(b2 − 81)</sub>
+## 18. dia – 7. megoldás: a két terület
+
+🎙️ Hangfájl: **18**
+
+Legyen a szár b centiméter. Az egyiptomi közelítés: 18-szor b per 2, vagyis 9b.
+<sub>🖥️ képernyőn: [ábra: egyenlő szárú háromszög, alapja 18 cm, szárai b, a magassága m] | közelítő T = (18 · b)/(2) = 9b</sub>
+
+▸ A valódi területhez a magasság kell. A magasság felezi az alapot, a Pitagorasz-tétel szerint m négyzet plusz 9 a négyzeten egyenlő b négyzet. Kivonok 81-et, és gyököt vonok: m egyenlő gyök alatt b négyzet mínusz 81.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | m² + 9² = b²   | − 81 | m² = b² − 81   | √   (m &gt; 0) | m = √(b² − 81)</sub>
 
 ▸ A valódi terület: 18-szor m per 2, vagyis 9-szer gyök alatt b négyzet mínusz 81.
-<sub>🖥️ képernyőn: valódi terület:   18 · m : 2 = 9√(b2 − 81)</sub>
+<sub>🖥️ képernyőn: valódi T = (18 · m)/(2) | = 9√(b² − 81)</sub>
 
 ▸ Mivel a magasság kisebb a szárnál, a valódi terület kisebb a közelítőnél. A hiba kisebb, mint 25 százalék: a közelítő érték kisebb, mint a valódi 1,25-szöröse.
-<sub>🖥️ képernyőn: m &lt; b   ⟶   9b &lt; 1,25 · 9√(b2 − 81)</sub>
+<sub>🖥️ képernyőn: m &lt; b, ezért:   közelítő T &lt; 1,25 · valódi T</sub>
 
 ---
 
-## 14. dia – 7. megoldás: négyzetre emelés
+## 19. dia – 7. megoldás: négyzetre emelés
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **19**
 
-Osztok 9-cel: b kisebb, mint 1,25-ször gyök alatt b négyzet mínusz 81. Mindkét oldal pozitív, ezért a négyzetre emelés ekvivalens átalakítás.
-<sub>🖥️ képernyőn: b &lt; 1,25√(b2 − 81)   | négyzetre emelve   ⟶   b2 &lt; 1,5625(b2 − 81)</sub>
+Beírom a két területet: 9b kisebb, mint 1,25-ször 9-szer gyök alatt b négyzet mínusz 81. Osztok 9-cel.
+<sub>🖥️ képernyőn: 9b &lt; 1,25 · 9√(b² − 81)   | : 9 | b &lt; 1,25√(b² − 81)   | négyzetre emelés   (b &gt; 0)</sub>
 
-▸ Rendezve: 0,5625b négyzet nagyobb, mint 1,5625-ször 81. Ebből b négyzet nagyobb, mint 225.
-<sub>🖥️ képernyőn: 0,5625b2 &gt; 126,5625   ⟶   b2 &gt; 225</sub>
+▸ Mindkét oldal pozitív, ezért a négyzetre emelés ekvivalens átalakítás: b négyzet kisebb, mint 1,5625-ször b négyzet mínusz 81.
+<sub>🖥️ képernyőn: b² &lt; 1,5625(b² − 81)   | zárójelbontás</sub>
 
-▸ Ez egy másodfokú egyenlőtlenség: b kisebb, mint mínusz 15, vagy nagyobb, mint 15. De b hosszúság, pozitív, tehát b nagyobb, mint 15.
-<sub>🖥️ képernyőn: b &gt; 15 cm</sub>
+▸ Kibontom: 1,5625-ször 81 az 126,5625. Kivonok b négyzetet, és hozzáadok 126,5625-öt: 126,5625 kisebb, mint 0,5625b négyzet. Osztok 0,5625-del: 225 kisebb, mint b négyzet.
+<sub>🖥️ képernyőn: b² &lt; 1,5625b² − 126,5625   | − b² + 126,5625 | 126,5625 &lt; 0,5625b²   | : 0,5625 | 225 &lt; b²   | √   (b &gt; 0)</sub>
 
-▸ Ellenőrzés: b egyenlő 15-nél a magasság 12, a valódi terület 108, a közelítő 135. Ez pontosan 25 százalékkal több, tehát a 15 már nem jó. A 17-nél a hiba kb. 18 százalék.
+▸ Ez egy másodfokú egyenlőtlenség: b kisebb, mint mínusz 15, vagy nagyobb, mint 15. De b hosszúság, pozitív, tehát 15 kisebb, mint b.
+<sub>🖥️ képernyőn: 15 &lt; b</sub>
+
+---
+
+## 20. dia – 7. megoldás: ellenőrzés
+
+🎙️ Hangfájl: **20**
+
+Ellenőrzés: b egyenlő 15-nél a magasság 12, a valódi terület 108, a közelítő 135. Ez pontosan 25 százalékkal több, tehát a 15 már nem jó. A 17-nél a hiba kb. 18 százalék.
 <sub>🖥️ képernyőn: Ellenőrzés: b = 15 → 135 : 108 = 1,25 ✗ (nem kisebb)      b = 17 → 153 : 129,8 ≈ 1,18 ✓</sub>
 
 ▸ A szár tehát 15 centiméternél hosszabb. Ilyen háromszög mindig létezik, hiszen a szár hosszabb az alap felénél.
@@ -309,9 +372,9 @@ Osztok 9-cel: b kisebb, mint 1,25-ször gyök alatt b négyzet mínusz 81. Mindk
 
 ---
 
-## 15. dia – Mire figyelj?
+## 21. dia – Mire figyelj?
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **21**
 
 Nézzük, mit tanultunk! Ismeretlent tartalmazó nevezővel nem szorzunk: nullára rendezés, közös nevező, előjeltáblázat.
 <sub>🖥️ képernyőn: törtes: nem szorzunk ⟶ nullára rendezés ⟶ előjeltáblázat</sub>
@@ -330,9 +393,9 @@ Nézzük, mit tanultunk! Ismeretlent tartalmazó nevezővel nem szorzunk: nullá
 
 ---
 
-## 16. dia – Összegzés és házi kihívás
+## 22. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **22**
 
 Ügyes voltál: négy emelt szintű érettségi feladat, 22 pont, és három gyakorló feladat! Jöjjön a házi kihívás: mely m valós számokra van az m x négyzet mínusz 4x plusz m egyenlő nulla egyenletnek két különböző valós gyöke?
 <sub>🖥️ képernyőn: Feladat ★★★ (Gyakorló feladat): Mely m valós számokra van az alábbi egyenletnek két különböző valós gyöke?
@@ -346,4 +409,4 @@ mx2 − 4x + m = 0</sub>
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 14 perc.*

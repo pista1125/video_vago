@@ -391,7 +391,7 @@ Négy állítás jön, dönts te is, mielőtt kimondom! Az első: a dobozdiagram
 
 🎙️ Hangfájl: **18**
 
-Most te jössz! Hat egymást követő napon ennyi üzenetet kaptál: 5, 9, 3, 8, 6, 5. a) Mennyi az adatok átlaga, mediánja, módusza és terjedelme? b) Mennyi a szórásuk? c) Hány üzenet kell a hetedik napon, hogy a napi átlag 7 legyen? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Hat egymást követő napon ennyi üzenetet kaptál: 5, 9, 3, 8, 6, 5. a) Mennyi az adatok átlaga, mediánja, módusza és terjedelme? b) Mennyi a szórásuk? c) Hány üzenet kell a hetedik napon, hogy a napi átlag 7 legyen? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Hat egymást követő napon ennyi üzenetet kaptál: 5, 9, 3, 8, 6, 5.
 a)  Mennyi az adatok átlaga, mediánja, módusza és terjedelme?
 b)  Mennyi az adatok szórása?

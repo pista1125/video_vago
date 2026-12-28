@@ -170,7 +170,7 @@ module.exports = {
     ] },
     // 18
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Hat egymást követő napon ennyi üzenetet kaptál: 5, 9, 3, 8, 6, 5. a) Mennyi az adatok átlaga, mediánja, módusza és terjedelme? b) Mennyi a szórásuk? c) Hány üzenet kell a hetedik napon, hogy a napi átlag 7 legyen? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Hat egymást követő napon ennyi üzenetet kaptál: 5, 9, 3, 8, 6, 5. a) Mennyi az adatok átlaga, mediánja, módusza és terjedelme? b) Mennyi a szórásuk? c) Hány üzenet kell a hetedik napon, hogy a napi átlag 7 legyen? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'Hat egymást követő napon ennyi üzenetet kaptál: 5, 9, 3, 8, 6, 5.\na)  Mennyi az adatok átlaga, mediánja, módusza és terjedelme?\nb)  Mennyi az adatok szórása?\nc)  Hány üzenet kell a hetedik napon, hogy a napi átlag 7 legyen?' }), telj(SZUNET().show)], pause: 5 },
     ] },
     // 19

@@ -54,7 +54,7 @@ Szia! István vagyok. Az előző videóban emelt szinten bizonyítottuk a hasonl
 
 🎙️ Hangfájl: **02**
 
-Az első 2024 májusából, 4 pontért. Az ABCD négyzet AC átlóját a P és a Q pont 4 az 5-höz a 3-hoz arányban három részre bontja. F az AB felezőpontja, a négyzet oldala 24 egység. Igazold, hogy az AFQ és az FPQ háromszög hasonló! A b) részből tudjuk, hogy QF egyenlő 6 gyök 10. Állítsd meg a videót, és próbáld meg!
+Az első 2024 májusából, 4 pontért. Az ABCD négyzet AC átlóját a P és a Q pont 4 az 5-höz a 3-hoz arányban három részre bontja. F az AB felezőpontja, a négyzet oldala 24 egység. Igazold, hogy az AFQ és az FPQ háromszög hasonló! A b) részből tudjuk, hogy QF egyenlő 6 gyök 10. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2024. május · emelt, I. rész, 4. c), 4 pont): Az ábrán látható ABCD négyzet AC átlóját a P és a Q pont három szakaszra bontja, mégpedig úgy, hogy AP : PQ : QC = 4 : 5 : 3 teljesül. Jelölje F a négyzet AB oldalának felezőpontját.
 A négyzet oldala 24 egység hosszú.   [b) FP = 4√5 és QF = 6√10]
 c) Igazolja, hogy az AFQ háromszög és az FPQ háromszög hasonló! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -90,7 +90,7 @@ A P pont rajta van az AQ szakaszon, ezért az AFQ és az FPQ háromszög Q-nál 
 
 🎙️ Hangfájl: **04**
 
-A második 2023 októberéből, 4 pontért. Egy családi ház földszintje 8-szor 8,5 méteres téglalap. A tető két oldalt 42 fokos szögben emelkedik. A tetőtérből csak az a rész számít lakóterületnek, ahol a belmagasság legalább 1,9 méter. Hány négyzetméter a ház teljes lakóterülete? Állítsd meg a videót, és próbáld meg!
+A második 2023 októberéből, 4 pontért. Egy családi ház földszintje 8-szor 8,5 méteres téglalap. A tető két oldalt 42 fokos szögben emelkedik. A tetőtérből csak az a rész számít lakóterületnek, ahol a belmagasság legalább 1,9 méter. Hány négyzetméter a ház teljes lakóterülete? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2023. október · emelt, I. rész, 2. c), 4 pont): Egy családi ház egy téglatest alakú földszinti részből és a rá illeszkedő, háromoldalú egyenes hasáb alakú tetőtérből áll. [Az ábrán: a ház 8 m széles, 8,5 m hosszú, a földszint 3,2 m magas, a tető hajlásszöge mindkét oldalon 42°. A falvastagságtól mindenütt eltekintünk.]
 A beépített tetőtér alapterületének csak az a része számít lakóterületnek, ahol a belmagasság legalább 1,9 méter.
 c) Hány négyzetméter a ház teljes lakóterülete (a földszinti és tetőtérbeli lakóterület összesen)? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -126,7 +126,7 @@ A fél tető derékszögű háromszög: az alapja 4 méter, a magassága 4-szer 
 
 🎙️ Hangfájl: **06**
 
-A harmadik gyakorló feladat, a tananyag tortás fejtörőjének folytatása. Egy háromszög magassága 12 centi. Az alapjával párhuzamos két egyenessel három egyenlő területű részre osztjuk. Milyen messze vannak az egyenesek a csúcstól? Milyen széles a három sáv? Állítsd meg a videót, és próbáld meg!
+A harmadik gyakorló feladat, a tananyag tortás fejtörőjének folytatása. Egy háromszög magassága 12 centi. Az alapjával párhuzamos két egyenessel három egyenlő területű részre osztjuk. Milyen messze vannak az egyenesek a csúcstól? Milyen széles a három sáv? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (Gyakorló feladat): Egy háromszög egyik oldalához tartozó magassága 12 cm. Ezzel az oldallal párhuzamos két egyenessel a háromszöget három egyenlő területű részre osztjuk.
 Milyen távol vannak az egyenesek a szemközti csúcstól, és milyen magas a három rész? (Két tizedesjegyre kerekíts!) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -158,7 +158,7 @@ A felső háromszög területe az egész harmada. A hasonlóság aránya tehát 
 
 🎙️ Hangfájl: **08**
 
-A negyedik 2022 októberéből, 5 pontért. Egy itatóvályú felül nyitott, háromszög alapú hasáb. A két vége 38 centis szabályos háromszög, a hossza 72 centi. A tele vályú egyik végét megemelték, és ekkor a b) rész szerint 15 liter víz maradt benne. Ezután visszafektették vízszintesen. Hány centi magasan áll benne a víz? Állítsd meg a videót, és próbáld meg!
+A negyedik 2022 októberéből, 5 pontért. Egy itatóvályú felül nyitott, háromszög alapú hasáb. A két vége 38 centis szabályos háromszög, a hossza 72 centi. A tele vályú egyik végét megemelték, és ekkor a b) rész szerint 15 liter víz maradt benne. Ezután visszafektették vízszintesen. Hány centi magasan áll benne a víz? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2022. október · emelt, II. rész, 6. c), 5 pont): Egy itatóvályú alakja háromszög alapú egyenes hasáb. Vízszintes helyzetében a vályú felül nyitott […]. A szabályos háromszög alakú lemezek oldalai 38 cm hosszúak, a két téglalap alakú oldallap pedig 38 cm × 72 cm-es.
 [A tele vályú egyik végét megemelték, így kb. 15 liter víz maradt benne: egy 38 cm alapélű, 72 cm magas, szabályos háromszög alapú gúla.]
 A vályút ezután visszafektetjük eredeti, vízszintes helyzetébe.
@@ -210,7 +210,7 @@ A megdöntött vályúban a víz gúla volt: ugyanaz az alapja és a magassága,
 
 🎙️ Hangfájl: **11**
 
-Az ötödik 2023 májusából, 6 pontért. Egy trapéz alakú kert alapjai AB 36 és CD 8 méter. A 11 méteres AC átló merőleges az alapokra. Az e egyenes párhuzamos az alapokkal, az AD szárat E-ben, a BC szárat F-ben metszi, és az AC átló felezi az EF szakaszt. Milyen messze metszi az e egyenes az átlót az A ponttól? Állítsd meg a videót, és próbáld meg!
+Az ötödik 2023 májusából, 6 pontért. Egy trapéz alakú kert alapjai AB 36 és CD 8 méter. A 11 méteres AC átló merőleges az alapokra. Az e egyenes párhuzamos az alapokkal, az AD szárat E-ben, a BC szárat F-ben metszi, és az AC átló felezi az EF szakaszt. Milyen messze metszi az e egyenes az átlót az A ponttól? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2023. május · emelt, I. rész, 3. c), 6 pont): Az ábrán látható trapéz alakú kert alapjainak hossza: AB = 36 m, CD = 8 m. A 11 méter hosszú AC átló merőleges a trapéz alapjaira.
 Az e egyenes párhuzamos a fenti ABCD trapéz alapjaival, és az AD szárat az E pontban, a BC szárat pedig az F pontban metszi. Az AC átló felezi az EF szakaszt.
 c) Az A ponttól mekkora távolságra metszi az e egyenes az AC átlót? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -249,7 +249,7 @@ Az átlót az e egyenes az M pontban metszi. Legyen AM egyenlő y, és EM egyenl
 
 🎙️ Hangfájl: **13**
 
-A hatodik gyakorló feladat, bizonyítás. Az ABC hegyesszögű háromszög A-ból és B-ből húzott magasságának talppontja A1 és B1. Bizonyítsd be, hogy az A1 B1 C háromszög hasonló az ABC háromszöghöz! Mekkora az A1 B1 szakasz, ha AB és CA 10, CB 12 centi? Állítsd meg a videót, és próbáld meg!
+A hatodik gyakorló feladat, bizonyítás. Az ABC hegyesszögű háromszög A-ból és B-ből húzott magasságának talppontja A1 és B1. Bizonyítsd be, hogy az A1 B1 C háromszög hasonló az ABC háromszöghöz! Mekkora az A1 B1 szakasz, ha AB és CA 10, CB 12 centi? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): Az ABC hegyesszögű háromszög A-ból, illetve B-ből induló magasságának talppontja A₁ (a BC oldalon) és B₁ (a CA oldalon).
 a) Bizonyítsd be, hogy az A₁B₁C háromszög hasonló az ABC háromszöghöz!
 b) Mekkora az A₁B₁ szakasz, ha AB = CA = 10 cm és CB = 12 cm? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -285,7 +285,7 @@ A CAA1 és a CBB1 háromszög derékszögű, és a C-nél lévő gamma szögük 
 
 🎙️ Hangfájl: **15**
 
-Az utolsó 2020 októberéből, 11 pontért. A 4 egység oldalú szabályos ABC háromszög BC oldalának B-hez közelebbi negyedelőpontja P, a CA oldal C-hez közelebbi negyedelőpontja Q, az AB oldal A-hoz közelebbi negyedelőpontja R. Az AP, BQ és CR szakaszok az X, Y, Z pontokban metszik egymást. Határozd meg az XYZ háromszög területét! Állítsd meg a videót, és próbáld meg!
+Az utolsó 2020 októberéből, 11 pontért. A 4 egység oldalú szabályos ABC háromszög BC oldalának B-hez közelebbi negyedelőpontja P, a CA oldal C-hez közelebbi negyedelőpontja Q, az AB oldal A-hoz közelebbi negyedelőpontja R. Az AP, BQ és CR szakaszok az X, Y, Z pontokban metszik egymást. Határozd meg az XYZ háromszög területét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (2020. október · emelt, II. rész, 9. b), 11 pont): Jelölje a 4 egység oldalú ABC szabályos háromszög BC oldalának B-hez közelebbi negyedelőpontját P, a CA oldal C-hez közelebbi negyedelőpontját Q, az AB oldal A-hoz közelebbi negyedelőpontját pedig R. Jelölje továbbá AP és BQ szakaszok metszéspontját X, BQ és CR szakaszok metszéspontját Y, végül CR és AP szakaszok metszéspontját Z.
 b) Határozza meg az XYZ háromszög területét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -390,4 +390,4 @@ b) A paralelogramma területének hányadrésze az AFM háromszög területe?</s
 
 ---
 
-*Becsült hossz: kb. 14 perc.*
+*Becsült hossz: kb. 15 perc.*

@@ -141,7 +141,7 @@ Miért beszélhetünk egy szög szinuszáról, ha a háromszög lehet kicsi és 
 
 🎙️ Hangfájl: **06**
 
-Most te jössz! Egy derékszögű háromszög befogói 9 és 12 centi. Az alfa a 9 centis oldallal szemben van. Add meg az alfa és a béta szinuszát, koszinuszát és tangensét! Állítsd meg a videót, és próbáld meg!
+Most te jössz! Egy derékszögű háromszög befogói 9 és 12 centi. Az alfa a 9 centis oldallal szemben van. Add meg az alfa és a béta szinuszát, koszinuszát és tangensét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: Egy derékszögű háromszög befogói 9 cm és 12 cm. Az α a 9 cm-es oldallal szemben van, a másik hegyesszög β.
 Add meg mindkét hegyesszög szinuszát, koszinuszát és tangensét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -386,7 +386,7 @@ Sokszor nincs is derékszögű háromszög az ábrán: neked kell behúznod. Egy
 
 🎙️ Hangfájl: **18**
 
-Most te jössz! Egy ház teteje oldalról egyenlő szárú háromszög, az alapja 10 méter, a tető hajlásszöge 35 fok. Milyen magas a tető, és milyen hosszú egy szarufa? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Egy ház teteje oldalról egyenlő szárú háromszög, az alapja 10 méter, a tető hajlásszöge 35 fok. Milyen magas a tető, és milyen hosszú egy szarufa? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Egy ház teteje oldalnézetben egyenlő szárú háromszög. Az alapja 10 m, a hajlásszöge 35°.
 Milyen magas a tető (m), és milyen hosszú egy szarufa (s)? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

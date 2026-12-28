@@ -14,7 +14,7 @@ const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const MERT = (html) => sor('amber', '📏', html);
 const OTLET = (html) => sor('amber', '💡', html);
 const TR = (id, svg, leiras, w = 540) => T.TR(id, svg, leiras, w);
-const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
+const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
   show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
 const [cx, sx] = kv();
 const szel = (r, z, i = 1) => [i * r * cx, i * r * sx, z];   // a henger szélső alkotójának pontja

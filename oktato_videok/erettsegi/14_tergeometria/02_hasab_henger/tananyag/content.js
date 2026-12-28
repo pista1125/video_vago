@@ -229,7 +229,7 @@ module.exports = {
     ] },
     // 17
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Egy henger alakú gyertya átmérője 6 centi, a magassága 10 centi. A viasz sűrűsége 0,9 gramm per köbcentiméter. a) Hány gramm a gyertya? b) Éppen beleillik egy téglatest alakú, zárt dobozba. Mekkora a doboz felszíne? c) A doboz hány százalékát tölti ki? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Egy henger alakú gyertya átmérője 6 centi, a magassága 10 centi. A viasz sűrűsége 0,9 gramm per köbcentiméter. a) Hány gramm a gyertya? b) Éppen beleillik egy téglatest alakú, zárt dobozba. Mekkora a doboz felszíne? c) A doboz hány százalékát tölti ki? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'Henger alakú gyertya: átmérője 6 cm, magassága 10 cm, a viasz sűrűsége 0,9 g/cm³.\na)  Hány gramm a gyertya?\nb)  Éppen beleillik egy téglatest alakú, zárt dobozba. Mekkora a doboz felszíne?\nc)  A doboz hány százalékát tölti ki a gyertya?' }), telj(SZUNET().show)], pause: 5 },
     ] },
     // 18

@@ -120,7 +120,7 @@ module.exports = {
       { say: 'Szorozzuk meg mindkét oldalt a-val, aztán vonjunk ki b négyzetet!', show: [sor('blue', '2', 'a<sup>2</sup> = ab'), sor('blue', '3', 'a<sup>2</sup> − b<sup>2</sup> = ab − b<sup>2</sup>')] },
       { say: 'Alakítsuk szorzattá mindkét oldalt, és osszunk a mínusz b-vel!', show: [sor('blue', '4', '(a + b)(a − b) = b(a − b)'), sor('blue', '5', 'a + b = b')] },
       { say: 'Mivel a egyenlő b, ez azt jelenti, hogy 2b egyenlő b, tehát 2 egyenlő 1. Na, hol a hiba?', show: sor('amber', '6', '2b = b   ⟹   2 = 1   ???') },
-      SZUNET('Állítsd meg a videót, és keresd meg a hibás lépést!'),
+      SZUNET('Keresd meg a hibás lépést! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
       { say: 'Az ötödik lépés a hibás! a egyenlő b, tehát a mínusz b az nulla. Nullával osztottunk, azt pedig sosem szabad!',
         show: valasz('a − b = 0,   az 5. lépésben <b>nullával osztottunk!</b>') },
     ] },

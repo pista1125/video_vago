@@ -19,7 +19,7 @@ const MIT = (html) => sor('cyan', '💬', html);
 const OTLET = (html) => sor('amber', '💡', html);
 const TR = (id, svg, leiras, w) => D.TR(id, svg, leiras, w);
 const SZ = (id, svg, leiras) => A.abra(id, svg, leiras);
-const kartya = (say, n, szint, forras, pont, html, abra) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
+const kartya = (say, n, szint, forras, pont, html, abra) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
   show: [...(abra ? [abra] : []), ...(abra && abra.bal ? [feladat(n, szint, forras, pont, html)] : [telj(feladat(n, szint, forras, pont, html))]), telj(SZUNET().show)] });
 const NB = (s) => `<span style="white-space:nowrap">${s}</span>`;
 const sorK = (i, a, b) => Array.from({ length: b - a + 1 }, (_, j) => `c${i}_${a + j}`).join('+');

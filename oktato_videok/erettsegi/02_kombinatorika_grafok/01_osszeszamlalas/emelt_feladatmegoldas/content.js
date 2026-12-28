@@ -57,7 +57,7 @@ module.exports = {
     ] },
     // 3
     { kicker: '2. feladat', title: 'Négy tartomány három színnel', steps: [
-      { say: 'Az ábra négy tartományát piros, kék és zöld színnel színezzük. A szomszédosak nem lehetnek egyformák, és nem kell mindhárom színt használni. Hányféle színezés van?', pause: 5,
+      { say: 'Az ábra négy tartományát piros, kék és zöld színnel színezzük. A szomszédosak nem lehetnek egyformák, és nem kell mindhárom színt használni. Hányféle színezés van? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [HSZ('h'), feladat(2, 2, '2024. október · 6. c)', 4, 'Az ábrán látható négy tartományt piros, kék és zöld színnel színezzük ki. Hányféleképpen tehetjük meg, ha <b>szomszédos tartományok nem lehetnek azonos színűek</b>? (Nem szükséges mindhárom színt felhasználni.)'), SZUNET().show] },
       { say: 'Megbetűztem őket. Nézd, körben szomszédosak: A, B, C, D, és megint A. A és B kiszínezése 3-szor 2, vagyis 6-féle.', show: [cs('h', { szin: [['A', P], ['B', K]] }), sor('blue', '1', 'A és B:   3 · 2 = 6')] },
       { say: 'Ha C ugyanolyan, mint A, akkor D-re 2 szín marad. Ha C a harmadik szín, akkor D-re csak 1.', show: [cs('h', { szin: [['C', P], ['D', Z]] }), sor('purple', '2', 'C = A:  D 2-féle;      C ≠ A:  D 1-féle')] },
@@ -67,7 +67,7 @@ module.exports = {
     { kicker: '3. feladat', title: 'Van benne 7-es, vagy nincs?', steps: [
       { say: 'H a húszjegyű pozitív egészek halmaza, A pedig azoké, amelyekben van 7-es számjegy. Melyik a nagyobb: A elemszáma, vagy a komplementeréé?',
         show: feladat(3, 2, '2025. május · 9. b)', 5, 'Legyen a H alaphalmaz a húszjegyű pozitív egész számok halmaza, az A halmaz pedig a 7-es számjegyet tartalmazó húszjegyű pozitív egész számok halmaza. Melyik a nagyobb: |A| vagy |<span class="kom">A</span>|?') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Melyiket könnyebb megszámolni?'),
+      SZUNET('Melyiket könnyebb megszámolni? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
       { say: 'A 7-es nélkülieket könnyű megszámolni: az első jegy 8-féle, mert nem lehet sem 0, sem 7. A többi tizenkilenc jegy 9-féle.', show: sor('blue', '1', 'nincs 7-es:   |<span class="kom">A</span>| = 8 · 9<sup>19</sup> ≈ 1,08 · 10<sup>19</sup>') },
       { say: 'Az összes húszjegyű szám 9-szer 10 a tizenkilencediken. A különbség nagyjából 7,92-szer 10 a tizenkilencediken.', show: sor('green', '2', 'van 7-es:   |A| = 9 · 10<sup>19</sup> − 8 · 9<sup>19</sup> ≈ 7,92 · 10<sup>19</sup>') },
       { say: 'Tehát a 7-est tartalmazókból van több, méghozzá több mint hétszer annyi!', show: valasz('<b>|A| a nagyobb</b>, több mint hétszer akkora') },
@@ -77,7 +77,7 @@ module.exports = {
     { kicker: '4. feladat', title: 'A „hatos” rendszámok', steps: [
       { say: 'A hatos rendszámokban a HAT betűket három számjegy követi, és ezek összege 6. Hány ilyen rendszám van?',
         show: feladat(4, 2, '2020. május · 2. b)', 5, 'A rendszámok három betűből és az azokat követő három számjegyből állnak. „Hatos” az a rendszám, amelyben a <b>HAT</b> betűket követő három számjegy <b>összege 6</b>. Hány különböző „hatos” rendszám készíthető?') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Előbb csak azt írd össze, melyik három számjegy jöhet szóba!'),
+      SZUNET('Előbb csak azt írd össze, melyik három számjegy jöhet szóba! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
     ] },
     // 6
     { kicker: '4. feladat', title: '4. megoldás: rendezett táblázat', steps: [
@@ -92,7 +92,7 @@ module.exports = {
     { kicker: '5. feladat', title: 'Kétszínű, nyitott doboz', steps: [
       { say: 'Egy felül nyitott, négyzet alapú doboz alaplapját és négy oldallapját kívül kékre vagy pirosra festjük. Hányféle doboz készíthető, ha a forgatással egymásba vihetőket nem különböztetjük meg?',
         show: feladat(5, 2, '2025. május · 7. c)', 4, 'Felül nyitott, négyzet alapú egyenes hasáb alakú doboz alaplapját és négy oldallapját kívül kékre vagy pirosra festjük, egy-egy lapot egyszínűre. <b>Hányféle különböző színezésű doboz</b> készíthető? (Két színezés különböző, ha forgatással nem vihetők át egymásba. Nem szükséges mindkét színt felhasználni.)') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Kezdd azzal, hogy az alaplap kék.'),
+      SZUNET('Kezdd azzal, hogy az alaplap kék. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
     ] },
     // 8
     { kicker: '5. feladat', title: '5. megoldás: rajzold le alulról!', steps: [
@@ -107,7 +107,7 @@ module.exports = {
     { kicker: '6. feladat', title: '210 forint hat érmével', steps: [
       { say: 'Lali zsebében 100, 50, 20, 10 és 5 forintosok vannak, mindegyikből több is. Igazold, hogy a 210 forint hat érmével pontosan háromféleképpen fizethető ki!',
         show: feladat(6, 3, '2022. május · 5. b)', 5, 'Lali vesz egy lekváros palacsintát 210 Ft-ért. Zsebében 100, 50, 20, 10 és 5 Ft-os érmék vannak, mindegyikből több is. <b>Igazolja</b>, hogy <b>6 érmével három különböző módon</b> fizethető ki 210 Ft! (Két fizetés különböző, ha legalább az egyik címletű érméből eltérő számút használunk fel.)') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! A legnagyobb érmével kezdd!'),
+      SZUNET('A legnagyobb érmével kezdd! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
     ] },
     // 10
     { kicker: '6. feladat', title: '6. megoldás: a százas szerint', steps: [
@@ -144,7 +144,7 @@ module.exports = {
     { kicker: '8. feladat', title: 'Nyolc kocka', steps: [
       { say: 'Egy fémkocka minden lapja sárga vagy kék, és mindkét szín előfordul. Igazold, hogy összesen 8-féle kocka van, ha a forgatással egymásba vihetőket nem különböztetjük meg!',
         show: feladat(8, 3, '2021. október · 8. a)', 6, 'A fémkocka mindegyik lapja sárga vagy kék színűre van festve úgy, hogy <b>mind a két szín előfordul</b>. <b>Igazolja</b>, hogy (színezés szerint) összesen <b>8-féle</b> kocka van, ha a forgatással egymásba vihető színezéseket nem tekintjük különbözőnek!') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! A sárga lapok száma szerint bonts esetekre!'),
+      SZUNET('A sárga lapok száma szerint bonts esetekre! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
     ] },
     // 15
     { kicker: '8. feladat', title: '8. megoldás: a sárga lapok száma szerint', steps: [
@@ -156,7 +156,7 @@ module.exports = {
     ] },
     // 16
     { kicker: '9. feladat', title: 'Hat tartomány négy színnel', steps: [
-      { say: 'A téglalap hat tartományát négy színnel színezzük, az érintkezők nem lehetnek egyformák. Hányféleképpen tehetjük meg úgy, hogy A és C színe különböző legyen?', pause: 5,
+      { say: 'A téglalap hat tartományát négy színnel színezzük, az érintkezők nem lehetnek egyformák. Hányféleképpen tehetjük meg úgy, hogy A és C színe különböző legyen? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [TEGL, feladat(9, 3, '2022. október · 5. a)', 7, 'A hat tartományt úgy kell kiszínezni, hogy <b>azonos színű tartományok ne érintkezzenek</b>. A színek: piros, kék, zöld, sárga (nem kötelező mindet felhasználni). Hányféleképpen színezhető ki a téglalap úgy, hogy az <b>A és C</b> tartományok színe <b>különböző</b> legyen?'), SZUNET().show] },
       { say: 'Hol kezdjük? A, B és D páronként szomszédosak, tehát ők hárman biztosan különböznek. 4-szer 3-szor 2, az 24.', show: { ...sor('blue', '1', 'A, B, D páronként szomszédos:   4 · 3 · 2 = 24'), teljes: true } },
       { say: 'A folytatás a következő dián jön. Legyen mondjuk A piros, B kék, D zöld.', show: cs('t', { szin: [['A', P], ['B', K], ['D', Z]] }) },

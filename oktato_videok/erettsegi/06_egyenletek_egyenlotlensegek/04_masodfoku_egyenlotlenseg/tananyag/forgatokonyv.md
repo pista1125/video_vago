@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–16. dia)
+3. **A lecke** (02–20. dia)
 
 ---
 
@@ -76,13 +76,13 @@ A másodfokú egyenlőtlenség ritkán önálló nagy feladat, de sok helyen el�
 🎙️ Hangfájl: **03**
 
 Nézd ezt: x négyzet kisebb, mint 9. Sokan rávágják: gyököt vonok, és x kisebb, mint 3.
-<sub>🖥️ képernyőn: x2 &lt; 9   ⟶   x &lt; 3 ???</sub>
+<sub>🖥️ képernyőn: x² &lt; 9   | √ | x &lt; 3   | biztos ez?</sub>
 
 ▸ Próbáljuk ki a mínusz 5-öt! Az kisebb, mint 3. De mínusz 5 a négyzeten 25, és a 25 nem kisebb, mint 9. Ez a „megoldás” tehát rossz.
 <sub>🖥️ képernyőn: x = −5:   −5 &lt; 3, de (−5)2 = 25, és 25 &lt; 9 hamis!</sub>
 
 ▸ A negatív számok négyzete is lehet nagy. A helyes megoldás: x mínusz 3 és 3 között van.
-<sub>🖥️ képernyőn: x2 &lt; 9   ⟶   −3 &lt; x &lt; 3</sub>
+<sub>🖥️ képernyőn: helyesen:   −3 &lt; x &lt; 3</sub>
 
 ▸ Ezért kell egy biztos módszer. Először nézzük, mit nevezünk másodfokú egyenlőtlenségnek: a x négyzet plusz b x plusz c, és vele szemben a nulla, valamelyik relációjellel. Az a nem lehet nulla.
 <sub>🖥️ képernyőn: Másodfokú egyenlőtlenség: ax2 + bx + c  &gt; 0   (vagy  ≥ 0,  &lt; 0,  ≤ 0),      a ≠ 0</sub>
@@ -99,8 +99,8 @@ Nézd ezt: x négyzet kisebb, mint 9. Sokan rávágják: gyököt vonok, és x k
 Nézzük az x négyzet mínusz x mínusz 6 függvényt! A képe egy felfelé nyíló parabola.
 <sub>🖥️ képernyőn: [ábra: az x négyzet mínusz x mínusz 6 parabolája, gyökei mínusz 2 és 3] | [ábra: új rész megjelenik] | f(x) = x2 − x − 6</sub>
 
-▸ Hol metszi az x tengelyt? Ott, ahol a függvény értéke nulla: ezek az egyenlet gyökei, a mínusz 2 és a 3.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x2 − x − 6 = 0   ⟶   x = −2,   x = 3</sub>
+▸ Hol metszi az x tengelyt? Ott, ahol a függvény értéke nulla. Ez egy másodfokú egyenlet: két szám kell, amelyek összege 1, szorzata mínusz 6. A gyökök a mínusz 2 és a 3.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x² − x − 6 = 0   | összeg: 1,   szorzat: −6 | x1 = −2 | x2 = 3</sub>
 
 ▸ Ahol a parabola az x tengely fölött halad, ott a függvény értéke pozitív. Ez a két szélső rész.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a tengely fölött:   f(x) &gt; 0</sub>
@@ -141,26 +141,35 @@ Nézzük az x négyzet mínusz x mínusz 6 függvényt! A képe egy felfelé ny�
 Oldjuk meg: x négyzet mínusz 2x mínusz 8 kisebb vagy egyenlő nulla! Ez már nullára van rendezve.
 <sub>🖥️ képernyőn: [ábra: az x négyzet mínusz 2x mínusz 8 parabolája, gyökei mínusz 2 és 4] | x2 − 2x − 8 ≤ 0</sub>
 
-▸ A gyökök a megoldóképletből: 2 plusz-mínusz gyök alatt 4 plusz 32, osztva 2-vel. A gyök alatt 36, a gyöke 6. A két gyök: 4 és mínusz 2.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x = (2 ± √36) : 2   ⟶   x₁ = −2,   x₂ = 4</sub>
+▸ Előbb az egyenlet: x négyzet mínusz 2x mínusz 8 egyenlő nulla. Megoldóképlet: 2 plusz-mínusz gyök alatt 4 plusz 32, osztva 2-vel. A gyök alatt 36, a gyöke 6.
+<sub>🖥️ képernyőn: x² − 2x − 8 = 0 | x1,2 = (2 ± √(4 + 32))/(2) | x1,2 = (2 ± 6)/(2)</sub>
 
-▸ Az a egyenlő 1, pozitív, tehát a parabola felfelé nyílik.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a = 1 &gt; 0   ⟶   felfelé nyílik</sub>
+▸ A két gyök: 2 mínusz 6 per 2, az mínusz 2, és 2 plusz 6 per 2, az 4.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x1 = −2 | x2 = 4</sub>
+
+---
+
+## 07. dia – 1. példa: a megoldás leolvasása
+
+🎙️ Hangfájl: **07**
+
+Megvannak a gyökök: mínusz 2 és 4. Az a egyenlő 1, pozitív, tehát a parabola felfelé nyílik.
+<sub>🖥️ képernyőn: [ábra: az x négyzet mínusz 2x mínusz 8 parabolája, gyökei mínusz 2 és 4] | [ábra: új rész megjelenik] | a = 1 &gt; 0:   felfelé nyílik</sub>
 
 ▸ Kisebb vagy egyenlő nullát keresünk, vagyis ahol a parabola a tengely alatt van, vagy éppen rajta. Ez a két gyök közötti rész, a gyökökkel együtt.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | −2 ≤ x ≤ 4</sub>
 
 ▸ Próba: x egyenlő nulla esetén mínusz 8 kisebb vagy egyenlő nulla, ez igaz, és a nulla tényleg benne van. Az 5 esetén 7 jön ki, az nem kisebb a nullánál, és az 5 nincs is benne.
-<sub>🖥️ képernyőn: Ellenőrzés: x = 0 → −8 ≤ 0 ✓      x = 5 → 7 ≤ 0 ✗ (nincs is benne)</sub>
+<sub>🖥️ képernyőn: Ellenőrzés: x = 0 → −8 ≤ 0 ✓      x = 5 → 7 ≤ 0 ✗</sub>
 
 ▸ Ha a jel nagyobb lenne, a gyökökön kívüli rész lenne a megoldás: x kisebb, mint mínusz 2, vagy nagyobb, mint 4.
 <sub>🖥️ képernyőn: x2 − 2x − 8 &gt; 0   ⟶   x &lt; −2   vagy   x &gt; 4</sub>
 
 ---
 
-## 07. dia – Intervallummal és számegyenesen
+## 08. dia – Intervallummal és számegyenesen
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **08**
 
 A megoldást intervallummal is meg kell tudnod adni. Az első: mínusz 2-től 4-ig, mindkét végén zárt, mert a gyökök is megoldások. A számegyenesen teli karika jelzi.
 <sub>🖥️ képernyőn: [számegyenes -5-tól 7-ig] | [ábra: ]</sub>
@@ -179,21 +188,27 @@ A megoldást intervallummal is meg kell tudnod adni. Az első: mínusz 2-től 4-
 
 ---
 
-## 08. dia – Ha a parabola lefelé nyílik
+## 09. dia – Ha a parabola lefelé nyílik
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
 
 Most egy negatív főegyütthatós példa: mínusz x négyzet plusz x plusz 6 nagyobb vagy egyenlő nulla.
-<sub>🖥️ képernyőn: [ábra: a mínusz x négyzet plusz x plusz 6 lefelé nyíló parabolája, gyökei mínusz 2 és 3] | −x2 + x + 6 ≥ 0</sub>
+<sub>🖥️ képernyőn: −x2 + x + 6 ≥ 0</sub>
 
-▸ Az első út: megszorzom mínusz 1-gyel. De akkor a relációjel megfordul! Ezt kapom: x négyzet mínusz x mínusz 6 kisebb vagy egyenlő nulla.
-<sub>🖥️ képernyőn: · (−1):      x2 − x − 6 ≤ 0      (a jel megfordul!)</sub>
+▸ Az első út: megszorzom mindkét oldalt mínusz 1-gyel. De akkor a relációjel megfordul! Ezt kapom: x négyzet mínusz x mínusz 6 kisebb vagy egyenlő nulla.
+<sub>🖥️ képernyőn: −x² + x + 6 ≥ 0   | · (−1),  a jel fordul | x² − x − 6 ≤ 0</sub>
 
-▸ A gyökök mínusz 2 és 3, a parabola felfelé nyílik, a nem pozitív rész a gyökök között van.
-<sub>🖥️ képernyőn: gyökök: −2 és 3   ⟶   −2 ≤ x ≤ 3</sub>
+▸ A gyökök összege 1, a szorzata mínusz 6: ez a mínusz 2 és a 3. A parabola felfelé nyílik, a nem pozitív rész a gyökök között van.
+<sub>🖥️ képernyőn: x² − x − 6 = 0   | összeg: 1,   szorzat: −6 | x1 = −2 | x2 = 3 | 1. út: a gyökök között:   −2 ≤ x ≤ 3</sub>
 
-▸ A második út: nem szorzok, hanem lefelé nyíló parabolát rajzolok. Ennek a gyökök között van a pozitív része.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a = −1 &lt; 0   ⟶   lefelé nyílik, a gyökök között pozitív</sub>
+---
+
+## 10. dia – A második út: lefelé nyíló parabola
+
+🎙️ Hangfájl: **10**
+
+A második út: nem szorzok, hanem lefelé nyíló parabolát rajzolok. Ennek a gyökök között van a pozitív része.
+<sub>🖥️ képernyőn: [ábra: a mínusz x négyzet plusz x plusz 6 lefelé nyíló parabolája, gyökei mínusz 2 és 3] | [ábra: új rész megjelenik] | −x2 + x + 6 ≥ 0 | 2. út: lefelé nyílik, a gyökök között pozitív</sub>
 
 ▸ Mindkét úton ugyanaz jön ki: a mínusz 2-től 3-ig tartó zárt intervallum. Próba a nullával: 6 nagyobb vagy egyenlő nulla, igaz.
 <sub>🖥️ képernyőn: ✓ M = [−2; 3] | Ellenőrzés: x = 0 → 6 ≥ 0 ✓</sub>
@@ -203,18 +218,21 @@ Most egy negatív főegyütthatós példa: mínusz x négyzet plusz x plusz 6 na
 
 ---
 
-## 09. dia – Ne ossz x-szel!
+## 11. dia – Ne ossz x-szel!
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **11**
 
 Oldjuk meg: x négyzet nagyobb vagy egyenlő 5x. Csábító, hogy elosszuk mindkét oldalt x-szel, és x nagyobb vagy egyenlő 5 jöjjön ki.
-<sub>🖥️ képernyőn: [ábra: az x négyzet mínusz 5x parabolája, gyökei 0 és 5] | x2 ≥ 5x   | : x   ⟶   x ≥ 5 ???</sub>
+<sub>🖥️ képernyőn: [ábra: az x négyzet mínusz 5x parabolája, gyökei 0 és 5] | x² ≥ 5x   | : x | x ≥ 5   | biztos ez?</sub>
 
 ▸ De mi van a mínusz 1-gyel? 1 nagyobb vagy egyenlő mínusz 5: ez igaz! Az osztás elveszítette a negatív megoldásokat. Nem tudjuk, x pozitív vagy negatív, sőt lehet nulla is.
 <sub>🖥️ képernyőn: x = −1:   (−1)2 = 1 ≥ −5   igaz, pedig −1 &lt; 5</sub>
 
-▸ A helyes út: rendezd nullára, és emeld ki az x-et! x-szer x mínusz 5 nagyobb vagy egyenlő nulla. A gyökök 0 és 5.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x2 − 5x ≥ 0   ⟶   x(x − 5) ≥ 0   ⟶   x = 0,   x = 5</sub>
+▸ A helyes út: rendezd nullára! Kivonok 5x-et: x négyzet mínusz 5x nagyobb vagy egyenlő nulla. Kiemelem az x-et: x-szer x mínusz 5 nagyobb vagy egyenlő nulla.
+<sub>🖥️ képernyőn: x² ≥ 5x   | − 5x | x² − 5x ≥ 0   | x kiemelése | x(x − 5) ≥ 0</sub>
+
+▸ Hol nulla a szorzat? Ahol valamelyik tényezője nulla: a gyökök 0 és 5.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x1 = 0 | x2 = 5</sub>
 
 ▸ A parabola felfelé nyílik, és a nem negatív részt keressük: a gyökökön kívül, a gyökökkel együtt.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ x ≤ 0   vagy   x ≥ 5</sub>
@@ -224,32 +242,38 @@ Oldjuk meg: x négyzet nagyobb vagy egyenlő 5x. Csábító, hogy elosszuk mindk
 
 ---
 
-## 10. dia – Most te jössz! – 1.
+## 12. dia – Most te jössz! – 1.
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **12**
 
-Most te jössz! Oldd meg a valós számok halmazán: x négyzet plusz x mínusz 12 kisebb, mint nulla; mínusz x négyzet plusz 4x nagyobb vagy egyenlő nulla; és 3x négyzet mínusz 27 nagyobb, mint nulla. Állítsd meg a videót, és próbáld meg!
+Most te jössz! Oldd meg a valós számok halmazán: x négyzet plusz x mínusz 12 kisebb, mint nulla; mínusz x négyzet plusz 4x nagyobb vagy egyenlő nulla; és 3x négyzet mínusz 27 nagyobb, mint nulla. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: Oldd meg a valós számok halmazán!
 a)  x2 + x − 12 &lt; 0          b)  −x2 + 4x ≥ 0          c)  3x2 − 27 &gt; 0 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben a gyökök mínusz 4 és 3. A parabola felfelé nyílik, a negatív rész a gyökök között van: nyílt intervallum.
-<sub>🖥️ képernyőn: x2 + x − 12 = (x + 4)(x − 3)   ⟶   ]−4; 3[</sub>
+▸ Az a) részben a gyökök összege mínusz 1, a szorzatuk mínusz 12: ez a mínusz 4 és a 3. A parabola felfelé nyílik, a negatív rész a gyökök között van: nyílt intervallum.
+<sub>🖥️ képernyőn: x² + x − 12 = 0   | összeg: −1,   szorzat: −12 | x1 = −4 | x2 = 3 | felfelé nyílik, &lt; 0: a gyökök között:   ]−4; 3[</sub>
 
-▸ A b) részben kiemelés: x-szer 4 mínusz x. A gyökök 0 és 4, a parabola lefelé nyílik, így a gyökök között pozitív.
-<sub>🖥️ képernyőn: x(4 − x) ≥ 0   ⟶   gyökök: 0 és 4, lefelé nyílik   ⟶   [0; 4]</sub>
+---
 
-▸ A c) részben osztok 3-mal, ez pozitív szám, a jel marad: x négyzet mínusz 9 nagyobb, mint nulla. Ez a gyökökön kívül teljesül.
-<sub>🖥️ képernyőn: x2 − 9 &gt; 0   ⟶   x &lt; −3   vagy   x &gt; 3</sub>
+## 13. dia – Most te jössz! – 2.
+
+🎙️ Hangfájl: **13**
+
+A b) részben kiemelem az x-et: x-szer 4 mínusz x. A gyökök 0 és 4, a parabola lefelé nyílik, így a gyökök között pozitív.
+<sub>🖥️ képernyőn: −x² + 4x ≥ 0   | x kiemelése | x(4 − x) ≥ 0   | gyökök: 0 és 4 | lefelé nyílik, ≥ 0: a gyökök között:   [0; 4]</sub>
+
+▸ A c) részben osztok 3-mal, ez pozitív szám, a jel marad: x négyzet mínusz 9 nagyobb, mint nulla. Szorzattá alakítom: x plusz 3-szor x mínusz 3. A gyökök mínusz 3 és 3, és a gyökökön kívül lesz pozitív.
+<sub>🖥️ képernyőn: 3x² − 27 &gt; 0   | : 3 | x² − 9 &gt; 0   | szorzattá alakítás | (x + 3)(x − 3) &gt; 0   | gyökök: −3 és 3 | felfelé nyílik, &gt; 0: a gyökökön kívül:   x &lt; −3   vagy   x &gt; 3</sub>
 
 ▸ Próba a b) részre a 2-vel: mínusz 4 plusz 8, az 4, és az nagyobb, mint nulla. A c) részre a 4-gyel: 48 mínusz 27, az 21, ez is jó.
 <sub>🖥️ képernyőn: Ellenőrzés: b) x = 2 → 4 ≥ 0 ✓      c) x = 4 → 21 &gt; 0 ✓</sub>
 
 ---
 
-## 11. dia – Kettős gyök: a parabola érinti a tengelyt
+## 14. dia – Kettős gyök: a parabola érinti a tengelyt
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **14**
 
 Mi van, ha a diszkrimináns nulla? Például x négyzet mínusz 6x plusz 9. Ez teljes négyzet: x mínusz 3 a négyzeten. Egyetlen gyöke van, a 3.
 <sub>🖥️ képernyőn: [ábra: az x mínusz 3 a négyzeten parabolája, amely a 3-ban érinti a tengelyt] | [ábra: új rész megjelenik] | x2 − 6x + 9 = (x − 3)2,   D = 0,   x₀ = 3</sub>
@@ -271,12 +295,12 @@ Mi van, ha a diszkrimináns nulla? Például x négyzet mínusz 6x plusz 9. Ez t
 
 ---
 
-## 12. dia – Nincs gyök: minden szám, vagy semmi
+## 15. dia – Nincs gyök: minden szám, vagy semmi
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **15**
 
 És ha a diszkrimináns negatív? Nézzük az x négyzet mínusz 4x plusz 8-at! D egyenlő 16 mínusz 32, az mínusz 16. Nincs valós gyök.
-<sub>🖥️ képernyőn: [ábra: az x négyzet mínusz 4x plusz 8 parabolája, végig az x tengely fölött] | x2 − 4x + 8:      D = 16 − 32 = −16 &lt; 0</sub>
+<sub>🖥️ képernyőn: [ábra: az x négyzet mínusz 4x plusz 8 parabolája, végig az x tengely fölött] | f(x) = x2 − 4x + 8 | D = 16 − 32 | = −16   | negatív: nincs gyök</sub>
 
 ▸ Ez nem azt jelenti, hogy az egyenlőtlenségnek sincs megoldása! A parabola felfelé nyílik, és nem éri el a tengelyt: végig fölötte halad.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik]</sub>
@@ -292,18 +316,18 @@ Mi van, ha a diszkrimináns nulla? Például x négyzet mínusz 6x plusz 9. Ez t
 
 ---
 
-## 13. dia – A videó eleji fejtörő: a labda
+## 16. dia – A videó eleji fejtörő: a labda
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **16**
 
 És itt a videó eleji kérdés! A labda magassága 20t mínusz 5t négyzet. Mikor van 15 méternél magasabban?
-<sub>🖥️ képernyőn: [ábra: a labda magasságának grafikonja, a 15 méteres szint szaggatott vonallal] | [ábra: új rész megjelenik] | 20t − 5t2 &gt; 15</sub>
+<sub>🖥️ képernyőn: [ábra: a labda magasságának grafikonja, a 15 méteres szint szaggatott vonallal] | [ábra: új rész megjelenik] | 20t − 5t² &gt; 15   | − 15</sub>
 
-▸ Nullára rendezek: mínusz 5t négyzet plusz 20t mínusz 15 nagyobb, mint nulla. Osztok mínusz 5-tel, és a jel megfordul.
-<sub>🖥️ képernyőn: −5t2 + 20t − 15 &gt; 0   | : (−5)   ⟶   t2 − 4t + 3 &lt; 0</sub>
+▸ Nullára rendezek, kivonok 15-öt: mínusz 5t négyzet plusz 20t mínusz 15 nagyobb, mint nulla. Osztok mínusz 5-tel, és a jel megfordul: t négyzet mínusz 4t plusz 3 kisebb, mint nulla.
+<sub>🖥️ képernyőn: −5t² + 20t − 15 &gt; 0   | : (−5),  a jel fordul | t² − 4t + 3 &lt; 0</sub>
 
-▸ A gyökök 1 és 3. A parabola felfelé nyílik, a negatív rész a gyökök között van: 1 és 3 másodperc között.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (t − 1)(t − 3) &lt; 0   ⟶   1 &lt; t &lt; 3</sub>
+▸ A gyökök összege 4, a szorzata 3: ez az 1 és a 3. A parabola felfelé nyílik, a negatív rész a gyökök között van: 1 és 3 másodperc között.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | t² − 4t + 3 = 0   | összeg: 4,   szorzat: 3 | t1 = 1 | t2 = 3 | &lt; 0: a gyökök között:   1 &lt; t &lt; 3</sub>
 
 ▸ A valóságot is nézzük meg! A labda 4 másodperc múlva ér földet, és az 1 és 3 közötti idők ebbe beleférnek.
 <sub>🖥️ képernyőn: valós feltétel: 0 ≤ t ≤ 4 (a labda 4 s múlva földet ér)</sub>
@@ -313,14 +337,23 @@ Mi van, ha a diszkrimináns nulla? Például x négyzet mínusz 6x plusz 9. Ez t
 
 ---
 
-## 14. dia – Értelmezési tartomány
+## 17. dia – Értelmezési tartomány
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **17**
 
-Gyakori érettségi kérdés: hol értelmezett a gyök alatt x négyzet mínusz 3x mínusz 10 függvény? A gyök alatt nem állhat negatív szám.
-<sub>🖥️ képernyőn: f(x) = √(x2 − 3x − 10)   ⟶   x2 − 3x − 10 ≥ 0</sub>
+Gyakori érettségi kérdés: hol értelmezett a gyök alatt x négyzet mínusz 3x mínusz 10 függvény? A gyök alatt nem állhat negatív szám, tehát x négyzet mínusz 3x mínusz 10 nagyobb vagy egyenlő nulla.
+<sub>🖥️ képernyőn: f(x) = √(x2 − 3x − 10) | x² − 3x − 10 ≥ 0   | gyök alatt nem lehet negatív</sub>
 
-▸ A gyökök: x négyzet mínusz 3x mínusz 10 egyenlő x mínusz 5 szorozva x plusz 2-vel, tehát 5 és mínusz 2. A parabola felfelé nyílik, a nem negatív rész kívül van.
+▸ A gyökök összege 3, a szorzata mínusz 10: ez a mínusz 2 és az 5.
+<sub>🖥️ képernyőn: x² − 3x − 10 = 0   | összeg: 3,   szorzat: −10 | x1 = −2 | x2 = 5</sub>
+
+---
+
+## 18. dia – Értelmezési tartomány – a megoldás
+
+🎙️ Hangfájl: **18**
+
+A parabola felfelé nyílik, a nem negatív rész a gyökökön kívül van, a gyökökkel együtt.
 <sub>🖥️ képernyőn: [számegyenes -5-tól 8-ig] | [ábra: ]</sub>
 
 ▸ Az értelmezési tartomány: mínusz végtelentől mínusz 2-ig, és 5-től végtelenig, a végpontokkal együtt.
@@ -334,9 +367,9 @@ Gyakori érettségi kérdés: hol értelmezett a gyök alatt x négyzet mínusz 
 
 ---
 
-## 15. dia – Tipikus hibák
+## 19. dia – Tipikus hibák
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **19**
 
 Öt hiba, amit kerülj el! Az első: gyökvonás egyenlőtlenségben. Az x négyzet kisebb, mint 9-ből nem x kisebb, mint 3 lesz.
 <sub>🖥️ képernyőn: x2 &lt; 9   ⟶   x &lt; 3   ✗      helyesen:   −3 &lt; x &lt; 3</sub>
@@ -358,9 +391,9 @@ Gyakori érettségi kérdés: hol értelmezett a gyök alatt x négyzet mínusz 
 
 ---
 
-## 16. dia – Mit vigyél magaddal?
+## 20. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **20**
 
 Foglaljuk össze! Rendezd nullára, keresd meg a gyököket, nézd meg a nyílásirányt, és olvasd le a megoldást.
 <sub>🖥️ képernyőn: nullára rendezés ⟶ gyökök ⟶ nyílásirány ⟶ leolvasás</sub>
@@ -379,4 +412,4 @@ Foglaljuk össze! Rendezd nullára, keresd meg a gyököket, nézd meg a nyílá
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 13 perc.*

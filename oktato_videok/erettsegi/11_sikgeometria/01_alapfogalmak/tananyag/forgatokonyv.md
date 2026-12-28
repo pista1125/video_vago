@@ -201,7 +201,7 @@ Jegyezd meg: párhuzamosokat metsző szelőnél csak kétféle szög van, alfa �
 
 🎙️ Hangfájl: **09**
 
-Most te jössz! Az a) részben két párhuzamos egyenest egy szelő metsz, két belső társszög 4x plusz 10 és 2x plusz 20 fok. Mekkorák a szögek? A b) részben egy szög kiegészítő szöge négyszer akkora, mint a pótszöge. Mekkora a szög? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az a) részben két párhuzamos egyenest egy szelő metsz, két belső társszög 4x plusz 10 és 2x plusz 20 fok. Mekkorák a szögek? A b) részben egy szög kiegészítő szöge négyszer akkora, mint a pótszöge. Mekkora a szög? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: a)  e ∥ f; két belső társszög: (4x + 10)° és (2x + 20)°. Mekkorák a szögek?
 b)  Egy szög kiegészítő szöge négyszer akkora, mint a pótszöge. Mekkora a szög? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -308,7 +308,7 @@ A szögfelező a szöget két egyenlő részre bontja. Szerkesztése: körzővel
 
 🎙️ Hangfájl: **14**
 
-Most te jössz! Egy egyenes út szélén áll egy O jelzőoszlop. Hány olyan pont van, amely O-tól 5 méterre, az úttól pedig 3 méterre van? És milyen messze esik ezeknek a pontoknak az útra eső vetülete az oszloptól? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Egy egyenes út szélén áll egy O jelzőoszlop. Hány olyan pont van, amely O-tól 5 méterre, az úttól pedig 3 méterre van? És milyen messze esik ezeknek a pontoknak az útra eső vetülete az oszloptól? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Egy egyenes út (e) szélén áll az O jelzőoszlop. Hány olyan pont van, amely O-tól 5 m-re, az úttól 3 m-re van?
 Milyen messze van ezeknek a pontoknak az útra eső vetülete az O oszloptól? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

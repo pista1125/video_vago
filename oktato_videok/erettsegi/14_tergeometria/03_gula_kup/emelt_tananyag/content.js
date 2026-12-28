@@ -232,7 +232,7 @@ module.exports = alatta({
     ] },
     // 17
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Egy szabályos háromoldalú gúla alapéle 6 centi, az oldalélei 60 fokos szöget zárnak be az alappal. a) Mekkora a térfogata? b) Mekkora szöget zárnak be az oldallapok az alappal? c) A gúlát félmagasságban, az alappal párhuzamosan elvágjuk. Mekkora a csonkagúla térfogata? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Egy szabályos háromoldalú gúla alapéle 6 centi, az oldalélei 60 fokos szöget zárnak be az alappal. a) Mekkora a térfogata? b) Mekkora szöget zárnak be az oldallapok az alappal? c) A gúlát félmagasságban, az alappal párhuzamosan elvágjuk. Mekkora a csonkagúla térfogata? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 3, html: 'Egy szabályos háromoldalú gúla alapéle 6 cm, oldalélei 60°-os szöget zárnak be az alap síkjával.\na)  Mekkora a gúla térfogata?\nb)  Mekkora szöget zárnak be az oldallapok az alap síkjával?\nc)  A gúlát félmagasságban, az alappal párhuzamosan elvágjuk. Mekkora a keletkező csonkagúla térfogata?' }), telj(SZUNET().show)], pause: 5 },
     ] },
     // 18

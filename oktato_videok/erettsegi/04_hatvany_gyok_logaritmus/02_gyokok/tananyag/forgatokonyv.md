@@ -96,11 +96,11 @@ Emlékszel a kis ábrára a hatványozásos videóból? Ott az eredmény hiányz
 A gyöknek szemléletes jelentése is van. Itt egy négyzet, a területe 9. Milyen hosszú az oldala?
 <sub>🖥️ képernyőn: [ábra: egy 9 területű négyzet, az oldala kérdőjel] | terület: T = 9      oldal: a = ?</sub>
 
-▸ Az oldal négyzete a terület: a négyzet egyenlő 9. Tehát az oldal gyök 9, vagyis 3. Kilenc kis négyzet fér bele.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a2 = 9   ⟶   a = √9 = 3</sub>
+▸ Az oldal négyzete a terület: a négyzet egyenlő 9. Mindkét oldalból négyzetgyököt vonunk. Az oldal hossza pozitív, ezért a egyenlő gyök 9, vagyis 3. Kilenc kis négyzet fér bele.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a² = 9   | √   (a &gt; 0) | a = √9 = 3</sub>
 
-▸ Ha a terület 2, az oldal gyök 2, kb. 1,414. Ez a szám még ma visszatér!
-<sub>🖥️ képernyőn: T = 2   ⟶   a = √2 ≈ 1,414</sub>
+▸ Ha a terület 2, akkor a négyzet egyenlő 2. Megint gyököt vonunk: az oldal gyök 2, kb. 1,414. Ez a szám még ma visszatér!
+<sub>🖥️ képernyőn: a² = 2   | √   (a &gt; 0) | a = √2 ≈ 1,414</sub>
 
 ▸ Ugyanígy kaptuk a 3.4-es videóban az öl hosszát: a négyszögöl területéből vontunk négyzetgyököt.
 <sub>🖥️ képernyőn: terület ⟶ oldal: négyzetgyök   (a 3.4-es videó „öl” feladata is ilyen)</sub>
@@ -123,8 +123,11 @@ Mi történik, ha előbb négyzetre emelünk, és utána vonunk gyököt? 5 a n�
 ▸ Az abszolútértékről a 3.3-as videóban volt szó: a szám távolsága a nullától.
 <sub>🖥️ képernyőn: |a|: a szám távolsága a 0-tól   (lásd a 3.3-as videót)</sub>
 
-▸ Ezt egyenleteknél is használjuk: x négyzet egyenlő 9-nek két megoldása van, plusz 3 és mínusz 3. De a gyök 9 csak egy szám: 3.
-<sub>🖥️ képernyőn: x2 = 9   ⟶   |x| = 3   ⟶   x = 3   vagy   x = −3</sub>
+▸ Ezt egyenleteknél is használjuk: x négyzet egyenlő 9. Mindkét oldalból gyököt vonunk, a bal oldalon x abszolútértéke lesz.
+<sub>🖥️ képernyőn: x² = 9   | √ | |x| = 3</sub>
+
+▸ Két szám van 3 távolságra a nullától: a 3 és a mínusz 3. Az egyenletnek tehát két megoldása van, de a gyök 9 csak egy szám: 3.
+<sub>🖥️ képernyőn: x1 = 3 | x2 = −3</sub>
 
 ---
 
@@ -217,13 +220,13 @@ Gyök 72-t egyszerűbb alakba írhatjuk. Keressük a 72 legnagyobb négyzetszám
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | A5:   rövidebb oldal (x)/(2),   hosszabb oldal 1</sub>
 
 ▸ Forgassuk el a fél lapot, és tegyük rá az egészre! Ugyanolyan alakú: a közös sarokból induló átló mindkettőn átmegy. Tehát a hosszabb és a rövidebb oldal aránya ugyanaz.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | hosszabb : rövidebb      x : 1 = 1 : (x)/(2)</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x : 1 = 1 : (x)/(2)   | hosszabb : rövidebb</sub>
 
-▸ Az 1 osztva x per 2-vel az 2 per x. Tehát x per 1 egyenlő 2 per x. Keresztbe szorozva: x négyzet egyenlő 2.
-<sub>🖥️ képernyőn: 1 : (x)/(2) = (2)/(x)      x : 1 = 2 : x   ⟶   x2 = 2</sub>
+▸ Az x per 1 az x, az 1 osztva x per 2-vel pedig 2 per x. Mindkét oldalt megszorozzuk x-szel: x négyzet egyenlő 2.
+<sub>🖥️ képernyőn: x = (2)/(x)   | · x | x² = 2   | √   (x &gt; 0)</sub>
 
-▸ x pozitív, tehát x egyenlő gyök 2, kb. 1,414. Az igazi A4-es lap 210-szer 297 milliméteres: 297 osztva 210-zel kb. 1,414. Stimmel!
-<sub>🖥️ képernyőn: ✓ x = √2 ≈ 1,414      (297 : 210 ≈ 1,414)</sub>
+▸ Gyököt vonunk. x pozitív, tehát x egyenlő gyök 2, kb. 1,414. Az igazi A4-es lap 210-szer 297 milliméteres: 297 osztva 210-zel kb. 1,414. Stimmel!
+<sub>🖥️ képernyőn: x = √2 | ✓ x = √2 ≈ 1,414      (297 : 210 ≈ 1,414)</sub>
 
 ---
 
@@ -288,7 +291,7 @@ Négy hiba, amit kerülj el! Az első: gyök 9 nem plusz-mínusz 3, hanem 3. A p
 
 🎙️ Hangfájl: **14**
 
-Most te jössz! Három rövid feladat: gyök 50 meg gyök 8, aztán 10 osztva gyök 5-tel, végül köbgyök mínusz 27. Állítsd meg a videót, és próbáld meg!
+Most te jössz! Három rövid feladat: gyök 50 meg gyök 8, aztán 10 osztva gyök 5-tel, végül köbgyök mínusz 27. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: a)   √50 + √8 = ?        b)   (10)/(√5) = ?   (gyökteleníts!)        c)   3√(−27) = ? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 

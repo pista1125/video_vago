@@ -54,7 +54,7 @@ Szia! István vagyok. Az előző videóban bebizonyítottuk a szinusztételt és
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2026 májusából, 7 pontért. Az ABC derékszögű háromszög egy belső D pontjából az AB átfogó 120 fokos szög alatt látszik. AD 35, BD 40 és AC 39 centi. Igazold, hogy az átfogó 65 centi, és határozd meg az ADBC konkáv négyszög területét! Állítsd meg a videót, és próbáld meg!
+Az első feladat 2026 májusából, 7 pontért. Az ABC derékszögű háromszög egy belső D pontjából az AB átfogó 120 fokos szög alatt látszik. AD 35, BD 40 és AC 39 centi. Igazold, hogy az átfogó 65 centi, és határozd meg az ADBC konkáv négyszög területét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★★ (2026. május · 4. a), b), 7 pont): Az ábrán látható ABC derékszögű háromszög egy belső D pontjából az AB átfogó 120°-os szög alatt látszik. AD = 35 cm, BD = 40 cm és AC = 39 cm hosszú.
 a) Igazolja, hogy az AB átfogó hossza 65 cm!   (2 pont)
 b) Határozza meg az ADBC konkáv négyszög területét!   (5 pont) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -90,7 +90,7 @@ Az ABD háromszögben két oldal és a közbezárt szög van: koszinusztétel. A
 
 🎙️ Hangfájl: **04**
 
-A második feladat 2021 októberéből. Egy háromszög alakú területen AB és AC 130 méter, BC 100 méter. Az egyenes CD kerítés úgy osztja ketté, hogy a BCD háromszög területe 2000 négyzetméter, és a D az AB oldalon van. Milyen hosszú a kerítés? Állítsd meg a videót, és próbáld meg!
+A második feladat 2021 októberéből. Egy háromszög alakú területen AB és AC 130 méter, BC 100 méter. Az egyenes CD kerítés úgy osztja ketté, hogy a BCD háromszög területe 2000 négyzetméter, és a D az AB oldalon van. Milyen hosszú a kerítés? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★ (2021. október · 4. b), 7 pont): A konferencia épülete egy háromszög alakú területen van. Ha a háromszög csúcsai A, B és C, akkor AB = AC = 130 méter, és BC = 100 méter. A háromszög alakú területet kettéosztja az egyenes CD kerítés úgy, hogy a BCD háromszög alakú rész területe 2000 m². (D az AB oldalon van.)
 b) Milyen hosszú a CD kerítés? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -125,7 +125,7 @@ Az egyenlő szárú háromszög magassága felezi az alapot. Az ABF derékszög�
 
 🎙️ Hangfájl: **06**
 
-A harmadik feladat 2020 májusából. Az ABCD húrnégyszögben AB 20, BC 18, az ABC szög 70 fok, a CAD szög 50 fok. Milyen hosszú a CD oldal, és mekkora a húrnégyszög területe? Állítsd meg a videót, és próbáld meg!
+A harmadik feladat 2020 májusából. Az ABCD húrnégyszögben AB 20, BC 18, az ABC szög 70 fok, a CAD szög 50 fok. Milyen hosszú a CD oldal, és mekkora a húrnégyszög területe? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (2020. május · 7. a), 7 pont): Az ABCD húrnégyszögben AB = 20, BC = 18, ABC∠ = 70°, CAD∠ = 50°.
 a) Milyen hosszú a CD oldal, és mekkora a húrnégyszög területe? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -160,7 +160,7 @@ Az ABC háromszögben koszinusztétellel AC négyzet 400 plusz 324, mínusz 720 
 
 🎙️ Hangfájl: **08**
 
-A negyedik feladat 2025 májusából. Az ABCD négyszögben AB 18, AD 15, az AC átló 20 centi. A DAB szög 90, az ABC szög 70 fok. Határozd meg a BC és a CD oldal hosszát! Állítsd meg a videót, és próbáld meg!
+A negyedik feladat 2025 májusából. Az ABCD négyszögben AB 18, AD 15, az AC átló 20 centi. A DAB szög 90, az ABC szög 70 fok. Határozd meg a BC és a CD oldal hosszát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2025. május · 3. b), 7 pont): Az ABCD négyszög oldalai, átlói és szögei közül ismertek a következők: AB = 18 cm, AD = 15 cm, AC = 20 cm, DAB∠ = 90°, ABC∠ = 70°.
 b) Határozza meg a négyszög BC és CD oldalának hosszát! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -213,7 +213,7 @@ BC koszinusztétellel az ABC háromszögből: 400 plusz 324, mínusz 720 koszinu
 
 🎙️ Hangfájl: **11**
 
-Az ötödik feladat 2021 májusából, 9 pontért. Az ABCD konvex négyszögben AB 50, BC 60, CD 70 méter, a BAD és a BCD szög is 100,3 fok. Számítsd ki a négyszög területét! Állítsd meg a videót, és próbáld meg!
+Az ötödik feladat 2021 májusából, 9 pontért. Az ABCD konvex négyszögben AB 50, BC 60, CD 70 méter, a BAD és a BCD szög is 100,3 fok. Számítsd ki a négyszög területét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★★ (2021. május · 2. a), 9 pont): Az ABCD konvex négyszögben AB = 50 m, BC = 60 m, CD = 70 m, továbbá BAD∠ = BCD∠ = 100,3°.
 a) Számítsa ki a négyszög területét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -266,7 +266,7 @@ Az ABD háromszög területe 50-szer 100-szor szinusz 50,2, per 2, körülbelül
 
 🎙️ Hangfájl: **14**
 
-A hatodik egy gyakorló feladat. Egy háromszög két oldala 10 és 15 centi, a közbezárt szögük 120 fok. Milyen hosszú a 120 fokos szög szögfelezőjének a háromszögbe eső szakasza? Pontos értéket kérek. Állítsd meg a videót, és próbáld meg!
+A hatodik egy gyakorló feladat. Egy háromszög két oldala 10 és 15 centi, a közbezárt szögük 120 fok. Milyen hosszú a 120 fokos szög szögfelezőjének a háromszögbe eső szakasza? Pontos értéket kérek. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): Egy háromszög két oldala 10 cm és 15 cm hosszú, a közbezárt szögük 120°. Milyen hosszú a 120°-os szög szögfelezőjének a háromszögbe eső szakasza? Pontos értéket adj meg! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -300,7 +300,7 @@ A szögfelező 60 és 60 fokra vágja a szöget.
 
 🎙️ Hangfájl: **16**
 
-A hetedik is gyakorló feladat, egy bizonyítás. Egy háromszögben a szokásos jelölésekkel a-szor koszinusz alfa egyenlő b-szer koszinusz béta. Bizonyítsd be, hogy a háromszög egyenlő szárú vagy derékszögű! Állítsd meg a videót, és próbáld meg!
+A hetedik is gyakorló feladat, egy bizonyítás. Egy háromszögben a szokásos jelölésekkel a-szor koszinusz alfa egyenlő b-szer koszinusz béta. Bizonyítsd be, hogy a háromszög egyenlő szárú vagy derékszögű! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Egy háromszögben (a szokásos jelölésekkel)   a · cos α = b · cos β.
 Bizonyítsd be, hogy a háromszög egyenlő szárú vagy derékszögű! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

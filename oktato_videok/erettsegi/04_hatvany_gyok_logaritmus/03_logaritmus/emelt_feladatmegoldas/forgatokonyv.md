@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 50 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–12. dia)
+3. **A lecke** (02–13. dia)
 
 ---
 
@@ -54,7 +54,7 @@ Szia! István vagyok. Az emelt szintű logaritmusos videóban megismerted a bizo
 
 🎙️ Hangfájl: **02**
 
-Bemelegítés: számold ki számológép nélkül! Hármas alapú logaritmus 7 szor hetes alapú logaritmus 81. És 2 a kettes alapú logaritmus 5 plusz négyes alapú logaritmus 9-ediken. Állítsd meg a videót, és próbáld meg egyedül!
+Bemelegítés: számold ki számológép nélkül! Hármas alapú logaritmus 7 szor hetes alapú logaritmus 81. És 2 a kettes alapú logaritmus 5 plusz négyes alapú logaritmus 9-ediken. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (Gyakorló feladat): Számold ki számológép nélkül!
 a)   log3 7 · log7 81        b)   2log2 5 + log4 9 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -77,7 +77,7 @@ a)   log3 7 · log7 81        b)   2log2 5 + log4 9 | [⏸ Állítsd meg a vide�
 
 🎙️ Hangfájl: **03**
 
-Az első érettségi feladat a 2021. májusi emelt érettségi 1. b) része, 6 pontért. Oldd meg az egyenletet! Kezdd az értelmezési tartománnyal! Állítsd meg a videót, és próbáld meg egyedül!
+Az első érettségi feladat a 2021. májusi emelt érettségi 1. b) része, 6 pontért. Oldd meg az egyenletet! Kezdd az értelmezési tartománnyal! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★ (2021. május · 1. b), 6 pont): Oldja meg a valós számok halmazán az alábbi egyenletet!
 2 log4 x2 + 3 log4 x3 = log4 x4 + log4 89 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -89,16 +89,19 @@ Az első érettségi feladat a 2021. májusi emelt érettségi 1. b) része, 6 p
 🎙️ Hangfájl: **04**
 
 Értelmezési tartomány: a log x a köbön miatt x pozitív. Ezért a páros kitevőnél most nem kell abszolútérték.
-<sub>🖥️ képernyőn: ÉT:  x3 &gt; 0   ⟹   x &gt; 0   (így log x2 = 2 log x szabad)</sub>
+<sub>🖥️ képernyőn: ÉT:  x &gt; 0,   így log x2 = 2 log x szabad | 2 log4 x² + 3 log4 x³ = log4 x⁴ + log4 8⁹   | hatvány logaritmusa</sub>
 
 ▸ A hatvány logaritmusa szabállyal minden kitevő szorzó lesz: 4 log x, plusz 9 log x, egyenlő 4 log x plusz 9 log 8.
-<sub>🖥️ képernyőn: 4 log4 x + 9 log4 x = 4 log4 x + 9 log4 8</sub>
+<sub>🖥️ képernyőn: 4 log4 x + 9 log4 x = 4 log4 x + 9 log4 8   | − 4 log4 x</sub>
 
-▸ A 4 log x mindkét oldalon ott van, elvesszük. Marad 9 log x egyenlő 9 log 8, osztunk 9-cel.
-<sub>🖥️ képernyőn: 9 log4 x = 9 log4 8   ⟹   log4 x = log4 8</sub>
+▸ A 4 log x mindkét oldalon ott van, kivonjuk. Marad 9 log x egyenlő 9 log 8, osztunk 9-cel.
+<sub>🖥️ képernyőn: 9 log4 x = 9 log4 8   | : 9 | log4 x = log4 8</sub>
 
-▸ A logaritmusfüggvény kölcsönösen egyértelmű, tehát x egyenlő 8. Ez pozitív, benne van az értelmezési tartományban.
-<sub>🖥️ képernyőn: ✓ x = 8</sub>
+▸ A logaritmusok alapja megegyezik, és a logaritmusfüggvény kölcsönösen egyértelmű, ezért a számoknak is meg kell egyezniük: x egyenlő 8.
+<sub>🖥️ képernyőn: A logaritmusok alapja megegyezik, ezért a számok is megegyeznek: | x = 8</sub>
+
+▸ A 8 pozitív, benne van az értelmezési tartományban. Ellenőrzés: mindkét oldal 19,5.
+<sub>🖥️ képernyőn: ✓ x = 8      ellenőrzés:   6 + 13,5 = 6 + 13,5 ✓</sub>
 
 ▸ Mire jár a pont? 1 pont az értelmezési tartomány, 2 pont az azonosságok alkalmazása, 2 pont az x egyenlő 8 a kölcsönös egyértelműségre hivatkozva, és 1 pont az ellenőrzés.
 <sub>🖥️ képernyőn: Pontozás: értelmezési tartomány 1;  azonosságok 2;  x = 8 (kölcsönös egyértelműség) 2;  ellenőrzés 1</sub>
@@ -112,7 +115,7 @@ Az első érettségi feladat a 2021. májusi emelt érettségi 1. b) része, 6 p
 
 🎙️ Hangfájl: **05**
 
-Paraméteres feladat: legyen a kettes alapú logaritmus 3 egyenlő p. Fejezd ki p-vel a 12-es alapú logaritmus 18-at! Állítsd meg a videót, és próbáld meg egyedül!
+Paraméteres feladat: legyen a kettes alapú logaritmus 3 egyenlő p. Fejezd ki p-vel a 12-es alapú logaritmus 18-at! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (Gyakorló feladat): Legyen log2 3 = p.   Fejezd ki p segítségével:   log12 18 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -137,7 +140,7 @@ Paraméteres feladat: legyen a kettes alapú logaritmus 3 egyenlő p. Fejezd ki 
 
 🎙️ Hangfájl: **06**
 
-Most egy érettségi feladat a 2020. májusi emelt érettségiről, 6 pontért. A rendszám LOG, utána három számjegy, a, b és c, és a alapú logaritmus b egyenlő c. Például a LOG 2 8 3 jó. Hány ilyen rendszám van? Állítsd meg a videót, és próbáld meg egyedül!
+Most egy érettségi feladat a 2020. májusi emelt érettségiről, 6 pontért. A rendszám LOG, utána három számjegy, a, b és c, és a alapú logaritmus b egyenlő c. Például a LOG 2 8 3 jó. Hány ilyen rendszám van? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2020. május · 2. c), 6 pont): (A rendszámok Magyarországon három betűből és az azokat követő három számjegyből állnak.) Egy harmadik típus a „logaritmusos”. Ezek általános alakja: LOG-abc, ahol az a, b és c számjegyekre (ebben a sorrendben) teljesül, hogy loga b = c. Hány különböző „logaritmusos” rendszám készíthető? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -159,31 +162,43 @@ Most egy érettségi feladat a 2020. májusi emelt érettségiről, 6 pontért. 
 
 🎙️ Hangfájl: **07**
 
-És itt a videó eleji kérdés, képletes feladatként! Állítsd meg a videót, és próbáld meg egyedül!
+És itt a videó eleji kérdés, képletes feladatként! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): A hang erősségét decibelben mérjük:   L = 10 · lg (I)/(I0)   (dB),   ahol I a hang intenzitása, I0 egy rögzített viszonyítási érték.
 Egy porszívó zaja 70 dB.   a) Hány dB két egyforma porszívó együtt? (Az intenzitások összeadódnak.)
 b) Hány egyforma porszívó együtt ad 80 dB-t? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben két porszívónál az intenzitás kétszeres. A szorzat logaritmusa összeg: 10-szer lg 2 jön hozzá, az kb. 3.
-<sub>🖥️ képernyőn: 10 · lg (2I)/(I0) = 10 · lg 2 + 10 · lg (I)/(I0) ≈ 3,0 + 70 = 73,0 dB</sub>
+▸ Az a) részben két porszívónál az intenzitás kétszeres. A szorzat logaritmusa összeg: 10-szer lg 2 jön hozzá, az kb. 3. Együtt 73 decibel.
+<sub>🖥️ képernyőn: 10 · lg (2I)/(I0) = 10 · lg 2 + 10 · lg (I)/(I0)   | szorzat logaritmusa | ≈ 3,0 + 70 = 73,0   | dB</sub>
 
-▸ A b) részben n porszívónál 10-szer lg n jön hozzá. Ez akkor 10, ha lg n egyenlő 1, vagyis n egyenlő 10.
-<sub>🖥️ képernyőn: 70 + 10 · lg n = 80   ⟹   lg n = 1   ⟹   n = 10</sub>
-
-▸ Tehát két porszívó csak 73 decibel, nem 140! Minden 10 decibel tízszeres intenzitást jelent.
-<sub>🖥️ képernyőn: ✓ a) ≈ 73 dB      b) 10 porszívó</sub>
+▸ Tehát két porszívó csak 73 decibel, nem 140!
+<sub>🖥️ képernyőn: ✓ a) ≈ 73 dB</sub>
 
 ▸ A tipikus hiba: a decibeleket összeadni. A decibel logaritmus, és a logaritmusok összege a szorzat logaritmusa, nem az összegé!
 <sub>🖥️ képernyőn: 70 dB + 70 dB ≠ 140 dB:   lg (I + I) = lg 2I = lg 2 + lg I</sub>
 
 ---
 
-## 08. dia – Az influenzajárvány
+## 08. dia – Hány porszívó ad 80 dB-t?
 
 🎙️ Hangfájl: **08**
 
-A második érettségi feladat a 2020. októberi emelt érettségiről, a 6. feladat b) része, 6 pontért. Egy városban a fertőzöttek számát egy képlet írja le. Hány nap múlva lesz a lakosok 10 százaléka fertőzött? Állítsd meg a videót, és próbáld meg egyedül!
+A b) részben n porszívónk van. Ugyanúgy, mint az előbb, 10-szer lg n jön hozzá a 70-hez, és 80 decibelt akarunk. Kivonunk 70-et, aztán osztunk 10-zel.
+<sub>🖥️ képernyőn: 70 + 10 · lg n = 80   | − 70 | 10 · lg n = 10   | : 10</sub>
+
+▸ Lg n egyenlő 1, vagyis n egyenlő 10 az elsőn, az 10.
+<sub>🖥️ képernyőn: lg n = 1   | a logaritmus definíciója | n = 10¹ = 10</sub>
+
+▸ Tehát 10 porszívó együtt 80 decibel. Minden 10 decibel tízszeres intenzitást jelent.
+<sub>🖥️ képernyőn: ✓ b) 10 porszívó | +10 dB: tízszeres intenzitás</sub>
+
+---
+
+## 09. dia – Az influenzajárvány
+
+🎙️ Hangfájl: **09**
+
+A második érettségi feladat a 2020. októberi emelt érettségiről, a 6. feladat b) része, 6 pontért. Egy városban a fertőzöttek számát egy képlet írja le. Hány nap múlva lesz a lakosok 10 százaléka fertőzött? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (2020. október · 6. b), 6 pont): Egyes kutatók szerint a városokban az influenzával fertőzött betegek száma a   B(t) = (L)/(1 + (L—B0) − 1) · 0,75t   formula szerint alakul. A képletben t az influenzajárvány kezdetétől eltelt idő napokban kifejezve (0 ≤ t &lt; 30), L a város lakosainak száma, B0 pedig a járvány kezdetekor a fertőzött betegek száma a városban (0 &lt; B0 &lt; L).
 Egy nagyvárosban L = 1,5 millió, B0 = 1000.
 b) Hány nap múlva lesz a város lakosainak 10%-a fertőzött beteg a modell szerint? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -191,18 +206,21 @@ b) Hány nap múlva lesz a város lakosainak 10%-a fertőzött beteg a modell sz
 
 ---
 
-## 09. dia – Az influenzajárvány – megoldás
+## 10. dia – Az influenzajárvány – megoldás
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **10**
 
-A lakosság 10 százaléka 150 ezer fő. L per B nulla az 1500, a zárójelben 1499 áll. Felírjuk az egyenletet.
-<sub>🖥️ képernyőn: 0,1 · 1 500 000 = 150 000:      (1 500 000)/(1 + 1499 · 0,75t) = 150 000</sub>
+A lakosság 10 százaléka 150 ezer fő. L per B nulla az 1500, a zárójelben 1499 áll. Felírjuk az egyenletet, és szorzunk a nevezővel.
+<sub>🖥️ képernyőn: (1 500 000)/(1 + 1499 · 0,75^(t)) = 150 000   | · a nevező,   : 150 000</sub>
 
-▸ Átrendezve: 1 plusz 1499-szer 0,75 a t-ediken egyenlő 10. Tehát 0,75 a t-ediken 9 per 1499.
-<sub>🖥️ képernyőn: 10 = 1 + 1499 · 0,75t   ⟹   0,75t = (9)/(1499)</sub>
+▸ Osztunk 150 ezerrel is: 10 egyenlő 1 plusz 1499-szer 0,75 a t-ediken. Kivonunk 1-et, aztán osztunk 1499-cel.
+<sub>🖥️ képernyőn: 10 = 1 + 1499 · 0,75^(t)   | − 1 | 9 = 1499 · 0,75^(t)   | : 1499</sub>
 
-▸ Az ismeretlen a kitevőben van: logaritmus kell. t egyenlő a 0,75-ös alapú logaritmus 9 per 1499. Számológéppel tízes alapra váltunk: kb. 17,78.
-<sub>🖥️ képernyőn: [ábra: 0,75 a kérdőjeladikon = 9/1499] | t = log0,75 (9)/(1499) = (lg 9)/(1499)—lg 0,75 ≈ 17,78</sub>
+▸ Az ismeretlen a kitevőben van: vesszük mindkét oldal lg-ját, és a kitevő lejön szorzónak.
+<sub>🖥️ képernyőn: (9)/(1499) = 0,75^(t)   | mindkét oldal lg-ja | lg (9)/(1499) = t · lg 0,75   | : lg 0,75</sub>
+
+▸ Osztunk lg 0,75-tel: t kb. 17,78. Ez ugyanaz, mint a 0,75-ös alapú logaritmus 9 per 1499.
+<sub>🖥️ képernyőn: 17,78 ≈ t   | t = log0,75 (9/1499)</sub>
 
 ▸ Tehát kb. 18 nap múlva lesz a lakosság 10 százaléka beteg. Ez kisebb, mint 30, a modell érvényes.
 <sub>🖥️ képernyőn: ✓ kb. 18 nap múlva   (17,78 &lt; 30)</sub>
@@ -215,11 +233,11 @@ A lakosság 10 százaléka 150 ezer fő. L per B nulla az 1500, a zárójelben 1
 
 ---
 
-## 10. dia – Melyik a nagyobb?
+## 11. dia – Melyik a nagyobb?
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **11**
 
-Az utolsó feladat a legnehezebb: melyik a nagyobb, a kettes alapú logaritmus 3, vagy a hármas alapú logaritmus 5? Számológép nélkül! Állítsd meg a videót, és próbáld meg egyedül!
+Az utolsó feladat a legnehezebb: melyik a nagyobb, a kettes alapú logaritmus 3, vagy a hármas alapú logaritmus 5? Számológép nélkül! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Melyik a nagyobb?   log2 3   vagy   log3 5   (Számológép nélkül döntsd el!) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -240,9 +258,9 @@ Az utolsó feladat a legnehezebb: melyik a nagyobb, a kettes alapú logaritmus 3
 
 ---
 
-## 11. dia – Mire figyelj?
+## 12. dia – Mire figyelj?
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **12**
 
 Nézzük, mit tanultunk! Különböző alapoknál először közös alapra váltunk.
 <sub>🖥️ képernyőn: log4 9 = log2 3      log12 18 = (log2 18)/(log2 12)</sub>
@@ -258,9 +276,9 @@ Nézzük, mit tanultunk! Különböző alapoknál először közös alapra vált
 
 ---
 
-## 12. dia – Összegzés és házi kihívás
+## 13. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **13**
 
 Ügyes voltál, hét feladat, ebből három érettségi feladat, 18 pont! Jöjjön a házi kihívás: bizonyítsd be, hogy ha a és b 1-nél nagyobb számok, akkor az a alapú logaritmus b, plusz a b alapú logaritmus a, legalább 2.
 <sub>🖥️ képernyőn: Feladat ★★★ (Gyakorló feladat): Bizonyítsd be, hogy ha a &gt; 1 és b &gt; 1, akkor
@@ -274,4 +292,4 @@ loga b + logb a ≥ 2.   Mikor áll fenn egyenlőség?</sub>
 
 ---
 
-*Becsült hossz: kb. 8 perc.*
+*Becsült hossz: kb. 9 perc.*

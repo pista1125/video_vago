@@ -157,7 +157,7 @@ module.exports = {
     ] },
     // 17
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Hat adat: 2, 4, 4, 5, 7, 14. a) Add meg a mediánt és a kvartiliseket! b) Kiugró érték-e a 14? c) Számítsd ki az átlagot és a szórást a gyorsított képlettel! d) Mennyi lesz az átlag és a szórás, ha minden adatot megszorzunk 2-vel, és hozzáadunk 1-et? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Hat adat: 2, 4, 4, 5, 7, 14. a) Add meg a mediánt és a kvartiliseket! b) Kiugró érték-e a 14? c) Számítsd ki az átlagot és a szórást a gyorsított képlettel! d) Mennyi lesz az átlag és a szórás, ha minden adatot megszorzunk 2-vel, és hozzáadunk 1-et? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'Hat adat:  2, 4, 4, 5, 7, 14.\na)  Add meg a mediánt és a kvartiliseket!\nb)  Kiugró érték-e a 14 (az 1,5-szeres szabály szerint)?\nc)  Számítsd ki az átlagot és a szórást a gyorsított képlettel!\nd)  Mennyi lesz az átlag és a szórás, ha minden x adat helyett 2x + 1 áll?' }), telj(SZUNET().show)], pause: 5 },
     ] },
     // 18

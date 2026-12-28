@@ -361,7 +361,7 @@ Ha azt kérik, válassz diagramot, az indoklás is pontot ér. A séma: milyen a
 
 🎙️ Hangfájl: **17**
 
-Most te jössz! Egy ügyfélszolgálat 80 hívásának hosszát mérték. 5 perc alatt 20 hívás volt, 5 és 10 perc között 30, 10 és 20 között 25, 20 és 40 között 5. a) Mekkorák a hisztogram oszlopai? b) Becsüld meg a mediánt! c) A hívások hány százaléka tartott legalább 10 percig? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Egy ügyfélszolgálat 80 hívásának hosszát mérték. 5 perc alatt 20 hívás volt, 5 és 10 perc között 30, 10 és 20 között 25, 20 és 40 között 5. a) Mekkorák a hisztogram oszlopai? b) Becsüld meg a mediánt! c) A hívások hány százaléka tartott legalább 10 percig? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Egy ügyfélszolgálat 80 hívásának hossza (perc):  [0; 5[: 20,  [5; 10[: 30,  [10; 20[: 25,  [20; 40[: 5 hívás.
 a)  Milyen magasak a hisztogram oszlopai (hívás/perc)?
 b)  Becsüld meg a mediánt a kumulált gyakoriságból!

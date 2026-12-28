@@ -54,7 +54,7 @@ Szia! István vagyok. Az előző videóban átvettük a hasonlóságot. Most nyo
 
 🎙️ Hangfájl: **02**
 
-Az első egy bemelegítő gyakorló feladat. Egy háromszög oldalai 6, 8 és 12 centisek. Egy hozzá hasonló háromszög kerülete 39 centi. Mekkorák az oldalai? Állítsd meg a videót, és próbáld meg!
+Az első egy bemelegítő gyakorló feladat. Egy háromszög oldalai 6, 8 és 12 centisek. Egy hozzá hasonló háromszög kerülete 39 centi. Mekkorák az oldalai? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (Gyakorló feladat): Egy háromszög oldalai 6 cm, 8 cm és 12 cm hosszúak. Egy hozzá hasonló háromszög kerülete 39 cm.
 Mekkorák a másik háromszög oldalai? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -86,7 +86,7 @@ Az első háromszög kerülete 6 plusz 8 plusz 12, az 26 centi.
 
 🎙️ Hangfájl: **04**
 
-A második hivatalos érettségi feladat 2021 októberéből, 4 pontért. Egy háromszög csúcsai A 5; 6, B 4; 2 és C 8; 2. A háromszöget a B pontból középpontosan a kétszeresére nagyítjuk. Add meg a kapott háromszög csúcsainak koordinátáit! Állítsd meg a videót, és próbáld meg!
+A második hivatalos érettségi feladat 2021 októberéből, 4 pontért. Egy háromszög csúcsai A 5; 6, B 4; 2 és C 8; 2. A háromszöget a B pontból középpontosan a kétszeresére nagyítjuk. Add meg a kapott háromszög csúcsainak koordinátáit! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2021. október · II. rész, 16. c), 4 pont): Egy háromszög csúcsai a koordináta-rendszerben: A(5; 6), B(4; 2) és C(8; 2).
 Az ABC háromszöget a B pontból középpontosan a kétszeresére nagyítjuk, így az A’B’C’ háromszöget kapjuk.
 c) Adja meg az A’B’C’ háromszög csúcsainak koordinátáit! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -122,7 +122,7 @@ Rajzold fel az ábrát! A középpont képe önmaga, tehát B vessző a 4; 2 pon
 
 🎙️ Hangfájl: **06**
 
-A harmadik gyakorló feladat. Egy 1 az 50 ezerhez méretarányú térképen egy út 2,4 centi hosszú, egy tó területe 3,2 négyzetcenti. Hány kilométer az út, és hány négyzetkilométer a tó a valóságban? Állítsd meg a videót, és próbáld meg!
+A harmadik gyakorló feladat. Egy 1 az 50 ezerhez méretarányú térképen egy út 2,4 centi hosszú, egy tó területe 3,2 négyzetcenti. Hány kilométer az út, és hány négyzetkilométer a tó a valóságban? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (Gyakorló feladat): Egy 1 : 50 000 méretarányú térképen egy út 2,4 cm hosszú, egy tó területe 3,2 cm2.
 Hány km hosszú az út, és hány km2 a tó területe a valóságban? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -157,7 +157,7 @@ Hány km hosszú az út, és hány km2 a tó területe a valóságban? | [⏸ Á
 
 🎙️ Hangfájl: **08**
 
-A negyedik gyakorló feladat. Egy 4,5 méter magas lámpaoszloptól 6 méterre áll egy 1,8 méter magas ember. Milyen hosszú az árnyéka a vízszintes járdán? Állítsd meg a videót, és próbáld meg!
+A negyedik gyakorló feladat. Egy 4,5 méter magas lámpaoszloptól 6 méterre áll egy 1,8 méter magas ember. Milyen hosszú az árnyéka a vízszintes járdán? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Egy 4,5 m magas lámpaoszloptól 6 m-re áll egy 1,8 m magas ember. A lámpa az oszlop tetején világít.
 Milyen hosszú az ember árnyéka a vízszintes járdán? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -210,7 +210,7 @@ Az árnyék hossza legyen x. Az ember és az oszlop is függőleges, az árnyék
 
 🎙️ Hangfájl: **11**
 
-Az ötödik gyakorló feladat. Az ABC háromszögben AB 15, CA 12, CB 18 centi. A CA oldalon a C-től 4 centire van a D pont. A D-n át párhuzamost húzunk AB-vel, ez a CB oldalt az E pontban metszi. Mekkora CE és DE? A háromszög területének hányad része a CDE háromszög? Állítsd meg a videót, és próbáld meg!
+Az ötödik gyakorló feladat. Az ABC háromszögben AB 15, CA 12, CB 18 centi. A CA oldalon a C-től 4 centire van a D pont. A D-n át párhuzamost húzunk AB-vel, ez a CB oldalt az E pontban metszi. Mekkora CE és DE? A háromszög területének hányad része a CDE háromszög? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Az ABC háromszögben AB = 15 cm, CA = 12 cm, CB = 18 cm. A CA oldal D pontjára CD = 4 cm. A D-n átmenő, AB-vel párhuzamos egyenes a CB oldalt E-ben metszi.
 a) Milyen hosszú a CE és a DE szakasz?
 b) Az ABC háromszög területének hányadrésze a CDE háromszög, és hányadrésze az ABED trapéz? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -246,7 +246,7 @@ DE párhuzamos AB-vel, tehát a C-nél közös a szög, a többi egyállású. A
 
 🎙️ Hangfájl: **13**
 
-A hatodik gyakorló feladat. Egy derékszögű háromszögben az átfogóhoz tartozó magasság az átfogót 4 és 6 centis részekre osztja. Mekkora a magasság, a két befogó és a terület? Két tizedesjegyre kerekíts! Állítsd meg a videót, és próbáld meg!
+A hatodik gyakorló feladat. Egy derékszögű háromszögben az átfogóhoz tartozó magasság az átfogót 4 és 6 centis részekre osztja. Mekkora a magasság, a két befogó és a terület? Két tizedesjegyre kerekíts! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (Gyakorló feladat): Egy derékszögű háromszögben az átfogóhoz tartozó magasság az átfogót 4 cm-es és 6 cm-es részekre osztja.
 Mekkora a magasság, a két befogó és a háromszög területe? (Két tizedesjegyre kerekíts!) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -281,7 +281,7 @@ A magasság 4-szer 6 gyöke, gyök 24, körülbelül 4,90 centi.
 
 🎙️ Hangfájl: **15**
 
-A hetedik gyakorló feladat. Az ABCD trapéz alapjai AB 12 és CD 8 centi, a magassága 7,5, az AC átló 15 centi. Az átlók metszéspontja M. Mekkora AM és MC? Mekkora az ABM, a CDM és a BCM háromszög területe? Állítsd meg a videót, és próbáld meg!
+A hetedik gyakorló feladat. Az ABCD trapéz alapjai AB 12 és CD 8 centi, a magassága 7,5, az AC átló 15 centi. Az átlók metszéspontja M. Mekkora AM és MC? Mekkora az ABM, a CDM és a BCM háromszög területe? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (Gyakorló feladat): Az ABCD trapéz alapjai AB = 12 cm és CD = 8 cm, magassága 7,5 cm, az AC átló 15 cm. Az átlók metszéspontja M.
 a) Milyen hosszú az AM és az MC szakasz?
 b) Mekkora az ABM, a CDM és a BCM háromszög területe? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -317,7 +317,7 @@ Az arány 12 a 8-hoz, vagyis 3 a 2-höz. Az átló tehát 5 részre oszlik: 15 p
 
 🎙️ Hangfájl: **17**
 
-A nyolcadik, a legnehezebb gyakorló feladat. Egy derékszögű háromszög átfogóhoz tartozó magassága 12 centi. Az átfogó két szelete közül az egyik 7 centivel hosszabb a másiknál. Mekkorák a háromszög oldalai, a kerülete és a területe? Állítsd meg a videót, és próbáld meg!
+A nyolcadik, a legnehezebb gyakorló feladat. Egy derékszögű háromszög átfogóhoz tartozó magassága 12 centi. Az átfogó két szelete közül az egyik 7 centivel hosszabb a másiknál. Mekkorák a háromszög oldalai, a kerülete és a területe? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Egy derékszögű háromszögben az átfogóhoz tartozó magasság 12 cm. A magasság talppontja az átfogót két részre osztja, az egyik rész 7 cm-rel hosszabb a másiknál.
 Mekkorák a háromszög oldalai, a kerülete és a területe? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -385,4 +385,4 @@ Mekkora az átfogó, a másik befogó, az átfogóhoz tartozó magasság és a t
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

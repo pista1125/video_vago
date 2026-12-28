@@ -339,7 +339,7 @@ Derékszögű háromszögben a köré írt kör középpontja az átfogó felez�
 
 🎙️ Hangfájl: **16**
 
-Most te jössz! Az a) részben a háromszög oldalai a egyenlő 6, b egyenlő 9, c egyenlő 10. A C-ből húzott belső szögfelező mekkora darabokra osztja az AB oldalt? A b) részben egy derékszögű háromszög befogói 20 és 21. Mekkora a köré írt és a beírt kör sugara? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az a) részben a háromszög oldalai a egyenlő 6, b egyenlő 9, c egyenlő 10. A C-ből húzott belső szögfelező mekkora darabokra osztja az AB oldalt? A b) részben egy derékszögű háromszög befogói 20 és 21. Mekkora a köré írt és a beírt kör sugara? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  Az ABC háromszögben a = 6, b = 9, c = 10. A C-ből húzott belső szögfelező a D pontban metszi az AB oldalt. Mekkora BD és DA?
 b)  Egy derékszögű háromszög befogói 20 és 21. Mekkora a köré írt és a beírt körének sugara? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

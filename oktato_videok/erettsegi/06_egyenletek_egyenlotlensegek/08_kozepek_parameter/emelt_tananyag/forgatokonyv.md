@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–17. dia)
+3. **A lecke** (02–25. dia)
 
 ---
 
@@ -130,13 +130,13 @@ Itt a szóbeli tétel. Ha a és b nem negatív, akkor a mértani közepük legfe
 <sub>🖥️ képernyőn: Tétel: a ≥ 0, b ≥ 0   ⟹   √(ab) ≤ (a + b)/(2),      egyenlőség ⟺ a = b</sub>
 
 ▸ A bizonyítás. Mivel a és b nem negatív, létezik a négyzetgyökük. Egy valós szám négyzete sosem negatív, ezért gyök a mínusz gyök b a négyzeten nagyobb vagy egyenlő nulla.
-<sub>🖥️ képernyőn: (√a − √b)2 ≥ 0</sub>
+<sub>🖥️ képernyőn: (√a − √b)² ≥ 0   | mert egy négyzet nem negatív</sub>
 
 ▸ Kibontjuk. Gyök a a négyzeten a, mert a nem negatív. A középső tag 2-szer gyök a szer gyök b, vagyis 2 gyök ab.
-<sub>🖥️ képernyőn: a − 2√(ab) + b ≥ 0</sub>
+<sub>🖥️ képernyőn: a − 2√(ab) + b ≥ 0   | + 2√(ab)</sub>
 
-▸ Mindkét oldalhoz hozzáadunk 2 gyök ab-t, aztán osztunk 2-vel. Pont az állítást kaptuk.
-<sub>🖥️ képernyőn: a + b ≥ 2√(ab)   ⟹   (a + b)/(2) ≥ √(ab)</sub>
+▸ Mindkét oldalhoz hozzáadunk 2 gyök ab-t: a plusz b legalább 2 gyök ab. Aztán osztunk 2-vel. Pont az állítást kaptuk.
+<sub>🖥️ képernyőn: a + b ≥ 2√(ab)   | : 2 | (a + b)/(2) ≥ √(ab)   | ezt kellett bizonyítani</sub>
 
 ▸ Az egyenlőség: a kiinduló négyzet pontosan akkor nulla, ha gyök a egyenlő gyök b, vagyis ha a egyenlő b.
 <sub>🖥️ képernyőn: ✓ (√a − √b)2 = 0   ⟺   √a = √b   ⟺   a = b   ∎</sub>
@@ -172,10 +172,10 @@ A második bizonyítás geometriai. Egy egyenesre egymás után felmérünk egy 
 🎙️ Hangfájl: **07**
 
 A magasságtétel szerint az átfogóhoz tartozó magasság négyzete egyenlő az átfogó két szeletének szorzatával. Tehát m négyzet egyenlő a-szor b.
-<sub>🖥️ képernyőn: [ábra: Thalész-félkör, a C pontból húzott magasság] | [ábra: új rész megjelenik] | magasságtétel:   m2 = a · b   ⟹   m = √(ab)</sub>
+<sub>🖥️ képernyőn: [ábra: Thalész-félkör, a C pontból húzott magasság] | [ábra: új rész megjelenik] | m² = a · b   | magasságtétel</sub>
 
-▸ Ez a mértani közép! A félkör sugara a számtani, a magassága a mértani közép.
-<sub>🖥️ képernyőn: m = √(ab)   (mértani közép)</sub>
+▸ Gyököt vonunk: m egyenlő gyök ab. Ez a mértani közép! A félkör sugara a számtani, a magassága a mértani közép.
+<sub>🖥️ képernyőn: m = √(ab)   | mértani közép</sub>
 
 ▸ Most kössük össze O-t és C-t. Az OC is sugár, tehát hossza a plusz b per 2. Az OTC háromszög T-nél derékszögű.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | OC = r = (a + b)/(2),      OTC∠ = 90° T-nél</sub>
@@ -191,33 +191,45 @@ A magasságtétel szerint az átfogóhoz tartozó magasság négyzete egyenlő a
 
 ---
 
-## 08. dia – H ≤ G és A ≤ Q bizonyítása
+## 08. dia – A harmonikus és a mértani közép: H ≤ G
 
 🎙️ Hangfájl: **08**
 
 A szóbelin rákérdezhetnek a többi egyenlőtlenségre is. A harmonikus és a mértani közép: írd fel a már bizonyított tételt a két szám reciprokára!
-<sub>🖥️ képernyőn: √((1)/(a) · (1)/(b)) ≤ (1)/(a) + (1)/(b)—2</sub>
+<sub>🖥️ képernyőn: a tétel a két reciprokra:   (1)/(a)   és   (1)/(b) | √((1)/(a) · (1)/(b)) ≤ (1)/(a) + (1)/(b)—2   | reciprok,  a jel megfordul</sub>
 
 ▸ Mindkét oldal pozitív. Vegyük mindkét oldal reciprokát: ettől az egyenlőtlenség iránya megfordul. A bal oldalon gyök ab lesz, a jobb oldalon a harmonikus közép.
-<sub>🖥️ képernyőn: √(ab) ≥ (2)/(1—a) + (1)/(b) = H   ⟹   H ≤ G</sub>
+<sub>🖥️ képernyőn: √(ab) ≥ (2)/(1—a) + (1)/(b)   | bal: G,   jobb: H</sub>
 
-▸ A számtani és a négyzetes közép: induljunk az a mínusz b a négyzeten nagyobb vagy egyenlő nulla egyenlőtlenségből. Kibontva: a négyzet plusz b négyzet legalább 2ab.
-<sub>🖥️ képernyőn: (a − b)2 ≥ 0   ⟹   a2 + b2 ≥ 2ab</sub>
+▸ A bal oldal a mértani, a jobb oldal a harmonikus közép. Kész: H legfeljebb G.
+<sub>🖥️ képernyőn: ✓ G ≥ H,   vagyis   H ≤ G      egyenlőség ⟺ a = b</sub>
+
+---
+
+## 09. dia – A számtani és a négyzetes közép: A ≤ Q
+
+🎙️ Hangfájl: **09**
+
+A számtani és a négyzetes közép: induljunk abból, hogy a mínusz b a négyzeten nagyobb vagy egyenlő nulla. Kibontjuk, és mindkét oldalhoz hozzáadunk 2ab-t: a négyzet plusz b négyzet legalább 2ab.
+<sub>🖥️ képernyőn: (a − b)² ≥ 0   | kibontás,  + 2ab | a² + b² ≥ 2ab   | + a² + b²</sub>
 
 ▸ Mindkét oldalhoz hozzáadunk a négyzet plusz b négyzetet. A jobb oldalon a plusz b a négyzeten lesz.
-<sub>🖥️ képernyőn: 2(a2 + b2) ≥ (a + b)2</sub>
+<sub>🖥️ képernyőn: 2(a² + b²) ≥ (a + b)²   | : 4</sub>
 
-▸ Osztunk 4-gyel, és gyököt vonunk. Ezt szabad, mert mindkét oldal nem negatív. Kész: a négyzetes közép legalább akkora, mint a számtani.
-<sub>🖥️ képernyőn: ✓ (a2 + b2)/(2) ≥ ((a + b)/(2))2   ⟹   Q ≥ A</sub>
+▸ Osztunk 4-gyel: a bal oldalon a négyzet plusz b négyzet per 2, a jobb oldalon a számtani közép négyzete áll.
+<sub>🖥️ képernyőn: (a² + b²)/(2) ≥ ((a + b)/(2))²   | √   (egyik oldal sem negatív)</sub>
+
+▸ Gyököt vonunk. Ezt szabad, mert mindkét oldal nem negatív. Kész: a négyzetes közép legalább akkora, mint a számtani.
+<sub>🖥️ képernyőn: Q ≥ A | ✓ A ≤ Q      egyenlőség ⟺ a = b</sub>
 
 ▸ Mind a három egyenlőtlenség egy négyzetből indul, és mindegyikben a egyenlő b az egyenlőség esete.
 <sub>🖥️ képernyőn: Mindhárom bizonyítás: egy négyzet ≥ 0, egyenlőség: a = b.</sub>
 
 ---
 
-## 09. dia – Adott összeg, adott szorzat
+## 10. dia – Adott összeg, adott szorzat
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **10**
 
 Az egyenlőtlenségből két szabály jön a szélsőérték-feladatokhoz. Ha két pozitív szám összege állandó, a szorzatuk akkor a legnagyobb, ha egyenlők.
 <sub>🖥️ képernyőn: Adott összeg ⟶ legnagyobb szorzat: a + b = S   ⟹   ab ≤ ((S)/(2))2,      a legnagyobb: a = b = (S)/(2)</sub>
@@ -225,23 +237,32 @@ Az egyenlőtlenségből két szabály jön a szélsőérték-feladatokhoz. Ha k�
 ▸ Ha a szorzatuk állandó, az összegük akkor a legkisebb, ha egyenlők.
 <sub>🖥️ képernyőn: Adott szorzat ⟶ legkisebb összeg: ab = P   ⟹   a + b ≥ 2√P,      a legkisebb: a = b = √P</sub>
 
-▸ És itt a videó eleji kérdés! 40 méter kerítés, téglalap alakú kert. A kerület 40, tehát a két szomszédos oldal összege 20.
-<sub>🖥️ képernyőn: 2(a + b) = 40   ⟹   a + b = 20,      T = ab = ?</sub>
+---
+
+## 11. dia – A videó eleji fejtörő: a kert
+
+🎙️ Hangfájl: **11**
+
+És itt a videó eleji kérdés! 40 méter kerítés, téglalap alakú kert. A kerület 40: 2-szer a plusz b egyenlő 40. Osztunk 2-vel: a két szomszédos oldal összege 20. Mekkora lehet a terület, a-szor b?
+<sub>🖥️ képernyőn: 2(a + b) = 40   | : 2 | a + b = 20   | T = ab = ?</sub>
 
 ▸ Próbálgassunk! 2-szer 18 az 36, 5-ször 15 az 75, 8-szor 12 az 96, és 10-szer 10 az 100. Minél közelebb van a két oldal egymáshoz, annál nagyobb a terület.
 <sub>🖥️ képernyőn: 2 · 18 = 36      5 · 15 = 75      8 · 12 = 96      10 · 10 = 100</sub>
 
-▸ A közepekkel: gyök ab legfeljebb a plusz b per 2, vagyis 10. Tehát ab legfeljebb 100, és egyenlőség akkor van, ha a egyenlő b egyenlő 10.
-<sub>🖥️ képernyőn: √(ab) ≤ (a + b)/(2) = 10   ⟹   ab ≤ 100,      egyenlőség: a = b = 10</sub>
+▸ A közepekkel: gyök ab legfeljebb a plusz b per 2, vagyis 10.
+<sub>🖥️ képernyőn: √(ab) ≤ (a + b)/(2) = 10   | négyzetre emelés</sub>
+
+▸ Négyzetre emelünk: ab legfeljebb 100. Egyenlőség akkor van, ha a egyenlő b, és mivel az összegük 20, mindkettő 10.
+<sub>🖥️ képernyőn: ab ≤ 100   | egyenlőség:  a = b = 10</sub>
 
 ▸ A legnagyobb terület 100 négyzetméter: a 10-szer 10 méteres négyzet. Nagyobb nem lehet, mert a közepek ezt nem engedik.
 <sub>🖥️ képernyőn: ✓ T ≤ 100 m²:   a legnagyobb terület a 10 m × 10 m-es négyzeté, 100 m²</sub>
 
 ---
 
-## 10. dia – A három kötelező lépés
+## 12. dia – A három kötelező lépés
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **12**
 
 Ha a közepekkel keresel szélsőértéket, három lépést mindig írj le! Egy: a tagok pozitívak. Kettő: a korlát állandó, nincs benne x. Három: az egyenlőség meg is valósul.
 <sub>🖥️ képernyőn: A három lépés: 1. a tagok pozitívak      2. a korlát állandó      3. az egyenlőség megvalósul</sub>
@@ -253,10 +274,19 @@ Ha a közepekkel keresel szélsőértéket, három lépést mindig írj le! Egy:
 <sub>🖥️ képernyőn: x &gt; 0   ⟹   4x &gt; 0   és   (25)/(x) &gt; 0</sub>
 
 ▸ Kettő: a két tag összege legalább kétszer a szorzatuk gyöke. A szorzatban az x kiesik: 4-szer 25, az 100. Gyök 100 az 10, a korlát 20.
-<sub>🖥️ képernyőn: 4x + (25)/(x) ≥ 2√(4x · (25)/(x)) = 2√100 = 20</sub>
+<sub>🖥️ képernyőn: 4x + (25)/(x) ≥ 2√(4x · (25)/(x))   | 2. lépés: az x kiesik | = 2√100 = 20   | állandó</sub>
 
-▸ Három: egyenlőség akkor van, ha a két tag egyenlő. 4x egyenlő 25 per x, ebből x négyzet egyenlő 25 negyed, x egyenlő 2,5. Ez pozitív, tehát megfelel.
-<sub>🖥️ képernyőn: 4x = (25)/(x)   ⟹   x2 = (25)/(4)   ⟹   x = 2,5 &gt; 0</sub>
+---
+
+## 13. dia – A harmadik lépés: megvalósul-e az egyenlőség?
+
+🎙️ Hangfájl: **13**
+
+Három: egyenlőség akkor van, ha a két tag egyenlő: 4x egyenlő 25 per x. Szorzunk x-szel, ez pozitív: 4x négyzet egyenlő 25.
+<sub>🖥️ képernyőn: 4x = (25)/(x)   | · x   (x &gt; 0) | 4x² = 25   | : 4</sub>
+
+▸ Osztunk 4-gyel: x négyzet egyenlő 25 negyed. Gyököt vonunk, és mivel x pozitív, csak egy megoldás van: x egyenlő 5 ketted, vagyis 2,5.
+<sub>🖥️ képernyőn: x² = (25)/(4)   | √   (x &gt; 0) | x = (5)/(2) = 2,5</sub>
 
 ▸ Ellenőrzés: 4-szer 2,5 az 10, 25 per 2,5 az 10. Összesen 20.
 <sub>🖥️ képernyőn: Ellenőrzés: x = 2,5 → 10 + 10 = 20 ✓</sub>
@@ -266,9 +296,9 @@ Ha a közepekkel keresel szélsőértéket, három lépést mindig írj le! Egy:
 
 ---
 
-## 11. dia – A klasszikus csapda
+## 14. dia – A klasszikus csapda
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **14**
 
 Mennyi az x négyzet plusz 4, plusz 1 per x négyzet plusz 4 legkisebb értéke?
 <sub>🖥️ képernyőn: (x2 + 4) + (1)/(x2 + 4):      legkisebb érték?</sub>
@@ -276,11 +306,11 @@ Mennyi az x négyzet plusz 4, plusz 1 per x négyzet plusz 4 legkisebb értéke?
 ▸ Legyen t egyenlő x négyzet plusz 4. Ez pozitív, ezért t plusz 1 per t legalább 2. Akkor a minimum 2? Nem!
 <sub>🖥️ képernyőn: t = x2 + 4 &gt; 0   ⟹   t + (1)/(t) ≥ 2</sub>
 
-▸ Nézzük meg a harmadik lépést! Egyenlőség akkor lenne, ha t egyenlő 1. De akkor x négyzet egyenlő mínusz 3, és ilyen valós szám nincs. A 2-t sosem éri el!
-<sub>🖥️ képernyőn: t = 1   ⟹   x2 + 4 = 1   ⟹   x2 = −3:   nincs ilyen x</sub>
+▸ Nézzük meg a harmadik lépést! Egyenlőség akkor lenne, ha t egyenlő 1, vagyis x négyzet plusz 4 egyenlő 1. Kivonunk 4-et: x négyzet egyenlő mínusz 3. Ilyen valós szám nincs, a 2-t sosem éri el!
+<sub>🖥️ képernyőn: x² + 4 = 1   | t = 1 kellene;   − 4 | x² = −3   | nincs ilyen x  ✗</sub>
 
 ▸ Mivel x négyzet nem negatív, t legalább 4. Írjuk fel, mennyivel nagyobb a kifejezés 4,25-nél: t mínusz 4, szorozva t mínusz egy negyeddel, per t. Ha t legalább 4, ez nem negatív.
-<sub>🖥️ képernyőn: t ≥ 4:      t + (1)/(t) − 4,25 = ((t − 4)(t − 0,25))/(t) ≥ 0</sub>
+<sub>🖥️ képernyőn: x2 ≥ 0   ⟹   t ≥ 4 | t + (1)/(t) − 4,25 = ((t − 4)(t − 0,25))/(t)   | közös nevező, szorzattá alakítás | ≥ 0   | mert t ≥ 4</sub>
 
 ▸ Tehát a legkisebb érték 4 egész 25 század, t egyenlő 4-nél, vagyis x egyenlő 0-nál.
 <sub>🖥️ képernyőn: ✓ a legkisebb érték: 4 + 0,25 = 4,25, az x = 0 helyen</sub>
@@ -290,9 +320,9 @@ Mennyi az x négyzet plusz 4, plusz 1 per x négyzet plusz 4 legkisebb értéke?
 
 ---
 
-## 12. dia – Fal melletti kert: a súlyozás
+## 15. dia – Fal melletti kert: a súlyozás
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **15**
 
 Egy téglalap alakú kert egyik oldalán fal van, a másik három oldalra 60 méter kerítés jut. Mekkora lehet a kert legnagyobb területe?
 <sub>🖥️ képernyőn: fal mellett, 3 oldal, 60 m kerítés:   a + 2b = 60,      T = ab = ?</sub>
@@ -300,11 +330,11 @@ Egy téglalap alakú kert egyik oldalán fal van, a másik három oldalra 60 mé
 ▸ Az a a fallal párhuzamos oldal, a b a rá merőleges. Ha a-ra és b-re írnánk fel, a plusz b nem állandó. Annak a két tagnak kell lennie, amelyek összege állandó: a és 2b!
 <sub>🖥️ képernyőn: a + b nem állandó,   de   a + 2b = 60 állandó   ⟶   az a-ra és a 2b-re írjuk fel</sub>
 
-▸ Gyök alatt a-szor 2b legfeljebb a plusz 2b per 2, vagyis 30. Négyzetre emelve: 2ab legfeljebb 900, tehát ab legfeljebb 450.
-<sub>🖥️ képernyőn: √(a · 2b) ≤ (a + 2b)/(2) = 30   ⟹   2ab ≤ 900   ⟹   ab ≤ 450</sub>
+▸ Gyök alatt a-szor 2b legfeljebb a plusz 2b per 2, vagyis 30. Négyzetre emelünk: 2ab legfeljebb 900. Osztunk 2-vel: ab legfeljebb 450.
+<sub>🖥️ képernyőn: √(a · 2b) ≤ (a + 2b)/(2) = 30   | négyzetre emelés | 2ab ≤ 900   | : 2 | ab ≤ 450</sub>
 
-▸ Egyenlőség akkor van, ha a egyenlő 2b. Mivel összegük 60, mindkettő 30: a egyenlő 30, b egyenlő 15. Ez most nem négyzet!
-<sub>🖥️ képernyőn: a = 2b = 30   ⟹   a = 30 m,   b = 15 m</sub>
+▸ Egyenlőség akkor van, ha a egyenlő 2b. Ezt beírjuk az a plusz 2b egyenlő 60 egyenletbe: 4b egyenlő 60. Osztunk 4-gyel: b egyenlő 15, a pedig a kétszerese, 30. Ez most nem négyzet!
+<sub>🖥️ képernyőn: 2b + 2b = 60   | egyenlőség: a = 2b | 4b = 60   | : 4 | b = 15 m,   a = 2 · 15 = 30 m</sub>
 
 ▸ Ellenőrzés: 30 plusz 2-szer 15 az 60 méter kerítés, a terület 450. Egy szomszédos próba: 28 és 16 esetén 448, ez kisebb.
 <sub>🖥️ képernyőn: Ellenőrzés: 30 + 2 · 15 = 60,   30 · 15 = 450;      28 · 16 = 448 &lt; 450 ✓</sub>
@@ -314,9 +344,9 @@ Egy téglalap alakú kert egyik oldalán fal van, a másik három oldalra 60 mé
 
 ---
 
-## 13. dia – Három tag: szétbontás
+## 16. dia – Három tag: szétbontás
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **16**
 
 A közepek három pozitív számra is működnek. A három szám számtani közepe legalább akkora, mint a szorzatuk köbgyöke. Egyenlőség, ha mind a három egyenlő.
 <sub>🖥️ képernyőn: Három szám (u, v, w > 0): (u + v + w)/(3) ≥ ∛(uvw),      egyenlőség ⟺ u = v = w</sub>
@@ -325,28 +355,37 @@ A közepek három pozitív számra is működnek. A három szám számtani köze
 <sub>🖥️ képernyőn: x2 + (16)/(x),      x &gt; 0:      legkisebb érték?</sub>
 
 ▸ Két taggal a szorzat 16x lenne, abban marad x. Bontsuk a 16 per x-et két egyenlő részre: 8 per x plusz 8 per x.
-<sub>🖥️ képernyőn: x2 + (16)/(x) = x2 + (8)/(x) + (8)/(x)</sub>
+<sub>🖥️ képernyőn: x² + (16)/(x) = x² + (8)/(x) + (8)/(x)   | szétbontás</sub>
 
 ▸ A három tag szorzata x négyzet szer 64 per x négyzet, vagyis 64. Az x kiesett! A köbgyöke 4, a korlát 3-szor 4, az 12.
-<sub>🖥️ képernyőn: ≥ 3 · ∛(x2 · (8)/(x) · (8)/(x)) = 3 · ∛64 = 12</sub>
+<sub>🖥️ képernyőn: ≥ 3 · ∛(x² · (8)/(x) · (8)/(x))   | az x kiesik | = 3 · ∛64 = 12   | állandó</sub>
 
-▸ Egyenlőség: x négyzet egyenlő 8 per x, vagyis x a köbön 8, x egyenlő 2. Ellenőrzés: 4 plusz 8, az 12.
-<sub>🖥️ képernyőn: x2 = (8)/(x)   ⟹   x3 = 8   ⟹   x = 2 | Ellenőrzés: x = 2 → 4 + 8 = 12 ✓</sub>
+---
+
+## 17. dia – Három tag: az egyenlőség esete
+
+🎙️ Hangfájl: **17**
+
+Mikor van egyenlőség? Ha a három tag egyenlő: x négyzet egyenlő 8 per x. Szorzunk x-szel: x a köbön egyenlő 8. Köbgyököt vonunk: x egyenlő 2, ez pozitív.
+<sub>🖥️ képernyőn: x² = (8)/(x)   | · x   (x &gt; 0) | x³ = 8   | ∛ | x = 2</sub>
+
+▸ Ellenőrzés: x egyenlő 2-nél 4 plusz 8, az 12.
+<sub>🖥️ képernyőn: Ellenőrzés: x = 2 → 4 + (16)/(2) = 4 + 8 = 12 ✓</sub>
 
 ▸ A legkisebb érték 12, az x egyenlő 2 helyen. A szétbontásnál úgy válaszd a részeket, hogy a szorzatból kiessen az x.
 <sub>🖥️ képernyőn: ✓ a legkisebb érték: 12, az x = 2 helyen      (úgy bonts, hogy az x kiessen!)</sub>
 
 ---
 
-## 14. dia – Paraméteres egyenlet: az együttható lehet nulla
+## 18. dia – Paraméteres egyenlet: az együttható lehet nulla
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **18**
 
 Térjünk át a paraméterre! A paraméteres egyenletben az x mellett van egy betű, amely egy állandót jelöl. Az első kérdés mindig: lehet-e nulla az x együtthatója?
 <sub>🖥️ képernyőn: Az első lépés: Mielőtt osztasz: mikor nulla az x együtthatója?</sub>
 
 ▸ Mely p értékekre hány megoldása van a p négyzet mínusz 9, szorozva x-szel, egyenlő p mínusz 3 egyenletnek?
-<sub>🖥️ képernyőn: (p2 − 9) · x = p − 3:      mely p-re hány megoldás?</sub>
+<sub>🖥️ képernyőn: (p² − 9) · x = p − 3   | mely p-re hány megoldás? | p2 − 9 = 0   ⟺   p = 3   vagy   p = −3</sub>
 
 ▸ Az együttható nulla, ha p egyenlő 3 vagy mínusz 3. Ha p egyenlő 3, a jobb oldal is nulla: 0-szor x egyenlő 0. Ez minden x-re igaz, minden valós szám megoldás!
 <sub>🖥️ képernyőn: p = 3:      0 · x = 0   ⟶   minden valós szám megoldás,   M = ℝ</sub>
@@ -354,8 +393,17 @@ Térjünk át a paraméterre! A paraméteres egyenletben az x mellett van egy be
 ▸ Ha p egyenlő mínusz 3, a jobb oldal mínusz 6: 0-szor x egyenlő mínusz 6. Ez sosem igaz, nincs megoldás.
 <sub>🖥️ képernyőn: p = −3:      0 · x = −6   ⟶   nincs megoldás,   M = ∅</sub>
 
-▸ Minden más p-re oszthatunk. A p négyzet mínusz 9 az p mínusz 3, szorozva p plusz 3-mal, és egyszerűsíthetünk: x egyenlő 1 per p plusz 3.
-<sub>🖥️ képernyőn: p ≠ ±3:      x = (p − 3)/((p − 3)(p + 3)) = (1)/(p + 3)   ⟶   egy megoldás</sub>
+---
+
+## 19. dia – Paraméteres egyenlet: a többi eset
+
+🎙️ Hangfájl: **19**
+
+Minden más p-re oszthatunk. A p négyzet mínusz 9 szorzattá alakítva p mínusz 3, szorozva p plusz 3-mal.
+<sub>🖥️ képernyőn: (p² − 9) · x = p − 3   | szorzattá alakítás   (p ≠ ±3) | (p − 3)(p + 3) · x = p − 3   | : (p − 3)(p + 3)</sub>
+
+▸ Osztunk vele, ez most nem nulla. Egyszerűsítünk p mínusz 3-mal: x egyenlő 1 per p plusz 3. Egy megoldás van.
+<sub>🖥️ képernyőn: x = (p − 3)/((p − 3)(p + 3))   | egyszerűsítés | x = (1)/(p + 3)   | egy megoldás</sub>
 
 ▸ Ellenőrzés p egyenlő 1-re: mínusz 8x egyenlő mínusz 2, x egyenlő egy negyed. A képlet is egy negyedet ad.
 <sub>🖥️ képernyőn: Ellenőrzés: p = 1 → −8x = −2 → x = (1)/(4) = (1)/(1 + 3) ✓</sub>
@@ -365,9 +413,9 @@ Térjünk át a paraméterre! A paraméteres egyenletben az x mellett van egy be
 
 ---
 
-## 15. dia – Grafikus paramétervizsgálat
+## 20. dia – Grafikus paramétervizsgálat
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **20**
 
 Hány megoldása van az x plusz 9 per x egyenlő p egyenletnek, a p értékétől függően? Az ötlet: a bal oldal egy függvény, a jobb oldal egy vízszintes egyenes.
 <sub>🖥️ képernyőn: [ábra: az y = x + 9/x grafikonja és vízszintes egyenesek] | [ábra: új rész megjelenik] | x + (9)/(x) = p:      hány megoldás?</sub>
@@ -390,35 +438,74 @@ Hány megoldása van az x plusz 9 per x egyenlő p egyenletnek, a p értékétő
 ▸ A válasz: ha p abszolút értéke 6-nál nagyobb, két megoldás van; ha pontosan 6, egy; ha kisebb, egy sem.
 <sub>🖥️ képernyőn: ✓ |p| &gt; 6: 2      |p| = 6: 1      |p| &lt; 6: 0 megoldás</sub>
 
-▸ Ellenőrzés algebrailag: x-szel szorozva x négyzet mínusz px plusz 9 egyenlő 0. A diszkrimináns p négyzet mínusz 36. Pontosan ugyanezt adja!
-<sub>🖥️ képernyőn: Ellenőrzés: x2 − px + 9 = 0,   D = p2 − 36 &gt; 0 ⟺ |p| &gt; 6 ✓</sub>
+---
+
+## 21. dia – Ugyanez algebrailag
+
+🎙️ Hangfájl: **21**
+
+Ellenőrizzük algebrailag is! x plusz 9 per x egyenlő p. Szorzunk x-szel, ami nem nulla: x négyzet plusz 9 egyenlő px.
+<sub>🖥️ képernyőn: x + (9)/(x) = p   | · x   (x ≠ 0) | x² + 9 = px   | − px</sub>
+
+▸ Kivonunk px-et: x négyzet mínusz px plusz 9 egyenlő nulla. Másodfokú egyenlet, a megoldások számát a diszkrimináns adja: p négyzet mínusz 4-szer 9, vagyis p négyzet mínusz 36.
+<sub>🖥️ képernyőn: x² − px + 9 = 0   | diszkrimináns | D = p² − 4 · 9 = p² − 36</sub>
+
+▸ Ez pontosan akkor pozitív, ha p abszolút értéke 6-nál nagyobb, és akkor nulla, ha pontosan 6. Ugyanazt kaptuk, mint a grafikonról!
+<sub>🖥️ képernyőn: Ellenőrzés: D &gt; 0  ⟺  |p| &gt; 6: két megoldás ✓ | Ellenőrzés: D = 0  ⟺  |p| = 6: egy megoldás ✓ | Ellenőrzés: D &lt; 0  ⟺  |p| &lt; 6: nincs megoldás ✓</sub>
 
 ---
 
-## 16. dia – Most te jössz!
+## 22. dia – Most te jössz!
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **22**
 
-Most te jössz! Számold ki a 4 és a 16 négy közepét! Keresd meg a 9x plusz 1 per x legkisebb értékét, ha x pozitív! És van-e olyan p, amelyre a p plusz 1-szer x egyenlő p négyzet mínusz 1 egyenletnek nincs megoldása? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Számold ki a 4 és a 16 négy közepét! Keresd meg a 9x plusz 1 per x legkisebb értékét, ha x pozitív! És van-e olyan p, amelyre a p plusz 1-szer x egyenlő p négyzet mínusz 1 egyenletnek nincs megoldása? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  Számítsd ki a 4 és a 16 harmonikus, mértani, számtani és négyzetes közepét!
 b)  Mennyi a 9x + (1)/(x) legkisebb értéke, ha x &gt; 0?
 c)  Van-e olyan p, amelyre a (p + 1) · x = p2 − 1 egyenletnek nincs megoldása? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) rész: a harmonikus közép 128 per 20, az 6,4. A mértani gyök 64, az 8. A számtani 10, a négyzetes gyök 136, kb. 11,66. A sorrend most is H, G, A, Q.
-<sub>🖥️ képernyőn: H = 128 : 20 = 6,4      G = √64 = 8      A = 10      Q = √136 ≈ 11,66</sub>
+---
 
-▸ A b) rész: 9x plusz 1 per x legalább 2-szer gyök 9, vagyis 6. Egyenlőség, ha 9x egyenlő 1 per x, vagyis x egyenlő egyharmad. A legkisebb érték 6.
-<sub>🖥️ képernyőn: 9x + (1)/(x) ≥ 2√9 = 6,      9x = (1)/(x) ⟹ x = (1)/(3):   legkisebb érték 6</sub>
+## 23. dia – Megoldás: a) és b)
 
-▸ A c) rész: ha p egyenlő mínusz 1, akkor 0-szor x egyenlő 0, minden szám megoldás. Ha nem, x egyenlő p mínusz 1. Tehát nincs ilyen p: mindig van megoldás!
-<sub>🖥️ képernyőn: p = −1: 0 · x = 0, M = ℝ;      p ≠ −1: x = p − 1   ⟶   nincs ilyen p</sub>
+🎙️ Hangfájl: **23**
+
+Az a) rész. A harmonikus közép 2-szer 4-szer 16 per 4 plusz 16, vagyis 128 per 20, az 6,4. A mértani gyök 64, az 8.
+<sub>🖥️ képernyőn: H = (2 · 4 · 16)/(4 + 16) = (128)/(20) = 6,4 | G = √(4 · 16) = √64 = 8</sub>
+
+▸ A számtani 20 per 2, az 10, a négyzetes gyök 136, kb. 11,66. A sorrend most is H, G, A, Q.
+<sub>🖥️ képernyőn: A = (4 + 16)/(2) = 10 | Q = √(4² + 16²)/(2) = √136 ≈ 11,66</sub>
+
+▸ A b) rész: 9x plusz 1 per x legalább 2-szer gyök 9, vagyis 6.
+<sub>🖥️ képernyőn: b)   9x + (1)/(x) ≥ 2√(9x · (1)/(x)) = 2√9 = 6</sub>
+
+▸ Egyenlőség, ha 9x egyenlő 1 per x. Szorzunk x-szel, osztunk 9-cel: x négyzet egyenlő egy kilenced. Mivel x pozitív, x egyenlő egyharmad. Ez megvalósul, tehát a legkisebb érték 6.
+<sub>🖥️ képernyőn: 9x = (1)/(x)   | · x,   : 9 | x² = (1)/(9)   | √   (x &gt; 0) | x = (1)/(3)   | legkisebb érték: 6</sub>
 
 ---
 
-## 17. dia – Mit vigyél magaddal?
+## 24. dia – Megoldás: c)
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **24**
+
+A c) rész: a jobb oldalt szorzattá alakítjuk: p mínusz 1-szer p plusz 1. Mikor nulla az x együtthatója? Ha p egyenlő mínusz 1.
+<sub>🖥️ képernyőn: (p + 1) · x = p² − 1   | szorzattá alakítás | (p + 1) · x = (p − 1)(p + 1)</sub>
+
+▸ Ha p egyenlő mínusz 1, akkor 0-szor x egyenlő 0: minden szám megoldás.
+<sub>🖥️ képernyőn: p = −1:      0 · x = 0   ⟶   M = ℝ</sub>
+
+▸ Ha p nem mínusz 1, oszthatunk p plusz 1-gyel: x egyenlő p mínusz 1, egy megoldás.
+<sub>🖥️ képernyőn: (p + 1) · x = (p − 1)(p + 1)   | : (p + 1)   (p ≠ −1) | x = p − 1   | egy megoldás</sub>
+
+▸ Tehát nincs ilyen p: mindig van megoldás!
+<sub>🖥️ képernyőn: ✓ Nincs ilyen p: az egyenletnek mindig van megoldása.</sub>
+
+---
+
+## 25. dia – Mit vigyél magaddal?
+
+🎙️ Hangfájl: **25**
 
 Foglaljuk össze! Pozitív számokra a harmonikus, a mértani, a számtani és a négyzetes közép ebben a sorrendben követik egymást, egyenlőség a egyenlő b esetén.
 <sub>🖥️ képernyőn: H ≤ G ≤ A ≤ Q,      egyenlőség ⟺ a = b</sub>
@@ -440,4 +527,4 @@ Foglaljuk össze! Pozitív számokra a harmonikus, a mértani, a számtani és a
 
 ---
 
-*Becsült hossz: kb. 15 perc.*
+*Becsült hossz: kb. 17 perc.*

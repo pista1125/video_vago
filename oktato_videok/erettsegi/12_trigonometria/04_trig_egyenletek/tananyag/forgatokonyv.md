@@ -165,7 +165,7 @@ Mi az értékkészlete a 3 koszinusz x mínusz 1 függvénynek? Induljunk a kosz
 
 🎙️ Hangfájl: **07**
 
-Most te jössz! Az f függvény 2 szinusz x plusz 3, a 0-tól 2 pí-ig tartó intervallumon. Mi az értékkészlete, és hol veszi fel a maximumát? Mennyi f a 7 pí per 6 helyen? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az f függvény 2 szinusz x plusz 3, a 0-tól 2 pí-ig tartó intervallumon. Mi az értékkészlete, és hol veszi fel a maximumát? Mennyi f a 7 pí per 6 helyen? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: f(x) = 2 sin x + 3,  x ∈ [0; 2π]:   a) ÉK = ?   b) maximumhely?   c) f(7π/6) = ? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -283,7 +283,7 @@ Nézzük a 0-tól 2 pí-ig tartó intervallumot! A szinusz x egyenlő 0,4 egyenl
 
 🎙️ Hangfájl: **13**
 
-Most te jössz! Az a) részben: 2 koszinusz x mínusz gyök 3 egyenlő 0, a 0-tól 2 pí-ig. A b) részben: szinusz x egyenlő mínusz 0,3, a 0 és 360 fok között, két tizedesre kerekítve. Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az a) részben: 2 koszinusz x mínusz gyök 3 egyenlő 0, a 0-tól 2 pí-ig. A b) részben: szinusz x egyenlő mínusz 0,3, a 0 és 360 fok között, két tizedesre kerekítve. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  2 cos x − √3 = 0,   x ∈ [0; 2π]
 b)  sin x = −0,3,   x ∈ [0°; 360°] | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

@@ -369,7 +369,7 @@ Négy állítás jön. Döntsd el, melyik igaz és melyik hamis! Állítsd meg, 
 
 🎙️ Hangfájl: **18**
 
-Most te jössz! a) 1000 sorsjegyből 1 darab 100 000 forintot, 10 darab 5000 forintot, 100 darab 500 forintot nyer, a többi semmit. Egy sorsjegy 300 forint. Mennyi a nyereség várható értéke? b) Két véletlen számot választunk 0 és 6 között. Mennyi a valószínűsége, hogy legalább 3 a különbségük? Állítsd meg a videót, és próbáld meg!
+Most te jössz! a) 1000 sorsjegyből 1 darab 100 000 forintot, 10 darab 5000 forintot, 100 darab 500 forintot nyer, a többi semmit. Egy sorsjegy 300 forint. Mennyi a nyereség várható értéke? b) Két véletlen számot választunk 0 és 6 között. Mennyi a valószínűsége, hogy legalább 3 a különbségük? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  1000 sorsjegyből 1 darab 100 000 Ft-ot, 10 darab 5000 Ft-ot, 100 darab 500 Ft-ot nyer, a többi semmit. Egy sorsjegy ára 300 Ft. Mennyi egy sorsjegy nyereségének várható értéke?
 b)  Két számot választunk véletlenszerűen 0 és 6 között. Mennyi a valószínűsége, hogy a különbségük legalább 3? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

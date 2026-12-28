@@ -234,7 +234,7 @@ Nagyon gyakori, hogy az egyik ponthalmaz egyenes, a másik kör. A közös ponto
 
 🎙️ Hangfájl: **11**
 
-Most te jössz! Az e és az f egyenes 60 fokos szögben metszi egymást. Az a) részben: hány olyan pont van, amely mindkét egyenestől 3 centire van? Hol vannak ezek? A b) részben e párhuzamos f-fel, a távolságuk 6 centi. A c) részben a távolságuk 8 centi. Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az e és az f egyenes 60 fokos szögben metszi egymást. Az a) részben: hány olyan pont van, amely mindkét egyenestől 3 centire van? Hol vannak ezek? A b) részben e párhuzamos f-fel, a távolságuk 6 centi. A c) részben a távolságuk 8 centi. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Hány olyan pont van, amely az e és az f egyenestől is 3 cm-re van, ha
 a)  e és f 60°-os szögben metszik egymást (hol vannak ezek a pontok?);     b)  e ∥ f, távolságuk 6 cm;     c)  e ∥ f, távolságuk 8 cm? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

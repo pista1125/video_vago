@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Most nyolc emelt szintű érettségi fel
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2022 májusából való, 4 pontért. Egy dobozban 3 piros és 7 kék golyó van. Kettőt húzunk visszatevés nélkül. Mekkora a valószínűsége, hogy lesz köztük piros? Állítsd meg a videót, és próbáld meg!
+Az első feladat 2022 májusából való, 4 pontért. Egy dobozban 3 piros és 7 kék golyó van. Kettőt húzunk visszatevés nélkül. Mekkora a valószínűsége, hogy lesz köztük piros? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: 3 piros és 7 kék golyó] | 1. feladat ★ (2022. május · emelt, I. rész, 4. b), 4 pont): Egy dobozban 3 piros és 7 kék golyó van. Véletlenszerűen, visszatevés nélkül kihúzunk két golyót.
 b) Mekkora annak a valószínűsége, hogy lesz a kihúzott golyók között piros? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -86,7 +86,7 @@ Lesz köztük piros: ez egy álruhás legalább egy. Az ellentettje: mindkettő 
 
 🎙️ Hangfájl: **04**
 
-A második 2024 májusából való. Egy cinkelt kockával a hatos dobás valószínűsége p. Kétszer dobunk egymás után, és 0,64 annak a valószínűsége, hogy legalább az egyik hatos. Mennyi a p? Állítsd meg a videót, és próbáld meg!
+A második 2024 májusából való. Egy cinkelt kockával a hatos dobás valószínűsége p. Kétszer dobunk egymás után, és 0,64 annak a valószínűsége, hogy legalább az egyik hatos. Mennyi a p? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★ (2024. május · emelt, I. rész, 3. c), 4 pont): Egy „cinkelt” (nem szabályos) dobókockával a 6-os dobás valószínűsége p. Ezzel a kockával kétszer dobunk egymás után. Tudjuk, hogy 0,64 annak a valószínűsége, hogy a két dobásból legalább az egyik 6-os.
 c) Számítsa ki p értékét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -118,7 +118,7 @@ Ismerjük a legalább egy esélyét, tehát az egyik sem esélyét is: egy mínu
 
 🎙️ Hangfájl: **06**
 
-A harmadik 2022 októberéből. 0,75 annak a valószínűsége, hogy öt véletlenszerűen kiválasztott töltő mindegyikének az élettartama 55 hónapnál kevesebb. Mekkora valószínűséggel lesz egy töltő élettartama legalább 55 hónap? Állítsd meg a videót, és próbáld meg!
+A harmadik 2022 októberéből. 0,75 annak a valószínűsége, hogy öt véletlenszerűen kiválasztott töltő mindegyikének az élettartama 55 hónapnál kevesebb. Mekkora valószínűséggel lesz egy töltő élettartama legalább 55 hónap? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (2022. október · emelt, I. rész, 3. c), 3 pont): Annak a valószínűsége, hogy öt véletlenszerűen kiválasztott töltő mindegyikének élettartama 55 hónapnál kevesebb, 0,75.
 c) Mekkora annak a valószínűsége, hogy egy véletlenszerűen kiválasztott töltő élettartama legalább 55 hónap? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -150,7 +150,7 @@ Legyen p a keresett valószínűség: egy töltő legalább 55 hónapig működi
 
 🎙️ Hangfájl: **08**
 
-A negyedik 2021 októberéből. Csokoládé mellé nyolcféle fémkocka közül adnak egyet, mindegyik fajtát ugyanakkora valószínűséggel. Dórinak már csak egy hiányzik. Vesz 3 csokit. Mekkora eséllyel lesz teljes a készlete? Állítsd meg a videót, és próbáld meg!
+A negyedik 2021 októberéből. Csokoládé mellé nyolcféle fémkocka közül adnak egyet, mindegyik fajtát ugyanakkora valószínűséggel. Dórinak már csak egy hiányzik. Vesz 3 csokit. Mekkora eséllyel lesz teljes a készlete? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2021. október · emelt, II. rész, 8. b), 4 pont): Egy csokoládé mellé ajándékba adnak egy fémkockát; összesen 8-féle kocka van. Dórinak 7 különböző színezésű kockája van, így már csak egy hiányzik a teljes készlethez.
 b) Mennyi annak a valószínűsége, hogy ha 3 darab csokoládét vesz, akkor meglesz a teljes készlete? (Feltételezhetjük, hogy mindegyik kockafajta ugyanakkora valószínűséggel fordul elő a csomagokban.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -182,7 +182,7 @@ Akkor lesz teljes a készlet, ha a három csokiból legalább az egyikben a hiá
 
 🎙️ Hangfájl: **10**
 
-Az ötödik 2020 októberéből, 5 pontért. Egy dobókocka három lapján 3-as, két lapján 2-es, egy lapján 1-es van. Két ilyen kockával dobunk. Mekkora eséllyel lesz az összeg 4? Állítsd meg a videót, és próbáld meg!
+Az ötödik 2020 októberéből, 5 pontért. Egy dobókocka három lapján 3-as, két lapján 2-es, egy lapján 1-es van. Két ilyen kockával dobunk. Mekkora eséllyel lesz az összeg 4? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2020. október · emelt, II. rész, 8. b), 5 pont): Egy szerepjátékhoz használt dobókocka három lapján 3-as, két lapján 2-es, egy lapján 1-es szám van. A feldobott kocka mindegyik lapjára egyforma valószínűséggel esik.
 b) Két ilyen dobókockával egyszerre dobva mennyi a valószínűsége annak, hogy a dobott számok összege 4 lesz? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -235,7 +235,7 @@ A három szám nem egyenlő esélyű, a hat lap viszont igen. Ezért a tábláza
 
 🎙️ Hangfájl: **13**
 
-A hatodik 2022 októberéből, 8 pontért. A sorsjegyek 40 százaléka kék, 60 százaléka zöld. A táblázat mutatja, melyik mekkora arányban nyer. Az A esemény: tárgynyereményt nyer, a B: a sorsjegy kék. Igazold, hogy P A egyenlő 0,38! Számítsd ki P B-t, feltéve A! Függetlenek-e? Állítsd meg a videót, és próbáld meg!
+A hatodik 2022 októberéből, 8 pontért. A sorsjegyek 40 százaléka kék, 60 százaléka zöld. A táblázat mutatja, melyik mekkora arányban nyer. Az A esemény: tárgynyereményt nyer, a B: a sorsjegy kék. Igazold, hogy P A egyenlő 0,38! Számítsd ki P B-t, feltéve A! Függetlenek-e? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (2022. október · emelt, II. rész, 9. b), 8 pont): A sorsjegyek 40%-a kék, 60%-a zöld. Véletlenszerűen kiválasztunk egy sorsjegyet. A: ez a sorsjegy tárgynyereményt nyer; B: ez a sorsjegy kék.
 b) Igazolja, hogy P(A) = 0,38. Számítsa ki a P(B | A) feltételes valószínűséget! Függetlenek-e az A és B események? | [ábra: a nyeremények aránya a kék és a zöld sorsjegyeknél] | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -285,7 +285,7 @@ Függetlenség: hasonlítsd össze a metszetet és a szorzatot! A metszet 0,14.
 
 🎙️ Hangfájl: **16**
 
-A hetedik a legfrissebb, 2026 októberéből. Egy téli délelőtt a korcsolyázók és a fürdőzők aránya 11 a 9-hez. A korcsolyázók 65, a fürdőzők 40 százaléka vett diákjegyet. Mekkora a valószínűsége, hogy a kiválasztott látogató a fürdőben járt, feltéve, hogy nem diákjegyet vett? Állítsd meg a videót, és próbáld meg!
+A hetedik a legfrissebb, 2026 októberéből. Egy téli délelőtt a korcsolyázók és a fürdőzők aránya 11 a 9-hez. A korcsolyázók 65, a fürdőzők 40 százaléka vett diákjegyet. Mekkora a valószínűsége, hogy a kiválasztott látogató a fürdőben járt, feltéve, hogy nem diákjegyet vett? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (2026. október · emelt, II. rész, 5. c), 4 pont): Egy téli délelőtt a korcsolyázók és a fürdőzők aránya 11 : 9 volt. A korcsolyapályára látogatóknak a 65%-a, a fürdőbe látogatóknak pedig a 40%-a vásárolt diákjegyet (olyan látogató nem volt, aki mindkét helyre vásárolt jegyet). A két hely összes délelőtti látogatója közül véletlenszerűen kiválasztunk egy személyt.
 c) Határozza meg annak a valószínűségét, hogy a kiválasztott személy a fürdőbe látogatott, feltéve, hogy nem diákjegyet vett! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -317,7 +317,7 @@ A 11 a 9-hez arány összesen 20 rész: 0,55 a korcsolya, 0,45 a fürdő.
 
 🎙️ Hangfájl: **18**
 
-A nyolcadik a legnehezebb, 2023 októberéből. Egy játékban három tartomány van, köztük átjárók. Mindegyik átjáró p valószínűséggel van nyitva, egymástól függetlenül. E nulla: A-ból sehová, E egy: pontosan egy, E kettő: mindkét másik tartományba el lehet jutni. Igazold a megadott képleteket! Állítsd meg a videót, és próbáld meg!
+A nyolcadik a legnehezebb, 2023 októberéből. Egy játékban három tartomány van, köztük átjárók. Mindegyik átjáró p valószínűséggel van nyitva, egymástól függetlenül. E nulla: A-ból sehová, E egy: pontosan egy, E kettő: mindkét másik tartományba el lehet jutni. Igazold a megadott képleteket! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: három tartomány, köztük egy-egy átjáró] | 8. feladat ★★★ (2023. október · emelt, II. rész, 8. a), c), 3 + 5 pont): Bármely két tartomány között egy átjáró van; mindegyik a többitől függetlenül p valószínűséggel van nyitva (0 0: A-ból nem lehet másik tartományba eljutni; E1: pontosan egy másikba; E2: mindkét másikba el lehet jutni (nem feltétlenül közvetlenül).
 a) Mutassa meg, hogy P(E0) = 1 − 2p + p2.
 c) Igazolja, hogy P(E1) = 2p − 4p2 + 2p3 és P(E2) = 3p2 − 2p3. | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>

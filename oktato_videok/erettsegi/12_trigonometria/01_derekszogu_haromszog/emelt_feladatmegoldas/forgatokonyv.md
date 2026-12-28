@@ -54,7 +54,7 @@ Szia! István vagyok. Az előző videóban több derékszögű háromszöggel do
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2022 májusából, az a) és a b) rész 5 meg 3 pontért. Egy egyenlő szárú háromszög csúcsai: A 0, 0; B 82, 0; és C 41, 71. Géza szerint ez szabályos. Határozd meg a szögeit három tizedesjegyre, majd az AC és AB oldal arányát négy tizedesjegyre kerekítve! Állítsd meg a videót, és próbáld meg!
+Az első feladat 2022 májusából, az a) és a b) rész 5 meg 3 pontért. Egy egyenlő szárú háromszög csúcsai: A 0, 0; B 82, 0; és C 41, 71. Géza szerint ez szabályos. Határozd meg a szögeit három tizedesjegyre, majd az AC és AB oldal arányát négy tizedesjegyre kerekítve! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2022. május · emelt, II. rész, 6. a)–b), 8 pont): Egy egyenlőszárú háromszög csúcsai a derékszögű koordináta-rendszerben A(0; 0), B(82; 0) és C(41; 71). Géza szerint ez a háromszög szabályos.
 a) Határozza meg a háromszög szögeit fokban, három tizedesjegyre kerekítve!
 b) Határozza meg a háromszög AC és AB oldalainak arányát négy tizedesjegyre kerekítve! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -114,7 +114,7 @@ Az ábra: a C-ből húzott magasság talppontja F 41, 0, az AB felezőpontja.
 
 🎙️ Hangfájl: **05**
 
-A második feladat 2023 októberéből, 4 pontért. Egy családi ház téglatest alakú földszintből és háromoldalú hasáb alakú tetőtérből áll. A ház 8 méter széles, 8,5 méter hosszú, a tető hajlásszöge mindkét oldalon 42 fok. Mekkora a teljes tetőfelület, egész négyzetméterre kerekítve? Állítsd meg a videót, és próbáld meg!
+A második feladat 2023 októberéből, 4 pontért. Egy családi ház téglatest alakú földszintből és háromoldalú hasáb alakú tetőtérből áll. A ház 8 méter széles, 8,5 méter hosszú, a tető hajlásszöge mindkét oldalon 42 fok. Mekkora a teljes tetőfelület, egész négyzetméterre kerekítve? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2023. október · emelt, I. rész, 2. a), 4 pont): Egy családi ház egy téglatest alakú földszinti részből és a rá illeszkedő, háromoldalú egyenes hasáb alakú tetőtérből áll. [Az ábráról: a ház 8 m széles, 8,5 m hosszú, a tető mindkét oldalon 42°-os.]
 a) A teljes tetőfelületet cseréppel fedik. Mekkora ez a felület? Válaszát m²-ben, egészre kerekítve adja meg! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -146,7 +146,7 @@ Az ábra az elölnézet: a tető egyenlő szárú háromszög, az alapja 8 méte
 
 🎙️ Hangfájl: **07**
 
-A harmadik egy gyakorló feladat. Egy 60 méter magas parti világítótorony tetejéről egy egyenesen közeledő csónakot figyelünk. Először 12 fokos, másfél perc múlva 20 fokos lejtési szögben látszik. Mennyi a csónak átlagsebessége kilométer per órában? Állítsd meg a videót, és próbáld meg!
+A harmadik egy gyakorló feladat. Egy 60 méter magas parti világítótorony tetejéről egy egyenesen közeledő csónakot figyelünk. Először 12 fokos, másfél perc múlva 20 fokos lejtési szögben látszik. Mennyi a csónak átlagsebessége kilométer per órában? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (Gyakorló feladat): Egy 60 m magas parti világítótorony tetejéről egy egyenesen a torony felé közeledő csónakot figyelünk. Először 12°-os, másfél perc múlva 20°-os lejtési szögben látszik.
 Mekkora a csónak átlagsebessége km/h-ban? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -178,7 +178,7 @@ Az ábra: a csónak az A pontból a B-be ér. A lejtési szögek váltószögei 
 
 🎙️ Hangfájl: **09**
 
-A negyedik is gyakorló feladat. Egy sík terepen álló kilátó csúcsát az A pontból 28 fokos emelkedési szögben látjuk. A torony felé 40 métert sétálva, a B pontból már 43 fokosban. A mérőműszer 1,5 méter magasan van. Milyen magas a kilátó? És ha a tetején egy 6 méteres antenna áll, mekkora szögben látszik az antenna a B pontból? Állítsd meg a videót, és próbáld meg!
+A negyedik is gyakorló feladat. Egy sík terepen álló kilátó csúcsát az A pontból 28 fokos emelkedési szögben látjuk. A torony felé 40 métert sétálva, a B pontból már 43 fokosban. A mérőműszer 1,5 méter magasan van. Milyen magas a kilátó? És ha a tetején egy 6 méteres antenna áll, mekkora szögben látszik az antenna a B pontból? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★★ (Gyakorló feladat): Sík terepen álló kilátó csúcsát az A pontból 28°-os, a kilátóhoz 40 m-rel közelebbi B pontból 43°-os emelkedési szögben látjuk. A mérőműszer 1,5 m magasan van.
 a) Milyen magas a kilátó?
 b) A kilátó tetején 6 m magas antenna áll. Mekkora szögben látszik az antenna a B-beli műszerből? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -232,7 +232,7 @@ Az antenna csúcsa a műszer szintje fölött 49,48 plusz 6, vagyis 55,48 méter
 
 🎙️ Hangfájl: **12**
 
-Az ötödik gyakorló feladat egy bizonyítás. Igazold, hogy ha alfa hegyesszög, akkor a szinuszának és a koszinuszának összege nagyobb, mint 1, de legfeljebb gyök 2! Mikor lesz pontosan gyök 2? Állítsd meg a videót, és próbáld meg!
+Az ötödik gyakorló feladat egy bizonyítás. Igazold, hogy ha alfa hegyesszög, akkor a szinuszának és a koszinuszának összege nagyobb, mint 1, de legfeljebb gyök 2! Mikor lesz pontosan gyök 2? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★★ (Gyakorló feladat): Igazold, hogy ha α hegyesszög, akkor   1 &lt; sin α + cos α ≤ √2 !
 Melyik α esetén áll fenn az egyenlőség? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -267,7 +267,7 @@ Vegyél fel egy derékszögű háromszöget alfa szöggel! Az összeg a per c pl
 
 🎙️ Hangfájl: **14**
 
-A hatodik is gyakorló feladat. Két kerék sugara 8 és 3 centi, a középpontjaik távolsága 13 centi. A kerekeket egy feszes szíj öleli körül, amely nem keresztezi önmagát. Milyen hosszú a szíj? Állítsd meg a videót, és próbáld meg!
+A hatodik is gyakorló feladat. Két kerék sugara 8 és 3 centi, a középpontjaik távolsága 13 centi. A kerekeket egy feszes szíj öleli körül, amely nem keresztezi önmagát. Milyen hosszú a szíj? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): Két kerék sugara 8 cm és 3 cm, a középpontjaik távolsága 13 cm. A két kereket kívülről egy feszes szíj öleli körül.
 Milyen hosszú a szíj? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -320,7 +320,7 @@ Ha a két kerék egyforma lenne, mindkettőn félkörív lenne. Így a nagy ker�
 
 🎙️ Hangfájl: **17**
 
-A hetedik, a legnehezebb gyakorló feladat. Egy torony vízszintes terepen áll. A tőle pontosan délre lévő A pontból 45 fokos, a pontosan keletre lévő B pontból 30 fokos emelkedési szögben látszik a csúcsa. Az A és a B távolsága 100 méter. Milyen magas a torony? Állítsd meg a videót, és próbáld meg!
+A hetedik, a legnehezebb gyakorló feladat. Egy torony vízszintes terepen áll. A tőle pontosan délre lévő A pontból 45 fokos, a pontosan keletre lévő B pontból 30 fokos emelkedési szögben látszik a csúcsa. Az A és a B távolsága 100 méter. Milyen magas a torony? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Egy torony vízszintes terepen áll. A toronytól pontosan délre lévő A pontból 45°-os, a pontosan keletre lévő B pontból 30°-os emelkedési szögben látszik a csúcsa. Az A és B pont távolsága 100 m.
 Milyen magas a torony? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

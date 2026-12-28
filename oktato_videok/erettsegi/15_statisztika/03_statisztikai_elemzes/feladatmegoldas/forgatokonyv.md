@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Most trükkös diagramokon és állítá
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2024 májusából való, 2 pontért. Egy kozmetikai cég alkalmazottja diagramot készített arról, mennyi terméket értékesített 2022-ben és 2023-ban. Igaz-e, hogy 2023-ban háromszor annyit adott el? Indokold is! Állítsd meg a videót, és próbáld meg!
+Az első feladat 2024 májusából való, 2 pontért. Egy kozmetikai cég alkalmazottja diagramot készített arról, mennyi terméket értékesített 2022-ben és 2023-ban. Igaz-e, hogy 2023-ban háromszor annyit adott el? Indokold is! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: oszlopdiagram, a tengely 900-tól indul: 2022 és 2023] | 1. feladat ★ (2024. május · I. rész, 4. feladat, 2 pont): Egy kozmetikai cég alkalmazottja az alábbi diagramot készítette a 2022-ben és 2023-ban általa értékesített termékek mennyiségéről.
 A diagram alapján állapítsa meg, igaz-e az az állítás, hogy az alkalmazott 2023-ban háromszor annyi terméket értékesített, mint 2022-ben! Válaszát indokolja! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -86,7 +86,7 @@ Az oszlop tényleg háromszor olyan magas. De hol kezdődik a tengely? Nem 0-ná
 
 🎙️ Hangfájl: **04**
 
-A második 2026 májusából való, 2 pontért. A táblázat a felnőtt férfi futballcsapatok számát mutatja 2000 és 2025 között. A csapatok számának időbeli változását szeretnék szemléltetni. Melyik diagram a legalkalmasabb: kördiagram, oszlopdiagram vagy dobozdiagram? Állítsd meg a videót, és próbáld meg!
+A második 2026 májusából való, 2 pontért. A táblázat a felnőtt férfi futballcsapatok számát mutatja 2000 és 2025 között. A csapatok számának időbeli változását szeretnék szemléltetni. Melyik diagram a legalkalmasabb: kördiagram, oszlopdiagram vagy dobozdiagram? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: csapatok száma ötévente: 2272, 2135, 2009, 1960, 1774, 1554] | 2. feladat ★ (2026. május · II. rész, 17. a), 2 pont): A táblázat a nagypályás országos bajnokságokban szereplő felnőtt korosztályú férfi futballcsapatok számát mutatja 2000 és 2025 között. A kezdeményezők egy diagramon szeretnék szemléltetni a csapatok számának időbeli változását, hogy felhívják a figyelmet a jelenségre.
 a) Melyik a legalkalmasabb erre a célra?
 A) kördiagram    B) oszlopdiagram    C) dobozdiagram | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -119,7 +119,7 @@ A cél az időbeli változás bemutatása. Nézzük sorra a hármat!
 
 🎙️ Hangfájl: **06**
 
-A harmadik gyakorló feladat. Egy községben a helyi szavazáson a részvétel 48 százalékról 60 százalékra nőtt. a) Hány százalékponttal nőtt? b) Hány százalékkal nőtt? c) Hány százalékkal csökkent a távol maradók aránya? Állítsd meg a videót, és próbáld meg!
+A harmadik gyakorló feladat. Egy községben a helyi szavazáson a részvétel 48 százalékról 60 százalékra nőtt. a) Hány százalékponttal nőtt? b) Hány százalékkal nőtt? c) Hány százalékkal csökkent a távol maradók aránya? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: részvétel: 48% és 60%] | 3. feladat ★★ (Gyakorló feladat): Egy községben a helyi szavazáson a részvételi arány 48%-ról 60%-ra nőtt.
 a) Hány százalékponttal nőtt a részvétel?
 b) Hány százalékkal nőtt a részvétel?
@@ -153,7 +153,7 @@ a) A százalékpont a két százalék különbsége: 60 mínusz 48, az 12.
 
 🎙️ Hangfájl: **08**
 
-A negyedik. Egy pékség idén háromszor annyi kenyeret sütött, mint tavaly. A plakáton a tavalyi ládát minden irányban háromszorosára nagyították. a) Hányszoros az idei láda területe a rajzon? b) Hányszorosára kellett volna nagyítani, hogy a területe háromszoros legyen? Állítsd meg a videót, és próbáld meg!
+A negyedik. Egy pékség idén háromszor annyi kenyeret sütött, mint tavaly. A plakáton a tavalyi ládát minden irányban háromszorosára nagyították. a) Hányszoros az idei láda területe a rajzon? b) Hányszorosára kellett volna nagyítani, hogy a területe háromszoros legyen? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Egy pékség idén háromszor annyi kenyeret sütött, mint tavaly. A plakáton a tavalyi láda rajzát minden irányban 3-szorosára nagyították.
 a) Hányszorosa az idei láda rajzának területe a tavalyiénak?
 b) Hányszorosára kellett volna nagyítani a rajzot, hogy a területe éppen 3-szoros legyen? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -186,7 +186,7 @@ A nagy láda háromszor olyan magas, és háromszor olyan széles.
 
 🎙️ Hangfájl: **10**
 
-Az ötödik. Két kosárlabdázó pontjai az utolsó öt mérkőzésen: A: 15, 14, 16, 15, 15. B: 24, 6, 18, 10, 22. a) Számold ki mindkettő átlagát és szórását! b) A következő meccsen biztosan kell 14 pont. Kit választanál, és miért? Állítsd meg a videót, és próbáld meg!
+Az ötödik. Két kosárlabdázó pontjai az utolsó öt mérkőzésen: A: 15, 14, 16, 15, 15. B: 24, 6, 18, 10, 22. a) Számold ki mindkettő átlagát és szórását! b) A következő meccsen biztosan kell 14 pont. Kit választanál, és miért? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Két kosárlabdázó pontszámai az utolsó öt mérkőzésen a táblázatban láthatók.
 a) Számítsd ki mindkét játékos átlagát és szórását!
 b) A következő mérkőzésen legalább 14 pontra lesz szükség. Melyik játékost választanád? Indokold! | [ábra: A: 15, 14, 16, 15, 15; B: 24, 6, 18, 10, 22] | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -219,7 +219,7 @@ Az átlagok: 75 osztva 5-tel 15, illetve 80 osztva 5-tel 16. B átlaga nagyobb.
 
 🎙️ Hangfájl: **12**
 
-A hatodik. Egy tábor jelentkezőinek száma 2018 és 2025 között: 100, 112, 126, 140, 150, 144, 138, 132. Egy cikk címe: három év alatt 12 százalékkal esett az érdeklődés. a) Igaz-e a 12 százalék? b) Hogyan változott a jelentkezők száma a teljes időszakban? c) Miért félrevezető a cím? Állítsd meg a videót, és próbáld meg!
+A hatodik. Egy tábor jelentkezőinek száma 2018 és 2025 között: 100, 112, 126, 140, 150, 144, 138, 132. Egy cikk címe: három év alatt 12 százalékkal esett az érdeklődés. a) Igaz-e a 12 százalék? b) Hogyan változott a jelentkezők száma a teljes időszakban? c) Miért félrevezető a cím? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: vonaldiagram: 100, 112, 126, 140, 150, 144, 138, 132] | 6. feladat ★★ (Gyakorló feladat): Az ábra egy tábor jelentkezőinek számát mutatja 2018 és 2025 között. Egy cikk címe: „Három év alatt 12%-kal esett az érdeklődés!”
 a) Igaz-e a 12%-os csökkenés?
 b) Hány százalékkal változott a jelentkezők száma a teljes időszakban?
@@ -274,7 +274,7 @@ a) Három évvel korábban, 2022-ben 150 volt, 2025-ben 132. 132 osztva 150-nel 
 
 🎙️ Hangfájl: **15**
 
-A hetedik. Egy általános iskolában megmérték az összes diák cipőméretét és olvasási sebességét. Kiderült: akinek nagyobb a lába, az gyorsabban olvas. Döntsd el, igaz vagy hamis! A: a két mennyiség együtt jár. B: a nagy láb jobb olvasást okoz. C: ha csak a negyedikeseket néznénk, valószínűleg gyengébb lenne a kapcsolat. Állítsd meg a videót, és próbáld meg!
+A hetedik. Egy általános iskolában megmérték az összes diák cipőméretét és olvasási sebességét. Kiderült: akinek nagyobb a lába, az gyorsabban olvas. Döntsd el, igaz vagy hamis! A: a két mennyiség együtt jár. B: a nagy láb jobb olvasást okoz. C: ha csak a negyedikeseket néznénk, valószínűleg gyengébb lenne a kapcsolat. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (Gyakorló feladat): Egy általános iskola összes diákjánál megmérték a cipőméretet és az olvasási sebességet. Kiderült, hogy a nagyobb lábúak általában gyorsabban olvasnak. Igaz vagy hamis? Indokold!
 A: A két mennyiség együtt jár.
 B: A nagyobb láb gyorsabb olvasást okoz.
@@ -308,7 +308,7 @@ A: a mérés pontosan ezt mutatta, a két mennyiség együtt nő. Igaz.
 
 🎙️ Hangfájl: **17**
 
-A nyolcadik. Egy bolt hirdetése: akár 50 százalék kedvezmény! A 100 akciós termék közül 5-nek az ára csökkent 50 százalékkal, 95-é 2 százalékkal. a) Mennyi a kedvezmények átlaga? b) Mennyi a mediánja és a módusza? c) Igaz-e a hirdetés, és félrevezető-e? Állítsd meg a videót, és próbáld meg!
+A nyolcadik. Egy bolt hirdetése: akár 50 százalék kedvezmény! A 100 akciós termék közül 5-nek az ára csökkent 50 százalékkal, 95-é 2 százalékkal. a) Mennyi a kedvezmények átlaga? b) Mennyi a mediánja és a módusza? c) Igaz-e a hirdetés, és félrevezető-e? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: 95 termék 2%, 5 termék 50% kedvezménnyel] | 8. feladat ★★ (Gyakorló feladat): Egy bolt így hirdet: „Akár 50% kedvezmény!” A 100 akciós termék közül 5 termék árát 50%-kal, 95 termékét 2%-kal csökkentették.
 a) Mennyi a 100 kedvezmény átlaga?
 b) Mennyi a kedvezmények mediánja és módusza?

@@ -11,7 +11,7 @@ const telj = (e) => ({ ...e, teljes: true });
 const GY = 'Gyakorló feladat', PI = Math.PI, S3 = Math.sqrt(3);
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const GR = (id, svg, leiras, w) => ({ ...A.abra(id, svg, leiras), bal: true, w: w || 600 });
-const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
+const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
   show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
 const g = V.ek({ W: 600, H: 455, R: 168 }), sima = { egy: false, xy: false };
 const pt = (k, f, nev, szin, o) => g.pont(k, f, nev, { szin, m: 32, ...o });

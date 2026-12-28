@@ -57,7 +57,7 @@ Szia! István vagyok, matematikatanár. Hét emelt szintű érettségi feladatot
 Az első feladat 2023 októberéből való, 4 pontért. Oldd meg az x per 8 egyenlő 1,5 per y egyenletet, ha x és y pozitív egész számok!
 <sub>🖥️ képernyőn: 1. feladat ★ (2023. október · 1. a), 4 pont): Oldja meg az egyenletet, ha x és y pozitív egész számok! / (x)/(8) = (1,5)/(y)</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Először szabadulj meg a törtektől!
+▸ Először szabadulj meg a törtektől! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -91,7 +91,7 @@ Szorozzunk keresztbe: x-szer y egyenlő 8-szor 1,5, vagyis 12.
 A második feladat 2020 októberéből való, 3 pontért. András azt állítja, hogy a labdái száma 6-tal osztva 2, 15-tel osztva 1 maradékot ad. Mutasd meg, hogy ez hamis!
 <sub>🖥️ képernyőn: 2. feladat ★ (2020. október · 4. b), 3 pont): András azt állítja, hogy az összes pingponglabdájának száma 6-tal osztva 2 maradékot, 15-tel osztva pedig 1 maradékot ad. / Mutassa meg, hogy András állítása hamis!</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Mi a közös a 6-ban és a 15-ben?
+▸ Mi a közös a 6-ban és a 15-ben? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -128,7 +128,7 @@ Ha 6-tal osztva 2 a maradék, a szám 6k plusz 2 alakú. Ha 15-tel osztva 1, akk
 A harmadik feladat 2026 októberéből való, 4 pontért. Ez a videó eleji kérdés! Lehet-e az összpontszám 38, illetve 68?
 <sub>🖥️ képernyőn: 3. feladat ★★ (2026. október · 2. a), 4 pont): Egy falmászó versenyen 20 kiépített utat lehet megmászni. Minden út sikeres teljesítése 10 pontot ér, részpontszámok nincsenek. Ezen felül utanként további 2 pontot ér, ha a versenyző az adott utat a legelső próbálkozásra sikeresen teljesíti. (Minden egyes út esetén tehát 0, 10 vagy 12 pont szerezhető.) A verseny végén az egyes utakon szerzett pontszámokat versenyzőnként összeadják. / Döntse el, hogy ezen a versenyen a 38, illetve a 68 előfordulhat-e, mint összpontszám! Válaszait indokolja!</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Hány utat teljesíthetett?
+▸ Hány utat teljesíthetett? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -165,7 +165,7 @@ Kezdjük a 38-cal! Hány utat teljesíthetett? Három úttal legfeljebb 3-szor 1
 A negyedik feladat 2024 májusából való, 5 pontért. Hány olyan pont van az x négyzet plusz y négyzet egyenlő 53 körön, amelynek mindkét koordinátája egész?
 <sub>🖥️ képernyőn: 4. feladat ★★ (2024. május · 8. c), 5 pont): A k2 kör egyenlete a derékszögű koordináta-rendszerben x2 + y2 = 53. / Hány olyan pont található a k2 körvonalon, amelynek mindkét koordinátája egész szám?</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Bontsd fel az 53-at két négyzetszám összegére!
+▸ Bontsd fel az 53-at két négyzetszám összegére! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -214,7 +214,7 @@ Az útmutató szerint az 53 felbontása, vagyis hogy csak a 4 és a 49 jó, 2 po
 Az ötödik feladat 2026 májusából való, 5 pontért. Ezt az 1.1-es emelt videóban szitával már megoldottuk. Most egy számelméleti utat mutatok, a maradékokkal!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2026. május · 3. a), 5 pont): Legyen H a 300-nál nem nagyobb pozitív egész számok halmaza. / Hány olyan eleme van a H halmaznak, amely nem osztható sem 2-vel, sem 3-mal, sem 5-tel?</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Mi a 2, a 3 és az 5 legkisebb közös többszöröse?
+▸ Mi a 2, a 3 és az 5 legkisebb közös többszöröse? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -266,7 +266,7 @@ Az útmutató a szitával pontoz. 1 pont a 150, 100 és 60, 1 pont az 50, 30 és
 A hatodik feladat 2021 októberéből való, 7 pontért. Hány olyan háromjegyű szám van, amely a 8 és a 9 közül legalább az egyikkel osztható?
 <sub>🖥️ képernyőn: 6. feladat ★★ (2021. október · 3. a), 7 pont): Hány olyan pozitív háromjegyű szám van a tízes számrendszerben, amely a 8 és a 9 számok közül legalább az egyikkel osztható?</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Melyik számokat számolod kétszer?
+▸ Melyik számokat számolod kétszer? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -315,7 +315,7 @@ Az első csapda: elosztod a 900-at 8-cal, és 112,5 jön ki. Ezt ne kerekítsd v
 Az utolsó feladat 2026 októberéből való, két részből, összesen 8 pontért. A c és d pozitív egészek mértani közepe gyök 392. Hány ilyen számpár van, ha c kisebb vagy egyenlő d? És hány olyan 100-nál kisebb pozitív egész van, amelynek a 12-vel vett mértani közepe egész?
 <sub>🖥️ képernyőn: 7. feladat ★★★ (2026. október · 6. b), c), 8 pont): b) A c és d pozitív egész számok mértani közepe √392. Hány ilyen (c; d) számpár létezik, ha c ≤ d?   (3 pont) / c) Hány olyan 100-nál kisebb pozitív egész szám van, amelynek a 12-vel vett mértani közepe egész szám?   (5 pont)</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Mit jelent a mértani közép a szorzatra nézve?
+▸ Mit jelent a mértani közép a szorzatra nézve? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -405,4 +405,4 @@ Nézzük végig, mi volt a kulcs! Az egyenletnél szorzattá alakítottunk, és 
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

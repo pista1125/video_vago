@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Most nyolc feladatot oldunk meg, köztü
 
 🎙️ Hangfájl: **02**
 
-Az első feladat bemelegítés. Anna egy könyvet keres két könyvesboltban. Az elsőben 0,6, a másodikban 0,5 valószínűséggel kapható, egymástól függetlenül. Mekkora eséllyel kapható mindkettőben, egyikben sem, illetve legalább az egyikben? Állítsd meg a videót, és próbáld meg!
+Az első feladat bemelegítés. Anna egy könyvet keres két könyvesboltban. Az elsőben 0,6, a másodikban 0,5 valószínűséggel kapható, egymástól függetlenül. Mekkora eséllyel kapható mindkettőben, egyikben sem, illetve legalább az egyikben? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (Gyakorló feladat): Anna egy könyvet keres. Az első könyvesboltban 0,6, a másodikban 0,5 valószínűséggel kapható a könyv, egymástól függetlenül. Mekkora a valószínűsége, hogy a könyv
 a) mindkét boltban kapható;
 b) egyik boltban sem kapható;
@@ -88,7 +88,7 @@ Rajzoljunk fát! Az első boltban 0,6 eséllyel van, 0,4 eséllyel nincs. A más
 
 🎙️ Hangfájl: **04**
 
-A második. Három szabályos dobókockával dobunk, és összeszorozzuk a három számot. Mekkora a valószínűsége, hogy a szorzat páros? Állítsd meg a videót, és próbáld meg!
+A második. Három szabályos dobókockával dobunk, és összeszorozzuk a három számot. Mekkora a valószínűsége, hogy a szorzat páros? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (Gyakorló feladat): Három szabályos dobókockával dobunk egyszerre, és a dobott számokat összeszorozzuk.
 Mekkora a valószínűsége, hogy a szorzat páros? | [ábra: három kocka: 3, 6, 5] | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -120,7 +120,7 @@ Mikor páros egy szorzat? Ha van benne legalább egy páros tényező. Ott van a
 
 🎙️ Hangfájl: **06**
 
-A harmadik érettségi feladat, 2024 májusából. Annak a valószínűsége, hogy egy isleren a csokimáz megreped, 0,03. Szerdán 30 islert készítenek. Mekkora a valószínűsége, hogy egyetlen isleren sem reped meg a máz? Állítsd meg a videót, és próbáld meg!
+A harmadik érettségi feladat, 2024 májusából. Annak a valószínűsége, hogy egy isleren a csokimáz megreped, 0,03. Szerdán 30 islert készítenek. Mekkora a valószínűsége, hogy egyetlen isleren sem reped meg a máz? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (2024. május · II. rész, 17. c), 3 pont): Az islereket a készítés utolsó fázisában leöntik csokival. Annak a valószínűsége, hogy egy isleren a csokimáz megreped, 0,03. Az egyik cukrászdában szerdán 30 islert készítenek.
 c) Számítsa ki annak a valószínűségét, hogy ezen a napon egyetlen isleren sem reped meg a csokimáz, és így mindet fel lehet szolgálni! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -152,7 +152,7 @@ Egyetlen sem reped meg: tehát mind a 30 ép. Az esélyt egy islerre kell átfor
 
 🎙️ Hangfájl: **08**
 
-A negyedik. Egy bingógépben 30 golyó van, 1-től 30-ig számozva. Egyet húzunk. Mekkora eséllyel lesz a szám 4-gyel vagy 6-tal osztható? Állítsd meg a videót, és próbáld meg!
+A negyedik. Egy bingógépben 30 golyó van, 1-től 30-ig számozva. Egyet húzunk. Mekkora eséllyel lesz a szám 4-gyel vagy 6-tal osztható? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Egy bingógépben 30 golyó van, 1-től 30-ig számozva. Véletlenszerűen kihúzunk egyet.
 Mekkora a valószínűsége, hogy a kihúzott szám 4-gyel vagy 6-tal osztható? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -205,7 +205,7 @@ Néggyel osztható hét szám van: 4, 8, 12, és így tovább 28-ig. Hattal oszt
 
 🎙️ Hangfájl: **11**
 
-Az ötödik érettségi feladat, 2020 októberéből, 7 pontért. A nyolc bolygó nevét egy-egy cédulára írjuk, és egy kalapból kétszer húzunk. Visszatevéssel vagy visszatevés nélkül nagyobb a valószínűsége annak, hogy legalább az egyik cédulán a Föld áll? Állítsd meg a videót, és próbáld meg!
+Az ötödik érettségi feladat, 2020 októberéből, 7 pontért. A nyolc bolygó nevét egy-egy cédulára írjuk, és egy kalapból kétszer húzunk. Visszatevéssel vagy visszatevés nélkül nagyobb a valószínűsége annak, hogy legalább az egyik cédulán a Föld áll? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★★ (2020. október · II. rész, 16. d), 7 pont): A nyolc bolygó nevét egy-egy cédulára felírjuk, és ezeket beletesszük egy kalapba. Kétszer húzunk a kalapból véletlenszerűen egy-egy cédulát.
 d) Visszatevéses vagy visszatevés nélküli húzás esetén nagyobb a valószínűsége annak, hogy legalább az egyik kihúzott cédulán a Föld neve szerepel? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -255,7 +255,7 @@ Visszatevéssel a két húzás független. A legalább egy miatt az ellentettel 
 
 🎙️ Hangfájl: **14**
 
-A hatodik. Egy dobozban 5 fekete és 3 fehér sapka van. Sötétben kettőt veszünk ki, visszatevés nélkül. Mekkora eséllyel lesznek különböző színűek? Állítsd meg a videót, és próbáld meg!
+A hatodik. Egy dobozban 5 fekete és 3 fehér sapka van. Sötétben kettőt veszünk ki, visszatevés nélkül. Mekkora eséllyel lesznek különböző színűek? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (Gyakorló feladat): Egy dobozban 5 fekete és 3 fehér, tapintásra egyforma sapka van. A sötétben véletlenszerűen kiveszünk kettőt, visszatevés nélkül.
 Mekkora a valószínűsége, hogy különböző színűek? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -287,7 +287,7 @@ Nyolc sapka van. FK a fekete, FH a fehér. Elsőre öt nyolcad eséllyel fekete.
 
 🎙️ Hangfájl: **16**
 
-A hetedik érettségi feladat, 2023 októberéből, 5 pontért. A gyártás során egy párna 0,03 valószínűséggel selejtes. Mekkora a valószínűsége, hogy 30 párnából legfeljebb egy lesz selejtes? Állítsd meg a videót, és próbáld meg!
+A hetedik érettségi feladat, 2023 októberéből, 5 pontért. A gyártás során egy párna 0,03 valószínűséggel selejtes. Mekkora a valószínűsége, hogy 30 párnából legfeljebb egy lesz selejtes? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (2023. október · II. rész, 18. c), 5 pont): A gyártás során egy párna 0,03 valószínűséggel selejtes lesz.
 c) Határozza meg annak a valószínűségét, hogy 30 legyártott párnából legfeljebb egy lesz selejtes! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -319,7 +319,7 @@ Legfeljebb egy: ez nulla vagy egy selejtes. Két eset, kizárják egymást, teh�
 
 🎙️ Hangfájl: **18**
 
-A nyolcadik a legnehezebb. Egy kaparós sorsjegy 0,05 valószínűséggel nyer, a többitől függetlenül. Legalább hány sorsjegyet kell venni, hogy 50 százaléknál nagyobb eséllyel legyen köztük nyerő? Állítsd meg a videót, és próbáld meg!
+A nyolcadik a legnehezebb. Egy kaparós sorsjegy 0,05 valószínűséggel nyer, a többitől függetlenül. Legalább hány sorsjegyet kell venni, hogy 50 százaléknál nagyobb eséllyel legyen köztük nyerő? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Egy kaparós sorsjegy 0,05 valószínűséggel nyer, a többitől függetlenül.
 Legalább hány sorsjegyet kell vennünk, hogy 0,5-nél nagyobb valószínűséggel legyen köztük legalább egy nyerő? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

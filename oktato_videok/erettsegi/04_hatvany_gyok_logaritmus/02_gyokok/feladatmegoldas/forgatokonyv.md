@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–14. dia)
+3. **A lecke** (02–15. dia)
 
 ---
 
@@ -72,7 +72,7 @@ Mielőtt belevágunk, nézzük meg a szerszámokat! Ugyanaz a három szám: alap
 
 🎙️ Hangfájl: **03**
 
-Kezdjük egy bemelegítéssel! Számold ki számológép nélkül: gyök 1,44; köbgyök mínusz 64; negyedik gyök egytizenhatod; és gyök alatt mínusz 7 a négyzeten. Állítsd meg a videót, és próbáld meg!
+Kezdjük egy bemelegítéssel! Számold ki számológép nélkül: gyök 1,44; köbgyök mínusz 64; negyedik gyök egytizenhatod; és gyök alatt mínusz 7 a négyzeten. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (Gyakorló feladat): Számold ki számológép nélkül!
 a)   √1,44        b)   3√(−64)        c)   4√(1)/(16)        d)   √((−7)2) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -95,7 +95,7 @@ a)   √1,44        b)   3√(−64)        c)   4√(1)/(16)        d)   √((�
 
 🎙️ Hangfájl: **04**
 
-Jöjjön egy igazi érettségi feladat! Egy kocka alakú és egy téglatest alakú kőtömb térfogata egyenlő. A téglatest élei 45, 120 és 135 centiméteresek. Milyen hosszú a kocka éle? Állítsd meg a videót, és próbáld meg!
+Jöjjön egy igazi érettségi feladat! Egy kocka alakú és egy téglatest alakú kőtömb térfogata egyenlő. A téglatest élei 45, 120 és 135 centiméteresek. Milyen hosszú a kocka éle? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2021. október · I. rész, 6. feladat, 2 pont): Egy kocka alakú és egy téglatest alakú kőtömb térfogata egyenlő. A téglatest alakú kőtömb élei 45 cm, 120 cm és 135 cm hosszúak. Hány centiméter hosszú a kocka alakú kőtömb egy éle? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -108,8 +108,8 @@ Jöjjön egy igazi érettségi feladat! Egy kocka alakú és egy téglatest alak
 Az ötlet: egyenlő térfogat. A téglatest térfogata az élek szorzata: 45-ször 120-szor 135, az 729 ezer köbcentiméter.
 <sub>🖥️ képernyőn: [ábra: a téglatest (120, 135, 45 cm) és mellette a kocka] | V = 45 · 120 · 135 = 729 000 cm³ | [ábra: új rész megjelenik]</sub>
 
-▸ A kocka térfogata az él köbe. Az él tehát a térfogat köbgyöke: köbgyök 729 ezer, az 90.
-<sub>🖥️ képernyőn: a3 = 729 000   ⟶   a = 3√729 000 = 90 | [ábra: új rész megjelenik]</sub>
+▸ A kocka térfogata az él köbe: a a köbön egyenlő 729 ezer. Mindkét oldalból köbgyököt vonunk: a egyenlő 90.
+<sub>🖥️ képernyőn: a³ = 729 000   | köbgyökvonás | a = ³√729 000 = 90 | [ábra: új rész megjelenik]</sub>
 
 ▸ A kocka éle 90 centiméter. Ellenőrzés: 90 a köbön 729 ezer. Ez 2 pont.
 <sub>🖥️ képernyőn: ✓ a kocka éle 90 cm | Pontozás: (3√729 000 =) 90 cm: 2 pont</sub>
@@ -123,7 +123,7 @@ Az ötlet: egyenlő térfogat. A téglatest térfogata az élek szorzata: 45-sz�
 
 🎙️ Hangfájl: **06**
 
-Három kérdés. Hozd ki a gyökjel alól: gyök 98 és gyök 48. Vidd be a gyökjel alá: 5 gyök 3. Végül állítsd növekvő sorrendbe: 5, 3 gyök 3 és 2 gyök 7. Állítsd meg a videót, és próbáld meg!
+Három kérdés. Hozd ki a gyökjel alól: gyök 98 és gyök 48. Vidd be a gyökjel alá: 5 gyök 3. Végül állítsd növekvő sorrendbe: 5, 3 gyök 3 és 2 gyök 7. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (Gyakorló feladat): a)   Hozd ki a gyökjel alól: √98,   √48
 b)   Vidd be a gyökjel alá: 5√3
 c)   Állítsd növekvő sorrendbe számológép nélkül: 5,   3√3,   2√7 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -150,12 +150,12 @@ c)   Állítsd növekvő sorrendbe számológép nélkül: 5,   3√3,   2√7 |
 
 🎙️ Hangfájl: **07**
 
-És itt a videó eleji kérdés! Egy négyzet alakú kert területe 200 négyzetméter. Elég-e 56 méter kerítés, hogy körbekerítsd? Állítsd meg a videót, és próbáld meg!
+És itt a videó eleji kérdés! Egy négyzet alakú kert területe 200 négyzetméter. Elég-e 56 méter kerítés, hogy körbekerítsd? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Egy négyzet alakú kert területe 200 m². Elég-e 56 m kerítés ahhoz, hogy körbekerítsük? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az ötlet: a területből az oldal négyzetgyökvonással jön. Az oldal gyök 200. Hozzuk ki: 200 az 100-szor 2, tehát 10 gyök 2 méter.
-<sub>🖥️ képernyőn: [ábra: egy négyzet alakú kert, a területe 200 négyzetméter, az oldala kérdőjel] | a = √200 = √(100 · 2) = 10√2 m | [ábra: új rész megjelenik]</sub>
+▸ A négyzet területe az oldal négyzete: a négyzet egyenlő 200. Négyzetgyököt vonunk: a egyenlő gyök 200. Hozzuk ki: 200 az 100-szor 2, tehát 10 gyök 2 méter.
+<sub>🖥️ képernyőn: [ábra: egy négyzet alakú kert, a területe 200 négyzetméter, az oldala kérdőjel] | a² = 200   | √   (a &gt; 0) | a = √200   | 200 = 100 · 2 | a = 10√2 | [ábra: új rész megjelenik]</sub>
 
 ▸ A kerület négyszer az oldal: 40 gyök 2. Ez kb. 56,57 méter.
 <sub>🖥️ képernyőn: K = 4a = 40√2 ≈ 56,57 m | [ábra: új rész megjelenik]</sub>
@@ -172,7 +172,7 @@ c)   Állítsd növekvő sorrendbe számológép nélkül: 5,   3√3,   2√7 |
 
 🎙️ Hangfájl: **08**
 
-Most összevonás és szorzás jön. Számold ki: gyök 12 plusz gyök 27 mínusz gyök 75. Aztán gyök 5 plusz gyök 2, szorozva gyök 5 mínusz gyök 2-vel. Végül gyök 3 plusz 1, a négyzeten. Állítsd meg a videót, és próbáld meg!
+Most összevonás és szorzás jön. Számold ki: gyök 12 plusz gyök 27 mínusz gyök 75. Aztán gyök 5 plusz gyök 2, szorozva gyök 5 mínusz gyök 2-vel. Végül gyök 3 plusz 1, a négyzeten. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Végezd el a műveleteket!
 a)   √12 + √27 − √75        b)   (√5 + √2)(√5 − √2)        c)   (√3 + 1)2 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -195,7 +195,7 @@ a)   √12 + √27 − √75        b)   (√5 + √2)(√5 − √2)        c) 
 
 🎙️ Hangfájl: **09**
 
-Gyöktelenítés jön, három törttel: 12 per gyök 6; 9 per 2 gyök 3; és gyök 6 plusz 3, osztva gyök 3-mal. Állítsd meg a videót, és próbáld meg!
+Gyöktelenítés jön, három törttel: 12 per gyök 6; 9 per 2 gyök 3; és gyök 6 plusz 3, osztva gyök 3-mal. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (Gyakorló feladat): Gyökteleníts, és írd a legegyszerűbb alakba!
 a)   (12)/(√6)        b)   (9)/(2√3)        c)   (√6 + 3)/(√3) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -218,7 +218,7 @@ a)   (12)/(√6)        b)   (9)/(2√3)        c)   (√6 + 3)/(√3) | [⏸ Á
 
 🎙️ Hangfájl: **10**
 
-Most n-edik gyökök jönnek. Számold ki: köbgyök 16 szor köbgyök 4; negyedik gyök 3 a nyolcadikon; és köbgyök 54 mínusz köbgyök 16. Állítsd meg a videót, és próbáld meg!
+Most n-edik gyökök jönnek. Számold ki: köbgyök 16 szor köbgyök 4; negyedik gyök 3 a nyolcadikon; és köbgyök 54 mínusz köbgyök 16. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (Gyakorló feladat): Számold ki számológép nélkül!
 a)   3√16 · 3√4        b)   4√38        c)   3√54 − 3√16 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -241,7 +241,7 @@ a)   3√16 · 3√4        b)   4√38        c)   3√54 − 3√16 | [⏸ Ál
 
 🎙️ Hangfájl: **11**
 
-Az utolsó feladat a legnehezebb. Mennyi az x négyzet mínusz 4x plusz 1 kifejezés értéke, ha x egyenlő 2 plusz gyök 3? Állítsd meg a videót, és próbáld meg!
+Az utolsó feladat a legnehezebb. Mennyi az x négyzet mínusz 4x plusz 1 kifejezés értéke, ha x egyenlő 2 plusz gyök 3? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Mennyi az x2 − 4x + 1 kifejezés értéke, ha x = 2 + √3? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -252,28 +252,43 @@ Az utolsó feladat a legnehezebb. Mennyi az x négyzet mínusz 4x plusz 1 kifeje
 🎙️ Hangfájl: **12**
 
 Első út: helyettesítünk. x négyzet: 2 plusz gyök 3, a négyzeten, az 4 plusz 4 gyök 3 plusz 3, vagyis 7 plusz 4 gyök 3.
-<sub>🖥️ képernyőn: x2 = (2 + √3)2 = 4 + 4√3 + 3 = 7 + 4√3</sub>
+<sub>🖥️ képernyőn: x² = (2 + √3)² | = 4 + 4√3 + 3 | = 7 + 4√3</sub>
 
-▸ A 4x az 8 plusz 4 gyök 3.
-<sub>🖥️ képernyőn: 4x = 4(2 + √3) = 8 + 4√3</sub>
+▸ A 4x az 4-szer 2 plusz gyök 3, vagyis 8 plusz 4 gyök 3.
+<sub>🖥️ képernyőn: 4x = 4 · (2 + √3) | = 8 + 4√3</sub>
 
 ▸ Összerakva: 7 plusz 4 gyök 3, mínusz 8 mínusz 4 gyök 3, plusz 1. A gyökös tagok kiesnek, és nulla marad!
-<sub>🖥️ képernyőn: x2 − 4x + 1 = 7 + 4√3 − 8 − 4√3 + 1 = 0</sub>
+<sub>🖥️ képernyőn: x² − 4x + 1 = 7 + 4√3 − (8 + 4√3) + 1 | = 7 + 4√3 − 8 − 4√3 + 1 | = 0</sub>
 
-▸ Második, ügyesebb út: x mínusz 2 egyenlő gyök 3. Emeljük négyzetre: x négyzet mínusz 4x plusz 4 egyenlő 3. Átrendezve x négyzet mínusz 4x plusz 1 egyenlő nulla.
-<sub>🖥️ képernyőn: x − 2 = √3   ⟶   x2 − 4x + 4 = 3   ⟶   x2 − 4x + 1 = 0</sub>
-
-▸ A kifejezés értéke nulla. Vagyis a 2 plusz gyök 3 ennek a másodfokú egyenletnek a megoldása. Erről az egyenletes videóban még lesz szó.
-<sub>🖥️ képernyőn: ✓ x2 − 4x + 1 = 0      (a 2 + √3 megoldása az x2 − 4x + 1 = 0 egyenletnek)</sub>
-
-▸ A tipikus hiba itt is a négyzetre emelés: 2 plusz gyök 3 a négyzeten nem 4 plusz 3, a kétszeres szorzat kell.
+▸ A tipikus hiba itt a négyzetre emelés: 2 plusz gyök 3 a négyzeten nem 4 plusz 3, a kétszeres szorzat is kell.
 <sub>🖥️ képernyőn: (2 + √3)2 ≠ 4 + 3 = 7:   a 4√3 is kell!</sub>
 
 ---
 
-## 13. dia – Mire figyelj?
+## 13. dia – Gyökös kifejezés értéke – ügyesebben
 
 🎙️ Hangfájl: **13**
+
+Van egy második, ügyesebb út is. x egyenlő 2 plusz gyök 3. Vonjunk ki mindkét oldalból 2-t, hogy a gyök egyedül maradjon!
+<sub>🖥️ képernyőn: x = 2 + √3   | − 2</sub>
+
+▸ x mínusz 2 egyenlő gyök 3. Most emeljük négyzetre mindkét oldalt!
+<sub>🖥️ képernyőn: x − 2 = √3   | négyzetre emelés</sub>
+
+▸ A bal oldalon x négyzet mínusz 4x plusz 4, a jobb oldalon 3. Kivonunk mindkét oldalból 3-at.
+<sub>🖥️ képernyőn: x² − 4x + 4 = 3   | − 3</sub>
+
+▸ A bal oldalon pont a keresett kifejezés áll, a jobb oldalon nulla.
+<sub>🖥️ képernyőn: x² − 4x + 1 = 0</sub>
+
+▸ A kifejezés értéke nulla. Vagyis a 2 plusz gyök 3 ennek a másodfokú egyenletnek a megoldása. Erről az egyenletes videóban még lesz szó.
+<sub>🖥️ képernyőn: ✓ x2 − 4x + 1 = 0 | A 2 + √3 megoldása az x2 − 4x + 1 = 0 egyenletnek.</sub>
+
+---
+
+## 14. dia – Mire figyelj?
+
+🎙️ Hangfájl: **14**
 
 Nézzük, mit tanultunk! A gyök mindig nemnegatív: gyök mínusz 7 a négyzeten 7.
 <sub>🖥️ képernyőn: √((−7)2) = 7      √a ≥ 0</sub>
@@ -289,20 +304,20 @@ Nézzük, mit tanultunk! A gyök mindig nemnegatív: gyök mínusz 7 a négyzete
 
 ---
 
-## 14. dia – Összegzés és házi kihívás
+## 15. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
 
 Ügyes voltál, nyolc feladat a gyökökről! Jöjjön a házi kihívás: egy négyzet átlója 6 centiméter. Mekkora az oldala és a területe? Az oldalt gyöktelenített alakban add meg!
 <sub>🖥️ képernyőn: Feladat ★★ (Gyakorló feladat): Egy négyzet átlója 6 cm. Mekkora az oldala és a területe?
 Az oldal hosszát gyöktelenített alakban add meg!</sub>
 
-▸ Segítség: a négyzet átlója az oldal gyök 2-szöröse. Ebből kapsz egy törtet, amit gyökteleníteni kell.
-<sub>🖥️ képernyőn: d = a√2   ⟶   a = (6)/(√2) = ?</sub>
+▸ Segítség: a négyzet átlója az oldal gyök 2-szöröse, tehát a gyök 2 egyenlő 6. Oszd el mindkét oldalt gyök 2-vel, aztán gyökteleníts!
+<sub>🖥️ képernyőn: a√2 = 6   | : √2 | a = ?</sub>
 
 ▸ A következő videóban a logaritmus jön: amikor a kitevő hiányzik. Ügyes voltál, szia!
 <sub>🖥️ képernyőn: Megvannak a gyökök! 💪</sub>
 
 ---
 
-*Becsült hossz: kb. 9 perc.*
+*Becsült hossz: kb. 10 perc.*

@@ -194,7 +194,7 @@ jobbra π/6-tal</sub>
 
 🎙️ Hangfájl: **09**
 
-Most te jössz! Az a) részben: mi a periódusa és az értékkészlete az 5 mínusz 3 koszinusz 4x függvénynek? A b) részben: oldd meg a valós számok halmazán a tangens 2x egyenlő 1 egyenletet! Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az a) részben: mi a periódusa és az értékkészlete az 5 mínusz 3 koszinusz 4x függvénynek? A b) részben: oldd meg a valós számok halmazán a tangens 2x egyenlő 1 egyenletet! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  f(x) = 5 − 3 cos 4x:   periódus?   értékkészlet?
 b)  tg 2x = 1,   x ∈ ℝ | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -338,7 +338,7 @@ Most a koszinusz x legyen nagyobb gyök 3 per 2-nél. Az egységkörön a függ�
 
 🎙️ Hangfájl: **16**
 
-Most te jössz! Oldd meg a valós számok halmazán! Az a) rész: 2 szinusz négyzet x plusz 3 koszinusz x egyenlő 0. A b) rész: szinusz x kisebb, mint egy ketted. Állítsd meg a videót, és próbáld meg!
+Most te jössz! Oldd meg a valós számok halmazán! Az a) rész: 2 szinusz négyzet x plusz 3 koszinusz x egyenlő 0. A b) rész: szinusz x kisebb, mint egy ketted. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★★: a)  2 sin2 x + 3 cos x = 0            b)  sin x &lt; 1/2 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 

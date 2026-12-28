@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Emelt szintű feladatok jönnek gömbök
 
 🎙️ Hangfájl: **02**
 
-Az első 2021 októberéből való, 4 pontért. Egy henger alakú tortát egy 15 centi sugarú, félgömb alakú búra alá teszünk. A torta fedőlapjának köre a félgömbre illeszkedik. Igazold, hogy az m centi magas torta térfogata 225 pi m mínusz pi m a köbön! Állítsd meg a videót, és próbáld meg!
+Az első 2021 októberéből való, 4 pontért. Egy henger alakú tortát egy 15 centi sugarú, félgömb alakú búra alá teszünk. A torta fedőlapjának köre a félgömbre illeszkedik. Igazold, hogy az m centi magas torta térfogata 225 pi m mínusz pi m a köbön! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: henger alakú torta félgömb alakú búra alatt] | 1. feladat ★★ (2021. október · II. rész, 9. b), 4 pont): Egy forgáshenger alakú tortát egy 15 cm sugarú, félgömb alakú védőbúra alatt helyezünk el. A torta a félgömb határoló körének síkján áll, és a torta fedőlapjának határoló köre a félgömbre illeszkedik (az ábra szerint).
 b) Igazolja, hogy az m cm magasságú torta térfogata (köbcentiméterben mérve) 225πm − πm3. (0 &lt; m &lt; 15) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -89,7 +89,7 @@ Vágd el a búrát a tengelyén átmenő síkkal! Félkört kapsz, benne egy té
 
 🎙️ Hangfájl: **04**
 
-A második 2024 októberéből, 4 pontért. Az OAB egyenlő szárú háromszög szárai 12 centi hosszúak, az O-nál lévő szöge 75 fok. A háromszöget megforgatjuk az OA oldal egyenese körül. Mekkora a forgástest térfogata? Állítsd meg a videót, és próbáld meg!
+A második 2024 októberéből, 4 pontért. Az OAB egyenlő szárú háromszög szárai 12 centi hosszúak, az O-nál lévő szöge 75 fok. A háromszöget megforgatjuk az OA oldal egyenese körül. Mekkora a forgástest térfogata? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: az OAB háromszög, a 8 cm sugarú körívvel] | 2. feladat ★★ (2024. október · I. rész, 6. b), 4 pont): Az OAB egyenlőszárú háromszög OA és OB szárai 12 cm hosszúak, AOB szöge 75°. (Az OA szakasz C pontját és az OB szakasz D pontját egy O középpontú, 8 cm sugarú körív köti össze.)
 Az OAB háromszöget megforgatjuk az OA oldal egyenese körül.
 b) Határozza meg az így keletkező forgástest térfogatát! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -125,7 +125,7 @@ Az első dolog: a 8 centis körív ide nem kell, az az a) részhez tartozik. A m
 
 🎙️ Hangfájl: **06**
 
-A harmadik 2020 októberéből, 7 pontért. Egy dobozba három egyforma pingponglabda szorosan fér bele. A doboz hengeres test, az alaplapját három egybevágó körív és három egyenlő szakasz határolja. A labdák átmérője 40 milliméter. A doboz térfogatának hány százalékát töltik ki a labdák? Állítsd meg a videót, és próbáld meg!
+A harmadik 2020 októberéből, 7 pontért. Egy dobozba három egyforma pingponglabda szorosan fér bele. A doboz hengeres test, az alaplapját három egybevágó körív és három egyenlő szakasz határolja. A labdák átmérője 40 milliméter. A doboz térfogatának hány százalékát töltik ki a labdák? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: három egymást érintő kör és a doboz alaplapja] | 3. feladat ★★ (2020. október · I. rész, 4. c), 7 pont): Dóri olyan pingponglabda-készletet vásárolt, amelynek dobozába három egyforma labda – az ábrán látható elrendezésben – szorosan belefér. A doboz hengeres test, melynek alaplapját három egybevágó körív és három egyenlő hosszúságú szakasz határolja. (Az ábrán a dobozt felülnézetből látjuk.)
 c) A doboz térfogatának hány százalékát tölti ki a három pingponglabda, ha a labdák átmérője 40 mm? (A doboz falvastagsága elhanyagolható.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -161,7 +161,7 @@ V = 43,5 · 4 ≈ 174 cm³</sub>
 
 🎙️ Hangfájl: **08**
 
-A negyedik gyakorló feladat. Egy szabályos négyoldalú gúla alapéle 12 centi, az oldallapjainak magassága 10 centi. a) Mekkora a gúlába írt gömb sugara? b) Mekkora a gúla köré írt gömb sugara? c) Hol van a köré írt gömb középpontja? Állítsd meg a videót, és próbáld meg!
+A negyedik gyakorló feladat. Egy szabályos négyoldalú gúla alapéle 12 centi, az oldallapjainak magassága 10 centi. a) Mekkora a gúlába írt gömb sugara? b) Mekkora a gúla köré írt gömb sugara? c) Hol van a köré írt gömb középpontja? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Egy szabályos négyoldalú gúla alapéle 12 cm, oldallapjainak magassága 10 cm.
 a) Mekkora a gúlába írt gömb sugara?
 b) Mekkora a gúla köré írt gömb sugara?
@@ -240,7 +240,7 @@ Most másik metszet kell: a csúcsokon át! Az alap középpontja és egy csúcs
 
 🎙️ Hangfájl: **12**
 
-Az ötödik is gyakorló feladat. Egy húrtrapéz alapjai 14 és 8 centi, a szárai 5 centisek. Megforgatjuk a) a hosszabb, b) a rövidebb alapja körül. Mekkora a két test térfogata és felszíne? Állítsd meg a videót, és próbáld meg!
+Az ötödik is gyakorló feladat. Egy húrtrapéz alapjai 14 és 8 centi, a szárai 5 centisek. Megforgatjuk a) a hosszabb, b) a rövidebb alapja körül. Mekkora a két test térfogata és felszíne? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★★ (Gyakorló feladat): Egy húrtrapéz alapjai 14 cm és 8 cm, szárai 5 cm hosszúak. A trapézt megforgatjuk
 a) a hosszabb alapja körül;
 b) a rövidebb alapja körül.
@@ -295,7 +295,7 @@ Most a 8 centis alap a tengely. A test egy 14 magas henger, a két végén befel
 
 🎙️ Hangfájl: **15**
 
-A hatodik gyakorló feladat. Egy félgömb alakú tál belső sugara 15 centi, a közepén 9 centi mély a víz. a) Hány liter víz van benne? b) Hány fokkal döntheted meg, mielőtt kifolyna belőle a víz? Állítsd meg a videót, és próbáld meg!
+A hatodik gyakorló feladat. Egy félgömb alakú tál belső sugara 15 centi, a közepén 9 centi mély a víz. a) Hány liter víz van benne? b) Hány fokkal döntheted meg, mielőtt kifolyna belőle a víz? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): Egy félgömb alakú tál belső sugara 15 cm. A vízszintesen álló tálban a víz a közepén 9 cm mély.
 a) Hány liter víz van a tálban?
 b) Legfeljebb hány fokkal lehet a tálat megdönteni, hogy ne folyjon ki belőle víz? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -346,7 +346,7 @@ A kulcsötlet: ha döntöd a tálat, a gömb középpontja a helyén marad, és 
 
 🎙️ Hangfájl: **18**
 
-A hetedik a legszebb. Egy 10 centi sugarú gömbbe hengert írunk. a) Mekkora lehet legfeljebb a henger palástja? b) Hányad része ez a gömb felszínének? Állítsd meg a videót, és próbáld meg!
+A hetedik a legszebb. Egy 10 centi sugarú gömbbe hengert írunk. a) Mekkora lehet legfeljebb a henger palástja? b) Hányad része ez a gömb felszínének? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Egy 10 cm sugarú gömbbe forgáshengert írunk (az alapkörök a gömbfelületen vannak).
 a) Legfeljebb mekkora lehet a henger palástjának területe, és mekkora ekkor a henger sugara és magassága?
 b) Hányad része ez a gömb felszínének? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -398,4 +398,4 @@ Milyen magas a kupac?</sub>
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

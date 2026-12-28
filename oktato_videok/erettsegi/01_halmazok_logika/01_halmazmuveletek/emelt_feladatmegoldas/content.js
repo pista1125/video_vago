@@ -128,7 +128,7 @@ module.exports = {
     { kicker: 'II. rész', title: '7. feladat: A selejtraktár', steps: [
       { say: 'Az utolsó feladat a legnehezebb, 7 pontért, 2023 májusából. Egy selejtraktárban a termékek háromféle hibakódot kaphatnak: T, H és E. Olvasd el figyelmesen az adatokat!',
         show: feladat(7, 3, '2023. május · II. rész, 7. c)', 7, 'A selejtes termékek T, H és E kódot kaphatnak, akár többfélét is.\n• A csak T, a csak H és a csak E kódú termékek száma megegyezik.\n• Olyan termék nincs, amelynek háromféle kódja is van.\n• T kódja 35, H kódja 40, E kódja 45 terméknek van.\n• T és E kódja kétszer annyi terméknek van, mint T és H kódja.\n<b>Hány selejtes termék van a raktárban?</b>') },
-      SZUNET('Állítsd meg a videót, rajzolj halmazábrát, és vezess be ismeretleneket!'),
+      SZUNET('Rajzolj halmazábrát, és vezess be ismeretleneket! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
     ] },
     // 13
     { kicker: 'II. rész', title: '7. megoldás: ismeretlenek az ábrán', steps: [

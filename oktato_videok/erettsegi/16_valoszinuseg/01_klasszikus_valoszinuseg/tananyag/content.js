@@ -148,7 +148,7 @@ module.exports = {
     ] },
     // 17
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! a) Két kockával dobsz. Mennyi az esélye, hogy a dobott számok szorzata legalább 20? b) Egy dobozban 4 piros és 6 fehér golyó van, kettőt húzol visszatevés nélkül. Mennyi az esélye, hogy mindkettő piros? c) És mennyi, ha az elsőt visszateszed? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! a) Két kockával dobsz. Mennyi az esélye, hogy a dobott számok szorzata legalább 20? b) Egy dobozban 4 piros és 6 fehér golyó van, kettőt húzol visszatevés nélkül. Mennyi az esélye, hogy mindkettő piros? c) És mennyi, ha az elsőt visszateszed? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  Két szabályos kockával dobsz. Mennyi a valószínűsége, hogy a dobott számok szorzata legalább 20?\nb)  Egy dobozban 4 piros és 6 fehér golyó van. Kettőt húzol visszatevés nélkül. Mennyi a valószínűsége, hogy mindkettő piros?\nc)  Mennyi ez a valószínűség, ha az első golyót visszateszed?' }), telj(SZUNET().show)], pause: 5 },
     ] },
     // 18

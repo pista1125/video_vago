@@ -240,7 +240,7 @@ Egy körben az A, O, B középponti szög 112 fok. Mekkora az A, C, B szög, ha 
 
 🎙️ Hangfájl: **11**
 
-Most te jössz! Az a) részben az AB átmérőjű kör C pontjára a C, A, B szög 34 fok. Mekkora az A, B, C szög? A b) részben a kör sugara 8,5 centi, és A, C egyenlő 8 centi. Milyen hosszú a B, C húr, és mekkora a háromszög területe? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az a) részben az AB átmérőjű kör C pontjára a C, A, B szög 34 fok. Mekkora az A, B, C szög? A b) részben a kör sugara 8,5 centi, és A, C egyenlő 8 centi. Milyen hosszú a B, C húr, és mekkora a háromszög területe? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: Az AB átmérőjű kör C pontjára:
 a)  ∠CAB = 34°.   ∠ABC = ?
 b)  r = 8,5 cm,  AC = 8 cm.   BC = ?   T(ABC) = ? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -345,7 +345,7 @@ A körgyűrű két közös középpontú kör közötti rész. A területe a nag
 
 🎙️ Hangfájl: **16**
 
-Most te jössz! Az a) részben egy körgyűrű külső sugara 10, a belső 6 centi. Mekkora a területe? A b) részben egy 12 centi sugarú kör 60 fokos körcikkének mekkora az ívhossza, a területe és a kerülete? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az a) részben egy körgyűrű külső sugara 10, a belső 6 centi. Mekkora a területe? A b) részben egy 12 centi sugarú kör 60 fokos körcikkének mekkora az ívhossza, a területe és a kerülete? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  Körgyűrű: R = 10 cm,  r = 6 cm.   T = ?
 b)  Körcikk: r = 12 cm,  α = 60°.   i = ?   T = ?   K = ? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

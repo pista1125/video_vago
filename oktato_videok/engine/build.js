@@ -197,6 +197,11 @@ function screenText(e) {
   if (e.t === 'skatulya') return `[ábra: ${e.boxes.length} skatulya, ${e.items.length} tárgy]`;
   if (e.t === 'huzas') return `[ábra: doboz, benne ${Object.entries(e.balls).map(([c, n]) => n + ' ' + (e.nevek && e.nevek[c] || c)).join(', ')}]`;
   const strip = (h) => h.replace(/<span class="alatt">.*?<span class="ak"><span>(.*?)<\/span><span>(.*?)<\/span><\/span>.*?<\/span><\/span>/g, '($1 alatt a $2)').replace(/<span class="kom">(.*?)<\/span>/g, (m, x) => [...x].map((y) => y + '\u0305').join('')).replace(/<span class="kom2">(.*?)<\/span>/g, '($1)′').replace(/<span class="tort"><span>(.*?)<\/span><span class="tv">—<\/span><span>(.*?)<\/span><\/span>/g, '($1)/($2)').replace(/<span class="szak">(.*?)<\/span>/g, (m, d) => [...d].map((c) => c + '̇').join('')).replace(/<br>/g, ' / ').replace(/<[^>]+>/g, '');
+  if (e.t === 'lev') {
+    const FEL = { 0: '⁰', 1: '¹', 2: '²', 3: '³', 4: '⁴', 5: '⁵', 6: '⁶', 7: '⁷', 8: '⁸', 9: '⁹', '−': '⁻', '+': '⁺', n: 'ⁿ', x: 'ˣ', ' ': '' };
+    const h = (x) => strip(String(x || '').replace(/<sup>([^<]*)<\/sup>/g, (m, k) => ([...k].every((c) => c in FEL) ? [...k].map((c) => FEL[c]).join('') : `^(${k})`)));
+    return e.indok ? h(e.indok) : `${h(e.b)} ${e.jel || '='} ${h(e.j)}${e.muv ? '   | ' + h(e.muv) : ''}`.trim();
+  }
   if (e.t === 'chips') return e.items.map((i) => strip(i.html)).join(' · ');
   if (e.t === 'trow' || e.t === 'thead') return e.cells.join(' · ');
   if (e.t === 'callout') return `${strip(e.title)}: ${strip(e.html)}`;

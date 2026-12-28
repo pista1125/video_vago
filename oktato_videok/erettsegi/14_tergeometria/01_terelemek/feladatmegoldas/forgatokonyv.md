@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Most a térbeli szögeket és távolság
 
 🎙️ Hangfájl: **02**
 
-Bemelegítés, gyakorló feladat. Az ABCDEFGH kockában döntsd el, hogy a két egyenes metsző, párhuzamos vagy kitérő! a) AH és BG, b) AF és CD, c) AC és BD, d) AG és BF. Állítsd meg a videót, és próbáld meg!
+Bemelegítés, gyakorló feladat. Az ABCDEFGH kockában döntsd el, hogy a két egyenes metsző, párhuzamos vagy kitérő! a) AH és BG, b) AF és CD, c) AC és BD, d) AG és BF. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: az ABCDEFGH kocka] | 1. feladat ★ (Gyakorló feladat): Metsző, párhuzamos vagy kitérő?
 a) AH és BG          b) AF és CD
 c) AC és BD          d) AG és BF | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -87,7 +87,7 @@ Két kérdést tegyél fel! Egy irányba mutatnak? Van közös pontjuk? a) Az AH
 
 🎙️ Hangfájl: **04**
 
-A második igazi érettségi feladat, 2026 májusából, 3 pontért. Egy légitársaságnál a téglatest alakú szabványos kézipoggyász méretei 55-ször 40-szer 23 centiméter. Igazold, hogy egy 75 centi hosszú esernyő még átlósan sem fér el benne! Állítsd meg a videót, és próbáld meg!
+A második igazi érettségi feladat, 2026 májusából, 3 pontért. Egy légitársaságnál a téglatest alakú szabványos kézipoggyász méretei 55-ször 40-szer 23 centiméter. Igazold, hogy egy 75 centi hosszú esernyő még átlósan sem fér el benne! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2026. május · II. rész, 18. b), 3 pont): Egy légitársaságnál a (téglatest alakú) szabványos kézipoggyász méretei:
 55 cm × 40 cm × 23 cm.
 b) Igazolja, hogy egy 75 cm hosszú esernyő még átlósan sem fér el egy ilyen szabványos kézipoggyászban! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -123,7 +123,7 @@ A téglatest leghosszabb szakasza a testátló. Ha az is rövidebb 75-nél, akko
 
 🎙️ Hangfájl: **06**
 
-A harmadik gyakorló feladat. Egy kocka lapátlója 10 centiméter. a) Milyen hosszú a kocka éle? b) Milyen hosszú a testátlója? Két tizedesjegyre kerekíts! Állítsd meg a videót, és próbáld meg!
+A harmadik gyakorló feladat. Egy kocka lapátlója 10 centiméter. a) Milyen hosszú a kocka éle? b) Milyen hosszú a testátlója? Két tizedesjegyre kerekíts! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (Gyakorló feladat): Egy kocka lapátlója 10 cm. Számítsd ki két tizedesjegyre kerekítve
 a) a kocka élét,
 b) a kocka testátlóját! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -156,7 +156,7 @@ Az ABC háromszög derékszögű, mindkét befogója az a él, az átfogója 10.
 
 🎙️ Hangfájl: **08**
 
-A negyedik gyakorló feladat. Egy szoba 4 méter hosszú, 3 méter széles és 2,6 méter magas. A padló egyik sarkából zsinórt feszítünk a mennyezet átellenes sarkába. a) Milyen hosszú a zsinór? b) Mekkora szöget zár be a padlóval? c) És a 4 méter hosszú fallal? Állítsd meg a videót, és próbáld meg!
+A negyedik gyakorló feladat. Egy szoba 4 méter hosszú, 3 méter széles és 2,6 méter magas. A padló egyik sarkából zsinórt feszítünk a mennyezet átellenes sarkába. a) Milyen hosszú a zsinór? b) Mekkora szöget zár be a padlóval? c) És a 4 méter hosszú fallal? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Egy szoba 4 m hosszú, 3 m széles és 2,6 m magas. A padló egyik sarkából egyenes zsinórt feszítünk a mennyezet átellenes sarkába.
 a) Milyen hosszú a zsinór?
 b) Mekkora szöget zár be a padlóval?
@@ -227,7 +227,7 @@ Nézd meg síkban is! A piros út megtörik a B-nél, a zöld egyenes.
 
 🎙️ Hangfájl: **12**
 
-Az ötödik gyakorló feladat. Egy függőleges adótornyot a csúcsánál három, egyenként 26 méteres, egyenesen kifeszített kötél tart. A kötelek a vízszintes talajon a torony talppontjától 10 méterre vannak rögzítve, egy szabályos háromszög csúcsaiban. a) Milyen magas a torony? b) Mekkora szöget zárnak be a kötelek a talajjal? c) Milyen messze van egymástól két rögzítési pont? Állítsd meg a videót, és próbáld meg!
+Az ötödik gyakorló feladat. Egy függőleges adótornyot a csúcsánál három, egyenként 26 méteres, egyenesen kifeszített kötél tart. A kötelek a vízszintes talajon a torony talppontjától 10 méterre vannak rögzítve, egy szabályos háromszög csúcsaiban. a) Milyen magas a torony? b) Mekkora szöget zárnak be a kötelek a talajjal? c) Milyen messze van egymástól két rögzítési pont? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Egy függőleges adótornyot a csúcsánál három, egyenként 26 m-es, egyenesen kifeszített kötél tart. A kötelek a vízszintes talajon, a torony talppontjától 10 m-re vannak rögzítve, egy szabályos háromszög csúcsaiban.
 a) Milyen magas a torony?
 b) Mekkora szöget zárnak be a kötelek a talajjal?
@@ -282,7 +282,7 @@ c) Itt a talaj felülnézetben. A T a szabályos háromszög középpontja, től
 
 🎙️ Hangfájl: **15**
 
-A hatodik gyakorló feladat. Egy négyzet alapú gúla mind a nyolc éle 10 centiméter. a) Milyen magas a gúla? b) Mekkora szöget zárnak be az oldalélek az alaplappal? Állítsd meg a videót, és próbáld meg!
+A hatodik gyakorló feladat. Egy négyzet alapú gúla mind a nyolc éle 10 centiméter. a) Milyen magas a gúla? b) Mekkora szöget zárnak be az oldalélek az alaplappal? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (Gyakorló feladat): Egy négyzet alapú gúla mind a nyolc éle 10 cm hosszú.
 a) Milyen magas a gúla?
 b) Mekkora szöget zárnak be az oldalélek az alaplappal? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -315,7 +315,7 @@ Az oldalélek egyenlők, ezért a csúcs az alapnégyzet középpontja fölött 
 
 🎙️ Hangfájl: **17**
 
-A hetedik gyakorló feladat. Egy négyzet alapú téglatest testátlója 12 centi, és 60 fokos szöget zár be az alaplappal. Milyen hosszúak a téglatest élei? Állítsd meg a videót, és próbáld meg!
+A hetedik gyakorló feladat. Egy négyzet alapú téglatest testátlója 12 centi, és 60 fokos szöget zár be az alaplappal. Milyen hosszúak a téglatest élei? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Egy négyzet alapú téglatest testátlója 12 cm, és 60°-os szöget zár be az alaplappal.
 Milyen hosszúak a téglatest élei? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -347,7 +347,7 @@ A testátló vetülete az alaplap átlója, az AC. A 60 fok tehát az ACG három
 
 🎙️ Hangfájl: **19**
 
-A nyolcadik a legnehezebb. Az ABCDEFGH téglatestben AB 4, BC 3, CG 4 centiméter. Három lapátló az ACF háromszöget adja. a) Mekkorák az oldalai? b) Mekkorák a szögei? c) Mekkora a területe? Állítsd meg a videót, és próbáld meg!
+A nyolcadik a legnehezebb. Az ABCDEFGH téglatestben AB 4, BC 3, CG 4 centiméter. Három lapátló az ACF háromszöget adja. a) Mekkorák az oldalai? b) Mekkorák a szögei? c) Mekkora a területe? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: az ABCDEFGH téglatest, benne az ACF háromszög] | 8. feladat ★★★ (Gyakorló feladat): AB = 4 cm, BC = 3 cm, CG = 4 cm.
 Az ACF háromszög oldalai lapátlók.
 a) Mekkorák az oldalai?
@@ -412,4 +412,4 @@ Milyen magas a gúla, és mekkora szöget zárnak be az oldalélek az alaplappal
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

@@ -106,7 +106,7 @@ module.exports = {
     ] },
     // 7
     { kicker: 'Gyakorlás', title: 'Most te jössz! – Értékek és helyek', steps: [
-      { say: 'Most te jössz! Az f függvény 2 szinusz x plusz 3, a 0-tól 2 pí-ig tartó intervallumon. Mi az értékkészlete, és hol veszi fel a maximumát? Mennyi f a 7 pí per 6 helyen? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az f függvény 2 szinusz x plusz 3, a 0-tól 2 pí-ig tartó intervallumon. Mi az értékkészlete, és hol veszi fel a maximumát? Mennyi f a 7 pí per 6 helyen? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 1, html: 'f(x) = 2 sin x + 3,  x ∈ [0; 2π]:   a) ÉK = ?   b) maximumhely?   c) f(7π/6) = ?' }), telj(SZUNET().show)], pause: 5 },
       { say: 'A kétszeres szinusz mínusz 2 és 2 közt van, hozzáadunk 3-at: 1 és 5 között. A legnagyobb érték ott van, ahol a szinusz 1: pí per 2-nél.', show: sor('blue', 'ab', '−2 ≤ 2 sin x ≤ 2   ⟶   ÉK = [1; 5]      maximum helye: x = π/2,   értéke: 5') },
       { say: 'A 7 pí per 6 az 210 fok. A szinusza mínusz egy ketted, ezért a függvényérték mínusz 1 plusz 3, az 2.', show: sor('green', 'c', 'f(7π/6) = 2 · (−1/2) + 3 = 2') },
@@ -158,7 +158,7 @@ module.exports = {
     ] },
     // 13
     { kicker: 'Gyakorlás', title: 'Most te jössz! – Egyenletek', steps: [
-      { say: 'Most te jössz! Az a) részben: 2 koszinusz x mínusz gyök 3 egyenlő 0, a 0-tól 2 pí-ig. A b) részben: szinusz x egyenlő mínusz 0,3, a 0 és 360 fok között, két tizedesre kerekítve. Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az a) részben: 2 koszinusz x mínusz gyök 3 egyenlő 0, a 0-tól 2 pí-ig. A b) részben: szinusz x egyenlő mínusz 0,3, a 0 és 360 fok között, két tizedesre kerekítve. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  2 cos x − √3 = 0,   x ∈ [0; 2π]\nb)  sin x = −0,3,   x ∈ [0°; 360°]' }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a) részben először rendezd: koszinusz x egyenlő gyök 3 per 2. Az alfa 30 fok, vagyis pí per 6, a párja 360 mínusz 30: 11 pí per 6.', show: sor('blue', 'a', 'cos x = √3/2   ⟶   x₁ = π/6,   x₂ = 2π − π/6 = 11π/6') },
       { say: 'A b) részben a gép mínusz 17,46 fokot ad. Lent keresünk: 180 plusz 17,46, és 360 mínusz 17,46.', show: sor('purple', 'b', 'x₁ ≈ 180° + 17,46° = 197,46°      x₂ ≈ 360° − 17,46° = 342,54°') },

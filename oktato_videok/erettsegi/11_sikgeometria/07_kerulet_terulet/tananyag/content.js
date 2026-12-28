@@ -219,7 +219,7 @@ module.exports = {
     ] },
     // 8
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 1.', steps: [
-      { say: 'Most te jössz! Az a) részben egy trapéz alapjai 14 és 8 centisek, a területe 66 négyzetcenti. Mekkora a magassága? A b) részben egy rombusz átlói 18 és 24 centisek. Mekkora a területe és a kerülete? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az a) részben egy trapéz alapjai 14 és 8 centisek, a területe 66 négyzetcenti. Mekkora a magassága? A b) részben egy rombusz átlói 18 és 24 centisek. Mekkora a területe és a kerülete? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 1, html: `a)  Trapéz: a = 14 cm,  c = 8 cm,  T = 66 ${CM2}.   m = ?\nb)  Rombusz: e = 18 cm,  f = 24 cm.   T = ?   K = ?` }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a) részben az alapok számtani közepe 11. 11-szer m egyenlő 66, tehát a magasság 6 centi.',
         show: sor('blue', 'a', `${tort('14 + 8', 2)} · m = 66   ⟶   11m = 66   ⟶   m = <b>6 cm</b>`) },
@@ -309,7 +309,7 @@ module.exports = {
     ] },
     // 16
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 2.', steps: [
-      { say: 'Most te jössz! Az a) részben egy 20 méter sugarú, kerek tavat 3 méter széles sétány vesz körül. Mekkora a sétány területe? A b) részben egy 10 centis négyzet két szemközti csúcsa körül 10 centi sugarú negyedkört rajzolunk. A közös részük egy levél. Mekkora a levél területe és kerülete? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az a) részben egy 20 méter sugarú, kerek tavat 3 méter széles sétány vesz körül. Mekkora a sétány területe? A b) részben egy 10 centis négyzet két szemközti csúcsa körül 10 centi sugarú negyedkört rajzolunk. A közös részük egy levél. Mekkora a levél területe és kerülete? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  Kerek tó, r = 20 m, körülötte 3 m széles sétány.   T(sétány) = ?\nb)  10 cm-es négyzet, két szemközti csúcsa körül 10 cm sugarú negyedkör; a közös rész egy „levél”.   T = ?   K = ?' }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a) részben a sétány körgyűrű, a külső sugár 23 méter. Pí szorozva 529 mínusz 400-zal, az 129 pí, körülbelül 405,27 négyzetméter.',
         show: [LEVEL, sor('blue', 'a', `T = π(${N(23)} − ${N(20)}) = 129π ≈ <b>405,27 ${M2}</b>`)] },

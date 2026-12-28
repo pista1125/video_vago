@@ -103,7 +103,7 @@ module.exports = {
     { kicker: 'II. rész', title: '6. b) Olvasd le az ábrát!', steps: [
       { say: 'És most a b) rész. Ezt a tartományt satírozták be. Hogyan írnád le halmazműveletekkel?',
         show: [harom({ id: 'p', u: 'H', ertek: {} }), { t: 'do', id: 'p', shade: '(A∩B)\\C', tone: 'amber', delay: 5.2 }] },
-      SZUNET('Állítsd meg a videót, és írd fel!'),
+      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
       { say: 'Kérdezd meg minden halmaznál: benne van vagy nincs? A-ban benne van, B-ben benne van, C-ben nincs. Tehát A metszet B, mínusz C.',
         show: valasz('(A ∩ B) \\ C') },
       { say: 'Más helyes felírás is létezik, mindegyik teljes pontot ér. A satírozás 2, a felsorolás 2, a felírás is 2 pont.',
@@ -114,7 +114,7 @@ module.exports = {
       { say: 'Hetedik feladat: 3000 fát vizsgáltak meg. N jelet kapott, ami nem fejlődik jól, B jelet, ami beteg, F jelet, ami megsérült. Egy fa több jelet is kaphatott.',
         show: feladat(7, 3, '2020. május · II. rész, 17. b)', 6, '3000 fa közül N jelet 45, B jelet 30, F jelet 20 kapott.\nN és B jelet 21, N és F jelet 13, B és F jelet 4 fa, mindhárom jelet 2 fa kapta.\nTöltse ki a halmazábrát! Hány fa <b>nem kapott semmilyen jelet</b>?') },
       { say: 'Töltsd ki a halmazábrát, és számold ki, hány fa nem kapott semmilyen jelet!' },
-      SZUNET('Állítsd meg a videót, rajzolj három kört, és emlékezz az aranyszabályra: belülről kifelé!'),
+      SZUNET('Rajzolj három kört, és emlékezz az aranyszabályra: belülről kifelé! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
     ] },
     // 11
     { kicker: 'II. rész', title: '7. megoldás: belülről kifelé', steps: [

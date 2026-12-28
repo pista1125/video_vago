@@ -411,7 +411,7 @@ Négy állítás, döntsd el mindegyikről, igaz-e! Az első: ha P A egyenlő 0,
 
 🎙️ Hangfájl: **19**
 
-Most te jössz! Egy házban két füstjelző van. Tűz esetén az egyik 0,9, a másik 0,7 valószínűséggel szólal meg, egymástól függetlenül. Mekkora eséllyel szólal meg mindkettő? Mekkora eséllyel legalább az egyik? És mekkora eséllyel pontosan az egyik? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Egy házban két füstjelző van. Tűz esetén az egyik 0,9, a másik 0,7 valószínűséggel szólal meg, egymástól függetlenül. Mekkora eséllyel szólal meg mindkettő? Mekkora eséllyel legalább az egyik? És mekkora eséllyel pontosan az egyik? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Egy házban két füstjelző van. Tűz esetén az egyik 0,9, a másik 0,7 valószínűséggel szólal meg, egymástól függetlenül.
 a) Mekkora valószínűséggel szólal meg mindkettő?
 b) Mekkora valószínűséggel szólal meg legalább az egyik?

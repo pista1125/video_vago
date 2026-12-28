@@ -54,7 +54,7 @@ Szia! István vagyok. Az előző videóban megismerted a négyszögeket és a so
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2026 októberéből, 2 pontért. Hány átlója van egy 13 oldalú szabályos sokszögnek? Állítsd meg a videót, és próbáld meg!
+Az első feladat 2026 októberéből, 2 pontért. Hány átlója van egy 13 oldalú szabályos sokszögnek? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2026. október · I. rész, 2. feladat, 2 pont): Hány átlója van egy 13 oldalú szabályos sokszögnek? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -91,7 +91,7 @@ Az első feladat 2026 októberéből, 2 pontért. Hány átlója van egy 13 olda
 
 🎙️ Hangfájl: **04**
 
-A második feladat 2021 májusából, 2 pontért. Egy szabályos sokszög egyik csúcsából behúztunk két átlót, így a sokszöget egy háromszögre, egy négyszögre és egy ötszögre bontottuk. Hány oldalú a szabályos sokszög? Állítsd meg a videót, és próbáld meg!
+A második feladat 2021 májusából, 2 pontért. Egy szabályos sokszög egyik csúcsából behúztunk két átlót, így a sokszöget egy háromszögre, egy négyszögre és egy ötszögre bontottuk. Hány oldalú a szabályos sokszög? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2021. május · I. rész, 9. feladat, 2 pont): Egy szabályos sokszög egyik csúcsából behúztunk két átlót, így a sokszöget egy háromszögre, egy négyszögre és egy ötszögre bontottuk.
 Hány oldalú a szabályos sokszög? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -114,7 +114,7 @@ Hány oldalú a szabályos sokszög? | [⏸ Állítsd meg a videót! – 5 mp-es
 
 🎙️ Hangfájl: **05**
 
-A harmadik feladat 2024 májusából, 3 pontért. Egy szabályos tízszög egy oldalának hossza 10 centi. Igazold, hogy a tízszög egy belső szöge 144 fokos! Állítsd meg a videót, és próbáld meg!
+A harmadik feladat 2024 májusából, 3 pontért. Egy szabályos tízszög egy oldalának hossza 10 centi. Igazold, hogy a tízszög egy belső szöge 144 fokos! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (2024. május · II. rész, 14. a), 3 pont): Egy szabályos tízszög egy oldalának hossza 10 cm.
 a) Igazolja, hogy a tízszög egy belső szöge 144°-os! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -137,7 +137,7 @@ a) Igazolja, hogy a tízszög egy belső szöge 144°-os! | [⏸ Állítsd meg a
 
 🎙️ Hangfájl: **06**
 
-A negyedik feladat 2023 májusából, 3 pontért. Az ABCD trapéz AB alapja 24 centi, a többi oldala 12 centi hosszú. Igazold, hogy a trapéz A csúcsánál lévő belső szög 60 fokos! Állítsd meg a videót, és próbáld meg!
+A negyedik feladat 2023 májusából, 3 pontért. Az ABCD trapéz AB alapja 24 centi, a többi oldala 12 centi hosszú. Igazold, hogy a trapéz A csúcsánál lévő belső szög 60 fokos! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2023. május · II. rész, 17. a), 3 pont): Az ABCD trapéz AB alapja 24 cm, a többi oldala 12 cm hosszú.
 a) Igazolja, hogy a trapéz A csúcsánál lévő belső szög 60°-os! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -172,7 +172,7 @@ Az ATD derékszögű háromszögben az AT befogó 6, az AD átfogó 12: a befog�
 
 🎙️ Hangfájl: **08**
 
-Az ötödik feladat 2023 októberéből, 7 pontért. A H alaphalmaz a négyszögek halmaza. A Venn-diagram három részhalmaza: az átlói egyenlők, az átlói merőlegesek, és az átlói felezik egymást. Írd be a megfelelő részbe: N, egy négyzet. T, egy 3-szor 5 centis téglalap. R, egy 60 fokos szögű rombusz. P, egy 3 és 5 centis oldalú, 60 fokos szögű paralelogramma. Állítsd meg a videót, és próbáld meg!
+Az ötödik feladat 2023 októberéből, 7 pontért. A H alaphalmaz a négyszögek halmaza. A Venn-diagram három részhalmaza: az átlói egyenlők, az átlói merőlegesek, és az átlói felezik egymást. Írd be a megfelelő részbe: N, egy négyzet. T, egy 3-szor 5 centis téglalap. R, egy 60 fokos szögű rombusz. P, egy 3 és 5 centis oldalú, 60 fokos szögű paralelogramma. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2023. október · II. rész, 15. a), 7 pont): A H alaphalmaz a négyszögek halmaza. Az alábbi Venn-diagramon a H három részhalmaza látható (átlói egyenlő hosszúak; átlói merőlegesek; átlói felezik egymást). Írja be az alábbi négyszögek betűjelét a diagram megfelelő részébe!
 N: Egy négyzet.   T: Egy téglalap, melynek oldalai 3, illetve 5 cm hosszúak.
 R: Egy rombusz, melynek egyik szöge 60 fokos.
@@ -209,7 +209,7 @@ A négyzet átlói egyenlők, merőlegesek és felezik egymást: N a közepére 
 
 🎙️ Hangfájl: **10**
 
-A hatodik egy gyakorló feladat. Az ABCD deltoidban AB és AD 13 centi, CB és CD 20 centi, a BD átló 24 centi. Az a) részben számítsd ki az AC átló hosszát! A b) részben a deltoid kerületét és területét! Állítsd meg a videót, és próbáld meg!
+A hatodik egy gyakorló feladat. Az ABCD deltoidban AB és AD 13 centi, CB és CD 20 centi, a BD átló 24 centi. Az a) részben számítsd ki az AC átló hosszát! A b) részben a deltoid kerületét és területét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (Gyakorló feladat): Az ABCD deltoidban AB = AD = 13 cm, CB = CD = 20 cm, a BD átló 24 cm hosszú.
 a) Számítsd ki az AC átló hosszát!
 b) Számítsd ki a deltoid kerületét és területét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -245,7 +245,7 @@ A kék háromszögben: 400 mínusz 144, az 256, tehát EC egyenlő 16. Az AC át
 
 🎙️ Hangfájl: **12**
 
-A hetedik is gyakorló feladat. Egy húrtrapéz alakú virágágyás párhuzamos oldalai 26 és 10 méter, a szárai 17 méter hosszúak. Az a) részben: hány méter szegélykő kell körbe? A b) részben: mekkora a területe? A c) részben: milyen hosszú az átlója? Állítsd meg a videót, és próbáld meg!
+A hetedik is gyakorló feladat. Egy húrtrapéz alakú virágágyás párhuzamos oldalai 26 és 10 méter, a szárai 17 méter hosszúak. Az a) részben: hány méter szegélykő kell körbe? A b) részben: mekkora a területe? A c) részben: milyen hosszú az átlója? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Egy húrtrapéz alakú virágágyás párhuzamos oldalai 26 m és 10 m, szárai 17 m hosszúak.
 a) Hány méter szegélykő kell az ágyás körbekerítéséhez?
 b) Mekkora az ágyás területe?
@@ -285,7 +285,7 @@ A c) részben az AC átló egy újabb derékszögű háromszög átfogója. A C-
 
 🎙️ Hangfájl: **14**
 
-A nyolcadik, a legnehezebb, szintén gyakorló feladat. Az ABCDEF szabályos hatszög oldala 8 centi. Az a) részben: mekkora egy belső szöge? A b) részben: milyen hosszú az AC átló? A c) részben: az ACDF négyszög téglalap. Hány százaléka a területe a hatszög területének? Állítsd meg a videót, és próbáld meg!
+A nyolcadik, a legnehezebb, szintén gyakorló feladat. Az ABCDEF szabályos hatszög oldala 8 centi. Az a) részben: mekkora egy belső szöge? A b) részben: milyen hosszú az AC átló? A c) részben: az ACDF négyszög téglalap. Hány százaléka a területe a hatszög területének? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Az ABCDEF szabályos hatszög oldala 8 cm.
 a) Mekkora a hatszög egy belső szöge?
 b) Milyen hosszú az AC átló?
@@ -373,4 +373,4 @@ Hány oldalú a sokszög?</sub>
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 13 perc.*

@@ -45,7 +45,7 @@ module.exports = {
     { kamera: true, kicker: 'Érettségi · 3. Számok és számelmélet · 3.1', title: 'Oszthatóság – érettségi feladatok', steps: [] },
     // 2
     { kicker: '1. feladat', title: 'A 12 és a 20 legkisebb közös többszöröse', steps: [
-      { say: 'Bemelegítésnek: add meg a 12 és a 20 legkisebb közös többszörösét! Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'Bemelegítésnek: add meg a 12 és a 20 legkisebb közös többszörösét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [KETL('k', [[12, 2], [6, 2], [3, 3], [1]], [[20, 2], [10, 2], [5, 5], [1]], 'a 12 és a 20 létrája', { m: 50, w: 480 }),
           feladat(1, 1, '2025. május · I. rész, 2. feladat', 2, 'Adja meg a 12 és a 20 <b>legkisebb közös többszörösét</b>!'), SZUNET().show] },
       { say: 'Felbontom mindkettőt. 12 egyenlő 2 a négyzeten szorozva 3-mal, 20 egyenlő 2 a négyzeten szorozva 5-tel.',
@@ -57,7 +57,7 @@ module.exports = {
     ] },
     // 3
     { kicker: '2. feladat', title: 'Az 1848 prímtényezős felbontása', steps: [
-      { say: 'Add meg az 1848 prímtényezős felbontását! Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'Add meg az 1848 prímtényezős felbontását! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [LETRA('l', [[1848, 2], [924, 2], [462, 2], [231, 3], [77, 7], [11, 11], [1]], 'az 1848 prímtényezős felbontása létrával', { w: 380 }),
           feladat(2, 1, '2023. október · I. rész, 1. feladat', 2, 'Adja meg az <b>1848</b> prímtényezős felbontását!'), SZUNET().show] },
       { say: 'Páros: 2, marad 924. Megint páros: 2, marad 462. Még egyszer 2, marad 231.',
@@ -71,7 +71,7 @@ module.exports = {
     ] },
     // 4
     { kicker: '3. feladat', title: 'A 420 és az 504 legnagyobb közös osztója', steps: [
-      { say: 'Add meg a 420 és az 504 legnagyobb közös osztóját! Itt azt is kérik, hogy részletezd a megoldást. Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'Add meg a 420 és az 504 legnagyobb közös osztóját! Itt azt is kérik, hogy részletezd a megoldást. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [KETL('k', [[420, 2], [210, 2], [105, 3], [35, 5], [7, 7], [1]], [[504, 2], [252, 2], [126, 2], [63, 3], [21, 3], [7, 7], [1]], 'a 420 és az 504 létrája'),
           feladat(3, 1, '2023. május · I. rész, 5. feladat', 3, 'Adja meg a <b>420</b> és az <b>504</b> legnagyobb közös osztóját! Megoldását részletezze!'), SZUNET().show] },
       { say: 'A 420: kétszer 2, aztán 3, 5 és 7. Tehát 2 a négyzeten szorozva 3-mal, 5-tel és 7-tel.',
@@ -85,7 +85,7 @@ module.exports = {
     ] },
     // 5
     { kicker: '4. feladat', title: 'Páros és 3-mal osztható', steps: [
-      { say: 'Legyen A a pozitív, kétjegyű páros számok halmaza, B pedig a 40-nél kisebb, 3-mal osztható pozitív számok halmaza. Add meg az A metszet B halmazt! Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'Legyen A a pozitív, kétjegyű páros számok halmaza, B pedig a 40-nél kisebb, 3-mal osztható pozitív számok halmaza. Add meg az A metszet B halmazt! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj(feladat(4, 1, '2021. május · I. rész, 3. feladat', 2, 'Legyen A a <b>pozitív, kétjegyű páros</b> számok halmaza, és B pedig a <b>40-nél kisebb, 3-mal osztható</b> pozitív számok halmaza.\nElemei felsorolásával adja meg az <b>A ∩ B</b> halmazt!')), telj(SZUNET().show)] },
       { say: 'Írjuk fel mindkét halmazt! A kétjegyű párosok 10-től 98-ig tartanak. A 3-mal oszthatók: 3, 6, 9, és így tovább, egészen 39-ig.',
         show: sor('blue', '1', 'A = {10; 12; 14; …; 98}        B = {3; 6; 9; 12; …; 36; 39}') },
@@ -105,7 +105,7 @@ module.exports = {
     ] },
     // 7
     { kicker: '5. feladat', title: 'Prímek és a 3-mal nem oszthatók', steps: [
-      { say: 'A pozitív egészek két részhalmaza: A a 12-nél kisebb prímek, B a 3-mal nem osztható egyjegyű számok. Add meg az A, a B, az A metszet B és a B mínusz A halmazt! Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'A pozitív egészek két részhalmaza: A a 12-nél kisebb prímek, B a 3-mal nem osztható egyjegyű számok. Add meg az A, a B, az A metszet B és a B mínusz A halmazt! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj(feladat(5, 2, '2022. október · I. rész, 1. feladat', 4, 'Adott a pozitív egész számok halmazának két részhalmaza:\nA = {<b>12-nél kisebb prímszámok</b>},   B = {<b>3-mal nem osztható egyjegyű számok</b>}.\nElemei felsorolásával adja meg az A, a B, az A ∩ B és a B \\ A halmazokat!')), telj(SZUNET().show)] },
       { say: 'A 12-nél kisebb prímek: 2, 3, 5, 7, 11. Az 1 nem prím, ezért nincs benne!',
         show: sor('blue', '1', 'A = {2; 3; 5; 7; 11}      (az 1 nem prím!)') },
@@ -126,7 +126,7 @@ module.exports = {
     ] },
     // 9
     { kicker: '6. feladat', title: 'A biztonsági őr', steps: [
-      { say: 'Egy biztonsági őr 4 napot dolgozik, utána 2 napot pihen, és ez így megy tovább. Január 1-jén kezdett dolgozni. Az év 100. napján dolgozik vagy pihen? Indokolni is kell! Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'Egy biztonsági őr 4 napot dolgozik, utána 2 napot pihen, és ez így megy tovább. Január 1-jén kezdett dolgozni. Az év 100. napján dolgozik vagy pihen? Indokolni is kell! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj(feladat(6, 2, '2021. október · I. rész, 9. feladat', 3, 'Egy biztonsági őr először <b>4</b> egymás utáni napon dolgozik, utána <b>2</b> napot pihen, majd újra 4 nap munka és 2 pihenőnap következik, és így tovább. Ha az őr január 1-jén kezdett dolgozni, akkor az év <b>100. napján</b> dolgozik vagy pihen? Válaszát indokolja!')), telj(SZUNET().show)] },
       { say: 'A beosztás 6 naponként ismétlődik: 4 munkanap, 2 pihenőnap.',
         show: [A.abra('h', A.kartyak(['💼', '💼', '💼', '💼', '😴', '😴'], { idx: ['1', '2', '3', '4', '5', '6'], s: 130, m: 70 }), 'egy 6 napos ciklus: 4 munkanap, 2 pihenőnap'), sor('blue', '1', 'a ciklus 6 nap:   💼 💼 💼 💼 😴 😴')] },
@@ -139,7 +139,7 @@ module.exports = {
     ] },
     // 10
     { kicker: '7. feladat', title: '1896 és 1956', steps: [
-      { say: 'Írd fel az 1896 és az 1956 prímtényezős felbontását, és add meg az összes közös pozitív osztójukat! Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'Írd fel az 1896 és az 1956 prímtényezős felbontását, és add meg az összes közös pozitív osztójukat! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [KETL('k', L1896, L1956, 'az 1896 és az 1956 létrája', { w: 580 }),
           feladat(7, 2, '2024. május · II. rész, 13. b)', 5, 'Írja fel az <b>1896</b> és az <b>1956</b> prímtényezős felbontását, és adja meg az 1896 és az 1956 <b>összes közös (pozitív) osztóját</b>!'), SZUNET().show] },
       { say: 'Az 1896: háromszor 2, aztán 3, és marad 79.',
@@ -163,7 +163,7 @@ module.exports = {
     ] },
     // 12
     { kicker: '8. feladat', title: 'Linzerek egyforma csomagokban', steps: [
-      { say: 'Emese 72 lekváros és 96 csokis linzerből egyforma összetételű csomagokat állít össze. Minden csomagba ugyanannyi lekvárosat és ugyanannyi csokisat tesz, és az összes süteményt felhasználja. Legfeljebb hány csomagot állíthat össze? Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'Emese 72 lekváros és 96 csokis linzerből egyforma összetételű csomagokat állít össze. Minden csomagba ugyanannyi lekvárosat és ugyanannyi csokisat tesz, és az összes süteményt felhasználja. Legfeljebb hány csomagot állíthat össze? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj(feladat(8, 2, '2024. október · II. rész, 16. c)', 4, 'Emese <b>72</b> darab lekváros és <b>96</b> darab csokis linzerből egyforma összetételű csomagokat állít össze az iskolai vásárra: mindegyik csomagba azonos számú lekváros linzert tesz, és mindegyik csomagba azonos számú csokis linzert tesz úgy, hogy az összes süteményt felhasználja.\nLegfeljebb <b>hány csomagot</b> állíthat össze így Emese?')), telj(SZUNET().show)] },
       { say: 'Ha minden csomagban ugyanannyi lekváros van, és mind elfogy, akkor a csomagok száma osztója a 72-nek. Ugyanígy a 96-nak is. Közös osztó kell, a lehető legnagyobb: LNKO.',
         show: sor('blue', '1', 'csomagok száma | 72  és  | 96   →   legfeljebb: <b>LNKO(72; 96)</b>') },
@@ -181,7 +181,7 @@ module.exports = {
     ] },
     // 14
     { kicker: '9. feladat', title: 'Háromkörös halmazábra', steps: [
-      { say: 'Az utolsó feladat 2026 októberéből. Az alaphalmaz a pozitív egészek. A a 2-vel, B a 3-mal, C a 4-gyel osztható számok. Az a) részben írd be a halmazábrába az 1001-et, az 1848-at és a 2026-ot! A c) részben satírozd be azt a részt, amelyik biztosan üres! Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'Az utolsó feladat 2026 októberéből. Az alaphalmaz a pozitív egészek. A a 2-vel, B a 3-mal, C a 4-gyel osztható számok. Az a) részben írd be a halmazábrába az 1001-et, az 1848-at és a 2026-ot! A c) részben satírozd be azt a részt, amelyik biztosan üres! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj(feladat(9, 2, '2026. október · II. rész, 14. a), c)', 5, 'Legyen a H alaphalmaz a pozitív egész számok halmaza, A, B és C pedig a H alábbi részhalmazai.\nA = {<b>2-vel</b> osztható számok},   B = {<b>3-mal</b> osztható számok},   C = {<b>4-gyel</b> osztható számok}\na) Írja be a következő három számot a halmazábra megfelelő helyére: <b>1001, 1848, 2026</b>.\nc) Satírozza be a halmazábrán azt a részhalmazt, amely <b>üres halmaz</b>!')), telj(SZUNET().show)] },
     ] },
     // 15

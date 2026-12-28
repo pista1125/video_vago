@@ -11,7 +11,7 @@ const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
 const GY = 'Gyakorló feladat';
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
-const KARTYA = (say, n, szint, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5, show: [telj(feladat(n, szint, GY, null, html)), telj(SZUNET().show)] });
+const KARTYA = (say, n, szint, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5, show: [telj(feladat(n, szint, GY, null, html)), telj(SZUNET().show)] });
 const O = [0, 0], SK = '#5a6478';
 const jel = (k, L) => L.map((e) => ({ ...e, k, r: e.r || true }));
 const szab = (n, r, c = O, k = 90) => Array.from({ length: n }, (_, i) => T.polar(c, r, k + 360 * i / n));

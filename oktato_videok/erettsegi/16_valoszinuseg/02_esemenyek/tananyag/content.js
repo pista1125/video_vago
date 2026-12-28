@@ -170,7 +170,7 @@ module.exports = {
     ] },
     // 19
     { kicker: 'Most te jössz!', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Egy házban két füstjelző van. Tűz esetén az egyik 0,9, a másik 0,7 valószínűséggel szólal meg, egymástól függetlenül. Mekkora eséllyel szólal meg mindkettő? Mekkora eséllyel legalább az egyik? És mekkora eséllyel pontosan az egyik? Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'Most te jössz! Egy házban két füstjelző van. Tűz esetén az egyik 0,9, a másik 0,7 valószínűséggel szólal meg, egymástól függetlenül. Mekkora eséllyel szólal meg mindkettő? Mekkora eséllyel legalább az egyik? És mekkora eséllyel pontosan az egyik? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'Egy házban két füstjelző van. Tűz esetén az egyik 0,9, a másik 0,7 valószínűséggel szólal meg, egymástól függetlenül.\na) Mekkora valószínűséggel szólal meg mindkettő?\nb) Mekkora valószínűséggel szólal meg legalább az egyik?\nc) Mekkora valószínűséggel szólal meg pontosan az egyik?' }), telj(SZUNET().show)] },
     ] },
     // 20

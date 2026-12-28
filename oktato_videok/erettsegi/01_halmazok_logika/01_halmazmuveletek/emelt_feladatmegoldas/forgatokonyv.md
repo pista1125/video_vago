@@ -276,7 +276,7 @@ Az utolsó feladat a legnehezebb, 7 pontért, 2023 májusából. Egy selejtrakt�
 • T és E kódja kétszer annyi terméknek van, mint T és H kódja.
 Hány selejtes termék van a raktárban?</sub>
 
-▸ Állítsd meg a videót, rajzolj halmazábrát, és vezess be ismeretleneket!
+▸ Rajzolj halmazábrát, és vezess be ismeretleneket! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 

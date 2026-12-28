@@ -323,7 +323,7 @@ Mekkora szöget zár be a tetraéder két lapja? A lapok szabályos háromszöge
 
 🎙️ Hangfájl: **15**
 
-Most te jössz! Az ABCDEFGH kocka éle 6 centiméter, az M a CG él felezőpontja. a) Milyen messze van az M pont a BD egyenestől? b) Mekkora szöget zár be a BDM sík az alaplappal? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az ABCDEFGH kocka éle 6 centiméter, az M a CG él felezőpontja. a) Milyen messze van az M pont a BD egyenestől? b) Mekkora szöget zár be a BDM sík az alaplappal? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: a 6 cm élű kocka, M a CG felezőpontja, a BDM háromszög] | Feladat ★★: A kocka éle 6 cm, M a CG él felezőpontja.
 a) Milyen messze van M a BD egyenestől?
 b) Mekkora szöget zár be a BDM sík az alaplappal? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>

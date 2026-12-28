@@ -4,7 +4,7 @@
 // Fő cél: a gyökazonosság bizonyítása (szóbeli), √(a²) = |a| paraméterrel, gyöktelenítés konjugálttal és köbgyökös nevezővel, √(a ± 2√b).
 // 2026-12-22-én vált ki a 4.1–4.2 közös emelt videóból (a 3., 5. és 7–8. dia magja onnan jön, bővítve).
 // Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 11.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const telj = (e) => ({ ...e, teljes: true });
@@ -143,9 +143,9 @@ module.exports = {
       { say: 'És itt a videó eleji kérdés! Gyök alatt 7 plusz 4 gyök 3, mínusz gyök 3. Először a gyök a gyökben részt egyszerűsítjük.',
         show: telj(kiemelt('purple', 'A fejtörő', '√(7 + 4√3) − √3 = ?')) },
       { say: 'Írjuk át a 4 gyök 3-at 2 gyök 12 alakba! Így olyan két szám kell, amelyek összege 7, szorzata 12.',
-        show: sor('blue', '1', '√(7 + 4√3) = √(7 + 2√12):      x + y = 7,   xy = 12') },
+        show: lev('√(7 + 4√3)', '√(7 + 2√12)', 'x + y = 7,   xy = 12') },
       { say: 'Ez a 4 és a 3. Tehát a gyök alatt 7 plusz 4 gyök 3 az gyök 4 plusz gyök 3, vagyis 2 plusz gyök 3.',
-        show: sor('blue', '2', 'x = 4,  y = 3:      √(7 + 4√3) = √4 + √3 = 2 + √3') },
+        show: [lev('', '√4 + √3', '4 + 3 = 7,   4 · 3 = 12'), lev('', '2 + √3')] },
       { say: 'Ellenőrzés: 2 plusz gyök 3 a négyzeten 4 plusz 4 gyök 3 plusz 3, az 7 plusz 4 gyök 3. Stimmel!',
         show: sor('green', '✓', '(2 + √3)<sup>2</sup> = 4 + 4√3 + 3 = 7 + 4√3') },
       { say: 'Most már vonjuk ki a gyök 3-at: 2 plusz gyök 3 mínusz gyök 3, az 2. Tényleg egész szám!',
@@ -166,14 +166,14 @@ module.exports = {
     ] },
     // 10
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Két feladat. Az a) részben egyszerűsítsd: gyök alatt 11 mínusz 6 gyök 2. A b) részben gyökteleníts: 2 per gyök 5 plusz gyök 3. Állítsd meg a videót, és próbáld ki!', pause: 5,
-        show: [telj({ t: 'feladat', n: 0, szint: 3, html: `a)   √(11 − 6√2) = ?        b)   ${tort(2, '√5 + √3')} = ?   (gyökteleníts!)` }), telj(SZUNET().show)] },
+      { say: 'Most te jössz! Két feladat. Az a) részben egyszerűsítsd: gyök alatt 11 mínusz 6 gyök 2. A b) részben gyökteleníts: 2 per gyök 5 plusz gyök 3. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
+        show: [telj({ t: 'feladat', n: 0, szint: 3, html: `a)   √(11 − 6√2) = ?        b)   ${tort(2, '√5 + √3')} = ?   (gyökteleníts!)` }), telj({ ...SZUNET().show, eltunik: true })] },
       { say: 'Az a) részben a 6 gyök 2 az 2 gyök 18. Olyan két szám kell, amelyek összege 11, szorzata 18: ez a 9 és a 2.',
-        show: sor('blue', 'a', '√(11 − 6√2) = √(11 − 2√18):      x + y = 11,   xy = 18   ⟹   9 és 2') },
+        show: lev('√(11 − 6√2)', '√(11 − 2√18)', '9 + 2 = 11,   9 · 2 = 18') },
       { say: 'Mínusz van, ezért a nagyobbikból vonjuk ki a kisebbet: gyök 9 mínusz gyök 2, vagyis 3 mínusz gyök 2.',
-        show: sor('blue', 'a', '√(11 − 6√2) = √9 − √2 = <b>3 − √2</b>   (nem √2 − 3!)') },
+        show: [lev('', '√9 − √2', 'nem √2 − √9, mert az negatív'), lev('', '3 − √2')] },
       { say: 'A b) részben a konjugált gyök 5 mínusz gyök 3. A nevező 5 mínusz 3, vagyis 2, és ez egyszerűsödik a számlálóval.',
-        show: sor('green', 'b', `${tort(2, '√5 + √3')} = ${tort('2(√5 − √3)', '5 − 3')} = <b>√5 − √3</b>`) },
+        show: [lev(tort(2, '√5 + √3'), tort('2(√5 − √3)', '5 − 3'), 'bővítés a konjugálttal', { uj: true, tone: 'green' }), lev('', '√5 − √3', null, { tone: 'green' })] },
       { say: 'Ha mindkettő megvan, ügyes voltál!', show: valasz('a) 3 − √2      b) √5 − √3') },
     ] },
     // 11

@@ -9,7 +9,7 @@ const D = require('../abrak121');
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
 const AB = D.AB;
-const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5, show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
+const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5, show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const a1 = 'α<sub>1</sub>', a2 = 'α<sub>2</sub>';
 
@@ -182,7 +182,7 @@ module.exports = {
     { kicker: 'Gyakorlás', title: 'További gyakorlásra', steps: [
       { say: 'Két hasonló hivatalos feladat, önállóan. Az első 2020 októberéből: egy derékszögű háromszög BC befogója 40, az AB átfogója 41 centi. Mekkorák a hegyesszögei?',
         show: feladat(0, 1, '2020. október · II. rész, 14. b)', 3, 'Az ABC derékszögű háromszög BC befogójának hossza 40 cm, AB átfogójának hossza 41 cm. b) Mekkorák a háromszög hegyesszögei?') },
-      { say: 'A második 2026 októberéből: A 8, 0; B 0, 6; és O az origó. Mekkora az OAB háromszögben a B csúcsnál lévő szög? Állítsd meg a videót, és próbáld meg mindkettőt!', pause: 5,
+      { say: 'A második 2026 októberéből: A 8, 0; B 0, 6; és O az origó. Mekkora az OAB háromszögben a B csúcsnál lévő szög? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: feladat(0, 1, '2026. október · II. rész, 16. a)', 2, 'Az ABO háromszög csúcsai: A(8; 0), B(0; 6), az O csúcs pedig az origó.\na) Számítsa ki az OAB háromszögben a B csúcsnál lévő belső szög nagyságát!') },
       { say: 'Az elsőben a szinusz 40 per 41, így a két szög 77,3 és 12,7 fok. A másodikban a tangens 8 per 6, a szög 53,1 fok.',
         show: valasz(`${tort(40, 41)} ⟶ <b>77,3°</b> és <b>12,7°</b>        ${tort(8, 6)} ⟶ <b>53,1°</b>`) },

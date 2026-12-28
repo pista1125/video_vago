@@ -384,7 +384,7 @@ Nézzünk négy állítást! Döntsd el magadban, mielőtt kimondom! Az első: h
 
 🎙️ Hangfájl: **17**
 
-Most te jössz! Egy gyógyszerkapszula hengeres része 12 milliméter hosszú, a sugara 4 milliméter, és mindkét végén egy félgömb van. Mekkora a térfogata és a felszíne? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Egy gyógyszerkapszula hengeres része 12 milliméter hosszú, a sugara 4 milliméter, és mindkét végén egy félgömb van. Mekkora a térfogata és a felszíne? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: kapszula: 12 mm hosszú henger, két végén 4 mm sugarú félgömb] | Feladat ★★: Egy kapszula 12 mm hosszú, 4 mm sugarú hengerből és a két végén egy-egy félgömbből áll.
 Mekkora a térfogata és a felszíne? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

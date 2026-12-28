@@ -215,7 +215,7 @@ module.exports = {
     ] },
     // 10
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 1.', steps: [
-      { say: 'Most te jössz! Az a) részben az ABC háromszögben DE párhuzamos BC-vel, AD 6, DB 3, BC 12 centi. Mekkora DE? A b) részben egy 2 méteres karó árnyéka 1,5 méter, ugyanekkor egy fa árnyéka 9 méter. Milyen magas a fa? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az a) részben az ABC háromszögben DE párhuzamos BC-vel, AD 6, DB 3, BC 12 centi. Mekkora DE? A b) részben egy 2 méteres karó árnyéka 1,5 méter, ugyanekkor egy fa árnyéka 9 méter. Milyen magas a fa? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 1, html: 'a)  ABC háromszög, DE ∥ BC,  AD = 6 cm,  DB = 3 cm,  BC = 12 cm.   DE = ?\nb)  Egy 2 m-es karó árnyéka 1,5 m, egy fáé ugyanekkor 9 m.   Milyen magas a fa?' }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a) részben az egész AB oldal 6 plusz 3, az 9. DE úgy aránylik a 12-höz, mint 6 a 9-hez, tehát 8 centi.',
         show: [FA, sor('blue', 'a', `AB = 9:   DE = 12 · ${tort(6, 9)} = <b>8 cm</b>`)] },
@@ -291,7 +291,7 @@ module.exports = {
     ] },
     // 16
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 2.', steps: [
-      { say: 'Most te jössz! Az a) részben egy derékszögű háromszög befogói 6 és 8 centisek. Mekkora az átfogó, a két vetület és az átfogóhoz tartozó magasság? A b) részben két hasonló sokszög kerületének aránya 3 a 4-hez, a kisebb területe 27 négyzetcenti. Mekkora a nagyobbé? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az a) részben egy derékszögű háromszög befogói 6 és 8 centisek. Mekkora az átfogó, a két vetület és az átfogóhoz tartozó magasság? A b) részben két hasonló sokszög kerületének aránya 3 a 4-hez, a kisebb területe 27 négyzetcenti. Mekkora a nagyobbé? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  Derékszögű háromszög, a = 6 cm,  b = 8 cm.   c = ?   p = ?   q = ?   m = ?\nb)  Két hasonló sokszög: K₁ : K₂ = 3 : 4,  T₁ = 27 cm².   T₂ = ?' }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a) részben az átfogó Pitagorasz-tétellel 10. A befogótételből p egyenlő 36 per 10, az 3,6, és q egyenlő 64 per 10, az 6,4 centi. Az összegük tényleg 10.',
         show: sor('blue', 'a', `c = 10;   p = ${tort(36, 10)} = <b>3,6 cm</b>,   q = ${tort(64, 10)} = <b>6,4 cm</b>      (3,6 + 6,4 = 10 ✓)`) },

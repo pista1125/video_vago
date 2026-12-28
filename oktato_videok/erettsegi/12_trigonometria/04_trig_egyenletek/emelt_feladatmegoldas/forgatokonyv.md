@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Most öt emelt szintű érettségi felad
 
 🎙️ Hangfájl: **02**
 
-Az első 2022 májusából, 5 pontért. Oldd meg a valós számok halmazán: egy negyedszer szinusz 2x mínusz pí per 3, mínusz egy nyolcad, egyenlő 0. Állítsd meg a videót, és próbáld meg!
+Az első 2022 májusából, 5 pontért. Oldd meg a valós számok halmazán: egy negyedszer szinusz 2x mínusz pí per 3, mínusz egy nyolcad, egyenlő 0. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2022. május · emelt, I. rész, 1. b), 5 pont): Oldja meg a valós számok halmazán az alábbi egyenletet!      (1)/(4) · sin (2x − (π)/(3)) − (1)/(8) = 0 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -90,7 +90,7 @@ Az egy nyolcadot átvisszük, és szorzunk 4-gyel: a szinusz egy ketted.
 
 🎙️ Hangfájl: **04**
 
-A második 2022 októberéből, 6 pontért. Oldd meg a valós számok halmazán: szinusz négyzet x egyenlő 3 koszinusz négyzet x. Állítsd meg a videót, és próbáld meg!
+A második 2022 októberéből, 6 pontért. Oldd meg a valós számok halmazán: szinusz négyzet x egyenlő 3 koszinusz négyzet x. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2022. október · emelt, I. rész, 2. a), 6 pont): Oldja meg az alábbi egyenletet a valós számok halmazán!      sin2 x = 3 cos2 x | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -126,7 +126,7 @@ tg x = −√3:   x = −π/3 + kπ</sub>
 
 🎙️ Hangfájl: **06**
 
-A harmadik 2023 májusából, 7 pontért. Oldd meg a valós számok halmazán: 4 szinusz négyzet x mínusz 16 koszinusz négyzet x egyenlő mínusz 1. Állítsd meg a videót, és próbáld meg!
+A harmadik 2023 májusából, 7 pontért. Oldd meg a valós számok halmazán: 4 szinusz négyzet x mínusz 16 koszinusz négyzet x egyenlő mínusz 1. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (2023. május · emelt, I. rész, 1. b), 7 pont): Oldja meg a valós számok halmazán az alábbi egyenletet!      4 sin2 x − 16 cos2 x = −1 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -162,7 +162,7 @@ cos x = −1/2:   x = ±2π/3 + 2kπ</sub>
 
 🎙️ Hangfájl: **08**
 
-A negyedik, gyakorló feladat. Oldd meg a valós számok halmazán: szinusz a negyediken x mínusz koszinusz a negyediken x egyenlő egy ketted. Állítsd meg a videót, és próbáld meg!
+A negyedik, gyakorló feladat. Oldd meg a valós számok halmazán: szinusz a negyediken x mínusz koszinusz a negyediken x egyenlő egy ketted. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Oldd meg a valós számok halmazán!      sin4 x − cos4 x = (1)/(2) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -214,7 +214,7 @@ Szorzattá alakítva: szinusz négyzet mínusz koszinusz négyzet, szorozva szin
 
 🎙️ Hangfájl: **11**
 
-Az ötödik 2025 májusából, 5 pontért. Határozd meg azokat a 0 és 2 pí közötti p értékeket, amelyekre a szinusz x integrálja 0-tól p-ig egy ketted! Állítsd meg a videót, és próbáld meg!
+Az ötödik 2025 májusából, 5 pontért. Határozd meg azokat a 0 és 2 pí közötti p értékeket, amelyekre a szinusz x integrálja 0-tól p-ig egy ketted! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2025. május · emelt, II. rész, 6. d), 5 pont): Határozza meg azokat a p ∈ [0; 2π] értékeket, amelyekre   ∫p0sin x dx = (1)/(2). | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -249,7 +249,7 @@ cos p = 1/2</sub>
 
 🎙️ Hangfájl: **13**
 
-A hatodik 2020 májusából való, két részlettel, összesen 10 pontért. Az 50. szélességi körön az év n-edik napján a nappal hossza órában: mínusz 5,2-szer koszinusz n plusz 8 per 58, plusz 11,2. A b) rész 3 pont: milyen hosszú a nappal az 50. napon? Állítsd meg a videót, és próbáld meg!
+A hatodik 2020 májusából való, két részlettel, összesen 10 pontért. Az 50. szélességi körön az év n-edik napján a nappal hossza órában: mínusz 5,2-szer koszinusz n plusz 8 per 58, plusz 11,2. A b) rész 3 pont: milyen hosszú a nappal az 50. napon? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (2020. május · emelt, II. rész, 5. b), 3 pont): Az északi félteke 50. szélességi körén egy adott napon a nappal hosszát (a napkelte és a napnyugta között eltelt időt) jó közelítéssel a következő f függvénnyel lehet modellezni:   f(n) = −5,2 cos (n + 8)/(58) + 11,2,   ahol n az adott nap sorszáma, f(n) a nappal hossza órában (1 ≤ n ≤ 365).
 b)  Számítsa ki a modell alapján, hogy az év 50. napján milyen hosszú a nappal! Válaszát óra:perc formátumban, egész percre kerekítve adja meg! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -281,7 +281,7 @@ Itt a modell grafikonja: egy lefelé fordított koszinuszhullám. Januárban rö
 
 🎙️ Hangfájl: **15**
 
-Jöjjön ugyanennek a feladatnak a c) része, 7 pontért. Igazold, hogy a modell szerint egy évben 164 olyan nappal van, amelyik 12 óránál hosszabb! Állítsd meg a videót, és próbáld meg!
+Jöjjön ugyanennek a feladatnak a c) része, 7 pontért. Igazold, hogy a modell szerint egy évben 164 olyan nappal van, amelyik 12 óránál hosszabb! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (2020. május · emelt, II. rész, 5. c), 7 pont): f(n) = −5,2 cos (n + 8)/(58) + 11,2      (1 ≤ n ≤ 365, n ∈ ℕ)
 c)  Igazolja, hogy (a modell szerint) egy évben 164 olyan nappal van, amelyik 12 óránál hosszabb! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -338,7 +338,7 @@ A két hely között a grafikon a 12 órás egyenes fölött van. Az n egész, e
 
 🎙️ Hangfájl: **18**
 
-A hetedik, gyakorló feladat. Oldd meg a valós számok halmazán: 2 koszinusz négyzet x plusz koszinusz x mínusz 1 kisebb vagy egyenlő 0. Állítsd meg a videót, és próbáld meg!
+A hetedik, gyakorló feladat. Oldd meg a valós számok halmazán: 2 koszinusz négyzet x plusz koszinusz x mínusz 1 kisebb vagy egyenlő 0. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Oldd meg a valós számok halmazán!      2 cos2 x + cos x − 1 ≤ 0 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 

@@ -10,7 +10,7 @@ const bal = (id, html, leiras, w) => ({ ...A.abra(id, html, leiras), w, bal: tru
 const GY = 'Gyakorló feladat';
 // egy feladat két dián: az elsőn a kártya és a megállás, a másodikon a megoldás
 const ket = (d) => [{ ...d, steps: [d.steps[0]] }, { kicker: d.kicker, title: d.title + ' – megoldás', steps: d.steps.slice(1) }];
-const KARTYA = (say, n, szint, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
+const KARTYA = (say, n, szint, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
   show: [telj(feladat(n, szint, GY, null, html)), telj(SZUNET().show)] });
 
 module.exports = {

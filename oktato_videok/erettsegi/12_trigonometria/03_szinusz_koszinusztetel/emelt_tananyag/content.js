@@ -186,7 +186,7 @@ module.exports = {
     ] },
     // 15
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Az a) részben egy háromszög oldalai 5, 7 és 8 centi. Mekkora a köré írt körének sugara? A b) részben egy háromszögben a egyenlő 6, b egyenlő 9 centi, és alfa 35 fok. Hány ilyen háromszög van, és mekkora lehet béta? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az a) részben egy háromszög oldalai 5, 7 és 8 centi. Mekkora a köré írt körének sugara? A b) részben egy háromszögben a egyenlő 6, b egyenlő 9 centi, és alfa 35 fok. Hány ilyen háromszög van, és mekkora lehet béta? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  Egy háromszög oldalai 5, 7 és 8 cm. Mekkora a köré írt kör sugara?\nb)  a = 6 cm, b = 9 cm, α = 35°. Hány ilyen háromszög van? Mekkora lehet β?' }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a) részben a 7-tel szemközti szög szép: koszinusza 25 plusz 64 mínusz 49, per 80, vagyis 0,5. A szög 60 fok, és R egyenlő 7 per 2 szinusz 60, körülbelül 4,04 centi.',
         show: sor('blue', 'a', `cos β = ${tort('25 + 64 − 49', 80)} = 0,5   ⟶   β = 60°,   R = ${tort(7, '2 · sin 60°')} ≈ <b>4,04 cm</b>`) },

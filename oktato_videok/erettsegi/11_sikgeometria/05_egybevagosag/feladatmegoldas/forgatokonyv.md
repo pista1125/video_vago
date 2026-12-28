@@ -54,7 +54,7 @@ Szia! István vagyok. Az előző videóban tükröztünk, eltoltunk és forgattu
 
 🎙️ Hangfájl: **02**
 
-Bemelegítésnek egy gyakorló feladat. Adott a P mínusz 4; 1 pont. Add meg a képét, ha a) az x tengelyre tükrözzük; b) az origóra tükrözzük; c) eltoljuk a 6; 2 vektorral; d) az origó körül mínusz 90 fokkal elforgatjuk! Állítsd meg a videót, és próbáld meg!
+Bemelegítésnek egy gyakorló feladat. Adott a P mínusz 4; 1 pont. Add meg a képét, ha a) az x tengelyre tükrözzük; b) az origóra tükrözzük; c) eltoljuk a 6; 2 vektorral; d) az origó körül mínusz 90 fokkal elforgatjuk! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (Gyakorló feladat): Adott a P(−4; 1) pont. Add meg a képének koordinátáit, ha
 a) az x tengelyre tükrözzük (P₁);      b) az origóra tükrözzük (P₂);
 c) eltoljuk a v(6; 2) vektorral (P₃);      d) az origó körül −90°-kal elforgatjuk (P₄)! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -90,7 +90,7 @@ Az x tengelyre tükrözve az x marad, az y vált előjelet: mínusz 4; mínusz 1
 
 🎙️ Hangfájl: **04**
 
-A második feladat a szabályos kilencszögről szól. a) Legalább hány fokkal kell elforgatni a középpontja körül, hogy önmagába menjen át? b) Hány szimmetriatengelye van? c) Középpontosan szimmetrikus-e? Állítsd meg a videót, és próbáld meg!
+A második feladat a szabályos kilencszögről szól. a) Legalább hány fokkal kell elforgatni a középpontja körül, hogy önmagába menjen át? b) Hány szimmetriatengelye van? c) Középpontosan szimmetrikus-e? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (Gyakorló feladat): Tekintsünk egy szabályos kilencszöget!
 a) Legalább hány fokkal kell elforgatni a középpontja körül, hogy önmagába menjen át?
 b) Hány szimmetriatengelye van?
@@ -145,7 +145,7 @@ A 360 fokot kilenc egyenlő részre osztjuk: egy középponti szög 40 fok.
 
 🎙️ Hangfájl: **07**
 
-A harmadik feladat. Egy tó két partján van az A és a B pont, közvetlenül nem tudjuk megmérni a távolságukat. Kitűzünk a parton egy O pontot. Az AO szakaszt meghosszabbítjuk ugyanannyival, így kapjuk a C pontot, a BO szakaszt is ugyanannyival, így kapjuk a D pontot. A CD távolság 68 méter. Mekkora az AB távolság? Indokold! Állítsd meg a videót, és próbáld meg!
+A harmadik feladat. Egy tó két partján van az A és a B pont, közvetlenül nem tudjuk megmérni a távolságukat. Kitűzünk a parton egy O pontot. Az AO szakaszt meghosszabbítjuk ugyanannyival, így kapjuk a C pontot, a BO szakaszt is ugyanannyival, így kapjuk a D pontot. A CD távolság 68 méter. Mekkora az AB távolság? Indokold! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (Gyakorló feladat): Egy tó két partján van az A és a B pont. A parton kitűzünk egy O pontot. Az AO szakaszt O-n túl meghosszabbítjuk önmagával (C), a BO szakaszt szintén (D). A CD távolságot megmérjük: 68 m.
 a) Milyen messze van egymástól A és B? Válaszodat indokold!
 b) Milyen helyzetű egymáshoz képest az AB és a CD egyenes? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -181,7 +181,7 @@ Rajzold le! AO egyenlő OC, és BO egyenlő OD, hiszen így tűztük ki a pontok
 
 🎙️ Hangfájl: **09**
 
-A negyedik feladat. Egy háromszög csúcsai: A 1; 1, B 5; 1, C 2; 4. A háromszöget tükrözzük a BC oldal F felezőpontjára. a) Add meg A képének koordinátáit! b) Milyen négyszög az ABA vessző C, és mekkora a területe? Állítsd meg a videót, és próbáld meg!
+A negyedik feladat. Egy háromszög csúcsai: A 1; 1, B 5; 1, C 2; 4. A háromszöget tükrözzük a BC oldal F felezőpontjára. a) Add meg A képének koordinátáit! b) Milyen négyszög az ABA vessző C, és mekkora a területe? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Egy háromszög csúcsai: A(1; 1), B(5; 1), C(2; 4). A háromszöget tükrözzük a BC oldal F felezőpontjára.
 a) Add meg az A pont A′ képének koordinátáit!
 b) Milyen négyszög az ABA′C? Válaszodat indokold, és számítsd ki a területét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -217,7 +217,7 @@ Az F felezőpont a két végpont átlaga: 5 meg 2 per 2 az 3,5, és 1 meg 4 per 
 
 🎙️ Hangfájl: **11**
 
-Az ötödik feladat. Egy biliárdasztal alsó fala az x tengely. Az A 1; 4 pontból kell ellökni a golyót úgy, hogy egyszer visszapattanjon az alsó falról, és eltalálja a B 10; 2 pontban lévő golyót. a) Az alsó fal melyik pontját célozd meg? b) Milyen hosszú a golyó útja? Két tizedesjegyre kerekíts! Állítsd meg a videót, és próbáld meg!
+Az ötödik feladat. Egy biliárdasztal alsó fala az x tengely. Az A 1; 4 pontból kell ellökni a golyót úgy, hogy egyszer visszapattanjon az alsó falról, és eltalálja a B 10; 2 pontban lévő golyót. a) Az alsó fal melyik pontját célozd meg? b) Milyen hosszú a golyó útja? Két tizedesjegyre kerekíts! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Egy biliárdasztal alsó fala az x tengely. Az A(1; 4) pontban lévő golyót úgy kell meglökni, hogy az alsó falról egyszer visszapattanva eltalálja a B(10; 2) pontban lévő golyót.
 a) Az alsó fal melyik P pontját kell megcélozni?
 b) Milyen hosszú a golyó útja? (Két tizedesjegyre kerekíts!) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -253,7 +253,7 @@ B tükörképe az x tengelyre: 10; mínusz 2.
 
 🎙️ Hangfájl: **13**
 
-A hatodik feladat. Az ABC háromszögben AC egyenlő BC. A BC száron a D, az AC száron az E pontot úgy vesszük fel, hogy CD egyenlő CE. a) Igazold, hogy AD egyenlő BE! b) Az AD és a BE metszéspontja M. A C-nél lévő szög 40, a CAD szög 25 fok. Mekkora az AMB szög? Állítsd meg a videót, és próbáld meg!
+A hatodik feladat. Az ABC háromszögben AC egyenlő BC. A BC száron a D, az AC száron az E pontot úgy vesszük fel, hogy CD egyenlő CE. a) Igazold, hogy AD egyenlő BE! b) Az AD és a BE metszéspontja M. A C-nél lévő szög 40, a CAD szög 25 fok. Mekkora az AMB szög? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): Az ABC háromszögben AC = BC. A BC szár D és az AC szár E pontjára CD = CE.
 a) Igazold, hogy AD = BE!
 b) Az AD és a BE szakasz metszéspontja M. Mekkora az AMB szög, ha ∠ACB = 40° és ∠CAD = 25°? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -289,7 +289,7 @@ Az a) rész. AC egyenlő BC, mert egyenlő szárú. CD egyenlő CE, ezt megadtá
 
 🎙️ Hangfájl: **15**
 
-A hetedik feladat négy állítás. Döntsd el, melyik igaz és melyik hamis, és indokold is! Egy: ha egy négyszögnek két szimmetriatengelye van, akkor középpontosan is szimmetrikus. Kettő: minden egyenlő szárú háromszögnek pontosan egy szimmetriatengelye van. Három: ha két derékszögű háromszög átfogója és egyik befogója egyenlő, akkor egybevágók. Négy: ha két háromszög területe egyenlő, akkor egybevágók. Állítsd meg a videót, és próbáld meg!
+A hetedik feladat négy állítás. Döntsd el, melyik igaz és melyik hamis, és indokold is! Egy: ha egy négyszögnek két szimmetriatengelye van, akkor középpontosan is szimmetrikus. Kettő: minden egyenlő szárú háromszögnek pontosan egy szimmetriatengelye van. Három: ha két derékszögű háromszög átfogója és egyik befogója egyenlő, akkor egybevágók. Négy: ha két háromszög területe egyenlő, akkor egybevágók. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (Gyakorló feladat): Igaz vagy hamis? Válaszodat indokold!
 I. Ha egy négyszögnek két szimmetriatengelye van, akkor középpontosan is szimmetrikus.
 II. Minden egyenlő szárú háromszögnek pontosan egy szimmetriatengelye van.
@@ -342,7 +342,7 @@ Az utóbbi évek legtöbbet érő szimmetriás érettségi kérdése is állít�
 
 🎙️ Hangfájl: **18**
 
-A nyolcadik, a legnehezebb. Egy téglalap alakú papírlap 10 centi széles és 8 centi magas. A D sarkát ráhajtjuk a BC oldalra úgy, hogy a hajtásvonal átmegy az A csúcson. A D sarok a BC oldal D vessző pontjába kerül, a hajtásvonal a CD oldalt E-ben metszi. a) Milyen messze van D vessző a B csúcstól? b) Milyen hosszú a DE szakasz? c) Milyen hosszú az AE hajtásvonal? Állítsd meg a videót, és próbáld meg!
+A nyolcadik, a legnehezebb. Egy téglalap alakú papírlap 10 centi széles és 8 centi magas. A D sarkát ráhajtjuk a BC oldalra úgy, hogy a hajtásvonal átmegy az A csúcson. A D sarok a BC oldal D vessző pontjába kerül, a hajtásvonal a CD oldalt E-ben metszi. a) Milyen messze van D vessző a B csúcstól? b) Milyen hosszú a DE szakasz? c) Milyen hosszú az AE hajtásvonal? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Az ABCD téglalap alakú papírlapon BC = AD = 10 cm, AB = CD = 8 cm. A D sarkot ráhajtjuk a BC oldalra úgy, hogy a hajtásvonal átmegy az A csúcson; a sarok a D′ pontba kerül. A hajtásvonal a CD oldalt az E pontban metszi.
 a) Milyen hosszú a BD′ szakasz?   b) Milyen hosszú a DE szakasz?
 c) Milyen hosszú az AE hajtásvonal? (Két tizedesjegyre kerekíts!) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>

@@ -54,7 +54,7 @@ Szia! István vagyok. Az előző videóban megismerted a logaritmust. Most négy
 
 🎙️ Hangfájl: **02**
 
-Amerikai kutatók labradorok vizsgálatával képletet adtak arra, hány éves egy kutya emberévekben. Ha a kutya valódi életkora K év, akkor emberévekben E egyenlő 37-szer lg K, plusz 31. Egy kutya emberévekben 70 éves. Hány év, hány hónap a valódi életkora, egész hónapra kerekítve? Állítsd meg a videót, és próbáld meg!
+Amerikai kutatók labradorok vizsgálatával képletet adtak arra, hány éves egy kutya emberévekben. Ha a kutya valódi életkora K év, akkor emberévekben E egyenlő 37-szer lg K, plusz 31. Egy kutya emberévekben 70 éves. Hány év, hány hónap a valódi életkora, egész hónapra kerekítve? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2021. május · II. rész, 15. a), 6 pont): A kutya valódi életkorát években mérve jelölje K, ekkor az emberévekben kifejezett életkort (E) az alábbi képlettel kapjuk: E = 37 · lg K + 31 (ahol K > 0,25).
 Egy kutya emberévekbe átszámított életkora E = 70 év. Hány év, hány hónap ennek a kutyának a valódi életkora? Válaszát egész hónapra kerekítve adja meg! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -65,14 +65,14 @@ Egy kutya emberévekbe átszámított életkora E = 70 év. Hány év, hány hó
 
 🎙️ Hangfájl: **03**
 
-Behelyettesítünk: 70 egyenlő 37-szer lg K, plusz 31.
-<sub>🖥️ képernyőn: 70 = 37 · lg K + 31</sub>
+Behelyettesítünk: 70 egyenlő 37-szer lg K, plusz 31. Kivonunk mindkét oldalból 31-et.
+<sub>🖥️ képernyőn: 70 = 37 · lg K + 31   | − 31</sub>
 
-▸ Rendezzük! Kivonunk 31-et, osztunk 37-tel: lg K egyenlő 39 per 37.
-<sub>🖥️ képernyőn: lg K = (39)/(37)</sub>
+▸ 39 egyenlő 37-szer lg K. Elosztjuk mindkét oldalt 37-tel: lg K egyenlő 39 per 37.
+<sub>🖥️ képernyőn: 39 = 37 · lg K   | : 37 | (39)/(37) = lg K   | a logaritmus definíciója</sub>
 
 ▸ Itt most nem a kitevőben van az ismeretlen, hanem a logaritmus mögött. A definíció szerint: 10 a 39 per 37-ediken egyenlő K. Ez kb. 11,325.
-<sub>🖥️ képernyőn: [ábra: 10 a 39 per 37-ediken egyenlő kérdőjel] | K = 1039/37 ≈ 11,325 év</sub>
+<sub>🖥️ képernyőn: 10^(39/37) = K | 11,325 ≈ K   | év</sub>
 
 ▸ A 11 egész év. A maradék 0,325 év hány hónap? Egy év 12 hónap: 0,325-ször 12, az 3,9 hónap, kerekítve 4.
 <sub>🖥️ képernyőn: 0,325 év = 0,325 · 12 ≈ 3,9 hónap ≈ 4 hónap</sub>
@@ -92,7 +92,7 @@ Behelyettesítünk: 70 egyenlő 37-szer lg K, plusz 31.
 
 🎙️ Hangfájl: **04**
 
-A tengerszint felett h kilométer magasságban a légnyomás jól közelíthető a következő képlettel: p(h) egyenlő p(0)-szor 10 a mínusz 0,054 h-adikon. A tengerszinten a légnyomás 101 325 pascal. Az a) kérdés: mekkora a légnyomás a 8848 méter magas Mount Everest csúcsán? A b) kérdés: hány méter magasan lesz a légnyomás 60 ezer pascal, 100 méterre kerekítve? Állítsd meg a videót, és próbáld meg!
+A tengerszint felett h kilométer magasságban a légnyomás jól közelíthető a következő képlettel: p(h) egyenlő p(0)-szor 10 a mínusz 0,054 h-adikon. A tengerszinten a légnyomás 101 325 pascal. Az a) kérdés: mekkora a légnyomás a 8848 méter magas Mount Everest csúcsán? A b) kérdés: hány méter magasan lesz a légnyomás 60 ezer pascal, 100 méterre kerekítve? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★ (2025. május · II. rész, 18. a), b), 8 pont): A tengerszint felett h kilométer magasságban mérhető p(h) légnyomás jól közelíthető a következő képlettel: p(h) = p(0) · 10−0,054h. A képletben p(0) jelöli a tengerszinten mérhető légnyomást, ami 101 325 Pa.
 a) A Mount Everest 8848 méter magas. Számítsa ki a megadott képlettel, hogy mekkora a Mount Everest csúcsán mérhető légnyomás!
 b) A képlet alapján hány méter magasságban lesz a légnyomás 60 000 Pa? Válaszát 100 méterre kerekítve adja meg! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -125,17 +125,17 @@ Az a) része még nem logaritmus, csak behelyettesítés. De vigyázz: a képlet
 
 🎙️ Hangfájl: **06**
 
-Most a légnyomás adott, 60 ezer, és a magasságot keressük. A h a kitevőben van!
-<sub>🖥️ képernyőn: [ábra: 10 a kérdőjeladikon egyenlő 0,592] | 60 000 = 101 325 · 10−0,054h</sub>
+Most a légnyomás adott, 60 ezer, és a magasságot keressük. A h a kitevőben van! Először elosztjuk mindkét oldalt 101 325-tel.
+<sub>🖥️ képernyőn: 60 000 = 101 325 · 10^(−0,054h)   | : 101 325</sub>
 
-▸ Osztunk 101 325-tel: 10 a mínusz 0,054 h-adikon kb. 0,592.
-<sub>🖥️ képernyőn: 10−0,054h = (60 000)/(101 325) ≈ 0,592</sub>
+▸ A bal oldalon kb. 0,592 lesz, a jobb oldalon 10 a mínusz 0,054 h-adikon.
+<sub>🖥️ képernyőn: 0,592 ≈ 10^(−0,054h)   | mindkét oldal lg-ja</sub>
 
-▸ Itt az alap 10, ezért elég a definíció: a kitevő egyenlő lg 0,592-vel, ami kb. mínusz 0,2277.
-<sub>🖥️ képernyőn: −0,054h = lg 0,592 ≈ −0,2277</sub>
+▸ Vesszük mindkét oldal lg-ját. A jobb oldalon az alap 10, ezért ott pont a kitevő marad. A bal oldalon lg 0,592 kb. mínusz 0,2277.
+<sub>🖥️ képernyőn: lg 0,592 ≈ −0,054h   | lg 0,592 ≈ −0,2277 | −0,2277 ≈ −0,054h   | : (−0,054)</sub>
 
 ▸ Osztunk mínusz 0,054-gyel. A két mínusz kiejti egymást: h kb. 4,22 kilométer.
-<sub>🖥️ képernyőn: h = (−0,2277)/(−0,054) ≈ 4,22 km</sub>
+<sub>🖥️ képernyőn: 4,22 ≈ h   | km</sub>
 
 ▸ Ez kb. 4220 méter, 100 méterre kerekítve 4200 méter.
 <sub>🖥️ képernyőn: ✓ kb. 4200 m magasan</sub>
@@ -152,7 +152,7 @@ Most a légnyomás adott, 60 ezer, és a magasságot keressük. A h a kitevőben
 
 🎙️ Hangfájl: **07**
 
-Az ENSZ szerint a Föld népessége 2022 végén 8 milliárd fő volt, és a növekedés évente kb. 1 százalék. Az a) kérdés: hány fő élne 2100 végén, ha addig mindig évi 1 százalék lenne a növekedés? A b) kérdés: melyik évben érné el a népesség a 12 milliárdot? Állítsd meg a videót, és próbáld meg!
+Az ENSZ szerint a Föld népessége 2022 végén 8 milliárd fő volt, és a növekedés évente kb. 1 százalék. Az a) kérdés: hány fő élne 2100 végén, ha addig mindig évi 1 százalék lenne a növekedés? A b) kérdés: melyik évben érné el a népesség a 12 milliárdot? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (2023. május · II. rész, 15. a), b), 8 pont): Az ENSZ felmérése szerint a Föld népessége 8 milliárd fő volt 2022 végén. A Földön a népességnövekedés mértéke jelenleg körülbelül évi 1%.
 a) Hány fő élne 2100 végén a Földön, ha addig folyamatosan évi 1% lenne a népességnövekedés?
 b) Melyik évben érné el a 12 milliárd főt a Föld népessége évi 1%-os növekedés mellett? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -188,14 +188,14 @@ b) Melyik évben érné el a 12 milliárd főt a Föld népessége évi 1%-os n�
 
 🎙️ Hangfájl: **09**
 
-Jelölje n a 2022 után eltelt évek számát. A feltétel: 8-szor 1,01 az n-ediken egyenlő 12.
-<sub>🖥️ képernyőn: [ábra: 1,01 a kérdőjeladikon egyenlő 1,5] | 8 · 1,01n = 12</sub>
+Jelölje n a 2022 után eltelt évek számát. A feltétel: 8-szor 1,01 az n-ediken egyenlő 12. Osztunk 8-cal.
+<sub>🖥️ képernyőn: 8 · 1,01ⁿ = 12   | : 8</sub>
 
-▸ Osztunk 8-cal: 1,01 az n-ediken egyenlő 1,5.
-<sub>🖥️ képernyőn: 1,01n = 1,5</sub>
+▸ 1,01 az n-ediken egyenlő 1,5. Az ismeretlen a kitevőben van, ezért vesszük mindkét oldal lg-ját.
+<sub>🖥️ képernyőn: 1,01ⁿ = 1,5   | mindkét oldal lg-ja | lg 1,01ⁿ = lg 1,5   | hatvány logaritmusa</sub>
 
-▸ Mindkét oldal lg-ja, a kitevő lejön szorzónak, és osztunk: n egyenlő lg 1,5 per lg 1,01, kb. 40,75.
-<sub>🖥️ képernyőn: n · lg 1,01 = lg 1,5   ⟶   n = (lg 1,5)/(lg 1,01) ≈ 40,75</sub>
+▸ A kitevő lejön szorzónak: n-szer lg 1,01 egyenlő lg 1,5. Osztunk lg 1,01-gyel: n kb. 40,75.
+<sub>🖥️ képernyőn: n · lg 1,01 = lg 1,5   | : lg 1,01 | n = (lg 1,5)/(lg 1,01) ≈ 40,75</sub>
 
 ▸ Most jön a kérdés: melyik évben? 40 év után még nincs meg a 12 milliárd, a 41. évben lesz meg. 2022 meg 41, az 2063.
 <sub>🖥️ képernyőn: 40 év után még nem, a 41. évben igen:   2022 + 41 = 2063</sub>
@@ -215,7 +215,7 @@ Jelölje n a 2022 után eltelt évek számát. A feltétel: 8-szor 1,01 az n-edi
 
 🎙️ Hangfájl: **10**
 
-Egy kutató szerint a baktériumok száma az első néhány órában b(p) egyenlő 6-szor 1,015 a p-ediken. A p a mérés kezdete óta eltelt idő percben, a b(p) pedig a baktériumok száma ezer darabban. A b) kérdés: mennyi lesz a baktériumok száma 60 perc után? A c) kérdés: hányadik órában éri el a számuk a 600 ezret? Állítsd meg a videót, és próbáld meg!
+Egy kutató szerint a baktériumok száma az első néhány órában b(p) egyenlő 6-szor 1,015 a p-ediken. A p a mérés kezdete óta eltelt idő percben, a b(p) pedig a baktériumok száma ezer darabban. A b) kérdés: mennyi lesz a baktériumok száma 60 perc után? A c) kérdés: hányadik órában éri el a számuk a 600 ezret? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2024. október · II. rész, 13. b), c), 6 pont): A vizsgált baktériumok számát az első néhány órában a b(p) = 6 · 1,015p képlettel jól lehet közelíteni. A képletben p jelöli a mérés kezdetétől eltelt időt percben, b(p) pedig p perc elteltével a baktériumok számát ezer darabban megadva.
 b) Mennyi lesz a baktériumok száma a mérés kezdetétől számított 60 perc elteltével a képlet alapján?
 c) A mérés kezdetétől számítva hányadik órában éri el a baktériumok száma a 600 ezret a képlet alapján? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -245,17 +245,17 @@ A p percben van, ezért a 60 percet egyszerűen beírjuk: 6-szor 1,015 a hatvana
 
 🎙️ Hangfájl: **12**
 
-A 600 ezer az ezer darabban 600. Tehát 6-szor 1,015 a p-ediken egyenlő 600.
-<sub>🖥️ képernyőn: [ábra: 1,015 a kérdőjeladikon egyenlő 100] | 6 · 1,015p = 600</sub>
+A 600 ezer az ezer darabban 600. Tehát 6-szor 1,015 a p-ediken egyenlő 600. Osztunk 6-tal.
+<sub>🖥️ képernyőn: 6 · 1,015^(p) = 600   | : 6</sub>
 
-▸ Osztunk 6-tal: 1,015 a p-ediken egyenlő 100.
-<sub>🖥️ képernyőn: 1,015p = 100</sub>
+▸ 1,015 a p-ediken egyenlő 100. A p a kitevőben van, ezért vesszük mindkét oldal lg-ját.
+<sub>🖥️ képernyőn: 1,015^(p) = 100   | mindkét oldal lg-ja | lg 1,015^(p) = lg 100   | hatvány logaritmusa</sub>
 
-▸ Mindkét oldal lg-ja: p egyenlő lg 100 per lg 1,015, kb. 309 perc.
-<sub>🖥️ képernyőn: p = (lg 100)/(lg 1,015) ≈ 309,3 perc</sub>
+▸ A kitevő lejön szorzónak, lg 100 pedig 2. Osztunk lg 1,015-tel: p kb. 309 perc.
+<sub>🖥️ képernyőn: p · lg 1,015 = 2   | : lg 1,015 | p = (2)/(lg 1,015) ≈ 309,3   | perc</sub>
 
 ▸ De a kérdés az, hogy hányadik órában! 309 perc osztva 60-nal, kb. 5,16 óra. 5 óra már eltelt, tehát a hatodik óra folyik.
-<sub>🖥️ képernyőn: 309,3 : 60 ≈ 5,16 óra   ⟶   5 óra már eltelt</sub>
+<sub>🖥️ képernyőn: 309,3 : 60 ≈ 5,16 óra:   5 óra már eltelt</sub>
 
 ▸ A hatodik órában éri el a baktériumok száma a 600 ezret.
 <sub>🖥️ képernyőn: ✓ a 6. órában</sub>

@@ -11,7 +11,7 @@ const telj = (e) => ({ ...e, teljes: true });
 const S = (say, ...show) => ({ say, show });
 const KARTYA = (say, n, szint, forras, pont, html, abra) => {
   const f = E.feladat(n, szint, forras, pont, html), k = abra && abra.bal;
-  return { say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5, show: [...(k ? [abra, f] : [telj(f), ...(abra ? [abra] : [])]), telj(E.SZUNET().show)] };
+  return { say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5, show: [...(k ? [abra, f] : [telj(f), ...(abra ? [abra] : [])]), telj(E.SZUNET().show)] };
 };
 module.exports = {
   ...E, D, telj, S, KARTYA, GY: 'Gyakorló feladat', TR: D.TR,

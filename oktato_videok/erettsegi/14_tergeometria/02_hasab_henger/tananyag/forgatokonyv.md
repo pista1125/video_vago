@@ -373,7 +373,7 @@ Négy állítás jön. Mindegyiknél dönts te is, mielőtt kimondom! Az első: 
 
 🎙️ Hangfájl: **17**
 
-Most te jössz! Egy henger alakú gyertya átmérője 6 centi, a magassága 10 centi. A viasz sűrűsége 0,9 gramm per köbcentiméter. a) Hány gramm a gyertya? b) Éppen beleillik egy téglatest alakú, zárt dobozba. Mekkora a doboz felszíne? c) A doboz hány százalékát tölti ki? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Egy henger alakú gyertya átmérője 6 centi, a magassága 10 centi. A viasz sűrűsége 0,9 gramm per köbcentiméter. a) Hány gramm a gyertya? b) Éppen beleillik egy téglatest alakú, zárt dobozba. Mekkora a doboz felszíne? c) A doboz hány százalékát tölti ki? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Henger alakú gyertya: átmérője 6 cm, magassága 10 cm, a viasz sűrűsége 0,9 g/cm³.
 a)  Hány gramm a gyertya?
 b)  Éppen beleillik egy téglatest alakú, zárt dobozba. Mekkora a doboz felszíne?

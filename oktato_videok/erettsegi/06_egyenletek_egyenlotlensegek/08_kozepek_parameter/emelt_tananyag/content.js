@@ -3,8 +3,8 @@
 // Csak elmélet és kidolgozott minták; a hivatalos érettségi feladatok a párjában vannak: ../emelt_feladatmegoldas.
 // Az x + 1/x ≥ 2 (4.1 E FM), a logₐb + log_b a ≥ 2 (4.3 E FM), az x² + y² + 5 ≥ 4x + 2y (5.2 E FM) és a paraméteres
 // másodfokú feladatok (6.3 E, 6.4 E) már más videóban szerepelnek: itt csak visszautalunk rájuk, a példák újak.
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, tort, cs, SZUNET } = require('../../../../engine/elemek');
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 25.
+const { sor, kiemelt, jegyzet, eredmeny, valasz, tort, cs, lev, SZUNET } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const telj = (e) => ({ ...e, teljes: true });
@@ -138,9 +138,11 @@ module.exports = {
       { say: 'Itt a szóbeli tétel. Ha a és b nem negatív, akkor a mértani közepük legfeljebb akkora, mint a számtani közepük. Egyenlőség pontosan akkor van, ha a egyenlő b.',
         show: kiemelt('blue', 'Tétel', `a ≥ 0, b ≥ 0   ⟹   √(ab) ≤ ${T('a + b', '2')},      egyenlőség ⟺ a = b`) },
       { say: 'A bizonyítás. Mivel a és b nem negatív, létezik a négyzetgyökük. Egy valós szám négyzete sosem negatív, ezért gyök a mínusz gyök b a négyzeten nagyobb vagy egyenlő nulla.',
-        show: sor('blue', '1', `${N('(√a − √b)')} ≥ 0`) },
-      { say: 'Kibontjuk. Gyök a a négyzeten a, mert a nem negatív. A középső tag 2-szer gyök a szer gyök b, vagyis 2 gyök ab.', show: sor('blue', '2', 'a − 2√(ab) + b ≥ 0') },
-      { say: 'Mindkét oldalhoz hozzáadunk 2 gyök ab-t, aztán osztunk 2-vel. Pont az állítást kaptuk.', show: sor('purple', '3', `a + b ≥ 2√(ab)   ⟹   ${T('a + b', '2')} ≥ √(ab)`) },
+        show: lev(N('(√a − √b)'), '0', 'mert egy négyzet nem negatív', { jel: '≥' }) },
+      { say: 'Kibontjuk. Gyök a a négyzeten a, mert a nem negatív. A középső tag 2-szer gyök a szer gyök b, vagyis 2 gyök ab.',
+        show: lev('a − 2√(ab) + b', '0', '+ 2√(ab)', { jel: '≥' }) },
+      { say: 'Mindkét oldalhoz hozzáadunk 2 gyök ab-t: a plusz b legalább 2 gyök ab. Aztán osztunk 2-vel. Pont az állítást kaptuk.',
+        show: [lev('a + b', '2√(ab)', ': 2', { jel: '≥' }), lev(T('a + b', '2'), '√(ab)', 'ezt kellett bizonyítani', { jel: '≥' })] },
       { say: 'Az egyenlőség: a kiinduló négyzet pontosan akkor nulla, ha gyök a egyenlő gyök b, vagyis ha a egyenlő b.', show: valasz(`${N('(√a − √b)')} = 0   ⟺   √a = √b   ⟺   <b>a = b</b>   ∎`) },
       { say: 'Szóbelin mondd ki a feltételt is: a és b nem negatív. Negatív számokra az állítás nem igaz: a mínusz 2 és a mínusz 8 számtani közepe mínusz 5, a mértani közepük meg 4.',
         show: jegyzet('A feltétel kell: a = −2, b = −8 esetén A = −5, de √(ab) = 4.') },
@@ -161,10 +163,10 @@ module.exports = {
     { kicker: 'Szóbeli tétel', title: 'Geometriai bizonyítás: a magasság és a sugár', steps: [
       { say: 'A magasságtétel szerint az átfogóhoz tartozó magasság négyzete egyenlő az átfogó két szeletének szorzatával. Tehát m négyzet egyenlő a-szor b.',
         show: [{ ...A.abra('h', thalesz(['alap', 'kor', 'mer', 'tri']), 'Thalész-félkör, a C pontból húzott magasság'), bal: true, w: 560 }, cs('h', { mutat: ['m'] }),
-          sor('red', '1', `magasságtétel:   ${N('m')} = a · b   ⟹   m = √(ab)`)] },
-      { say: 'Ez a mértani közép! A félkör sugara a számtani, a magassága a mértani közép.', show: sor('red', '2', 'm = √(ab)   (mértani közép)') },
+          lev(N('m'), 'a · b', 'magasságtétel')] },
+      { say: 'Gyököt vonunk: m egyenlő gyök ab. Ez a mértani közép! A félkör sugara a számtani, a magassága a mértani közép.', show: lev('m', '√(ab)', 'mértani közép') },
       { say: 'Most kössük össze O-t és C-t. Az OC is sugár, tehát hossza a plusz b per 2. Az OTC háromszög T-nél derékszögű.',
-        show: [cs('h', { mutat: ['otc', 'r'] }), sor('green', '3', `OC = r = ${T('a + b', '2')},      OTC∠ = 90° T-nél`)] },
+        show: [cs('h', { mutat: ['otc', 'r'] }), sor('green', '•', `OC = r = ${T('a + b', '2')},      OTC∠ = 90° T-nél`)] },
       { say: 'A derékszögű háromszögben a befogó nem lehet hosszabb az átfogónál. A CT befogó, az OC átfogó, tehát m legfeljebb r. Ez éppen az állítás!',
         show: eredmeny(`CT ≤ OC   ⟹   m ≤ r   ⟹   √(ab) ≤ ${T('a + b', '2')}`) },
       { say: 'Egyenlőség akkor van, ha a háromszög elfajul: T egybeesik O-val. Ekkor a magasság maga a sugár, és a egyenlő b.',
@@ -173,126 +175,171 @@ module.exports = {
         show: telj(jegyzet('Thalész ⟶ derékszög ⟶ magasságtétel: m = √(ab) ⟶ befogó ≤ átfogó ⟶ egyenlőség: T = O')) },
     ] },
     // 8
-    { kicker: 'Szóbeli tétel', title: 'H ≤ G és A ≤ Q bizonyítása', steps: [
+    { kicker: 'Szóbeli tétel', title: 'A harmonikus és a mértani közép: H ≤ G', steps: [
       { say: 'A szóbelin rákérdezhetnek a többi egyenlőtlenségre is. A harmonikus és a mértani közép: írd fel a már bizonyított tételt a két szám reciprokára!',
-        show: sor('blue', '1', `√(${T('1', 'a')} · ${T('1', 'b')}) ≤ ${T(`${T('1', 'a')} + ${T('1', 'b')}`, '2')}`) },
+        show: [sor('blue', '•', `a tétel a két reciprokra:   ${T('1', 'a')}   és   ${T('1', 'b')}`), lev(`√(${T('1', 'a')} · ${T('1', 'b')})`, T(`${T('1', 'a')} + ${T('1', 'b')}`, '2'), 'reciprok,  a jel megfordul', { jel: '≤' })] },
       { say: 'Mindkét oldal pozitív. Vegyük mindkét oldal reciprokát: ettől az egyenlőtlenség iránya megfordul. A bal oldalon gyök ab lesz, a jobb oldalon a harmonikus közép.',
-        show: sor('blue', '2', `√(ab) ≥ ${T('2', `${T('1', 'a')} + ${T('1', 'b')}`)} = H   ⟹   H ≤ G`) },
-      { say: 'A számtani és a négyzetes közép: induljunk az a mínusz b a négyzeten nagyobb vagy egyenlő nulla egyenlőtlenségből. Kibontva: a négyzet plusz b négyzet legalább 2ab.',
-        show: sor('purple', '3', `${N('(a − b)')} ≥ 0   ⟹   ${N('a')} + ${N('b')} ≥ 2ab`) },
-      { say: 'Mindkét oldalhoz hozzáadunk a négyzet plusz b négyzetet. A jobb oldalon a plusz b a négyzeten lesz.',
-        show: sor('purple', '4', `2(${N('a')} + ${N('b')}) ≥ ${N('(a + b)')}`) },
-      { say: 'Osztunk 4-gyel, és gyököt vonunk. Ezt szabad, mert mindkét oldal nem negatív. Kész: a négyzetes közép legalább akkora, mint a számtani.',
-        show: valasz(`${T(`${N('a')} + ${N('b')}`, '2')} ≥ ${N(`(${T('a + b', '2')})`)}   ⟹   Q ≥ A`) },
-      { say: 'Mind a három egyenlőtlenség egy négyzetből indul, és mindegyikben a egyenlő b az egyenlőség esete.', show: jegyzet('Mindhárom bizonyítás: egy négyzet ≥ 0, egyenlőség: a = b.') },
+        show: lev('√(ab)', T('2', `${T('1', 'a')} + ${T('1', 'b')}`), 'bal: G,   jobb: H', { jel: '≥' }) },
+      { say: 'A bal oldal a mértani, a jobb oldal a harmonikus közép. Kész: H legfeljebb G.', show: valasz('G ≥ H,   vagyis   <b>H ≤ G</b>      egyenlőség ⟺ a = b') },
     ] },
     // 9
+    { kicker: 'Szóbeli tétel', title: 'A számtani és a négyzetes közép: A ≤ Q', steps: [
+      { say: 'A számtani és a négyzetes közép: induljunk abból, hogy a mínusz b a négyzeten nagyobb vagy egyenlő nulla. Kibontjuk, és mindkét oldalhoz hozzáadunk 2ab-t: a négyzet plusz b négyzet legalább 2ab.',
+        show: [lev(N('(a − b)'), '0', 'kibontás,  + 2ab', { jel: '≥' }), lev(`${N('a')} + ${N('b')}`, '2ab', `+ ${N('a')} + ${N('b')}`, { jel: '≥' })] },
+      { say: 'Mindkét oldalhoz hozzáadunk a négyzet plusz b négyzetet. A jobb oldalon a plusz b a négyzeten lesz.',
+        show: lev(`2(${N('a')} + ${N('b')})`, N('(a + b)'), ': 4', { jel: '≥' }) },
+      { say: 'Osztunk 4-gyel: a bal oldalon a négyzet plusz b négyzet per 2, a jobb oldalon a számtani közép négyzete áll.',
+        show: lev(T(`${N('a')} + ${N('b')}`, '2'), N(`(${T('a + b', '2')})`), '√   (egyik oldal sem negatív)', { jel: '≥' }) },
+      { say: 'Gyököt vonunk. Ezt szabad, mert mindkét oldal nem negatív. Kész: a négyzetes közép legalább akkora, mint a számtani.',
+        show: [lev('Q', 'A', null, { jel: '≥' }), valasz('<b>A ≤ Q</b>      egyenlőség ⟺ a = b')] },
+      { say: 'Mind a három egyenlőtlenség egy négyzetből indul, és mindegyikben a egyenlő b az egyenlőség esete.', show: jegyzet('Mindhárom bizonyítás: egy négyzet ≥ 0, egyenlőség: a = b.') },
+    ] },
+    // 10
     { kicker: 'Szélsőérték', title: 'Adott összeg, adott szorzat', steps: [
       { say: 'Az egyenlőtlenségből két szabály jön a szélsőérték-feladatokhoz. Ha két pozitív szám összege állandó, a szorzatuk akkor a legnagyobb, ha egyenlők.',
         show: kiemelt('blue', 'Adott összeg ⟶ legnagyobb szorzat', `a + b = S   ⟹   ab ≤ ${N(`(${T('S', '2')})`)},      a legnagyobb: a = b = ${T('S', '2')}`) },
       { say: 'Ha a szorzatuk állandó, az összegük akkor a legkisebb, ha egyenlők.',
         show: kiemelt('green', 'Adott szorzat ⟶ legkisebb összeg', 'ab = P   ⟹   a + b ≥ 2√P,      a legkisebb: a = b = √P') },
-      { say: 'És itt a videó eleji kérdés! 40 méter kerítés, téglalap alakú kert. A kerület 40, tehát a két szomszédos oldal összege 20.',
-        show: sor('blue', '❓', '2(a + b) = 40   ⟹   a + b = 20,      T = ab = ?') },
+    ] },
+    // 11
+    { kicker: 'Szélsőérték', title: 'A videó eleji fejtörő: a kert', steps: [
+      { say: 'És itt a videó eleji kérdés! 40 méter kerítés, téglalap alakú kert. A kerület 40: 2-szer a plusz b egyenlő 40. Osztunk 2-vel: a két szomszédos oldal összege 20. Mekkora lehet a terület, a-szor b?',
+        show: [lev('2(a + b)', '40', ': 2'), lev('a + b', '20', 'T = ab = ?')] },
       { say: 'Próbálgassunk! 2-szer 18 az 36, 5-ször 15 az 75, 8-szor 12 az 96, és 10-szer 10 az 100. Minél közelebb van a két oldal egymáshoz, annál nagyobb a terület.',
-        show: sor('purple', '1', '2 · 18 = 36      5 · 15 = 75      8 · 12 = 96      10 · 10 = 100') },
-      { say: 'A közepekkel: gyök ab legfeljebb a plusz b per 2, vagyis 10. Tehát ab legfeljebb 100, és egyenlőség akkor van, ha a egyenlő b egyenlő 10.',
-        show: sor('green', '2', `√(ab) ≤ ${T('a + b', '2')} = 10   ⟹   ab ≤ 100,      egyenlőség: a = b = 10`) },
+        show: sor('purple', '•', '2 · 18 = 36      5 · 15 = 75      8 · 12 = 96      10 · 10 = 100') },
+      { say: 'A közepekkel: gyök ab legfeljebb a plusz b per 2, vagyis 10.', show: lev('√(ab)', `${T('a + b', '2')} = 10`, 'négyzetre emelés', { jel: '≤' }) },
+      { say: 'Négyzetre emelünk: ab legfeljebb 100. Egyenlőség akkor van, ha a egyenlő b, és mivel az összegük 20, mindkettő 10.',
+        show: lev('ab', '100', 'egyenlőség:  a = b = 10', { jel: '≤' }) },
       { say: 'A legnagyobb terület 100 négyzetméter: a 10-szer 10 méteres négyzet. Nagyobb nem lehet, mert a közepek ezt nem engedik.',
         show: valasz('T ≤ 100 m²:   a legnagyobb terület a <b>10 m × 10 m</b>-es négyzeté, <b>100 m²</b>') },
     ] },
-    // 10
+    // 12
     { kicker: 'Szélsőérték', title: 'A három kötelező lépés', steps: [
       { say: 'Ha a közepekkel keresel szélsőértéket, három lépést mindig írj le! Egy: a tagok pozitívak. Kettő: a korlát állandó, nincs benne x. Három: az egyenlőség meg is valósul.',
         show: kiemelt('purple', 'A három lépés', '1. a tagok <b>pozitívak</b>      2. a korlát <b>állandó</b>      3. az egyenlőség <b>megvalósul</b>') },
       { say: 'Mennyi a 4x plusz 25 per x legkisebb értéke, ha x pozitív?', show: sor('blue', '❓', `f(x) = 4x + ${T('25', 'x')},      x &gt; 0:      legkisebb érték?`) },
       { say: 'Egy: x pozitív, ezért a 4x és a 25 per x is pozitív. Felírhatjuk rájuk a számtani–mértani egyenlőtlenséget.', show: sor('blue', '1', `x &gt; 0   ⟹   4x &gt; 0   és   ${T('25', 'x')} &gt; 0`) },
       { say: 'Kettő: a két tag összege legalább kétszer a szorzatuk gyöke. A szorzatban az x kiesik: 4-szer 25, az 100. Gyök 100 az 10, a korlát 20.',
-        show: sor('purple', '2', `4x + ${T('25', 'x')} ≥ 2√(4x · ${T('25', 'x')}) = 2√100 = 20`) },
-      { say: 'Három: egyenlőség akkor van, ha a két tag egyenlő. 4x egyenlő 25 per x, ebből x négyzet egyenlő 25 negyed, x egyenlő 2,5. Ez pozitív, tehát megfelel.',
-        show: sor('green', '3', `4x = ${T('25', 'x')}   ⟹   ${N('x')} = ${T('25', '4')}   ⟹   x = 2,5 &gt; 0`) },
+        show: [lev(`4x + ${T('25', 'x')}`, `2√(4x · ${T('25', 'x')})`, '2. lépés: az x kiesik', { jel: '≥' }), lev('', '2√100 = 20', 'állandó')] },
+    ] },
+    // 13
+    { kicker: 'Szélsőérték', title: 'A harmadik lépés: megvalósul-e az egyenlőség?', steps: [
+      { say: 'Három: egyenlőség akkor van, ha a két tag egyenlő: 4x egyenlő 25 per x. Szorzunk x-szel, ez pozitív: 4x négyzet egyenlő 25.',
+        show: [lev('4x', T('25', 'x'), '· x   (x &gt; 0)'), lev(`4${N('x')}`, '25', ': 4')] },
+      { say: 'Osztunk 4-gyel: x négyzet egyenlő 25 negyed. Gyököt vonunk, és mivel x pozitív, csak egy megoldás van: x egyenlő 5 ketted, vagyis 2,5.',
+        show: [lev(N('x'), T('25', '4'), '√   (x &gt; 0)'), lev('x', `${T('5', '2')} = 2,5`)] },
       { say: 'Ellenőrzés: 4-szer 2,5 az 10, 25 per 2,5 az 10. Összesen 20.', show: ELL('x = 2,5 → 10 + 10 = 20 ✓') },
       { say: 'A legkisebb érték 20, és az x egyenlő 2,5 helyen veszi fel. Az x plusz 1 per x legalább 2 ennek a legegyszerűbb esete: azt a 4.1-es emelt feladatmegoldóban már láttad.',
         show: valasz('a legkisebb érték: <b>20</b>, az x = 2,5 helyen') },
     ] },
-    // 11
+    // 14
     { kicker: 'Szélsőérték', title: 'A klasszikus csapda', steps: [
       { say: 'Mennyi az x négyzet plusz 4, plusz 1 per x négyzet plusz 4 legkisebb értéke?', show: sor('blue', '❓', `(${N('x')} + 4) + ${T('1', `${N('x')} + 4`)}:      legkisebb érték?`) },
-      { say: 'Legyen t egyenlő x négyzet plusz 4. Ez pozitív, ezért t plusz 1 per t legalább 2. Akkor a minimum 2? Nem!', show: sor('purple', '1', `t = ${N('x')} + 4 &gt; 0   ⟹   t + ${T('1', 't')} ≥ 2`) },
-      { say: 'Nézzük meg a harmadik lépést! Egyenlőség akkor lenne, ha t egyenlő 1. De akkor x négyzet egyenlő mínusz 3, és ilyen valós szám nincs. A 2-t sosem éri el!',
-        show: sor('red', '✗', `t = 1   ⟹   ${N('x')} + 4 = 1   ⟹   ${N('x')} = −3:   nincs ilyen x`) },
+      { say: 'Legyen t egyenlő x négyzet plusz 4. Ez pozitív, ezért t plusz 1 per t legalább 2. Akkor a minimum 2? Nem!', show: sor('purple', '•', `t = ${N('x')} + 4 &gt; 0   ⟹   t + ${T('1', 't')} ≥ 2`) },
+      { say: 'Nézzük meg a harmadik lépést! Egyenlőség akkor lenne, ha t egyenlő 1, vagyis x négyzet plusz 4 egyenlő 1. Kivonunk 4-et: x négyzet egyenlő mínusz 3. Ilyen valós szám nincs, a 2-t sosem éri el!',
+        show: [lev(`${N('x')} + 4`, '1', 't = 1 kellene;   − 4', { tone: 'red' }), lev(N('x'), '−3', 'nincs ilyen x  ✗', { tone: 'red' })] },
       { say: 'Mivel x négyzet nem negatív, t legalább 4. Írjuk fel, mennyivel nagyobb a kifejezés 4,25-nél: t mínusz 4, szorozva t mínusz egy negyeddel, per t. Ha t legalább 4, ez nem negatív.',
-        show: sor('green', '2', `t ≥ 4:      t + ${T('1', 't')} − 4,25 = ${T('(t − 4)(t − 0,25)', 't')} ≥ 0`) },
+        show: [sor('green', '•', `${N('x')} ≥ 0   ⟹   t ≥ 4`), lev(`t + ${T('1', 't')} − 4,25`, T('(t − 4)(t − 0,25)', 't'), 'közös nevező, szorzattá alakítás', { tone: 'green' }), lev('', '0', 'mert t ≥ 4', { jel: '≥', tone: 'green' })] },
       { say: 'Tehát a legkisebb érték 4 egész 25 század, t egyenlő 4-nél, vagyis x egyenlő 0-nál.', show: valasz('a legkisebb érték: 4 + 0,25 = <b>4,25</b>, az x = 0 helyen') },
       { say: 'A tanulság: a korlát csak akkor szélsőérték, ha az egyenlőség meg is valósul. Ezért kötelező a harmadik lépés!', show: jegyzet('A korlát csak akkor minimum, ha az egyenlőség <b>meg is valósul</b>!') },
     ] },
-    // 12
+    // 15
     { kicker: 'Szélsőérték', title: 'Fal melletti kert: a súlyozás', steps: [
       { say: 'Egy téglalap alakú kert egyik oldalán fal van, a másik három oldalra 60 méter kerítés jut. Mekkora lehet a kert legnagyobb területe?',
         show: sor('blue', '❓', 'fal mellett, 3 oldal, 60 m kerítés:   a + 2b = 60,      T = ab = ?') },
       { say: 'Az a a fallal párhuzamos oldal, a b a rá merőleges. Ha a-ra és b-re írnánk fel, a plusz b nem állandó. Annak a két tagnak kell lennie, amelyek összege állandó: a és 2b!',
-        show: sor('purple', '1', 'a + b nem állandó,   de   a + 2b = 60 állandó   ⟶   az a-ra és a 2b-re írjuk fel') },
-      { say: 'Gyök alatt a-szor 2b legfeljebb a plusz 2b per 2, vagyis 30. Négyzetre emelve: 2ab legfeljebb 900, tehát ab legfeljebb 450.',
-        show: sor('purple', '2', `√(a · 2b) ≤ ${T('a + 2b', '2')} = 30   ⟹   2ab ≤ 900   ⟹   ab ≤ 450`) },
-      { say: 'Egyenlőség akkor van, ha a egyenlő 2b. Mivel összegük 60, mindkettő 30: a egyenlő 30, b egyenlő 15. Ez most nem négyzet!',
-        show: sor('green', '3', 'a = 2b = 30   ⟹   a = 30 m,   b = 15 m') },
+        show: sor('purple', '•', 'a + b nem állandó,   de   a + 2b = 60 állandó   ⟶   az a-ra és a 2b-re írjuk fel') },
+      { say: 'Gyök alatt a-szor 2b legfeljebb a plusz 2b per 2, vagyis 30. Négyzetre emelünk: 2ab legfeljebb 900. Osztunk 2-vel: ab legfeljebb 450.',
+        show: [lev('√(a · 2b)', `${T('a + 2b', '2')} = 30`, 'négyzetre emelés', { jel: '≤' }), lev('2ab', '900', ': 2', { jel: '≤' }), lev('ab', '450', null, { jel: '≤' })] },
+      { say: 'Egyenlőség akkor van, ha a egyenlő 2b. Ezt beírjuk az a plusz 2b egyenlő 60 egyenletbe: 4b egyenlő 60. Osztunk 4-gyel: b egyenlő 15, a pedig a kétszerese, 30. Ez most nem négyzet!',
+        show: [lev('2b + 2b', '60', 'egyenlőség: a = 2b', { uj: true }), lev('4b', '60', ': 4'), lev('b', '15 m,   a = 2 · 15 = 30 m')] },
       { say: 'Ellenőrzés: 30 plusz 2-szer 15 az 60 méter kerítés, a terület 450. Egy szomszédos próba: 28 és 16 esetén 448, ez kisebb.', show: ELL('30 + 2 · 15 = 60,   30 · 15 = 450;      28 · 16 = 448 &lt; 450 ✓') },
       { say: 'A legnagyobb terület 450 négyzetméter, a 30-szor 15 méteres kertnél.', show: valasz('T<sub>max</sub> = <b>450 m²</b>   (a fallal párhuzamos oldal 30 m, a másik 15 m)') },
     ] },
-    // 13
+    // 16
     { kicker: 'Szélsőérték', title: 'Három tag: szétbontás', steps: [
       { say: 'A közepek három pozitív számra is működnek. A három szám számtani közepe legalább akkora, mint a szorzatuk köbgyöke. Egyenlőség, ha mind a három egyenlő.',
         show: kiemelt('blue', 'Három szám (u, v, w > 0)', `${T('u + v + w', '3')} ≥ ∛(uvw),      egyenlőség ⟺ u = v = w`) },
       { say: 'Mennyi az x négyzet plusz 16 per x legkisebb értéke, ha x pozitív?', show: sor('blue', '❓', `${N('x')} + ${T('16', 'x')},      x &gt; 0:      legkisebb érték?`) },
       { say: 'Két taggal a szorzat 16x lenne, abban marad x. Bontsuk a 16 per x-et két egyenlő részre: 8 per x plusz 8 per x.',
-        show: sor('purple', '1', `${N('x')} + ${T('16', 'x')} = ${N('x')} + ${T('8', 'x')} + ${T('8', 'x')}`) },
+        show: lev(`${N('x')} + ${T('16', 'x')}`, `${N('x')} + ${T('8', 'x')} + ${T('8', 'x')}`, 'szétbontás') },
       { say: 'A három tag szorzata x négyzet szer 64 per x négyzet, vagyis 64. Az x kiesett! A köbgyöke 4, a korlát 3-szor 4, az 12.',
-        show: sor('purple', '2', `≥ 3 · ∛(${N('x')} · ${T('8', 'x')} · ${T('8', 'x')}) = 3 · ∛64 = 12`) },
-      { say: 'Egyenlőség: x négyzet egyenlő 8 per x, vagyis x a köbön 8, x egyenlő 2. Ellenőrzés: 4 plusz 8, az 12.',
-        show: [sor('green', '3', `${N('x')} = ${T('8', 'x')}   ⟹   x<sup>3</sup> = 8   ⟹   x = 2`), ELL('x = 2 → 4 + 8 = 12 ✓')] },
+        show: [lev('', `3 · ∛(${N('x')} · ${T('8', 'x')} · ${T('8', 'x')})`, 'az x kiesik', { jel: '≥' }), lev('', '3 · ∛64 = 12', 'állandó')] },
+    ] },
+    // 17
+    { kicker: 'Szélsőérték', title: 'Három tag: az egyenlőség esete', steps: [
+      { say: 'Mikor van egyenlőség? Ha a három tag egyenlő: x négyzet egyenlő 8 per x. Szorzunk x-szel: x a köbön egyenlő 8. Köbgyököt vonunk: x egyenlő 2, ez pozitív.',
+        show: [lev(N('x'), T('8', 'x'), '· x   (x &gt; 0)'), lev('x<sup>3</sup>', '8', '∛'), lev('x', '2')] },
+      { say: 'Ellenőrzés: x egyenlő 2-nél 4 plusz 8, az 12.', show: ELL(`x = 2 → 4 + ${T('16', '2')} = 4 + 8 = 12 ✓`) },
       { say: 'A legkisebb érték 12, az x egyenlő 2 helyen. A szétbontásnál úgy válaszd a részeket, hogy a szorzatból kiessen az x.',
         show: valasz('a legkisebb érték: <b>12</b>, az x = 2 helyen      (úgy bonts, hogy az x kiessen!)') },
     ] },
-    // 14
+    // 18
     { kicker: 'Paraméter', title: 'Paraméteres egyenlet: az együttható lehet nulla', steps: [
       { say: 'Térjünk át a paraméterre! A paraméteres egyenletben az x mellett van egy betű, amely egy állandót jelöl. Az első kérdés mindig: lehet-e nulla az x együtthatója?',
         show: kiemelt('amber', 'Az első lépés', 'Mielőtt osztasz: mikor <b>nulla</b> az x együtthatója?') },
-      { say: 'Mely p értékekre hány megoldása van a p négyzet mínusz 9, szorozva x-szel, egyenlő p mínusz 3 egyenletnek?', show: sor('blue', '❓', `(${N('p')} − 9) · x = p − 3:      mely p-re hány megoldás?`) },
+      { say: 'Mely p értékekre hány megoldása van a p négyzet mínusz 9, szorozva x-szel, egyenlő p mínusz 3 egyenletnek?',
+        show: [lev(`(${N('p')} − 9) · x`, 'p − 3', 'mely p-re hány megoldás?'), sor('blue', '❓', `${N('p')} − 9 = 0   ⟺   p = 3   vagy   p = −3`)] },
       { say: 'Az együttható nulla, ha p egyenlő 3 vagy mínusz 3. Ha p egyenlő 3, a jobb oldal is nulla: 0-szor x egyenlő 0. Ez minden x-re igaz, minden valós szám megoldás!',
-        show: sor('green', '1', 'p = 3:      0 · x = 0   ⟶   minden valós szám megoldás,   M = ℝ') },
-      { say: 'Ha p egyenlő mínusz 3, a jobb oldal mínusz 6: 0-szor x egyenlő mínusz 6. Ez sosem igaz, nincs megoldás.', show: sor('red', '2', 'p = −3:      0 · x = −6   ⟶   nincs megoldás,   M = ∅') },
-      { say: 'Minden más p-re oszthatunk. A p négyzet mínusz 9 az p mínusz 3, szorozva p plusz 3-mal, és egyszerűsíthetünk: x egyenlő 1 per p plusz 3.',
-        show: sor('blue', '3', `p ≠ ±3:      x = ${T('p − 3', '(p − 3)(p + 3)')} = ${T('1', 'p + 3')}   ⟶   egy megoldás`) },
+        show: sor('green', '•', 'p = 3:      0 · x = 0   ⟶   minden valós szám megoldás,   M = ℝ') },
+      { say: 'Ha p egyenlő mínusz 3, a jobb oldal mínusz 6: 0-szor x egyenlő mínusz 6. Ez sosem igaz, nincs megoldás.', show: sor('red', '•', 'p = −3:      0 · x = −6   ⟶   nincs megoldás,   M = ∅') },
+    ] },
+    // 19
+    { kicker: 'Paraméter', title: 'Paraméteres egyenlet: a többi eset', steps: [
+      { say: 'Minden más p-re oszthatunk. A p négyzet mínusz 9 szorzattá alakítva p mínusz 3, szorozva p plusz 3-mal.',
+        show: [lev(`(${N('p')} − 9) · x`, 'p − 3', 'szorzattá alakítás   (p ≠ ±3)'), lev('(p − 3)(p + 3) · x', 'p − 3', ': (p − 3)(p + 3)')] },
+      { say: 'Osztunk vele, ez most nem nulla. Egyszerűsítünk p mínusz 3-mal: x egyenlő 1 per p plusz 3. Egy megoldás van.',
+        show: [lev('x', T('p − 3', '(p − 3)(p + 3)'), 'egyszerűsítés'), lev('x', T('1', 'p + 3'), 'egy megoldás')] },
       { say: 'Ellenőrzés p egyenlő 1-re: mínusz 8x egyenlő mínusz 2, x egyenlő egy negyed. A képlet is egy negyedet ad.', show: ELL(`p = 1 → −8x = −2 → x = ${T('1', '4')} = ${T('1', '1 + 3')} ✓`) },
       { say: 'Három eset, három különböző válasz. Másodfokú paraméteres egyenletnél ugyanígy: az a egyenlő nulla esetet külön vizsgáld. Ezt a 6.3-as emelt videóban részletesen láttad.',
         show: valasz(`p = 3: <b>M = ℝ</b>      p = −3: <b>M = ∅</b>      p ≠ ±3: <b>x = ${T('1', 'p + 3')}</b>`) },
     ] },
-    // 15
+    // 20
     { kicker: 'Paraméter', title: 'Grafikus paramétervizsgálat', steps: [
       { say: 'Hány megoldása van az x plusz 9 per x egyenlő p egyenletnek, a p értékétől függően? Az ötlet: a bal oldal egy függvény, a jobb oldal egy vízszintes egyenes.',
         show: [{ ...A.abra('f', grafikon(), 'az y = x + 9/x grafikonja és vízszintes egyenesek'), bal: true, w: 520 }, cs('f', { mutat: ['g'] }), sor('blue', '❓', `x + ${T('9', 'x')} = p:      hány megoldás?`)] },
       { say: 'A pozitív ágon a közepek szerint x plusz 9 per x legalább 2-szer gyök 9, vagyis 6. Egyenlőség x egyenlő 3-nál. Ez a jobb ág legmélyebb pontja. A negatív ágon fordítva: legfeljebb mínusz 6.',
-        show: [cs('f', { mutat: ['min'] }), sor('green', '1', `x &gt; 0:   x + ${T('9', 'x')} ≥ 2√9 = 6  (x = 3);      x &lt; 0:   ≤ −6  (x = −3)`)] },
+        show: [cs('f', { mutat: ['min'] }), sor('green', '•', `x &gt; 0:   x + ${T('9', 'x')} ≥ 2√9 = 6  (x = 3);      x &lt; 0:   ≤ −6  (x = −3)`)] },
       { say: 'Ez a bal ág legmagasabb pontja, x egyenlő mínusz 3-nál.', show: cs('f', { mutat: ['max'] }) },
-      { say: 'Most mozgassuk az y egyenlő p egyenest! Ha p 6-nál nagyobb, például 10, két metszéspont van, két megoldás: az 1 és a 9.', show: [cs('f', { mutat: ['p10'] }), sor('purple', '3', 'p = 10:   2 metszéspont (x = 1 és x = 9)')] },
-      { say: 'Ha p egyenlő 6, az egyenes csak érinti a görbét: egy megoldás, x egyenlő 3.', show: [cs('f', { mutat: ['p6'] }), sor('amber', '4', 'p = 6:   1 közös pont (x = 3)')] },
-      { say: 'Mínusz 6 és 6 között nincs közös pont, nincs megoldás. Mínusz 6-nál ismét egy, alatta ismét kettő.', show: [cs('f', { mutat: ['p3'] }), sor('red', '5', '−6 &lt; p &lt; 6:   nincs közös pont')] },
+      { say: 'Most mozgassuk az y egyenlő p egyenest! Ha p 6-nál nagyobb, például 10, két metszéspont van, két megoldás: az 1 és a 9.', show: [cs('f', { mutat: ['p10'] }), sor('purple', '•', 'p = 10:   2 metszéspont (x = 1 és x = 9)')] },
+      { say: 'Ha p egyenlő 6, az egyenes csak érinti a görbét: egy megoldás, x egyenlő 3.', show: [cs('f', { mutat: ['p6'] }), sor('amber', '•', 'p = 6:   1 közös pont (x = 3)')] },
+      { say: 'Mínusz 6 és 6 között nincs közös pont, nincs megoldás. Mínusz 6-nál ismét egy, alatta ismét kettő.', show: [cs('f', { mutat: ['p3'] }), sor('red', '•', '−6 &lt; p &lt; 6:   nincs közös pont')] },
       { say: 'A válasz: ha p abszolút értéke 6-nál nagyobb, két megoldás van; ha pontosan 6, egy; ha kisebb, egy sem.', show: valasz('|p| &gt; 6: <b>2</b>      |p| = 6: <b>1</b>      |p| &lt; 6: <b>0</b> megoldás') },
-      { say: 'Ellenőrzés algebrailag: x-szel szorozva x négyzet mínusz px plusz 9 egyenlő 0. A diszkrimináns p négyzet mínusz 36. Pontosan ugyanezt adja!',
-        show: ELL(`${N('x')} − px + 9 = 0,   D = ${N('p')} − 36 &gt; 0 ⟺ |p| &gt; 6 ✓`) },
     ] },
-    // 16
+    // 21
+    { kicker: 'Paraméter', title: 'Ugyanez algebrailag', steps: [
+      { say: 'Ellenőrizzük algebrailag is! x plusz 9 per x egyenlő p. Szorzunk x-szel, ami nem nulla: x négyzet plusz 9 egyenlő px.',
+        show: [lev(`x + ${T('9', 'x')}`, 'p', '· x   (x ≠ 0)'), lev(`${N('x')} + 9`, 'px', '− px')] },
+      { say: 'Kivonunk px-et: x négyzet mínusz px plusz 9 egyenlő nulla. Másodfokú egyenlet, a megoldások számát a diszkrimináns adja: p négyzet mínusz 4-szer 9, vagyis p négyzet mínusz 36.',
+        show: [lev(`${N('x')} − px + 9`, '0', 'diszkrimináns'), lev('D', `${N('p')} − 4 · 9 = ${N('p')} − 36`)] },
+      { say: 'Ez pontosan akkor pozitív, ha p abszolút értéke 6-nál nagyobb, és akkor nulla, ha pontosan 6. Ugyanazt kaptuk, mint a grafikonról!',
+        show: [ELL('D &gt; 0  ⟺  |p| &gt; 6: két megoldás ✓'), ELL('D = 0  ⟺  |p| = 6: egy megoldás ✓'), ELL('D &lt; 0  ⟺  |p| &lt; 6: nincs megoldás ✓')] },
+    ] },
+    // 22
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Számold ki a 4 és a 16 négy közepét! Keresd meg a 9x plusz 1 per x legkisebb értékét, ha x pozitív! És van-e olyan p, amelyre a p plusz 1-szer x egyenlő p négyzet mínusz 1 egyenletnek nincs megoldása? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Számold ki a 4 és a 16 négy közepét! Keresd meg a 9x plusz 1 per x legkisebb értékét, ha x pozitív! És van-e olyan p, amelyre a p plusz 1-szer x egyenlő p négyzet mínusz 1 egyenletnek nincs megoldása? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: `a)  Számítsd ki a 4 és a 16 harmonikus, mértani, számtani és négyzetes közepét!\nb)  Mennyi a 9x + ${T('1', 'x')} legkisebb értéke, ha x &gt; 0?\nc)  Van-e olyan p, amelyre a (p + 1) · x = ${N('p')} − 1 egyenletnek nincs megoldása?` }), telj(SZUNET().show)], pause: 5 },
-      { say: 'Az a) rész: a harmonikus közép 128 per 20, az 6,4. A mértani gyök 64, az 8. A számtani 10, a négyzetes gyök 136, kb. 11,66. A sorrend most is H, G, A, Q.',
-        show: sor('blue', 'a', 'H = 128 : 20 = 6,4      G = √64 = 8      A = 10      Q = √136 ≈ 11,66') },
-      { say: 'A b) rész: 9x plusz 1 per x legalább 2-szer gyök 9, vagyis 6. Egyenlőség, ha 9x egyenlő 1 per x, vagyis x egyenlő egyharmad. A legkisebb érték 6.',
-        show: sor('green', 'b', `9x + ${T('1', 'x')} ≥ 2√9 = 6,      9x = ${T('1', 'x')} ⟹ x = ${T('1', '3')}:   legkisebb érték 6`) },
-      { say: 'A c) rész: ha p egyenlő mínusz 1, akkor 0-szor x egyenlő 0, minden szám megoldás. Ha nem, x egyenlő p mínusz 1. Tehát nincs ilyen p: mindig van megoldás!',
-        show: sor('purple', 'c', 'p = −1: 0 · x = 0, M = ℝ;      p ≠ −1: x = p − 1   ⟶   <b>nincs</b> ilyen p') },
     ] },
-    // 17
+    // 23
+    { kicker: 'Gyakorlás', title: 'Megoldás: a) és b)', steps: [
+      { say: 'Az a) rész. A harmonikus közép 2-szer 4-szer 16 per 4 plusz 16, vagyis 128 per 20, az 6,4. A mértani gyök 64, az 8.',
+        show: [lev('H', `${T('2 · 4 · 16', '4 + 16')} = ${T('128', '20')} = 6,4`), lev('G', '√(4 · 16) = √64 = 8')] },
+      { say: 'A számtani 20 per 2, az 10, a négyzetes gyök 136, kb. 11,66. A sorrend most is H, G, A, Q.',
+        show: [lev('A', `${T('4 + 16', '2')} = 10`), lev('Q', `√${T(`${N('4')} + ${N('16')}`, '2')} = √136 ≈ 11,66`)] },
+      { say: 'A b) rész: 9x plusz 1 per x legalább 2-szer gyök 9, vagyis 6.',
+        show: lev(`b)   9x + ${T('1', 'x')}`, `2√(9x · ${T('1', 'x')}) = 2√9 = 6`, null, { jel: '≥', uj: true, tone: 'green' }) },
+      { say: 'Egyenlőség, ha 9x egyenlő 1 per x. Szorzunk x-szel, osztunk 9-cel: x négyzet egyenlő egy kilenced. Mivel x pozitív, x egyenlő egyharmad. Ez megvalósul, tehát a legkisebb érték 6.',
+        show: [lev('9x', T('1', 'x'), '· x,   : 9', { tone: 'green' }), lev(N('x'), T('1', '9'), '√   (x &gt; 0)', { tone: 'green' }), lev('x', T('1', '3'), 'legkisebb érték: <b>6</b>', { tone: 'green' })] },
+    ] },
+    // 24
+    { kicker: 'Gyakorlás', title: 'Megoldás: c)', steps: [
+      { say: 'A c) rész: a jobb oldalt szorzattá alakítjuk: p mínusz 1-szer p plusz 1. Mikor nulla az x együtthatója? Ha p egyenlő mínusz 1.',
+        show: [lev('(p + 1) · x', `${N('p')} − 1`, 'szorzattá alakítás'), lev('(p + 1) · x', '(p − 1)(p + 1)')] },
+      { say: 'Ha p egyenlő mínusz 1, akkor 0-szor x egyenlő 0: minden szám megoldás.', show: sor('green', '•', 'p = −1:      0 · x = 0   ⟶   M = ℝ') },
+      { say: 'Ha p nem mínusz 1, oszthatunk p plusz 1-gyel: x egyenlő p mínusz 1, egy megoldás.', show: [lev('(p + 1) · x', '(p − 1)(p + 1)', ': (p + 1)   (p ≠ −1)'), lev('x', 'p − 1', 'egy megoldás')] },
+      { say: 'Tehát nincs ilyen p: mindig van megoldás!', show: valasz('<b>Nincs</b> ilyen p: az egyenletnek mindig van megoldása.') },
+    ] },
+    // 25
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! Pozitív számokra a harmonikus, a mértani, a számtani és a négyzetes közép ebben a sorrendben követik egymást, egyenlőség a egyenlő b esetén.',
         show: sor('blue', '1', 'H ≤ G ≤ A ≤ Q,      egyenlőség ⟺ a = b') },

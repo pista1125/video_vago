@@ -245,7 +245,7 @@ module.exports = {
     ] },
     // 15
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 1.', steps: [
-      { say: 'Most te jössz! Milyen számjegyet írjunk az x helyére, hogy a 202x négyjegyű szám osztható legyen 12-vel? Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'Most te jössz! Milyen számjegyet írjunk az x helyére, hogy a 202x négyjegyű szám osztható legyen 12-vel? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj(feladat(0, 1, '2020. október · I. rész, 3. feladat', 2, 'Milyen számjegyet írjunk az <b>x</b> helyére, hogy a <b>202x</b> négyjegyű szám osztható legyen <b>12-vel</b>?')), telj(SZUNET().show)] },
       { say: '12-vel akkor osztható, ha 3-mal és 4-gyel is. A végződéssel kezdek: a 2x kétjegyű szám osztható legyen 4-gyel. Ez a 20, a 24 és a 28.',
         show: sor('blue', '1', '4-gyel:  20, 24, 28   →   x = 0, 4 vagy 8') },
@@ -256,7 +256,7 @@ module.exports = {
     ] },
     // 16
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 2.', steps: [
-      { say: 'Egy héten ezeket a számokat húzták ki az ötös lottón: 16, 24, 36, 54, 81. Igaz vagy hamis a két állítás? Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'Egy héten ezeket a számokat húzták ki az ötös lottón: 16, 24, 36, 54, 81. Igaz vagy hamis a két állítás? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj(feladat(0, 1, '2020. október · I. rész, 5. feladat (A és B)', 0, 'A kihúzott számok: <b>16, 24, 36, 54, 81</b>.\nA: Mind az öt szám osztható 3-mal.\nB: Az öt szám közül három négyzetszám.')), telj(SZUNET().show)] },
       { say: 'Az A állítás: a 16 jegyeinek összege 7, ez nem osztható 3-mal. Tehát az A hamis.',
         show: hamis('A:  16 → 1 + 6 = 7, nem osztható 3-mal') },

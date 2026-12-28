@@ -48,7 +48,7 @@ module.exports = {
     ] },
     // 3
     { kicker: '2. feladat', title: 'Él köti össze a két csúcsot?', steps: [
-      { say: 'Ebben a nyolcpontú gráfban véletlenszerűen kiválasztunk két csúcsot. Mennyi a valószínűsége, hogy a két csúcsot él köti össze?', pause: 5,
+      { say: 'Ebben a nyolcpontú gráfban véletlenszerűen kiválasztunk két csúcsot. Mennyi a valószínűsége, hogy a két csúcsot él köti össze? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [G('g', CSILLAG, { elek: CS_EL, h: 460 }), feladat(2, 1, '2020. május · 3. b)', 4, 'Tekintsük az ábrán látható nyolcpontú gráfot. A gráfban véletlenszerűen kiválasztunk <b>két csúcsot</b>. Mennyi a valószínűsége annak, hogy a két csúcsot <b>él köti össze</b> a gráfban?'), SZUNET().show] },
       { say: 'Két csúcsot 8 alatt a 2, vagyis 28-féleképpen választhatunk. Ez az összes eset.', show: sor('blue', '1', `összes eset:   ${alatt(8, 2)} = 28`) },
       { say: 'Kedvező az, ha a két csúcs egy él két vége. Ahány él, annyi kedvező eset: számoljuk meg! 4 a négyzeté, és 8 a háromszögeké, összesen 12.', show: [cs('g', { el: CS_EL, tone: 'green', leir: 'mind a 12 él zöld' }), sor('green', '2', 'kedvező:   annyi, ahány él van   ⟶   4 + 8 = 12')] },
@@ -59,7 +59,7 @@ module.exports = {
     { kicker: '3. feladat', title: 'Racionális összegek gráfja', steps: [
       { say: 'Egy ötpontú gráf pontjaihoz öt számot írtunk. Két pont akkor van összekötve, ha a két szám összege racionális. Hány éle van a gráfnak?',
         show: feladat(3, 2, '2022. október · 7. b)', 5, `Egy ötpontú egyszerű gráf A, B, C, D, E pontjaihoz rendre a <b>3<sup>−2</sup>, 3<sup>−7</sup>, 3<sup>−12</sup>, 1 − √2</b> és <b>${tort('1', '√2 − 1')}</b> számokat írtuk. A gráfban két pont akkor és csak akkor van éllel összekötve, ha a két ponthoz írt számok <b>összege racionális</b> szám. Hány éle van ennek az ötpontú gráfnak?`) },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Segítség: melyik szám racionális, és melyik nem?'),
+      SZUNET('Segítség: melyik szám racionális, és melyik nem? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
     ] },
     // 5
     { kicker: '3. feladat', title: '3. megoldás: racionális vagy sem?', steps: [
@@ -72,7 +72,7 @@ module.exports = {
     ] },
     // 6
     { kicker: '4. feladat', title: 'A videó eleji fejtörő: bejárás', steps: [
-      { say: 'És itt a videó eleji ábra, ahogy az érettségin szerepelt! Hányféleképpen járható be ez a gráf, ha minden élén pontosan egyszer kell végigmenni?', pause: 5,
+      { say: 'És itt a videó eleji ábra, ahogy az érettségin szerepelt! Hányféleképpen járható be ez a gráf, ha minden élén pontosan egyszer kell végigmenni? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [G('b', HAZ, { elek: HAZ_EL }), feladat(4, 2, '2023. október · 5. c)', 4, 'Hányféleképpen járható be az ábrán látható ABCDE ötpontú gráf, ha <b>mindegyik élén pontosan egyszer</b> kell végighaladnunk? (A bejárás kezdőpontja a gráf egyik csúcsa.)'), SZUNET().show] },
       { say: 'Nézd a fokszámokat! A, C és D foka 2, de B és E foka 3. Egy páratlan fokú pontba többször be kell lépni, mint ahányszor ki lehet lépni belőle, vagy fordítva. Ezért ott kell kezdeni vagy befejezni.', show: cs('b', { fok: true, pont: ['B', 'E'], tone: 'red', leir: 'fokszámok; a két páratlan fokú pont, B és E piros' }) },
       { say: 'Tehát aki B-ből indul, E-be érkezik, és fordítva.', show: telj(sor('red', '1', 'B és E foka páratlan (3)   ⟶   az egyikből indulok, a másikba érkezem')) },
@@ -90,7 +90,7 @@ module.exports = {
     { kicker: '5. feladat', title: 'Függvények fagráfja', steps: [
       { say: 'Négy függvény egy gráf négy pontja. Kettőt akkor kötünk össze, ha van közös zérushelyük. A p elsőfokú, x meg c. Hányféleképpen választható a c úgy, hogy a gráf fa legyen?',
         show: feladat(5, 2, '2020. október · 5. c)', 5, 'Egy négypontú gráf csúcsai a <b>k, m, n, p</b> függvények; két csúcsot pontosan akkor kötünk össze, ha a két függvénynek van <b>közös zérushelye</b>. k zérushelyei −5 és 3, m zérushelyei 3 és −3, n zérushelyei 5 és −5, a p elsőfokú függvény hozzárendelési szabálya p(x) = x + c. Hányféleképpen választható meg c értéke úgy, hogy a gráf <b>fagráf</b> legyen?') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Segítség: előbb rajzold le a k, m, n pontokat!'),
+      SZUNET('Segítség: előbb rajzold le a k, m, n pontokat! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
     ] },
     // 9
     { kicker: '5. feladat', title: '5. megoldás: hová kapcsolódhat a p?', steps: [
@@ -122,7 +122,7 @@ module.exports = {
     { kicker: '7. feladat', title: 'Játszott-e Dóra Fanni ellen?', steps: [
       { say: 'Hat barát pingpongbajnokságot játszik, mindenki mindenkivel egyszer. 9 mérkőzés után mindenki páratlan számú mérkőzésen van túl. András csak Bori ellen játszott, Csaba még nem játszott Ervin ellen. Játszott-e már Dóra Fanni ellen?',
         show: feladat(7, 3, '2022. május · 8. b)', 7, 'András, Bori, Csaba, Dóra, Ervin és Fanni bajnokságán mindenki mindenki ellen egy mérkőzést játszik. <b>9 mérkőzés</b> után mindegyikük <b>páratlan számú</b> mérkőzésen van túl. András az eddigi <b>egyetlen meccsét Bori ellen</b> játszotta, <b>Csaba még nem játszott Ervin ellen</b>. Játszott-e már <b>Dóra Fanni ellen</b>?') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Kezdd a fokszámok összegével!'),
+      SZUNET('Kezdd a fokszámok összegével! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
     ] },
     // 13
     { kicker: '7. feladat', title: '7. megoldás: a fokszámok', steps: [
@@ -144,7 +144,7 @@ module.exports = {
     { kicker: '8. feladat', title: 'Hányat játszott Boróka?', steps: [
       { say: 'Három kétfős csapat van: Attila és Boróka, Csaba és Dóra, Emil és Fanni. Mindenki a másik két csapat mindkét tagjával játszik egyszer. Egy adott pillanatban a többi öt játékos mind különböző számú mérkőzést játszott. Hányat játszott Boróka?',
         show: feladat(8, 3, '2023. október · 6. c)', 7, 'A csapatok: <b>Attila–Boróka, Csaba–Dóra, Emil–Fanni</b>. Mindhárom csapat mindkét tagja egyszer játszik a másik két csapat mindkét tagjával (az egy csapatba tartozók nem játszanak egymás ellen). Az egyik mérkőzés után Attila megfigyelte, hogy a <b>többi öt játékos mind különböző számú</b> mérkőzést játszott eddig. <b>Hány mérkőzést játszott eddig Boróka?</b>') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Segítség: legfeljebb hány mérkőzése lehet valakinek?'),
+      SZUNET('Segítség: legfeljebb hány mérkőzése lehet valakinek? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
     ] },
     // 16
     { kicker: '8. feladat', title: '8. megoldás: ki a 4-es és ki a 0-s?', steps: [

@@ -126,7 +126,7 @@ A következő tétel: minden legalább kétpontú egyszerű gráfban van két po
 ▸ Csakhogy ez pont n-féle! N pont, n doboz. Ennyiből még lehetne mindenkinek más a fokszáma.
 <sub>🖥️ képernyőn: ez n-féle, és n pont van   ⟶   még nem elég</sub>
 
-▸ Kell még egy ötlet! Állítsd meg a videót, és gondolkodj el rajta: előfordulhat egyszerre a 0 és az n mínusz 1?
+▸ Kell még egy ötlet! Gondolkodj el rajta: előfordulhat egyszerre a 0 és az n mínusz 1? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 

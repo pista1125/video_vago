@@ -51,7 +51,7 @@ Szia! István vagyok. Az előző videóban megtanultad a prímtényezős felbont
 
 🎙️ Hangfájl: **02**
 
-Bemelegítésnek: add meg a 12 és a 20 legkisebb közös többszörösét! Állítsd meg a videót, és próbáld meg!
+Bemelegítésnek: add meg a 12 és a 20 legkisebb közös többszörösét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: a 12 és a 20 létrája] | 1. feladat ★ (2025. május · I. rész, 2. feladat, 2 pont): Adja meg a 12 és a 20 legkisebb közös többszörösét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -70,7 +70,7 @@ Bemelegítésnek: add meg a 12 és a 20 legkisebb közös többszörösét! Áll
 
 🎙️ Hangfájl: **03**
 
-Add meg az 1848 prímtényezős felbontását! Állítsd meg a videót, és próbáld meg!
+Add meg az 1848 prímtényezős felbontását! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: az 1848 prímtényezős felbontása létrával] | 2. feladat ★ (2023. október · I. rész, 1. feladat, 2 pont): Adja meg az 1848 prímtényezős felbontását! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -92,7 +92,7 @@ Add meg az 1848 prímtényezős felbontását! Állítsd meg a videót, és pró
 
 🎙️ Hangfájl: **04**
 
-Add meg a 420 és az 504 legnagyobb közös osztóját! Itt azt is kérik, hogy részletezd a megoldást. Állítsd meg a videót, és próbáld meg!
+Add meg a 420 és az 504 legnagyobb közös osztóját! Itt azt is kérik, hogy részletezd a megoldást. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: a 420 és az 504 létrája] | 3. feladat ★ (2023. május · I. rész, 5. feladat, 3 pont): Adja meg a 420 és az 504 legnagyobb közös osztóját! Megoldását részletezze! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -114,7 +114,7 @@ Add meg a 420 és az 504 legnagyobb közös osztóját! Itt azt is kérik, hogy 
 
 🎙️ Hangfájl: **05**
 
-Legyen A a pozitív, kétjegyű páros számok halmaza, B pedig a 40-nél kisebb, 3-mal osztható pozitív számok halmaza. Add meg az A metszet B halmazt! Állítsd meg a videót, és próbáld meg!
+Legyen A a pozitív, kétjegyű páros számok halmaza, B pedig a 40-nél kisebb, 3-mal osztható pozitív számok halmaza. Add meg az A metszet B halmazt! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★ (2021. május · I. rész, 3. feladat, 2 pont): Legyen A a pozitív, kétjegyű páros számok halmaza, és B pedig a 40-nél kisebb, 3-mal osztható pozitív számok halmaza.
 Elemei felsorolásával adja meg az A ∩ B halmazt! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -149,7 +149,7 @@ Nézzük halmazábrán! Az A-ba a kétjegyű párosok kerülnek.
 
 🎙️ Hangfájl: **07**
 
-A pozitív egészek két részhalmaza: A a 12-nél kisebb prímek, B a 3-mal nem osztható egyjegyű számok. Add meg az A, a B, az A metszet B és a B mínusz A halmazt! Állítsd meg a videót, és próbáld meg!
+A pozitív egészek két részhalmaza: A a 12-nél kisebb prímek, B a 3-mal nem osztható egyjegyű számok. Add meg az A, a B, az A metszet B és a B mínusz A halmazt! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2022. október · I. rész, 1. feladat, 4 pont): Adott a pozitív egész számok halmazának két részhalmaza:
 A = {12-nél kisebb prímszámok},   B = {3-mal nem osztható egyjegyű számok}.
 Elemei felsorolásával adja meg az A, a B, az A ∩ B és a B \ A halmazokat! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -185,7 +185,7 @@ Rakjuk be őket a halmazábrába! Közös a 2, az 5 és a 7. Csak A-ban van a 3 
 
 🎙️ Hangfájl: **09**
 
-Egy biztonsági őr 4 napot dolgozik, utána 2 napot pihen, és ez így megy tovább. Január 1-jén kezdett dolgozni. Az év 100. napján dolgozik vagy pihen? Indokolni is kell! Állítsd meg a videót, és próbáld meg!
+Egy biztonsági őr 4 napot dolgozik, utána 2 napot pihen, és ez így megy tovább. Január 1-jén kezdett dolgozni. Az év 100. napján dolgozik vagy pihen? Indokolni is kell! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (2021. október · I. rész, 9. feladat, 3 pont): Egy biztonsági őr először 4 egymás utáni napon dolgozik, utána 2 napot pihen, majd újra 4 nap munka és 2 pihenőnap következik, és így tovább. Ha az őr január 1-jén kezdett dolgozni, akkor az év 100. napján dolgozik vagy pihen? Válaszát indokolja! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -207,7 +207,7 @@ Egy biztonsági őr 4 napot dolgozik, utána 2 napot pihen, és ez így megy tov
 
 🎙️ Hangfájl: **10**
 
-Írd fel az 1896 és az 1956 prímtényezős felbontását, és add meg az összes közös pozitív osztójukat! Állítsd meg a videót, és próbáld meg!
+Írd fel az 1896 és az 1956 prímtényezős felbontását, és add meg az összes közös pozitív osztójukat! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: az 1896 és az 1956 létrája] | 7. feladat ★★ (2024. május · II. rész, 13. b), 5 pont): Írja fel az 1896 és az 1956 prímtényezős felbontását, és adja meg az 1896 és az 1956 összes közös (pozitív) osztóját! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -244,7 +244,7 @@ A közös prímek a kisebb kitevővel: 2 a négyzeten és a 3. A legnagyobb köz
 
 🎙️ Hangfájl: **12**
 
-Emese 72 lekváros és 96 csokis linzerből egyforma összetételű csomagokat állít össze. Minden csomagba ugyanannyi lekvárosat és ugyanannyi csokisat tesz, és az összes süteményt felhasználja. Legfeljebb hány csomagot állíthat össze? Állítsd meg a videót, és próbáld meg!
+Emese 72 lekváros és 96 csokis linzerből egyforma összetételű csomagokat állít össze. Minden csomagba ugyanannyi lekvárosat és ugyanannyi csokisat tesz, és az összes süteményt felhasználja. Legfeljebb hány csomagot állíthat össze? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★ (2024. október · II. rész, 16. c), 4 pont): Emese 72 darab lekváros és 96 darab csokis linzerből egyforma összetételű csomagokat állít össze az iskolai vásárra: mindegyik csomagba azonos számú lekváros linzert tesz, és mindegyik csomagba azonos számú csokis linzert tesz úgy, hogy az összes süteményt felhasználja.
 Legfeljebb hány csomagot állíthat össze így Emese? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -276,7 +276,7 @@ Bontsuk fel mindkettőt! 72 egyenlő 2 a köbön szorozva 3 a négyzeten.
 
 🎙️ Hangfájl: **14**
 
-Az utolsó feladat 2026 októberéből. Az alaphalmaz a pozitív egészek. A a 2-vel, B a 3-mal, C a 4-gyel osztható számok. Az a) részben írd be a halmazábrába az 1001-et, az 1848-at és a 2026-ot! A c) részben satírozd be azt a részt, amelyik biztosan üres! Állítsd meg a videót, és próbáld meg!
+Az utolsó feladat 2026 októberéből. Az alaphalmaz a pozitív egészek. A a 2-vel, B a 3-mal, C a 4-gyel osztható számok. Az a) részben írd be a halmazábrába az 1001-et, az 1848-at és a 2026-ot! A c) részben satírozd be azt a részt, amelyik biztosan üres! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 9. feladat ★★ (2026. október · II. rész, 14. a), c), 5 pont): Legyen a H alaphalmaz a pozitív egész számok halmaza, A, B és C pedig a H alábbi részhalmazai.
 A = {2-vel osztható számok},   B = {3-mal osztható számok},   C = {4-gyel osztható számok}
 a) Írja be a következő három számot a halmazábra megfelelő helyére: 1001, 1848, 2026.

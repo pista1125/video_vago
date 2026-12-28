@@ -107,7 +107,7 @@ module.exports = {
         show: feladat(5, 3, '2023. október · II. rész, 9. b), c)', 12, `Az 1, 2, 3, …, k számokból (k &gt; 1) az összes lehetséges módon képezzük azokat a kéttényezős szorzatokat, amelyekben az első tényező kisebb, mint a második. A szorzatok összege ${S('k')}.\nb)  Igazolja, hogy   ${S('k+1')} = ${S('k')} + ${tort('k(k + 1)<sup>2</sup>', '2')} !\nc)  Igazolja, hogy minden 1-nél nagyobb egész n-re   ${S('n')} = ${tort('(n − 1)n(n + 1)(3n + 2)', '24')} !`) },
       { say: 'Ijesztőnek tűnik, de bontsuk szét! Először értsük meg, mi az az S k. Például S 3: 1-szer 2, meg 1-szer 3, meg 2-szer 3, az 11.',
         show: sor('cyan', '🔍', `Próba:   ${S('3')} = 1·2 + 1·3 + 2·3 = 11`) },
-      SZUNET('Állítsd meg a videót, és próbáld meg előbb a b) részt!'),
+      SZUNET('Kezdd a b) résszel! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
     ] },
     // 10
     { kicker: 'Érettségi feladat', title: '5. b) megoldás: mi változik?', steps: [

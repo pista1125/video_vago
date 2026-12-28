@@ -361,7 +361,7 @@ Négy állítás jön, dönts mindig te először! Az első: ha ötször fejet d
 
 🎙️ Hangfájl: **17**
 
-Most te jössz! a) Két kockával dobsz. Mennyi az esélye, hogy a dobott számok szorzata legalább 20? b) Egy dobozban 4 piros és 6 fehér golyó van, kettőt húzol visszatevés nélkül. Mennyi az esélye, hogy mindkettő piros? c) És mennyi, ha az elsőt visszateszed? Állítsd meg a videót, és próbáld meg!
+Most te jössz! a) Két kockával dobsz. Mennyi az esélye, hogy a dobott számok szorzata legalább 20? b) Egy dobozban 4 piros és 6 fehér golyó van, kettőt húzol visszatevés nélkül. Mennyi az esélye, hogy mindkettő piros? c) És mennyi, ha az elsőt visszateszed? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  Két szabályos kockával dobsz. Mennyi a valószínűsége, hogy a dobott számok szorzata legalább 20?
 b)  Egy dobozban 4 piros és 6 fehér golyó van. Kettőt húzol visszatevés nélkül. Mennyi a valószínűsége, hogy mindkettő piros?
 c)  Mennyi ez a valószínűség, ha az első golyót visszateszed? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -411,4 +411,4 @@ Foglaljuk össze! A valószínűség a kedvező esetek száma osztva az összes 
 
 ---
 
-*Becsült hossz: kb. 10 perc.*
+*Becsült hossz: kb. 11 perc.*

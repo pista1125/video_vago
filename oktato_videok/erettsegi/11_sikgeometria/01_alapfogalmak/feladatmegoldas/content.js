@@ -47,7 +47,7 @@ module.exports = {
     { kamera: true, kicker: 'Érettségi · 11. Síkgeometria · 11.1', title: 'Alapfogalmak, szögek, ponthalmazok – feladatok', steps: [] },
     // 2
     { kicker: '1. feladat', title: 'Két szög összege 250°', steps: [
-      KARTYA('Az első feladat: két metsző egyenes által bezárt négy szög közül kettőnek az összege 250 fok. Mekkora a négy szög, és mekkora a két egyenes hajlásszöge? Állítsd meg a videót, és próbáld meg!',
+      KARTYA('Az első feladat: két metsző egyenes által bezárt négy szög közül kettőnek az összege 250 fok. Mekkora a négy szög, és mekkora a két egyenes hajlásszöge? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         1, 1, 'Két metsző egyenes által bezárt (konvex) szögek közül kettőnek az összege 250°.\nMekkora a négy szög? Mekkora a két egyenes hajlásszöge?'),
       { say: 'Az ötlet: a négy szög között két mellékszög-pár van. A mellékszögek összege mindig 180 fok, ezért a 250 fokos összeg nem lehet két mellékszögé.',
         show: sor('amber', '💡', 'mellékszögek összege 180° ≠ 250°   ⟶   a két szög <b>csúcsszög</b>') },
@@ -62,7 +62,7 @@ module.exports = {
     ] },
     // 4
     { kicker: '2. feladat', title: 'Az óra mutatói', steps: [
-      KARTYA('A második feladat. Az a) részben: hány fokot fordul el a nagymutató 1 óra 10 perc alatt? A b) részben: mekkora szöget zár be a két mutató 8 óra 30 perckor? Állítsd meg a videót, és próbáld meg!',
+      KARTYA('A második feladat. Az a) részben: hány fokot fordul el a nagymutató 1 óra 10 perc alatt? A b) részben: mekkora szöget zár be a két mutató 8 óra 30 perckor? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         2, 1, 'a)  Hány fokot fordul el az óra nagymutatója 1 óra 10 perc alatt?\nb)  Mekkora (konvex) szöget zár be az óra két mutatója 8 óra 30 perckor?'),
       { say: 'Az ötlet: a nagymutató percenként 6 fokot fordul, a kismutató percenként fél fokot. Mindkettőt a 12-estől mérd!', show: sor('amber', '💡', 'nagymutató: 6° / perc,   kismutató: 0,5° / perc   (a 12-estől mérve)') },
     ] },
@@ -78,7 +78,7 @@ module.exports = {
     ] },
     // 6
     { kicker: '3. feladat', title: 'Cikk-cakk a párhuzamosok között', steps: [
-      KARTYA_A('A harmadik feladat. Az e és az f párhuzamos, köztük van a P pont. Az AP szakasz az e egyenessel 35 fokos, a BP szakasz az f egyenessel 50 fokos szöget zár be, ahogy az ábrán látod. Mekkora az APB szög? Állítsd meg a videót, és próbáld meg!',
+      KARTYA_A('A harmadik feladat. Az e és az f párhuzamos, köztük van a P pont. Az AP szakasz az e egyenessel 35 fokos, a BP szakasz az f egyenessel 50 fokos szöget zár be, ahogy az ábrán látod. Mekkora az APB szög? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         3, 2, 'Az e ∥ f egyenesek között van a P pont, A ∈ e, B ∈ f. Az AP szakasz az e-vel 35°-os, a BP szakasz az f-fel 50°-os szöget zár be (lásd az ábrát).\nMekkora az APB∠?',
         GR('c', CIKK, 'két párhuzamos egyenes, köztük a P pont, a 35 és az 50 fokos szög', 620)),
       { say: 'Az ötlet egy segédvonal: húzz P-n át egy egyenest, amely párhuzamos e-vel, és így f-fel is. Ezzel a P-nél lévő szöget két részre vágod.', show: sor('amber', '💡', 'segédegyenes: g ∥ e (és g ∥ f) P-n át') },
@@ -94,7 +94,7 @@ module.exports = {
     ] },
     // 8
     { kicker: '4. feladat', title: 'Háromszög két párhuzamos között', steps: [
-      KARTYA_A('A negyedik feladat. Az e és az f párhuzamos. Az e egyenesen van az A és a B pont, az f-en a C pont. A háromszög A-nál lévő szöge 52, B-nél lévő szöge 67 fok. A párhuzamos egyenesek szögeivel határozd meg a C-nél lévő szöget és a C-nél lévő külső szöget! Állítsd meg a videót, és próbáld meg!',
+      KARTYA_A('A negyedik feladat. Az e és az f párhuzamos. Az e egyenesen van az A és a B pont, az f-en a C pont. A háromszög A-nál lévő szöge 52, B-nél lévő szöge 67 fok. A párhuzamos egyenesek szögeivel határozd meg a C-nél lévő szöget és a C-nél lévő külső szöget! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         4, 2, 'Az e ∥ f egyenesek közül e-n van A és B, f-en van C. A CAB∠ = 52°, a CBA∠ = 67°.\nHatározd meg a párhuzamos egyenesek szögei segítségével az ACB∠-et és a C csúcsnál lévő külső szöget!',
         GR('h', HAROM, 'két párhuzamos egyenes, az alsón A és B, a felsőn C', 600)),
       { say: 'Az ötlet: a C pontnál az f egyenes egy egyenesszöget alkot, ez 180 fok. Ezt három részre bontja a két oldal.', show: sor('amber', '💡', 'C-nél az f egyenes: egyenesszög, 180° = három rész') },
@@ -111,7 +111,7 @@ module.exports = {
     ] },
     // 10
     { kicker: '5. feladat', title: 'Merőleges szárú szögek', steps: [
-      KARTYA('Az ötödik feladat. Két konvex szög szárai páronként merőlegesek. Az egyik hegyesszög, a másik tompaszög, és a tompaszög 36 fokkal kisebb a hegyesszög háromszorosánál. Mekkorák a szögek? Állítsd meg a videót, és próbáld meg!',
+      KARTYA('Az ötödik feladat. Két konvex szög szárai páronként merőlegesek. Az egyik hegyesszög, a másik tompaszög, és a tompaszög 36 fokkal kisebb a hegyesszög háromszorosánál. Mekkorák a szögek? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         5, 2, 'Két konvex szög szárai páronként merőlegesek. Az egyik szög hegyesszög, a másik tompaszög, és a tompaszög 36°-kal kisebb a hegyesszög háromszorosánál.\nMekkorák a szögek?'),
       { say: 'Az ötlet: merőleges szárú szögek vagy egyenlők, vagy összegük 180 fok. Egy hegyes és egy tompa nem lehet egyenlő, tehát az összegük 180.', show: sor('amber', '💡', 'hegyes + tompa, merőleges szárak   ⟶   α + γ = 180°') },
     ] },
@@ -126,7 +126,7 @@ module.exports = {
     ] },
     // 12
     { kicker: '6. feladat', title: 'Két párhuzamos egyenestől', steps: [
-      KARTYA('A hatodik feladat. Az e és az f párhuzamos egyenesek távolsága 10 centi. Hol vannak azok a pontok, amelyek a) e-től 3 és f-től 7 centire vannak; b) e-től 2 és f-től 5 centire vannak; c) e-től 2 és f-től 12 centire vannak? Állítsd meg a videót, és próbáld meg!',
+      KARTYA('A hatodik feladat. Az e és az f párhuzamos egyenesek távolsága 10 centi. Hol vannak azok a pontok, amelyek a) e-től 3 és f-től 7 centire vannak; b) e-től 2 és f-től 5 centire vannak; c) e-től 2 és f-től 12 centire vannak? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         6, 2, 'Az e és f párhuzamos egyenesek távolsága 10 cm. Add meg azoknak a pontoknak a halmazát, amelyek\na)  e-től 3 cm-re és f-től 7 cm-re;     b)  e-től 2 cm-re és f-től 5 cm-re;     c)  e-től 2 cm-re és f-től 12 cm-re vannak!'),
       { say: 'Az ötlet: mindkét feltétel egy-egy párhuzamos egyenespárt ad. A keresett pontok a két pár közös pontjai.', show: sor('amber', '💡', 'e-től d₁-re: 2 egyenes;   f-től d₂-re: 2 egyenes   ⟶   a közös rész') },
     ] },
@@ -145,7 +145,7 @@ module.exports = {
     ] },
     // 14
     { kicker: '7. feladat', title: 'Kút két falu között', steps: [
-      KARTYA('A hetedik feladat. Két falu, A és B, egymástól 8 kilométerre van. Kutat olyan helyre ásnak, amely mindkét falutól 5 kilométerre van. Hány ilyen hely van? Milyen messze vannak ezek az AB egyenestől, és egymástól? Állítsd meg a videót, és próbáld meg!',
+      KARTYA('A hetedik feladat. Két falu, A és B, egymástól 8 kilométerre van. Kutat olyan helyre ásnak, amely mindkét falutól 5 kilométerre van. Hány ilyen hely van? Milyen messze vannak ezek az AB egyenestől, és egymástól? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         7, 2, 'Két falu, A és B távolsága 8 km. Kutat olyan helyre ásnak, amely mindkét falutól 5 km-re van.\na)  Hány ilyen hely van?     b)  Milyen messze vannak ezek a helyek az AB egyenestől, illetve egymástól?'),
       { say: 'Az ötlet: mindkét falutól 5 kilométer, tehát mindkettőtől egyenlő messze. A pont rajta van az AB felezőmerőlegesén.', show: sor('amber', '💡', 'PA = PB = 5   ⟶   P a felezőmerőlegesen, és az A körüli 5 km-es körön') },
     ] },
@@ -169,7 +169,7 @@ module.exports = {
     ] },
     // 17
     { kicker: '8. feladat', title: 'Csatornák és mérőállomás', steps: [
-      KARTYA('Az utolsó, nehezebb feladat. Két párhuzamos öntözőcsatorna, e és f, 100 méterre van egymástól. Egy egyenes út az e csatornával 62 fokos szöget zár be. Az a) részben: mekkora szöget zár be az út az f csatornával? A b) részben az e partján van egy A vízmérce. Egy mérőállomást úgy helyeznek el, hogy mindkét csatornától egyenlő messze, és A-tól 130 méterre legyen. Hány helye lehet, és milyen messze vannak ezek egymástól? Állítsd meg a videót, és próbáld meg!',
+      KARTYA('Az utolsó, nehezebb feladat. Két párhuzamos öntözőcsatorna, e és f, 100 méterre van egymástól. Egy egyenes út az e csatornával 62 fokos szöget zár be. Az a) részben: mekkora szöget zár be az út az f csatornával? A b) részben az e partján van egy A vízmérce. Egy mérőállomást úgy helyeznek el, hogy mindkét csatornától egyenlő messze, és A-tól 130 méterre legyen. Hány helye lehet, és milyen messze vannak ezek egymástól? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         8, 3, 'Két párhuzamos csatorna (e és f) távolsága 100 m. Egy egyenes út (m) az e-vel 62°-os szöget zár be.\na)  Mekkora hegyes- és tompaszöget zár be az út az f csatornával? Indokold!\nb)  Az e partján áll az A vízmérce. A P mérőállomás mindkét csatornától egyenlő távolságra, A-tól 130 m-re lesz. Írd le a két feltétel ponthalmazát! Hány helye lehet az állomásnak? Milyen messze vannak ezek egymástól?'),
       { say: 'Az a) részben a szelő szögei, a b) részben két ponthalmaz metszete jön, utána egy derékszögű háromszög.', show: sor('amber', '💡', 'a) egyállású szögek;   b) középvonal ∩ kör, majd Pitagorasz') },
     ] },

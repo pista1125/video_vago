@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Most nyolc hivatalos emelt szintű éret
 
 🎙️ Hangfájl: **02**
 
-Az első feladat bemelegítés. Egy iskolában 13 fiú és 20 lány kitűnő tanuló van. A 33 kitűnő közül sorsolással kiválasztanak hármat, akik ingyenes nyári táborozást nyernek. Mennyi a valószínűsége, hogy 1 fiú és 2 lány lesz köztük? Állítsd meg a videót, és próbáld meg!
+Az első feladat bemelegítés. Egy iskolában 13 fiú és 20 lány kitűnő tanuló van. A 33 kitűnő közül sorsolással kiválasztanak hármat, akik ingyenes nyári táborozást nyernek. Mennyi a valószínűsége, hogy 1 fiú és 2 lány lesz köztük? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2025. május · emelt, II. rész, 5. b), 4 pont): Egy iskolában 13 fiú és 20 lány kitűnő tanuló van. A 33 kitűnő (5,0 átlagú) tanuló közül sorsolással kiválasztanak hármat, akik ingyenes nyári táborozást nyernek.
 Határozza meg annak a valószínűségét, hogy a kisorsolt tanulók között 1 fiú és 2 lány lesz! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -83,7 +83,7 @@ Hármat sorsolnak, a sorrend nem érdekes. Az összes eset 33 alatt a 3, az 5456
 
 🎙️ Hangfájl: **04**
 
-A második. A kockapókerben a Full House azt jelenti, hogy három kockán azonos szám van, a másik kettőn pedig szintén azonos, de ettől eltérő. A Royal: mind az öt azonos. Egy játékos 3-3-3-4-5-öt dobott. A 3-asokat lent hagyja, a másik két kockával újra dob. Mennyi a valószínűsége, hogy Full House vagy Royal lesz? Állítsd meg a videót, és próbáld meg!
+A második. A kockapókerben a Full House azt jelenti, hogy három kockán azonos szám van, a másik kettőn pedig szintén azonos, de ettől eltérő. A Royal: mind az öt azonos. Egy játékos 3-3-3-4-5-öt dobott. A 3-asokat lent hagyja, a másik két kockával újra dob. Mennyi a valószínűsége, hogy Full House vagy Royal lesz? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2024. május · emelt, I. rész, 3. b), 3 pont): Royal: mind az öt kockán ugyanaz a szám szerepel. Full House: három kockán ugyanaz a szám, a maradék két kockán szintén azonos, de az előzőtől eltérő szám szerepel.
 Egy játékos az első dobásával a 3-3-3-4-5 számokat dobta. A 3-asokat lent hagyja, a másik két kockával pedig másodszor is dob.
 Számítsa ki annak a valószínűségét, hogy a második dobása után kapott számkombináció Full House vagy Royal lesz! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -116,7 +116,7 @@ A három hármas már lent van, velük nincs dolgunk. Csak a két újradobott ko
 
 🎙️ Hangfájl: **06**
 
-A harmadik. Attila, Boróka, Csaba, Dóra, Emil és Fanni három kétfős csapatot alkot. A feladat a) részében igazolni kellett, hogy erre 15 lehetőség van. Ha a csapatokat véletlenszerűen hozzák létre, mennyi a valószínűsége, hogy mindhárom csapatba egy fiú és egy lány kerül? Állítsd meg a videót, és próbáld meg!
+A harmadik. Attila, Boróka, Csaba, Dóra, Emil és Fanni három kétfős csapatot alkot. A feladat a) részében igazolni kellett, hogy erre 15 lehetőség van. Ha a csapatokat véletlenszerűen hozzák létre, mennyi a valószínűsége, hogy mindhárom csapatba egy fiú és egy lány kerül? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (2023. október · emelt, II. rész, 6. b), 4 pont): Egy hatfős baráti társaság, Attila, Boróka, Csaba, Dóra, Emil és Fanni három csapatot alkot. Mindhárom csapat 2 tagú, és mind a hatan pontosan egy csapatnak lesznek a tagjai. (Erre 15 különböző lehetőség van.)
 Ha véletlenszerűen (például sorsolással) hozzák létre a három csapatot, akkor mennyi a valószínűsége annak, hogy mindhárom csapatba egy fiú és egy lány kerül? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -148,7 +148,7 @@ Miért 15 az összes eset? Attilának 5-féle társa lehet. A maradék négyből
 
 🎙️ Hangfájl: **08**
 
-A negyedik. Egy szabályos dobókockával kétszer dobunk. Mennyi a valószínűsége, hogy a két szám szorzata 2-vel osztható, de 4-gyel nem? Állítsd meg a videót, és próbáld meg!
+A negyedik. Egy szabályos dobókockával kétszer dobunk. Mennyi a valószínűsége, hogy a két szám szorzata 2-vel osztható, de 4-gyel nem? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2024. október · emelt, II. rész, 5. c), 5 pont): Egy szabályos dobókockával kétszer dobunk.
 Határozza meg annak a valószínűségét, hogy a két dobott szám szorzata 2-vel osztható lesz, de 4-gyel nem! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -201,7 +201,7 @@ Pont a sorrend a kulcsa a videó eleji kérdésnek is! Három kockával a 9 és 
 
 🎙️ Hangfájl: **11**
 
-Az ötödik. Pali és Lilla három film közül választ. Mindketten kiosztanak 1, 2 és 3 pontot a filmekre, egymástól függetlenül. A legkisebb pontösszegű filmet nézik meg. Ha több ilyen is van, akkor társasjátékoznak. Mennyi a valószínűsége, hogy filmnézés lesz, ha mindketten véletlenszerűen pontoznak? Állítsd meg a videót, és próbáld meg!
+Az ötödik. Pali és Lilla három film közül választ. Mindketten kiosztanak 1, 2 és 3 pontot a filmekre, egymástól függetlenül. A legkisebb pontösszegű filmet nézik meg. Ha több ilyen is van, akkor társasjátékoznak. Mennyi a valószínűsége, hogy filmnézés lesz, ha mindketten véletlenszerűen pontoznak? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★★ (2023. május · emelt, II. rész, 5. c), 6 pont): Pali három film közül az egyiknek 1 pontot, egy másiknak 2 pontot, a harmadiknak 3 pontot ad, majd (Palitól függetlenül) ugyanezt teszi Lilla is. A két pontszámot mindegyik filmnél összeadják, majd a legkisebb pontösszegű filmet nézik meg. Ha több ilyen film is van, akkor filmnézés helyett társasjátékoznak.
 Ha Pali és Lilla is véletlenszerűen osztja ki a pontszámokat a filmek között, akkor mennyi a valószínűsége annak, hogy filmnézés lesz a pontozás eredménye? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -233,7 +233,7 @@ Ha Pali és Lilla is véletlenszerűen osztja ki a pontszámokat a filmek közö
 
 🎙️ Hangfájl: **13**
 
-A hatodik. Egy osztályteremben három sorban 12-12, összesen 36 szekrény van. A 33 diák sorsolással kap egy-egy szekrényt, így három üresen marad. Az A esemény: a három üres szekrény egy sorban van. A B esemény: három különböző sorban. Melyiknek nagyobb a valószínűsége? Állítsd meg a videót, és próbáld meg!
+A hatodik. Egy osztályteremben három sorban 12-12, összesen 36 szekrény van. A 33 diák sorsolással kap egy-egy szekrényt, így három üresen marad. Az A esemény: a három üres szekrény egy sorban van. A B esemény: három különböző sorban. Melyiknek nagyobb a valószínűsége? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (2024. október · emelt, II. rész, 7. a), 6 pont): Az osztályteremben három sorban 12-12, összesen 36 szekrény található. Az osztályba 33-an járnak. Minden diák – sorsolás útján – egy-egy szekrényt kap, három szekrény így üresen marad.
 Legyen az A esemény az, hogy a három üresen maradó szekrény egy sorban található, a B esemény pedig az, hogy a három üresen maradó szekrény három különböző sorban található. Melyik eseménynek nagyobb a valószínűsége? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -265,7 +265,7 @@ A 33 diák helyett nézd a három üres szekrényt! Bármelyik három szekrény 
 
 🎙️ Hangfájl: **15**
 
-A hetedik. Egy bajnokságban hat csapat körmérkőzést játszik, mindenki mindenkivel egyszer. A mérkőzések közül kisorsolnak hármat, ezeken doppingellenőrzést tartanak. Mennyi a valószínűsége, hogy lesz olyan csapat, amelyik mindhárom kisorsolt mérkőzésen szerepel? Állítsd meg a videót, és próbáld meg!
+A hetedik. Egy bajnokságban hat csapat körmérkőzést játszik, mindenki mindenkivel egyszer. A mérkőzések közül kisorsolnak hármat, ezeken doppingellenőrzést tartanak. Mennyi a valószínűsége, hogy lesz olyan csapat, amelyik mindhárom kisorsolt mérkőzésen szerepel? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (2024. május · emelt, II. rész, 9. b), 5 pont): Egy kispályás labdarúgó-bajnokságban hat csapat körmérkőzést játszik egymással: mindegyik csapat játszik mindegyik másikkal egy-egy mérkőzést. A bajnokság megkezdése előtt a szervezők a mérkőzések közül kisorsolnak hármat, és ezeken a mérkőzéseken doppingellenőrzést tartanak.
 Határozza meg annak a valószínűségét, hogy lesz olyan csapat, amelyik mindhárom kisorsolt mérkőzésen szerepel! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -297,7 +297,7 @@ Rajzolj gráfot! A csapatok a pontok, a mérkőzések az élek: 6 alatt a 2, vag
 
 🎙️ Hangfájl: **17**
 
-A nyolcadik. Az e n sorozat: a n plusz b, osztva c n plusz d-vel. Az a, b, c, d paramétereket az egyjegyű pozitív egészek közül véletlenszerűen választjuk. Mennyi a valószínűsége, hogy a sorozat határértéke kisebb, mint 0,35? Állítsd meg a videót, és próbáld meg!
+A nyolcadik. Az e n sorozat: a n plusz b, osztva c n plusz d-vel. Az a, b, c, d paramétereket az egyjegyű pozitív egészek közül véletlenszerűen választjuk. Mennyi a valószínűsége, hogy a sorozat határértéke kisebb, mint 0,35? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (2026. október · emelt, II. rész, 7. d), 6 pont): Az en = (an + b)/(cn + d) sorozatban az a, b, c és d paramétereket az egyjegyű pozitív egész számok közül véletlenszerűen választjuk. (A sorozat határértéke ekkor (a)/(c).)
 Határozza meg annak a valószínűségét, hogy az en sorozat határértéke kisebb, mint 0,35! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

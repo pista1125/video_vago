@@ -152,7 +152,7 @@ module.exports = {
         show: sor('blue', '1', '2<sup>300</sup> = (2<sup>3</sup>)<sup>100</sup> = 8<sup>100</sup>      3<sup>200</sup> = (3<sup>2</sup>)<sup>100</sup> = 9<sup>100</sup>') },
       { say: 'Most már azonos a kitevő, csak az alapokat kell összehasonlítani. A 8 kisebb, mint a 9, tehát a 3 a kétszázadikon a nagyobb.',
         show: valasz('8<sup>100</sup> &lt; 9<sup>100</sup>   ⟹   <b>3<sup>200</sup> a nagyobb</b>') },
-      { say: 'Most te jössz! Melyik nagyobb: 2 a hetvenediken vagy 5 a harmincadikon? Segítek: itt a 10 a közös osztó. Állítsd meg a videót, és próbáld ki!', pause: 5,
+      { say: 'Most te jössz! Melyik nagyobb: 2 a hetvenediken vagy 5 a harmincadikon? Segítek: itt a 10 a közös osztó. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [sor('purple', '?', '2<sup>70</sup>   vagy   5<sup>30</sup>?'), SZUNET().show] },
       { say: '2 a hetedik 128, 5 a harmadik 125. Tehát 128 a tizediken nagyobb, mint 125 a tizediken: a 2 a hetvenediken a nagyobb, pedig alig.',
         show: valasz('2<sup>70</sup> = 128<sup>10</sup> &gt; 125<sup>10</sup> = 5<sup>30</sup>   ⟹   <b>2<sup>70</sup> a nagyobb</b>') },

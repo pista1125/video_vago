@@ -2,7 +2,7 @@
 // Forrás: skillup-academy/src/components/math/graduation/topics/04-hatvany-gyok-logaritmus/03-logaritmus (theory.tsx)
 // Érettségi feladatok: 2022. okt. I. 7. (10^x = 30), 2024. máj. I. 8. (log₂ a = 6). Párja: ../feladatmegoldas.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, cs, tort, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, cs, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const telj = (e) => ({ ...e, teljes: true });
@@ -93,14 +93,14 @@ module.exports = {
       { say: 'Három szám: az alap, a kitevő és az eredmény. 2 az ötödiken 32. Mindig az a kérdés, melyik hiányzik. Ha az eredmény, az a hatványozás: mennyi 2 az ötödiken?',
         show: [{ ...A.abra('h', HAROM, 'három doboz: 2 az ötödiken egyenlő kérdőjel, kérdőjel az ötödiken 32, 2 a kérdőjeladikon 32'), w: 640, bal: true }, cs('h', { mutat: ['r0+n0'] })] },
       { say: 'Ha az alap hiányzik: melyik szám ötödik hatványa a 32? Ez a gyökvonás.', show: cs('h', { mutat: ['r1+n1'] }) },
-      { say: 'És ha a kitevő hiányzik? Hányadik hatványra kell emelni a 2-t, hogy 32 legyen? Erre a kérdésre felel a logaritmus.', show: [cs('h', { mutat: ['r2+n2'] }), sor('red', '?', '2<sup>?</sup> = 32   ⟶   ? = 5')] },
+      { say: 'És ha a kitevő hiányzik? Hányadik hatványra kell emelni a 2-t, hogy 32 legyen? A 32 az 2 az ötödiken. A hatványalapok megegyeznek, ezért a kitevők is: a hiányzó kitevő 5. Erre a kérdésre felel a logaritmus.', show: [cs('h', { mutat: ['r2+n2'] }), lev('2<sup>?</sup>', '32', '32 = 2<sup>5</sup>'), lev('2<sup>?</sup>', '2<sup>5</sup>'), lev('?', '5', 'azonos alap')] },
       { say: 'Így írjuk: logaritmus 2 alapon 32 egyenlő 5. Azért, mert 2 az ötödiken 32.', show: eredmeny('log<sub>2</sub> 32 = 5,   mert 2<sup>5</sup> = 32') },
       { say: 'Jegyezd meg: a logaritmus egy kitevő. Log a alapon b az a kitevő, amelyre az a-t emelve b-t kapunk.', show: kiemelt('blue', 'A logaritmus egy kitevő', 'log<sub>a</sub> b = c   ⟺   a<sup>c</sup> = b') },
     ] },
     // 4
     { kicker: 'A fogalom', title: 'Számold ki fejben!', steps: [
-      { say: 'Most te jössz, fejben! Mennyi log 3 alapon 81, log 2 alapon egy nyolcad, lg 1000, és log 5 alapon 1? Mindig ugyanazt kérdezd: hányadik hatványra kell emelni az alapot? Állítsd meg a videót, és próbáld meg!', pause: 5,
-        show: [telj({ t: 'feladat', n: 0, szint: 1, html: `a) log<sub>3</sub> 81      b) log<sub>2</sub> ${tort(1, 8)}      c) lg 1000      d) log<sub>5</sub> 1` }), telj(SZUNET().show)] },
+      { say: 'Most te jössz, fejben! Mennyi log 3 alapon 81, log 2 alapon egy nyolcad, lg 1000, és log 5 alapon 1? Mindig ugyanazt kérdezd: hányadik hatványra kell emelni az alapot? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
+        show: [telj({ t: 'feladat', n: 0, szint: 1, html: `a) log<sub>3</sub> 81      b) log<sub>2</sub> ${tort(1, 8)}      c) lg 1000      d) log<sub>5</sub> 1` }), telj({ ...SZUNET().show, eltunik: true })] },
       { say: 'Log 3 alapon 81. 3-szor 3 az 9, aztán 27, aztán 81. Ez a negyedik hatvány, tehát 4.', show: sor('blue', 'a', 'log<sub>3</sub> 81 = <b>4</b>,   mert 3<sup>4</sup> = 81') },
       { say: 'Log 2 alapon egy nyolcad. A 8 a 2 harmadik hatványa, a reciproka a mínusz harmadik. Tehát mínusz 3. A logaritmus lehet negatív is!', show: sor('green', 'b', `log<sub>2</sub> ${tort(1, 8)} = <b>−3</b>,   mert 2<sup>−3</sup> = ${tort(1, 8)}`) },
       { say: 'Lg 1000. Az lg a tízes alapú logaritmus. 10 a harmadikon 1000, tehát 3.', show: sor('purple', 'c', 'lg 1000 = <b>3</b>,   mert 10<sup>3</sup> = 1000') },
@@ -121,9 +121,9 @@ module.exports = {
       { say: 'A tízes alapú logaritmust külön jellel írjuk: lg. A számológépen ez a log gomb.', show: kiemelt('blue', 'Tízes alapú logaritmus', 'lg x = log<sub>10</sub> x      a gépen: <b>log</b>') },
       { say: 'Egy érettségi feladat, 2 pontért: add meg x értékét három tizedesjegyre kerekítve, ha 10 az x-ediken 30.',
         show: feladat(0, 1, '2022. október · I. rész, 7. feladat', 2, 'Adja meg x értékét három tizedesjegyre kerekítve, ha <b>10<sup>x</sup> = 30</b>.') },
-      SZUNET(),
-      { say: 'Hányadik hatványra kell emelni a 10-et, hogy 30 legyen? Ez a definíció szerint lg 30. 10 az elsőn 10, a másodikon 100, tehát 1 és 2 között lesz.', show: sor('purple', '1', 'x = lg 30      (10 < 30 < 100, tehát 1 < x < 2)') },
-      { say: 'A gép szerint 1,4771. Három tizedesjegyre kerekítve 1,477.', show: valasz('x = lg 30 ≈ <b>1,477</b>') },
+      { ...SZUNET(), show: { ...SZUNET().show, eltunik: true } },
+      { say: 'Hányadik hatványra kell emelni a 10-et, hogy 30 legyen? Ez a definíció szerint lg 30. 10 az elsőn 10, a másodikon 100, tehát 1 és 2 között lesz.', show: [lev('10<sup>x</sup>', '30', 'a logaritmus definíciója'), lev('x', 'lg 30', '10 &lt; 30 &lt; 100, tehát 1 &lt; x &lt; 2')] },
+      { say: 'A gép szerint 1,4771. Három tizedesjegyre kerekítve 1,477.', show: [lev('x', '1,4771…', 'kerekítés'), valasz('x ≈ <b>1,477</b>')] },
       { say: 'Az útmutató szerint, ha nem kerekítesz, vagy rosszul kerekítesz, legfeljebb 1 pont jár. A kerekítés is pont!', show: jegyzet('Kerekítés nélkül legfeljebb 1 pont jár!') },
     ] },
     // 7
@@ -158,10 +158,11 @@ module.exports = {
     ] },
     // 11
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Egy szám 2-es alapú logaritmusa 6. Mennyi a szám kétszeresének a 2-es alapú logaritmusa? Állítsd meg a videót, és próbáld meg!', pause: 5,
-        show: [telj(feladat(0, 1, '2024. május · I. rész, 8. feladat', 2, 'Egy szám 2-es alapú logaritmusa <b>6</b>. Mennyi a szám <b>kétszeresének</b> a 2-es alapú logaritmusa?')), telj(SZUNET().show)] },
-      { say: 'Első út: ha a logaritmus 6, akkor a szám 2 a hatodikon, vagyis 64. A kétszerese 128, ami 2 a hetediken. Tehát 7.', show: sor('blue', '1', 'a = 2<sup>6</sup> = 64,   2a = 128 = 2<sup>7</sup>') },
-      { say: 'Második út, azonossággal: log 2 alapon 2a egyenlő log 2 alapon 2 plusz log 2 alapon a, vagyis 1 meg 6.', show: sor('purple', '2', 'log<sub>2</sub> (2a) = log<sub>2</sub> 2 + log<sub>2</sub> a = 1 + 6') },
+      { say: 'Most te jössz! Egy szám 2-es alapú logaritmusa 6. Mennyi a szám kétszeresének a 2-es alapú logaritmusa? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
+        show: [telj(feladat(0, 1, '2024. május · I. rész, 8. feladat', 2, 'Egy szám 2-es alapú logaritmusa <b>6</b>. Mennyi a szám <b>kétszeresének</b> a 2-es alapú logaritmusa?')), telj({ ...SZUNET().show, eltunik: true })] },
+      { say: 'Első út: a keresett szám legyen a. Ha a logaritmusa 6, akkor a szám 2 a hatodikon, vagyis 64.', show: [lev('log<sub>2</sub> a', '6', 'a logaritmus definíciója'), lev('a', '2<sup>6</sup> = 64', '· 2')] },
+      { say: 'Mindkét oldalt megszorozzuk 2-vel: a kétszerese 128, ami 2 a hetediken. Ennek a kettes alapú logaritmusa 7.', show: [lev('2a', '128 = 2<sup>7</sup>', 'log<sub>2</sub>'), lev('log<sub>2</sub> (2a)', '7')] },
+      { say: 'Második út, azonossággal: log 2 alapon 2a egyenlő log 2 alapon 2 plusz log 2 alapon a, vagyis 1 meg 6.', show: [lev('log<sub>2</sub> (2a)', 'log<sub>2</sub> 2 + log<sub>2</sub> a', 'szorzat logaritmusa', { uj: true, tone: 'purple' }), lev('', '1 + 6 = 7', null, { tone: 'purple' })] },
       { say: 'Az eredmény 7.', show: valasz('log<sub>2</sub> (2a) = <b>7</b>') },
       { say: 'Ha 12 jött ki, akkor a logaritmust szoroztad meg kettővel. A szám duplázása a logaritmushoz csak 1-et ad hozzá!', show: jegyzet('12 jött ki? A szám duplázása a logaritmushoz csak +1!') },
     ] },
@@ -178,10 +179,10 @@ module.exports = {
     { kicker: 'Ismeretlen a kitevőben', title: 'Ha az ismeretlen a kitevőben van', steps: [
       { say: 'Ez a második részes feladatok kulcsa. Bankba teszel pénzt évi 5 százalékos kamatra. Hány év alatt duplázódik meg?',
         show: { t: 'feladat', n: 0, szint: 2, html: 'Bankba teszel pénzt <b>évi 5%</b> kamatra. Hány év alatt <b>duplázódik</b> meg a pénzed?' } },
-      { say: 'Egy év alatt a pénz 1,05-szörösére nő, n év alatt 1,05 az n-ediken-szeresére. Azt keressük, mikor lesz ez 2.', show: [A.abra('k', aker('1,05', 'n', '2', 'kitevo', { m: 90 }), '1,05 a kérdőjeladikon egyenlő 2'), sor('blue', '1', '1,05<sup>n</sup> = 2')] },
-      { say: 'Az ismeretlen a kitevőben van. Vegyük mindkét oldal tízes logaritmusát!', show: sor('purple', '2', 'lg 1,05<sup>n</sup> = lg 2') },
-      { say: 'A hatvány azonosság lehozza a kitevőt: n-szer lg 1,05 egyenlő lg 2.', show: sor('purple', '3', 'n · lg 1,05 = lg 2') },
-      { say: 'Osztunk lg 1,05-tel: n egyenlő lg 2 per lg 1,05, ez kb. 14,21.', show: sor('green', '4', `n = ${tort('lg 2', 'lg 1,05')} ≈ 14,21`) },
+      { say: 'Egy év alatt a pénz 1,05-szörösére nő, n év alatt 1,05 az n-ediken-szeresére. Azt keressük, mikor lesz ez 2.', show: [{ ...A.abra('k', aker('1,05', 'n', '2', 'kitevo', { m: 90 }), '1,05 a kérdőjeladikon egyenlő 2'), bal: true, w: 440 }, lev('1,05<sup>n</sup>', '2', 'mindkét oldal lg-ja')] },
+      { say: 'Az ismeretlen a kitevőben van. Vegyük mindkét oldal tízes logaritmusát!', show: lev('lg 1,05<sup>n</sup>', 'lg 2', 'hatvány logaritmusa') },
+      { say: 'A hatvány azonosság lehozza a kitevőt: n-szer lg 1,05 egyenlő lg 2.', show: lev('n · lg 1,05', 'lg 2', ': lg 1,05') },
+      { say: 'Mindkét oldalt elosztjuk lg 1,05-tel: n egyenlő lg 2 per lg 1,05, ez kb. 14,21.', show: [lev('n', tort('lg 2', 'lg 1,05')), lev('n', '14,21', null, { jel: '≈' })] },
       { say: 'Ugyanezt definícióval is felírhatod: n egyenlő log 1,05 alapon 2. Az érettségin mindkét felírás jó.', show: jegyzet('Ugyanaz: n = log<sub>1,05</sub> 2') },
     ] },
     // 14

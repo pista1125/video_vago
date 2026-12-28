@@ -4,7 +4,7 @@
 //   Mindhárom sorozatos/képletes feladat része, de a megoldásuk tisztán hatványozás. A 2022. okt. emelt 7. a) az 1.2 E-ben szerepelt.
 // Négy saját gyakorló feladat (tört kitevő, végződés, óriási hatványok, egyenlőtlenség bizonyítása) és egy gyakorló házi kihívás.
 // Párja: ../emelt_tananyag (annak példái itt nem ismétlődnek). Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 14.
-const { sor, jegyzet, eredmeny, valasz, feladat, pontok, tort, SZUNET } = require('../../../../engine/elemek');
+const { sor, jegyzet, eredmeny, valasz, feladat, pontok, tort, SZUNET, lev, indok, ALAPOK } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const telj = (e) => ({ ...e, teljes: true });
@@ -15,8 +15,8 @@ const GYF = 'Gyakorló feladat';
 const aker = (alap, kitevo, eredmeny, hianyzik, o = {}) => A.abra(o.id || 'ak', A.aker(alap, kitevo, eredmeny, hianyzik, { cimke: true, sz: o.sz }), `${alap} a(z) ${kitevo}. hatványon = ${eredmeny}`);
 // egy feladat két dián: az elsőn a kártya és a megállás, a másodikon a megoldás
 const ket = (d) => [{ ...d, steps: [d.steps[0]] }, { kicker: d.kicker, title: d.title + ' – megoldás', steps: d.steps.slice(1) }];
-const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül!', pause: 5,
-  show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
+const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
+  show: [telj(feladat(n, szint, forras, pont, html)), telj({ ...SZUNET().show, eltunik: true })] });
 
 const BKEPLET = `B(t) = ${tort('L', `1 + (${tort('L', 'B<sub>0</sub>')} − 1) · 0,75<sup>t</sup>`)}`;
 const MF = `(−${tort(1, 2)})`;   // a (−1/2) hányados
@@ -77,10 +77,12 @@ module.exports = {
     ...ket({ kicker: '4. feladat', title: 'Szorzat hatványokkal', steps: [
       KARTYA('A második érettségi feladat a 2023. májusi emelt érettségi 4. feladatának b) része, 7 pontért. Egy mértani sorozat első tagja 3, hányadosa is 3, az első n tag szorzata 3 a négyszázharmincötödiken. Mennyi n?', 4, 2, '2023. május · 4. b)', 7,
         'Egy mértani sorozat első tagja 3, és hányadosa is 3. A sorozat első n tagjának szorzata <b>3<sup>435</sup></b>.\nb) Számítsa ki n értékét!'),
-      { say: 'A sorozat tagjai: 3, 3 a négyzeten, 3 a köbön, egészen 3 az n-edikenig. A szorzatuk 3 a négyszázharmincötödiken.', show: sor('blue', '1', `3 · ${H(3, 2)} · ${H(3, 3)} · … · ${H(3, 'n')} = ${H(3, 435)}`) },
-      { say: 'Azonos alapú hatványok szorzásánál a kitevők összeadódnak: 3 az 1 plusz 2 plusz egészen n-ediken.', show: [{ ...aker('3', '1 + 2 + … + n', '3⁴³⁵', null, { sz: 420 }), w: 440, bal: true }, sor('purple', '2', `${H(3, '1 + 2 + … + n')} = ${H(3, 435)}`)] },
-      { say: 'Az exponenciális függvény kölcsönösen egyértelmű, ezért a kitevők egyenlők: 1 plusz 2 plusz egészen n egyenlő 435.', show: sor('purple', '3', '1 + 2 + … + n = 435') },
-      { say: 'Az első n pozitív egész összege n-szer n plusz 1, per 2. Ebből másodfokú egyenlet lesz: n négyzet plusz n mínusz 870 egyenlő 0.', show: sor('green', '4', `${tort('n(n + 1)', 2)} = 435   ⟹   ${H('n', 2)} + n − 870 = 0   ⟹   n = −30  vagy  n = 29`) },
+      { say: 'A sorozat tagjai: 3, 3 a négyzeten, 3 a köbön, egészen 3 az n-edikenig. A szorzatuk 3 a négyszázharmincötödiken.', show: lev(`3 · ${H(3, 2)} · ${H(3, 3)} · … · ${H(3, 'n')}`, H(3, 435), 'szorzás: a kitevők összeadódnak') },
+      { say: 'Azonos alapú hatványok szorzásánál a kitevők összeadódnak: a bal oldalon 3 az 1 plusz 2 plusz egészen n-ediken áll.', show: lev(H(3, '1 + 2 + … + n'), H(3, 435)) },
+      { say: 'A hatványalapok megegyeznek, és az exponenciális függvény kölcsönösen egyértelmű, ezért a kitevőknek is meg kell egyezniük: 1 plusz 2 plusz egészen n egyenlő 435.', show: [indok(ALAPOK), lev('1 + 2 + … + n', '435', 'az első n szám összege')] },
+      { say: 'Az első n pozitív egész összege n-szer n plusz 1, per 2. Szorozzuk meg mindkét oldalt 2-vel!', show: lev(tort('n(n + 1)', 2), '435', '· 2') },
+      { say: 'Felbontjuk a zárójelet: n négyzet plusz n egyenlő 870. Kivonunk 870-et, hogy a jobb oldalon nulla legyen.', show: [lev(`${H('n', 2)} + n`, '870', '− 870'), lev(`${H('n', 2)} + n − 870`, '0', 'megoldóképlet')] },
+      { say: 'A megoldóképletben a gyök alatt 1 plusz 4-szer 870 áll, az 3481, a gyöke 59. A két gyök 29 és mínusz 30.', show: lev('n', `${tort('−1 ± √3481', 2)} = ${tort('−1 ± 59', 2)}`, 'n<sub>1</sub> = 29,   n<sub>2</sub> = −30') },
       { say: 'n pozitív egész, ezért n egyenlő 29. Ellenőrzés: 29-szer 30 per 2 az 435.', show: valasz('<b>n = 29</b>      (29 · 30 : 2 = 435)') },
       { say: 'Mire jár a pont? Mindegyik lépés 1 pont: a szorzat felírása, a kitevők összeadása, a kölcsönös egyértelműség, az összegképlet, a másodfokú egyenlet, a két gyök, és a pozitív megoldás kiválasztása.',
         show: pontok(`szorzat 1;  ${H(3, '1+2+…+n')} 1;  kitevők egyenlők 1;  n(n+1)/2 = 435 1;  ${H('n', 2)} + n − 870 = 0 1;  −30 és 29 1;  n = 29 1`) },
@@ -111,20 +113,27 @@ module.exports = {
     { kicker: '7. feladat', title: 'Egy egyenlőtlenség bizonyítása', steps: [
       KARTYA('Az utolsó feladat egy bizonyítás: igazold, hogy 2 az x-ediken plusz 2 a mínusz x-ediken legalább 2, minden valós x-re! Mikor áll fenn egyenlőség?', 7, 3, GYF, null,
         `Bizonyítsd be, hogy minden valós x-re   <b>${H(2, 'x')} + ${H(2, '−x')} ≥ 2</b>.   Mikor áll fenn egyenlőség?`),
-      { say: 'Az ötlet: a 2 a mínusz x-ediken az 1 per 2 az x-ediken. Legyen t egyenlő 2 az x-ediken. Ez minden x-re pozitív.', show: sor('blue', '1', `t = ${H(2, 'x')} &gt; 0,      ${H(2, '−x')} = ${tort(1, 't')}:      t + ${tort(1, 't')} ≥ 2 ?`) },
-      { say: 'Szorozzunk t-vel, ezt szabad, mert t pozitív, és az egyenlőtlenség iránya nem változik. Rendezve: t négyzet mínusz 2t plusz 1 legalább 0.', show: sor('purple', '2', `${H('t', 2)} + 1 ≥ 2t   ⟺   ${H('t', 2)} − 2t + 1 ≥ 0   ⟺   ${H('(t − 1)', 2)} ≥ 0`) },
+      { say: 'Az ötlet: a 2 a mínusz x-ediken az 1 per 2 az x-ediken. Legyen t egyenlő 2 az x-ediken. Ez minden x-re pozitív.', show: [lev(`${H(2, 'x')} + ${H(2, '−x')}`, '2', `t = ${H(2, 'x')} &gt; 0`, { jel: '≥' }), lev(`t + ${tort(1, 't')}`, '2', '· t   (t &gt; 0)', { jel: '≥' })] },
+      { say: 'Szorozzunk t-vel! Ezt szabad, mert t pozitív, és az egyenlőtlenség iránya nem változik. Aztán kivonunk 2t-t.', show: [lev(`${H('t', 2)} + 1`, '2t', '− 2t', { jel: '≥' }), lev(`${H('t', 2)} − 2t + 1`, '0', 'teljes négyzet', { jel: '≥' })] },
+      { say: 'A bal oldalon teljes négyzet áll: t mínusz 1, a négyzeten.', show: lev(H('(t − 1)', 2), '0', 'mindig igaz', { jel: '≥' }) },
       { say: 'Ez pedig igaz, mert egy szám négyzete sosem negatív. Mivel ekvivalens lépéseket tettünk, az eredeti állítás is igaz.', show: valasz(`${H('(t − 1)', 2)} ≥ 0 igaz   ⟹   <b>${H(2, 'x')} + ${H(2, '−x')} ≥ 2</b>   ∎`) },
-      { say: 'Egyenlőség akkor van, ha t egyenlő 1, vagyis 2 az x-ediken 1, tehát x egyenlő 0.', show: sor('green', '=', `egyenlőség:   t = 1   ⟺   ${H(2, 'x')} = 1   ⟺   <b>x = 0</b>`) },
       { say: 'A tipikus hiba: nem mondod ki, hogy t pozitív. Enélkül a t-vel való szorzás nem lenne jogos. Ugyanez a számtani és mértani közép közötti egyenlőtlenség is.', show: jegyzet(`Kulcs: ${H(2, 'x')} &gt; 0, ezért szabad szorozni.   Másképp: számtani közép ≥ mértani közép.`) },
     ] },
     // 12
+    { kicker: '7. feladat', title: 'Mikor áll fenn egyenlőség?', steps: [
+      { say: 'Még egy kérdés maradt: mikor áll fenn egyenlőség? Akkor, ha t mínusz 1 négyzete pont nulla. Egy négyzet csak úgy lehet nulla, ha az alapja nulla.', show: [lev(H('(t − 1)', 2), '0', '√'), lev('t − 1', '0', '+ 1')] },
+      { say: 'Tehát t egyenlő 1. A t a 2 az x-ediken volt, helyettesítsük vissza!', show: [lev('t', '1', `t = ${H(2, 'x')}`), lev(H(2, 'x'), '1', `1 = ${H(2, 0)}`)] },
+      { say: 'Az 1-et is felírjuk 2 hatványaként: 1 egyenlő 2 a nulladikon. A hatványalapok megegyeznek, ezért a kitevőknek is meg kell egyezniük: x egyenlő 0.', show: [lev(H(2, 'x'), H(2, 0)), indok(ALAPOK), lev('x', '0')] },
+      { say: 'Ellenőrizzük: 2 a nulladikon plusz 2 a nulladikon, az 1 meg 1, vagyis 2. Stimmel!', show: valasz(`egyenlőség:   <b>x = 0</b>      (${H(2, 0)} + ${H(2, 0)} = 2 ✓)`) },
+    ] },
+    // 13
     { kicker: 'Vizsgatipp', title: 'Mire figyelj?', steps: [
       { say: 'Nézzük, mit tanultunk! Tört kitevőnél írj mindent közös alapra, és hozd közös nevezőre a kitevőket.', show: sor('blue', '1', `${H('a', '3/2')} · ${H('a', '2/3')} : ${H('a', '1/6')} = ${H('a', '(9 + 4 − 1)/6')} = ${H('a', 2)}`) },
       { say: 'Szorzatból kitevő-összeg lesz: ez kellett a sorozatos feladatban.', show: sor('purple', '2', `3 · ${H(3, 2)} · … · ${H(3, 'n')} = ${H(3, '1 + 2 + … + n')}`) },
       { say: 'Óriási hatványoknál közös kitevő, vagy becslés közös alappal.', show: sor('green', '3', `${H(31, 11)} &lt; ${H(2, 55)} &lt; ${H(2, 56)} &lt; ${H(17, 14)}`) },
       { say: 'Bizonyításnál mondd ki a feltételeket: a 2 az x-ediken mindig pozitív.', show: sor('amber', '4', `${H(2, 'x')} &gt; 0 minden valós x-re`) },
     ] },
-    // 13
+    // 14
     { kicker: 'Zárás', title: 'Összegzés és házi kihívás', steps: [
       { say: 'Ügyes voltál, hét feladat, ebből három érettségi feladat, 16 pont! Jöjjön a házi kihívás: bizonyítsd be, hogy 3 az n plusz 2-ediken mínusz 2 az n plusz 2-ediken plusz 3 az n-ediken mínusz 2 az n-ediken minden pozitív egész n-re osztható 10-zel!',
         show: { ...feladat(0, 3, GYF, null, `Bizonyítsd be, hogy minden pozitív egész n-re\n<b>${H(3, 'n + 2')} − ${H(2, 'n + 2')} + ${H(3, 'n')} − ${H(2, 'n')}</b>   osztható 10-zel!`), cim: '🏠 Házi kihívás' } },

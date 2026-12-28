@@ -336,7 +336,7 @@ Gyakori hiba a szóbelin: azt mondod, hogy az N biztosan prím. Ez nem igaz!
 Jöjjön egy érettségi feladat 2020 májusából, 6 pontért! Hány olyan 90-nél nem nagyobb pozitív egész van, amely a 2, a 3 és az 5 közül pontosan az egyikkel osztható?
 <sub>🖥️ képernyőn: 1. feladat ★★ (2020. május · 6. a), 6 pont): Hány olyan 90-nél nem nagyobb pozitív egész szám van, amely a 2, a 3 és az 5 közül pontosan az egyikkel osztható?</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Rajzolj három halmazt, és belülről töltsd ki!
+▸ Rajzolj három halmazt, és belülről töltsd ki! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 

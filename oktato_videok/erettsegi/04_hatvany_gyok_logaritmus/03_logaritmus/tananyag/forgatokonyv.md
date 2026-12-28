@@ -78,8 +78,8 @@ Három szám: az alap, a kitevő és az eredmény. 2 az ötödiken 32. Mindig az
 ▸ Ha az alap hiányzik: melyik szám ötödik hatványa a 32? Ez a gyökvonás.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik]</sub>
 
-▸ És ha a kitevő hiányzik? Hányadik hatványra kell emelni a 2-t, hogy 32 legyen? Erre a kérdésre felel a logaritmus.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2? = 32   ⟶   ? = 5</sub>
+▸ És ha a kitevő hiányzik? Hányadik hatványra kell emelni a 2-t, hogy 32 legyen? A 32 az 2 az ötödiken. A hatványalapok megegyeznek, ezért a kitevők is: a hiányzó kitevő 5. Erre a kérdésre felel a logaritmus.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2^(?) = 32   | 32 = 2⁵ | 2^(?) = 2⁵ | ? = 5   | azonos alap</sub>
 
 ▸ Így írjuk: logaritmus 2 alapon 32 egyenlő 5. Azért, mert 2 az ötödiken 32.
 <sub>🖥️ képernyőn: log2 32 = 5,   mert 25 = 32</sub>
@@ -93,7 +93,7 @@ Három szám: az alap, a kitevő és az eredmény. 2 az ötödiken 32. Mindig az
 
 🎙️ Hangfájl: **04**
 
-Most te jössz, fejben! Mennyi log 3 alapon 81, log 2 alapon egy nyolcad, lg 1000, és log 5 alapon 1? Mindig ugyanazt kérdezd: hányadik hatványra kell emelni az alapot? Állítsd meg a videót, és próbáld meg!
+Most te jössz, fejben! Mennyi log 3 alapon 81, log 2 alapon egy nyolcad, lg 1000, és log 5 alapon 1? Mindig ugyanazt kérdezd: hányadik hatványra kell emelni az alapot? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: a) log3 81      b) log2 (1)/(8)      c) lg 1000      d) log5 1 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -153,10 +153,10 @@ A tízes alapú logaritmust külön jellel írjuk: lg. A számológépen ez a lo
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ Hányadik hatványra kell emelni a 10-et, hogy 30 legyen? Ez a definíció szerint lg 30. 10 az elsőn 10, a másodikon 100, tehát 1 és 2 között lesz.
-<sub>🖥️ képernyőn: x = lg 30      (10 < 30 < 100, tehát 1 < x < 2)</sub>
+<sub>🖥️ képernyőn: 10ˣ = 30   | a logaritmus definíciója | x = lg 30   | 10 &lt; 30 &lt; 100, tehát 1 &lt; x &lt; 2</sub>
 
 ▸ A gép szerint 1,4771. Három tizedesjegyre kerekítve 1,477.
-<sub>🖥️ képernyőn: ✓ x = lg 30 ≈ 1,477</sub>
+<sub>🖥️ képernyőn: x = 1,4771…   | kerekítés | ✓ x ≈ 1,477</sub>
 
 ▸ Az útmutató szerint, ha nem kerekítesz, vagy rosszul kerekítesz, legfeljebb 1 pont jár. A kerekítés is pont!
 <sub>🖥️ képernyőn: Kerekítés nélkül legfeljebb 1 pont jár!</sub>
@@ -245,15 +245,18 @@ Az azonosságok csak szorzatra, hányadosra és hatványra vonatkoznak. Összegr
 
 🎙️ Hangfájl: **11**
 
-Most te jössz! Egy szám 2-es alapú logaritmusa 6. Mennyi a szám kétszeresének a 2-es alapú logaritmusa? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Egy szám 2-es alapú logaritmusa 6. Mennyi a szám kétszeresének a 2-es alapú logaritmusa? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★ (2024. május · I. rész, 8. feladat, 2 pont): Egy szám 2-es alapú logaritmusa 6. Mennyi a szám kétszeresének a 2-es alapú logaritmusa? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Első út: ha a logaritmus 6, akkor a szám 2 a hatodikon, vagyis 64. A kétszerese 128, ami 2 a hetediken. Tehát 7.
-<sub>🖥️ képernyőn: a = 26 = 64,   2a = 128 = 27</sub>
+▸ Első út: a keresett szám legyen a. Ha a logaritmusa 6, akkor a szám 2 a hatodikon, vagyis 64.
+<sub>🖥️ képernyőn: log2 a = 6   | a logaritmus definíciója | a = 2⁶ = 64   | · 2</sub>
+
+▸ Mindkét oldalt megszorozzuk 2-vel: a kétszerese 128, ami 2 a hetediken. Ennek a kettes alapú logaritmusa 7.
+<sub>🖥️ képernyőn: 2a = 128 = 2⁷   | log2 | log2 (2a) = 7</sub>
 
 ▸ Második út, azonossággal: log 2 alapon 2a egyenlő log 2 alapon 2 plusz log 2 alapon a, vagyis 1 meg 6.
-<sub>🖥️ képernyőn: log2 (2a) = log2 2 + log2 a = 1 + 6</sub>
+<sub>🖥️ képernyőn: log2 (2a) = log2 2 + log2 a   | szorzat logaritmusa | = 1 + 6 = 7</sub>
 
 ▸ Az eredmény 7.
 <sub>🖥️ képernyőn: ✓ log2 (2a) = 7</sub>
@@ -295,16 +298,16 @@ Ez a második részes feladatok kulcsa. Bankba teszel pénzt évi 5 százalékos
 <sub>🖥️ képernyőn: Feladat ★★: Bankba teszel pénzt évi 5% kamatra. Hány év alatt duplázódik meg a pénzed?</sub>
 
 ▸ Egy év alatt a pénz 1,05-szörösére nő, n év alatt 1,05 az n-ediken-szeresére. Azt keressük, mikor lesz ez 2.
-<sub>🖥️ képernyőn: [ábra: 1,05 a kérdőjeladikon egyenlő 2] | 1,05n = 2</sub>
+<sub>🖥️ képernyőn: [ábra: 1,05 a kérdőjeladikon egyenlő 2] | 1,05ⁿ = 2   | mindkét oldal lg-ja</sub>
 
 ▸ Az ismeretlen a kitevőben van. Vegyük mindkét oldal tízes logaritmusát!
-<sub>🖥️ képernyőn: lg 1,05n = lg 2</sub>
+<sub>🖥️ képernyőn: lg 1,05ⁿ = lg 2   | hatvány logaritmusa</sub>
 
 ▸ A hatvány azonosság lehozza a kitevőt: n-szer lg 1,05 egyenlő lg 2.
-<sub>🖥️ képernyőn: n · lg 1,05 = lg 2</sub>
+<sub>🖥️ képernyőn: n · lg 1,05 = lg 2   | : lg 1,05</sub>
 
-▸ Osztunk lg 1,05-tel: n egyenlő lg 2 per lg 1,05, ez kb. 14,21.
-<sub>🖥️ képernyőn: n = (lg 2)/(lg 1,05) ≈ 14,21</sub>
+▸ Mindkét oldalt elosztjuk lg 1,05-tel: n egyenlő lg 2 per lg 1,05, ez kb. 14,21.
+<sub>🖥️ képernyőn: n = (lg 2)/(lg 1,05) | n ≈ 14,21</sub>
 
 ▸ Ugyanezt definícióval is felírhatod: n egyenlő log 1,05 alapon 2. Az érettségin mindkét felírás jó.
 <sub>🖥️ képernyőn: Ugyanaz: n = log1,05 2</sub>

@@ -163,7 +163,7 @@ Az első készletben két húszas és két tízes egyforma: 720 osztva 4-gyel, a
 Öt szabályos dobókockával dobunk. Sor az, ha öt különböző, egymást követő szám jön ki. Mennyi a valószínűsége, hogy az első dobás Sor lesz?
 <sub>🖥️ képernyőn: 5. feladat ★★ (2024. május · 3. a), 5 pont): A kockapóker játékot öt szabályos dobókockával játsszák. A Sor számkombináció esetén az öt kockán öt különböző, egymást követő szám szerepel. Számítsa ki annak a valószínűségét, hogy egy játékos első dobása Sor lesz!</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Segítség: hányféle Sor van, és hányféle sorrendben jöhet ki?
+▸ Segítség: hányféle Sor van, és hányféle sorrendben jöhet ki? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -188,7 +188,7 @@ Az első készletben két húszas és két tízes egyforma: 720 osztva 4-gyel, a
 Mely pozitív egész n számokra igaz, hogy n plusz 4 faktoriális per n faktoriális egyenlő 24-szer n plusz 1-szer n plusz 3?
 <sub>🖥️ képernyőn: 6. feladat ★★ (2024. május · 5. c), 5 pont): Határozza meg azokat az n pozitív egész számokat, amelyekre teljesül, hogy ((n + 4)!)/(n!) = 24(n + 1)(n + 3).</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Segítség: írd ki a felső faktoriális első négy tényezőjét!
+▸ Segítség: írd ki a felső faktoriális első négy tényezőjét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -222,7 +222,7 @@ A számláló első négy tényezője n plusz 4, n plusz 3, n plusz 2, n plusz 1
 Most egy gyakorló feladat, amelyben a tananyagvideó két ötlete találkozik. Hat fiú és három lány ül le egy kerek asztalhoz. Csak az számít, ki kinek a szomszédja. Hányféleképpen ülhetnek le, ha semelyik két lány nem ülhet egymás mellett?
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Hat fiú és három lány leül egy kerek asztal köré (csak az számít, kinek ki ül a jobb és a bal oldalán). Hányféleképpen ülhetnek le, ha semelyik két lány nem ülhet egymás mellett?</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Segítség: kerek asztal, aztán rések.
+▸ Segítség: kerek asztal, aztán rések. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -256,7 +256,7 @@ Előbb a fiúk ülnek le, rájuk nincs feltétel. Hat ember kerek asztalnál: 5 
 Alíz, Boglárka, Csenge és Dorka szekrénykulcsai összekeveredtek, és véletlenszerűen osztják el egymás közt őket. Mennyi a valószínűsége, hogy legalább két lány a saját kulcsát kapja vissza?
 <sub>🖥️ képernyőn: 8. feladat ★★★ (2024. október · 7. c), 7 pont): Alíz, Boglárka, Csenge és Dorka szekrénykulcsai összekeveredtek, és a négy lány véletlenszerűen osztja el egymás közt a négy kulcsot. Határozza meg annak a valószínűségét, hogy legalább két lány a saját kulcsát kapja vissza!</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Legalább kettő: kettő, három vagy négy. Biztos, hogy mindhárom lehetséges?
+▸ Legalább kettő: kettő, három vagy négy. Biztos, hogy mindhárom lehetséges? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 

@@ -77,7 +77,7 @@ module.exports = {
     { kicker: '5. feladat', title: 'Kockapóker: Sor', steps: [
       { say: 'Öt szabályos dobókockával dobunk. Sor az, ha öt különböző, egymást követő szám jön ki. Mennyi a valószínűsége, hogy az első dobás Sor lesz?',
         show: feladat(5, 2, '2024. május · 3. a)', 5, 'A kockapóker játékot <b>öt szabályos dobókockával</b> játsszák. A <b>Sor</b> számkombináció esetén az öt kockán <b>öt különböző, egymást követő</b> szám szerepel. Számítsa ki annak a valószínűségét, hogy egy játékos első dobása Sor lesz!') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Segítség: hányféle Sor van, és hányféle sorrendben jöhet ki?'),
+      SZUNET('Segítség: hányféle Sor van, és hányféle sorrendben jöhet ki? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
       { say: 'Az összes eset: öt kocka, mindegyik 6-féle, 6 az ötödiken, vagyis 7776.', show: sor('blue', '1', 'összes eset:   6<sup>5</sup> = 7776') },
       { say: 'Sor kétféle van: 1, 2, 3, 4, 5, vagy 2, 3, 4, 5, 6. És mindkettő 5 faktoriális, vagyis 120 sorrendben jöhet ki, hiszen a kockák különbözők.', show: sor('green', '2', 'Sor:   12345 vagy 23456,   mindkettő   5! = 120   sorrendben   ⟶   240') },
       { say: 'A valószínűség 240 per 7776, vagyis 5 per 162, körülbelül 0,031.', show: valasz(`${tort('240', '7776')} = ${tort('5', '162')} ≈ <b>0,031</b>`) },
@@ -87,7 +87,7 @@ module.exports = {
     { kicker: '6. feladat', title: 'Faktoriálisos egyenlet', steps: [
       { say: 'Mely pozitív egész n számokra igaz, hogy n plusz 4 faktoriális per n faktoriális egyenlő 24-szer n plusz 1-szer n plusz 3?',
         show: feladat(6, 2, '2024. május · 5. c)', 5, `Határozza meg azokat az n pozitív egész számokat, amelyekre teljesül, hogy <span style="white-space:nowrap">${tort('(n + 4)!', 'n!')} = 24(n + 1)(n + 3).</span>`) },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Segítség: írd ki a felső faktoriális első négy tényezőjét!'),
+      SZUNET('Segítség: írd ki a felső faktoriális első négy tényezőjét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
     ] },
     // 9
     { kicker: '6. feladat', title: '6. megoldás: egyszerűsíts!', steps: [
@@ -101,7 +101,7 @@ module.exports = {
     { kicker: '7. feladat', title: 'Kerek asztal, lányok külön', steps: [
       { say: 'Most egy gyakorló feladat, amelyben a tananyagvideó két ötlete találkozik. Hat fiú és három lány ül le egy kerek asztalhoz. Csak az számít, ki kinek a szomszédja. Hányféleképpen ülhetnek le, ha semelyik két lány nem ülhet egymás mellett?',
         show: feladat(7, 3, GY, null, '<b>Hat fiú és három lány</b> leül egy kerek asztal köré (csak az számít, kinek ki ül a jobb és a bal oldalán). Hányféleképpen ülhetnek le, ha <b>semelyik két lány</b> nem ülhet egymás mellett?') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Segítség: kerek asztal, aztán rések.'),
+      SZUNET('Segítség: kerek asztal, aztán rések. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
     ] },
     // 11
     { kicker: '7. feladat', title: '7. megoldás: előbb a fiúk', steps: [
@@ -116,7 +116,7 @@ module.exports = {
     { kicker: '8. feladat', title: 'Összekevert kulcsok', steps: [
       { say: 'Alíz, Boglárka, Csenge és Dorka szekrénykulcsai összekeveredtek, és véletlenszerűen osztják el egymás közt őket. Mennyi a valószínűsége, hogy legalább két lány a saját kulcsát kapja vissza?',
         show: feladat(8, 3, '2024. október · 7. c)', 7, 'Alíz, Boglárka, Csenge és Dorka szekrénykulcsai összekeveredtek, és a négy lány véletlenszerűen osztja el egymás közt a négy kulcsot. Határozza meg annak a valószínűségét, hogy <b>legalább két lány</b> a <b>saját kulcsát</b> kapja vissza!') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Legalább kettő: kettő, három vagy négy. Biztos, hogy mindhárom lehetséges?'),
+      SZUNET('Legalább kettő: kettő, három vagy négy. Biztos, hogy mindhárom lehetséges? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
     ] },
     // 13
     { kicker: '8. feladat', title: '8. megoldás: három eset, de…', steps: [

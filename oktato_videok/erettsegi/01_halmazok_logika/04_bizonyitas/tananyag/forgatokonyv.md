@@ -231,7 +231,7 @@ Most bebizonyítom neked, hogy 2 egyenlő 1. Figyelj, és keresd a hibát! Legye
 ▸ Mivel a egyenlő b, ez azt jelenti, hogy 2b egyenlő b, tehát 2 egyenlő 1. Na, hol a hiba?
 <sub>🖥️ képernyőn: 2b = b   ⟹   2 = 1   ???</sub>
 
-▸ Állítsd meg a videót, és keresd meg a hibás lépést!
+▸ Keresd meg a hibás lépést! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 

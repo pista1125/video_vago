@@ -284,7 +284,7 @@ module.exports = {
     ] },
     // 15
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Az a) részben egy trapéz alapjai 15 és 6 centi, a területe 98 négyzetcenti. Mekkora a négy háromszög, amelyre az átlók bontják? A b) részben bizonyítsd be, hogy a derékszögű háromszögben 1 per m négyzet egyenlő 1 per a négyzet plusz 1 per b négyzet! Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az a) részben egy trapéz alapjai 15 és 6 centi, a területe 98 négyzetcenti. Mekkora a négy háromszög, amelyre az átlók bontják? A b) részben bizonyítsd be, hogy a derékszögű háromszögben 1 per m négyzet egyenlő 1 per a négyzet plusz 1 per b négyzet! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 3, html: `a)  Egy trapéz alapjai 15 cm és 6 cm, területe 98 cm². Mekkora a négy háromszög területe, amelyekre az átlók bontják?\nb)  Bizonyítsd be: ha a derékszögű háromszög befogói a és b, az átfogóhoz tartozó magassága m, akkor ${tort(1, N('m'))} = ${tort(1, N('a'))} + ${tort(1, N('b'))}.` }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a) részben a lambda 5 a 2-höz, a két alapon lévő háromszög területe 25 rész és 4 rész. Az oldalsóak a mértani közép: 25-ször 4 gyöke, 10-10 rész.',
         show: sor('blue', 'a', `λ = ${tort(15, 6)} = ${tort(5, 2)}:   területek 25, 4, 10, 10 rész   (√(25 · 4) = 10)`) },

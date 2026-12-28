@@ -54,7 +54,7 @@ Szia! István vagyok. Az előző videóban megismerted a szögpárokat és a nev
 
 🎙️ Hangfájl: **02**
 
-Az első feladat: két metsző egyenes által bezárt négy szög közül kettőnek az összege 250 fok. Mekkora a négy szög, és mekkora a két egyenes hajlásszöge? Állítsd meg a videót, és próbáld meg!
+Az első feladat: két metsző egyenes által bezárt négy szög közül kettőnek az összege 250 fok. Mekkora a négy szög, és mekkora a két egyenes hajlásszöge? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (Gyakorló feladat): Két metsző egyenes által bezárt (konvex) szögek közül kettőnek az összege 250°.
 Mekkora a négy szög? Mekkora a két egyenes hajlásszöge? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -86,7 +86,7 @@ Az ábrán a két csúcsszög egyenlő, és együtt 250 fok. Mindkettő 125 fok.
 
 🎙️ Hangfájl: **04**
 
-A második feladat. Az a) részben: hány fokot fordul el a nagymutató 1 óra 10 perc alatt? A b) részben: mekkora szöget zár be a két mutató 8 óra 30 perckor? Állítsd meg a videót, és próbáld meg!
+A második feladat. Az a) részben: hány fokot fordul el a nagymutató 1 óra 10 perc alatt? A b) részben: mekkora szöget zár be a két mutató 8 óra 30 perckor? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (Gyakorló feladat): a)  Hány fokot fordul el az óra nagymutatója 1 óra 10 perc alatt?
 b)  Mekkora (konvex) szöget zár be az óra két mutatója 8 óra 30 perckor? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -121,7 +121,7 @@ Az a) részben: 1 óra 10 perc az 70 perc. 70-szer 6, az 420 fok. Ez több, mint
 
 🎙️ Hangfájl: **06**
 
-A harmadik feladat. Az e és az f párhuzamos, köztük van a P pont. Az AP szakasz az e egyenessel 35 fokos, a BP szakasz az f egyenessel 50 fokos szöget zár be, ahogy az ábrán látod. Mekkora az APB szög? Állítsd meg a videót, és próbáld meg!
+A harmadik feladat. Az e és az f párhuzamos, köztük van a P pont. Az AP szakasz az e egyenessel 35 fokos, a BP szakasz az f egyenessel 50 fokos szöget zár be, ahogy az ábrán látod. Mekkora az APB szög? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: két párhuzamos egyenes, köztük a P pont, a 35 és az 50 fokos szög] | 3. feladat ★★ (Gyakorló feladat): Az e ∥ f egyenesek között van a P pont, A ∈ e, B ∈ f. Az AP szakasz az e-vel 35°-os, a BP szakasz az f-fel 50°-os szöget zár be (lásd az ábrát).
 Mekkora az APB∠? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -156,7 +156,7 @@ Itt a keresett szög P-nél. Húzzuk meg a g segédegyenest szaggatottan: g pár
 
 🎙️ Hangfájl: **08**
 
-A negyedik feladat. Az e és az f párhuzamos. Az e egyenesen van az A és a B pont, az f-en a C pont. A háromszög A-nál lévő szöge 52, B-nél lévő szöge 67 fok. A párhuzamos egyenesek szögeivel határozd meg a C-nél lévő szöget és a C-nél lévő külső szöget! Állítsd meg a videót, és próbáld meg!
+A negyedik feladat. Az e és az f párhuzamos. Az e egyenesen van az A és a B pont, az f-en a C pont. A háromszög A-nál lévő szöge 52, B-nél lévő szöge 67 fok. A párhuzamos egyenesek szögeivel határozd meg a C-nél lévő szöget és a C-nél lévő külső szöget! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: két párhuzamos egyenes, az alsón A és B, a felsőn C] | 4. feladat ★★ (Gyakorló feladat): Az e ∥ f egyenesek közül e-n van A és B, f-en van C. A CAB∠ = 52°, a CBA∠ = 67°.
 Határozd meg a párhuzamos egyenesek szögei segítségével az ACB∠-et és a C csúcsnál lévő külső szöget! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -191,7 +191,7 @@ Az AC egyenes szeli az e és az f párhuzamost. A C-nél, A felé eső szög és
 
 🎙️ Hangfájl: **10**
 
-Az ötödik feladat. Két konvex szög szárai páronként merőlegesek. Az egyik hegyesszög, a másik tompaszög, és a tompaszög 36 fokkal kisebb a hegyesszög háromszorosánál. Mekkorák a szögek? Állítsd meg a videót, és próbáld meg!
+Az ötödik feladat. Két konvex szög szárai páronként merőlegesek. Az egyik hegyesszög, a másik tompaszög, és a tompaszög 36 fokkal kisebb a hegyesszög háromszorosánál. Mekkorák a szögek? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Két konvex szög szárai páronként merőlegesek. Az egyik szög hegyesszög, a másik tompaszög, és a tompaszög 36°-kal kisebb a hegyesszög háromszorosánál.
 Mekkorák a szögek? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -226,7 +226,7 @@ Miért 180 az összegük? Rajzold le! Az alfa szárai és a gamma szárai egy n�
 
 🎙️ Hangfájl: **12**
 
-A hatodik feladat. Az e és az f párhuzamos egyenesek távolsága 10 centi. Hol vannak azok a pontok, amelyek a) e-től 3 és f-től 7 centire vannak; b) e-től 2 és f-től 5 centire vannak; c) e-től 2 és f-től 12 centire vannak? Állítsd meg a videót, és próbáld meg!
+A hatodik feladat. Az e és az f párhuzamos egyenesek távolsága 10 centi. Hol vannak azok a pontok, amelyek a) e-től 3 és f-től 7 centire vannak; b) e-től 2 és f-től 5 centire vannak; c) e-től 2 és f-től 12 centire vannak? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (Gyakorló feladat): Az e és f párhuzamos egyenesek távolsága 10 cm. Add meg azoknak a pontoknak a halmazát, amelyek
 a)  e-től 3 cm-re és f-től 7 cm-re;     b)  e-től 2 cm-re és f-től 5 cm-re;     c)  e-től 2 cm-re és f-től 12 cm-re vannak! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -261,7 +261,7 @@ Az a) részben az e-től 3 centire két egyenes van: egy a sávban, és egy az e
 
 🎙️ Hangfájl: **14**
 
-A hetedik feladat. Két falu, A és B, egymástól 8 kilométerre van. Kutat olyan helyre ásnak, amely mindkét falutól 5 kilométerre van. Hány ilyen hely van? Milyen messze vannak ezek az AB egyenestől, és egymástól? Állítsd meg a videót, és próbáld meg!
+A hetedik feladat. Két falu, A és B, egymástól 8 kilométerre van. Kutat olyan helyre ásnak, amely mindkét falutól 5 kilométerre van. Hány ilyen hely van? Milyen messze vannak ezek az AB egyenestől, és egymástól? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (Gyakorló feladat): Két falu, A és B távolsága 8 km. Kutat olyan helyre ásnak, amely mindkét falutól 5 km-re van.
 a)  Hány ilyen hely van?     b)  Milyen messze vannak ezek a helyek az AB egyenestől, illetve egymástól? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -314,7 +314,7 @@ A-tól 5 kilométerre egy kör, B-től 5 kilométerre egy másik kör. A két k�
 
 🎙️ Hangfájl: **17**
 
-Az utolsó, nehezebb feladat. Két párhuzamos öntözőcsatorna, e és f, 100 méterre van egymástól. Egy egyenes út az e csatornával 62 fokos szöget zár be. Az a) részben: mekkora szöget zár be az út az f csatornával? A b) részben az e partján van egy A vízmérce. Egy mérőállomást úgy helyeznek el, hogy mindkét csatornától egyenlő messze, és A-tól 130 méterre legyen. Hány helye lehet, és milyen messze vannak ezek egymástól? Állítsd meg a videót, és próbáld meg!
+Az utolsó, nehezebb feladat. Két párhuzamos öntözőcsatorna, e és f, 100 méterre van egymástól. Egy egyenes út az e csatornával 62 fokos szöget zár be. Az a) részben: mekkora szöget zár be az út az f csatornával? A b) részben az e partján van egy A vízmérce. Egy mérőállomást úgy helyeznek el, hogy mindkét csatornától egyenlő messze, és A-tól 130 méterre legyen. Hány helye lehet, és milyen messze vannak ezek egymástól? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Két párhuzamos csatorna (e és f) távolsága 100 m. Egy egyenes út (m) az e-vel 62°-os szöget zár be.
 a)  Mekkora hegyes- és tompaszöget zár be az út az f csatornával? Indokold!
 b)  Az e partján áll az A vízmérce. A P mérőállomás mindkét csatornától egyenlő távolságra, A-tól 130 m-re lesz. Írd le a két feltétel ponthalmazát! Hány helye lehet az állomásnak? Milyen messze vannak ezek egymástól? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -395,4 +395,4 @@ Mekkora a szög? Mekkora a pótszöge?</sub>
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 13 perc.*

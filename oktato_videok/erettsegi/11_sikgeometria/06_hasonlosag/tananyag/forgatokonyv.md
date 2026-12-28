@@ -216,7 +216,7 @@ Egy trapéz alapjai 15 és 10 centi, a magassága 10 centi. Az átlók az M pont
 
 🎙️ Hangfájl: **10**
 
-Most te jössz! Az a) részben az ABC háromszögben DE párhuzamos BC-vel, AD 6, DB 3, BC 12 centi. Mekkora DE? A b) részben egy 2 méteres karó árnyéka 1,5 méter, ugyanekkor egy fa árnyéka 9 méter. Milyen magas a fa? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az a) részben az ABC háromszögben DE párhuzamos BC-vel, AD 6, DB 3, BC 12 centi. Mekkora DE? A b) részben egy 2 méteres karó árnyéka 1,5 méter, ugyanekkor egy fa árnyéka 9 méter. Milyen magas a fa? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: a)  ABC háromszög, DE ∥ BC,  AD = 6 cm,  DB = 3 cm,  BC = 12 cm.   DE = ?
 b)  Egy 2 m-es karó árnyéka 1,5 m, egy fáé ugyanekkor 9 m.   Milyen magas a fa? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -344,7 +344,7 @@ Az egyik befogó 10 centi, a vetülete az átfogón 5 centi. Mekkora az átfogó
 
 🎙️ Hangfájl: **16**
 
-Most te jössz! Az a) részben egy derékszögű háromszög befogói 6 és 8 centisek. Mekkora az átfogó, a két vetület és az átfogóhoz tartozó magasság? A b) részben két hasonló sokszög kerületének aránya 3 a 4-hez, a kisebb területe 27 négyzetcenti. Mekkora a nagyobbé? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az a) részben egy derékszögű háromszög befogói 6 és 8 centisek. Mekkora az átfogó, a két vetület és az átfogóhoz tartozó magasság? A b) részben két hasonló sokszög kerületének aránya 3 a 4-hez, a kisebb területe 27 négyzetcenti. Mekkora a nagyobbé? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  Derékszögű háromszög, a = 6 cm,  b = 8 cm.   c = ?   p = ?   q = ?   m = ?
 b)  Két hasonló sokszög: K₁ : K₂ = 3 : 4,  T₁ = 27 cm².   T₂ = ? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

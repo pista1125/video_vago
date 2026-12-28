@@ -54,7 +54,7 @@ Szia! István vagyok. Ma hét emelt szintű érettségi feladatot oldunk meg a t
 
 🎙️ Hangfájl: **02**
 
-Az első 2024 májusából való, 4 pontért. Az A, B, C, D négyzet A, C átlóját a P és a Q pont három szakaszra bontja: A, P, P, Q és Q, C aránya 4, 5, 3. F az A, B oldal felezőpontja. Az A, F, Q háromszög területe hányadrésze a négyzet területének? Állítsd meg a videót, és próbáld meg!
+Az első 2024 májusából való, 4 pontért. Az A, B, C, D négyzet A, C átlóját a P és a Q pont három szakaszra bontja: A, P, P, Q és Q, C aránya 4, 5, 3. F az A, B oldal felezőpontja. Az A, F, Q háromszög területe hányadrésze a négyzet területének? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2024. május · emelt, I. rész, 4. a), 4 pont): Az ABCD négyzet AC átlóját a P és a Q pont három szakaszra bontja, mégpedig úgy, hogy AP : PQ : QC = 4 : 5 : 3 teljesül. Jelölje F a négyzet AB oldalának felezőpontját.
 a) Határozza meg, hogy az AFQ háromszög területe hányadrésze az ABCD négyzet területének! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -92,7 +92,7 @@ Az átló felezi a négyzetet, tehát az A, B, C háromszög a négyzet fele.
 
 🎙️ Hangfájl: **04**
 
-A második 2023 májusából, 5 pontért. Egy felül nyitott dobozt három téglalap és két derékszögű trapéz határol. Az alja 8-szor 6 centis, két szemközti lapja 6-szor 5, illetve 6-szor 2 centis téglalap. A kiterített hálóját egy 15-ször 16 centis téglalapból vágjuk ki. Hány százalék hulladék keletkezik? Állítsd meg a videót, és próbáld meg!
+A második 2023 májusából, 5 pontért. Egy felül nyitott dobozt három téglalap és két derékszögű trapéz határol. Az alja 8-szor 6 centis, két szemközti lapja 6-szor 5, illetve 6-szor 2 centis téglalap. A kiterített hálóját egy 15-ször 16 centis téglalapból vágjuk ki. Hány százalék hulladék keletkezik? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2023. május · emelt, II. rész, 6. b), 5 pont): Egy felül nyitott dobozt három téglalap és két derékszögű trapéz határol. A vízszintes síkra illeszkedő lapja 8 cm × 6 cm méretű, két egymással szemközti függőleges síkú lapja pedig 6 cm × 5 cm, illetve 6 cm × 2 cm méretű téglalap. A test kiterített hálóját egy 15 cm × 16 cm-es téglalapból vágjuk ki (ennek oldalai párhuzamosak a test 8 cm × 6 cm-es alaplapjának oldalaival).
 b) Hány százalék hulladék keletkezik? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -130,7 +130,7 @@ A teljes téglalap 15-ször 16, az 240 négyzetcenti.
 
 🎙️ Hangfájl: **06**
 
-A harmadik 2024 októberéből, 5 pontért. Azokat a háromszögeket nézzük, amelyek oldalaira centiméterben b egyenlő a plusz 4, és c egyenlő a plusz 8. Egy ilyen háromszög leghosszabb oldala 24 centi. Mekkora a területe? Állítsd meg a videót, és próbáld meg!
+A harmadik 2024 októberéből, 5 pontért. Azokat a háromszögeket nézzük, amelyek oldalaira centiméterben b egyenlő a plusz 4, és c egyenlő a plusz 8. Egy ilyen háromszög leghosszabb oldala 24 centi. Mekkora a területe? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (2024. október · emelt, I. rész, 4. b), 5 pont): Tekintsük azokat a háromszögeket, amelyeknek a, b és c oldalaira teljesül, hogy (centiméterben mérve) b = a + 4 és c = a + 8.
 b) Adott egy ilyen tulajdonságú háromszög, melynek leghosszabb oldala 24 cm hosszú. Határozza meg a háromszög területét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -168,7 +168,7 @@ a plusz 8 egyenlő 24, tehát a egyenlő 16, b egyenlő 20.
 
 🎙️ Hangfájl: **08**
 
-A negyedik 2023 októberéből, 8 pontért. Az A, B, C, D, E konvex ötszögben A, B és A, E 20 centi, és B, C, C, D és D, E egyenlő. A B, C, D, E négyszög húrtrapéz, a B-nél fekvő belső szöge 40 fokos. Az A csúcs és az E, B átló távolsága 10 centi. Mekkora az ötszög területe? Állítsd meg a videót, és próbáld meg!
+A negyedik 2023 októberéből, 8 pontért. Az A, B, C, D, E konvex ötszögben A, B és A, E 20 centi, és B, C, C, D és D, E egyenlő. A B, C, D, E négyszög húrtrapéz, a B-nél fekvő belső szöge 40 fokos. Az A csúcs és az E, B átló távolsága 10 centi. Mekkora az ötszög területe? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2023. október · emelt, II. rész, 5. b), 8 pont): Az ABCDE konvex ötszögben AB = AE = 20 cm és BC = CD = DE. A BCDE négyszög egy húrtrapéz, amelynek a B-nél fekvő belső szöge 40°-os. Az A csúcs és az EB átló távolsága 10 cm.
 b) Mekkora az ötszög területe? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -245,7 +245,7 @@ A trapéz három egyenlő oldala legyen x. Húzd be a két magasságot! A levág
 
 🎙️ Hangfájl: **12**
 
-Az ötödik 2022 májusából, 8 pontért. Egy kert 15 méter hosszú, 10 méter széles téglalap, az egyik átlója mentén ketté van osztva: az egyik fele füves, a másik virágágyás. A füves rész derékszögű csúcsában egy öntöző 10 méter sugarú negyedkört locsol a kertben. Mekkora az a füves terület, amelyet nem ér el az öntöző? Állítsd meg a videót, és próbáld meg!
+Az ötödik 2022 májusából, 8 pontért. Egy kert 15 méter hosszú, 10 méter széles téglalap, az egyik átlója mentén ketté van osztva: az egyik fele füves, a másik virágágyás. A füves rész derékszögű csúcsában egy öntöző 10 méter sugarú negyedkört locsol a kertben. Mekkora az a füves terület, amelyet nem ér el az öntöző? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★★ (2022. május · emelt, I. rész, 3. b), 8 pont): A társasház kertje egy 15 méter hosszú, 10 méter széles téglalap alakú földterület, amely az egyik átlója mentén ketté van osztva: az egyik fele füvesítve van, a másik felén virágágyás található. A füvesített rész derékszögű csúcsában van egy öntöző, amely egy 10 méter sugarú negyedkör alakú területet locsol a kertben.
 b) Mekkora az a füvesített terület, amelyet nem ér el az öntöző? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -301,7 +301,7 @@ A C, D, M háromszög alapja 15, a magassága 10-szer szinusz gamma, körülbel�
 
 🎙️ Hangfájl: **15**
 
-A hatodik 2024 októberéből, 8 pontért. Az O, A, B egyenlő szárú háromszög O, A és O, B szára 12 centi, az O-nál lévő szög 75 fok. Az O, A szakasz C pontját és az O, B szakasz D pontját egy O középpontú, 8 centi sugarú körív köti össze. Határozd meg a szürke tartomány területét és kerületét! A szürke tartomány az A, B szakasz és a körív között van. Állítsd meg a videót, és próbáld meg!
+A hatodik 2024 októberéből, 8 pontért. Az O, A, B egyenlő szárú háromszög O, A és O, B szára 12 centi, az O-nál lévő szög 75 fok. Az O, A szakasz C pontját és az O, B szakasz D pontját egy O középpontú, 8 centi sugarú körív köti össze. Határozd meg a szürke tartomány területét és kerületét! A szürke tartomány az A, B szakasz és a körív között van. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (2024. október · emelt, II. rész, 6. a), 8 pont): Az OAB egyenlőszárú háromszög OA és OB szárai 12 cm hosszúak, AOB szöge 75°. Az OA szakasz C pontját és az OB szakasz D pontját egy O középpontú, 8 cm sugarú körív köti össze.
 a) Határozza meg a szürkére színezett tartomány területét és kerületét! (A szürke tartományt az AB szakasz, a körív, valamint a CA és a DB szakasz határolja.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -357,7 +357,7 @@ Az A, B oldal hiányzik. Húzd be az O-ból a magasságot! Felezi a 75 fokos sz�
 
 🎙️ Hangfájl: **18**
 
-Az utolsó 2026 októberéből, 10 pontért. A Hősök tere központi részét egy téglalapnak és a téglalap egyik oldalához illesztett körszeletnek tekintjük. A körszelet egy 52 méter sugarú körből származik. A síkidom szélessége 96, a teljes hosszúsága 140 méter. Számítsd ki a területét! Állítsd meg a videót, és próbáld meg!
+Az utolsó 2026 októberéből, 10 pontért. A Hősök tere központi részét egy téglalapnak és a téglalap egyik oldalához illesztett körszeletnek tekintjük. A körszelet egy 52 méter sugarú körből származik. A síkidom szélessége 96, a teljes hosszúsága 140 méter. Számítsd ki a területét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (2026. október · emelt, II. rész, 5. a), 10 pont): A budapesti Hősök tere központi részét tekinthetjük egy olyan síkidomnak, amely egy téglalapból és a téglalap egyik oldalához illesztett körszeletből áll. A körszelet egy 52 méter sugarú körből származik. A síkidom szélessége 96 méter, teljes hosszúsága 140 méter.
 a) Számítsa ki a síkidom területét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -449,4 +449,4 @@ a) Mekkora a területe?   b) Mekkora a beírt körének sugara?   c) Mekkora a k
 
 ---
 
-*Becsült hossz: kb. 14 perc.*
+*Becsült hossz: kb. 15 perc.*

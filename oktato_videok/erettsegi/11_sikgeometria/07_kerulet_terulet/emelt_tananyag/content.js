@@ -302,7 +302,7 @@ module.exports = {
     ] },
     // 16
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Az a) részben egy háromszög oldalai 10, 17 és 21 centisek. Mekkora a területe, a beírt és a köré írt körének sugara? A b) részben egy trapéz átlói négy háromszögre bontják a trapézt. Az alapokon fekvő kettő területe 36 és 16. Mekkora a trapéz? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az a) részben egy háromszög oldalai 10, 17 és 21 centisek. Mekkora a területe, a beírt és a köré írt körének sugara? A b) részben egy trapéz átlói négy háromszögre bontják a trapézt. Az alapokon fekvő kettő területe 36 és 16. Mekkora a trapéz? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: `a)  Háromszög: 10 cm, 17 cm, 21 cm.   T = ?   r = ?   R = ?\nb)  Trapéz átlói: az alapokon fekvő háromszögek területe 36 ${CM2} és 16 ${CM2}.   T(trapéz) = ?` }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a) részben s egyenlő 24. A gyök alatt 24-szer 14-szer 7-szer 3, az 7056, a gyöke 84.', show: sor('blue', 'a', `s = 24:   T = √(24 · 14 · 7 · 3) = √7056 = <b>84 ${CM2}</b>`) },
       { say: 'A beírt kör sugara 84 per 24, az 3,5. A köré írté 10-szer 17-szer 21 per 4-szer 84, körülbelül 10,63 centi.', show: sor('blue', '→', `r = ${tort(84, 24)} = <b>3,5 cm</b>,   R = ${tort('10 · 17 · 21', '4 · 84')} = ${tort(3570, 336)} ≈ <b>10,63 cm</b>`) },

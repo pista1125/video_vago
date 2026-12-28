@@ -242,7 +242,7 @@ module.exports = {
     ] },
     // 15
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Az ABCDEFGH téglatestben az AB él 10, a BC él 5, a CG él 10 centiméter. a) Sorold fel a BC éllel kitérő éleket! b) Milyen hosszú az AG testátló? c) Mekkora szöget zár be az alaplappal? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az ABCDEFGH téglatestben az AB él 10, a BC él 5, a CG él 10 centiméter. a) Sorold fel a BC éllel kitérő éleket! b) Milyen hosszú az AG testátló? c) Mekkora szöget zár be az alaplappal? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [TR('m', F15, 'az ABCDEFGH téglatest: AB = 10, BC = 5, CG = 10', 440), { t: 'feladat', n: 0, szint: 2, html: 'AB = 10 cm, BC = 5 cm, CG = 10 cm.\na) Mely élek kitérők a BC éllel?\nb) Milyen hosszú az AG testátló?\nc) Mekkora szöget zár be az AG az alaplappal?' }, telj(SZUNET().show)], pause: 5 },
     ] },
     // 16

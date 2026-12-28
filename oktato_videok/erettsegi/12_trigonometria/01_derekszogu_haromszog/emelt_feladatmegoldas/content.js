@@ -10,7 +10,7 @@ const D = require('../abrak121');
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
 const AB = D.AB;
-const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5, show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
+const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5, show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const GY = 'Gyakorló feladat';
 const FABC = D.harom({ b: 7, a: 4.6, alfa: 'α', also: 'b', jobb: 'a', atfogo: 'c', c: { also: 'zold', jobb: 'kek', atfogo: 'piros' }, sz: 560, pad: 64, hmax: 340 });

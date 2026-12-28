@@ -54,7 +54,7 @@ Szia! István vagyok. Az előző videóban láttad, mi történik, ha egymás ut
 
 🎙️ Hangfájl: **02**
 
-Az első feladatban a P 1; 2 pontot kétszer tükrözzük. a) Előbb az x egyenlő 3, majd az x egyenlő mínusz 1 egyenesre. b) Előbb az y egyenlő mínusz 1, majd az x egyenlő 3 egyenesre. Add meg mindkét végső képet, és azt az egyetlen transzformációt, amely helyettesíti a kettőt! c) Az x egyenlő 3 után melyik függőleges egyenesre tükrözzünk, hogy a P a 11; 2 pontba kerüljön? Állítsd meg a videót, és próbáld meg!
+Az első feladatban a P 1; 2 pontot kétszer tükrözzük. a) Előbb az x egyenlő 3, majd az x egyenlő mínusz 1 egyenesre. b) Előbb az y egyenlő mínusz 1, majd az x egyenlő 3 egyenesre. Add meg mindkét végső képet, és azt az egyetlen transzformációt, amely helyettesíti a kettőt! c) Az x egyenlő 3 után melyik függőleges egyenesre tükrözzünk, hogy a P a 11; 2 pontba kerüljön? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (Gyakorló feladat): A P(1; 2) pontot két egyenesre tükrözzük egymás után. Add meg a végső képet és a helyettesítő transzformációt!
 a) előbb x = 3, majd x = −1;      b) előbb y = −1, majd x = 3.
 c) Az x = 3 után melyik függőleges egyenesre tükrözzünk, hogy P képe (11; 2) legyen? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -90,7 +90,7 @@ Az a) rész: az x egyenlő 3-ra tükrözve 5; 2, majd az x egyenlő mínusz 1-re
 
 🎙️ Hangfájl: **04**
 
-A második feladat. A 6 centi oldalú ABC szabályos háromszög AB, BC és CA oldalán rendre az F, a D és az E pontra AF, BD és CE is 2 centi. a) Bizonyítsd be, hogy a DEF háromszög szabályos! b) Mekkora a DEF háromszög oldala? c) Hányad része a területe az ABC háromszög területének? Állítsd meg a videót, és próbáld meg!
+A második feladat. A 6 centi oldalú ABC szabályos háromszög AB, BC és CA oldalán rendre az F, a D és az E pontra AF, BD és CE is 2 centi. a) Bizonyítsd be, hogy a DEF háromszög szabályos! b) Mekkora a DEF háromszög oldala? c) Hányad része a területe az ABC háromszög területének? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★ (Gyakorló feladat): Az ABC szabályos háromszög oldala 6 cm. Az AB, BC, CA oldalon rendre az F, D, E pontra AF = BD = CE = 2 cm.
 a) Bizonyítsd be, hogy a DEF háromszög szabályos!
 b) Mekkora a DEF háromszög oldala? (Két tizedesjegyre is add meg!)
@@ -127,7 +127,7 @@ A sarokháromszögek: AFE, BDF és CED. Mindegyikben van egy 2 centis oldal, egy
 
 🎙️ Hangfájl: **06**
 
-A harmadik feladat. Egy folyó két partja párhuzamos egyenes, a folyó 1 kilométer széles. Az A város 4 kilométerre van az egyik parttól, a B város a túloldalon 3 kilométerre a másik parttól. A partok irányában mérve 24 kilométerre vannak egymástól. A hídnak merőlegesnek kell lennie a partokra. Hol épüljön, hogy az A-ból B-be vezető út a legrövidebb legyen, és mennyi ez az út? Állítsd meg a videót, és próbáld meg!
+A harmadik feladat. Egy folyó két partja párhuzamos egyenes, a folyó 1 kilométer széles. Az A város 4 kilométerre van az egyik parttól, a B város a túloldalon 3 kilométerre a másik parttól. A partok irányában mérve 24 kilométerre vannak egymástól. A hídnak merőlegesnek kell lennie a partokra. Hol épüljön, hogy az A-ból B-be vezető út a legrövidebb legyen, és mennyi ez az út? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (Gyakorló feladat): Egy folyó két partja párhuzamos, a folyó 1 km széles. Az A város 4 km-re van az egyik parttól, a B város a túloldalon 3 km-re a másik parttól. A partok irányában mérve A és B távolsága 24 km. A híd merőleges a partokra.
 a) Milyen hosszú a legrövidebb út A-ból B-be a hídon át?
 b) A partok irányában mérve hány km-re legyen a híd az A várostól? (Egy tizedesjegyre kerekíts!) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -184,7 +184,7 @@ Told el az A pontot 1 kilométerrel a folyó felé, merőlegesen! Így kapod az 
 
 🎙️ Hangfájl: **09**
 
-A negyedik feladat. Egy háromszögnek csak az oldalfelező pontjait ismerjük: az AB oldalé K 2; 1, a BC oldalé L 5; 2, a CA oldalé M 3; 4. Határozd meg a háromszög csúcsait középpontos tükrözések segítségével! Állítsd meg a videót, és próbáld meg!
+A negyedik feladat. Egy háromszögnek csak az oldalfelező pontjait ismerjük: az AB oldalé K 2; 1, a BC oldalé L 5; 2, a CA oldalé M 3; 4. Határozd meg a háromszög csúcsait középpontos tükrözések segítségével! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Az ABC háromszög oldalfelező pontjai: K(2; 1) az AB, L(5; 2) a BC, M(3; 4) a CA oldalon.
 Határozd meg a háromszög csúcsainak koordinátáit! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -219,7 +219,7 @@ Legyen A az x; y. K-ra tükrözve: 4 mínusz x; 2 mínusz y. Ez a B.
 
 🎙️ Hangfájl: **11**
 
-Az ötödik feladat. Egy 30 fokos szög csúcsa O, a szög belsejében lévő P pontra OP 10 centi. Az egyik száron az X, a másikon az Y pontot úgy választjuk, hogy a PXY háromszög kerülete a lehető legkisebb legyen. Mekkora ez a legkisebb kerület? Állítsd meg a videót, és próbáld meg!
+Az ötödik feladat. Egy 30 fokos szög csúcsa O, a szög belsejében lévő P pontra OP 10 centi. Az egyik száron az X, a másikon az Y pontot úgy választjuk, hogy a PXY háromszög kerülete a lehető legkisebb legyen. Mekkora ez a legkisebb kerület? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★★ (Gyakorló feladat): Egy 30°-os szög csúcsa O. A szög belsejében lévő P pontra OP = 10 cm. Az egyik szárról az X, a másikról az Y pontot választjuk.
 Mekkora a PXY háromszög legkisebb lehetséges kerülete? Válaszodat indokold! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -254,7 +254,7 @@ Vegyünk fel egy tetszőleges X-et és Y-t. Tükrözzük P-t az X szárára: P 1
 
 🎙️ Hangfájl: **13**
 
-A hatodik feladat egy klasszikus. Az ABCD négyzet BC oldalán az E, a CD oldalán az F pontra az EAF szög 45 fok. a) Bizonyítsd be, hogy BE meg DF egyenlő EF! b) A négyzet oldala 6 centi, BE 2 centi. Milyen hosszú a DF és az EF szakasz? Állítsd meg a videót, és próbáld meg!
+A hatodik feladat egy klasszikus. Az ABCD négyzet BC oldalán az E, a CD oldalán az F pontra az EAF szög 45 fok. a) Bizonyítsd be, hogy BE meg DF egyenlő EF! b) A négyzet oldala 6 centi, BE 2 centi. Milyen hosszú a DF és az EF szakasz? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): Az ABCD négyzet BC oldalán az E, CD oldalán az F pontot úgy vettük fel, hogy ∠EAF = 45°.
 a) Bizonyítsd be, hogy BE + DF = EF!
 b) A négyzet oldala 6 cm, BE = 2 cm. Milyen hosszú a DF és az EF szakasz? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -311,7 +311,7 @@ A b) részben legyen DF egyenlő x. Az a) rész miatt EF egyenlő 2 meg x.
 
 🎙️ Hangfájl: **16**
 
-A hetedik, a legnehezebb. Az ABC szabályos háromszög belsejében lévő P pontra PA egyenlő 3, PB egyenlő 4, PC egyenlő 5 centi. a) Bizonyítsd be, hogy az APB szög 150 fok! b) Mekkora a háromszög oldala? Állítsd meg a videót, és próbáld meg!
+A hetedik, a legnehezebb. Az ABC szabályos háromszög belsejében lévő P pontra PA egyenlő 3, PB egyenlő 4, PC egyenlő 5 centi. a) Bizonyítsd be, hogy az APB szög 150 fok! b) Mekkora a háromszög oldala? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Az ABC szabályos háromszög belsejében lévő P pontra PA = 3 cm, PB = 4 cm és PC = 5 cm.
 a) Bizonyítsd be, hogy ∠APB = 150°!
 b) Mekkora a háromszög oldala? (Két tizedesjegyre kerekíts!) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -395,4 +395,4 @@ Bizonyítsd be, hogy CD = BE!</sub>
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 13 perc.*

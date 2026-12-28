@@ -283,7 +283,7 @@ module.exports = {
     ] },
     // 11
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 1.', steps: [
-      { say: 'Most te jössz! Az a) részben az AB átmérőjű kör C pontjára a C, A, B szög 34 fok. Mekkora az A, B, C szög? A b) részben a kör sugara 8,5 centi, és A, C egyenlő 8 centi. Milyen hosszú a B, C húr, és mekkora a háromszög területe? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az a) részben az AB átmérőjű kör C pontjára a C, A, B szög 34 fok. Mekkora az A, B, C szög? A b) részben a kör sugara 8,5 centi, és A, C egyenlő 8 centi. Milyen hosszú a B, C húr, és mekkora a háromszög területe? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 1, html: 'Az AB átmérőjű kör C pontjára:\na)  ∠CAB = 34°.   ∠ABC = ?\nb)  r = 8,5 cm,  AC = 8 cm.   BC = ?   T(ABC) = ?' }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a) részben: Thalész miatt a C-nél derékszög van. A harmadik szög 180 mínusz 90 mínusz 34, az 56 fok.',
         show: sor('blue', 'a', '∠ACB = 90° (Thalész)   ⟶   ∠ABC = 180° − 90° − 34° = <b>56°</b>') },
@@ -346,7 +346,7 @@ module.exports = {
     ] },
     // 16
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 2.', steps: [
-      { say: 'Most te jössz! Az a) részben egy körgyűrű külső sugara 10, a belső 6 centi. Mekkora a területe? A b) részben egy 12 centi sugarú kör 60 fokos körcikkének mekkora az ívhossza, a területe és a kerülete? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az a) részben egy körgyűrű külső sugara 10, a belső 6 centi. Mekkora a területe? A b) részben egy 12 centi sugarú kör 60 fokos körcikkének mekkora az ívhossza, a területe és a kerülete? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  Körgyűrű: R = 10 cm,  r = 6 cm.   T = ?\nb)  Körcikk: r = 12 cm,  α = 60°.   i = ?   T = ?   K = ?' }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a) részben: pí szorozva 100 mínusz 36-tal, az 64 pí, körülbelül 201,06 négyzetcenti.',
         show: sor('blue', 'a', `T = π(${N(10)} − ${N(6)}) = 64π ≈ <b>201,06 ${CM2}</b>`) },

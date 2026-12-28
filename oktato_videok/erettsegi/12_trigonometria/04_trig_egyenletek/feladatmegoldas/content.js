@@ -11,7 +11,7 @@ const N = (x) => `${x}<sup>2</sup>`;
 const GR = (id, svg, leiras, w) => ({ ...A.abra(id, svg, leiras), bal: true, w: w || 760 });
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const GY = 'Gyakorló feladat';
-const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
+const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
   show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
 const FOK = [[90, '90°'], [180, '180°'], [270, '270°'], [360, '360°']].map(([v, s]) => [v * RAD, s]);
 
@@ -148,7 +148,7 @@ module.exports = {
     ] },
     // 14
     { kicker: '6. feladat', title: 'Képlet a grafikonról', steps: [
-      { say: 'A hatodik, gyakorló feladat. Az ábrán az f x egyenlő a-szor szinusz x plusz b függvény grafikonja látszik. A legnagyobb értéke 3, a legkisebb mínusz 1. Mennyi a és b, ha a pozitív? És hol vannak a zérushelyei? Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'A hatodik, gyakorló feladat. Az ábrán az f x egyenlő a-szor szinusz x plusz b függvény grafikonja látszik. A legnagyobb értéke 3, a legkisebb mínusz 1. Mennyi a és b, ha a pozitív? És hol vannak a zérushelyei? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj(feladat(6, 2, GY, null, 'Az ábrán az f(x) = a · sin x + b (a &gt; 0) grafikonja.   a) a = ?  b = ?   b) Zérushelyek?')), GR('g', F7, 'szinuszhullám 3-as maximummal és mínusz 1-es minimummal'), SZUNET().show] },
       { say: 'Az ötlet: keresd meg a hullám középvonalát! Félúton van a legkisebb és a legnagyobb érték között.', show: [cs('g', { mutat: ['k'] }), sor('amber', '💡', 'középvonal: b,\nmagasság fölötte: a')] },
     ] },

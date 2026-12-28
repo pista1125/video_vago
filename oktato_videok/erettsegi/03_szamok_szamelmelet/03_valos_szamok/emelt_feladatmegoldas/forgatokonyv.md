@@ -54,7 +54,7 @@ Szia! István vagyok. Ez a racionális és irracionális számok emelt szintű f
 
 🎙️ Hangfájl: **02**
 
-Írd fel két egész szám hányadosaként, tovább nem egyszerűsíthető alakban: 0,2, és utána a 45 ismétlődik! Állítsd meg a videót, és próbáld meg!
+Írd fel két egész szám hányadosaként, tovább nem egyszerűsíthető alakban: 0,2, és utána a 45 ismétlődik! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (Gyakorló feladat): Írja fel két egész szám hányadosaként, tovább nem egyszerűsíthető alakban:   0,245 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -76,7 +76,7 @@ Szia! István vagyok. Ez a racionális és irracionális számok emelt szintű f
 
 🎙️ Hangfájl: **03**
 
-Döntsd el a négy számról, hogy racionális vagy irracionális! Állítsd meg a videót, és próbáld meg!
+Döntsd el a négy számról, hogy racionális vagy irracionális! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (Gyakorló feladat): Döntse el, hogy az alábbi számok racionálisak vagy irracionálisak!
 a) √2 · √18      b) (1 + √2)2      c) (√3 − 1)(√3 + 1)      d) √2 + √8 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -102,7 +102,7 @@ a) √2 · √18      b) (1 + √2)2      c) (√3 − 1)(√3 + 1)      d) √2
 
 🎙️ Hangfájl: **04**
 
-Hány olyan n egész szám van 2 és 100 között, a határokat is beleértve, amelyre az egy per n véges tizedes tört? Állítsd meg a videót, és próbáld meg!
+Hány olyan n egész szám van 2 és 100 között, a határokat is beleértve, amelyre az egy per n véges tizedes tört? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (Gyakorló feladat): Hány olyan n egész szám van, amelyre 2 ≤ n ≤ 100, és az (1)/(n) tizedes tört alakja véges? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -127,7 +127,7 @@ Hány olyan n egész szám van 2 és 100 között, a határokat is beleértve, a
 
 🎙️ Hangfájl: **05**
 
-Oldd meg a valós számok halmazán: az x plusz 1 abszolútértéke meg az x mínusz 3 abszolútértéke egyenlő 4. És hol kisebb ez az összeg 6-nál? Állítsd meg a videót, és próbáld meg!
+Oldd meg a valós számok halmazán: az x plusz 1 abszolútértéke meg az x mínusz 3 abszolútértéke egyenlő 4. És hol kisebb ez az összeg 6-nál? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Oldja meg a valós számok halmazán!
 a) |x + 1| + |x − 3| = 4      b) |x + 1| + |x − 3| &lt; 6 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -150,7 +150,7 @@ a) |x + 1| + |x − 3| = 4      b) |x + 1| + |x − 3| &lt; 6 | [⏸ Állítsd m
 
 🎙️ Hangfájl: **06**
 
-Oldd meg: a 2x mínusz 6 abszolútértéke egyenlő x plusz 3! Állítsd meg a videót, és próbáld meg!
+Oldd meg: a 2x mínusz 6 abszolútértéke egyenlő x plusz 3! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Oldja meg a valós számok halmazán:   |2x − 6| = x + 3 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -172,7 +172,7 @@ Oldd meg: a 2x mínusz 6 abszolútértéke egyenlő x plusz 3! Állítsd meg a v
 
 🎙️ Hangfájl: **07**
 
-És itt a videó eleji kérdés! Keresd meg azokat az a és b racionális számokat, amelyekre a plusz b gyök 5 a négyzeten egyenlő 9 plusz 4 gyök 5, és a pozitív! Ebből írd fel egyszerűbben a gyök alatt 9 plusz 4 gyök 5-öt! Állítsd meg a videót, és próbáld meg!
+És itt a videó eleji kérdés! Keresd meg azokat az a és b racionális számokat, amelyekre a plusz b gyök 5 a négyzeten egyenlő 9 plusz 4 gyök 5, és a pozitív! Ebből írd fel egyszerűbben a gyök alatt 9 plusz 4 gyök 5-öt! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): a) Határozza meg azokat az a, b racionális számokat, amelyekre (a + b√5)2 = 9 + 4√5, és a &gt; 0!
 b) Írja fel egyszerűbb alakban:   √(9 + 4√5) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -204,7 +204,7 @@ Bontsuk ki a négyzetet: a négyzet meg 2ab gyök 5 meg 5 b négyzet.
 
 🎙️ Hangfájl: **09**
 
-Bizonyítsd be, hogy a gyök 2 plusz gyök 3 irracionális! Felhasználhatod, hogy ha n pozitív egész, de nem négyzetszám, akkor a gyök n irracionális. Állítsd meg a videót, és próbáld meg!
+Bizonyítsd be, hogy a gyök 2 plusz gyök 3 irracionális! Felhasználhatod, hogy ha n pozitív egész, de nem négyzetszám, akkor a gyök n irracionális. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Bizonyítsa be, hogy √2 + √3 irracionális! (Felhasználhatja, hogy ha n pozitív egész, de nem négyzetszám, akkor √n irracionális.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -276,4 +276,4 @@ Nézzük, mit tanultunk! Szakaszos törtnél úgy szorozz, hogy a két farok egy
 
 ---
 
-*Becsült hossz: kb. 7 perc.*
+*Becsült hossz: kb. 8 perc.*

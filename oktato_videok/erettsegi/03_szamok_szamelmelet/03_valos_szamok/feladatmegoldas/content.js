@@ -10,7 +10,7 @@ const SZ = (s) => `<span class="szak">${s}</span>`;
 const VONAL = (id, from, to, big, o) => ({ t: 'szamegyenes', id, from, to, h: 300, axisY: 210, koz: 80, big, ...o });
 // egy feladat két dián: az elsőn a kártya és a megállás, a másodikon a megoldás
 const ket = (d) => [{ ...d, steps: [d.steps[0]] }, { kicker: d.kicker, title: d.title + ' – megoldás', steps: d.steps.slice(1) }];
-const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
+const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
   show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
 // az 5/7 szakaszának jegyei a 97–102. helyen (kulcs: b0 … b5)
 const JEGYEK = A.svg(570, 190, ['7', '1', '4', '2', '8', '5'].map((c, i) => A.resz('b' + i, `<rect data-sz="" x="${8 + i * 92}" y="10" width="80" height="100" rx="14" fill="#fff" stroke="${A.VON}" stroke-width="5"/>`

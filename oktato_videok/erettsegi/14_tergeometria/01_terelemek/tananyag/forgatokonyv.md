@@ -320,7 +320,7 @@ Egy szabályos négyoldalú gúla alapéle 8, magassága 7 centiméter. Szabály
 
 🎙️ Hangfájl: **15**
 
-Most te jössz! Az ABCDEFGH téglatestben az AB él 10, a BC él 5, a CG él 10 centiméter. a) Sorold fel a BC éllel kitérő éleket! b) Milyen hosszú az AG testátló? c) Mekkora szöget zár be az alaplappal? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az ABCDEFGH téglatestben az AB él 10, a BC él 5, a CG él 10 centiméter. a) Sorold fel a BC éllel kitérő éleket! b) Milyen hosszú az AG testátló? c) Mekkora szöget zár be az alaplappal? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: az ABCDEFGH téglatest: AB = 10, BC = 5, CG = 10] | Feladat ★★: AB = 10 cm, BC = 5 cm, CG = 10 cm.
 a) Mely élek kitérők a BC éllel?
 b) Milyen hosszú az AG testátló?
@@ -392,4 +392,4 @@ Foglaljuk össze! Két egyenes a térben lehet metsző, párhuzamos vagy kitér�
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

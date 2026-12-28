@@ -373,7 +373,7 @@ Egy 6 centi sugarú gömbbe kúpot írunk. Mikor a legnagyobb a térfogata? A m�
 
 🎙️ Hangfájl: **16**
 
-Most te jössz! Egy kockába beírsz egy gömböt, és köré is írsz egyet. a) Hányszorosa a nagy gömb térfogata a kicsiének? b) A kocka hány százalékát tölti ki a beírt gömb? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Egy kockába beírsz egy gömböt, és köré is írsz egyet. a) Hányszorosa a nagy gömb térfogata a kicsiének? b) A kocka hány százalékát tölti ki a beírt gömb? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Egy kocka beírt gömbje érinti a lapokat, a köré írt gömbje átmegy a csúcsokon.
 a) Hányszorosa a köré írt gömb térfogata a beírt gömb térfogatának?
 b) A kocka térfogatának hány százalékát tölti ki a beírt gömb? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>

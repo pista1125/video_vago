@@ -78,7 +78,7 @@ Egy k pontú és egy 2k pontú teljes gráfnak összesen 697 éle van. Mennyi a 
 
 🎙️ Hangfájl: **03**
 
-Ebben a nyolcpontú gráfban véletlenszerűen kiválasztunk két csúcsot. Mennyi a valószínűsége, hogy a két csúcsot él köti össze?
+Ebben a nyolcpontú gráfban véletlenszerűen kiválasztunk két csúcsot. Mennyi a valószínűsége, hogy a két csúcsot él köti össze? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [gráf: 8 pont, 12 él] | 2. feladat ★ (2020. május · 3. b), 4 pont): Tekintsük az ábrán látható nyolcpontú gráfot. A gráfban véletlenszerűen kiválasztunk két csúcsot. Mennyi a valószínűsége annak, hogy a két csúcsot él köti össze a gráfban? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -103,7 +103,7 @@ Ebben a nyolcpontú gráfban véletlenszerűen kiválasztunk két csúcsot. Menn
 Egy ötpontú gráf pontjaihoz öt számot írtunk. Két pont akkor van összekötve, ha a két szám összege racionális. Hány éle van a gráfnak?
 <sub>🖥️ képernyőn: 3. feladat ★★ (2022. október · 7. b), 5 pont): Egy ötpontú egyszerű gráf A, B, C, D, E pontjaihoz rendre a 3−2, 3−7, 3−12, 1 − √2 és (1)/(√2 − 1) számokat írtuk. A gráfban két pont akkor és csak akkor van éllel összekötve, ha a két ponthoz írt számok összege racionális szám. Hány éle van ennek az ötpontú gráfnak?</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Segítség: melyik szám racionális, és melyik nem?
+▸ Segítség: melyik szám racionális, és melyik nem? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -134,7 +134,7 @@ Az A, B és C számok racionálisak: 1 per 3 a négyzeten, és így tovább. Ké
 
 🎙️ Hangfájl: **06**
 
-És itt a videó eleji ábra, ahogy az érettségin szerepelt! Hányféleképpen járható be ez a gráf, ha minden élén pontosan egyszer kell végigmenni?
+És itt a videó eleji ábra, ahogy az érettségin szerepelt! Hányféleképpen járható be ez a gráf, ha minden élén pontosan egyszer kell végigmenni? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [gráf: 5 pont, 6 él] | 4. feladat ★★ (2023. október · 5. c), 4 pont): Hányféleképpen járható be az ábrán látható ABCDE ötpontú gráf, ha mindegyik élén pontosan egyszer kell végighaladnunk? (A bejárás kezdőpontja a gráf egyik csúcsa.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -174,7 +174,7 @@ Induljunk B-ből! Háromféleképpen juthatok E-be: a C és D felé, az átlón,
 Négy függvény egy gráf négy pontja. Kettőt akkor kötünk össze, ha van közös zérushelyük. A p elsőfokú, x meg c. Hányféleképpen választható a c úgy, hogy a gráf fa legyen?
 <sub>🖥️ képernyőn: 5. feladat ★★ (2020. október · 5. c), 5 pont): Egy négypontú gráf csúcsai a k, m, n, p függvények; két csúcsot pontosan akkor kötünk össze, ha a két függvénynek van közös zérushelye. k zérushelyei −5 és 3, m zérushelyei 3 és −3, n zérushelyei 5 és −5, a p elsőfokú függvény hozzárendelési szabálya p(x) = x + c. Hányféleképpen választható meg c értéke úgy, hogy a gráf fagráf legyen?</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Segítség: előbb rajzold le a k, m, n pontokat!
+▸ Segítség: előbb rajzold le a k, m, n pontokat! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -248,7 +248,7 @@ Nézzük a hátralévő mérkőzések gráfját, vagyis a komplementert!
 Hat barát pingpongbajnokságot játszik, mindenki mindenkivel egyszer. 9 mérkőzés után mindenki páratlan számú mérkőzésen van túl. András csak Bori ellen játszott, Csaba még nem játszott Ervin ellen. Játszott-e már Dóra Fanni ellen?
 <sub>🖥️ képernyőn: 7. feladat ★★★ (2022. május · 8. b), 7 pont): András, Bori, Csaba, Dóra, Ervin és Fanni bajnokságán mindenki mindenki ellen egy mérkőzést játszik. 9 mérkőzés után mindegyikük páratlan számú mérkőzésen van túl. András az eddigi egyetlen meccsét Bori ellen játszotta, Csaba még nem játszott Ervin ellen. Játszott-e már Dóra Fanni ellen?</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Kezdd a fokszámok összegével!
+▸ Kezdd a fokszámok összegével! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -300,7 +300,7 @@ Itt tartunk. Csaba nem játszott Ervinnel és Andrással. A 3 mérkőzése tehá
 Három kétfős csapat van: Attila és Boróka, Csaba és Dóra, Emil és Fanni. Mindenki a másik két csapat mindkét tagjával játszik egyszer. Egy adott pillanatban a többi öt játékos mind különböző számú mérkőzést játszott. Hányat játszott Boróka?
 <sub>🖥️ képernyőn: 8. feladat ★★★ (2023. október · 6. c), 7 pont): A csapatok: Attila–Boróka, Csaba–Dóra, Emil–Fanni. Mindhárom csapat mindkét tagja egyszer játszik a másik két csapat mindkét tagjával (az egy csapatba tartozók nem játszanak egymás ellen). Az egyik mérkőzés után Attila megfigyelte, hogy a többi öt játékos mind különböző számú mérkőzést játszott eddig. Hány mérkőzést játszott eddig Boróka?</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Segítség: legfeljebb hány mérkőzése lehet valakinek?
+▸ Segítség: legfeljebb hány mérkőzése lehet valakinek? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 

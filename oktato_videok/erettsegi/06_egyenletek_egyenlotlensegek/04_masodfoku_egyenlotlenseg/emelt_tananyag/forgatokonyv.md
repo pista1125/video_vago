@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–15. dia)
+3. **A lecke** (02–21. dia)
 
 ---
 
@@ -76,7 +76,7 @@ Emelt szinten a másodfokú egyenlőtlenség ritkán áll egyedül. Szinte mindi
 🎙️ Hangfájl: **03**
 
 Nézd ezt: 3 per x nagyobb, mint 1. Csábító, hogy beszorozzunk x-szel, és 3 nagyobb, mint x jöjjön ki.
-<sub>🖥️ képernyőn: (3)/(x) &gt; 1   | · x   ⟶   3 &gt; x ???</sub>
+<sub>🖥️ képernyőn: (3)/(x) &gt; 1   | · x | 3 &gt; x   | biztos ez?</sub>
 
 ▸ Próbáljuk ki a mínusz 1-et! Az kisebb, mint 3. De 3 per mínusz 1 az mínusz 3, ami nem nagyobb 1-nél. A szorzás elrontotta.
 <sub>🖥️ képernyőn: x = −1:   (3)/(−1) = −3 &gt; 1   hamis!</sub>
@@ -84,8 +84,8 @@ Nézd ezt: 3 per x nagyobb, mint 1. Csábító, hogy beszorozzunk x-szel, és 3 
 ▸ A baj az, hogy az x előjelét nem ismerjük. Ha negatív, a jelnek meg kellene fordulnia, ha nulla, akkor nem is szorozhatunk vele.
 <sub>🖥️ képernyőn: Tilos!: Ismeretlent tartalmazó nevezővel nem szorzunk: nem tudjuk az előjelét.</sub>
 
-▸ A helyes út: nullára rendezünk, és közös nevezőre hozunk. 3 per x mínusz 1 nagyobb, mint nulla, vagyis 3 mínusz x per x nagyobb, mint nulla.
-<sub>🖥️ képernyőn: (3)/(x) − 1 &gt; 0   ⟶   (3 − x)/(x) &gt; 0</sub>
+▸ A helyes út: nullára rendezünk, kivonunk 1-et. 3 per x mínusz 1 nagyobb, mint nulla. Közös nevezőre hozunk: 3 mínusz x per x nagyobb, mint nulla.
+<sub>🖥️ képernyőn: (3)/(x) &gt; 1   | − 1 | (3)/(x) − 1 &gt; 0   | közös nevező | (3 − x)/(x) &gt; 0</sub>
 
 ▸ Egy tört akkor pozitív, ha a számláló és a nevező azonos előjelű. Mindkettő pozitív: x nagyobb, mint nulla, és kisebb, mint 3. Mindkettő negatív nem lehet.
 <sub>🖥️ képernyőn: ✓ 0 &lt; x &lt; 3</sub>
@@ -123,11 +123,11 @@ Oldjuk meg: 2x mínusz 1 per x plusz 2 nagyobb vagy egyenlő 1.
 ▸ Kikötés: a nevező nem lehet nulla, tehát x nem lehet mínusz 2.
 <sub>🖥️ képernyőn: kikötés:   x ≠ −2</sub>
 
-▸ Nullára rendezek: kivonok 1-et. Az 1-et x plusz 2 per x plusz 2 alakban írom, így közös a nevező.
-<sub>🖥️ képernyőn: (2x − 1)/(x + 2) − (x + 2)/(x + 2) ≥ 0</sub>
+▸ Nullára rendezek: mindkét oldalból kivonok 1-et. Az 1-et x plusz 2 per x plusz 2 alakban írom, így közös a nevező.
+<sub>🖥️ képernyőn: (2x − 1)/(x + 2) ≥ 1   | − 1 | (2x − 1)/(x + 2) − (x + 2)/(x + 2) ≥ 0   | közös nevező</sub>
 
 ▸ A számlálóban 2x mínusz 1 mínusz x mínusz 2, az x mínusz 3. Vigyázz a zárójelre: a teljes x plusz 2-t vonom ki!
-<sub>🖥️ képernyőn: (x − 3)/(x + 2) ≥ 0</sub>
+<sub>🖥️ képernyőn: (2x − 1 − (x + 2))/(x + 2) ≥ 0   | összevonás | (x − 3)/(x + 2) ≥ 0</sub>
 
 ▸ A tipikus hiba: valaki x plusz 2-vel beszoroz, és 2x mínusz 1 nagyobb vagy egyenlő x plusz 2 jön ki. Ebből x nagyobb vagy egyenlő 3, és elvész az összes negatív megoldás!
 <sub>🖥️ képernyőn: Beszorzással x ≥ 3 jönne ki: elvész a fél megoldás!</sub>
@@ -163,12 +163,21 @@ Most jön az előjeltáblázat. A zérushelyek: a számlálóé 3, a nevezőé m
 🎙️ Hangfájl: **07**
 
 Egy nehezebb: x négyzet mínusz x mínusz 6, per x mínusz 1, kisebb, mint nulla. Ez már nullára van rendezve. Kikötés: x nem lehet 1.
-<sub>🖥️ képernyőn: (x2 − x − 6)/(x − 1) &lt; 0,      x ≠ 1</sub>
+<sub>🖥️ képernyőn: (x² − x − 6)/(x − 1) &lt; 0   | x ≠ 1</sub>
 
-▸ A számlálót szorzattá alakítom: a gyökei mínusz 2 és 3, tehát x plusz 2-ször x mínusz 3.
+▸ A számlálót szorzattá alakítom. Ehhez a gyökei kellenek: az összegük 1, a szorzatuk mínusz 6. Ez a mínusz 2 és a 3.
+<sub>🖥️ képernyőn: x² − x − 6 = 0   | összeg: 1,   szorzat: −6 | x1 = −2 | x2 = 3</sub>
+
+▸ Tehát a számláló x plusz 2-ször x mínusz 3, a nevező marad x mínusz 1. Ez a tört legyen kisebb nullánál.
 <sub>🖥️ képernyőn: ((x + 2)(x − 3))/(x − 1) &lt; 0</sub>
 
-▸ Három tényező, három zérushely: mínusz 2, 1 és 3. Hét oszlop lesz.
+---
+
+## 08. dia – 2. példa: az előjeltáblázat
+
+🎙️ Hangfájl: **08**
+
+Három tényező, három zérushely: mínusz 2, 1 és 3. Hét oszlop lesz.
 <sub>🖥️ képernyőn: [ábra: előjeltáblázat három tényezővel: x plusz 2, x mínusz 3, x mínusz 1]</sub>
 
 ▸ Oszloponként: a legbaloldalibb szakaszon mindhárom negatív. Ahogy jobbra lépünk, mindig egy tényező vált előjelet.
@@ -182,9 +191,9 @@ Egy nehezebb: x négyzet mínusz x mínusz 6, per x mínusz 1, kisebb, mint null
 
 ---
 
-## 08. dia – Páros kitevő: nincs előjelváltás
+## 09. dia – Páros kitevő: nincs előjelváltás
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
 
 Az előjeltáblázat bármilyen szorzatra működik. Oldjuk meg: x mínusz 2 a négyzeten, szorozva x plusz 1-gyel, kisebb vagy egyenlő nulla.
 <sub>🖥️ képernyőn: (x − 2)2 · (x + 1) ≤ 0</sub>
@@ -206,14 +215,26 @@ Az előjeltáblázat bármilyen szorzatra működik. Oldjuk meg: x mínusz 2 a n
 
 ---
 
-## 09. dia – A videó eleji fejtörő: a reciprok
+## 10. dia – A videó eleji fejtörő: a reciprok
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **10**
 
-És itt a videó eleji kérdés! Mely számok nagyobbak a reciprokuknál? Kikötés: x nem lehet nulla. Nullára rendezek, közös nevezőre hozok.
-<sub>🖥️ képernyőn: x &gt; (1)/(x)   ⟶   (x2 − 1)/(x) &gt; 0   ⟶   ((x − 1)(x + 1))/(x) &gt; 0</sub>
+És itt a videó eleji kérdés! Mely számok nagyobbak a reciprokuknál? Kikötés: x nem lehet nulla.
+<sub>🖥️ képernyőn: x &gt; (1)/(x)   | − (1)/(x)      (x ≠ 0)</sub>
 
-▸ Három zérushely: mínusz 1, 0 és 1. Az előjeltáblázat:
+▸ Nullára rendezek: x mínusz 1 per x nagyobb, mint nulla. Közös nevezőre hozok: x négyzet mínusz 1 per x.
+<sub>🖥️ képernyőn: x − (1)/(x) &gt; 0   | közös nevező | (x² − 1)/(x) &gt; 0   | szorzattá alakítás</sub>
+
+▸ A számláló két négyzet különbsége: x mínusz 1-szer x plusz 1. Egyetlen törtünk van, és vele szemben a nulla. Jöhet az előjeltáblázat!
+<sub>🖥️ képernyőn: ((x − 1)(x + 1))/(x) &gt; 0</sub>
+
+---
+
+## 11. dia – A reciprok: előjeltáblázat
+
+🎙️ Hangfájl: **11**
+
+Három zérushely: mínusz 1, 0 és 1. Az előjeltáblázat:
 <sub>🖥️ képernyőn: [ábra: előjeltáblázat: x plusz 1, x és x mínusz 1 előjele, és a tört előjele]</sub>
 
 ▸ Oszloponként a jelek, és a tört előjele.
@@ -227,17 +248,29 @@ Az előjeltáblázat bármilyen szorzatra működik. Oldjuk meg: x mínusz 2 a n
 
 ---
 
-## 10. dia – Két feltétel egyszerre: metszet
+## 12. dia – Két feltétel egyszerre: metszet
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **12**
 
 Egyenlőtlenségrendszerben minden egyenlőtlenségnek egyszerre kell teljesülnie. Oldjuk meg: x négyzet mínusz x mínusz 12 kisebb vagy egyenlő nulla, és x négyzet mínusz 4 nagyobb, mint nulla.
 <sub>🖥️ képernyőn: x2 − x − 12 ≤ 0      és      x2 − 4 &gt; 0</sub>
 
-▸ Az első: a gyökök mínusz 3 és 4, a megoldás közöttük, zárt intervallum.
+▸ Az első egyenlőtlenség: a gyökök összege 1, a szorzata mínusz 12. Ez a mínusz 3 és a 4. Felfelé nyíló parabola, kisebb vagy egyenlő nulla: a megoldás a gyökök között, velük együtt.
+<sub>🖥️ képernyőn: x² − x − 12 = 0   | összeg: 1,   szorzat: −12 | x1 = −3 | x2 = 4 | M₁:   −3 ≤ x ≤ 4</sub>
+
+▸ A második: x négyzet mínusz 4 egyenlő nulla. Hozzáadok 4-et: x négyzet egyenlő 4, a gyökök mínusz 2 és 2. Nagyobb, mint nulla: a megoldás a gyökökön kívül, nélkülük.
+<sub>🖥️ képernyőn: x² − 4 = 0   | + 4 | x² = 4   | √   (két előjel: ±) | x1,2 = ±2 | M₂:   x &lt; −2   vagy   x &gt; 2</sub>
+
+---
+
+## 13. dia – A metszet a számegyenesen
+
+🎙️ Hangfájl: **13**
+
+Rajzoljuk egymás alá a két megoldáshalmazt! Az első: mínusz 3-tól 4-ig, zárt intervallum.
 <sub>🖥️ képernyőn: [számegyenes -5-tól 6-ig] | [ábra: ]</sub>
 
-▸ A második: a gyökök mínusz 2 és 2, a megoldás kívül, nyílt félegyenesek.
+▸ A második: mínusz 2-től balra és 2-től jobbra, nyílt félegyenesek.
 <sub>🖥️ képernyőn: [ábra: ]</sub>
 
 ▸ A metszet ott van, ahol mindkét sáv fölött van vonal. A mínusz 3 mindkettőben benne van: teli. A mínusz 2 a másodikban nincs: üres. Ugyanígy a 2 üres, a 4 teli.
@@ -251,32 +284,41 @@ Egyenlőtlenségrendszerben minden egyenlőtlenségnek egyszerre kell teljesüln
 
 ---
 
-## 11. dia – Most te jössz!
+## 14. dia – Most te jössz!
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **14**
 
-Most te jössz! a) x plusz 1 per 3 mínusz x nagyobb vagy egyenlő nulla. b) 2 kisebb, mint x négyzet mínusz x, ami kisebb vagy egyenlő 6. Állítsd meg a videót, és próbáld meg!
+Most te jössz! a) x plusz 1 per 3 mínusz x nagyobb vagy egyenlő nulla. b) 2 kisebb, mint x négyzet mínusz x, ami kisebb vagy egyenlő 6. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Oldd meg a valós számok halmazán!
 a)  (x + 1)/(3 − x) ≥ 0                    b)  2 &lt; x2 − x ≤ 6 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben a zérushelyek mínusz 1 és 3. A tört mínusz 1 és 3 között pozitív. A mínusz 1-ben nulla, az benne van, a 3 a nevező gyöke, az kimarad.
-<sub>🖥️ képernyőn: (x + 1)/(3 − x) ≥ 0   ⟶   −1 ≤ x &lt; 3   ⟶   [−1; 3[</sub>
+▸ Az a) részben a számláló zérushelye: x plusz 1 egyenlő nulla, x egyenlő mínusz 1. A nevezőé: 3 mínusz x egyenlő nulla, x egyenlő 3.
+<sub>🖥️ képernyőn: x + 1 = 0   | − 1      (számláló) | x = −1 | 3 − x = 0   | + x      (nevező) | 3 = x</sub>
 
-▸ A b) rész két egyenlőtlenség. Az első: x négyzet mínusz x mínusz 2 nagyobb, mint nulla, a gyökök mínusz 1 és 2, a megoldás kívül.
-<sub>🖥️ képernyőn: x2 − x − 2 &gt; 0   ⟶   x &lt; −1   vagy   x &gt; 2</sub>
+▸ A tört mínusz 1 és 3 között pozitív. A mínusz 1-ben nulla, az benne van, a 3 a nevező gyöke, az kimarad.
+<sub>🖥️ képernyőn: −1 ≤ x &lt; 3:   [−1; 3[</sub>
 
-▸ A második: x négyzet mínusz x mínusz 6 kisebb vagy egyenlő nulla, a gyökök mínusz 2 és 3, a megoldás közöttük.
-<sub>🖥️ képernyőn: x2 − x − 6 ≤ 0   ⟶   −2 ≤ x ≤ 3</sub>
+---
+
+## 15. dia – Most te jössz! – b)
+
+🎙️ Hangfájl: **15**
+
+A b) rész két egyenlőtlenség. Az első: x négyzet mínusz x nagyobb, mint 2. Kivonok 2-t: x négyzet mínusz x mínusz 2 nagyobb, mint nulla. A gyökök mínusz 1 és 2, a megoldás kívül.
+<sub>🖥️ képernyőn: x² − x &gt; 2   | − 2 | x² − x − 2 &gt; 0   | gyökök: −1 és 2 | a gyökökön kívül:   x &lt; −1   vagy   x &gt; 2</sub>
+
+▸ A második: x négyzet mínusz x kisebb vagy egyenlő 6. Kivonok 6-ot: x négyzet mínusz x mínusz 6 kisebb vagy egyenlő nulla. A gyökök mínusz 2 és 3, a megoldás közöttük.
+<sub>🖥️ képernyőn: x² − x ≤ 6   | − 6 | x² − x − 6 ≤ 0   | gyökök: −2 és 3 | a gyökök között:   −2 ≤ x ≤ 3</sub>
 
 ▸ A metszet: mínusz 2-től mínusz 1-ig, és 2-től 3-ig. Ellenőrzés a 2,5-tel: 6,25 mínusz 2,5, az 3,75, ez tényleg 2 és 6 között van.
 <sub>🖥️ képernyőn: ✓ a) [−1; 3[          b) [−2; −1[ ∪ ]2; 3] | Ellenőrzés: b) x = 2,5 → 3,75, és 2 &lt; 3,75 ≤ 6 ✓</sub>
 
 ---
 
-## 12. dia – Minden x-re pozitív
+## 16. dia – Minden x-re pozitív
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **16**
 
 Kedvenc emelt szintű kérdés: mely m értékekre igaz minden valós x-re, hogy x négyzet mínusz 2mx plusz m plusz 6 nagyobb, mint nulla?
 <sub>🖥️ képernyőn: [ábra: felfelé nyíló parabola, amely végig az x tengely fölött halad] | [ábra: új rész megjelenik] | x2 − 2mx + m + 6 &gt; 0   minden x ∈ ℝ-re</sub>
@@ -284,44 +326,65 @@ Kedvenc emelt szintű kérdés: mely m értékekre igaz minden valós x-re, hogy
 ▸ Gondold el a parabolát! Akkor van végig a tengely fölött, ha felfelé nyílik, és nem éri el a tengelyt, vagyis nincs gyöke.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | Minden x-re &gt; 0: a &gt; 0   és   D &lt; 0</sub>
 
-▸ Itt az a egyenlő 1, ez rendben van. A diszkrimináns: 4m négyzet mínusz 4-szer m plusz 6. Ennek negatívnak kell lennie.
-<sub>🖥️ képernyőn: D = 4m2 − 4(m + 6) &lt; 0   ⟶   m2 − m − 6 &lt; 0</sub>
+---
 
-▸ Ez egy másodfokú egyenlőtlenség m-re! A gyökök mínusz 2 és 3, a megoldás közöttük.
-<sub>🖥️ képernyőn: (m − 3)(m + 2) &lt; 0   ⟶   −2 &lt; m &lt; 3</sub>
+## 17. dia – Minden x-re pozitív – a számolás
+
+🎙️ Hangfájl: **17**
+
+Itt az a egyenlő 1, ez rendben van. A diszkrimináns: 2m a négyzeten, mínusz 4-szer m plusz 6. Kibontva 4m négyzet mínusz 4m mínusz 24.
+<sub>🖥️ képernyőn: D = (2m)² − 4(m + 6)   | zárójelbontás | = 4m² − 4m − 24</sub>
+
+▸ Ennek negatívnak kell lennie. Osztok 4-gyel, ez pozitív, a jel marad: m négyzet mínusz m mínusz 6 kisebb, mint nulla.
+<sub>🖥️ képernyőn: 4m² − 4m − 24 &lt; 0   | : 4 | m² − m − 6 &lt; 0</sub>
+
+▸ Ez egy másodfokú egyenlőtlenség m-re! A gyökök összege 1, a szorzata mínusz 6: ez a mínusz 2 és a 3. A megoldás közöttük van.
+<sub>🖥️ képernyőn: m² − m − 6 = 0   | összeg: 1,   szorzat: −6 | m1 = −2 | m2 = 3</sub>
 
 ▸ Ellenőrzés: m egyenlő 0-nál x négyzet plusz 6, ez mindig pozitív. m egyenlő 3-nál x mínusz 3 a négyzeten jön ki, ami a 3-ban nulla, tehát a 3 tényleg nem jó.
 <sub>🖥️ képernyőn: ✓ −2 &lt; m &lt; 3 | Ellenőrzés: m = 0 → x2 + 6 &gt; 0 ✓      m = 3 → (x − 3)2 = 0, ha x = 3 ✗</sub>
 
 ---
 
-## 13. dia – A csapda: ha a főegyüttható is paraméter
+## 18. dia – A csapda: ha a főegyüttható is paraméter
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **18**
 
 Mely m értékekre igaz minden valós x-re, hogy m x négyzet plusz 4x plusz m mínusz 3 kisebb, mint nulla? Itt az x négyzet együtthatója is m!
 <sub>🖥️ képernyőn: mx2 + 4x + m − 3 &lt; 0   minden x ∈ ℝ-re</sub>
 
-▸ Ilyenkor először külön megvizsgálom az m egyenlő 0 esetet. Akkor nem másodfokú: 4x mínusz 3 kisebb, mint nulla. Ez csak az x kisebb, mint 0,75 számokra igaz, nem mindre. Az m egyenlő 0 tehát nem jó.
-<sub>🖥️ képernyőn: m = 0:   4x − 3 &lt; 0   ⟶   csak x &lt; 0,75 esetén   ⟶   nem jó</sub>
+▸ Ilyenkor először külön megvizsgálom az m egyenlő 0 esetet. Akkor nem másodfokú: 4x mínusz 3 kisebb, mint nulla. Hozzáadok 3-at, osztok 4-gyel: x kisebb, mint 0,75. Ez nem minden x-re igaz, az m egyenlő 0 tehát nem jó.
+<sub>🖥️ képernyőn: 4x − 3 &lt; 0   | + 3      (m = 0) | 4x &lt; 3   | : 4 | x &lt; 0,75   | nem minden x: m = 0 nem jó</sub>
 
 ▸ Ha m nem nulla, a parabolának lefelé kell nyílnia, és nem érheti el a tengelyt: m negatív, és a diszkrimináns negatív.
-<sub>🖥️ képernyőn: m ≠ 0:   m &lt; 0   és   D = 16 − 4m(m − 3) &lt; 0</sub>
+<sub>🖥️ képernyőn: m ≠ 0:   m &lt; 0   és   D &lt; 0</sub>
 
-▸ A diszkrimináns feltétele: m négyzet mínusz 3m mínusz 4 nagyobb, mint nulla. A gyökök mínusz 1 és 4, a megoldás kívül: m kisebb, mint mínusz 1, vagy nagyobb, mint 4.
-<sub>🖥️ képernyőn: m2 − 3m − 4 &gt; 0   ⟶   m &lt; −1   vagy   m &gt; 4</sub>
+---
+
+## 19. dia – A csapda: a diszkrimináns feltétele
+
+🎙️ Hangfájl: **19**
+
+A diszkrimináns: 4 a négyzeten, mínusz 4-szer m-szer m mínusz 3. Kibontva: mínusz 4m négyzet plusz 12m plusz 16.
+<sub>🖥️ képernyőn: D = 4² − 4m(m − 3)   | zárójelbontás | = −4m² + 12m + 16</sub>
+
+▸ Ez legyen negatív. Osztok mínusz 4-gyel, a jel megfordul: m négyzet mínusz 3m mínusz 4 nagyobb, mint nulla.
+<sub>🖥️ képernyőn: −4m² + 12m + 16 &lt; 0   | : (−4),  a jel megfordul | m² − 3m − 4 &gt; 0   | gyökök: −1 és 4</sub>
+
+▸ A gyökök összege 3, szorzata mínusz 4: ez a mínusz 1 és a 4. A megoldás kívül: m kisebb, mint mínusz 1, vagy nagyobb, mint 4.
+<sub>🖥️ képernyőn: a gyökökön kívül:   m &lt; −1   vagy   m &gt; 4</sub>
 
 ▸ Ezt össze kell vetni az m negatív feltétellel. Csak az m kisebb, mint mínusz 1 marad.
-<sub>🖥️ képernyőn: ✓ m &lt; −1</sub>
+<sub>🖥️ képernyőn: ✓ m &lt; 0 is kell   ⟶   m &lt; −1</sub>
 
 ▸ Az a egyenlő 0 eset vizsgálatáért az érettségin külön pont jár. Itt kiesett, de van, amikor éppen ez is megoldás!
 <sub>🖥️ képernyőn: Ha a főegyüttható is paraméter: az a = 0 esetet külön vizsgáld!</sub>
 
 ---
 
-## 14. dia – Tipikus hibák
+## 20. dia – Tipikus hibák
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **20**
 
 Öt hiba, amit kerülj el! Az első: beszorzás az ismeretlent tartalmazó nevezővel.
 <sub>🖥️ képernyőn: (2x − 1)/(x + 2) ≥ 1   | · (x + 2)   ✗</sub>
@@ -340,9 +403,9 @@ Mely m értékekre igaz minden valós x-re, hogy m x négyzet plusz 4x plusz m m
 
 ---
 
-## 15. dia – Mit vigyél magaddal?
+## 21. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **21**
 
 Foglaljuk össze! Törtes egyenlőtlenségnél: kikötés, nullára rendezés, közös nevező, szorzattá alakítás, előjeltáblázat.
 <sub>🖥️ képernyőn: törtes: kikötés ⟶ nullára rendezés ⟶ tényezők ⟶ előjeltáblázat</sub>
@@ -361,4 +424,4 @@ Foglaljuk össze! Törtes egyenlőtlenségnél: kikötés, nullára rendezés, k
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 13 perc.*

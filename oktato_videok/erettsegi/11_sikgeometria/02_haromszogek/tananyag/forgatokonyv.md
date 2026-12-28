@@ -222,7 +222,7 @@ A három belső szögfelező is egy pontban metszi egymást. Ez az I pont, és m
 
 🎙️ Hangfájl: **10**
 
-Most te jössz! Az a) részben egy háromszög szögeinek aránya 2 : 3 : 4. Mekkorák a belső és a külső szögei? A b) részben két oldal 5 és 8 centiméter. Hányféle egész centiméter lehet a harmadik? A c) részben egy súlyvonal 12 centiméter. Milyen messze van a súlypont a csúcstól és a felezőponttól? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az a) részben egy háromszög szögeinek aránya 2 : 3 : 4. Mekkorák a belső és a külső szögei? A b) részben két oldal 5 és 8 centiméter. Hányféle egész centiméter lehet a harmadik? A c) részben egy súlyvonal 12 centiméter. Milyen messze van a súlypont a csúcstól és a felezőponttól? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: a)  Egy háromszög szögeinek aránya 2 : 3 : 4. Mekkorák a belső és a külső szögei?
 b)  Két oldal 5 cm és 8 cm. Hányféle egész cm lehet a harmadik oldal?
 c)  Egy súlyvonal 12 cm. Milyen messze van a súlypont a csúcstól és a felezőponttól? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -333,7 +333,7 @@ Két derékszögű háromszöget érdemes fejből tudni. Az első a félnégyzet
 
 🎙️ Hangfájl: **15**
 
-Most te jössz! Egy egyenlő szárú háromszög alapja 12, szárai 10 centiméteresek. Az a) részben számítsd ki az alaphoz tartozó magasságot és a területet! A b) részben a beírt kör sugarát! Állítsd meg a videót, és próbáld meg!
+Most te jössz! Egy egyenlő szárú háromszög alapja 12, szárai 10 centiméteresek. Az a) részben számítsd ki az alaphoz tartozó magasságot és a területet! A b) részben a beírt kör sugarát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Egy egyenlő szárú háromszög alapja 12 cm, szárai 10 cm hosszúak.
 a)  Számítsd ki az alaphoz tartozó magasságát és a területét!
 b)  Számítsd ki a beírt körének sugarát! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>

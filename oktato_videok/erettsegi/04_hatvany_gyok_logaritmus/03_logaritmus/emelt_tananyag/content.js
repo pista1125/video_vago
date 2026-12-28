@@ -3,7 +3,7 @@
 // Csak elmélet és kidolgozott minták. A két hivatalos érettségi feladat (2020. május emelt 2. c), LOG-abc rendszám, és 2021. május emelt 1. b))
 // 2026-12-22-én átkerült a párjába: ../emelt_feladatmegoldas. Az új fejtörő: log₂ 3 irracionális (indirekt bizonyítás, a 9. dián).
 // Szóbeli tétel: a logaritmus-azonosságok és az alapváltás bizonyítása. Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 11.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, tort, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 // Alap – kitevő – eredmény ábra (a témakör visszatérő ábrája; később egységesítve lesz):
@@ -78,14 +78,14 @@ module.exports = {
     { kicker: 'Alapváltás', title: 'Áttérés más alapra', steps: [
       { say: 'A számológép csak tízes és e alapú logaritmust tud. Mi van, ha kettes alapú kell? Erre való az alapváltás.',
         show: kiemelt('purple', 'Alapváltás', `${LOG('a', 'b')} = ${tort(LOG('c', 'b'), LOG('c', 'a'))}      (a, b, c &gt; 0,   a ≠ 1,  c ≠ 1)`) },
-      { say: 'Bizonyítás: legyen x az a alapú logaritmus b. Ekkor a az x-ediken b.',
-        show: sor('blue', '1', `x = ${LOG('a', 'b')}   ⟹   a<sup>x</sup> = b`) },
+      { say: 'Bizonyítás: legyen x az a alapú logaritmus b. Ekkor a definíció szerint a az x-ediken b.',
+        show: [lev('x', LOG('a', 'b'), 'a logaritmus definíciója'), lev('a<sup>x</sup>', 'b', `mindkét oldal log<sub>c</sub>-je`)] },
       { say: 'Mindkét oldal pozitív, vegyük a c alapú logaritmusukat! A hatvány logaritmusa miatt a kitevő kijön szorzónak.',
-        show: sor('blue', '2', `${LOG('c', 'a<sup>x</sup>')} = ${LOG('c', 'b')}   ⟹   x · ${LOG('c', 'a')} = ${LOG('c', 'b')}`) },
+        show: [lev(LOG('c', 'a<sup>x</sup>'), LOG('c', 'b'), 'hatvány logaritmusa'), lev(`x · ${LOG('c', 'a')}`, LOG('c', 'b'), `: ${LOG('c', 'a')}`)] },
       { say: 'Mivel a nem 1, a c alapú logaritmusa nem 0, ezért oszthatunk vele. Kész!',
-        show: valasz(`x = ${tort(LOG('c', 'b'), LOG('c', 'a'))}   ∎      (${LOG('c', 'a')} ≠ 0, mert a ≠ 1)`) },
+        show: lev('x', `${tort(LOG('c', 'b'), LOG('c', 'a'))}   ∎`, `${LOG('c', 'a')} ≠ 0, mert a ≠ 1`) },
       { say: 'Számológépen: kettes alapú logaritmus 10 egyenlő lg 10 per lg 2, ez körülbelül 3,32.',
-        show: sor('green', '3', `${LOG('2', '10')} = ${tort('lg 10', 'lg 2')} ≈ 3,32`) },
+        show: sor('green', '•', `${LOG('2', '10')} = ${tort('lg 10', 'lg 2')} ≈ 3,32`) },
     ] },
     // 6
     { kicker: 'Alapváltás', title: 'Három hasznos következmény', steps: [
@@ -105,11 +105,11 @@ module.exports = {
       { say: 'Most egy csapda. Lg x négyzet egyenlő 2 lg x? Csak akkor, ha x pozitív! Az x négyzet negatív x-re is pozitív.',
         show: kiemelt('red', 'Páros kitevő', `lg x<sup>2</sup> = 2 · lg |x|      (x ≠ 0),   és nem 2 · lg x`) },
       { say: 'Nézd x egyenlő mínusz 3-mal! Lg 9 létezik, de 2-szer lg mínusz 3 nem.',
-        show: sor('red', '1', 'x = −3:   lg (−3)<sup>2</sup> = lg 9 létezik,   de 2 · lg (−3) nincs értelmezve') },
-      { say: 'Egyenletben ez megoldást veszít. Lg x négyzet egyenlő 2: x négyzet 100, tehát x plusz vagy mínusz 10.',
-        show: sor('blue', '2', 'lg x<sup>2</sup> = 2   ⟹   x<sup>2</sup> = 100   ⟹   x = 10  vagy  x = −10') },
-      { say: 'Ha viszont rögtön 2 lg x-et írsz, akkor csak a 10 jön ki. A mínusz 10 elveszett!',
-        show: sor('red', '3', '2 · lg x = 2   ⟹   x = 10   – a −10 <b>elveszett!</b>') },
+        show: sor('red', '•', 'x = −3:   lg (−3)<sup>2</sup> = lg 9 létezik,   de 2 · lg (−3) nincs értelmezve') },
+      { say: 'Egyenletben ez megoldást veszít. Lg x négyzet egyenlő 2: a definíció szerint x négyzet 100. Gyököt vonunk: x abszolútértéke 10, tehát x plusz vagy mínusz 10.',
+        show: [lev('lg x<sup>2</sup>', '2', 'a logaritmus definíciója'), lev('x<sup>2</sup>', '100', '√'), lev('|x|', '10', 'x<sub>1</sub> = 10,   x<sub>2</sub> = −10')] },
+      { say: 'Ha viszont rögtön 2 lg x-et írsz, akkor 2-vel osztva lg x egyenlő 1, és csak a 10 jön ki. A mínusz 10 elveszett!',
+        show: [lev('2 · lg x', '2', ': 2', { uj: true, tone: 'red' }), lev('lg x', '1', 'a logaritmus definíciója', { tone: 'red' }), lev('x', '10', '<span class="c-red">a −10 elveszett!</span>', { tone: 'red' })] },
       { say: 'Ha viszont az értelmezési tartományból úgyis x pozitív, mert például log x a köbön is szerepel, akkor nyugodtan írhatsz 2 log x-et. Ilyen lesz a feladatmegoldó videó egyik érettségi feladata.',
         show: jegyzet('Ha az értelmezési tartomány miatt úgyis x &gt; 0, akkor szabad: log x<sup>2</sup> = 2 · log x.') },
     ] },
@@ -131,9 +131,9 @@ module.exports = {
       { say: 'És itt a videó eleji kérdés! Kettes alapú logaritmus 3: felírható két egész szám hányadosaként? Bebizonyítjuk, hogy nem. Indirekt módon: feltesszük az ellenkezőjét, és ellentmondásra jutunk.',
         show: { ...aker('2', '?', '3', 'kitevo', { sz: 380 }), w: 400, bal: true } },
       { say: 'Először: a kettes alapú logaritmus 3 pozitív, mert 3 nagyobb, mint 1. Tegyük fel, hogy egyenlő p per q-val, ahol p és q pozitív egészek.',
-        show: sor('blue', '1', `tegyük fel:   ${LOG('2', '3')} = ${tort('p', 'q')}      (p, q pozitív egészek)`) },
+        show: [sor('blue', '•', 'tegyük fel, hogy tört   (p, q pozitív egészek):'), lev(LOG('2', '3'), tort('p', 'q'), 'definíció')] },
       { say: 'A definíció szerint ekkor 2 a p per q-adikon 3. Emeljük mindkét oldalt a q-adik hatványra: 2 a p-ediken egyenlő 3 a q-adikon.',
-        show: sor('purple', '2', `2<sup>p/q</sup> = 3   ⟹   (2<sup>p/q</sup>)<sup>q</sup> = 3<sup>q</sup>   ⟹   <b>2<sup>p</sup> = 3<sup>q</sup></b>`) },
+        show: [lev('2<sup>p/q</sup>', '3', 'q-adik hatványra emelés'), lev('(2<sup>p/q</sup>)<sup>q</sup>', '3<sup>q</sup>', '(p/q) · q = p'), lev('2<sup>p</sup>', '3<sup>q</sup>')] },
       { say: 'De a bal oldal páros, hiszen p legalább 1, a jobb oldal pedig páratlan, mert páratlan számok szorzata. Páros szám nem lehet egyenlő páratlannal!',
         show: sor('red', '!', '2<sup>p</sup> páros,   3<sup>q</sup> páratlan   ⟹   <b>ellentmondás</b>') },
       { say: 'Tehát a feltevés hamis: a kettes alapú logaritmus 3 nem írható fel törtként, vagyis irracionális.',
@@ -143,7 +143,7 @@ module.exports = {
     ] },
     // 10
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Legyen lg 2 egyenlő a, lg 3 egyenlő b. Fejezd ki a-val és b-vel: lg 18, lg 1,5, és a hármas alapú logaritmus 10. Állítsd meg a videót, és próbáld ki!', pause: 5,
+      { say: 'Most te jössz! Legyen lg 2 egyenlő a, lg 3 egyenlő b. Fejezd ki a-val és b-vel: lg 18, lg 1,5, és a hármas alapú logaritmus 10. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [{ t: 'feladat', n: 0, szint: 2, html: `lg 2 = a,   lg 3 = b.   Fejezd ki a-val és b-vel!\na)   lg 18        b)   lg 1,5        c)   ${LOG('3', '10')}`, teljes: true }, { ...SZUNET().show, teljes: true }] },
       { say: 'Az a) részben 18 az 2-szer 3 a négyzeten, tehát a plusz 2b.', show: sor('blue', 'a', 'lg 18 = lg (2 · 3<sup>2</sup>) = <b>a + 2b</b>') },
       { say: 'A b) részben 1,5 az 3 per 2, tehát b mínusz a.', show: sor('purple', 'b', `lg 1,5 = lg ${tort('3', '2')} = <b>b − a</b>`) },

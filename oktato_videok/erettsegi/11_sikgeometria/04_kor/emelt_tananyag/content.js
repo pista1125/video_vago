@@ -286,7 +286,7 @@ module.exports = {
     ] },
     // 15
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Az a) részben egy kör A pontjában húzott érintő és egy A, B húr 65 fokos hegyesszöget zár be. Mekkora a kisebbik A, B ívhez tartozó középponti szög? A b) részben mekkora a 8 centis szakasz 30 fokos látószögkörívének sugara? A c) részben két kör sugara 8 és 2 centi, és kívülről érintik egymást. Milyen hosszú a közös külső érintőszakasz? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az a) részben egy kör A pontjában húzott érintő és egy A, B húr 65 fokos hegyesszöget zár be. Mekkora a kisebbik A, B ívhez tartozó középponti szög? A b) részben mekkora a 8 centis szakasz 30 fokos látószögkörívének sugara? A c) részben két kör sugara 8 és 2 centi, és kívülről érintik egymást. Milyen hosszú a közös külső érintőszakasz? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  Az A-beli érintő és az AB húr szöge 65°. A kisebbik AB ív középponti szöge = ?\nb)  AB = 8 cm, α = 30°: a látószögkörív sugara = ?\nc)  R = 8 cm, r = 2 cm, kívülről érintkeznek: a közös külső érintőszakasz = ?' }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a) részben az érintőszárú szög a középponti szög fele, tehát a középponti szög 130 fok.',
         show: sor('blue', 'a', '∠AOB = 2 · 65° = <b>130°</b>') },

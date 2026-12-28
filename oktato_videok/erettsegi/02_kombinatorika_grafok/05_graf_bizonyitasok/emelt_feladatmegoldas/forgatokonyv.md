@@ -79,7 +79,7 @@ Kezdjük egy rövid érettségi feladattal! Legyen G egy ötpontú fagráf. Lehe
 És itt a videó eleji kérdés, gyakorló feladatként. Egy tízpontú egyszerű gráfnak 37 éle van. Bizonyítsd be, hogy összefüggő!
 <sub>🖥️ képernyőn: 2. feladat ★★ (Gyakorló feladat): Egy tízpontú egyszerű gráfnak 37 éle van. Bizonyítsa be, hogy a gráf összefüggő!</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Segítség: tegyük fel, hogy nem összefüggő. Mit tudsz mondani két olyan pontról, amelyek különböző részben vannak?
+▸ Segítség: tegyük fel, hogy nem összefüggő. Mit tudsz mondani két olyan pontról, amelyek különböző részben vannak? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -110,7 +110,7 @@ Indirekt bizonyítunk. Tegyük fel, hogy nem összefüggő! Akkor van két pont,
 
 🎙️ Hangfájl: **05**
 
-A gráf 9 élét kékre, 3 élét zöldre színezzük. Igazold, hogy bárhogyan is színezünk, mindig lesz egyszínű kör!
+A gráf 9 élét kékre, 3 élét zöldre színezzük. Igazold, hogy bárhogyan is színezünk, mindig lesz egyszínű kör! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [gráf: 8 pont, 12 él] | 3. feladat ★★ (2020. május · 3. c), 3 pont): A nyolcpontú gráf 9 élét kékre, 3 élét pedig zöldre színezzük. Igazolja, hogy bármelyik ilyen színezésnél lesz a gráfban egyszínű (gráfelméleti) kör! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -202,7 +202,7 @@ A megfordításban a feltétel és a következmény helyet cserél: ha a gráfba
 Gyakorló feladat jön. Egy fának van legalább 3 fokú pontja. Bizonyítsd be, hogy legalább 3 levele van!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Egy fagráfnak van olyan pontja, amelynek a fokszáma legalább 3. Bizonyítsa be, hogy a fának legalább 3 levele (1 fokú pontja) van!</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Segítség: mennyi egy n pontú fa fokszámainak összege?
+▸ Segítség: mennyi egy n pontú fa fokszámainak összege? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -227,7 +227,7 @@ Gyakorló feladat jön. Egy fának van legalább 3 fokú pontja. Bizonyítsd be,
 Hat ember van az öltözőben, néhányan már kezet fogtak. Mindenkitől megkérdezzük, hány emberrel fogott kezet. A válaszok között öt különböző érték van. Hány kézfogás történhetett összesen?
 <sub>🖥️ képernyőn: 6. feladat ★★★ (2024. május · 9. c), 6 pont): Az öltözőben hatan vannak, akik közül néhányan már kezet fogtak egymással. Mind a hat embertől megkérdeztük, hogy eddig hány másik emberrel fogott kezet. A válaszok között van öt különböző érték. Hány kézfogás történhetett eddig összesen?</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Segítség: lehet egyszerre 0 és 5 is a válaszok között?
+▸ Segítség: lehet egyszerre 0 és 5 is a válaszok között? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -282,7 +282,7 @@ Rajzoljuk le a második esetet is! Az 5-ös mindenkivel össze van kötve.
 Az utolsó gyakorló feladat. Kilenc ember van egy társaságban, és mindenki legalább négy másikat ismer. Bizonyítsd be, hogy bármely két ember vagy ismeri egymást, vagy van közös ismerősük!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Egy kilencfős társaságban mindenki legalább négy másikat ismer (az ismeretség kölcsönös). Bizonyítsa be, hogy bármely két ember vagy ismeri egymást, vagy van közös ismerősük!</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Segítség: hány ember jöhet szóba közös ismerősként?
+▸ Segítség: hány ember jöhet szóba közös ismerősként? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -324,4 +324,4 @@ Legyen u és v két ember, akik nem ismerik egymást. A többiek száma 9 mínus
 
 ---
 
-*Becsült hossz: kb. 8 perc.*
+*Becsült hossz: kb. 9 perc.*

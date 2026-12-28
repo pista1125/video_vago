@@ -399,7 +399,7 @@ Az is előfordul, hogy a p az ismeretlen. Egy játékos 3 dobásból 0,784 való
 
 🎙️ Hangfájl: **18**
 
-Most te jössz! Egy gép a termékeket 0,05 valószínűséggel gyártja hibásra. 20 terméket vizsgálunk. a) Mennyi az esélye, hogy pontosan 2 hibás? b) Mennyi az esélye, hogy legalább 2 hibás? c) Mennyi a hibásak számának várható értéke és szórása? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Egy gép a termékeket 0,05 valószínűséggel gyártja hibásra. 20 terméket vizsgálunk. a) Mennyi az esélye, hogy pontosan 2 hibás? b) Mennyi az esélye, hogy legalább 2 hibás? c) Mennyi a hibásak számának várható értéke és szórása? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Egy gép minden terméket 0,05 valószínűséggel gyárt hibásra. 20 terméket vizsgálunk meg.
 a)  Mennyi a valószínűsége, hogy pontosan 2 hibás?
 b)  Mennyi a valószínűsége, hogy legalább 2 hibás?

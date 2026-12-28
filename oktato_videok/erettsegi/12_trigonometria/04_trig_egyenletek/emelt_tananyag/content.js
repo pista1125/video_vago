@@ -119,7 +119,7 @@ module.exports = {
     ] },
     // 9
     { kicker: 'Gyakorlás', title: 'Most te jössz! – Hullámok és tangens', steps: [
-      { say: 'Most te jössz! Az a) részben: mi a periódusa és az értékkészlete az 5 mínusz 3 koszinusz 4x függvénynek? A b) részben: oldd meg a valós számok halmazán a tangens 2x egyenlő 1 egyenletet! Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az a) részben: mi a periódusa és az értékkészlete az 5 mínusz 3 koszinusz 4x függvénynek? A b) részben: oldd meg a valós számok halmazán a tangens 2x egyenlő 1 egyenletet! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  f(x) = 5 − 3 cos 4x:   periódus?   értékkészlet?\nb)  tg 2x = 1,   x ∈ ℝ' }), telj(SZUNET().show)], pause: 5 },
       { say: 'A periódus 2 pí per 4, vagyis pí per 2. A középvonal 5, az amplitúdó 3: az értékkészlet 2-től 8-ig tart.', show: sor('blue', 'a', '2π/4 = π/2      ÉK = [5 − 3; 5 + 3] = [2; 8]') },
       { say: 'A b) részben a 2x egyenlő pí per 4 plusz k pí. 2-vel osztunk, a periódust is: x egyenlő pí per 8 plusz k pí per 2.', show: sor('purple', 'b', `2x = π/4 + kπ   ⟶   x = π/8 + kπ/2${KZ}`) },
@@ -174,7 +174,7 @@ module.exports = {
     ] },
     // 16
     { kicker: 'Gyakorlás', title: 'Most te jössz! – Egyenlet és egyenlőtlenség', steps: [
-      { say: 'Most te jössz! Oldd meg a valós számok halmazán! Az a) rész: 2 szinusz négyzet x plusz 3 koszinusz x egyenlő 0. A b) rész: szinusz x kisebb, mint egy ketted. Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Oldd meg a valós számok halmazán! Az a) rész: 2 szinusz négyzet x plusz 3 koszinusz x egyenlő 0. A b) rész: szinusz x kisebb, mint egy ketted. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 3, html: `a)  2 ${N('sin')} x + 3 cos x = 0            b)  sin x &lt; 1/2` }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a) részben a szinusz négyzetet cseréljük: 2 koszinusz négyzet x mínusz 3 koszinusz x mínusz 2 egyenlő 0. A gyökök 2 és mínusz egy ketted, a 2 kiesik.', show: sor('blue', 'a', `2 ${N('cos')} x − 3 cos x − 2 = 0   ⟶   cos x = 2 (nem lehet)   vagy   cos x = −1/2`) },
       { say: 'A koszinusz mínusz egy ketted: plusz-mínusz 2 pí per 3 plusz 2k pí.', show: sor('blue', '→', `x = ±2π/3 + 2kπ${KZ}`) },

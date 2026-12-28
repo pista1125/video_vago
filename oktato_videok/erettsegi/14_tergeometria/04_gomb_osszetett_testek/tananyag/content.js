@@ -235,7 +235,7 @@ module.exports = {
     ] },
     // 17
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Egy gyógyszerkapszula hengeres része 12 milliméter hosszú, a sugara 4 milliméter, és mindkét végén egy félgömb van. Mekkora a térfogata és a felszíne? Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'Most te jössz! Egy gyógyszerkapszula hengeres része 12 milliméter hosszú, a sugara 4 milliméter, és mindkét végén egy félgömb van. Mekkora a térfogata és a felszíne? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [T.TR('k', F17, 'kapszula: 12 mm hosszú henger, két végén 4 mm sugarú félgömb', 380), { t: 'feladat', n: 0, szint: 2, html: 'Egy kapszula 12 mm hosszú, 4 mm sugarú hengerből és a két végén egy-egy félgömbből áll.\nMekkora a térfogata és a felszíne?' }, telj(SZUNET().show)] },
     ] },
     // 18

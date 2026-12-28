@@ -97,6 +97,7 @@
   .callout .cb, .line .tx, .result, .note, .trow div, .chip {
     font-family: 'Kezi', 'Segoe UI', sans-serif; font-weight: 500;
     white-space: pre-wrap; }   /* a több szóköz elválasztóként megmarad (pl. „√144 = 12      √225 = 15”) */
+  /* sor elején a Caveat „fi” ligatúrája elnyelte az i betűt („flmnél”), ezért nincs ligatúra */
   .callout .cb b, .line .tx b, .result b, .note b, .chip b { font-weight: 700; }
   .callout .cb { font-size: 54px; line-height: 1.2; }
   .line .tx { font-size: 48px; line-height: 1.15; }
@@ -105,7 +106,7 @@
   .note { font-size: 46px; }
   .trow div { font-size: 54px; font-weight: 700; padding: 8px; }
   .chip { font-size: 50px; padding: 12px 34px; }
-  .ch { opacity: 0; }
+  .ch { opacity: 0; font-variant-ligatures: no-common-ligatures; }
   /* szakaszos tizedestört: pont a számjegy fölött (<span class="szak">3</span>), a számjeggyel együtt íródik */
   .szak .ch { position: relative; }
   .szak .ch::after { content: ""; position: absolute; left: 62%; top: 0.02em; width: 0.13em; height: 0.13em; margin-left: -0.065em; border-radius: 50%; background: currentColor; }
@@ -119,6 +120,10 @@
   .tort { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; line-height: 1.05; font-size: .8em; margin: 0 .18em; }
   .tort .tv { align-self: stretch; margin: .05em -.12em; }
   .tort .tv .ch { display: block; height: .065em; line-height: 0; overflow: hidden; text-indent: -9em; border-radius: 2px; background: currentColor; }
+  /* n alatt a k (elemek.js: alatt(n, k)) */
+  .alatt { display: inline-flex; align-items: center; vertical-align: middle; margin: 0 .08em; }
+  .alatt .ak { display: inline-flex; flex-direction: column; align-items: center; line-height: .92; font-size: .82em; }
+  .alatt .az { display: inline-block; transform: scale(1, 1.75); line-height: 1; }
   .svgabra { display: flex; justify-content: center; }
   .svgabra text { font-family: 'Kezi', 'Segoe UI', sans-serif; font-weight: 700; }
   /* áthúzás: az írás után húzódik meg */
@@ -193,6 +198,39 @@
     color: var(--ink); white-space: nowrap; background: var(--card); border: 4px solid var(--accent); border-radius: 18px; padding: 2px 16px; }
   .diag .fszint { position: absolute; left: 0; transform: translateY(-50%); font-family: 'Kezi', 'Segoe UI', sans-serif; font-size: 46px; font-weight: 700; color: var(--purple); white-space: nowrap; }
 
+  /* ---- ábra: rekeszek (lehetőségek száma) */
+  .diag .rek { position: absolute; border: 6px solid var(--tc, var(--accent)); border-radius: 24px; background: #fff; box-shadow: 0 12px 30px -18px rgba(20, 40, 100, .5); }
+  .diag .rtx { position: absolute; transform: translate(-50%, -50%); font-family: 'Kezi', 'Segoe UI', sans-serif; font-weight: 700; color: var(--tc, var(--ink)); white-space: nowrap; line-height: 1; }
+  .diag .rcim { font-size: 44px; color: var(--muted); }
+  .diag .rok { position: absolute; transform: translateX(-50%); font-family: 'Kezi', 'Segoe UI', sans-serif; font-weight: 600; font-size: 40px; line-height: 1.05; text-align: center; color: var(--ink); white-space: pre-line; }
+
+  /* ---- ábra: gráf; kész ábra lépésenként (abra) */
+  .diag .gnev { font-family: 'Kezi', 'Segoe UI', sans-serif; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+  .diag.abra svg { display: block; margin: 0 auto; overflow: visible; }
+  .diag.abra svg text { font-family: 'Kezi', 'Segoe UI', sans-serif; font-weight: 700; }
+  .diag.abra .huz { stroke-dasharray: 1; }
+
+  /* ---- két hasáb: az ábra balra (bal: true), a sorok jobbra; a teljes: true elem végigér */
+  .ketto { display: flex; gap: 56px; align-items: flex-start; }
+  .ketto > .kb { flex: 0 0 auto; }
+  .ketto > .kj { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+  .kj .line { padding: 14px 24px; gap: 20px; } .kj .line .tx { font-size: 44px; }
+  .kj .callout { padding: 22px 32px; } .kj .callout .cb { font-size: 48px; }
+  .kj .feladat .fb { font-size: 46px; } .kj .valasz .vt { font-size: 54px; }
+
+  /* ---- levezetés (elemek.js: lev, indok): egymás alatti egyenlőségjelek, a sor végén a művelet; az egymást követő sorok egy kártyává olvadnak */
+  .body { --koz: 22px; } .body.compact { --koz: 16px; } .ketto > .kj { --koz: 18px; }
+  .el:has(> .lev) + .el:has(> .lev) { margin-top: calc(-1 * var(--koz) - 1px); }
+  .lev { display: grid; grid-template-columns: .8fr 70px 1fr 1.1fr; align-items: center; background: var(--card); border-left: 12px solid var(--tc, var(--accent));
+    padding: 7px 26px; min-height: 70px; font-family: 'Kezi', 'Segoe UI', sans-serif; font-weight: 600; font-size: 52px; line-height: 1.1; white-space: pre-wrap; }
+  .lev .lb { text-align: right; } .lev .ll { text-align: center; } .lev .lj { text-align: left; }
+  .lev .lm { font-size: .8em; font-weight: 500; color: var(--blue); padding-left: 18px; }
+  .lev.ind { display: block; text-align: center; font-size: 46px; font-weight: 700; color: var(--green); background: var(--green-bg); }
+  .el.lev1 > .lev { border-top-left-radius: 22px; border-top-right-radius: 22px; padding-top: 14px; }
+  .el.levn > .lev { border-bottom-left-radius: 22px; border-bottom-right-radius: 22px; padding-bottom: 14px; }
+  .lev.uj { border-top: 4px dashed #cfd8ee; }   /* uj: true – új rész (pl. b) kezdődik */
+  .kj .lev { font-size: 48px; grid-template-columns: 1fr 60px 1fr 1.5fr; } .kj .lev.ind { font-size: 41px; }
+
   /* ---- ábra: dominósor (teljes indukció) */
   .diag .dom { position: absolute; border-radius: 10px; border: 4px solid #43507a; background: linear-gradient(160deg, #fff, #dfe6f7); transform-origin: 100% 100%; }
   .diag .dom .fed { position: absolute; inset: -4px; border-radius: 10px; border: 4px solid var(--tc); background: color-mix(in srgb, var(--tc) 35%, #fff); opacity: 0; }
@@ -231,9 +269,9 @@ const clamp = (x) => Math.max(0, Math.min(1, x));
 const easeOut = (x) => 1 - Math.pow(1 - clamp(x), 3);
 const easeInOut = (x) => { x = clamp(x); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
 const SEG = new Intl.Segmenter('hu', { granularity: 'grapheme' });
-const WRITE_SEL = '.callout .cb, .line .tx, .result, .note, .trow div, .thead div, .chip, .agenda .at, .feladat .fb, .valasz .vt';
+const WRITE_SEL = '.callout .cb, .line .tx, .result, .note, .trow div, .thead div, .chip, .agenda .at, .feladat .fb, .valasz .vt, .lev .lb, .lev .ll, .lev .lj, .lev .lm, .lev .li';
 const VERDICT_IC = ['I', 'H', '✓', '✗', '?', '!'];   // ítéletet mutató ikonok (lásd: verdicts)
-const DIAGS = ['skatulya', 'huzas', 'venn', 'szamegyenes', 'esetek', 'fa', 'domino'];
+const DIAGS = ['skatulya', 'huzas', 'venn', 'szamegyenes', 'esetek', 'fa', 'domino', 'rekesz', 'graf', 'abra'];
 const CPS = 11;          // írás sebessége (karakter/mp), ha van rá idő
 const SLIDE_W = 1680;    // a dia hasznos szélessége
 const FILTERS = {
@@ -252,9 +290,12 @@ function elHTML(e) {
     case 'note': return `<div class="note"><span>${e.html}</span></div>`;
     case 'result': return `<div class="result">${e.html}</div>`;
     case 'thead': return `<div class="thead"${e.cols ? ` style="grid-template-columns:${e.cols}"` : ''}>${e.cells.map(c => `<div>${c}</div>`).join('')}</div>`;
-    case 'trow': return `<div class="trow"${e.cols ? ` style="grid-template-columns:${e.cols}"` : ''}>${e.cells.map(c => `<div class="${c}">${c}</div>`).join('')}</div>`;
+    case 'trow': return `<div class="trow"${e.cols ? ` style="grid-template-columns:${e.cols}"` : ''}>${e.cells.map(c => `<div class="${c === 'I' || c === 'H' ? c : ''}">${c}</div>`).join('')}</div>`;
     case 'skatulya': case 'huzas': case 'venn': case 'szamegyenes': case 'esetek': case 'fa': case 'domino':
       return `<div class="diag${e.t === 'esetek' ? ' esetek' : ''}" style="height:${e.h || ({ szamegyenes: 260, esetek: 420 }[e.t] || 470)}px"></div>`;
+    case 'rekesz': case 'graf':
+      return `<div class="diag" style="height:${e.h || (e.t === 'graf' ? 460 : 300)}px${e.w ? `;width:${e.w}px` : ''}"></div>`;
+    case 'abra': return `<div class="diag abra"${e.w ? ` style="width:${e.w}px"` : ''}>${e.html}</div>`;
     // kész ábra: { t:'svg', html: '<svg …>', leiras: 'a forgatókönyvbe kerülő szöveg' }
     case 'svg': return `<div class="svgabra">${e.html}</div>`;
     // feladatkártya: { t:'feladat', n: 3, szint: 1..3, html, tone, forras: '2024. október · I. rész, 1. feladat', pont: 3 }
@@ -270,6 +311,9 @@ function elHTML(e) {
         `<circle class="sz-arc" cx="55" cy="55" r="46" fill="none" stroke="#f7b500" stroke-width="10" stroke-linecap="round" transform="rotate(-90 55 55)" stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="0"/></svg>` +
         `<span class="sz-num">${e.sec || 5}</span></div><div class="sz-tx"><b>${e.html || '⏸ Állítsd meg a videót!'}</b><span>${e.sub || 'Próbáld meg egyedül, aztán nézd tovább!'}</span></div></div>`;
     }
+    // levezetés egy sora: { t:'lev', b, j, jel: '=', muv: '− 3', tone }  vagy indoklás: { t:'lev', indok: '…' }
+    case 'lev': return e.indok ? `<div class="lev ind ${tone}"><span class="li">${e.indok}</span></div>`
+      : `<div class="lev ${tone}${e.uj ? ' uj' : ''}"><span class="lb">${e.b || ''}</span><span class="ll">${e.jel || '='}</span><span class="lj">${e.j}</span><span class="lm">${e.muv ? '|  ' + e.muv : ''}</span></div>`;
     // válasz: { t:'valasz', html }
     case 'valasz': return `<div class="valasz"><span class="vk">✓</span><span class="vt">${e.html}</span></div>`;
   }
@@ -911,6 +955,172 @@ function buildDomino(node, spec, events) {
   } };
 }
 
+// ---------------------------------------------------------------- rekeszek (szorzási szabály)
+// spec: { t:'rekesz', id, h: 300, n: 3, cimkek: ['százas', 'tízes', 'egyes'], jel: '·', s: 150, koz: 70, w }
+// do:   { id, ir: [{ i: 0, v: '4', ok: 'nem lehet 0', tone }], ered: '= 100' }   – a ceruza beírja a számot, alá az indokot
+function buildRekesz(node, spec, events) {
+  const W = spec.w || SLIDE_W, n = spec.n || spec.cimkek.length, S = spec.s || 150, koz = spec.koz || 70, cim = spec.cimkek ? 58 : 6;
+  const plain = (h) => h.replace(/<[^>]+>/g, '');
+  const er = events.filter((e) => e.kind === 'ered').map((e) => plain(e.html).length);
+  const erW = er.length ? Math.max(...er) * 38 + 50 : 0, ossz = n * S + (n - 1) * koz;
+  const x0 = Math.max(0, (W - ossz - erW) / 2), X = (i) => x0 + i * (S + koz) + S / 2, cy = cim + S / 2;
+  const put = (cls, html, x, y, css) => { const d = document.createElement('div'); d.className = cls; d.innerHTML = html; d.style.cssText = `left:${x}px;top:${y}px;${css || ''}`; node.appendChild(d); return d; };
+  const boxes = Array.from({ length: n }, (_, i) => {
+    const b = put('rek', '', X(i) - S / 2, cim, `width:${S}px;height:${S}px`);
+    if (spec.cimkek) put('rtx rcim', spec.cimkek[i], X(i), 26);
+    const j = i ? put('rtx', spec.jel ?? '·', X(i) - S / 2 - koz / 2, cy, 'font-size:80px;opacity:0') : null;
+    return { b, j, t: Infinity };
+  });
+  const wr = (d, t, cps) => { const { chars, strikes } = wrapChars(d); const w = makeWriter(chars, strikes, t, t + Math.max(0.35, chars.length / cps)); return w; };
+  const extra = [];
+  events.forEach((e) => {
+    if (e.kind === 'ir') {
+      const b = boxes[e.i]; if (!b) throw new Error('Nincs ilyen rekesz: ' + e.i);
+      b.t = e.t; if (e.tone) b.b.classList.add(`tone-${e.tone}`);
+      const fs = Math.min(S * 0.72, S * 1.5 / Math.max(1, plain(e.v).length) * 0.95);
+      e.writer = wr(put(`rtx${e.tone ? ` tone-${e.tone}` : ''}`, e.v, X(e.i), cy, `font-size:${fs}px`), e.t, 8);
+      if (e.ok) extra.push({ kind: 'x', writer: wr(put('rok', e.ok, X(e.i), cim + S + 14, `width:${S + koz - 10}px`), e.writer.we + 0.1, 18) });
+    } else {
+      const d = put('rtx', e.html, x0 + ossz + 34, cy, 'font-size:92px;transform:translateY(-50%);color:var(--green)');
+      e.writer = wr(d, e.t, CPS);
+    }
+  });
+  extra.forEach((x) => events.push(x));
+  return { render(t) { boxes.forEach((b, i) => {
+    if (b.j) b.j.style.opacity = clamp((t - Math.max(b.t, boxes[i - 1].t)) / 0.3);
+    const q = (t - b.t) / 0.5; b.b.style.transform = `scale(${q > 0 && q < 1 ? 1 + 0.08 * Math.sin(Math.PI * q) : 1})`;
+  }); } };
+}
+
+// ---------------------------------------------------------------- gráf
+// spec: { t:'graf', id, h: 460, w, pontok: { A: [x, y], … }, nevek: { A: 'Anna' }, elek: ['AB', 'A-C', 'A-A' (hurok)], r: 34, size, iv: { 'AB': 60 } (ívelt él), fok: true }
+//       rejtve: ['E'] -> a pont csak akkor jelenik meg, amikor a do "mutat" kéri
+// do:   { id, mozog: { A: [x, y] }, torol: ['AB'], mutat: ['E'], el: ['AB'] (új él, vagy a meglévő átszínezése), tone, szagg: true, vastag: true,
+//         pont: ['A'] vagy { A: 'red' }, cimke: { A: '3' } (felirat a pont mellett), fok: true | ['A'] (élő fokszám), tags: [{ text, x, y, tone }] }
+function buildGraf(node, spec, events) {
+  const W = spec.w || SLIDE_W, H = spec.h || 460, R0 = spec.r || 34, fs = spec.size || Math.round(R0 * 1.45);
+  const svg = document.createElementNS(SVGNS, 'svg'); svg.setAttribute('class', 'vsvg'); svg.setAttribute('width', W); svg.setAttribute('height', H); node.appendChild(svg);
+  const gE = document.createElementNS(SVGNS, 'g'), gP = document.createElementNS(SVGNS, 'g'); svg.append(gE, gP);
+  const mk = (tag, par, attrs) => { const x = document.createElementNS(SVGNS, tag); Object.entries(attrs).forEach(([k, v]) => x.setAttribute(k, v)); par.appendChild(x); return x; };
+  const names = Object.keys(spec.pontok), P = {};
+  const all = Object.values(spec.pontok), cx = all.reduce((a, p) => a + p[0], 0) / all.length, cyy = all.reduce((a, p) => a + p[1], 0) / all.length;
+  names.forEach((k) => {
+    const nev = spec.nevek ? (spec.nevek[k] ?? k) : k, g = mk('g', gP, {}), w = Math.max(2 * R0, nev.length * fs * 0.48 + 34);
+    const sh = mk('rect', g, { x: -w / 2, y: -R0, width: w, height: 2 * R0, rx: R0, style: 'fill:#fff;stroke:var(--ink);stroke-width:5' });
+    const tx = mk('text', g, { class: 'gnev', y: 3, 'font-size': fs, style: 'fill:var(--ink)' }); tx.textContent = nev;
+    const c = mk('text', g, { class: 'gnev', 'font-size': 50, style: 'fill:var(--purple);opacity:0;paint-order:stroke;stroke:#f4f7ff;stroke-width:9' });
+    P[k] = { g, sh, tx, c, w, x: spec.pontok[k][0], y: spec.pontok[k][1], mozog: [], szin: [], cim: [], fok: Infinity, t: (spec.rejtve || []).includes(k) ? Infinity : -1 };
+  });
+  const pos = (k, t) => { const p = P[k]; let x = p.x, y = p.y; p.mozog.forEach((m) => { const q = easeInOut((t - m.t) / m.dur); x += (m.x - x) * q; y += (m.y - y) * q; }); return [x, y]; };
+  const parse = (e) => { const r = e.includes('-') ? e.split('-') : [e.slice(0, e.length / 2), e.slice(e.length / 2)]; r.forEach((k) => { if (!P[k]) throw new Error('Nincs ilyen pont: ' + e); }); return r; };
+  const E = {}, drawers = [];
+  const key = (a, b) => [a, b].sort().join('-');
+  const line = (a, b, iv, t) => {
+    const [x1, y1] = pos(a, t), [x2, y2] = pos(b, t);
+    if (a === b) return Array.from({ length: 33 }, (_, i) => { const th = Math.PI / 2 + (2 * Math.PI * i) / 32; return [x1 + 44 * Math.cos(th), y1 - R0 - 30 + 44 * Math.sin(th)]; });
+    if (!iv) return [[x1, y1], [x2, y2]];
+    const L = Math.hypot(x2 - x1, y2 - y1) || 1, mx = (x1 + x2) / 2 - ((y2 - y1) / L) * iv * 2, my = (y1 + y2) / 2 + ((x2 - x1) / L) * iv * 2;
+    return Array.from({ length: 25 }, (_, i) => { const q = i / 24, u = 1 - q; return [u * u * x1 + 2 * u * q * mx + q * q * x2, u * u * y1 + 2 * u * q * my + q * q * y2]; });
+  };
+  const cumOf = (pts) => { const c = [0]; for (let i = 1; i < pts.length; i++) c.push(c[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1])); return c; };
+  const stroke = (name, t, dur, tone, szagg, vastag) => {
+    const par = name.endsWith('*'), [a, b] = parse(name.replace('*', '')), k = key(a, b) + (par ? '*' : '');   // 'AB*' = második (párhuzamos) él
+    const iv = (spec.iv || {})[name] || 0, uj = !E[k] || E[k].every((s) => s.until < t);
+    const path = mk('path', gE, { style: `fill:none;stroke-linecap:round;stroke-linejoin:round;stroke:var(--${tone || 'blue'});stroke-width:${uj && !vastag ? 8 : 13}${szagg ? ';stroke-dasharray:20 18' : ''}` });
+    (E[k] = E[k] || []).push({ a, b, iv, path, t, dur, until: Infinity, uj });
+    if (t >= 0) drawers.push({ ws: t, we: t + dur, node, w: W, at: (p) => { const pts = line(a, b, iv, t + dur); return polyAt(pts, cumOf(pts), p); } });
+  };
+  (spec.elek || []).forEach((e) => stroke(e, -2, 1, spec.tone));
+  if (spec.fok) names.forEach((k) => { P[k].fok = -1; });
+  const tags = [];
+  events.forEach((e) => {
+    if (e.kind === 'mozog') Object.entries(e.hova).forEach(([k, [x, y]]) => P[k].mozog.push({ t: e.t, dur: e.dur, x, y }));
+    else if (e.kind === 'torol') { const [a, b] = parse(e.el); (E[key(a, b)] || []).forEach((s) => { if (s.until === Infinity) s.until = e.t; }); }
+    else if (e.kind === 'el') stroke(e.el, e.t, e.dur, e.tone, e.szagg, e.vastag);
+    else if (e.kind === 'pont') P[e.p].szin.push({ t: e.t, tone: e.tone || 'amber' });
+    else if (e.kind === 'mutat') P[e.p].t = e.t;
+    else if (e.kind === 'cimke') P[e.p].cim.push({ t: e.t, v: e.v });
+    else if (e.kind === 'fok') P[e.p].fok = Math.min(P[e.p].fok, e.t);
+    else if (e.kind === 'tag') {
+      const d = document.createElement('div'); d.className = `tag tone-${e.tone || 'purple'}`; d.innerHTML = e.text; d.style.cssText = `left:${e.x}px;top:${e.y}px;z-index:3`; node.appendChild(d);
+      const { chars, strikes } = wrapChars(d); e.writer = makeWriter(chars, strikes, e.t, e.t + Math.max(0.4, chars.length / CPS));
+      if (e.until) tags.push({ d, until: e.until });
+    }
+  });
+  return { drawers, render(t) {
+    const deg = {}; names.forEach((k) => { deg[k] = 0; });
+    Object.values(E).forEach((list) => {
+      let van = false;
+      list.forEach((s) => {
+        const p = clamp((t - s.t) / s.dur), out = 1 - clamp((t - s.until) / 0.4);
+        s.path.style.opacity = p > 0 ? out : 0;
+        if (!(p > 0)) return;
+        if (p >= 0.9 && out > 0.5) van = true;
+        const pts = line(s.a, s.b, s.iv, t), cum = cumOf(pts), q = 0.5 - 0.5 * Math.cos(Math.PI * p);
+        let d = `M${pts[0][0].toFixed(1)} ${pts[0][1].toFixed(1)}`;
+        for (let i = 1; i < pts.length; i++) { if (cum[i] < cum[cum.length - 1] * q) d += `L${pts[i][0].toFixed(1)} ${pts[i][1].toFixed(1)}`; else { const e = polyAt(pts, cum, q); d += `L${e[0].toFixed(1)} ${e[1].toFixed(1)}`; break; } }
+        s.path.setAttribute('d', d);
+      });
+      if (van) { deg[list[0].a]++; deg[list[0].b]++; }
+    });
+    names.forEach((k) => {
+      const p = P[k], [x, y] = pos(k, t);
+      p.g.setAttribute('transform', `translate(${x.toFixed(1)} ${y.toFixed(1)})`);
+      p.g.style.opacity = p.t < 0 ? 1 : clamp((t - p.t) / 0.35);
+      const s = p.szin.filter((o) => t >= o.t).pop();
+      p.sh.style.stroke = s ? `var(--${s.tone})` : 'var(--ink)'; p.sh.style.fill = s ? `color-mix(in srgb, var(--${s.tone}) 28%, #fff)` : '#fff';
+      p.sh.style.strokeWidth = s ? (5 + 5 * Math.max(0, Math.sin(Math.PI * clamp((t - s.t) / 0.5)))).toFixed(1) : 5;
+      // felirat a ponton kívül, a gráf közepétől elfelé
+      const c = p.cim.filter((o) => t >= o.t).pop(), dx = x - cx, dy = y - cyy, L = Math.hypot(dx, dy) || 1;
+      const oldal = (spec.fokhely || {})[k] || [dx / L, dy / L];
+      p.c.setAttribute('x', (oldal[0] * (p.w / 2 + 32)).toFixed(1)); p.c.setAttribute('y', (oldal[1] * (R0 + 32)).toFixed(1));
+      const t0 = c ? c.t : p.fok, v = c ? c.v : String(deg[k]);
+      if (p.c.textContent !== v) p.c.textContent = v;
+      p.c.style.opacity = t0 < 0 ? 1 : clamp((t - t0) / 0.3);
+    });
+    tags.forEach((o) => { o.d.style.opacity = 1 - clamp((t - o.until) / 0.3); });
+  } };
+}
+
+// ---------------------------------------------------------------- kész ábra lépésenként (svg, kulcsolt részekkel)
+// spec: { t:'abra', id, html: '<svg …>', leiras, w }  az svg részein data-k="kulcs"; data-r: kezdetben rejtett; class="huz" pathLength="1": a ceruza húzza meg
+//       data-sz: a részen belül ez a színezhető alakzat (ha nincs, maga a rész)
+// do:   { id, rejt: ['a'], mozgat: { a: [dx, dy] }, mutat: ['a', 'b+c'] (egymás után; a + jelűek egyszerre), szin: [['a', 'red' | '#fca']], leir: 'mi történik' }
+function buildAbra(node, spec, events) {
+  const svg = node.querySelector('svg'), vb = svg.viewBox.baseVal, K = {}, drawers = [];
+  svg.querySelectorAll('[data-k]').forEach((x) => { (K[x.dataset.k] = K[x.dataset.k] || []).push(x); });
+  const st = {};
+  const get = (k) => { if (!K[k]) throw new Error('Nincs ilyen ábrarész: ' + k);
+    return st[k] = st[k] || { els: K[k], vis: [], moz: [], szin: [], huz: K[k].flatMap((x) => [...(x.matches('.huz') ? [x] : []), ...x.querySelectorAll('.huz')]), r0: K[k][0].hasAttribute('data-r') }; };
+  Object.keys(K).forEach(get);
+  const W = spec.w || SLIDE_W;
+  events.forEach((e) => {
+    const o = get(e.k);
+    if (e.kind === 'vis') {
+      o.vis.push({ t: e.t, on: e.on });
+      if (e.on) { o.dur = o.huz.length ? 0.8 : 0; o.ht = e.t;
+        if (o.huz.length) { const h = o.huz[0]; drawers.push({ ws: e.t, we: e.t + 0.8, node, w: W, at: (p) => {
+          const q = h.getPointAtLength(h.getTotalLength() * p), a = svg.getBoundingClientRect(), b = node.getBoundingClientRect(), f = W / b.width, s = a.width / vb.width;
+          return [(a.left - b.left + (q.x - vb.x) * s) * f, (a.top - b.top + (q.y - vb.y) * s) * f]; } }); } }
+    } else if (e.kind === 'moz') o.moz.push(e);
+    else if (e.kind === 'szin') o.szin.push(e);
+  });
+  Object.values(st).forEach((o) => { o.cel = o.els.map((x) => x.querySelector('[data-sz]') || x); o.alap = o.cel.map((x) => getComputedStyle(x).fill); });
+  const MAGYAR = { piros: '#f4a3ad', kek: '#9db8ff', zold: '#9fe0c0', sarga: '#ffdf80', lila: '#cdb8ff', feher: '#ffffff', szurke: '#dfe5f3' };  // = abrak.js C
+  const col = (c) => MAGYAR[c] || (/^[a-z]+$/.test(c) ? `var(--${c})` : c);
+  return { drawers, render(t) {
+    Object.values(st).forEach((o) => {
+      let op = o.r0 ? 0 : 1; o.vis.forEach((v) => { const q = clamp((t - v.t) / 0.35); op += ((v.on ? 1 : 0) - op) * q; });
+      let x = 0, y = 0; o.moz.forEach((m) => { const q = easeInOut((t - m.t) / m.dur); x += (m.d[0] - x) * q; y += (m.d[1] - y) * q; });
+      const on = o.vis.filter((v) => v.on).pop(), pq = on ? (t - on.t) / 0.4 : 2;
+      const sc = !o.huz.length && pq > 0 && pq < 1 ? 1 + 0.12 * Math.sin(Math.PI * pq) : 1;
+      o.els.forEach((el) => { el.style.opacity = op; if (o.moz.length) el.style.translate = `${x.toFixed(1)}px ${y.toFixed(1)}px`; el.style.transformBox = 'fill-box'; el.style.transformOrigin = 'center'; el.style.scale = sc; });
+      if (o.ht != null) o.huz.forEach((h) => { const p = clamp((t - o.ht) / 0.8); h.style.strokeDashoffset = (1 - (p >= 1 ? 1.001 : 0.5 - 0.5 * Math.cos(Math.PI * p))).toFixed(4); h.style.visibility = p > 0.002 ? '' : 'hidden'; });
+      if (o.szin.length) o.cel.forEach((c, i) => { let f = o.alap[i]; o.szin.forEach((z) => { const q = clamp((t - z.t) / 0.4); if (q > 0) f = q >= 1 ? col(z.c) : `color-mix(in srgb, ${col(z.c)} ${Math.round(q * 100)}%, ${f})`; }); c.style.fill = f; });
+    });
+  } };
+}
+
 // ---------------------------------------------------------------- felépítés
 // data: content.js tartalma; timing: [{ start, end, reveals: [lépésenkénti abszolút idő] }]
 window.setup = function (data, timing, brand) {
@@ -937,17 +1147,24 @@ window.setup = function (data, timing, brand) {
       const nxt = items.find((o) => o.step > it.step);
       it.rNext = nxt ? nxt.t0 : Infinity;
     });
-    const bodyHTML = items.map((it, j) => `<div class="el${['line', 'callout'].includes(it.e.t) ? ' hl' : ''}" data-j="${j}"${it.e.t === 'szunet' ? ' style="align-self:center"' : ''}>${elHTML(it.e)}</div>`).join('');
+    // kitevő után görög betű (r²π, sin²α): keskeny, nem törhető szóköz, különben egymásra csúsznak
+    const kitevoKoz = (h) => h.replace(/([²³])(?=[α-ωΑ-Ω])/g, '$1\u202f\u202f').replace(/<\/sup>(?=[α-ωΑ-Ω])/g, '</sup>\u202f');
+    const html = items.map((it, j) => `<div class="el${['line', 'callout'].includes(it.e.t) ? ' hl' : ''}${it.e.t === 'lev' ? (items[j - 1]?.e.t !== 'lev' ? ' lev1' : '') + (items[j + 1]?.e.t !== 'lev' ? ' levn' : '') : ''}" data-j="${j}"${it.e.t === 'szunet' ? (it.e.eltunik ? ' style="align-self:center;height:0;margin-bottom:calc(-1 * var(--koz));z-index:3"' : ' style="align-self:center"') : ''}>${kitevoKoz(elHTML(it.e))}</div>`);
+    const bal = items.findIndex((it) => it.e.bal);
+    const resz = (f) => html.filter((_, j) => f(j)).join('');
+    const bodyHTML = bal < 0 ? html.join('') : resz((j) => j !== bal && items[j].e.teljes && j < bal)
+      + `<div class="ketto"><div class="kb" style="width:${items[bal].e.w}px">${html[bal]}</div><div class="kj">${resz((j) => j !== bal && !items[j].e.teljes)}</div></div>`
+      + resz((j) => j > bal && items[j].e.teljes);
     if (isTitle) {
       node.innerHTML = `<div class="tl head"><span class="kicker">${s.kicker}</span><h1>${s.title}</h1><div class="sub">${s.subtitle || ''}</div></div>
         <div class="agenda-list">${bodyHTML}</div>`;
     } else {
-      const compact = items.length >= 5 ? ' compact' : '';
+      const compact = items.length >= (bal < 0 ? 5 : 8) ? ' compact' : '';
       node.innerHTML = `<div class="head"><span class="kicker">${s.kicker}</span><div class="title">${s.title}</div></div>
         <div class="body${compact}">${bodyHTML}</div>`;
     }
     root.appendChild(node);
-    const elNodes = [...node.querySelectorAll('.el')];
+    const elNodes = []; node.querySelectorAll('.el').forEach((x) => { elNodes[+x.dataset.j] = x; });
     const writers = [], els = [], diags = {}, timers = [], verdicts = [];
 
     // lépésenként: a keretek megjelennek, a szövegek egymás után íródnak
@@ -981,7 +1198,7 @@ window.setup = function (data, timing, brand) {
         } else {
           r = t0 + g * 0.2;
         }
-        els.push({ node: elNodes[j], r, rNext: it.rNext });
+        els.push({ node: elNodes[j], r, rNext: it.rNext, tun: it.e.eltunik });   // eltunik: a következő lépésnél eltűnik, és nem foglal helyet
         // ítélet (I/H ikon, címke, a sor színe): csak akkor jelenik meg, amikor a tanár kimondja, addig a sor semleges
         const line = elNodes[j].querySelector('.line');
         if (it.e.t === 'line' && line && (it.e.badge || VERDICT_IC.includes(it.e.icon))) {
@@ -1044,6 +1261,34 @@ window.setup = function (data, timing, brand) {
         });
         return;
       }
+      if (d.spec.t === 'rekesz') {
+        const L = a.e.ir || [], g = Math.min(2.2, Math.max(0.6, 0.85 * (a.t1 - base) / (L.length + (a.e.ered ? 1 : 0) || 1)));
+        L.forEach((o, q) => { d.events.push({ kind: 'ir', ...o, v: String(o.v), tone: o.tone || a.e.tone, t: base + q * g }); R(base + q * g - 0.05, base + q * g + 0.7); });
+        if (a.e.ered) d.events.push({ kind: 'ered', html: a.e.ered, t: base + L.length * g + 0.1 });
+        return;
+      }
+      if (d.spec.t === 'graf') {
+        let cur = base; const x = a.e, lista = (v) => (Array.isArray(v) ? v.map((k) => [k, x.tone]) : Object.entries(v));
+        if (x.mozog) { d.events.push({ kind: 'mozog', hova: x.mozog, t: cur, dur: 1.6 }); R(cur - 0.05, cur + 1.7); cur += 1.7; }
+        if (x.torol) { x.torol.forEach((k) => d.events.push({ kind: 'torol', el: k, t: cur })); R(cur - 0.05, cur + 0.5); cur += 0.5; }
+        if (x.mutat) { x.mutat.forEach((k, q) => { d.events.push({ kind: 'mutat', p: k, t: cur + q * 0.25 }); }); R(cur - 0.05, cur + x.mutat.length * 0.25 + 0.5); cur += x.mutat.length * 0.25 + 0.2; }
+        if (x.pont && !x.pontVegen) { const l = lista(x.pont); l.forEach(([k, tn], q) => d.events.push({ kind: 'pont', p: k, tone: tn, t: cur + q * 0.25 })); R(cur - 0.05, cur + l.length * 0.25 + 0.6); cur += l.length * 0.25; }
+        if (x.fok) (x.fok === true ? Object.keys(d.spec.pontok) : x.fok).forEach((k) => { d.events.push({ kind: 'fok', p: k, t: cur }); R(cur - 0.05, cur + 0.4); });
+        if (x.el) { const g = Math.min(1.1, Math.max(0.16, 0.8 * (a.t1 - cur) / x.el.length)), dur = Math.min(0.75, g * 0.9);
+          x.el.forEach((k, q) => d.events.push({ kind: 'el', el: k, tone: x.tone, szagg: x.szagg, vastag: x.vastag, t: cur + q * g, dur })); R(cur - 0.2, cur + x.el.length * g + 0.4); cur += x.el.length * g; }
+        if (x.cimke) { const l = Object.entries(x.cimke), g = Math.min(0.6, Math.max(0.1, 0.7 * (a.t1 - cur) / l.length)); l.forEach(([k, v], q) => d.events.push({ kind: 'cimke', p: k, v: String(v), t: cur + q * g })); R(cur - 0.05, cur + l.length * g + 0.4); cur += l.length * g; }
+        (x.tags || (x.tag ? [x.tag] : [])).forEach((o) => { d.events.push({ kind: 'tag', ...o, tone: o.tone || x.tone, t: cur + 0.1 }); cur += 0.25 + Math.max(0.4, o.text.replace(/<[^>]+>/g, '').length / CPS); });
+        return;
+      }
+      if (d.spec.t === 'abra') {
+        let cur = base; const x = a.e;
+        if (x.rejt) { x.rejt.forEach((k) => d.events.push({ kind: 'vis', on: false, k, t: cur })); R(cur - 0.05, cur + 0.5); cur += 0.4; }
+        if (x.mozgat) { Object.entries(x.mozgat).forEach(([k, v]) => d.events.push({ kind: 'moz', k, d: v, t: cur, dur: 1.1 })); R(cur - 0.05, cur + 1.2); cur += 1.2; }
+        const sorban = (L, f) => { const g = Math.min(1, Math.max(0.12, 0.75 * (a.t1 - cur) / L.length)); L.forEach((o, q) => { f(o, cur + q * g); R(cur + q * g - 0.2, cur + q * g + 1.05); }); cur += L.length * g; };
+        if (x.mutat) sorban(x.mutat, (o, t) => o.split('+').forEach((k) => d.events.push({ kind: 'vis', on: true, k, t })));
+        if (x.szin) sorban(x.szin, ([k, c], t) => k.split('+').forEach((m) => d.events.push({ kind: 'szin', k: m, c, t })));
+        return;
+      }
       if (d.spec.t === 'domino') {
         if (a.e.szin) { d.events.push({ kind: 'szin', idx: a.e.szin, tone: a.e.tone, t: base }); R(base - 0.05, base + 0.5); }
         if (a.e.dol != null && a.e.dol !== false) {
@@ -1103,7 +1348,7 @@ window.setup = function (data, timing, brand) {
     const drawers = [];
     const dlist = Object.values(diags).map((d) => {
       d.events.sort((x, y) => x.t - y.t);
-      const obj = ({ huzas: buildHuzas, venn: buildVenn, szamegyenes: buildSzamegyenes, esetek: buildEsetek, fa: buildFa, domino: buildDomino }[d.spec.t] || buildDiag)(d.node, d.spec, d.events);
+      const obj = ({ huzas: buildHuzas, venn: buildVenn, szamegyenes: buildSzamegyenes, esetek: buildEsetek, fa: buildFa, domino: buildDomino, rekesz: buildRekesz, graf: buildGraf, abra: buildAbra }[d.spec.t] || buildDiag)(d.node, d.spec, d.events);
       d.events.filter((e) => e.writer).forEach((e) => { writers.push(e.writer); R(e.writer.ws - 0.05, e.writer.we + 0.3); });
       (obj.drawers || []).forEach((dr) => drawers.push(dr));
       return obj;
@@ -1161,7 +1406,7 @@ window.renderAt = function (t) {
     s.head.style.transform = `translateX(${(1 - hp) * -60}px)`;
     s.head.style.opacity = hp;
     s.els.forEach((e) => {
-      const p = easeOut((t - e.r) / 0.45);
+      const p = easeOut((t - e.r) / 0.45) * (e.tun ? 1 - clamp((t - e.rNext) / 0.3) : 1);
       e.node.style.opacity = p;
       e.node.style.transform = `translateY(${(1 - p) * 18}px)`;
       const h = clamp((t - e.r) / 0.4) * (1 - clamp((t - e.rNext) / 0.4));
@@ -1210,7 +1455,7 @@ window.renderAt = function (t) {
       if (penShown || !(t > d.ws - 0.15 && t < d.we + 0.2 && op > 0.5)) return;
       const p = clamp((t - d.ws) / (d.we - d.ws));
       const [px, py] = d.at(0.5 - 0.5 * Math.cos(Math.PI * p));
-      const rc = stageRect(d.node.getBoundingClientRect()), k = rc.width / SLIDE_W;
+      const rc = stageRect(d.node.getBoundingClientRect()), k = rc.width / (d.w || SLIDE_W);
       const po = clamp((t - d.ws + 0.15) / 0.15) * clamp((d.we + 0.2 - t) / 0.2) * op;
       TL.pen.style.transform = `translate(${rc.left + px * k - +TL.pen.dataset.tx}px,${rc.top + py * k - +TL.pen.dataset.ty}px)`;
       TL.pen.style.opacity = po;
@@ -1257,9 +1502,9 @@ window.renderAt = function (t) {
   <div class="info" id="info"></div>
 </div>
 <script>
-const DATA = {"id":"erettsegi_1_4_emelt_bizonyitas_feladatmegoldas","course":"Érettségi · Emelt szint · 1. Halmazok és logika","lesson":"Bizonyítási feladatok – emelt szint","theme":"blue","bevezeto":[{"say":"Szia! István vagyok. Az előző emelt szintű videóban megismerted a skatulyaelvet és a teljes indukciót. Most feladatokon gyakoroljuk őket!","show":[{"t":"nev","at":0.1},{"t":"cimke","html":"🎓 Emelt szint","at":0.5}]},{"say":"Öt feladat vár rád. Az első négyet én állítottam össze bemelegítésnek, az ötödik pedig egy igazi, 12 pontos érettségi feladat. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg egyedül!","show":[{"t":"emoji","e":"⏸️","at":0.6},{"t":"iras","text":"Állítsd meg, és próbáld meg!","at":0.75}]},{"say":"Két skatulyaelves feladattal kezdünk, aztán jön az indukció, először egy összeggel, majd egy oszthatósági feladattal, és a végén a nagy érettségi feladat.","show":{"t":"temak","cim":"✏️ Mai feladatok","items":[{"html":"Skatulyaelv kétszer","szo":"skatulyaelves"},{"html":"Indukció összegre","szo":"összeggel"},{"html":"Indukció oszthatóságra","szo":"oszthatósági"},{"html":"12 pontos érettségi feladat","szo":"nagy érettségi"}]}},{"say":"Papírt, tollat elő, és kezdjük!","show":[{"t":"emojik","e":["📓","✏️"],"at":0.1},{"t":"csillogas","text":"Kezdjük! 🚀","at":0.5}]}],"slides":[{"kicker":"Skatulyaelv","title":"1. feladat: Öt egész szám","steps":[{"say":"Az első feladat: igazold, hogy öt tetszőleges egész szám között mindig van kettő, amelyek különbsége osztható 4-gyel!","show":{"t":"feladat","n":1,"szint":1,"forras":"saját feladat, emelt szint","html":"Igazold, hogy öt tetszőleges egész szám között mindig van kettő, amelyek <b>különbsége osztható 4-gyel</b>!"}},{"say":"Segítségül: oszthatóságról van szó. Mik lesznek a dobozok?","show":{"t":"note","html":"Oszthatóság ⟶ a dobozok a …?"}},{"say":"Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!","pause":5,"show":{"t":"szunet","sec":5}}],"num":2},{"kicker":"Skatulyaelv","title":"1. megoldás: maradékok","steps":[{"say":"A dobozok a 4-es maradékok. 4-gyel osztva négyféle maradék lehet: 0, 1, 2 vagy 3. Vegyünk példának öt számot: 7, 12, 22, 29 és 35.","show":{"t":"skatulya","id":"m","h":380,"boxes":["0","1","2","3"],"items":["7","12","22","29","35"]}},{"say":"A 7 maradéka 3, a 12-é 0, a 22-é 2, a 29-é 1. Eddig mind különböző.","show":{"t":"do","id":"m","drop":[3,0,2,1]}},{"say":"De az ötödiknek már nem jut üres doboz! A 35 maradéka is 3.","show":{"t":"do","id":"m","drop":[3],"hl":[3],"tone":"red","tag":{"box":3,"text":"egyforma!"}}},{"say":"Bármelyik öt számot választod, öt szám van és csak négy doboz, tehát két számnak ugyanaz a maradéka. Ha pedig a maradék egyforma, a különbségben kiesik.","show":{"t":"line","tone":"indigo","icon":"1","html":"a = 4m + r,   b = 4n + r   ⟹   a − b = 4(m − n)"}},{"say":"A különbség tehát osztható 4-gyel. A példában 35 mínusz 7, az 28.","show":{"t":"valasz","html":"a − b = 4(m − n) osztható 4-gyel ✓      35 − 7 = 28"}}],"num":3},{"kicker":"Skatulyaelv","title":"2. feladat: Öt pont a négyzetben","steps":[{"say":"A második feladat geometriai. Egy 2 egység oldalú négyzetben elhelyezünk öt pontot. Igazold, hogy van köztük kettő, amelyek távolsága legfeljebb gyök 2!","show":{"t":"feladat","n":2,"szint":2,"forras":"saját feladat, emelt szint","html":"Egy 2 egység oldalú négyzetben (a határát is beleértve) elhelyezünk öt pontot. Igazold, hogy van közöttük kettő, amelyek távolsága <b>legfeljebb √2</b>!"}},{"say":"Segítségül: öt pont van, tehát négy dobozra lesz szükséged.","show":{"t":"note","html":"5 pont ⟶ oszd a négyzetet <b>4 egyforma részre</b>!"}},{"say":"Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!","pause":5,"show":{"t":"szunet","sec":5}}],"num":4},{"kicker":"Skatulyaelv","title":"2. megoldás: négy kis négyzet","steps":[{"say":"Osszuk fel a négyzetet a középvonalaival négy kis, 1 egység oldalú négyzetre! Ezek a dobozok, az öt pont a tárgy.","show":{"t":"svg","html":"<svg width=\"420\" height=\"420\" viewBox=\"-10 -10 420 420\">\n  <rect x=\"200\" y=\"0\" width=\"200\" height=\"200\" fill=\"#fff0c2\"/>\n  <rect x=\"0\" y=\"0\" width=\"400\" height=\"400\" fill=\"none\" stroke=\"#43507a\" stroke-width=\"6\"/>\n  <path d=\"M200 0V400M0 200H400\" stroke=\"#2b5ce6\" stroke-width=\"5\" stroke-dasharray=\"14 10\" fill=\"none\"/>\n  <path d=\"M300 60L345 130\" stroke=\"#d1344b\" stroke-width=\"5\"/>\n  <circle cx=\"90\" cy=\"80\" r=\"11\" fill=\"#d1344b\"/><circle cx=\"300\" cy=\"60\" r=\"11\" fill=\"#d1344b\"/><circle cx=\"345\" cy=\"130\" r=\"11\" fill=\"#d1344b\"/><circle cx=\"110\" cy=\"310\" r=\"11\" fill=\"#d1344b\"/><circle cx=\"290\" cy=\"300\" r=\"11\" fill=\"#d1344b\"/>\n</svg>","leiras":"négyzet négy kis négyzetre osztva, benne öt pont"}},{"say":"Négy kis négyzet van és öt pont, tehát valamelyik kis négyzetbe legalább két pont jut. Ha egy pont a választóvonalon van, bármelyik szomszédos részhez sorolhatod.","show":{"t":"line","tone":"amber","icon":"1","html":"4 kis négyzet, 5 pont   ⟹   valamelyikben legalább 2 pont van"}},{"say":"Egy 1 egység oldalú négyzetben a legnagyobb távolság az átló, az pedig gyök 2.","show":{"t":"line","tone":"indigo","icon":"2","html":"egy kis négyzetben a legnagyobb távolság az átló:   √(1<sup>2</sup> + 1<sup>2</sup>) = √2"}},{"say":"Tehát ennek a két pontnak a távolsága legfeljebb gyök 2. Kész!","show":{"t":"valasz","html":"A két pont távolsága <b>legfeljebb √2</b>. ✓"}}],"num":5},{"kicker":"Teljes indukció","title":"3. feladat: A páratlan számok összege","steps":[{"say":"Jöjjön a teljes indukció! Nézd csak: 1. 1 meg 3 az 4. 1 meg 3 meg 5 az 9. Négyzetszámok! Bizonyítsd be, hogy ez mindig így van: az első n páratlan szám összege n négyzete!","show":{"t":"feladat","n":3,"szint":2,"forras":"saját feladat, emelt szint","html":"Bizonyítsd be, hogy minden pozitív egész n-re:\n1 + 3 + 5 + … + (2n − 1) = n<sup>2</sup>"}},{"say":"Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!","pause":5,"show":{"t":"szunet","sec":5}},{"say":"Kezdőlépés: n egyenlő 1. A bal oldal 1, a jobb oldal 1 négyzete, az is 1.","show":{"t":"line","tone":"green","icon":"1","html":"n = 1:      1 = 1<sup>2</sup> ✓"}},{"say":"Feltevés: k-ra igaz, tehát az első k páratlan szám összege k négyzete.","show":{"t":"line","tone":"amber","icon":"2","html":"Tegyük fel:      1 + 3 + … + (2k − 1) = k<sup>2</sup>"}},{"say":"Lépés: hozzáadjuk a következő páratlan számot, ez a 2k plusz 1. Tehát k négyzet plusz 2k plusz 1, és ez pont k plusz 1 a négyzeten!","show":{"t":"line","tone":"purple","icon":"3","html":"1 + 3 + … + (2k − 1) + (2k + 1) = k<sup>2</sup> + 2k + 1 = (k + 1)<sup>2</sup> ✓"}},{"say":"Ezt kellett megkapni k plusz 1-re. Az állítás tehát minden pozitív egész n-re igaz.","show":{"t":"valasz","html":"Az állítás minden pozitív egész n-re <b>igaz</b>. ✓"}}],"num":6},{"kicker":"Teljes indukció","title":"4. feladat: Oszthatóság","steps":[{"say":"Negyedik feladat: bizonyítsd be, hogy 4 az n-ediken mínusz 1 minden pozitív egész n-re osztható 3-mal!","show":{"t":"feladat","n":4,"szint":2,"forras":"saját feladat, emelt szint","html":"Bizonyítsd be, hogy minden pozitív egész n-re   <b>4<sup>n</sup> − 1 osztható 3-mal</b>!"}},{"say":"Segítségül: a k plusz 1-es esetnél csempészd bele a 4 a k-adikon mínusz 1-et!","show":{"t":"note","html":"Ötlet:   4<sup>k+1</sup> = 4 · 4<sup>k</sup>,   és keresd benne a (4<sup>k</sup> − 1)-et!"}},{"say":"Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!","pause":5,"show":{"t":"szunet","sec":5}}],"num":7},{"kicker":"Teljes indukció","title":"4. megoldás","steps":[{"say":"Kezdőlépés: 4 mínusz 1, az 3. Osztható 3-mal.","show":{"t":"line","tone":"green","icon":"1","html":"n = 1:      4 − 1 = 3 ✓"}},{"say":"Feltevés: 4 a k-adikon mínusz 1 osztható 3-mal.","show":{"t":"line","tone":"amber","icon":"2","html":"Tegyük fel:   3 osztója (4<sup>k</sup> − 1)-nek"}},{"say":"Lépés: 4 a k plusz 1-ediken mínusz 1, az 4-szer 4 a k-adikon, mínusz 1.","show":{"t":"line","tone":"purple","icon":"3","html":"4<sup>k+1</sup> − 1 = 4 · 4<sup>k</sup> − 1"}},{"say":"Most jön a trükk! Vonjunk le 4-et, és adjunk is hozzá 4-et. A 4-et kiemelve megjelenik a feltevésünk, és marad még plusz 3.","show":{"t":"line","tone":"purple","icon":"4","html":"= 4 · 4<sup>k</sup> − 4 + 3 = 4 · (4<sup>k</sup> − 1) + 3"}},{"say":"Az első tag a feltevés miatt osztható 3-mal, a második maga a 3. Tehát az összegük is osztható. Kész!","show":{"t":"valasz","html":"mindkét tag osztható 3-mal   ⟹   az összegük is ✓"}},{"say":"Ha megvan az indukció, gondolkozz el egy másik úton is: a 4 a 3-nál eggyel nagyobb, a hatványai ezért mindig 1 maradékot adnak 3-mal osztva.","show":{"t":"note","html":"Másképp: 4 maradéka 1,   ezért 4<sup>n</sup> maradéka is 1"}}],"num":8},{"kicker":"Érettségi feladat","title":"5. feladat: Szorzatok összege","steps":[{"say":"És most az igazi érettségi feladat, 12 pontért! Vesszük az első k pozitív egész számot, és minden lehetséges párt összeszorzunk. Ezeknek a szorzatoknak az összege S k.","show":{"t":"feladat","n":5,"szint":3,"forras":"2023. október · II. rész, 9. b), c)","pont":12,"html":"Az 1, 2, 3, …, k számokból (k &gt; 1) az összes lehetséges módon képezzük azokat a kéttényezős szorzatokat, amelyekben az első tényező kisebb, mint a második. A szorzatok összege S<sub>k</sub>.\nb)  Igazolja, hogy   S<sub>k+1</sub> = S<sub>k</sub> + <span class=\"tort\"><span>k(k + 1)<sup>2</sup></span><span class=\"tv\">—</span><span>2</span></span> !\nc)  Igazolja, hogy minden 1-nél nagyobb egész n-re   S<sub>n</sub> = <span class=\"tort\"><span>(n − 1)n(n + 1)(3n + 2)</span><span class=\"tv\">—</span><span>24</span></span> !"}},{"say":"Ijesztőnek tűnik, de bontsuk szét! Először értsük meg, mi az az S k. Például S 3: 1-szer 2, meg 1-szer 3, meg 2-szer 3, az 11.","show":{"t":"line","tone":"cyan","icon":"🔍","html":"Próba:   S<sub>3</sub> = 1·2 + 1·3 + 2·3 = 11"}},{"say":"Állítsd meg a videót, és próbáld meg előbb a b) részt!","pause":5,"show":{"t":"szunet","sec":5}}],"num":9},{"kicker":"Érettségi feladat","title":"5. b) megoldás: mi változik?","steps":[{"say":"A b) részben azt kell megnézni, mi változik, ha k után a k plusz 1-et is bevesszük. A régi szorzatok mind megmaradnak, ezek összege S k.","show":{"t":"line","tone":"blue","icon":"1","html":"a régi szorzatok mind megmaradnak:   S<sub>k</sub>"}},{"say":"Az újak azok, amelyekben szerepel a k plusz 1: 1-szer k plusz 1, 2-szer k plusz 1, egészen k-szor k plusz 1-ig.","show":{"t":"line","tone":"indigo","icon":"2","html":"újak:   1·(k + 1) + 2·(k + 1) + … + k·(k + 1)"}},{"say":"Emeld ki a k plusz 1-et! A zárójelben 1 meg 2 meg 3, egészen k-ig. Ennek a képletét az előző videóban bizonyítottuk.","show":{"t":"line","tone":"indigo","icon":"3","html":"= (1 + 2 + … + k)(k + 1) = <span class=\"tort\"><span>k(k + 1)</span><span class=\"tv\">—</span><span>2</span></span> · (k + 1)"}},{"say":"Összeszorozva pont azt kapjuk, amit igazolni kellett.","show":{"t":"valasz","html":"S<sub>k+1</sub> = S<sub>k</sub> + <span class=\"tort\"><span>k(k + 1)<sup>2</sup></span><span class=\"tv\">—</span><span>2</span></span> ✓"}},{"say":"Ez 4 pont. Kettő jár azért, hogy felírod, milyen új szorzatok jönnek be.","show":{"t":"line","tone":"amber","icon":"🎯","html":"<b>Pontozás:</b> az új szorzatok felírása 2 + kiemelés 1 + összegképlet 1"}}],"num":10},{"kicker":"Érettségi feladat","title":"5. c) megoldás: kezdőlépés és feltevés","steps":[{"say":"A c) részt teljes indukcióval bizonyítjuk. Állítsd meg a videót, ha előbb egyedül próbálnád! Vigyázz, itt n 1-nél nagyobb, tehát a kezdőlépés n egyenlő 2!","show":{"t":"note","html":"n &gt; 1   ⟶   a kezdőlépés <b>n = 2</b>"}},{"say":"S 2 egyetlen szorzat: 1-szer 2, az 2. A képlet: 1-szer 2-szer 3-szor 8 per 24, az 48 per 24, szintén 2. Stimmel.","show":{"t":"line","tone":"green","icon":"1","html":"n = 2:      S<sub>2</sub> = 1 · 2 = 2      <span class=\"tort\"><span>1 · 2 · 3 · 8</span><span class=\"tv\">—</span><span>24</span></span> = <span class=\"tort\"><span>48</span><span class=\"tv\">—</span><span>24</span></span> = 2 ✓"}},{"say":"Feltevés: valamilyen k-ra igaz a képlet.","show":{"t":"line","tone":"amber","icon":"2","html":"Tegyük fel:      S<sub>k</sub> = <span class=\"tort\"><span>(k − 1)k(k + 1)(3k + 2)</span><span class=\"tv\">—</span><span>24</span></span>"}},{"say":"És írjuk fel a célt! Minden n helyére k plusz 1-et írunk: k, k plusz 1, k plusz 2, és 3-szor k plusz 1 plusz 2, vagyis 3k plusz 5.","show":{"t":"line","tone":"purple","icon":"🎯","html":"Cél:      S<sub>k+1</sub> = <span class=\"tort\"><span>k(k + 1)(k + 2)(3k + 5)</span><span class=\"tv\">—</span><span>24</span></span>"}}],"num":11},{"kicker":"Érettségi feladat","title":"5. c) megoldás: az indukciós lépés","steps":[{"say":"A b) rész adja a hidat! S k plusz 1 egyenlő S k meg a b) részben kapott tag. S k helyére beírjuk a feltevést.","show":{"t":"line","tone":"indigo","icon":"1","html":"S<sub>k+1</sub> = <span class=\"tort\"><span>(k − 1)k(k + 1)(3k + 2)</span><span class=\"tv\">—</span><span>24</span></span> + <span class=\"tort\"><span>k(k + 1)<sup>2</sup></span><span class=\"tv\">—</span><span>2</span></span>"}},{"say":"Ne szorozz szét mindent! Emeld ki a közös tényezőt, a k-szor k plusz 1-et! A második törtet 12-vel bővítjük.","show":{"t":"line","tone":"indigo","icon":"2","html":"= k(k + 1) · <span class=\"tort\"><span>(k − 1)(3k + 2) + 12(k + 1)</span><span class=\"tv\">—</span><span>24</span></span>"}},{"say":"A számláló: 3k négyzet mínusz k mínusz 2, plusz 12k plusz 12. Ez 3k négyzet plusz 11k plusz 10.","show":{"t":"line","tone":"indigo","icon":"3","html":"= k(k + 1) · <span class=\"tort\"><span>3k<sup>2</sup> + 11k + 10</span><span class=\"tv\">—</span><span>24</span></span>"}},{"say":"A cél alapján már sejtjük a szorzatalakot: k plusz 2-ször 3k plusz 5. Szorozd vissza, és tényleg kijön!","show":{"t":"line","tone":"green","icon":"4","html":"(k + 2)(3k + 5) = 3k<sup>2</sup> + 5k + 6k + 10 = 3k<sup>2</sup> + 11k + 10 ✓"}},{"say":"Megkaptuk a célt, tehát az állítás minden 1-nél nagyobb egész n-re igaz.","show":{"t":"valasz","html":"S<sub>k+1</sub> = <span class=\"tort\"><span>k(k + 1)(k + 2)(3k + 5)</span><span class=\"tv\">—</span><span>24</span></span> ✓"}}],"num":12},{"kicker":"Érettségi feladat","title":"Mire jár a pont?","steps":[{"say":"Nézzük a c) rész 8 pontját! A kezdőlépésért 1 pont jár. Ne hagyd ki, ez a legkönnyebb pont az egész feladatban!","show":{"t":"line","tone":"green","icon":"1","html":"kezdőlépés (n = 2) ⟶ 1 pont"}},{"say":"Az indukciós gondolatért, vagyis hogy k-ról k plusz 1-re lépünk, szintén jár pont, akkor is, ha a számolásban elakadsz.","show":{"t":"line","tone":"amber","icon":"2","html":"az indukció elvének leírása ⟶ pont akkor is, ha elakadsz"}},{"say":"És a legfontosabb: a b) rész állítását a c)-ben akkor is használhatod, ha a b)-t nem sikerült igazolnod!","show":{"t":"callout","tone":"purple","title":"Vizsgatipp","html":"A b) rész állítását a c)-ben <b>akkor is használd</b>, ha a b)-t nem tudtad igazolni!"}},{"say":"Az útmutató más helyes módszert is elfogad, a teljes indukció csak az egyik út.","show":{"t":"note","html":"A feladat szövege is írja: „teljes indukcióval <b>vagy más módszerrel</b>”."}}],"num":13},{"kicker":"Zárás","title":"Összegzés és házi kihívás","steps":[{"say":"Ügyes voltál, ez az emelt szint egyik legnehezebb témája! Skatulyaelvnél nevezd meg a dobozokat, indukciónál pedig írd fel előre a célt.","show":[{"t":"line","tone":"amber","icon":"1","html":"Skatulyaelv: mi a doboz, hány van, és hány a tárgy?"},{"t":"line","tone":"green","icon":"2","html":"Indukció: írd fel előre a <b>célt</b> k + 1-re, és emelj ki!"}]},{"say":"És a házi kihívás! Bizonyítsd be teljes indukcióval: 1-szer 2, meg 2-szer 3, meg 3-szor 4, egészen n-szer n plusz 1-ig, egyenlő n-szer n plusz 1-szer n plusz 2 per 3.","show":{"t":"feladat","cim":"🏠 Házi kihívás","n":0,"szint":3,"forras":"saját feladat, emelt szint","html":"Bizonyítsd be, hogy minden pozitív egész n-re:\n1·2 + 2·3 + 3·4 + … + n(n + 1) = <span class=\"tort\"><span>n(n + 1)(n + 2)</span><span class=\"tv\">—</span><span>3</span></span>"}},{"say":"Segítségül: a lépésnél a k plusz 1-szer k plusz 2-t emeld ki!","show":{"t":"note","html":"Ötlet: emeld ki a (k + 1)(k + 2)-t!"}},{"say":"Ezzel az emelt szintű halmazok és logika témakör végére értünk. Ügyes voltál, szia!","show":{"t":"result","html":"Kész az első témakör emelt szinten is! 🎉"}}],"num":14}]};
-const TIMING = [{"start":0,"end":28.17142857142857,"reveals":[0.44999999999999996,9.857142857142858,14.8],"pauses":[{"step":2,"t0":22.17142857142857,"t1":27.17142857142857}]},{"start":28.17142857142857,"end":67.65714285714286,"reveals":[28.62142857142857,38.957142857142856,44.542857142857144,49.55714285714286,61.21428571428571],"pauses":[]},{"start":67.65714285714286,"end":98.4,"reveals":[68.10714285714286,80.01428571428572,85.02857142857144],"pauses":[{"step":2,"t0":92.4,"t1":97.4}]},{"start":98.4,"end":132.94285714285715,"reveals":[98.85000000000001,107.97142857142858,120.34285714285716,126.71428571428572],"pauses":[]},{"start":132.94285714285715,"end":188.72857142857143,"reveals":[133.39285714285714,146.65714285714284,159.0285714285714,165.04285714285714,170.84285714285713,181],"pauses":[{"step":1,"t0":153.62857142857143,"t1":158.62857142857143}]},{"start":188.72857142857143,"end":217.18571428571428,"reveals":[189.17857142857142,197.5142857142857,203.8142857142857],"pauses":[{"step":2,"t0":211.18571428571428,"t1":216.18571428571428}]},{"start":217.18571428571428,"end":261.3285714285714,"reveals":[217.63571428571427,221.89999999999998,226.05714285714285,231.92857142857142,241.5142857142857,249.5285714285714],"pauses":[]},{"start":261.3285714285714,"end":295.2142857142857,"reveals":[261.7785714285714,274.75714285714287,284.5571428571428],"pauses":[{"step":2,"t0":289.2142857142857,"t1":294.2142857142857}]},{"start":295.2142857142857,"end":335.77142857142854,"reveals":[295.6642857142857,306.42857142857144,315.15714285714284,324.24285714285713,328.8285714285714],"pauses":[]},{"start":335.77142857142854,"end":371.8142857142857,"reveals":[336.22142857142853,348.27142857142854,357.07142857142856,360.7285714285714],"pauses":[]},{"start":371.8142857142857,"end":412.29999999999995,"reveals":[372.2642857142857,381.09999999999997,389.6142857142857,397.2,405.35714285714283],"pauses":[]},{"start":412.29999999999995,"end":446.69999999999993,"reveals":[412.74999999999994,421.7285714285714,431.02857142857135,439.2571428571428],"pauses":[]},{"start":446.69999999999993,"end":484.9571428571428,"reveals":[447.1499999999999,457.91428571428565,470.5714285714285,475.72857142857134],"pauses":[]}];
-const SLIDES = [{"nn":"02","title":"1. feladat: Öt egész szám","start":0},{"nn":"03","title":"1. megoldás: maradékok","start":28.17142857142857},{"nn":"04","title":"2. feladat: Öt pont a négyzetben","start":67.65714285714286},{"nn":"05","title":"2. megoldás: négy kis négyzet","start":98.4},{"nn":"06","title":"3. feladat: A páratlan számok összege","start":132.94285714285715},{"nn":"07","title":"4. feladat: Oszthatóság","start":188.72857142857143},{"nn":"08","title":"4. megoldás","start":217.18571428571428},{"nn":"09","title":"5. feladat: Szorzatok összege","start":261.3285714285714},{"nn":"10","title":"5. b) megoldás: mi változik?","start":295.2142857142857},{"nn":"11","title":"5. c) megoldás: kezdőlépés és feltevés","start":335.77142857142854},{"nn":"12","title":"5. c) megoldás: az indukciós lépés","start":371.8142857142857},{"nn":"13","title":"Mire jár a pont?","start":412.29999999999995},{"nn":"14","title":"Összegzés és házi kihívás","start":446.69999999999993}];
+const DATA = {"id":"erettsegi_1_4_emelt_bizonyitas_feladatmegoldas","course":"Érettségi · Emelt szint · 1. Halmazok és logika","lesson":"Bizonyítási feladatok – emelt szint","theme":"blue","bevezeto":[{"say":"Szia! István vagyok. Az előző emelt szintű videóban megismerted a skatulyaelvet és a teljes indukciót. Most feladatokon gyakoroljuk őket!","show":[{"t":"nev","at":0.1},{"t":"cimke","html":"🎓 Emelt szint","at":0.5}]},{"say":"Öt feladat vár rád. Az első négyet én állítottam össze bemelegítésnek, az ötödik pedig egy igazi, 12 pontos érettségi feladat. Ha megjelenik ez a jel, állítsd meg a videót, és próbáld meg egyedül!","show":[{"t":"emoji","e":"⏸️","at":0.6},{"t":"iras","text":"Állítsd meg, és próbáld meg!","at":0.75}]},{"say":"Két skatulyaelves feladattal kezdünk, aztán jön az indukció, először egy összeggel, majd egy oszthatósági feladattal, és a végén a nagy érettségi feladat.","show":{"t":"temak","cim":"✏️ Mai feladatok","items":[{"html":"Skatulyaelv kétszer","szo":"skatulyaelves"},{"html":"Indukció összegre","szo":"összeggel"},{"html":"Indukció oszthatóságra","szo":"oszthatósági"},{"html":"12 pontos érettségi feladat","szo":"nagy érettségi"}]}},{"say":"Papírt, tollat elő, és kezdjük!","show":[{"t":"emojik","e":["📓","✏️"],"at":0.1},{"t":"csillogas","text":"Kezdjük! 🚀","at":0.5}]}],"slides":[{"kicker":"Skatulyaelv","title":"1. feladat: Öt egész szám","steps":[{"say":"Az első feladat: igazold, hogy öt tetszőleges egész szám között mindig van kettő, amelyek különbsége osztható 4-gyel!","show":{"t":"feladat","n":1,"szint":1,"forras":"saját feladat, emelt szint","html":"Igazold, hogy öt tetszőleges egész szám között mindig van kettő, amelyek <b>különbsége osztható 4-gyel</b>!"}},{"say":"Segítségül: oszthatóságról van szó. Mik lesznek a dobozok?","show":{"t":"note","html":"Oszthatóság ⟶ a dobozok a …?"}},{"say":"Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!","pause":5,"show":{"t":"szunet","sec":5}}],"num":2},{"kicker":"Skatulyaelv","title":"1. megoldás: maradékok","steps":[{"say":"A dobozok a 4-es maradékok. 4-gyel osztva négyféle maradék lehet: 0, 1, 2 vagy 3. Vegyünk példának öt számot: 7, 12, 22, 29 és 35.","show":{"t":"skatulya","id":"m","h":380,"boxes":["0","1","2","3"],"items":["7","12","22","29","35"]}},{"say":"A 7 maradéka 3, a 12-é 0, a 22-é 2, a 29-é 1. Eddig mind különböző.","show":{"t":"do","id":"m","drop":[3,0,2,1]}},{"say":"De az ötödiknek már nem jut üres doboz! A 35 maradéka is 3.","show":{"t":"do","id":"m","drop":[3],"hl":[3],"tone":"red","tag":{"box":3,"text":"egyforma!"}}},{"say":"Bármelyik öt számot választod, öt szám van és csak négy doboz, tehát két számnak ugyanaz a maradéka. Ha pedig a maradék egyforma, a különbségben kiesik.","show":{"t":"line","tone":"indigo","icon":"1","html":"a = 4m + r,   b = 4n + r   ⟹   a − b = 4(m − n)"}},{"say":"A különbség tehát osztható 4-gyel. A példában 35 mínusz 7, az 28.","show":{"t":"valasz","html":"a − b = 4(m − n) osztható 4-gyel ✓      35 − 7 = 28"}}],"num":3},{"kicker":"Skatulyaelv","title":"2. feladat: Öt pont a négyzetben","steps":[{"say":"A második feladat geometriai. Egy 2 egység oldalú négyzetben elhelyezünk öt pontot. Igazold, hogy van köztük kettő, amelyek távolsága legfeljebb gyök 2!","show":{"t":"feladat","n":2,"szint":2,"forras":"saját feladat, emelt szint","html":"Egy 2 egység oldalú négyzetben (a határát is beleértve) elhelyezünk öt pontot. Igazold, hogy van közöttük kettő, amelyek távolsága <b>legfeljebb √2</b>!"}},{"say":"Segítségül: öt pont van, tehát négy dobozra lesz szükséged.","show":{"t":"note","html":"5 pont ⟶ oszd a négyzetet <b>4 egyforma részre</b>!"}},{"say":"Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!","pause":5,"show":{"t":"szunet","sec":5}}],"num":4},{"kicker":"Skatulyaelv","title":"2. megoldás: négy kis négyzet","steps":[{"say":"Osszuk fel a négyzetet a középvonalaival négy kis, 1 egység oldalú négyzetre! Ezek a dobozok, az öt pont a tárgy.","show":{"t":"svg","html":"<svg width=\"420\" height=\"420\" viewBox=\"-10 -10 420 420\">\n  <rect x=\"200\" y=\"0\" width=\"200\" height=\"200\" fill=\"#fff0c2\"/>\n  <rect x=\"0\" y=\"0\" width=\"400\" height=\"400\" fill=\"none\" stroke=\"#43507a\" stroke-width=\"6\"/>\n  <path d=\"M200 0V400M0 200H400\" stroke=\"#2b5ce6\" stroke-width=\"5\" stroke-dasharray=\"14 10\" fill=\"none\"/>\n  <path d=\"M300 60L345 130\" stroke=\"#d1344b\" stroke-width=\"5\"/>\n  <circle cx=\"90\" cy=\"80\" r=\"11\" fill=\"#d1344b\"/><circle cx=\"300\" cy=\"60\" r=\"11\" fill=\"#d1344b\"/><circle cx=\"345\" cy=\"130\" r=\"11\" fill=\"#d1344b\"/><circle cx=\"110\" cy=\"310\" r=\"11\" fill=\"#d1344b\"/><circle cx=\"290\" cy=\"300\" r=\"11\" fill=\"#d1344b\"/>\n</svg>","leiras":"négyzet négy kis négyzetre osztva, benne öt pont"}},{"say":"Négy kis négyzet van és öt pont, tehát valamelyik kis négyzetbe legalább két pont jut. Ha egy pont a választóvonalon van, bármelyik szomszédos részhez sorolhatod.","show":{"t":"line","tone":"amber","icon":"1","html":"4 kis négyzet, 5 pont   ⟹   valamelyikben legalább 2 pont van"}},{"say":"Egy 1 egység oldalú négyzetben a legnagyobb távolság az átló, az pedig gyök 2.","show":{"t":"line","tone":"indigo","icon":"2","html":"egy kis négyzetben a legnagyobb távolság az átló:   √(1<sup>2</sup> + 1<sup>2</sup>) = √2"}},{"say":"Tehát ennek a két pontnak a távolsága legfeljebb gyök 2. Kész!","show":{"t":"valasz","html":"A két pont távolsága <b>legfeljebb √2</b>. ✓"}}],"num":5},{"kicker":"Teljes indukció","title":"3. feladat: A páratlan számok összege","steps":[{"say":"Jöjjön a teljes indukció! Nézd csak: 1. 1 meg 3 az 4. 1 meg 3 meg 5 az 9. Négyzetszámok! Bizonyítsd be, hogy ez mindig így van: az első n páratlan szám összege n négyzete!","show":{"t":"feladat","n":3,"szint":2,"forras":"saját feladat, emelt szint","html":"Bizonyítsd be, hogy minden pozitív egész n-re:\n1 + 3 + 5 + … + (2n − 1) = n<sup>2</sup>"}},{"say":"Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!","pause":5,"show":{"t":"szunet","sec":5}},{"say":"Kezdőlépés: n egyenlő 1. A bal oldal 1, a jobb oldal 1 négyzete, az is 1.","show":{"t":"line","tone":"green","icon":"1","html":"n = 1:      1 = 1<sup>2</sup> ✓"}},{"say":"Feltevés: k-ra igaz, tehát az első k páratlan szám összege k négyzete.","show":{"t":"line","tone":"amber","icon":"2","html":"Tegyük fel:      1 + 3 + … + (2k − 1) = k<sup>2</sup>"}},{"say":"Lépés: hozzáadjuk a következő páratlan számot, ez a 2k plusz 1. Tehát k négyzet plusz 2k plusz 1, és ez pont k plusz 1 a négyzeten!","show":{"t":"line","tone":"purple","icon":"3","html":"1 + 3 + … + (2k − 1) + (2k + 1) = k<sup>2</sup> + 2k + 1 = (k + 1)<sup>2</sup> ✓"}},{"say":"Ezt kellett megkapni k plusz 1-re. Az állítás tehát minden pozitív egész n-re igaz.","show":{"t":"valasz","html":"Az állítás minden pozitív egész n-re <b>igaz</b>. ✓"}}],"num":6},{"kicker":"Teljes indukció","title":"4. feladat: Oszthatóság","steps":[{"say":"Negyedik feladat: bizonyítsd be, hogy 4 az n-ediken mínusz 1 minden pozitív egész n-re osztható 3-mal!","show":{"t":"feladat","n":4,"szint":2,"forras":"saját feladat, emelt szint","html":"Bizonyítsd be, hogy minden pozitív egész n-re   <b>4<sup>n</sup> − 1 osztható 3-mal</b>!"}},{"say":"Segítségül: a k plusz 1-es esetnél csempészd bele a 4 a k-adikon mínusz 1-et!","show":{"t":"note","html":"Ötlet:   4<sup>k+1</sup> = 4 · 4<sup>k</sup>,   és keresd benne a (4<sup>k</sup> − 1)-et!"}},{"say":"Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!","pause":5,"show":{"t":"szunet","sec":5}}],"num":7},{"kicker":"Teljes indukció","title":"4. megoldás","steps":[{"say":"Kezdőlépés: 4 mínusz 1, az 3. Osztható 3-mal.","show":{"t":"line","tone":"green","icon":"1","html":"n = 1:      4 − 1 = 3 ✓"}},{"say":"Feltevés: 4 a k-adikon mínusz 1 osztható 3-mal.","show":{"t":"line","tone":"amber","icon":"2","html":"Tegyük fel:   3 osztója (4<sup>k</sup> − 1)-nek"}},{"say":"Lépés: 4 a k plusz 1-ediken mínusz 1, az 4-szer 4 a k-adikon, mínusz 1.","show":{"t":"line","tone":"purple","icon":"3","html":"4<sup>k+1</sup> − 1 = 4 · 4<sup>k</sup> − 1"}},{"say":"Most jön a trükk! Vonjunk le 4-et, és adjunk is hozzá 4-et. A 4-et kiemelve megjelenik a feltevésünk, és marad még plusz 3.","show":{"t":"line","tone":"purple","icon":"4","html":"= 4 · 4<sup>k</sup> − 4 + 3 = 4 · (4<sup>k</sup> − 1) + 3"}},{"say":"Az első tag a feltevés miatt osztható 3-mal, a második maga a 3. Tehát az összegük is osztható. Kész!","show":{"t":"valasz","html":"mindkét tag osztható 3-mal   ⟹   az összegük is ✓"}},{"say":"Ha megvan az indukció, gondolkozz el egy másik úton is: a 4 a 3-nál eggyel nagyobb, a hatványai ezért mindig 1 maradékot adnak 3-mal osztva.","show":{"t":"note","html":"Másképp: 4 maradéka 1,   ezért 4<sup>n</sup> maradéka is 1"}}],"num":8},{"kicker":"Érettségi feladat","title":"5. feladat: Szorzatok összege","steps":[{"say":"És most az igazi érettségi feladat, 12 pontért! Vesszük az első k pozitív egész számot, és minden lehetséges párt összeszorzunk. Ezeknek a szorzatoknak az összege S k.","show":{"t":"feladat","n":5,"szint":3,"forras":"2023. október · II. rész, 9. b), c)","pont":12,"html":"Az 1, 2, 3, …, k számokból (k &gt; 1) az összes lehetséges módon képezzük azokat a kéttényezős szorzatokat, amelyekben az első tényező kisebb, mint a második. A szorzatok összege S<sub>k</sub>.\nb)  Igazolja, hogy   S<sub>k+1</sub> = S<sub>k</sub> + <span class=\"tort\"><span>k(k + 1)<sup>2</sup></span><span class=\"tv\">—</span><span>2</span></span> !\nc)  Igazolja, hogy minden 1-nél nagyobb egész n-re   S<sub>n</sub> = <span class=\"tort\"><span>(n − 1)n(n + 1)(3n + 2)</span><span class=\"tv\">—</span><span>24</span></span> !"}},{"say":"Ijesztőnek tűnik, de bontsuk szét! Először értsük meg, mi az az S k. Például S 3: 1-szer 2, meg 1-szer 3, meg 2-szer 3, az 11.","show":{"t":"line","tone":"cyan","icon":"🔍","html":"Próba:   S<sub>3</sub> = 1·2 + 1·3 + 2·3 = 11"}},{"say":"Kezdd a b) résszel! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!","pause":5,"show":{"t":"szunet","sec":5}}],"num":9},{"kicker":"Érettségi feladat","title":"5. b) megoldás: mi változik?","steps":[{"say":"A b) részben azt kell megnézni, mi változik, ha k után a k plusz 1-et is bevesszük. A régi szorzatok mind megmaradnak, ezek összege S k.","show":{"t":"line","tone":"blue","icon":"1","html":"a régi szorzatok mind megmaradnak:   S<sub>k</sub>"}},{"say":"Az újak azok, amelyekben szerepel a k plusz 1: 1-szer k plusz 1, 2-szer k plusz 1, egészen k-szor k plusz 1-ig.","show":{"t":"line","tone":"indigo","icon":"2","html":"újak:   1·(k + 1) + 2·(k + 1) + … + k·(k + 1)"}},{"say":"Emeld ki a k plusz 1-et! A zárójelben 1 meg 2 meg 3, egészen k-ig. Ennek a képletét az előző videóban bizonyítottuk.","show":{"t":"line","tone":"indigo","icon":"3","html":"= (1 + 2 + … + k)(k + 1) = <span class=\"tort\"><span>k(k + 1)</span><span class=\"tv\">—</span><span>2</span></span> · (k + 1)"}},{"say":"Összeszorozva pont azt kapjuk, amit igazolni kellett.","show":{"t":"valasz","html":"S<sub>k+1</sub> = S<sub>k</sub> + <span class=\"tort\"><span>k(k + 1)<sup>2</sup></span><span class=\"tv\">—</span><span>2</span></span> ✓"}},{"say":"Ez 4 pont. Kettő jár azért, hogy felírod, milyen új szorzatok jönnek be.","show":{"t":"line","tone":"amber","icon":"🎯","html":"<b>Pontozás:</b> az új szorzatok felírása 2 + kiemelés 1 + összegképlet 1"}}],"num":10},{"kicker":"Érettségi feladat","title":"5. c) megoldás: kezdőlépés és feltevés","steps":[{"say":"A c) részt teljes indukcióval bizonyítjuk. Állítsd meg a videót, ha előbb egyedül próbálnád! Vigyázz, itt n 1-nél nagyobb, tehát a kezdőlépés n egyenlő 2!","show":{"t":"note","html":"n &gt; 1   ⟶   a kezdőlépés <b>n = 2</b>"}},{"say":"S 2 egyetlen szorzat: 1-szer 2, az 2. A képlet: 1-szer 2-szer 3-szor 8 per 24, az 48 per 24, szintén 2. Stimmel.","show":{"t":"line","tone":"green","icon":"1","html":"n = 2:      S<sub>2</sub> = 1 · 2 = 2      <span class=\"tort\"><span>1 · 2 · 3 · 8</span><span class=\"tv\">—</span><span>24</span></span> = <span class=\"tort\"><span>48</span><span class=\"tv\">—</span><span>24</span></span> = 2 ✓"}},{"say":"Feltevés: valamilyen k-ra igaz a képlet.","show":{"t":"line","tone":"amber","icon":"2","html":"Tegyük fel:      S<sub>k</sub> = <span class=\"tort\"><span>(k − 1)k(k + 1)(3k + 2)</span><span class=\"tv\">—</span><span>24</span></span>"}},{"say":"És írjuk fel a célt! Minden n helyére k plusz 1-et írunk: k, k plusz 1, k plusz 2, és 3-szor k plusz 1 plusz 2, vagyis 3k plusz 5.","show":{"t":"line","tone":"purple","icon":"🎯","html":"Cél:      S<sub>k+1</sub> = <span class=\"tort\"><span>k(k + 1)(k + 2)(3k + 5)</span><span class=\"tv\">—</span><span>24</span></span>"}}],"num":11},{"kicker":"Érettségi feladat","title":"5. c) megoldás: az indukciós lépés","steps":[{"say":"A b) rész adja a hidat! S k plusz 1 egyenlő S k meg a b) részben kapott tag. S k helyére beírjuk a feltevést.","show":{"t":"line","tone":"indigo","icon":"1","html":"S<sub>k+1</sub> = <span class=\"tort\"><span>(k − 1)k(k + 1)(3k + 2)</span><span class=\"tv\">—</span><span>24</span></span> + <span class=\"tort\"><span>k(k + 1)<sup>2</sup></span><span class=\"tv\">—</span><span>2</span></span>"}},{"say":"Ne szorozz szét mindent! Emeld ki a közös tényezőt, a k-szor k plusz 1-et! A második törtet 12-vel bővítjük.","show":{"t":"line","tone":"indigo","icon":"2","html":"= k(k + 1) · <span class=\"tort\"><span>(k − 1)(3k + 2) + 12(k + 1)</span><span class=\"tv\">—</span><span>24</span></span>"}},{"say":"A számláló: 3k négyzet mínusz k mínusz 2, plusz 12k plusz 12. Ez 3k négyzet plusz 11k plusz 10.","show":{"t":"line","tone":"indigo","icon":"3","html":"= k(k + 1) · <span class=\"tort\"><span>3k<sup>2</sup> + 11k + 10</span><span class=\"tv\">—</span><span>24</span></span>"}},{"say":"A cél alapján már sejtjük a szorzatalakot: k plusz 2-ször 3k plusz 5. Szorozd vissza, és tényleg kijön!","show":{"t":"line","tone":"green","icon":"4","html":"(k + 2)(3k + 5) = 3k<sup>2</sup> + 5k + 6k + 10 = 3k<sup>2</sup> + 11k + 10 ✓"}},{"say":"Megkaptuk a célt, tehát az állítás minden 1-nél nagyobb egész n-re igaz.","show":{"t":"valasz","html":"S<sub>k+1</sub> = <span class=\"tort\"><span>k(k + 1)(k + 2)(3k + 5)</span><span class=\"tv\">—</span><span>24</span></span> ✓"}}],"num":12},{"kicker":"Érettségi feladat","title":"Mire jár a pont?","steps":[{"say":"Nézzük a c) rész 8 pontját! A kezdőlépésért 1 pont jár. Ne hagyd ki, ez a legkönnyebb pont az egész feladatban!","show":{"t":"line","tone":"green","icon":"1","html":"kezdőlépés (n = 2) ⟶ 1 pont"}},{"say":"Az indukciós gondolatért, vagyis hogy k-ról k plusz 1-re lépünk, szintén jár pont, akkor is, ha a számolásban elakadsz.","show":{"t":"line","tone":"amber","icon":"2","html":"az indukció elvének leírása ⟶ pont akkor is, ha elakadsz"}},{"say":"És a legfontosabb: a b) rész állítását a c)-ben akkor is használhatod, ha a b)-t nem sikerült igazolnod!","show":{"t":"callout","tone":"purple","title":"Vizsgatipp","html":"A b) rész állítását a c)-ben <b>akkor is használd</b>, ha a b)-t nem tudtad igazolni!"}},{"say":"Az útmutató más helyes módszert is elfogad, a teljes indukció csak az egyik út.","show":{"t":"note","html":"A feladat szövege is írja: „teljes indukcióval <b>vagy más módszerrel</b>”."}}],"num":13},{"kicker":"Zárás","title":"Összegzés és házi kihívás","steps":[{"say":"Ügyes voltál, ez az emelt szint egyik legnehezebb témája! Skatulyaelvnél nevezd meg a dobozokat, indukciónál pedig írd fel előre a célt.","show":[{"t":"line","tone":"amber","icon":"1","html":"Skatulyaelv: mi a doboz, hány van, és hány a tárgy?"},{"t":"line","tone":"green","icon":"2","html":"Indukció: írd fel előre a <b>célt</b> k + 1-re, és emelj ki!"}]},{"say":"És a házi kihívás! Bizonyítsd be teljes indukcióval: 1-szer 2, meg 2-szer 3, meg 3-szor 4, egészen n-szer n plusz 1-ig, egyenlő n-szer n plusz 1-szer n plusz 2 per 3.","show":{"t":"feladat","cim":"🏠 Házi kihívás","n":0,"szint":3,"forras":"saját feladat, emelt szint","html":"Bizonyítsd be, hogy minden pozitív egész n-re:\n1·2 + 2·3 + 3·4 + … + n(n + 1) = <span class=\"tort\"><span>n(n + 1)(n + 2)</span><span class=\"tv\">—</span><span>3</span></span>"}},{"say":"Segítségül: a lépésnél a k plusz 1-szer k plusz 2-t emeld ki!","show":{"t":"note","html":"Ötlet: emeld ki a (k + 1)(k + 2)-t!"}},{"say":"Ezzel az emelt szintű halmazok és logika témakör végére értünk. Ügyes voltál, szia!","show":{"t":"result","html":"Kész az első témakör emelt szinten is! 🎉"}}],"num":14}]};
+const TIMING = [{"start":0,"end":28.17142857142857,"reveals":[0.44999999999999996,9.857142857142858,14.8],"pauses":[{"step":2,"t0":22.17142857142857,"t1":27.17142857142857}]},{"start":28.17142857142857,"end":67.65714285714286,"reveals":[28.62142857142857,38.957142857142856,44.542857142857144,49.55714285714286,61.21428571428571],"pauses":[]},{"start":67.65714285714286,"end":98.4,"reveals":[68.10714285714286,80.01428571428572,85.02857142857144],"pauses":[{"step":2,"t0":92.4,"t1":97.4}]},{"start":98.4,"end":132.94285714285715,"reveals":[98.85000000000001,107.97142857142858,120.34285714285716,126.71428571428572],"pauses":[]},{"start":132.94285714285715,"end":188.72857142857143,"reveals":[133.39285714285714,146.65714285714284,159.0285714285714,165.04285714285714,170.84285714285713,181],"pauses":[{"step":1,"t0":153.62857142857143,"t1":158.62857142857143}]},{"start":188.72857142857143,"end":217.18571428571428,"reveals":[189.17857142857142,197.5142857142857,203.8142857142857],"pauses":[{"step":2,"t0":211.18571428571428,"t1":216.18571428571428}]},{"start":217.18571428571428,"end":261.3285714285714,"reveals":[217.63571428571427,221.89999999999998,226.05714285714285,231.92857142857142,241.5142857142857,249.5285714285714],"pauses":[]},{"start":261.3285714285714,"end":299.35714285714283,"reveals":[261.7785714285714,274.75714285714287,284.5571428571428],"pauses":[{"step":2,"t0":293.35714285714283,"t1":298.35714285714283}]},{"start":299.35714285714283,"end":339.91428571428565,"reveals":[299.8071428571428,310.57142857142856,319.29999999999995,328.38571428571424,332.97142857142853],"pauses":[]},{"start":339.91428571428565,"end":375.9571428571428,"reveals":[340.36428571428564,352.41428571428565,361.21428571428567,364.8714285714285],"pauses":[]},{"start":375.9571428571428,"end":416.44285714285706,"reveals":[376.4071428571428,385.2428571428571,393.7571428571428,401.3428571428571,409.49999999999994],"pauses":[]},{"start":416.44285714285706,"end":450.84285714285704,"reveals":[416.89285714285705,425.8714285714285,435.17142857142846,443.3999999999999],"pauses":[]},{"start":450.84285714285704,"end":489.0999999999999,"reveals":[451.29285714285703,462.05714285714276,474.7142857142856,479.87142857142845],"pauses":[]}];
+const SLIDES = [{"nn":"02","title":"1. feladat: Öt egész szám","start":0},{"nn":"03","title":"1. megoldás: maradékok","start":28.17142857142857},{"nn":"04","title":"2. feladat: Öt pont a négyzetben","start":67.65714285714286},{"nn":"05","title":"2. megoldás: négy kis négyzet","start":98.4},{"nn":"06","title":"3. feladat: A páratlan számok összege","start":132.94285714285715},{"nn":"07","title":"4. feladat: Oszthatóság","start":188.72857142857143},{"nn":"08","title":"4. megoldás","start":217.18571428571428},{"nn":"09","title":"5. feladat: Szorzatok összege","start":261.3285714285714},{"nn":"10","title":"5. b) megoldás: mi változik?","start":299.35714285714283},{"nn":"11","title":"5. c) megoldás: kezdőlépés és feltevés","start":339.91428571428565},{"nn":"12","title":"5. c) megoldás: az indukciós lépés","start":375.9571428571428},{"nn":"13","title":"Mire jár a pont?","start":416.44285714285706},{"nn":"14","title":"Összegzés és házi kihívás","start":450.84285714285704}];
 const HANG = false;
 (function () {
   const info = window.setup(DATA, TIMING, DATA.lesson);

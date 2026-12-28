@@ -128,7 +128,7 @@ module.exports = {
     ] },
     // 9
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 1.', steps: [
-      { say: 'Most te jössz! Az a) részben egy háromszög két oldala 6 és 9 centi, a közbezárt szög 150 fok. Mennyi a területe? A b) részben az egyik oldal 20 centi, a szemközti szög 80 fok. Mekkora a 35 fokos szöggel szemközti oldal? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az a) részben egy háromszög két oldala 6 és 9 centi, a közbezárt szög 150 fok. Mennyi a területe? A b) részben az egyik oldal 20 centi, a szemközti szög 80 fok. Mekkora a 35 fokos szöggel szemközti oldal? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 1, html: 'a)  Két oldal 6 cm és 9 cm, a közbezárt szög 150°.   T = ?\nb)  A 20 cm-es oldallal szemközti szög 80°.   Mekkora a 35°-os szöggel szemközti oldal?' }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a) részben két oldal és a közbezárt szög van. 6-szor 9-szer szinusz 150, per 2. A szinusz 150 egyenlő 0,5, így a terület 13,5 négyzetcenti.',
         show: sor('blue', 'a', `T = ${tort('6 · 9 · sin 150°', 2)} = 27 · 0,5 = <b>13,5 cm²</b>`) },
@@ -189,7 +189,7 @@ module.exports = {
     ] },
     // 15
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 2.', steps: [
-      { say: 'Most te jössz! Az a) részben két hajó indul egy kikötőből, az útjuk 40 fokos szöget zár be. Az egyik 12, a másik 9 kilométert tesz meg. Milyen messze vannak egymástól? A b) részben egy háromszög oldalai 5, 6 és 7 centi. Mekkora a legkisebb szöge? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az a) részben két hajó indul egy kikötőből, az útjuk 40 fokos szöget zár be. Az egyik 12, a másik 9 kilométert tesz meg. Milyen messze vannak egymástól? A b) részben egy háromszög oldalai 5, 6 és 7 centi. Mekkora a legkisebb szöge? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  Két hajó egy kikötőből indul, az útjuk 40°-os szöget zár be. Az egyik 12 km-t, a másik 9 km-t tett meg. Milyen messze vannak egymástól?\nb)  Egy háromszög oldalai 5, 6 és 7 cm. Mekkora a legkisebb szöge?' }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a) részben két oldal és a közbezárt szög: koszinusztétel. 144 plusz 81, mínusz 216-szor koszinusz 40, körülbelül 59,5. A gyöke körülbelül 7,7 kilométer.',
         show: sor('blue', 'a', `${N('d')} = ${N(12)} + ${N(9)} − 2 · 12 · 9 · cos 40° ≈ 59,5   ⟶   d ≈ <b>7,7 km</b>`) },

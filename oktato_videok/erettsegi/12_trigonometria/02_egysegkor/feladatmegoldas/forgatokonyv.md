@@ -75,7 +75,7 @@ Négy lépés, ami minden mai feladatnál segít. Először rajzolj egységkört
 
 🎙️ Hangfájl: **03**
 
-Az első feladat bemelegítés. Az a) részben váltsd át radiánba a 240 fokot és a 22 és fél fokot! A b) részben váltsd át fokba az 5 pí kilencedet és a 11 pí hatodot! Állítsd meg a videót, és próbáld meg!
+Az első feladat bemelegítés. Az a) részben váltsd át radiánba a 240 fokot és a 22 és fél fokot! A b) részben váltsd át fokba az 5 pí kilencedet és a 11 pí hatodot! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (Gyakorló feladat): a) Váltsd át radiánba:   240°,   22,5°!
 b) Váltsd át fokba:   (5π)/(9),   (11π)/(6)! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -110,7 +110,7 @@ A 240 fok a 180-nak négyharmada, tehát 4 pí harmad.
 
 🎙️ Hangfájl: **05**
 
-A második feladat. Az alfa forgásszöghöz az egységkör P pontja tartozik, a koordinátái mínusz 0,8 és 0,6. Alfa 0 és 360 fok között van. Mennyi alfa koszinusza, szinusza és tangense? Hány fokos az alfa? Tized fokra kerekíts! Állítsd meg a videót, és próbáld meg!
+A második feladat. Az alfa forgásszöghöz az egységkör P pontja tartozik, a koordinátái mínusz 0,8 és 0,6. Alfa 0 és 360 fok között van. Mennyi alfa koszinusza, szinusza és tangense? Hány fokos az alfa? Tized fokra kerekíts! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (Gyakorló feladat): Az α forgásszöghöz (0° ≤ α &lt; 360°) az egységkör P(−0,8; 0,6) pontja tartozik.
 a) Add meg cos α, sin α és tg α értékét!
 b) Hány fokos az α? (Tized fokra kerekíts!) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -146,7 +146,7 @@ Az ábrán a P pont balra és fent van, vagyis a második negyedben. Alfa tehát
 
 🎙️ Hangfájl: **07**
 
-A harmadik feladat öt állítás. Döntsd el mindegyikről, igaz-e vagy hamis, számológép nélkül! A: a szinusz 200 fok negatív. B: a koszinusz 40 fok egyenlő a koszinusz 140 fokkal. C: a szinusz 40 fok egyenlő a szinusz 140 fokkal. D: van olyan szög, amelynek a szinusza 1,2. E: van olyan szög, amelynek a tangense 1,2. Állítsd meg a videót, és próbáld meg!
+A harmadik feladat öt állítás. Döntsd el mindegyikről, igaz-e vagy hamis, számológép nélkül! A: a szinusz 200 fok negatív. B: a koszinusz 40 fok egyenlő a koszinusz 140 fokkal. C: a szinusz 40 fok egyenlő a szinusz 140 fokkal. D: van olyan szög, amelynek a szinusza 1,2. E: van olyan szög, amelynek a tangense 1,2. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (Gyakorló feladat): Döntsd el számológép nélkül, hogy igaz vagy hamis!
 A: sin 200° negatív.          B: cos 40° = cos 140°          C: sin 40° = sin 140°
 D: Van olyan szög, amelynek a szinusza 1,2.
@@ -186,7 +186,7 @@ Az A állítás: a 200 fok 180 fölött van, a pont lent. A szinusz ott a magass
 
 🎙️ Hangfájl: **09**
 
-A negyedik feladat: számold ki a pontos értéket, számológép nélkül! Az a) rész: 2-ször szinusz 150 fok, mínusz koszinusz 120 fok, plusz tangens 225 fok. A b) rész: 4-szer szinusz 4 pí harmad, szorozva koszinusz 11 pí hatoddal. Állítsd meg a videót, és próbáld meg!
+A negyedik feladat: számold ki a pontos értéket, számológép nélkül! Az a) rész: 2-ször szinusz 150 fok, mínusz koszinusz 120 fok, plusz tangens 225 fok. A b) rész: 4-szer szinusz 4 pí harmad, szorozva koszinusz 11 pí hatoddal. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Számítsd ki a pontos értéket számológép nélkül!
 a)  2 · sin 150° − cos 120° + tg 225°
 b)  4 · sin (4π)/(3) · cos (11π)/(6) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -225,7 +225,7 @@ A 150 fok párja a 30 fok, a szinusz fent pozitív: egy ketted.
 
 🎙️ Hangfájl: **11**
 
-Az ötödik feladat. Egy hinta kötele 2 és fél méter hosszú. Az ülés a két szélső helyzete között 2 méteres ívet tesz meg. Hány radián, és hány fok a kötél két szélső helyzete által bezárt szög? Mekkora területet söpör végig a kötél? Állítsd meg a videót, és próbáld meg!
+Az ötödik feladat. Egy hinta kötele 2 és fél méter hosszú. Az ülés a két szélső helyzete között 2 méteres ívet tesz meg. Hány radián, és hány fok a kötél két szélső helyzete által bezárt szög? Mekkora területet söpör végig a kötél? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Egy hinta kötele 2,5 m hosszú. Az ülés a két szélső helyzete között 2 m hosszú ívet tesz meg.
 a) Hány radián és hány fok (tizedre kerekítve) a kötél elfordulási szöge?
 b) Mekkora területet söpör végig a kötél? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -261,7 +261,7 @@ Az ábrán a kötél két szélső helyzete és az ív. A sugár 2,5, az ív 2 m
 
 🎙️ Hangfájl: **13**
 
-A hatodik feladat a videó eleji fejtörő! A nyári napforduló delén Szüénében a Nap pontosan a fejünk fölött állt. Ugyanekkor a tőle 800 kilométerre északra fekvő Alexandriában a napsugarak 7,2 fokos szöget zártak be egy függőleges rúddal. Mekkora ebből a Föld sugara és kerülete? A sugarat egész kilométerre kerekítsd! Állítsd meg a videót, és próbáld meg!
+A hatodik feladat a videó eleji fejtörő! A nyári napforduló delén Szüénében a Nap pontosan a fejünk fölött állt. Ugyanekkor a tőle 800 kilométerre északra fekvő Alexandriában a napsugarak 7,2 fokos szöget zártak be egy függőleges rúddal. Mekkora ebből a Föld sugara és kerülete? A sugarat egész kilométerre kerekítsd! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (Gyakorló feladat): A nyári napforduló delén Szüénében a Nap pontosan a zenitben állt. Ugyanekkor a tőle kb. 800 km-re északra fekvő Alexandriában a napsugarak 7,2°-os szöget zártak be egy függőleges rúddal.
 Mekkora ebből a Föld sugara (egész km-re kerekítve) és kerülete?
 (A napsugarak párhuzamosak, a Földet tekintsd gömbnek!) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -297,7 +297,7 @@ Az ábra most arányos: ennyire kicsi a 7,2 fok. Kösd össze a két várost a F
 
 🎙️ Hangfájl: **15**
 
-A hetedik feladat. Alfa tompaszög, és a szinusza 7 huszonötöd. Add meg a koszinuszának és a tangensének a pontos értékét, és magát a szöget tized fokra kerekítve! Állítsd meg a videót, és próbáld meg!
+A hetedik feladat. Alfa tompaszög, és a szinusza 7 huszonötöd. Add meg a koszinuszának és a tangensének a pontos értékét, és magát a szöget tized fokra kerekítve! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (Gyakorló feladat): Az α tompaszögre sin α = (7)/(25).
 Add meg cos α és tg α pontos értékét, és az α szöget tized fokra kerekítve! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -332,7 +332,7 @@ Rajzolj! A pont a második negyedben van, alacsonyan, mert a szinusz csak 0,28.
 
 🎙️ Hangfájl: **17**
 
-A nyolcadik feladat. Egy robotkar 50 centi hosszú, az egyik vége az origóban van rögzítve. Alaphelyzetben a pozitív x tengely irányába mutat. Először 130 fokot fordul pozitív irányba, majd onnan még 90 fokot. Melyik pontban van a kar vége az első és melyikben a második fordulás után? Tized centire kerekíts! Állítsd meg a videót, és próbáld meg!
+A nyolcadik feladat. Egy robotkar 50 centi hosszú, az egyik vége az origóban van rögzítve. Alaphelyzetben a pozitív x tengely irányába mutat. Először 130 fokot fordul pozitív irányba, majd onnan még 90 fokot. Melyik pontban van a kar vége az első és melyikben a második fordulás után? Tized centire kerekíts! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★ (Gyakorló feladat): Egy 50 cm hosszú robotkar egyik vége az origóban van rögzítve. Alaphelyzetben a kar a pozitív x tengely irányába mutat. A kar pozitív irányban 130°-ot fordul, majd onnan még 90°-ot.
 Melyik pontban van a kar vége az első, illetve a második fordulás után?
 (Az egység 1 cm, a koordinátákat tizedre kerekítsd!) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -368,7 +368,7 @@ Az első fordulás után 130 foknál vagyunk. A pont balra és fent: az x negat�
 
 🎙️ Hangfájl: **19**
 
-A kilencedik a legnehezebb. Rendezd növekvő sorrendbe számológép nélkül: szinusz 100 fok, koszinusz 160 fok, szinusz 200 fok, szinusz 1 fok, és szinusz 1! Figyelj, az utolsónál nincs fokjel! Állítsd meg a videót, és próbáld meg!
+A kilencedik a legnehezebb. Rendezd növekvő sorrendbe számológép nélkül: szinusz 100 fok, koszinusz 160 fok, szinusz 200 fok, szinusz 1 fok, és szinusz 1! Figyelj, az utolsónál nincs fokjel! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 9. feladat ★★★ (Gyakorló feladat): Rendezd növekvő sorrendbe számológép nélkül!
 sin 100°,      cos 160°,      sin 200°,      sin 1°,      sin 1 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -417,4 +417,4 @@ A két negatív: a koszinusz 160 fok majdnem mínusz 1, hosszú kék szakasz bal
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 13 perc.*

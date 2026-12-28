@@ -201,7 +201,7 @@ Melyik nagyobb: 2 a háromszázadikon vagy 3 a kétszázadikon? Számológép ez
 ▸ Most már azonos a kitevő, csak az alapokat kell összehasonlítani. A 8 kisebb, mint a 9, tehát a 3 a kétszázadikon a nagyobb.
 <sub>🖥️ képernyőn: ✓ 8100 &lt; 9100   ⟹   3200 a nagyobb</sub>
 
-▸ Most te jössz! Melyik nagyobb: 2 a hetvenediken vagy 5 a harmincadikon? Segítek: itt a 10 a közös osztó. Állítsd meg a videót, és próbáld ki!
+▸ Most te jössz! Melyik nagyobb: 2 a hetvenediken vagy 5 a harmincadikon? Segítek: itt a 10 a közös osztó. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 270   vagy   530? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 

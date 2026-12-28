@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Most várható értékes és geometriai 
 
 🎙️ Hangfájl: **02**
 
-Az első feladat. A sorsjegyek 5 százaléka nyerő. Kétféle nyeremény van: 2500 és 50 000 forintos. A 2500-asból pontosan 24-szer annyi van, mint az 50 000-esből. Töltsd ki a táblázatot, és számítsd ki egy sorsjegy nyereményének várható értékét! Állítsd meg a videót, és próbáld meg!
+Az első feladat. A sorsjegyek 5 százaléka nyerő. Kétféle nyeremény van: 2500 és 50 000 forintos. A 2500-asból pontosan 24-szer annyi van, mint az 50 000-esből. Töltsd ki a táblázatot, és számítsd ki egy sorsjegy nyereményének várható értékét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2021. május · emelt, II. rész, 8. c), 4 pont): Az összes sorsjegy 5%-a nyerő. Kétféle nyeremény van: 2500 Ft-os és 50 000 Ft-os. A 2500 Ft-os nyerő sorsjegyből pontosan 24-szer annyi van, mint az 50 000 Ft-osból.
 Töltse ki a táblázat üres mezőit, majd számítsa ki egy darab sorsjegy nyereményének várható értékét! | [ábra: a nyeremények és valószínűségek táblázata, két üres mezővel] | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -83,7 +83,7 @@ Legyen az 50 000 forintos nyeremény valószínűsége p. Akkor a 2500-asé 24-s
 
 🎙️ Hangfájl: **04**
 
-A második. Egy héten 3 222 831 lottószelvényt játszottak meg. A táblázat a nyertes szelvényeket és a nyereményeket mutatja. Egy szelvény 250 forint. Mennyi volt az egy szelvényre jutó átlagos veszteség? Állítsd meg a videót, és próbáld meg!
+A második. Egy héten 3 222 831 lottószelvényt játszottak meg. A táblázat a nyertes szelvényeket és a nyereményeket mutatja. Egy szelvény 250 forint. Mennyi volt az egy szelvényre jutó átlagos veszteség? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★ (2020. május · emelt, II. rész, 6. c), 4 pont): Az egyik játékhéten összesen 3 222 831 lottószelvényt küldtek játékba a játékosok. A táblázat mutatja a nyertes szelvények számát és nyereményét.
 Számítsa ki, hogy mennyi volt a játékosok egy lottószelvényre jutó átlagos vesztesége ezen a héten, ha a játékba küldött szelvények egységára 250 Ft! | [ábra: nyertes szelvények: 0, 17, 1617, 62 757; nyeremények: 0, 3 113 255, 34 915, 1970 Ft] | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -118,7 +118,7 @@ Először az összes kifizetett pénz! Minden sorban szorzunk: hány szelvény, 
 
 🎙️ Hangfájl: **06**
 
-A harmadik. Egy étteremben 3900 forintért annyit ehetsz, amennyit szeretnél. A táblázat azt mutatja, hogy a vendégek hány százaléka mennyibe kerül az étteremnek. Számítsd ki az étterem várható hasznát 1000 vendég esetén! Állítsd meg a videót, és próbáld meg!
+A harmadik. Egy étteremben 3900 forintért annyit ehetsz, amennyit szeretnél. A táblázat azt mutatja, hogy a vendégek hány százaléka mennyibe kerül az étteremnek. Számítsd ki az étterem várható hasznát 1000 vendég esetén! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (2020. május · emelt, II. rész, 8. b), 3 pont): Egy étteremben 3900 Ft befizetéséért annyit eszik és iszik a vendég, amennyit szeretne. A táblázat egy felmérés eredménye: a vendégek hány százaléka hány forintjába került az étteremnek.
 A felmérés eredményét felhasználva számítsa ki, hogy ennek az étteremnek 1000 vendég esetén mekkora a várható haszna! | [ábra: költségek: 1000, 1900, 2800, 3600, 4400, 5200 Ft; arányok: 10, 20, 25, 30, 10, 5 százalék] | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -150,7 +150,7 @@ Számoljuk ki, egy vendég átlagosan mennyibe kerül! Minden költséget a saj�
 
 🎙️ Hangfájl: **08**
 
-A negyedik. Egy dobókocka három lapján 3-as, két lapján 2-es, egy lapján 1-es van. Ha a dobás 3, Andi fizet Bélának n forintot. Ha 1, Béla fizet Andinak n mínusz 80 forintot. Ha 2, Béla ennek a kétszeresét fizeti. Mennyit fizet Béla az 1-es dobásnál, ha a játék igazságos? Állítsd meg a videót, és próbáld meg!
+A negyedik. Egy dobókocka három lapján 3-as, két lapján 2-es, egy lapján 1-es van. Ha a dobás 3, Andi fizet Bélának n forintot. Ha 1, Béla fizet Andinak n mínusz 80 forintot. Ha 2, Béla ennek a kétszeresét fizeti. Mennyit fizet Béla az 1-es dobásnál, ha a játék igazságos? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★★ (2020. október · emelt, II. rész, 8. c), 6 pont): Egy dobókocka három lapján 3-as, két lapján 2-es, egy lapján 1-es szám van. Ha a dobás eredménye 3, akkor Andi fizet Bélának n forintot (n > 80); ha 1, akkor Béla fizet (n – 80) forintot Andinak; ha 2, akkor is Béla fizet Andinak 2(n – 80) forintot.
 Mennyit fizet Béla Andinak az 1-es dobása esetén, ha ez a játék igazságos, azaz mindkét játékos nyereményének várható értéke 0? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -203,7 +203,7 @@ Itt a videó eleji kérdés! Hatosnál kapsz 500 forintot, különben fizetsz 10
 
 🎙️ Hangfájl: **11**
 
-Az ötödik a 2026-os májusi érettségiről való. Egy szerencsekeréken 1000, 2000, 3000 vagy 4000 forintot lehet nyerni, a valószínűségek 0,4, 0,1, 0,3 és 0,2. b) Mennyi a nyeremény várható értéke egy forgatásnál? c) Mennyi a valószínűsége, hogy három forgatással pontosan 6000 forintot nyer a játékos? Állítsd meg a videót, és próbáld meg!
+Az ötödik a 2026-os májusi érettségiről való. Egy szerencsekeréken 1000, 2000, 3000 vagy 4000 forintot lehet nyerni, a valószínűségek 0,4, 0,1, 0,3 és 0,2. b) Mennyi a nyeremény várható értéke egy forgatásnál? c) Mennyi a valószínűsége, hogy három forgatással pontosan 6000 forintot nyer a játékos? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: szerencsekerék: 1000: 0,4; 2000: 0,1; 3000: 0,3; 4000: 0,2] | 5. feladat ★★ (2026. május · emelt, II. rész, 8. b), c), 8 pont): Az ábrán látható szerencsekerék egyszeri megforgatásával 1000, 2000, 3000 vagy 4000 Ft-ot lehet nyerni, rendre 0,4; 0,1; 0,3; 0,2 valószínűséggel.
 b)  Határozza meg a nyeremény várható értékét egy forgatás esetén!
 c)  Mennyi a valószínűsége annak, hogy három forgatással pontosan 6000 Ft-ot nyer a játékos? (Az egyes forgatások kimenetelei függetlenek egymástól.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -239,7 +239,7 @@ A b rész bemelegítés: 400 meg 200 meg 900 meg 800, az 2300 forint.
 
 🎙️ Hangfájl: **13**
 
-A hatodik ugyanaz a kerék. Egy forgatás 2500 forint. A játék igazságos, ha a befizetett összeg megegyezik a nyeremény várható értékével. Hogyan kell módosítani az 1000 és a 2000 forintos nyeremény valószínűségét, hogy igazságos legyen? A másik kettő ne változzon! Állítsd meg a videót, és próbáld meg!
+A hatodik ugyanaz a kerék. Egy forgatás 2500 forint. A játék igazságos, ha a befizetett összeg megegyezik a nyeremény várható értékével. Hogyan kell módosítani az 1000 és a 2000 forintos nyeremény valószínűségét, hogy igazságos legyen? A másik kettő ne változzon! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: szerencsekerék: 1000: 0,4; 2000: 0,1; 3000: 0,3; 4000: 0,2] | 6. feladat ★★★ (2026. május · emelt, II. rész, 8. d), 5 pont): Az ábrán látható szerencsekerék egyszeri megforgatásával 1000, 2000, 3000 vagy 4000 Ft-ot lehet nyerni, rendre 0,4; 0,1; 0,3; 0,2 valószínűséggel.
 Egy forgatáshoz 2500 Ft-ot kell befizetni. Egy játék igazságos, ha a befizetett összeg megegyezik a nyeremény várható értékével.
 d)  Hogyan kell módosítani az 1000 és a 2000 Ft-os nyereményösszegekhez tartozó valószínűségeket úgy, hogy ez a játék igazságos legyen? (A másik két valószínűség ne változzon.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -275,7 +275,7 @@ A 3000 és a 4000 forint valószínűsége együtt 0,5, ez marad. A másik kett�
 
 🎙️ Hangfájl: **15**
 
-A hetedik a legnehezebb hivatalos feladat. Egy dobozban 3 zöld és 3 piros golyó van. Visszatevés nélkül addig húzunk, amíg vagy a zöldek, vagy a pirosak közül mind a hármat kihúztuk. Mennyi a szükséges húzások számának várható értéke? Állítsd meg a videót, és próbáld meg!
+A hetedik a legnehezebb hivatalos feladat. Egy dobozban 3 zöld és 3 piros golyó van. Visszatevés nélkül addig húzunk, amíg vagy a zöldek, vagy a pirosak közül mind a hármat kihúztuk. Mennyi a szükséges húzások számának várható értéke? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: doboz 3 zöld és 3 piros golyóval] | 7. feladat ★★★ (2025. május · emelt, II. rész, 8. c), 7 pont): Egy dobozban 3 zöld és 3 piros golyó van. A dobozból csukott szemmel, visszatevés nélkül addig húzunk egymás után golyókat, amíg vagy a zöld vagy a piros golyók közül kihúzzuk mind a hármat.
 Határozza meg a szükséges húzások számának várható értékét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -328,7 +328,7 @@ Megvan az eloszlás: egytized, háromtized, háromötöd.
 
 🎙️ Hangfájl: **18**
 
-Most geometriai valószínűség! Egy 5 centiméter oldalú négyzetekből álló rácsra véletlenszerűen ledobunk egy 1 centiméter sugarú érmét. Mennyi a valószínűsége, hogy az érme egyetlen rácsvonalhoz sem ér hozzá? Állítsd meg a videót, és próbáld meg!
+Most geometriai valószínűség! Egy 5 centiméter oldalú négyzetekből álló rácsra véletlenszerűen ledobunk egy 1 centiméter sugarú érmét. Mennyi a valószínűsége, hogy az érme egyetlen rácsvonalhoz sem ér hozzá? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★ (Gyakorló feladat): Egy nagy lapot 5 cm oldalú négyzetekből álló rács borít. Véletlenszerűen ledobunk rá egy 1 cm sugarú érmét.
 Mennyi a valószínűsége, hogy az érme egyetlen rácsvonalhoz sem ér hozzá? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -360,7 +360,7 @@ Az érme egész kör, de elég egyetlen pontját figyelni: a középpontját. Ez
 
 🎙️ Hangfájl: **20**
 
-A kilencedik egy igazi klasszikus. Egy 1 méter hosszú pálcát két véletlenszerűen választott pontban eltörünk. Mennyi a valószínűsége, hogy a három darabból háromszöget lehet összerakni? Állítsd meg a videót, és próbáld meg!
+A kilencedik egy igazi klasszikus. Egy 1 méter hosszú pálcát két véletlenszerűen választott pontban eltörünk. Mennyi a valószínűsége, hogy a három darabból háromszöget lehet összerakni? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 9. feladat ★★★ (Gyakorló feladat): Egy 1 méter hosszú pálcát két, egymástól függetlenül és véletlenszerűen választott pontban eltörünk.
 Mennyi a valószínűsége, hogy a kapott három darabból háromszöget lehet összeállítani? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

@@ -44,7 +44,7 @@ module.exports = {
     { kamera: true, kicker: 'Érettségi · Emelt szint · 11.1', title: 'Ponthalmazok, szerkesztés – emelt szintű feladatok', steps: [] },
     // 2
     { kicker: '1. feladat', title: 'Merőleges szárú szögek', steps: [
-      KARTYA('Az első feladat. Két konvex szög szárai páronként merőlegesek, és az egyik szög háromszorosa a másiknak. Mekkorák a szögek? Vizsgáld meg az összes esetet! Állítsd meg a videót, és próbáld meg!',
+      KARTYA('Az első feladat. Két konvex szög szárai páronként merőlegesek, és az egyik szög háromszorosa a másiknak. Mekkorák a szögek? Vizsgáld meg az összes esetet! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         1, 1, 'Két konvex szög szárai páronként merőlegesek, és az egyik szög háromszorosa a másiknak.\nMekkorák a szögek? Vizsgáld meg az összes lehetőséget!'),
       { say: 'Az ötlet: merőleges szárú szögek vagy egyenlők, vagy kiegészítik egymást 180 fokra. Mindkét esetet meg kell nézni.', show: sor('amber', '💡', 'merőleges szárú szögek: β = α   vagy   α + β = 180°') },
     ] },
@@ -58,7 +58,7 @@ module.exports = {
     ] },
     // 4
     { kicker: '2. feladat', title: 'Mikor merőlegesek a mutatók?', steps: [
-      KARTYA('A második feladat. Az óra 2 órát mutat. Mikor lesz a két mutató először merőleges egymásra? Add meg az időpontot másodpercre kerekítve! Állítsd meg a videót, és próbáld meg!',
+      KARTYA('A második feladat. Az óra 2 órát mutat. Mikor lesz a két mutató először merőleges egymásra? Add meg az időpontot másodpercre kerekítve! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         2, 2, 'Az óra pontosan 2 órát mutat. Mikor zár be a két mutató ezután először 90°-os szöget?\nAdd meg az időpontot másodpercre kerekítve!'),
       { say: 'Az ötlet: t perc múlva mindkét mutató helyzetét a 12-estől mért szöggel írd fel. A nagymutató utoléri, majd 90 fokkal elhagyja a kismutatót.', show: sor('amber', '💡', 'nagymutató: 6t;   kismutató: 60° + 0,5t   (t perc 2 óra után)') },
     ] },
@@ -74,7 +74,7 @@ module.exports = {
     ] },
     // 6
     { kicker: '3. feladat', title: 'Két egyenest érintő körök', steps: [
-      KARTYA('A harmadik feladat. Az e és az f egyenes az O pontban metszi egymást, a szögük 60 fok. Hány olyan 3 centi sugarú kör van, amely mindkét egyenest érinti? Milyen messze van a középpontjuk O-tól? Állítsd meg a videót, és próbáld meg!',
+      KARTYA('A harmadik feladat. Az e és az f egyenes az O pontban metszi egymást, a szögük 60 fok. Hány olyan 3 centi sugarú kör van, amely mindkét egyenest érinti? Milyen messze van a középpontjuk O-tól? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         3, 2, 'Az e és f egyenesek az O pontban 60°-os szöget zárnak be.\na)  Hány olyan 3 cm sugarú kör van, amely mindkét egyenest érinti?\nb)  Milyen messze vannak ezeknek a köröknek a középpontjai O-tól?'),
       { say: 'Az ötlet: a kör érinti az egyenest, ha a középpont távolsága tőle éppen a sugár. A középpont tehát mindkét egyenestől 3 centire van.', show: sor('amber', '💡', 'érintés: d(K; e) = d(K; f) = r = 3   ⟶   K a szögfelezőkön, 3-ra az egyenesektől') },
     ] },
@@ -99,7 +99,7 @@ module.exports = {
     ] },
     // 9
     { kicker: '4. feladat', title: 'Felezőmerőleges és kör, paraméterrel', steps: [
-      KARTYA('A negyedik feladat. Az AB szakasz 12 centi, az O pont 5 centire van az AB felezőmerőlegesétől. Az r pozitív paraméter függvényében hány olyan P pont van, amelyre PA egyenlő PB, és OP egyenlő r? Ha r egyenlő 13, milyen messze vannak egymástól a kapott pontok? Állítsd meg a videót, és próbáld meg!',
+      KARTYA('A negyedik feladat. Az AB szakasz 12 centi, az O pont 5 centire van az AB felezőmerőlegesétől. Az r pozitív paraméter függvényében hány olyan P pont van, amelyre PA egyenlő PB, és OP egyenlő r? Ha r egyenlő 13, milyen messze vannak egymástól a kapott pontok? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         4, 2, 'Az AB szakasz hossza 12 cm, az O pont az AB szakasz f felezőmerőlegesétől 5 cm-re van.\na)  Az r > 0 paraméter függvényében hány olyan P pont van, amelyre PA = PB és OP = r?\nb)  Ha r = 13 cm, milyen messze vannak egymástól a kapott pontok?'),
       { say: 'Az ötlet: a PA egyenlő PB feltétel a felezőmerőleges, az OP egyenlő r feltétel egy kör. Egyenes és kör: a távolságot kell a sugárral összevetni.', show: sor('amber', '💡', 'H₁ = f,   H₂ = k(O; r),   d(O; f) = 5 vs. r') },
     ] },
@@ -116,7 +116,7 @@ module.exports = {
     ] },
     // 11
     { kicker: '5. feladat', title: 'A ponttól és az egyenestől egyenlő messze', steps: [
-      KARTYA('Az ötödik feladat. Az A pont 4 centire van az e egyenestől. Az r pozitív paraméter függvényében hány olyan P pont van, amely A-tól is és e-től is r távolságra van? Ha r egyenlő 5, milyen messze van egymástól a két pont? Állítsd meg a videót, és próbáld meg!',
+      KARTYA('Az ötödik feladat. Az A pont 4 centire van az e egyenestől. Az r pozitív paraméter függvényében hány olyan P pont van, amely A-tól is és e-től is r távolságra van? Ha r egyenlő 5, milyen messze van egymástól a két pont? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         5, 3, 'Az A pont az e egyenestől 4 cm-re van.\na)  Az r > 0 paraméter függvényében hány olyan P pont van, amelyre PA = r és d(P; e) = r?\nb)  Ha r = 5 cm, milyen messze vannak egymástól a kapott pontok?'),
       { say: 'Az ötlet: a PA egyenlő r feltétel egy kör A körül, a d P e egyenlő r feltétel két párhuzamos egyenes. Mindkét párhuzamost külön kell megvizsgálni.', show: sor('amber', '💡', 'k(A; r) ∩ (két párhuzamos, e-től r-re) – külön a két egyenes') },
     ] },
@@ -134,7 +134,7 @@ module.exports = {
     ] },
     // 13
     { kicker: '6. feladat', title: 'Szerkesztés: oldal, súlyvonal, magasság', steps: [
-      KARTYA('A hatodik feladat egy szerkesztési feladat elemzése. Szerkesszünk háromszöget, ha az AB oldal 8 centi, a hozzá tartozó súlyvonal 5 centi, a hozzá tartozó magasság 4 centi. Írd le, hol van a C csúcs! Hány nem egybevágó háromszög van? Mekkorák a hiányzó oldalak? Végül vizsgáld meg, hogyan függ a megoldások száma a súlyvonaltól és a magasságtól! Állítsd meg a videót, és próbáld meg!',
+      KARTYA('A hatodik feladat egy szerkesztési feladat elemzése. Szerkesszünk háromszöget, ha az AB oldal 8 centi, a hozzá tartozó súlyvonal 5 centi, a hozzá tartozó magasság 4 centi. Írd le, hol van a C csúcs! Hány nem egybevágó háromszög van? Mekkorák a hiányzó oldalak? Végül vizsgáld meg, hogyan függ a megoldások száma a súlyvonaltól és a magasságtól! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         6, 3, 'Egy háromszögben AB = c = 8 cm, a C csúcsból induló súlyvonal s<sub>c</sub> = 5 cm, a C-hez tartozó magasság m<sub>c</sub> = 4 cm.\na)  Mely ponthalmazokon van a C csúcs? Hány, egymással nem egybevágó háromszög felel meg?\nb)  Számítsd ki a háromszög másik két oldalát!     c)  Hogyan függ a megoldások száma s<sub>c</sub>-től és m<sub>c</sub>-től?'),
       { say: 'Az ötlet: a súlyvonal az AB felezőpontjából, F-ből indul. C tehát F-től 5 centire, és az AB egyenestől 4 centire van.', show: sor('amber', '💡', 'FC = s<sub>c</sub> = 5 ⟶ k(F; 5);   d(C; AB) = m<sub>c</sub> = 4 ⟶ párhuzamos egyenespár') },
     ] },
@@ -162,7 +162,7 @@ module.exports = {
     ] },
     // 16
     { kicker: '7. feladat', title: 'Szögfelezőpár és kör', steps: [
-      KARTYA('Az utolsó, legnehezebb feladat. Az e és az f egyenes az O pontban 60 fokos szöget zár be. Az e-n van az A pont, OA egyenlő 12 centi. Az a) részben add meg az e-től és f-től egyenlő távolságra lévő pontok H halmazát! A b) részben számítsd ki A távolságát H mindkét egyenesétől! A c) részben: az r pozitív paraméter függvényében hány olyan P pont van H-ban, amelyre AP egyenlő r? Állítsd meg a videót, és próbáld meg!',
+      KARTYA('Az utolsó, legnehezebb feladat. Az e és az f egyenes az O pontban 60 fokos szöget zár be. Az e-n van az A pont, OA egyenlő 12 centi. Az a) részben add meg az e-től és f-től egyenlő távolságra lévő pontok H halmazát! A b) részben számítsd ki A távolságát H mindkét egyenesétől! A c) részben: az r pozitív paraméter függvényében hány olyan P pont van H-ban, amelyre AP egyenlő r? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         7, 3, 'Az e és f egyenesek az O pontban 60°-os szöget zárnak be. Az e egyenesen van az A pont, OA = 12 cm.\na)  Add meg az e-től és f-től egyenlő távolságra lévő pontok H halmazát!\nb)  Számítsd ki az A pont távolságát H mindkét egyenesétől!\nc)  Az r > 0 paraméter függvényében hány olyan P ∈ H pont van, amelyre AP = r?'),
       { say: 'Az ötlet: H két egyenes, és egy kör mindkettővel külön-külön lehet 0, 1 vagy 2 közös pontban. Vigyázz a két egyenes közös pontjára, az O-ra!', show: sor('amber', '💡', 'H = s₁ ∪ s₂;   a körnek s₁-gyel és s₂-vel külön 0, 1, 2 közös pontja – és O mindkettőn rajta van!') },
     ] },

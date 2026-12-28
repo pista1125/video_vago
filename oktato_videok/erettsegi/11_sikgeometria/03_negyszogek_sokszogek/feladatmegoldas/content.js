@@ -135,7 +135,7 @@ module.exports = {
     { kamera: true, kicker: 'Érettségi · 11. Síkgeometria · 11.3', title: 'Négyszögek és sokszögek – érettségi feladatok', steps: [] },
     // 2
     { kicker: '1. feladat', title: 'A 13 oldalú szabályos sokszög átlói', steps: [
-      KARTYA('Az első feladat 2026 októberéből, 2 pontért. Hány átlója van egy 13 oldalú szabályos sokszögnek? Állítsd meg a videót, és próbáld meg!',
+      KARTYA('Az első feladat 2026 októberéből, 2 pontért. Hány átlója van egy 13 oldalú szabályos sokszögnek? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         1, 1, '2026. október · I. rész, 2. feladat', 2, 'Hány átlója van egy 13 oldalú szabályos sokszögnek?'),
       { say: 'Egy csúcsból indulj ki! Önmagával és a két szomszédjával nem kötjük össze, mert azok oldalak. Marad 13 mínusz 3, vagyis 10 átló.',
         show: [AB('t', TIZENHAROM, 'szabályos 13-szög, az A csúcsból tíz átló', 520, 330), cs('t', { mutat: ['szom', 'a1'] }), sor('blue', '1', 'egy csúcsból: 13 − 3 = 10 átló')] },
@@ -155,7 +155,7 @@ module.exports = {
     ] },
     // 4
     { kicker: '2. feladat', title: 'Három darabra vágott sokszög', steps: [
-      KARTYA('A második feladat 2021 májusából, 2 pontért. Egy szabályos sokszög egyik csúcsából behúztunk két átlót, így a sokszöget egy háromszögre, egy négyszögre és egy ötszögre bontottuk. Hány oldalú a szabályos sokszög? Állítsd meg a videót, és próbáld meg!',
+      KARTYA('A második feladat 2021 májusából, 2 pontért. Egy szabályos sokszög egyik csúcsából behúztunk két átlót, így a sokszöget egy háromszögre, egy négyszögre és egy ötszögre bontottuk. Hány oldalú a szabályos sokszög? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         2, 1, '2021. május · I. rész, 9. feladat', 2, 'Egy szabályos sokszög egyik csúcsából behúztunk két átlót, így a sokszöget egy háromszögre, egy négyszögre és egy ötszögre bontottuk.\nHány oldalú a szabályos sokszög?'),
       { say: 'Rajzold le! A két átló az A csúcsból indul, és a három darab egymás mellett fekszik.',
         show: [AB('n', NYOLC, 'nyolcszög, az A csúcsból két átló: háromszög, négyszög, ötszög', 520, 330), cs('n', { mutat: ['h3', 'h4', 'h5'] }), sor('blue', '💡', 'a darabok szögei együtt kiadják a sokszög szögeit')] },
@@ -167,7 +167,7 @@ module.exports = {
     ] },
     // 5
     { kicker: '3. feladat', title: 'A szabályos tízszög belső szöge', steps: [
-      KARTYA('A harmadik feladat 2024 májusából, 3 pontért. Egy szabályos tízszög egy oldalának hossza 10 centi. Igazold, hogy a tízszög egy belső szöge 144 fokos! Állítsd meg a videót, és próbáld meg!',
+      KARTYA('A harmadik feladat 2024 májusából, 3 pontért. Egy szabályos tízszög egy oldalának hossza 10 centi. Igazold, hogy a tízszög egy belső szöge 144 fokos! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         3, 1, '2024. május · II. rész, 14. a)', 3, 'Egy szabályos tízszög egy oldalának hossza 10 cm.\na) Igazolja, hogy a tízszög egy belső szöge 144°-os!'),
       { say: 'Igazolni kell, tehát nem elég leírni a 144-et, le kell vezetni! Az első út: a tízszög belső szögeinek összege 8-szor 180, az 1440 fok.',
         show: [AB('z', TIZ, 'szabályos tízszög a középpontjával', 520, 330), cs('z', { mutat: ['bel'] }), sor('blue', '1', '(10 − 2) · 180° = 1440°')] },
@@ -178,7 +178,7 @@ module.exports = {
     ] },
     // 6
     { kicker: '4. feladat', title: 'A három egyenlő oldalú trapéz', steps: [
-      KARTYA('A negyedik feladat 2023 májusából, 3 pontért. Az ABCD trapéz AB alapja 24 centi, a többi oldala 12 centi hosszú. Igazold, hogy a trapéz A csúcsánál lévő belső szög 60 fokos! Állítsd meg a videót, és próbáld meg!',
+      KARTYA('A negyedik feladat 2023 májusából, 3 pontért. Az ABCD trapéz AB alapja 24 centi, a többi oldala 12 centi hosszú. Igazold, hogy a trapéz A csúcsánál lévő belső szög 60 fokos! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         4, 2, '2023. május · II. rész, 17. a)', 3, 'Az ABCD trapéz AB alapja 24 cm, a többi oldala 12 cm hosszú.\na) Igazolja, hogy a trapéz A csúcsánál lévő belső szög 60°-os!'),
       { say: 'Az ábra: a két szár egyenlő, tehát húrtrapéz. Húzd be a D-ből a magasságot, a talppontja legyen T!',
         show: [AB('t', TRAP, 'trapéz: AB = 24, a többi oldal 12', 700, 330), cs('t', { mutat: ['m'] }), sor('blue', '1', 'húrtrapéz: a magasság levág egy derékszögű háromszöget')] },
@@ -196,7 +196,7 @@ module.exports = {
     ] },
     // 8
     { kicker: '5. feladat', title: 'Négyszögek a Venn-diagramon', steps: [
-      KARTYA('Az ötödik feladat 2023 októberéből, 7 pontért. A H alaphalmaz a négyszögek halmaza. A Venn-diagram három részhalmaza: az átlói egyenlők, az átlói merőlegesek, és az átlói felezik egymást. Írd be a megfelelő részbe: N, egy négyzet. T, egy 3-szor 5 centis téglalap. R, egy 60 fokos szögű rombusz. P, egy 3 és 5 centis oldalú, 60 fokos szögű paralelogramma. Állítsd meg a videót, és próbáld meg!',
+      KARTYA('Az ötödik feladat 2023 októberéből, 7 pontért. A H alaphalmaz a négyszögek halmaza. A Venn-diagram három részhalmaza: az átlói egyenlők, az átlói merőlegesek, és az átlói felezik egymást. Írd be a megfelelő részbe: N, egy négyzet. T, egy 3-szor 5 centis téglalap. R, egy 60 fokos szögű rombusz. P, egy 3 és 5 centis oldalú, 60 fokos szögű paralelogramma. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         5, 2, '2023. október · II. rész, 15. a)', 7, 'A H alaphalmaz a négyszögek halmaza. Az alábbi Venn-diagramon a H három részhalmaza látható (átlói egyenlő hosszúak; átlói merőlegesek; átlói felezik egymást). Írja be az alábbi négyszögek betűjelét a diagram megfelelő részébe!\nN: Egy négyzet.   T: Egy téglalap, melynek oldalai 3, illetve 5 cm hosszúak.\nR: Egy rombusz, melynek egyik szöge 60 fokos.\nP: Egy paralelogramma, melynek oldalai 3, illetve 5 cm hosszúak, és egyik szöge 60 fokos.'),
       { say: 'Az ötlet: minden négyszögnél tedd fel a három kérdést! Egyenlők az átlók? Merőlegesek? Felezik egymást? Fontos: mind a négy négyszög paralelogramma, ezért mindegyiknek felezik egymást az átlói. Mind a négy betű az alsó körbe kerül!',
         show: sor('blue', '💡', '3 kérdés: egyenlők? · merőlegesek? · felezik egymást?   –   N, T, R, P mind paralelogramma ⟹ mind az alsó körben') },
@@ -216,7 +216,7 @@ module.exports = {
     ] },
     // 10
     { kicker: '6. feladat', title: 'A deltoid átlói', steps: [
-      KARTYA('A hatodik egy gyakorló feladat. Az ABCD deltoidban AB és AD 13 centi, CB és CD 20 centi, a BD átló 24 centi. Az a) részben számítsd ki az AC átló hosszát! A b) részben a deltoid kerületét és területét! Állítsd meg a videót, és próbáld meg!',
+      KARTYA('A hatodik egy gyakorló feladat. Az ABCD deltoidban AB és AD 13 centi, CB és CD 20 centi, a BD átló 24 centi. Az a) részben számítsd ki az AC átló hosszát! A b) részben a deltoid kerületét és területét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         6, 2, GYF, null, 'Az ABCD deltoidban AB = AD = 13 cm, CB = CD = 20 cm, a BD átló 24 cm hosszú.\na) Számítsd ki az AC átló hosszát!\nb) Számítsd ki a deltoid kerületét és területét!'),
       { say: 'Az ábra: az AC a szimmetriatengely. Merőleges a BD átlóra, és felezi azt. Az E metszéspontnál a BD két 12 centis darabra esik.',
         show: [AB('d', DELT, 'deltoid: AB = AD = 13, CB = CD = 20, BD = 24', 520, 330), cs('d', { mutat: ['ac'] }), sor('blue', '1', 'AC ⊥ BD, és E felezi BD-t:  BE = ED = 12 cm')] },
@@ -235,7 +235,7 @@ module.exports = {
     ] },
     // 12
     { kicker: '7. feladat', title: 'Húrtrapéz alakú virágágyás', steps: [
-      KARTYA('A hetedik is gyakorló feladat. Egy húrtrapéz alakú virágágyás párhuzamos oldalai 26 és 10 méter, a szárai 17 méter hosszúak. Az a) részben: hány méter szegélykő kell körbe? A b) részben: mekkora a területe? A c) részben: milyen hosszú az átlója? Állítsd meg a videót, és próbáld meg!',
+      KARTYA('A hetedik is gyakorló feladat. Egy húrtrapéz alakú virágágyás párhuzamos oldalai 26 és 10 méter, a szárai 17 méter hosszúak. Az a) részben: hány méter szegélykő kell körbe? A b) részben: mekkora a területe? A c) részben: milyen hosszú az átlója? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         7, 3, GYF, null, 'Egy húrtrapéz alakú virágágyás párhuzamos oldalai 26 m és 10 m, szárai 17 m hosszúak.\na) Hány méter szegélykő kell az ágyás körbekerítéséhez?\nb) Mekkora az ágyás területe?\nc) Milyen hosszú az ágyás átlója?'),
       { say: 'Az a) rész egyszerű: a kerület 26 plusz 10 plusz kétszer 17, az 70 méter.', show: [AB('v', VIRAG, 'húrtrapéz: alapjai 26 és 10, szárai 17', 680, 330), sor('blue', 'a', 'K = 26 + 10 + 2 · 17 = 70 m')] },
       { say: 'A b) részhez kell a magasság. Húzd be a D-ből! A levágott darab 26 mínusz 10, osztva 2-vel, az 8 méter.',
@@ -253,7 +253,7 @@ module.exports = {
     ] },
     // 14
     { kicker: '8. feladat', title: 'A szabályos hatszögbe írt téglalap', steps: [
-      KARTYA('A nyolcadik, a legnehezebb, szintén gyakorló feladat. Az ABCDEF szabályos hatszög oldala 8 centi. Az a) részben: mekkora egy belső szöge? A b) részben: milyen hosszú az AC átló? A c) részben: az ACDF négyszög téglalap. Hány százaléka a területe a hatszög területének? Állítsd meg a videót, és próbáld meg!',
+      KARTYA('A nyolcadik, a legnehezebb, szintén gyakorló feladat. Az ABCDEF szabályos hatszög oldala 8 centi. Az a) részben: mekkora egy belső szöge? A b) részben: milyen hosszú az AC átló? A c) részben: az ACDF négyszög téglalap. Hány százaléka a területe a hatszög területének? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         8, 3, GYF, null, 'Az ABCDEF szabályos hatszög oldala 8 cm.\na) Mekkora a hatszög egy belső szöge?\nb) Milyen hosszú az AC átló?\nc) Az ACDF négyszög téglalap. Hány százaléka a területe a hatszög területének?'),
       { say: 'Az a) részben a külső szög 360 per 6, az 60 fok, a belső szög 120 fok.', show: [AB('h', HAT, 'szabályos hatszög, oldala 8', 560, 330), cs('h', { mutat: ['bel'] }), sor('blue', 'a', 'külső szög: 360° : 6 = 60°   ⟶   belső szög: 120°')] },
       { say: 'A b) részben az ABC háromszög egyenlő szárú, a szárszöge 120 fok. Húzd be B-ből a magasságot az AC-re, a talppontja M. A szárszög felét, 60 fokot kapunk, az A-nál pedig 30 fok van.',

@@ -351,7 +351,7 @@ Egyszerűsítsük! A számlálóban 1 mínusz koszinusz négyzet pí plusz alfa.
 
 🎙️ Hangfájl: **16**
 
-Most te jössz! Az a) részben mennyi a szinusz mínusz 870 fok? A b) részben a koszinusz alfa mínusz kétharmad, alfa pí és 3 pí ketted között van: mennyi a szinusza és a tangense? A c) részben egyszerűsítsd: koszinusz 270 fok plusz alfa, per szinusz 180 fok mínusz alfa! Állítsd meg a videót!
+Most te jössz! Az a) részben mennyi a szinusz mínusz 870 fok? A b) részben a koszinusz alfa mínusz kétharmad, alfa pí és 3 pí ketted között van: mennyi a szinusza és a tangense? A c) részben egyszerűsítsd: koszinusz 270 fok plusz alfa, per szinusz 180 fok mínusz alfa! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a) sin(−870°) = ?            c) cos(270° + α) : sin(180° − α) = ?
 b) cos α = −2/3,   π &lt; α &lt; 3π/2:   sin α = ?   tg α = ? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

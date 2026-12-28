@@ -294,7 +294,7 @@ Egy 10 centi sugarú körben egy húr 10 gyök 2 centi. Mekkora a két körszele
 
 🎙️ Hangfájl: **15**
 
-Most te jössz! Az a) részben egy kör A pontjában húzott érintő és egy A, B húr 65 fokos hegyesszöget zár be. Mekkora a kisebbik A, B ívhez tartozó középponti szög? A b) részben mekkora a 8 centis szakasz 30 fokos látószögkörívének sugara? A c) részben két kör sugara 8 és 2 centi, és kívülről érintik egymást. Milyen hosszú a közös külső érintőszakasz? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az a) részben egy kör A pontjában húzott érintő és egy A, B húr 65 fokos hegyesszöget zár be. Mekkora a kisebbik A, B ívhez tartozó középponti szög? A b) részben mekkora a 8 centis szakasz 30 fokos látószögkörívének sugara? A c) részben két kör sugara 8 és 2 centi, és kívülről érintik egymást. Milyen hosszú a közös külső érintőszakasz? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  Az A-beli érintő és az AB húr szöge 65°. A kisebbik AB ív középponti szöge = ?
 b)  AB = 8 cm, α = 30°: a látószögkörív sugara = ?
 c)  R = 8 cm, r = 2 cm, kívülről érintkeznek: a közös külső érintőszakasz = ? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -353,4 +353,4 @@ Foglaljuk össze! A kerületi és középponti szögek tétele: béta egyenlő 2
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Most a gúlát, a kúpot és a csonka te
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2024 májusából való, 3 pontért. Hány csúcsa, hány lapja és hány éle van egy hatszög alapú gúlának? Állítsd meg a videót, és próbáld meg!
+Az első feladat 2024 májusából való, 3 pontért. Hány csúcsa, hány lapja és hány éle van egy hatszög alapú gúlának? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2024. május · I. rész, 7. feladat, 3 pont): Hány csúcsa, hány lapja és hány éle van egy hatszög alapú gúlának? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -88,7 +88,7 @@ Rajzold le vázlatosan, és számolj külön lent, és külön fent!
 
 🎙️ Hangfájl: **04**
 
-A második 2021 októberéből, 5 pontért. Egy négyzet alapú szabályos gúla alapélének hossza 66, a gúla magassága 56 centi. Számítsd ki a gúla felszínét! Állítsd meg a videót, és próbáld meg!
+A második 2021 októberéből, 5 pontért. Egy négyzet alapú szabályos gúla alapélének hossza 66, a gúla magassága 56 centi. Számítsd ki a gúla felszínét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★ (2021. október · II. rész, 14. a), 5 pont): Egy négyzet alapú szabályos gúla alapélének hossza 66 cm, a gúla magassága 56 cm.
 a) Számítsa ki a gúla felszínét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -123,7 +123,7 @@ A felszínhez az oldallapok területe kell, ahhoz pedig az oldallap magassága. 
 
 🎙️ Hangfájl: **06**
 
-A harmadik gyakorló feladat. Egy kúp alakú indiánsátor alapkörének átmérője 6, a magassága 4 méter. a) Hány négyzetméter vászon kell hozzá, ha a varrás miatt 10 százalékkal többet kell venni? Alja nincs a sátornak. b) Hány köbméter levegő van a sátorban? Állítsd meg a videót, és próbáld meg!
+A harmadik gyakorló feladat. Egy kúp alakú indiánsátor alapkörének átmérője 6, a magassága 4 méter. a) Hány négyzetméter vászon kell hozzá, ha a varrás miatt 10 százalékkal többet kell venni? Alja nincs a sátornak. b) Hány köbméter levegő van a sátorban? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (Gyakorló feladat): Egy forgáskúp alakú indiánsátor alapkörének átmérője 6 m, magassága 4 m. A sátornak nincs alja.
 a) Hány négyzetméter vásznat kell venni, ha a varrás miatt 10%-kal több kell a sátor palástjának területénél?
 b) Hány köbméter levegő van a sátorban? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -159,7 +159,7 @@ b) Hány köbméter levegő van a sátorban? | [⏸ Állítsd meg a videót! –
 
 🎙️ Hangfájl: **08**
 
-A negyedik egészen friss, 2026 októberéből való, 6 pontért. Az ABO háromszög csúcsai A 8; 0, B 0; 6 és az origó. A C 0; 3 ponton át párhuzamost húzunk az x tengellyel, ez az AB szakaszt D-ben metszi. Az OADC derékszögű trapézt megforgatjuk az x tengely körül. Mekkora a kapott test térfogata? Állítsd meg a videót, és próbáld meg!
+A negyedik egészen friss, 2026 októberéből való, 6 pontért. Az ABO háromszög csúcsai A 8; 0, B 0; 6 és az origó. A C 0; 3 ponton át párhuzamost húzunk az x tengellyel, ez az AB szakaszt D-ben metszi. Az OADC derékszögű trapézt megforgatjuk az x tengely körül. Mekkora a kapott test térfogata? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2026. október · II. rész, 16. d), 6 pont): Az ABO háromszög csúcsai a koordináta-rendszerben: A(8; 0), B(0; 6), az O csúcs pedig az origó. […]
 A C(0; 3) ponton keresztül párhuzamost húzunk az x tengellyel. Ez az egyenes az AB szakaszt a D pontban metszi. Az OADC derékszögű trapézt megforgatjuk az x tengely körül.
 d) Számítsa ki az így kapott forgástest térfogatát! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -216,7 +216,7 @@ Rajzold le a trapézt! A CD párhuzamos az OA-val, és a C az OB felezőpontja. 
 
 🎙️ Hangfájl: **11**
 
-Az ötödik gyakorló feladat. Egy 12 centi sugarú, 240 fokos körcikkből tölcsért készítünk. a) Milyen széles és milyen mély a tölcsér? b) Hány deciliter fér bele? c) Mekkora szöget zár be a tölcsér alkotója a nyílás síkjával? Állítsd meg a videót, és próbáld meg!
+Az ötödik gyakorló feladat. Egy 12 centi sugarú, 240 fokos körcikkből tölcsért készítünk. a) Milyen széles és milyen mély a tölcsér? b) Hány deciliter fér bele? c) Mekkora szöget zár be a tölcsér alkotója a nyílás síkjával? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Egy 12 cm sugarú, 240°-os középponti szögű körcikkből kúp alakú papírtölcsért ragasztunk.
 a) Mekkora a tölcsér nyílásának átmérője, és milyen mély a tölcsér?
 b) Hány deciliter fér bele?
@@ -253,7 +253,7 @@ A papír sugara az alkotó: a egyenlő 12. A 240 fok a teljes kör kétharmada, 
 
 🎙️ Hangfájl: **13**
 
-A hatodik 2023 májusából, 4 pontért. Az ABCD trapéz AB alapja 24 centi, a többi oldala 12 centi. A trapézt megforgatjuk a szimmetriatengelye körül. Számítsd ki a keletkező forgástest térfogatát! Állítsd meg a videót, és próbáld meg!
+A hatodik 2023 májusából, 4 pontért. Az ABCD trapéz AB alapja 24 centi, a többi oldala 12 centi. A trapézt megforgatjuk a szimmetriatengelye körül. Számítsd ki a keletkező forgástest térfogatát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (2023. május · II. rész, 17. c), 4 pont): Az ABCD trapéz AB alapja 24 cm, a többi oldala 12 cm hosszú. […]
 A trapézt megforgatjuk a szimmetriatengelye körül.
 c) Számítsa ki a keletkező forgástest térfogatát! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -286,7 +286,7 @@ A szimmetriatengely az alapok felezőpontján megy át. Az alapok fele írja le 
 
 🎙️ Hangfájl: **15**
 
-A hetedik gyakorló feladat. Egy felül nyitott virágláda szabályos négyoldalú csonkagúla alakú. Az alsó négyzet oldala 30, a felsőé 50, a mélysége 24 centi. a) Hány liter föld fér bele? b) Hány négyzetcenti lemez kell az elkészítéséhez? Állítsd meg a videót, és próbáld meg!
+A hetedik gyakorló feladat. Egy felül nyitott virágláda szabályos négyoldalú csonkagúla alakú. Az alsó négyzet oldala 30, a felsőé 50, a mélysége 24 centi. a) Hány liter föld fér bele? b) Hány négyzetcenti lemez kell az elkészítéséhez? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (Gyakorló feladat): Egy felül nyitott virágláda szabályos négyoldalú csonkagúla alakú. Az alsó négyzet oldala 30 cm, a felsőé 50 cm, a láda mélysége 24 cm.
 a) Hány liter föld fér a ládába?
 b) Hány négyzetcentiméter lemez kell az elkészítéséhez? (A lemez vastagsága elhanyagolható.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -322,7 +322,7 @@ A két alap 900 és 2500, a szorzatuk gyöke 30-szor 50, vagyis 1500. A térfoga
 
 🎙️ Hangfájl: **17**
 
-A nyolcadik 2024 októberéből, 5 pontért. A Badacsony hegy közelíthető egy csonka kúppal. Az alapkör kerülete 11 kilométer, a fedőkör sugara 0,6 kilométer, a magassága 330 méter. Igaz-e, hogy a hegy térfogata nagyobb, mint 1,5 köbkilométer? Állítsd meg a videót, és próbáld meg!
+A nyolcadik 2024 októberéből, 5 pontért. A Badacsony hegy közelíthető egy csonka kúppal. Az alapkör kerülete 11 kilométer, a fedőkör sugara 0,6 kilométer, a magassága 330 méter. Igaz-e, hogy a hegy térfogata nagyobb, mint 1,5 köbkilométer? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (2024. október · II. rész, 18. c), 5 pont): A Badacsony hegy térfogatának becsléséhez a hegy közelíthető egy olyan csonkakúppal, melynek alapköre 11 km kerületű, fedőkörének sugara 0,6 km, magassága pedig 330 méter.
 c) Igaz-e, hogy (a becslés alapján) a hegy térfogata nagyobb, mint 1,5 km³? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -408,4 +408,4 @@ Mekkora a keletkező csonka kúp térfogata és palástjának területe?</sub>
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

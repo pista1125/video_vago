@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Most nyolc hivatalos érettségi feladat
 
 🎙️ Hangfájl: **02**
 
-Bemelegítésnek egy középszintű feladat. Egy jégkorongozó 0,3 valószínűséggel szerez gólt egy büntetőlövésből. Mekkora a valószínűsége, hogy 10 büntetőlövésből pontosan 4 gólt szerez? Állítsd meg a videót, és próbáld meg!
+Bemelegítésnek egy középszintű feladat. Egy jégkorongozó 0,3 valószínűséggel szerez gólt egy büntetőlövésből. Mekkora a valószínűsége, hogy 10 büntetőlövésből pontosan 4 gólt szerez? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2021. május · II. rész, 16. c), 4 pont): Az egyik játékos 0,3 valószínűséggel szerez gólt egy büntetőlövésből.
 Mekkora a valószínűsége, hogy 10 büntetőlövésből pontosan 4 gólt szerez? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -86,7 +86,7 @@ Minden lövésnél ugyanaz az esély, 0,3. Ez binomiális modell, n egyenlő 10,
 
 🎙️ Hangfájl: **04**
 
-Még egy középszintű. Kövek dobozain matrica jelzi a színt, de a matrica 0,01 valószínűséggel rossz: szürke helyett sárga, vagy fordítva. Péter kiválaszt 21 szürke jelzésű dobozt. Mennyi a valószínűsége, hogy legalább 20 dobozban valóban szürke kő van? Állítsd meg a videót, és próbáld meg!
+Még egy középszintű. Kövek dobozain matrica jelzi a színt, de a matrica 0,01 valószínűséggel rossz: szürke helyett sárga, vagy fordítva. Péter kiválaszt 21 szürke jelzésű dobozt. Mennyi a valószínűsége, hogy legalább 20 dobozban valóban szürke kő van? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2020. május · II. rész, 18. d), 5 pont): Dobozokon matrica jelzi a bennük lévő kövek színét. 0,01 annak a valószínűsége, hogy rossz matrica került a dobozra (szürke helyett sárga vagy fordítva). Péter kiválaszt 21 szürke jelzésű dobozt, és ellenőrzi a kövek színét.
 Mennyi a valószínűsége annak, hogy a 21 kiválasztott doboz közül legalább 20 dobozban valóban szürke kő van? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -121,7 +121,7 @@ A jó matrica esélye 0,99. A legalább 20 csak két esetet jelent: 20 vagy 21.
 
 🎙️ Hangfájl: **06**
 
-Jöhet az emelt szint! Bármelyik fát kiválasztva 4 százalék annak a valószínűsége, hogy van benne szú. Az egyik vásárló cég 50 fát vett. Mennyi a valószínűsége, hogy legfeljebb egy szúrágta fa kerül a rakományába? Állítsd meg a videót, és próbáld meg!
+Jöhet az emelt szint! Bármelyik fát kiválasztva 4 százalék annak a valószínűsége, hogy van benne szú. Az egyik vásárló cég 50 fát vett. Mennyi a valószínűsége, hogy legfeljebb egy szúrágta fa kerül a rakományába? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (2021. május · emelt, II. rész, 9. c), 4 pont): Kiderült, hogy a fák egy részében megtelepedtek a szúbogarak. Bármelyik fát kiválasztva 4% annak a valószínűsége, hogy van benne szú. Az egyik vásárló cég 50 fát vett.
 Mennyi a valószínűsége, hogy legfeljebb egy szúrágta fa kerül a rakományába? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -177,7 +177,7 @@ Itt a videó eleji kérdés! 4 dobásból pontosan 2 fej, vagy 10 dobásból pon
 
 🎙️ Hangfájl: **09**
 
-A negyedik. Egy dobozban több ezer érme van, 3 százalékuk hibás. Véletlenszerűen kiválasztunk 80-at. A kiválasztás visszatevéses mintavétellel is modellezhető. Mennyi a valószínűsége, hogy legfeljebb 2 hibás érme lesz köztük? Állítsd meg a videót, és próbáld meg!
+A negyedik. Egy dobozban több ezer érme van, 3 százalékuk hibás. Véletlenszerűen kiválasztunk 80-at. A kiválasztás visszatevéses mintavétellel is modellezhető. Mennyi a valószínűsége, hogy legfeljebb 2 hibás érme lesz köztük? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2020. október · emelt, I. rész, 3. b), 5 pont): Egy dobozban több ezer érme van, amelyek 3%-a hibás. Az érmék közül véletlenszerűen kiválasztunk 80-at. (Az érmék nagy száma és az alacsony hibaszázalék miatt a kiválasztás visszatevéses mintavétellel is modellezhető.)
 Mennyi annak a valószínűsége, hogy legfeljebb 2 hibás érme lesz a kiválasztott érmék között? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -212,7 +212,7 @@ A szöveg ki is mondja a modellt: visszatevéses. n egyenlő 80, p egyenlő 0,03
 
 🎙️ Hangfájl: **11**
 
-Az ötödik egy friss, 2026-os feladat. 0,3 annak a valószínűsége, hogy egy tojás oldalirányban, 9 milliméter magasról leejtve megreped. Mennyi a valószínűsége, hogy 10 véletlenszerűen választott tojás közül legalább 2 megreped? Állítsd meg a videót, és próbáld meg!
+Az ötödik egy friss, 2026-os feladat. 0,3 annak a valószínűsége, hogy egy tojás oldalirányban, 9 milliméter magasról leejtve megreped. Mennyi a valószínűsége, hogy 10 véletlenszerűen választott tojás közül legalább 2 megreped? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2026. október · emelt, I. rész, 4. c), 5 pont): Az eredmények alapján tekintsük 0,3-nek annak a valószínűségét, hogy egy véletlenszerűen választott tojás oldalirányban, 9 mm magasságból leejtve megreped.
 Határozza meg annak a valószínűségét, hogy 10 véletlenszerűen választott tojást oldalirányban, 9 mm-es magasságból leejtve, legalább 2 tojás meg fog repedni közülük! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -244,7 +244,7 @@ Legalább 2: ez kilenc tag lenne, 2-től 10-ig. A komplementer csak kettő: 0 va
 
 🎙️ Hangfájl: **13**
 
-A hatodikban feltétel is van. Egy dobozban 3 piros és 7 kék golyó van. Visszatevéssel húzunk hármat. Az A esemény: pontosan kettő piros. A B esemény: van köztük piros. Mennyi A valószínűsége, feltéve, hogy B bekövetkezett? Állítsd meg a videót, és próbáld meg!
+A hatodikban feltétel is van. Egy dobozban 3 piros és 7 kék golyó van. Visszatevéssel húzunk hármat. Az A esemény: pontosan kettő piros. A B esemény: van köztük piros. Mennyi A valószínűsége, feltéve, hogy B bekövetkezett? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: doboz 3 piros és 7 kék golyóval] | 6. feladat ★★★ (2022. május · emelt, I. rész, 4. c), 5 pont): Egy dobozban 3 piros és 7 kék golyó van. Egymás után három golyót húzunk úgy, hogy a kihúzott golyót a következő húzás előtt mindig visszatesszük. Az A esemény: a három golyó közül pontosan kettő piros. A B esemény: a kihúzott golyók között van piros.
 Határozza meg a P(A | B) valószínűséget! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -279,7 +279,7 @@ A feltételes valószínűség: a közös rész valószínűsége osztva a felt�
 
 🎙️ Hangfájl: **15**
 
-A hetedik minőségellenőrzés. Egy gyár 600 terméket rendelt. Csak akkor veszi át, ha egy visszatevés nélküli, 15 elemű mintában egyetlen hibás sincs. Ha a 600 termék között 6 hibás van, mennyi a valószínűsége, hogy a gyár átveszi a termékeket? Állítsd meg a videót, és próbáld meg!
+A hetedik minőségellenőrzés. Egy gyár 600 terméket rendelt. Csak akkor veszi át, ha egy visszatevés nélküli, 15 elemű mintában egyetlen hibás sincs. Ha a 600 termék között 6 hibás van, mennyi a valószínűsége, hogy a gyár átveszi a termékeket? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (2023. május · emelt, II. rész, 7. a), 3 pont): Egy gyár a beszállítójától 600 darab terméket rendelt. A gyár csak akkor veszi át a 600 darabot, ha egy visszatevés nélküli mintavétellel adódó 15 elemű mintában egyetlen hibás termék sincs.
 Ha a 600 termék között 6 hibás van, akkor mennyi annak a valószínűsége, hogy a mintavétel után a gyár átveszi a termékeket? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -314,7 +314,7 @@ Figyelj a kulcsszóra: visszatevés nélküli! Ez most nem binomiális.
 
 🎙️ Hangfájl: **17**
 
-A nyolcadik ugyanennek a folytatása. Egy cég szerint a termékeinek legfeljebb fél százaléka hibás. Egy visszatevéses, 15 elemű mintában mégis 2 hibás volt. Tegyük fel, hogy pontosan 0,5 százalék a hibás! Igazold, hogy ekkor 1 százaléknál kisebb a valószínűsége, hogy a mintában legalább 2 hibás van! Állítsd meg a videót, és próbáld meg!
+A nyolcadik ugyanennek a folytatása. Egy cég szerint a termékeinek legfeljebb fél százaléka hibás. Egy visszatevéses, 15 elemű mintában mégis 2 hibás volt. Tegyük fel, hogy pontosan 0,5 százalék a hibás! Igazold, hogy ekkor 1 százaléknál kisebb a valószínűsége, hogy a mintában legalább 2 hibás van! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (2023. május · emelt, II. rész, 7. b), 6 pont): Egy cég reklámja szerint a termékeik legfeljebb 0,5%-a lehet hibás. A minőséget visszatevéssel előállított 15 elemű minta alapján ellenőrizték, amelyben 2-szer fordult elő hibás termék.
 Tegyük fel, hogy a cég termékeinek pontosan 0,5%-a hibás! Igazolja, hogy ekkor 1%-nál kisebb annak a valószínűsége, hogy a cég termékei közül visszatevéssel előállított 15 elemű mintában legalább 2-szer fordul elő hibás termék! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -384,4 +384,4 @@ Foglaljuk össze! Először keresd a kulcsszót: visszatevéssel vagy visszatev�
 
 ---
 
-*Becsült hossz: kb. 10 perc.*
+*Becsült hossz: kb. 11 perc.*

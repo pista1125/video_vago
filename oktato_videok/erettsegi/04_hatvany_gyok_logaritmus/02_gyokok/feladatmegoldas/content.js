@@ -2,8 +2,8 @@
 // Egy hivatalos (OH) feladat: 2021. október, I. rész 6. (2 pont, a pontozás a javítási-értékelési útmutatóból) – korábban a tananyag végén volt.
 // A feladattérkép másik gyökös feladata (2023. május 18. b), öl) a 3.4 feladatmegoldásban szerepel, itt csak visszautalunk rá.
 // A többi saját gyakorló feladat (gyökvonás, kihozás és bevitel, összevonás, gyöktelenítés, n-edik gyök, gyökös kifejezés értéke).
-// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 14.
-const { sor, jegyzet, eredmeny, valasz, feladat, pontok, cs, tort, SZUNET } = require('../../../../engine/elemek');
+// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 15.
+const { sor, jegyzet, eredmeny, valasz, feladat, pontok, cs, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const telj = (e) => ({ ...e, teljes: true });
@@ -13,8 +13,8 @@ const GYF = 'Gyakorló feladat';
 // egy feladat két dián: az elsőn a kártya és a megállás, a másodikon a megoldás
 const ket = (d) => [{ ...d, steps: [d.steps[0]] }, { kicker: d.kicker, title: d.title + ' – megoldás', steps: d.steps.slice(1) }];
 // kártya + megállás egy lépésben
-const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
-  show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
+const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
+  show: [telj(feladat(n, szint, forras, pont, html)), telj({ ...SZUNET().show, eltunik: true })] });
 
 // Alap – kitevő – eredmény: a 4. témakör közös ábrája (engine/abrak.js); itt az alap hiányzik
 const aker = A.aker;
@@ -80,10 +80,10 @@ module.exports = {
     ] },
     // 4–5
     ...ket({ kicker: '2. feladat', title: 'A kőtömb', steps: [
-      { say: 'Jöjjön egy igazi érettségi feladat! Egy kocka alakú és egy téglatest alakú kőtömb térfogata egyenlő. A téglatest élei 45, 120 és 135 centiméteresek. Milyen hosszú a kocka éle? Állítsd meg a videót, és próbáld meg!', pause: 5,
-        show: [telj(feladat(2, 1, '2021. október · I. rész, 6. feladat', 2, 'Egy kocka alakú és egy téglatest alakú kőtömb térfogata egyenlő. A téglatest alakú kőtömb élei <b>45 cm, 120 cm és 135 cm</b> hosszúak. Hány centiméter hosszú a kocka alakú kőtömb egy éle?')), telj(SZUNET().show)] },
+      { say: 'Jöjjön egy igazi érettségi feladat! Egy kocka alakú és egy téglatest alakú kőtömb térfogata egyenlő. A téglatest élei 45, 120 és 135 centiméteresek. Milyen hosszú a kocka éle? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
+        show: [telj(feladat(2, 1, '2021. október · I. rész, 6. feladat', 2, 'Egy kocka alakú és egy téglatest alakú kőtömb térfogata egyenlő. A téglatest alakú kőtömb élei <b>45 cm, 120 cm és 135 cm</b> hosszúak. Hány centiméter hosszú a kocka alakú kőtömb egy éle?')), telj({ ...SZUNET().show, eltunik: true })] },
       { say: 'Az ötlet: egyenlő térfogat. A téglatest térfogata az élek szorzata: 45-ször 120-szor 135, az 729 ezer köbcentiméter.', show: [A.abra('k', KOCKA, 'a téglatest (120, 135, 45 cm) és mellette a kocka'), sor('blue', '1', 'V = 45 · 120 · 135 = 729 000 cm³'), cs('k', { mutat: ['k', 'kq'] })] },
-      { say: 'A kocka térfogata az él köbe. Az él tehát a térfogat köbgyöke: köbgyök 729 ezer, az 90.', show: [sor('green', '2', `${H('a', 3)} = 729 000   ⟶   a = ${GY(3, '729 000')} = 90`), cs('k', { rejt: ['kq'], mutat: ['kv'] })] },
+      { say: 'A kocka térfogata az él köbe: a a köbön egyenlő 729 ezer. Mindkét oldalból köbgyököt vonunk: a egyenlő 90.', show: [lev(H('a', 3), '729 000', 'köbgyökvonás'), lev('a', `${GY(3, '729 000')} = 90`), cs('k', { rejt: ['kq'], mutat: ['kv'] })] },
       { say: 'A kocka éle 90 centiméter. Ellenőrzés: 90 a köbön 729 ezer. Ez 2 pont.', show: [valasz('a kocka éle <b>90 cm</b>'), pontok(`(${GY(3, '729 000')} =) 90 cm: 2 pont`)] },
       { say: 'A tipikus hiba: négyzetgyököt vonni, vagy hárommal osztani. A 3.4-es videó „öl” feladatában területből vontunk négyzetgyököt, itt térfogatból köbgyököt.', show: jegyzet('terület ⟶ √      térfogat ⟶ ³√      (a 3.4-es videó „öl” feladata: terület ⟶ √)') },
     ] }),
@@ -101,10 +101,10 @@ module.exports = {
     { kicker: '4. feladat', title: 'A videó eleji fejtörő: a kert', steps: [
       KARTYA('És itt a videó eleji kérdés! Egy négyzet alakú kert területe 200 négyzetméter. Elég-e 56 méter kerítés, hogy körbekerítsd?', 4, 2, GYF, null,
         'Egy négyzet alakú kert területe <b>200 m²</b>. Elég-e <b>56 m</b> kerítés ahhoz, hogy körbekerítsük?'),
-      { say: 'Az ötlet: a területből az oldal négyzetgyökvonással jön. Az oldal gyök 200. Hozzuk ki: 200 az 100-szor 2, tehát 10 gyök 2 méter.',
-        show: [{ ...A.abra('kt', KERT, 'egy négyzet alakú kert, a területe 200 négyzetméter, az oldala kérdőjel'), bal: true, w: 430 }, sor('blue', '1', 'a = √200 = √(100 · 2) = 10√2 m'), cs('kt', { rejt: ['q'], mutat: ['v'] })] },
-      { say: 'A kerület négyszer az oldal: 40 gyök 2. Ez kb. 56,57 méter.', show: [sor('purple', '2', 'K = 4a = 40√2 ≈ 56,57 m'), cs('kt', { mutat: ['ker'] })] },
-      { say: 'Számológép nélkül is eldönthető: 40 gyök 2 az gyök 3200, az 56 pedig gyök 3136. A kerület tehát több, mint 56 méter.', show: sor('green', '3', `40√2 = √3200      56 = √3136   ⟶   40√2 &gt; 56`) },
+      { say: 'A négyzet területe az oldal négyzete: a négyzet egyenlő 200. Négyzetgyököt vonunk: a egyenlő gyök 200. Hozzuk ki: 200 az 100-szor 2, tehát 10 gyök 2 méter.',
+        show: [{ ...A.abra('kt', KERT, 'egy négyzet alakú kert, a területe 200 négyzetméter, az oldala kérdőjel'), bal: true, w: 430 }, lev(H('a', 2), '200', '√   (a &gt; 0)'), lev('a', '√200', '200 = 100 · 2'), lev('a', '10√2'), cs('kt', { rejt: ['q'], mutat: ['v'] })] },
+      { say: 'A kerület négyszer az oldal: 40 gyök 2. Ez kb. 56,57 méter.', show: [sor('purple', '•', 'K = 4a = 40√2 ≈ 56,57 m'), cs('kt', { mutat: ['ker'] })] },
+      { say: 'Számológép nélkül is eldönthető: 40 gyök 2 az gyök 3200, az 56 pedig gyök 3136. A kerület tehát több, mint 56 méter.', show: sor('green', '•', `40√2 = √3200      56 = √3136   ⟶   40√2 &gt; 56`) },
       { say: 'Nem elég! Kb. fél méter hiányzik. A tipikus hiba: a 200-at osztani néggyel, mintha az a kerület lenne.', show: valasz('K ≈ 56,57 m &gt; 56 m   ⟶   <b>nem elég</b> a kerítés') },
     ] },
     // 8
@@ -139,25 +139,31 @@ module.exports = {
     ...ket({ kicker: '8. feladat', title: 'Gyökös kifejezés értéke', steps: [
       KARTYA('Az utolsó feladat a legnehezebb. Mennyi az x négyzet mínusz 4x plusz 1 kifejezés értéke, ha x egyenlő 2 plusz gyök 3?', 8, 3, GYF, null,
         `Mennyi az <b>${H('x', 2)} − 4x + 1</b> kifejezés értéke, ha <b>x = 2 + √3</b>?`),
-      { say: 'Első út: helyettesítünk. x négyzet: 2 plusz gyök 3, a négyzeten, az 4 plusz 4 gyök 3 plusz 3, vagyis 7 plusz 4 gyök 3.', show: sor('blue', '1', `${H('x', 2)} = ${H('(2 + √3)', 2)} = 4 + 4√3 + 3 = 7 + 4√3`) },
-      { say: 'A 4x az 8 plusz 4 gyök 3.', show: sor('blue', '2', '4x = 4(2 + √3) = 8 + 4√3') },
-      { say: 'Összerakva: 7 plusz 4 gyök 3, mínusz 8 mínusz 4 gyök 3, plusz 1. A gyökös tagok kiesnek, és nulla marad!', show: sor('purple', '3', `${H('x', 2)} − 4x + 1 = 7 + 4√3 − 8 − 4√3 + 1 = 0`) },
-      { say: 'Második, ügyesebb út: x mínusz 2 egyenlő gyök 3. Emeljük négyzetre: x négyzet mínusz 4x plusz 4 egyenlő 3. Átrendezve x négyzet mínusz 4x plusz 1 egyenlő nulla.', show: sor('green', '★', `x − 2 = √3   ⟶   ${H('x', 2)} − 4x + 4 = 3   ⟶   ${H('x', 2)} − 4x + 1 = 0`) },
-      { say: 'A kifejezés értéke nulla. Vagyis a 2 plusz gyök 3 ennek a másodfokú egyenletnek a megoldása. Erről az egyenletes videóban még lesz szó.', show: valasz(`${H('x', 2)} − 4x + 1 = <b>0</b>      (a 2 + √3 megoldása az ${H('x', 2)} − 4x + 1 = 0 egyenletnek)`) },
-      { say: 'A tipikus hiba itt is a négyzetre emelés: 2 plusz gyök 3 a négyzeten nem 4 plusz 3, a kétszeres szorzat kell.', show: jegyzet(`${H('(2 + √3)', 2)} ≠ 4 + 3 = 7:   a 4√3 is kell!`) },
+      { say: 'Első út: helyettesítünk. x négyzet: 2 plusz gyök 3, a négyzeten, az 4 plusz 4 gyök 3 plusz 3, vagyis 7 plusz 4 gyök 3.', show: [lev(H('x', 2), H('(2 + √3)', 2)), lev('', '4 + 4√3 + 3'), lev('', '7 + 4√3')] },
+      { say: 'A 4x az 4-szer 2 plusz gyök 3, vagyis 8 plusz 4 gyök 3.', show: [lev('4x', '4 · (2 + √3)', null, { uj: true }), lev('', '8 + 4√3')] },
+      { say: 'Összerakva: 7 plusz 4 gyök 3, mínusz 8 mínusz 4 gyök 3, plusz 1. A gyökös tagok kiesnek, és nulla marad!', show: [lev(`${H('x', 2)} − 4x + 1`, '7 + 4√3 − (8 + 4√3) + 1', null, { uj: true, tone: 'purple' }), lev('', '7 + 4√3 − 8 − 4√3 + 1', null, { tone: 'purple' }), lev('', '0', null, { tone: 'purple' })] },
+      { say: 'A tipikus hiba itt a négyzetre emelés: 2 plusz gyök 3 a négyzeten nem 4 plusz 3, a kétszeres szorzat is kell.', show: jegyzet(`${H('(2 + √3)', 2)} ≠ 4 + 3 = 7:   a 4√3 is kell!`) },
     ] }),
     // 13
+    { kicker: '8. feladat', title: 'Gyökös kifejezés értéke – ügyesebben', steps: [
+      { say: 'Van egy második, ügyesebb út is. x egyenlő 2 plusz gyök 3. Vonjunk ki mindkét oldalból 2-t, hogy a gyök egyedül maradjon!', show: lev('x', '2 + √3', '− 2') },
+      { say: 'x mínusz 2 egyenlő gyök 3. Most emeljük négyzetre mindkét oldalt!', show: lev('x − 2', '√3', 'négyzetre emelés') },
+      { say: 'A bal oldalon x négyzet mínusz 4x plusz 4, a jobb oldalon 3. Kivonunk mindkét oldalból 3-at.', show: lev(`${H('x', 2)} − 4x + 4`, '3', '− 3') },
+      { say: 'A bal oldalon pont a keresett kifejezés áll, a jobb oldalon nulla.', show: lev(`${H('x', 2)} − 4x + 1`, '0') },
+      { say: 'A kifejezés értéke nulla. Vagyis a 2 plusz gyök 3 ennek a másodfokú egyenletnek a megoldása. Erről az egyenletes videóban még lesz szó.', show: [valasz(`${H('x', 2)} − 4x + 1 = <b>0</b>`), jegyzet(`A 2 + √3 megoldása az ${H('x', 2)} − 4x + 1 = 0 egyenletnek.`)] },
+    ] },
+    // 14
     { kicker: 'Vizsgatipp', title: 'Mire figyelj?', steps: [
       { say: 'Nézzük, mit tanultunk! A gyök mindig nemnegatív: gyök mínusz 7 a négyzeten 7.', show: sor('blue', '1', `√(${H('(−7)', 2)}) = 7      √a ≥ 0`) },
       { say: 'Összevonás előtt hozz ki a gyökjel alól: hátha azonos gyök marad.', show: sor('purple', '2', '√12 + √27 − √75 = 2√3 + 3√3 − 5√3 = 0') },
       { say: 'Összehasonlításhoz vidd be a számokat a gyökjel alá.', show: sor('green', '3', '5 = √25 &lt; 3√3 = √27 &lt; 2√7 = √28') },
       { say: 'Négyzetre emelésnél a kétszeres szorzat is kell. És: területből négyzetgyök, térfogatból köbgyök.', show: sor('amber', '4', `${H('(a + b)', 2)} = ${H('a', 2)} + 2ab + ${H('b', 2)}      terület ⟶ √,   térfogat ⟶ ³√`) },
     ] },
-    // 14
+    // 15
     { kicker: 'Zárás', title: 'Összegzés és házi kihívás', steps: [
       { say: 'Ügyes voltál, nyolc feladat a gyökökről! Jöjjön a házi kihívás: egy négyzet átlója 6 centiméter. Mekkora az oldala és a területe? Az oldalt gyöktelenített alakban add meg!',
         show: { ...feladat(0, 2, GYF, null, 'Egy négyzet <b>átlója 6 cm</b>. Mekkora az oldala és a területe?\nAz oldal hosszát gyöktelenített alakban add meg!'), cim: '🏠 Házi kihívás' } },
-      { say: 'Segítség: a négyzet átlója az oldal gyök 2-szöröse. Ebből kapsz egy törtet, amit gyökteleníteni kell.', show: jegyzet(`d = a√2   ⟶   a = ${tort(6, '√2')} = ?`) },
+      { say: 'Segítség: a négyzet átlója az oldal gyök 2-szöröse, tehát a gyök 2 egyenlő 6. Oszd el mindkét oldalt gyök 2-vel, aztán gyökteleníts!', show: [lev('a√2', '6', ': √2'), lev('a', '?')] },
       { say: 'A következő videóban a logaritmus jön: amikor a kitevő hiányzik. Ügyes voltál, szia!', show: eredmeny('Megvannak a gyökök! 💪') },
     ] },
   ],

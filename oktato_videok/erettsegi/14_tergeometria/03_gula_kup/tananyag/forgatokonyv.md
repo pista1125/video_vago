@@ -379,7 +379,7 @@ Egy vödör alul 10, felül 17 centi sugarú, a magassága 24 centi. Hány liter
 
 🎙️ Hangfájl: **17**
 
-Most te jössz! Egy négyzet alapú szabályos gúla alapéle 16, az oldaléle 17 centi. a) Mekkora az oldallap magassága? b) Mekkora a felszíne? c) Mekkora a térfogata? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Egy négyzet alapú szabályos gúla alapéle 16, az oldaléle 17 centi. a) Mekkora az oldallap magassága? b) Mekkora a felszíne? c) Mekkora a térfogata? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Egy négyzet alapú szabályos gúla alapéle 16 cm, oldaléle 17 cm.
 a)  Mekkora az oldallap magassága?
 b)  Mekkora a gúla felszíne?      c)  Mekkora a térfogata? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>

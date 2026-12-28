@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Átlag, medián, szórás, dobozdiagram:
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2020 májusából való, 3 pontért. Egy gimnázium diákjainak életkorát látod kördiagramon: 14 éves 14 százalék, 15 éves 18, 16 éves 21, 17 éves 23, 18 éves 10, 19 éves 8, 20 éves 6 százalék. Mennyi az életkorok terjedelme, módusza és mediánja? Állítsd meg a videót, és próbáld meg!
+Az első feladat 2020 májusából való, 3 pontért. Egy gimnázium diákjainak életkorát látod kördiagramon: 14 éves 14 százalék, 15 éves 18, 16 éves 21, 17 éves 23, 18 éves 10, 19 éves 8, 20 éves 6 százalék. Mennyi az életkorok terjedelme, módusza és mediánja? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: kördiagram: 14 év 14%, 15 év 18%, 16 év 21%, 17 év 23%, 18 év 10%, 19 év 8%, 20 év 6%] | 1. feladat ★ (2020. május · I. rész, 7., 3 pont): Egy több száz fős gimnázium diákjai életkorának eloszlását mutatja az alábbi kördiagram. Állapítsa meg a diákok életkorának terjedelmét, móduszát és mediánját! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -85,7 +85,7 @@ Az adatok az életkorok, nem a százalékok! A legidősebb 20, a legfiatalabb 14
 
 🎙️ Hangfájl: **04**
 
-A második 2021 májusából, 4 pontért. Egy cég 25 diákmunkát hirdetett meg. 9 állásnál 1000 forint az órabér, 4-nél 1200, 5-nél 1500, 7-nél 1600. Add meg az órabérek terjedelmét, móduszát, mediánját és átlagát! Állítsd meg a videót, és próbáld meg!
+A második 2021 májusából, 4 pontért. Egy cég 25 diákmunkát hirdetett meg. 9 állásnál 1000 forint az órabér, 4-nél 1200, 5-nél 1500, 7-nél 1600. Add meg az órabérek terjedelmét, móduszát, mediánját és átlagát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2021. május · I. rész, 6. feladat, 4 pont): Egy diákmunka-közvetítéssel foglalkozó cég 25 állást hirdetett meg. Az állások órabérét és ezek gyakoriságát az alábbi táblázat tartalmazza.
 Adja meg a hirdetésekben szereplő órabérek terjedelmét, móduszát, mediánját és átlagát! | [ábra: órabér: 1000, 1200, 1500, 1600 Ft; állások: 9, 4, 5, 7] | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -117,7 +117,7 @@ Terjedelem: 1600 mínusz 1000, az 600 forint. Módusz: a legtöbb állás, 9 dar
 
 🎙️ Hangfájl: **06**
 
-A harmadik 2020 októberéből, 3 pontért. Négy osztálytárs megmérte, hány perc alatt ér be az iskolába: 38, 30, 26, 26. Számítsd ki az időtartamok átlagát és szórását! Állítsd meg a videót, és próbáld meg!
+A harmadik 2020 októberéből, 3 pontért. Négy osztálytárs megmérte, hány perc alatt ér be az iskolába: 38, 30, 26, 26. Számítsd ki az időtartamok átlagát és szórását! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (2020. október · I. rész, 11. feladat, 3 pont): Négy osztálytárs megmérte, hogy hány perc alatt érnek be kedden reggel az iskolába.
 A kapott adatok: 38, 30, 26, 26.
 Számítsa ki az időtartamok átlagát és szórását! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -150,7 +150,7 @@ Az átlag: az összeg 120, osztva 4-gyel, az 30 perc.
 
 🎙️ Hangfájl: **08**
 
-A negyedik 2022 májusából, 5 plusz 4 pont. A diagram a fiúk és a lányok számát mutatja négy osztályban. b) Add meg a lányok létszámát, a négy adat terjedelmét, átlagát és szórását! c) A 12.B-ben a lányok átlaga 4,5, az egész osztályé 4,1. Mennyi a fiúk átlaga? Állítsd meg a videót, és próbáld meg!
+A negyedik 2022 májusából, 5 plusz 4 pont. A diagram a fiúk és a lányok számát mutatja négy osztályban. b) Add meg a lányok létszámát, a négy adat terjedelmét, átlagát és szórását! c) A 12.B-ben a lányok átlaga 4,5, az egész osztályé 4,1. Mennyi a fiúk átlaga? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: oszlopdiagram: fiúk 18, 24, 18, 12; lányok 14, 6, 17, 15] | 4. feladat ★★ (2022. május · II. 14. b), c), 5 + 4 pont): A diagram a fiúk és a lányok számát mutatja.
 b) Töltse ki a táblázatot a lányok létszámával, majd határozza meg a 4 adat terjedelmét, átlagát és szórását!
 A 12.B-ben a lányok matematikajegyeinek átlaga 4,5, az egész osztályé pedig 4,1 volt.
@@ -205,7 +205,7 @@ A 12.B-ben 24 fiú és 6 lány van, összesen 30-an. Átlagból összeget csiná
 
 🎙️ Hangfájl: **11**
 
-Az ötödik 2021 októberéből, 6 plusz 3 pont. Dávidnak három 3-asa és két 5-öse van angolból. Jánosnak is öt jegye van: a mediánja 1-gyel nagyobb, az átlaga viszont 1-gyel kisebb, mint Dávidé. a) Mik János jegyei? b) Eszter az első félévben 9 jegyet szerzett, 3-as átlaggal, a másodikban 6 jegyet, 4,5-es átlaggal. Mennyi az egész évi átlaga? Állítsd meg a videót, és próbáld meg!
+Az ötödik 2021 októberéből, 6 plusz 3 pont. Dávidnak három 3-asa és két 5-öse van angolból. Jánosnak is öt jegye van: a mediánja 1-gyel nagyobb, az átlaga viszont 1-gyel kisebb, mint Dávidé. a) Mik János jegyei? b) Eszter az első félévben 9 jegyet szerzett, 3-as átlaggal, a másodikban 6 jegyet, 4,5-es átlaggal. Mennyi az egész évi átlaga? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★★ (2021. október · II. rész, 15. a), b), 6 + 3 pont): Dávidnak három darab 3-as és két darab 5-ös érdemjegye van angolból. Jánosnak is öt jegye van angolból. Az ő jegyeinek mediánja 1-gyel nagyobb, mint Dávid jegyeinek mediánja, az átlaga viszont 1-gyel kisebb Dávid jegyeinek átlagánál.
 a) Határozza meg János angoljegyeit! (A jegyek egész számok.)
 Eszter az első félévben 9 jegyet szerzett, ezek átlaga pontosan 3. A második félévben 6 jegyet szerzett, ezek átlaga pontosan 4,5.
@@ -281,7 +281,7 @@ Csábító azt mondani, hogy a 3 és a 4,5 közepe 3,75. De az első félévben 
 
 🎙️ Hangfájl: **15**
 
-A hatodik 2026 májusából, 4 pontért. Egy osztály matematikaérettségi eredményeiről készült ez a dobozdiagram. Add meg az eredmények maximumát, mediánját, alsó kvartilisét és terjedelmét! Állítsd meg a videót, és próbáld meg!
+A hatodik 2026 májusából, 4 pontért. Egy osztály matematikaérettségi eredményeiről készült ez a dobozdiagram. Add meg az eredmények maximumát, mediánját, alsó kvartilisét és terjedelmét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: dobozdiagram 40 és 100 között: 42, 58, 70, 78, 96] | 6. feladat ★ (2026. május · I. rész, 6., 4 pont): Egy végzős osztály diákjainak matematikaérettségi eredményeiről készült a dobozdiagram.
 A diagram alapján adja meg a diákok eredményeinek maximumát, mediánját, alsó kvartilisét és terjedelmét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -313,7 +313,7 @@ Először a rács: a vizsgalapon két beosztás között öt kis kocka van, teh�
 
 🎙️ Hangfájl: **17**
 
-A hetedik 2024 májusából, 4 pontért. Egy étteremben összesítették, mennyit fizettek az asztaloknál üdítőre. Négy állítás van: a terjedelem 7000 forint. Az átlag 3500 forint. A kifizetések körülbelül 25 százaléka legalább 4000 forint. Volt olyan asztal, ahol 2500 forintot fizettek. Melyik igaz, melyik hamis, és melyiket nem lehet eldönteni? Állítsd meg a videót, és próbáld meg!
+A hetedik 2024 májusából, 4 pontért. Egy étteremben összesítették, mennyit fizettek az asztaloknál üdítőre. Négy állítás van: a terjedelem 7000 forint. Az átlag 3500 forint. A kifizetések körülbelül 25 százaléka legalább 4000 forint. Volt olyan asztal, ahol 2500 forintot fizettek. Melyik igaz, melyik hamis, és melyiket nem lehet eldönteni? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: dobozdiagram: 1500, 2000, 3500, 4000, 7000 Ft] | 7. feladat ★★ (2024. május · II. 15. c), 4 pont): Az étterem vezetője összesítette, mennyit fizettek a vendégek az üdítőitalokért. Igaz, hamis, vagy nem lehet eldönteni?
 • Az adatok terjedelme 7000 Ft.
 • A kifizetett összegek átlaga 3500 Ft.
@@ -351,7 +351,7 @@ Olvassuk le az öt számot: 1500, 2000, 3500, 4000, 7000.
 
 🎙️ Hangfájl: **19**
 
-A nyolcadik egészen friss, 2026 októberéből, 3 plusz 7 pont. a) A 12.a-ban 25-en írtak történelem-próbaérettségit, 74 pontos átlaggal, a 12.b-ben 15-en, 66 pontossal. Mennyi a 40 diák átlaga? b) Egy 18 elemű, rendezett sorból három pontszám hiányzik. A terjedelem 58, a medián 74, az egyetlen módusz 81. Add meg a hiányzó számokat és a kvartiliseket, és rajzolj dobozdiagramot! Állítsd meg a videót, és próbáld meg!
+A nyolcadik egészen friss, 2026 októberéből, 3 plusz 7 pont. a) A 12.a-ban 25-en írtak történelem-próbaérettségit, 74 pontos átlaggal, a 12.b-ben 15-en, 66 pontossal. Mennyi a 40 diák átlaga? b) Egy 18 elemű, rendezett sorból három pontszám hiányzik. A terjedelem 58, a medián 74, az egyetlen módusz 81. Add meg a hiányzó számokat és a kvartiliseket, és rajzolj dobozdiagramot! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (2026. október · II. rész, 15. a), b), 3 + 7 pont): A 12.a-ban 25, a 12.b-ben 15 fő írt történelem-próbaérettségit; az átlag 74, illetve 66 pont lett.
 a) Hány pont lett a 40 diák átlageredménye?
 18 matematika-próbaérettségi pontszámai nagyság szerint, három kihagyott adattal:
@@ -460,4 +460,4 @@ Foglaljuk össze! Átlagos feladatnál az összeggel számolj: átlagszor darabs
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 13 perc.*

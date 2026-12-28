@@ -10,7 +10,7 @@ const GY = 'Gyakorló feladat';
 const BECSLES = (html) => sor('cyan', '≈', '<b>Becslés:</b> ' + html);
 // egy feladat két dián: az elsőn a kártya és a megállás, a másodikon a megoldás
 const ket = (d) => [{ ...d, steps: [d.steps[0]] }, { kicker: d.kicker, title: d.title + ' – megoldás', steps: d.steps.slice(1) }];
-const KARTYA = (say, n, szint, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
+const KARTYA = (say, n, szint, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
   show: [telj(feladat(n, szint, GY, null, html)), telj(SZUNET().show)] });
 
 module.exports = {
@@ -36,7 +36,7 @@ module.exports = {
     { kamera: true, kicker: 'Érettségi · Emelt szint · 3.4', title: 'Közelítő értékek – emelt szintű feladatok', steps: [] },
     // 2–3
     ...ket({ kicker: '1. feladat', title: 'Egy tonna zabmag', steps: [
-      { say: 'Ezer darab mag tömege grammban az ezermagtömeg. Egy zabfajtáé 35 gramm. Kb. hány magot tartalmaz egy tonna zabmag? Normálalakban add meg! Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'Ezer darab mag tömege grammban az ezermagtömeg. Egy zabfajtáé 35 gramm. Kb. hány magot tartalmaz egy tonna zabmag? Normálalakban add meg! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj(feladat(1, 1, '2024. október · emelt, 8. a)', 3, 'Egy növényfaj ezer darab magjának tömegét grammban megadva kapjuk az úgynevezett <b>ezermagtömeget</b>. Egy bizonyos fajta zab ezermagtömege <b>35 gramm</b>. Kb. hány darab magot tartalmaz <b>egy tonna</b> zabmag ebből a fajtából? Válaszát <b>normálalakban</b> adja meg!')), telj(SZUNET().show)] },
       { say: 'Egy tonna ezer kilogramm, az egymillió gramm.', show: sor('indigo', '1', `1 t = 1000 kg = 1 000 000 g = ${T(6)} g`) },
       { say: 'Becslés: 35 gramm kb. ezer mag, egymillió gramm kb. 30 ezerszer ennyi, az 30 millió mag körül lesz.', show: BECSLES(`${T(6)} : 35 ≈ 30 000 csomag · 1000 mag ≈ 3 · ${T(7)}`) },
@@ -46,7 +46,7 @@ module.exports = {
     ] }),
     // 4–5
     ...ket({ kicker: '2. feladat', title: 'A pontozólapok, millióra kerekítve', steps: [
-      { say: 'Egy falmászó versenyen 20 utat lehet megmászni. Minden útnál a pontozólap egy sorába egy X kerül: 0, 10 vagy 12 pont. Hányféleképpen tölthető ki egy üres pontozólap, millióra kerekítve? Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'Egy falmászó versenyen 20 utat lehet megmászni. Minden útnál a pontozólap egy sorába egy X kerül: 0, 10 vagy 12 pont. Hányféleképpen tölthető ki egy üres pontozólap, millióra kerekítve? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj(feladat(2, 1, '2026. október · emelt, 2. b)', 3, 'Egy falmászó versenyen <b>20</b> kiépített utat lehet megmászni. A versenybírók az egyéni pontozólapon minden út sorszáma mellett egy X jellel rögzítik, hogy az adott úton hány pontot szerzett a versenyző: <b>0, 10 vagy 12</b>. (A verseny végére minden sorba egy darab X jel kerül.) Hányféleképpen tölthető ki egy üres pontozólap? Válaszát <b>millióra kerekítve</b> adja meg!')), telj(SZUNET().show)] },
       { say: 'Minden sorban 3 helyre kerülhet az X, és 20 sor van. Ez 3 a huszadikon.', show: sor('indigo', '1', '3 · 3 · … · 3 = 3<sup>20</sup>') },
       { say: 'Becslés: 3 a huszadikon az 9 a tizediken, ez kicsit kevesebb, mint 10 a tizediken. Milliárdos nagyságrend.', show: BECSLES(`3<sup>20</sup> = 9<sup>10</sup> &lt; ${T(10)}   ⟶   néhány milliárd`) },
@@ -68,7 +68,7 @@ module.exports = {
     ] },
     // 7–8
     ...ket({ kicker: '4. feladat', title: 'Mérföld per gallon', steps: [
-      { say: 'Az Egyesült Államokban a fogyasztást mérföld per gallonban adják meg: egy gallonnal hány mérföldet tesz meg az autó. A 2020-as autók átlaga 25,4 mérföld per gallon volt. Mennyi ez liter per 100 kilométerben, egy tizedesjegyre kerekítve? Egy gallon kb. 3,79 liter, egy mérföld kb. 1,61 kilométer. Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'Az Egyesült Államokban a fogyasztást mérföld per gallonban adják meg: egy gallonnal hány mérföldet tesz meg az autó. A 2020-as autók átlaga 25,4 mérföld per gallon volt. Mennyi ez liter per 100 kilométerben, egy tizedesjegyre kerekítve? Egy gallon kb. 3,79 liter, egy mérföld kb. 1,61 kilométer. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj(feladat(4, 2, '2023. május · emelt, 2. a)', 4, 'Az Egyesült Államokban a 2020-ban gyártott autók átlagfogyasztása <b>25,4 mérföld/gallon</b> volt (azaz 1 gallon üzemanyaggal átlagosan 25,4 mérföldet tudunk megtenni). Fejezze ki ezt a fogyasztást <b>liter/100 km</b>-ben! Válaszát <b>1 tizedesjegyre</b> kerekítve adja meg! (1 gallon ≈ 3,79 liter, és 1 mérföld ≈ 1,61 km.)')), telj(SZUNET().show)] },
       { say: 'Figyeld, hogy itt fordított a mennyiség: a mérföld per gallon azt mondja, mennyi utat teszel meg, a liter per 100 kilométer azt, hogy mennyi üzemanyag fogy. Ezért nem elég átváltani, meg is kell fordítani.', show: kiemelt('purple', 'Vigyázz!', 'mérföld/gallon: út egy egységnyi üzemanyaggal   ⟷   liter/100 km: üzemanyag egységnyi útra') },
       { say: 'Egy gallonnal 25,4 mérföldet, vagyis 25,4-szer 1,61, kb. 40,89 kilométert tesz meg.', show: sor('indigo', '1', '25,4 · 1,61 ≈ 40,89 km / gallon') },
@@ -106,7 +106,7 @@ module.exports = {
     ] }),
     // 12–13
     ...ket({ kicker: '7. feladat', title: 'A videó eleji fejtörő: homokszemek', steps: [
-      { say: 'És most a videó eleji kérdés, ahogy az érettségin szerepelt! A homokszemek 0,1 milliméter sugarú gömbök. A 2 decis pohárban a homok a térfogat 60 százalékát tölti ki. Hány homokszem van a pohárban, millióra kerekítve? Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'És most a videó eleji kérdés, ahogy az érettségin szerepelt! A homokszemek 0,1 milliméter sugarú gömbök. A 2 decis pohárban a homok a térfogat 60 százalékát tölti ki. Hány homokszem van a pohárban, millióra kerekítve? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj(feladat(7, 3, '2024. május · emelt, 7. a)', 5, 'A finom homokban az egyes gömb alakú homokszemek sugarát egységesen <b>0,1 mm</b>-nek tekinthetjük. Egy <b>2 dl</b>-es poharat teletöltünk finom homokkal. A homok (mivel a gömb alakú homokszemek nem töltik ki teljesen a teret) a pohár űrtartalmának <b>60%</b>-át tölti ki. Határozza meg, hány homokszem található a 2 dl-es pohárban! Válaszát <b>millióra kerekítve</b> adja meg!')), telj(SZUNET().show)] },
       { say: 'Egy homokszem térfogata: négyharmad pí r köb, kb. 0,00419 köbmilliméter.', show: sor('indigo', '1', `V<sub>szem</sub> = ${tort('4 · 0,1³ · π', '3')} ≈ 0,00419 mm³`) },
       { say: 'A homok 2 deciliter 60 százaléka, 1,2 deciliter, vagyis 0,12 köbdeciméter. Köbmilliméterben? Egy deciméter 100 milliméter, így egy köbdeciméter 10 a hatodikon köbmilliméter. Ez 120 ezer köbmilliméter.', show: sor('indigo', '2', `0,6 · 2 dl = 0,12 dm³ = 0,12 · ${T(6)} mm³ = 120 000 mm³`) },

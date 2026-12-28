@@ -172,7 +172,7 @@ module.exports = {
     ] },
     // 18
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Egy alkalmazást 2024-ben 8400-an, 2025-ben 8820-an töltöttek le. A cég oszlopdiagramján a tengely 8000-ről indul, a felirat pedig: megdupláztuk a letöltéseket! a) Hányszor olyan magas a második oszlop? b) Hány százalékos a valódi növekedés? c) Az elégedett felhasználók aránya 40 százalékról 46 százalékra nőtt. Hány százalékpont ez, és hány százalék? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Egy alkalmazást 2024-ben 8400-an, 2025-ben 8820-an töltöttek le. A cég oszlopdiagramján a tengely 8000-ről indul, a felirat pedig: megdupláztuk a letöltéseket! a) Hányszor olyan magas a második oszlop? b) Hány százalékos a valódi növekedés? c) Az elégedett felhasználók aránya 40 százalékról 46 százalékra nőtt. Hány százalékpont ez, és hány százalék? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'Egy alkalmazást 2024-ben 8400-an, 2025-ben 8820-an töltöttek le. A cég oszlopdiagramján a tengely 8000-ről indul, a felirata: „Megdupláztuk a letöltéseket!”\na)  Hányszor olyan magas a második oszlop, mint az első?\nb)  Hány százalékos a valódi növekedés?\nc)  Az elégedettek aránya 40%-ról 46%-ra nőtt. Hány százalékpont, és hány százalék a növekedés?' }), telj(SZUNET().show)], pause: 5 },
     ] },
     // 19

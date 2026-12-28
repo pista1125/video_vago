@@ -154,7 +154,7 @@ module.exports = {
     ] },
     // 10
     { kicker: 'Gyakorlás', title: 'Most te jössz! – Pontos értékek', steps: [
-      { say: 'Most te jössz! Mennyi a koszinusz 120 fok, a szinusz 135 fok, a tangens 150 fok és a szinusz 300 fok pontos értéke? Számológép nélkül! Állítsd meg a videót, és próbáld ki!',
+      { say: 'Most te jössz! Mennyi a koszinusz 120 fok, a szinusz 135 fok, a tangens 150 fok és a szinusz 300 fok pontos értéke? Számológép nélkül! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 1, html: 'Add meg számológép nélkül:   cos 120°,   sin 135°,   tg 150°,   sin 300°' }), telj(SZUNET().show)], pause: 5 },
       { say: 'A 120 fok a 60 fok párja, balra van, ezért a koszinusz negatív: mínusz egy ketted. A 135 fok a 45 fok párja, a szinusz fent pozitív: gyök 2 per 2.',
         show: sor('blue', '1', `cos 120° = −cos 60° = <b>−${tort(1, 2)}</b>      sin 135° = sin 45° = <b>${tort('√2', 2)}</b>`) },

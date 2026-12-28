@@ -375,7 +375,7 @@ Négy állítás jön. Mindegyiknél dönts te is, mielőtt kimondom! Az első: 
 
 🎙️ Hangfájl: **17**
 
-Most te jössz! Egy 72 fős évfolyamon mindenki egy nyelvet tanul: 36-an angolt, 18-an németet, 12-en franciát, 6-an spanyolt. a) Mekkorák a kördiagram középponti szögei? b) Mennyi a franciások relatív gyakorisága? c) Egy másik iskolában a németesek cikke 80 fokos, és ez 40 diák. Hányan járnak oda? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Egy 72 fős évfolyamon mindenki egy nyelvet tanul: 36-an angolt, 18-an németet, 12-en franciát, 6-an spanyolt. a) Mekkorák a kördiagram középponti szögei? b) Mennyi a franciások relatív gyakorisága? c) Egy másik iskolában a németesek cikke 80 fokos, és ez 40 diák. Hányan járnak oda? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Egy 72 fős évfolyamon mindenki egy nyelvet tanul: angol 36, német 18, francia 12, spanyol 6 fő.
 a)  Mekkorák a kördiagram középponti szögei?
 b)  Mennyi a franciások relatív gyakorisága?

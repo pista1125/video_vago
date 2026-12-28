@@ -391,7 +391,7 @@ Négy állítás jön, dönts te is, mielőtt kimondom! Az első: ha P A 0,6 és
 
 🎙️ Hangfájl: **18**
 
-Most te jössz! 3 lány és 5 fiú, köztük Anna és Bence, véletlenszerűen leül egy nyolcszékes sorba. a) Mekkora eséllyel ül mindkét szélen lány? b) A nyolcból kisorsolnak négyet. Mekkora eséllyel lesz köztük pontosan egy lány? c) Mekkora eséllyel ül Anna balrább, mint Bence? Állítsd meg a videót, és próbáld meg!
+Most te jössz! 3 lány és 5 fiú, köztük Anna és Bence, véletlenszerűen leül egy nyolcszékes sorba. a) Mekkora eséllyel ül mindkét szélen lány? b) A nyolcból kisorsolnak négyet. Mekkora eséllyel lesz köztük pontosan egy lány? c) Mekkora eséllyel ül Anna balrább, mint Bence? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: 3 lány és 5 fiú (köztük Anna és Bence) véletlenszerűen leül egy nyolcszékes sorba.
 a)  Mekkora valószínűséggel ül mindkét szélen lány?
 b)  A nyolc emberből kisorsolnak négyet. Mekkora valószínűséggel lesz köztük pontosan egy lány?

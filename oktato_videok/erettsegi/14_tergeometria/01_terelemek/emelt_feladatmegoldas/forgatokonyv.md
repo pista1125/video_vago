@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Emelt szintű térgeometria jön: három
 
 🎙️ Hangfájl: **02**
 
-Az első 2024 októberéből való, 3 pontért. Egy téglatest alakú szekrény belseje 20 centi széles, 35 centi magas és 30 centi mély. Milyen hosszú a leghosszabb egyenes pálca, ami elhelyezhető benne? Állítsd meg a videót, és próbáld meg!
+Az első 2024 októberéből való, 3 pontért. Egy téglatest alakú szekrény belseje 20 centi széles, 35 centi magas és 30 centi mély. Milyen hosszú a leghosszabb egyenes pálca, ami elhelyezhető benne? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2024. október · emelt, II. rész, 7. b), 3 pont): A szekrények téglatest alakúak. Egy-egy szekrény belseje 20 cm széles, 35 cm magas és 30 cm mély.
 b) Határozza meg a leghosszabb egyenes pálca hosszát, ami elhelyezhető a szekrényben! (A pálca vastagságától eltekinthetünk.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -86,7 +86,7 @@ A téglatestben a leghosszabb szakasz a testátló. Ezt a mondatot írd le, mert
 
 🎙️ Hangfájl: **04**
 
-A második 2023 májusából, szintén 3 pont. Egy felül nyitott dobozt három téglalap és két derékszögű trapéz határol. A vízszintes lapja 8-szor 6 centis, két szemközti függőleges lapja 6-szor 5, illetve 6-szor 2 centis téglalap. Számítsd ki a doboz testátlóinak hosszát! Állítsd meg a videót, és próbáld meg!
+A második 2023 májusából, szintén 3 pont. Egy felül nyitott dobozt három téglalap és két derékszögű trapéz határol. A vízszintes lapja 8-szor 6 centis, két szemközti függőleges lapja 6-szor 5, illetve 6-szor 2 centis téglalap. Számítsd ki a doboz testátlóinak hosszát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: a felül nyitott doboz, két trapéz alakú oldallappal] | 2. feladat ★★ (2023. május · emelt, II. rész, 6. a), 3 pont): Egy felül nyitott doboz vízszintes asztallapon áll. A dobozt három téglalap és két derékszögű trapéz határolja. A doboznak a vízszintes síkra illeszkedő lapja 8 cm × 6 cm méretű, két egymással szemközti függőleges síkú lapja pedig 6 cm × 5 cm, illetve 6 cm × 2 cm méretű téglalap.
 a) Számítsa ki a doboz testátlóinak hosszát! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -139,7 +139,7 @@ Hány testátló van? Az alaplap minden csúcsából egy, tehát négy. De a dob
 
 🎙️ Hangfájl: **07**
 
-A harmadik 2020 októberéből, 11 pontért. Egy ház felülnézete 7-szer 4 méteres téglalap. A tető négy síkidomból áll. A 7 méteres oldalakhoz két egybevágó húrtrapéz csatlakozik, a síkjuk 30 fokos szöget zár be a vízszintessel, a rövidebb, közös oldaluk 3 méter. A 4 méteres oldalakhoz két egybevágó, egyenlő szárú háromszög csatlakozik. Hány cserép kell, ha négyzetméterenként 30 darab szükséges, és a megvásárolt mennyiség 8 százaléka hulladék? Állítsd meg a videót, és próbáld meg!
+A harmadik 2020 októberéből, 11 pontért. Egy ház felülnézete 7-szer 4 méteres téglalap. A tető négy síkidomból áll. A 7 méteres oldalakhoz két egybevágó húrtrapéz csatlakozik, a síkjuk 30 fokos szöget zár be a vízszintessel, a rövidebb, közös oldaluk 3 méter. A 4 méteres oldalakhoz két egybevágó, egyenlő szárú háromszög csatlakozik. Hány cserép kell, ha négyzetméterenként 30 darab szükséges, és a megvásárolt mennyiség 8 százaléka hulladék? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★★ (2020. október · emelt, II. rész, 7. b), 11 pont): [A ház felülnézete egy 7 m × 4 m-es téglalap.] A tető felülete négy síkidomból áll. A háztető 7 méteres oldalaihoz két egybevágó húrtrapéz csatlakozik, amelyek síkja a vízszintessel egyaránt 30 fokos szöget zár be. A trapézok egymáshoz csatlakozó, rövidebb oldala 3 méter hosszú. A háztető 4 méteres oldalaihoz két egybevágó, egyenlő szárú háromszög csatlakozik.
 b) Hány darab cserepet kell vásárolnia Ádámnak a tető újracserepezéséhez, ha a tetőfelület egy négyzetméterére 30 darabra van szükség, és a megvásárolt mennyiség 8%-a hulladék lesz? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -217,7 +217,7 @@ A teljes felület két trapéz és két háromszög: kétszer 28 per gyök 3, az
 
 🎙️ Hangfájl: **11**
 
-A negyedik gyakorló feladat. Egy téglatest testátlója a három, egy csúcsban találkozó lappal alfa, béta és gamma szöget zár be. a) Igazold, hogy a három szinusz négyzetösszege 1! b) Lehet-e két szög 45 és 60 fok? c) Ha két szög 45 és 30 fok, mekkora a harmadik? Állítsd meg a videót, és próbáld meg!
+A negyedik gyakorló feladat. Egy téglatest testátlója a három, egy csúcsban találkozó lappal alfa, béta és gamma szöget zár be. a) Igazold, hogy a három szinusz négyzetösszege 1! b) Lehet-e két szög 45 és 60 fok? c) Ha két szög 45 és 30 fok, mekkora a harmadik? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Egy téglatest testátlója a három, egy csúcsban találkozó lappal α, β és γ szöget zár be.
 a) Igazold, hogy   sin²α + sin²β + sin²γ = 1.
 b) Lehet-e a három szög közül kettő 45° és 60°?
@@ -251,7 +251,7 @@ Mindhárom lapnál derékszögű háromszöget kapsz, és mindig a d testátló 
 
 🎙️ Hangfájl: **13**
 
-Az ötödik gyakorló feladat. Egy szabályos háromoldalú gúla alapéle 12 centi, az oldalélei 45 fokos szöget zárnak be az alaplappal. a) Milyen magas a gúla? b) Mekkora az oldallapok és az alaplap hajlásszöge? Állítsd meg a videót, és próbáld meg!
+Az ötödik gyakorló feladat. Egy szabályos háromoldalú gúla alapéle 12 centi, az oldalélei 45 fokos szöget zárnak be az alaplappal. a) Milyen magas a gúla? b) Mekkora az oldallapok és az alaplap hajlásszöge? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Egy szabályos háromoldalú gúla alapéle 12 cm, az oldalélei 45°-os szöget zárnak be az alaplappal.
 a) Milyen magas a gúla?
 b) Mekkora az oldallapok és az alaplap hajlásszöge? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -284,7 +284,7 @@ Az S vetülete az alap középpontja, az O. Szabályos háromszögben ez a súly
 
 🎙️ Hangfájl: **15**
 
-A hatodik nehezebb. Az a élű ABCDEFGH kockában az AF és a BG lapátló kitérő. a) Mekkora a hajlásszögük? b) Milyen messze vannak egymástól? A b)-nél segítség: az EC testátló merőleges az AFH és a BDG síkra is. Állítsd meg a videót, és próbáld meg!
+A hatodik nehezebb. Az a élű ABCDEFGH kockában az AF és a BG lapátló kitérő. a) Mekkora a hajlásszögük? b) Milyen messze vannak egymástól? A b)-nél segítség: az EC testátló merőleges az AFH és a BDG síkra is. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): Az a élű ABCDEFGH kockában az AF és a BG lapátló kitérő.
 a) Mekkora a hajlásszögük?
 b) Milyen messze vannak egymástól?
@@ -340,7 +340,7 @@ Rajzold ki síkban az ACGE téglalapot! Az AFH síkból az AK szakasz látszik, 
 
 🎙️ Hangfájl: **18**
 
-A hetedik egy bizonyítás. Az ABCD tetraéderben az AD él merőleges a BC-re, a BD él pedig az AC-re. a) Igazold, hogy a CD él is merőleges az AB-re! b) Igazold, hogy a D-ből induló testmagasság talppontja az ABC háromszög magasságpontja! Állítsd meg a videót, és próbáld meg!
+A hetedik egy bizonyítás. Az ABCD tetraéderben az AD él merőleges a BC-re, a BD él pedig az AC-re. a) Igazold, hogy a CD él is merőleges az AB-re! b) Igazold, hogy a D-ből induló testmagasság talppontja az ABC háromszög magasságpontja! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Az ABCD tetraéderben AD ⊥ BC és BD ⊥ AC.
 a) Igazold, hogy CD ⊥ AB is teljesül!
 b) Igazold, hogy a D csúcsból induló testmagasság talppontja az ABC háromszög magasságpontja! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>

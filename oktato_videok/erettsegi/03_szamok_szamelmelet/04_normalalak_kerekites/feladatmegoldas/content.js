@@ -56,7 +56,7 @@ module.exports = {
     { kamera: true, kicker: 'Érettségi · 3. Számok és számelmélet · 3.4', title: 'Normálalak, kerekítés – érettségi feladatok', steps: [] },
     // 2–3
     ...ket({ kicker: '1. feladat', title: 'A tartálykocsi', steps: [
-      { say: 'Egy vasúti tartálykocsi tömege üres tartállyal 23,8 tonna. Legfeljebb 60 ezer liter üzemanyagot szállíthat, és egy liter üzemanyag 0,85 kilogramm. Hány tonna a tartálykocsi tele tartállyal? Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'Egy vasúti tartálykocsi tömege üres tartállyal 23,8 tonna. Legfeljebb 60 ezer liter üzemanyagot szállíthat, és egy liter üzemanyag 0,85 kilogramm. Hány tonna a tartálykocsi tele tartállyal? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj(feladat(1, 1, '2023. október · I. rész, 9. feladat', 3, 'Egy vasúti tartálykocsi tömege üres tartállyal <b>23,8 tonna</b>. Ebben a tartálykocsiban maximum <b>60 000 liter</b> üzemanyagot szállíthatnak. Egy liter üzemanyag tömege <b>0,85 kg</b>. Hány tonna a tartálykocsi tömege tele tartállyal? Megoldását részletezze!')), telj(SZUNET().show)] },
       { say: 'Becslés: ha egy liter egy kiló lenne, az 60 tonna lenne. Kicsit kevesebb, kb. 50 tonna. Az egész kb. 75 tonna lesz.', show: BECSLES('60 000 l · ~1 kg ≈ 60 t,  kicsit kevesebb ⟶ összesen kb. 75 t') },
       { say: 'Az üzemanyag tömege: 60 ezerszer 0,85, az 51 ezer kilogramm. Ez 51 tonna.', show: sor('indigo', '1', '60 000 · 0,85 = 51 000 kg = <b>51 t</b>') },
@@ -65,7 +65,7 @@ module.exports = {
     ] }),
     // 4–5
     ...ket({ kicker: '2. feladat', title: 'Uncia és gramm', steps: [
-      { say: 'Emese egy angol szakácskönyvből süt. A recept szerint 5 uncia cukor kell, és tudjuk, hogy 1 kilogramm kb. 35,3 uncia. Hány gramm cukrot kell kimérnie, tíz grammra kerekítve? Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'Emese egy angol szakácskönyvből süt. A recept szerint 5 uncia cukor kell, és tudjuk, hogy 1 kilogramm kb. 35,3 uncia. Hány gramm cukrot kell kimérnie, tíz grammra kerekítve? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj(feladat(2, 1, '2024. október · II. rész, 16. b)', 3, 'A recept alapján <b>5 uncia</b> cukrot kell kimérni. Tudjuk, hogy <b>1 kilogramm körülbelül 35,3 unciának</b> felel meg. Hány gramm cukrot kell Emesének kimérnie? Válaszát <b>tíz grammra kerekítve</b> adja meg!')), telj(SZUNET().show)] },
       { say: 'Becslés: ezer grammban kb. 35 uncia van, tehát egy uncia kb. 30 gramm. Öt uncia kb. 150 gramm.', show: BECSLES('1000 g : 35 ≈ 30 g  ⟶  5 uncia ≈ 150 g') },
       { say: 'Pontosan: egy uncia ezer osztva 35,3-mal, kb. 28,3 gramm.', show: sor('indigo', '1', `1 uncia = ${tort('1000', '35,3')} g ≈ 28,3 g`) },
@@ -74,7 +74,7 @@ module.exports = {
     ] }),
     // 6–7
     ...ket({ kicker: '3. feladat', title: 'Törölközők százasokra kerekítve', steps: [
-      { say: 'Egy textilgyár 500 járókelőt kérdezett meg, milyen színű törölközőt vennének. Kék 176, sárga 153, piros 124, zöld 47. Ha ilyen arányban gyártanak összesen 10 ezer darabot, mennyi lesz az egyes színekből, százasokra kerekítve? Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'Egy textilgyár 500 járókelőt kérdezett meg, milyen színű törölközőt vennének. Kék 176, sárga 153, piros 124, zöld 47. Ha ilyen arányban gyártanak összesen 10 ezer darabot, mennyi lesz az egyes színekből, százasokra kerekítve? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj(feladat(3, 1, '2020. május · II. rész, 15. a)', 3, 'A felmérésben a válaszok száma: kék <b>176</b>, sárga <b>153</b>, piros <b>124</b>, zöld <b>47</b> (összesen 500). A gyár a válaszoknak megfelelő arányban gyárt. Számítsa ki, hogy hány kék, sárga, piros, illetve zöld törölközőt gyártottak, ha összesen <b>10 000 darab</b> készült! A darabszámokat <b>százasokra kerekítve</b> adja meg!')), telj(SZUNET().show)] },
       { say: 'A 10 ezer a 500-nak a hússzorosa. Tehát minden válaszszámot hússzal szorzunk.', show: sor('indigo', '×', '10 000 : 500 = 20   ⟶   minden szám · 20') },
       { say: 'Kék: 3520, ez 3500. Sárga: 3060, ez 3100, mert a tízes 6, felfelé kerekítünk.', show: [sor('blue', '🔵', 'kék: 176 · 20 = 3520 ≈ <b>3500</b>'), sor('amber', '🟡', 'sárga: 153 · 20 = 3060 ≈ <b>3100</b>')] },
@@ -83,7 +83,7 @@ module.exports = {
     ] }),
     // 8–9
     ...ket({ kicker: '4. feladat', title: 'Szőlőlé tasakban', steps: [
-      { say: '1 liter szőlőlé 1,3 kilogramm szőlőből készül, és 5 literes tasakokba töltik. Hány teli tasak szőlőlé készül 4,7 tonna szőlőből? Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: '1 liter szőlőlé 1,3 kilogramm szőlőből készül, és 5 literes tasakokba töltik. Hány teli tasak szőlőlé készül 4,7 tonna szőlőből? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj(feladat(4, 2, '2022. május · II. rész, 15. a)', 4, '1 liter szőlőlé <b>1,3 kg</b> szőlő felhasználásával készül. Az elkészült szőlőlevet <b>5 literes</b> műanyag tasakokba töltik. Hány <b>teli tasak</b> szőlőlé készül <b>4,7 tonna</b> szőlőből?')), telj(SZUNET().show)] },
       { say: 'Becslés: ha 1 kiló kellene literenként, 4700 liter lenne, abból 940 tasak. Mivel 1,3 kiló kell, ennél kevesebb, kb. 700.', show: BECSLES('4700 l : 5 ≈ 940 tasak, de 1,3 kg/l ⟶ kevesebb, kb. 700') },
       { say: 'Először egységesítünk: 4,7 tonna az 4700 kilogramm. Ebből 4700 osztva 1,3-mal, kb. 3615,4 liter szőlőlé lesz.', show: [sor('indigo', '1', '4,7 t = 4700 kg'), sor('indigo', '2', '4700 : 1,3 ≈ 3615,4 liter')] },
@@ -92,7 +92,7 @@ module.exports = {
     ] }),
     // 10
     { kicker: '4. feladat', title: '4. b): hány literes a doboz?', steps: [
-      { say: 'Az 5 literes tasakot téglatest alakú papírdobozba teszik. A doboz élei 12, 20 és 25 centiméteresek. Hány literes a doboz? Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'Az 5 literes tasakot téglatest alakú papírdobozba teszik. A doboz élei 12, 20 és 25 centiméteresek. Hány literes a doboz? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj(feladat(4, 1, '2022. május · II. rész, 15. b)', 3, 'Az 5 literes tasakot téglatest alakú papírdobozba teszik. A doboz éleinek hossza <b>12 cm, 20 cm és 25 cm</b>. Hány literes a doboz?')), telj(SZUNET().show)] },
       { say: 'A térfogat: 12-szer 20-szor 25, az 6000 köbcentiméter.', show: sor('indigo', '1', 'V = 12 · 20 · 25 = 6000 cm³') },
       { say: 'Ezer köbcentiméter egy liter, tehát a doboz 6 literes. Logikus is: az 5 literes tasak belefér.', show: valasz('6000 cm³ = 6 dm³ = <b>6 liter</b>') },
@@ -101,7 +101,7 @@ module.exports = {
     ] },
     // 11–12
     ...ket({ kicker: '5. feladat', title: 'A Föld sebessége', steps: [
-      { say: 'A Föld Nap körüli pályájának hossza kb. 939 millió kilométer, és egy kört kb. 365,25 nap alatt tesz meg. Hány kilométer per óra a Föld átlagsebessége? Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'A Föld Nap körüli pályájának hossza kb. 939 millió kilométer, és egy kört kb. 365,25 nap alatt tesz meg. Hány kilométer per óra a Föld átlagsebessége? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj(feladat(5, 2, '2020. október · II. rész, 16. a)', 3, 'A Föld Nap körüli pályájának hossza kb. <b>939 millió km</b>. A Föld egy teljes Nap körüli „kört” kb. <b>365,25 nap</b> alatt tesz meg. Számítsa ki, hogy hány <b>km/h</b> a Föld átlagsebessége egy teljes kör megtétele során!')), telj(SZUNET().show)] },
       { say: 'Kilométer per órát kérdeznek, ezért az időt órában kell megadni. 365,25-ször 24, az 8766 óra.', show: sor('indigo', '1', '365,25 nap = 24 · 365,25 = 8766 óra') },
       { say: 'Becslés normálalakkal: kb. 10 a kilencediken kilométer, osztva kb. 10 a negyedikennel óra. Ez kb. 10 az ötödiken, vagyis 100 ezer kilométer per óra körül lesz.', show: BECSLES(`${T(9)} : ${T(4)} = ${T(5)} km/h körül`) },
@@ -110,7 +110,7 @@ module.exports = {
     ] }),
     // 13–14
     ...ket({ kicker: '5. feladat', title: '5. b): a Neptunusz normálalakban', steps: [
-      { say: 'A Neptunusz kb. 4,2 fényóra távolságra van a Naptól. A fényóra az a távolság, amit a fény egy óra alatt megtesz. A fény másodpercenként kb. 300 ezer kilométert tesz meg. Mennyi ez kilométerben, normálalakban? Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'A Neptunusz kb. 4,2 fényóra távolságra van a Naptól. A fényóra az a távolság, amit a fény egy óra alatt megtesz. A fény másodpercenként kb. 300 ezer kilométert tesz meg. Mennyi ez kilométerben, normálalakban? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj(feladat(5, 2, '2020. október · II. rész, 16. b)', 3, 'A Neptunusz kb. <b>4,2 fényóra</b> távolságra van a Naptól. (A fényóra az a távolság, melyet a fény egy óra alatt megtesz.) Számítsa ki a Neptunusz kilométerben mért távolságát a Naptól! Válaszát <b>normálalakban</b> adja meg! (A fény egy másodperc alatt kb. <b>300 000 km</b>-t tesz meg.)')), telj(SZUNET().show)] },
       { say: 'A sebesség másodpercben van, ezért az időt is másodpercben kell megadni: 4,2-szer 60-szor 60, az 15 120 másodperc.', show: sor('indigo', '1', '4,2 óra = 4,2 · 60 · 60 = 15 120 s') },
       { say: 'Szorozzuk: 15 120-szor 300 ezer. Normálalakban könnyebb: 1,512-szer 10 a negyediken, szorozva 3-szor 10 az ötödikennel, az 4,536-szor 10 a kilencediken.', show: sor('indigo', '2', `1,512 · ${T(4)} · 3 · ${T(5)} = 4,536 · ${T(9)}`) },
@@ -121,7 +121,7 @@ module.exports = {
     ] }),
     // 15–16
     ...ket({ kicker: '6. feladat', title: 'Hány méter egy öl?', steps: [
-      { say: 'A négyszögöl régi mértékegység: egy 1 öl oldalú négyzet területe. Tudjuk, hogy egy hektár, vagyis 10 ezer négyzetméter, kb. 2780 négyszögöl. Hány méter egy öl? Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'A négyszögöl régi mértékegység: egy 1 öl oldalú négyzet területe. Tudjuk, hogy egy hektár, vagyis 10 ezer négyzetméter, kb. 2780 négyszögöl. Hány méter egy öl? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj(feladat(6, 2, '2023. május · II. rész, 18. b)', 3, 'A négyszögöl a mai napig használt (nem hivatalos) mértékegység a telkek, szántóföldek területének mérésére. <b>1 négyszögöl</b> egyenlő az <b>1 öl oldalhosszúságú négyzet</b> területével. Tudjuk, hogy egy hektár (<b>10 000 m²</b>) kb. <b>2780 négyszögöl</b>. Számítsa ki, hogy egy öl hány méter!')), telj(SZUNET().show)] },
       { say: 'Rajzoljuk le! Egy négyszögöl egy négyzet, aminek az oldala 1 öl. Az oldalt keressük.', show: { ...A.abra('o', OL, 'egy 1 öl oldalú négyzet, a területe 1 négyszögöl'), w: 460, bal: true } },
       { say: 'Egy négyszögöl hány négyzetméter? 10 ezer osztva 2780-nal, kb. 3,597 négyzetméter.', show: [cs('o', { mutat: ['t'] }), sor('indigo', '1', `1 négyszögöl = ${tort('10 000', '2780')} ≈ 3,597 m²`)] },
@@ -130,7 +130,7 @@ module.exports = {
     ] }),
     // 17–18
     ...ket({ kicker: '7. feladat', title: 'Viharjelzés óra:perc alakban', steps: [
-      { say: 'A Balaton középső medencéjére 2025-ben 115 alkalommal adtak ki másodfokú viharjelzést, ezek összesen 668 órán át voltak érvényben. Átlagosan mennyi ideig tartott egy, óra:perc alakban, egész percre kerekítve? Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'A Balaton középső medencéjére 2025-ben 115 alkalommal adtak ki másodfokú viharjelzést, ezek összesen 668 órán át voltak érvényben. Átlagosan mennyi ideig tartott egy, óra:perc alakban, egész percre kerekítve? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj(feladat(7, 2, '2026. május · II. rész, 16. b)', 3, 'A 2025-ös viharjelzési időszakban a Balaton középső medencéjére […] <b>115 alkalommal</b> adtak ki másodfokú viharjelzést, amelyek összesen <b>668 órán</b> át voltak érvényben. Határozza meg, hogy átlagosan mennyi ideig volt érvényben egy másodfokú viharjelzés ebben az időszakban! Válaszát órában és percben (<b>óra:perc alakban</b>), <b>egész percre kerekítve</b> adja meg!')), telj(SZUNET().show)] },
       { say: '668 osztva 115-tel, kb. 5,81 óra. Ez 5 egész óra, és még 0,81 óra.', show: sor('indigo', '1', `${tort('668', '115')} ≈ 5,81 óra`) },
       { say: 'A 0,81 óra nem 81 perc! Egy óra 60 perc, tehát 0,81-szer 60, az 48,6 perc. Egész percre kerekítve 49.', show: sor('indigo', '2', '0,81 óra · 60 = 48,6 perc ≈ 49 perc') },
@@ -139,7 +139,7 @@ module.exports = {
     ] }),
     // 19
     { kicker: '8. feladat', title: 'A mobilhívások táblázata', steps: [
-      { say: 'A táblázat a magyarországi mobilhívások számát, összidejét és átlagos idejét mutatja. Az átlagos idő két tizedesjegyre van kerekítve. Három adat hiányzik. Számítsd ki őket! Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'A táblázat a magyarországi mobilhívások számát, összidejét és átlagos idejét mutatja. Az átlagos idő két tizedesjegyre van kerekítve. Három adat hiányzik. Számítsd ki őket! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj(feladat(8, 2, '2025. május · II. rész, 16. a)', 3, 'Az alábbi, hiányosan kitöltött táblázatban a magyarországi mobiltelefon-hívások száma, ezek összidőtartama és az ebből számított (<b>két tizedesjegyre kerekített</b>) átlagos hívásidő látható az adott években. Számítsa ki a táblázat <b>három hiányzó</b> adatát!')),
           A.abra('t', HIVAS, 'táblázat: a hívások száma, időtartama és átlagos ideje 2002 és 2022 között, három üres cellával'), SZUNET().show] },
     ] },

@@ -78,7 +78,7 @@ module.exports = {
     ] },
     // 6
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 1.', steps: [
-      { say: 'Most te jössz! Egy derékszögű háromszög befogói 9 és 12 centi. Az alfa a 9 centis oldallal szemben van. Add meg az alfa és a béta szinuszát, koszinuszát és tangensét! Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Egy derékszögű háromszög befogói 9 és 12 centi. Az alfa a 9 centis oldallal szemben van. Add meg az alfa és a béta szinuszát, koszinuszát és tangensét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 1, html: 'Egy derékszögű háromszög befogói 9 cm és 12 cm. Az α a 9 cm-es oldallal szemben van, a másik hegyesszög β.\nAdd meg mindkét hegyesszög szinuszát, koszinuszát és tangensét!' }), telj(SZUNET().show)], pause: 5 },
     ] },
     // 7
@@ -186,7 +186,7 @@ module.exports = {
     ] },
     // 18
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 2.', steps: [
-      { say: 'Most te jössz! Egy ház teteje oldalról egyenlő szárú háromszög, az alapja 10 méter, a tető hajlásszöge 35 fok. Milyen magas a tető, és milyen hosszú egy szarufa? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Egy ház teteje oldalról egyenlő szárú háromszög, az alapja 10 méter, a tető hajlásszöge 35 fok. Milyen magas a tető, és milyen hosszú egy szarufa? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'Egy ház teteje oldalnézetben egyenlő szárú háromszög. Az alapja 10 m, a hajlásszöge 35°.\nMilyen magas a tető (m), és milyen hosszú egy szarufa (s)?' }), telj(SZUNET().show)], pause: 5 },
     ] },
     // 19

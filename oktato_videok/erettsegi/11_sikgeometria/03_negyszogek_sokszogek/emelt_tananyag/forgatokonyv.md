@@ -231,7 +231,7 @@ Az emelt feladatok kedvence az érintő húrtrapéz. Legyenek az alapjai 18 és 
 
 🎙️ Hangfájl: **11**
 
-Most te jössz! Az a) részben egy érintőnégyszög három egymást követő oldala 5, 8 és 11 centi. Mekkora a negyedik? A b) részben egy húrnégyszög két szomszédos szöge 64 és 117 fok. Mekkora a másik kettő? A c) részben egy érintő húrtrapéz alapjai 25 és 4 centi. Mekkora a szára, a magassága és a területe? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az a) részben egy érintőnégyszög három egymást követő oldala 5, 8 és 11 centi. Mekkora a negyedik? A b) részben egy húrnégyszög két szomszédos szöge 64 és 117 fok. Mekkora a másik kettő? A c) részben egy érintő húrtrapéz alapjai 25 és 4 centi. Mekkora a szára, a magassága és a területe? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  Érintőnégyszög: a = 5 cm, b = 8 cm, c = 11 cm.   d = ?
 b)  Húrnégyszög: α = 64°, β = 117°.   γ = ?   δ = ?
 c)  Érintő húrtrapéz: a = 25 cm, c = 4 cm.   b = ?   m = ?   T = ? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -336,7 +336,7 @@ Egy tipikus bizonyítási feladat: igazold, hogy egy konvex sokszögnek legfelje
 
 🎙️ Hangfájl: **16**
 
-Most te jössz! Az a) részben egy szabályos tízszög csúcsai közül kiválasztjuk az A1, A4 és A8 pontokat. Mekkorák a háromszög szögei? A b) részben: lehet-e egy konvex hatszögnek négy hegyesszöge? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az a) részben egy szabályos tízszög csúcsai közül kiválasztjuk az A1, A4 és A8 pontokat. Mekkorák a háromszög szögei? A b) részben: lehet-e egy konvex hatszögnek négy hegyesszöge? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★★: a)  Az A₁A₂…A₁₀ szabályos tízszög csúcsai közül kiválasztjuk az A₁, A₄, A₈ pontokat. Mekkorák az A₁A₄A₈ háromszög szögei?
 b)  Lehet-e egy konvex hatszögnek négy hegyesszöge? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

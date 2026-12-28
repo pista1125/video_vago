@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Most trigonometrikus függvényeken és 
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2021 májusából való, 2 pontért. Add meg az f x egyenlő 2-szer szinusz x plusz pí függvény helyettesítési értékét, ha x egyenlő pí per 2! Állítsd meg a videót, és próbáld meg!
+Az első feladat 2021 májusából való, 2 pontért. Add meg az f x egyenlő 2-szer szinusz x plusz pí függvény helyettesítési értékét, ha x egyenlő pí per 2! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2021. május · I. rész, 11. feladat, 2 pont): Adja meg a valós számok halmazán értelmezett   f(x) = 2 · sin (x + π)   függvény helyettesítési értékét, ha   x = (π)/(2). | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -88,7 +88,7 @@ Rajzoljuk is le! A halvány görbe a szinusz x. A plusz pí a zárójelben balra
 
 🎙️ Hangfájl: **04**
 
-A második, gyakorló feladat. Az f x egyenlő koszinusz x függvényt a mínusz 2 pí-től pí-ig tartó intervallumon nézzük. Add meg a zérushelyeit, a maximum- és a minimumhelyeit, és egy olyan intervallumot, ahol szigorúan nő! Állítsd meg a videót, és próbáld meg!
+A második, gyakorló feladat. Az f x egyenlő koszinusz x függvényt a mínusz 2 pí-től pí-ig tartó intervallumon nézzük. Add meg a zérushelyeit, a maximum- és a minimumhelyeit, és egy olyan intervallumot, ahol szigorúan nő! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (Gyakorló feladat): Adott az f(x) = cos x függvény a [−2π; π] zárt intervallumon.
 a)  Add meg f zérushelyeit!      b)  Add meg a maximum- és a minimumhelyeit!
 c)  Adj meg egy olyan intervallumot, amelyen f szigorúan monoton nő! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -125,7 +125,7 @@ min. helye: −π, π</sub>
 
 🎙️ Hangfájl: **06**
 
-A harmadik, gyakorló feladat: négy állítás a szinusz- és a koszinuszfüggvényről. Döntsd el mindegyikről, hogy igaz vagy hamis! Állítsd meg a videót, és próbáld meg!
+A harmadik, gyakorló feladat: négy állítás a szinusz- és a koszinuszfüggvényről. Döntsd el mindegyikről, hogy igaz vagy hamis! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (Gyakorló feladat): Igaz vagy hamis?
 A)  A sin x függvény periódusa 180°.      B)  A cos x függvény értékkészlete [−1; 1].
 C)  A sin x = 1,5 egyenletnek két megoldása van a [0°; 360°] intervallumon.
@@ -178,7 +178,7 @@ cos 0° = 1, de sin 0° = 0</sub>
 
 🎙️ Hangfájl: **09**
 
-A negyedik, gyakorló feladat. Oldd meg a 0-tól 2 pí-ig tartó intervallumon! Az a) rész: 2 szinusz x egyenlő gyök 3. A b) rész: gyök 2-ször koszinusz x plusz 1 egyenlő 0. Állítsd meg a videót, és próbáld meg!
+A negyedik, gyakorló feladat. Oldd meg a 0-tól 2 pí-ig tartó intervallumon! Az a) rész: 2 szinusz x egyenlő gyök 3. A b) rész: gyök 2-ször koszinusz x plusz 1 egyenlő 0. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Oldd meg az egyenleteket a [0; 2π] intervallumon!
 a)  2 sin x = √3            b)  √2 · cos x + 1 = 0 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -219,7 +219,7 @@ A b) részben koszinusz x egyenlő mínusz 1 per gyök 2, ami mínusz gyök 2 pe
 
 🎙️ Hangfájl: **12**
 
-Az ötödik, gyakorló feladat. Az f x egyenlő 3 mínusz 2 koszinusz x függvény a 0 és 360 fok közötti intervallumon. Mi az értékkészlete? Hol veszi fel a 4 értéket? Felveszi-e a 6 értéket? Állítsd meg a videót, és próbáld meg!
+Az ötödik, gyakorló feladat. Az f x egyenlő 3 mínusz 2 koszinusz x függvény a 0 és 360 fok közötti intervallumon. Mi az értékkészlete? Hol veszi fel a 4 értéket? Felveszi-e a 6 értéket? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Adott az f(x) = 3 − 2 cos x függvény a [0°; 360°] intervallumon.
 a)  Add meg az f értékkészletét!      b)  Mely x értékekre lesz f(x) = 4?
 c)  Van-e olyan x, amelyre f(x) = 6? Válaszodat indokold! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -254,7 +254,7 @@ cos x = −1/2</sub>
 
 🎙️ Hangfájl: **14**
 
-A hatodik, gyakorló feladat. Az ábrán az f x egyenlő a-szor szinusz x plusz b függvény grafikonja látszik. A legnagyobb értéke 3, a legkisebb mínusz 1. Mennyi a és b, ha a pozitív? És hol vannak a zérushelyei? Állítsd meg a videót, és próbáld meg!
+A hatodik, gyakorló feladat. Az ábrán az f x egyenlő a-szor szinusz x plusz b függvény grafikonja látszik. A legnagyobb értéke 3, a legkisebb mínusz 1. Mennyi a és b, ha a pozitív? És hol vannak a zérushelyei? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (Gyakorló feladat): Az ábrán az f(x) = a · sin x + b (a &gt; 0) grafikonja.   a) a = ?  b = ?   b) Zérushelyek? | [ábra: szinuszhullám 3-as maximummal és mínusz 1-es minimummal] | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -289,7 +289,7 @@ A középvonal a két szélső érték átlaga: 3 plusz mínusz 1, osztva 2-vel,
 
 🎙️ Hangfájl: **16**
 
-A hetedik, gyakorló feladat. Egy kikötőben a víz mélységét méterben az 5 plusz 2-szer szinusz 30 fok szorozva t képlet adja meg, ahol t az éjfél óta eltelt órák száma. Mennyi a legnagyobb és a legkisebb vízmélység? Éjfél és dél között mikor 6 méter mély a víz? Egy hajó csak legalább 6 méteres vízben mozoghat: naponta hány órán át? Állítsd meg a videót, és próbáld meg!
+A hetedik, gyakorló feladat. Egy kikötőben a víz mélységét méterben az 5 plusz 2-szer szinusz 30 fok szorozva t képlet adja meg, ahol t az éjfél óta eltelt órák száma. Mennyi a legnagyobb és a legkisebb vízmélység? Éjfél és dél között mikor 6 méter mély a víz? Egy hajó csak legalább 6 méteres vízben mozoghat: naponta hány órán át? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Egy kikötőben a víz mélysége (méterben)   m(t) = 5 + 2 · sin (30° · t),   ahol t az éjfél óta eltelt órák száma (0 ≤ t ≤ 24).
 a)  Mennyi a legnagyobb és a legkisebb vízmélység?
 b)  Éjfél és dél között mikor 6 m mély a víz?
@@ -343,7 +343,7 @@ A c) részben a grafikonnak az a darabja kell, amely a 6 méteres egyenes fölö
 
 🎙️ Hangfájl: **19**
 
-A nyolcadik, a legnehezebb gyakorló feladat. Oldd meg a 0 és 360 fok közötti intervallumon: 2 szinusz négyzet x egyenlő szinusz x! Állítsd meg a videót, és próbáld meg!
+A nyolcadik, a legnehezebb gyakorló feladat. Oldd meg a 0 és 360 fok közötti intervallumon: 2 szinusz négyzet x egyenlő szinusz x! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Oldd meg az egyenletet a [0°; 360°] intervallumon!      2 sin2 x = sin x | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -393,4 +393,4 @@ Mikor volt a leghidegebb és a legmelegebb, és hány fok?   Mikor volt éppen 2
 
 ---
 
-*Becsült hossz: kb. 10 perc.*
+*Becsült hossz: kb. 11 perc.*

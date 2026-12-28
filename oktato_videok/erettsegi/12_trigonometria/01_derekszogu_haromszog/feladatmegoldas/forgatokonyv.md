@@ -54,7 +54,7 @@ Szia! István vagyok. Az előző videóban megismerted a szinuszt, a koszinuszt 
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2022 májusából, 3 pontért. Egy derékszögű háromszög egyik befogója 5 centi hosszú, a háromszög ezzel szemközti szöge 32 fokos. Számítsd ki a másik befogó hosszát! Állítsd meg a videót, és próbáld meg!
+Az első feladat 2022 májusából, 3 pontért. Egy derékszögű háromszög egyik befogója 5 centi hosszú, a háromszög ezzel szemközti szöge 32 fokos. Számítsd ki a másik befogó hosszát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2022. május · I. rész, 5. feladat, 3 pont): Egy derékszögű háromszög egyik befogója 5 cm hosszú, a háromszög ezzel szemközti szöge 32°-os. Számítsa ki a másik befogó hosszát! Megoldását részletezze! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -85,7 +85,7 @@ Az ábra: az 5 centis befogó a 32 fokkal szemben van. A másik, a b, a szög me
 
 🎙️ Hangfájl: **04**
 
-A második feladat 2023 októberéből való. Egy derékszögű háromszög két befogója 10 és 24 centi. Számítsd ki az átfogót, és a 10 centis befogóval szemközti szöget! Az átfogót a 11.2-es feladatvideóban már kiszámoltuk, most a szög a kérdés, ez 2 pont. Állítsd meg a videót, és próbáld meg!
+A második feladat 2023 októberéből való. Egy derékszögű háromszög két befogója 10 és 24 centi. Számítsd ki az átfogót, és a 10 centis befogóval szemközti szöget! Az átfogót a 11.2-es feladatvideóban már kiszámoltuk, most a szög a kérdés, ez 2 pont. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2023. október · I. rész, 3. feladat, 4 pont): Egy derékszögű háromszög két befogója 10 és 24 cm hosszú. Számítsa ki az átfogó hosszát, és a 10 cm-es befogóval szemközti szög nagyságát! Válaszát indokolja! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -119,7 +119,7 @@ Az ábra: az alfával szemben a 10, mellette a 24 centis befogó.
 
 🎙️ Hangfájl: **06**
 
-A harmadik feladat 2022 októberéből, 3 pontért. Egy lépcsőkorlát részletének oldalnézete paralelogramma alakú. A függőleges oldalai 80 centisek, a távolságuk 115 centi, a másik két oldal 125 centi. A fí szög az alsó oldal vízszintessel bezárt szöge. Igazold számítással, hogy egész fokra kerekítve fí egyenlő 23 fok! Állítsd meg a videót, és próbáld meg!
+A harmadik feladat 2022 októberéből, 3 pontért. Egy lépcsőkorlát részletének oldalnézete paralelogramma alakú. A függőleges oldalai 80 centisek, a távolságuk 115 centi, a másik két oldal 125 centi. A fí szög az alsó oldal vízszintessel bezárt szöge. Igazold számítással, hogy egész fokra kerekítve fí egyenlő 23 fok! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (2022. október · II. rész, 14. a), 3 pont): A képen látható lépcsőkorlát egy részletének oldalnézete paralelogramma alakú. A paralelogramma függőleges oldalai 80 cm hosszúak, távolságuk 115 cm. A másik két oldal hossza 125 cm.
 a) A φ szög a paralelogramma alsó oldalának a vízszintessel bezárt szöge. Számítással igazolja, hogy (egész fokra kerekítve) φ = 23°! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -151,7 +151,7 @@ Az ábra: a függőleges oldalak távolságát vízszintesen mérjük, ez a 115 
 
 🎙️ Hangfájl: **08**
 
-A negyedik feladat 2026 májusából, 3 pontért. Egy világítótorony árnyéka 19 méter hosszú, amikor a Nap sugarai 70 fokos szögben érik a Földet. Milyen magas a világítótorony? Állítsd meg a videót, és próbáld meg!
+A negyedik feladat 2026 májusából, 3 pontért. Egy világítótorony árnyéka 19 méter hosszú, amikor a Nap sugarai 70 fokos szögben érik a Földet. Milyen magas a világítótorony? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★ (2026. május · II. rész, 16. c), 3 pont): Egy világítótorony árnyéka 19 méter hosszú, amikor a Nap sugarai 70°-os szögben érik a Földet.
 c) Milyen magas a világítótorony? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -207,7 +207,7 @@ Az ábra: a torony függőleges, az árnyéka a talajon van, tehát a kettő mer
 
 🎙️ Hangfájl: **11**
 
-Az ötödik feladat 2025 májusából, 3 pontért. Az ABCD négyszögben AB 12, BC 15, BD 20 centi. Az A csúcsnál derékszög van, a DBC szög 63 fok. Számítsd ki a B csúcsnál lévő belső szöget, a bétát! Állítsd meg a videót, és próbáld meg!
+Az ötödik feladat 2025 májusából, 3 pontért. Az ABCD négyszögben AB 12, BC 15, BD 20 centi. Az A csúcsnál derékszög van, a DBC szög 63 fok. Számítsd ki a B csúcsnál lévő belső szöget, a bétát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2025. május · II. rész, 14. a), 3 pont): Az ABCD négyszögben AB = 12 cm, BC = 15 cm, BD = 20 cm. Az A csúcsnál lévő belső szög derékszög, továbbá DBC∢ = 63° (az ábrának megfelelően).
 a) Számítsa ki a négyszög B csúcsnál lévő belső szögének (β) nagyságát! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -239,7 +239,7 @@ Az ábra: a BD átló a béta szöget két részre vágja. Az egyik 63 fok, a m�
 
 🎙️ Hangfájl: **13**
 
-A hatodik feladat 2023 októberéből, 3 pontért. Az ABCD paralelogramma AB oldala 8, AC átlója 11 centi, és 32 fokos szöget zárnak be. Az AC átló felezőpontjából az AB-re bocsátott merőleges talppontja T. Mekkora részekre osztja a T pont az AB oldalt? Állítsd meg a videót, és próbáld meg!
+A hatodik feladat 2023 októberéből, 3 pontért. Az ABCD paralelogramma AB oldala 8, AC átlója 11 centi, és 32 fokos szöget zárnak be. Az AC átló felezőpontjából az AB-re bocsátott merőleges talppontja T. Mekkora részekre osztja a T pont az AB oldalt? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (2023. október · II. rész, 14. c), 3 pont): Az ABCD paralelogramma AB oldala 8 cm, AC átlója 11 cm hosszú. Az AB oldal és az AC átló 32°-os szöget zár be egymással.
 Az AC átló felezőpontjából az AB-re bocsátott merőleges szakasz talppontját jelölje T.
 c) Számítsa ki, mekkora részekre osztja az AB oldalt a T pont! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -272,7 +272,7 @@ Az ábra: legyen F az átló felezőpontja. Innen húzzuk a merőlegest az AB-re
 
 🎙️ Hangfájl: **15**
 
-A hetedik feladat 2023 májusából, 4 pontért. Az ABCD téglalap oldalai 12 és 6 centi. Az AECF rombuszt írjuk bele, E az AB, F a CD oldalon van. Az a) részben, amit a 11.2-es feladatvideóban oldottunk meg, kijött, hogy a rombusz oldala 7,5 centi. Számítsd ki a rombusz belső szögeit! Állítsd meg a videót, és próbáld meg!
+A hetedik feladat 2023 májusából, 4 pontért. Az ABCD téglalap oldalai 12 és 6 centi. Az AECF rombuszt írjuk bele, E az AB, F a CD oldalon van. Az a) részben, amit a 11.2-es feladatvideóban oldottunk meg, kijött, hogy a rombusz oldala 7,5 centi. Számítsd ki a rombusz belső szögeit! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (2023. május · II. rész, 14. b), 4 pont): Az ABCD téglalap AB oldalának hossza 12 cm, a BC oldal hossza 6 cm. A téglalapba az AECF rombuszt írjuk az ábrán látható módon (E az AB oldal, F a CD oldal egy pontja).   [a) A rombusz oldalainak hossza 7,5 cm.]
 b) Számítsa ki a rombusz belső szögeinek nagyságát! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -307,7 +307,7 @@ Az ábra: a rombusz A-nál lévő szöge alfa. Ezt keressük.
 
 🎙️ Hangfájl: **17**
 
-A nyolcadik feladat 2021 májusából, 6 pontért. Az ABCD derékszögű trapéz 6 centis BC szára 110 fokos szöget zár be a 12 centis CD alappal. Számítsd ki a trapéz másik két oldalát! Állítsd meg a videót, és próbáld meg!
+A nyolcadik feladat 2021 májusából, 6 pontért. Az ABCD derékszögű trapéz 6 centis BC szára 110 fokos szöget zár be a 12 centis CD alappal. Számítsd ki a trapéz másik két oldalát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (2021. május · II. rész, 14. a), 6 pont): Az ABCD derékszögű trapéz 6 cm-es BC szára 110°-os szöget zár be a 12 cm-es CD alappal.
 a) Számítsa ki a trapéz másik két oldalának a hosszát! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -342,7 +342,7 @@ Az ábra: a két derékszög az A és a D csúcsnál van. A C-nél 110 fok, ez t
 
 🎙️ Hangfájl: **19**
 
-A kilencedik, a legnehezebb, 2021 októberéből, 6 pontért. Egy háromszög csúcsai: A 5, 6; B 4, 2; és C 8, 2. Számítsd ki a háromszög A-nál lévő belső szögét! Állítsd meg a videót, és próbáld meg!
+A kilencedik, a legnehezebb, 2021 októberéből, 6 pontért. Egy háromszög csúcsai: A 5, 6; B 4, 2; és C 8, 2. Számítsd ki a háromszög A-nál lévő belső szögét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 9. feladat ★★★ (2021. október · II. rész, 16. a), 6 pont): Egy háromszög csúcsai a koordináta-rendszerben: A(5; 6), B(4; 2) és C(8; 2).
 a) Számítsa ki a háromszög A-nál lévő belső szögét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -380,7 +380,7 @@ Az ábra: a BC oldal vízszintes. Ez a kulcs, mert az A-ból húzott magasság f
 Két hasonló hivatalos feladat, önállóan. Az első 2020 októberéből: egy derékszögű háromszög BC befogója 40, az AB átfogója 41 centi. Mekkorák a hegyesszögei?
 <sub>🖥️ képernyőn: Feladat ★ (2020. október · II. rész, 14. b), 3 pont): Az ABC derékszögű háromszög BC befogójának hossza 40 cm, AB átfogójának hossza 41 cm. b) Mekkorák a háromszög hegyesszögei?</sub>
 
-▸ A második 2026 októberéből: A 8, 0; B 0, 6; és O az origó. Mekkora az OAB háromszögben a B csúcsnál lévő szög? Állítsd meg a videót, és próbáld meg mindkettőt!
+▸ A második 2026 októberéből: A 8, 0; B 0, 6; és O az origó. Mekkora az OAB háromszögben a B csúcsnál lévő szög? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★ (2026. október · II. rész, 16. a), 2 pont): Az ABO háromszög csúcsai: A(8; 0), B(0; 6), az O csúcs pedig az origó.
 a) Számítsa ki az OAB háromszögben a B csúcsnál lévő belső szög nagyságát!</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -409,4 +409,4 @@ Mekkorák a rombusz szögei?</sub>
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

@@ -196,7 +196,7 @@ c)  Igazolja, hogy minden 1-nél nagyobb egész n-re   Sn = ((n − 1)n(n + 1)(3
 ▸ Ijesztőnek tűnik, de bontsuk szét! Először értsük meg, mi az az S k. Például S 3: 1-szer 2, meg 1-szer 3, meg 2-szer 3, az 11.
 <sub>🖥️ képernyőn: Próba:   S3 = 1·2 + 1·3 + 2·3 = 11</sub>
 
-▸ Állítsd meg a videót, és próbáld meg előbb a b) részt!
+▸ Kezdd a b) résszel! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 

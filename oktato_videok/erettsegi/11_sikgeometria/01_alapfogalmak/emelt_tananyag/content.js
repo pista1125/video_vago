@@ -140,7 +140,7 @@ module.exports = {
     ] },
     // 11
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Az e és az f egyenes 60 fokos szögben metszi egymást. Az a) részben: hány olyan pont van, amely mindkét egyenestől 3 centire van? Hol vannak ezek? A b) részben e párhuzamos f-fel, a távolságuk 6 centi. A c) részben a távolságuk 8 centi. Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az e és az f egyenes 60 fokos szögben metszi egymást. Az a) részben: hány olyan pont van, amely mindkét egyenestől 3 centire van? Hol vannak ezek? A b) részben e párhuzamos f-fel, a távolságuk 6 centi. A c) részben a távolságuk 8 centi. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'Hány olyan pont van, amely az e és az f egyenestől is 3 cm-re van, ha\na)  e és f 60°-os szögben metszik egymást (hol vannak ezek a pontok?);     b)  e ∥ f, távolságuk 6 cm;     c)  e ∥ f, távolságuk 8 cm?' }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a) részben az e-től 3 centire két párhuzamos egyenes van, és az f-től is kettő. Két-két egyenes négy pontban metszi egymást.',
         show: [GR('m', KETE, 'két metsző egyenes, a velük párhuzamos egyenespárok és a négy metszéspont', 600), cs('m', { mutat: ['pe', 'pf', 'P'] }), sor('blue', 'a', '2 párhuzamos e-vel × 2 párhuzamos f-fel ⟶ <b>4</b> pont')] },

@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Most diagramokat készítünk és olvasu
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2021 októberéből való, 3 pontért. Egy végzős évfolyam próbaérettségi eredményeit látod: 5 egyes, 15 kettes, 50 hármas, 25 négyes és 10 ötös. Készíts az adatokat szemléltető oszlopdiagramot! Állítsd meg a videót, és próbáld meg!
+Az első feladat 2021 októberéből való, 3 pontért. Egy végzős évfolyam próbaérettségi eredményeit látod: 5 egyes, 15 kettes, 50 hármas, 25 négyes és 10 ötös. Készíts az adatokat szemléltető oszlopdiagramot! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2021. október · I. rész, 7. feladat, 3 pont): Egy középiskola végzős évfolyamának matematika-próbaérettségi eredményeit tartalmazza az alábbi táblázat.
 Készítsen az adatokat szemléltető oszlopdiagramot! | [ábra: osztályzatok gyakorisága: 5, 15, 50, 25, 10] | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -86,7 +86,7 @@ Első lépés: a vízszintes tengely. Ide kerülnek az osztályzatok, 1-től 5-i
 
 🎙️ Hangfájl: **04**
 
-A második 2022 májusából való, 3 pontért. Egy szavazáson az utasokat kérdezték az időalapú mobiljegyről. A válaszadók fele 60 perces jegyet szeretne, 30 százalékuk 90 perceset, 20 százalékuk pedig 30 perceset. Készíts kördiagramot! Állítsd meg a videót, és próbáld meg!
+A második 2022 májusából való, 3 pontért. Egy szavazáson az utasokat kérdezték az időalapú mobiljegyről. A válaszadók fele 60 perces jegyet szeretne, 30 százalékuk 90 perceset, 20 százalékuk pedig 30 perceset. Készíts kördiagramot! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2022. május · I. rész, 11. feladat, 3 pont): 2021. október közepén közvéleménykutató szavazást indított a BKK, melyben arra voltak kíváncsiak, hogy az utasok 30, 60 vagy 90 perces időalapú mobiljegyet szeretnének-e leginkább. A válaszadók fele 60 perces jegyet szeretne, 30 százalékuk választotta a 90 perceset, 20 százalékuk pedig a 30 perceset.
 Készítsen kördiagramot a szavazás eredményéről! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -118,7 +118,7 @@ A teljes kör 360 fok, ez a 100 százalék. Egy százalékra tehát 3,6 fok jut.
 
 🎙️ Hangfájl: **06**
 
-A harmadik 2020 májusából, 3 pontért. A 2016-os olimpia női súlylökés versenyének első öt helyezettjét látod. Az eredmény az érvényes dobások közül a legnagyobb, az x az érvénytelen dobást jelzi. Töltsd ki a táblázat tíz üres mezőjét! Állítsd meg a videót, és próbáld meg!
+A harmadik 2020 májusából, 3 pontért. A 2016-os olimpia női súlylökés versenyének első öt helyezettjét látod. Az eredmény az érvényes dobások közül a legnagyobb, az x az érvénytelen dobást jelzi. Töltsd ki a táblázat tíz üres mezőjét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (2020. május · II. rész, 14. a), 3 pont): A táblázat a 2016-os olimpia női súlylökés döntőjében az első öt helyezett dobásainak hosszát mutatja (m). Az eredmény az érvényes dobások közül a legnagyobb, az × érvénytelen dobást jelez.
 a) Töltse ki a táblázat tíz üres mezőjét! | [ábra: az öt versenyző dobásai, hiányos táblázat] | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -150,7 +150,7 @@ Kezdd a könnyűvel! Valerie Adams legjobb dobása 20,42.
 
 🎙️ Hangfájl: **08**
 
-A negyedik 2022 májusából, 3 pontért. A diagram egy évfolyam négy osztályában mutatja a fiúk és a lányok számát. A legkisebb létszámú osztályban a lányok száma hány százaléka a fiúk számának? Állítsd meg a videót, és próbáld meg!
+A negyedik 2022 májusából, 3 pontért. A diagram egy évfolyam négy osztályában mutatja a fiúk és a lányok számát. A legkisebb létszámú osztályban a lányok száma hány százaléka a fiúk számának? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: csoportosított oszlopdiagram: fiúk 18, 24, 18, 12; lányok 14, 6, 17, 15] | 4. feladat ★★ (2022. május · II. rész, 14. a), 3 pont): A diagram egy végzős évfolyam négy osztályában mutatja a fiúk és a lányok számát.
 a) A legkisebb létszámú osztályban a lányok száma hány százaléka a fiúk számának? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -182,7 +182,7 @@ Olvassuk le! Fiúk: 18, 24, 18, 12. Lányok: 14, 6, 17, 15.
 
 🎙️ Hangfájl: **10**
 
-Az ötödik 2023 májusából, 4 pontért. Egy 24 fős érettségiző csoport osztályzatai: 2 kettes, 9 hármas, 6 négyes és 7 ötös. Ábrázold kördiagramon az eloszlásukat! Állítsd meg a videót, és próbáld meg!
+Az ötödik 2023 májusából, 4 pontért. Egy 24 fős érettségiző csoport osztályzatai: 2 kettes, 9 hármas, 6 négyes és 7 ötös. Ábrázold kördiagramon az eloszlásukat! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2023. május · II. rész, 16. d), 4 pont): Egy 24 fős csoportban az alábbi osztályzatok születtek a matematika középszintű vizsgán.
 d) Ábrázolja kördiagramon az osztályzatok eloszlását ebben a csoportban! | [ábra: osztályzatok: 0 egyes, 2 kettes, 9 hármas, 6 négyes, 7 ötös] | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -214,7 +214,7 @@ Itt darabszámokat kaptunk, ezért nem kell százalék. Egy diákra 360 osztva 2
 
 🎙️ Hangfájl: **12**
 
-A hatodik 2022 októberéből, 5 pontért. Egy emelt szintű csoport dolgozatával legfeljebb 115 pontot lehetett szerezni. 60 százaléktól jeles, 47-től jó, 33-tól közepes, 25-től elégséges. Egészítsd ki a táblázatot, és készíts kördiagramot az osztályzatok eloszlásáról! Állítsd meg a videót, és próbáld meg!
+A hatodik 2022 októberéből, 5 pontért. Egy emelt szintű csoport dolgozatával legfeljebb 115 pontot lehetett szerezni. 60 százaléktól jeles, 47-től jó, 33-tól közepes, 25-től elégséges. Egészítsd ki a táblázatot, és készíts kördiagramot az osztályzatok eloszlásáról! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (2022. október · II. rész, 16. a), 5 pont): Egy emelt szintű matematikacsoport próbaérettségijén legfeljebb 115 pontot lehetett szerezni; 60%-tól jeles (5), 47%-tól jó (4), 33%-tól közepes (3) és 25%-tól elégséges (2) osztályzatot lehetett elérni.
 a) Egészítse ki a táblázatot a hiányzó osztályzatokkal, és készítsen kördiagramot az osztályzatok eloszlásáról! | [ábra: kilenc diák pontszáma, négy hiányzó osztályzat] | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -246,7 +246,7 @@ Számoljuk át a határokat pontokra! A 115-nek a 60 százaléka 69, a 47 száza
 
 🎙️ Hangfájl: **14**
 
-A hetedik 2025 májusából, 5 pontért. A táblázat azoknak a hegymászóknak a számát mutatja születési hely szerint, akik legalább kétszer feljutottak a Mount Everestre: Ázsia 125, Amerika 70, Európa 50, a többi kontinens 23. Ábrázold kördiagramon! Állítsd meg a videót, és próbáld meg!
+A hetedik 2025 májusából, 5 pontért. A táblázat azoknak a hegymászóknak a számát mutatja születési hely szerint, akik legalább kétszer feljutottak a Mount Everestre: Ázsia 125, Amerika 70, Európa 50, a többi kontinens 23. Ábrázold kördiagramon! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: Ázsia 125, Amerika 70, Európa 50, többi 23 hegymászó] | 7. feladat ★★ (2025. május · II. rész, 18. c), 5 pont): A táblázat azoknak a hegymászóknak a számát mutatja (születési hely alapján), akik 2024. szeptemberig legalább kétszer sikeresen feljutottak a csúcsra.
 c) Ábrázolja kördiagramon a táblázatban szereplő hegymászók számának kontinensek szerinti megoszlását! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -299,7 +299,7 @@ Először az összes: 125 meg 70 meg 50 meg 23, az 268.
 
 🎙️ Hangfájl: **17**
 
-A nyolcadik 2020 októberéből, 3 pontért. 50 ember vett egy-egy marék acélszöget, és megszámoltuk, hány darab lett. Az eloszlást a táblázat mutatja, osztályokba sorolva. Készíts oszlopdiagramot! Állítsd meg a videót, és próbáld meg!
+A nyolcadik 2020 októberéből, 3 pontért. 50 ember vett egy-egy marék acélszöget, és megszámoltuk, hány darab lett. Az eloszlást a táblázat mutatja, osztályokba sorolva. Készíts oszlopdiagramot! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★ (2020. október · II. rész, 18. c), 3 pont): Megkértünk 50 embert, hogy egy barkácsboltban vegyenek egy-egy marék (kb. 10 dkg) acélszöget ugyanabból a fajtából, majd megszámoltuk, hogy hány darab szöget vásároltak. A táblázat mutatja a darabszámok eloszlását.
 c) Készítsen oszlopdiagramot a táblázat alapján! | [ábra: osztályok 120–124-től 155–159-ig, gyakoriság: 1, 2, 6, 17, 10, 7, 5, 2] | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -331,7 +331,7 @@ Nyolc osztály van, tehát nyolc oszlop. A vízszintes tengelyre az osztályokat
 
 🎙️ Hangfájl: **19**
 
-A kilencedik gyakorló feladat. Azt kérdezték, mire használják a diákok leginkább a netet. A film cikke 126 fokos, a zenéé 90, a játékot 60, az egyebet 20 diák választotta. a) Hány diákot kérdeztek meg? b) Mekkora a játék cikkének a szöge? Állítsd meg a videót, és próbáld meg!
+A kilencedik gyakorló feladat. Azt kérdezték, mire használják a diákok leginkább a netet. A film cikke 126 fokos, a zenéé 90, a játékot 60, az egyebet 20 diák választotta. a) Hány diákot kérdeztek meg? b) Mekkora a játék cikkének a szöge? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: kördiagram: film 126°, zene 90°, játék és egyéb ismeretlen] | 9. feladat ★★★ (Gyakorló feladat): Egy iskolában megkérdezték, mire használják a diákok leginkább az internetet. A kördiagramon a „film” cikke 126°-os, a „zene” cikke 90°-os. A „játék” választ 60, az „egyéb” választ 20 diák adta. (Más válasz nem volt.)
 a) Hány diákot kérdeztek meg?
 b) Mekkora a „játék” cikkének középponti szöge? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -395,4 +395,4 @@ Foglaljuk össze! Oszlopdiagramnál külön pont jár a tengelyekért és az osz
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

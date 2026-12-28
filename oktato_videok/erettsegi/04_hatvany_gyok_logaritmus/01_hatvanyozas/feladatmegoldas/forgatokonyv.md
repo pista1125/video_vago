@@ -54,17 +54,23 @@ Szia! István vagyok. Az előző videóban megnézted a hatványozás azonosság
 
 🎙️ Hangfájl: **02**
 
-Mielőtt belevágunk: ezek a feladatok mindig ugyanabból a három lépésből állnak.
-<sub>🖥️ képernyőn: A recept: Minden feladat ugyanaz a három lépés.</sub>
+Mielőtt belevágunk: ezeket a feladatokat úgy oldjuk meg, mint egy egyenletet, mindig ugyanazzal a három lépéssel.
+<sub>🖥️ képernyőn: A recept: Úgy oldjuk meg, mint egy egyenletet: soronként.</sub>
 
 ▸ Először minden számot ugyanannak az alapnak a hatványaként írsz fel, többnyire a 2 hatványaként.
 <sub>🖥️ képernyőn: közös alap:   4 = 22,   8 = 23,   0,5 = 2−1</sub>
 
-▸ Aztán az azonosságokkal összevonod: szorzásnál összeadod a kitevőket, osztásnál kivonod, hatvány hatványánál szorzod.
+▸ Aztán az azonosságokkal mindkét oldalon egyetlen hatványt csinálsz: szorzásnál összeadod a kitevőket, osztásnál kivonod, hatvány hatványánál szorzod.
 <sub>🖥️ képernyőn: azonosságok:   · ⟶ +      : ⟶ −      hatvány hatványa ⟶ ·</sub>
 
-▸ Végül, ha egyetlen hatvány maradt, leolvasod a kitevőt.
-<sub>🖥️ képernyőn: leolvasás:   2n = 25   ⟶   n = 5</sub>
+▸ Végül ott áll például, hogy 2 az ötödiken egyenlő 2 az n-ediken.
+<sub>🖥️ képernyőn: a kitevők összehasonlítása: | 2⁵ = 2ⁿ</sub>
+
+▸ A hatványalapok megegyeznek, ezért a kitevőknek is meg kell egyezniük.
+<sub>🖥️ képernyőn: A hatványalapok megegyeznek, ezért a kitevők is megegyeznek:</sub>
+
+▸ Tehát 5 egyenlő n. Ezt az indoklást minden feladatnál mondd ki, és írd is le!
+<sub>🖥️ képernyőn: 5 = n</sub>
 
 ---
 
@@ -72,18 +78,24 @@ Mielőtt belevágunk: ezek a feladatok mindig ugyanabból a három lépésből �
 
 🎙️ Hangfájl: **03**
 
-Hányadik hatványra kell emelni a 2-t, hogy 512-t kapjunk? Állítsd meg, ha kell!
-<sub>🖥️ képernyőn: 1. feladat ★ (2021. május · I. rész, 2. feladat, 2 pont): Hányadik hatványra kell emelni a 2-t, hogy 512-t kapjunk? | [⏸ Állítsd meg a videót! – 3 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 3 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
+Hányadik hatványra kell emelni a 2-t, hogy 512-t kapjunk? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
+<sub>🖥️ képernyőn: 1. feladat ★ (2021. május · I. rész, 2. feladat, 2 pont): Hányadik hatványra kell emelni a 2-t, hogy 512-t kapjunk? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
+<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Itt a kitevő hiányzik. Duplázzunk: 2, 4, 8, 16, 32, 64, 128, 256, 512. Ez kilenc lépés.
-<sub>🖥️ képernyőn: [ábra: 2 a kérdőjeladikon egyenlő 512] | 2, 4, 8, 16, 32, 64, 128, 256, 512 | [ábra: új rész megjelenik]</sub>
+▸ Itt a kitevő hiányzik, legyen ez n. Az egyenlet: 2 az n-ediken egyenlő 512.
+<sub>🖥️ képernyőn: [ábra: 2 a kérdőjeladikon egyenlő 512] | 2ⁿ = 512   | 512 = 2⁹</sub>
 
-▸ A 2-t a kilencedik hatványra kell emelni. Ha a táblázatot fejből tudod, ez egy pillanat.
-<sub>🖥️ képernyőn: ✓ 29 = 512   ⟶   a 9. hatványra</sub>
+▸ Az 512-t is a 2 hatványaként írom fel. Duplázzunk: 2, 4, 8, 16, 32, 64, 128, 256, 512. Ez kilenc darab kettes szorzata, vagyis 2 a kilencediken.
+<sub>🖥️ képernyőn: 2ⁿ = 2⁹</sub>
 
-▸ Ez 2 pont, és a 2 a kilencediken válasz is elfogadható. Ilyenkor a kitevőt keressük: ez lesz majd a logaritmus!
-<sub>🖥️ képernyőn: Pontozás: 9: 2 pont (a 29 válasz is elfogadható)</sub>
+▸ A hatványalapok megegyeznek, ezért a kitevőknek is meg kell egyezniük.
+<sub>🖥️ képernyőn: A hatványalapok megegyeznek, ezért a kitevők is megegyeznek:</sub>
+
+▸ Tehát n egyenlő 9.
+<sub>🖥️ képernyőn: n = 9 | [ábra: új rész megjelenik]</sub>
+
+▸ A 2-t a kilencedik hatványra kell emelni. Ez 2 pont, és a 2 a kilencediken válasz is elfogadható. Ilyenkor a kitevőt keressük: ez lesz majd a logaritmus!
+<sub>🖥️ képernyőn: ✓ a 9. hatványra | Pontozás: 9: 2 pont (a 29 is jó)</sub>
 
 ---
 
@@ -91,16 +103,18 @@ Hányadik hatványra kell emelni a 2-t, hogy 512-t kapjunk? Állítsd meg, ha ke
 
 🎙️ Hangfájl: **04**
 
-A 2 hányadik hatványával egyenlő ez a kifejezés: 2 a hetediken, szorozva 2 a harmadikon a negyediken, osztva 2 az ötödikennel? Állítsd meg, ha kell!
-<sub>🖥️ képernyőn: 2. feladat ★ (2020. május · I. rész, 3. feladat, 2 pont): A 2 hányadik hatványával egyenlő az alábbi kifejezés?
-(27 · (23)4)/(25) | [⏸ Állítsd meg a videót! – 3 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 3 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
+A 2 hányadik hatványával egyenlő ez a kifejezés: 2 a hetediken, szorozva 2 a harmadikon a negyediken, osztva 2 az ötödikennel? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
+<sub>🖥️ képernyőn: 2. feladat ★ (2020. május · I. rész, 3. feladat, 2 pont): A 2 hányadik hatványával egyenlő az alábbi kifejezés?      (27 · (23)4)/(25) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
+<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Először a zárójel: 2 a harmadikon a negyediken az 2 a tizenkettediken. Aztán szorzás: 7 meg 12, az 19.
-<sub>🖥️ képernyőn: (23)4 = 212      27 · 212 = 219</sub>
+▸ Itt nincs ismeretlen, egy kifejezést alakítunk át lépésről lépésre. Először a zárójel: hatvány hatványánál a kitevőket összeszorzom. 3-szor 4, az 12: 2 a tizenkettediken.
+<sub>🖥️ képernyőn: (2⁷ · (2³)⁴)/(2⁵) = (2⁷ · 2¹²)/(2⁵)   | hatvány hatványa: 3 · 4 = 12</sub>
 
-▸ Végül osztás: 19 mínusz 5, az 14.
-<sub>🖥️ képernyőn: 219 : 25 = 214</sub>
+▸ Aztán a számláló: szorzásnál a kitevőket összeadom. 7 meg 12, az 19.
+<sub>🖥️ képernyőn: = (2¹⁹)/(2⁵)   | szorzás: 7 + 12 = 19</sub>
+
+▸ Végül az osztás: a kitevőket kivonom. 19 mínusz 5, az 14.
+<sub>🖥️ képernyőn: = 2¹⁴   | osztás: 19 − 5 = 14</sub>
 
 ▸ A kifejezés a 2 tizennegyedik hatványa. Ez is 2 pont.
 <sub>🖥️ képernyőn: ✓ a 2 14. hatványa | Pontozás: 14: 2 pont (a 214 válasz is elfogadható)</sub>
@@ -111,19 +125,27 @@ A 2 hányadik hatványával egyenlő ez a kifejezés: 2 a hetediken, szorozva 2 
 
 🎙️ Hangfájl: **05**
 
-Határozd meg n értékét, ha 2 a négyzeten, a negyediken, osztva 8-cal egyenlő 2 az n-edikennel! Állítsd meg, ha kell!
-<sub>🖥️ képernyőn: 3. feladat ★ (2026. május · I. rész, 7. feladat, 2 pont): Határozza meg az alábbi egyenletben az n értékét!
-((22)4)/(8) = 2n | [⏸ Állítsd meg a videót! – 3 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 3 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
+Határozd meg n értékét, ha 2 a négyzeten, a negyediken, osztva 8-cal egyenlő 2 az n-edikennel! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
+<sub>🖥️ képernyőn: 3. feladat ★ (2026. május · I. rész, 7. feladat, 2 pont): Határozza meg az alábbi egyenletben az n értékét!      ((22)4)/(8) = 2n | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
+<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ A számláló 2 a nyolcadikon. A 8-at is felírjuk a 2 hatványaként: 2 a harmadikon.
-<sub>🖥️ képernyőn: (22)4 = 28      8 = 23</sub>
+▸ Ez egy egyenlet. A bal oldalt számoljuk ki, a jobb oldalon marad a 2 az n-ediken. Az első lépés a közös alap: a 8 az 2 a harmadikon.
+<sub>🖥️ képernyőn: ((2²)⁴)/(8) = 2ⁿ   | 8 = 2³</sub>
 
-▸ Osztás: 8 mínusz 3, az 5. Tehát n egyenlő 5.
-<sub>🖥️ képernyőn: 28 : 23 = 25 | ✓ n = 5</sub>
+▸ A számlálóban hatvány hatványa van, a kitevőket összeszorzom: 2-szer 4, az 8.
+<sub>🖥️ képernyőn: ((2²)⁴)/(2³) = 2ⁿ   | hatvány hatványa: 2 · 4 = 8</sub>
 
-▸ Aki itt a 8-at nem írja át, az elakad. A közös alap az első lépés!
-<sub>🖥️ képernyőn: Pontozás: n = 5: 2 pont</sub>
+▸ Most a bal oldalon 2 a nyolcadikon van osztva 2 a harmadikonnal. Osztásnál a kitevőket kivonom: 8 mínusz 3, az 5.
+<sub>🖥️ képernyőn: (2⁸)/(2³) = 2ⁿ   | osztás: 8 − 3 = 5</sub>
+
+▸ A bal oldal 2 az ötödiken, a jobb oldal 2 az n-ediken.
+<sub>🖥️ képernyőn: 2⁵ = 2ⁿ</sub>
+
+▸ A hatványalapok megegyeznek, ezért a kitevőknek is meg kell egyezniük.
+<sub>🖥️ képernyőn: A hatványalapok megegyeznek, ezért a kitevők is megegyeznek:</sub>
+
+▸ Tehát n egyenlő 5. Ez 2 pont. Aki a 8-at nem írja át, az elakad: a közös alap az első lépés!
+<sub>🖥️ képernyőn: 5 = n | ✓ n = 5      (2 pont)</sub>
 
 ---
 
@@ -131,19 +153,27 @@ Határozd meg n értékét, ha 2 a négyzeten, a negyediken, osztva 8-cal egyenl
 
 🎙️ Hangfájl: **06**
 
-Oldd meg az egyenletet: 2-szer 2 a négyzeten a harmadikon, osztva 2 a negyedikennel, az 2 az x-ediken. Állítsd meg, ha kell!
-<sub>🖥️ képernyőn: 4. feladat ★ (2025. május · I. rész, 3. feladat, 2 pont): Oldja meg az alábbi egyenletet a valós számok halmazán!
-(2 · (22)3)/(24) = 2x | [⏸ Állítsd meg a videót! – 3 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 3 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
+Oldd meg az egyenletet: 2-szer 2 a négyzeten a harmadikon, osztva 2 a negyedikennel, az 2 az x-ediken. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
+<sub>🖥️ képernyőn: 4. feladat ★ (2025. május · I. rész, 3. feladat, 2 pont): Oldja meg az alábbi egyenletet a valós számok halmazán!      (2 · (22)3)/(24) = 2x | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
+<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Figyelj az első kettesre: az 2 az elsőn! A zárójel 2 a hatodikon, a számláló tehát 2 a hetediken.
-<sub>🖥️ képernyőn: 2 · (22)3 = 21 · 26 = 27</sub>
+▸ Megint a bal oldalt számoljuk ki. Figyelj az első kettesre: az 2 az elsőn! A zárójelnél a kitevőket szorzom: 2-szer 3, az 6.
+<sub>🖥️ képernyőn: (2 · (2²)³)/(2⁴) = 2ˣ   | 2 = 2¹,   (2²)³ = 2⁶</sub>
 
-▸ Osztva 2 a negyedikennel: 2 a harmadikon. x egyenlő 3.
-<sub>🖥️ képernyőn: 27 : 24 = 23 | ✓ x = 3</sub>
+▸ A számlálóban szorzás van, a kitevőket összeadom: 1 meg 6, az 7.
+<sub>🖥️ képernyőn: (2¹ · 2⁶)/(2⁴) = 2ˣ   | szorzás: 1 + 6 = 7</sub>
 
-▸ A tipikus hiba: az elöl álló 2-t elfelejtik, és 2 jön ki. A magányos 2 is egy kettes kitevővel, az 1-gyel!
-<sub>🖥️ képernyőn: Pontozás: x = 3: 2 pont      (a magányos 2 = 21!)</sub>
+▸ 2 a hetediken osztva 2 a negyedikennel. A kitevőket kivonom: 7 mínusz 4, az 3.
+<sub>🖥️ képernyőn: (2⁷)/(2⁴) = 2ˣ   | osztás: 7 − 4 = 3</sub>
+
+▸ A bal oldal 2 a harmadikon, a jobb oldal 2 az x-ediken.
+<sub>🖥️ képernyőn: 2³ = 2ˣ</sub>
+
+▸ A hatványalapok megegyeznek, ezért a kitevőknek is meg kell egyezniük.
+<sub>🖥️ képernyőn: A hatványalapok megegyeznek, ezért a kitevők is megegyeznek:</sub>
+
+▸ Tehát x egyenlő 3, ez 2 pont. A tipikus hiba: az elöl álló 2-t elfelejtik, és 2 jön ki. A magányos 2 is egy hatvány, a kitevője 1!
+<sub>🖥️ képernyőn: 3 = x | ✓ x = 3      (2 pont)</sub>
 
 ---
 
@@ -151,18 +181,24 @@ Oldd meg az egyenletet: 2-szer 2 a négyzeten a harmadikon, osztva 2 a negyedike
 
 🎙️ Hangfájl: **07**
 
-Add meg a értékét, ha tudjuk, hogy a az egykettediken egyenlő 4! Állítsd meg, ha kell!
-<sub>🖥️ képernyőn: 5. feladat ★ (2024. május · I. rész, 5. feladat, 2 pont): Adja meg a értékét, ha tudjuk, hogy a1/2 = 4. | [⏸ Állítsd meg a videót! – 3 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 3 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
+Add meg a értékét, ha tudjuk, hogy a az egykettediken egyenlő 4! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
+<sub>🖥️ képernyőn: 5. feladat ★ (2024. május · I. rész, 5. feladat, 2 pont): Adja meg a értékét, ha tudjuk, hogy a1/2 = 4. | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
+<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Most az alap hiányzik. Az egyketted kitevő négyzetgyököt jelent: gyök a egyenlő 4.
-<sub>🖥️ képernyőn: [ábra: kérdőjel az egykettediken egyenlő 4] | a1/2 = √a = 4</sub>
+▸ Most az alap hiányzik. Az egyketted kitevő négyzetgyököt jelent.
+<sub>🖥️ képernyőn: [ábra: kérdőjel az egykettediken egyenlő 4] | a^(1/2) = 4   | a^(1/2) = √a</sub>
 
-▸ Melyik szám gyöke 4? A 4 négyzete, vagyis 16.
-<sub>🖥️ képernyőn: a = 42 = 16 | [ábra: új rész megjelenik]</sub>
+▸ Tehát gyök a egyenlő 4. A gyököt úgy tüntetem el, hogy mindkét oldalt négyzetre emelem.
+<sub>🖥️ képernyőn: √a = 4   | négyzetre emelés</sub>
 
-▸ a egyenlő 16. Ellenőrzés: gyök 16 az 4. Ez is 2 pont.
-<sub>🖥️ képernyőn: ✓ a = 16 | Pontozás: a = 16: 2 pont</sub>
+▸ A bal oldalon a marad, a jobb oldalon 4 a négyzeten.
+<sub>🖥️ képernyőn: a = 4²</sub>
+
+▸ Vagyis a egyenlő 16.
+<sub>🖥️ képernyőn: a = 16 | [ábra: új rész megjelenik]</sub>
+
+▸ Négyzetre emelés után mindig ellenőrzünk: gyök 16 az 4, tehát jó. Ez is 2 pont.
+<sub>🖥️ képernyőn: ✓ a = 16,   mert √16 = 4 | Pontozás: a = 16: 2 pont</sub>
 
 ---
 
@@ -170,22 +206,28 @@ Add meg a értékét, ha tudjuk, hogy a az egykettediken egyenlő 4! Állítsd m
 
 🎙️ Hangfájl: **08**
 
-Egy mértani sorozat nyolcadik tagja 10 a huszadikon, kilencedik tagja 10 a huszonharmadikon. Add meg a hányadost és az első tagot! Állítsd meg, ha kell!
+Egy mértani sorozat nyolcadik tagja 10 a huszadikon, kilencedik tagja 10 a huszonharmadikon. Add meg a hányadost és az első tagot! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (2024. október · I. rész, 11. feladat, 3 pont): Egy mértani sorozat nyolcadik tagja 1020, kilencedik tagja 1023.
-Adja meg a sorozat hányadosát és az első tagját! | [⏸ Állítsd meg a videót! – 3 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 3 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
+Adja meg a sorozat hányadosát és az első tagját! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
+<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ A mértani sorozatban minden tag az előző q-szorosa. Tehát q a kilencedik tag osztva a nyolcadikkal: 10 a harmadikon, vagyis ezer.
-<sub>🖥️ képernyőn: q = (1023)/(1020) = 103 = 1000</sub>
+▸ A mértani sorozatban minden tag az előző q-szorosa. A kilencedik tag tehát a nyolcadik tag szorozva q-val. Mindkét oldalt elosztom 10 a huszadikonnal.
+<sub>🖥️ képernyőn: 10²³ = 10²⁰ · q   | : 10²⁰</sub>
 
-▸ A nyolcadik tagig hétszer szoroztunk q-val. Visszafelé hétszer osztunk: 10 a huszadikon osztva 10 a huszonegyediken. Ez 10 a mínusz elsőn, vagyis 0,1.
-<sub>🖥️ képernyőn: a1 = (a8)/(q7) = (1020)/((103)7) = (1020)/(1021) = 10−1 = 0,1</sub>
+▸ A kitevőket kivonom: 23 mínusz 20, az 3. q egyenlő 10 a harmadikon, vagyis ezer.
+<sub>🖥️ képernyőn: 10³ = q   | 10³ = 1000</sub>
 
-▸ A hányados ezer, az első tag 0,1. A mértani sorozatról a sorozatos videóban még sok szó lesz, itt csak a hatványozás kellett.
-<sub>🖥️ képernyőn: ✓ q = 1000      a1 = 0,1</sub>
+▸ Most az első tag. Az első tagtól a nyolcadikig hétszer szorzunk q-val, ezért a nyolcadik tag egyenlő a egyszer q a hetediken.
+<sub>🖥️ képernyőn: 10²⁰ = a1 · (10³)⁷   | a8 = a1 · q⁷</sub>
 
-▸ A hányados 1 pont, az első tag 2. A tipikus hiba: a 10 a huszonegyediken helyett 10 a tizediken jön ki, mert a hatvány hatványánál összeadják a kitevőket.
-<sub>🖥️ képernyőn: Pontozás: q = 1000: 1 pont + a1 = 0,1: 2 pont      (103)7 = 1021, nem 1010!</sub>
+▸ Hatvány hatványánál a kitevőket szorzom: 3-szor 7, az 21. Aztán mindkét oldalt elosztom 10 a huszonegyedikennel.
+<sub>🖥️ képernyőn: 10²⁰ = a1 · 10²¹   | : 10²¹</sub>
+
+▸ 20 mínusz 21, az mínusz 1. Az első tag 10 a mínusz elsőn, vagyis 0,1.
+<sub>🖥️ képernyőn: 10⁻¹ = a1   | 10⁻¹ = 0,1</sub>
+
+▸ A hányados ezer, ez 1 pont. Az első tag 0,1, ez 2 pont. A tipikus hiba: a hatvány hatványánál összeadják a kitevőket, és 10 a huszonegyediken helyett 10 a tizediken jön ki.
+<sub>🖥️ képernyőn: ✓ q = 1000  (1 pont)      a1 = 0,1  (2 pont)</sub>
 
 ---
 
@@ -193,19 +235,31 @@ Adja meg a sorozat hányadosát és az első tagját! | [⏸ Állítsd meg a vid
 
 🎙️ Hangfájl: **09**
 
-Ez egy gyakorló feladat, nem érettségi: a második részben viszont sokszor kell. Mennyi n, ha 0,125-ször 4 a harmadikon egyenlő 2 az n-ediken? És mennyi 27 a kétharmadikon? Állítsd meg, ha kell!
+Ez egy gyakorló feladat, nem érettségi: a második részben viszont sokszor kell. Mennyi n, ha 0,125-ször 4 a harmadikon egyenlő 2 az n-ediken? És mennyi 27 a kétharmadikon? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (gyakorló feladat): a)   0,125 · 43 = 2n.   Mennyi n?
-b)   Mennyi 272/3? | [⏸ Állítsd meg a videót! – 3 mp-es visszaszámláló]</sub>
-<sub>⏸ Itt 3 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
+b)   Mennyi 272/3? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
+<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben a 0,125 egy nyolcad, vagyis 2 a mínusz harmadikon. A 4 a harmadikon 2 a hatodikon. Mínusz 3 meg 6, az 3.
-<sub>🖥️ képernyőn: 0,125 · 43 = 2−3 · 26 = 23 | ✓ a)   n = 3</sub>
+▸ Az a) rész egyenlet, a bal oldalt számoljuk ki. A 0,125 egy nyolcad, vagyis 2 a mínusz harmadikon. A 4 az 2 a négyzeten, ezért 4 a harmadikon az 2 a hatodikon.
+<sub>🖥️ képernyőn: 0,125 · 4³ = 2ⁿ   | 0,125 = 2⁻³,   4³ = 2⁶</sub>
 
-▸ A b) részben előbb gyököt vonunk: köbgyök 27 az 3. Aztán négyzetre emelünk: 9.
-<sub>🖥️ képernyőn: 272/3 = (3√27)2 = 32 = 9 | ✓ b)   9</sub>
+▸ Szorzásnál a kitevőket összeadom: mínusz 3 meg 6, az 3.
+<sub>🖥️ képernyőn: 2⁻³ · 2⁶ = 2ⁿ   | szorzás: −3 + 6 = 3</sub>
 
-▸ Ugyanaz a három lépés: közös alap, azonosságok, leolvasás. A tört kitevőnél pedig előbb gyök, aztán hatvány.
-<sub>🖥️ képernyőn: Tört kitevő: előbb gyök, aztán hatvány. Tizedes tört: írd át 2 hatványára!</sub>
+▸ A bal oldal 2 a harmadikon, a jobb oldal 2 az n-ediken.
+<sub>🖥️ képernyőn: 2³ = 2ⁿ</sub>
+
+▸ A hatványalapok megegyeznek, ezért a kitevőknek is meg kell egyezniük. Tehát n egyenlő 3.
+<sub>🖥️ képernyőn: A hatványalapok megegyeznek, ezért a kitevők is megegyeznek: | 3 = n</sub>
+
+▸ A b) részben nincs ismeretlen, csak kiszámoljuk. A tört kitevőnél a nevező a gyök, a számláló a hatvány: köbgyök 27, a négyzeten.
+<sub>🖥️ képernyőn: 27^(2/3) = (³√27)²   | ³√27 = 3</sub>
+
+▸ Köbgyök 27 az 3, a négyzete 9.
+<sub>🖥️ képernyőn: = 3² = 9</sub>
+
+▸ Tehát n egyenlő 3, a b) válasza pedig 9. Tört kitevőnél előbb gyök, aztán hatvány!
+<sub>🖥️ képernyőn: ✓ a)   n = 3          b)   9</sub>
 
 ---
 
@@ -219,8 +273,11 @@ Nézzük, mit tanultunk! Először mindent írj át közös alapra, a 8-at, a 0,
 ▸ Hatvány hatványánál szorozz, ne adj össze!
 <sub>🖥️ képernyőn: (23)4 = 212,   nem 27</sub>
 
+▸ Az egyenletet soronként vezesd le, és a végén írd oda az indoklást: a hatványalapok megegyeznek, ezért a kitevők is megegyeznek.
+<sub>🖥️ képernyőn: indoklás: a hatványalapok megegyeznek, ezért a kitevők is</sub>
+
 ▸ Ha egyetlen számot kérdeznek, egy szám legyen a válasz: a kitevő. Bár itt a 2 a tizennegyediken is elfogadható volt.
-<sub>🖥️ képernyőn: „hányadik hatvány?” ⟶ a válasz a kitevő</sub>
+<sub>🖥️ képernyőn: „hányadik hatvány?”   –   a válasz a kitevő</sub>
 
 ---
 
@@ -231,12 +288,12 @@ Nézzük, mit tanultunk! Először mindent írj át közös alapra, a 8-at, a 0,
 Ügyes voltál, hat érettségi feladat, 13 pont! Jöjjön a házi kihívás: mennyi x értéke, ha 2 az x mínusz egyediken egyenlő 16?
 <sub>🖥️ képernyőn: Feladat ★ (2021. október · I. rész, 8. feladat, 2 pont): Adja meg x értékét, ha 2x − 1 = 16.</sub>
 
-▸ Segítség: írd fel a 16-ot is a 2 hatványaként, aztán a két kitevő egyenlő!
-<sub>🖥️ képernyőn: 16 = 2?   ⟶   x − 1 = ?</sub>
+▸ Segítség: írd fel a 16-ot is a 2 hatványaként! Ha a hatványalapok megegyeznek, akkor a kitevők is. Vezesd le szépen, soronként!
+<sub>🖥️ képernyőn: Írd fel a 16-ot is a 2 hatványaként, és vezesd le soronként!</sub>
 
 ▸ Ezzel a hatványozás a zsebedben van. A következő videóban a gyökökkel folytatjuk. Ügyes voltál, szia!
 <sub>🖥️ képernyőn: Megvan a hatványozás! 💪</sub>
 
 ---
 
-*Becsült hossz: kb. 5 perc.*
+*Becsült hossz: kb. 8 perc.*

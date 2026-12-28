@@ -201,7 +201,7 @@ Most szöget keresünk. Az egyik oldal 7 centi, a szemközti szög 40 fok, a má
 
 🎙️ Hangfájl: **09**
 
-Most te jössz! Az a) részben egy háromszög két oldala 6 és 9 centi, a közbezárt szög 150 fok. Mennyi a területe? A b) részben az egyik oldal 20 centi, a szemközti szög 80 fok. Mekkora a 35 fokos szöggel szemközti oldal? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az a) részben egy háromszög két oldala 6 és 9 centi, a közbezárt szög 150 fok. Mennyi a területe? A b) részben az egyik oldal 20 centi, a szemközti szög 80 fok. Mekkora a 35 fokos szöggel szemközti oldal? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: a)  Két oldal 6 cm és 9 cm, a közbezárt szög 150°.   T = ?
 b)  A 20 cm-es oldallal szemközti szög 80°.   Mekkora a 35°-os szöggel szemközti oldal? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -323,7 +323,7 @@ Négyszögre nincs tétel, de egy átlóval két háromszöget kapsz! Az AB olda
 
 🎙️ Hangfájl: **15**
 
-Most te jössz! Az a) részben két hajó indul egy kikötőből, az útjuk 40 fokos szöget zár be. Az egyik 12, a másik 9 kilométert tesz meg. Milyen messze vannak egymástól? A b) részben egy háromszög oldalai 5, 6 és 7 centi. Mekkora a legkisebb szöge? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az a) részben két hajó indul egy kikötőből, az útjuk 40 fokos szöget zár be. Az egyik 12, a másik 9 kilométert tesz meg. Milyen messze vannak egymástól? A b) részben egy háromszög oldalai 5, 6 és 7 centi. Mekkora a legkisebb szöge? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  Két hajó egy kikötőből indul, az útjuk 40°-os szöget zár be. Az egyik 12 km-t, a másik 9 km-t tett meg. Milyen messze vannak egymástól?
 b)  Egy háromszög oldalai 5, 6 és 7 cm. Mekkora a legkisebb szöge? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

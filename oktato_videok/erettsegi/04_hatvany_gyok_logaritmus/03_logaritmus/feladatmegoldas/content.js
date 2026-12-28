@@ -1,7 +1,7 @@
 // Érettségi · 4. Hatvány, gyök, logaritmus · 4.3 A logaritmus · FELADATMEGOLDÁS: képletes feladatok (középszint)
 // Hivatalos (OH) érettségi feladatok, a pontozás a javítási-értékelési útmutatókból (4 feladat, 28 pont + házi kihívás).
 // Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 14.
-const { sor, jegyzet, eredmeny, valasz, feladat, pontok, tort, SZUNET } = require('../../../../engine/elemek');
+const { sor, jegyzet, eredmeny, valasz, feladat, pontok, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 // ---- Alap–kitevő–eredmény ábra (ideiglenes, saját; a 4.1-es közös ábrával később egységesítendő) ----
@@ -59,21 +59,21 @@ module.exports = {
     { kamera: true, kicker: 'Érettségi · 4. Hatvány, gyök, logaritmus · 4.3', title: 'Logaritmus – képletes feladatok', steps: [] },
     // 2–3
     ...ket({ kicker: '1. feladat', title: 'Hány éves a kutya?', steps: [
-      { say: 'Amerikai kutatók labradorok vizsgálatával képletet adtak arra, hány éves egy kutya emberévekben. Ha a kutya valódi életkora K év, akkor emberévekben E egyenlő 37-szer lg K, plusz 31. Egy kutya emberévekben 70 éves. Hány év, hány hónap a valódi életkora, egész hónapra kerekítve? Állítsd meg a videót, és próbáld meg!', pause: 5,
-        show: [telj(feladat(1, 1, '2021. május · II. rész, 15. a)', 6, 'A kutya valódi életkorát években mérve jelölje <b>K</b>, ekkor az emberévekben kifejezett életkort (E) az alábbi képlettel kapjuk: <b>E = 37 · lg K + 31</b> (ahol K > 0,25).\nEgy kutya emberévekbe átszámított életkora <b>E = 70</b> év. Hány év, hány hónap ennek a kutyának a valódi életkora? Válaszát <b>egész hónapra kerekítve</b> adja meg!')), telj(SZUNET().show)] },
-      { say: 'Behelyettesítünk: 70 egyenlő 37-szer lg K, plusz 31.', show: sor('indigo', '1', '70 = 37 · lg K + 31') },
-      { say: 'Rendezzük! Kivonunk 31-et, osztunk 37-tel: lg K egyenlő 39 per 37.', show: sor('indigo', '2', `lg K = ${tort('39', '37')}`) },
+      { say: 'Amerikai kutatók labradorok vizsgálatával képletet adtak arra, hány éves egy kutya emberévekben. Ha a kutya valódi életkora K év, akkor emberévekben E egyenlő 37-szer lg K, plusz 31. Egy kutya emberévekben 70 éves. Hány év, hány hónap a valódi életkora, egész hónapra kerekítve? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
+        show: [telj(feladat(1, 1, '2021. május · II. rész, 15. a)', 6, 'A kutya valódi életkorát években mérve jelölje <b>K</b>, ekkor az emberévekben kifejezett életkort (E) az alábbi képlettel kapjuk: <b>E = 37 · lg K + 31</b> (ahol K > 0,25).\nEgy kutya emberévekbe átszámított életkora <b>E = 70</b> év. Hány év, hány hónap ennek a kutyának a valódi életkora? Válaszát <b>egész hónapra kerekítve</b> adja meg!')), telj({ ...SZUNET().show, eltunik: true })] },
+      { say: 'Behelyettesítünk: 70 egyenlő 37-szer lg K, plusz 31. Kivonunk mindkét oldalból 31-et.', show: lev('70', '37 · lg K + 31', '− 31') },
+      { say: '39 egyenlő 37-szer lg K. Elosztjuk mindkét oldalt 37-tel: lg K egyenlő 39 per 37.', show: [lev('39', '37 · lg K', ': 37'), lev(tort('39', '37'), 'lg K', 'a logaritmus definíciója')] },
       { say: 'Itt most nem a kitevőben van az ismeretlen, hanem a logaritmus mögött. A definíció szerint: 10 a 39 per 37-ediken egyenlő K. Ez kb. 11,325.',
-        show: [KEP('k', aker('10', '39/37', 'K', 'eredmeny', { m: 90 }), '10 a 39 per 37-ediken egyenlő kérdőjel'), sor('indigo', '3', `K = 10<sup>39/37</sup> ≈ 11,325 év`)] },
-      { say: 'A 11 egész év. A maradék 0,325 év hány hónap? Egy év 12 hónap: 0,325-ször 12, az 3,9 hónap, kerekítve 4.', show: sor('indigo', '4', '0,325 év = 0,325 · 12 ≈ 3,9 hónap ≈ 4 hónap') },
+        show: [lev('10<sup>39/37</sup>', 'K'), lev('11,325', 'K', 'év', { jel: '≈' })] },
+      { say: 'A 11 egész év. A maradék 0,325 év hány hónap? Egy év 12 hónap: 0,325-ször 12, az 3,9 hónap, kerekítve 4.', show: sor('indigo', '📅', '0,325 év = 0,325 · 12 ≈ 3,9 hónap ≈ 4 hónap') },
       { say: 'A kutya tehát 11 éves és 4 hónapos.', show: valasz('<b>11 év 4 hónap</b>') },
       { say: 'A tipikus hiba: a 11,3 évből 11 év 3 hónapot csinálni. A tizedesjegy nem hónap! Mindig szorozz 12-vel.', show: HIBA('11,3 év ≠ 11 év 3 hónap   –   a tizedes részt szorozd 12-vel!') },
       { say: 'A pontozás: behelyettesítés 1, lg K 1, K értéke 2, a hónapok 1, és a kerekített válasz 1 pont.', show: pontok('behelyettesítés 1 + lg K = 39/37: 1 + K ≈ 11,325: 2 + 3,9 hónap: 1 + 11 év 4 hónap: 1') },
     ] }),
     // 4
     { kicker: '2. feladat', title: 'Légnyomás a Mount Everesten', steps: [
-      { say: 'A tengerszint felett h kilométer magasságban a légnyomás jól közelíthető a következő képlettel: p(h) egyenlő p(0)-szor 10 a mínusz 0,054 h-adikon. A tengerszinten a légnyomás 101 325 pascal. Az a) kérdés: mekkora a légnyomás a 8848 méter magas Mount Everest csúcsán? A b) kérdés: hány méter magasan lesz a légnyomás 60 ezer pascal, 100 méterre kerekítve? Állítsd meg a videót, és próbáld meg!', pause: 5,
-        show: [telj(feladat(2, 2, '2025. május · II. rész, 18. a), b)', 8, 'A tengerszint felett h kilométer magasságban mérhető p(h) légnyomás jól közelíthető a következő képlettel: <b>p(h) = p(0) · 10<sup>−0,054h</sup></b>. A képletben p(0) jelöli a tengerszinten mérhető légnyomást, ami <b>101 325 Pa</b>.\na) A Mount Everest <b>8848 méter</b> magas. Számítsa ki a megadott képlettel, hogy mekkora a Mount Everest csúcsán mérhető légnyomás!\nb) A képlet alapján hány méter magasságban lesz a légnyomás <b>60 000 Pa</b>? Válaszát <b>100 méterre kerekítve</b> adja meg!')), telj(SZUNET().show)] },
+      { say: 'A tengerszint felett h kilométer magasságban a légnyomás jól közelíthető a következő képlettel: p(h) egyenlő p(0)-szor 10 a mínusz 0,054 h-adikon. A tengerszinten a légnyomás 101 325 pascal. Az a) kérdés: mekkora a légnyomás a 8848 méter magas Mount Everest csúcsán? A b) kérdés: hány méter magasan lesz a légnyomás 60 ezer pascal, 100 méterre kerekítve? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
+        show: [telj(feladat(2, 2, '2025. május · II. rész, 18. a), b)', 8, 'A tengerszint felett h kilométer magasságban mérhető p(h) légnyomás jól közelíthető a következő képlettel: <b>p(h) = p(0) · 10<sup>−0,054h</sup></b>. A képletben p(0) jelöli a tengerszinten mérhető légnyomást, ami <b>101 325 Pa</b>.\na) A Mount Everest <b>8848 méter</b> magas. Számítsa ki a megadott képlettel, hogy mekkora a Mount Everest csúcsán mérhető légnyomás!\nb) A képlet alapján hány méter magasságban lesz a légnyomás <b>60 000 Pa</b>? Válaszát <b>100 méterre kerekítve</b> adja meg!')), telj({ ...SZUNET().show, eltunik: true })] },
     ] },
     // 5
     { kicker: '2. feladat', title: '2. a): a csúcson', steps: [
@@ -85,18 +85,18 @@ module.exports = {
     ] },
     // 6
     { kicker: '2. feladat', title: '2. b): hol lesz 60 000 Pa?', steps: [
-      { say: 'Most a légnyomás adott, 60 ezer, és a magasságot keressük. A h a kitevőben van!', show: [KEP('e', aker('10', '−0,054h', '0,592', 'kitevo', { m: 84 }), '10 a kérdőjeladikon egyenlő 0,592'), sor('indigo', '1', '60 000 = 101 325 · 10<sup>−0,054h</sup>')] },
-      { say: 'Osztunk 101 325-tel: 10 a mínusz 0,054 h-adikon kb. 0,592.', show: sor('indigo', '2', `10<sup>−0,054h</sup> = ${tort('60 000', '101 325')} ≈ 0,592`) },
-      { say: 'Itt az alap 10, ezért elég a definíció: a kitevő egyenlő lg 0,592-vel, ami kb. mínusz 0,2277.', show: sor('purple', '3', '−0,054h = lg 0,592 ≈ −0,2277') },
-      { say: 'Osztunk mínusz 0,054-gyel. A két mínusz kiejti egymást: h kb. 4,22 kilométer.', show: sor('purple', '4', `h = ${tort('−0,2277', '−0,054')} ≈ 4,22 km`) },
+      { say: 'Most a légnyomás adott, 60 ezer, és a magasságot keressük. A h a kitevőben van! Először elosztjuk mindkét oldalt 101 325-tel.', show: lev('60 000', '101 325 · 10<sup>−0,054h</sup>', ': 101 325') },
+      { say: 'A bal oldalon kb. 0,592 lesz, a jobb oldalon 10 a mínusz 0,054 h-adikon.', show: lev('0,592', '10<sup>−0,054h</sup>', 'mindkét oldal lg-ja', { jel: '≈' }) },
+      { say: 'Vesszük mindkét oldal lg-ját. A jobb oldalon az alap 10, ezért ott pont a kitevő marad. A bal oldalon lg 0,592 kb. mínusz 0,2277.', show: [lev('lg 0,592', '−0,054h', 'lg 0,592 ≈ −0,2277', { jel: '≈' }), lev('−0,2277', '−0,054h', ': (−0,054)', { jel: '≈' })] },
+      { say: 'Osztunk mínusz 0,054-gyel. A két mínusz kiejti egymást: h kb. 4,22 kilométer.', show: lev('4,22', 'h', 'km', { jel: '≈' }) },
       { say: 'Ez kb. 4220 méter, 100 méterre kerekítve 4200 méter.', show: valasz('kb. <b>4200 m</b> magasan') },
       { say: 'Figyelj a mínuszjelre! Ha elveszíted, negatív magasság jön ki, a tenger alatt. Ez rögtön jelzi, hogy valami elcsúszott.', show: HIBA('elveszett mínuszjel   ⟶   h ≈ −4,2 km, a tenger alatt?') },
       { say: 'A b) 5 pont, és az utolsó csak a jó kerekítésért jár.', show: pontok('egyenlet 1 + 10<sup>−0,054h</sup> ≈ 0,592: 1 + lg: 1 + h ≈ 4,22 km: 1 + 4200 m: 1') },
     ] },
     // 7
     { kicker: '3. feladat', title: 'A Föld népessége', steps: [
-      { say: 'Az ENSZ szerint a Föld népessége 2022 végén 8 milliárd fő volt, és a növekedés évente kb. 1 százalék. Az a) kérdés: hány fő élne 2100 végén, ha addig mindig évi 1 százalék lenne a növekedés? A b) kérdés: melyik évben érné el a népesség a 12 milliárdot? Állítsd meg a videót, és próbáld meg!', pause: 5,
-        show: [telj(feladat(3, 2, '2023. május · II. rész, 15. a), b)', 8, 'Az ENSZ felmérése szerint a Föld népessége <b>8 milliárd fő</b> volt <b>2022 végén</b>. A Földön a népességnövekedés mértéke jelenleg körülbelül <b>évi 1%</b>.\na) Hány fő élne <b>2100 végén</b> a Földön, ha addig folyamatosan évi 1% lenne a népességnövekedés?\nb) <b>Melyik évben</b> érné el a <b>12 milliárd</b> főt a Föld népessége évi 1%-os növekedés mellett?')), telj(SZUNET().show)] },
+      { say: 'Az ENSZ szerint a Föld népessége 2022 végén 8 milliárd fő volt, és a növekedés évente kb. 1 százalék. Az a) kérdés: hány fő élne 2100 végén, ha addig mindig évi 1 százalék lenne a növekedés? A b) kérdés: melyik évben érné el a népesség a 12 milliárdot? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
+        show: [telj(feladat(3, 2, '2023. május · II. rész, 15. a), b)', 8, 'Az ENSZ felmérése szerint a Föld népessége <b>8 milliárd fő</b> volt <b>2022 végén</b>. A Földön a népességnövekedés mértéke jelenleg körülbelül <b>évi 1%</b>.\na) Hány fő élne <b>2100 végén</b> a Földön, ha addig folyamatosan évi 1% lenne a népességnövekedés?\nb) <b>Melyik évben</b> érné el a <b>12 milliárd</b> főt a Föld népessége évi 1%-os növekedés mellett?')), telj({ ...SZUNET().show, eltunik: true })] },
     ] },
     // 8
     { kicker: '3. feladat', title: '3. a): 2100 végén', steps: [
@@ -109,18 +109,18 @@ module.exports = {
     ] },
     // 9
     { kicker: '3. feladat', title: '3. b): mikor lesz 12 milliárd?', steps: [
-      { say: 'Jelölje n a 2022 után eltelt évek számát. A feltétel: 8-szor 1,01 az n-ediken egyenlő 12.', show: [KEP('n', aker('1,01', 'n', '1,5', 'kitevo', { m: 90 }), '1,01 a kérdőjeladikon egyenlő 1,5'), sor('indigo', '1', '8 · 1,01<sup>n</sup> = 12')] },
-      { say: 'Osztunk 8-cal: 1,01 az n-ediken egyenlő 1,5.', show: sor('indigo', '2', '1,01<sup>n</sup> = 1,5') },
-      { say: 'Mindkét oldal lg-ja, a kitevő lejön szorzónak, és osztunk: n egyenlő lg 1,5 per lg 1,01, kb. 40,75.', show: sor('purple', '3', `n · lg 1,01 = lg 1,5   ⟶   n = ${tort('lg 1,5', 'lg 1,01')} ≈ 40,75`) },
-      { say: 'Most jön a kérdés: melyik évben? 40 év után még nincs meg a 12 milliárd, a 41. évben lesz meg. 2022 meg 41, az 2063.', show: sor('green', '4', '40 év után még nem, a 41. évben igen:   2022 + 41 = 2063') },
+      { say: 'Jelölje n a 2022 után eltelt évek számát. A feltétel: 8-szor 1,01 az n-ediken egyenlő 12. Osztunk 8-cal.', show: lev('8 · 1,01<sup>n</sup>', '12', ': 8') },
+      { say: '1,01 az n-ediken egyenlő 1,5. Az ismeretlen a kitevőben van, ezért vesszük mindkét oldal lg-ját.', show: [lev('1,01<sup>n</sup>', '1,5', 'mindkét oldal lg-ja'), lev('lg 1,01<sup>n</sup>', 'lg 1,5', 'hatvány logaritmusa')] },
+      { say: 'A kitevő lejön szorzónak: n-szer lg 1,01 egyenlő lg 1,5. Osztunk lg 1,01-gyel: n kb. 40,75.', show: [lev('n · lg 1,01', 'lg 1,5', ': lg 1,01'), lev('n', `${tort('lg 1,5', 'lg 1,01')} ≈ 40,75`)] },
+      { say: 'Most jön a kérdés: melyik évben? 40 év után még nincs meg a 12 milliárd, a 41. évben lesz meg. 2022 meg 41, az 2063.', show: sor('green', '📅', '40 év után még nem, a 41. évben igen:   2022 + 41 = 2063') },
       { say: 'Tehát 2063-ban érné el a népesség a 12 milliárdot.', show: valasz('<b>2063-ban</b>') },
       { say: 'A tipikus hiba: 2022 meg 40, az 2062. Ilyenkor még csak kb. 11,9 milliárd ember él a Földön, ezért felfelé kell kerekíteni!', show: HIBA('2062?   40,75 évet felfelé kell kerekíteni   ⟶   2063') },
       { say: 'A b) 5 pont: az egyenlet, az átalakítás, az n két pontot ér, és a végén az évszám.', show: pontok('egyenlet 1 + 1,01<sup>n</sup> = 1,5: 1 + n ≈ 40,75: 2 + 2063: 1') },
     ] },
     // 10
     { kicker: '4. feladat', title: 'Baktériumok', steps: [
-      { say: 'Egy kutató szerint a baktériumok száma az első néhány órában b(p) egyenlő 6-szor 1,015 a p-ediken. A p a mérés kezdete óta eltelt idő percben, a b(p) pedig a baktériumok száma ezer darabban. A b) kérdés: mennyi lesz a baktériumok száma 60 perc után? A c) kérdés: hányadik órában éri el a számuk a 600 ezret? Állítsd meg a videót, és próbáld meg!', pause: 5,
-        show: [telj(feladat(4, 2, '2024. október · II. rész, 13. b), c)', 6, 'A vizsgált baktériumok számát az első néhány órában a <b>b(p) = 6 · 1,015<sup>p</sup></b> képlettel jól lehet közelíteni. A képletben p jelöli a mérés kezdetétől eltelt időt <b>percben</b>, b(p) pedig p perc elteltével a baktériumok számát <b>ezer darabban</b> megadva.\nb) Mennyi lesz a baktériumok száma a mérés kezdetétől számított <b>60 perc</b> elteltével a képlet alapján?\nc) A mérés kezdetétől számítva <b>hányadik órában</b> éri el a baktériumok száma a <b>600 ezret</b> a képlet alapján?')), telj(SZUNET().show)] },
+      { say: 'Egy kutató szerint a baktériumok száma az első néhány órában b(p) egyenlő 6-szor 1,015 a p-ediken. A p a mérés kezdete óta eltelt idő percben, a b(p) pedig a baktériumok száma ezer darabban. A b) kérdés: mennyi lesz a baktériumok száma 60 perc után? A c) kérdés: hányadik órában éri el a számuk a 600 ezret? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
+        show: [telj(feladat(4, 2, '2024. október · II. rész, 13. b), c)', 6, 'A vizsgált baktériumok számát az első néhány órában a <b>b(p) = 6 · 1,015<sup>p</sup></b> képlettel jól lehet közelíteni. A képletben p jelöli a mérés kezdetétől eltelt időt <b>percben</b>, b(p) pedig p perc elteltével a baktériumok számát <b>ezer darabban</b> megadva.\nb) Mennyi lesz a baktériumok száma a mérés kezdetétől számított <b>60 perc</b> elteltével a képlet alapján?\nc) A mérés kezdetétől számítva <b>hányadik órában</b> éri el a baktériumok száma a <b>600 ezret</b> a képlet alapján?')), telj({ ...SZUNET().show, eltunik: true })] },
     ] },
     // 11
     { kicker: '4. feladat', title: '4. b): 60 perc után', steps: [
@@ -131,10 +131,10 @@ module.exports = {
     ] },
     // 12
     { kicker: '4. feladat', title: '4. c): hányadik órában?', steps: [
-      { say: 'A 600 ezer az ezer darabban 600. Tehát 6-szor 1,015 a p-ediken egyenlő 600.', show: [KEP('b', aker('1,015', 'p', '100', 'kitevo', { m: 90 }), '1,015 a kérdőjeladikon egyenlő 100'), sor('indigo', '1', '6 · 1,015<sup>p</sup> = 600')] },
-      { say: 'Osztunk 6-tal: 1,015 a p-ediken egyenlő 100.', show: sor('indigo', '2', '1,015<sup>p</sup> = 100') },
-      { say: 'Mindkét oldal lg-ja: p egyenlő lg 100 per lg 1,015, kb. 309 perc.', show: sor('purple', '3', `p = ${tort('lg 100', 'lg 1,015')} ≈ 309,3 perc`) },
-      { say: 'De a kérdés az, hogy hányadik órában! 309 perc osztva 60-nal, kb. 5,16 óra. 5 óra már eltelt, tehát a hatodik óra folyik.', show: sor('green', '4', '309,3 : 60 ≈ 5,16 óra   ⟶   5 óra már eltelt') },
+      { say: 'A 600 ezer az ezer darabban 600. Tehát 6-szor 1,015 a p-ediken egyenlő 600. Osztunk 6-tal.', show: lev('6 · 1,015<sup>p</sup>', '600', ': 6') },
+      { say: '1,015 a p-ediken egyenlő 100. A p a kitevőben van, ezért vesszük mindkét oldal lg-ját.', show: [lev('1,015<sup>p</sup>', '100', 'mindkét oldal lg-ja'), lev('lg 1,015<sup>p</sup>', 'lg 100', 'hatvány logaritmusa')] },
+      { say: 'A kitevő lejön szorzónak, lg 100 pedig 2. Osztunk lg 1,015-tel: p kb. 309 perc.', show: [lev('p · lg 1,015', '2', ': lg 1,015'), lev('p', `${tort('2', 'lg 1,015')} ≈ 309,3`, 'perc')] },
+      { say: 'De a kérdés az, hogy hányadik órában! 309 perc osztva 60-nal, kb. 5,16 óra. 5 óra már eltelt, tehát a hatodik óra folyik.', show: sor('green', '🕔', '309,3 : 60 ≈ 5,16 óra:   5 óra már eltelt') },
       { say: 'A hatodik órában éri el a baktériumok száma a 600 ezret.', show: valasz('a <b>6. órában</b>') },
       { say: 'A tipikus hiba az 5. óra. Gondolj a születésnapra: aki 5,16 éves, az már a hatodik évében jár. Az első óra 0-tól 1-ig tart, a hatodik 5-től 6-ig.', show: HIBA('„az 5. órában”?   Az 5,16 óra már a <b>6.</b> órába esik (5 és 6 óra között).') },
       { say: 'A c) 4 pont.', show: pontok('egyenlet 1 + 1,015<sup>p</sup> = 100: 1 + p ≈ 309 perc: 1 + a 6. órában: 1') },

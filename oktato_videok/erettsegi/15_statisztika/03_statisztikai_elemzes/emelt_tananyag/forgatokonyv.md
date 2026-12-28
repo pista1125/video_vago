@@ -368,7 +368,7 @@ Négy állítás, döntsd el mindegyiket! Az első: a nagyobb minta mindig repre
 
 🎙️ Hangfájl: **17**
 
-Most te jössz! Egy üzemben a csavarok hossza haranggörbét követ: az átlag 60 milliméter, a szórás 0,2. Jó a csavar, ha 59,6 és 60,4 közé esik. a) 10 ezer csavarból várhatóan hány lesz selejt? b) A csavarok hány százaléka hosszabb 60,2-nél? c) A három műszak 500, 300 és 200 csavart gyártott, ezekből 50-et ellenőriznek rétegzett mintával. Hányat vegyenek műszakonként? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Egy üzemben a csavarok hossza haranggörbét követ: az átlag 60 milliméter, a szórás 0,2. Jó a csavar, ha 59,6 és 60,4 közé esik. a) 10 ezer csavarból várhatóan hány lesz selejt? b) A csavarok hány százaléka hosszabb 60,2-nél? c) A három műszak 500, 300 és 200 csavart gyártott, ezekből 50-et ellenőriznek rétegzett mintával. Hányat vegyenek műszakonként? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Egy üzemben a csavarok hossza haranggörbével (normális eloszlással) közelíthető: az átlag 60 mm, a szórás 0,2 mm. Jó a csavar, ha a hossza 59,6 mm és 60,4 mm közé esik.
 a)  10 000 csavarból várhatóan hány a selejt?
 b)  A csavarok hány százaléka hosszabb 60,2 mm-nél?

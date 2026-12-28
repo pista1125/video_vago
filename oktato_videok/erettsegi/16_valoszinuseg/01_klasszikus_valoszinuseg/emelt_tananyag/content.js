@@ -165,7 +165,7 @@ module.exports = {
     ] },
     // 18
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! 3 lány és 5 fiú, köztük Anna és Bence, véletlenszerűen leül egy nyolcszékes sorba. a) Mekkora eséllyel ül mindkét szélen lány? b) A nyolcból kisorsolnak négyet. Mekkora eséllyel lesz köztük pontosan egy lány? c) Mekkora eséllyel ül Anna balrább, mint Bence? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! 3 lány és 5 fiú, köztük Anna és Bence, véletlenszerűen leül egy nyolcszékes sorba. a) Mekkora eséllyel ül mindkét szélen lány? b) A nyolcból kisorsolnak négyet. Mekkora eséllyel lesz köztük pontosan egy lány? c) Mekkora eséllyel ül Anna balrább, mint Bence? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: '3 lány és 5 fiú (köztük Anna és Bence) véletlenszerűen leül egy nyolcszékes sorba.\na)  Mekkora valószínűséggel ül mindkét szélen lány?\nb)  A nyolc emberből kisorsolnak négyet. Mekkora valószínűséggel lesz köztük pontosan egy lány?\nc)  Mekkora valószínűséggel ül Anna balrább, mint Bence?' }), telj(SZUNET().show)], pause: 5 },
     ] },
     // 19

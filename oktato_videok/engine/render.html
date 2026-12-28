@@ -218,6 +218,19 @@
   .kj .callout { padding: 22px 32px; } .kj .callout .cb { font-size: 48px; }
   .kj .feladat .fb { font-size: 46px; } .kj .valasz .vt { font-size: 54px; }
 
+  /* ---- levezetés (elemek.js: lev, indok): egymás alatti egyenlőségjelek, a sor végén a művelet; az egymást követő sorok egy kártyává olvadnak */
+  .body { --koz: 22px; } .body.compact { --koz: 16px; } .ketto > .kj { --koz: 18px; }
+  .el:has(> .lev) + .el:has(> .lev) { margin-top: calc(-1 * var(--koz) - 1px); }
+  .lev { display: grid; grid-template-columns: .8fr 70px 1fr 1.1fr; align-items: center; background: var(--card); border-left: 12px solid var(--tc, var(--accent));
+    padding: 7px 26px; min-height: 70px; font-family: 'Kezi', 'Segoe UI', sans-serif; font-weight: 600; font-size: 52px; line-height: 1.1; white-space: pre-wrap; }
+  .lev .lb { text-align: right; } .lev .ll { text-align: center; } .lev .lj { text-align: left; }
+  .lev .lm { font-size: .8em; font-weight: 500; color: var(--blue); padding-left: 18px; }
+  .lev.ind { display: block; text-align: center; font-size: 46px; font-weight: 700; color: var(--green); background: var(--green-bg); }
+  .el.lev1 > .lev { border-top-left-radius: 22px; border-top-right-radius: 22px; padding-top: 14px; }
+  .el.levn > .lev { border-bottom-left-radius: 22px; border-bottom-right-radius: 22px; padding-bottom: 14px; }
+  .lev.uj { border-top: 4px dashed #cfd8ee; }   /* uj: true – új rész (pl. b) kezdődik */
+  .kj .lev { font-size: 48px; grid-template-columns: 1fr 60px 1fr 1.5fr; } .kj .lev.ind { font-size: 41px; }
+
   /* ---- ábra: dominósor (teljes indukció) */
   .diag .dom { position: absolute; border-radius: 10px; border: 4px solid #43507a; background: linear-gradient(160deg, #fff, #dfe6f7); transform-origin: 100% 100%; }
   .diag .dom .fed { position: absolute; inset: -4px; border-radius: 10px; border: 4px solid var(--tc); background: color-mix(in srgb, var(--tc) 35%, #fff); opacity: 0; }
@@ -256,7 +269,7 @@ const clamp = (x) => Math.max(0, Math.min(1, x));
 const easeOut = (x) => 1 - Math.pow(1 - clamp(x), 3);
 const easeInOut = (x) => { x = clamp(x); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
 const SEG = new Intl.Segmenter('hu', { granularity: 'grapheme' });
-const WRITE_SEL = '.callout .cb, .line .tx, .result, .note, .trow div, .thead div, .chip, .agenda .at, .feladat .fb, .valasz .vt';
+const WRITE_SEL = '.callout .cb, .line .tx, .result, .note, .trow div, .thead div, .chip, .agenda .at, .feladat .fb, .valasz .vt, .lev .lb, .lev .ll, .lev .lj, .lev .lm, .lev .li';
 const VERDICT_IC = ['I', 'H', '✓', '✗', '?', '!'];   // ítéletet mutató ikonok (lásd: verdicts)
 const DIAGS = ['skatulya', 'huzas', 'venn', 'szamegyenes', 'esetek', 'fa', 'domino', 'rekesz', 'graf', 'abra'];
 const CPS = 11;          // írás sebessége (karakter/mp), ha van rá idő
@@ -298,6 +311,9 @@ function elHTML(e) {
         `<circle class="sz-arc" cx="55" cy="55" r="46" fill="none" stroke="#f7b500" stroke-width="10" stroke-linecap="round" transform="rotate(-90 55 55)" stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="0"/></svg>` +
         `<span class="sz-num">${e.sec || 5}</span></div><div class="sz-tx"><b>${e.html || '⏸ Állítsd meg a videót!'}</b><span>${e.sub || 'Próbáld meg egyedül, aztán nézd tovább!'}</span></div></div>`;
     }
+    // levezetés egy sora: { t:'lev', b, j, jel: '=', muv: '− 3', tone }  vagy indoklás: { t:'lev', indok: '…' }
+    case 'lev': return e.indok ? `<div class="lev ind ${tone}"><span class="li">${e.indok}</span></div>`
+      : `<div class="lev ${tone}${e.uj ? ' uj' : ''}"><span class="lb">${e.b || ''}</span><span class="ll">${e.jel || '='}</span><span class="lj">${e.j}</span><span class="lm">${e.muv ? '|  ' + e.muv : ''}</span></div>`;
     // válasz: { t:'valasz', html }
     case 'valasz': return `<div class="valasz"><span class="vk">✓</span><span class="vt">${e.html}</span></div>`;
   }
@@ -1133,7 +1149,7 @@ window.setup = function (data, timing, brand) {
     });
     // kitevő után görög betű (r²π, sin²α): keskeny, nem törhető szóköz, különben egymásra csúsznak
     const kitevoKoz = (h) => h.replace(/([²³])(?=[α-ωΑ-Ω])/g, '$1\u202f\u202f').replace(/<\/sup>(?=[α-ωΑ-Ω])/g, '</sup>\u202f');
-    const html = items.map((it, j) => `<div class="el${['line', 'callout'].includes(it.e.t) ? ' hl' : ''}" data-j="${j}"${it.e.t === 'szunet' ? ' style="align-self:center"' : ''}>${kitevoKoz(elHTML(it.e))}</div>`);
+    const html = items.map((it, j) => `<div class="el${['line', 'callout'].includes(it.e.t) ? ' hl' : ''}${it.e.t === 'lev' ? (items[j - 1]?.e.t !== 'lev' ? ' lev1' : '') + (items[j + 1]?.e.t !== 'lev' ? ' levn' : '') : ''}" data-j="${j}"${it.e.t === 'szunet' ? (it.e.eltunik ? ' style="align-self:center;height:0;margin-bottom:calc(-1 * var(--koz));z-index:3"' : ' style="align-self:center"') : ''}>${kitevoKoz(elHTML(it.e))}</div>`);
     const bal = items.findIndex((it) => it.e.bal);
     const resz = (f) => html.filter((_, j) => f(j)).join('');
     const bodyHTML = bal < 0 ? html.join('') : resz((j) => j !== bal && items[j].e.teljes && j < bal)
@@ -1182,7 +1198,7 @@ window.setup = function (data, timing, brand) {
         } else {
           r = t0 + g * 0.2;
         }
-        els.push({ node: elNodes[j], r, rNext: it.rNext });
+        els.push({ node: elNodes[j], r, rNext: it.rNext, tun: it.e.eltunik });   // eltunik: a következő lépésnél eltűnik, és nem foglal helyet
         // ítélet (I/H ikon, címke, a sor színe): csak akkor jelenik meg, amikor a tanár kimondja, addig a sor semleges
         const line = elNodes[j].querySelector('.line');
         if (it.e.t === 'line' && line && (it.e.badge || VERDICT_IC.includes(it.e.icon))) {
@@ -1390,7 +1406,7 @@ window.renderAt = function (t) {
     s.head.style.transform = `translateX(${(1 - hp) * -60}px)`;
     s.head.style.opacity = hp;
     s.els.forEach((e) => {
-      const p = easeOut((t - e.r) / 0.45);
+      const p = easeOut((t - e.r) / 0.45) * (e.tun ? 1 - clamp((t - e.rNext) / 0.3) : 1);
       e.node.style.opacity = p;
       e.node.style.transform = `translateY(${(1 - p) * 18}px)`;
       const h = clamp((t - e.r) / 0.4) * (1 - clamp((t - e.rNext) / 0.4));

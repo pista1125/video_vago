@@ -155,7 +155,7 @@ module.exports = {
     ] },
     // 17
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Egy üzemben a csavarok hossza haranggörbét követ: az átlag 60 milliméter, a szórás 0,2. Jó a csavar, ha 59,6 és 60,4 közé esik. a) 10 ezer csavarból várhatóan hány lesz selejt? b) A csavarok hány százaléka hosszabb 60,2-nél? c) A három műszak 500, 300 és 200 csavart gyártott, ezekből 50-et ellenőriznek rétegzett mintával. Hányat vegyenek műszakonként? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Egy üzemben a csavarok hossza haranggörbét követ: az átlag 60 milliméter, a szórás 0,2. Jó a csavar, ha 59,6 és 60,4 közé esik. a) 10 ezer csavarból várhatóan hány lesz selejt? b) A csavarok hány százaléka hosszabb 60,2-nél? c) A három műszak 500, 300 és 200 csavart gyártott, ezekből 50-et ellenőriznek rétegzett mintával. Hányat vegyenek műszakonként? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'Egy üzemben a csavarok hossza haranggörbével (normális eloszlással) közelíthető: az átlag 60 mm, a szórás 0,2 mm. Jó a csavar, ha a hossza 59,6 mm és 60,4 mm közé esik.\na)  10 000 csavarból várhatóan hány a selejt?\nb)  A csavarok hány százaléka hosszabb 60,2 mm-nél?\nc)  A három műszak 500, 300 és 200 csavart gyártott. Ezekből 50 darabos, műszakonként rétegzett mintát vesznek. Hány csavart vizsgálnak az egyes műszakokból?' }), telj(SZUNET().show)], pause: 5 },
     ] },
     // 18

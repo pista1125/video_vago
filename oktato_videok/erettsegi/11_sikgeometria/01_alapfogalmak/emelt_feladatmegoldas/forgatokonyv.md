@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Most hét emelt szintű feladat jön a s
 
 🎙️ Hangfájl: **02**
 
-Az első feladat. Két konvex szög szárai páronként merőlegesek, és az egyik szög háromszorosa a másiknak. Mekkorák a szögek? Vizsgáld meg az összes esetet! Állítsd meg a videót, és próbáld meg!
+Az első feladat. Két konvex szög szárai páronként merőlegesek, és az egyik szög háromszorosa a másiknak. Mekkorák a szögek? Vizsgáld meg az összes esetet! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (Gyakorló feladat): Két konvex szög szárai páronként merőlegesek, és az egyik szög háromszorosa a másiknak.
 Mekkorák a szögek? Vizsgáld meg az összes lehetőséget! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -86,7 +86,7 @@ Az első eset: a két szög egyenlő. Akkor alfa egyenlő 3 alfa, ebből alfa nu
 
 🎙️ Hangfájl: **04**
 
-A második feladat. Az óra 2 órát mutat. Mikor lesz a két mutató először merőleges egymásra? Add meg az időpontot másodpercre kerekítve! Állítsd meg a videót, és próbáld meg!
+A második feladat. Az óra 2 órát mutat. Mikor lesz a két mutató először merőleges egymásra? Add meg az időpontot másodpercre kerekítve! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★ (Gyakorló feladat): Az óra pontosan 2 órát mutat. Mikor zár be a két mutató ezután először 90°-os szöget?
 Add meg az időpontot másodpercre kerekítve! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -118,7 +118,7 @@ Add meg az időpontot másodpercre kerekítve! | [⏸ Állítsd meg a videót! �
 
 🎙️ Hangfájl: **06**
 
-A harmadik feladat. Az e és az f egyenes az O pontban metszi egymást, a szögük 60 fok. Hány olyan 3 centi sugarú kör van, amely mindkét egyenest érinti? Milyen messze van a középpontjuk O-tól? Állítsd meg a videót, és próbáld meg!
+A harmadik feladat. Az e és az f egyenes az O pontban metszi egymást, a szögük 60 fok. Hány olyan 3 centi sugarú kör van, amely mindkét egyenest érinti? Milyen messze van a középpontjuk O-tól? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (Gyakorló feladat): Az e és f egyenesek az O pontban 60°-os szöget zárnak be.
 a)  Hány olyan 3 cm sugarú kör van, amely mindkét egyenest érinti?
 b)  Milyen messze vannak ezeknek a köröknek a középpontjai O-tól? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -169,7 +169,7 @@ A középpont mindkét egyenestől egyenlő messze van, ezért a két szögfelez
 
 🎙️ Hangfájl: **09**
 
-A negyedik feladat. Az AB szakasz 12 centi, az O pont 5 centire van az AB felezőmerőlegesétől. Az r pozitív paraméter függvényében hány olyan P pont van, amelyre PA egyenlő PB, és OP egyenlő r? Ha r egyenlő 13, milyen messze vannak egymástól a kapott pontok? Állítsd meg a videót, és próbáld meg!
+A negyedik feladat. Az AB szakasz 12 centi, az O pont 5 centire van az AB felezőmerőlegesétől. Az r pozitív paraméter függvényében hány olyan P pont van, amelyre PA egyenlő PB, és OP egyenlő r? Ha r egyenlő 13, milyen messze vannak egymástól a kapott pontok? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Az AB szakasz hossza 12 cm, az O pont az AB szakasz f felezőmerőlegesétől 5 cm-re van.
 a)  Az r > 0 paraméter függvényében hány olyan P pont van, amelyre PA = PB és OP = r?
 b)  Ha r = 13 cm, milyen messze vannak egymástól a kapott pontok? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -205,7 +205,7 @@ A keresett pontok az f egyenes és a k kör közös pontjai. Az O távolsága f-
 
 🎙️ Hangfájl: **11**
 
-Az ötödik feladat. Az A pont 4 centire van az e egyenestől. Az r pozitív paraméter függvényében hány olyan P pont van, amely A-tól is és e-től is r távolságra van? Ha r egyenlő 5, milyen messze van egymástól a két pont? Állítsd meg a videót, és próbáld meg!
+Az ötödik feladat. Az A pont 4 centire van az e egyenestől. Az r pozitív paraméter függvényében hány olyan P pont van, amely A-tól is és e-től is r távolságra van? Ha r egyenlő 5, milyen messze van egymástól a két pont? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★★ (Gyakorló feladat): Az A pont az e egyenestől 4 cm-re van.
 a)  Az r > 0 paraméter függvényében hány olyan P pont van, amelyre PA = r és d(P; e) = r?
 b)  Ha r = 5 cm, milyen messze vannak egymástól a kapott pontok? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -241,7 +241,7 @@ Legyen e a vízszintes tengely, A 4 egységgel fölötte. Az e-vel párhuzamos k
 
 🎙️ Hangfájl: **13**
 
-A hatodik feladat egy szerkesztési feladat elemzése. Szerkesszünk háromszöget, ha az AB oldal 8 centi, a hozzá tartozó súlyvonal 5 centi, a hozzá tartozó magasság 4 centi. Írd le, hol van a C csúcs! Hány nem egybevágó háromszög van? Mekkorák a hiányzó oldalak? Végül vizsgáld meg, hogyan függ a megoldások száma a súlyvonaltól és a magasságtól! Állítsd meg a videót, és próbáld meg!
+A hatodik feladat egy szerkesztési feladat elemzése. Szerkesszünk háromszöget, ha az AB oldal 8 centi, a hozzá tartozó súlyvonal 5 centi, a hozzá tartozó magasság 4 centi. Írd le, hol van a C csúcs! Hány nem egybevágó háromszög van? Mekkorák a hiányzó oldalak? Végül vizsgáld meg, hogyan függ a megoldások száma a súlyvonaltól és a magasságtól! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): Egy háromszögben AB = c = 8 cm, a C csúcsból induló súlyvonal sc = 5 cm, a C-hez tartozó magasság mc = 4 cm.
 a)  Mely ponthalmazokon van a C csúcs? Hány, egymással nem egybevágó háromszög felel meg?
 b)  Számítsd ki a háromszög másik két oldalát!     c)  Hogyan függ a megoldások száma sc-től és mc-től? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -292,7 +292,7 @@ A c) részben: a kör sugara a súlyvonal, a párhuzamosok távolsága a magass�
 
 🎙️ Hangfájl: **16**
 
-Az utolsó, legnehezebb feladat. Az e és az f egyenes az O pontban 60 fokos szöget zár be. Az e-n van az A pont, OA egyenlő 12 centi. Az a) részben add meg az e-től és f-től egyenlő távolságra lévő pontok H halmazát! A b) részben számítsd ki A távolságát H mindkét egyenesétől! A c) részben: az r pozitív paraméter függvényében hány olyan P pont van H-ban, amelyre AP egyenlő r? Állítsd meg a videót, és próbáld meg!
+Az utolsó, legnehezebb feladat. Az e és az f egyenes az O pontban 60 fokos szöget zár be. Az e-n van az A pont, OA egyenlő 12 centi. Az a) részben add meg az e-től és f-től egyenlő távolságra lévő pontok H halmazát! A b) részben számítsd ki A távolságát H mindkét egyenesétől! A c) részben: az r pozitív paraméter függvényében hány olyan P pont van H-ban, amelyre AP egyenlő r? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Az e és f egyenesek az O pontban 60°-os szöget zárnak be. Az e egyenesen van az A pont, OA = 12 cm.
 a)  Add meg az e-től és f-től egyenlő távolságra lévő pontok H halmazát!
 b)  Számítsd ki az A pont távolságát H mindkét egyenesétől!

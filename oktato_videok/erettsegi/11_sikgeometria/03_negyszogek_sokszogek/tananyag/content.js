@@ -194,7 +194,7 @@ module.exports = {
     ] },
     // 8
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 1.', steps: [
-      { say: 'Most te jössz! Az a) részben egy húrtrapéz alapjai 14 és 6 centi, a szárai 5 centi hosszúak. Mekkora a magassága és a területe? A b) részben egy rombusz oldala 13 centi, az egyik átlója 24 centi. Mekkora a másik átló és a terület? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az a) részben egy húrtrapéz alapjai 14 és 6 centi, a szárai 5 centi hosszúak. Mekkora a magassága és a területe? A b) részben egy rombusz oldala 13 centi, az egyik átlója 24 centi. Mekkora a másik átló és a terület? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 1, html: 'a)  Húrtrapéz: a = 14 cm, c = 6 cm, b = 5 cm.   m = ?   T = ?\nb)  Rombusz: a = 13 cm, e = 24 cm.   f = ?   T = ?' }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a) részben a levágott darab 14 mínusz 6, osztva 2-vel, az 4. A magasság: 25 mínusz 16, az 9, a gyöke 3. A terület: az alapok átlaga 10, szorozva 3-mal, 30.',
         show: sor('blue', 'a', `${tort('14 − 6', '2')} = 4,   m = ${GY(`${N(5)} − ${N(4)}`)} = 3 cm,   T = ${tort('14 + 6', '2')} · 3 = 30 cm²`) },
@@ -273,7 +273,7 @@ module.exports = {
     ] },
     // 15
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 2.', steps: [
-      { say: 'Most te jössz! Egy szabályos sokszög minden belső szöge 156 fok. Az a) részben: hány oldala van? A b) részben: hány átlója van? A c) részben: mennyi a belső szögeinek összege? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Egy szabályos sokszög minden belső szöge 156 fok. Az a) részben: hány oldala van? A b) részben: hány átlója van? A c) részben: mennyi a belső szögeinek összege? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'Egy szabályos sokszög minden belső szöge 156°.\na)  Hány oldala van?     b)  Hány átlója van?     c)  Mennyi a belső szögeinek összege?' }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a) részben a külső szög 180 mínusz 156, az 24 fok. 360 osztva 24-gyel: 15 oldal.', show: sor('blue', 'a', 'külső szög: 180° − 156° = 24°   ⟶   n = 360 : 24 = 15') },
       { say: 'A b) részben 15-ször 12, osztva 2-vel: 90 átló.', show: sor('purple', 'b', `${tort('15 · 12', '2')} = 90 átló`) },

@@ -54,7 +54,7 @@ Szia! István vagyok. Ma a klasszikus valószínűséget gyakoroljuk, eredeti é
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2022 májusából való, 2 pontért. Feldobunk három szabályos pénzérmét. Mennyi a valószínűsége, hogy a három érmével azonosat dobunk? Állítsd meg a videót, és próbáld meg!
+Az első feladat 2022 májusából való, 2 pontért. Feldobunk három szabályos pénzérmét. Mennyi a valószínűsége, hogy a három érmével azonosat dobunk? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2022. május · I. rész, 12. feladat, 2 pont): Feldobunk három szabályos pénzérmét. Határozza meg annak a valószínűségét, hogy a három pénzérmével azonosat dobunk (mindhárommal fejet, vagy mindhárommal írást)! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -85,7 +85,7 @@ Minden érme kétféle lehet, tehát az összes eset 2-ször 2-ször 2, vagyis 8
 
 🎙️ Hangfájl: **04**
 
-A második 2026 októberéből való, 4 pontért. Egy 10, egy 20, egy 50 és egy 100 forintos érmét egyszerre feldobunk. Mennyi a valószínűsége, hogy két fejet és két írást dobunk? Állítsd meg a videót, és próbáld meg!
+A második 2026 októberéből való, 4 pontért. Egy 10, egy 20, egy 50 és egy 100 forintos érmét egyszerre feldobunk. Mennyi a valószínűsége, hogy két fejet és két írást dobunk? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2026. október · I. rész, 12. feladat, 4 pont): Egy 10 Ft-os, egy 20 Ft-os, egy 50 Ft-os és egy 100 Ft-os pénzérmét egyszerre feldobunk. Határozza meg annak a valószínűségét, hogy két fejet és két írást dobunk! Megoldását részletezze! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -116,7 +116,7 @@ Négy érme, mindegyik kétféle. Az összes eset 2 a negyediken, vagyis 16.
 
 🎙️ Hangfájl: **06**
 
-A harmadik 2022 októberéből való, 3 pontért. Egy szabályos dobókockával kétszer dobunk. Mennyi a valószínűsége, hogy a két dobott szám szorzata 6? Állítsd meg a videót, és próbáld meg!
+A harmadik 2022 októberéből való, 3 pontért. Egy szabályos dobókockával kétszer dobunk. Mennyi a valószínűsége, hogy a két dobott szám szorzata 6? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (2022. október · I. rész, 12. feladat, 3 pont): Egy szabályos dobókockával kétszer dobunk. Mennyi a valószínűsége annak, hogy a két dobott szám szorzata 6 lesz? Megoldását részletezze! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -147,7 +147,7 @@ Két dobás, 6-szor 6, vagyis 36 egyformán esélyes számpár.
 
 🎙️ Hangfájl: **08**
 
-A negyedik 2023 májusából való, 4 pontért. Egy kék és egy piros kockával dobunk. Mennyi a valószínűsége, hogy a kék kockával nagyobbat dobunk, mint a pirossal? Állítsd meg a videót, és próbáld meg!
+A negyedik 2023 májusából való, 4 pontért. Egy kék és egy piros kockával dobunk. Mennyi a valószínűsége, hogy a kék kockával nagyobbat dobunk, mint a pirossal? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2023. május · I. rész, 12. feladat, 4 pont): Egy kék és egy piros szabályos dobókockával dobva mennyi a valószínűsége annak, hogy a kék kockával nagyobb számot dobunk, mint a pirossal? Válaszát indokolja! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -178,7 +178,7 @@ Az összes eset megint 36.
 
 🎙️ Hangfájl: **10**
 
-Az ötödik 2026 májusából való, 4 pontért. Két kockával egyszerre dobunk. Mennyi a valószínűsége, hogy a két szám között legalább 4 lesz a különbség? Állítsd meg a videót, és próbáld meg!
+Az ötödik 2026 májusából való, 4 pontért. Két kockával egyszerre dobunk. Mennyi a valószínűsége, hogy a két szám között legalább 4 lesz a különbség? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2026. május · I. rész, 12. feladat, 4 pont): Két szabályos dobókockával egyszerre dobunk. Határozza meg annak a valószínűségét, hogy a két dobott szám között legalább 4 lesz a különbség! Válaszát indokolja! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -209,7 +209,7 @@ Az ötödik 2026 májusából való, 4 pontért. Két kockával egyszerre dobunk
 
 🎙️ Hangfájl: **12**
 
-A hatodik 2021 májusából való, 4 pontért. A háromjegyű pozitív egész számok közül véletlenszerűen kiválasztunk egyet. Mennyi a valószínűsége, hogy a számjegyei különbözők? Állítsd meg a videót, és próbáld meg!
+A hatodik 2021 májusából való, 4 pontért. A háromjegyű pozitív egész számok közül véletlenszerűen kiválasztunk egyet. Mennyi a valószínűsége, hogy a számjegyei különbözők? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (2021. május · I. rész, 12. feladat, 4 pont): A háromjegyű pozitív egész számok közül véletlenszerűen kiválasztunk egyet. Mennyi annak a valószínűsége, hogy a kiválasztott szám számjegyei különbözők? Megoldását részletezze! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -240,7 +240,7 @@ A háromjegyű számok 100-tól 999-ig tartanak. Ez 9-szer 10-szer 10, vagyis 90
 
 🎙️ Hangfájl: **14**
 
-A hetedik már a második részből való, 2026 májusából, 4 pontért. A H alaphalmaz az 50-nél kisebb pozitív egész számok halmaza. Véletlenszerűen kiválasztunk egyet. Mennyi a valószínűsége, hogy 2-vel osztható, de 3-mal nem? Állítsd meg a videót, és próbáld meg!
+A hetedik már a második részből való, 2026 májusából, 4 pontért. A H alaphalmaz az 50-nél kisebb pozitív egész számok halmaza. Véletlenszerűen kiválasztunk egyet. Mennyi a valószínűsége, hogy 2-vel osztható, de 3-mal nem? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (2026. május · II. rész, 14. c), 4 pont): Legyen a H alaphalmaz az 50-nél kisebb pozitív egész számok halmaza.
 c)  A H elemei közül véletlenszerűen kiválasztunk egyet. Határozza meg annak a valószínűségét, hogy a kiválasztott szám 2-vel osztható lesz, de 3-mal nem! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -272,7 +272,7 @@ c)  A H elemei közül véletlenszerűen kiválasztunk egyet. Határozza meg ann
 
 🎙️ Hangfájl: **16**
 
-A nyolcadik 2022 októberéből, a második részből való, 4 pontért. Az asztalon 36 papír sokszög van, közülük 27 háromszög. Kettőt választunk visszatevés nélkül. Mennyi a valószínűsége, hogy mindkettő háromszög? Állítsd meg a videót, és próbáld meg!
+A nyolcadik 2022 októberéből, a második részből való, 4 pontért. Az asztalon 36 papír sokszög van, közülük 27 háromszög. Kettőt választunk visszatevés nélkül. Mennyi a valószínűsége, hogy mindkettő háromszög? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★ (2022. október · II. rész, 18. b), 4 pont): Az asztalon összesen 36 darab színes papír sokszög van, egy részük háromszög alakú, a többi négyszög alakú. … 27 [sokszög] háromszög alakú.
 A 36 sokszögből véletlenszerűen kiválasztunk kettőt (visszatevés nélkül).
 b)  Mennyi a valószínűsége annak, hogy mindkét választott sokszög háromszög? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -326,7 +326,7 @@ Első út: kombinációval. 36-ból kettőt 630-féleképpen választhatunk.
 
 🎙️ Hangfájl: **19**
 
-Az utolsó feladat 2023 májusából való, 5 pontért. 14 család jelentkezik 12 telekre, ezért kisorsolják a 12 nyertest. Mennyi a valószínűsége, hogy a Kovács és a Szabó család is a nyertesek között lesz? Állítsd meg a videót, és próbáld meg!
+Az utolsó feladat 2023 májusából való, 5 pontért. 14 család jelentkezik 12 telekre, ezért kisorsolják a 12 nyertest. Mennyi a valószínűsége, hogy a Kovács és a Szabó család is a nyertesek között lesz? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 9. feladat ★★★ (2023. május · II. rész, 18. c), 5 pont): Az akcióra végül 14 család jelentkezik (köztük a Kovács és a Szabó család), ezért a 14 család közül sorsolják ki a 12 nyertest.
 c)  Számítsa ki annak a valószínűségét, hogy a Kovács és a Szabó család is a nyertesek között lesz! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -409,4 +409,4 @@ Foglaljuk össze! Mindig írd le külön az összes esetet, a kedvezőt és a h�
 
 ---
 
-*Becsült hossz: kb. 10 perc.*
+*Becsült hossz: kb. 11 perc.*

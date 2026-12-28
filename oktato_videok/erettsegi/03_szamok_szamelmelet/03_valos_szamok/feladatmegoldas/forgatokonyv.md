@@ -54,7 +54,7 @@ Szia! István vagyok. Az előző videóban megnézted a tizedes törteket, az ir
 
 🎙️ Hangfájl: **02**
 
-Az első 2 pontos: hány olyan egész szám van, amelynek az abszolútértéke kisebb 6-nál? Állítsd meg a videót, és próbáld meg!
+Az első 2 pontos: hány olyan egész szám van, amelynek az abszolútértéke kisebb 6-nál? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2020. május · I. rész, 8. feladat, 2 pont): Hány olyan egész szám van, amelynek az abszolút értéke kisebb 6-nál? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -73,7 +73,7 @@ Az első 2 pontos: hány olyan egész szám van, amelynek az abszolútértéke k
 
 🎙️ Hangfájl: **03**
 
-A második szintén 2 pontos: melyik az a szám, amely 10-zel kisebb az ellentettjénél? Állítsd meg a videót, és próbáld meg!
+A második szintén 2 pontos: melyik az a szám, amely 10-zel kisebb az ellentettjénél? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2022. május · I. rész, 3. feladat, 2 pont): Melyik az a szám, amely 10-zel kisebb az ellentettjénél? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -95,7 +95,7 @@ A második szintén 2 pontos: melyik az a szám, amely 10-zel kisebb az ellentet
 
 🎙️ Hangfájl: **04**
 
-A harmadik 2026-ból, 2 pontért: add meg azt a két egész számot, amelyeknek a különbsége 6, az abszolútértékük pedig egyenlő! Állítsd meg a videót, és próbáld meg!
+A harmadik 2026-ból, 2 pontért: add meg azt a két egész számot, amelyeknek a különbsége 6, az abszolútértékük pedig egyenlő! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (2026. május · I. rész, 10. feladat, 2 pont): Adja meg azt a két egész számot, amelyeknek a különbsége 6, az abszolútértékük pedig egyenlő! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -114,7 +114,7 @@ A harmadik 2026-ból, 2 pontért: add meg azt a két egész számot, amelyeknek 
 
 🎙️ Hangfájl: **05**
 
-Most egy gyakorló feladat. Döntsd el mindegyik számról, hogy racionális vagy irracionális! Állítsd meg a videót, és próbáld meg!
+Most egy gyakorló feladat. Döntsd el mindegyik számról, hogy racionális vagy irracionális! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★ (Gyakorló feladat): Döntse el, hogy az alábbi számok közül melyik racionális és melyik irracionális!
 √16      √12      0,3      (π)/(2)      0,1010010001…      (22)/(7) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -143,7 +143,7 @@ Most egy gyakorló feladat. Döntsd el mindegyik számról, hogy racionális vag
 
 🎙️ Hangfájl: **06**
 
-Még egy gyakorló feladat. Számolás nélkül döntsd el, hogy a három tört közül melyiknek véges és melyiknek végtelen a tizedes alakja! Állítsd meg a videót, és próbáld meg!
+Még egy gyakorló feladat. Számolás nélkül döntsd el, hogy a három tört közül melyiknek véges és melyiknek végtelen a tizedes alakja! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Osztás nélkül döntse el, hogy az alábbi törtek tizedes tört alakja véges vagy végtelen szakaszos!
 (7)/(40)      (11)/(30)      (21)/(28) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -166,7 +166,7 @@ Még egy gyakorló feladat. Számolás nélkül döntsd el, hogy a három tört 
 
 🎙️ Hangfájl: **07**
 
-Írd fel két egész szám hányadosaként a 0,4 szakaszost és a 0,27 szakaszost! Állítsd meg a videót, és próbáld meg!
+Írd fel két egész szám hányadosaként a 0,4 szakaszost és a 0,27 szakaszost! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (Gyakorló feladat): Írja fel két egész szám hányadosaként!
 a) 0,4      b) 0,27 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -192,7 +192,7 @@ a) 0,4      b) 0,27 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámlál�
 
 🎙️ Hangfájl: **08**
 
-Melyik két szomszédos egész szám között van a gyök 90, és melyik között a mínusz gyök 30? És melyik nagyobb: a 3-szor gyök 5 vagy a 7? Állítsd meg a videót, és próbáld meg!
+Melyik két szomszédos egész szám között van a gyök 90, és melyik között a mínusz gyök 30? És melyik nagyobb: a 3-szor gyök 5 vagy a 7? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (Gyakorló feladat): a) Melyik két szomszédos egész szám között van a √90, illetve a −√30?
 b) Melyik nagyobb: 3√5 vagy 7? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -224,7 +224,7 @@ A gyök 90-hez a szomszédos négyzetszámok: 81 és 100. Tehát a gyök 90 a 9 
 
 🎙️ Hangfájl: **10**
 
-Oldd meg az x plusz 2 abszolútértéke egyenlő 7 egyenletet! És hány egész szám elégíti ki az x mínusz 1 abszolútértéke legfeljebb 3 egyenlőtlenséget? Állítsd meg a videót, és próbáld meg!
+Oldd meg az x plusz 2 abszolútértéke egyenlő 7 egyenletet! És hány egész szám elégíti ki az x mínusz 1 abszolútértéke legfeljebb 3 egyenlőtlenséget? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★ (Gyakorló feladat): a) Oldja meg az egyenletet:   |x + 2| = 7
 b) Hány egész szám elégíti ki az   |x − 1| ≤ 3   egyenlőtlenséget? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -253,7 +253,7 @@ Az x plusz 2 az x mínusz mínusz 2. Tehát az x a mínusz 2-től 7 egységre va
 
 🎙️ Hangfájl: **12**
 
-És itt a videó eleji kérdés, 3 pontért! Az öthetedről tudjuk, hogy 0,714285 szakaszos tizedes tört. Mi a tizedesvessző utáni századik jegy? Az indoklás is kell! Állítsd meg a videót, és próbáld meg!
+És itt a videó eleji kérdés, 3 pontért! Az öthetedről tudjuk, hogy 0,714285 szakaszos tizedes tört. Mi a tizedesvessző utáni századik jegy? Az indoklás is kell! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 9. feladat ★★★ (2020. május · I. rész, 9. feladat, 3 pont): Tudjuk, hogy az (5)/(7) = 0,714285 végtelen szakaszos tizedes tört. Adja meg a tizedesvessző utáni századik számjegyet! Válaszát indokolja! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 

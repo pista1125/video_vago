@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Most emelt szintű gúlás és kúpos fe
 
 🎙️ Hangfájl: **02**
 
-Az első egészen friss, 2026 októberéből való, 4 pontért. A Kinizsi-kilátó négy tartógerendája egy négyzet alapú szabályos gúla négy oldaléle. A gúla magassága 10, az alapéle 4 méter. Hány fokos szöget zárnak be a gerendák a talajjal? Állítsd meg a videót, és próbáld meg!
+Az első egészen friss, 2026 októberéből való, 4 pontért. A Kinizsi-kilátó négy tartógerendája egy négyzet alapú szabályos gúla négy oldaléle. A gúla magassága 10, az alapéle 4 méter. Hány fokos szöget zárnak be a gerendák a talajjal? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2026. október · emelt, I. rész, 3. a), 4 pont): A Kab-hegyen található Kinizsi-kilátóról egyedülálló kilátás nyílik a Vázsonyi-medencére és a Balatonra. A kilátó négy tartógerendája tekinthető egy négyzet alapú szabályos gúla négy oldalélének. A gúla magassága 10 méter, alapéle 4 méter hosszú.
 a) Hány fokos szöget zárnak be a tartógerendák a talajjal? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -86,7 +86,7 @@ Egyenes és sík szöge: az egyenes és a merőleges vetülete közti szög. A g
 
 🎙️ Hangfájl: **04**
 
-A második 2022 októberéből, 5 pontért. Egy vályú háromszög alapú hasáb, tele van vízzel. A két vége 38 centis szabályos háromszög, a hossza 72 centi. Az egyik végét megemeljük, a víz egy része kifolyik. Ekkor a vízfelszín a bal oldali háromszög alsó csúcsától a jobb oldali háromszög felső éléig ér. Igazold, hogy ekkor 15 liter víz van a vályúban! Állítsd meg a videót, és próbáld meg!
+A második 2022 októberéből, 5 pontért. Egy vályú háromszög alapú hasáb, tele van vízzel. A két vége 38 centis szabályos háromszög, a hossza 72 centi. Az egyik végét megemeljük, a víz egy része kifolyik. Ekkor a vízfelszín a bal oldali háromszög alsó csúcsától a jobb oldali háromszög felső éléig ér. Igazold, hogy ekkor 15 liter víz van a vályúban! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★ (2022. október · emelt, II. rész, 6. b), 5 pont): Egy itatóvályú alakja háromszög alapú egyenes hasáb. […] A szabályos háromszög alakú lemezek oldalai 38 cm hosszúak, a két téglalap alakú oldallap pedig 38 cm × 72 cm-es. A vízszintes helyzetű vályú kezdetben tele van vízzel. A vályú egyik végét megemeljük, ezért a víz egy része kifolyik belőle. A vályúban ekkor a vízfelszín a bal oldali szabályos háromszög alsó csúcsától a jobb oldali szabályos háromszög felső éléig ér […].
 b) Igazolja, hogy ekkor a vályúban (egészre kerekítve) 15 liter víz van! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -121,7 +121,7 @@ Kezdetben a víz hasáb. Nézd meg, mi marad, amikor a bal végét megemelik!
 
 🎙️ Hangfájl: **06**
 
-A harmadik 2022 májusából, 8 pontért. Egy csonka kúp sugarai 14 és 8, az alkotója 10 centi. Géza egy hengerrel közelíti a térfogatát: a henger sugara a két sugár számtani közepe, a magassága ugyanaz. Mekkora a közelítés relatív hibája? Állítsd meg a videót, és próbáld meg!
+A harmadik 2022 májusából, 8 pontért. Egy csonka kúp sugarai 14 és 8, az alkotója 10 centi. Géza egy hengerrel közelíti a térfogatát: a henger sugara a két sugár számtani közepe, a magassága ugyanaz. Mekkora a közelítés relatív hibája? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (2022. május · emelt, II. rész, 6. c), 8 pont): Egy csonkakúp alapkörének sugara 14 cm, fedőkörének sugara 8 cm, alkotója 10 cm hosszú. Géza szeretné gyorsan megbecsülni a csonkakúp térfogatát, ezért azt egy henger térfogatával közelíti. A közelítő henger alapkörének sugara megegyezik a csonkakúp alap- és fedőköre sugarának számtani közepével, magassága pedig egyenlő a csonkakúp magasságával.
 c) Határozza meg Géza közelítésének relatív hibáját! (Relatív hibának nevezzük a közelítő értéknek a pontos értéktől mért százalékos eltérését.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -192,7 +192,7 @@ A relatív hibánál a pontos értékhez viszonyítasz. 968 per 992 körülbelü
 
 🎙️ Hangfájl: **10**
 
-A negyedik 2020 májusából, 6 pontért. Egy kereszt alakú lemez 5 darab 10 centis négyzetből áll. Egy 10 centi alapélű szabályos négyoldalú gúla hálóját vágjuk ki belőle, a középső négyzet az alaplap. Igazold, hogy a hulladék legalább 200, de kevesebb mint 300 négyzetcenti! Állítsd meg a videót, és próbáld meg!
+A negyedik 2020 májusából, 6 pontért. Egy kereszt alakú lemez 5 darab 10 centis négyzetből áll. Egy 10 centi alapélű szabályos négyoldalú gúla hálóját vágjuk ki belőle, a középső négyzet az alaplap. Igazold, hogy a hulladék legalább 200, de kevesebb mint 300 négyzetcenti! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: kereszt alakú lemez öt négyzetből] | 4. feladat ★★ (2020. május · emelt, I. rész, 3. a), 6 pont): A mellékelt ábrán egy kereszt alakú lemez látható, amely 5 db 10 cm oldalú négyzetből áll. A lemezből egy 10 cm alapélű, szabályos négyoldalú gúla hálóját szeretnénk kivágni úgy, hogy a középső négyzet legyen a gúla alaplapja.
 a) Igazolja, hogy a lehetséges hálók kivágása során keletkező hulladék legalább 200 cm², de kevesebb 300 cm²-nél! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -227,7 +227,7 @@ Az alaplap adott, csak az oldallapok magassága változhat. Legyen ez h. Minél 
 
 🎙️ Hangfájl: **12**
 
-Az ötödik gyakorló feladat. Egy vödör csonka kúp alakú: alul 10, felül 15 centi sugarú, a magassága 20 centi. a) Hány literes a vödör? b) Milyen magasan áll benne a víz, ha a térfogatának pontosan a feléig töltjük? Állítsd meg a videót, és próbáld meg!
+Az ötödik gyakorló feladat. Egy vödör csonka kúp alakú: alul 10, felül 15 centi sugarú, a magassága 20 centi. a) Hány literes a vödör? b) Milyen magasan áll benne a víz, ha a térfogatának pontosan a feléig töltjük? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★★ (Gyakorló feladat): Egy vödör belseje csonka kúp alakú. Az alsó kör sugara 10 cm, a felsőé 15 cm, a magassága 20 cm.
 a) Hány literes a vödör?
 b) Milyen magasan áll a víz a vödörben, ha a térfogatának pontosan a feléig töltjük meg? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -263,7 +263,7 @@ a) A térfogat 20 pí per 3, szorozva 225 plusz 150 plusz 100-zal. Ez körülbel
 
 🎙️ Hangfájl: **14**
 
-A hatodik is gyakorló feladat, ez már nehezebb. Az ABCDS szabályos négyoldalú gúla alapéle 8, a magassága 6 centi. Az SC él felezőpontja M, az SD élé N. A gúlát elvágjuk az A, B, M, N pontokon átmenő síkkal. a) Milyen négyszög a metszet, és mekkora a területe? b) Mekkora a két rész térfogata? Állítsd meg a videót, és próbáld meg!
+A hatodik is gyakorló feladat, ez már nehezebb. Az ABCDS szabályos négyoldalú gúla alapéle 8, a magassága 6 centi. Az SC él felezőpontja M, az SD élé N. A gúlát elvágjuk az A, B, M, N pontokon átmenő síkkal. a) Milyen négyszög a metszet, és mekkora a területe? b) Mekkora a két rész térfogata? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): Az ABCDS szabályos négyoldalú gúla alapéle 8 cm, magassága 6 cm. Az SC él felezőpontja M, az SD élé N. A gúlát elvágjuk az A, B, M és N pontokon átmenő síkkal.
 a) Milyen négyszög a metszet, és mekkora a területe?
 b) Mekkora a keletkező két rész térfogata? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -314,7 +314,7 @@ Az egész gúla 64-szer 6 per 3, az 128 köbcenti. A felső részt nem lehet egy
 
 🎙️ Hangfájl: **17**
 
-Az utolsó 2024 májusából, 3 plusz 8 pontért. Egy homokkupac 1,8 méter alkotójú forgáskúpnak tekinthető. b) Mekkora a térfogata, ha az alapkör átmérője 3,1 méter? c) Az 1,8 méter alkotójú forgáskúpok közül mekkora a sugara és a magassága annak, amelyiknek a térfogata maximális? Mekkora ez a térfogat? Állítsd meg a videót, és próbáld meg!
+Az utolsó 2024 májusából, 3 plusz 8 pontért. Egy homokkupac 1,8 méter alkotójú forgáskúpnak tekinthető. b) Mekkora a térfogata, ha az alapkör átmérője 3,1 méter? c) Az 1,8 méter alkotójú forgáskúpok közül mekkora a sugara és a magassága annak, amelyiknek a térfogata maximális? Mekkora ez a térfogat? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (2024. május · emelt, II. rész, 7. b)–c), 11 pont): […] A homok megérkezett, és lerakás után a homokkupac jó közelítéssel egy 1,8 méter alkotójú forgáskúpnak tekinthető.
 b) Határozza meg a homokkupac térfogatát, ha alapkörének átmérője 3,1 méter!
 c) Határozza meg az 1,8 méter alkotójú forgáskúpok közül annak a sugarát és a magasságát, amelynek a térfogata maximális! Mekkora ez a maximális térfogat? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>

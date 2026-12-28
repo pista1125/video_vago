@@ -14,7 +14,7 @@ const S2 = 'sin<sup>2</sup> α', C2 = 'cos<sup>2</sup> α', S4 = 'sin<sup>4</sup
 const GY = 'Gyakorló feladat';
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const GR = (id, svg, leiras, w) => ({ ...A.abra(id, svg, leiras), bal: true, w: w || 640 });
-const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
+const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
   show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
 const g = V.ek(), gk = V.ek({ W: 600, H: 490, R: 182 }), p = K.polar, O = [0, 0], RAD = V.RAD;
 

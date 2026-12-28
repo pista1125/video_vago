@@ -222,7 +222,7 @@ module.exports = {
     ] },
     // 11
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 1.', steps: [
-      { say: 'Most te jössz! Az a) részben egy érintőnégyszög három egymást követő oldala 5, 8 és 11 centi. Mekkora a negyedik? A b) részben egy húrnégyszög két szomszédos szöge 64 és 117 fok. Mekkora a másik kettő? A c) részben egy érintő húrtrapéz alapjai 25 és 4 centi. Mekkora a szára, a magassága és a területe? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az a) részben egy érintőnégyszög három egymást követő oldala 5, 8 és 11 centi. Mekkora a negyedik? A b) részben egy húrnégyszög két szomszédos szöge 64 és 117 fok. Mekkora a másik kettő? A c) részben egy érintő húrtrapéz alapjai 25 és 4 centi. Mekkora a szára, a magassága és a területe? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  Érintőnégyszög: a = 5 cm, b = 8 cm, c = 11 cm.   d = ?\nb)  Húrnégyszög: α = 64°, β = 117°.   γ = ?   δ = ?\nc)  Érintő húrtrapéz: a = 25 cm, c = 4 cm.   b = ?   m = ?   T = ?' }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a) részben 5 plusz 11 egyenlő 8 plusz d, tehát d egyenlő 8 centi.', show: sor('blue', 'a', '5 + 11 = 8 + d   ⟶   d = 8 cm') },
       { say: 'A b) részben a gamma az alfával szemközti: 180 mínusz 64, az 116 fok. A delta a béta mellé: 180 mínusz 117, az 63 fok.', show: sor('purple', 'b', 'γ = 180° − 64° = 116°,   δ = 180° − 117° = 63°') },
@@ -277,7 +277,7 @@ module.exports = {
     ] },
     // 16
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 2.', steps: [
-      { say: 'Most te jössz! Az a) részben egy szabályos tízszög csúcsai közül kiválasztjuk az A1, A4 és A8 pontokat. Mekkorák a háromszög szögei? A b) részben: lehet-e egy konvex hatszögnek négy hegyesszöge? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az a) részben egy szabályos tízszög csúcsai közül kiválasztjuk az A1, A4 és A8 pontokat. Mekkorák a háromszög szögei? A b) részben: lehet-e egy konvex hatszögnek négy hegyesszöge? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 3, html: 'a)  Az A₁A₂…A₁₀ szabályos tízszög csúcsai közül kiválasztjuk az A₁, A₄, A₈ pontokat. Mekkorák az A₁A₄A₈ háromszög szögei?\nb)  Lehet-e egy konvex hatszögnek négy hegyesszöge?' }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a) részben egy ív 36 fok. Az A1-nél az A4-től A8-ig tartó ív 4 ív, 144 fok: a szög 72 fok.', show: sor('blue', 'a', 'egy ív: 36°;   A₁-nél: A₄A₈ ív = 4 · 36° = 144°   ⟶   72°') },
       { say: 'Az A4-nél az A8-tól A1-ig 3 ív, 108 fok: 54 fok. Az A8-nál az A1-től A4-ig szintén 3 ív: 54 fok. Ellenőrzés: 72 plusz 54 plusz 54, az 180.',

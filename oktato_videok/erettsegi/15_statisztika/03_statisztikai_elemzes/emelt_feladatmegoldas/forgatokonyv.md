@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Hét emelt szintű feladatban nyomozunk 
 
 🎙️ Hangfájl: **02**
 
-Az első feladat. Egy cégnél 540-en a gyártásban, 420-an irodában, 240-en a szállításnál dolgoznak. 100 fős, területenként rétegzett mintát vesznek. a) Hány embert válasszanak az egyes területekről? b) Mekkora eséllyel kerül be egy adott dolgozó? c) Miért nem jó, ha az ebédlőben délben megkérdezik az első 100 embert? Állítsd meg a videót, és próbáld meg!
+Az első feladat. Egy cégnél 540-en a gyártásban, 420-an irodában, 240-en a szállításnál dolgoznak. 100 fős, területenként rétegzett mintát vesznek. a) Hány embert válasszanak az egyes területekről? b) Mekkora eséllyel kerül be egy adott dolgozó? c) Miért nem jó, ha az ebédlőben délben megkérdezik az első 100 embert? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (Gyakorló feladat): Egy cégnél 540-en a gyártásban, 420-an irodában, 240-en a szállításban dolgoznak. A dolgozók véleményéről 100 fős, a területek szerint rétegzett mintát vesznek.
 a) Hány dolgozót válasszanak az egyes területekről?
 b) Mekkora valószínűséggel kerül a mintába egy adott dolgozó?
@@ -88,7 +88,7 @@ c) Miért nem jó, ha inkább az ebédlőben délben elsőként érkező 100 emb
 
 🎙️ Hangfájl: **04**
 
-A második. Egy egyetem két karára 500 fiú és 500 lány jelentkezett. A táblázat azt mutatja, hány jelentkezőből hányat vettek fel. a) Mekkora a felvettek aránya nemenként összesen? b) És karonként? c) Következik-e ebből, hogy a lányokat hátrányosan kezelik? Állítsd meg a videót, és próbáld meg!
+A második. Egy egyetem két karára 500 fiú és 500 lány jelentkezett. A táblázat azt mutatja, hány jelentkezőből hányat vettek fel. a) Mekkora a felvettek aránya nemenként összesen? b) És karonként? c) Következik-e ebből, hogy a lányokat hátrányosan kezelik? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★★ (Gyakorló feladat): Egy egyetem két karára 500 fiú és 500 lány jelentkezett (felvettek / jelentkezők).
 a) A fiúk, illetve a lányok hány százalékát vették fel összesen?
 b) Hasonlítsd össze az arányokat karonként is!
@@ -122,7 +122,7 @@ a) A fiúknál 250 az 500-ból, vagyis 50 százalék. A lányoknál 125 az 500-b
 
 🎙️ Hangfájl: **06**
 
-A harmadik. Egy töltőgép 1 literes tejesdobozokat tölt. A térfogat haranggörbét követ, az átlag 1005 milliliter, a szórás 2,5. a) A dobozok hány százalékában van legalább 1000 milliliter? b) 8000 dobozból várhatóan hányban van kevesebb? c) Mekkora átlagot kell beállítani, hogy csak a dobozok 0,15 százalékában legyen kevesebb? Állítsd meg a videót, és próbáld meg!
+A harmadik. Egy töltőgép 1 literes tejesdobozokat tölt. A térfogat haranggörbét követ, az átlag 1005 milliliter, a szórás 2,5. a) A dobozok hány százalékában van legalább 1000 milliliter? b) 8000 dobozból várhatóan hányban van kevesebb? c) Mekkora átlagot kell beállítani, hogy csak a dobozok 0,15 százalékában legyen kevesebb? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (Gyakorló feladat): Egy gép által töltött dobozokban a tej térfogata haranggörbével (normális eloszlással) közelíthető, az átlag 1005 ml, a szórás 2,5 ml.
 a) A dobozok hány százalékában van legalább 1000 ml tej?
 b) 8000 dobozból várhatóan hányban van 1000 ml-nél kevesebb?
@@ -156,7 +156,7 @@ a) Az 1000 milliliter 5-tel van az átlag alatt, ez két szórás.
 
 🎙️ Hangfájl: **08**
 
-A negyedik. Egy próbavizsgán Dóri magyarból 72, matematikából 64 pontot ért el. A magyar átlaga 60, szórása 8, a matematikáé 50 és 7. Mindkettő haranggörbével közelíthető. a) Melyik tárgyból teljesített jobban a többiekhez képest? b) A vizsgázók körülbelül hány százaléka írt nála jobb matekot? c) Hány pont kellett volna magyarból ugyanilyen jó eredményhez? Állítsd meg a videót, és próbáld meg!
+A negyedik. Egy próbavizsgán Dóri magyarból 72, matematikából 64 pontot ért el. A magyar átlaga 60, szórása 8, a matematikáé 50 és 7. Mindkettő haranggörbével közelíthető. a) Melyik tárgyból teljesített jobban a többiekhez képest? b) A vizsgázók körülbelül hány százaléka írt nála jobb matekot? c) Hány pont kellett volna magyarból ugyanilyen jó eredményhez? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Egy próbavizsgán Dóri magyarból 72, matematikából 64 pontot ért el. A pontszámok mindkét tárgyból haranggörbével közelíthetők: magyarból az átlag 60, a szórás 8; matematikából az átlag 50, a szórás 7 pont.
 a) Melyik tárgyból teljesített jobban a többiekhez képest?
 b) A vizsgázók kb. hány százaléka ért el nála több pontot matematikából?
@@ -211,7 +211,7 @@ a) Magyarból 12 ponttal van az átlag fölött. Ez másfél szórás.
 
 🎙️ Hangfájl: **11**
 
-Az ötödik. Egy szolgáltató 2000 ügyfelének küldött kérdőívet. 150-en válaszoltak, közülük 120-an elégedettek. A hirdetés: ügyfeleink 80 százaléka elégedett. a) Honnan jött a 80 százalék? b) Az adatok alapján legalább és legfeljebb hány százaléka lehet elégedett a 2000 ügyfélnek? c) Bíráld a hirdetést! Állítsd meg a videót, és próbáld meg!
+Az ötödik. Egy szolgáltató 2000 ügyfelének küldött kérdőívet. 150-en válaszoltak, közülük 120-an elégedettek. A hirdetés: ügyfeleink 80 százaléka elégedett. a) Honnan jött a 80 százalék? b) Az adatok alapján legalább és legfeljebb hány százaléka lehet elégedett a 2000 ügyfélnek? c) Bíráld a hirdetést! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★★ (Gyakorló feladat): Egy szolgáltató mind a 2000 ügyfelének kérdőívet küldött. 150-en válaszoltak, közülük 120-an elégedettek. A cég így hirdet: „Ügyfeleink 80%-a elégedett.”
 a) Hogyan kapták a 80%-ot?
 b) Az adatok alapján legalább, illetve legfeljebb hány százaléka lehet elégedett a 2000 ügyfélnek?
@@ -245,7 +245,7 @@ a) 120 osztva 150-nel, az 0,8. Ez a válaszolók 80 százaléka.
 
 🎙️ Hangfájl: **13**
 
-A hatodik. Egy klub taglétszáma 2020-tól 2023-ig 100, 150, 200, 250. Az elnök szerint a klub egyenletesen nő, a pénztáros szerint a növekedés lassul. a) Melyiküknek van igaza? b) Ha minden évben 50 új tag jön, melyik évben lesz először 10 százaléknál kisebb az éves növekedés az előző évhez képest? Állítsd meg a videót, és próbáld meg!
+A hatodik. Egy klub taglétszáma 2020-tól 2023-ig 100, 150, 200, 250. Az elnök szerint a klub egyenletesen nő, a pénztáros szerint a növekedés lassul. a) Melyiküknek van igaza? b) Ha minden évben 50 új tag jön, melyik évben lesz először 10 százaléknál kisebb az éves növekedés az előző évhez képest? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: taglétszám: 100, 150, 200, 250] | 6. feladat ★★★ (Gyakorló feladat): Egy klub taglétszáma a 2020 és 2023 közötti évek végén: 100, 150, 200, 250. Az elnök: „Egyenletesen növekszünk.” A pénztáros: „Évről évre lassul a növekedésünk.”
 a) Melyiküknek van igaza?
 b) Ha a létszám továbbra is évente 50 fővel nő, melyik évben lesz először kisebb 10%-nál a növekedés az előző évhez képest? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -278,7 +278,7 @@ a) Az elnök a darabot nézi: évente plusz 50 fő. Ez valóban egyenletes.
 
 🎙️ Hangfájl: **15**
 
-A hetedik. Két faluban megszámolták a gólyafészkeket és az egy év alatt született gyerekeket. Az A faluban 1000 háztartás, 10 fészek és 12 újszülött van, a B-ben 3000, 30 és 36. a) Hány gyerek jut egy fészekre a két faluban? b) Hány fészek és hány gyerek jut 1000 háztartásra? c) Bizonyítja-e ez, hogy a gólya hozza a gyereket? Állítsd meg a videót, és próbáld meg!
+A hetedik. Két faluban megszámolták a gólyafészkeket és az egy év alatt született gyerekeket. Az A faluban 1000 háztartás, 10 fészek és 12 újszülött van, a B-ben 3000, 30 és 36. a) Hány gyerek jut egy fészekre a két faluban? b) Hány fészek és hány gyerek jut 1000 háztartásra? c) Bizonyítja-e ez, hogy a gólya hozza a gyereket? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (Gyakorló feladat): Két faluban megszámolták a gólyafészkeket és az egy év alatt született gyerekeket.
 a) Hány gyerek jut egy gólyafészekre a két faluban?
 b) Hány fészek, illetve hány gyerek jut 1000 háztartásra?

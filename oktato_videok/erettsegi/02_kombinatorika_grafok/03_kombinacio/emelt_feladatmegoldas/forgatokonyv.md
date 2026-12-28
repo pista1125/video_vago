@@ -104,7 +104,7 @@ Az A, B, C, D, E, F társaság tagjait háromfős csoportokban hallgatják ki. M
 Két rövid kérdés egymás után, összesen 8 pontért.
 <sub>🖥️ képernyőn: 3. feladat ★★ (2024. május · 2. a), b), 8 pont): a) Hány olyan hétjegyű szám van a kettes számrendszerben, amelyben legfeljebb két darab 0 számjegy található? b) Legyen H az egyjegyű pozitív egész számok halmaza. Hány olyan 4 elemű részhalmaza van H-nak, amelynek az 1 vagy a 2 eleme?</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Figyelj: az első számjegy nem lehet 0!
+▸ Figyelj: az első számjegy nem lehet 0! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -138,7 +138,7 @@ Az a rész: az első jegy biztosan 1, a nullák a másik hat helyre kerülhetnek
 H a 300-nál nem nagyobb pozitív egészek halmaza. Hány olyan háromelemű részhalmaza van, amelyben a három elem szorzata osztható 2-vel, de 4-gyel nem?
 <sub>🖥️ képernyőn: 4. feladat ★★ (2026. május · 3. b), 4 pont): Legyen H a 300-nál nem nagyobb pozitív egész számok halmaza. Hány olyan háromelemű részhalmaza van a H halmaznak, amelyben a három elem szorzata 2-vel osztható, de 4-gyel nem?</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Segítség: hány 2-es prímtényező lehet a szorzatban?
+▸ Segítség: hány 2-es prímtényező lehet a szorzatban? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -231,7 +231,7 @@ Van egy gyorsabb út is, szintén az útmutatóból. Attila társa 5-féle lehet
 Egy szabályos háromszög mindhárom oldalát három osztóponttal négy egyenlő részre osztottuk. Hány olyan négyszög van, amelynek mind a négy csúcsa a 9 osztópont közül való, és a háromszög mindegyik oldalán van legalább egy csúcsa?
 <sub>🖥️ képernyőn: [ábra: szabályos háromszög, oldalanként három osztóponttal] | 7. feladat ★★★ (2020. október · 9. a), 5 pont): Az ABC szabályos háromszög mindhárom oldalát 3-3 osztóponttal négy egyenlő részre osztottuk. Hány olyan négyszög van, melynek mind a négy csúcsa a háromszög oldalain kijelölt 9 pont közül való úgy, hogy a négyszögnek a háromszög mindegyik oldalán van legalább egy csúcsa? (Két négyszöget különbözőnek tekintünk, ha legalább egy csúcsukban különböznek.)</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Segítség: négy csúcs, három oldal. Hogyan oszlanak el?
+▸ Segítség: négy csúcs, három oldal. Hogyan oszlanak el? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -265,7 +265,7 @@ Négy csúcs, három oldal, mindegyiken legalább egy. Tehát az egyik oldalról
 Egy falmászó versenyen 20 út van. Egy sikeres út 10 pont, elsőre teljesítve 12, különben 0. Réka 218 pontot szerzett. Hányféleképpen lehet kitöltve a pontozólapja?
 <sub>🖥️ képernyőn: 8. feladat ★★★ (2026. október · 2. c), 6 pont): Egy falmászó versenyen 20 út van. Minden út sikeres teljesítése 10 pontot ér, és további 2 pontot, ha a versenyző a legelső próbálkozásra teljesíti. (Utanként tehát 0, 10 vagy 12 pont szerezhető.) Hányféleképpen lehet kitöltve egy olyan versenyző pontozólapja, aki 218 pontot szerzett?</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Hány utat teljesíthetett összesen?
+▸ Hány utat teljesíthetett összesen? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 

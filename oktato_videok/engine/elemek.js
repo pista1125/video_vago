@@ -21,4 +21,11 @@ const alatt = (n, k) => `<span class="alatt"><span class="az">(</span><span clas
 const rekesz = (id, cimkek, o) => ({ t: 'rekesz', id, ...(Array.isArray(cimkek) ? { cimkek } : { n: cimkek }), ...o });
 const ir = (id, L, ered) => ({ t: 'do', id, ir: L.map(([i, v, ok, tone]) => ({ i, v, ok, tone })), ...(ered ? { ered } : {}) });
 const cs = (id, o) => ({ t: 'do', id, ...o });
-module.exports = { rekesz, ir, cs, alatt, sor, igaz, hamis, feladat, pontok, valasz, kiemelt, jegyzet, eredmeny, fej, tabla, tort, SZUNET };
+// Levezetés soronként, egymás alatti egyenlőségjelekkel (az egymást követő sorok egy kártyává olvadnak):
+//   lev('2x + 3', '11', '− 3')            2x + 3 = 11   |  − 3      (a művelet elhagyható)
+//   lev('', '2x', null, { jel: '≥' })     üres bal oldal: kifejezés átalakítása;  jel: más reláció;  uj: true – elválasztó vonal (új rész)
+//   indok(ALAPOK)                         zöld indokló sor a levezetésen belül
+const lev = (bal, jobb, muv, o) => ({ t: 'lev', b: bal, j: jobb, muv, ...o });
+const indok = (html) => ({ t: 'lev', indok: html });
+const ALAPOK = 'A hatványalapok megegyeznek, ezért a kitevők is megegyeznek:';
+module.exports = { lev, indok, ALAPOK, rekesz, ir, cs, alatt, sor, igaz, hamis, feladat, pontok, valasz, kiemelt, jegyzet, eredmeny, fej, tabla, tort, SZUNET };

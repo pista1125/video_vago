@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 50 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–22. dia)
+3. **A lecke** (02–25. dia)
 
 ---
 
@@ -75,7 +75,7 @@ Mielőtt belevágunk: minden feladatnál ugyanazt kérdezd meg magadtól. Négy 
 
 🎙️ Hangfájl: **03**
 
-Az első feladatban három rövid egyenlet jön: 25 az x-ediken egyenlő 125; 0,2 az x-ediken egyenlő 25; és 8 az x mínusz egyediken egyenlő 2 az x plusz 5-ödiken. Állítsd meg a videót, és próbáld meg!
+Az első feladatban három rövid egyenlet jön: 25 az x-ediken egyenlő 125; 0,2 az x-ediken egyenlő 25; és 8 az x mínusz egyediken egyenlő 2 az x plusz 5-ödiken. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (Gyakorló feladat): Oldja meg a valós számok halmazán az alábbi egyenleteket!
 a)  25x = 125          b)  0,2x = 25          c)  8x − 1 = 2x + 5 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -85,18 +85,33 @@ a)  25x = 125          b)  0,2x = 25          c)  8x − 1 = 2x + 5 | [⏸ Áll�
 
 ---
 
-## 04. dia – 1. megoldás
+## 04. dia – 1. megoldás – a) és b)
 
 🎙️ Hangfájl: **04**
 
-Az a) részben a 25 az 5 a négyzeten, a 125 az 5 a köbön. Tehát 2x egyenlő 3, x egyenlő másfél.
-<sub>🖥️ képernyőn: 52x = 53   ⟶   2x = 3   ⟶   x = 1,5</sub>
+Az a) részben a 25 az 5 a négyzeten, a 125 az 5 a köbön. A bal oldalon a kitevőket összeszorozzuk: 5 a 2x-ediken egyenlő 5 a harmadikon.
+<sub>🖥️ képernyőn: 25ˣ = 125   | 25 = 5²,   125 = 5³ | 5²ˣ = 5³</sub>
 
-▸ A b) részben a 0,2 az egy ötöd, vagyis 5 a mínusz elsőn. Így mínusz x egyenlő 2, x egyenlő mínusz 2.
-<sub>🖥️ képernyőn: 0,2 = (1)/(5) = 5−1   ⟶   5−x = 52   ⟶   x = −2</sub>
+▸ A hatványalapok megegyeznek, ezért a kitevőknek is meg kell egyezniük: 2x egyenlő 3. Osztunk 2-vel: x egyenlő másfél.
+<sub>🖥️ képernyőn: A hatványalapok megegyeznek, ezért a kitevők is megegyeznek: | 2x = 3   | : 2 | x = 1,5</sub>
 
-▸ A c) részben a 8 az 2 a köbön. A zárójel miatt a 3 az egész x mínusz 1-et szorozza: 3x mínusz 3 egyenlő x plusz 5, x egyenlő 4.
-<sub>🖥️ képernyőn: 23x − 3 = 2x + 5   ⟶   3x − 3 = x + 5   ⟶   x = 4</sub>
+▸ A b) részben a 0,2 az egy ötöd, vagyis 5 a mínusz elsőn. A 25 az 5 a négyzeten. Így 5 a mínusz x-ediken egyenlő 5 a négyzeten.
+<sub>🖥️ képernyőn: 0,2ˣ = 25   | 0,2 = (1)/(5) = 5⁻¹ | 5⁻ˣ = 5²</sub>
+
+▸ A hatványalapok megegyeznek, ezért a kitevőknek is meg kell egyezniük: mínusz x egyenlő 2. Szorzunk mínusz 1-gyel: x egyenlő mínusz 2.
+<sub>🖥️ képernyőn: A hatványalapok megegyeznek, ezért a kitevők is megegyeznek: | −x = 2   | · (−1) | x = −2</sub>
+
+---
+
+## 05. dia – 1. megoldás – c)
+
+🎙️ Hangfájl: **05**
+
+A c) részben a 8 az 2 a köbön. A zárójel miatt a 3 az egész x mínusz 1-et szorozza: 2 a 3x mínusz 3-adikon egyenlő 2 az x plusz 5-ödiken.
+<sub>🖥️ képernyőn: 8ˣ⁻¹ = 2ˣ⁺⁵   | 8 = 2³ | 2³ˣ⁻³ = 2ˣ⁺⁵</sub>
+
+▸ A hatványalapok megegyeznek, ezért a kitevőknek is meg kell egyezniük: 3x mínusz 3 egyenlő x plusz 5. Kivonunk x-et, hozzáadunk 3-at: 2x egyenlő 8. Osztunk 2-vel: x egyenlő 4.
+<sub>🖥️ képernyőn: A hatványalapok megegyeznek, ezért a kitevők is megegyeznek: | 3x − 3 = x + 5   | − x + 3 | 2x = 8   | : 2 | x = 4</sub>
 
 ▸ Ellenőrzés: 25 a másfeledik hatványon 125; 0,2 a mínusz másodikon 25; és 8 a harmadikon 512, ugyanannyi, mint 2 a kilencediken.
 <sub>🖥️ képernyőn: ✓ a) x = 1,5      b) x = −2      c) x = 4 | Ellenőrzés: 251,5 = 125,   0,2−2 = 25,   83 = 29 = 512 ✓</sub>
@@ -106,11 +121,11 @@ Az a) részben a 25 az 5 a négyzeten, a 125 az 5 a köbön. Tehát 2x egyenlő 
 
 ---
 
-## 05. dia – Függvényérték és helye
+## 06. dia – Függvényérték és helye
 
-🎙️ Hangfájl: **05**
+🎙️ Hangfájl: **06**
 
-A második feladat 2020 októberéből való, 3 pontért. Az f függvény hozzárendelési szabálya: 10 az x negyedediken. Mennyi f 12-ben, és hol veszi fel a függvény a 100-at? Állítsd meg a videót, és próbáld meg!
+A második feladat 2020 októberéből való, 3 pontért. Az f függvény hozzárendelési szabálya: 10 az x negyedediken. Mennyi f 12-ben, és hol veszi fel a függvény a 100-at? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2020. október · I. rész, 6. feladat, 3 pont): Adott a valós számok halmazán értelmezett f függvény:   f(x) = 10x/4.
 a) Határozza meg f(12) értékét!
 b) Adja meg azt az x valós számot, amelyre f(x) = 100. | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -118,18 +133,30 @@ b) Adja meg azt az x valós számot, amelyre f(x) = 100. | [⏸ Állítsd meg a 
 
 ---
 
-## 06. dia – Függvényérték és helye – megoldás
+## 07. dia – Függvényérték és helye – megoldás
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **07**
 
 Az a) rész behelyettesítés: 12 per 4 az 3, és 10 a harmadikon 1000.
-<sub>🖥️ képernyőn: f(12) = 1012/4 = 103 = 1000</sub>
+<sub>🖥️ képernyőn: f(12) = 10^(12/4)   | 12 : 4 = 3 | = 10³ = 1000</sub>
 
-▸ A b) rész már egyenlet: 10 az x negyedediken egyenlő 100. A 100 az 10 a négyzeten, tehát x per 4 egyenlő 2, x egyenlő 8.
-<sub>🖥️ képernyőn: 10x/4 = 100 = 102   ⟶   (x)/(4) = 2   ⟶   x = 8</sub>
+▸ A b) rész már egyenlet: 10 az x negyedediken egyenlő 100. A 100 az 10 a négyzeten.
+<sub>🖥️ képernyőn: 10^(x/4) = 100   | 100 = 10² | 10^(x/4) = 10²</sub>
+
+▸ A hatványalapok megegyeznek, ezért a kitevőknek is meg kell egyezniük: x per 4 egyenlő 2. Szorzunk 4-gyel: x egyenlő 8.
+<sub>🖥️ képernyőn: A hatványalapok megegyeznek, ezért a kitevők is megegyeznek: | (x)/(4) = 2   | · 4 | x = 8</sub>
 
 ▸ Ellenőrzés: f 8-ban 10 a négyzeten, az 100.
-<sub>🖥️ képernyőn: ✓ a) f(12) = 1000      b) x = 8 | Ellenőrzés: f(8) = 102 = 100 ✓</sub>
+<sub>🖥️ képernyőn: Ellenőrzés: f(8) = 102 = 100 ✓</sub>
+
+---
+
+## 08. dia – 2. válasz és pontozás
+
+🎙️ Hangfájl: **08**
+
+A válasz: f 12-ben 1000, és a függvény a 8 helyen veszi fel a 100-at.
+<sub>🖥️ képernyőn: ✓ a) f(12) = 1000      b) x = 8</sub>
 
 ▸ A pontozás: az a) rész 1 pont, a b) rész 2 pont.
 <sub>🖥️ képernyőn: Pontozás: a) f(12) = 1000: 1 pont      b) x/4 = 2, x = 8: 2 pont</sub>
@@ -139,29 +166,29 @@ Az a) rész behelyettesítés: 12 per 4 az 3, és 10 a harmadikon 1000.
 
 ---
 
-## 07. dia – Melyik x-hez rendel 1,25-ot?
+## 09. dia – Melyik x-hez rendel 1,25-ot?
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **09**
 
-A harmadik feladat 2025 májusából való, 3 pontért. A h függvény: x-hez 2 az x-ediken plusz 1-et rendel. Melyik x-hez rendel 1,25-ot? Állítsd meg a videót, és próbáld meg!
+A harmadik feladat 2025 májusából való, 3 pontért. A h függvény: x-hez 2 az x-ediken plusz 1-et rendel. Melyik x-hez rendel 1,25-ot? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (2025. május · II. rész, 15. b), 3 pont): Adott a valós számok halmazán értelmezett h: x ↦ 2x + 1 függvény.
 b) Adja meg a h függvény értelmezési tartományának azt az elemét, amelyhez a függvény 1,25-ot rendel! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ---
 
-## 08. dia – Melyik x-hez rendel 1,25-ot? – megoldás
+## 10. dia – Melyik x-hez rendel 1,25-ot? – megoldás
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **10**
 
-Felírjuk az egyenletet: 2 az x-ediken plusz 1 egyenlő 1,25.
-<sub>🖥️ képernyőn: 2x + 1 = 1,25</sub>
+Felírjuk az egyenletet: 2 az x-ediken plusz 1 egyenlő 1,25. Mindkét oldalból kivonunk 1-et.
+<sub>🖥️ képernyőn: 2ˣ + 1 = 1,25   | − 1</sub>
 
-▸ Kivonunk 1-et: 2 az x-ediken egyenlő 0,25. A 0,25 az egy negyed, vagyis 2 a mínusz másodikon.
-<sub>🖥️ képernyőn: 2x = 0,25 = (1)/(4) = 2−2</sub>
+▸ 2 az x-ediken egyenlő 0,25. A 0,25 az egy negyed, vagyis 2 a mínusz másodikon.
+<sub>🖥️ képernyőn: 2ˣ = 0,25   | 0,25 = (1)/(4) = 2⁻² | 2ˣ = 2⁻²</sub>
 
-▸ A kitevők egyenlők: x egyenlő mínusz 2. Ellenőrzés: 2 a mínusz másodikon egy negyed, plusz 1, az 1,25.
-<sub>🖥️ képernyőn: ✓ x = −2 | Ellenőrzés: h(−2) = (1)/(4) + 1 = 1,25 ✓</sub>
+▸ A hatványalapok megegyeznek, ezért a kitevőknek is meg kell egyezniük: x egyenlő mínusz 2. Ellenőrzés: 2 a mínusz másodikon egy negyed, plusz 1, az 1,25.
+<sub>🖥️ képernyőn: A hatványalapok megegyeznek, ezért a kitevők is megegyeznek: | x = −2 | ✓ x = −2 | Ellenőrzés: h(−2) = (1)/(4) + 1 = 1,25 ✓</sub>
 
 ▸ Pontozás: az egyenlet felírása 1 pont, a 2 az x-ediken egyenlő 0,25 1 pont, az x egyenlő mínusz 2 1 pont.
 <sub>🖥️ képernyőn: Pontozás: egyenlet 1 + 2x = 0,25: 1 + x = −2: 1 = 3 pont</sub>
@@ -171,11 +198,11 @@ Felírjuk az egyenletet: 2 az x-ediken plusz 1 egyenlő 1,25.
 
 ---
 
-## 09. dia – Kiemelés
+## 11. dia – Kiemelés
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **11**
 
-A negyedik feladatban összeg áll: 2-szer 3 az x plusz egyediken, mínusz 3 az x-ediken, egyenlő 135. Állítsd meg a videót, és próbáld meg!
+A negyedik feladatban összeg áll: 2-szer 3 az x plusz egyediken, mínusz 3 az x-ediken, egyenlő 135. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Oldja meg a valós számok halmazán az alábbi egyenletet!
 2 · 3x + 1 − 3x = 135 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -185,18 +212,21 @@ A negyedik feladatban összeg áll: 2-szer 3 az x plusz egyediken, mínusz 3 az 
 
 ---
 
-## 10. dia – 4. megoldás
+## 12. dia – 4. megoldás
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **12**
 
 Szétbontjuk a kitevőt: 3 az x plusz egyediken az 3-szor 3 az x-ediken. Így a bal oldal 6-szor 3 az x-ediken, mínusz 3 az x-ediken.
-<sub>🖥️ képernyőn: 2 · 3 · 3x − 3x = 135</sub>
+<sub>🖥️ képernyőn: 2 · 3ˣ⁺¹ − 3ˣ = 135   | 3ˣ⁺¹ = 3 · 3ˣ | 6 · 3ˣ − 3ˣ = 135   | 3ˣ kiemelése</sub>
 
 ▸ Kiemeljük a 3 az x-edikent. A zárójelben 6 mínusz 1, az 5.
-<sub>🖥️ képernyőn: 3x · (6 − 1) = 135   ⟶   5 · 3x = 135</sub>
+<sub>🖥️ képernyőn: 3ˣ · (6 − 1) = 135   | összevonás | 5 · 3ˣ = 135   | : 5</sub>
 
-▸ Osztunk 5-tel: 3 az x-ediken egyenlő 27, vagyis 3 a harmadikon. x egyenlő 3.
-<sub>🖥️ képernyőn: 3x = 27 = 33   ⟶   x = 3</sub>
+▸ Osztunk 5-tel: 3 az x-ediken egyenlő 27, vagyis 3 a harmadikon.
+<sub>🖥️ képernyőn: 3ˣ = 27   | 27 = 3³ | 3ˣ = 3³</sub>
+
+▸ A hatványalapok megegyeznek, ezért a kitevőknek is meg kell egyezniük: x egyenlő 3.
+<sub>🖥️ képernyőn: A hatványalapok megegyeznek, ezért a kitevők is megegyeznek: | x = 3</sub>
 
 ▸ Ellenőrzés: 2-szer 3 a negyediken 162, mínusz 3 a harmadikon 27, az 135.
 <sub>🖥️ képernyőn: ✓ x = 3 | Ellenőrzés: x = 3 → 2 · 81 − 27 = 162 − 27 = 135 ✓</sub>
@@ -206,29 +236,29 @@ Szétbontjuk a kitevőt: 3 az x plusz egyediken az 3-szor 3 az x-ediken. Így a 
 
 ---
 
-## 11. dia – Kiemelés, aztán logaritmus
+## 13. dia – Kiemelés, aztán logaritmus
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **13**
 
-Az ötödik feladat: 2 az x plusz egyediken, plusz 2 az x-ediken, egyenlő 15. Add meg a pontos megoldást, és két tizedesjegyre kerekítve is! Állítsd meg a videót, és próbáld meg!
+Az ötödik feladat: 2 az x plusz egyediken, plusz 2 az x-ediken, egyenlő 15. Add meg a pontos megoldást, és két tizedesjegyre kerekítve is! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Oldja meg a valós számok halmazán az alábbi egyenletet! Adja meg a pontos megoldást és két tizedesjegyre kerekített értékét is!
 2x + 1 + 2x = 15 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ---
 
-## 12. dia – Kiemelés, aztán logaritmus – megoldás
+## 14. dia – Kiemelés, aztán logaritmus – megoldás
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **14**
 
-Kiemeljük a 2 az x-edikent: a zárójelben 2 plusz 1, az 3.
-<sub>🖥️ képernyőn: 2x · (2 + 1) = 15   ⟶   3 · 2x = 15</sub>
+A 2 az x plusz egyediken az 2-szer 2 az x-ediken. Kiemeljük a 2 az x-edikent: a zárójelben 2 plusz 1, az 3.
+<sub>🖥️ képernyőn: 2ˣ⁺¹ + 2ˣ = 15   | 2ˣ⁺¹ = 2 · 2ˣ | 2ˣ · (2 + 1) = 15   | összevonás | 3 · 2ˣ = 15   | : 3</sub>
 
-▸ Osztunk 3-mal: 2 az x-ediken egyenlő 5. Az 5 nem hatványa a 2-nek, tehát jön a logaritmus.
-<sub>🖥️ képernyőn: 2x = 5</sub>
+▸ Osztunk 3-mal: 2 az x-ediken egyenlő 5. Az 5 nem egész kitevőjű hatványa a 2-nek, tehát jön a logaritmus: x-szer lg 2 egyenlő lg 5.
+<sub>🖥️ képernyőn: 2ˣ = 5   | mindkét oldal lg-ja | x · lg 2 = lg 5   | : lg 2</sub>
 
-▸ x egyenlő lg 5 per lg 2. Ez a pontos megoldás. Két tizedesjegyre kerekítve 2,32.
-<sub>🖥️ képernyőn: x = (lg 5)/(lg 2) = log2 5 ≈ 2,32</sub>
+▸ Osztunk lg 2-vel: x egyenlő lg 5 per lg 2. Ez a pontos megoldás. Két tizedesjegyre kerekítve 2,32.
+<sub>🖥️ képernyőn: x = (lg 5)/(lg 2) | x ≈ 2,32</sub>
 
 ▸ Ellenőrzés: 2 a 2,32-ediken kb. 5, a kétszerese 10, összesen 15.
 <sub>🖥️ képernyőn: ✓ x = (lg 5)/(lg 2) ≈ 2,32 | Ellenőrzés: x ≈ 2,32 → 23,32 + 22,32 ≈ 10 + 5 = 15 ✓</sub>
@@ -238,9 +268,9 @@ Kiemeljük a 2 az x-edikent: a zárójelben 2 plusz 1, az 3.
 
 ---
 
-## 13. dia – A videó eleji fejtörő: a pletyka
+## 15. dia – A videó eleji fejtörő: a pletyka
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **15**
 
 És itt a videó eleji kérdés! Egy ember tudja a pletykát, és óránként mindenki két új embernek mondja el. Mikor tudja az egész 10 000 lakosú város?
 <sub>🖥️ képernyőn: 1 ember tudja   –   óránként mindenki 2 újnak mondja   –   10 000 lakos</sub>
@@ -248,10 +278,10 @@ Kiemeljük a 2 az x-edikent: a zárójelben 2 plusz 1, az 3.
 ▸ Aki tudja, az megmarad, és mellé jön két új ember. Így óránként háromszorosára nő a tudók száma: 1, 3, 9, 27, és így tovább. n óra múlva 3 az n-ediken ember tudja.
 <sub>🖥️ képernyőn: 1 → 3 → 9 → 27 → …   n óra múlva:   3n ember</sub>
 
-▸ Mikor lesz ez legalább 10 000? Felírjuk az egyenlőtlenséget: 3 az n-ediken nagyobb vagy egyenlő, mint 10 a negyediken.
-<sub>🖥️ képernyőn: 3n ≥ 10 000 = 104</sub>
+▸ Mikor lesz ez legalább 10 000? Felírjuk az egyenlőtlenséget: 3 az n-ediken nagyobb vagy egyenlő, mint 10 000. Vesszük mindkét oldal logaritmusát. A 10 000 az 10 a negyediken, a logaritmusa 4.
+<sub>🖥️ képernyőn: 3ⁿ ≥ 10 000   | mindkét oldal lg-ja | n · lg 3 ≥ 4   | : lg 3</sub>
 
-▸ Logaritmussal: n nagyobb vagy egyenlő, mint 4 per lg 3. Ez kb. 8,38.
+▸ Osztunk lg 3-mal, ami pozitív, ezért a relációjel marad: n nagyobb vagy egyenlő, mint 4 per lg 3. Ez kb. 8,38.
 <sub>🖥️ képernyőn: n ≥ (4)/(lg 3) ≈ 8,38</sub>
 
 ▸ Egész órákban számolunk, ezért felfelé kerekítünk: 9 óra alatt az egész város hallja! Reggel 8-tól délután 5-ig. Nem egy hét, nem egy nap, csak 9 óra.
@@ -262,11 +292,11 @@ Kiemeljük a 2 az x-edikent: a zárójelben 2 plusz 1, az 3.
 
 ---
 
-## 14. dia – Az erdő faállománya
+## 16. dia – Az erdő faállománya
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **16**
 
-Most jöjjenek a szöveges feladatok! A hatodik 2020 májusából való, 6 pontért. Egy erdő faállománya évről évre 3 százalékkal nő, most 10 000 köbméter. Hány év múlva éri el a 16 000 köbmétert? Állítsd meg a videót, és próbáld meg!
+Most jöjjenek a szöveges feladatok! A hatodik 2020 májusából való, 6 pontért. Egy erdő faállománya évről évre 3 százalékkal nő, most 10 000 köbméter. Hány év múlva éri el a 16 000 köbmétert? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (2020. május · II. rész, 17. c), 6 pont): Egy erdő faállománya az elmúlt időszakban évről évre 3%-kal növekedett. A faállomány most 10 000 m³.
 c) Hány év múlva éri el az erdő faállománya a 16 000 m³-t, ha az továbbra is évről évre 3%-kal növekszik? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -276,21 +306,21 @@ c) Hány év múlva éri el az erdő faállománya a 16 000 m³-t, ha az tovább
 
 ---
 
-## 15. dia – 6. megoldás
+## 17. dia – 6. megoldás
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **17**
 
 Egy év alatt a faállomány az 1,03-szorosára változik. Ez az első pont.
 <sub>🖥️ képernyőn: egy év alatt:   · 1,03</sub>
 
 ▸ Ha x év múlva lesz 16 000 köbméter, akkor 10 000-szer 1,03 az x-ediken egyenlő 16 000.
-<sub>🖥️ képernyőn: 10 000 · 1,03x = 16 000</sub>
+<sub>🖥️ képernyőn: 10 000 · 1,03ˣ = 16 000   | : 10 000</sub>
 
-▸ Osztunk 10 000-rel: 1,03 az x-ediken egyenlő 1,6.
-<sub>🖥️ képernyőn: 1,03x = 1,6</sub>
+▸ Osztunk 10 000-rel: 1,03 az x-ediken egyenlő 1,6. Vesszük mindkét oldal logaritmusát, a kitevő lejön szorzónak.
+<sub>🖥️ képernyőn: 1,03ˣ = 1,6   | mindkét oldal lg-ja | x · lg 1,03 = lg 1,6   | : lg 1,03</sub>
 
-▸ Logaritmussal: x egyenlő lg 1,6 per lg 1,03, az kb. 15,9.
-<sub>🖥️ képernyőn: x = (lg 1,6)/(lg 1,03) ≈ 15,9</sub>
+▸ Osztunk lg 1,03-mal: x egyenlő lg 1,6 per lg 1,03, az kb. 15,9.
+<sub>🖥️ képernyőn: x = (lg 1,6)/(lg 1,03) | x ≈ 15,9</sub>
 
 ▸ Tehát kb. 16 év múlva éri el a 16 000 köbmétert. Ellenőrzés: 15 év után még csak kb. 15 580, 16 év után már kb. 16 050 köbméter.
 <sub>🖥️ képernyőn: ✓ kb. 16 év múlva | Ellenőrzés: 10 000 · 1,0315 ≈ 15 580,   10 000 · 1,0316 ≈ 16 050 ✓</sub>
@@ -300,11 +330,11 @@ Egy év alatt a faállomány az 1,03-szorosára változik. Ez az első pont.
 
 ---
 
-## 16. dia – A középhőmérséklet
+## 18. dia – A középhőmérséklet
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **18**
 
-A hetedik 2020 októberéből való, 5 pontért. Egy modell szerint a globális éves középhőmérséklet 2018 után t évvel g t egyenlő 15,92-szer 1,002 a t-ediken. Melyik évben lesz 16,7 fok? Állítsd meg a videót, és próbáld meg!
+A hetedik 2020 októberéből való, 5 pontért. Egy modell szerint a globális éves középhőmérséklet 2018 után t évvel g t egyenlő 15,92-szer 1,002 a t-ediken. Melyik évben lesz 16,7 fok? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (2020. október · II. rész, 15. c), 5 pont): A kutató egyik feltételezése szerint 2018 utáni néhány évtizedben a globális éves középhőmérséklet alakulását a következő függvénnyel lehet előre jelezni:   g(t) = 15,92 · 1,002t.
 Ebben a képletben t a 2018 óta eltelt évek számát, g(t) pedig az adott év becsült középhőmérsékletét jelöli Celsius-fokban (0 ≤ t).
 c) Ezt a modellt alkalmazva számítsa ki, hogy melyik évben lesz az éves középhőmérséklet 16,7 °C! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -315,18 +345,18 @@ c) Ezt a modellt alkalmazva számítsa ki, hogy melyik évben lesz az éves köz
 
 ---
 
-## 17. dia – 7. megoldás
+## 19. dia – 7. megoldás
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **19**
 
 A megoldandó egyenlet: 15,92-szer 1,002 a t-ediken egyenlő 16,7.
-<sub>🖥️ képernyőn: 15,92 · 1,002t = 16,7</sub>
+<sub>🖥️ képernyőn: 15,92 · 1,002^(t) = 16,7   | : 15,92</sub>
 
-▸ Osztunk 15,92-vel: 1,002 a t-ediken kb. 1,049.
-<sub>🖥️ képernyőn: 1,002t = (16,7)/(15,92) ≈ 1,049</sub>
+▸ Osztunk 15,92-vel: 1,002 a t-ediken kb. 1,049. Vesszük mindkét oldal logaritmusát.
+<sub>🖥️ képernyőn: 1,002^(t) ≈ 1,049   | mindkét oldal lg-ja | t · lg 1,002 ≈ lg 1,049   | : lg 1,002</sub>
 
-▸ Logaritmussal: t egyenlő lg 1,049 per lg 1,002, kb. 23,94. Ha teheted, a hányadost ne kerekítve írd be, hanem 16,7 per 15,92-ként!
-<sub>🖥️ képernyőn: t = (lg 1,049)/(lg 1,002) ≈ 23,94</sub>
+▸ Osztunk lg 1,002-del: t kb. 23,94. Ha teheted, a hányadost ne kerekítve írd be, hanem 16,7 per 15,92-ként!
+<sub>🖥️ képernyőn: t ≈ (lg 1,049)/(lg 1,002) | t ≈ 23,94</sub>
 
 ▸ Ez kb. 24 év 2018 után: 2018 plusz 24, az 2042.
 <sub>🖥️ képernyőn: ✓ 2042-ben lesz 16,7 °C</sub>
@@ -339,11 +369,11 @@ A megoldandó egyenlet: 15,92-szer 1,002 a t-ediken egyenlő 16,7.
 
 ---
 
-## 18. dia – Elektromos autók hatótávolsága
+## 20. dia – Elektromos autók hatótávolsága
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **20**
 
-Az utolsó feladat a legnehezebb, 2024 májusából, 7 pontért. Az elektromos autók átlagos hatótávolsága 2011-ben 95 kilométer volt, 2023-ra 425 kilométerre nőtt. Ha évről évre ugyanannyiszorosára nő, melyik évben éri el az 1000 kilométert? Állítsd meg a videót, és próbáld meg!
+Az utolsó feladat a legnehezebb, 2024 májusából, 7 pontért. Az elektromos autók átlagos hatótávolsága 2011-ben 95 kilométer volt, 2023-ra 425 kilométerre nőtt. Ha évről évre ugyanannyiszorosára nő, melyik évben éri el az 1000 kilométert? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (2024. május · II. rész, 18. c), 7 pont): Ádám egy újságcikkben azt olvasta, hogy míg 2011-ben átlagosan csak 95 km volt egy elektromos autó hatótávolsága, addig ez az érték 2023-ra 425 km-re nőtt. Ádám arra kíváncsi, hogy ha a 2011 és 2023 között tapasztalható tendencia folytatódik, akkor melyik évben éri el az elektromos autók átlagos hatótávolsága az 1000 km-t. […] A másik esetben úgy számol, hogy évről évre ugyanannyiszorosára nő az átlagos hatótávolság az előző évihez képest.
 c) Ezzel a modellel számolva melyik évben éri el az átlagos hatótávolság az 1000 km-t? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -353,21 +383,27 @@ c) Ezzel a modellel számolva melyik évben éri el az átlagos hatótávolság 
 
 ---
 
-## 19. dia – 8. megoldás
+## 21. dia – 8. megoldás – a hányados
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **21**
 
 Az évenkénti hatótávolságok egy mértani sorozat tagjai. Az első tag 95, a tizenharmadik 425. Ez az első pont.
 <sub>🖥️ képernyőn: 2011: 95 km   …   2023: 425 km   –   mértani sorozat, 12 lépés</sub>
 
-▸ A hányadost q-val jelölve: 425 egyenlő 95-ször q a tizenkettediken. Itt az ismeretlen az alapban van: tizenkettedik gyököt vonunk. q kb. 1,133.
-<sub>🖥️ képernyőn: 95 · q12 = 425   ⟶   q = ((425)/(95))1/12 ≈ 1,133</sub>
+▸ A hányadost q-val jelölve: 95-ször q a tizenkettediken egyenlő 425. Osztunk 95-tel. Itt az ismeretlen az alapban van: tizenkettedik gyököt vonunk. q kb. 1,133.
+<sub>🖥️ képernyőn: 95 · q¹² = 425   | : 95 | q¹² = (425)/(95)   | 12. gyök   (q &gt; 0) | q ≈ 1,133</sub>
 
-▸ Most a kitevő az ismeretlen. Jelölje m a 2023 után eltelt évek számát: 425-ször 1,133 az m-ediken egyenlő 1000.
-<sub>🖥️ képernyőn: 425 · 1,133m = 1000</sub>
+---
 
-▸ Osztunk 425-tel, és logaritmust veszünk: m egyenlő lg 1000 per 425, osztva lg 1,133-mal. Ez kb. 6,85.
-<sub>🖥️ képernyőn: m = (lg 1000)/(425)—lg 1,133 ≈ 6,85</sub>
+## 22. dia – 8. megoldás – az idő
+
+🎙️ Hangfájl: **22**
+
+Most a kitevő az ismeretlen. Jelölje m a 2023 után eltelt évek számát: 425-ször 1,133 az m-ediken egyenlő 1000. Osztunk 425-tel.
+<sub>🖥️ képernyőn: 425 · 1,133^(m) = 1000   | : 425 | 1,133^(m) = (1000)/(425)   | mindkét oldal lg-ja</sub>
+
+▸ Vesszük mindkét oldal logaritmusát, és osztunk lg 1,133-mal: m kb. 6,85.
+<sub>🖥️ képernyőn: m · lg 1,133 = lg (1000/425)   | : lg 1,133 | m ≈ 6,85</sub>
 
 ▸ 6 év után még nincs meg az 1000 kilométer, 7 év után már igen: 2023 plusz 7, az 2030.
 <sub>🖥️ képernyőn: ✓ 2030-ban éri el az 1000 km-t | Ellenőrzés: 6 év után ≈ 899 km,   7 év után ≈ 1019 km ✓</sub>
@@ -377,9 +413,9 @@ Az évenkénti hatótávolságok egy mértani sorozat tagjai. Az első tag 95, a
 
 ---
 
-## 20. dia – Két kerekítés, két csapda
+## 23. dia – Két kerekítés, két csapda
 
-🎙️ Hangfájl: **20**
+🎙️ Hangfájl: **23**
 
 Ebben a feladatban két helyen lehet hibázni. Az első: a q-t túl durván kerekíted. Ha q-t 1,13-nak veszed, már más év jöhet ki.
 <sub>🖥️ képernyőn: q-t legalább 3 tizedesjegyre: 1,133 (vagy a gép memóriájából)</sub>
@@ -392,9 +428,9 @@ Ebben a feladatban két helyen lehet hibázni. Az első: a q-t túl durván kere
 
 ---
 
-## 21. dia – Mire figyelj?
+## 24. dia – Mire figyelj?
 
-🎙️ Hangfájl: **21**
+🎙️ Hangfájl: **24**
 
 Nézzük, mit tanultunk! Először rendezz: egy oldalon egyetlen hatvány legyen.
 <sub>🖥️ képernyőn: egy oldalon egyetlen hatvány: kiemelés, osztás</sub>
@@ -410,9 +446,9 @@ Nézzük, mit tanultunk! Először rendezz: egy oldalon egyetlen hatvány legyen
 
 ---
 
-## 22. dia – Házi kihívás
+## 25. dia – Házi kihívás
 
-🎙️ Hangfájl: **22**
+🎙️ Hangfájl: **25**
 
 Ügyes voltál! Jöjjön a házi kihívás, 2026 októberéből. Egy influenszer követőinek száma 2025 május végén 1,51 millió, november végén 2,05 millió volt. Ha havonta ugyanannyiszorosára nő, melyik hónapban éri el a 4 milliót?
 <sub>🖥️ képernyőn: Feladat ★★★ (2026. október · II. rész, 17. b), 6 pont): Egy népszerű influenszer követőinek száma 2025. május végén 1,51 millió volt, ami 2025. november végére 2,05 millióra emelkedett. Az exponenciális becslési modell szerint a követők száma minden hónapban ugyanannyiszorosára emelkedett ebben az időszakban, és az elkövetkező időszakban is ugyanilyen növekedési ütem várható.
@@ -426,4 +462,4 @@ b) Határozza meg, hogy e modell szerint melyik év melyik hónapjában éri el 
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 13 perc.*

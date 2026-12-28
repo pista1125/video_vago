@@ -2,7 +2,7 @@
 // Forrás: skillup-academy/src/components/math/graduation/topics/04-hatvany-gyok-logaritmus/01-hatvanyozas (theory.tsx)
 // Érettségi feladatok a „Most te jössz!” diákon: 2020. okt. 4. és 2022. okt. 3. (a többi a feladatmegoldó villámkörben).
 // Párja: ../feladatmegoldas. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 15.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, cs, tort, fej, tabla, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, cs, tort, fej, tabla, SZUNET, lev, indok, ALAPOK } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const telj = (e) => ({ ...e, teljes: true });
@@ -173,10 +173,10 @@ module.exports = {
     // 14
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 2.', steps: [
       { say: 'A második feladat is érettségiről való. Mennyi n értéke, ha 2 a hetediken szorozva 2 a hatodikonnal, osztva 2 a harmadikonnal, az 2 az n-ediken? Állítsd meg a videót, és próbáld meg!', pause: 5,
-        show: [telj(feladat(0, 1, '2022. október · I. rész, 3. feladat', 2, `Adja meg n értékét úgy, hogy az alábbi egyenlőség igaz legyen!\n${tort(`${H(2, 7)} · ${H(2, 6)}`, H(2, 3))} = ${H(2, 'n')}`)), telj(SZUNET().show)] },
-      { say: 'A számlálóban szorzás van: a kitevők összeadódnak, 7 meg 6 az 13.', show: sor('blue', '1', `${H(2, 7)} · ${H(2, 6)} = ${H(2, 13)}`) },
-      { say: 'Aztán osztás: a kitevőket kivonjuk, 13 mínusz 3 az 10.', show: sor('green', '2', `${H(2, 13)} : ${H(2, 3)} = ${H(2, 10)}`) },
-      { say: 'Tehát n egyenlő 10. Ez is 2 pont.', show: [valasz('n = <b>10</b>'), pontok('n = 10: 2 pont')] },
+        show: [telj(feladat(0, 1, '2022. október · I. rész, 3. feladat', 2, `Adja meg n értékét úgy, hogy az alábbi egyenlőség igaz legyen!\n${tort(`${H(2, 7)} · ${H(2, 6)}`, H(2, 3))} = ${H(2, 'n')}`)), telj({ ...SZUNET().show, eltunik: true })] },
+      { say: 'A számlálóban szorzás van: a kitevők összeadódnak, 7 meg 6 az 13.', show: lev(tort(`${H(2, 7)} · ${H(2, 6)}`, H(2, 3)), H(2, 'n'), 'szorzás: 7 + 6 = 13') },
+      { say: 'Aztán osztás: a kitevőket kivonjuk, 13 mínusz 3 az 10.', show: [lev(tort(H(2, 13), H(2, 3)), H(2, 'n'), 'osztás: 13 − 3 = 10'), lev(H(2, 10), H(2, 'n')), indok(ALAPOK)] },
+      { say: 'Tehát n egyenlő 10. Ez is 2 pont.', show: [lev('10', 'n'), valasz('n = <b>10</b>      (2 pont)')] },
     ] },
     // 15
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [

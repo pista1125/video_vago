@@ -375,7 +375,7 @@ Ugyanez megy bármilyen a szinusz x plusz b koszinusz x összeggel. Rajzolj egy 
 
 🎙️ Hangfájl: **17**
 
-Most te jössz! a) Mennyi szinusz 20 koszinusz 40 plusz koszinusz 20 szinusz 40? b) Koszinusz alfa mínusz 5 tizenharmad, harmadik negyed. Mennyi szinusz 2 alfa és koszinusz 2 alfa? c) Oldd meg a 0; 2 pí zárt intervallumon: szinusz 2x egyenlő szinusz x! Állítsd meg a videót!
+Most te jössz! a) Mennyi szinusz 20 koszinusz 40 plusz koszinusz 20 szinusz 40? b) Koszinusz alfa mínusz 5 tizenharmad, harmadik negyed. Mennyi szinusz 2 alfa és koszinusz 2 alfa? c) Oldd meg a 0; 2 pí zárt intervallumon: szinusz 2x egyenlő szinusz x! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  sin 20° · cos 40° + cos 20° · sin 40° = ?
 b)  cos α = −5/13,   180° &lt; α &lt; 270°:   sin 2α = ?   cos 2α = ?
 c)  sin 2x = sin x,   x ∈ [0; 2π] | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>

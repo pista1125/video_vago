@@ -348,7 +348,7 @@ Egy háromszög alapja 12, a magassága 8 centi. Téglalapot írunk bele úgy, h
 
 🎙️ Hangfájl: **16**
 
-Most te jössz! Az a) részben egy háromszög oldalai 10, 17 és 21 centisek. Mekkora a területe, a beírt és a köré írt körének sugara? A b) részben egy trapéz átlói négy háromszögre bontják a trapézt. Az alapokon fekvő kettő területe 36 és 16. Mekkora a trapéz? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az a) részben egy háromszög oldalai 10, 17 és 21 centisek. Mekkora a területe, a beírt és a köré írt körének sugara? A b) részben egy trapéz átlói négy háromszögre bontják a trapézt. Az alapokon fekvő kettő területe 36 és 16. Mekkora a trapéz? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  Háromszög: 10 cm, 17 cm, 21 cm.   T = ?   r = ?   R = ?
 b)  Trapéz átlói: az alapokon fekvő háromszögek területe 36 cm2 és 16 cm2.   T(trapéz) = ? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

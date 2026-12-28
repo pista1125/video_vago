@@ -54,19 +54,22 @@ Szia! István vagyok, matematikatanár. Az előző videóban megtanultad a máso
 
 🎙️ Hangfájl: **02**
 
-Oldd meg a valós számok halmazán: x mínusz 5 a négyzeten, plusz 7 egyenlő 2x! Állítsd meg a videót, és próbáld meg!
+Oldd meg a valós számok halmazán: x mínusz 5 a négyzeten, plusz 7 egyenlő 2x! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2022. május · II. rész, 13. a), 5 pont): Oldja meg az alábbi egyenletet a valós számok halmazán!
 (x − 5)2 + 7 = 2x | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Először kibontom a négyzetet: x négyzet mínusz 10x plusz 25. Hozzáadom a 7-et.
-<sub>🖥️ képernyőn: x2 − 10x + 25 + 7 = 2x</sub>
+▸ Először kibontom a négyzetet: x négyzet mínusz 10x plusz 25. A plusz 7 megmarad, a jobb oldalon 2x áll.
+<sub>🖥️ képernyőn: (x − 5)² + 7 = 2x   | zárójelbontás | x² − 10x + 25 + 7 = 2x   | − 2x,  összevonás</sub>
 
-▸ Nullára rendezek: kivonom a 2x-et. x négyzet mínusz 12x plusz 32 egyenlő nulla.
-<sub>🖥️ képernyőn: x2 − 12x + 32 = 0</sub>
+▸ Nullára rendezek: mindkét oldalból kivonom a 2x-et, és összevonok. x négyzet mínusz 12x plusz 32 egyenlő nulla.
+<sub>🖥️ képernyőn: x² − 12x + 32 = 0</sub>
 
-▸ Megoldóképlet: 12 plusz-mínusz gyök alatt 144 mínusz 128, per 2. A gyök alatt 16, a gyöke 4. A gyökök 8 és 4. Viète-vel is stimmel: az összegük 12, a szorzatuk 32.
-<sub>🖥️ képernyőn: x1,2 = (12 ± √16)/(2) = (12 ± 4)/(2)      ⟶      x1 = 8,   x2 = 4</sub>
+▸ Megoldóképlet: 12 plusz-mínusz gyök alatt 144 mínusz 128, per 2. A gyök alatt 16, a gyöke 4.
+<sub>🖥️ képernyőn: x1,2 = (12 ± √(144 − 128))/(2) | x1,2 = (12 ± 4)/(2)</sub>
+
+▸ A plusz ággal 16 per 2, az 8. A mínusz ággal 8 per 2, az 4. Viète-vel is stimmel: az összegük 12, a szorzatuk 32.
+<sub>🖥️ képernyőn: x1 = 8 | x2 = 4</sub>
 
 ---
 
@@ -89,19 +92,22 @@ Ellenőrzés az eredeti egyenletbe: x egyenlő 8-nál 9 plusz 7, az 16, és 2-sz
 
 🎙️ Hangfájl: **04**
 
-Adott az f függvény: x mínusz 3 a négyzeten, plusz 2. Mely számokhoz rendeli az f függvény a 6-ot? Állítsd meg a videót, és próbáld meg!
+Adott az f függvény: x mínusz 3 a négyzeten, plusz 2. Mely számokhoz rendeli az f függvény a 6-ot? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2023. október · II. rész, 13. b), 4 pont): Adott a valós számok halmazán értelmezett f függvény:  f(x) = (x − 3)2 + 2.
 Mely számokhoz rendeli az f függvény a 6-ot? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ A kérdés lefordítva: melyik x-re lesz f x egyenlő 6? Ez egy egyenlet.
-<sub>🖥️ képernyőn: (x − 3)2 + 2 = 6</sub>
+<sub>🖥️ képernyőn: (x − 3)² + 2 = 6   | − 2</sub>
 
 ▸ Itt nem kell kibontani! Vonjunk ki 2-t: x mínusz 3 a négyzeten egyenlő 4. Ez olyan, mint egy hiányos egyenlet.
-<sub>🖥️ képernyőn: (x − 3)2 = 4</sub>
+<sub>🖥️ képernyőn: (x − 3)² = 4   | √   (két előjel: ±)</sub>
 
-▸ Melyik szám négyzete 4? A 2 és a mínusz 2. Tehát x mínusz 3 egyenlő 2, vagy x mínusz 3 egyenlő mínusz 2.
-<sub>🖥️ képernyőn: x − 3 = 2   vagy   x − 3 = −2      ⟶      x = 5   vagy   x = 1</sub>
+▸ Melyik szám négyzete 4? A 2 és a mínusz 2. Az első ág: x mínusz 3 egyenlő 2. Hozzáadok 3-at: x egyenlő 5.
+<sub>🖥️ képernyőn: x − 3 = 2   | + 3 | x1 = 5</sub>
+
+▸ A második ág: x mínusz 3 egyenlő mínusz 2. Itt is hozzáadok 3-at: x egyenlő 1.
+<sub>🖥️ képernyőn: x − 3 = −2   | + 3 | x2 = 1</sub>
 
 ---
 
@@ -124,19 +130,19 @@ Ellenőrzés: f 5 egyenlő 2 a négyzeten plusz 2, az 6. f 1 egyenlő mínusz 2 
 
 🎙️ Hangfájl: **06**
 
-Oldd meg a valós számok halmazán: x plusz 3 a négyzeten, plusz 2-szer x plusz 3, egyenlő 80! Állítsd meg a videót, és próbáld meg!
+Oldd meg a valós számok halmazán: x plusz 3 a négyzeten, plusz 2-szer x plusz 3, egyenlő 80! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (2026. május · II. rész, 13. a), 5 pont): Oldja meg az alábbi egyenletet a valós számok halmazán!
 (x + 3)2 + 2(x + 3) = 80 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Figyeld meg: az x plusz 3 kétszer is szerepel. Nevezzük el! Legyen a egyenlő x plusz 3.
-<sub>🖥️ képernyőn: a = x + 3:      a2 + 2a = 80      ⟶      a2 + 2a − 80 = 0</sub>
+▸ Figyeld meg: az x plusz 3 kétszer is szerepel. Nevezzük el! Legyen a egyenlő x plusz 3. Ekkor a négyzet plusz 2a egyenlő 80. Kivonok 80-at: a négyzet plusz 2a mínusz 80 egyenlő nulla.
+<sub>🖥️ képernyőn: új ismeretlen:   a = x + 3 | a² + 2a = 80   | − 80 | a² + 2a − 80 = 0</sub>
 
-▸ Két szám kell, amelyek szorzata mínusz 80, összege mínusz 2. Ez a 8 és a mínusz 10.
-<sub>🖥️ képernyőn: a1,2 = (−2 ± √(4 + 320))/(2) = (−2 ± 18)/(2)      ⟶      a = 8   vagy   a = −10</sub>
+▸ Megoldóképlet: mínusz 2 plusz-mínusz gyök alatt 4 plusz 320, per 2. A gyökjel alatt 324, a gyöke 18.
+<sub>🖥️ képernyőn: a1,2 = (−2 ± √(4 + 320))/(2) | a1,2 = (−2 ± 18)/(2)</sub>
 
-▸ Ne állj meg itt! A kérdés az x volt. x egyenlő a mínusz 3, tehát x egyenlő 5, vagy x egyenlő mínusz 13.
-<sub>🖥️ képernyőn: x = a − 3      ⟶      x = 5   vagy   x = −13</sub>
+▸ A plusz ággal 16 per 2, az 8. A mínusz ággal mínusz 20 per 2, az mínusz 10. De ne állj meg itt! A kérdés az x volt.
+<sub>🖥️ képernyőn: a1 = 8 | a2 = −10</sub>
 
 ---
 
@@ -144,7 +150,13 @@ Oldd meg a valós számok halmazán: x plusz 3 a négyzeten, plusz 2-szer x plus
 
 🎙️ Hangfájl: **07**
 
-Ellenőrzés: x egyenlő 5-nél 64 plusz 16, az 80. x egyenlő mínusz 13-nál 100 mínusz 20, az is 80.
+Az a helyére visszaírom az x plusz 3-at. Az első ág: x plusz 3 egyenlő 8. Kivonok 3-at: x egyenlő 5.
+<sub>🖥️ képernyőn: x + 3 = 8   | − 3 | x1 = 5</sub>
+
+▸ A második ág: x plusz 3 egyenlő mínusz 10. Itt is kivonok 3-at: x egyenlő mínusz 13.
+<sub>🖥️ képernyőn: x + 3 = −10   | − 3 | x2 = −13</sub>
+
+▸ Ellenőrzés: x egyenlő 5-nél 64 plusz 16, az 80. x egyenlő mínusz 13-nál 100 mínusz 20, az is 80.
 <sub>🖥️ képernyőn: Ellenőrzés: x = 5 → 82 + 16 = 80 ✓      x = −13 → (−10)2 − 20 = 80 ✓</sub>
 
 ▸ A megoldások: 5 és mínusz 13.
@@ -159,11 +171,14 @@ Ellenőrzés: x egyenlő 5-nél 64 plusz 16, az 80. x egyenlő mínusz 13-nál 1
 
 🎙️ Hangfájl: **08**
 
-És itt a videó eleji kérdés! Egy szám négyzete 6-tal nagyobb, mint maga a szám. Melyik ez a szám?
-<sub>🖥️ képernyőn: x2 = x + 6</sub>
+És itt a videó eleji kérdés! Egy szám négyzete 6-tal nagyobb, mint maga a szám. Melyik ez a szám? Egyenlettel: x négyzet egyenlő x plusz 6.
+<sub>🖥️ képernyőn: x² = x + 6   | − x − 6</sub>
 
-▸ Nullára rendezem: x négyzet mínusz x mínusz 6 egyenlő nulla. Két szám kell, amelyek szorzata mínusz 6, összege 1. Ez a 3 és a mínusz 2.
-<sub>🖥️ képernyőn: x2 − x − 6 = 0      ⟶      x1 = 3,   x2 = −2</sub>
+▸ Nullára rendezem: kivonok x-et és 6-ot. x négyzet mínusz x mínusz 6 egyenlő nulla. Két szám kell, amelyek szorzata mínusz 6, összege 1.
+<sub>🖥️ képernyőn: x² − x − 6 = 0   | összeg: 1,   szorzat: −6</sub>
+
+▸ Ez a 3 és a mínusz 2.
+<sub>🖥️ képernyőn: x1 = 3 | x2 = −2</sub>
 
 ▸ Ellenőrzés: 3 a négyzeten 9, és 3 plusz 6 is 9. Mínusz 2 a négyzeten 4, és mínusz 2 plusz 6 is 4.
 <sub>🖥️ képernyőn: Ellenőrzés: 32 = 9 = 3 + 6 ✓      (−2)2 = 4 = −2 + 6 ✓</sub>
@@ -177,16 +192,16 @@ Ellenőrzés: x egyenlő 5-nél 64 plusz 16, az 80. x egyenlő mínusz 13-nál 1
 
 🎙️ Hangfájl: **09**
 
-Az x négyzet plusz bx mínusz 12 egyenlő nulla egyenlet egyik gyöke 4. Mennyi a b, és mi a másik gyök? Állítsd meg a videót, és próbáld meg!
+Az x négyzet plusz bx mínusz 12 egyenlő nulla egyenlet egyik gyöke 4. Mennyi a b, és mi a másik gyök? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Az x2 + bx − 12 = 0 egyenlet egyik gyöke 4.
 Határozd meg a b értékét és az egyenlet másik gyökét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Első út: ha a 4 gyök, behelyettesítve igaz egyenlőséget kapunk. 16 plusz 4b mínusz 12 egyenlő nulla, ebből b egyenlő mínusz 1.
-<sub>🖥️ képernyőn: 16 + 4b − 12 = 0      ⟶      4b = −4      ⟶      b = −1</sub>
+▸ Első út: ha a 4 gyök, behelyettesítve igaz egyenlőséget kapunk. 16 plusz 4b mínusz 12 egyenlő nulla. Összevonva: 4b plusz 4 egyenlő nulla. Kivonok 4-et: 4b egyenlő mínusz 4. Osztok 4-gyel: b egyenlő mínusz 1.
+<sub>🖥️ képernyőn: 16 + 4b − 12 = 0   | összevonás | 4b + 4 = 0   | − 4 | 4b = −4   | : 4 | b = −1</sub>
 
-▸ Második út, Viète-vel: a gyökök szorzata c per a, mínusz 12. Ha az egyik gyök 4, a másik mínusz 3.
-<sub>🖥️ képernyőn: x1 · x2 = −12      ⟶      4 · x2 = −12      ⟶      x2 = −3</sub>
+▸ Második út, Viète-vel: a gyökök szorzata c per a, mínusz 12. Az egyik gyök 4, tehát 4-szer x kettő egyenlő mínusz 12. Osztok 4-gyel: a másik gyök mínusz 3.
+<sub>🖥️ képernyőn: x1 · x2 = −12   | x1 = 4 | 4 · x2 = −12   | : 4 | x2 = −3</sub>
 
 ---
 
@@ -194,8 +209,8 @@ Határozd meg a b értékét és az egyenlet másik gyökét! | [⏸ Állítsd m
 
 🎙️ Hangfájl: **10**
 
-Az összegük 1, és ez mínusz b. Tehát b egyenlő mínusz 1, ugyanaz jött ki.
-<sub>🖥️ képernyőn: x1 + x2 = 4 + (−3) = 1 = −b      ⟶      b = −1</sub>
+A gyökök összege mínusz b. 4 plusz mínusz 3, az 1, tehát 1 egyenlő mínusz b. Szorzok mínusz 1-gyel: b egyenlő mínusz 1, ugyanaz jött ki.
+<sub>🖥️ képernyőn: x1 + x2 = −b   | behelyettesítés | 4 + (−3) = −b   | összevonás | 1 = −b   | · (−1) | −1 = b</sub>
 
 ▸ Ellenőrzés: x négyzet mínusz x mínusz 12 egyenlő nulla. x egyenlő mínusz 3-nál 9 plusz 3 mínusz 12, az nulla.
 <sub>🖥️ képernyőn: Ellenőrzés: x = −3 → 9 + 3 − 12 = 0 ✓      x = 4 → 16 − 4 − 12 = 0 ✓</sub>
@@ -212,19 +227,22 @@ Az összegük 1, és ez mínusz b. Tehát b egyenlő mínusz 1, ugyanaz jött ki
 
 🎙️ Hangfájl: **11**
 
-Egy szabályos sokszög átlóinak száma 2015. Hány oldalú a sokszög? Állítsd meg a videót, és próbáld meg!
+Egy szabályos sokszög átlóinak száma 2015. Hány oldalú a sokszög? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2024. május · II. rész, 14. c), 5 pont): Egy szabályos sokszög átlóinak a száma 2015.
 Hány oldalú a sokszög? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ Az n oldalú sokszög átlóinak száma n-szer n mínusz 3, per 2. Ez benne van a függvénytáblázatban. Ezt tesszük egyenlővé 2015-tel.
-<sub>🖥️ képernyőn: (n(n − 3))/(2) = 2015      (n ≥ 3 egész)</sub>
+<sub>🖥️ képernyőn: (n(n − 3))/(2) = 2015   | · 2      (n ≥ 3 egész)</sub>
 
-▸ Szorzok 2-vel, és nullára rendezek: n négyzet mínusz 3n mínusz 4030 egyenlő nulla.
-<sub>🖥️ képernyőn: n2 − 3n − 4030 = 0</sub>
+▸ Szorzok 2-vel: n-szer n mínusz 3 egyenlő 4030. Kibontom a zárójelet, és kivonok 4030-at: n négyzet mínusz 3n mínusz 4030 egyenlő nulla.
+<sub>🖥️ képernyőn: n(n − 3) = 4030   | zárójelbontás,  − 4030 | n² − 3n − 4030 = 0</sub>
 
-▸ A gyökjel alatt 9 plusz 16 120, az 16 129, a gyöke 127. A gyökök: 3 plusz 127 per 2, az 65, és 3 mínusz 127 per 2, az mínusz 62.
-<sub>🖥️ képernyőn: n1,2 = (3 ± √16 129)/(2) = (3 ± 127)/(2)      ⟶      n = 65   vagy   n = −62</sub>
+▸ A gyökjel alatt 9 plusz 16 120, az 16 129, a gyöke 127.
+<sub>🖥️ képernyőn: n1,2 = (3 ± √(9 + 16 120))/(2) | n1,2 = (3 ± 127)/(2)</sub>
+
+▸ A gyökök: 3 plusz 127 per 2, az 65, és 3 mínusz 127 per 2, az mínusz 62.
+<sub>🖥️ képernyőn: n1 = 65 | n2 = −62</sub>
 
 ---
 
@@ -247,19 +265,22 @@ Oldalszám nem lehet negatív, a mínusz 62 nem megoldás.
 
 🎙️ Hangfájl: **13**
 
-Egy téglalap egyik oldala 48 centiméterrel hosszabb, mint a másik oldala. A területe 2025 négyzetcentiméter. Számítsd ki a kerületét! Állítsd meg a videót, és próbáld meg!
+Egy téglalap egyik oldala 48 centiméterrel hosszabb, mint a másik oldala. A területe 2025 négyzetcentiméter. Számítsd ki a kerületét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (2025. május · II. rész, 13. b), 6 pont): Egy téglalap egyik oldala 48 cm-rel hosszabb, mint a másik oldala. A téglalap területe 2025 cm2.
 Számítsa ki a téglalap kerületét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ Legyen a rövidebb oldal a centiméter. A hosszabb a plusz 48. A terület a két oldal szorzata.
-<sub>🖥️ képernyőn: rövidebb oldal: a,   hosszabb: a + 48:      a(a + 48) = 2025</sub>
+<sub>🖥️ képernyőn: rövidebb oldal: a,   hosszabb: a + 48 | a(a + 48) = 2025   | zárójelbontás,  − 2025</sub>
 
-▸ Nullára rendezve: a négyzet plusz 48a mínusz 2025 egyenlő nulla.
-<sub>🖥️ képernyőn: a2 + 48a − 2025 = 0</sub>
+▸ Kibontom a zárójelet, és kivonok 2025-öt: a négyzet plusz 48a mínusz 2025 egyenlő nulla.
+<sub>🖥️ képernyőn: a² + 48a − 2025 = 0</sub>
 
-▸ A gyökjel alatt 2304 plusz 8100, az 10 404, a gyöke 102. A gyökök 27 és mínusz 75.
-<sub>🖥️ képernyőn: a1,2 = (−48 ± √10 404)/(2) = (−48 ± 102)/(2)      ⟶      a = 27   vagy   a = −75</sub>
+▸ A gyökjel alatt 2304 plusz 8100, az 10 404, a gyöke 102.
+<sub>🖥️ képernyőn: a1,2 = (−48 ± √(2304 + 8100))/(2) | a1,2 = (−48 ± 102)/(2)</sub>
+
+▸ A gyökök: 54 per 2, az 27, és mínusz 150 per 2, az mínusz 75.
+<sub>🖥️ képernyőn: a1 = 27 | a2 = −75</sub>
 
 ---
 
@@ -288,19 +309,16 @@ Hosszúság nem lehet negatív, a mínusz 75 nem megoldás. Tehát az oldalak 27
 
 🎙️ Hangfájl: **15**
 
-Egy klímakutató a globális éves középhőmérsékletet egy másodfokú függvénnyel modellezi. Melyik évben volt a középhőmérséklet 15,42 fok? Állítsd meg a videót, és próbáld meg!
+Egy klímakutató a globális éves középhőmérsékletet egy másodfokú függvénnyel modellezi. Melyik évben volt a középhőmérséklet 15,42 fok? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (2020. október · II. rész, 15. b), 5 pont): Egy klímakutató az éves középhőmérséklet alakulását az  f(x) = 0,0001x2 − 0,0063x + 15,2  függvénnyel modellezi, ahol x az 1900 óta eltelt évek száma (0 ≤ x ≤ 119), f(x) pedig az adott év középhőmérséklete (°C).
 Melyik évben volt az éves középhőmérséklet 15,42 °C? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ Az f x értéke 15,42, ebből lesz az egyenlet. És ne felejtsd: x 0 és 119 között van!
-<sub>🖥️ képernyőn: 0,0001x2 − 0,0063x + 15,2 = 15,42      (0 ≤ x ≤ 119)</sub>
+<sub>🖥️ képernyőn: 15,42 = 0,0001x² − 0,0063x + 15,2   | − 15,42      (0 ≤ x ≤ 119)</sub>
 
-▸ Nullára rendezek: 0,0001x négyzet mínusz 0,0063x mínusz 0,22 egyenlő nulla. A tizedestörtek helyett szorozzunk 10 ezerrel!
-<sub>🖥️ képernyőn: 0,0001x2 − 0,0063x − 0,22 = 0      | · 10 000      ⟶      x2 − 63x − 2200 = 0</sub>
-
-▸ A gyökjel alatt 3969 plusz 8800, az 12 769, a gyöke 113. A gyökök: 63 plusz 113 per 2, az 88, és 63 mínusz 113 per 2, az mínusz 25.
-<sub>🖥️ képernyőn: x1,2 = (63 ± √12 769)/(2) = (63 ± 113)/(2)      ⟶      x1 = 88,   x2 = −25</sub>
+▸ Nullára rendezek, kivonok 15,42-t: nulla egyenlő 0,0001x négyzet mínusz 0,0063x mínusz 0,22. A tizedestörtek helyett szorozzunk 10 ezerrel! Nulla egyenlő x négyzet mínusz 63x mínusz 2200.
+<sub>🖥️ képernyőn: 0 = 0,0001x² − 0,0063x − 0,22   | · 10 000 | 0 = x² − 63x − 2200</sub>
 
 ---
 
@@ -308,7 +326,13 @@ Melyik évben volt az éves középhőmérséklet 15,42 °C? | [⏸ Állítsd me
 
 🎙️ Hangfájl: **16**
 
-A mínusz 25 nincs a 0 és 119 közötti tartományban, nem megoldás. A 88 benne van.
+Folytatjuk az x négyzet mínusz 63x mínusz 2200 egyenlő nulla egyenlettel. A gyökjel alatt 3969 plusz 8800, az 12 769, a gyöke 113.
+<sub>🖥️ képernyőn: x² − 63x − 2200 = 0 | x1,2 = (63 ± √(3969 + 8800))/(2) | x1,2 = (63 ± 113)/(2)</sub>
+
+▸ A gyökök: 63 plusz 113 per 2, az 88, és 63 mínusz 113 per 2, az mínusz 25.
+<sub>🖥️ képernyőn: x1 = 88 | x2 = −25</sub>
+
+▸ A mínusz 25 nincs a 0 és 119 közötti tartományban, nem megoldás. A 88 benne van.
 <sub>🖥️ képernyőn: x = −25: nincs a [0; 119] intervallumban, nem megoldás</sub>
 
 ▸ Ellenőrzés: 0,7744 mínusz 0,5544 plusz 15,2, az 15,42.
@@ -323,19 +347,19 @@ A mínusz 25 nincs a 0 és 119 közötti tartományban, nem megoldás. A 88 benn
 
 🎙️ Hangfájl: **17**
 
-Egy videóblog első hónapjában 10 ezer megtekintés van, és minden hónapban 5000-rel több, mint az előzőben. Hányadik hónapban éri el az összes megtekintés az 500 ezret? Állítsd meg a videót, és próbáld meg!
+Egy videóblog első hónapjában 10 ezer megtekintés van, és minden hónapban 5000-rel több, mint az előzőben. Hányadik hónapban éri el az összes megtekintés az 500 ezret? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (2026. október · II. rész, 17. c), 6 pont): Egy most induló videóblog tervei szerint az első hónapban 10 000 megtekintést érnek el, majd a második hónaptól kezdve minden hónapban 5000-rel több lesz a havi megtekintéseik száma, mint az előző hónapban.
 Ha a megtekintések száma a terveiknek megfelelően alakul, akkor hányadik hónapban éri el az addigi összes megtekintéseik száma az 500 ezret? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ A havi megtekintések számtani sorozatot alkotnak: az első tag 10 ezer, a különbség 5 ezer. Ezerben számolok: 10 és 5. Az első n tag összegének képlete a függvénytáblázatban van.
-<sub>🖥️ képernyőn: (20 + (n − 1) · 5)/(2) · n = 500      (ezerben, n pozitív egész)</sub>
+<sub>🖥️ képernyőn: (20 + (n − 1) · 5)/(2) · n = 500   | · 2      (ezerben, n pozitív egész)</sub>
 
-▸ Beszorzok 2-vel, és rendezek: 5n négyzet plusz 15n mínusz 1000 egyenlő nulla. Osztok 5-tel: n négyzet plusz 3n mínusz 200 egyenlő nulla.
-<sub>🖥️ képernyőn: 5n2 + 15n − 1000 = 0      | : 5      ⟶      n2 + 3n − 200 = 0</sub>
+▸ Beszorzok 2-vel, és a zárójelben összevonok: 20 meg 5n mínusz 5, az 5n plusz 15. Ezt szorzom n-nel, a jobb oldalon 1000 áll.
+<sub>🖥️ képernyőn: (5n + 15) · n = 1000   | zárójelbontás,  − 1000</sub>
 
-▸ A gyökjel alatt 9 plusz 800, az 809. Ez nem négyzetszám! A pozitív gyök körülbelül 12,7, a negatív körülbelül mínusz 15,7.
-<sub>🖥️ képernyőn: n = (−3 ± √809)/(2)      ⟶      n ≈ 12,7   vagy   n ≈ −15,7</sub>
+▸ Kibontom, és kivonok 1000-et: 5n négyzet plusz 15n mínusz 1000 egyenlő nulla. Osztok 5-tel: n négyzet plusz 3n mínusz 200 egyenlő nulla.
+<sub>🖥️ képernyőn: 5n² + 15n − 1000 = 0   | : 5 | n² + 3n − 200 = 0</sub>
 
 ---
 
@@ -343,7 +367,13 @@ Ha a megtekintések száma a terveiknek megfelelően alakul, akkor hányadik hó
 
 🎙️ Hangfájl: **18**
 
-Mit jelent a 12,7? A 12. hónap végén még nincs meg az 500 ezer, a 13.-ban már megvan. Számoljuk ki: 12 hónap alatt 450 ezer, 13 hónap alatt 520 ezer.
+Megoldóképlet: a gyökjel alatt 9 plusz 800, az 809. Ez nem négyzetszám!
+<sub>🖥️ képernyőn: n² + 3n − 200 = 0 | n1,2 = (−3 ± √(9 + 800))/(2) | n1,2 = (−3 ± √809)/(2)</sub>
+
+▸ A pozitív gyök körülbelül 12,7, a negatív körülbelül mínusz 15,7. A negatív nem lehet a hónapok száma.
+<sub>🖥️ képernyőn: n1 ≈ 12,7 | n2 ≈ −15,7   | negatív, nem megoldás</sub>
+
+▸ Mit jelent a 12,7? A 12. hónap végén még nincs meg az 500 ezer, a 13.-ban már megvan. Számoljuk ki: 12 hónap alatt 450 ezer, 13 hónap alatt 520 ezer.
 <sub>🖥️ képernyőn: Ellenőrzés: 12 hónap: 450 ezer &lt; 500 ezer,      13 hónap: 520 ezer ≥ 500 ezer ✓</sub>
 
 ▸ Tehát a 13. hónapban érik el az 500 ezret.
@@ -394,4 +424,4 @@ Határozza meg az f zérushelyeit!</sub>
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 13 perc.*

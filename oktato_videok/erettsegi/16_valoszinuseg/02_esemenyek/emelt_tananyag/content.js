@@ -177,7 +177,7 @@ module.exports = {
     ] },
     // 19
     { kicker: 'Most te jössz!', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Egy webáruház csomagjainak 70 százalékát az A, 30 százalékát a B futárcég szállítja. Az A csomagjainak 4, a B csomagjainak 10 százaléka késik. Mekkora eséllyel késik egy csomag? Egy késő csomagot mekkora eséllyel szállított a B? És független-e a késés attól, hogy B szállítja? Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'Most te jössz! Egy webáruház csomagjainak 70 százalékát az A, 30 százalékát a B futárcég szállítja. Az A csomagjainak 4, a B csomagjainak 10 százaléka késik. Mekkora eséllyel késik egy csomag? Egy késő csomagot mekkora eséllyel szállított a B? És független-e a késés attól, hogy B szállítja? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj({ t: 'feladat', n: 0, szint: 3, html: 'Egy webáruház csomagjainak 70%-át az A, 30%-át a B futárcég szállítja. Az A csomagjainak 4%-a, a B csomagjainak 10%-a késik.\na) Mekkora valószínűséggel késik egy véletlenül választott csomag?\nb) Egy csomag késett. Mekkora valószínűséggel szállította a B cég?\nc) Független-e a „késik” és a „B szállítja” esemény?' }), telj(SZUNET().show)] },
     ] },
     // 20

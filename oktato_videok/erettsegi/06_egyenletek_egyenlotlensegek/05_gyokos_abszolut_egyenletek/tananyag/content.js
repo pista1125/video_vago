@@ -1,14 +1,15 @@
 // Érettségi · 6. Egyenletek és egyenlőtlenségek · 6.5 Négyzetgyökös és abszolútértékes egyenletek · TANANYAG (középszint)
 // Forrás: skillup-academy/src/components/math/graduation/topics/06-egyenletek-egyenlotlensegek/05-gyokos-abszolut-egyenletek (theory.tsx, examples.tsx)
-// Párja: ../feladatmegoldas. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17.
+// Párja: ../feladatmegoldas. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 19.
 // Az abszolútértékről a 3.3, a √(x²) = |x| azonosságról a 4.2 videó már szólt: itt csak visszautalunk, a példák újak.
 // A hamis gyök grafikonja saját svg: ../abrak65.js (koord).
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, cs, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, cs, SZUNET, tort, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const { koord } = require('../abrak65');
 
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
+const X12 = 'x<sub>1,2</sub>', X1 = 'x<sub>1</sub>', X2 = 'x<sub>2</sub>';
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const HAMIS = (html) => sor('red', '✗', 'Ellenőrzés: ' + html);
 const KIK = (html) => sor('blue', '≥', '<b>Kikötés:</b>  ' + html);
@@ -71,24 +72,26 @@ module.exports = {
       { say: 'Minden középszintű gyökös egyenlet ugyanazzal a négy lépéssel megy.', show: kiemelt('blue', 'A 4 lépés', 'kikötés ⟶ izolálás ⟶ négyzetre emelés ⟶ <b>ellenőrzés</b>') },
       { say: 'Nézzük egy egyszerű példán: gyök alatt 3x plusz 1 egyenlő 5.', show: sor('indigo', '?', '√(3x + 1) = 5') },
       { say: 'Első lépés a kikötés: 3x plusz 1 nem lehet negatív, tehát x legalább mínusz egyharmad.', show: KIK('3x + 1 ≥ 0   ⟶   x ≥ −1/3') },
-      { say: 'A gyök már egyedül áll a bal oldalon, ez az izolálás. Mindkét oldalt négyzetre emeljük: 3x plusz 1 egyenlő 25.', show: sor('blue', '2', '3x + 1 = 25') },
-      { say: 'Ebből 3x egyenlő 24, x egyenlő 8.', show: sor('blue', '3', '3x = 24   ⟶   x = 8') },
+      { say: 'A gyök már egyedül áll a bal oldalon, ez az izolálás. Mindkét oldalt négyzetre emeljük: a bal oldalon eltűnik a gyök, marad 3x plusz 1, a jobb oldalon 5 a négyzeten, az 25.', show: [lev('√(3x + 1)', '5', 'négyzetre emelés'), lev('3x + 1', '25', '− 1')] },
+      { say: 'Mindkét oldalból kivonunk 1-et: 3x egyenlő 24. Osztunk 3-mal: x egyenlő 8.', show: [lev('3x', '24', ': 3'), lev('x', '8')] },
       { say: 'És az ellenőrzés: gyök alatt 25, az 5. A jobb oldal is 5.', show: ELL('x = 8 → bal oldal: √25 = 5, jobb oldal: 5 ✓') },
     ] },
     // 5
     { kicker: 'Módszer', title: 'Először izolálj!', steps: [
       { say: 'Mi a helyzet, ha a gyök mellett más is van? 2-szer gyök alatt x mínusz 3, plusz 1 egyenlő 9.', show: sor('indigo', '?', '2√(x − 3) + 1 = 9') },
       { say: 'A kikötés: x legalább 3.', show: KIK('x − 3 ≥ 0   ⟶   x ≥ 3') },
-      { say: 'Ne emelj rögtön négyzetre! Előbb vonj ki 1-et, aztán oszd el 2-vel. Így a gyök egyedül marad: gyök alatt x mínusz 3 egyenlő 4.', show: sor('blue', '1', '2√(x − 3) = 8   ⟶   √(x − 3) = 4') },
-      { say: 'Most jöhet a négyzetre emelés: x mínusz 3 egyenlő 16, x egyenlő 19.', show: sor('blue', '2', 'x − 3 = 16   ⟶   x = 19') },
+      { say: 'Ne emelj rögtön négyzetre! Előbb vonj ki mindkét oldalból 1-et: 2-szer gyök alatt x mínusz 3 egyenlő 8.', show: [lev('2√(x − 3) + 1', '9', '− 1'), lev('2√(x − 3)', '8', ': 2')] },
+      { say: 'Aztán oszd el mindkét oldalt 2-vel! Így a gyök egyedül marad: gyök alatt x mínusz 3 egyenlő 4.', show: lev('√(x − 3)', '4', 'négyzetre emelés') },
+      { say: 'Most jöhet a négyzetre emelés: x mínusz 3 egyenlő 16. Hozzáadunk 3-at: x egyenlő 19.', show: [lev('x − 3', '16', '+ 3'), lev('x', '19')] },
       { say: 'Ellenőrzés: gyök alatt 16 az 4, kétszer 4 plusz 1, az 9. Jó!', show: ELL('x = 19 → bal oldal: 2 · 4 + 1 = 9, jobb oldal: 9 ✓') },
       { say: 'Ha izolálás nélkül emelsz négyzetre, a bal oldalon egy kéttagú kifejezés négyzete lesz, és a kétszeres szorzatban megmarad a gyök. Abból nem jutsz ki!', show: jegyzet('Izolálás nélkül a gyök a kétszeres szorzatban <b>megmarad</b>!') },
     ] },
     // 6
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: x = √(x + 2)', steps: [
-      { say: 'És itt a videó eleji kérdés! x egyenlő gyök alatt x plusz 2. A gyök egyedül áll, emeljük négyzetre!', show: sor('indigo', '❓', 'x = √(x + 2)') },
-      { say: 'A négyzetre emelés után: x négyzet egyenlő x plusz 2. Nullára rendezve: x négyzet mínusz x mínusz 2 egyenlő nulla.', show: sor('blue', '1', `${N('x')} = x + 2   ⟶   ${N('x')} − x − 2 = 0`) },
-      { say: 'A megoldóképletből, vagy szorzattá alakítva: x egyenlő 2, vagy x egyenlő mínusz 1.', show: sor('blue', '2', '(x − 2)(x + 1) = 0   ⟶   x₁ = 2,   x₂ = −1') },
+      { say: 'És itt a videó eleji kérdés! x egyenlő gyök alatt x plusz 2. A gyök egyedül áll, emeljük négyzetre!', show: lev('x', '√(x + 2)', 'négyzetre emelés') },
+      { say: 'A négyzetre emelés után: x négyzet egyenlő x plusz 2. Mindent a bal oldalra viszünk, kivonunk x-et és 2-t: x négyzet mínusz x mínusz 2 egyenlő nulla.', show: [lev(N('x'), 'x + 2', '− x − 2'), lev(`${N('x')} − x − 2`, '0', 'megoldóképlet')] },
+      { say: 'Jön a megoldóképlet: 1 plusz-mínusz gyök alatt 1 plusz 8, osztva 2-vel. A gyök alatt 9 van, a gyöke 3.', show: [lev(X12, tort('1 ± √(1 + 8)', '2'), '√9 = 3'), lev(X12, tort('1 ± 3', '2'))] },
+      { say: 'Plusszal: 4 per 2, az egyik gyök 2. Mínusszal: mínusz 2 per 2, a másik gyök mínusz 1.', show: [lev(X1, '2'), lev(X2, '−1')] },
       { say: 'Most jön a döntő lépés, az ellenőrzés. x egyenlő 2: a bal oldal 2, a jobb oldal gyök alatt 4, az is 2.', show: ELL('x = 2 → bal oldal: 2, jobb oldal: √4 = 2 ✓') },
       { say: 'x egyenlő mínusz 1: a bal oldal mínusz 1, a jobb oldal gyök alatt 1, az plusz 1. Nem egyenlő! A mínusz 1 hamis gyök.', show: HAMIS('x = −1 → bal oldal: −1, jobb oldal: √1 = 1 ✗   hamis gyök') },
       { say: 'Tehát a fejtörő válasza: egyetlen ilyen szám van, a 2.', show: valasz('x = <b>2</b>   (a −1 hamis gyök)') },
@@ -115,30 +118,46 @@ module.exports = {
     { kicker: 'Kidolgozott példa', title: 'Másodfokúra vezető gyökös egyenlet', steps: [
       { say: 'Most egy érettségi stílusú példa: gyök alatt x plusz 5 egyenlő x mínusz 1.', show: sor('indigo', '?', '√(x + 5) = x − 1') },
       { say: 'Kikötés: x plusz 5 nem negatív, és a jobb oldal, x mínusz 1 sem. A kettő együtt: x legalább 1.', show: KIK('x + 5 ≥ 0   és   x − 1 ≥ 0   ⟶   x ≥ 1') },
-      { say: 'Négyzetre emelünk. Vigyázz, a jobb oldal egy kéttag négyzete: x négyzet mínusz 2x plusz 1. Ne hagyd le a kétszeres szorzatot!', show: sor('blue', '1', `x + 5 = ${N('(x − 1)')} = ${N('x')} − 2x + 1`) },
-      { say: 'Nullára rendezve: x négyzet mínusz 3x mínusz 4 egyenlő nulla. A gyökök: 4 és mínusz 1.', show: sor('blue', '2', `${N('x')} − 3x − 4 = 0   ⟶   x₁ = 4,   x₂ = −1`) },
-      { say: 'Ellenőrzés. x egyenlő 4: gyök alatt 9, az 3, és 4 mínusz 1 is 3.', show: ELL('x = 4 → bal oldal: √9 = 3, jobb oldal: 3 ✓') },
+      { say: 'Négyzetre emelünk. Vigyázz, a jobb oldal egy kéttag négyzete: x négyzet mínusz 2x plusz 1. Ne hagyd le a kétszeres szorzatot!', show: [lev('√(x + 5)', 'x − 1', 'négyzetre emelés'), lev('x + 5', `${N('x')} − 2x + 1`, '− x − 5')] },
+      { say: 'Mindkét oldalból kivonunk x-et és 5-öt, így a bal oldal nulla: nulla egyenlő x négyzet mínusz 3x mínusz 4.', show: lev('0', `${N('x')} − 3x − 4`, 'megoldóképlet') },
+      { say: 'A megoldóképlet: 3 plusz-mínusz gyök alatt 9 plusz 16, osztva 2-vel. A gyök alatt 25 van, a gyöke 5.', show: [lev(X12, tort('3 ± √(9 + 16)', '2'), '√25 = 5'), lev(X12, tort('3 ± 5', '2'))] },
+      { say: 'Plusszal 8 per 2, az 4. Mínusszal mínusz 2 per 2, az mínusz 1.', show: [lev(X1, '4'), lev(X2, '−1')] },
+    ] },
+    // 10
+    { kicker: 'Kidolgozott példa', title: 'Másodfokúra vezető gyökös egyenlet – ellenőrzés', steps: [
+      { say: 'Két számot kaptunk: a 4-et és a mínusz 1-et. Most jön az ellenőrzés, az eredeti egyenletben!', show: [sor('indigo', '?', '√(x + 5) = x − 1'), KIK('x ≥ 1')] },
+      { say: 'x egyenlő 4: a bal oldalon gyök alatt 9, az 3. A jobb oldalon 4 mínusz 1, az is 3.', show: ELL('x = 4 → bal oldal: √9 = 3, jobb oldal: 3 ✓') },
       { say: 'x egyenlő mínusz 1: gyök alatt 4, az 2, de a jobb oldal mínusz 2. Hamis gyök! A kikötést sem teljesíti.', show: HAMIS('x = −1 → bal oldal: √4 = 2, jobb oldal: −2 ✗   hamis gyök') },
       { say: 'Az egyenlet egyetlen megoldása a 4.', show: valasz('x = <b>4</b>') },
     ] },
-    // 10
+    // 11
     { kicker: 'Kidolgozott példa', title: 'Nem mindig van hamis gyök', steps: [
-      { say: 'Ne hidd, hogy a két gyök közül az egyik mindig hamis! Nézd ezt: gyök alatt 6x mínusz 8 egyenlő x.', show: sor('indigo', '?', '√(6x − 8) = x') },
-      { say: 'Négyzetre emelve: 6x mínusz 8 egyenlő x négyzet, rendezve x négyzet mínusz 6x plusz 8 egyenlő nulla. A gyökök: 2 és 4.', show: sor('blue', '1', `6x − 8 = ${N('x')}   ⟶   ${N('x')} − 6x + 8 = 0   ⟶   x₁ = 2,   x₂ = 4`) },
+      { say: 'Ne hidd, hogy a két gyök közül az egyik mindig hamis! Nézd ezt: gyök alatt 6x mínusz 8 egyenlő x. A gyök egyedül áll, négyzetre emelünk.', show: lev('√(6x − 8)', 'x', 'négyzetre emelés') },
+      { say: '6x mínusz 8 egyenlő x négyzet. Kivonunk 6x-et, hozzáadunk 8-at: nulla egyenlő x négyzet mínusz 6x plusz 8.', show: [lev('6x − 8', N('x'), '− 6x + 8'), lev('0', `${N('x')} − 6x + 8`, 'megoldóképlet')] },
+      { say: 'A megoldóképlet: 6 plusz-mínusz gyök alatt 36 mínusz 32, osztva 2-vel. A gyök alatt 4 van, a gyöke 2.', show: [lev(X12, tort('6 ± √(36 − 32)', '2'), '√4 = 2'), lev(X12, tort('6 ± 2', '2'))] },
+      { say: 'Mínusszal 4 per 2, az 2. Plusszal 8 per 2, az 4.', show: [lev(X1, '2'), lev(X2, '4')] },
       { say: 'x egyenlő 2: gyök alatt 4, az 2. Jó.', show: ELL('x = 2 → bal oldal: √4 = 2, jobb oldal: 2 ✓') },
       { say: 'x egyenlő 4: gyök alatt 16, az 4. Ez is jó!', show: ELL('x = 4 → bal oldal: √16 = 4, jobb oldal: 4 ✓') },
       { say: 'Most mindkét szám megoldás. Ezért kell mindig mindkettőt ellenőrizni: lehet, hogy egyik sem jó, lehet, hogy egy, és lehet, hogy mind a kettő.', show: valasz('x₁ = <b>2</b>,   x₂ = <b>4</b>   – mindkettő megoldás') },
     ] },
-    // 11
-    { kicker: 'Gyakorlás', title: 'Most te jössz! – 1.', steps: [
-      { say: 'Most te jössz! Oldd meg a három egyenletet: gyök alatt 2x mínusz 1 egyenlő 3; gyök alatt x plusz 4 egyenlő mínusz 2; és gyök alatt x plusz 1 egyenlő x mínusz 5. Állítsd meg a videót, és próbáld meg!',
-        show: [telj({ t: 'feladat', n: 0, szint: 1, html: 'Oldd meg a valós számok halmazán!\na)  √(2x − 1) = 3          b)  √(x + 4) = −2          c)  √(x + 1) = x − 5' }), telj(SZUNET().show)], pause: 5 },
-      { say: 'Az a) részben négyzetre emelünk: 2x mínusz 1 egyenlő 9, x egyenlő 5. Ellenőrzés: gyök alatt 9, az 3.', show: sor('blue', 'a', '2x − 1 = 9   ⟶   x = 5;      ellenőrzés: √9 = 3 ✓') },
-      { say: 'A b) részt már láttuk: a gyök nem lehet negatív, nincs megoldás.', show: sor('green', 'b', 'a gyök értéke nem lehet −2   ⟶   nincs megoldás') },
-      { say: 'A c) részben: x plusz 1 egyenlő x mínusz 5 a négyzeten. Rendezve x négyzet mínusz 11x plusz 24 egyenlő nulla, a gyökök 3 és 8.', show: sor('purple', 'c', `x + 1 = ${N('x')} − 10x + 25   ⟶   ${N('x')} − 11x + 24 = 0   ⟶   3;  8`) },
-      { say: 'A 3 hamis gyök: gyök alatt 4, az 2, de a jobb oldal mínusz 2. A 8 jó: gyök alatt 9, az 3, és 8 mínusz 5 is 3.', show: sor('purple', '✓', 'x = 3: 2 ≠ −2 ✗;      x = 8: 3 = 3 ✓      ⟶   x = 8') },
-    ] },
     // 12
+    { kicker: 'Gyakorlás', title: 'Most te jössz! – 1.', steps: [
+      { say: 'Most te jössz! Oldd meg a három egyenletet: gyök alatt 2x mínusz 1 egyenlő 3; gyök alatt x plusz 4 egyenlő mínusz 2; és gyök alatt x plusz 1 egyenlő x mínusz 5. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
+        show: [telj({ t: 'feladat', n: 0, szint: 1, html: 'Oldd meg a valós számok halmazán!\na)  √(2x − 1) = 3          b)  √(x + 4) = −2          c)  √(x + 1) = x − 5' }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
+      { say: 'Az a) részben a gyök egyedül áll, négyzetre emelünk: 2x mínusz 1 egyenlő 9.', show: [lev('√(2x − 1)', '3', 'négyzetre emelés'), lev('2x − 1', '9', '+ 1')] },
+      { say: 'Hozzáadunk 1-et: 2x egyenlő 10. Osztunk 2-vel: x egyenlő 5. Ellenőrzés: gyök alatt 9, az 3. Jó!', show: [lev('2x', '10', ': 2'), lev('x', '5'), ELL('√(2 · 5 − 1) = √9 = 3 ✓')] },
+      { say: 'A b) részt már láttuk: a gyök nem lehet negatív, nincs megoldás.', show: sor('purple', 'b', 'a gyök értéke nem lehet −2   ⟶   nincs megoldás') },
+    ] },
+    // 13
+    { kicker: 'Gyakorlás', title: 'Most te jössz! – 1. c)', steps: [
+      { say: 'A c) részben: gyök alatt x plusz 1 egyenlő x mínusz 5. Négyzetre emelünk: x plusz 1 egyenlő x négyzet mínusz 10x plusz 25.', show: [lev('√(x + 1)', 'x − 5', 'négyzetre emelés'), lev('x + 1', `${N('x')} − 10x + 25`, '− x − 1')] },
+      { say: 'Kivonunk x-et és 1-et: nulla egyenlő x négyzet mínusz 11x plusz 24.', show: lev('0', `${N('x')} − 11x + 24`, 'megoldóképlet') },
+      { say: 'A megoldóképlet: 11 plusz-mínusz gyök alatt 121 mínusz 96, osztva 2-vel. A gyök alatt 25 van, a gyöke 5.', show: [lev(X12, tort('11 ± √(121 − 96)', '2'), '√25 = 5'), lev(X12, tort('11 ± 5', '2'))] },
+      { say: 'Mínusszal 6 per 2, az 3. Plusszal 16 per 2, az 8.', show: [lev(X1, '3'), lev(X2, '8')] },
+      { say: 'A 3 hamis gyök: gyök alatt 4, az 2, de a jobb oldal mínusz 2.', show: HAMIS('x = 3 → bal oldal: √4 = 2, jobb oldal: −2 ✗   hamis gyök') },
+      { say: 'A 8 jó: gyök alatt 9, az 3, és 8 mínusz 5 is 3. A megoldás tehát a 8.', show: [ELL('x = 8 → bal oldal: √9 = 3, jobb oldal: 3 ✓'), valasz('x = <b>8</b>')] },
+    ] },
+    // 14
     { kicker: 'Abszolútérték', title: 'Az abszolútérték: távolság a számegyenesen', steps: [
       { say: 'Váltsunk témát! Az abszolútértékről a 3.3-as videóban már volt szó. Egy szám abszolútértéke a nullától való távolsága.', show: kiemelt('blue', 'Abszolútérték', '|x| = az x távolsága a 0-tól;      |x − a| = az <b>x és az a távolsága</b>') },
       { say: 'Ezért az abszolútérték x mínusz 1 egyenlő 4 egyenlet azt kérdezi: melyik szám van az 1-től pontosan 4 egységnyire?', show: [VONAL('n', -5, 7, [1]), sor('indigo', '?', '|x − 1| = 4:   mely számok vannak az 1-től 4 egységre?')] },
@@ -146,33 +165,35 @@ module.exports = {
       { say: 'Balra 4-et lépve a mínusz 3-hoz.', show: { t: 'do', id: 'n', szakasz: [{ a: -3, b: 1, za: true, zb: true, tone: 'blue', szint: 1 }], tags: [{ x: -1, text: '4', szint: 1, tone: 'blue' }] } },
       { say: 'A megoldás tehát mínusz 3 és 5. Ellenőrzés: mínusz 3 mínusz 1, az mínusz 4, abszolútértéke 4. 5 mínusz 1 az 4.', show: [valasz('x₁ = <b>−3</b>,   x₂ = <b>5</b>'), ELL('|−3 − 1| = 4 ✓,   |5 − 1| = 4 ✓')] },
     ] },
-    // 13
+    // 15
     { kicker: 'Abszolútérték', title: 'Az |x − a| = b három esete', steps: [
       { say: 'Ha a b pozitív, mindig két megoldás van: a mínusz b, és a plusz b.', show: sor('green', '1', 'b > 0:   két megoldás,   x = a − b   és   x = a + b') },
       { say: 'Ha b nulla, csak egy: maga az a. Például abszolútérték x mínusz 6 egyenlő nulla, akkor x egyenlő 6.', show: sor('blue', '2', 'b = 0:   egy megoldás,   x = a      (|x − 6| = 0 ⟶ x = 6)') },
       { say: 'Ha b negatív, nincs megoldás, mert a távolság nem lehet negatív.', show: sor('red', '3', 'b < 0:   nincs megoldás      (|x − 2| = −4 ⟶ ∅)') },
       { say: 'Vigyázz a pluszjelre! Az abszolútérték x plusz 5 egyenlő 2 egyenletben x plusz 5 az x mínusz mínusz 5. A középpont tehát mínusz 5, nem plusz 5!', show: sor('purple', '4', '|x + 5| = |x − (−5)| = 2   ⟶   középpont: <b>−5</b>') },
-      { say: 'Mínusz 5-től 2-t lépünk balra és jobbra: mínusz 7 és mínusz 3.', show: valasz('|x + 5| = 2   ⟶   x₁ = <b>−7</b>,   x₂ = <b>−3</b>') },
+      { say: 'Mínusz 5-től 2-t lépünk balra: mínusz 7. Mínusz 5-től 2-t lépünk jobbra: mínusz 3.', show: [lev(X1, '−5 − 2 = −7'), lev(X2, '−5 + 2 = −3')] },
+      { say: 'A két megoldás tehát mínusz 7 és mínusz 3.', show: valasz('x₁ = <b>−7</b>,   x₂ = <b>−3</b>') },
     ] },
-    // 14
+    // 16
     { kicker: 'Abszolútérték', title: 'Ha az abszolútérték mellett más is van', steps: [
-      { say: 'Ugyanaz a recept, mint a gyöknél: előbb izolálj! Nézzük: 2-szer abszolútérték 3x mínusz 1, plusz 4 egyenlő 14.', show: sor('indigo', '?', '2 · |3x − 1| + 4 = 14') },
-      { say: 'Kivonunk 4-et, és osztunk 2-vel. Az abszolútérték egyedül marad: abszolútérték 3x mínusz 1 egyenlő 5.', show: sor('blue', '1', '2 · |3x − 1| = 10   ⟶   |3x − 1| = 5') },
-      { say: 'Az 5 pozitív, ezért két eset van: a belseje vagy 5, vagy mínusz 5.', show: sor('blue', '2', '3x − 1 = 5   <b>vagy</b>   3x − 1 = −5') },
-      { say: 'Az első esetből x egyenlő 2. A másodikból 3x egyenlő mínusz 4, x egyenlő mínusz négyharmad.', show: sor('purple', '3', 'x₁ = 2,      3x = −4   ⟶   x₂ = −4/3') },
+      { say: 'Ugyanaz a recept, mint a gyöknél: előbb izolálj! Nézzük: 2-szer abszolútérték 3x mínusz 1, plusz 4 egyenlő 14. Mindkét oldalból kivonunk 4-et.', show: lev('2 · |3x − 1| + 4', '14', '− 4') },
+      { say: '2-szer abszolútérték 3x mínusz 1 egyenlő 10. Osztunk 2-vel. Az abszolútérték egyedül marad: abszolútérték 3x mínusz 1 egyenlő 5.', show: [lev('2 · |3x − 1|', '10', ': 2'), lev('|3x − 1|', '5', 'két eset')] },
+      { say: 'Az 5 pozitív, ezért két eset van. Az első: a belseje 5. Hozzáadunk 1-et, 3x egyenlő 6, osztunk 3-mal, x egyenlő 2.', show: [lev('3x − 1', '5', '+ 1', { uj: true }), lev('3x', '6', ': 3'), lev(X1, '2')] },
+      { say: 'A második eset: a belseje mínusz 5. Hozzáadunk 1-et, 3x egyenlő mínusz 4, osztunk 3-mal, x egyenlő mínusz négyharmad.', show: [lev('3x − 1', '−5', '+ 1', { uj: true, tone: 'purple' }), lev('3x', '−4', ': 3', { tone: 'purple' }), lev(X2, '−' + tort('4', '3'), null, { tone: 'purple' })] },
       { say: 'Ellenőrzés: x egyenlő 2-nél a belseje 5, kétszer 5 plusz 4, az 14. Mínusz négyharmadnál a belseje mínusz 5, abszolútértéke 5, ez is 14.', show: ELL('x = 2 → 2 · 5 + 4 = 14 ✓,      x = −4/3 → 2 · |−5| + 4 = 14 ✓') },
       { say: 'Ha izolálás után negatív szám áll a jobb oldalon, rögtön megállsz: nincs megoldás.', show: jegyzet('Izolálás után a jobb oldal negatív? ⟶ <b>nincs megoldás</b>.') },
     ] },
-    // 15
+    // 17
     { kicker: 'A híd', title: 'A két téma közötti híd: √(x²) = |x|', steps: [
       { say: 'Miért van a gyök és az abszolútérték egy videóban? Mert egy azonosság összeköti őket: gyök alatt x négyzet egyenlő abszolútérték x. A 4.2-es videóban már láttad.', show: kiemelt('purple', 'Minden valós x-re', `√(${N('x')}) = |x|,      és nem egyszerűen x!`) },
-      { say: 'Nézzük: gyök alatt x négyzet plusz 8x plusz 16 egyenlő 5. A gyök alatt egy teljes négyzet áll: x plusz 4 a négyzeten.', show: sor('blue', '1', `√(${N('x')} + 8x + 16) = 5   ⟶   √(${N('(x + 4)')}) = 5`) },
-      { say: 'A gyök és a négyzet nem üti ki egyszerűen egymást: abszolútérték lesz belőlük. Abszolútérték x plusz 4 egyenlő 5.', show: sor('blue', '2', '|x + 4| = 5') },
-      { say: 'Mínusz 4-től 5-öt lépünk: x egyenlő 1, vagy x egyenlő mínusz 9.', show: valasz('x₁ = <b>1</b>,   x₂ = <b>−9</b>') },
+      { say: 'Nézzük: gyök alatt x négyzet plusz 8x plusz 16 egyenlő 5. A gyök alatt egy teljes négyzet áll: x plusz 4 a négyzeten.', show: [lev(`√(${N('x')} + 8x + 16)`, '5', 'teljes négyzet'), lev(`√(${N('(x + 4)')})`, '5', `√(${N('a')}) = |a|`)] },
+      { say: 'A gyök és a négyzet nem üti ki egyszerűen egymást: abszolútérték lesz belőlük. Abszolútérték x plusz 4 egyenlő 5.', show: lev('|x + 4|', '5', 'két eset') },
+      { say: 'Az első eset: x plusz 4 egyenlő 5. Kivonunk 4-et, x egyenlő 1.', show: [lev('x + 4', '5', '− 4', { uj: true }), lev(X1, '1')] },
+      { say: 'A második eset: x plusz 4 egyenlő mínusz 5. Kivonunk 4-et, x egyenlő mínusz 9.', show: [lev('x + 4', '−5', '− 4', { uj: true, tone: 'purple' }), lev(X2, '−9', null, { tone: 'purple' })] },
       { say: 'Ellenőrzés: x egyenlő 1-nél a gyök alatt 1 plusz 8 plusz 16, az 25. Mínusz 9-nél 81 mínusz 72 plusz 16, az is 25. Mindkettő jó.', show: ELL('x = 1 → √25 = 5 ✓,      x = −9 → √25 = 5 ✓') },
       { say: 'Aki csak annyit ír, hogy x plusz 4 egyenlő 5, az elveszíti a mínusz 9-et!', show: sor('red', '!', 'x + 4 = 5   ⟶   csak x = 1?   A −9 elveszett!') },
     ] },
-    // 16
+    // 18
     { kicker: 'Csapdák', title: 'Tipikus hibák', steps: [
       { say: 'Négy hiba, amit kerülj el! Az első: kimarad az ellenőrzés, és a hamis gyök benne marad a válaszban.', show: sor('red', '1', 'nincs ellenőrzés   ⟶   hamis gyök a válaszban') },
       { say: 'A második: negatív szám négyzetre emelése. Ha a gyök egyenlő mínusz 3, ott nem emelünk négyzetre: nincs megoldás.', show: sor('red', '2', '√(…) = −3   ⟶   nincs megoldás, nem emelünk négyzetre') },
@@ -180,7 +201,7 @@ module.exports = {
       { say: 'A negyedik: abszolútérték egyenlő negatív szám, és valaki mégis két esetre bontja. A távolság nem lehet negatív!', show: sor('red', '4', '|x − 2| = −4   ⟶   nincs megoldás, nem bontjuk esetekre') },
       { say: 'Mindegyik ellen ugyanaz a védekezés: izolálj, nézd meg az előjelet, és a végén ellenőrizz!', show: jegyzet('Izolálj, nézd meg a jobb oldal előjelét, és a végén <b>ellenőrizz</b>!') },
     ] },
-    // 17
+    // 19
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! A gyökös egyenlet négy lépése: kikötés, izolálás, négyzetre emelés, ellenőrzés.', show: sor('blue', '1', 'kikötés ⟶ izolálás ⟶ négyzetre emelés ⟶ ellenőrzés') },
       { say: 'A négyzetre emelés nem ekvivalens: hamis gyök jöhet be. Az ellenőrzés szűri ki, és pontot is ér.', show: sor('red', '2', 'a négyzetre emelés nem ekvivalens   ⟶   hamis gyök!') },

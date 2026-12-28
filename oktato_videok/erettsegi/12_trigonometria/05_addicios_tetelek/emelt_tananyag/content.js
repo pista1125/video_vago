@@ -195,7 +195,7 @@ module.exports = {
     ] },
     // 17
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! a) Mennyi szinusz 20 koszinusz 40 plusz koszinusz 20 szinusz 40? b) Koszinusz alfa mínusz 5 tizenharmad, harmadik negyed. Mennyi szinusz 2 alfa és koszinusz 2 alfa? c) Oldd meg a 0; 2 pí zárt intervallumon: szinusz 2x egyenlő szinusz x! Állítsd meg a videót!',
+      { say: 'Most te jössz! a) Mennyi szinusz 20 koszinusz 40 plusz koszinusz 20 szinusz 40? b) Koszinusz alfa mínusz 5 tizenharmad, harmadik negyed. Mennyi szinusz 2 alfa és koszinusz 2 alfa? c) Oldd meg a 0; 2 pí zárt intervallumon: szinusz 2x egyenlő szinusz x! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  sin 20° · cos 40° + cos 20° · sin 40° = ?\nb)  cos α = −5/13,   180° &lt; α &lt; 270°:   sin 2α = ?   cos 2α = ?\nc)  sin 2x = sin x,   x ∈ [0; 2π]' }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a) részben vegyes pár, plusz: szinusz 60 fok, gyök 3 per 2.', show: sor('blue', 'a', 'sin 60° = <b>√3/2</b>') },
       { say: 'A b) részben a szinusz mínusz 12 tizenharmad. Két mínusz szorzata plusz: szinusz 2 alfa 120 per 169, koszinusz 2 alfa mínusz 119 per 169.',

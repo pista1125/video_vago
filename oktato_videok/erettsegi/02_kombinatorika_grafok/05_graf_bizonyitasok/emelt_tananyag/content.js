@@ -59,7 +59,7 @@ module.exports = {
         show: kiemelt('green', 'Tétel', 'Minden legalább kétpontú <b>egyszerű</b> gráfban van két pont, amelynek <b>egyforma</b> a fokszáma.') },
       { say: 'Skatulyaelvet használunk. N pont van. Milyen fokszám lehet? 0-tól n mínusz 1-ig bármi.', show: sor('blue', '1', 'lehetséges fokszámok:   0, 1, 2, …, n − 1') },
       { say: 'Csakhogy ez pont n-féle! N pont, n doboz. Ennyiből még lehetne mindenkinek más a fokszáma.', show: sor('red', '2', 'ez n-féle, és n pont van   ⟶   még nem elég') },
-      { say: 'Kell még egy ötlet! Állítsd meg a videót, és gondolkodj el rajta: előfordulhat egyszerre a 0 és az n mínusz 1?', pause: 5, show: SZUNET().show },
+      { say: 'Kell még egy ötlet! Gondolkodj el rajta: előfordulhat egyszerre a 0 és az n mínusz 1? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5, show: SZUNET().show },
     ] },
     // 6
     { kicker: '2. eszköz', title: 'Miért nem lehet egyszerre 0 és n − 1?', steps: [

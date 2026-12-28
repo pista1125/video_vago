@@ -3,7 +3,7 @@
 // Csak elmélet és kidolgozott minták, a végén egy rövid „Most te jössz!”. Az érettségi feladat (2021. okt. 6., kőtömb) 2026-12-22-én
 // átkerült a feladatmegoldó videóba: ../feladatmegoldas. Az emelt kiegészítő: ../emelt_tananyag.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 15.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const telj = (e) => ({ ...e, teljes: true });
@@ -83,8 +83,8 @@ module.exports = {
     { kicker: 'Alapok', title: 'A négyzetgyök és a négyzet', steps: [
       { say: 'A gyöknek szemléletes jelentése is van. Itt egy négyzet, a területe 9. Milyen hosszú az oldala?',
         show: [{ ...A.abra('n', NEGYZET, 'egy 9 területű négyzet, az oldala kérdőjel'), bal: true, w: 460 }, sor('blue', '1', 'terület: T = 9      oldal: a = ?')] },
-      { say: 'Az oldal négyzete a terület: a négyzet egyenlő 9. Tehát az oldal gyök 9, vagyis 3. Kilenc kis négyzet fér bele.', show: [cs('n', { rejt: ['q'], mutat: ['r', 'v'] }), sor('green', '2', `${H('a', 2)} = 9   ⟶   a = √9 = 3`)] },
-      { say: 'Ha a terület 2, az oldal gyök 2, kb. 1,414. Ez a szám még ma visszatér!', show: sor('purple', '3', 'T = 2   ⟶   a = √2 ≈ 1,414') },
+      { say: 'Az oldal négyzete a terület: a négyzet egyenlő 9. Mindkét oldalból négyzetgyököt vonunk. Az oldal hossza pozitív, ezért a egyenlő gyök 9, vagyis 3. Kilenc kis négyzet fér bele.', show: [cs('n', { rejt: ['q'], mutat: ['r', 'v'] }), lev(H('a', 2), '9', '√   (a &gt; 0)'), lev('a', '√9 = 3')] },
+      { say: 'Ha a terület 2, akkor a négyzet egyenlő 2. Megint gyököt vonunk: az oldal gyök 2, kb. 1,414. Ez a szám még ma visszatér!', show: [lev(H('a', 2), '2', '√   (a &gt; 0)', { uj: true, tone: 'purple' }), lev('a', '√2 ≈ 1,414', null, { tone: 'purple' })] },
       { say: 'Ugyanígy kaptuk a 3.4-es videóban az öl hosszát: a négyszögöl területéből vontunk négyzetgyököt.', show: jegyzet('terület ⟶ oldal: négyzetgyök   (a 3.4-es videó „öl” feladata is ilyen)') },
     ] },
     // 5
@@ -93,7 +93,8 @@ module.exports = {
       { say: 'De mínusz 5 négyzete is 25, és gyök 25 megint 5! Nem kapjuk vissza a mínusz 5-öt.', show: sor('red', '2', `√(${H('(−5)', 2)}) = √25 = 5,   és nem −5`) },
       { say: 'A négyzetre emelés eltünteti az előjelet, a gyök pedig mindig nemnegatív. Ezért gyök a négyzet egyenlő a abszolútértékével.', show: kiemelt('purple', 'Fontos azonosság', `√(${H('a', 2)}) = |a|      minden valós a-ra`) },
       { say: 'Az abszolútértékről a 3.3-as videóban volt szó: a szám távolsága a nullától.', show: jegyzet('|a|: a szám távolsága a 0-tól   (lásd a 3.3-as videót)') },
-      { say: 'Ezt egyenleteknél is használjuk: x négyzet egyenlő 9-nek két megoldása van, plusz 3 és mínusz 3. De a gyök 9 csak egy szám: 3.', show: sor('green', '3', `${H('x', 2)} = 9   ⟶   |x| = 3   ⟶   x = 3   vagy   x = −3`) },
+      { say: 'Ezt egyenleteknél is használjuk: x négyzet egyenlő 9. Mindkét oldalból gyököt vonunk, a bal oldalon x abszolútértéke lesz.', show: [lev(H('x', 2), '9', '√'), lev('|x|', '3')] },
+      { say: 'Két szám van 3 távolságra a nullától: a 3 és a mínusz 3. Az egyenletnek tehát két megoldása van, de a gyök 9 csak egy szám: 3.', show: [lev('x<sub>1</sub>', '3'), lev('x<sub>2</sub>', '−3')] },
     ] },
     // 6
     { kicker: 'n-edik gyök', title: 'Az n-edik gyök', steps: [
@@ -133,10 +134,10 @@ module.exports = {
         show: [{ ...A.abra('p', A4, 'egy álló A4-es lap: a rövidebb oldala 1, a hosszabb x'), bal: true, w: 470 }, sor('blue', '1', 'A4:   rövidebb oldal 1,   hosszabb oldal x')] },
       { say: 'Félbehajtjuk: a hosszabb oldal feleződik. A fél lap oldalai x per 2 és 1. Most az 1 a hosszabb!', show: [cs('p', { mutat: ['hajt', 'fel'] }), sor('purple', '2', `A5:   rövidebb oldal ${tort('x', 2)},   hosszabb oldal 1`)] },
       { say: 'Forgassuk el a fél lapot, és tegyük rá az egészre! Ugyanolyan alakú: a közös sarokból induló átló mindkettőn átmegy. Tehát a hosszabb és a rövidebb oldal aránya ugyanaz.',
-        show: [cs('p', { rejt: ['fel'], mutat: ['a5', 'atlo'] }), sor('amber', '3', `hosszabb : rövidebb      x : 1 = 1 : ${tort('x', 2)}`)] },
-      { say: 'Az 1 osztva x per 2-vel az 2 per x. Tehát x per 1 egyenlő 2 per x. Keresztbe szorozva: x négyzet egyenlő 2.', show: sor('indigo', '4', `1 : ${tort('x', 2)} = ${tort(2, 'x')}      x : 1 = 2 : x   ⟶   ${H('x', 2)} = 2`) },
-      { say: 'x pozitív, tehát x egyenlő gyök 2, kb. 1,414. Az igazi A4-es lap 210-szer 297 milliméteres: 297 osztva 210-zel kb. 1,414. Stimmel!',
-        show: valasz('x = <b>√2 ≈ 1,414</b>      (297 : 210 ≈ 1,414)') },
+        show: [cs('p', { rejt: ['fel'], mutat: ['a5', 'atlo'] }), lev('x : 1', `1 : ${tort('x', 2)}`, 'hosszabb : rövidebb')] },
+      { say: 'Az x per 1 az x, az 1 osztva x per 2-vel pedig 2 per x. Mindkét oldalt megszorozzuk x-szel: x négyzet egyenlő 2.', show: [lev('x', tort(2, 'x'), '· x'), lev(H('x', 2), '2', '√   (x &gt; 0)')] },
+      { say: 'Gyököt vonunk. x pozitív, tehát x egyenlő gyök 2, kb. 1,414. Az igazi A4-es lap 210-szer 297 milliméteres: 297 osztva 210-zel kb. 1,414. Stimmel!',
+        show: [lev('x', '√2'), telj(valasz('x = <b>√2 ≈ 1,414</b>      (297 : 210 ≈ 1,414)'))] },
     ] },
     // 11
     { kicker: 'Átalakítások', title: 'Gyöktelenítés', steps: [
@@ -162,8 +163,8 @@ module.exports = {
     ] },
     // 14
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Három rövid feladat: gyök 50 meg gyök 8, aztán 10 osztva gyök 5-tel, végül köbgyök mínusz 27. Állítsd meg a videót, és próbáld meg!', pause: 5,
-        show: [telj({ t: 'feladat', n: 0, szint: 1, html: `a)   √50 + √8 = ?        b)   ${tort(10, '√5')} = ?   (gyökteleníts!)        c)   ${GY(3, '(−27)')} = ?` }), telj(SZUNET().show)] },
+      { say: 'Most te jössz! Három rövid feladat: gyök 50 meg gyök 8, aztán 10 osztva gyök 5-tel, végül köbgyök mínusz 27. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
+        show: [telj({ t: 'feladat', n: 0, szint: 1, html: `a)   √50 + √8 = ?        b)   ${tort(10, '√5')} = ?   (gyökteleníts!)        c)   ${GY(3, '(−27)')} = ?` }), telj({ ...SZUNET().show, eltunik: true })] },
       { say: 'Az a) részben előbb kihozunk: gyök 50 az 5 gyök 2, gyök 8 az 2 gyök 2. Így már összevonhatók: 7 gyök 2.', show: sor('blue', 'a', '√50 + √8 = 5√2 + 2√2 = <b>7√2</b>') },
       { say: 'A b) részben bővítünk gyök 5-tel: 10 gyök 5 per 5, vagyis 2 gyök 5.', show: sor('green', 'b', `${tort(10, '√5')} = ${tort('10√5', 5)} = <b>2√5</b>`) },
       { say: 'A c) részben: mínusz 3 a köbön mínusz 27, tehát az eredmény mínusz 3.', show: sor('purple', 'c', `${GY(3, '(−27)')} = <b>−3</b>,   mert   ${H('(−3)', 3)} = −27`) },

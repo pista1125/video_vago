@@ -54,7 +54,7 @@ Szia! István vagyok. Az előző videóban megismerted a szinusztételt és a ko
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2026 októberéből. Egy háromszög két oldala 5 és 8 centiméter, a két oldal által közbezárt szög 60 fokos. Számítsd ki a harmadik oldal hosszát! Állítsd meg a videót, és próbáld meg!
+Az első feladat 2026 októberéből. Egy háromszög két oldala 5 és 8 centiméter, a két oldal által közbezárt szög 60 fokos. Számítsd ki a harmadik oldal hosszát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2026. október · I. rész, 7. feladat, 3 pont): Egy háromszög két oldala 5 cm, illetve 8 cm hosszúságú, a két oldal által közbezárt szög 60°-os. Számítsa ki a harmadik oldal hosszát! Megoldását részletezze! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -85,7 +85,7 @@ Rajzold le! A keresett c oldal a 60 fokkal van szemben.
 
 🎙️ Hangfájl: **04**
 
-A második feladat 2026 májusából. Egy háromszög egyik oldala 6 centi, az oldalon fekvő két szög 45 és 70 fokos. Határozd meg a 45 fokos szöggel szemközti oldal hosszát! Állítsd meg a videót, és próbáld meg!
+A második feladat 2026 májusából. Egy háromszög egyik oldala 6 centi, az oldalon fekvő két szög 45 és 70 fokos. Határozd meg a 45 fokos szöggel szemközti oldal hosszát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2026. május · I. rész, 9. feladat, 3 pont): Egy háromszög egyik oldala 6 cm hosszú, az oldalon fekvő két szög 45°-os, illetve 70°-os. Határozza meg a 45°-os szöggel szemközti oldal hosszát! Válaszát indokolja! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -119,7 +119,7 @@ A két szög a 6 centis oldal két végén van. A harmadik szög 180 mínusz 45 
 
 🎙️ Hangfájl: **06**
 
-A harmadik feladat 2025 májusából. Az ábrán látható hegyesszögű háromszög 6 centis oldalával szemközti szög 60 fokos. Mekkora az 5 centis oldallal szemközti szög? Állítsd meg a videót, és próbáld meg!
+A harmadik feladat 2025 májusából. Az ábrán látható hegyesszögű háromszög 6 centis oldalával szemközti szög 60 fokos. Mekkora az 5 centis oldallal szemközti szög? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (2025. május · I. rész, 5. feladat, 3 pont): Az ábrán látható hegyesszögű háromszög 6 cm hosszú oldalával szemközti szög 60°-os. Mekkora a háromszög 5 cm hosszú oldalával szemközti szög? Megoldását részletezze! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -153,7 +153,7 @@ Az ábrán a 6 centis oldal alul van, vele szemben, a felső csúcsnál a 60 fok
 
 🎙️ Hangfájl: **08**
 
-A negyedik feladat 2023 októberéből, két részével 6 pont. Az ABCD paralelogramma AB oldala 8, AC átlója 11 centi, és ezek 32 fokos szöget zárnak be. Számítsd ki a BC oldal hosszát és a paralelogramma területét! Állítsd meg a videót, és próbáld meg!
+A negyedik feladat 2023 októberéből, két részével 6 pont. Az ABCD paralelogramma AB oldala 8, AC átlója 11 centi, és ezek 32 fokos szöget zárnak be. Számítsd ki a BC oldal hosszát és a paralelogramma területét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2023. október · II. rész, 14. a), b), 6 pont): Az ABCD paralelogramma AB oldala 8 cm, AC átlója 11 cm hosszú. Az AB oldal és az AC átló 32°-os szöget zár be egymással.
 a) Számítsa ki a BC oldal hosszát!   (3 pont)
 b) Számítsa ki a paralelogramma területét!   (3 pont) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -189,7 +189,7 @@ Az ábrán az ABC háromszög: AB 8, AC 11, köztük 32 fok.
 
 🎙️ Hangfájl: **10**
 
-Az ötödik feladat 2022 októberéből. Egy lépcsőkorlát részlete paralelogramma alakú. A függőleges oldalai 80 centisek, a távolságuk 115 centi, a másik két oldal 125 centi. Az a) részben kiderül, hogy az alsó oldal 23 fokos szöget zár be a vízszintessel. Számítsd ki az e átló hosszát! Állítsd meg a videót, és próbáld meg!
+Az ötödik feladat 2022 októberéből. Egy lépcsőkorlát részlete paralelogramma alakú. A függőleges oldalai 80 centisek, a távolságuk 115 centi, a másik két oldal 125 centi. Az a) részben kiderül, hogy az alsó oldal 23 fokos szöget zár be a vízszintessel. Számítsd ki az e átló hosszát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2022. október · II. rész, 14. b), 4 pont): A képen látható lépcsőkorlát egy részletének oldalnézete paralelogramma alakú. A paralelogramma függőleges oldalai 80 cm hosszúak, távolságuk 115 cm. A másik két oldal hossza 125 cm. […] A φ szög a paralelogramma alsó oldalának a vízszintessel bezárt szöge. […] φ = 23° […]
 b) Számítsa ki a paralelogramma e átlójának hosszát! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -227,7 +227,7 @@ Az ábrán az e a rövidebb átló: a bal felső csúcsból a jobb alsóba megy.
 
 🎙️ Hangfájl: **12**
 
-A hatodik feladat 2024 októberéből, 8 pontért. Az ABCD paralelogramma AB oldala 6, AD oldala 5 centi, a két oldal szöge 70 fokos. Számítsd ki a területét, a BD átló hosszát, valamint az ábrán jelölt béta és gamma szögek nagyságát! Állítsd meg a videót, és próbáld meg!
+A hatodik feladat 2024 októberéből, 8 pontért. Az ABCD paralelogramma AB oldala 6, AD oldala 5 centi, a két oldal szöge 70 fokos. Számítsd ki a területét, a BD átló hosszát, valamint az ábrán jelölt béta és gamma szögek nagyságát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (2024. október · II. rész, 15. a), b), 8 pont): Az ABCD paralelogramma AB oldala 6 cm, AD oldala 5 cm hosszú, a két oldal által bezárt szög 70°-os.
 a) Számítsa ki az ABCD paralelogramma területét!   (2 pont)
 b) Számítsa ki a BD átló hosszát, valamint az ábrán jelölt β és γ szögek nagyságát! (6 pont) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -281,7 +281,7 @@ Béta az 5 centis oldallal van szemben. A teljes pár a BD és a 70 fok. Szinusz
 
 🎙️ Hangfájl: **15**
 
-A hetedik feladat 2021 májusából. Az ABCD derékszögű trapéz 6 centis BC szára 110 fokos szöget zár be a 12 centis CD alappal. Számítsd ki a BCD háromszög BD oldalának hosszát és ismeretlen szögeinek nagyságát! Állítsd meg a videót, és próbáld meg!
+A hetedik feladat 2021 májusából. Az ABCD derékszögű trapéz 6 centis BC szára 110 fokos szöget zár be a 12 centis CD alappal. Számítsd ki a BCD háromszög BD oldalának hosszát és ismeretlen szögeinek nagyságát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (2021. május · II. rész, 14. b), 6 pont): Az ABCD derékszögű trapéz 6 cm-es BC szára 110°-os szöget zár be a 12 cm-es CD alappal. […]
 b) Számítsa ki a BCD háromszög BD oldalának hosszát és ismeretlen szögeinek nagyságát! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -316,7 +316,7 @@ A 110 fok a C csúcsnál van, a 12 és a 6 centis oldal között. BD ezzel szemb
 
 🎙️ Hangfájl: **17**
 
-A nyolcadik feladat 2025 májusából, 8 pontért. Az ABCD négyszögben AB 12, BC 15, BD 20 centi. Az A csúcsnál derékszög van, a DBC szög 63 fok. Számítsd ki az AD és a CD oldal hosszát, valamint a négyszög területét! Állítsd meg a videót, és próbáld meg!
+A nyolcadik feladat 2025 májusából, 8 pontért. Az ABCD négyszögben AB 12, BC 15, BD 20 centi. Az A csúcsnál derékszög van, a DBC szög 63 fok. Számítsd ki az AD és a CD oldal hosszát, valamint a négyszög területét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (2025. május · II. rész, 14. b), 8 pont): Az ABCD négyszögben AB = 12 cm, BC = 15 cm, BD = 20 cm. Az A csúcsnál lévő belső szög derékszög, továbbá DBC∠ = 63° (az ábrának megfelelően).
 b) Számítsa ki a négyszög AD és CD oldalának hosszát, valamint a négyszög területét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -435,4 +435,4 @@ Hány méter szegély kell köré? Mekkora a területe?</sub>
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 13 perc.*

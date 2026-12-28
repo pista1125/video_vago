@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Most hét emelt szintű gyakorló felada
 
 🎙️ Hangfájl: **02**
 
-Az első feladat bemelegítés. Egy 50-es táblánál mérték az autók sebességét, és hisztogramot készítettek. a) Hány autót mértek meg? b) Hány százalékuk ment legalább 50 kilométer per órával? Állítsd meg a videót, és próbáld meg!
+Az első feladat bemelegítés. Egy 50-es táblánál mérték az autók sebességét, és hisztogramot készítettek. a) Hány autót mértek meg? b) Hány százalékuk ment legalább 50 kilométer per órával? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: hisztogram: 0,6; 2,4; 1,5; 0,25 autó per km/h] | 1. feladat ★ (Gyakorló feladat): Egy 50 km/h-s táblánál mért sebességekről készült az ábrán látható hisztogram. A magasságok: 0,6; 2,4; 1,5; 0,25.
 a) Hány autó sebességét mérték meg?
 b) Az autók hány százaléka ment legalább 50 km/h-val? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -87,7 +87,7 @@ A tengelyen nem autó áll, hanem autó per kilométer per óra. Ez sűrűség, 
 
 🎙️ Hangfájl: **04**
 
-A második. Egy 1250 lakosú község lakóinak életkora: 0 és 20 év között 240, 20 és 30 között 150, 30 és 60 között 540, 60 és 100 között 320 ember. Készíts hisztogramot! Melyik korosztály a legsűrűbb? Állítsd meg a videót, és próbáld meg!
+A második. Egy 1250 lakosú község lakóinak életkora: 0 és 20 év között 240, 20 és 30 között 150, 30 és 60 között 540, 60 és 100 között 320 ember. Készíts hisztogramot! Melyik korosztály a legsűrűbb? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★ (Gyakorló feladat): Egy 1250 lakosú község lakóinak életkor szerinti megoszlását mutatja a táblázat (az alsó határ az osztályhoz tartozik, a felső nem).
 Készíts hisztogramot, és állapítsd meg, melyik osztályban jut a legtöbb lakos egy évre! | [ábra: életkorok: 240, 150, 540, 320 fő] | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -119,7 +119,7 @@ Az osztályok 20, 10, 30 és 40 év szélesek, tehát sűrűség kell.
 
 🎙️ Hangfájl: **06**
 
-A harmadik. 300 páciens várakozási idejéről relatív gyakorisági hisztogram készült, de az 5 és 10 perc közötti oszlop lemaradt. a) Milyen magas a hiányzó oszlop? b) Hányan vártak legalább 10 percet? Állítsd meg a videót, és próbáld meg!
+A harmadik. 300 páciens várakozási idejéről relatív gyakorisági hisztogram készült, de az 5 és 10 perc közötti oszlop lemaradt. a) Milyen magas a hiányzó oszlop? b) Hányan vártak legalább 10 percet? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: relatív gyakorisági hisztogram, az 5 és 10 perc közötti oszlop hiányzik] | 3. feladat ★★ (Gyakorló feladat): Egy rendelőben 300 páciens várakozási idejéről relatív gyakorisági hisztogram készült. A magasságok: [0; 5[: 0,04;  [5; 10[: ?;  [10; 20[: 0,05;  [20; 40[: 0,01.
 a) Milyen magas a hiányzó oszlop?
 b) Hányan vártak legalább 10 percet? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -152,7 +152,7 @@ Relatív gyakoriságoknál az oszlopok területe együtt pontosan 1. Ebből jön
 
 🎙️ Hangfájl: **08**
 
-A negyedik. 80 vendég várakozási idejének kumulált gyakoriságát látod: 5 percig 12, 10 percig 40, 15 percig 64, 20 percig 76, 30 percig 80. a) Hányan vártak 10 és 15 perc között? b) Becsüld meg a mediánt! c) Mennyi időn belül került sorra a vendégek 90 százaléka? Állítsd meg a videót, és próbáld meg!
+A negyedik. 80 vendég várakozási idejének kumulált gyakoriságát látod: 5 percig 12, 10 percig 40, 15 percig 64, 20 percig 76, 30 percig 80. a) Hányan vártak 10 és 15 perc között? b) Becsüld meg a mediánt! c) Mennyi időn belül került sorra a vendégek 90 százaléka? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: kumulált gyakorisági görbe] | 4. feladat ★★ (Gyakorló feladat): Az ábra 80 vendég várakozási idejének kumulált gyakoriságát mutatja: (5; 12), (10; 40), (15; 64), (20; 76), (30; 80).
 a) Hányan vártak 10 és 15 perc között?
 b) Becsüld meg a mediánt!
@@ -186,7 +186,7 @@ a) 15 percig 64-en, 10 percig 40-en kerültek sorra. A kettő között tehát 24
 
 🎙️ Hangfájl: **10**
 
-Az ötödik. 200 diák közül 90 jár 9. vagy 10. évfolyamra, a többi 11.-re vagy 12.-re. Az alsóbb évfolyamosok 60 százaléka busszal jár, 24-en gyalog, a többi autóval. Összesen 98 buszos és 70 gyalogos van. a) Töltsd ki a táblázatot! b) Melyik csoportban nagyobb a buszosok aránya? c) A buszosok hány százaléka felsőbb évfolyamos? Állítsd meg a videót, és próbáld meg!
+Az ötödik. 200 diák közül 90 jár 9. vagy 10. évfolyamra, a többi 11.-re vagy 12.-re. Az alsóbb évfolyamosok 60 százaléka busszal jár, 24-en gyalog, a többi autóval. Összesen 98 buszos és 70 gyalogos van. a) Töltsd ki a táblázatot! b) Melyik csoportban nagyobb a buszosok aránya? c) A buszosok hány százaléka felsőbb évfolyamos? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Egy iskola 200 diákja közül 90 jár 9–10. évfolyamra. Az ő 60%-uk busszal, 24-en gyalog jönnek. Összesen 98 buszos és 70 gyalogos van, a többiek autóval járnak.
 a) Töltsd ki a táblázatot!
 b) Melyik csoportban nagyobb a buszosok aránya?
@@ -238,7 +238,7 @@ Az első sor: a 90-nek a 60 százaléka 54 buszos. Autóval 90 mínusz 54 mínus
 
 🎙️ Hangfájl: **13**
 
-A hatodik. Egy kördiagram négy cikkének középponti szöge egy számtani sorozat négy egymást követő tagja. A legnagyobb szög háromszorosa a legkisebbnek. a) Mekkorák a szögek? b) 48 embert kérdeztek meg. Hányan tartoznak az egyes cikkekhez? Állítsd meg a videót, és próbáld meg!
+A hatodik. Egy kördiagram négy cikkének középponti szöge egy számtani sorozat négy egymást követő tagja. A legnagyobb szög háromszorosa a legkisebbnek. a) Mekkorák a szögek? b) 48 embert kérdeztek meg. Hányan tartoznak az egyes cikkekhez? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): Egy kördiagram négy körcikkének középponti szögei (növekvő sorrendben) egy számtani sorozat egymást követő tagjai. A legnagyobb szög háromszorosa a legkisebbnek.
 a) Mekkorák a középponti szögek?
 b) A felmérésben 48 embert kérdeztek meg. Hányan tartoznak az egyes körcikkekhez? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -271,7 +271,7 @@ Legyen a legkisebb szög a, a legnagyobb 3a. Mi az a feltétel, amit a feladat n
 
 🎙️ Hangfájl: **15**
 
-A hetedikben négy állítást kell eldöntened, indoklással. A: a hisztogram legmagasabb oszlopához tartozik a legtöbb adat. B: a kumulált gyakorisági görbe sehol sem csökken. C: ha egy csoportosított oszlopdiagramon a lányok oszlopa magasabb, akkor a lányok aránya is nagyobb. D: ha a kumulált görbe vízszintes, ott nincs adat. Állítsd meg a videót, és próbáld meg!
+A hetedikben négy állítást kell eldöntened, indoklással. A: a hisztogram legmagasabb oszlopához tartozik a legtöbb adat. B: a kumulált gyakorisági görbe sehol sem csökken. C: ha egy csoportosított oszlopdiagramon a lányok oszlopa magasabb, akkor a lányok aránya is nagyobb. D: ha a kumulált görbe vízszintes, ott nincs adat. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Döntsd el, igaz vagy hamis! Válaszodat indokold!
 A: A hisztogram legmagasabb oszlopához tartozik a legtöbb adat.
 B: A kumulált gyakorisági görbe sehol sem csökken.

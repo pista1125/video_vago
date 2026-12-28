@@ -369,7 +369,7 @@ Négy állítás jön, dönts te is! Az első: ha minden adatot megszorzunk mín
 
 🎙️ Hangfájl: **17**
 
-Most te jössz! Hat adat: 2, 4, 4, 5, 7, 14. a) Add meg a mediánt és a kvartiliseket! b) Kiugró érték-e a 14? c) Számítsd ki az átlagot és a szórást a gyorsított képlettel! d) Mennyi lesz az átlag és a szórás, ha minden adatot megszorzunk 2-vel, és hozzáadunk 1-et? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Hat adat: 2, 4, 4, 5, 7, 14. a) Add meg a mediánt és a kvartiliseket! b) Kiugró érték-e a 14? c) Számítsd ki az átlagot és a szórást a gyorsított képlettel! d) Mennyi lesz az átlag és a szórás, ha minden adatot megszorzunk 2-vel, és hozzáadunk 1-et? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Hat adat:  2, 4, 4, 5, 7, 14.
 a)  Add meg a mediánt és a kvartiliseket!
 b)  Kiugró érték-e a 14 (az 1,5-szeres szabály szerint)?

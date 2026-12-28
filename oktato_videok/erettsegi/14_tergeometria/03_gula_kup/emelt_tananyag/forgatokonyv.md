@@ -384,7 +384,7 @@ Egy 9 centi sugarú, 12 centi magas kúpba a lehető legnagyobb térfogatú heng
 
 🎙️ Hangfájl: **17**
 
-Most te jössz! Egy szabályos háromoldalú gúla alapéle 6 centi, az oldalélei 60 fokos szöget zárnak be az alappal. a) Mekkora a térfogata? b) Mekkora szöget zárnak be az oldallapok az alappal? c) A gúlát félmagasságban, az alappal párhuzamosan elvágjuk. Mekkora a csonkagúla térfogata? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Egy szabályos háromoldalú gúla alapéle 6 centi, az oldalélei 60 fokos szöget zárnak be az alappal. a) Mekkora a térfogata? b) Mekkora szöget zárnak be az oldallapok az alappal? c) A gúlát félmagasságban, az alappal párhuzamosan elvágjuk. Mekkora a csonkagúla térfogata? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★★: Egy szabályos háromoldalú gúla alapéle 6 cm, oldalélei 60°-os szöget zárnak be az alap síkjával.
 a)  Mekkora a gúla térfogata?
 b)  Mekkora szöget zárnak be az oldallapok az alap síkjával?

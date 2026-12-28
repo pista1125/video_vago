@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–18. dia)
+3. **A lecke** (02–22. dia)
 
 ---
 
@@ -54,16 +54,16 @@ Szia! István vagyok, matematikatanár. Az előző videóban megnézted a másod
 
 🎙️ Hangfájl: **02**
 
-Adott az x négyzet mínusz 4p plusz 1-szer x, plusz 2p egyenlő nulla másodfokú egyenlet, ahol p valós paraméter. Igazold, hogy bármely p esetén két különböző valós gyöke van! Állítsd meg a videót, és próbáld meg!
+Adott az x négyzet mínusz 4p plusz 1-szer x, plusz 2p egyenlő nulla másodfokú egyenlet, ahol p valós paraméter. Igazold, hogy bármely p esetén két különböző valós gyöke van! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★★ (2020. május · emelt, I. rész, 4. a), 3 pont): Adott az  x2 − (4p + 1)x + 2p = 0  másodfokú egyenlet, ahol p valós paraméter.
 Igazolja, hogy bármely valós p érték esetén az egyenletnek két különböző valós gyöke van! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ Két különböző valós gyök pontosan akkor van, ha a diszkrimináns pozitív. Írjuk fel! A b mínusz 4p plusz 1, a négyzete 4p plusz 1 a négyzeten.
-<sub>🖥️ képernyőn: D = (4p + 1)2 − 4 · 1 · 2p = 16p2 + 8p + 1 − 8p</sub>
+<sub>🖥️ képernyőn: D = (4p + 1)² − 4 · 1 · 2p   | zárójelbontás | = 16p² + 8p + 1 − 8p   | összevonás</sub>
 
 ▸ A 8p kiesik, és 16p négyzet plusz 1 marad.
-<sub>🖥️ képernyőn: D = 16p2 + 1</sub>
+<sub>🖥️ képernyőn: = 16p² + 1</sub>
 
 ▸ Mivel p négyzet legalább nulla, a D legalább 1, tehát mindig pozitív. Az állítást igazoltuk.
 <sub>🖥️ képernyőn: ✓ p2 ≥ 0  ⟶  D = 16p2 + 1 ≥ 1 &gt; 0   minden p-re</sub>
@@ -77,16 +77,28 @@ Igazolja, hogy bármely valós p érték esetén az egyenletnek két különböz
 
 🎙️ Hangfájl: **03**
 
-Ugyanez az egyenlet. Ha az egyik gyöke 3, mennyi a másik? Állítsd meg a videót, és próbáld meg!
+Ugyanez az egyenlet. Ha az egyik gyöke 3, mennyi a másik? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★ (2020. május · emelt, I. rész, 4. b), 4 pont): Adott az  x2 − (4p + 1)x + 2p = 0  másodfokú egyenlet, ahol p valós paraméter.
 Ha az egyenlet egyik gyöke 3, akkor mennyi a másik gyöke? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Ha a 3 gyök, behelyettesítve igaz: 9 mínusz 3-szor 4p plusz 1, plusz 2p egyenlő nulla. Ebből 6 mínusz 10p egyenlő nulla, p egyenlő 0,6.
-<sub>🖥️ képernyőn: 9 − 3(4p + 1) + 2p = 0   ⟶   6 − 10p = 0   ⟶   p = 0,6</sub>
+▸ Ha a 3 gyök, behelyettesítve igaz: 9 mínusz 3-szor 4p plusz 1, plusz 2p egyenlő nulla. Kibontom: 9 mínusz 12p mínusz 3 plusz 2p. Összevonva 6 mínusz 10p egyenlő nulla.
+<sub>🖥️ képernyőn: 9 − 3(4p + 1) + 2p = 0   | zárójelbontás | 9 − 12p − 3 + 2p = 0   | összevonás | 6 − 10p = 0   | + 10p</sub>
 
-▸ Ekkor az egyenlet: x négyzet mínusz 3,4x plusz 1,2 egyenlő nulla. A Viète-formula szerint a gyökök szorzata 1,2, tehát a másik gyök 1,2 per 3, az 0,4.
-<sub>🖥️ képernyőn: x2 − 3,4x + 1,2 = 0:      3 · x2 = 1,2   ⟶   x2 = 0,4</sub>
+▸ Hozzáadok 10p-t: 6 egyenlő 10p. Osztok 10-zel: p egyenlő 0,6.
+<sub>🖥️ képernyőn: 6 = 10p   | : 10 | 0,6 = p</sub>
+
+---
+
+## 04. dia – 2. megoldás: a másik gyök
+
+🎙️ Hangfájl: **04**
+
+A p helyére 0,6-ot írok: 4p plusz 1 az 3,4, 2p pedig 1,2. Az egyenlet: x négyzet mínusz 3,4x plusz 1,2 egyenlő nulla.
+<sub>🖥️ képernyőn: x² − 3,4x + 1,2 = 0   | x1x2 = 1,2</sub>
+
+▸ A Viète-formula szerint a gyökök szorzata 1,2. Az egyik gyök 3, tehát 3-szor x kettő egyenlő 1,2. Osztok 3-mal: a másik gyök 0,4.
+<sub>🖥️ képernyőn: 3 · x2 = 1,2   | : 3 | x2 = 0,4</sub>
 
 ▸ Ellenőrzés az összeggel: 3 plusz 0,4 az 3,4, éppen mínusz b. Stimmel.
 <sub>🖥️ képernyőn: Ellenőrzés: 3 + 0,4 = 3,4 = −b ✓      3 · 0,4 = 1,2 = c ✓</sub>
@@ -96,34 +108,43 @@ Ha az egyenlet egyik gyöke 3, akkor mennyi a másik gyöke? | [⏸ Állítsd me
 
 ---
 
-## 04. dia – A gyökök négyzetösszege 7
+## 05. dia – A gyökök négyzetösszege 7
 
-🎙️ Hangfájl: **04**
+🎙️ Hangfájl: **05**
 
-Ugyanez az egyenlet. Határozd meg p értékét úgy, hogy a gyökök négyzetösszege 7 legyen! Állítsd meg a videót, és próbáld meg!
+Ugyanez az egyenlet. Határozd meg p értékét úgy, hogy a gyökök négyzetösszege 7 legyen! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★★ (2020. május · emelt, I. rész, 4. c), 6 pont): Adott az  x2 − (4p + 1)x + 2p = 0  másodfokú egyenlet, ahol p valós paraméter.
 Határozza meg a p paraméter értékét úgy, hogy az egyenlet gyökeinek négyzetösszege 7 legyen! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben láttuk: mindig két valós gyök van, így a Viète-formulák használhatók. A négyzetösszeg az összeg négyzete mínusz a kétszeres szorzat.
-<sub>🖥️ képernyőn: x12 + x22 = (x1 + x2)2 − 2x1x2</sub>
+▸ A négyzetösszeg legyen 7. Az a) részben láttuk: mindig két valós gyök van, így a Viète-formulák használhatók. A négyzetösszeg az összeg négyzete mínusz a kétszeres szorzat.
+<sub>🖥️ képernyőn: x1² + x2² = 7   | átírás összegre és szorzatra | (x1 + x2)² − 2x1x2 = 7   | x1 + x2 = 4p + 1,   x1x2 = 2p</sub>
 
-▸ Az összeg 4p plusz 1, a szorzat 2p.
-<sub>🖥️ képernyőn: x1 + x2 = 4p + 1,   x1x2 = 2p      ⟶      (4p + 1)2 − 2 · 2p = 7</sub>
+▸ Az összeg 4p plusz 1, a szorzat 2p. Beírom: 4p plusz 1 a négyzeten, mínusz 2-szer 2p egyenlő 7.
+<sub>🖥️ képernyőn: (4p + 1)² − 2 · 2p = 7</sub>
 
 ---
 
-## 05. dia – 3. megoldás: két p érték
+## 06. dia – 3. megoldás: két p érték
 
-🎙️ Hangfájl: **05**
+🎙️ Hangfájl: **06**
 
-Kibontva: 16p négyzet plusz 8p plusz 1 mínusz 4p egyenlő 7. Rendezve: 16p négyzet plusz 4p mínusz 6 egyenlő nulla.
-<sub>🖥️ képernyőn: 16p2 + 4p − 6 = 0      | : 2      ⟶      8p2 + 2p − 3 = 0</sub>
+Kibontom a zárójelet: 16p négyzet plusz 8p plusz 1 mínusz 4p egyenlő 7. Kivonok 7-et, és összevonok: 16p négyzet plusz 4p mínusz 6 egyenlő nulla. Osztok 2-vel.
+<sub>🖥️ képernyőn: 16p² + 8p + 1 − 4p = 7   | − 7,  összevonás | 16p² + 4p − 6 = 0   | : 2 | 8p² + 2p − 3 = 0</sub>
 
-▸ A gyökjel alatt 4 plusz 96, az 100. A p értékei: mínusz 2 plusz 10 per 16, az 0,5, és mínusz 2 mínusz 10 per 16, az mínusz 0,75.
-<sub>🖥️ képernyőn: p = (−2 ± 10)/(16)      ⟶      p = 0,5   vagy   p = −0,75</sub>
+▸ Megoldóképlet: a gyökjel alatt 4 plusz 96, az 100, a gyöke 10.
+<sub>🖥️ képernyőn: p1,2 = (−2 ± √(4 + 96))/(16) | p1,2 = (−2 ± 10)/(16)</sub>
 
-▸ Ellenőrzés p egyenlő 0,5-re: az egyenlet x négyzet mínusz 3x plusz 1, az összeg 3, a szorzat 1, a négyzetösszeg 9 mínusz 2, az 7. p egyenlő mínusz 0,75-re: összeg mínusz 2, szorzat mínusz 1,5, négyzetösszeg 4 plusz 3, az is 7.
+▸ A p értékei: 8 per 16, az 0,5, és mínusz 12 per 16, az mínusz 0,75.
+<sub>🖥️ képernyőn: p1 = 0,5 | p2 = −0,75</sub>
+
+---
+
+## 07. dia – 3. megoldás: ellenőrzés
+
+🎙️ Hangfájl: **07**
+
+Ellenőrzés p egyenlő 0,5-re: az egyenlet x négyzet mínusz 3x plusz 1, az összeg 3, a szorzat 1, a négyzetösszeg 9 mínusz 2, az 7. p egyenlő mínusz 0,75-re: összeg mínusz 2, szorzat mínusz 1,5, négyzetösszeg 4 plusz 3, az is 7.
 <sub>🖥️ képernyőn: Ellenőrzés: p = 0,5 → 32 − 2 · 1 = 7 ✓      p = −0,75 → (−2)2 − 2 · (−1,5) = 7 ✓</sub>
 
 ▸ Mindkét érték jó: p egyenlő 0,5, vagy p egyenlő mínusz 0,75.
@@ -134,18 +155,18 @@ Kibontva: 16p négyzet plusz 8p plusz 1 mínusz 4p egyenlő 7. Rendezve: 16p né
 
 ---
 
-## 06. dia – A videó eleji fejtörő
+## 08. dia – A videó eleji fejtörő
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **08**
 
 És itt a videó eleji kérdés! Két valós szám összege 10, a szorzata 26. Melyik ez a két szám?
 <sub>🖥️ képernyőn: u + v = 10,      u · v = 26</sub>
 
 ▸ A Viète-formulák megfordítása szerint ez a két szám az x négyzet mínusz 10x plusz 26 egyenlő nulla egyenlet két gyöke.
-<sub>🖥️ képernyőn: x2 − 10x + 26 = 0</sub>
+<sub>🖥️ képernyőn: x² − 10x + 26 = 0   | összeg: 10,   szorzat: 26</sub>
 
 ▸ A diszkrimináns: 100 mínusz 104, az mínusz 4. Negatív! Nincs valós gyök.
-<sub>🖥️ képernyőn: D = 100 − 104 = −4 &lt; 0      ⟶      nincs valós gyök</sub>
+<sub>🖥️ képernyőn: D = 100 − 104 = −4 | D &lt; 0:   nincs valós gyök</sub>
 
 ▸ Tehát nincs ilyen két valós szám! Másképp is látszik: ha az összeg 10, a szorzat legfeljebb 5-ször 5, vagyis 25 lehet. A 26 túl sok.
 <sub>🖥️ képernyőn: ✓ nincs ilyen két valós szám      (összeg 10 ⟶ szorzat ≤ 5 · 5 = 25)</sub>
@@ -155,29 +176,35 @@ Kibontva: 16p négyzet plusz 8p plusz 1 mínusz 4p egyenlő 7. Rendezve: 16p né
 
 ---
 
-## 07. dia – Zérushely a tartományon
+## 09. dia – Zérushely a tartományon
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **09**
 
-Adott az f függvény a 0 és 130 közötti nyílt intervallumon: 900 mínusz 0,25-ször x mínusz 60 a négyzeten. Add meg az f zérushelyét! Állítsd meg a videót, és próbáld meg!
+Adott az f függvény a 0 és 130 közötti nyílt intervallumon: 900 mínusz 0,25-ször x mínusz 60 a négyzeten. Add meg az f zérushelyét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2020. október · emelt, I. rész, 1. a), 4 pont): Adott az  f: ]0; 130[ → R,  f(x) = 900 − 0,25(x − 60)2  függvény.
 Adja meg az f zérushelyét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ A zérushely ott van, ahol f x nulla. Kibontva: mínusz 0,25x négyzet plusz 30x egyenlő nulla. A 900-as tagok kiesnek!
-<sub>🖥️ képernyőn: 900 − 0,25(x − 60)2 = 0   ⟶   −0,25x2 + 30x = 0</sub>
+▸ A zérushely ott van, ahol f x nulla: 900 mínusz 0,25-ször x mínusz 60 a négyzeten egyenlő nulla. Kibontom: 900 mínusz 0,25x négyzet plusz 30x mínusz 900. A 900-as tagok kiesnek!
+<sub>🖥️ képernyőn: 900 − 0,25(x − 60)² = 0   | zárójelbontás | 900 − 0,25x² + 30x − 900 = 0   | összevonás | −0,25x² + 30x = 0   | x kiemelése</sub>
 
-▸ Ez hiányos egyenlet: kiemelés. x-szer mínusz 0,25x plusz 30 egyenlő nulla, a gyökök 0 és 120.
-<sub>🖥️ képernyőn: x(−0,25x + 30) = 0      ⟶      x = 0   vagy   x = 120</sub>
+▸ Ez hiányos egyenlet: kiemelem az x-et. x-szer mínusz 0,25x plusz 30 egyenlő nulla. Az egyik tényező nulla: az első gyök 0.
+<sub>🖥️ képernyőn: x(−0,25x + 30) = 0 | x1 = 0</sub>
+
+▸ Vagy a zárójel nulla: mínusz 0,25x plusz 30 egyenlő nulla. Kivonok 30-at, és osztok mínusz 0,25-dal: a második gyök 120.
+<sub>🖥️ képernyőn: −0,25x + 30 = 0   | − 30 | −0,25x = −30   | : (−0,25) | x2 = 120</sub>
 
 ---
 
-## 08. dia – 4. megoldás: benne van-e a tartományban?
+## 10. dia – 4. megoldás: benne van-e a tartományban?
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **10**
 
-Gyorsabban is megy: x mínusz 60 a négyzeten egyenlő 3600, x mínusz 60 egyenlő plusz-mínusz 60.
-<sub>🖥️ képernyőn: (x − 60)2 = 3600  ⟶  x − 60 = ±60  ⟶  x = 0 vagy 120</sub>
+Gyorsabban is megy, kibontás nélkül! Hozzáadom a négyzetes tagot: 900 egyenlő 0,25-ször x mínusz 60 a négyzeten. Szorzok 4-gyel: 3600 egyenlő x mínusz 60 a négyzeten.
+<sub>🖥️ képernyőn: 900 = 0,25(x − 60)²   | · 4 | 3600 = (x − 60)²   | √   (két előjel: ±)</sub>
+
+▸ Gyököt vonok: plusz-mínusz 60 egyenlő x mínusz 60. Hozzáadok 60-at: x egyenlő 120, vagy x egyenlő 0.
+<sub>🖥️ képernyőn: ±60 = x − 60   | + 60 | 120   vagy   0 = x</sub>
 
 ▸ De a 0 nincs benne a nyílt intervallumban! Ezért az egyetlen zérushely a 120. Ellenőrzés: 900 mínusz 0,25-ször 3600, az 0.
 <sub>🖥️ képernyőn: x = 0 ∉ ]0; 130[   ⟶   nem zérushely | Ellenőrzés: f(120) = 900 − 0,25 · 602 = 0 ✓</sub>
@@ -187,11 +214,11 @@ Gyorsabban is megy: x mínusz 60 a négyzeten egyenlő 3600, x mínusz 60 egyenl
 
 ---
 
-## 09. dia – Érmék és dobozok
+## 11. dia – Érmék és dobozok
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **11**
 
-Van néhány dobozunk és érménk. Ha minden dobozba egy érmét teszünk, m érme kimarad. Ha minden dobozba m érmét tennénk, m dobozba nem jutna érme. Hány érménk lehet, ha 6 doboz van? Állítsd meg a videót, és próbáld meg!
+Van néhány dobozunk és érménk. Ha minden dobozba egy érmét teszünk, m érme kimarad. Ha minden dobozba m érmét tennénk, m dobozba nem jutna érme. Hány érménk lehet, ha 6 doboz van? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★★ (2020. október · emelt, I. rész, 3. a), 6 pont): Van néhány dobozunk és valahány érménk. Ha minden dobozba egy érmét teszünk, akkor m darab érme kimarad. Ha minden dobozba pontosan m db érmét akarunk tenni, akkor m dobozba nem jut érme (m ≠ 1).
 Hány érménk lehet, ha a dobozok száma 6? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -204,15 +231,18 @@ Hány érménk lehet, ha a dobozok száma 6? | [⏸ Állítsd meg a videót! –
 
 ---
 
-## 10. dia – 5. megoldás: két lehetőség
+## 12. dia – 5. megoldás: két lehetőség
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **12**
 
-A kettő egyenlő: 6 plusz m egyenlő 6m mínusz m négyzet. Rendezve: m négyzet mínusz 5m plusz 6 egyenlő nulla.
-<sub>🖥️ képernyőn: 6 + m = (6 − m)m      ⟶      m2 − 5m + 6 = 0</sub>
+A kettő egyenlő: 6 plusz m egyenlő 6 mínusz m, szorozva m-mel. Kibontom: a jobb oldal 6m mínusz m négyzet. Mindent balra rendezek: m négyzet mínusz 5m plusz 6 egyenlő nulla.
+<sub>🖥️ képernyőn: 6 + m = (6 − m) · m   | zárójelbontás | 6 + m = 6m − m²   | + m² − 6m | m² − 5m + 6 = 0   | összeg: 5,   szorzat: 6</sub>
 
 ▸ Két szám, amelyek összege 5, szorzata 6: a 2 és a 3. Mindkettő jó, mert m nem 1, és 6-nál kisebb.
-<sub>🖥️ képernyőn: m = 2   vagy   m = 3      ⟶      e = 8   vagy   e = 9</sub>
+<sub>🖥️ képernyőn: m1 = 2 | m2 = 3</sub>
+
+▸ Az érmék száma 6 plusz m: az első esetben 8, a másodikban 9.
+<sub>🖥️ képernyőn: e1 = 6 + 2 = 8 | e2 = 6 + 3 = 9</sub>
 
 ▸ Ellenőrzés a szövegben: 8 érménél 2 kimarad, és ha mindenhová 2 kerül, 4 dobozba jut, 2 üres marad. 9 érménél 3 kimarad, és 3-asával 3 dobozba jut, 3 üres marad.
 <sub>🖥️ képernyőn: Ellenőrzés: e = 8: kimarad 2, és 6 − 4 = 2 doboz üres ✓      e = 9: kimarad 3, és 6 − 3 = 3 doboz üres ✓</sub>
@@ -225,35 +255,41 @@ A kettő egyenlő: 6 plusz m egyenlő 6m mínusz m négyzet. Rendezve: m négyze
 
 ---
 
-## 11. dia – Alma és mandarin
+## 13. dia – Alma és mandarin
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **13**
 
-1 kg alma és 1 kg mandarin ára összesen 14 peták. Döme 1 kg-mal több almát vett, mint mandarint. Az almáért 21, a mandarinért 20 petákot fizetett. Hány kg almát vett, és mennyibe került 1 kg alma? Állítsd meg a videót, és próbáld meg!
+1 kg alma és 1 kg mandarin ára összesen 14 peták. Döme 1 kg-mal több almát vett, mint mandarint. Az almáért 21, a mandarinért 20 petákot fizetett. Hány kg almát vett, és mennyibe került 1 kg alma? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (2026. május · emelt, I. rész, 1. b), 8 pont): A piacon 1 kg alma és 1 kg mandarin ára összesen 14 peták. Döme 1 kg-mal több almát vásárolt, mint mandarint. Az almáért 21, a mandarinért 20 petákot fizetett.
 Hány kg almát vásárolt Döme, és hány petákba került 1 kg alma? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ Legyen x az alma tömege kilogrammban. A mandarin x mínusz 1, és x nagyobb 1-nél. Az egységárak: 21 per x, és 20 per x mínusz 1. Az összegük 14.
-<sub>🖥️ képernyőn: (21)/(x) + (20)/(x − 1) = 14      (x &gt; 1)</sub>
+<sub>🖥️ képernyőn: (21)/(x) + (20)/(x − 1) = 14   | · x(x − 1)      (x &gt; 1)</sub>
 
-▸ A közös nevezővel szorozva: 21-szer x mínusz 1, plusz 20x egyenlő 14x-szer x mínusz 1. Rendezve: 14x négyzet mínusz 55x plusz 21 egyenlő nulla.
-<sub>🖥️ képernyőn: 21(x − 1) + 20x = 14x(x − 1)      ⟶      14x2 − 55x + 21 = 0</sub>
+▸ A közös nevezővel szorozva: 21-szer x mínusz 1, plusz 20x egyenlő 14x-szer x mínusz 1.
+<sub>🖥️ képernyőn: 21(x − 1) + 20x = 14x(x − 1)   | zárójelbontás</sub>
+
+▸ Kibontom, és a bal oldalon összevonok: 41x mínusz 21 egyenlő 14x négyzet mínusz 14x. Mindent jobbra rendezek: nulla egyenlő 14x négyzet mínusz 55x plusz 21.
+<sub>🖥️ képernyőn: 41x − 21 = 14x² − 14x   | − 41x + 21 | 0 = 14x² − 55x + 21</sub>
 
 ---
 
-## 12. dia – 6. megoldás: melyik gyök jó?
+## 14. dia – 6. megoldás: melyik gyök jó?
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **14**
 
-A gyökjel alatt 3025 mínusz 1176, az 1849, a gyöke 43. A gyökök: 55 plusz 43 per 28, az 3,5, és 55 mínusz 43 per 28, az három heted.
-<sub>🖥️ képernyőn: x = (55 ± 43)/(28)      ⟶      x = 3,5   vagy   x = (3)/(7)</sub>
+Megoldóképlet: a gyökjel alatt 3025 mínusz 1176, az 1849, a gyöke 43.
+<sub>🖥️ képernyőn: x1,2 = (55 ± √(3025 − 1176))/(28) | x1,2 = (55 ± 43)/(28)</sub>
+
+▸ A gyökök: 98 per 28, az 3,5, és 12 per 28, az három heted.
+<sub>🖥️ képernyőn: x1 = 3,5 | x2 = (3)/(7)</sub>
 
 ▸ A három heted kisebb 1-nél, akkor a mandarin tömege negatív lenne. Nem megoldás!
-<sub>🖥️ képernyőn: x = (3)/(7) &lt; 1: a mandarin tömege negatív lenne, nem megoldás</sub>
+<sub>🖥️ képernyőn: x = 3/7 &lt; 1: a mandarin tömege negatív lenne, nem megoldás</sub>
 
 ▸ Tehát 3,5 kg almát vett, és 1 kg alma 21 per 3,5, vagyis 6 peták.
-<sub>🖥️ képernyőn: x = 3,5 kg alma,      1 kg alma: (21)/(3,5) = 6 peták</sub>
+<sub>🖥️ képernyőn: x = 3,5 kg alma,      1 kg alma: 21 : 3,5 = 6 peták</sub>
 
 ▸ Ellenőrzés a szövegben: a mandarin 2,5 kg, egy kilója 14 mínusz 6, vagyis 8 peták. 2,5-ször 8 valóban 20 peták.
 <sub>🖥️ képernyőn: Ellenőrzés: mandarin: 2,5 kg · 8 peták = 20 peták ✓      6 + 8 = 14 ✓</sub>
@@ -263,34 +299,43 @@ A gyökjel alatt 3025 mínusz 1176, az 1849, a gyöke 43. A gyökök: 55 plusz 4
 
 ---
 
-## 13. dia – Háromszög 120°-os szöggel
+## 15. dia – Háromszög 120°-os szöggel
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **15**
 
-Egy háromszög oldalaira b egyenlő a plusz 4, c egyenlő a plusz 8 centiméter. A legnagyobb szöge 120 fok. Határozd meg az oldalak hosszát! Állítsd meg a videót, és próbáld meg!
+Egy háromszög oldalaira b egyenlő a plusz 4, c egyenlő a plusz 8 centiméter. A legnagyobb szöge 120 fok. Határozd meg az oldalak hosszát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (2024. október · emelt, I. rész, 4. a), 6 pont): Tekintsük azokat a háromszögeket, amelyeknek a, b és c oldalaira teljesül, hogy (centiméterben mérve) b = a + 4 és c = a + 8.
 Adott egy ilyen tulajdonságú háromszög, melynek legnagyobb szöge 120°. Határozza meg a háromszög oldalainak hosszát! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ A legnagyobb szög a leghosszabb oldallal szemben van, ez a c. Írjuk fel a koszinusztételt a c oldalra!
-<sub>🖥️ képernyőn: (a + 8)2 = a2 + (a + 4)2 − 2a(a + 4) · cos 120°</sub>
+<sub>🖥️ képernyőn: (a + 8)² = a² + (a + 4)² − 2a(a + 4) · cos 120°</sub>
 
 ▸ A koszinusz 120 fok mínusz egyketted, így az utolsó tag plusz a-szor a plusz 4 lesz.
-<sub>🖥️ képernyőn: cos 120° = −0,5      ⟶      (a + 8)2 = a2 + (a + 4)2 + a(a + 4)</sub>
+<sub>🖥️ képernyőn: (a + 8)² = a² + (a + 4)² + a(a + 4)   | cos 120° = −0,5</sub>
 
 ---
 
-## 14. dia – 7. megoldás: az oldalak
+## 16. dia – 7. megoldás: az oldalak
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **16**
 
-Kibontva és rendezve: 0 egyenlő 2a négyzet mínusz 4a mínusz 48. Osztok 2-vel.
-<sub>🖥️ képernyőn: a2 + 16a + 64 = 3a2 + 12a + 16      ⟶      a2 − 2a − 24 = 0</sub>
+Kibontom a zárójeleket. A bal oldal a négyzet plusz 16a plusz 64. A jobb oldalon összevonva 3a négyzet plusz 12a plusz 16.
+<sub>🖥️ képernyőn: a² + 16a + 64 = a² + a² + 8a + 16 + a² + 4a | a² + 16a + 64 = 3a² + 12a + 16   | − a² − 16a − 64</sub>
+
+▸ Mindent jobbra rendezek: nulla egyenlő 2a négyzet mínusz 4a mínusz 48. Osztok 2-vel.
+<sub>🖥️ képernyőn: 0 = 2a² − 4a − 48   | : 2 | 0 = a² − 2a − 24   | összeg: 2,   szorzat: −24</sub>
 
 ▸ Két szám, amelyek szorzata mínusz 24, összege 2: a 6 és a mínusz 4. Oldalhossz nem lehet negatív.
-<sub>🖥️ képernyőn: a = 6   vagy   a = −4 | a = −4: oldalhossz nem lehet negatív, nem megoldás</sub>
+<sub>🖥️ képernyőn: a1 = 6 | a2 = −4 | a = −4: oldalhossz nem lehet negatív, nem megoldás</sub>
 
-▸ Ellenőrzés: 14 a négyzeten 196. A jobb oldal 36 plusz 100 plusz 60, az is 196. És 6 plusz 10 nagyobb 14-nél, a háromszög létezik.
+---
+
+## 17. dia – 7. megoldás: ellenőrzés
+
+🎙️ Hangfájl: **17**
+
+Ellenőrzés: 14 a négyzeten 196. A jobb oldal 36 plusz 100 plusz 60, az is 196. És 6 plusz 10 nagyobb 14-nél, a háromszög létezik.
 <sub>🖥️ képernyőn: Ellenőrzés: 142 = 196,   36 + 100 + 6 · 10 = 196 ✓      6 + 10 &gt; 14 ✓</sub>
 
 ▸ Az oldalak: 6, 10 és 14 centiméter.
@@ -301,35 +346,50 @@ Kibontva és rendezve: 0 egyenlő 2a négyzet mínusz 4a mínusz 48. Osztok 2-ve
 
 ---
 
-## 15. dia – Kitűnő tanulók
+## 18. dia – Kitűnő tanulók
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **18**
 
-Egy iskolának 510 tanulója van. A fiúk p százaléka, a lányok p plusz 3 százaléka lett kitűnő, így 13 fiú és 20 lány kitűnő. Határozd meg a fiúk és a lányok számát! Állítsd meg a videót, és próbáld meg!
+Egy iskolának 510 tanulója van. A fiúk p százaléka, a lányok p plusz 3 százaléka lett kitűnő, így 13 fiú és 20 lány kitűnő. Határozd meg a fiúk és a lányok számát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (2025. május · emelt, II. rész, 5. a), 9 pont): Egy iskolának 510 tanulója van. Év végén a fiúk p százaléka, a lányok p + 3 százaléka lett kitűnő, így 13 fiú és 20 lány kitűnő tanuló van.
 Határozza meg a fiúk és a lányok számát ebben az iskolában! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Legyen n a fiúk száma, a lányoké 510 mínusz n. Két egyenletet kapunk: n-szer p per 100 egyenlő 13, és 510 mínusz n, szorozva p plusz 3 per 100-zal, egyenlő 20.
-<sub>🖥️ képernyőn: n · (p)/(100) = 13,      (510 − n) · (p + 3)/(100) = 20</sub>
+▸ Legyen n a fiúk száma, a lányoké 510 mínusz n. Az első egyenlet: n-szer p per 100 egyenlő 13. Szorzok 100-zal, és osztok p-vel: n egyenlő 1300 per p.
+<sub>🖥️ képernyőn: n · (p)/(100) = 13   | · 100,   : p | n = (1300)/(p)</sub>
 
-▸ Az elsőből n egyenlő 1300 per p. Ezt helyettesítem a másodikba, 100-zal szorozva.
-<sub>🖥️ képernyőn: n = (1300)/(p):      (510 − (1300)/(p))(p + 3) = 2000</sub>
+▸ A második egyenlet: 510 mínusz n, szorozva p plusz 3 per 100-zal, egyenlő 20. Szorzok 100-zal.
+<sub>🖥️ képernyőn: (510 − n) · (p + 3)/(100) = 20   | · 100 | (510 − n)(p + 3) = 2000</sub>
 
 ---
 
-## 16. dia – 8. megoldás: a másodfokú egyenlet
+## 19. dia – 8. megoldás: a másodfokú egyenlet
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **19**
 
-Kibontva: 510p mínusz 1300 plusz 1530 mínusz 3900 per p egyenlő 2000. Szorzok p-vel, és rendezek: 510p négyzet mínusz 1770p mínusz 3900 egyenlő nulla. Osztok 30-cal.
-<sub>🖥️ képernyőn: 510p2 − 1770p − 3900 = 0      | : 30      ⟶      17p2 − 59p − 130 = 0</sub>
+Az n helyére beírom az 1300 per p-t. A két oldalt felcserélem, hogy jobban elférjen: 2000 egyenlő 510 mínusz 1300 per p, szorozva p plusz 3-mal.
+<sub>🖥️ képernyőn: 2000 = (510 − (1300)/(p))(p + 3)   | zárójelbontás</sub>
 
-▸ A gyökjel alatt 3481 plusz 8840, az 12 321, a gyöke 111. A pozitív gyök: 59 plusz 111 per 34, az 5. A másik negatív, százalék nem lehet negatív.
-<sub>🖥️ képernyőn: p = (59 ± 111)/(34)      ⟶      p = 5   vagy   p = −(26)/(17) | p = −(26)/(17): a százalék nem lehet negatív</sub>
+▸ Kibontva: 510p plusz 1530 mínusz 1300 mínusz 3900 per p. 1530 mínusz 1300, az 230. Mindkét oldalt szorzom p-vel.
+<sub>🖥️ képernyőn: 2000 = 510p + 1530 − 1300 − (3900)/(p)   | összevonás | 2000 = 510p + 230 − (3900)/(p)   | · p</sub>
+
+▸ 2000p egyenlő 510p négyzet plusz 230p mínusz 3900. Kivonok 2000p-t: nulla egyenlő 510p négyzet mínusz 1770p mínusz 3900. Osztok 30-cal: nulla egyenlő 17p négyzet mínusz 59p mínusz 130.
+<sub>🖥️ képernyőn: 2000p = 510p² + 230p − 3900   | − 2000p | 0 = 510p² − 1770p − 3900   | : 30 | 0 = 17p² − 59p − 130</sub>
+
+---
+
+## 20. dia – 8. megoldás: a két gyök és a válasz
+
+🎙️ Hangfájl: **20**
+
+Megoldóképlet: a gyökjel alatt 3481 plusz 8840, az 12 321, a gyöke 111.
+<sub>🖥️ képernyőn: p1,2 = (59 ± √(3481 + 8840))/(34) | p1,2 = (59 ± 111)/(34)</sub>
+
+▸ A pozitív gyök: 170 per 34, az 5. A másik mínusz 52 per 34, vagyis mínusz 26 tizenheted. Ez negatív, százalék pedig itt nem lehet negatív.
+<sub>🖥️ képernyőn: p1 = 5 | p2 = −(26)/(17)   | negatív, nem megoldás</sub>
 
 ▸ Ekkor n egyenlő 1300 per 5, az 260 fiú, és 510 mínusz 260, az 250 lány.
-<sub>🖥️ képernyőn: n = (1300)/(5) = 260 fiú,      510 − 260 = 250 lány</sub>
+<sub>🖥️ képernyőn: n = (1300)/(5) = 260   | fiú | 510 − n = 510 − 260 = 250   | lány</sub>
 
 ▸ Ellenőrzés: 260-nak az 5 százaléka 13, és 250-nek a 8 százaléka 20.
 <sub>🖥️ képernyőn: Ellenőrzés: 260 · 0,05 = 13 ✓      250 · 0,08 = 20 ✓</sub>
@@ -339,9 +399,9 @@ Kibontva: 510p mínusz 1300 plusz 1530 mínusz 3900 per p egyenlő 2000. Szorzok
 
 ---
 
-## 17. dia – Mire figyelj?
+## 21. dia – Mire figyelj?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **21**
 
 Nézzük, mit tanultunk! Paraméteres egyenletnél a Viète-formulák előtt nézd meg, van-e két valós gyök.
 <sub>🖥️ képernyőn: Viète előtt: D ≥ 0? (a 4. a) rész éppen ezt igazolta)</sub>
@@ -360,9 +420,9 @@ Nézzük, mit tanultunk! Paraméteres egyenletnél a Viète-formulák előtt né
 
 ---
 
-## 18. dia – Összegzés és házi kihívás
+## 22. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **22**
 
 Ügyes voltál: nyolc emelt szintű feladatrész, 46 pont! Jöjjön a házi kihívás, ez is igazi érettségi feladat. A h x egyenlő ax négyzet plusz 6x plusz c függvénynek, ahol a és c pozitív egészek, két zérushelye van, és a minimumát mínusz másfélnél veszi fel. Mennyi lehet az a és a c?
 <sub>🖥️ képernyőn: Feladat ★★★ (2026. október · emelt, II. rész, 9. d), 5 pont): Tekintsük a valós számok halmazán értelmezett  h(x) = ax2 + 6x + c  függvényt, ahol a és c pozitív egész paraméterek.
@@ -376,4 +436,4 @@ Határozza meg a és c lehetséges értékeit, ha tudjuk, hogy a függvénynek k
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 13 perc.*

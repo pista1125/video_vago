@@ -222,7 +222,7 @@ A 30, 45 és 60 fok értékeit a 12.1-es videóból ismered. A kiegészítő sz�
 
 🎙️ Hangfájl: **10**
 
-Most te jössz! Mennyi a koszinusz 120 fok, a szinusz 135 fok, a tangens 150 fok és a szinusz 300 fok pontos értéke? Számológép nélkül! Állítsd meg a videót, és próbáld ki!
+Most te jössz! Mennyi a koszinusz 120 fok, a szinusz 135 fok, a tangens 150 fok és a szinusz 300 fok pontos értéke? Számológép nélkül! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: Add meg számológép nélkül:   cos 120°,   sin 135°,   tg 150°,   sin 300° | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 

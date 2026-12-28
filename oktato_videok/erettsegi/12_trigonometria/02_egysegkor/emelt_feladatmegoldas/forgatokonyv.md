@@ -54,7 +54,7 @@ Szia! István vagyok. Nyolc emelt szintű feladat következik az egységkörről
 
 🎙️ Hangfájl: **02**
 
-Az első 2020 májusából való, 2 pontért. Az északi félteke 50. szélességi körén a nappal hosszát egy koszinuszos függvénnyel modellezik. A koszinusz belsejében n plusz 8 per 58 áll. Ha n egyenlő 1, ez 9 ötvennyolcad. Add meg a 9 ötvennyolcad radián értékét fokban mérve! Állítsd meg a videót, és próbáld meg!
+Az első 2020 májusából való, 2 pontért. Az északi félteke 50. szélességi körén a nappal hosszát egy koszinuszos függvénnyel modellezik. A koszinusz belsejében n plusz 8 per 58 áll. Ha n egyenlő 1, ez 9 ötvennyolcad. Add meg a 9 ötvennyolcad radián értékét fokban mérve! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2020. május · emelt, II. rész, 5. a), 2 pont): Az északi félteke 50. szélességi körén egy adott napon a nappal hosszát (a napkelte és a napnyugta között eltelt időt) jó közelítéssel a következő f függvénnyel lehet modellezni:   f(n) = −5,2 cos((n + 8)/58) + 11,2, ahol n az adott nap sorszámát jelöli egy adott éven belül, f(n) pedig a nappal hossza órában számolva (1 ≤ n ≤ 365, n ∈ ℕ). […]
 a) Ha x = 1, akkor (x + 8)/58 helyettesítési értéke 9/58. Adja meg a 9/58 radián értékét fokban mérve! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -89,7 +89,7 @@ A hosszú szövegből most egyetlen adat kell, ez egy sima átváltás. Mit jele
 
 🎙️ Hangfájl: **04**
 
-A második feladat: számold ki a pontos értéket, számológép nélkül! Szinusz 17 pí hatod, szorozva koszinusz mínusz 11 pí harmaddal, szorozva tangens mínusz 9 pí negyeddel. Állítsd meg a videót, és próbáld meg!
+A második feladat: számold ki a pontos értéket, számológép nélkül! Szinusz 17 pí hatod, szorozva koszinusz mínusz 11 pí harmaddal, szorozva tangens mínusz 9 pí negyeddel. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★ (Gyakorló feladat): Számítsd ki a pontos értéket számológép nélkül!
 sin (17π)/(6) · cos(−(11π)/(3)) · tg(−(9π)/(4)) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -142,7 +142,7 @@ A 17 pí hatodból vonj le 12 pí hatodot, vagyis 2 pít! Marad 5 pí hatod, 150
 
 🎙️ Hangfájl: **07**
 
-A harmadik feladat: egyszerűsítsd a kifejezést, és add meg, milyen alfára értelmezett! Az első tört számlálója szinusz 270 fok mínusz alfa, szorozva tangens 180 fok plusz alfa, a nevezője szinusz 360 fok mínusz alfa. Ehhez jön: koszinusz 90 fok plusz alfa, per szinusz mínusz alfa. Állítsd meg a videót, és próbáld meg!
+A harmadik feladat: egyszerűsítsd a kifejezést, és add meg, milyen alfára értelmezett! Az első tört számlálója szinusz 270 fok mínusz alfa, szorozva tangens 180 fok plusz alfa, a nevezője szinusz 360 fok mínusz alfa. Ehhez jön: koszinusz 90 fok plusz alfa, per szinusz mínusz alfa. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (Gyakorló feladat): Egyszerűsítsd a kifejezést, és add meg, mely α szögekre értelmezett!
 E = (sin(270° − α) · tg(180° + α))/(sin(360° − α)) + (cos(90° + α))/(sin(−α)) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -198,7 +198,7 @@ Most a kikötés, az eredeti alakból! A nevezőkben szinusz van: szinusz alfa n
 
 🎙️ Hangfájl: **10**
 
-A negyedik feladat. Tangens alfa egyenlő mínusz 12 ötöd, és alfa 3 pí ketted és 2 pí között van. Add meg a koszinuszának és a szinuszának a pontos értékét! Mennyi alfa radiánban, három tizedesjegyre kerekítve? Állítsd meg a videót, és próbáld meg!
+A negyedik feladat. Tangens alfa egyenlő mínusz 12 ötöd, és alfa 3 pí ketted és 2 pí között van. Add meg a koszinuszának és a szinuszának a pontos értékét! Mennyi alfa radiánban, három tizedesjegyre kerekítve? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Tudjuk, hogy tg α = −(12)/(5) és (3π)/(2) &lt; α &lt; 2π.
 a) Add meg cos α és sin α pontos értékét!
 b) Add meg α értékét radiánban, három tizedesjegyre kerekítve! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -234,7 +234,7 @@ A sugár a negyedik negyedbe fordul: jobbra és lent vagyunk.
 
 🎙️ Hangfájl: **12**
 
-Az ötödik feladat. Az a) részben igazold, hogy ha alfa hegyesszög, akkor tangens alfa plusz kotangens alfa egyenlő 1 per szinusz alfa szorozva koszinusz alfa! A b) részben tudjuk, hogy ez az összeg 4. Mennyi szinusz a negyediken plusz koszinusz a negyediken? Állítsd meg a videót, és próbáld meg!
+Az ötödik feladat. Az a) részben igazold, hogy ha alfa hegyesszög, akkor tangens alfa plusz kotangens alfa egyenlő 1 per szinusz alfa szorozva koszinusz alfa! A b) részben tudjuk, hogy ez az összeg 4. Mennyi szinusz a negyediken plusz koszinusz a negyediken? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Legyen α hegyesszög.
 a) Igazold, hogy  tg α + ctg α = (1)/(sin α · cos α)!
 b) Tudjuk, hogy tg α + ctg α = 4. Mennyi  sin4 α + cos4 α  értéke? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -288,7 +288,7 @@ Az a) rész miatt a szinusz és a koszinusz szorzata egy negyed.
 
 🎙️ Hangfájl: **15**
 
-A hatodik feladat. Egy 20 centis drótból körcikk alakú keretet hajlítunk: két sugár és egy körív. Mekkora középponti szögnél lesz a körcikk területe a legnagyobb, és mekkora ez a terület? Állítsd meg a videót, és próbáld meg!
+A hatodik feladat. Egy 20 centis drótból körcikk alakú keretet hajlítunk: két sugár és egy körív. Mekkora középponti szögnél lesz a körcikk területe a legnagyobb, és mekkora ez a terület? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): Egy 20 cm hosszú drótból körcikk alakú keretet hajlítunk (két sugár és egy körív).
 Hány radián legyen a középponti szög, hogy a körcikk területe a lehető legnagyobb legyen? Mekkora ez a legnagyobb terület? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -326,7 +326,7 @@ A drót hossza: két sugár plusz az ív, összesen 20. Az ív tehát 20 mínusz
 
 🎙️ Hangfájl: **17**
 
-A hetedik feladat. Mennyi a pontos értéke ennek az összegnek: szinusz négyzet 1 fok, plusz szinusz négyzet 2 fok, és így tovább, plusz szinusz négyzet 90 fok? Állítsd meg a videót, és próbáld meg!
+A hetedik feladat. Mennyi a pontos értéke ennek az összegnek: szinusz négyzet 1 fok, plusz szinusz négyzet 2 fok, és így tovább, plusz szinusz négyzet 90 fok? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Mennyi a pontos értéke?
 sin2 1° + sin2 2° + sin2 3° + … + sin2 89° + sin2 90° | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -364,7 +364,7 @@ Tükrözd a k fokos pontot a 45 fokos egyenesre! A 90 mínusz k fokos pontot kap
 
 🎙️ Hangfájl: **19**
 
-A nyolcadik feladat. Mely p valós számokra létezik olyan alfa szög, amelyre szinusz alfa egyenlő p ötöd, és koszinusz alfa egyenlő p plusz 1 ötöd? Add meg a hozzájuk tartozó szögeket is 0 és 360 fok között, tized fokra kerekítve! Állítsd meg a videót, és próbáld meg!
+A nyolcadik feladat. Mely p valós számokra létezik olyan alfa szög, amelyre szinusz alfa egyenlő p ötöd, és koszinusz alfa egyenlő p plusz 1 ötöd? Add meg a hozzájuk tartozó szögeket is 0 és 360 fok között, tized fokra kerekítve! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Mely p valós számokra létezik olyan α szög, amelyre
 sin α = (p)/(5)   és   cos α = (p + 1)/(5) ?
 Add meg a hozzájuk tartozó α szögeket is a [0°; 360°[ intervallumon, tized fokra kerekítve! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -420,4 +420,4 @@ Add meg a hozzájuk tartozó α szögeket is a [0°; 360°[ intervallumon, tized
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 13 perc.*

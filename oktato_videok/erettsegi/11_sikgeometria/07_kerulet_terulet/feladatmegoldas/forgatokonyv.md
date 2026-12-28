@@ -54,7 +54,7 @@ Szia! István vagyok. Az előző videóban átvettük a kerület- és területk�
 
 🎙️ Hangfájl: **02**
 
-Az első egy bemelegítő gyakorló feladat. Egy 10 centi oldalú, négyzet alakú kartonból kivágjuk a négyzetbe írt kört. Mekkora a megmaradó rész területe? És mekkora a megmaradó rész teljes határvonala? Két tizedesjegyre kerekíts! Állítsd meg a videót, és próbáld meg!
+Az első egy bemelegítő gyakorló feladat. Egy 10 centi oldalú, négyzet alakú kartonból kivágjuk a négyzetbe írt kört. Mekkora a megmaradó rész területe? És mekkora a megmaradó rész teljes határvonala? Két tizedesjegyre kerekíts! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (Gyakorló feladat): Egy 10 cm oldalú, négyzet alakú kartonból kivágjuk a négyzetbe írt kört.
 a) Mekkora a megmaradó rész területe?
 b) Milyen hosszú a megmaradó rész teljes határvonala? (Két tizedesjegyre kerekíts!) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -90,7 +90,7 @@ Az ábrán a kör sugara a négyzet oldalának a fele, 5 centi.
 
 🎙️ Hangfájl: **04**
 
-A második 2022 októberéből, 3 pontért. Egy lépcsőkorlát egy részletének oldalnézete paralelogramma alakú. A függőleges oldalai 80 centisek, a távolságuk 115 centi. A másik két oldal 125 centi. Mekkora területű nádszövettel lehet a paralelogramma alakú részt lefedni? Igaz-e, hogy kisebb 1 négyzetméternél? Állítsd meg a videót, és próbáld meg!
+A második 2022 októberéből, 3 pontért. Egy lépcsőkorlát egy részletének oldalnézete paralelogramma alakú. A függőleges oldalai 80 centisek, a távolságuk 115 centi. A másik két oldal 125 centi. Mekkora területű nádszövettel lehet a paralelogramma alakú részt lefedni? Igaz-e, hogy kisebb 1 négyzetméternél? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2022. október · II. rész, 14. c), 3 pont): Egy lépcsőkorlát egy részletének oldalnézete paralelogramma alakú. A paralelogramma függőleges oldalai 80 cm hosszúak, távolságuk 115 cm. A másik két oldal hossza 125 cm.
 c) A lépcsőkorlátra szélfogót szerelnek nádszövetből. Mekkora területű nádszövettel lehet a paralelogramma alakú részt lefedni? Igaz-e, hogy a felszerelt nádszövet területe kisebb 1 m2-nél? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -125,7 +125,7 @@ Az ábrán a két függőleges oldal 80 centi. Ezek távolsága 115: ez a 80 cen
 
 🎙️ Hangfájl: **06**
 
-A harmadik 2023 májusából, 4 pontért. Az A, B, C, D téglalap A, B oldala 12, a B, C oldala 6 centi. A téglalapba az A, E, C, F rombuszt írjuk, E az A, B oldal, F a C, D oldal egy pontja. Az a) részben igazolták, hogy a rombusz oldala 7,5 centi. Hány százaléka a rombusz területe a téglalap területének? Állítsd meg a videót, és próbáld meg!
+A harmadik 2023 májusából, 4 pontért. Az A, B, C, D téglalap A, B oldala 12, a B, C oldala 6 centi. A téglalapba az A, E, C, F rombuszt írjuk, E az A, B oldal, F a C, D oldal egy pontja. Az a) részben igazolták, hogy a rombusz oldala 7,5 centi. Hány százaléka a rombusz területe a téglalap területének? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (2023. május · II. rész, 14. c), 4 pont): Az ABCD téglalap AB oldalának hossza 12 cm, a BC oldal hossza 6 cm. A téglalapba az AECF rombuszt írjuk (E az AB oldal, F a CD oldal egy pontja).
 a) Igazolja, hogy a rombusz oldalainak hossza 7,5 cm!
 c) Hány százaléka a rombusz területe a téglalap területének? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -185,7 +185,7 @@ Rajzold meg a téglalapot és benne a rombuszt! A rombusz A, E oldala 7,5 centi.
 
 🎙️ Hangfájl: **09**
 
-A negyedik 2022 októberéből, 6 pontért. Adott egy háromszög három csúcsa a koordinátasíkon: A 1; 2, B 5; 0 és C 6; 7. Határozd meg az A, B, C háromszög területét! Állítsd meg a videót, és próbáld meg!
+A negyedik 2022 októberéből, 6 pontért. Adott egy háromszög három csúcsa a koordinátasíkon: A 1; 2, B 5; 0 és C 6; 7. Határozd meg az A, B, C háromszög területét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2022. október · II. rész, 18. d), 6 pont): Adott egy háromszög három csúcsa a koordinátasíkon: A(1; 2), B(5; 0) és C(6; 7).
 c) Igazolja, hogy az ABC háromszög egyenlő szárú!
 d) Határozza meg az ABC háromszög területét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -239,7 +239,7 @@ Ellenőrizzük egy másik úton! A c) rész szerint a háromszög egyenlő szár
 
 🎙️ Hangfájl: **12**
 
-Az ötödik 2020 májusából, 6 pontért. Egy díszburkolat kövének az alapja az A, B, C, D, E ötszög. Tengelyesen szimmetrikus egy, a D csúcson átmenő egyenesre, négy oldala 10 centi hosszú, három szöge 120 fokos: az A, a B és a D csúcsnál. Számítsd ki az ötszög területét! Állítsd meg a videót, és próbáld meg!
+Az ötödik 2020 májusából, 6 pontért. Egy díszburkolat kövének az alapja az A, B, C, D, E ötszög. Tengelyesen szimmetrikus egy, a D csúcson átmenő egyenesre, négy oldala 10 centi hosszú, három szöge 120 fokos: az A, a B és a D csúcsnál. Számítsd ki az ötszög területét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2020. május · II. rész, 18. b), 6 pont): A kő alapját képező ABCDE ötszög tengelyesen szimmetrikus (egy, a D csúcson átmenő egyenesre), négy oldala 10 cm hosszú, három szöge 120°-os, az ábrának megfelelően (az A, B, D csúcsnál; AB a rövidebb oldal).
 a) Számítással igazolja, hogy az AED és a BCD háromszög derékszögű!
 b) Számítsa ki az ABCDE ötszög területét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -278,7 +278,7 @@ A két szélső háromszög derékszögű, a befogóik 10 centisek. A területü
 
 🎙️ Hangfájl: **14**
 
-A hatodik 2024 májusából, 5 pontért. Egy szabályos tízszög egy oldalának hossza 10 centi. Az a) részben igazolták, hogy egy belső szöge 144 fokos. Számítsd ki a tízszög területét! Állítsd meg a videót, és próbáld meg!
+A hatodik 2024 májusából, 5 pontért. Egy szabályos tízszög egy oldalának hossza 10 centi. Az a) részben igazolták, hogy egy belső szöge 144 fokos. Számítsd ki a tízszög területét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (2024. május · II. rész, 14. b), 5 pont): Egy szabályos tízszög egy oldalának hossza 10 cm.
 a) Igazolja, hogy a tízszög egy belső szöge 144°-os!
 b) Számítsa ki a tízszög területét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -317,7 +317,7 @@ Kösd össze a középpontot a csúcsokkal! A sugarak felezik a belső szögeket
 
 🎙️ Hangfájl: **16**
 
-A hetedik gyakorló feladat. Egy ház homlokzata egy 8 méter széles, 5 méter magas téglalap, fölötte egy egyenlő szárú háromszög, aminek a szárai 5 méteresek. A falon két 1,5-ször 1,2 méteres ablak van, és egy ajtó: 1 méter széles, 2 méter magas téglalap, a tetején félkörrel. Mekkora a festendő felület? A falat kétszer festik át, 1 liter festék 6 négyzetméterre elég. Hány darab 5 literes vödör kell? Állítsd meg a videót, és próbáld meg!
+A hetedik gyakorló feladat. Egy ház homlokzata egy 8 méter széles, 5 méter magas téglalap, fölötte egy egyenlő szárú háromszög, aminek a szárai 5 méteresek. A falon két 1,5-ször 1,2 méteres ablak van, és egy ajtó: 1 méter széles, 2 méter magas téglalap, a tetején félkörrel. Mekkora a festendő felület? A falat kétszer festik át, 1 liter festék 6 négyzetméterre elég. Hány darab 5 literes vödör kell? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (Gyakorló feladat): Egy ház homlokzata egy 8 m széles, 5 m magas téglalapból és a fölötte lévő, 5 m szárú, egyenlő szárú háromszögből áll. Rajta két 1,5 m × 1,2 m-es ablak és egy ajtó van: 1 m széles, 2 m magas téglalap, a tetején félkörrel.
 a) Mekkora a festendő felület?
 b) Kétszer festik át, 1 liter festék 6 m2-re elég. Hány 5 literes vödör kell? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -356,7 +356,7 @@ Az oromzat magassága Pitagorasz-tétellel: 5 négyzet mínusz 4 négyzet gyöke
 
 🎙️ Hangfájl: **18**
 
-A nyolcadik is gyakorló feladat, három részből. Egy sportpálya egy 100-szor 64 méteres téglalap, és a két 64 méteres oldalához kívülről egy-egy félkör csatlakozik. A pálya körül 5 méter széles futósáv van. Mekkora a pálya területe és kerülete? Mekkora a futósáv területe? Mennyivel hosszabb egy kör a sáv külső szélén, mint a belsőn? Állítsd meg a videót, és próbáld meg!
+A nyolcadik is gyakorló feladat, három részből. Egy sportpálya egy 100-szor 64 méteres téglalap, és a két 64 méteres oldalához kívülről egy-egy félkör csatlakozik. A pálya körül 5 méter széles futósáv van. Mekkora a pálya területe és kerülete? Mekkora a futósáv területe? Mennyivel hosszabb egy kör a sáv külső szélén, mint a belsőn? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Egy sportpálya egy 100 m × 64 m-es téglalapból és a két 64 m-es oldalához kívülről csatlakozó félkörből áll. A pálya körül mindenhol 5 m széles futósáv van.
 a) Mekkora a pálya területe és kerülete?
 b) Mekkora a futósáv területe?

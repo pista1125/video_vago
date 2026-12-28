@@ -14,7 +14,7 @@ const GY = 'Gyakorló feladat';
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const AB = (id, svg, leiras, w = 540) => ({ ...A.abra(id, svg, leiras), bal: true, w });
 const GR = (id, o, L, leiras, w = 540) => AB(id, H.rajz({ ...o, W: w }, L), leiras, w);
-const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
+const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
   show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
 
 // ---- 1. feladat: 6, 8, 12 és a másfélszerese ----

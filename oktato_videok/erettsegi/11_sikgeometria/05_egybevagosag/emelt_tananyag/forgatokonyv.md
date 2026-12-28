@@ -303,7 +303,7 @@ Az A, B, C pont egy egyenesen van, B a másik kettő között. Az egyenes egyik 
 
 🎙️ Hangfájl: **15**
 
-Most te jössz! a) Két párhuzamos egyenes távolsága 3,5 centi. Milyen transzformáció a két tükrözés egymás után? b) Két egyenes 25 fokos szöget zár be. Mi lesz a két tükrözésből? c) Mekkora szöget zárjon be a két tengely, ha 120 fokos forgatást szeretnél? d) Lehet-e három tengelyes tükrözés eredménye eltolás? Állítsd meg a videót, és próbáld meg!
+Most te jössz! a) Két párhuzamos egyenes távolsága 3,5 centi. Milyen transzformáció a két tükrözés egymás után? b) Két egyenes 25 fokos szöget zár be. Mi lesz a két tükrözésből? c) Mekkora szöget zárjon be a két tengely, ha 120 fokos forgatást szeretnél? d) Lehet-e három tengelyes tükrözés eredménye eltolás? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a) Két párhuzamos tengely távolsága 3,5 cm. Mi a két tükrözés eredménye?
 b) Két tengely szöge 25°. Mi a két tükrözés eredménye?
 c) Mekkora szögű tengelyek adnak 120°-os forgatást?

@@ -327,7 +327,7 @@ A folyó túlpartján két torony áll, C és D. Átkelni nem tudsz. Kimérsz a 
 
 🎙️ Hangfájl: **15**
 
-Most te jössz! Az a) részben egy háromszög oldalai 5, 7 és 8 centi. Mekkora a köré írt körének sugara? A b) részben egy háromszögben a egyenlő 6, b egyenlő 9 centi, és alfa 35 fok. Hány ilyen háromszög van, és mekkora lehet béta? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az a) részben egy háromszög oldalai 5, 7 és 8 centi. Mekkora a köré írt körének sugara? A b) részben egy háromszögben a egyenlő 6, b egyenlő 9 centi, és alfa 35 fok. Hány ilyen háromszög van, és mekkora lehet béta? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  Egy háromszög oldalai 5, 7 és 8 cm. Mekkora a köré írt kör sugara?
 b)  a = 6 cm, b = 9 cm, α = 35°. Hány ilyen háromszög van? Mekkora lehet β? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

@@ -177,7 +177,7 @@ Gyakoroljuk az eldöntendő állításokat, mert az első részben ilyen gyakran
 
 🎙️ Hangfájl: **08**
 
-Most te jössz! Az a) részben egy húrtrapéz alapjai 14 és 6 centi, a szárai 5 centi hosszúak. Mekkora a magassága és a területe? A b) részben egy rombusz oldala 13 centi, az egyik átlója 24 centi. Mekkora a másik átló és a terület? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az a) részben egy húrtrapéz alapjai 14 és 6 centi, a szárai 5 centi hosszúak. Mekkora a magassága és a területe? A b) részben egy rombusz oldala 13 centi, az egyik átlója 24 centi. Mekkora a másik átló és a terület? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: a)  Húrtrapéz: a = 14 cm, c = 6 cm, b = 5 cm.   m = ?   T = ?
 b)  Rombusz: a = 13 cm, e = 24 cm.   f = ?   T = ? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -317,7 +317,7 @@ A szabályos sokszögnek minden oldala és minden szöge egyenlő. Mindkettő ke
 
 🎙️ Hangfájl: **15**
 
-Most te jössz! Egy szabályos sokszög minden belső szöge 156 fok. Az a) részben: hány oldala van? A b) részben: hány átlója van? A c) részben: mennyi a belső szögeinek összege? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Egy szabályos sokszög minden belső szöge 156 fok. Az a) részben: hány oldala van? A b) részben: hány átlója van? A c) részben: mennyi a belső szögeinek összege? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Egy szabályos sokszög minden belső szöge 156°.
 a)  Hány oldala van?     b)  Hány átlója van?     c)  Mennyi a belső szögeinek összege? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

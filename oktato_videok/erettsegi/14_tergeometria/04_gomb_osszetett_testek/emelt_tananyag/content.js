@@ -257,7 +257,7 @@ module.exports = {
     ] },
     // 16
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Egy kockába beírsz egy gömböt, és köré is írsz egyet. a) Hányszorosa a nagy gömb térfogata a kicsiének? b) A kocka hány százalékát tölti ki a beírt gömb? Állítsd meg a videót, és próbáld meg!', pause: 5,
+      { say: 'Most te jössz! Egy kockába beírsz egy gömböt, és köré is írsz egyet. a) Hányszorosa a nagy gömb térfogata a kicsiének? b) A kocka hány százalékát tölti ki a beírt gömb? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'Egy kocka beírt gömbje érinti a lapokat, a köré írt gömbje átmegy a csúcsokon.\na) Hányszorosa a köré írt gömb térfogata a beírt gömb térfogatának?\nb) A kocka térfogatának hány százalékát tölti ki a beírt gömb?' }), telj(SZUNET().show)] },
     ] },
     // 17

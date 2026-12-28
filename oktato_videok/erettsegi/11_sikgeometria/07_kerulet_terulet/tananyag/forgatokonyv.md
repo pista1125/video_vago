@@ -177,7 +177,7 @@ A deltoid és a rombusz átlói merőlegesek egymásra. Itt az átlók 14 és 10
 
 🎙️ Hangfájl: **08**
 
-Most te jössz! Az a) részben egy trapéz alapjai 14 és 8 centisek, a területe 66 négyzetcenti. Mekkora a magassága? A b) részben egy rombusz átlói 18 és 24 centisek. Mekkora a területe és a kerülete? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az a) részben egy trapéz alapjai 14 és 8 centisek, a területe 66 négyzetcenti. Mekkora a magassága? A b) részben egy rombusz átlói 18 és 24 centisek. Mekkora a területe és a kerülete? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: a)  Trapéz: a = 14 cm,  c = 8 cm,  T = 66 cm2.   m = ?
 b)  Rombusz: e = 18 cm,  f = 24 cm.   T = ?   K = ? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -344,7 +344,7 @@ Egy 12 centis négyzet mind a négy sarkából 6 centi sugarú negyedkört vágu
 
 🎙️ Hangfájl: **16**
 
-Most te jössz! Az a) részben egy 20 méter sugarú, kerek tavat 3 méter széles sétány vesz körül. Mekkora a sétány területe? A b) részben egy 10 centis négyzet két szemközti csúcsa körül 10 centi sugarú negyedkört rajzolunk. A közös részük egy levél. Mekkora a levél területe és kerülete? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az a) részben egy 20 méter sugarú, kerek tavat 3 méter széles sétány vesz körül. Mekkora a sétány területe? A b) részben egy 10 centis négyzet két szemközti csúcsa körül 10 centi sugarú negyedkört rajzolunk. A közös részük egy levél. Mekkora a levél területe és kerülete? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  Kerek tó, r = 20 m, körülötte 3 m széles sétány.   T(sétány) = ?
 b)  10 cm-es négyzet, két szemközti csúcsa körül 10 cm sugarú negyedkör; a közös rész egy „levél”.   T = ?   K = ? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

@@ -54,7 +54,7 @@ Szia! István vagyok. Ez a közelítő értékek emelt szintű feladatmegoldó v
 
 🎙️ Hangfájl: **02**
 
-Ezer darab mag tömege grammban az ezermagtömeg. Egy zabfajtáé 35 gramm. Kb. hány magot tartalmaz egy tonna zabmag? Normálalakban add meg! Állítsd meg a videót, és próbáld meg!
+Ezer darab mag tömege grammban az ezermagtömeg. Egy zabfajtáé 35 gramm. Kb. hány magot tartalmaz egy tonna zabmag? Normálalakban add meg! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2024. október · emelt, 8. a), 3 pont): Egy növényfaj ezer darab magjának tömegét grammban megadva kapjuk az úgynevezett ezermagtömeget. Egy bizonyos fajta zab ezermagtömege 35 gramm. Kb. hány darab magot tartalmaz egy tonna zabmag ebből a fajtából? Válaszát normálalakban adja meg! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -85,7 +85,7 @@ Egy tonna ezer kilogramm, az egymillió gramm.
 
 🎙️ Hangfájl: **04**
 
-Egy falmászó versenyen 20 utat lehet megmászni. Minden útnál a pontozólap egy sorába egy X kerül: 0, 10 vagy 12 pont. Hányféleképpen tölthető ki egy üres pontozólap, millióra kerekítve? Állítsd meg a videót, és próbáld meg!
+Egy falmászó versenyen 20 utat lehet megmászni. Minden útnál a pontozólap egy sorába egy X kerül: 0, 10 vagy 12 pont. Hányféleképpen tölthető ki egy üres pontozólap, millióra kerekítve? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2026. október · emelt, 2. b), 3 pont): Egy falmászó versenyen 20 kiépített utat lehet megmászni. A versenybírók az egyéni pontozólapon minden út sorszáma mellett egy X jellel rögzítik, hogy az adott úton hány pontot szerzett a versenyző: 0, 10 vagy 12. (A verseny végére minden sorba egy darab X jel kerül.) Hányféleképpen tölthető ki egy üres pontozólap? Válaszát millióra kerekítve adja meg! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -113,7 +113,7 @@ Minden sorban 3 helyre kerülhet az X, és 20 sor van. Ez 3 a huszadikon.
 
 🎙️ Hangfájl: **06**
 
-Egy négyzet oldalát centiméterre kerekítve 8 centiméternek mérték. Milyen határok között lehet a területe? Ha 64 négyzetcentiméterrel számolunk, legfeljebb mekkora az abszolút és a relatív hiba? Állítsd meg a videót, és próbáld meg!
+Egy négyzet oldalát centiméterre kerekítve 8 centiméternek mérték. Milyen határok között lehet a területe? Ha 64 négyzetcentiméterrel számolunk, legfeljebb mekkora az abszolút és a relatív hiba? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (Gyakorló feladat): Egy négyzet oldalának hossza centiméterre kerekítve 8 cm.
 a) Milyen határok között lehet a négyzet területe?
 b) Ha a területet 64 cm²-nek vesszük, legfeljebb mekkora az abszolút, illetve a relatív hiba? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -137,7 +137,7 @@ b) Ha a területet 64 cm²-nek vesszük, legfeljebb mekkora az abszolút, illetv
 
 🎙️ Hangfájl: **07**
 
-Az Egyesült Államokban a fogyasztást mérföld per gallonban adják meg: egy gallonnal hány mérföldet tesz meg az autó. A 2020-as autók átlaga 25,4 mérföld per gallon volt. Mennyi ez liter per 100 kilométerben, egy tizedesjegyre kerekítve? Egy gallon kb. 3,79 liter, egy mérföld kb. 1,61 kilométer. Állítsd meg a videót, és próbáld meg!
+Az Egyesült Államokban a fogyasztást mérföld per gallonban adják meg: egy gallonnal hány mérföldet tesz meg az autó. A 2020-as autók átlaga 25,4 mérföld per gallon volt. Mennyi ez liter per 100 kilométerben, egy tizedesjegyre kerekítve? Egy gallon kb. 3,79 liter, egy mérföld kb. 1,61 kilométer. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2023. május · emelt, 2. a), 4 pont): Az Egyesült Államokban a 2020-ban gyártott autók átlagfogyasztása 25,4 mérföld/gallon volt (azaz 1 gallon üzemanyaggal átlagosan 25,4 mérföldet tudunk megtenni). Fejezze ki ezt a fogyasztást liter/100 km-ben! Válaszát 1 tizedesjegyre kerekítve adja meg! (1 gallon ≈ 3,79 liter, és 1 mérföld ≈ 1,61 km.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -168,7 +168,7 @@ Figyeld, hogy itt fordított a mennyiség: a mérföld per gallon azt mondja, me
 
 🎙️ Hangfájl: **09**
 
-Egy vízcsepp térfogata kb. 0,05 milliliter. A Balaton víztérfogata kb. 1,9 köbkilométer. Kb. hány csepp víz van a Balatonban? Normálalakban add meg! Állítsd meg a videót, és próbáld meg!
+Egy vízcsepp térfogata kb. 0,05 milliliter. A Balaton víztérfogata kb. 1,9 köbkilométer. Kb. hány csepp víz van a Balatonban? Normálalakban add meg! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Egy vízcsepp térfogata kb. 0,05 ml. A Balaton víztérfogata kb. 1,9 km³. Körülbelül hány csepp víz van a Balatonban? Válaszát normálalakban adja meg! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -190,7 +190,7 @@ Egy vízcsepp térfogata kb. 0,05 milliliter. A Balaton víztérfogata kb. 1,9 k
 
 🎙️ Hangfájl: **10**
 
-Egy alumíniumkocka élét tized centiméterre kerekítve 4,0 centiméternek, a tömegét grammra kerekítve 173 grammnak mérték. Mekkora a sűrűsége kilogramm per köbméterben? És milyen határok között lehet a valódi érték? Állítsd meg a videót, és próbáld meg!
+Egy alumíniumkocka élét tized centiméterre kerekítve 4,0 centiméternek, a tömegét grammra kerekítve 173 grammnak mérték. Mekkora a sűrűsége kilogramm per köbméterben? És milyen határok között lehet a valódi érték? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): Egy alumíniumkocka élének hossza tized centiméterre kerekítve 4,0 cm, a tömege grammra kerekítve 173 g.
 a) Mekkora a kocka sűrűsége kg/m³-ben a mért adatokkal számolva?
 b) Milyen határok között lehet a sűrűség valódi értéke? (Egész kg/m³-re kerekítve adja meg!) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -223,7 +223,7 @@ A térfogat 4 a köbön, 64 köbcentiméter. A sűrűség tömeg per térfogat: 
 
 🎙️ Hangfájl: **12**
 
-És most a videó eleji kérdés, ahogy az érettségin szerepelt! A homokszemek 0,1 milliméter sugarú gömbök. A 2 decis pohárban a homok a térfogat 60 százalékát tölti ki. Hány homokszem van a pohárban, millióra kerekítve? Állítsd meg a videót, és próbáld meg!
+És most a videó eleji kérdés, ahogy az érettségin szerepelt! A homokszemek 0,1 milliméter sugarú gömbök. A 2 decis pohárban a homok a térfogat 60 százalékát tölti ki. Hány homokszem van a pohárban, millióra kerekítve? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (2024. május · emelt, 7. a), 5 pont): A finom homokban az egyes gömb alakú homokszemek sugarát egységesen 0,1 mm-nek tekinthetjük. Egy 2 dl-es poharat teletöltünk finom homokkal. A homok (mivel a gömb alakú homokszemek nem töltik ki teljesen a teret) a pohár űrtartalmának 60%-át tölti ki. Határozza meg, hány homokszem található a 2 dl-es pohárban! Válaszát millióra kerekítve adja meg! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -283,4 +283,4 @@ Nézzük, mit tanultunk! Számolás előtt becsülj normálalakkal, hogy lásd a
 
 ---
 
-*Becsült hossz: kb. 8 perc.*
+*Becsült hossz: kb. 9 perc.*

@@ -120,7 +120,7 @@ A 30, 60, 90 fokos háromszögből a 15 fok is kijön! Itt van az ismert hároms
 
 🎙️ Hangfájl: **05**
 
-Most te jössz! Ugyanezzel a fogással számítsd ki a 22,5 fok tangensének pontos értékét! Állítsd meg a videót, és próbáld meg!
+Most te jössz! Ugyanezzel a fogással számítsd ki a 22,5 fok tangensének pontos értékét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Számítsd ki számológép nélkül tg 22,5° pontos értékét!
 (Indulj ki a négyzet feléből: befogói 1 és 1, átfogója √2.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -221,7 +221,7 @@ Milyen széles a folyó? Az egyik parton kijelölsz két pontot, 80 méterre egy
 
 🎙️ Hangfájl: **10**
 
-Most te jössz! Egy torony csúcsa az A pontból 30 fokos, a 20 méterrel közelebbi B pontból 45 fokos szögben látszik. Add meg a magasság pontos értékét, gyökjellel! Állítsd meg a videót, és próbáld meg!
+Most te jössz! Egy torony csúcsa az A pontból 30 fokos, a 20 méterrel közelebbi B pontból 45 fokos szögben látszik. Add meg a magasság pontos értékét, gyökjellel! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Egy torony csúcsa az A pontból 30°-os, a toronyhoz 20 m-rel közelebbi B pontból 45°-os emelkedési szögben látszik.
 Mennyi a torony magasságának pontos értéke? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

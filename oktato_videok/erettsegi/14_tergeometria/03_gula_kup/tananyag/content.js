@@ -238,7 +238,7 @@ module.exports = alatta({
     ] },
     // 17
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Egy négyzet alapú szabályos gúla alapéle 16, az oldaléle 17 centi. a) Mekkora az oldallap magassága? b) Mekkora a felszíne? c) Mekkora a térfogata? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Egy négyzet alapú szabályos gúla alapéle 16, az oldaléle 17 centi. a) Mekkora az oldallap magassága? b) Mekkora a felszíne? c) Mekkora a térfogata? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: `Egy négyzet alapú szabályos gúla alapéle 16 cm, oldaléle 17 cm.\na)  Mekkora az oldallap magassága?\nb)  Mekkora a gúla felszíne?      c)  Mekkora a térfogata?` }), telj(SZUNET().show)], pause: 5 },
     ] },
     // 18

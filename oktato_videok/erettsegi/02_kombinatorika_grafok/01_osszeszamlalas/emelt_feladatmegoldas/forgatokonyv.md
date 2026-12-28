@@ -73,7 +73,7 @@ H a 300-nál nem nagyobb pozitív egészek halmaza. Hány olyan 299 elemű rész
 
 🎙️ Hangfájl: **03**
 
-Az ábra négy tartományát piros, kék és zöld színnel színezzük. A szomszédosak nem lehetnek egyformák, és nem kell mindhárom színt használni. Hányféle színezés van?
+Az ábra négy tartományát piros, kék és zöld színnel színezzük. A szomszédosak nem lehetnek egyformák, és nem kell mindhárom színt használni. Hányféle színezés van? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: háromszög négy tartománya: A, B belül, C, D kívül (A–B–C–D–A szomszédok)] | 2. feladat ★★ (2024. október · 6. c), 4 pont): Az ábrán látható négy tartományt piros, kék és zöld színnel színezzük ki. Hányféleképpen tehetjük meg, ha szomszédos tartományok nem lehetnek azonos színűek? (Nem szükséges mindhárom színt felhasználni.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -95,7 +95,7 @@ Az ábra négy tartományát piros, kék és zöld színnel színezzük. A szoms
 H a húszjegyű pozitív egészek halmaza, A pedig azoké, amelyekben van 7-es számjegy. Melyik a nagyobb: A elemszáma, vagy a komplementeréé?
 <sub>🖥️ képernyőn: 3. feladat ★★ (2025. május · 9. b), 5 pont): Legyen a H alaphalmaz a húszjegyű pozitív egész számok halmaza, az A halmaz pedig a 7-es számjegyet tartalmazó húszjegyű pozitív egész számok halmaza. Melyik a nagyobb: |A| vagy |A̅|?</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Melyiket könnyebb megszámolni?
+▸ Melyiket könnyebb megszámolni? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -120,7 +120,7 @@ H a húszjegyű pozitív egészek halmaza, A pedig azoké, amelyekben van 7-es s
 A hatos rendszámokban a HAT betűket három számjegy követi, és ezek összege 6. Hány ilyen rendszám van?
 <sub>🖥️ képernyőn: 4. feladat ★★ (2020. május · 2. b), 5 pont): A rendszámok három betűből és az azokat követő három számjegyből állnak. „Hatos” az a rendszám, amelyben a HAT betűket követő három számjegy összege 6. Hány különböző „hatos” rendszám készíthető?</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Előbb csak azt írd össze, melyik három számjegy jöhet szóba!
+▸ Előbb csak azt írd össze, melyik három számjegy jöhet szóba! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -157,7 +157,7 @@ Előbb a számjegyhármasok sorrend nélkül, a legnagyobb jegy szerint csökken
 Egy felül nyitott, négyzet alapú doboz alaplapját és négy oldallapját kívül kékre vagy pirosra festjük. Hányféle doboz készíthető, ha a forgatással egymásba vihetőket nem különböztetjük meg?
 <sub>🖥️ képernyőn: 5. feladat ★★ (2025. május · 7. c), 4 pont): Felül nyitott, négyzet alapú egyenes hasáb alakú doboz alaplapját és négy oldallapját kívül kékre vagy pirosra festjük, egy-egy lapot egyszínűre. Hányféle különböző színezésű doboz készíthető? (Két színezés különböző, ha forgatással nem vihetők át egymásba. Nem szükséges mindkét színt felhasználni.)</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! Kezdd azzal, hogy az alaplap kék.
+▸ Kezdd azzal, hogy az alaplap kék. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -191,7 +191,7 @@ Tegyük fel, hogy az alaplap kék. Alulról nézve középen az alaplap, körül
 Lali zsebében 100, 50, 20, 10 és 5 forintosok vannak, mindegyikből több is. Igazold, hogy a 210 forint hat érmével pontosan háromféleképpen fizethető ki!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (2022. május · 5. b), 5 pont): Lali vesz egy lekváros palacsintát 210 Ft-ért. Zsebében 100, 50, 20, 10 és 5 Ft-os érmék vannak, mindegyikből több is. Igazolja, hogy 6 érmével három különböző módon fizethető ki 210 Ft! (Két fizetés különböző, ha legalább az egyik címletű érméből eltérő számút használunk fel.)</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! A legnagyobb érmével kezdd!
+▸ A legnagyobb érmével kezdd! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -280,7 +280,7 @@ A magánhangzós eset 1 pont. A mássalhangzós, a 7 tiltott pár levonásával 
 Egy fémkocka minden lapja sárga vagy kék, és mindkét szín előfordul. Igazold, hogy összesen 8-féle kocka van, ha a forgatással egymásba vihetőket nem különböztetjük meg!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (2021. október · 8. a), 6 pont): A fémkocka mindegyik lapja sárga vagy kék színűre van festve úgy, hogy mind a két szín előfordul. Igazolja, hogy (színezés szerint) összesen 8-féle kocka van, ha a forgatással egymásba vihető színezéseket nem tekintjük különbözőnek!</sub>
 
-▸ Állítsd meg a videót, és próbáld meg egyedül! A sárga lapok száma szerint bonts esetekre!
+▸ A sárga lapok száma szerint bonts esetekre! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -311,7 +311,7 @@ Kiterítve rajzolom a kockákat. Egy sárga lap: 1 eset, mindegy, melyik lap az.
 
 🎙️ Hangfájl: **16**
 
-A téglalap hat tartományát négy színnel színezzük, az érintkezők nem lehetnek egyformák. Hányféleképpen tehetjük meg úgy, hogy A és C színe különböző legyen?
+A téglalap hat tartományát négy színnel színezzük, az érintkezők nem lehetnek egyformák. Hányféleképpen tehetjük meg úgy, hogy A és C színe különböző legyen? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: téglalap hat tartománnyal] | 9. feladat ★★★ (2022. október · 5. a), 7 pont): A hat tartományt úgy kell kiszínezni, hogy azonos színű tartományok ne érintkezzenek. A színek: piros, kék, zöld, sárga (nem kötelező mindet felhasználni). Hányféleképpen színezhető ki a téglalap úgy, hogy az A és C tartományok színe különböző legyen? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 

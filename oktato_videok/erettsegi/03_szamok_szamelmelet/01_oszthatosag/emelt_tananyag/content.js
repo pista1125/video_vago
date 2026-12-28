@@ -160,7 +160,7 @@ module.exports = {
     { kicker: 'Érettségi feladat', title: 'Szita három feltétellel', steps: [
       { say: 'Jöjjön egy érettségi feladat 2020 májusából, 6 pontért! Hány olyan 90-nél nem nagyobb pozitív egész van, amely a 2, a 3 és az 5 közül pontosan az egyikkel osztható?',
         show: feladat(1, 2, '2020. május · 6. a)', 6, 'Hány olyan 90-nél nem nagyobb pozitív egész szám van, amely a 2, a 3 és az 5 közül <b>pontosan az egyikkel</b> osztható?') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Rajzolj három halmazt, és belülről töltsd ki!'),
+      SZUNET('Rajzolj három halmazt, és belülről töltsd ki! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
     ] },
     // 16
     { kicker: 'Érettségi feladat', title: 'Megoldás: belülről kifelé', steps: [

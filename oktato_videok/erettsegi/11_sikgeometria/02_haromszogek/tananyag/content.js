@@ -243,7 +243,7 @@ module.exports = {
     ] },
     // 10
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 1.', steps: [
-      { say: 'Most te jössz! Az a) részben egy háromszög szögeinek aránya 2 : 3 : 4. Mekkorák a belső és a külső szögei? A b) részben két oldal 5 és 8 centiméter. Hányféle egész centiméter lehet a harmadik? A c) részben egy súlyvonal 12 centiméter. Milyen messze van a súlypont a csúcstól és a felezőponttól? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az a) részben egy háromszög szögeinek aránya 2 : 3 : 4. Mekkorák a belső és a külső szögei? A b) részben két oldal 5 és 8 centiméter. Hányféle egész centiméter lehet a harmadik? A c) részben egy súlyvonal 12 centiméter. Milyen messze van a súlypont a csúcstól és a felezőponttól? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 1, html: 'a)  Egy háromszög szögeinek aránya 2 : 3 : 4. Mekkorák a belső és a külső szögei?\nb)  Két oldal 5 cm és 8 cm. Hányféle egész cm lehet a harmadik oldal?\nc)  Egy súlyvonal 12 cm. Milyen messze van a súlypont a csúcstól és a felezőponttól?' }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a) részben 2 plusz 3 plusz 4, az 9 rész, egy rész 20 fok. A szögek 40, 60 és 80 fok. A külső szögek 140, 120 és 100 fok, összesen 360.', show: sor('blue', 'a', '180° : 9 = 20°   ⟶   40°, 60°, 80°;   külső: 140°, 120°, 100° (Σ = 360° ✓)') },
       { say: 'A b) részben a harmadik oldal 3 és 13 között van, a határok nélkül. Egészként 4-től 12-ig, ez 9 lehetőség.', show: sor('purple', 'b', '8 − 5 &lt; c &lt; 8 + 5   ⟶   c = 4, 5, …, 12:   9 lehetőség') },
@@ -293,7 +293,7 @@ module.exports = {
     ] },
     // 15
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 2.', steps: [
-      { say: 'Most te jössz! Egy egyenlő szárú háromszög alapja 12, szárai 10 centiméteresek. Az a) részben számítsd ki az alaphoz tartozó magasságot és a területet! A b) részben a beírt kör sugarát! Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Egy egyenlő szárú háromszög alapja 12, szárai 10 centiméteresek. Az a) részben számítsd ki az alaphoz tartozó magasságot és a területet! A b) részben a beírt kör sugarát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'Egy egyenlő szárú háromszög alapja 12 cm, szárai 10 cm hosszúak.\na)  Számítsd ki az alaphoz tartozó magasságát és a területét!\nb)  Számítsd ki a beírt körének sugarát!' }), telj(SZUNET().show)], pause: 5 },
       { say: 'A magasság felezi az alapot, a fél alap 6. A magasság gyök 100 mínusz 36, az gyök 64, vagyis 8 centiméter.', show: sor('blue', 'a', `m = √(${N(10)} − ${N(6)}) = √64 = 8 cm`) },
       { say: 'A terület 12-szer 8 per 2, az 48 négyzetcentiméter.', show: sor('blue', 'a', `T = ${tort('12 · 8', 2)} = 48 cm²`) },

@@ -250,7 +250,7 @@ module.exports = {
     ] },
     // 9
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 1.', steps: [
-      { say: 'Most te jössz! A P pont a mínusz 1; 4. Add meg a képét, ha a) az x tengelyre tükrözöd; b) az origóra tükrözöd; c) eltolod a 3; mínusz 2 vektorral; d) az origó körül plusz 90 fokkal elforgatod! Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! A P pont a mínusz 1; 4. Add meg a képét, ha a) az x tengelyre tükrözöd; b) az origóra tükrözöd; c) eltolod a 3; mínusz 2 vektorral; d) az origó körül plusz 90 fokkal elforgatod! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 1, html: 'A P(−1; 4) pont képe:\na) tükrözés az x tengelyre      b) tükrözés az origóra\nc) eltolás a v(3; −2) vektorral      d) elforgatás az origó körül +90°-kal' }), telj(SZUNET().show)], pause: 5 },
       { say: 'Rajzoljuk is le! Az x tengelyre tükrözve az y vált előjelet: mínusz 1; mínusz 4.', show: [MT, cs('m', { mutat: ['a'] }), sor('amber', 'a', '(−1; <b>−4</b>)')] },
       { say: 'Az origóra tükrözve mindkettő előjelet vált: 1; mínusz 4.', show: [cs('m', { mutat: ['b'] }), sor('green', 'b', '(<b>1</b>; <b>−4</b>)')] },
@@ -313,7 +313,7 @@ module.exports = {
     ] },
     // 15
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 2.', steps: [
-      { say: 'Most te jössz! Az a) kérdés: hány szimmetriatengelye van a szabályos nyolcszögnek, és középpontosan szimmetrikus-e? A b) és a c) részben az ABC és a DEF háromszögben AB és DE 9 centi, AC és DF 6 centi. Biztosan egybevágók-e, ha b) az A-nál és a D-nél is 50 fok van; c) a B-nél és az E-nél is 40 fok van? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az a) kérdés: hány szimmetriatengelye van a szabályos nyolcszögnek, és középpontosan szimmetrikus-e? A b) és a c) részben az ABC és a DEF háromszögben AB és DE 9 centi, AC és DF 6 centi. Biztosan egybevágók-e, ha b) az A-nál és a D-nél is 50 fok van; c) a B-nél és az E-nél is 40 fok van? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a) Hány szimmetriatengelye van a szabályos nyolcszögnek? Középpontosan szimmetrikus-e?\nAB = DE = 9 cm,   AC = DF = 6 cm.   Biztosan egybevágó-e az ABC és a DEF háromszög, ha\nb) ∠A = ∠D = 50°      c) ∠B = ∠E = 40°?' }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a) részben: nyolc oldal, nyolc tengely. A nyolc páros szám, ezért középpontosan is szimmetrikus.', show: sor('blue', 'a', '<b>8 tengely</b>;   8 páros ⟶ középpontosan <b>is</b> szimmetrikus') },
       { say: 'A b) részben az A-nál lévő szög éppen az AB és az AC oldal között van. Két oldal és a közbezárt szög: biztosan egybevágók.',

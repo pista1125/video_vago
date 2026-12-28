@@ -54,7 +54,7 @@ Szia! István vagyok. Nyolc feladat jön az addíciós tételekre, az első igaz
 
 🎙️ Hangfájl: **02**
 
-Az első 2026 októberéből való, 7 pontért. Oldd meg a 0; pí zárt intervallumon: egy ketted mínusz koszinusz x, szorozva szinusz 2x, egyenlő nulla! Állítsd meg a videót, és próbáld meg!
+Az első 2026 októberéből való, 7 pontért. Oldd meg a 0; pí zárt intervallumon: egy ketted mínusz koszinusz x, szorozva szinusz 2x, egyenlő nulla! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2026. október · emelt, I. rész, 1. b), 7 pont): Oldja meg az alábbi egyenletet a [0; π] intervallumon!
 ( (1)/(2) − cos x ) · sin 2x = 0 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -92,7 +92,7 @@ A megengedett x értékek a felső félkörön vannak, a két véget is beleért
 
 🎙️ Hangfájl: **04**
 
-A második feladat: add meg a pontos értékeket számológép nélkül! a) Koszinusz 105 fok. b) Koszinusz 80 koszinusz 35 plusz szinusz 80 szinusz 35. c) Szinusz 15 szorozva koszinusz 15. Állítsd meg a videót, és próbáld meg!
+A második feladat: add meg a pontos értékeket számológép nélkül! a) Koszinusz 105 fok. b) Koszinusz 80 koszinusz 35 plusz szinusz 80 szinusz 35. c) Szinusz 15 szorozva koszinusz 15. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (Gyakorló feladat): Add meg a pontos értékeket számológép nélkül!
 a)  cos 105°
 b)  cos 80° · cos 35° + sin 80° · sin 35°
@@ -132,7 +132,7 @@ A 105 az 60 meg 45. A koszinusz egyforma párokat szoroz, és az előjel megford
 
 🎙️ Hangfájl: **06**
 
-A harmadik feladat. Egy háromszög két szögéről tudjuk, hogy tangens alfa 2, tangens béta 3. a) Mekkora pontosan a harmadik szög? b) Mekkora a háromszög területe, ha a C csúcsból induló magasság 6 centi? Állítsd meg a videót, és próbáld meg!
+A harmadik feladat. Egy háromszög két szögéről tudjuk, hogy tangens alfa 2, tangens béta 3. a) Mekkora pontosan a harmadik szög? b) Mekkora a háromszög területe, ha a C csúcsból induló magasság 6 centi? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (Gyakorló feladat): Az ABC háromszögben tg α = 2 és tg β = 3.
 a)  Mekkora pontosan a γ szög?
 b)  Mekkora a háromszög területe, ha a C csúcsból induló magasság 6 cm? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -171,7 +171,7 @@ Az összeg tangense: 2 plusz 3, per 1 mínusz 2-szer 3. Ez 5 per mínusz 5, vagy
 
 🎙️ Hangfájl: **08**
 
-A negyedik feladat két egyenlet. a) Oldd meg a 0; 2 pí zárt intervallumon: koszinusz 2x plusz koszinusz x egyenlő nulla! b) Oldd meg a valós számok halmazán: szinusz 3x koszinusz x, mínusz koszinusz 3x szinusz x, egyenlő egy ketted! Állítsd meg a videót, és próbáld meg!
+A negyedik feladat két egyenlet. a) Oldd meg a 0; 2 pí zárt intervallumon: koszinusz 2x plusz koszinusz x egyenlő nulla! b) Oldd meg a valós számok halmazán: szinusz 3x koszinusz x, mínusz koszinusz 3x szinusz x, egyenlő egy ketted! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): a)  Oldd meg a [0; 2π] intervallumon!   cos 2x + cos x = 0
 b)  Oldd meg a valós számok halmazán!   sin 3x · cos x − cos 3x · sin x = (1)/(2) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -233,7 +233,7 @@ Vegyes párok, mínusz jellel: ez a 3x és az x különbségének a szinusza. Va
 
 🎙️ Hangfájl: **11**
 
-Az ötödik feladat. a) Igazold, hogy 1 mínusz koszinusz 2x per szinusz 2x egyenlő tangens x, és add meg, milyen x-ekre értelmezett a bal oldal! b) Ennek segítségével add meg a tangens 22,5 fok pontos értékét! Állítsd meg a videót, és próbáld meg!
+Az ötödik feladat. a) Igazold, hogy 1 mínusz koszinusz 2x per szinusz 2x egyenlő tangens x, és add meg, milyen x-ekre értelmezett a bal oldal! b) Ennek segítségével add meg a tangens 22,5 fok pontos értékét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): a)  Igazold, hogy  (1 − cos 2x)/(sin 2x) = tg x!  Mely x valós számokra értelmezett a bal oldal?
 b)  Az a) rész segítségével add meg tg 22,5° pontos értékét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -289,7 +289,7 @@ A kikötés az eredeti alakból: szinusz 2x nem nulla, tehát x nem lehet k-szor
 
 🎙️ Hangfájl: **14**
 
-A hatodik feladat a videó eleji kérdés! Egy torony tetejét a vízszintes talajon, a torony aljától 80 méterre alfa szögben látjuk. 50 métert közeledve a szög kétszer akkora. Milyen magas a torony, és mekkora alfa tized fokra kerekítve? Állítsd meg a videót, és próbáld meg!
+A hatodik feladat a videó eleji kérdés! Egy torony tetejét a vízszintes talajon, a torony aljától 80 méterre alfa szögben látjuk. 50 métert közeledve a szög kétszer akkora. Milyen magas a torony, és mekkora alfa tized fokra kerekítve? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (Gyakorló feladat): Vízszintes talajon egy torony aljától 80 m-re állva a torony tetejét a vízszinteshez képest α szögben látjuk. A torony felé 50 m-t közeledve ez a szög 2α lesz. (A szemmagasságtól eltekintünk.)
 Milyen magas a torony? Hány fok az α szög tized fokra kerekítve? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -324,7 +324,7 @@ Legyen t a tangens alfa. A távolabbi helyről a magasság 80 t. A közelebbirő
 
 🎙️ Hangfájl: **16**
 
-A hetedik feladat. Az f függvény 2 koszinusz négyzet x plusz gyök 3 szinusz 2x. a) Igazold, hogy ez 1 plusz 2 szinusz, 2x plusz pí hatod! b) Add meg az értékkészletét, és a 0; 2 pí zárt intervallumon a maximumhelyeit! Állítsd meg a videót, és próbáld meg!
+A hetedik feladat. Az f függvény 2 koszinusz négyzet x plusz gyök 3 szinusz 2x. a) Igazold, hogy ez 1 plusz 2 szinusz, 2x plusz pí hatod! b) Add meg az értékkészletét, és a 0; 2 pí zárt intervallumon a maximumhelyeit! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Legyen f(x) = 2 cos2 x + √3 · sin 2x   (x ∈ ℝ).
 a)  Igazold, hogy f(x) = 1 + 2 sin(2x + (π)/(6)) minden valós x-re!
 b)  Add meg f értékkészletét és a [0; 2π] intervallumba eső maximumhelyeit! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -363,7 +363,7 @@ A 2 koszinusz négyzet az 1 plusz koszinusz 2x. Így már csak 2x szerepel.
 
 🎙️ Hangfájl: **18**
 
-A nyolcadik feladat rövid, de trükkös. Mennyi a pontos értéke: koszinusz 20 fok, szorozva koszinusz 40 fok, szorozva koszinusz 80 fok? Állítsd meg a videót, és próbáld meg!
+A nyolcadik feladat rövid, de trükkös. Mennyi a pontos értéke: koszinusz 20 fok, szorozva koszinusz 40 fok, szorozva koszinusz 80 fok? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Mennyi a pontos értéke?
 cos 20° · cos 40° · cos 80° | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -416,4 +416,4 @@ Bizonyítsd be, hogy α + β + γ = 90°!</sub>
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

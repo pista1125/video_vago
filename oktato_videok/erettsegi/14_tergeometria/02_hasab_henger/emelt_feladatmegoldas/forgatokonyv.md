@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Most emelt szintű feladatokon gyakorolj
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2022 októberéből, 2 pontért. Egy téglatest egyik éle 4 deciméter, egy másik éle 2 deciméter hosszú. A téglatest térfogata 72 köbdeciméter. Mekkora a felszíne? Állítsd meg a videót, és próbáld meg!
+Az első feladat 2022 októberéből, 2 pontért. Egy téglatest egyik éle 4 deciméter, egy másik éle 2 deciméter hosszú. A téglatest térfogata 72 köbdeciméter. Mekkora a felszíne? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2022. október · emelt, II. rész, 8. a), 2 pont): Egy téglatest egyik éle 4 dm, egy másik éle 2 dm hosszú. A téglatest térfogata 72 dm³.
 a) Határozza meg a téglatest felszínét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -86,7 +86,7 @@ A felszínhez mindhárom él kell. A harmadikat a térfogatból kapod meg.
 
 🎙️ Hangfájl: **04**
 
-A második 2023 májusából, 3 pontért. Egy kertben 10 centiméter átmérőjű, henger alakú kutat fúrtak. Hány méter mély lett a kút, ha a térfogata 0,1 köbméter? Állítsd meg a videót, és próbáld meg!
+A második 2023 májusából, 3 pontért. Egy kertben 10 centiméter átmérőjű, henger alakú kutat fúrtak. Hány méter mély lett a kút, ha a térfogata 0,1 köbméter? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2023. május · emelt, I. rész, 3. b), 3 pont): A kert tulajdonosa egy 10 cm átmérőjű, henger alakú kutat fúratott a kertben.
 b) Hány méter mély lett a kút, ha a térfogata 0,1 köbméter? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -118,7 +118,7 @@ Két csapda van egyetlen adatban! A 10 centi átmérő, nem sugár, és centiben
 
 🎙️ Hangfájl: **06**
 
-A harmadik 2023 októberéből, 4 pontért. Egy családi ház földszintje téglatest: 8 méter széles, 8,5 méter hosszú és 3,2 méter magas. Rajta háromoldalú egyenes hasáb alakú tetőtér van, a tető hajlásszöge mindkét oldalon 42 fok. Hány köbméter a ház teljes térfogata? Állítsd meg a videót, és próbáld meg!
+A harmadik 2023 októberéből, 4 pontért. Egy családi ház földszintje téglatest: 8 méter széles, 8,5 méter hosszú és 3,2 méter magas. Rajta háromoldalú egyenes hasáb alakú tetőtér van, a tető hajlásszöge mindkét oldalon 42 fok. Hány köbméter a ház teljes térfogata? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (2023. október · emelt, I. rész, 2. b), 4 pont): Egy családi ház egy téglatest alakú földszinti részből és a rá illeszkedő, háromoldalú egyenes hasáb alakú tetőtérből áll. (Az ábra adatai: szélesség 8 m, hosszúság 8,5 m, a földszint magassága 3,2 m, a tető hajlásszöge mindkét oldalon 42°.)
 b) Hány köbméter a ház teljes térfogata (földszint és tetőtér összesen)? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -150,7 +150,7 @@ Két test, külön számoljuk. A földszint téglatest: 8-szor 8,5-szer 3,2, az 
 
 🎙️ Hangfájl: **08**
 
-A negyedik 2026 májusából, 8 pontért. Egy felül nyitott téglatest magassága 35 centiméter, a térfogata 126 ezer köbcentiméter. Mekkorának válasszuk az alaplap éleit, hogy a felszíne, vagyis az alaplap és a négy oldallap területének összege, minimális legyen? Állítsd meg a videót, és próbáld meg!
+A negyedik 2026 májusából, 8 pontért. Egy felül nyitott téglatest magassága 35 centiméter, a térfogata 126 ezer köbcentiméter. Mekkorának válasszuk az alaplap éleit, hogy a felszíne, vagyis az alaplap és a négy oldallap területének összege, minimális legyen? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★★ (2026. május · emelt, II. rész, 9. b), 8 pont): Egy felül nyitott téglatest magassága 35 cm, a térfogata 126 000 cm³.
 b) Mekkorának válasszuk a téglatest alaplapjának az éleit, hogy a felszíne (az alaplap és a négy oldallap területének összege) minimális legyen? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -224,7 +224,7 @@ Az egyik út a derivált: 70 mínusz 252 ezer per a négyzet. Ez akkor nulla, ha
 
 🎙️ Hangfájl: **12**
 
-Az ötödik gyakorló feladat. Az ABCDEFGH ferde hasáb alapja 6 gyök 2 centi oldalú négyzet, az oldalélei 10 centisek. Az E csúcs merőleges vetülete az ABCD négyzet O középpontja. a) Mekkora a hasáb térfogata? b) Mekkora szöget zár be az oldalél az alapsíkkal? c) Mekkora a felszíne? Állítsd meg a videót, és próbáld meg!
+Az ötödik gyakorló feladat. Az ABCDEFGH ferde hasáb alapja 6 gyök 2 centi oldalú négyzet, az oldalélei 10 centisek. Az E csúcs merőleges vetülete az ABCD négyzet O középpontja. a) Mekkora a hasáb térfogata? b) Mekkora szöget zár be az oldalél az alapsíkkal? c) Mekkora a felszíne? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★★ (Gyakorló feladat): Az ABCDEFGH ferde hasáb ABCD alaplapja 6√2 cm oldalú négyzet, oldalélei (AE, BF, CG, DH) 10 cm hosszúak. Az E csúcs merőleges vetülete az ABCD négyzet O középpontja.
 a) Mekkora a hasáb térfogata?
 b) Mekkora szöget zár be az oldalél az alapsíkkal?
@@ -280,7 +280,7 @@ c) Az oldallapok paralelogrammák. Az ABFE lap területe AB szorozva az E csúcs
 
 🎙️ Hangfájl: **15**
 
-A hatodik is gyakorló feladat. Egy 6 méter széles, 20 méter hosszú fóliasátor két oldalfala 1 méter magas, függőleges, fölötte félhenger alakú a teteje. a) Hány köbméter a légtere? b) Hány négyzetméter fólia borítja, ha a két vége is fóliából van? c) Milyen széles sávban legalább 2,8 méter a belmagasság? Állítsd meg a videót, és próbáld meg!
+A hatodik is gyakorló feladat. Egy 6 méter széles, 20 méter hosszú fóliasátor két oldalfala 1 méter magas, függőleges, fölötte félhenger alakú a teteje. a) Hány köbméter a légtere? b) Hány négyzetméter fólia borítja, ha a két vége is fóliából van? c) Milyen széles sávban legalább 2,8 méter a belmagasság? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): Egy 6 m széles és 20 m hosszú fóliasátor oldalfalai 1 m magasak és függőlegesek, fölöttük félhenger alakú a tető.
 a) Hány m³ a sátor légtere?
 b) Hány m² fólia borítja, ha az elejét és a hátulját is fólia zárja?
@@ -317,7 +317,7 @@ két félkör: 9π</sub>
 
 🎙️ Hangfájl: **17**
 
-A hetedik gyakorló feladat. Egy 10 centi átmérőjű hengert egy ferde síkkal levágtunk. A megmaradt test legrövidebb alkotója 8, a leghosszabb 14 centi. a) Mekkora a térfogata? b) Mekkora a palástja? c) Mekkora szöget zár be a metsző sík az alapsíkkal? Állítsd meg a videót, és próbáld meg!
+A hetedik gyakorló feladat. Egy 10 centi átmérőjű hengert egy ferde síkkal levágtunk. A megmaradt test legrövidebb alkotója 8, a leghosszabb 14 centi. a) Mekkora a térfogata? b) Mekkora a palástja? c) Mekkora szöget zár be a metsző sík az alapsíkkal? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Egy 10 cm átmérőjű egyenes körhengert egy ferde síkkal levágunk. A megmaradt test legrövidebb alkotója 8 cm, a leghosszabb 14 cm.
 a) Mekkora a test térfogata?
 b) Mekkora a palástjának a területe?
@@ -405,4 +405,4 @@ Hány gramm egy csavaranya? Hány darab van egy 1 kg-os dobozban?</sub>
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 13 perc.*

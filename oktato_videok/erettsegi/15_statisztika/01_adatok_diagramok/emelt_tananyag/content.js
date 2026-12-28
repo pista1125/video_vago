@@ -160,7 +160,7 @@ module.exports = {
     ] },
     // 17
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Egy ügyfélszolgálat 80 hívásának hosszát mérték. 5 perc alatt 20 hívás volt, 5 és 10 perc között 30, 10 és 20 között 25, 20 és 40 között 5. a) Mekkorák a hisztogram oszlopai? b) Becsüld meg a mediánt! c) A hívások hány százaléka tartott legalább 10 percig? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Egy ügyfélszolgálat 80 hívásának hosszát mérték. 5 perc alatt 20 hívás volt, 5 és 10 perc között 30, 10 és 20 között 25, 20 és 40 között 5. a) Mekkorák a hisztogram oszlopai? b) Becsüld meg a mediánt! c) A hívások hány százaléka tartott legalább 10 percig? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'Egy ügyfélszolgálat 80 hívásának hossza (perc):  [0; 5[: 20,  [5; 10[: 30,  [10; 20[: 25,  [20; 40[: 5 hívás.\na)  Milyen magasak a hisztogram oszlopai (hívás/perc)?\nb)  Becsüld meg a mediánt a kumulált gyakoriságból!\nc)  A hívások hány százaléka tartott legalább 10 percig?' }), telj(SZUNET().show)], pause: 5 },
     ] },
     // 18

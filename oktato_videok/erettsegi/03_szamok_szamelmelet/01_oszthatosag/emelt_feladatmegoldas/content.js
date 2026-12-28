@@ -44,7 +44,7 @@ module.exports = {
     { kicker: '1. feladat', title: 'Egyenlet pozitív egészekre', steps: [
       { say: 'Az első feladat 2023 októberéből való, 4 pontért. Oldd meg az x per 8 egyenlő 1,5 per y egyenletet, ha x és y pozitív egész számok!',
         show: feladat(1, 1, '2023. október · 1. a)', 4, `Oldja meg az egyenletet, ha x és y <b>pozitív egész</b> számok!<br>${tort('x', '8')} = ${tort('1,5', 'y')}`) },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Először szabadulj meg a törtektől!'),
+      SZUNET('Először szabadulj meg a törtektől! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
     ] },
     // 3
     { kicker: '1. feladat', title: '1. megoldás: osztópárok', steps: [
@@ -58,7 +58,7 @@ module.exports = {
     { kicker: '2. feladat', title: 'András pingponglabdái', steps: [
       { say: 'A második feladat 2020 októberéből való, 3 pontért. András azt állítja, hogy a labdái száma 6-tal osztva 2, 15-tel osztva 1 maradékot ad. Mutasd meg, hogy ez hamis!',
         show: feladat(2, 1, '2020. október · 4. b)', 3, 'András azt állítja, hogy az összes pingponglabdájának száma <b>6-tal osztva 2</b> maradékot, <b>15-tel osztva</b> pedig <b>1</b> maradékot ad.<br>Mutassa meg, hogy András állítása hamis!') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Mi a közös a 6-ban és a 15-ben?'),
+      SZUNET('Mi a közös a 6-ban és a 15-ben? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
     ] },
     // 5
     { kicker: '2. feladat', title: '2. megoldás: nézd 3-mal osztva!', steps: [
@@ -73,7 +73,7 @@ module.exports = {
     { kicker: '3. feladat', title: 'A falmászó verseny', steps: [
       { say: 'A harmadik feladat 2026 októberéből való, 4 pontért. Ez a videó eleji kérdés! Lehet-e az összpontszám 38, illetve 68?',
         show: feladat(3, 2, '2026. október · 2. a)', 4, 'Egy falmászó versenyen 20 kiépített utat lehet megmászni. Minden út sikeres teljesítése 10 pontot ér, részpontszámok nincsenek. Ezen felül utanként további 2 pontot ér, ha a versenyző az adott utat a legelső próbálkozásra sikeresen teljesíti. (Minden egyes út esetén tehát 0, 10 vagy 12 pont szerezhető.) A verseny végén az egyes utakon szerzett pontszámokat versenyzőnként összeadják.<br>Döntse el, hogy ezen a versenyen a <b>38</b>, illetve a <b>68</b> előfordulhat-e, mint összpontszám! Válaszait indokolja!') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Hány utat teljesíthetett?'),
+      SZUNET('Hány utat teljesíthetett? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
     ] },
     // 7
     { kicker: '3. feladat', title: '3. megoldás: hány utat teljesített?', steps: [
@@ -88,7 +88,7 @@ module.exports = {
     { kicker: '4. feladat', title: 'Rácspontok a körön', steps: [
       { say: 'A negyedik feladat 2024 májusából való, 5 pontért. Hány olyan pont van az x négyzet plusz y négyzet egyenlő 53 körön, amelynek mindkét koordinátája egész?',
         show: feladat(4, 2, '2024. május · 8. c)', 5, 'A k<sub>2</sub> kör egyenlete a derékszögű koordináta-rendszerben <b>x<sup>2</sup> + y<sup>2</sup> = 53</b>.<br>Hány olyan pont található a k<sub>2</sub> körvonalon, amelynek <b>mindkét koordinátája egész</b> szám?') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Bontsd fel az 53-at két négyzetszám összegére!'),
+      SZUNET('Bontsd fel az 53-at két négyzetszám összegére! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
     ] },
     // 9
     { kicker: '4. feladat', title: '4. megoldás: két négyzetszám összege', steps: [
@@ -109,7 +109,7 @@ module.exports = {
     { kicker: '5. feladat', title: 'Sem 2-vel, sem 3-mal, sem 5-tel', steps: [
       { say: 'Az ötödik feladat 2026 májusából való, 5 pontért. Ezt az 1.1-es emelt videóban szitával már megoldottuk. Most egy számelméleti utat mutatok, a maradékokkal!',
         show: feladat(5, 2, '2026. május · 3. a)', 5, 'Legyen H a 300-nál nem nagyobb pozitív egész számok halmaza.<br>Hány olyan eleme van a H halmaznak, amely <b>nem osztható sem 2-vel, sem 3-mal, sem 5-tel</b>?') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Mi a 2, a 3 és az 5 legkisebb közös többszöröse?'),
+      SZUNET('Mi a 2, a 3 és az 5 legkisebb közös többszöröse? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
     ] },
     // 12
     { kicker: '5. feladat', title: '5. megoldás: 30-asával ismétlődik', steps: [
@@ -130,7 +130,7 @@ module.exports = {
     { kicker: '6. feladat', title: '8-cal vagy 9-cel', steps: [
       { say: 'A hatodik feladat 2021 októberéből való, 7 pontért. Hány olyan háromjegyű szám van, amely a 8 és a 9 közül legalább az egyikkel osztható?',
         show: feladat(6, 2, '2021. október · 3. a)', 7, 'Hány olyan pozitív háromjegyű szám van a tízes számrendszerben, amely a 8 és a 9 számok közül <b>legalább az egyikkel</b> osztható?') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Melyik számokat számolod kétszer?'),
+      SZUNET('Melyik számokat számolod kétszer? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
     ] },
     // 15
     { kicker: '6. feladat', title: '6. megoldás: legkisebb és legnagyobb', steps: [
@@ -150,7 +150,7 @@ module.exports = {
     { kicker: '7. feladat', title: 'Mértani közép egész számokkal', steps: [
       { say: 'Az utolsó feladat 2026 októberéből való, két részből, összesen 8 pontért. A c és d pozitív egészek mértani közepe gyök 392. Hány ilyen számpár van, ha c kisebb vagy egyenlő d? És hány olyan 100-nál kisebb pozitív egész van, amelynek a 12-vel vett mértani közepe egész?',
         show: feladat(7, 3, '2026. október · 6. b), c)', 8, '<b>b)</b> A c és d pozitív <b>egész</b> számok mértani közepe √392. Hány ilyen (c; d) számpár létezik, ha c ≤ d?   <i>(3 pont)</i><br><b>c)</b> Hány olyan 100-nál kisebb pozitív <b>egész</b> szám van, amelynek a 12-vel vett mértani közepe egész szám?   <i>(5 pont)</i>') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Mit jelent a mértani közép a szorzatra nézve?'),
+      SZUNET('Mit jelent a mértani közép a szorzatra nézve? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
     ] },
     // 18
     { kicker: '7. feladat', title: '7. b) megoldás: osztópárok', steps: [

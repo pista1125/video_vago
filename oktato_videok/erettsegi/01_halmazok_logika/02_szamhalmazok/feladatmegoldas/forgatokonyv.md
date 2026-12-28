@@ -58,7 +58,7 @@ Az első feladat: A a mínusz 1-től 4-ig tartó, balról nyílt, jobbról zárt
 <sub>🖥️ képernyőn: 1. feladat ★ (Gyakorló feladat): A = ]−1; 4]      B = [2; 7[
 Add meg:   A ∩ B,   A ∪ B,   A \ B</sub>
 
-▸ Állítsd meg a videót, rajzolj számegyenest, és próbáld meg egyedül!
+▸ Rajzolj számegyenest! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 

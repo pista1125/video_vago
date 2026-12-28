@@ -54,7 +54,7 @@ Szia! István vagyok. Az előző videóban emelt szinten jártuk körbe a kört.
 
 🎙️ Hangfájl: **02**
 
-Az első 2026 májusából, 3 pontért. Egy körgyűrű alakú szerencsekerék külső átmérője 1 méter, a körgyűrű 20 centi széles. Mekkora a 2000 forintos nyereményt tartalmazó, 36 fokos középponti szögű körgyűrűcikk területe? Állítsd meg a videót, és próbáld meg!
+Az első 2026 májusából, 3 pontért. Egy körgyűrű alakú szerencsekerék külső átmérője 1 méter, a körgyűrű 20 centi széles. Mekkora a 2000 forintos nyereményt tartalmazó, 36 fokos középponti szögű körgyűrűcikk területe? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2026. május · emelt, II. rész, 8. a), 3 pont): Az ábrán látható körgyűrű alakú szerencsekerék egyszeri megforgatásával 1000, 2000, 3000 vagy 4000 Ft-ot lehet nyerni. A szerencsekerék külső átmérőjének hossza 1 méter, a körgyűrű 20 cm széles.
 a) Mekkora a 2000 Ft-os nyereményt tartalmazó, 36°-os középponti szögű körgyűrűcikk területe? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -86,7 +86,7 @@ A kerék tíz 36 fokos cikkből áll. A külső sugár 100 per 2, az 50 centi, a
 
 🎙️ Hangfájl: **04**
 
-A második egy gyakorló feladat. Az A, B, C háromszög köré írt körének középpontja O. A háromszög A-nál lévő szöge 50, B-nél lévő szöge 70 fok. Mekkorák az A, O, B, a B, O, C és a C, O, A szögek? Mekkora szöget zár be az A-ban húzott érintő az A, B oldallal? Állítsd meg a videót, és próbáld meg!
+A második egy gyakorló feladat. Az A, B, C háromszög köré írt körének középpontja O. A háromszög A-nál lévő szöge 50, B-nél lévő szöge 70 fok. Mekkorák az A, O, B, a B, O, C és a C, O, A szögek? Mekkora szöget zár be az A-ban húzott érintő az A, B oldallal? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★ (Gyakorló feladat): Az ABC háromszög köré írt körének középpontja O; α = 50°, β = 70°.
 a) Mekkorák az AOB, BOC és COA szögek?
 b) Mekkora szöget zár be a kör A pontbeli érintője az AB oldallal (a C-t nem tartalmazó oldalon)? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -122,7 +122,7 @@ A harmadik szög: 180 mínusz 50 mínusz 70, az 60 fok. A háromszög hegyesszö
 
 🎙️ Hangfájl: **06**
 
-A harmadik 2022 októberéből, 6 pontért. Adott a C mínusz 6; mínusz 2 és a P mínusz 3; 2 pont. A C és P pontokon áthaladó egyenes és a két koordinátatengely egy derékszögű háromszöget határoz meg. Határozd meg a háromszög köré írható kör sugarának hosszát! Állítsd meg a videót, és próbáld meg!
+A harmadik 2022 októberéből, 6 pontért. Adott a C mínusz 6; mínusz 2 és a P mínusz 3; 2 pont. A C és P pontokon áthaladó egyenes és a két koordinátatengely egy derékszögű háromszöget határoz meg. Határozd meg a háromszög köré írható kör sugarának hosszát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (2022. október · emelt, I. rész, 1. c), 6 pont): Adott a C(–6; –2) és a P(–3; 2) pont.
 A C és P pontokon áthaladó egyenes és a két koordinátatengely egy derékszögű háromszöget határoz meg.
 c) Határozza meg a háromszög köré írható kör sugarának hosszát! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -155,7 +155,7 @@ A C, P egyenes egy irányvektora a 3; 4 vektor, így egy normálvektora a 4; mí
 
 🎙️ Hangfájl: **08**
 
-A negyedik egy bizonyítás, gyakorló feladat. Az A, B átmérőjű kör egy C pontjában érintőt húzunk. A-ból és B-ből merőlegest bocsátunk az érintőre, a talppontok P és Q. Bizonyítsd be, hogy A, P plusz B, Q egyenlő A, B! Állítsd meg a videót, és próbáld meg!
+A negyedik egy bizonyítás, gyakorló feladat. Az A, B átmérőjű kör egy C pontjában érintőt húzunk. A-ból és B-ből merőlegest bocsátunk az érintőre, a talppontok P és Q. Bizonyítsd be, hogy A, P plusz B, Q egyenlő A, B! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Az AB átmérőjű kör C pontjában érintőt húzunk. Az A és a B pontból merőlegest bocsátunk az érintőre, a talppontok P és Q.
 Bizonyítsd be, hogy AP + BQ = AB! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -190,7 +190,7 @@ Az ábrán A, P és B, Q merőleges az érintőre, tehát párhuzamosak. Az A, B
 
 🎙️ Hangfájl: **10**
 
-Az ötödik gyakorló feladat. Szerkeszd meg azt a háromszöget, amelynek egyik oldala c egyenlő 6 centi, a vele szemközti szög 60 fok, és a c oldalhoz tartozó magasság 4 centi! Hány megoldás van? Mekkora lehet legfeljebb a magasság? Állítsd meg a videót, és próbáld meg!
+Az ötödik gyakorló feladat. Szerkeszd meg azt a háromszöget, amelynek egyik oldala c egyenlő 6 centi, a vele szemközti szög 60 fok, és a c oldalhoz tartozó magasság 4 centi! Hány megoldás van? Mekkora lehet legfeljebb a magasság? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Szerkeszd meg azt az ABC háromszöget, amelyben c = 6 cm, γ = 60° és mc = 4 cm!
 Hány (nem egybevágó) megoldás van? Legfeljebb mekkora lehet mc (c = 6 cm és γ = 60° mellett)? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -243,7 +243,7 @@ Vedd fel az A, B szakaszt, és szerkeszd meg a 60 fokos látószögkörívét, a
 
 🎙️ Hangfájl: **13**
 
-A hatodik 2026 májusából, 8 pontért. Egy akvárium alaplapja egy A, B, C, D téglalapból és a téglalap C, D élére illeszkedő körszeletből áll. A, B egyenlő 80, B, C egyenlő 30 centi. A körszelet körívének középpontja az A, B szakasz felezőpontja. Az akvárium 35 centi magas. Határozd meg az akvárium térfogatát literben, egészre kerekítve! Állítsd meg a videót, és próbáld meg!
+A hatodik 2026 májusából, 8 pontért. Egy akvárium alaplapja egy A, B, C, D téglalapból és a téglalap C, D élére illeszkedő körszeletből áll. A, B egyenlő 80, B, C egyenlő 30 centi. A körszelet körívének középpontja az A, B szakasz felezőpontja. Az akvárium 35 centi magas. Határozd meg az akvárium térfogatát literben, egészre kerekítve! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (2026. május · emelt, II. rész, 9. a), 8 pont): A bal oldali ábrán látható akvárium alaplapja a jobb oldali vázlatos ábrán látható síkidom. Az alaplap az ABCD téglalapból és a téglalap CD élére illeszkedő körszeletből áll. A téglalap oldalai AB = 80 cm és BC = 30 cm hosszúak. A körszelet körívének középpontja az AB szakasz felezőpontja. Az akvárium 35 cm magas. (Az akváriumot alkotó test bármely, az alaplappal párhuzamos síkmetszete egybevágó az alaplappal. Az akvárium oldalélei merőlegesek az alaplapra.)
 a) Határozza meg az akvárium térfogatát! Válaszát literben, egészre kerekítve adja meg! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -293,7 +293,7 @@ A körszelet a körcikk mínusz a háromszög: 2319 mínusz 1200, az 1119. Az al
 
 🎙️ Hangfájl: **16**
 
-A hetedik gyakorló feladat. Két kör sugara 6 és 2 centi, kívülről érintik egymást az E pontban. Egyik közös külső érintőjük a nagy kört A-ban, a kicsit B-ben érinti. Milyen hosszú az A, B szakasz? Mekkora a két kör és az A, B szakasz által közrezárt terület? Állítsd meg a videót, és próbáld meg!
+A hetedik gyakorló feladat. Két kör sugara 6 és 2 centi, kívülről érintik egymást az E pontban. Egyik közös külső érintőjük a nagy kört A-ban, a kicsit B-ben érinti. Milyen hosszú az A, B szakasz? Mekkora a két kör és az A, B szakasz által közrezárt terület? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Két kör, k₁ (R = 6 cm) és k₂ (r = 2 cm) kívülről érinti egymást az E pontban. Egyik közös külső érintőjük k₁-et A-ban, k₂-t B-ben érinti.
 a) Milyen hosszú az AB szakasz?
 b) Mekkora a két kör és az AB szakasz által közrezárt (kis, görbe oldalú háromszög alakú) terület? (Két tizedesjegyre kerekíts!) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>

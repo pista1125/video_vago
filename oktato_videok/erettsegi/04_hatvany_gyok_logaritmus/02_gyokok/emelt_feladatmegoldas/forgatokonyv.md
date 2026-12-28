@@ -54,7 +54,7 @@ Szia! István vagyok. Az emelt szintű gyökös videóban megismerted a konjugá
 
 🎙️ Hangfájl: **02**
 
-Bemelegítés: gyökteleníts! Gyök 7 plusz gyök 3, osztva gyök 7 mínusz gyök 3-mal. Állítsd meg a videót, és próbáld meg egyedül!
+Bemelegítés: gyökteleníts! Gyök 7 plusz gyök 3, osztva gyök 7 mínusz gyök 3-mal. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (Gyakorló feladat): Gyökteleníts, és írd a legegyszerűbb alakba!      (√7 + √3)/(√7 − √3) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -76,7 +76,7 @@ Bemelegítés: gyökteleníts! Gyök 7 plusz gyök 3, osztva gyök 7 mínusz gy�
 
 🎙️ Hangfájl: **03**
 
-Paraméteres feladat: írd fel gyökjel nélkül, esetekre bontva: gyök alatt x négyzet plusz 4x plusz 4, plusz gyök alatt x négyzet mínusz 2x plusz 1. Állítsd meg a videót, és próbáld meg egyedül!
+Paraméteres feladat: írd fel gyökjel nélkül, esetekre bontva: gyök alatt x négyzet plusz 4x plusz 4, plusz gyök alatt x négyzet mínusz 2x plusz 1. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★ (Gyakorló feladat): Írd fel gyökjel és abszolútérték nélkül, a valós x különböző értékei szerint!
 √(x2 + 4x + 4) + √(x2 − 2x + 1) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -108,21 +108,24 @@ Mindkét gyökjel alatt teljes négyzet áll: x plusz 2 a négyzeten, és x mín
 
 🎙️ Hangfájl: **05**
 
-Számold ki számológép nélkül: gyök alatt 6 plusz 2 gyök 5, mínusz gyök alatt 6 mínusz 2 gyök 5. Állítsd meg a videót, és próbáld meg egyedül!
+Számold ki számológép nélkül: gyök alatt 6 plusz 2 gyök 5, mínusz gyök alatt 6 mínusz 2 gyök 5. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (Gyakorló feladat): Számold ki számológép nélkül!      √(6 + 2√5) − √(6 − 2√5) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az ötlet: teljes négyzetet keresünk. Két szám kell, amelyek összege 6, szorzata 5: ez az 5 és az 1.
-<sub>🖥️ képernyőn: x + y = 6,   xy = 5   ⟹   5 és 1</sub>
+▸ Az ötlet: teljes négyzetet keresünk. Két szám kell, amelyek összege 6, szorzata 5: ez az 5 és az 1. Tehát gyök alatt 6 plusz 2 gyök 5 az gyök 5 plusz 1.
+<sub>🖥️ képernyőn: √(6 + 2√5) = √5 + 1   | 5 + 1 = 6,   5 · 1 = 5</sub>
 
-▸ Tehát gyök alatt 6 plusz 2 gyök 5 az gyök 5 plusz 1. Mínusz esetén a nagyobbikból vonjuk ki a kisebbet: gyök 5 mínusz 1.
-<sub>🖥️ képernyőn: √(6 + 2√5) = √5 + 1      √(6 − 2√5) = √5 − 1   (√5 &gt; 1)</sub>
+▸ Mínusz esetén a nagyobbikból vonjuk ki a kisebbet: gyök 5 mínusz 1.
+<sub>🖥️ képernyőn: √(6 − 2√5) = √5 − 1   | √5 &gt; 1</sub>
 
-▸ A különbség: gyök 5 plusz 1, mínusz gyök 5 plusz 1, az 2.
+▸ A különbség: gyök 5 plusz 1, mínusz gyök 5, plusz 1, az 2.
 <sub>🖥️ képernyőn: ✓ (√5 + 1) − (√5 − 1) = 2</sub>
 
-▸ Másik út: legyen a különbség d. d négyzet 12 mínusz 2-szer gyök 36-mínusz-20, vagyis 12 mínusz 8, az 4. És d pozitív, tehát 2.
-<sub>🖥️ képernyőn: d2 = 6 + 2√5 + 6 − 2√5 − 2√(36 − 20) = 12 − 8 = 4,   d &gt; 0   ⟹   d = 2</sub>
+▸ Másik út: legyen a különbség d, és emeljük négyzetre! d négyzet 6 plusz 2 gyök 5, plusz 6 mínusz 2 gyök 5, mínusz a kétszeres szorzat. A két gyökjel alatti szám szorzata 36 mínusz 20.
+<sub>🖥️ képernyőn: d² = 6 + 2√5 + 6 − 2√5 − 2√16   | 36 − 20 = 16</sub>
+
+▸ Összevonva 12 mínusz 2-szer gyök 16, vagyis 12 mínusz 8, az 4. Gyököt vonunk: d pozitív, tehát d egyenlő 2.
+<sub>🖥️ képernyőn: d² = 12 − 2 · 4 = 4   | √   (d &gt; 0) | d = 2</sub>
 
 ---
 
@@ -130,7 +133,7 @@ Számold ki számológép nélkül: gyök alatt 6 plusz 2 gyök 5, mínusz gyök
 
 🎙️ Hangfájl: **06**
 
-Melyik a nagyobb: gyök 10 mínusz 3, vagy 3 mínusz gyök 8? Számológép nélkül! Állítsd meg a videót, és próbáld meg egyedül!
+Melyik a nagyobb: gyök 10 mínusz 3, vagy 3 mínusz gyök 8? Számológép nélkül! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Melyik a nagyobb?   √10 − 3   vagy   3 − √8   (Számológép nélkül döntsd el!) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -155,7 +158,7 @@ Melyik a nagyobb: gyök 10 mínusz 3, vagy 3 mínusz gyök 8? Számológép nél
 
 🎙️ Hangfájl: **07**
 
-És itt a videó eleji kérdés! Mennyi a kilencvenkilenc tört összege? Állítsd meg a videót, és próbáld meg egyedül!
+És itt a videó eleji kérdés! Mennyi a kilencvenkilenc tört összege? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★★ (Gyakorló feladat): Számold ki!      (1)/(1 + √2) + (1)/(√2 + √3) + (1)/(√3 + √4) + … + (1)/(√99 + √100) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -180,7 +183,7 @@ Melyik a nagyobb: gyök 10 mínusz 3, vagy 3 mínusz gyök 8? Számológép nél
 
 🎙️ Hangfájl: **08**
 
-Egyszerűsítsd a kifejezést, ha a és b pozitív és különböző számok! Állítsd meg a videót, és próbáld meg egyedül!
+Egyszerűsítsd a kifejezést, ha a és b pozitív és különböző számok! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): Egyszerűsítsd, ha a &gt; 0, b &gt; 0 és a ≠ b!
 (a − b)/(√a − √b) − (a√a + b√b)/(a − √(ab) + b) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -206,7 +209,7 @@ Egyszerűsítsd a kifejezést, ha a és b pozitív és különböző számok! Á
 
 🎙️ Hangfájl: **09**
 
-Az utolsó feladat a legnehezebb, egy bizonyítás: igazold, hogy köbgyök 2 plusz gyök 5, plusz köbgyök 2 mínusz gyök 5, pontosan 1! Állítsd meg a videót, és próbáld meg egyedül!
+Az utolsó feladat a legnehezebb, egy bizonyítás: igazold, hogy köbgyök 2 plusz gyök 5, plusz köbgyök 2 mínusz gyök 5, pontosan 1! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Bizonyítsd be, hogy   3√(2 + √5) + 3√(2 − √5) = 1. | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -222,14 +225,17 @@ Az ötlet: nevezzük el a két köbgyököt u-nak és v-nek, az összegüket x-n
 ▸ u köb plusz v köb: 2 plusz gyök 5 meg 2 mínusz gyök 5, az 4. u-szor v: köbgyök alatt 4 mínusz 5, vagyis köbgyök mínusz 1, az mínusz 1.
 <sub>🖥️ képernyőn: u3 + v3 = 4      uv = 3√(4 − 5) = 3√(−1) = −1</sub>
 
-▸ Az összeg köbe: u plusz v a köbön egyenlő u köb plusz v köb plusz 3uv-szer u plusz v. Behelyettesítve: x köb egyenlő 4 mínusz 3x.
-<sub>🖥️ képernyőn: x3 = u3 + v3 + 3uv(u + v) = 4 − 3x</sub>
+▸ Az összeg köbe: u plusz v a köbön egyenlő u köb plusz v köb plusz 3uv-szer u plusz v.
+<sub>🖥️ képernyőn: x³ = u³ + v³ + 3uv(u + v)   | behelyettesítés</sub>
+
+▸ Behelyettesítve: x köb egyenlő 4 mínusz 3x. Mindent a bal oldalra rendezünk: hozzáadunk 3x-et, és kivonunk 4-et.
+<sub>🖥️ képernyőn: x³ = 4 − 3x   | + 3x − 4</sub>
 
 ▸ Rendezve: x köb plusz 3x mínusz 4 egyenlő nulla. Az x egyenlő 1 megoldás, ezért kiemelhető: x mínusz 1, szor x négyzet plusz x plusz 4.
-<sub>🖥️ képernyőn: x3 + 3x − 4 = (x − 1)(x2 + x + 4) = 0</sub>
+<sub>🖥️ képernyőn: x³ + 3x − 4 = 0   | szorzattá alakítás | (x − 1)(x² + x + 4) = 0</sub>
 
-▸ A második tényezőnek nincs valós gyöke, mert a diszkriminánsa 1 mínusz 16, negatív. Tehát x csak 1 lehet. Kész a bizonyítás!
-<sub>🖥️ képernyőn: ✓ x2 + x + 4 &gt; 0 (D = 1 − 16 &lt; 0)   ⟹   x = 1   ∎</sub>
+▸ Egy szorzat akkor nulla, ha valamelyik tényezője nulla. A második tényezőnek nincs valós gyöke, mert a diszkriminánsa 1 mínusz 16, negatív. Marad az x mínusz 1 egyenlő nulla, tehát x egyenlő 1. Kész a bizonyítás!
+<sub>🖥️ képernyőn: x² + x + 4 ≠ 0, mert D = 1 − 16 &lt; 0, ezért: | x − 1 = 0   | + 1 | x = 1   ∎</sub>
 
 ▸ Figyeld meg: 2 mínusz gyök 5 negatív, de köbgyököt negatív számból is vonhatunk. Számológéppel: 1,618 meg mínusz 0,618, az pont 1.
 <sub>🖥️ képernyőn: 3√(2 + √5) ≈ 1,618,   3√(2 − √5) ≈ −0,618   (páratlan gyökkitevő: negatívból is vonhatunk)</sub>

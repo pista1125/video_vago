@@ -205,10 +205,10 @@ Most egy furcsa kifejezés: gyök alatt 5 plusz 2 gyök 6. Lehet ezt egyszerűbb
 <sub>🖥️ képernyőn: A fejtörő: √(7 + 4√3) − √3 = ?</sub>
 
 ▸ Írjuk át a 4 gyök 3-at 2 gyök 12 alakba! Így olyan két szám kell, amelyek összege 7, szorzata 12.
-<sub>🖥️ képernyőn: √(7 + 4√3) = √(7 + 2√12):      x + y = 7,   xy = 12</sub>
+<sub>🖥️ képernyőn: √(7 + 4√3) = √(7 + 2√12)   | x + y = 7,   xy = 12</sub>
 
 ▸ Ez a 4 és a 3. Tehát a gyök alatt 7 plusz 4 gyök 3 az gyök 4 plusz gyök 3, vagyis 2 plusz gyök 3.
-<sub>🖥️ képernyőn: x = 4,  y = 3:      √(7 + 4√3) = √4 + √3 = 2 + √3</sub>
+<sub>🖥️ képernyőn: = √4 + √3   | 4 + 3 = 7,   4 · 3 = 12 | = 2 + √3</sub>
 
 ▸ Ellenőrzés: 2 plusz gyök 3 a négyzeten 4 plusz 4 gyök 3 plusz 3, az 7 plusz 4 gyök 3. Stimmel!
 <sub>🖥️ képernyőn: (2 + √3)2 = 4 + 4√3 + 3 = 7 + 4√3</sub>
@@ -243,18 +243,18 @@ Melyik nagyobb: gyök 3 plusz gyök 5, vagy gyök 2 plusz gyök 6? Számológép
 
 🎙️ Hangfájl: **10**
 
-Most te jössz! Két feladat. Az a) részben egyszerűsítsd: gyök alatt 11 mínusz 6 gyök 2. A b) részben gyökteleníts: 2 per gyök 5 plusz gyök 3. Állítsd meg a videót, és próbáld ki!
+Most te jössz! Két feladat. Az a) részben egyszerűsítsd: gyök alatt 11 mínusz 6 gyök 2. A b) részben gyökteleníts: 2 per gyök 5 plusz gyök 3. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★★: a)   √(11 − 6√2) = ?        b)   (2)/(√5 + √3) = ?   (gyökteleníts!) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ Az a) részben a 6 gyök 2 az 2 gyök 18. Olyan két szám kell, amelyek összege 11, szorzata 18: ez a 9 és a 2.
-<sub>🖥️ képernyőn: √(11 − 6√2) = √(11 − 2√18):      x + y = 11,   xy = 18   ⟹   9 és 2</sub>
+<sub>🖥️ képernyőn: √(11 − 6√2) = √(11 − 2√18)   | 9 + 2 = 11,   9 · 2 = 18</sub>
 
 ▸ Mínusz van, ezért a nagyobbikból vonjuk ki a kisebbet: gyök 9 mínusz gyök 2, vagyis 3 mínusz gyök 2.
-<sub>🖥️ képernyőn: √(11 − 6√2) = √9 − √2 = 3 − √2   (nem √2 − 3!)</sub>
+<sub>🖥️ képernyőn: = √9 − √2   | nem √2 − √9, mert az negatív | = 3 − √2</sub>
 
 ▸ A b) részben a konjugált gyök 5 mínusz gyök 3. A nevező 5 mínusz 3, vagyis 2, és ez egyszerűsödik a számlálóval.
-<sub>🖥️ képernyőn: (2)/(√5 + √3) = (2(√5 − √3))/(5 − 3) = √5 − √3</sub>
+<sub>🖥️ képernyőn: (2)/(√5 + √3) = (2(√5 − √3))/(5 − 3)   | bővítés a konjugálttal | = √5 − √3</sub>
 
 ▸ Ha mindkettő megvan, ügyes voltál!
 <sub>🖥️ képernyőn: ✓ a) 3 − √2      b) √5 − √3</sub>

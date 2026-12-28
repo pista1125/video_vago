@@ -321,7 +321,7 @@ Négy hiba, amit kerülj el! Az első: az 1-et prímnek számolni. Az 1 nem prí
 
 🎙️ Hangfájl: **15**
 
-Most te jössz! Milyen számjegyet írjunk az x helyére, hogy a 202x négyjegyű szám osztható legyen 12-vel? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Milyen számjegyet írjunk az x helyére, hogy a 202x négyjegyű szám osztható legyen 12-vel? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★ (2020. október · I. rész, 3. feladat, 2 pont): Milyen számjegyet írjunk az x helyére, hogy a 202x négyjegyű szám osztható legyen 12-vel? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -340,7 +340,7 @@ Most te jössz! Milyen számjegyet írjunk az x helyére, hogy a 202x négyjegy�
 
 🎙️ Hangfájl: **16**
 
-Egy héten ezeket a számokat húzták ki az ötös lottón: 16, 24, 36, 54, 81. Igaz vagy hamis a két állítás? Állítsd meg a videót, és próbáld meg!
+Egy héten ezeket a számokat húzták ki az ötös lottón: 16, 24, 36, 54, 81. Igaz vagy hamis a két állítás? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★ (2020. október · I. rész, 5. feladat (A és B)): A kihúzott számok: 16, 24, 36, 54, 81.
 A: Mind az öt szám osztható 3-mal.
 B: Az öt szám közül három négyzetszám. | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>

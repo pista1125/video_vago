@@ -59,7 +59,7 @@ module.exports = {
     { kicker: '3. feladat', title: 'Kettes számrendszer és részhalmazok', steps: [
       { say: 'Két rövid kérdés egymás után, összesen 8 pontért.',
         show: feladat(3, 2, '2024. május · 2. a), b)', 8, '<b>a)</b> Hány olyan hétjegyű szám van a <b>kettes számrendszerben</b>, amelyben legfeljebb két darab 0 számjegy található? <b>b)</b> Legyen H az egyjegyű pozitív egész számok halmaza. Hány olyan <b>4 elemű részhalmaza</b> van H-nak, amelynek az 1 <b>vagy</b> a 2 eleme?') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Figyelj: az első számjegy nem lehet 0!'),
+      SZUNET('Figyelj: az első számjegy nem lehet 0! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
     ] },
     // 5
     { kicker: '3. feladat', title: '3. megoldás', steps: [
@@ -73,7 +73,7 @@ module.exports = {
     { kicker: '4. feladat', title: 'Kettővel igen, néggyel nem', steps: [
       { say: 'H a 300-nál nem nagyobb pozitív egészek halmaza. Hány olyan háromelemű részhalmaza van, amelyben a három elem szorzata osztható 2-vel, de 4-gyel nem?',
         show: feladat(4, 2, '2026. május · 3. b)', 4, 'Legyen H a 300-nál nem nagyobb pozitív egész számok halmaza. Hány olyan <b>háromelemű részhalmaza</b> van a H halmaznak, amelyben a három elem <b>szorzata 2-vel osztható, de 4-gyel nem</b>?') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Segítség: hány 2-es prímtényező lehet a szorzatban?'),
+      SZUNET('Segítség: hány 2-es prímtényező lehet a szorzatban? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
       { say: 'A szorzatban pontosan egy 2-es prímtényező van. Ezért pontosan egy szám lehet páros, és az sem osztható 4-gyel. A másik kettő páratlan.', show: sor('blue', '1', 'egy szám: páros, de 4-gyel nem osztható;   a másik kettő: <b>páratlan</b>') },
       { say: 'A 4-gyel nem osztható páros számok: 2, 6, 10, egészen 298-ig. Ez a 150 páros szám fele, 75.', show: sor('purple', '2', '2, 6, 10, …, 298:   150 : 2 = 75') },
       { say: 'A 150 páratlan közül kettőt 150 alatt a 2, vagyis 11 175-féleképpen választhatunk.', show: sor('green', '3', `két páratlan:   ${alatt(150, 2)} = 11 175`) },
@@ -111,7 +111,7 @@ module.exports = {
     { kicker: '7. feladat', title: 'Négyszögek a háromszög oldalain', steps: [
       { say: 'Egy szabályos háromszög mindhárom oldalát három osztóponttal négy egyenlő részre osztottuk. Hány olyan négyszög van, amelynek mind a négy csúcsa a 9 osztópont közül való, és a háromszög mindegyik oldalán van legalább egy csúcsa?',
         show: [{ ...A.abra('h', HSZOG, 'szabályos háromszög, oldalanként három osztóponttal'), w: 440, bal: true }, feladat(7, 3, '2020. október · 9. a)', 5, 'Az ABC szabályos háromszög mindhárom oldalát 3-3 osztóponttal négy egyenlő részre osztottuk. Hány olyan <b>négyszög</b> van, melynek mind a négy csúcsa a háromszög oldalain kijelölt <b>9 pont</b> közül való úgy, hogy a négyszögnek a háromszög <b>mindegyik oldalán</b> van legalább egy csúcsa? (Két négyszöget különbözőnek tekintünk, ha legalább egy csúcsukban különböznek.)')] },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Segítség: négy csúcs, három oldal. Hogyan oszlanak el?'),
+      SZUNET('Segítség: négy csúcs, három oldal. Hogyan oszlanak el? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
     ] },
     // 11
     { kicker: '7. feladat', title: '7. megoldás: melyik oldalról kettő?', steps: [
@@ -126,7 +126,7 @@ module.exports = {
     { kicker: '8. feladat', title: 'A 218 pontos pontozólap', steps: [
       { say: 'Egy falmászó versenyen 20 út van. Egy sikeres út 10 pont, elsőre teljesítve 12, különben 0. Réka 218 pontot szerzett. Hányféleképpen lehet kitöltve a pontozólapja?',
         show: feladat(8, 3, '2026. október · 2. c)', 6, 'Egy falmászó versenyen <b>20 út</b> van. Minden út sikeres teljesítése 10 pontot ér, és további 2 pontot, ha a versenyző a <b>legelső próbálkozásra</b> teljesíti. (Utanként tehát 0, 10 vagy 12 pont szerezhető.) Hányféleképpen lehet kitöltve egy olyan versenyző pontozólapja, aki <b>218 pontot</b> szerzett?') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Hány utat teljesíthetett összesen?'),
+      SZUNET('Hány utat teljesíthetett összesen? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
       { say: 'Segítek elindulni: az a kérdés, hány út nem sikerült.', show: jegyzet('Bontás:   hány út <b>nem</b> sikerült?') },
     ] },
     // 13

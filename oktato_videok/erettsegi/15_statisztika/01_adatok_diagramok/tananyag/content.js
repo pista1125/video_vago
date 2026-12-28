@@ -176,7 +176,7 @@ module.exports = {
     ] },
     // 17
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Egy 72 fős évfolyamon mindenki egy nyelvet tanul: 36-an angolt, 18-an németet, 12-en franciát, 6-an spanyolt. a) Mekkorák a kördiagram középponti szögei? b) Mennyi a franciások relatív gyakorisága? c) Egy másik iskolában a németesek cikke 80 fokos, és ez 40 diák. Hányan járnak oda? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Egy 72 fős évfolyamon mindenki egy nyelvet tanul: 36-an angolt, 18-an németet, 12-en franciát, 6-an spanyolt. a) Mekkorák a kördiagram középponti szögei? b) Mennyi a franciások relatív gyakorisága? c) Egy másik iskolában a németesek cikke 80 fokos, és ez 40 diák. Hányan járnak oda? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'Egy 72 fős évfolyamon mindenki egy nyelvet tanul: angol 36, német 18, francia 12, spanyol 6 fő.\na)  Mekkorák a kördiagram középponti szögei?\nb)  Mennyi a franciások relatív gyakorisága?\nc)  Egy másik iskolában a németesek cikke 80°-os, és ez 40 diák. Hány diák jár oda?' }), telj(SZUNET().show)], pause: 5 },
     ] },
     // 18

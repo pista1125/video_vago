@@ -45,7 +45,7 @@ module.exports = {
     { kicker: '2. feladat', title: 'A videó eleji fejtörő: 37 él', steps: [
       { say: 'És itt a videó eleji kérdés, gyakorló feladatként. Egy tízpontú egyszerű gráfnak 37 éle van. Bizonyítsd be, hogy összefüggő!',
         show: feladat(2, 2, GY, null, 'Egy <b>tízpontú</b> egyszerű gráfnak <b>37 éle</b> van. Bizonyítsa be, hogy a gráf <b>összefüggő</b>!') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Segítség: tegyük fel, hogy nem összefüggő. Mit tudsz mondani két olyan pontról, amelyek különböző részben vannak?'),
+      SZUNET('Segítség: tegyük fel, hogy nem összefüggő. Mit tudsz mondani két olyan pontról, amelyek különböző részben vannak? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
     ] },
     // 4
     { kicker: '2. feladat', title: '2. megoldás: két pont, két részben', steps: [
@@ -60,7 +60,7 @@ module.exports = {
     ] },
     // 5
     { kicker: '3. feladat', title: 'Egyszínű kör', steps: [
-      { say: 'A gráf 9 élét kékre, 3 élét zöldre színezzük. Igazold, hogy bárhogyan is színezünk, mindig lesz egyszínű kör!', pause: 5,
+      { say: 'A gráf 9 élét kékre, 3 élét zöldre színezzük. Igazold, hogy bárhogyan is színezünk, mindig lesz egyszínű kör! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [G('g', CSILLAG, { elek: CS_EL, h: 460 }), feladat(3, 2, '2020. május · 3. c)', 3, 'A nyolcpontú gráf <b>9 élét kékre, 3 élét pedig zöldre</b> színezzük. <b>Igazolja</b>, hogy bármelyik ilyen színezésnél lesz a gráfban <b>egyszínű</b> (gráfelméleti) <b>kör</b>!'), SZUNET().show] },
       { say: 'Az első megoldás: négy háromszög van az ábrán, és nincs közös élük.', show: [cs('g', { el: ['AD', 'DH', 'HA'], tone: 'purple' }), cs('g', { el: ['DC', 'CG', 'GD'], tone: 'amber' }), cs('g', { el: ['CB', 'BF', 'FC'], tone: 'cyan' }), cs('g', { el: ['BA', 'AE', 'EB'], tone: 'red', leir: 'a négy háromszög négy színnel kiemelve' }), sor('purple', '1', '4 háromszög, <b>közös él nélkül</b>')] },
       { say: 'A 3 zöld él legfeljebb három háromszögbe jut. Marad legalább egy, amelynek minden éle kék. Ez egyszínű kör!', show: valasz('3 zöld él  ⟶  marad egy <b>csupa kék</b> háromszög ∎') },
@@ -100,7 +100,7 @@ module.exports = {
     { kicker: '5. feladat', title: 'Hány levele van a fának?', steps: [
       { say: 'Gyakorló feladat jön. Egy fának van legalább 3 fokú pontja. Bizonyítsd be, hogy legalább 3 levele van!',
         show: feladat(5, 2, GY, null, 'Egy fagráfnak van olyan pontja, amelynek a fokszáma <b>legalább 3</b>. Bizonyítsa be, hogy a fának legalább <b>3 levele</b> (1 fokú pontja) van!') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Segítség: mennyi egy n pontú fa fokszámainak összege?'),
+      SZUNET('Segítség: mennyi egy n pontú fa fokszámainak összege? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
       { say: 'Legyen n pont és L levél. Az n pontú fának n mínusz 1 éle van, ezért a fokszámok összege 2n mínusz 2.', show: sor('blue', '1', 'n pont, n − 1 él   ⟶   fokszámösszeg = 2n − 2') },
       { say: 'Becsüljük alulról! A levelek 1-et adnak, a nagy pont legalább 3-at, a többi n mínusz L mínusz 1 pont legalább 2-t, hiszen nem levél.', show: sor('purple', '2', 'fokszámösszeg ≥ L · 1 + 3 + 2 · (n − L − 1) = 2n + 1 − L') },
       { say: 'Tehát 2n plusz 1 mínusz L legfeljebb 2n mínusz 2. Rendezve: L legalább 3.', show: telj(valasz('2n + 1 − L ≤ 2n − 2   ⟶   <b>L ≥ 3</b> ∎')) },
@@ -110,7 +110,7 @@ module.exports = {
     { kicker: '6. feladat', title: 'Hány kézfogás történhetett?', steps: [
       { say: 'Hat ember van az öltözőben, néhányan már kezet fogtak. Mindenkitől megkérdezzük, hány emberrel fogott kezet. A válaszok között öt különböző érték van. Hány kézfogás történhetett összesen?',
         show: feladat(6, 3, '2024. május · 9. c)', 6, 'Az öltözőben hatan vannak, akik közül néhányan már kezet fogtak egymással. Mind a hat embertől megkérdeztük, hogy eddig hány másik emberrel fogott kezet. A válaszok között van <b>öt különböző érték</b>. <b>Hány kézfogás</b> történhetett eddig összesen?') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Segítség: lehet egyszerre 0 és 5 is a válaszok között?'),
+      SZUNET('Segítség: lehet egyszerre 0 és 5 is a válaszok között? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
       { say: 'Hat pont, a fokszám 0-tól 5-ig bármi lehet. De a 0 és az 5 nem fordulhat elő egyszerre, ezt a tananyagvideóban bizonyítottuk. Tehát az öt különböző érték vagy 0, 1, 2, 3, 4, vagy 1, 2, 3, 4, 5.',
         show: sor('blue', '1', '0 és 5 együtt nem lehet   ⟶   <b>0, 1, 2, 3, 4</b>   vagy   <b>1, 2, 3, 4, 5</b>') },
     ] },
@@ -135,7 +135,7 @@ module.exports = {
     { kicker: '7. feladat', title: 'Mindig van közös ismerős?', steps: [
       { say: 'Az utolsó gyakorló feladat. Kilenc ember van egy társaságban, és mindenki legalább négy másikat ismer. Bizonyítsd be, hogy bármely két ember vagy ismeri egymást, vagy van közös ismerősük!',
         show: feladat(7, 3, GY, null, 'Egy kilencfős társaságban mindenki <b>legalább négy</b> másikat ismer (az ismeretség kölcsönös). Bizonyítsa be, hogy bármely két ember vagy ismeri egymást, vagy van <b>közös ismerősük</b>!') },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Segítség: hány ember jöhet szóba közös ismerősként?'),
+      SZUNET('Segítség: hány ember jöhet szóba közös ismerősként? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
     ] },
     // 15
     { kicker: '7. feladat', title: '7. megoldás: skatulyaelv', steps: [

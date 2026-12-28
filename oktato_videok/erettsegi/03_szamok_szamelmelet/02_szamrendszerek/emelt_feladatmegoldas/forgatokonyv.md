@@ -54,7 +54,7 @@ Szia! István vagyok. Ez a számrendszerek emelt szintű feladatmegoldó videój
 
 🎙️ Hangfájl: **02**
 
-Írd fel a 3A7 tizenhatos számrendszerbeli számot kettes és nyolcas számrendszerben, tízes számrendszer nélkül! Állítsd meg a videót, és próbáld meg!
+Írd fel a 3A7 tizenhatos számrendszerbeli számot kettes és nyolcas számrendszerben, tízes számrendszer nélkül! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (Gyakorló feladat): Írja fel a 3A716 számot kettes és nyolcas számrendszerben (a tízes számrendszer használata nélkül)! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -73,7 +73,7 @@ Szia! István vagyok. Ez a számrendszerek emelt szintű feladatmegoldó videój
 
 🎙️ Hangfájl: **03**
 
-Végezd el írásban, hetes számrendszerben: 4562 meg 3655, és 4562 mínusz 3655! Állítsd meg a videót, és próbáld meg!
+Végezd el írásban, hetes számrendszerben: 4562 meg 3655, és 4562 mínusz 3655! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (Gyakorló feladat): Végezze el a műveleteket 7-es számrendszerben, írásban!
 a) 45627 + 36557      b) 45627 − 36557 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -105,7 +105,7 @@ a) 45627 + 36557      b) 45627 − 36557 | [⏸ Állítsd meg a videót! – 5 m
 
 🎙️ Hangfájl: **05**
 
-Mely számrendszerekben háromjegyű a 2026? Hány ilyen alap van? Állítsd meg a videót, és próbáld meg!
+Mely számrendszerekben háromjegyű a 2026? Hány ilyen alap van? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (Gyakorló feladat): Mely a alapú számrendszerekben háromjegyű a (tízes számrendszerbeli) 2026? Hány ilyen számrendszer van? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -130,7 +130,7 @@ Mely számrendszerekben háromjegyű a 2026? Hány ilyen alap van? Állítsd meg
 
 🎙️ Hangfájl: **06**
 
-Az 5, x, 3, 1 kilences számrendszerbeli számban az x egy hiányzó jegy. Melyik x esetén osztható a szám 8-cal? És melyiknél 10-zel? Állítsd meg a videót, és próbáld meg!
+Az 5, x, 3, 1 kilences számrendszerbeli számban az x egy hiányzó jegy. Melyik x esetén osztható a szám 8-cal? És melyiknél 10-zel? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Az 5x319 kilences számrendszerbeli számban x egy számjegy.
 a) Mely x esetén osztható a szám 8-cal?
 b) Mely x esetén osztható 10-zel? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -151,7 +151,7 @@ b) Mely x esetén osztható 10-zel? | [⏸ Állítsd meg a videót! – 5 mp-es 
 
 🎙️ Hangfájl: **07**
 
-Melyik számrendszerben igaz, hogy 3, 5 szorozva 4-gyel egyenlő 1, 5, 2? Állítsd meg a videót, és próbáld meg!
+Melyik számrendszerben igaz, hogy 3, 5 szorozva 4-gyel egyenlő 1, 5, 2? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Melyik a alapú számrendszerben igaz:   35a · 4 = 152a ? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -173,7 +173,7 @@ Melyik számrendszerben igaz, hogy 3, 5 szorozva 4-gyel egyenlő 1, 5, 2? Állí
 
 🎙️ Hangfájl: **08**
 
-Jöjjön egy érettségi feladat 7 pontért! A nyolcas számrendszerben háromjegyű számok közül választunk egyet. Mennyi a valószínűsége, hogy a kilences számrendszerben is háromjegyű? Tipp: írd fel a határokat tízesben. Állítsd meg a videót, és próbáld meg!
+Jöjjön egy érettségi feladat 7 pontért! A nyolcas számrendszerben háromjegyű számok közül választunk egyet. Mennyi a valószínűsége, hogy a kilences számrendszerben is háromjegyű? Tipp: írd fel a határokat tízesben. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (2021. október · emelt 3. b), 7 pont): A 8-as számrendszerben háromjegyű pozitív egész számok közül véletlenszerűen kiválasztunk egyet. Mennyi a valószínűsége annak, hogy a kiválasztott szám a 9-es számrendszerben is háromjegyű? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -204,7 +204,7 @@ Nyolcasban a háromjegyűek az 1, 0, 0-tól, vagyis 64-től, a 7, 7, 7-ig, vagyi
 
 🎙️ Hangfájl: **10**
 
-És itt a videó eleji kérdés! Bizonyítsd be, hogy bármely, legalább 2 alapú számrendszerben az 1, 0, 0, 1 osztható az 1, 1-gyel! Állítsd meg a videót, és próbáld meg!
+És itt a videó eleji kérdés! Bizonyítsd be, hogy bármely, legalább 2 alapú számrendszerben az 1, 0, 0, 1 osztható az 1, 1-gyel! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Igazolja, hogy bármely a ≥ 2 alapú számrendszerben az 1001a szám osztható a 11a számmal! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -261,4 +261,4 @@ Két emelt szintű érettségi feladat már szerepelt más videóban. Az egyik: 
 
 ---
 
-*Becsült hossz: kb. 7 perc.*
+*Becsült hossz: kb. 8 perc.*

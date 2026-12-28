@@ -54,7 +54,7 @@ Szia! István vagyok. Az előző videóban megismerted a kör tételeit. Most ny
 
 🎙️ Hangfájl: **02**
 
-Az első egy bemelegítő gyakorló feladat. Egy O középpontú kör A, B, C pontjaira az A, C, B kerületi szög 38 fok, és O a háromszög belsejében van. Mekkora az A, O, B szög? Mekkorák az O, A, B háromszög szögei? Állítsd meg a videót, és próbáld meg!
+Az első egy bemelegítő gyakorló feladat. Egy O középpontú kör A, B, C pontjaira az A, C, B kerületi szög 38 fok, és O a háromszög belsejében van. Mekkora az A, O, B szög? Mekkorák az O, A, B háromszög szögei? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (Gyakorló feladat): Az O középpontú kör A, B, C pontjaira ∠ACB = 38°, és O az ABC háromszög belsejében van.
 a) Mekkora az AOB szög?
 b) Mekkorák az OAB háromszög szögei? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -90,7 +90,7 @@ Rajzold meg az ábrát! A C-nél 38 fokos kerületi szög, a hozzá tartozó ív
 
 🎙️ Hangfájl: **04**
 
-A második is gyakorló feladat. Egy 32 centi átmérőjű, kör alakú pizzát 8 egyforma szeletre vágunk. Mekkora egy szelet területe, és mekkora a kerülete? Két tizedesjegyre kerekíts! Állítsd meg a videót, és próbáld meg!
+A második is gyakorló feladat. Egy 32 centi átmérőjű, kör alakú pizzát 8 egyforma szeletre vágunk. Mekkora egy szelet területe, és mekkora a kerülete? Két tizedesjegyre kerekíts! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (Gyakorló feladat): Egy 32 cm átmérőjű, kör alakú pizzát 8 egyforma szeletre vágunk.
 Mekkora egy szelet területe és kerülete? (Két tizedesjegyre kerekíts!) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -143,7 +143,7 @@ Az ábrán a 32 centi az átmérő, a sugár ennek a fele. Egy szelet egy 45 fok
 
 🎙️ Hangfájl: **07**
 
-A harmadik 2020 októberéből, 4 pontért. Az A, B, C derékszögű háromszög B, C befogója 40 centi, az A, B átfogója 41 centi. Mekkora a háromszög köré írt kör kerülete? Egész centire kerekíts! Állítsd meg a videót, és próbáld meg!
+A harmadik 2020 októberéből, 4 pontért. Az A, B, C derékszögű háromszög B, C befogója 40 centi, az A, B átfogója 41 centi. Mekkora a háromszög köré írt kör kerülete? Egész centire kerekíts! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (2020. október · II. rész, 14. c), 4 pont): Az ABC derékszögű háromszög BC befogójának hossza 40 cm, AB átfogójának hossza 41 cm.
 c) Mekkora a háromszög köré írt kör kerülete? Válaszát egész centiméterre kerekítve adja meg! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -175,7 +175,7 @@ Az ábrán a derékszög a C-nél van, az A, B az átfogó.
 
 🎙️ Hangfájl: **09**
 
-A negyedik gyakorló feladat. Egy autó ablaktörlőjének karja 60 centi hosszú, a gumilapát a kar külső 45 centijén van. A kar 120 fokos szögben fordul el. Mekkora területet töröl le a lapát? Egész négyzetcentire kerekíts! Állítsd meg a videót, és próbáld meg!
+A negyedik gyakorló feladat. Egy autó ablaktörlőjének karja 60 centi hosszú, a gumilapát a kar külső 45 centijén van. A kar 120 fokos szögben fordul el. Mekkora területet töröl le a lapát? Egész négyzetcentire kerekíts! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Egy autó ablaktörlőjének karja 60 cm hosszú; a gumilapát a kar külső 45 cm-es szakaszán van. A kar egy mozdulattal 120°-os szögben fordul el.
 Mekkora területet töröl le a lapát? (Egész cm²-re kerekíts!) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -210,7 +210,7 @@ Az ábrán a kar az O pont körül fordul. A lapát egy 120 fokos körgyűrűcik
 
 🎙️ Hangfájl: **11**
 
-Az ötödik 2021 májusából, 5 pontért. Egy háromszög csúcsai: K mínusz 1; 5, L 1; 1, M 5; 3. A c) részben igazolták, hogy az L-nél lévő szög derékszög. A d) rész: írd fel a háromszög körülírt körének az egyenletét! Állítsd meg a videót, és próbáld meg!
+Az ötödik 2021 májusából, 5 pontért. Egy háromszög csúcsai: K mínusz 1; 5, L 1; 1, M 5; 3. A c) részben igazolták, hogy az L-nél lévő szög derékszög. A d) rész: írd fel a háromszög körülírt körének az egyenletét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2021. május · II. rész, 18. d), 5 pont): Egy háromszög csúcsai: K(–1; 5), L(1; 1), M(5; 3).
 c) Igazolja, hogy a háromszög L-nél lévő szöge derékszög!
 d) Írja fel a háromszög körülírt körének az egyenletét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -258,7 +258,7 @@ Ellenőrzés: mindhárom csúcsnak rajta kell lennie a körön. Az L pontra: 1 m
 
 🎙️ Hangfájl: **14**
 
-A hatodik 2026 októberéből, 6 pontért. Az A, B, O háromszög csúcsai: A 8; 0, B 0; 6, az O csúcs pedig az origó. Írd fel az O, A, B háromszög köré írt kör egyenletét! Állítsd meg a videót, és próbáld meg!
+A hatodik 2026 októberéből, 6 pontért. Az A, B, O háromszög csúcsai: A 8; 0, B 0; 6, az O csúcs pedig az origó. Írd fel az O, A, B háromszög köré írt kör egyenletét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (2026. október · II. rész, 16. c), 6 pont): Az ABO háromszög csúcsai a koordináta-rendszerben: A(8; 0), B(0; 6), az O csúcs pedig az origó.
 c) Írja fel az OAB háromszög köré írt kör egyenletét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -293,7 +293,7 @@ Az ábrán a derékszög az origónál van. A Thalész-tétel megfordítása mia
 
 🎙️ Hangfájl: **16**
 
-A hetedik gyakorló feladat. Egy 10 centi sugarú kör O középpontjától 26 centire van a P pont. P-ből két érintőt húzunk a körhöz, az érintési pontok T1 és T2. Milyen hosszú a P, T1 érintőszakasz? Milyen hosszú a T1, T2 húr? Állítsd meg a videót, és próbáld meg!
+A hetedik gyakorló feladat. Egy 10 centi sugarú kör O középpontjától 26 centire van a P pont. P-ből két érintőt húzunk a körhöz, az érintési pontok T1 és T2. Milyen hosszú a P, T1 érintőszakasz? Milyen hosszú a T1, T2 húr? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (Gyakorló feladat): Egy 10 cm sugarú kör O középpontjától 26 cm-re van a P pont. P-ből két érintőt húzunk a körhöz, az érintési pontok T₁ és T₂.
 a) Milyen hosszú a PT₁ érintőszakasz?
 b) Milyen hosszú a T₁T₂ húr? (Két tizedesjegyre kerekíts!) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -329,7 +329,7 @@ Rajzold be az érintési sugarat! A derékszögű háromszög átfogója az O, P
 
 🎙️ Hangfájl: **18**
 
-A nyolcadik 2026 májusából, 7 pontért. Egy világítótorony a tengerparttól 3 kilométerre van a szárazföld belseje felé. A fénye 30 kilométerig látható. Mekkora az a terület a tengeren, ahonnan a torony fénye látható? A Föld görbületétől tekintsünk el, a partot vegyük egyenesnek. Állítsd meg a videót, és próbáld meg!
+A nyolcadik 2026 májusából, 7 pontért. Egy világítótorony a tengerparttól 3 kilométerre van a szárazföld belseje felé. A fénye 30 kilométerig látható. Mekkora az a terület a tengeren, ahonnan a torony fénye látható? A Föld görbületétől tekintsünk el, a partot vegyük egyenesnek. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (2026. május · II. rész, 16. d), 7 pont): Az Ír-tengerhez közeli Bidston Lighthouse nevű világítótorony a tengerparttól 3 km-re található a szárazföld belseje felé (a valaha működő világítótornyok közül ez található a legmesszebb a tengertől). A világítótorony fénye jó látási viszonyok között kb. 30 km-ig látható.
 d) Határozza meg annak a területnek a nagyságát a tengeren, ahonnan – jó látási viszonyok között – egy, a tengerparttól 3 km-re található világítótorony fénye látható! (A Föld görbületétől tekintsünk el. A tengerpartot – jó közelítéssel – tekinthetjük egyenesnek.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -412,4 +412,4 @@ Mekkora a háromszög köré írt körének területe? Milyen hosszú az átfog�
 
 ---
 
-*Becsült hossz: kb. 13 perc.*
+*Becsült hossz: kb. 14 perc.*

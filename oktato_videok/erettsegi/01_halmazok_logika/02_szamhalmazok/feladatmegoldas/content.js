@@ -35,7 +35,7 @@ module.exports = {
     { kicker: 'Intervallumok', title: '1. feladat: Metszet, unió, különbség', steps: [
       { say: 'Az első feladat: A a mínusz 1-től 4-ig tartó, balról nyílt, jobbról zárt intervallum. B a 2-től 7-ig tartó, balról zárt, jobbról nyílt intervallum. Add meg a metszetüket, az uniójukat és az A mínusz B halmazt!',
         show: feladat(1, 1, GY, null, 'A = ]−1; 4]      B = [2; 7[\nAdd meg:   A ∩ B,   A ∪ B,   A \\ B') },
-      SZUNET('Állítsd meg a videót, rajzolj számegyenest, és próbáld meg egyedül!'),
+      SZUNET('Rajzolj számegyenest! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
       { say: 'Rajzoljuk fel! Felül az A, alatta a B.',
         show: [VONAL('g', -3, 9, [-1, 2, 4, 7]),
           { t: 'do', id: 'g', szakasz: [{ a: -1, b: 4, za: false, zb: true, tone: 'blue', szint: 2, nev: 'A' }, { a: 2, b: 7, za: true, zb: false, tone: 'green', szint: 1, nev: 'B' }], delay: 2 }] },

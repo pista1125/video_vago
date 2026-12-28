@@ -220,7 +220,7 @@ Olvassuk ki a kifejezést! C mínusz A unió B: benne van C-ben, de nincs benne 
 És most a b) rész. Ezt a tartományt satírozták be. Hogyan írnád le halmazműveletekkel?
 <sub>🖥️ képernyőn: [Venn-diagram: alaphalmaz, A, B, C megrajzolása] | [ábra: (A∩B)\C besatírozása]</sub>
 
-▸ Állítsd meg a videót, és írd fel!
+▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -243,7 +243,7 @@ Töltse ki a halmazábrát! Hány fa nem kapott semmilyen jelet?</sub>
 
 ▸ Töltsd ki a halmazábrát, és számold ki, hány fa nem kapott semmilyen jelet!
 
-▸ Állítsd meg a videót, rajzolj három kört, és emlékezz az aranyszabályra: belülről kifelé!
+▸ Rajzolj három kört, és emlékezz az aranyszabályra: belülről kifelé! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 

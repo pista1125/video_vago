@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–19. dia)
+3. **A lecke** (02–27. dia)
 
 ---
 
@@ -54,7 +54,7 @@ Szia! István vagyok. Az előző videóban megnézted az exponenciális egyenlet
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2024 májusából való, 5 pontért. Az f függvény 2 az x mínusz 3-adikon, a g függvény 2 az x-ediken mínusz 7. Hol metszi egymást a két grafikon? Állítsd meg a videót, és próbáld meg!
+Az első feladat 2024 májusából való, 5 pontért. Az f függvény 2 az x mínusz 3-adikon, a g függvény 2 az x-ediken mínusz 7. Hol metszi egymást a két grafikon? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2024. május · emelt, I. rész, 1. b), 5 pont): Adott az f és a g függvény:
 f: R → R,  f(x) = 2x − 3          g: R → R,  g(x) = 2x − 7
 b) A két függvény grafikonját egy számítógépes programmal közös koordináta-rendszerben ábrázoltuk. Határozza meg a két grafikon metszéspontjának koordinátáit! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -69,16 +69,25 @@ b) A két függvény grafikonját egy számítógépes programmal közös koordi
 
 🎙️ Hangfájl: **03**
 
-A megoldandó egyenlet: 2 az x mínusz 3-adikon egyenlő 2 az x-ediken mínusz 7.
-<sub>🖥️ képernyőn: 2x − 3 = 2x − 7</sub>
+A megoldandó egyenlet: 2 az x mínusz 3-adikon egyenlő 2 az x-ediken mínusz 7. A bal oldal 2 az x-ediken per 8, mert 2 a harmadikon az 8.
+<sub>🖥️ képernyőn: 2ˣ⁻³ = 2ˣ − 7   | 2ˣ⁻³ = 2ˣ : 8 | (2ˣ)/(8) = 2ˣ − 7   | · 8</sub>
 
-▸ A bal oldal 2 az x-ediken per 8.
-<sub>🖥️ képernyőn: (2x)/(8) = 2x − 7</sub>
+▸ Szorzunk 8-cal. Vigyázz, a jobb oldalon mindkét tagot szorozni kell: 8-szor 2 az x-ediken mínusz 56.
+<sub>🖥️ képernyőn: 2ˣ = 8 · 2ˣ − 56   | − 2ˣ + 56</sub>
 
-▸ Szorzunk 8-cal és rendezünk: 7-szer 2 az x-ediken egyenlő 56, tehát 2 az x-ediken egyenlő 8.
-<sub>🖥️ képernyőn: 2x = 8 · 2x − 56   ⟶   7 · 2x = 56   ⟶   2x = 8</sub>
+▸ Kivonunk 2 az x-edikent, és hozzáadunk 56-ot: 56 egyenlő 7-szer 2 az x-ediken. Osztunk 7-tel: 8 egyenlő 2 az x-ediken.
+<sub>🖥️ képernyőn: 56 = 7 · 2ˣ   | : 7 | 8 = 2ˣ   | 8 = 2³</sub>
 
-▸ Így x egyenlő 3, és a második koordináta f 3-ban 2 a nulladikon, vagyis 1. A g 3-ban is 8 mínusz 7, az 1.
+▸ A 8 az 2 a harmadikon. A hatványalapok megegyeznek, és az exponenciális függvény kölcsönösen egyértelmű, ezért a kitevőknek is meg kell egyezniük: x egyenlő 3.
+<sub>🖥️ képernyőn: 2³ = 2ˣ | A hatványalapok megegyeznek, ezért a kitevők is megegyeznek: | 3 = x</sub>
+
+---
+
+## 04. dia – 1. válasz és pontozás
+
+🎙️ Hangfájl: **04**
+
+Megvan az x egyenlő 3, de a metszéspontnak második koordinátája is van. Az f 3-ban 2 a nulladikon, vagyis 1. A g 3-ban is 8 mínusz 7, az 1.
 <sub>🖥️ képernyőn: ✓ a metszéspont:  M(3; 1) | Ellenőrzés: f(3) = 2⁰ = 1,   g(3) = 8 − 7 = 1 ✓</sub>
 
 ▸ A pontozás: az egyenlet 1, az átalakítás 1, a 2 az x-ediken egyenlő 8 1, az x egyenlő 3 1, a második koordináta 1 pont. Összesen 5.
@@ -89,29 +98,47 @@ A megoldandó egyenlet: 2 az x mínusz 3-adikon egyenlő 2 az x-ediken mínusz 7
 
 ---
 
-## 04. dia – Új ismeretlen, tört gyökkel
+## 05. dia – Új ismeretlen, tört gyökkel
 
-🎙️ Hangfájl: **04**
+🎙️ Hangfájl: **05**
 
-A második 2022 májusából való, 6 pontért. Oldd meg: 9 az x plusz egyediken, plusz 15-ször 3 az x-ediken, egyenlő 6. Állítsd meg a videót, és próbáld meg!
+A második 2022 májusából való, 6 pontért. Oldd meg: 9 az x plusz egyediken, plusz 15-ször 3 az x-ediken, egyenlő 6. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★ (2022. május · emelt, I. rész, 1. a), 6 pont): Oldja meg a valós számok halmazán az alábbi egyenletet!
 a)  9x + 1 + 15 · 3x = 6 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ---
 
-## 05. dia – Új ismeretlen, tört gyökkel – megoldás
+## 06. dia – Új ismeretlen, tört gyökkel – megoldás
 
-🎙️ Hangfájl: **05**
+🎙️ Hangfájl: **06**
 
-A 9 az x plusz egyediken az 9-szer 9 az x-ediken, és a 9 az x-ediken a 3 az x-ediken négyzete.
-<sub>🖥️ képernyőn: 9 · 9x + 15 · 3x − 6 = 0   ⟶   9 · (3x)2 + 15 · 3x − 6 = 0</sub>
+A 9 az x plusz egyediken az 9-szer 9 az x-ediken, és a 9 az x-ediken a 3 az x-ediken négyzete. Kivonunk 6-ot is, hogy a jobb oldalon 0 legyen.
+<sub>🖥️ képernyőn: 9ˣ⁺¹ + 15 · 3ˣ = 6   | 9ˣ⁺¹ = 9 · (3ˣ)²,   − 6 | 9 · (3ˣ)² + 15 · 3ˣ − 6 = 0   | u = 3ˣ &gt; 0</sub>
 
-▸ u egyenlő 3 az x-ediken, ami pozitív: 9u négyzet plusz 15u mínusz 6 egyenlő 0. A gyökök: mínusz 2 és egyharmad.
-<sub>🖥️ képernyőn: u = 3x &gt; 0:   9u2 + 15u − 6 = 0   ⟶   u = −2   vagy   u = (1)/(3)</sub>
+▸ Legyen u egyenlő 3 az x-ediken, ami pozitív. Így 9u négyzet plusz 15u mínusz 6 egyenlő 0.
+<sub>🖥️ képernyőn: 9u² + 15u − 6 = 0   | megoldóképlet</sub>
 
-▸ A 3 az x-ediken egyenlő mínusz 2 lehetetlen. A 3 az x-ediken egyenlő egyharmadból x egyenlő mínusz 1.
-<sub>🖥️ képernyőn: 3x = −2:  nincs megoldás | 3x = (1)/(3) = 3−1   ⟶   x = −1</sub>
+▸ A megoldóképlet: mínusz 15 plusz-mínusz gyök alatt 225 plusz 216, osztva 18-cal. A gyök alatt 441 van, a gyöke 21.
+<sub>🖥️ képernyőn: u1,2 = (−15 ± √(225 + 216))/(18)   | √441 = 21 | u1,2 = (−15 ± 21)/(18)</sub>
+
+▸ Plusszal 6 per 18, az egyharmad. Mínusszal mínusz 36 per 18, az mínusz 2.
+<sub>🖥️ képernyőn: u1 = (1)/(3) | u2 = −2</sub>
+
+---
+
+## 07. dia – 2. visszahelyettesítés és pontozás
+
+🎙️ Hangfájl: **07**
+
+Térjünk vissza az x-re! A 3 az x-ediken egyenlő mínusz 2 lehetetlen, mert 3 minden hatványa pozitív.
+<sub>🖥️ képernyőn: 3x = −2:  nincs megoldás, mert 3x &gt; 0</sub>
+
+▸ Marad a 3 az x-ediken egyenlő egyharmad. Az egyharmad az 3 a mínusz elsőn.
+<sub>🖥️ képernyőn: 3ˣ = (1)/(3)   | (1)/(3) = 3⁻¹ | 3ˣ = 3⁻¹</sub>
+
+▸ A hatványalapok megegyeznek, ezért a kitevőknek is meg kell egyezniük: x egyenlő mínusz 1.
+<sub>🖥️ képernyőn: A hatványalapok megegyeznek, ezért a kitevők is megegyeznek: | x = −1</sub>
 
 ▸ Ellenőrzés: 9 a nulladikon 1, plusz 15 harmad, az 5, összesen 6.
 <sub>🖥️ képernyőn: ✓ x = −1 | Ellenőrzés: x = −1 → 90 + 15 · (1)/(3) = 1 + 5 = 6 ✓</sub>
@@ -121,31 +148,46 @@ A 9 az x plusz egyediken az 9-szer 9 az x-ediken, és a 9 az x-ediken a 3 az x-e
 
 ---
 
-## 06. dia – Kibontás, aztán új ismeretlen
+## 08. dia – Kibontás, aztán új ismeretlen
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **08**
 
-A harmadik 2021 októberéből való, 7 pontért: 2 az x-ediken mínusz 3, a négyzeten, egyenlő 2 az x plusz egyediken plusz 9. Állítsd meg a videót, és próbáld meg!
+A harmadik 2021 októberéből való, 7 pontért: 2 az x-ediken mínusz 3, a négyzeten, egyenlő 2 az x plusz egyediken plusz 9. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (2021. október · emelt, I. rész, 1. a), 7 pont): Oldja meg az alábbi egyenletet a valós számok halmazán!
 (2x − 3)2 = 2x + 1 + 9 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ---
 
-## 07. dia – Kibontás, aztán új ismeretlen – megoldás
+## 09. dia – Kibontás, aztán új ismeretlen – megoldás
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **09**
 
 Bontsuk ki a bal oldalt a nevezetes azonossággal, és írjuk a 2 az x plusz egyediket 2-szer 2 az x-ediken alakba.
-<sub>🖥️ képernyőn: (2x)2 − 6 · 2x + 9 = 2 · 2x + 9</sub>
+<sub>🖥️ képernyőn: (2ˣ − 3)² = 2ˣ⁺¹ + 9   | zárójelbontás | (2ˣ)² − 6 · 2ˣ + 9 = 2 · 2ˣ + 9   | − 2 · 2ˣ − 9</sub>
 
-▸ Ez 2 az x-edikenben másodfokú. Nullára rendezve: 2 az x-ediken a négyzeten, mínusz 8-szor 2 az x-ediken, egyenlő 0.
-<sub>🖥️ képernyőn: (2x)2 − 8 · 2x = 0   ⟶   2x · (2x − 8) = 0</sub>
+▸ Ez 2 az x-edikenben másodfokú. Kivonjuk a jobb oldalt: 2 az x-ediken a négyzeten, mínusz 8-szor 2 az x-ediken, egyenlő 0.
+<sub>🖥️ képernyőn: (2ˣ)² − 8 · 2ˣ = 0   | 2ˣ kiemelése</sub>
 
-▸ Kiemeléssel: 2 az x-ediken egyenlő 0, vagy 2 az x-ediken egyenlő 8. Az első lehetetlen, mert 2 az x-ediken mindig pozitív. A másodikból x egyenlő 3.
-<sub>🖥️ képernyőn: 2x = 0:  lehetetlen, mert 2x &gt; 0 | 2x = 8   ⟶   x = 3</sub>
+▸ Mindkét tagban ott van a 2 az x-ediken, kiemeljük. Egy szorzat akkor 0, ha valamelyik tényezője 0.
+<sub>🖥️ képernyőn: 2ˣ · (2ˣ − 8) = 0</sub>
 
-▸ Ellenőrzés: a bal oldal 8 mínusz 3 a négyzeten, az 25. A jobb oldal 16 plusz 9, az is 25.
+▸ Az első tényező, a 2 az x-ediken nem lehet 0, mert mindig pozitív.
+<sub>🖥️ képernyőn: 2x = 0:  lehetetlen, mert 2x &gt; 0</sub>
+
+▸ Tehát a zárójel 0. Hozzáadunk 8-at: 2 az x-ediken egyenlő 8, ami 2 a harmadikon.
+<sub>🖥️ képernyőn: 2ˣ − 8 = 0   | + 8 | 2ˣ = 8   | 8 = 2³</sub>
+
+▸ A hatványalapok megegyeznek, ezért a kitevőknek is meg kell egyezniük: x egyenlő 3.
+<sub>🖥️ képernyőn: 2ˣ = 2³ | A hatványalapok megegyeznek, ezért a kitevők is megegyeznek: | x = 3</sub>
+
+---
+
+## 10. dia – 3. válasz és pontozás
+
+🎙️ Hangfájl: **10**
+
+Ellenőrzés: a bal oldal 8 mínusz 3 a négyzeten, az 25. A jobb oldal 16 plusz 9, az is 25.
 <sub>🖥️ képernyőn: ✓ x = 3 | Ellenőrzés: x = 3 → (8 − 3)2 = 25,   24 + 9 = 25 ✓</sub>
 
 ▸ Pontozás: a kibontás és az átírás 2 pont, a másodfokú alak 1, a nullára rendezés 1, a két eset 1, az x egyenlő 3 1, az ellenőrzés 1 pont. Összesen 7. Itt nem kell megoldóképlet, elég a kiemelés!
@@ -153,29 +195,47 @@ Bontsuk ki a bal oldalt a nevezetes azonossággal, és írjuk a 2 az x plusz egy
 
 ---
 
-## 08. dia – Exponenciális egyenlőtlenség
+## 11. dia – Exponenciális egyenlőtlenség
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **11**
 
-A negyedik egy gyakorló feladat: 4 az x-ediken, mínusz 3-szor 2 az x plusz egyediken, plusz 8 kisebb, mint 0. Állítsd meg a videót, és próbáld meg!
+A negyedik egy gyakorló feladat: 4 az x-ediken, mínusz 3-szor 2 az x plusz egyediken, plusz 8 kisebb, mint 0. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Oldja meg a valós számok halmazán az alábbi egyenlőtlenséget!
 4x − 3 · 2x + 1 + 8 &lt; 0 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ---
 
-## 09. dia – Exponenciális egyenlőtlenség – megoldás
+## 12. dia – Exponenciális egyenlőtlenség – megoldás
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **12**
 
-Az eltolt kitevőt szétbontjuk: 3-szor 2 az x plusz egyediken az 6-szor 2 az x-ediken. u egyenlő 2 az x-ediken: u négyzet mínusz 6u plusz 8 kisebb 0-nál.
-<sub>🖥️ képernyőn: u = 2x &gt; 0:   u2 − 6u + 8 &lt; 0</sub>
+Az eltolt kitevőt szétbontjuk: 3-szor 2 az x plusz egyediken az 6-szor 2 az x-ediken.
+<sub>🖥️ képernyőn: 4ˣ − 3 · 2ˣ⁺¹ + 8 &lt; 0   | 2ˣ⁺¹ = 2 · 2ˣ | 4ˣ − 6 · 2ˣ + 8 &lt; 0   | u = 2ˣ &gt; 0</sub>
 
-▸ A gyökök 2 és 4. A parabola felfelé nyílik, tehát a két gyök között negatív: u 2 és 4 között van. Ez az intervallum eleve pozitív, nem kell semmit elvetni.
-<sub>🖥️ képernyőn: (u − 2)(u − 4) &lt; 0   ⟶   2 &lt; u &lt; 4</sub>
+▸ Legyen u egyenlő 2 az x-ediken, ami pozitív: u négyzet mínusz 6u plusz 8 kisebb 0-nál.
+<sub>🖥️ képernyőn: u² − 6u + 8 &lt; 0</sub>
 
-▸ Visszahelyettesítve: 2 az elsőn kisebb, mint 2 az x-ediken, kisebb, mint 2 a négyzeten. Az alap 2, a reláció marad: x 1 és 2 között.
-<sub>🖥️ képernyőn: 21 &lt; 2x &lt; 22   ⟶   1 &lt; x &lt; 2</sub>
+▸ Megkeressük a zérushelyeket. A megoldóképlet: 6 plusz-mínusz gyök alatt 36 mínusz 32, osztva 2-vel. A gyök alatt 4 van, a gyöke 2.
+<sub>🖥️ képernyőn: u1,2 = (6 ± √(36 − 32))/(2)   | √4 = 2 | u1,2 = (6 ± 2)/(2)</sub>
+
+▸ A gyökök: 2 és 4.
+<sub>🖥️ képernyőn: u1 = 2 | u2 = 4</sub>
+
+▸ A parabola felfelé nyílik, tehát a két gyök között negatív: u 2 és 4 között van. Ez az intervallum eleve pozitív, nem kell semmit elvetni.
+<sub>🖥️ képernyőn: felfelé nyíló parabola   ⟶   2 &lt; u &lt; 4</sub>
+
+---
+
+## 13. dia – 4. visszahelyettesítés
+
+🎙️ Hangfájl: **13**
+
+Visszahelyettesítünk: 2 az x-ediken 2 és 4 között van. Írjuk mindkét szélét 2 hatványaként: 2 az elsőn és 2 a négyzeten.
+<sub>🖥️ képernyőn: 2 &lt; 2ˣ &lt; 4   | 2 = 2¹,   4 = 2² | 2¹ &lt; 2ˣ &lt; 2²</sub>
+
+▸ Az alap 2, nagyobb 1-nél, az exponenciális függvény szigorúan növekvő, ezért a relációjel marad: x 1 és 2 között van.
+<sub>🖥️ képernyőn: Az alap 2 &gt; 1, ezért a relációjel marad: | 1 &lt; x &lt; 2</sub>
 
 ▸ Ellenőrzés x egyenlő 1,5-del: 8 mínusz 6-szor 2 gyök 2 plusz 8, az kb. mínusz 0,97, negatív. A végpontokban pontosan 0, ezért azok nem tartoznak bele.
 <sub>🖥️ képernyőn: ✓ 1 &lt; x &lt; 2,   azaz   x ∈ ]1; 2[ | Ellenőrzés: x = 1,5 → 8 − 6 · 2,83 + 8 ≈ −0,97 &lt; 0 ✓;   x = 1 és x = 2: pontosan 0</sub>
@@ -185,11 +245,11 @@ Az eltolt kitevőt szétbontjuk: 3-szor 2 az x plusz egyediken az 6-szor 2 az x-
 
 ---
 
-## 10. dia – A kávé lehűlése
+## 14. dia – A kávé lehűlése
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **14**
 
-Az ötödik 2024 októberéből való, 4 pontért. A kávés képletet a 6.1-es emelt videóból ismerheted, ott a szoba hőmérsékletét kerestük. Most az időt: mikor hűl le a 75 fokos kávé 25,5 fokra? Állítsd meg a videót, és próbáld meg!
+Az ötödik 2024 októberéből való, 4 pontért. A kávés képletet a 6.1-es emelt videóból ismerheted, ott a szoba hőmérsékletét kerestük. Most az időt: mikor hűl le a 75 fokos kávé 25,5 fokra? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2024. október · emelt, I. rész, 2. b), 4 pont): Amikor egy csésze forró folyadékot beviszünk egy szobába, akkor a folyadék hőmérsékletének változását jó közelítéssel – Newton lehűlési törvénye szerint – a következő képlet írja le:   T(t) = H + (T(0) − H) · 2ct.
 A képletben T(t) a folyadék hőmérséklete a vizsgálat kezdetétől számított t perc elteltével, H a szoba (állandónak tekinthető) hőmérséklete, T(0) a folyadék kezdeti hőmérséklete (T(0) &gt; H), c pedig a lehűlő folyadékot jellemző konstans.
 Egy csésze 75 °C-os kávét beviszünk egy 25 °C hőmérsékletű szobába. A kávéra jellemző c érték –0,209.
@@ -198,50 +258,68 @@ b) A vizsgálat kezdetétől számítva mennyi idő múlva hűl le a kávé 25,5
 
 ---
 
-## 11. dia – 5. megoldás és a fejtörő
+## 15. dia – 5. megoldás
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **15**
 
-Behelyettesítünk: 25,5 egyenlő 25 plusz 50-szer 2 a mínusz 0,209 t-ediken.
-<sub>🖥️ képernyőn: 25,5 = 25 + 50 · 2−0,209t</sub>
+Behelyettesítünk: 25,5 egyenlő 25 plusz 50-szer 2 a mínusz 0,209 t-ediken. Kivonunk 25-öt.
+<sub>🖥️ képernyőn: 25,5 = 25 + 50 · 2^(−0,209t)   | − 25</sub>
 
-▸ Kivonunk 25-öt, osztunk 50-nel: 2 a mínusz 0,209 t-ediken egyenlő 0,01.
-<sub>🖥️ képernyőn: 2−0,209t = 0,01</sub>
+▸ Fél egyenlő 50-szer a hatvány. Osztunk 50-nel: 0,01 egyenlő 2 a mínusz 0,209 t-ediken.
+<sub>🖥️ képernyőn: 0,5 = 50 · 2^(−0,209t)   | : 50 | 0,01 = 2^(−0,209t)   | a logaritmus definíciója</sub>
 
-▸ A kitevő a 2-es alapú logaritmus 0,01, ami kb. mínusz 6,644. Osztunk mínusz 0,209-cel: t kb. 31,8.
-<sub>🖥️ képernyőn: −0,209t = log2 0,01 ≈ −6,644   ⟶   t ≈ 31,8</sub>
+▸ A kitevő a 2-es alapú logaritmus 0,01, ami kb. mínusz 6,644.
+<sub>🖥️ képernyőn: log2 0,01 = −0,209t | −6,644 ≈ −0,209t   | : (−0,209)</sub>
+
+▸ Osztunk mínusz 0,209-cel: t kb. 31,8.
+<sub>🖥️ képernyőn: 31,8 ≈ t   | perc</sub>
 
 ▸ Tehát kb. 32 perc múlva hűl le 25,5 fokra. Pontozás: az egyenlet 1, a rendezés 1, a logaritmus 1, a válasz 1 pont.
 <sub>🖥️ képernyőn: ✓ kb. 32 perc múlva | Pontozás: egyenlet 1 + 2−0,209t = 0,01: 1 + log₂ 0,01 ≈ −6,644: 1 + t ≈ 31,8 ≈ 32 perc: 1 = 4 pont</sub>
 
-▸ És a videó eleji kérdés! Mikor hűl le pontosan 25 fokra? Akkor 2 a mínusz 0,209 t-ediken egyenlő 0 lenne. De a hatvány soha nem nulla!
-<sub>🖥️ képernyőn: 25 = 25 + 50 · 2−0,209t   ⟶   2−0,209t = 0   ⟶   nincs megoldás</sub>
+---
+
+## 16. dia – A videó eleji fejtörő: a kávé
+
+🎙️ Hangfájl: **16**
+
+És a videó eleji kérdés! Mikor hűl le pontosan 25 fokra? Most 25 kerül a bal oldalra. Kivonunk 25-öt.
+<sub>🖥️ képernyőn: 25 = 25 + 50 · 2^(−0,209t)   | − 25</sub>
+
+▸ Nulla egyenlő 50-szer a hatvány. Osztunk 50-nel: a 2 a mínusz 0,209 t-ediken egyenlő 0 lenne.
+<sub>🖥️ képernyőn: 0 = 50 · 2^(−0,209t)   | : 50 | 0 = 2^(−0,209t)</sub>
+
+▸ De a hatvány soha nem nulla, mindig pozitív! Ennek az egyenletnek nincs megoldása.
+<sub>🖥️ képernyőn: nincs megoldás, mert 2−0,209t &gt; 0</sub>
 
 ▸ A modell szerint a kávé soha nem éri el pontosan a szoba hőmérsékletét, csak egyre jobban megközelíti. A valóságban persze egy-két óra múlva már nem tudod megkülönböztetni.
 <sub>🖥️ képernyőn: A modellben a kávé soha nem hűl le pontosan 25 °C-ra: 2ct &gt; 0.</sub>
 
 ---
 
-## 12. dia – A stroncium-90
+## 17. dia – A stroncium-90
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **17**
 
-A hatodik 2026 májusából való, 5 pontért. A stroncium-90 felezési ideje kb. 29 év. Melyik évben kerülhetett 50 gramm a környezetbe, ha 2026-ban 33,3 gramm maradt belőle? Állítsd meg a videót, és próbáld meg!
+A hatodik 2026 májusából való, 5 pontért. A stroncium-90 felezési ideje kb. 29 év. Melyik évben kerülhetett 50 gramm a környezetbe, ha 2026-ban 33,3 gramm maradt belőle? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (2026. május · emelt, I. rész, 2. c), 5 pont): A stroncium-90 felezési ideje körülbelül 29 év, tehát az m gramm tömegű stroncium-90 tömege (a radioaktív bomlás következtében) 29 év alatt (m)/(2) grammra, t év alatt pedig   f(t) = m · 0,5t/29   grammra csökken.
 c) Melyik évben kerülhetett 50 gramm stroncium-90 a környezetbe, ha 2026-ban 33,3 gramm maradt belőle? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ---
 
-## 13. dia – A stroncium-90 – megoldás
+## 18. dia – A stroncium-90 – megoldás
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **18**
 
-Jelölje t a környezetbe kerülés óta 2026-ig eltelt évek számát. Ekkor 33,3 egyenlő 50-szer 0,5 a t per 29-ediken.
-<sub>🖥️ képernyőn: 33,3 = 50 · 0,5t/29   ⟶   0,5t/29 = 0,666</sub>
+Jelölje t a környezetbe kerülés óta 2026-ig eltelt évek számát. Ekkor 33,3 egyenlő 50-szer 0,5 a t per 29-ediken. Osztunk 50-nel: 0,666 egyenlő 0,5 a t per 29-ediken.
+<sub>🖥️ képernyőn: 33,3 = 50 · 0,5^(t/29)   | : 50 | 0,666 = 0,5^(t/29)   | a logaritmus definíciója</sub>
 
-▸ Logaritmussal: t per 29 egyenlő a 0,5-ös alapú logaritmus 0,666. Tehát t egyenlő 29-szer lg 0,666 per lg 0,5, az kb. 17.
-<sub>🖥️ képernyőn: t = 29 · log0,5 0,666 = 29 · (lg 0,666)/(lg 0,5) ≈ 17</sub>
+▸ A kitevő a logaritmus: t per 29 egyenlő a 0,5-ös alapú logaritmus 0,666. Szorzunk 29-cel.
+<sub>🖥️ képernyőn: log0,5 0,666 = (t)/(29)   | · 29</sub>
+
+▸ Számológéppel: 29-szer lg 0,666 per lg 0,5, az kb. 17.
+<sub>🖥️ képernyőn: 29 · (lg 0,666)/(lg 0,5) = t | 17 ≈ t   | év</sub>
 
 ▸ Figyeld meg: a számláló és a nevező is negatív, a hányados pozitív. 2026 mínusz 17, az 2009.
 <sub>🖥️ képernyőn: ✓ 2009-ben kerülhetett a környezetbe | Ellenőrzés: 50 · 0,517/29 ≈ 33,3 ✓</sub>
@@ -251,11 +329,11 @@ Jelölje t a környezetbe kerülés óta 2026-ig eltelt évek számát. Ekkor 33
 
 ---
 
-## 14. dia – Populáció a szigeten
+## 19. dia – Populáció a szigeten
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **19**
 
-A hetedik 2025 májusából való, 7 pontért. Egy populáció egyedszámát a P t egyenlő E per 1 plusz k-szor 2 a mínusz ct-ediken képlet írja le. Az eltartóképesség 1500, kezdetben 200, öt év múlva 350 egyed volt. Mennyi k és c? Állítsd meg a videót, és próbáld meg!
+A hetedik 2025 májusából való, 7 pontért. Egy populáció egyedszámát a P t egyenlő E per 1 plusz k-szor 2 a mínusz ct-ediken képlet írja le. Az eltartóképesség 1500, kezdetben 200, öt év múlva 350 egyed volt. Mennyi k és c? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (2025. május · emelt, I. rész, 2. b), 7 pont): Egy kis szigeten élő állatfajok populációinak egyedszámát egy modell szerint (jó közelítéssel) a következő képlet adja meg:   P(t) = (E)/(1 + k · 2−ct).
 A képletben P(t) az adott faj populációjának egyedszáma a vizsgálat kezdetétől számított t év elteltével, E, k és c pedig az adott faj populációjára jellemző pozitív állandók: E a sziget eltartóképessége (a becsült maximális egyedszám, amit a sziget el tud tartani), k a populáció kezdeti méretétől, c pedig a populáció növekedési sebességétől függő állandó.
 b) Egy rágcsálófaj esetén a sziget eltartóképessége 1500 egyed. Határozza meg az erre a populációra jellemző k és c állandók értékét, ha a vizsgálat kezdetekor 200, öt évvel később pedig 350 egyedből állt a populáció! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -263,26 +341,41 @@ b) Egy rágcsálófaj esetén a sziget eltartóképessége 1500 egyed. Határozz
 
 ---
 
-## 15. dia – 7. megoldás
+## 20. dia – 7. megoldás – a k állandó
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **20**
 
 Két adat, két ismeretlen. A t egyenlő 0-nál a hatvány 1, így abból k jön ki. Utána a t egyenlő 5-ből c.
 <sub>🖥️ képernyőn: Ötlet: P(0) = 200  ⟶  k          P(5) = 350  ⟶  c</sub>
 
-▸ P 0-ban 2 a nulladikon 1, tehát 1500 per 1 plusz k egyenlő 200. Ebből 1 plusz k egyenlő 7,5, k egyenlő 6,5.
-<sub>🖥️ képernyőn: P(0) = (1500)/(1 + k) = 200   ⟶   1 + k = 7,5   ⟶   k = 6,5</sub>
+▸ P 0-ban 2 a nulladikon 1, tehát 1500 per 1 plusz k egyenlő 200. Szorzunk a nevezővel.
+<sub>🖥️ képernyőn: (1500)/(1 + k) = 200   | · (1 + k) | 1500 = 200 · (1 + k)   | : 200</sub>
 
-▸ P 5-ben: 1500 per 1 plusz 6,5-ször 2 a mínusz 5c-ediken egyenlő 350.
-<sub>🖥️ képernyőn: P(5) = (1500)/(1 + 6,5 · 2−5c) = 350</sub>
+▸ Osztunk 200-zal: 7,5 egyenlő 1 plusz k. Kivonunk 1-et: k egyenlő 6,5.
+<sub>🖥️ képernyőn: 7,5 = 1 + k   | − 1 | 6,5 = k</sub>
 
-▸ Átrendezve: 1 plusz 6,5-ször 2 a mínusz 5c-ediken egyenlő 1500 per 350, vagyis 30 per 7. Ebből 2 a mínusz 5c-ediken kb. 0,5055.
-<sub>🖥️ képernyőn: 1 + 6,5 · 2−5c = (30)/(7)   ⟶   2−5c = (30/7 − 1)/(6,5) = (46)/(91) ≈ 0,5055</sub>
+---
 
-▸ A kitevő: mínusz 5c egyenlő a 2-es alapú logaritmus 0,5055, kb. mínusz 0,9842. Tehát c kb. 0,197.
-<sub>🖥️ képernyőn: −5c = log2 0,5055 ≈ −0,9842   ⟶   c ≈ 0,197</sub>
+## 21. dia – 7. megoldás – a c állandó
 
-▸ Ellenőrzés: k egyenlő 6,5-tel és c egyenlő 0,197-tel P 5-ben kb. 350.
+🎙️ Hangfájl: **21**
+
+P 5-ben: 1500 per 1 plusz 6,5-ször 2 a mínusz 5c-ediken egyenlő 350. Szorzunk a nevezővel, és osztunk 350-nel. Az 1500 per 350 egyszerűsítve 30 per 7.
+<sub>🖥️ képernyőn: (1500)/(1 + 6,5 · 2^(−5c)) = 350   | · nevező,   : 350 | (30)/(7) = 1 + 6,5 · 2^(−5c)   | − 1</sub>
+
+▸ Kivonunk 1-et: 23 per 7. Osztunk 6,5-del: a 2 a mínusz 5c-ediken kb. 0,5055.
+<sub>🖥️ képernyőn: (23)/(7) = 6,5 · 2^(−5c)   | : 6,5 | 0,5055 ≈ 2^(−5c)   | a logaritmus definíciója</sub>
+
+▸ A kitevő: mínusz 5c egyenlő a 2-es alapú logaritmus 0,5055, kb. mínusz 0,9842. Osztunk mínusz 5-tel: c kb. 0,197.
+<sub>🖥️ képernyőn: log2 0,5055 ≈ −5c | −0,9842 ≈ −5c   | : (−5) | 0,197 ≈ c</sub>
+
+---
+
+## 22. dia – 7. válasz és pontozás
+
+🎙️ Hangfájl: **22**
+
+Ellenőrzés: k egyenlő 6,5-tel és c egyenlő 0,197-tel P 5-ben kb. 350.
 <sub>🖥️ képernyőn: ✓ k = 6,5,   c ≈ 0,197 | Ellenőrzés: P(5) = 1500 / (1 + 6,5 · 2−0,985) ≈ 350 ✓</sub>
 
 ▸ A pontozás: P 0 felírása 1, k 1, P 5 felírása 1, az átrendezés 1, a 0,5055 1, a logaritmus 1, a c 1 pont. Összesen 7.
@@ -290,11 +383,11 @@ Két adat, két ismeretlen. A t egyenlő 0-nál a hatvány 1, így abból k jön
 
 ---
 
-## 16. dia – Van benne 7-es?
+## 23. dia – Van benne 7-es?
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **23**
 
-Az utolsó 2025 májusából való, 7 pontért. Az n jegyű pozitív egészek közül egyet véletlenszerűen választva 0,99-nél nagyobb a valószínűsége, hogy van benne 7-es számjegy. Mennyi lehet n? A b) részét a 2.1-es emelt videóban már láttad. Állítsd meg a videót, és próbáld meg!
+Az utolsó 2025 májusából való, 7 pontért. Az n jegyű pozitív egészek közül egyet véletlenszerűen választva 0,99-nél nagyobb a valószínűsége, hogy van benne 7-es számjegy. Mennyi lehet n? A b) részét a 2.1-es emelt videóban már láttad. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (2025. május · emelt, II. rész, 9. c), 7 pont): Az n jegyű pozitív egészek közül egyet véletlenszerűen kiválasztva 0,99-nél nagyobb annak a valószínűsége, hogy a kiválasztott szám tartalmaz 7-es számjegyet.
 c) Határozza meg n lehetséges értékeit! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -304,23 +397,32 @@ c) Határozza meg n lehetséges értékeit! | [⏸ Állítsd meg a videót! – 
 
 ---
 
-## 17. dia – 8. megoldás
+## 24. dia – 8. megoldás
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **24**
 
 Komplementer módszerrel: annak a valószínűsége, hogy van 7-es, 1 mínusz nyolc kilenced szorozva 0,9 az n mínusz egyediken.
 <sub>🖥️ képernyőn: P(van 7-es) = 1 − (8)/(9) · 0,9n − 1</sub>
 
-▸ Ez legyen nagyobb 0,99-nél. Rendezve: 0,9 az n mínusz egyediken kisebb, mint 9 per 800.
-<sub>🖥️ képernyőn: 1 − (8)/(9) · 0,9n − 1 &gt; 0,99   ⟶   0,9n − 1 &lt; (9)/(800)</sub>
+▸ Ez legyen nagyobb 0,99-nél. Kivonunk 1-et, a jobb oldalon mínusz 0,01 marad.
+<sub>🖥️ képernyőn: 1 − (8)/(9) · 0,9ⁿ⁻¹ &gt; 0,99   | − 1 | −(8)/(9) · 0,9ⁿ⁻¹ &gt; −0,01   | : (−(8)/(9)),  a jel megfordul</sub>
 
-▸ Az alap 0,9, kisebb 1-nél! A 0,9-es alapú logaritmusfüggvény szigorúan csökkenő, ezért a reláció megfordul: n mínusz 1 nagyobb, mint a 0,9-es alapú logaritmus 9 per 800.
-<sub>🖥️ képernyőn: 0 &lt; 0,9 &lt; 1:   n − 1 &gt; log0,9 (9)/(800)</sub>
+▸ Osztunk mínusz nyolc kilenceddel. Negatív számmal osztunk, a relációjel megfordul: 0,9 az n mínusz egyediken kisebb, mint 9 per 800.
+<sub>🖥️ képernyőn: 0,9ⁿ⁻¹ &lt; (9)/(800)</sub>
 
-▸ Kiszámolva n nagyobb, mint kb. 43,59. Mivel n természetes szám, n legalább 44.
+▸ Az alap 0,9, kisebb 1-nél! A 0,9-es alapú logaritmusfüggvény szigorúan csökkenő, ezért a reláció megint megfordul: n mínusz 1 nagyobb, mint a 0,9-es alapú logaritmus 9 per 800.
+<sub>🖥️ képernyőn: Az alap 0,9 &lt; 1, a logaritmusfüggvény csökkenő, ezért a relációjel megfordul: | n − 1 &gt; log0,9 (9)/(800)   | + 1</sub>
+
+▸ Hozzáadunk 1-et, és kiszámoljuk: n nagyobb, mint kb. 43,59. Mivel n természetes szám, n legalább 44.
 <sub>🖥️ képernyőn: n &gt; 1 + log0,9 (9)/(800) ≈ 43,59 | ✓ n ≥ 44</sub>
 
-▸ Ellenőrzés: n egyenlő 43-nál a valószínűség kb. 0,9894, ez még kevés. n egyenlő 44-nél kb. 0,9904, ez már elég.
+---
+
+## 25. dia – 8. ellenőrzés és pontozás
+
+🎙️ Hangfájl: **25**
+
+Ellenőrzés: n egyenlő 43-nál a valószínűség kb. 0,9894, ez még kevés. n egyenlő 44-nél kb. 0,9904, ez már elég.
 <sub>🖥️ képernyőn: Ellenőrzés: n = 43: ≈ 0,9894 &lt; 0,99;   n = 44: ≈ 0,9904 &gt; 0,99 ✓</sub>
 
 ▸ A pontozás: a komplementer 1, a nincs 7-es valószínűsége 1, az egyenlőtlenség 1, a rendezés 1, a monotonitás és a fordulás 1, a 43,59 1, és az n legalább 44 1 pont. Ha logaritmussal osztasz, vigyázz: az lg 0,9 negatív, a reláció ott is fordul!
@@ -328,9 +430,9 @@ Komplementer módszerrel: annak a valószínűsége, hogy van 7-es, 1 mínusz ny
 
 ---
 
-## 18. dia – Mire figyelj?
+## 26. dia – Mire figyelj?
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **26**
 
 Nézzük, mit tanultunk! Ha bevezetsz egy új ismeretlent, rögtön írd mellé: u pozitív. A nem pozitív gyököt indoklással vesd el.
 <sub>🖥️ képernyőn: u = aˣ &gt; 0 – a negatív vagy nulla u-t indoklással vesd el</sub>
@@ -346,9 +448,9 @@ Nézzük, mit tanultunk! Ha bevezetsz egy új ismeretlent, rögtön írd mellé:
 
 ---
 
-## 19. dia – Házi kihívás
+## 27. dia – Házi kihívás
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **27**
 
 Ügyes voltál! Jöjjön a házi kihívás: mely valós p értékekre van a 4 az x-ediken mínusz 2 az x plusz 3-adikon plusz p egyenlő 0 egyenletnek két különböző valós megoldása?
 <sub>🖥️ képernyőn: Feladat ★★★ (Gyakorló feladat): Mely valós p paraméterek esetén van az alábbi egyenletnek két különböző valós megoldása?
@@ -362,4 +464,4 @@ Nézzük, mit tanultunk! Ha bevezetsz egy új ismeretlent, rögtön írd mellé:
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 14 perc.*

@@ -54,7 +54,7 @@ Szia! István vagyok. Az előző videóban átnéztük a háromszögeket és a P
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2024 májusából. Egy derékszögű háromszög egyik befogója 24 centiméter, az átfogója 25 centiméter. Hány centiméter a másik befogó? Állítsd meg a videót, és próbáld meg!
+Az első feladat 2024 májusából. Egy derékszögű háromszög egyik befogója 24 centiméter, az átfogója 25 centiméter. Hány centiméter a másik befogó? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2024. május · I. rész, 2. feladat, 2 pont): Egy derékszögű háromszög egyik befogója 24 cm, átfogója 25 cm hosszú.
 Hány cm hosszú a másik befogó? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -89,7 +89,7 @@ Rajzold le! A derékszög a C-nél van, az átfogó a vele szemközti, 25 centis
 
 🎙️ Hangfájl: **04**
 
-A második feladat 2026 májusából. Egy derékszögű háromszög átfogója 50 centiméter, az egyik befogója 14 centiméter. Határozd meg a másik befogó hosszát! Állítsd meg a videót, és próbáld meg!
+A második feladat 2026 májusából. Egy derékszögű háromszög átfogója 50 centiméter, az egyik befogója 14 centiméter. Határozd meg a másik befogó hosszát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2026. május · I. rész, 3. feladat, 2 pont): Egy derékszögű háromszög átfogója 50 cm, az egyik befogója 14 cm hosszú.
 Határozza meg a másik befogó hosszát! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -121,7 +121,7 @@ Az ábrán a 14-es befogó függőleges, az 50-es átfogó a derékszöggel szem
 
 🎙️ Hangfájl: **06**
 
-A harmadik feladat 2023 októberéből. Egy derékszögű háromszög két befogója 10 és 24 centiméter. Számítsd ki az átfogó hosszát! A feladat a 10 centis befogóval szemközti szöget is kérdezi. Állítsd meg a videót, és próbáld meg!
+A harmadik feladat 2023 októberéből. Egy derékszögű háromszög két befogója 10 és 24 centiméter. Számítsd ki az átfogó hosszát! A feladat a 10 centis befogóval szemközti szöget is kérdezi. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (2023. október · I. rész, 3. feladat, 4 pont): Egy derékszögű háromszög két befogója 10 és 24 cm hosszú. Számítsa ki az átfogó hosszát, és a 10 cm-es befogóval szemközti szög nagyságát! Válaszát indokolja! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -152,7 +152,7 @@ Most a két befogó adott, és az átfogó a kérdés. Ilyenkor összeadunk.
 
 🎙️ Hangfájl: **08**
 
-A negyedik feladat 2021 októberéből. A háromszög alábbi nevezetes vonalai közül melyek azok, amelyek mindig illeszkednek a háromszög valamelyik oldalfelező pontjára? A: magasságvonal, B: középvonal, C: súlyvonal, D: szögfelező, E: oldalfelező merőleges. Állítsd meg a videót, és próbáld meg!
+A negyedik feladat 2021 októberéből. A háromszög alábbi nevezetes vonalai közül melyek azok, amelyek mindig illeszkednek a háromszög valamelyik oldalfelező pontjára? A: magasságvonal, B: középvonal, C: súlyvonal, D: szögfelező, E: oldalfelező merőleges. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★ (2021. október · I. rész, 3. feladat, 3 pont): A háromszög alábbi nevezetes vonalai közül melyek azok, amelyek mindig illeszkednek a háromszög valamelyik oldalfelező pontjára? (Adja meg a megfelelő betűjeleket!)
 A: magasságvonal     B: középvonal     C: súlyvonal
 D: szögfelező     E: oldalfelező merőleges | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -191,7 +191,7 @@ Rajzolj egy általános háromszöget, és jelöld meg az AB oldal F felezőpont
 
 🎙️ Hangfájl: **10**
 
-Az ötödik feladat 2024 októberéből. Egy derékszögű háromszögben az egyik befogó 5, a másik 6 centiméter. Számítsd ki az 5 centis befogóhoz tartozó súlyvonal hosszát! Megoldásodat részletezd! Állítsd meg a videót, és próbáld meg!
+Az ötödik feladat 2024 októberéből. Egy derékszögű háromszögben az egyik befogó 5, a másik 6 centiméter. Számítsd ki az 5 centis befogóhoz tartozó súlyvonal hosszát! Megoldásodat részletezd! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2024. október · I. rész, 7. feladat, 3 pont): Egy derékszögű háromszögben az egyik befogó 5 cm, a másik befogó 6 cm hosszú. Számítsa ki az 5 cm-es befogóhoz tartozó súlyvonal hosszát! Megoldását részletezze! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -225,7 +225,7 @@ Az ábrán a derékszög a C-nél van, a CA befogó 5, a CB befogó 6 centi. Az 
 
 🎙️ Hangfájl: **12**
 
-A hatodik feladat 2020 októberéből. Az ABC derékszögű háromszög BC befogója 40 centiméter, AB átfogója 41 centiméter. Mekkora a háromszög területe? Válaszodat négyzetdeciméterben add meg! Állítsd meg a videót, és próbáld meg!
+A hatodik feladat 2020 októberéből. Az ABC derékszögű háromszög BC befogója 40 centiméter, AB átfogója 41 centiméter. Mekkora a háromszög területe? Válaszodat négyzetdeciméterben add meg! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (2020. október · II. rész, 14. a), 5 pont): Az ABC derékszögű háromszög BC befogójának hossza 40 cm, AB átfogójának hossza 41 cm.
 a) Mekkora a háromszög területe? Válaszát dm²-ben adja meg! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -260,7 +260,7 @@ Az AB az átfogó, ezért a derékszög a C-nél van. A hiányzó oldal az AC be
 
 🎙️ Hangfájl: **14**
 
-A hetedik feladat 2020 májusából. Egy sétálóutca díszburkolatát ötszög alapú hasáb alakú kövekkel készítik. A kő alapját képező ABCDE ötszög tengelyesen szimmetrikus a D csúcson átmenő egyenesre, négy oldala 10 centiméter, három szöge 120 fokos, az ábra szerint. Számítással igazold, hogy az AED és a BCD háromszög derékszögű! Állítsd meg a videót, és próbáld meg!
+A hetedik feladat 2020 májusából. Egy sétálóutca díszburkolatát ötszög alapú hasáb alakú kövekkel készítik. A kő alapját képező ABCDE ötszög tengelyesen szimmetrikus a D csúcson átmenő egyenesre, négy oldala 10 centiméter, három szöge 120 fokos, az ábra szerint. Számítással igazold, hogy az AED és a BCD háromszög derékszögű! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (2020. május · II. rész, 18. a), 2 pont): Egy sétálóutca díszburkolatát ötszög alapú egyenes hasáb alakú kövekkel készítik el. A kő alapját képező ABCDE ötszög tengelyesen szimmetrikus (egy, a D csúcson átmenő egyenesre), négy oldala 10 cm hosszú, három szöge 120°-os, az ábrának megfelelően.
 a) Számítással igazolja, hogy az AED és a BCD háromszög derékszögű! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -295,7 +295,7 @@ Itt az ábra. A D, az A és a B csúcsnál 120 fokos szög van. Az E-nél és a 
 
 🎙️ Hangfájl: **16**
 
-A nyolcadik feladat 2023 májusából. Az ABCD téglalap AB oldala 12, BC oldala 6 centiméter. A téglalapba az AECF rombuszt írjuk úgy, hogy E az AB, F a CD oldal egy pontja. Igazold, hogy a rombusz oldalainak hossza 7,5 centiméter! Állítsd meg a videót, és próbáld meg!
+A nyolcadik feladat 2023 májusából. Az ABCD téglalap AB oldala 12, BC oldala 6 centiméter. A téglalapba az AECF rombuszt írjuk úgy, hogy E az AB, F a CD oldal egy pontja. Igazold, hogy a rombusz oldalainak hossza 7,5 centiméter! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (2023. május · II. rész, 14. a), 5 pont): Az ABCD téglalap AB oldalának hossza 12 cm, a BC oldal hossza 6 cm. A téglalapba az AECF rombuszt írjuk az ábrán látható módon (E az AB oldal, F a CD oldal egy pontja).
 a) Igazolja, hogy a rombusz oldalainak hossza 7,5 cm! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -345,7 +345,7 @@ Ellenőrzés: EB egyenlő 4,5. 4,5 négyzet plusz 6 négyzet az 20,25 plusz 36, 
 
 🎙️ Hangfájl: **19**
 
-A kilencedik feladat 2023 májusából. Az ABCD trapéz AB alapja 24 centiméter, a többi oldala 12 centiméter hosszú. Számítsd ki a BD átló hosszát! Állítsd meg a videót, és próbáld meg!
+A kilencedik feladat 2023 májusából. Az ABCD trapéz AB alapja 24 centiméter, a többi oldala 12 centiméter hosszú. Számítsd ki a BD átló hosszát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 9. feladat ★★★ (2023. május · II. rész, 17. b), 3 pont): Az ABCD trapéz AB alapja 24 cm, a többi oldala 12 cm hosszú.
 b) Számítsa ki a BD átló hosszát! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

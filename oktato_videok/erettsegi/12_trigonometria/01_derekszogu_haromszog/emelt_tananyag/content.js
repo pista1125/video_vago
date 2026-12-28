@@ -69,7 +69,7 @@ module.exports = {
     ] },
     // 5
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 1.', steps: [
-      { say: 'Most te jössz! Ugyanezzel a fogással számítsd ki a 22,5 fok tangensének pontos értékét! Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Ugyanezzel a fogással számítsd ki a 22,5 fok tangensének pontos értékét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'Számítsd ki számológép nélkül tg 22,5° pontos értékét!\n(Indulj ki a négyzet feléből: befogói 1 és 1, átfogója √2.)' }), telj(SZUNET().show)], pause: 5 },
     ] },
     // 6
@@ -112,7 +112,7 @@ module.exports = {
     ] },
     // 10
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 2.', steps: [
-      { say: 'Most te jössz! Egy torony csúcsa az A pontból 30 fokos, a 20 méterrel közelebbi B pontból 45 fokos szögben látszik. Add meg a magasság pontos értékét, gyökjellel! Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Egy torony csúcsa az A pontból 30 fokos, a 20 méterrel közelebbi B pontból 45 fokos szögben látszik. Add meg a magasság pontos értékét, gyökjellel! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'Egy torony csúcsa az A pontból 30°-os, a toronyhoz 20 m-rel közelebbi B pontból 45°-os emelkedési szögben látszik.\nMennyi a torony magasságának pontos értéke?' }), telj(SZUNET().show)], pause: 5 },
     ] },
     // 11

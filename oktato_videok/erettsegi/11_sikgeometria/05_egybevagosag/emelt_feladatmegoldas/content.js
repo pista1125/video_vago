@@ -10,7 +10,7 @@ const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
 const GY = 'Gyakorló feladat';
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
-const KARTYA = (say, n, szint, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5, show: [telj(feladat(n, szint, GY, null, html)), telj(SZUNET().show)] });
+const KARTYA = (say, n, szint, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5, show: [telj(feladat(n, szint, GY, null, html)), telj(SZUNET().show)] });
 const O = [0, 0], S3 = Math.sqrt(3);
 const jel = (k, L) => L.map((e) => ({ ...e, k, r: e.r || true }));
 const PO = (r, f) => T.polar(O, r, f);

@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–15. dia)
+3. **A lecke** (02–22. dia)
 
 ---
 
@@ -117,14 +117,23 @@ Minden logaritmusos egyenletet ugyanazzal a recepttel oldunk meg. Négy lépés.
 A legegyszerűbb típus: egyetlen logaritmus egyenlő egy számmal. A definíció szerint a alapú logaritmus b egyenlő c azt jelenti, hogy a a c-ediken egyenlő b.
 <sub>🖥️ képernyőn: Definíció: loga f(x) = c      ⟺      f(x) = ac</sub>
 
-▸ Kettes alapú logaritmus x egyenlő 5: x egyenlő 2 az ötödiken, vagyis 32.
-<sub>🖥️ képernyőn: log2 x = 5   ⟶   x = 25 = 32</sub>
+▸ Kettes alapú logaritmus x egyenlő 5. A definíció szerint x egyenlő 2 az ötödiken, vagyis 32.
+<sub>🖥️ képernyőn: log2 x = 5   | a definíció szerint | x = 2⁵ | x = 32</sub>
 
-▸ Egy nehezebb: ötös alapú logaritmus 2x plusz 5 egyenlő 2. Kikötés: 2x plusz 5 pozitív, vagyis x nagyobb mínusz 2,5-nél.
-<sub>🖥️ képernyőn: Kikötés:  log5 (2x + 5) = 2:      2x + 5 &gt; 0   ⟶   x &gt; −2,5</sub>
+---
 
-▸ Átírás: 2x plusz 5 egyenlő 5 a négyzeten, az 25. Tehát 2x egyenlő 20, x egyenlő 10. Ez nagyobb mínusz 2,5-nél.
-<sub>🖥️ képernyőn: 2x + 5 = 52 = 25   ⟶   2x = 20   ⟶   x = 10</sub>
+## 06. dia – Átírás a definícióval: egy nehezebb példa
+
+🎙️ Hangfájl: **06**
+
+Egy nehezebb: ötös alapú logaritmus 2x plusz 5 egyenlő 2. Kikötés: 2x plusz 5 pozitív, vagyis x nagyobb mínusz 2,5-nél.
+<sub>🖥️ képernyőn: Kikötés:  2x + 5 &gt; 0   ⟶   x &gt; −2,5 | log5 (2x + 5) = 2   | a definíció szerint</sub>
+
+▸ Átírjuk a definícióval: 2x plusz 5 egyenlő 5 a négyzeten, az 25. Kivonunk mindkét oldalból 5-öt.
+<sub>🖥️ képernyőn: 2x + 5 = 5²   | 5² = 25 | 2x + 5 = 25   | − 5</sub>
+
+▸ 2x egyenlő 20. Osztunk 2-vel: x egyenlő 10. Ez nagyobb mínusz 2,5-nél, a kikötésnek megfelel.
+<sub>🖥️ képernyőn: 2x = 20   | : 2 | x = 10</sub>
 
 ▸ Ellenőrzés: 2-szer 10 plusz 5, az 25. Az ötös alapú logaritmus 25 pont 2.
 <sub>🖥️ képernyőn: Ellenőrzés: x = 10 → log5 25 = 2 ✓</sub>
@@ -134,9 +143,9 @@ A legegyszerűbb típus: egyetlen logaritmus egyenlő egy számmal. A definíci�
 
 ---
 
-## 06. dia – Ha a jobb oldal negatív vagy nulla
+## 07. dia – Ha a jobb oldal negatív vagy nulla
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **07**
 
 Lg x plusz 2 egyenlő mínusz 1. Sokan azt mondják: nincs megoldás, mert a jobb oldal negatív. Ez nem igaz!
 <sub>🖥️ képernyőn: lg (x + 2) = −1   –   „nincs megoldás, mert negatív”?</sub>
@@ -144,44 +153,62 @@ Lg x plusz 2 egyenlő mínusz 1. Sokan azt mondják: nincs megoldás, mert a job
 ▸ Az lg a tízes alapú logaritmus. Kikötés: x plusz 2 pozitív, x nagyobb mínusz 2-nél.
 <sub>🖥️ képernyőn: Kikötés:  x + 2 &gt; 0   ⟶   x &gt; −2</sub>
 
-▸ Átírás: x plusz 2 egyenlő 10 a mínusz elsőn, vagyis 0,1. Tehát x egyenlő mínusz 1,9.
-<sub>🖥️ képernyőn: x + 2 = 10−1 = 0,1   ⟶   x = −1,9</sub>
+▸ Átírjuk a definícióval: x plusz 2 egyenlő 10 a mínusz elsőn, vagyis 0,1.
+<sub>🖥️ képernyőn: lg (x + 2) = −1   | a definíció szerint | x + 2 = 10⁻¹ = 0,1   | − 2</sub>
+
+▸ Kivonunk mindkét oldalból 2-t: 0,1 mínusz 2, tehát x egyenlő mínusz 1,9.
+<sub>🖥️ képernyőn: x = −1,9</sub>
 
 ▸ Mínusz 1,9 nagyobb mínusz 2-nél, jó. Ellenőrzés: mínusz 1,9 plusz 2, az 0,1, és lg 0,1 egyenlő mínusz 1.
 <sub>🖥️ képernyőn: Ellenőrzés: x = −1,9 → lg 0,1 = −1 ✓</sub>
 
-▸ Ha a jobb oldal nulla, a belső kifejezés 1: kettes alapú logaritmus 3x mínusz 2 egyenlő 0, tehát 3x mínusz 2 egyenlő 1, x egyenlő 1.
-<sub>🖥️ képernyőn: log2 (3x − 2) = 0   ⟶   3x − 2 = 20 = 1   ⟶   x = 1</sub>
+▸ És ha a jobb oldal nulla? Kettes alapú logaritmus 3x mínusz 2 egyenlő 0. A definícióval 3x mínusz 2 egyenlő 2 a nulladikon, vagyis 1.
+<sub>🖥️ képernyőn: log2 (3x − 2) = 0   | a definíció szerint | 3x − 2 = 2⁰ = 1   | + 2</sub>
+
+▸ Hozzáadunk 2-t: 3x egyenlő 3. Osztunk 3-mal: x egyenlő 1. Ekkor a belső kifejezés 1, ez pozitív, tehát jó.
+<sub>🖥️ képernyőn: 3x = 3   | : 3 | x = 1</sub>
 
 ▸ Jegyezd meg: a logaritmus értéke bármi lehet, csak az argumentum legyen pozitív.
 <sub>🖥️ képernyőn: Az argumentum legyen pozitív, a logaritmus értéke bármi lehet.</sub>
 
 ---
 
-## 07. dia – Előbb rendezd, aztán írd át!
+## 08. dia – Előbb rendezd, aztán írd át!
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **08**
 
 Ha a logaritmus előtt szorzó áll, vagy hozzá van adva valami, előbb rendezd úgy, hogy a logaritmus egyedül álljon!
 <sub>🖥️ képernyőn: Előbb rendezés: A logaritmus álljon egyedül az egyik oldalon, csak utána jön a definíció!</sub>
 
-▸ Nézzük: 2-szer hármas alapú logaritmus x plusz 4, plusz 1, egyenlő 5. Kikötés: x nagyobb mínusz 4-nél.
-<sub>🖥️ képernyőn: Kikötés:  2 · log3 (x + 4) + 1 = 5:      x &gt; −4</sub>
+▸ Nézzük: 2-szer hármas alapú logaritmus x plusz 4, plusz 1, egyenlő 5. Kikötés: x plusz 4 pozitív, vagyis x nagyobb mínusz 4-nél.
+<sub>🖥️ képernyőn: Kikötés:  x + 4 &gt; 0   ⟶   x &gt; −4 | 2 · log3 (x + 4) + 1 = 5   | − 1</sub>
 
-▸ Kivonunk 1-et, osztunk 2-vel: a logaritmus egyenlő 2. Átírva x plusz 4 egyenlő 9, x egyenlő 5.
-<sub>🖥️ képernyőn: log3 (x + 4) = 2   ⟶   x + 4 = 32 = 9   ⟶   x = 5</sub>
+▸ Kivonunk mindkét oldalból 1-et: 2-szer a logaritmus egyenlő 4. Osztunk 2-vel: a logaritmus egyenlő 2, és már egyedül áll.
+<sub>🖥️ képernyőn: 2 · log3 (x + 4) = 4   | : 2 | log3 (x + 4) = 2   | a definíció szerint</sub>
+
+▸ Most jön a definíció: x plusz 4 egyenlő 3 a négyzeten, az 9. Kivonunk 4-et: x egyenlő 5.
+<sub>🖥️ képernyőn: x + 4 = 3² = 9   | − 4 | x = 5</sub>
 
 ▸ Ellenőrzés: a hármas alapú logaritmus 9 az 2, kétszer 2 plusz 1, az 5.
 <sub>🖥️ képernyőn: Ellenőrzés: x = 5 → 2 · log3 9 + 1 = 2 · 2 + 1 = 5 ✓</sub>
 
-▸ Ha a jobb oldal nem egész, a számológép segít. Kettes alapú logaritmus x mínusz 1 egyenlő 2,5: x egyenlő 1 plusz 2 a 2,5-ediken, kerekítve 6,66.
-<sub>🖥️ képernyőn: log2 (x − 1) = 2,5   ⟶   x = 1 + 22,5 ≈ 6,66</sub>
+---
+
+## 09. dia – Ha a jobb oldal nem egész
+
+🎙️ Hangfájl: **09**
+
+Ha a jobb oldal nem egész, a számológép segít. Kettes alapú logaritmus x mínusz 1 egyenlő 2,5. Kikötés: x nagyobb 1-nél. A definícióval x mínusz 1 egyenlő 2 a 2,5-ediken.
+<sub>🖥️ képernyőn: Kikötés:  x − 1 &gt; 0   ⟶   x &gt; 1 | log2 (x − 1) = 2,5   | a definíció szerint | x − 1 = 2^(2,5)   | + 1</sub>
+
+▸ Hozzáadunk 1-et: x egyenlő 2 a 2,5-ediken, plusz 1. Kerekítve 6,66, ez nagyobb 1-nél.
+<sub>🖥️ képernyőn: x = 2^(2,5) + 1 | x ≈ 6,66</sub>
 
 ---
 
-## 08. dia – Azonos alapú logaritmusok
+## 10. dia – Azonos alapú logaritmusok
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **10**
 
 Nézd a kettes alapú logaritmus grafikonját! Folyamatosan nő, ezért minden értéket pontosan egyszer vesz fel.
 <sub>🖥️ képernyőn: [ábra: a kettes alapú logaritmusfüggvény grafikonja] | [ábra: új rész megjelenik] | szigorúan növekvő</sub>
@@ -189,20 +216,23 @@ Nézd a kettes alapú logaritmus grafikonját! Folyamatosan nő, ezért minden �
 ▸ Például a 2-t csak a 4-nél veszi fel. Ha két azonos alapú logaritmus egyenlő, akkor a belsejük is egyenlő.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | Azonos alap: loga f(x) = loga g(x)   ⟹   f(x) = g(x)</sub>
 
-▸ Példa: hármas alapú logaritmus 2x mínusz 4 egyenlő hármas alapú logaritmus x plusz 1. Kikötés: 2x mínusz 4 pozitív, és x plusz 1 is pozitív.
-<sub>🖥️ képernyőn: Kikötés:  log3 (2x − 4) = log3 (x + 1):      x &gt; 2   és   x &gt; −1</sub>
+▸ Példa: hármas alapú logaritmus 2x mínusz 4 egyenlő hármas alapú logaritmus x plusz 1. Kikötés: 2x mínusz 4 pozitív, és x plusz 1 is pozitív, vagyis x nagyobb 2-nél.
+<sub>🖥️ képernyőn: Kikötés:  x &gt; 2   és   x &gt; −1   ⟶   x &gt; 2 | log3 (2x − 4) = log3 (x + 1)</sub>
 
-▸ Elhagyjuk a logaritmust: 2x mínusz 4 egyenlő x plusz 1, tehát x egyenlő 5. Ez nagyobb 2-nél.
-<sub>🖥️ képernyőn: 2x − 4 = x + 1   ⟶   x = 5</sub>
+▸ A logaritmusok alapja megegyezik, ezért a belsejüknek is meg kell egyeznie: 2x mínusz 4 egyenlő x plusz 1.
+<sub>🖥️ képernyőn: A logaritmusok alapja megegyezik, ezért a számok is megegyeznek: | 2x − 4 = x + 1   | − x</sub>
+
+▸ Kivonunk x-et: x mínusz 4 egyenlő 1. Hozzáadunk 4-et: x egyenlő 5. Ez nagyobb 2-nél.
+<sub>🖥️ képernyőn: x − 4 = 1   | + 4 | x = 5</sub>
 
 ▸ Ellenőrzés: mindkét oldalon hármas alapú logaritmus 6 áll.
 <sub>🖥️ képernyőn: Ellenőrzés: x = 5 → log3 6 = log3 6 ✓</sub>
 
 ---
 
-## 09. dia – Több kikötés: a közös rész
+## 11. dia – Több kikötés: a közös rész
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **11**
 
 Ha több logaritmus van, mindegyik kikötésnek egyszerre kell teljesülnie. Ezt a számegyenesen látod a legjobban. Nézzük az előző példát!
 <sub>🖥️ képernyőn: [számegyenes -3-tól 5-ig] | [ábra: ]</sub>
@@ -221,18 +251,33 @@ Ha több logaritmus van, mindegyik kikötésnek egyszerre kell teljesülnie. Ezt
 
 ---
 
-## 10. dia – A hamis gyök
+## 12. dia – A hamis gyök
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **12**
 
 Most jön a legfontosabb csapda. Hármas alapú logaritmus x négyzet mínusz 5 egyenlő hármas alapú logaritmus 2x mínusz 2.
-<sub>🖥️ képernyőn: log3 (x2 − 5) = log3 (2x − 2)</sub>
+<sub>🖥️ képernyőn: log3 (x² − 5) = log3 (2x − 2)</sub>
 
 ▸ Kikötés: x négyzet mínusz 5 pozitív, és 2x mínusz 2 pozitív, vagyis x nagyobb 1-nél. A másodfokút nem kell megoldani, elég a végén behelyettesíteni.
 <sub>🖥️ képernyőn: Kikötés:  x2 − 5 &gt; 0   és   2x − 2 &gt; 0  (x &gt; 1)</sub>
 
-▸ Elhagyjuk a logaritmust, és nullára rendezünk: x négyzet mínusz 2x mínusz 3 egyenlő nulla. A gyökök: 3 és mínusz 1.
-<sub>🖥️ képernyőn: x2 − 5 = 2x − 2   ⟶   x2 − 2x − 3 = 0   ⟶   x = 3   vagy   x = −1</sub>
+▸ A logaritmusok alapja megegyezik, ezért a számok is megegyeznek: x négyzet mínusz 5 egyenlő 2x mínusz 2.
+<sub>🖥️ képernyőn: A logaritmusok alapja megegyezik, ezért a számok is megegyeznek: | x² − 5 = 2x − 2   | − 2x + 2</sub>
+
+▸ Kivonunk 2x-et, és hozzáadunk 2-t: x négyzet mínusz 2x mínusz 3 egyenlő nulla. Jöhet a megoldóképlet: 2 plusz-mínusz gyök alatt 4 plusz 12, per 2.
+<sub>🖥️ képernyőn: x² − 2x − 3 = 0   | megoldóképlet | x1, 2 = (2 ± √(4 + 12))/(2) = (2 ± 4)/(2)</sub>
+
+▸ Gyök 16 az 4. Az egyik gyök 6 per 2, vagyis 3, a másik mínusz 2 per 2, vagyis mínusz 1.
+<sub>🖥️ képernyőn: x1 = 3 | x2 = −1</sub>
+
+---
+
+## 13. dia – A hamis gyök: az ellenőrzés
+
+🎙️ Hangfájl: **13**
+
+Két számot kaptunk: 3 és mínusz 1. Nézzük meg mindkettőt az eredeti egyenletben!
+<sub>🖥️ képernyőn: log3 (x² − 5) = log3 (2x − 2) | x1 = 3,      x2 = −1</sub>
 
 ▸ Ellenőrzés. x egyenlő 3: a bal oldalon 9 mínusz 5, az 4, a jobb oldalon 6 mínusz 2, az is 4. Jó!
 <sub>🖥️ képernyőn: Ellenőrzés: x = 3 → log3 4 = log3 4 ✓</sub>
@@ -245,21 +290,33 @@ Most jön a legfontosabb csapda. Hármas alapú logaritmus x négyzet mínusz 5 
 
 ---
 
-## 11. dia – Összevonás azonossággal
+## 14. dia – Összevonás azonossággal
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **14**
 
 Ha egy oldalon két logaritmus áll, előbb vond össze őket! A 4.3-as videóból tudod: a logaritmusok összege a szorzat logaritmusa.
 <sub>🖥️ képernyőn: Szorzat logaritmusa: loga u + loga v = loga (u · v)</sub>
 
 ▸ Kettes alapú logaritmus x plusz kettes alapú logaritmus x mínusz 2 egyenlő 3. Kikötés: x pozitív és x mínusz 2 pozitív, a közös rész x nagyobb 2-nél.
-<sub>🖥️ képernyőn: Kikötés:  log2 x + log2 (x − 2) = 3:      x &gt; 0  és  x &gt; 2   ⟶   x &gt; 2</sub>
+<sub>🖥️ képernyőn: Kikötés:  x &gt; 0   és   x &gt; 2   ⟶   x &gt; 2 | log2 x + log2 (x − 2) = 3   | összevonás</sub>
 
-▸ Összevonva: kettes alapú logaritmus x-szer x mínusz 2 egyenlő 3. A definícióval x-szer x mínusz 2 egyenlő 8.
-<sub>🖥️ képernyőn: log2 x(x − 2) = 3   ⟶   x(x − 2) = 23 = 8</sub>
+▸ Összevonva: kettes alapú logaritmus x-szer x mínusz 2 egyenlő 3. A definícióval x-szer x mínusz 2 egyenlő 2 a harmadikon, vagyis 8.
+<sub>🖥️ képernyőn: log2 x(x − 2) = 3   | a definíció szerint | x(x − 2) = 2³ = 8   | zárójelbontás,  − 8</sub>
 
-▸ Nullára rendezve x négyzet mínusz 2x mínusz 8 egyenlő nulla. A gyökök: 4 és mínusz 2.
-<sub>🖥️ képernyőn: x2 − 2x − 8 = 0   ⟶   x = 4   vagy   x = −2</sub>
+▸ Felbontjuk a zárójelet, és kivonunk 8-at: x négyzet mínusz 2x mínusz 8 egyenlő nulla. A megoldóképlet: 2 plusz-mínusz gyök alatt 4 plusz 32, per 2.
+<sub>🖥️ képernyőn: x² − 2x − 8 = 0   | megoldóképlet | x1, 2 = (2 ± √(4 + 32))/(2) = (2 ± 6)/(2)</sub>
+
+▸ Gyök 36 az 6. A két gyök: 8 per 2, az 4, és mínusz 4 per 2, az mínusz 2.
+<sub>🖥️ képernyőn: x1 = 4 | x2 = −2</sub>
+
+---
+
+## 15. dia – Összevonás: szűrés és ellenőrzés
+
+🎙️ Hangfájl: **15**
+
+Két számot kaptunk: 4 és mínusz 2. Vessük össze a kikötéssel: x nagyobb 2-nél!
+<sub>🖥️ képernyőn: log2 x + log2 (x − 2) = 3 | Kikötés:  x &gt; 2 | x1 = 4,      x2 = −2</sub>
 
 ▸ A mínusz 2 nem nagyobb 2-nél, kiesik. A 4 jó: kettes alapú logaritmus 4 az 2, kettes alapú logaritmus 2 az 1, összesen 3.
 <sub>🖥️ képernyőn: Ellenőrzés: x = −2 → log2 (−2) nem létezik ✗ | Ellenőrzés: x = 4 → log2 4 + log2 2 = 2 + 1 = 3 ✓</sub>
@@ -269,41 +326,77 @@ Ha egy oldalon két logaritmus áll, előbb vond össze őket! A 4.3-as videób�
 
 ---
 
-## 12. dia – Most te jössz!
+## 16. dia – Most te jössz!
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **16**
 
-Most te jössz! Oldd meg a három egyenletet a valós számok halmazán! Ne felejtsd el a kikötést! Állítsd meg a videót, és próbáld meg!
+Most te jössz! Oldd meg a három egyenletet a valós számok halmazán! Ne felejtsd el a kikötést! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Oldd meg a valós számok halmazán!
 a)  log4 (x − 1) = 2          b)  lg (2x) = lg (x + 5)          c)  log3 (x2 − 7) = log3 (6x) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben x nagyobb 1-nél. A definícióval x mínusz 1 egyenlő 16, x egyenlő 17.
-<sub>🖥️ képernyőn: x &gt; 1:   x − 1 = 42 = 16   ⟶   x = 17</sub>
+---
 
-▸ A b) részben x pozitív. Elhagyjuk a logaritmust: 2x egyenlő x plusz 5, x egyenlő 5. Mindkét oldalon lg 10 áll, az 1.
-<sub>🖥️ képernyőn: x &gt; 0:   2x = x + 5   ⟶   x = 5   (lg 10 = lg 10)</sub>
+## 17. dia – Megoldás: a) és b)
 
-▸ A c) részben x négyzet mínusz 6x mínusz 7 egyenlő nulla, a gyökök 7 és mínusz 1. A mínusz 1-nél a 6x negatív, ez hamis gyök. A megoldás a 7.
-<sub>🖥️ képernyőn: x2 − 6x − 7 = 0:   x = 7  vagy  x = −1 (hamis: 6x &lt; 0)   ⟶   x = 7</sub>
+🎙️ Hangfájl: **17**
+
+Az a) részben a kikötés: x nagyobb 1-nél. A definícióval x mínusz 1 egyenlő 4 a négyzeten, az 16.
+<sub>🖥️ képernyőn: Kikötés:  a)  x − 1 &gt; 0   ⟶   x &gt; 1 | log4 (x − 1) = 2   | a definíció szerint | x − 1 = 4² = 16   | + 1</sub>
+
+▸ Hozzáadunk 1-et: x egyenlő 17. Ez nagyobb 1-nél, jó.
+<sub>🖥️ képernyőn: x = 17</sub>
+
+▸ A b) részben 2x és x plusz 5 is pozitív, tehát x pozitív. Tízes alapú logaritmus áll mindkét oldalon.
+<sub>🖥️ képernyőn: Kikötés:  b)  2x &gt; 0   és   x + 5 &gt; 0   ⟶   x &gt; 0 | lg (2x) = lg (x + 5)</sub>
+
+▸ A logaritmusok alapja megegyezik, ezért a számok is megegyeznek: 2x egyenlő x plusz 5. Kivonunk x-et: x egyenlő 5.
+<sub>🖥️ képernyőn: A logaritmusok alapja megegyezik, ezért a számok is megegyeznek: | 2x = x + 5   | − x | x = 5</sub>
+
+▸ Ellenőrzés: az a) részben négyes alapú logaritmus 16 az 2, a b) részben mindkét oldalon lg 10 áll.
+<sub>🖥️ képernyőn: Ellenőrzés: log4 16 = 2 ✓;      lg 10 = lg 10 ✓</sub>
+
+---
+
+## 18. dia – Megoldás: c)
+
+🎙️ Hangfájl: **18**
+
+A c) részben x négyzet mínusz 7 is, és 6x is pozitív, tehát x csak pozitív lehet.
+<sub>🖥️ képernyőn: Kikötés:  x2 − 7 &gt; 0   és   6x &gt; 0  (x &gt; 0) | log3 (x² − 7) = log3 (6x)</sub>
+
+▸ A logaritmusok alapja megegyezik, ezért a számok is megegyeznek: x négyzet mínusz 7 egyenlő 6x. Kivonunk 6x-et, és nullára rendeztük.
+<sub>🖥️ képernyőn: A logaritmusok alapja megegyezik, ezért a számok is megegyeznek: | x² − 7 = 6x   | − 6x | x² − 6x − 7 = 0   | megoldóképlet</sub>
+
+▸ A megoldóképlet: 6 plusz-mínusz gyök alatt 36 plusz 28, per 2. Gyök 64 az 8. A gyökök 7 és mínusz 1.
+<sub>🖥️ képernyőn: x1, 2 = (6 ± √(36 + 28))/(2) = (6 ± 8)/(2) | x1 = 7 | x2 = −1</sub>
+
+---
+
+## 19. dia – Megoldás: c) ellenőrzés
+
+🎙️ Hangfájl: **19**
+
+A mínusz 1-nél a 6x negatív, ez hamis gyök. A 7-nél mindkét oldalon hármas alapú logaritmus 42 áll. A megoldás a 7.
+<sub>🖥️ képernyőn: Ellenőrzés: x = −1 → log3 (−6) nem létezik ✗ | Ellenőrzés: x = 7 → log3 42 = log3 42 ✓ | ✓ x = 7</sub>
 
 ▸ Ha a c) részben két megoldást adtál, a kikötés maradt le!
 <sub>🖥️ képernyőn: Két megoldás jött ki a c)-ben? A kikötés maradt le!</sub>
 
 ---
 
-## 13. dia – A videó eleji fejtörő: a pH
+## 20. dia – A videó eleji fejtörő: a pH
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **20**
 
 És itt a videó eleji kérdés! A pH a hidrogénion-koncentráció tízes alapú logaritmusának mínusz egyszerese.
 <sub>🖥️ képernyőn: Kémhatás: pH = −lg [H+]      ([H+]: a hidrogénion-koncentráció, mol/dm3)</sub>
 
-▸ A citromlé pH-ja 2: mínusz lg c egyenlő 2, tehát lg c egyenlő mínusz 2. A definícióval c egyenlő 10 a mínusz másodikon.
-<sub>🖥️ képernyőn: citromlé:   −lg c = 2   ⟶   lg c = −2   ⟶   c = 10−2</sub>
+▸ A citromlé pH-ja 2: mínusz lg c egyenlő 2. Szorzunk mínusz 1-gyel: lg c egyenlő mínusz 2. A definícióval c egyenlő 10 a mínusz másodikon.
+<sub>🖥️ képernyőn: 🍋   −lg c = 2   | · (−1) | lg c = −2   | a definíció szerint | c = 10⁻²</sub>
 
-▸ A tiszta víz pH-ja 7, így ott a koncentráció 10 a mínusz hetediken.
-<sub>🖥️ képernyőn: víz:   −lg c = 7   ⟶   c = 10−7</sub>
+▸ A tiszta víz pH-ja 7. Ugyanígy: mínusz lg c egyenlő 7, lg c egyenlő mínusz 7, a koncentráció 10 a mínusz hetediken.
+<sub>🖥️ képernyőn: 💧   −lg c = 7   | · (−1) | lg c = −7   | a definíció szerint | c = 10⁻⁷</sub>
 
 ▸ A kettő hányadosa 10 a mínusz második per 10 a mínusz hetediken, az 10 az ötödiken. Százezerszer! Nem ötször.
 <sub>🖥️ képernyőn: ✓ 10−2 : 10−7 = 105 = 100 000-szer nagyobb</sub>
@@ -313,9 +406,9 @@ a)  log4 (x − 1) = 2          b)  lg (2x) = lg (x + 5)          c)  log3 (x2 �
 
 ---
 
-## 14. dia – Tipikus hibák
+## 21. dia – Tipikus hibák
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **21**
 
 Öt hiba, amit kerülj el! Az első: elmarad a kikötés, és bent marad a hamis gyök.
 <sub>🖥️ képernyőn: nincs kikötés ⟶ bent marad a hamis gyök</sub>
@@ -334,9 +427,9 @@ a)  log4 (x − 1) = 2          b)  lg (2x) = lg (x + 5)          c)  log3 (x2 �
 
 ---
 
-## 15. dia – Mit vigyél magaddal?
+## 22. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **22**
 
 Foglaljuk össze! Először a kikötés: minden logaritmus belseje pozitív, az eredeti egyenletből.
 <sub>🖥️ képernyőn: Kikötés:  minden argumentum &gt; 0, az eredeti egyenletből</sub>
@@ -355,4 +448,4 @@ Foglaljuk össze! Először a kikötés: minden logaritmus belseje pozitív, az 
 
 ---
 
-*Becsült hossz: kb. 10 perc.*
+*Becsült hossz: kb. 13 perc.*

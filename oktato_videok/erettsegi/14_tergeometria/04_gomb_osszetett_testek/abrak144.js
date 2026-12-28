@@ -28,6 +28,6 @@ const N = (x) => `${x}<sup>2</sup>`, K = (x) => `${x}<sup>3</sup>`, KOB = (x) =>
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const OTLET = (html) => sor('amber', '💡', html);
 const GY = 'Gyakorló feladat';
-const KARTYA = (say, n, szint, forras, pont, html, abra) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
+const KARTYA = (say, n, szint, forras, pont, html, abra) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
   show: [...(abra ? [abra, feladat(n, szint, forras, pont, html)] : [telj(feladat(n, szint, forras, pont, html))]), telj(SZUNET().show)] });
 module.exports = { T, J, felgomb, eltol, racsKocka, ivPontok, telj, N, K, KOB, NB, ELL, OTLET, GY, KARTYA, JOBB };

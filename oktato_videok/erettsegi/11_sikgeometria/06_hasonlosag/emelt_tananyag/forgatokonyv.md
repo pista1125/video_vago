@@ -312,7 +312,7 @@ A hosszak lambdaszorosak, a területek lambda négyzetszeresek, a térfogatok pe
 
 🎙️ Hangfájl: **15**
 
-Most te jössz! Az a) részben egy trapéz alapjai 15 és 6 centi, a területe 98 négyzetcenti. Mekkora a négy háromszög, amelyre az átlók bontják? A b) részben bizonyítsd be, hogy a derékszögű háromszögben 1 per m négyzet egyenlő 1 per a négyzet plusz 1 per b négyzet! Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az a) részben egy trapéz alapjai 15 és 6 centi, a területe 98 négyzetcenti. Mekkora a négy háromszög, amelyre az átlók bontják? A b) részben bizonyítsd be, hogy a derékszögű háromszögben 1 per m négyzet egyenlő 1 per a négyzet plusz 1 per b négyzet! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★★: a)  Egy trapéz alapjai 15 cm és 6 cm, területe 98 cm². Mekkora a négy háromszög területe, amelyekre az átlók bontják?
 b)  Bizonyítsd be: ha a derékszögű háromszög befogói a és b, az átfogóhoz tartozó magassága m, akkor (1)/(m2) = (1)/(a2) + (1)/(b2). | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

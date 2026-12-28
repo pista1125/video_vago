@@ -160,7 +160,7 @@ module.exports = {
     ] },
     // 18
     { kicker: 'Próbáld ki', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Egy gép a termékeket 0,05 valószínűséggel gyártja hibásra. 20 terméket vizsgálunk. a) Mennyi az esélye, hogy pontosan 2 hibás? b) Mennyi az esélye, hogy legalább 2 hibás? c) Mennyi a hibásak számának várható értéke és szórása? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Egy gép a termékeket 0,05 valószínűséggel gyártja hibásra. 20 terméket vizsgálunk. a) Mennyi az esélye, hogy pontosan 2 hibás? b) Mennyi az esélye, hogy legalább 2 hibás? c) Mennyi a hibásak számának várható értéke és szórása? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'Egy gép minden terméket 0,05 valószínűséggel gyárt hibásra. 20 terméket vizsgálunk meg.\na)  Mennyi a valószínűsége, hogy pontosan 2 hibás?\nb)  Mennyi a valószínűsége, hogy legalább 2 hibás?\nc)  Mennyi a hibásak számának várható értéke és szórása?' }), telj(SZUNET().show)], pause: 5 },
     ] },
     // 19

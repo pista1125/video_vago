@@ -18,7 +18,7 @@ const GY = 'Gyakorló feladat', KZ = ',   k ∈ ℤ';
 // integráljel határokkal (mint a 10.4-ben, itt csak egyszer kell)
 const HAT = (a, b) => `<span style="display:inline-flex;flex-direction:column;vertical-align:middle;font-size:.6em;line-height:1.15;margin:0 .3em 0 .05em"><span>${b}</span><span>${a}</span></span>`;
 const INT = (a, b, kif) => `<span style="font-size:1.35em;line-height:.8;vertical-align:middle">∫</span>${HAT(a, b)}${kif}`;
-const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
+const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
   show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
 
 const PIO = [[PI / 2, 'π/2'], [PI, 'π'], [3 * PI / 2, '3π/2'], [2 * PI, '2π']];

@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Most nyolc igazi emelt szintű érettsé
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2021 májusából való, 4 pontért. Egy nyolcfős csapat minden tagja 10-szer kísérelt meg hárompontost dobni. A sikeres dobások száma: 6, 3, 7, 6, 4, 7, 8 és 7. Határozd meg az átlagot, a mediánt és a szórást! Állítsd meg a videót, és próbáld meg!
+Az első feladat 2021 májusából való, 4 pontért. Egy nyolcfős csapat minden tagja 10-szer kísérelt meg hárompontost dobni. A sikeres dobások száma: 6, 3, 7, 6, 4, 7, 8 és 7. Határozd meg az átlagot, a mediánt és a szórást! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2021. május · emelt, II. rész, 7. a), 4 pont): Egy nyolcfős csapat kosárlabdaedzése közben mind a nyolcan 10-szer kíséreltek meg hárompontost dobni. A sikeres dobások számát mind a nyolc főnél felírták: 6, 3, 7, 6, 4, 7, 8 és 7.
 a) Határozza meg a sikeres dobások számának átlagát, mediánját és szórását! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -86,7 +86,7 @@ Az összeg 48, osztva 8-cal, az átlag 6.
 
 🎙️ Hangfájl: **04**
 
-A második 2022 májusából, 5 pontért. Kilenc biliárdgolyó tömegét mérték: öt darab 163, egy 164, egy 165 és két 166 grammos van. A készlet akkor hitelesíthető, ha minden golyó 160 és 170 gramm közé esik, a terjedelem legfeljebb 3, a szórás legfeljebb 1 gramm. Hitelesíthető ez a készlet? Állítsd meg a videót, és próbáld meg!
+A második 2022 májusából, 5 pontért. Kilenc biliárdgolyó tömegét mérték: öt darab 163, egy 164, egy 165 és két 166 grammos van. A készlet akkor hitelesíthető, ha minden golyó 160 és 170 gramm közé esik, a terjedelem legfeljebb 3, a szórás legfeljebb 1 gramm. Hitelesíthető ez a készlet? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2022. május · emelt, I. rész, 4. a), 5 pont): 9 biliárdgolyó tömege (grammban): 163, 163, 163, 163, 163, 164, 165, 166, 166. Egy készletet akkor hitelesítenek, ha az alábbi feltételek mindegyikének megfelel:
 • minden golyó tömege legalább 160 gramm és legfeljebb 170 gramm;
 • a golyók tömegének terjedelme legfeljebb 3 gramm;
@@ -121,7 +121,7 @@ Az első kettő gyors. Minden tömeg 160 és 170 között van, a terjedelem 166 
 
 🎙️ Hangfájl: **06**
 
-A harmadik 2022 októberéből, 5 pontért. 24 akkumulátortöltő élettartamát vizsgálták, az eredményt a kördiagram mutatja, a középponti szögekkel. Töltsd ki a táblázatot, és határozd meg az élettartamok átlagát és szórását! Állítsd meg a videót, és próbáld meg!
+A harmadik 2022 októberéből, 5 pontért. 24 akkumulátortöltő élettartamát vizsgálták, az eredményt a kördiagram mutatja, a középponti szögekkel. Töltsd ki a táblázatot, és határozd meg az élettartamok átlagát és szórását! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: kördiagram: 50 hónap 60°, 49: 30°, 54: 30°, 53: 75°, 52: 60°, 51: 105°] | 3. feladat ★★ (2022. október · emelt, 3. a), 5 pont): Egy napelemes akkumulátortöltőket gyártó cég termékei közül 24 darabnak az élettartamát vizsgálták. A végeredményt a kördiagram szemlélteti.
 a) Töltse ki a táblázatot (élettartam, darabszám), és határozza meg a 24 darab töltő élettartamának átlagát és szórását! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -153,7 +153,7 @@ Egy töltőre 360 osztva 24-gyel, vagyis 15 fok jut.
 
 🎙️ Hangfájl: **08**
 
-A negyedik 2021 októberéből, 4 pontért. Egy konferencián 200 magyar, 70 angol és 130 német matematikus vesz részt. Az angolok átlagéletkora 44, a németeké 48, az összes résztvevőé 45,7 év. Mennyi a magyarok életkorának átlaga? Állítsd meg a videót, és próbáld meg!
+A negyedik 2021 októberéből, 4 pontért. Egy konferencián 200 magyar, 70 angol és 130 német matematikus vesz részt. Az angolok átlagéletkora 44, a németeké 48, az összes résztvevőé 45,7 év. Mennyi a magyarok életkorának átlaga? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2021. október · emelt, I. rész, 4. c), 4 pont): A konferencián 200 magyar, 70 angol és 130 német matematikus vesz részt. Az angolok életkorának átlaga 44 év, a németeké 48 év, az összes résztvevő életkorának átlaga 45,7 év.
 c) Mennyi a magyar résztvevők életkorának átlaga? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -185,7 +185,7 @@ c) Mennyi a magyar résztvevők életkorának átlaga? | [⏸ Állítsd meg a vi
 
 🎙️ Hangfájl: **10**
 
-Az ötödik 2023 májusából, 5 pontért. Egy filmet 83-an értékeltek 1-től 10-ig egy-egy egész számmal. 46-an 1-est adtak, az értékelések átlaga mégis pontosan 5 lett. Számítsd ki a 83 értékelés szórását! Állítsd meg a videót, és próbáld meg!
+Az ötödik 2023 májusából, 5 pontért. Egy filmet 83-an értékeltek 1-től 10-ig egy-egy egész számmal. 46-an 1-est adtak, az értékelések átlaga mégis pontosan 5 lett. Számítsd ki a 83 értékelés szórását! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★★ (2023. május · emelt, II. rész, 5. d), 5 pont): Egy filmes portálon a Parabola című filmet 83-an értékelték 1-10-ig egy-egy egész számmal. A film erősen megosztotta a nézőket: 46-an 1-essel értékelték azt, ugyanakkor a kapott értékelések átlaga pontosan 5 lett.
 d) Számítsa ki a 83 értékelés szórását! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -238,7 +238,7 @@ Elsőre úgy tűnik, hiányzik 37 adat. De nézzük az összeget: 83-szor 5, az 
 
 🎙️ Hangfájl: **13**
 
-A hatodik 2023 októberéből, 3 plusz 7 plusz 3 pont. Tomi az első hét mérkőzésen 6, 8, 6, 2, 8, 8 és 6 értékelést kapott, 1-től 10-ig. a) Mennyi az átlag és a szórás? b) Három mérkőzéssel később az átlag 6,3, a terjedelem 8, és egyetlen módusz van. Mi volt a három új értékelés? c) A 11. értékelés után az átlag az új értékelés tizedével csökkent. Hányas volt? Állítsd meg a videót, és próbáld meg!
+A hatodik 2023 októberéből, 3 plusz 7 plusz 3 pont. Tomi az első hét mérkőzésen 6, 8, 6, 2, 8, 8 és 6 értékelést kapott, 1-től 10-ig. a) Mennyi az átlag és a szórás? b) Három mérkőzéssel később az átlag 6,3, a terjedelem 8, és egyetlen módusz van. Mi volt a három új értékelés? c) A 11. értékelés után az átlag az új értékelés tizedével csökkent. Hányas volt? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (2023. október · emelt, 3. a), b), c), 3 + 7 + 3 pont): Tomi edzője minden meccs után az 1-10-es skálán, egész számmal értékel. Tomi első hét értékelése: 6, 8, 6, 2, 8, 8, 6.
 a) Számítsa ki az első hét értékelés átlagát és szórását!
 b) Három mérkőzéssel később a tíz értékelés átlaga 6,3, terjedelme 8, és egyetlen módusza van. Hányas értékeléseket kapott ezen a három mérkőzésen?
@@ -293,7 +293,7 @@ b) Tíz értékelés összege 63, az első hété 44. A három új összege teh�
 
 🎙️ Hangfájl: **16**
 
-A hetedik 2025 májusából, 3 pontért. Egy iskola 510 tanulójának év végi átlagairól ezt tudjuk: vannak köztük kitűnők, 5,0 átlaggal. A terjedelem 2,4, a módusz 3,8, a medián 4,0, az átlag 4,2, a szórás 0,9, az alsó kvartilis 3,3, a felső 4,6. Készíts sodrófadiagramot! Állítsd meg a videót, és próbáld meg!
+A hetedik 2025 májusából, 3 pontért. Egy iskola 510 tanulójának év végi átlagairól ezt tudjuk: vannak köztük kitűnők, 5,0 átlaggal. A terjedelem 2,4, a módusz 3,8, a medián 4,0, az átlag 4,2, a szórás 0,9, az alsó kvartilis 3,3, a felső 4,6. Készíts sodrófadiagramot! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (2025. május · emelt, II. rész, 5. c), 3 pont): Egy iskolának 510 tanulója van, közülük 33 kitűnő (5,0 átlagú). Az 510 tanuló év végi tanulmányi átlagairól még a következőket tudjuk: az év végi átlagok terjedelme 2,4; módusza 3,8; mediánja 4,0; átlaga 4,2; szórása 0,9; alsó kvartilise 3,3; felső kvartilise 4,6.
 c) Készítsen a tanulók év végi tanulmányi átlagairól sodrófadiagramot! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -325,7 +325,7 @@ A sodrófadiagramhoz öt szám kell: minimum, alsó kvartilis, medián, felső k
 
 🎙️ Hangfájl: **18**
 
-A nyolcadik 2026 októberéből, 6 pontért. 60 tojás tömegét látod grammban, növekvő sorrendben, oszloponként lefelé olvasva. Add meg a minimumot, a kvartiliseket, a mediánt és a maximumot, és ábrázold dobozdiagramon! A rajzhoz kerekíthetsz egész grammra. Állítsd meg a videót, és próbáld meg!
+A nyolcadik 2026 októberéből, 6 pontért. 60 tojás tömegét látod grammban, növekvő sorrendben, oszloponként lefelé olvasva. Add meg a minimumot, a kvartiliseket, a mediánt és a maximumot, és ábrázold dobozdiagramon! A rajzhoz kerekíthetsz egész grammra. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: hatvan tojás tömege tíz sorban és hat oszlopban] | 8. feladat ★★★ (2026. október · emelt, 4. b), 6 pont): A táblázat 60 tojás tömegét tartalmazza, grammban mérve, monoton növekedő sorrendben.
 b) Adja meg a minimumot, az alsó kvartilist, a mediánt, a felső kvartilist és a maximumot, és ábrázolja a tojások tömegének eloszlását dobozdiagramon! (A pontos értékeket írja, de az ábrázolás során az adatokat kerekítheti egész grammra.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -416,4 +416,4 @@ Foglaljuk össze! Átlagból mindig összeget csinálj, azzal lehet számolni.
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

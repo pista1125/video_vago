@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Most gömbökkel, összetett és hasonl�
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2025 májusából való, 2 pontért. Hány köbcentiméter egy 3 centiméter sugarú félgömb térfogata? Állítsd meg a videót, és próbáld meg!
+Az első feladat 2025 májusából való, 2 pontért. Hány köbcentiméter egy 3 centiméter sugarú félgömb térfogata? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2025. május · I. rész, 7. feladat, 2 pont): Hány köbcentiméter egy 3 cm sugarú félgömb térfogata? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -79,7 +79,7 @@ A félgömb a gömb fele. A gömb képlete négyharmad r köb pi, ennek a felét
 
 🎙️ Hangfájl: **04**
 
-A második 2023 májusából, szintén 2 pont. Számítsd ki az 1989 köbcentiméter térfogatú gömb sugarának hosszát! Állítsd meg a videót, és próbáld meg!
+A második 2023 májusából, szintén 2 pont. Számítsd ki az 1989 köbcentiméter térfogatú gömb sugarának hosszát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2023. május · I. rész, 11. feladat, 2 pont): Számítsa ki az 1989 cm³ térfogatú gömb sugarának hosszát! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -107,7 +107,7 @@ A második 2023 májusából, szintén 2 pont. Számítsd ki az 1989 köbcentim�
 
 🎙️ Hangfájl: **06**
 
-A harmadik 2020 októberéből, 3 pontért. Egy b élhosszúságú kocka felszíne 13,5 négyzetcentiméter. Mekkora a felszíne egy 2b élhosszúságú kockának? Állítsd meg a videót, és próbáld meg!
+A harmadik 2020 októberéből, 3 pontért. Egy b élhosszúságú kocka felszíne 13,5 négyzetcentiméter. Mekkora a felszíne egy 2b élhosszúságú kockának? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (2020. október · I. rész, 8. feladat, 3 pont): Egy b élhosszúságú kocka felszíne 13,5 cm².
 Mekkora a felszíne egy 2b élhosszúságú kockának?
 Megoldását részletezze! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -140,7 +140,7 @@ Bármely két kocka hasonló. Itt a hosszak aránya 2.
 
 🎙️ Hangfájl: **08**
 
-A negyedik 2024 októberéből, 5 pontért. A 8 éveseknek ajánlott 3-as méretű labda átmérője 18 centi, az 5-ös méretűé 21,5 centi. Hány százalékkal nagyobb az 5-ös labda térfogata a 3-as labda térfogatánál? Állítsd meg a videót, és próbáld meg!
+A negyedik 2024 októberéből, 5 pontért. A 8 éveseknek ajánlott 3-as méretű labda átmérője 18 centi, az 5-ös méretűé 21,5 centi. Hány százalékkal nagyobb az 5-ös labda térfogata a 3-as labda térfogatánál? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2024. október · II. rész, 17. a), 5 pont): A 8 éveseknek ajánlott 3-as méretű labda átmérője 18 cm, a 12 év felettieknek ajánlott 5-ös méretű labda átmérője 21,5 cm. (A labdákat gömb alakúnak tekintjük.)
 a) Hány százalékkal nagyobb az 5-ös méretű labda térfogata a 3-as méretű labda térfogatánál? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -190,7 +190,7 @@ Kiszámolhatod mindkét térfogatot is, de van gyorsabb út. Bármely két gömb
 
 🎙️ Hangfájl: **11**
 
-Az ötödik 2021 októberéből, 4 pontért. Egy négyzet alapú szabályos gúla alapéle 66 centi, a magassága 56 centi. A gúlát kettévágjuk egy olyan síkkal, amely párhuzamos az alaplappal, és felezi a magasságot. Mekkora a keletkező csonkagúla térfogata? Állítsd meg a videót, és próbáld meg!
+Az ötödik 2021 októberéből, 4 pontért. Egy négyzet alapú szabályos gúla alapéle 66 centi, a magassága 56 centi. A gúlát kettévágjuk egy olyan síkkal, amely párhuzamos az alaplappal, és felezi a magasságot. Mekkora a keletkező csonkagúla térfogata? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2021. október · II. rész, 14. b), 4 pont): Egy négyzet alapú szabályos gúla alapélének hossza 66 cm, a gúla magassága 56 cm.
 A gúlát két részre vágjuk egy olyan síkkal, amely párhuzamos az alaplappal, és a gúla magasságát felezi.
 b) Számítsa ki az így keletkező csonkagúla térfogatát! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -226,7 +226,7 @@ A sík levág egy kis gúlát a tetejéről. Ez hasonló az eredetihez, a magass
 
 🎙️ Hangfájl: **13**
 
-A hatodik 2021 májusából, 7 pontért. A szabványos jégkorong egy henger, a magassága 2,54 centi, az alapkörének átmérője 7,62 centi. Terveznek hozzá egy hasonló, nagyméretű korongot, amelynek a térfogata 1 köbméter. Mekkora a nagy korong magassága és átmérője? Állítsd meg a videót, és próbáld meg!
+A hatodik 2021 májusából, 7 pontért. A szabványos jégkorong egy henger, a magassága 2,54 centi, az alapkörének átmérője 7,62 centi. Terveznek hozzá egy hasonló, nagyméretű korongot, amelynek a térfogata 1 köbméter. Mekkora a nagy korong magassága és átmérője? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (2021. május · II. rész, 16. d), 7 pont): A szabványos jégkorong egy olyan vulkanizált gumihenger, amelynek magassága 2,54 cm (1 inch), alapkörének átmérője 7,62 cm (3 inch). Az egyik csapat a pálya bejáratához egy olyan nagyméretű korongot terveztet, amely (matematikai értelemben) hasonló a szabványos jégkoronghoz. A tervben szereplő nagyméretű korong térfogata 1 m³.
 d) Számítsa ki a nagyméretű korong magasságának és alapköre átmérőjének a hosszát! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -261,7 +261,7 @@ Mértékegység-ellenőrzés: a kicsi centiben van, a nagy köbméterben. Egy k�
 
 🎙️ Hangfájl: **15**
 
-A hetedik 2020 októberéből, összesen 10 pontért. Egy acélszög három forgástestből áll. A feje csonkakúp, az alapköre 5, a fedőköre 2 milliméter átmérőjű, a magassága 1 milliméter. A hengeres része 25 milliméter hosszú, az átmérője 2 milliméter. A hegye 2,5 milliméter magas kúp. a) Milyen hosszú a szög? b) Körülbelül hány darab szög van 10 dekagrammban, ha az acél sűrűsége 7,8 gramm per köbcentiméter? Állítsd meg a videót, és próbáld meg!
+A hetedik 2020 októberéből, összesen 10 pontért. Egy acélszög három forgástestből áll. A feje csonkakúp, az alapköre 5, a fedőköre 2 milliméter átmérőjű, a magassága 1 milliméter. A hengeres része 25 milliméter hosszú, az átmérője 2 milliméter. A hegye 2,5 milliméter magas kúp. a) Milyen hosszú a szög? b) Körülbelül hány darab szög van 10 dekagrammban, ha az acél sűrűsége 7,8 gramm per köbcentiméter? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (2020. október · II. rész, 18. a)–b), 10 pont): Egy huszonnyolcas acélszög három forgástestre bontható. A feje egy olyan csonkakúp, amelynek alapköre 5 mm, fedőköre 2 mm átmérőjű, magassága pedig 1 mm. A szög hengeres része 25 mm hosszú, átmérője szintén 2 mm. Végül a szög hegye egy olyan forgáskúpnak tekinthető, melynek magassága 2,5 mm, alapkörének átmérője pedig 2 mm.
 a) Mekkora egy ilyen acélszög teljes hossza?
 A barkácsboltban 10 dkg huszonnyolcas acélszöget kérünk.
@@ -337,7 +337,7 @@ Mértékegység-ellenőrzés! A sűrűség gramm per köbcentiméter, a térfoga
 
 🎙️ Hangfájl: **19**
 
-A nyolcadik 2026 októberéből, 9 pontért. Egy bonbonos dobozban 15 darab 2,5 centi átmérőjű, gömb alakú csokigolyó van. A doboz hatszög alapú egyenes hasáb, a magassága 15 centi. Az alaplap méreteit az ábrán látod. A doboz térfogatának hány százalékát tölti ki a 15 csokigolyó? Állítsd meg a videót, és próbáld meg!
+A nyolcadik 2026 októberéből, 9 pontért. Egy bonbonos dobozban 15 darab 2,5 centi átmérőjű, gömb alakú csokigolyó van. A doboz hatszög alapú egyenes hasáb, a magassága 15 centi. Az alaplap méreteit az ábrán látod. A doboz térfogatának hány százalékát tölti ki a 15 csokigolyó? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: a hatszög alaplap: 6,6; 3,4 és 9,8 cm] | 8. feladat ★★★ (2026. október · II. rész, 18. a), 9 pont): Andrea vásárolt egy doboz bonbont, amelyben 15 darab 2,5 cm átmérőjű, gömb alakú csokigolyó van. A bonbonos doboz alakja hatszög alapú egyenes hasáb, melynek magassága 15 cm. A hasáb alaplapjának méretei az ábrán láthatók. A hatszög a t tengelyre szimmetrikus.
 a) A doboz térfogatának hány százalékát tölti ki a 15 csokigolyó össztérfogata? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -448,4 +448,4 @@ b) Számítsa ki, hogy egy edényen hány cm²-es a zománcozott (belső) felül
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 13 perc.*

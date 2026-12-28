@@ -16,7 +16,7 @@ const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const ME = (html) => sor('green', '✓', 'Mértékegység: ' + html);
 const OTLET = (html) => sor('amber', '💡', html);
 const TR = (id, svg, leiras, w) => T.TR(id, svg, leiras, w);
-const KARTYA = (say, n, szint, forras, pont, html, abra) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
+const KARTYA = (say, n, szint, forras, pont, html, abra) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
   show: [...(abra ? [abra, feladat(n, szint, forras, pont, html)] : [telj(feladat(n, szint, forras, pont, html))]), telj(SZUNET().show)] });
 
 // 1. hatszög alapú gúla

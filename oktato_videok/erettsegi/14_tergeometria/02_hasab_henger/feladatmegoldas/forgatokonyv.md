@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Most a hasábot és a hengert gyakorolju
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2020 májusából való, 2 pontért. Egy téglatest egy csúcsból kiinduló három élének hossza 3 deciméter, 2 deciméter és 2,5 deciméter. Hány négyzetdeciméter a test felszíne? Állítsd meg a videót, és próbáld meg!
+Az első feladat 2020 májusából való, 2 pontért. Egy téglatest egy csúcsból kiinduló három élének hossza 3 deciméter, 2 deciméter és 2,5 deciméter. Hány négyzetdeciméter a test felszíne? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2020. május · I. rész, 1. feladat, 2 pont): Egy téglatest egy csúcsból kiinduló három élének hossza: 3 dm, 2 dm és 2,5 dm.
 Hány négyzetdeciméter a test felszíne? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -86,7 +86,7 @@ A téglatestnek hat lapja van, páronként egyformák. Az alja és a teteje 3-sz
 
 🎙️ Hangfájl: **04**
 
-A második 2026 májusából való, 3 pontért. Egy futballkapu szélessége 7,32 méter, magassága 2,44 méter. Felül, hátul és a két oldalon hálót rögzítenek rá. Hány négyzetméter háló kell, ha a kapu egy olyan téglatest, amelynek a harmadik éle 1,5 méter? Állítsd meg a videót, és próbáld meg!
+A második 2026 májusából való, 3 pontért. Egy futballkapu szélessége 7,32 méter, magassága 2,44 méter. Felül, hátul és a két oldalon hálót rögzítenek rá. Hány négyzetméter háló kell, ha a kapu egy olyan téglatest, amelynek a harmadik éle 1,5 méter? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2026. május · II. rész, 17. d), 3 pont): Egy szabványos futballkapu szélessége 7,32 méter, magassága 2,44 méter. A futballkapukra felül, hátul és a két oldalon hálót rögzítenek az ábrának megfelelően.
 d) Hány négyzetméter területű háló szükséges egy szabványos futballkapuhoz, ha a kaput egy olyan téglatestnek tekintjük, amelynek harmadik éle 1,5 méter hosszú? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -118,7 +118,7 @@ Itt nem kell mind a hat lap! Elöl jön be a labda, alul pedig a fű van. Marad 
 
 🎙️ Hangfájl: **06**
 
-A harmadik 2024 májusából, 3 plusz 5 pont. A habos isler alja és teteje egy-egy fél centi vastag, 6 centi átmérőjű, henger alakú tésztalap. Közöttük 90 milliliter, szintén henger alakú hab van. a) Hány köbcentiméter a két tésztalap együtt? b) Hány centi a habos rész átmérője, ha a sütemény teljes magassága 5 centi? Állítsd meg a videót, és próbáld meg!
+A harmadik 2024 májusából, 3 plusz 5 pont. A habos isler alja és teteje egy-egy fél centi vastag, 6 centi átmérőjű, henger alakú tésztalap. Közöttük 90 milliliter, szintén henger alakú hab van. a) Hány köbcentiméter a két tésztalap együtt? b) Hány centi a habos rész átmérője, ha a sütemény teljes magassága 5 centi? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (2024. május · II. rész, 17. a), b), 3 + 5 pont): A habos isler alsó és felső része egy-egy 0,5 centiméter vastagságú, 6 cm átmérőjű henger alakú tésztalap. A két tésztalap között pedig 90 ml henger alakú hab található.
 a) Hány cm³ a két tésztalap együttes térfogata?
 b) Hány cm a két tésztalap közötti, habbal kitöltött hengeres rész átmérője, ha a sütemény teljes magassága 5 cm? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -153,7 +153,7 @@ a) Az átmérő 6 centi, tehát a sugár 3. Két egyforma, lapos henger van: 2-s
 
 🎙️ Hangfájl: **08**
 
-A negyedik 2022 októberéből, 6 pontért. A ceruzabél készítésénél egy gép először 20 centi átmérőjű, 25 centi magas hengereket présel. Ezekből hulladék nélkül készül a 2 milliméter átmérőjű, hengeres ceruzabélszál. Hány méter hosszú szál készül egy hengerből? Állítsd meg a videót, és próbáld meg!
+A negyedik 2022 októberéből, 6 pontért. A ceruzabél készítésénél egy gép először 20 centi átmérőjű, 25 centi magas hengereket présel. Ezekből hulladék nélkül készül a 2 milliméter átmérőjű, hengeres ceruzabélszál. Hány méter hosszú szál készül egy hengerből? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2022. október · II. rész, 17. a), 6 pont): A grafitból, agyagból és koromból álló masszából egy gép először 20 cm átmérőjű, 25 cm magas hengereket présel. A még képlékeny állapotú hengerekből – hulladék keletkezése nélkül – készül a 2 mm átmérőjű hengeres ceruzabélszál.
 a) Összesen hány méter hosszú ceruzabélszál készül egy hengerből? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -207,7 +207,7 @@ a) Összesen hány méter hosszú ceruzabélszál készül egy hengerből? | [�
 
 🎙️ Hangfájl: **11**
 
-Az ötödik 2023 októberéből, 4 plusz 8 pont. Egy ülőpárnához szivacsból 42 centi átmérőjű, 7 centi magas hengert vágnak ki, majd a közepéből egy 18 centi átmérőjű kisebb hengert. a) Mekkora a szivacsos rész térfogata? b) Mennyi szövet kell 30 párna befedéséhez, négyzetméterben, egészre kerekítve? Állítsd meg a videót, és próbáld meg!
+Az ötödik 2023 októberéből, 4 plusz 8 pont. Egy ülőpárnához szivacsból 42 centi átmérőjű, 7 centi magas hengert vágnak ki, majd a közepéből egy 18 centi átmérőjű kisebb hengert. a) Mekkora a szivacsos rész térfogata? b) Mennyi szövet kell 30 párna befedéséhez, négyzetméterben, egészre kerekítve? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★★ (2023. október · II. rész, 18. a), b), 4 + 8 pont): A szivacsból először egy 42 cm átmérőjű, 7 cm magasságú körhengert vágnak ki. Ezután a henger közepéből kivágnak egy 18 cm átmérőjű kisebb körhengert. (A két henger alapkörének középpontja egybeesik.)
 a) Számítsa ki a párna szivacsos részének térfogatát!
 b) Mennyi szövetre van szükség 30 párna befedéséhez? Válaszát négyzetméterben, egészre kerekítve adja meg! (A veszteségektől itt eltekintünk.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -261,7 +261,7 @@ Milyen darabokból varrnád össze a huzatot? Fent és lent egy-egy körgyűrű.
 
 🎙️ Hangfájl: **14**
 
-A hatodik 2025 májusából, 7 pontért. Egy 18 milliméter átmérőjű, 100 milliméter hosszú túróhenger köré csokoládét dermesztenek. A kész desszert egy 20-szor 10-szer 102 milliméteres téglatest és egy 20 milliméter átmérőjű, 102 milliméter hosszú félhenger egyesítése. Hány köbcentiméter csokoládé kerül rá? Állítsd meg a videót, és próbáld meg!
+A hatodik 2025 májusából, 7 pontért. Egy 18 milliméter átmérőjű, 100 milliméter hosszú túróhenger köré csokoládét dermesztenek. A kész desszert egy 20-szor 10-szer 102 milliméteres téglatest és egy 20 milliméter átmérőjű, 102 milliméter hosszú félhenger egyesítése. Hány köbcentiméter csokoládé kerül rá? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (2025. május · II. rész, 17. c), 7 pont): A desszert készítésekor egy 18 mm átmérőjű, 100 mm hosszúságú lehűtött túróhenger köré csokoládébevonatot dermesztenek. A kész desszert alakja egy 20 mm × 10 mm × 102 mm méretű téglatest és egy 20 mm átmérőjű, 102 mm hosszúságú félhenger egyesítésének tekinthető.
 c) Hány cm³ csokoládé kerül egy desszertbe? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -294,7 +294,7 @@ félhenger: 0,5 · 10²π · 102 ≈ 16 022</sub>
 
 🎙️ Hangfájl: **16**
 
-A hetedik gyakorló feladat. Egy henger alakú váza belső átmérője 12 centi, a belső magassága 25 centi. 20 centi magasan áll benne a víz. Beleteszünk 30 darab 2 centi élű, tömör üvegkockát, és a víz ellepi őket. a) Milyen magasra emelkedik a víz? b) Legfeljebb hány ilyen kockát tehetünk az eredeti vízbe, hogy ne folyjon ki? Állítsd meg a videót, és próbáld meg!
+A hetedik gyakorló feladat. Egy henger alakú váza belső átmérője 12 centi, a belső magassága 25 centi. 20 centi magasan áll benne a víz. Beleteszünk 30 darab 2 centi élű, tömör üvegkockát, és a víz ellepi őket. a) Milyen magasra emelkedik a víz? b) Legfeljebb hány ilyen kockát tehetünk az eredeti vízbe, hogy ne folyjon ki? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (Gyakorló feladat): Egy henger alakú váza belső átmérője 12 cm, belső magassága 25 cm. A vázában 20 cm magasan áll a víz. Beleteszünk 30 darab 2 cm élű, tömör üvegkockát, amelyeket a víz ellep.
 a) Milyen magasan áll ekkor a víz?
 b) Legfeljebb hány ilyen kockát tehetünk a 20 cm magasan álló vízbe, hogy a víz ne folyjon ki? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -329,7 +329,7 @@ T = 6²π ≈ 113,1 cm²</sub>
 
 🎙️ Hangfájl: **18**
 
-A nyolcadik is gyakorló feladat. Egy sátor olyan egyenes hasáb, amelynek az alaplapja egyenlő szárú háromszög. A bejárata 1,8 méter széles és 1,2 méter magas, a sátor 2,2 méter hosszú. a) Hány köbméter a légtere? b) Hány négyzetméter anyag kell hozzá, ha a padlója is ebből készül? Állítsd meg a videót, és próbáld meg!
+A nyolcadik is gyakorló feladat. Egy sátor olyan egyenes hasáb, amelynek az alaplapja egyenlő szárú háromszög. A bejárata 1,8 méter széles és 1,2 méter magas, a sátor 2,2 méter hosszú. a) Hány köbméter a légtere? b) Hány négyzetméter anyag kell hozzá, ha a padlója is ebből készül? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Egy sátor olyan háromszög alapú egyenes hasáb, amelynek a bejárata egyenlő szárú háromszög: 1,8 m széles és 1,2 m magas. A sátor 2,2 m hosszú.
 a) Hány m³ a sátor légtere?
 b) Hány m² anyag kell hozzá, ha elöl és hátul is zárható, és a padlója is ebből az anyagból készül? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>

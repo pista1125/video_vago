@@ -54,7 +54,7 @@ Szia! István vagyok. Az előző videóban megnézted a normálalakot, a mérté
 
 🎙️ Hangfájl: **02**
 
-Egy vasúti tartálykocsi tömege üres tartállyal 23,8 tonna. Legfeljebb 60 ezer liter üzemanyagot szállíthat, és egy liter üzemanyag 0,85 kilogramm. Hány tonna a tartálykocsi tele tartállyal? Állítsd meg a videót, és próbáld meg!
+Egy vasúti tartálykocsi tömege üres tartállyal 23,8 tonna. Legfeljebb 60 ezer liter üzemanyagot szállíthat, és egy liter üzemanyag 0,85 kilogramm. Hány tonna a tartálykocsi tele tartállyal? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2023. október · I. rész, 9. feladat, 3 pont): Egy vasúti tartálykocsi tömege üres tartállyal 23,8 tonna. Ebben a tartálykocsiban maximum 60 000 liter üzemanyagot szállíthatnak. Egy liter üzemanyag tömege 0,85 kg. Hány tonna a tartálykocsi tömege tele tartállyal? Megoldását részletezze! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -82,7 +82,7 @@ Becslés: ha egy liter egy kiló lenne, az 60 tonna lenne. Kicsit kevesebb, kb. 
 
 🎙️ Hangfájl: **04**
 
-Emese egy angol szakácskönyvből süt. A recept szerint 5 uncia cukor kell, és tudjuk, hogy 1 kilogramm kb. 35,3 uncia. Hány gramm cukrot kell kimérnie, tíz grammra kerekítve? Állítsd meg a videót, és próbáld meg!
+Emese egy angol szakácskönyvből süt. A recept szerint 5 uncia cukor kell, és tudjuk, hogy 1 kilogramm kb. 35,3 uncia. Hány gramm cukrot kell kimérnie, tíz grammra kerekítve? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2024. október · II. rész, 16. b), 3 pont): A recept alapján 5 uncia cukrot kell kimérni. Tudjuk, hogy 1 kilogramm körülbelül 35,3 unciának felel meg. Hány gramm cukrot kell Emesének kimérnie? Válaszát tíz grammra kerekítve adja meg! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -110,7 +110,7 @@ Becslés: ezer grammban kb. 35 uncia van, tehát egy uncia kb. 30 gramm. Öt unc
 
 🎙️ Hangfájl: **06**
 
-Egy textilgyár 500 járókelőt kérdezett meg, milyen színű törölközőt vennének. Kék 176, sárga 153, piros 124, zöld 47. Ha ilyen arányban gyártanak összesen 10 ezer darabot, mennyi lesz az egyes színekből, százasokra kerekítve? Állítsd meg a videót, és próbáld meg!
+Egy textilgyár 500 járókelőt kérdezett meg, milyen színű törölközőt vennének. Kék 176, sárga 153, piros 124, zöld 47. Ha ilyen arányban gyártanak összesen 10 ezer darabot, mennyi lesz az egyes színekből, százasokra kerekítve? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (2020. május · II. rész, 15. a), 3 pont): A felmérésben a válaszok száma: kék 176, sárga 153, piros 124, zöld 47 (összesen 500). A gyár a válaszoknak megfelelő arányban gyárt. Számítsa ki, hogy hány kék, sárga, piros, illetve zöld törölközőt gyártottak, ha összesen 10 000 darab készült! A darabszámokat százasokra kerekítve adja meg! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -138,7 +138,7 @@ A 10 ezer a 500-nak a hússzorosa. Tehát minden válaszszámot hússzal szorzun
 
 🎙️ Hangfájl: **08**
 
-1 liter szőlőlé 1,3 kilogramm szőlőből készül, és 5 literes tasakokba töltik. Hány teli tasak szőlőlé készül 4,7 tonna szőlőből? Állítsd meg a videót, és próbáld meg!
+1 liter szőlőlé 1,3 kilogramm szőlőből készül, és 5 literes tasakokba töltik. Hány teli tasak szőlőlé készül 4,7 tonna szőlőből? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2022. május · II. rész, 15. a), 4 pont): 1 liter szőlőlé 1,3 kg szőlő felhasználásával készül. Az elkészült szőlőlevet 5 literes műanyag tasakokba töltik. Hány teli tasak szőlőlé készül 4,7 tonna szőlőből? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -166,7 +166,7 @@ Becslés: ha 1 kiló kellene literenként, 4700 liter lenne, abból 940 tasak. M
 
 🎙️ Hangfájl: **10**
 
-Az 5 literes tasakot téglatest alakú papírdobozba teszik. A doboz élei 12, 20 és 25 centiméteresek. Hány literes a doboz? Állítsd meg a videót, és próbáld meg!
+Az 5 literes tasakot téglatest alakú papírdobozba teszik. A doboz élei 12, 20 és 25 centiméteresek. Hány literes a doboz? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★ (2022. május · II. rész, 15. b), 3 pont): Az 5 literes tasakot téglatest alakú papírdobozba teszik. A doboz éleinek hossza 12 cm, 20 cm és 25 cm. Hány literes a doboz? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -188,7 +188,7 @@ Az 5 literes tasakot téglatest alakú papírdobozba teszik. A doboz élei 12, 2
 
 🎙️ Hangfájl: **11**
 
-A Föld Nap körüli pályájának hossza kb. 939 millió kilométer, és egy kört kb. 365,25 nap alatt tesz meg. Hány kilométer per óra a Föld átlagsebessége? Állítsd meg a videót, és próbáld meg!
+A Föld Nap körüli pályájának hossza kb. 939 millió kilométer, és egy kört kb. 365,25 nap alatt tesz meg. Hány kilométer per óra a Föld átlagsebessége? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2020. október · II. rész, 16. a), 3 pont): A Föld Nap körüli pályájának hossza kb. 939 millió km. A Föld egy teljes Nap körüli „kört” kb. 365,25 nap alatt tesz meg. Számítsa ki, hogy hány km/h a Föld átlagsebessége egy teljes kör megtétele során! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -216,7 +216,7 @@ Kilométer per órát kérdeznek, ezért az időt órában kell megadni. 365,25-
 
 🎙️ Hangfájl: **13**
 
-A Neptunusz kb. 4,2 fényóra távolságra van a Naptól. A fényóra az a távolság, amit a fény egy óra alatt megtesz. A fény másodpercenként kb. 300 ezer kilométert tesz meg. Mennyi ez kilométerben, normálalakban? Állítsd meg a videót, és próbáld meg!
+A Neptunusz kb. 4,2 fényóra távolságra van a Naptól. A fényóra az a távolság, amit a fény egy óra alatt megtesz. A fény másodpercenként kb. 300 ezer kilométert tesz meg. Mennyi ez kilométerben, normálalakban? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2020. október · II. rész, 16. b), 3 pont): A Neptunusz kb. 4,2 fényóra távolságra van a Naptól. (A fényóra az a távolság, melyet a fény egy óra alatt megtesz.) Számítsa ki a Neptunusz kilométerben mért távolságát a Naptól! Válaszát normálalakban adja meg! (A fény egy másodperc alatt kb. 300 000 km-t tesz meg.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -247,7 +247,7 @@ A sebesség másodpercben van, ezért az időt is másodpercben kell megadni: 4,
 
 🎙️ Hangfájl: **15**
 
-A négyszögöl régi mértékegység: egy 1 öl oldalú négyzet területe. Tudjuk, hogy egy hektár, vagyis 10 ezer négyzetméter, kb. 2780 négyszögöl. Hány méter egy öl? Állítsd meg a videót, és próbáld meg!
+A négyszögöl régi mértékegység: egy 1 öl oldalú négyzet területe. Tudjuk, hogy egy hektár, vagyis 10 ezer négyzetméter, kb. 2780 négyszögöl. Hány méter egy öl? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (2023. május · II. rész, 18. b), 3 pont): A négyszögöl a mai napig használt (nem hivatalos) mértékegység a telkek, szántóföldek területének mérésére. 1 négyszögöl egyenlő az 1 öl oldalhosszúságú négyzet területével. Tudjuk, hogy egy hektár (10 000 m²) kb. 2780 négyszögöl. Számítsa ki, hogy egy öl hány méter! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -275,7 +275,7 @@ Rajzoljuk le! Egy négyszögöl egy négyzet, aminek az oldala 1 öl. Az oldalt 
 
 🎙️ Hangfájl: **17**
 
-A Balaton középső medencéjére 2025-ben 115 alkalommal adtak ki másodfokú viharjelzést, ezek összesen 668 órán át voltak érvényben. Átlagosan mennyi ideig tartott egy, óra:perc alakban, egész percre kerekítve? Állítsd meg a videót, és próbáld meg!
+A Balaton középső medencéjére 2025-ben 115 alkalommal adtak ki másodfokú viharjelzést, ezek összesen 668 órán át voltak érvényben. Átlagosan mennyi ideig tartott egy, óra:perc alakban, egész percre kerekítve? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (2026. május · II. rész, 16. b), 3 pont): A 2025-ös viharjelzési időszakban a Balaton középső medencéjére […] 115 alkalommal adtak ki másodfokú viharjelzést, amelyek összesen 668 órán át voltak érvényben. Határozza meg, hogy átlagosan mennyi ideig volt érvényben egy másodfokú viharjelzés ebben az időszakban! Válaszát órában és percben (óra:perc alakban), egész percre kerekítve adja meg! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -303,7 +303,7 @@ A Balaton középső medencéjére 2025-ben 115 alkalommal adtak ki másodfokú 
 
 🎙️ Hangfájl: **19**
 
-A táblázat a magyarországi mobilhívások számát, összidejét és átlagos idejét mutatja. Az átlagos idő két tizedesjegyre van kerekítve. Három adat hiányzik. Számítsd ki őket! Állítsd meg a videót, és próbáld meg!
+A táblázat a magyarországi mobilhívások számát, összidejét és átlagos idejét mutatja. Az átlagos idő két tizedesjegyre van kerekítve. Három adat hiányzik. Számítsd ki őket! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★ (2025. május · II. rész, 16. a), 3 pont): Az alábbi, hiányosan kitöltött táblázatban a magyarországi mobiltelefon-hívások száma, ezek összidőtartama és az ebből számított (két tizedesjegyre kerekített) átlagos hívásidő látható az adott években. Számítsa ki a táblázat három hiányzó adatát! | [ábra: táblázat: a hívások száma, időtartama és átlagos ideje 2002 és 2022 között, három üres cellával] | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -366,4 +366,4 @@ Nézzük, mit tanultunk! Számolás előtt becsülj: mekkora lesz kb. az eredmé
 
 ---
 
-*Becsült hossz: kb. 10 perc.*
+*Becsült hossz: kb. 11 perc.*

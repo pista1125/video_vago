@@ -3,15 +3,15 @@
 // ezért mind a hét feladat és a házi kihívás saját, emelt szintű gyakorló feladat: konjugált, paraméter és abszolútérték, egymásba ágyazott gyök,
 // összehasonlítás, teleszkópos összeg, paraméteres egyszerűsítés, köbgyökös azonosság bizonyítása. Az emelt tananyag példái nem ismétlődnek.
 // Párja: ../emelt_tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 12.
-const { sor, jegyzet, eredmeny, valasz, feladat, tort, SZUNET } = require('../../../../engine/elemek');
+const { sor, jegyzet, eredmeny, valasz, feladat, tort, SZUNET, lev, indok } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const telj = (e) => ({ ...e, teljes: true });
 const H = (a, k) => `${a}<sup>${k}</sup>`;    // hatvány a szövegben
 const GY = (n, x) => `<sup>${n}</sup>√${x}`;  // n-edik gyök a szövegben
 const GYF = 'Gyakorló feladat';
-const KARTYA = (say, n, szint, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül!', pause: 5,
-  show: [telj(feladat(n, szint, GYF, null, html)), telj(SZUNET().show)] });
+const KARTYA = (say, n, szint, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
+  show: [telj(feladat(n, szint, GYF, null, html)), telj({ ...SZUNET().show, eltunik: true })] });
 const ket = (d) => [{ ...d, steps: [d.steps[0]] }, { kicker: d.kicker, title: d.title + ' – megoldás', steps: d.steps.slice(1) }];
 
 // y = |x + 2| + |x − 1| grafikonja (kulcsok: b = bal ág, k = a vízszintes szakasz, j = jobb ág)
@@ -72,10 +72,11 @@ module.exports = {
     { kicker: '3. feladat', title: 'Gyök a gyökben', steps: [
       KARTYA('Számold ki számológép nélkül: gyök alatt 6 plusz 2 gyök 5, mínusz gyök alatt 6 mínusz 2 gyök 5.', 3, 2,
         `Számold ki számológép nélkül!      <b>√(6 + 2√5) − √(6 − 2√5)</b>`),
-      { say: 'Az ötlet: teljes négyzetet keresünk. Két szám kell, amelyek összege 6, szorzata 5: ez az 5 és az 1.', show: sor('blue', '1', 'x + y = 6,   xy = 5   ⟹   5 és 1') },
-      { say: 'Tehát gyök alatt 6 plusz 2 gyök 5 az gyök 5 plusz 1. Mínusz esetén a nagyobbikból vonjuk ki a kisebbet: gyök 5 mínusz 1.', show: sor('purple', '2', '√(6 + 2√5) = √5 + 1      √(6 − 2√5) = √5 − 1   (√5 &gt; 1)') },
-      { say: 'A különbség: gyök 5 plusz 1, mínusz gyök 5 plusz 1, az 2.', show: valasz('(√5 + 1) − (√5 − 1) = <b>2</b>') },
-      { say: 'Másik út: legyen a különbség d. d négyzet 12 mínusz 2-szer gyök 36-mínusz-20, vagyis 12 mínusz 8, az 4. És d pozitív, tehát 2.', show: jegyzet(`${H('d', 2)} = 6 + 2√5 + 6 − 2√5 − 2√(36 − 20) = 12 − 8 = 4,   d &gt; 0   ⟹   d = 2`) },
+      { say: 'Az ötlet: teljes négyzetet keresünk. Két szám kell, amelyek összege 6, szorzata 5: ez az 5 és az 1. Tehát gyök alatt 6 plusz 2 gyök 5 az gyök 5 plusz 1.', show: lev('√(6 + 2√5)', '√5 + 1', '5 + 1 = 6,   5 · 1 = 5') },
+      { say: 'Mínusz esetén a nagyobbikból vonjuk ki a kisebbet: gyök 5 mínusz 1.', show: lev('√(6 − 2√5)', '√5 − 1', '√5 &gt; 1') },
+      { say: 'A különbség: gyök 5 plusz 1, mínusz gyök 5, plusz 1, az 2.', show: valasz('(√5 + 1) − (√5 − 1) = <b>2</b>') },
+      { say: 'Másik út: legyen a különbség d, és emeljük négyzetre! d négyzet 6 plusz 2 gyök 5, plusz 6 mínusz 2 gyök 5, mínusz a kétszeres szorzat. A két gyökjel alatti szám szorzata 36 mínusz 20.', show: lev(H('d', 2), '6 + 2√5 + 6 − 2√5 − 2√16', '36 − 20 = 16', { tone: 'purple' }) },
+      { say: 'Összevonva 12 mínusz 2-szer gyök 16, vagyis 12 mínusz 8, az 4. Gyököt vonunk: d pozitív, tehát d egyenlő 2.', show: [lev(H('d', 2), '12 − 2 · 4 = 4', '√   (d &gt; 0)', { tone: 'purple' }), lev('d', '2', null, { tone: 'purple' })] },
     ] },
     // 6
     { kicker: '4. feladat', title: 'Melyik a nagyobb?', steps: [
@@ -111,11 +112,12 @@ module.exports = {
     ...ket({ kicker: '7. feladat', title: 'Egy köbgyökös azonosság', steps: [
       KARTYA('Az utolsó feladat a legnehezebb, egy bizonyítás: igazold, hogy köbgyök 2 plusz gyök 5, plusz köbgyök 2 mínusz gyök 5, pontosan 1!', 7, 3,
         `Bizonyítsd be, hogy   <b>${GY(3, '(2 + √5)')} + ${GY(3, '(2 − √5)')} = 1</b>.`),
-      { say: 'Az ötlet: nevezzük el a két köbgyököt u-nak és v-nek, az összegüket x-nek. A köbük és a szorzatuk szép szám lesz!', show: sor('blue', '1', `u = ${GY(3, '(2 + √5)')},   v = ${GY(3, '(2 − √5)')},   x = u + v`) },
-      { say: 'u köb plusz v köb: 2 plusz gyök 5 meg 2 mínusz gyök 5, az 4. u-szor v: köbgyök alatt 4 mínusz 5, vagyis köbgyök mínusz 1, az mínusz 1.', show: sor('purple', '2', `${H('u', 3)} + ${H('v', 3)} = 4      uv = ${GY(3, '(4 − 5)')} = ${GY(3, '(−1)')} = −1`) },
-      { say: 'Az összeg köbe: u plusz v a köbön egyenlő u köb plusz v köb plusz 3uv-szer u plusz v. Behelyettesítve: x köb egyenlő 4 mínusz 3x.', show: sor('purple', '3', `${H('x', 3)} = ${H('u', 3)} + ${H('v', 3)} + 3uv(u + v) = 4 − 3x`) },
-      { say: 'Rendezve: x köb plusz 3x mínusz 4 egyenlő nulla. Az x egyenlő 1 megoldás, ezért kiemelhető: x mínusz 1, szor x négyzet plusz x plusz 4.', show: sor('green', '4', `${H('x', 3)} + 3x − 4 = (x − 1)(${H('x', 2)} + x + 4) = 0`) },
-      { say: 'A második tényezőnek nincs valós gyöke, mert a diszkriminánsa 1 mínusz 16, negatív. Tehát x csak 1 lehet. Kész a bizonyítás!', show: valasz(`${H('x', 2)} + x + 4 &gt; 0 (D = 1 − 16 &lt; 0)   ⟹   <b>x = 1</b>   ∎`) },
+      { say: 'Az ötlet: nevezzük el a két köbgyököt u-nak és v-nek, az összegüket x-nek. A köbük és a szorzatuk szép szám lesz!', show: sor('blue', '•', `u = ${GY(3, '(2 + √5)')},   v = ${GY(3, '(2 − √5)')},   x = u + v`) },
+      { say: 'u köb plusz v köb: 2 plusz gyök 5 meg 2 mínusz gyök 5, az 4. u-szor v: köbgyök alatt 4 mínusz 5, vagyis köbgyök mínusz 1, az mínusz 1.', show: sor('blue', '•', `${H('u', 3)} + ${H('v', 3)} = 4      uv = ${GY(3, '(4 − 5)')} = ${GY(3, '(−1)')} = −1`) },
+      { say: 'Az összeg köbe: u plusz v a köbön egyenlő u köb plusz v köb plusz 3uv-szer u plusz v.', show: lev(H('x', 3), `${H('u', 3)} + ${H('v', 3)} + 3uv(u + v)`, 'behelyettesítés') },
+      { say: 'Behelyettesítve: x köb egyenlő 4 mínusz 3x. Mindent a bal oldalra rendezünk: hozzáadunk 3x-et, és kivonunk 4-et.', show: lev(H('x', 3), '4 − 3x', '+ 3x − 4') },
+      { say: 'Rendezve: x köb plusz 3x mínusz 4 egyenlő nulla. Az x egyenlő 1 megoldás, ezért kiemelhető: x mínusz 1, szor x négyzet plusz x plusz 4.', show: [lev(`${H('x', 3)} + 3x − 4`, '0', 'szorzattá alakítás'), lev(`(x − 1)(${H('x', 2)} + x + 4)`, '0')] },
+      { say: 'Egy szorzat akkor nulla, ha valamelyik tényezője nulla. A második tényezőnek nincs valós gyöke, mert a diszkriminánsa 1 mínusz 16, negatív. Marad az x mínusz 1 egyenlő nulla, tehát x egyenlő 1. Kész a bizonyítás!', show: [indok(`${H('x', 2)} + x + 4 ≠ 0, mert D = 1 − 16 &lt; 0, ezért:`), lev('x − 1', '0', '+ 1'), lev('x', '1   ∎')] },
       { say: 'Figyeld meg: 2 mínusz gyök 5 negatív, de köbgyököt negatív számból is vonhatunk. Számológéppel: 1,618 meg mínusz 0,618, az pont 1.', show: jegyzet(`${GY(3, '(2 + √5)')} ≈ 1,618,   ${GY(3, '(2 − √5)')} ≈ −0,618   (páratlan gyökkitevő: negatívból is vonhatunk)`) },
     ] }),
     // 11

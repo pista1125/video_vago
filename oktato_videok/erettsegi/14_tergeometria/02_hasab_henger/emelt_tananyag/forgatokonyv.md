@@ -330,7 +330,7 @@ Egy négyzet alapú ajándékdobozt mindkét irányban szalaggal kötünk át. A
 
 🎙️ Hangfájl: **15**
 
-Most te jössz! a) Egy ferde hasáb alapterülete 40 négyzetcentiméter, az oldaléle 13 centi, és az oldalél merőleges vetülete az alapsíkon 5 centi. Mekkora a térfogata? b) Egy 5 centi sugarú, 10 centi magas hengert a tengelyétől 3 centire, a tengellyel párhuzamosan elvágunk. Mekkora a metszet területe? Állítsd meg a videót, és próbáld meg!
+Most te jössz! a) Egy ferde hasáb alapterülete 40 négyzetcentiméter, az oldaléle 13 centi, és az oldalél merőleges vetülete az alapsíkon 5 centi. Mekkora a térfogata? b) Egy 5 centi sugarú, 10 centi magas hengert a tengelyétől 3 centire, a tengellyel párhuzamosan elvágunk. Mekkora a metszet területe? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  Egy ferde hasáb alapterülete 40 cm², oldaléle 13 cm. Az oldalél merőleges vetülete az alapsíkon 5 cm. Mekkora a térfogata?
 b)  Egy 5 cm sugarú, 10 cm magas hengert a tengelyével párhuzamos síkkal vágunk el, a tengelytől 3 cm-re. Mekkora a metszet területe? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

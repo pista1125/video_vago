@@ -124,7 +124,7 @@ module.exports = {
     ] },
     // 9
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 1.', steps: [
-      { say: 'Most te jössz! Az a) részben két párhuzamos egyenest egy szelő metsz, két belső társszög 4x plusz 10 és 2x plusz 20 fok. Mekkorák a szögek? A b) részben egy szög kiegészítő szöge négyszer akkora, mint a pótszöge. Mekkora a szög? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az a) részben két párhuzamos egyenest egy szelő metsz, két belső társszög 4x plusz 10 és 2x plusz 20 fok. Mekkorák a szögek? A b) részben egy szög kiegészítő szöge négyszer akkora, mint a pótszöge. Mekkora a szög? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 1, html: 'a)  e ∥ f; két belső társszög: (4x + 10)° és (2x + 20)°. Mekkorák a szögek?\nb)  Egy szög kiegészítő szöge négyszer akkora, mint a pótszöge. Mekkora a szög?' }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a) részben a társszögek összege 180: 6x plusz 30 egyenlő 180, x egyenlő 25. A két szög 110 és 70 fok.',
         show: [GR('t', SZELO2, 'két párhuzamos egyenes, a szelő mellett két belső társszög'), cs('t', { mutat: ['e4', 'f1'] }), sor('blue', 'a', '(4x + 10) + (2x + 20) = 180   ⟶   6x = 150   ⟶   x = 25')] },
@@ -184,7 +184,7 @@ module.exports = {
     ] },
     // 14
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 2.', steps: [
-      { say: 'Most te jössz! Egy egyenes út szélén áll egy O jelzőoszlop. Hány olyan pont van, amely O-tól 5 méterre, az úttól pedig 3 méterre van? És milyen messze esik ezeknek a pontoknak az útra eső vetülete az oszloptól? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Egy egyenes út szélén áll egy O jelzőoszlop. Hány olyan pont van, amely O-tól 5 méterre, az úttól pedig 3 méterre van? És milyen messze esik ezeknek a pontoknak az útra eső vetülete az oszloptól? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'Egy egyenes út (e) szélén áll az O jelzőoszlop. Hány olyan pont van, amely O-tól 5 m-re, az úttól 3 m-re van?\nMilyen messze van ezeknek a pontoknak az útra eső vetülete az O oszloptól?' }), telj(SZUNET().show)], pause: 5 },
       { say: 'Két feltétel, két ponthalmaz. Az O-tól 5 méterre: egy 5 méter sugarú kör. Az úttól 3 méterre: két párhuzamos egyenes, az út két oldalán.',
         show: [GR('p', OSZLOP, 'az út, az oszlop, a kör és a két párhuzamos egyenes', 560), cs('p', { mutat: ['kor', 'par'] }), sor('blue', '1', 'O-tól 5 m: kör (r = 5)      e-től 3 m: két párhuzamos egyenes')] },

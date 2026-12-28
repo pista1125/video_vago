@@ -204,7 +204,7 @@ module.exports = {
     ] },
     // 15
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! a) Egy ferde hasáb alapterülete 40 négyzetcentiméter, az oldaléle 13 centi, és az oldalél merőleges vetülete az alapsíkon 5 centi. Mekkora a térfogata? b) Egy 5 centi sugarú, 10 centi magas hengert a tengelyétől 3 centire, a tengellyel párhuzamosan elvágunk. Mekkora a metszet területe? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! a) Egy ferde hasáb alapterülete 40 négyzetcentiméter, az oldaléle 13 centi, és az oldalél merőleges vetülete az alapsíkon 5 centi. Mekkora a térfogata? b) Egy 5 centi sugarú, 10 centi magas hengert a tengelyétől 3 centire, a tengellyel párhuzamosan elvágunk. Mekkora a metszet területe? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  Egy ferde hasáb alapterülete 40 cm², oldaléle 13 cm. Az oldalél merőleges vetülete az alapsíkon 5 cm. Mekkora a térfogata?\nb)  Egy 5 cm sugarú, 10 cm magas hengert a tengelyével párhuzamos síkkal vágunk el, a tengelytől 3 cm-re. Mekkora a metszet területe?' }), telj(SZUNET().show)], pause: 5 },
     ] },
     // 16

@@ -189,7 +189,7 @@ Az elforgatáshoz kell egy középpont és egy szög. A pozitív irány az óram
 
 🎙️ Hangfájl: **09**
 
-Most te jössz! A P pont a mínusz 1; 4. Add meg a képét, ha a) az x tengelyre tükrözöd; b) az origóra tükrözöd; c) eltolod a 3; mínusz 2 vektorral; d) az origó körül plusz 90 fokkal elforgatod! Állítsd meg a videót, és próbáld meg!
+Most te jössz! A P pont a mínusz 1; 4. Add meg a képét, ha a) az x tengelyre tükrözöd; b) az origóra tükrözöd; c) eltolod a 3; mínusz 2 vektorral; d) az origó körül plusz 90 fokkal elforgatod! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: A P(−1; 4) pont képe:
 a) tükrözés az x tengelyre      b) tükrözés az origóra
 c) eltolás a v(3; −2) vektorral      d) elforgatás az origó körül +90°-kal | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -315,7 +315,7 @@ Miért kell a nagyobbik szó? Legyen AB 10, BC 6, és az A-nál lévő szög 30 
 
 🎙️ Hangfájl: **15**
 
-Most te jössz! Az a) kérdés: hány szimmetriatengelye van a szabályos nyolcszögnek, és középpontosan szimmetrikus-e? A b) és a c) részben az ABC és a DEF háromszögben AB és DE 9 centi, AC és DF 6 centi. Biztosan egybevágók-e, ha b) az A-nál és a D-nél is 50 fok van; c) a B-nél és az E-nél is 40 fok van? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az a) kérdés: hány szimmetriatengelye van a szabályos nyolcszögnek, és középpontosan szimmetrikus-e? A b) és a c) részben az ABC és a DEF háromszögben AB és DE 9 centi, AC és DF 6 centi. Biztosan egybevágók-e, ha b) az A-nál és a D-nél is 50 fok van; c) a B-nél és az E-nél is 40 fok van? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a) Hány szimmetriatengelye van a szabályos nyolcszögnek? Középpontosan szimmetrikus-e?
 AB = DE = 9 cm,   AC = DF = 6 cm.   Biztosan egybevágó-e az ABC és a DEF háromszög, ha
 b) ∠A = ∠D = 50°      c) ∠B = ∠E = 40°? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -377,4 +377,4 @@ Foglaljuk össze! A tükrözések, az eltolás és az elforgatás távolságtart
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

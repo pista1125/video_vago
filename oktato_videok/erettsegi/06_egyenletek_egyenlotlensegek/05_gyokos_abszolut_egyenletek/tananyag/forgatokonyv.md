@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–17. dia)
+3. **A lecke** (02–19. dia)
 
 ---
 
@@ -102,11 +102,11 @@ Minden középszintű gyökös egyenlet ugyanazzal a négy lépéssel megy.
 ▸ Első lépés a kikötés: 3x plusz 1 nem lehet negatív, tehát x legalább mínusz egyharmad.
 <sub>🖥️ képernyőn: Kikötés:  3x + 1 ≥ 0   ⟶   x ≥ −1/3</sub>
 
-▸ A gyök már egyedül áll a bal oldalon, ez az izolálás. Mindkét oldalt négyzetre emeljük: 3x plusz 1 egyenlő 25.
-<sub>🖥️ képernyőn: 3x + 1 = 25</sub>
+▸ A gyök már egyedül áll a bal oldalon, ez az izolálás. Mindkét oldalt négyzetre emeljük: a bal oldalon eltűnik a gyök, marad 3x plusz 1, a jobb oldalon 5 a négyzeten, az 25.
+<sub>🖥️ képernyőn: √(3x + 1) = 5   | négyzetre emelés | 3x + 1 = 25   | − 1</sub>
 
-▸ Ebből 3x egyenlő 24, x egyenlő 8.
-<sub>🖥️ képernyőn: 3x = 24   ⟶   x = 8</sub>
+▸ Mindkét oldalból kivonunk 1-et: 3x egyenlő 24. Osztunk 3-mal: x egyenlő 8.
+<sub>🖥️ képernyőn: 3x = 24   | : 3 | x = 8</sub>
 
 ▸ És az ellenőrzés: gyök alatt 25, az 5. A jobb oldal is 5.
 <sub>🖥️ képernyőn: Ellenőrzés: x = 8 → bal oldal: √25 = 5, jobb oldal: 5 ✓</sub>
@@ -123,11 +123,14 @@ Mi a helyzet, ha a gyök mellett más is van? 2-szer gyök alatt x mínusz 3, pl
 ▸ A kikötés: x legalább 3.
 <sub>🖥️ képernyőn: Kikötés:  x − 3 ≥ 0   ⟶   x ≥ 3</sub>
 
-▸ Ne emelj rögtön négyzetre! Előbb vonj ki 1-et, aztán oszd el 2-vel. Így a gyök egyedül marad: gyök alatt x mínusz 3 egyenlő 4.
-<sub>🖥️ képernyőn: 2√(x − 3) = 8   ⟶   √(x − 3) = 4</sub>
+▸ Ne emelj rögtön négyzetre! Előbb vonj ki mindkét oldalból 1-et: 2-szer gyök alatt x mínusz 3 egyenlő 8.
+<sub>🖥️ képernyőn: 2√(x − 3) + 1 = 9   | − 1 | 2√(x − 3) = 8   | : 2</sub>
 
-▸ Most jöhet a négyzetre emelés: x mínusz 3 egyenlő 16, x egyenlő 19.
-<sub>🖥️ képernyőn: x − 3 = 16   ⟶   x = 19</sub>
+▸ Aztán oszd el mindkét oldalt 2-vel! Így a gyök egyedül marad: gyök alatt x mínusz 3 egyenlő 4.
+<sub>🖥️ képernyőn: √(x − 3) = 4   | négyzetre emelés</sub>
+
+▸ Most jöhet a négyzetre emelés: x mínusz 3 egyenlő 16. Hozzáadunk 3-at: x egyenlő 19.
+<sub>🖥️ képernyőn: x − 3 = 16   | + 3 | x = 19</sub>
 
 ▸ Ellenőrzés: gyök alatt 16 az 4, kétszer 4 plusz 1, az 9. Jó!
 <sub>🖥️ képernyőn: Ellenőrzés: x = 19 → bal oldal: 2 · 4 + 1 = 9, jobb oldal: 9 ✓</sub>
@@ -142,13 +145,16 @@ Mi a helyzet, ha a gyök mellett más is van? 2-szer gyök alatt x mínusz 3, pl
 🎙️ Hangfájl: **06**
 
 És itt a videó eleji kérdés! x egyenlő gyök alatt x plusz 2. A gyök egyedül áll, emeljük négyzetre!
-<sub>🖥️ képernyőn: x = √(x + 2)</sub>
+<sub>🖥️ képernyőn: x = √(x + 2)   | négyzetre emelés</sub>
 
-▸ A négyzetre emelés után: x négyzet egyenlő x plusz 2. Nullára rendezve: x négyzet mínusz x mínusz 2 egyenlő nulla.
-<sub>🖥️ képernyőn: x2 = x + 2   ⟶   x2 − x − 2 = 0</sub>
+▸ A négyzetre emelés után: x négyzet egyenlő x plusz 2. Mindent a bal oldalra viszünk, kivonunk x-et és 2-t: x négyzet mínusz x mínusz 2 egyenlő nulla.
+<sub>🖥️ képernyőn: x² = x + 2   | − x − 2 | x² − x − 2 = 0   | megoldóképlet</sub>
 
-▸ A megoldóképletből, vagy szorzattá alakítva: x egyenlő 2, vagy x egyenlő mínusz 1.
-<sub>🖥️ képernyőn: (x − 2)(x + 1) = 0   ⟶   x₁ = 2,   x₂ = −1</sub>
+▸ Jön a megoldóképlet: 1 plusz-mínusz gyök alatt 1 plusz 8, osztva 2-vel. A gyök alatt 9 van, a gyöke 3.
+<sub>🖥️ képernyőn: x1,2 = (1 ± √(1 + 8))/(2)   | √9 = 3 | x1,2 = (1 ± 3)/(2)</sub>
+
+▸ Plusszal: 4 per 2, az egyik gyök 2. Mínusszal: mínusz 2 per 2, a másik gyök mínusz 1.
+<sub>🖥️ képernyőn: x1 = 2 | x2 = −1</sub>
 
 ▸ Most jön a döntő lépés, az ellenőrzés. x egyenlő 2: a bal oldal 2, a jobb oldal gyök alatt 4, az is 2.
 <sub>🖥️ képernyőn: Ellenőrzés: x = 2 → bal oldal: 2, jobb oldal: √4 = 2 ✓</sub>
@@ -214,12 +220,27 @@ Most egy érettségi stílusú példa: gyök alatt x plusz 5 egyenlő x mínusz 
 <sub>🖥️ képernyőn: Kikötés:  x + 5 ≥ 0   és   x − 1 ≥ 0   ⟶   x ≥ 1</sub>
 
 ▸ Négyzetre emelünk. Vigyázz, a jobb oldal egy kéttag négyzete: x négyzet mínusz 2x plusz 1. Ne hagyd le a kétszeres szorzatot!
-<sub>🖥️ képernyőn: x + 5 = (x − 1)2 = x2 − 2x + 1</sub>
+<sub>🖥️ képernyőn: √(x + 5) = x − 1   | négyzetre emelés | x + 5 = x² − 2x + 1   | − x − 5</sub>
 
-▸ Nullára rendezve: x négyzet mínusz 3x mínusz 4 egyenlő nulla. A gyökök: 4 és mínusz 1.
-<sub>🖥️ képernyőn: x2 − 3x − 4 = 0   ⟶   x₁ = 4,   x₂ = −1</sub>
+▸ Mindkét oldalból kivonunk x-et és 5-öt, így a bal oldal nulla: nulla egyenlő x négyzet mínusz 3x mínusz 4.
+<sub>🖥️ képernyőn: 0 = x² − 3x − 4   | megoldóképlet</sub>
 
-▸ Ellenőrzés. x egyenlő 4: gyök alatt 9, az 3, és 4 mínusz 1 is 3.
+▸ A megoldóképlet: 3 plusz-mínusz gyök alatt 9 plusz 16, osztva 2-vel. A gyök alatt 25 van, a gyöke 5.
+<sub>🖥️ képernyőn: x1,2 = (3 ± √(9 + 16))/(2)   | √25 = 5 | x1,2 = (3 ± 5)/(2)</sub>
+
+▸ Plusszal 8 per 2, az 4. Mínusszal mínusz 2 per 2, az mínusz 1.
+<sub>🖥️ képernyőn: x1 = 4 | x2 = −1</sub>
+
+---
+
+## 10. dia – Másodfokúra vezető gyökös egyenlet – ellenőrzés
+
+🎙️ Hangfájl: **10**
+
+Két számot kaptunk: a 4-et és a mínusz 1-et. Most jön az ellenőrzés, az eredeti egyenletben!
+<sub>🖥️ képernyőn: √(x + 5) = x − 1 | Kikötés:  x ≥ 1</sub>
+
+▸ x egyenlő 4: a bal oldalon gyök alatt 9, az 3. A jobb oldalon 4 mínusz 1, az is 3.
 <sub>🖥️ képernyőn: Ellenőrzés: x = 4 → bal oldal: √9 = 3, jobb oldal: 3 ✓</sub>
 
 ▸ x egyenlő mínusz 1: gyök alatt 4, az 2, de a jobb oldal mínusz 2. Hamis gyök! A kikötést sem teljesíti.
@@ -230,15 +251,21 @@ Most egy érettségi stílusú példa: gyök alatt x plusz 5 egyenlő x mínusz 
 
 ---
 
-## 10. dia – Nem mindig van hamis gyök
+## 11. dia – Nem mindig van hamis gyök
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **11**
 
-Ne hidd, hogy a két gyök közül az egyik mindig hamis! Nézd ezt: gyök alatt 6x mínusz 8 egyenlő x.
-<sub>🖥️ képernyőn: √(6x − 8) = x</sub>
+Ne hidd, hogy a két gyök közül az egyik mindig hamis! Nézd ezt: gyök alatt 6x mínusz 8 egyenlő x. A gyök egyedül áll, négyzetre emelünk.
+<sub>🖥️ képernyőn: √(6x − 8) = x   | négyzetre emelés</sub>
 
-▸ Négyzetre emelve: 6x mínusz 8 egyenlő x négyzet, rendezve x négyzet mínusz 6x plusz 8 egyenlő nulla. A gyökök: 2 és 4.
-<sub>🖥️ képernyőn: 6x − 8 = x2   ⟶   x2 − 6x + 8 = 0   ⟶   x₁ = 2,   x₂ = 4</sub>
+▸ 6x mínusz 8 egyenlő x négyzet. Kivonunk 6x-et, hozzáadunk 8-at: nulla egyenlő x négyzet mínusz 6x plusz 8.
+<sub>🖥️ képernyőn: 6x − 8 = x²   | − 6x + 8 | 0 = x² − 6x + 8   | megoldóképlet</sub>
+
+▸ A megoldóképlet: 6 plusz-mínusz gyök alatt 36 mínusz 32, osztva 2-vel. A gyök alatt 4 van, a gyöke 2.
+<sub>🖥️ képernyőn: x1,2 = (6 ± √(36 − 32))/(2)   | √4 = 2 | x1,2 = (6 ± 2)/(2)</sub>
+
+▸ Mínusszal 4 per 2, az 2. Plusszal 8 per 2, az 4.
+<sub>🖥️ képernyőn: x1 = 2 | x2 = 4</sub>
 
 ▸ x egyenlő 2: gyök alatt 4, az 2. Jó.
 <sub>🖥️ képernyőn: Ellenőrzés: x = 2 → bal oldal: √4 = 2, jobb oldal: 2 ✓</sub>
@@ -251,32 +278,53 @@ Ne hidd, hogy a két gyök közül az egyik mindig hamis! Nézd ezt: gyök alatt
 
 ---
 
-## 11. dia – Most te jössz! – 1.
+## 12. dia – Most te jössz! – 1.
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **12**
 
-Most te jössz! Oldd meg a három egyenletet: gyök alatt 2x mínusz 1 egyenlő 3; gyök alatt x plusz 4 egyenlő mínusz 2; és gyök alatt x plusz 1 egyenlő x mínusz 5. Állítsd meg a videót, és próbáld meg!
+Most te jössz! Oldd meg a három egyenletet: gyök alatt 2x mínusz 1 egyenlő 3; gyök alatt x plusz 4 egyenlő mínusz 2; és gyök alatt x plusz 1 egyenlő x mínusz 5. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: Oldd meg a valós számok halmazán!
 a)  √(2x − 1) = 3          b)  √(x + 4) = −2          c)  √(x + 1) = x − 5 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben négyzetre emelünk: 2x mínusz 1 egyenlő 9, x egyenlő 5. Ellenőrzés: gyök alatt 9, az 3.
-<sub>🖥️ képernyőn: 2x − 1 = 9   ⟶   x = 5;      ellenőrzés: √9 = 3 ✓</sub>
+▸ Az a) részben a gyök egyedül áll, négyzetre emelünk: 2x mínusz 1 egyenlő 9.
+<sub>🖥️ képernyőn: √(2x − 1) = 3   | négyzetre emelés | 2x − 1 = 9   | + 1</sub>
+
+▸ Hozzáadunk 1-et: 2x egyenlő 10. Osztunk 2-vel: x egyenlő 5. Ellenőrzés: gyök alatt 9, az 3. Jó!
+<sub>🖥️ képernyőn: 2x = 10   | : 2 | x = 5 | Ellenőrzés: √(2 · 5 − 1) = √9 = 3 ✓</sub>
 
 ▸ A b) részt már láttuk: a gyök nem lehet negatív, nincs megoldás.
 <sub>🖥️ képernyőn: a gyök értéke nem lehet −2   ⟶   nincs megoldás</sub>
 
-▸ A c) részben: x plusz 1 egyenlő x mínusz 5 a négyzeten. Rendezve x négyzet mínusz 11x plusz 24 egyenlő nulla, a gyökök 3 és 8.
-<sub>🖥️ képernyőn: x + 1 = x2 − 10x + 25   ⟶   x2 − 11x + 24 = 0   ⟶   3;  8</sub>
+---
 
-▸ A 3 hamis gyök: gyök alatt 4, az 2, de a jobb oldal mínusz 2. A 8 jó: gyök alatt 9, az 3, és 8 mínusz 5 is 3.
-<sub>🖥️ képernyőn: x = 3: 2 ≠ −2 ✗;      x = 8: 3 = 3 ✓      ⟶   x = 8</sub>
+## 13. dia – Most te jössz! – 1. c)
+
+🎙️ Hangfájl: **13**
+
+A c) részben: gyök alatt x plusz 1 egyenlő x mínusz 5. Négyzetre emelünk: x plusz 1 egyenlő x négyzet mínusz 10x plusz 25.
+<sub>🖥️ képernyőn: √(x + 1) = x − 5   | négyzetre emelés | x + 1 = x² − 10x + 25   | − x − 1</sub>
+
+▸ Kivonunk x-et és 1-et: nulla egyenlő x négyzet mínusz 11x plusz 24.
+<sub>🖥️ képernyőn: 0 = x² − 11x + 24   | megoldóképlet</sub>
+
+▸ A megoldóképlet: 11 plusz-mínusz gyök alatt 121 mínusz 96, osztva 2-vel. A gyök alatt 25 van, a gyöke 5.
+<sub>🖥️ képernyőn: x1,2 = (11 ± √(121 − 96))/(2)   | √25 = 5 | x1,2 = (11 ± 5)/(2)</sub>
+
+▸ Mínusszal 6 per 2, az 3. Plusszal 16 per 2, az 8.
+<sub>🖥️ képernyőn: x1 = 3 | x2 = 8</sub>
+
+▸ A 3 hamis gyök: gyök alatt 4, az 2, de a jobb oldal mínusz 2.
+<sub>🖥️ képernyőn: Ellenőrzés: x = 3 → bal oldal: √4 = 2, jobb oldal: −2 ✗   hamis gyök</sub>
+
+▸ A 8 jó: gyök alatt 9, az 3, és 8 mínusz 5 is 3. A megoldás tehát a 8.
+<sub>🖥️ képernyőn: Ellenőrzés: x = 8 → bal oldal: √9 = 3, jobb oldal: 3 ✓ | ✓ x = 8</sub>
 
 ---
 
-## 12. dia – Az abszolútérték: távolság a számegyenesen
+## 14. dia – Az abszolútérték: távolság a számegyenesen
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **14**
 
 Váltsunk témát! Az abszolútértékről a 3.3-as videóban már volt szó. Egy szám abszolútértéke a nullától való távolsága.
 <sub>🖥️ képernyőn: Abszolútérték: |x| = az x távolsága a 0-tól;      |x − a| = az x és az a távolsága</sub>
@@ -295,9 +343,9 @@ Váltsunk témát! Az abszolútértékről a 3.3-as videóban már volt szó. Eg
 
 ---
 
-## 13. dia – Az |x − a| = b három esete
+## 15. dia – Az |x − a| = b három esete
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **15**
 
 Ha a b pozitív, mindig két megoldás van: a mínusz b, és a plusz b.
 <sub>🖥️ képernyőn: b > 0:   két megoldás,   x = a − b   és   x = a + b</sub>
@@ -311,26 +359,29 @@ Ha a b pozitív, mindig két megoldás van: a mínusz b, és a plusz b.
 ▸ Vigyázz a pluszjelre! Az abszolútérték x plusz 5 egyenlő 2 egyenletben x plusz 5 az x mínusz mínusz 5. A középpont tehát mínusz 5, nem plusz 5!
 <sub>🖥️ képernyőn: |x + 5| = |x − (−5)| = 2   ⟶   középpont: −5</sub>
 
-▸ Mínusz 5-től 2-t lépünk balra és jobbra: mínusz 7 és mínusz 3.
-<sub>🖥️ képernyőn: ✓ |x + 5| = 2   ⟶   x₁ = −7,   x₂ = −3</sub>
+▸ Mínusz 5-től 2-t lépünk balra: mínusz 7. Mínusz 5-től 2-t lépünk jobbra: mínusz 3.
+<sub>🖥️ képernyőn: x1 = −5 − 2 = −7 | x2 = −5 + 2 = −3</sub>
+
+▸ A két megoldás tehát mínusz 7 és mínusz 3.
+<sub>🖥️ képernyőn: ✓ x₁ = −7,   x₂ = −3</sub>
 
 ---
 
-## 14. dia – Ha az abszolútérték mellett más is van
+## 16. dia – Ha az abszolútérték mellett más is van
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **16**
 
-Ugyanaz a recept, mint a gyöknél: előbb izolálj! Nézzük: 2-szer abszolútérték 3x mínusz 1, plusz 4 egyenlő 14.
-<sub>🖥️ képernyőn: 2 · |3x − 1| + 4 = 14</sub>
+Ugyanaz a recept, mint a gyöknél: előbb izolálj! Nézzük: 2-szer abszolútérték 3x mínusz 1, plusz 4 egyenlő 14. Mindkét oldalból kivonunk 4-et.
+<sub>🖥️ képernyőn: 2 · |3x − 1| + 4 = 14   | − 4</sub>
 
-▸ Kivonunk 4-et, és osztunk 2-vel. Az abszolútérték egyedül marad: abszolútérték 3x mínusz 1 egyenlő 5.
-<sub>🖥️ képernyőn: 2 · |3x − 1| = 10   ⟶   |3x − 1| = 5</sub>
+▸ 2-szer abszolútérték 3x mínusz 1 egyenlő 10. Osztunk 2-vel. Az abszolútérték egyedül marad: abszolútérték 3x mínusz 1 egyenlő 5.
+<sub>🖥️ képernyőn: 2 · |3x − 1| = 10   | : 2 | |3x − 1| = 5   | két eset</sub>
 
-▸ Az 5 pozitív, ezért két eset van: a belseje vagy 5, vagy mínusz 5.
-<sub>🖥️ képernyőn: 3x − 1 = 5   vagy   3x − 1 = −5</sub>
+▸ Az 5 pozitív, ezért két eset van. Az első: a belseje 5. Hozzáadunk 1-et, 3x egyenlő 6, osztunk 3-mal, x egyenlő 2.
+<sub>🖥️ képernyőn: 3x − 1 = 5   | + 1 | 3x = 6   | : 3 | x1 = 2</sub>
 
-▸ Az első esetből x egyenlő 2. A másodikból 3x egyenlő mínusz 4, x egyenlő mínusz négyharmad.
-<sub>🖥️ képernyőn: x₁ = 2,      3x = −4   ⟶   x₂ = −4/3</sub>
+▸ A második eset: a belseje mínusz 5. Hozzáadunk 1-et, 3x egyenlő mínusz 4, osztunk 3-mal, x egyenlő mínusz négyharmad.
+<sub>🖥️ képernyőn: 3x − 1 = −5   | + 1 | 3x = −4   | : 3 | x2 = −(4)/(3)</sub>
 
 ▸ Ellenőrzés: x egyenlő 2-nél a belseje 5, kétszer 5 plusz 4, az 14. Mínusz négyharmadnál a belseje mínusz 5, abszolútértéke 5, ez is 14.
 <sub>🖥️ képernyőn: Ellenőrzés: x = 2 → 2 · 5 + 4 = 14 ✓,      x = −4/3 → 2 · |−5| + 4 = 14 ✓</sub>
@@ -340,21 +391,24 @@ Ugyanaz a recept, mint a gyöknél: előbb izolálj! Nézzük: 2-szer abszolút�
 
 ---
 
-## 15. dia – A két téma közötti híd: √(x²) = |x|
+## 17. dia – A két téma közötti híd: √(x²) = |x|
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **17**
 
 Miért van a gyök és az abszolútérték egy videóban? Mert egy azonosság összeköti őket: gyök alatt x négyzet egyenlő abszolútérték x. A 4.2-es videóban már láttad.
 <sub>🖥️ képernyőn: Minden valós x-re: √(x2) = |x|,      és nem egyszerűen x!</sub>
 
 ▸ Nézzük: gyök alatt x négyzet plusz 8x plusz 16 egyenlő 5. A gyök alatt egy teljes négyzet áll: x plusz 4 a négyzeten.
-<sub>🖥️ képernyőn: √(x2 + 8x + 16) = 5   ⟶   √((x + 4)2) = 5</sub>
+<sub>🖥️ képernyőn: √(x² + 8x + 16) = 5   | teljes négyzet | √((x + 4)²) = 5   | √(a²) = |a|</sub>
 
 ▸ A gyök és a négyzet nem üti ki egyszerűen egymást: abszolútérték lesz belőlük. Abszolútérték x plusz 4 egyenlő 5.
-<sub>🖥️ képernyőn: |x + 4| = 5</sub>
+<sub>🖥️ képernyőn: |x + 4| = 5   | két eset</sub>
 
-▸ Mínusz 4-től 5-öt lépünk: x egyenlő 1, vagy x egyenlő mínusz 9.
-<sub>🖥️ képernyőn: ✓ x₁ = 1,   x₂ = −9</sub>
+▸ Az első eset: x plusz 4 egyenlő 5. Kivonunk 4-et, x egyenlő 1.
+<sub>🖥️ képernyőn: x + 4 = 5   | − 4 | x1 = 1</sub>
+
+▸ A második eset: x plusz 4 egyenlő mínusz 5. Kivonunk 4-et, x egyenlő mínusz 9.
+<sub>🖥️ képernyőn: x + 4 = −5   | − 4 | x2 = −9</sub>
 
 ▸ Ellenőrzés: x egyenlő 1-nél a gyök alatt 1 plusz 8 plusz 16, az 25. Mínusz 9-nél 81 mínusz 72 plusz 16, az is 25. Mindkettő jó.
 <sub>🖥️ képernyőn: Ellenőrzés: x = 1 → √25 = 5 ✓,      x = −9 → √25 = 5 ✓</sub>
@@ -364,9 +418,9 @@ Miért van a gyök és az abszolútérték egy videóban? Mert egy azonosság ö
 
 ---
 
-## 16. dia – Tipikus hibák
+## 18. dia – Tipikus hibák
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **18**
 
 Négy hiba, amit kerülj el! Az első: kimarad az ellenőrzés, és a hamis gyök benne marad a válaszban.
 <sub>🖥️ képernyőn: nincs ellenőrzés   ⟶   hamis gyök a válaszban</sub>
@@ -385,9 +439,9 @@ Négy hiba, amit kerülj el! Az első: kimarad az ellenőrzés, és a hamis gyö
 
 ---
 
-## 17. dia – Mit vigyél magaddal?
+## 19. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **19**
 
 Foglaljuk össze! A gyökös egyenlet négy lépése: kikötés, izolálás, négyzetre emelés, ellenőrzés.
 <sub>🖥️ képernyőn: kikötés ⟶ izolálás ⟶ négyzetre emelés ⟶ ellenőrzés</sub>
@@ -406,4 +460,4 @@ Foglaljuk össze! A gyökös egyenlet négy lépése: kikötés, izolálás, né
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

@@ -54,7 +54,7 @@ Szia! István vagyok. Az előző videóban megismerted a húrnégyszöget és az
 
 🎙️ Hangfájl: **02**
 
-Az első 2023 májusából, 4 pontért. Egy trapéz alakú kert alapjai: AB 36 méter, CD 8 méter. A 11 méter hosszú AC átló merőleges a trapéz alapjaira. Mekkora a kert kerülete és területe? Állítsd meg a videót, és próbáld meg!
+Az első 2023 májusából, 4 pontért. Egy trapéz alakú kert alapjai: AB 36 méter, CD 8 méter. A 11 méter hosszú AC átló merőleges a trapéz alapjaira. Mekkora a kert kerülete és területe? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2023. május · emelt, I. rész, 3. a), 4 pont): Az ábrán látható trapéz alakú kert alapjainak hossza: AB = 36 m, CD = 8 m. A 11 méter hosszú AC átló merőleges a trapéz alapjaira.
 a) Mekkora a kert kerülete és területe? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -92,7 +92,7 @@ Pitagorasz-tétellel: BC négyzet egyenlő 36 négyzet plusz 11 négyzet, ez 141
 
 🎙️ Hangfájl: **04**
 
-A második 2023 októberéből, 4 pontért. Az ABCDE konvex ötszögben AB egyenlő AE egyenlő 20 centi, és BC egyenlő CD egyenlő DE. A BCDE négyszög egy húrtrapéz, amelynek a B-nél fekvő belső szöge 40 fokos. Az A csúcs és az EB átló távolsága 10 centi. Mekkorák az ötszög belső szögei? Állítsd meg a videót, és próbáld meg!
+A második 2023 októberéből, 4 pontért. Az ABCDE konvex ötszögben AB egyenlő AE egyenlő 20 centi, és BC egyenlő CD egyenlő DE. A BCDE négyszög egy húrtrapéz, amelynek a B-nél fekvő belső szöge 40 fokos. Az A csúcs és az EB átló távolsága 10 centi. Mekkorák az ötszög belső szögei? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★ (2023. október · emelt, II. rész, 5. a), 4 pont): Az ABCDE konvex ötszögben AB = AE = 20 cm és BC = CD = DE. A BCDE négyszög egy húrtrapéz, amelynek a B-nél fekvő belső szöge 40°-os. Az A csúcs és az EB átló távolsága 10 cm.
 a) Mekkorák az ötszög (belső) szögei? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -130,7 +130,7 @@ Ezért az A-nál a szög fele 60 fok, a B-nél pedig 30 fok. Az ötszög A-nál 
 
 🎙️ Hangfájl: **06**
 
-A harmadik egy gyakorló feladat. Az ABCD húrnégyszögben a BAD szög 70 fok, az ABC szög 100 fok, és az AC átló felezi a BAD szöget. Az a) részben számítsd ki a másik két szöget! A b) részben igazold, hogy BC egyenlő CD! A c) részben: mekkora szöget zárnak be az átlók? Állítsd meg a videót, és próbáld meg!
+A harmadik egy gyakorló feladat. Az ABCD húrnégyszögben a BAD szög 70 fok, az ABC szög 100 fok, és az AC átló felezi a BAD szöget. Az a) részben számítsd ki a másik két szöget! A b) részben igazold, hogy BC egyenlő CD! A c) részben: mekkora szöget zárnak be az átlók? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (Gyakorló feladat): Az ABCD húrnégyszögben BAD∢ = 70°, ABC∢ = 100°, és az AC átló felezi a BAD szöget.
 a) Számítsd ki a négyszög másik két szögét!
 b) Igazold, hogy BC = CD!
@@ -170,7 +170,7 @@ A BDC szög ugyanazon a BC íven nyugszik, mint a BAC: 35 fok. A DBC szög a CD 
 
 🎙️ Hangfájl: **08**
 
-A negyedik is gyakorló feladat. Az ABCD deltoidban AB és AD 15 centi, CB és CD 20 centi, és az ABC szög derékszög. Az a) részben igazold, hogy a deltoid húrnégyszög, és számítsd ki a köré írt kör sugarát! A b) részben a BD átló hosszát, a c) részben a beírt kör sugarát! Állítsd meg a videót, és próbáld meg!
+A negyedik is gyakorló feladat. Az ABCD deltoidban AB és AD 15 centi, CB és CD 20 centi, és az ABC szög derékszög. Az a) részben igazold, hogy a deltoid húrnégyszög, és számítsd ki a köré írt kör sugarát! A b) részben a BD átló hosszát, a c) részben a beírt kör sugarát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Az ABCD deltoidban AB = AD = 15 cm, CB = CD = 20 cm, és az ABC szög derékszög.
 a) Igazold, hogy a deltoid húrnégyszög, és számítsd ki a köré írt körének sugarát!
 b) Számítsd ki a BD átló hosszát!
@@ -207,7 +207,7 @@ A b) részben az ABC derékszögű háromszög területét kétféleképpen írj
 
 🎙️ Hangfájl: **10**
 
-Az ötödik 2026 októberéből, 7 pontért. Egy kilátó merevítő elemeinek végpontjai szimmetrikus trapézt alkotnak. A trapéz alapjai 3 és 2,5 méter hosszúak, az átlók 120 fokos szöget zárnak be egymással. Határozd meg a trapéz átlóinak hosszát és a trapéz területét! Állítsd meg a videót, és próbáld meg!
+Az ötödik 2026 októberéből, 7 pontért. Egy kilátó merevítő elemeinek végpontjai szimmetrikus trapézt alkotnak. A trapéz alapjai 3 és 2,5 méter hosszúak, az átlók 120 fokos szöget zárnak be egymással. Határozd meg a trapéz átlóinak hosszát és a trapéz területét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★★ (2026. október · emelt, I. rész, 3. b), 7 pont): Kilátók építésekor gyakran alkalmaznak olyan átlós áthidaló elemeket a szerkezet megerősítésére, amelyeknek végpontjai trapézt alkotnak. Az ábrán látható szimmetrikus trapéz alapjai 3 és 2,5 méter hosszúak, az átlók pedig 120°-os szöget zárnak be egymással.
 b) Határozza meg a trapéz átlóinak hosszát és a trapéz területét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -257,7 +257,7 @@ A magasság: EF az EB fele, 0,87 méter, EG az EC fele, 0,72 méter. Együtt kö
 
 🎙️ Hangfájl: **13**
 
-A hatodik 2026 májusából, 7 pontért. A húrnégyszögek területe kiszámítható a gyök alatt s mínusz a, szorozva s mínusz b, s mínusz c, s mínusz d képlettel, ahol s a félkerület. A bicentrikus négyszög húr- és érintőnégyszög is. A c) részben igazold, hogy a bicentrikus négyszög területe gyök alatt a-szor b-szer c-szer d! A d) részben az EFGH bicentrikus négyszög három oldala 21, 56 és 42 centi. Határozd meg a területét! Állítsd meg a videót, és próbáld meg!
+A hatodik 2026 májusából, 7 pontért. A húrnégyszögek területe kiszámítható a gyök alatt s mínusz a, szorozva s mínusz b, s mínusz c, s mínusz d képlettel, ahol s a félkerület. A bicentrikus négyszög húr- és érintőnégyszög is. A c) részben igazold, hogy a bicentrikus négyszög területe gyök alatt a-szor b-szer c-szer d! A d) részben az EFGH bicentrikus négyszög három oldala 21, 56 és 42 centi. Határozd meg a területét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (2026. május · emelt, I. rész, 4. c), d), 7 pont): A húrnégyszögek területe kiszámítható a T = √((s − a)(s − b)(s − c)(s − d)) képlettel, ahol a, b, c és d a négyszög oldalainak a hosszát jelöli, s pedig a négyszög kerületének a fele. Vannak olyan négyszögek, amelyek érintőnégyszögek és húrnégyszögek is egyben. Ezeket bicentrikus négyszögnek nevezzük.
 c) Igazolja (a húrnégyszögek területképletének felhasználásával), hogy a bicentrikus négyszögek területe kiszámítható a T = √(abcd) képlettel!   (5 pont)
 Az EFGH bicentrikus négyszög három ismert oldalának hossza EF = 21 cm, FG = 56 cm és GH = 42 cm.
@@ -306,7 +306,7 @@ A d) részben hiányzik a negyedik oldal. Érintőnégyszög: EF plusz GH egyenl
 
 🎙️ Hangfájl: **16**
 
-A hetedik, az utolsó egy gyakorló feladat. Egy ABCD érintő húrtrapéz alapjai AB 32 és CD 18 centi. Az a) részben számítsd ki a szárát, a magasságát, a beírt kör sugarát és a területét! A b) részben: mekkora a köré írt kör sugara? Állítsd meg a videót, és próbáld meg!
+A hetedik, az utolsó egy gyakorló feladat. Egy ABCD érintő húrtrapéz alapjai AB 32 és CD 18 centi. Az a) részben számítsd ki a szárát, a magasságát, a beírt kör sugarát és a területét! A b) részben: mekkora a köré írt kör sugara? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Egy ABCD érintő húrtrapéz alapjai AB = 32 cm és CD = 18 cm.
 a) Számítsd ki a trapéz szárát, magasságát, beírt körének sugarát és területét!
 b) Mekkora a trapéz köré írt körének sugara? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>

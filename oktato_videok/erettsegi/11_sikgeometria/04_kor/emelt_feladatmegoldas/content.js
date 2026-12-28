@@ -16,7 +16,7 @@ const CM2 = 'cm<sup>2</sup>', CM3 = 'cm<sup>3</sup>';
 const GY = 'Gyakorló feladat';
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const GR = (id, o, L, leiras, w = 540) => ({ ...A.abra(id, K.rajz({ ...o, W: w }, L), leiras), bal: true, w });
-const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
+const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
   show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
 const p = K.polar, O = [0, 0];
 const iv = (c, r, t1, t2, n = 30) => Array.from({ length: n + 1 }, (_, i) => p(c, r, t1 + ((t2 - t1) * i) / n));

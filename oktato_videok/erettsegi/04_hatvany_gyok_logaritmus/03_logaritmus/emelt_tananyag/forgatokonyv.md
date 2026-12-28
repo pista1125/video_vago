@@ -117,14 +117,14 @@ Ugyanezzel a módszerrel megy a hányados is: x per y egyenlő a az u-adikon per
 A számológép csak tízes és e alapú logaritmust tud. Mi van, ha kettes alapú kell? Erre való az alapváltás.
 <sub>🖥️ képernyőn: Alapváltás: loga b = (logc b)/(logc a)      (a, b, c &gt; 0,   a ≠ 1,  c ≠ 1)</sub>
 
-▸ Bizonyítás: legyen x az a alapú logaritmus b. Ekkor a az x-ediken b.
-<sub>🖥️ képernyőn: x = loga b   ⟹   ax = b</sub>
+▸ Bizonyítás: legyen x az a alapú logaritmus b. Ekkor a definíció szerint a az x-ediken b.
+<sub>🖥️ képernyőn: x = loga b   | a logaritmus definíciója | aˣ = b   | mindkét oldal logc-je</sub>
 
 ▸ Mindkét oldal pozitív, vegyük a c alapú logaritmusukat! A hatvány logaritmusa miatt a kitevő kijön szorzónak.
-<sub>🖥️ képernyőn: logc ax = logc b   ⟹   x · logc a = logc b</sub>
+<sub>🖥️ képernyőn: logc aˣ = logc b   | hatvány logaritmusa | x · logc a = logc b   | : logc a</sub>
 
 ▸ Mivel a nem 1, a c alapú logaritmusa nem 0, ezért oszthatunk vele. Kész!
-<sub>🖥️ képernyőn: ✓ x = (logc b)/(logc a)   ∎      (logc a ≠ 0, mert a ≠ 1)</sub>
+<sub>🖥️ képernyőn: x = (logc b)/(logc a)   ∎   | logc a ≠ 0, mert a ≠ 1</sub>
 
 ▸ Számológépen: kettes alapú logaritmus 10 egyenlő lg 10 per lg 2, ez körülbelül 3,32.
 <sub>🖥️ képernyőn: log2 10 = (lg 10)/(lg 2) ≈ 3,32</sub>
@@ -162,11 +162,11 @@ Most egy csapda. Lg x négyzet egyenlő 2 lg x? Csak akkor, ha x pozitív! Az x 
 ▸ Nézd x egyenlő mínusz 3-mal! Lg 9 létezik, de 2-szer lg mínusz 3 nem.
 <sub>🖥️ képernyőn: x = −3:   lg (−3)2 = lg 9 létezik,   de 2 · lg (−3) nincs értelmezve</sub>
 
-▸ Egyenletben ez megoldást veszít. Lg x négyzet egyenlő 2: x négyzet 100, tehát x plusz vagy mínusz 10.
-<sub>🖥️ képernyőn: lg x2 = 2   ⟹   x2 = 100   ⟹   x = 10  vagy  x = −10</sub>
+▸ Egyenletben ez megoldást veszít. Lg x négyzet egyenlő 2: a definíció szerint x négyzet 100. Gyököt vonunk: x abszolútértéke 10, tehát x plusz vagy mínusz 10.
+<sub>🖥️ képernyőn: lg x² = 2   | a logaritmus definíciója | x² = 100   | √ | |x| = 10   | x1 = 10,   x2 = −10</sub>
 
-▸ Ha viszont rögtön 2 lg x-et írsz, akkor csak a 10 jön ki. A mínusz 10 elveszett!
-<sub>🖥️ képernyőn: 2 · lg x = 2   ⟹   x = 10   – a −10 elveszett!</sub>
+▸ Ha viszont rögtön 2 lg x-et írsz, akkor 2-vel osztva lg x egyenlő 1, és csak a 10 jön ki. A mínusz 10 elveszett!
+<sub>🖥️ képernyőn: 2 · lg x = 2   | : 2 | lg x = 1   | a logaritmus definíciója | x = 10   | a −10 elveszett!</sub>
 
 ▸ Ha viszont az értelmezési tartományból úgyis x pozitív, mert például log x a köbön is szerepel, akkor nyugodtan írhatsz 2 log x-et. Ilyen lesz a feladatmegoldó videó egyik érettségi feladata.
 <sub>🖥️ képernyőn: Ha az értelmezési tartomány miatt úgyis x &gt; 0, akkor szabad: log x2 = 2 · log x.</sub>
@@ -202,10 +202,10 @@ Gyakori emelt feladat: legyen lg 2 egyenlő a, lg 3 egyenlő b. Fejezzük ki má
 <sub>🖥️ képernyőn: [ábra: 2 a(z) ?. hatványon = 3]</sub>
 
 ▸ Először: a kettes alapú logaritmus 3 pozitív, mert 3 nagyobb, mint 1. Tegyük fel, hogy egyenlő p per q-val, ahol p és q pozitív egészek.
-<sub>🖥️ képernyőn: tegyük fel:   log2 3 = (p)/(q)      (p, q pozitív egészek)</sub>
+<sub>🖥️ képernyőn: tegyük fel, hogy tört   (p, q pozitív egészek): | log2 3 = (p)/(q)   | definíció</sub>
 
 ▸ A definíció szerint ekkor 2 a p per q-adikon 3. Emeljük mindkét oldalt a q-adik hatványra: 2 a p-ediken egyenlő 3 a q-adikon.
-<sub>🖥️ képernyőn: 2p/q = 3   ⟹   (2p/q)q = 3q   ⟹   2p = 3q</sub>
+<sub>🖥️ képernyőn: 2^(p/q) = 3   | q-adik hatványra emelés | (2^(p/q))^(q) = 3^(q)   | (p/q) · q = p | 2^(p) = 3^(q)</sub>
 
 ▸ De a bal oldal páros, hiszen p legalább 1, a jobb oldal pedig páratlan, mert páratlan számok szorzata. Páros szám nem lehet egyenlő páratlannal!
 <sub>🖥️ képernyőn: 2p páros,   3q páratlan   ⟹   ellentmondás</sub>
@@ -222,7 +222,7 @@ Gyakori emelt feladat: legyen lg 2 egyenlő a, lg 3 egyenlő b. Fejezzük ki má
 
 🎙️ Hangfájl: **10**
 
-Most te jössz! Legyen lg 2 egyenlő a, lg 3 egyenlő b. Fejezd ki a-val és b-vel: lg 18, lg 1,5, és a hármas alapú logaritmus 10. Állítsd meg a videót, és próbáld ki!
+Most te jössz! Legyen lg 2 egyenlő a, lg 3 egyenlő b. Fejezd ki a-val és b-vel: lg 18, lg 1,5, és a hármas alapú logaritmus 10. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: lg 2 = a,   lg 3 = b.   Fejezd ki a-val és b-vel!
 a)   lg 18        b)   lg 1,5        c)   log3 10 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

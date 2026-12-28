@@ -302,13 +302,13 @@ A második feladat is érettségiről való. Mennyi n értéke, ha 2 a hetediken
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ A számlálóban szorzás van: a kitevők összeadódnak, 7 meg 6 az 13.
-<sub>🖥️ képernyőn: 27 · 26 = 213</sub>
+<sub>🖥️ képernyőn: (2⁷ · 2⁶)/(2³) = 2ⁿ   | szorzás: 7 + 6 = 13</sub>
 
 ▸ Aztán osztás: a kitevőket kivonjuk, 13 mínusz 3 az 10.
-<sub>🖥️ képernyőn: 213 : 23 = 210</sub>
+<sub>🖥️ képernyőn: (2¹³)/(2³) = 2ⁿ   | osztás: 13 − 3 = 10 | 2¹⁰ = 2ⁿ | A hatványalapok megegyeznek, ezért a kitevők is megegyeznek:</sub>
 
 ▸ Tehát n egyenlő 10. Ez is 2 pont.
-<sub>🖥️ képernyőn: ✓ n = 10 | Pontozás: n = 10: 2 pont</sub>
+<sub>🖥️ képernyőn: 10 = n | ✓ n = 10      (2 pont)</sub>
 
 ---
 

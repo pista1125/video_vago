@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–15. dia)
+3. **A lecke** (02–19. dia)
 
 ---
 
@@ -72,11 +72,14 @@ Emelt szinten az elsőfokú egyenletet biztosan meg kell tudnod oldani: ez az al
 
 🎙️ Hangfájl: **03**
 
-Oldjuk meg a p-szer x mínusz 1 egyenlő 2x plusz 3 egyenletet a p paraméter függvényében! Az első lépés mindig: rendezd A-szor x egyenlő B alakra.
-<sub>🖥️ képernyőn: p(x − 1) = 2x + 3</sub>
+Oldjuk meg a p-szer x mínusz 1 egyenlő 2x plusz 3 egyenletet a p paraméter függvényében! Az első lépés mindig: rendezd A-szor x egyenlő B alakra. Felbontom a zárójelet.
+<sub>🖥️ képernyőn: p(x − 1) = 2x + 3   | zárójelbontás</sub>
 
-▸ Felbontom, és az x-es tagokat balra viszem: px mínusz 2x egyenlő p plusz 3. Kiemelem az x-et.
-<sub>🖥️ képernyőn: px − p = 2x + 3   ⟶   px − 2x = p + 3   ⟶   (p − 2) · x = p + 3</sub>
+▸ px mínusz p egyenlő 2x plusz 3. Az x-es tagokat balra, a többit jobbra viszem: kivonok 2x-et, és hozzáadok p-t.
+<sub>🖥️ képernyőn: px − p = 2x + 3   | − 2x,   + p</sub>
+
+▸ px mínusz 2x egyenlő p plusz 3. Kiemelem az x-et: p mínusz 2, szorozva x-szel.
+<sub>🖥️ képernyőn: px − 2x = p + 3   | kiemelés | (p − 2) · x = p + 3</sub>
 
 ▸ Most jön a csapda. Osztanék p mínusz 2-vel, de az lehet nulla! Ezért két esetet kell vizsgálni.
 <sub>🖥️ képernyőn: Soha ne ossz azonnal!: Előbb vizsgáld meg: mikor nulla az x együtthatója?</sub>
@@ -99,13 +102,16 @@ Oldjuk meg a p-szer x mínusz 1 egyenlő 2x plusz 3 egyenletet a p paraméter f�
 Gyakori kérdés: a paraméter mely értékeire lesz a megoldás egész szám? Például: mely k egészekre pozitív egész a k mínusz 2-szer x egyenlő 6 megoldása?
 <sub>🖥️ képernyőn: (k − 2) · x = 6,      k ∈ ℤ      x pozitív egész?</sub>
 
-▸ Ha k egyenlő 2, akkor 0 egyenlő 6, nincs megoldás. Különben x egyenlő 6 per k mínusz 2.
-<sub>🖥️ képernyőn: k = 2: M = ∅;      k ≠ 2:   x = (6)/(k − 2)</sub>
+▸ Ha k egyenlő 2, akkor 0 egyenlő 6, nincs megoldás.
+<sub>🖥️ képernyőn: k = 2:      0 · x = 6      ⟶      M = ∅</sub>
 
-▸ Ez akkor pozitív egész, ha a nevező a 6 pozitív osztója: 1, 2, 3 vagy 6.
-<sub>🖥️ képernyőn: k − 2 ∈ {1; 2; 3; 6}</sub>
+▸ Ha k nem 2, szabad osztani k mínusz 2-vel: x egyenlő 6 per k mínusz 2.
+<sub>🖥️ képernyőn: (k − 2) · x = 6   | : (k − 2),   k ≠ 2 | x = (6)/(k − 2)</sub>
 
-▸ Ebből k egyenlő 3, 4, 5 vagy 8.
+▸ Ez akkor pozitív egész, ha a nevező a 6 pozitív osztója: 1, 2, 3 vagy 6. Hozzáadok 2-t: k egyenlő 3, 4, 5 vagy 8.
+<sub>🖥️ képernyőn: k − 2 = 1;  2;  3;  6   | + 2 | k = 3;  4;  5;  8</sub>
+
+▸ Négy ilyen k van: a 3, a 4, az 5 és a 8.
 <sub>🖥️ képernyőn: ✓ k ∈ {3; 4; 5; 8}</sub>
 
 ▸ Ellenőrzés: k egyenlő 8-nál 6x egyenlő 6, x egyenlő 1. Ez pozitív egész.
@@ -123,17 +129,23 @@ Gyakori kérdés: a paraméter mely értékeire lesz a megoldás egész szám? P
 Egyenlőtlenségnél még egy dolog számít: az együttható előjele. Negatívval osztva fordul a jel! Ezért itt három eset van.
 <sub>🖥️ képernyőn: Három eset: A &gt; 0: a jel marad      A &lt; 0: a jel fordul      A = 0: behelyettesítés</sub>
 
-▸ Példa: a mínusz 1-szer x kisebb, mint 2-szer a mínusz 1.
-<sub>🖥️ képernyőn: (a − 1) · x < 2(a − 1)</sub>
+▸ Példa: a mínusz 1-szer x kisebb, mint 2-szer a mínusz 1. Az első eset: a nagyobb, mint 1. Ekkor az együttható pozitív: osztok, és marad a jel.
+<sub>🖥️ képernyőn: (a − 1) · x &lt; 2(a − 1)   | ha a &gt; 1:   osztok, a jel marad</sub>
 
-▸ Ha a nagyobb, mint 1, az együttható pozitív: osztok, és marad a jel. x kisebb, mint 2.
-<sub>🖥️ képernyőn: a > 1:      x < 2</sub>
+▸ x kisebb, mint 2.
+<sub>🖥️ képernyőn: x &lt; 2</sub>
 
-▸ Ha a kisebb, mint 1, az együttható negatív: osztok, és fordul a jel. x nagyobb, mint 2.
-<sub>🖥️ képernyőn: a  2      (negatívval osztottam!)</sub>
+▸ A második eset: a kisebb, mint 1. Az együttható negatív: osztok, és fordul a jel.
+<sub>🖥️ képernyőn: (a − 1) · x &lt; 2(a − 1)   | ha a &lt; 1:   osztok, a jel megfordul</sub>
 
-▸ Ha a egyenlő 1, akkor 0 kisebb, mint 0. Ez hamis, nincs megoldás.
-<sub>🖥️ képernyőn: a = 1:      0 < 0   hamis   ⟶   M = ∅</sub>
+▸ x nagyobb, mint 2.
+<sub>🖥️ képernyőn: x &gt; 2</sub>
+
+▸ A harmadik eset: a egyenlő 1. Ekkor 0-szor x kisebb, mint 0. Ez hamis, nincs megoldás.
+<sub>🖥️ képernyőn: 0 · x &lt; 0   | ha a = 1:   hamis,  M = ∅</sub>
+
+▸ A válasz tehát három részből áll.
+<sub>🖥️ képernyőn: ✓ a &gt; 1:  x &lt; 2      a &lt; 1:  x &gt; 2      a = 1:  M = ∅</sub>
 
 ▸ Próba: a egyenlő 0-nál mínusz x kisebb, mint mínusz 2, vagyis x nagyobb, mint 2. Stimmel a második esettel.
 <sub>🖥️ képernyőn: Ellenőrzés: a = 0 → −x  2 ✓</sub>
@@ -144,35 +156,71 @@ Egyenlőtlenségnél még egy dolog számít: az együttható előjele. Negatív
 
 🎙️ Hangfájl: **06**
 
-Ha az x a nevezőben van, az első lépés a kikötés: a nevező nem lehet nulla. Oldjuk meg: x plusz 1 per x mínusz 2 egyenlő 3.
-<sub>🖥️ képernyőn: (x + 1)/(x − 2) = 3 | Kikötés:  x ≠ 2</sub>
+Ha az x a nevezőben van, az első lépés a kikötés: a nevező nem lehet nulla. Oldjuk meg: x plusz 1 per x mínusz 2 egyenlő 3. Az x nem lehet 2.
+<sub>🖥️ képernyőn: Kikötés:  x ≠ 2</sub>
 
-▸ Szorzok x mínusz 2-vel: x plusz 1 egyenlő 3x mínusz 6. Ebből 7 egyenlő 2x, x egyenlő 3,5. Ez nem 2, tehát megfelel.
-<sub>🖥️ képernyőn: x + 1 = 3(x − 2)   ⟶   7 = 2x   ⟶   x = 3,5</sub>
+▸ Most már szabad szorozni a nevezővel. Mindkét oldalt megszorzom x mínusz 2-vel.
+<sub>🖥️ képernyőn: (x + 1)/(x − 2) = 3   | · (x − 2)</sub>
 
-▸ Ellenőrzés: 4,5 per 1,5 az 3.
-<sub>🖥️ képernyőn: Ellenőrzés: x = 3,5 → (4,5)/(1,5) = 3</sub>
+▸ x plusz 1 egyenlő 3-szor x mínusz 2. Felbontom a zárójelet: 3x mínusz 6.
+<sub>🖥️ képernyőn: x + 1 = 3(x − 2)   | zárójelbontás | x + 1 = 3x − 6   | − x,   + 6</sub>
 
-▸ Most egy másik: 2x per x mínusz 3 egyenlő 6 per x mínusz 3, plusz 1. Kikötés: x nem lehet 3.
-<sub>🖥️ képernyőn: (2x)/(x − 3) = (6)/(x − 3) + 1 | Kikötés:  x ≠ 3</sub>
+▸ Kivonok x-et, hozzáadok 6-ot: 7 egyenlő 2x. Osztok 2-vel: 3,5 egyenlő x.
+<sub>🖥️ képernyőn: 7 = 2x   | : 2 | 3,5 = x</sub>
 
-▸ Szorzok x mínusz 3-mal: 2x egyenlő 6 plusz x mínusz 3. Ebből x egyenlő 3. De a 3-at kizártuk! Ez hamis gyök.
-<sub>🖥️ képernyőn: 2x = 6 + x − 3   ⟶   x = 3   ⟶   hamis gyök, mert x ≠ 3</sub>
+▸ A 3,5 nem 2, tehát megfelel a kikötésnek. Ellenőrzés: 4,5 per 1,5 az 3.
+<sub>🖥️ képernyőn: Ellenőrzés: x = 3,5 → (4,5)/(1,5) = 3 | ✓ x = 3,5</sub>
+
+---
+
+## 07. dia – A hamis gyök
+
+🎙️ Hangfájl: **07**
+
+Most egy másik: 2x per x mínusz 3 egyenlő 6 per x mínusz 3, plusz 1. Kikötés: x nem lehet 3.
+<sub>🖥️ képernyőn: Kikötés:  x ≠ 3</sub>
+
+▸ Mindkét oldalt megszorzom x mínusz 3-mal, a jobb oldali 1-et is!
+<sub>🖥️ képernyőn: (2x)/(x − 3) = (6)/(x − 3) + 1   | · (x − 3)</sub>
+
+▸ 2x egyenlő 6 plusz x mínusz 3. Összevonva a jobb oldal x plusz 3.
+<sub>🖥️ képernyőn: 2x = 6 + x − 3   | összevonás | 2x = x + 3   | − x</sub>
+
+▸ Kivonok x-et: x egyenlő 3.
+<sub>🖥️ képernyőn: x = 3</sub>
+
+▸ De a 3-at kizártuk! A 3-nál mindkét nevező nulla. Ez hamis gyök.
+<sub>🖥️ képernyőn: x = 3 hamis gyök, mert a kikötés szerint x ≠ 3</sub>
 
 ▸ Nincs megoldás, a megoldáshalmaz üres. A kikötés nélkül x egyenlő 3-at írnál, és elveszítenéd a pontokat.
 <sub>🖥️ képernyőn: ✓ M = ∅</sub>
 
 ---
 
-## 07. dia – Ne szorozz ismeretlen előjelűvel!
+## 08. dia – Ne szorozz ismeretlen előjelűvel!
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **08**
 
-Törtes egyenlőtlenségnél nem szorozhatsz a nevezővel, mert nem tudod, pozitív-e vagy negatív. Oldjuk meg: 2x plusz 1 per x mínusz 1 nagyobb, mint 1.
-<sub>🖥️ képernyőn: (2x + 1)/(x − 1) > 1</sub>
+Törtes egyenlőtlenségnél nem szorozhatsz a nevezővel, mert nem tudod, pozitív-e vagy negatív. Oldjuk meg: 2x plusz 1 per x mínusz 1 nagyobb, mint 1. Kikötés: x nem lehet 1.
+<sub>🖥️ képernyőn: Kikötés:  x ≠ 1 | (2x + 1)/(x − 1) &gt; 1   | − 1</sub>
 
-▸ Helyette: mindent egy oldalra viszek, és közös nevezőre hozok. Mínusz 1, az mínusz x mínusz 1 per x mínusz 1.
-<sub>🖥️ képernyőn: (2x + 1)/(x − 1) − (x − 1)/(x − 1) > 0   ⟶   (x + 2)/(x − 1) > 0</sub>
+▸ Szorzás helyett mindent egy oldalra viszek: kivonok 1-et. A jobb oldalon nulla marad.
+<sub>🖥️ képernyőn: (2x + 1)/(x − 1) − 1 &gt; 0   | közös nevező</sub>
+
+▸ Közös nevezőre hozok: az 1 az x mínusz 1 per x mínusz 1. Egyetlen tört lesz, a számlálóban a kivonandó zárójelben.
+<sub>🖥️ képernyőn: (2x + 1 − (x − 1))/(x − 1) &gt; 0   | összevonás</sub>
+
+▸ A számláló 2x plusz 1 mínusz x plusz 1, vagyis x plusz 2. Ezt a törtet kell vizsgálni: mikor pozitív?
+<sub>🖥️ képernyőn: (x + 2)/(x − 1) &gt; 0</sub>
+
+---
+
+## 09. dia – Az előjeltáblázat
+
+🎙️ Hangfájl: **09**
+
+Az x plusz 2 per x mínusz 1 törtet vizsgáljuk.
+<sub>🖥️ képernyőn: (x + 2)/(x − 1) > 0</sub>
 
 ▸ Egy tört akkor pozitív, ha a számláló és a nevező azonos előjelű. Előjeltáblázat: a számláló mínusz 2-nél, a nevező 1-nél vált előjelet.
 <sub>🖥️ képernyőn:  · x < −2 · −2 · −2 < x < 1 · 1 · x > 1</sub>
@@ -188,11 +236,11 @@ Törtes egyenlőtlenségnél nem szorozhatsz a nevezővel, mert nem tudod, pozit
 
 ---
 
-## 08. dia – A megoldás a számegyenesen
+## 10. dia – A megoldás a számegyenesen
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **10**
 
-Nézzük a számegyenesen! Két félegyenes, mindkét végpont üres karika: a mínusz 2-nél a tört nulla, az nem nagyobb, mint 1, az 1-nél pedig nincs értelmezve.
+Nézzük a számegyenesen! Két félegyenes, mindkét végpont üres karika: a mínusz 2-nél a tört nulla, az nem pozitív, az 1-nél pedig nincs értelmezve.
 <sub>🖥️ képernyőn: [számegyenes -5-tól 5-ig] | [ábra: ]</sub>
 
 ▸ Intervallumokkal: mínusz végtelentől mínusz 2-ig, unió 1-től végtelenig.
@@ -209,9 +257,9 @@ Nézzük a számegyenesen! Két félegyenes, mindkét végpont üres karika: a m
 
 ---
 
-## 09. dia – Szakaszos munka
+## 11. dia – Szakaszos munka
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **11**
 
 Összetett szöveges feladat: egy medencét az A csap 10 óra, a B csap 15 óra alatt tölt meg. Először csak az A csap megy 2 órát, aztán a B is. Mennyi idő alatt telik meg összesen?
 <sub>🖥️ képernyőn: szakasz · idő (óra) · A csap · B csap</sub>
@@ -220,33 +268,60 @@ Nézzük a számegyenesen! Két félegyenes, mindkét végpont üres karika: a m
 <sub>🖥️ képernyőn: 1. szakasz · 2 · <span class="tort"><span>2</span><span class="tv">—</span><span>10</span></span> · 0 | 2. szakasz · t · <span class="tort"><span>t</span><span class="tv">—</span><span>10</span></span> · <span class="tort"><span>t</span><span class="tv">—</span><span>15</span></span></sub>
 
 ▸ Az elvégzett részek összege az egész medence, vagyis 1.
-<sub>🖥️ képernyőn: (2)/(10) + (t)/(10) + (t)/(15) = 1      | · 30</sub>
+<sub>🖥️ képernyőn: Az egyenlőség: Az elvégzett részek összege az egész medence, vagyis 1.</sub>
 
-▸ Szorzok 30-cal: 6 plusz 3t plusz 2t egyenlő 30. Ebből 5t egyenlő 24, t egyenlő 4,8 óra.
-<sub>🖥️ képernyőn: 6 + 3t + 2t = 30   ⟶   5t = 24   ⟶   t = 4,8 óra</sub>
+---
+
+## 12. dia – Szakaszos munka: az egyenlet
+
+🎙️ Hangfájl: **12**
+
+Az egyenlet: két tized, plusz t tized, plusz t tizenötöd egyenlő 1. A közös nevező 30, ezzel szorzok.
+<sub>🖥️ képernyőn: (2)/(10) + (t)/(10) + (t)/(15) = 1   | · 30</sub>
+
+▸ 6 plusz 3t plusz 2t egyenlő 30. Összevonok.
+<sub>🖥️ képernyőn: 6 + 3t + 2t = 30   | összevonás</sub>
+
+▸ 6 plusz 5t egyenlő 30. Kivonok 6-ot: 5t egyenlő 24.
+<sub>🖥️ képernyőn: 6 + 5t = 30   | − 6 | 5t = 24   | : 5</sub>
+
+▸ Osztok 5-tel: t egyenlő 4,8 óra.
+<sub>🖥️ képernyőn: t = 4,8</sub>
 
 ▸ De a kérdés az összes idő! 2 plusz 4,8, az 6,8 óra, vagyis 6 óra 48 perc.
-<sub>🖥️ képernyőn: ✓ összesen 6,8 óra = 6 óra 48 perc</sub>
+<sub>🖥️ képernyőn: ✓ összesen 2 + 4,8 = 6,8 óra = 6 óra 48 perc</sub>
 
 ▸ Ellenőrzés: A 6,8 óra alatt 0,68 részt, B 4,8 óra alatt 0,32 részt tölt meg. Ez együtt 1.
 <sub>🖥️ képernyőn: Ellenőrzés: A: (6,8)/(10) = 0,68,   B: (4,8)/(15) = 0,32,   összesen 1</sub>
 
 ---
 
-## 10. dia – Mozgás: átlagsebesség
+## 13. dia – Mozgás: átlagsebesség
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **13**
 
 És itt a videó eleji kérdés! A kerékpáros a hegyre fel 12, le 36 kilométer per órával teker. Legyen az emelkedő s kilométer hosszú. Az átlagsebesség az összes út osztva az összes idővel. Ezt a képletet az 5.1-es emelt videóban már levezettük, itt az egyenlet felírásán van a hangsúly.
 <sub>🖥️ képernyőn: Átlagsebesség: (összes út)/(összes idő)      – nem a sebességek átlaga!</sub>
 
-▸ A felfelé út ideje s per 12, a lefelé útá s per 36. Közös nevezővel 3s plusz s per 36, vagyis s per 9. Az összes út 2s.
-<sub>🖥️ képernyőn: t = (s)/(12) + (s)/(36) = (3s + s)/(36) = (s)/(9)</sub>
+▸ A felfelé út ideje s per 12, a lefelé útá s per 36. Ezt adom össze, a közös nevező 36.
+<sub>🖥️ képernyőn: t = (s)/(12) + (s)/(36)   | közös nevező: 36</sub>
 
-▸ Az átlag: 2s osztva s per 9-cel, az 18. Az s kiesett, tehát bármilyen hosszú az emelkedő, az átlag 18 kilométer per óra.
-<sub>🖥️ képernyőn: vátl = 2s : (s)/(9) = 18 km/h</sub>
+▸ 3s plusz s per 36, vagyis 4s per 36. Egyszerűsítek 4-gyel: s per 9.
+<sub>🖥️ képernyőn: = (3s + s)/(36)   | összevonás, egyszerűsítés | = (s)/(9)</sub>
 
-▸ Miért nem 24? Mert felfelé háromszor annyi ideig teker, mint lefelé, ezért a lassú szakasz sokkal többet számít.
+▸ Az összes út 2s. Az átlag: 2s osztva s per 9-cel.
+<sub>🖥️ képernyőn: vátl = 2s : (s)/(9)   | osztás: szorzás a reciprokkal</sub>
+
+▸ Törttel úgy osztunk, hogy a reciprokával szorzunk: 2s-szer 9 per s. Az s kiesik, marad 18. Bármilyen hosszú az emelkedő, az átlag 18 kilométer per óra.
+<sub>🖥️ képernyőn: = 2s · (9)/(s)   | az s kiesik | = 18 (km/h)</sub>
+
+---
+
+## 14. dia – Miért nem 24 az átlagsebesség?
+
+🎙️ Hangfájl: **14**
+
+Miért nem 24? Mert felfelé háromszor annyi ideig teker, mint lefelé, ezért a lassú szakasz sokkal többet számít.
 <sub>🖥️ képernyőn: ✓ Az átlagsebesség 18 km/h, nem 24.</sub>
 
 ▸ Ellenőrzés egy számmal: ha az emelkedő 36 kilométer, felfelé 3 óra, lefelé 1 óra. 72 kilométer 4 óra alatt, az 18.
@@ -257,18 +332,21 @@ Nézzük a számegyenesen! Két félegyenes, mindkét végpont üres karika: a m
 
 ---
 
-## 11. dia – Egyenlőtlenség a szövegben
+## 15. dia – Egyenlőtlenség a szövegben
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **15**
 
 Ha a szövegben legfeljebb, legalább, több, kevesebb áll, az egyenlőtlenség. Egy túrázó felfelé 3, lefelé 6 kilométer per órával megy. Legfeljebb milyen hosszú lehet az út, ha oda-vissza legfeljebb 5 óra?
 <sub>🖥️ képernyőn: felfelé 3 km/h, lefelé 6 km/h, oda-vissza legfeljebb 5 óra</sub>
 
-▸ Legyen s az út hossza. A felfelé idő s per 3, a lefelé s per 6, és az összeg legfeljebb 5.
-<sub>🖥️ képernyőn: (s)/(3) + (s)/(6) ≤ 5      | · 6</sub>
+▸ Legyen s az út hossza. A felfelé idő s per 3, a lefelé s per 6, és az összeg legfeljebb 5. Szorzok 6-tal, ami pozitív, marad a jel.
+<sub>🖥️ képernyőn: (s)/(3) + (s)/(6) ≤ 5   | · 6,  a jel marad</sub>
 
-▸ Szorzok 6-tal, ami pozitív, marad a jel: 3s kisebb vagy egyenlő, mint 30, s legfeljebb 10.
-<sub>🖥️ képernyőn: 2s + s ≤ 30   ⟶   s ≤ 10</sub>
+▸ 2s plusz s kisebb vagy egyenlő, mint 30, vagyis 3s legfeljebb 30.
+<sub>🖥️ képernyőn: 2s + s ≤ 30   | összevonás | 3s ≤ 30   | : 3</sub>
+
+▸ Osztok 3-mal: s legfeljebb 10.
+<sub>🖥️ képernyőn: s ≤ 10</sub>
 
 ▸ De van egy rejtett feltétel: az út hossza pozitív. A válasz tehát: 0 és 10 kilométer között, legfeljebb 10 kilométer.
 <sub>🖥️ képernyőn: ✓ 0 &lt; s ≤ 10 km      legfeljebb 10 km</sub>
@@ -278,18 +356,21 @@ Ha a szövegben legfeljebb, legalább, több, kevesebb áll, az egyenlőtlenség
 
 ---
 
-## 12. dia – Kerekítés: felfelé vagy lefelé?
+## 16. dia – Kerekítés: felfelé vagy lefelé?
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **16**
 
 Ha a válasz darabszám, a végén kerekíteni kell, és az irány nem mindegy! Egy kiadó egy könyv kiadásánál 450 ezer forint fix költséggel és darabonként 1200 forinttal számol. Egy könyvet 2500 forintért ad el. Legalább hány könyvet kell eladni, hogy nyereséges legyen?
 <sub>🖥️ képernyőn: fix 450 000 Ft + 1200 Ft/db,   eladási ár 2500 Ft/db</sub>
 
-▸ Legyen n a darabszám. Nyereséges, ha a bevétel nagyobb, mint a költség.
-<sub>🖥️ képernyőn: 2500n > 450 000 + 1200n   ⟶   1300n > 450 000</sub>
+▸ Legyen n a darabszám. Nyereséges, ha a bevétel nagyobb, mint a költség: 2500n nagyobb, mint 450 ezer plusz 1200n. Kivonok 1200n-et.
+<sub>🖥️ képernyőn: 2500n &gt; 450 000 + 1200n   | − 1200n</sub>
 
-▸ Ebből n nagyobb, mint 346,15. Az n egész, és nagyobbnak kell lennie: felfelé kerekítek, legalább 347.
-<sub>🖥️ képernyőn: n > 346,15…   ⟶   legalább 347 darab</sub>
+▸ 1300n nagyobb, mint 450 ezer. Osztok 1300-zal, ami pozitív, a jel marad.
+<sub>🖥️ képernyőn: 1300n &gt; 450 000   | : 1300,  a jel marad</sub>
+
+▸ n nagyobb, mint 346,15. Az n egész, és nagyobbnak kell lennie: felfelé kerekítek, legalább 347.
+<sub>🖥️ képernyőn: n &gt; 346,15… | ✓ legalább 347 darab</sub>
 
 ▸ Ellenőrzés: 346 darabnál a nyereség negatív, mínusz 200 forint. 347-nél pozitív, plusz 1100 forint.
 <sub>🖥️ képernyőn: Ellenőrzés: n = 346 → −200 Ft ✗      n = 347 → +1100 Ft ✓</sub>
@@ -299,17 +380,20 @@ Ha a válasz darabszám, a végén kerekíteni kell, és az irány nem mindegy! 
 
 ---
 
-## 13. dia – Most te jössz!
+## 17. dia – Most te jössz!
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **17**
 
-Most te jössz! Oldd meg a valós számok halmazán a 3 mínusz x per x plusz 4 nagyobb vagy egyenlő, mint 0 egyenlőtlenséget! Állítsd meg a videót, és próbáld meg!
+Most te jössz! Oldd meg a valós számok halmazán a 3 mínusz x per x plusz 4 nagyobb vagy egyenlő, mint 0 egyenlőtlenséget! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Oldd meg a valós számok halmazán!
 (3 − x)/(x + 4) ≥ 0 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Kikötés: x nem lehet mínusz 4. A számláló 3-nál, a nevező mínusz 4-nél vált előjelet.
-<sub>🖥️ képernyőn: Kikötés:  x ≠ −4 | számláló: 3 − x = 0 ⟶ x = 3;      nevező: x + 4 = 0 ⟶ x = −4</sub>
+▸ Megkeresem, hol vált előjelet a számláló és a nevező. A számláló: 3 mínusz x egyenlő 0. Hozzáadok x-et: 3 egyenlő x.
+<sub>🖥️ képernyőn: 3 − x = 0   | + x | 3 = x</sub>
+
+▸ A nevező: x plusz 4 egyenlő 0, vagyis x egyenlő mínusz 4. Ez egyben a kikötés: x nem lehet mínusz 4.
+<sub>🖥️ képernyőn: x + 4 = 0   | − 4 | x = −4   | kikötés:  x ≠ −4</sub>
 
 ▸ Mínusz 4 és 3 között mindkettő pozitív, a tört pozitív. A 3-nál a tört nulla, az még jó, mert nagyobb vagy egyenlő. Mínusz 4-nél nincs értelmezve.
 <sub>🖥️ képernyőn: −4 < x < 3: + / + = +;   x = 3: 0 ✓;   x &lt; −4 vagy x &gt; 3: negatív</sub>
@@ -322,9 +406,9 @@ Most te jössz! Oldd meg a valós számok halmazán a 3 mínusz x per x plusz 4 
 
 ---
 
-## 14. dia – Tipikus hibák emelt szinten
+## 18. dia – Tipikus hibák emelt szinten
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **18**
 
 Öt hiba, amit kerülj el! Az első: paraméteres egyenletnél kimarad az az eset, amikor az együttható nulla.
 <sub>🖥️ képernyőn: (p − 2)x = p + 3: kimarad a p = 2 eset</sub>
@@ -343,9 +427,9 @@ Most te jössz! Oldd meg a valós számok halmazán a 3 mínusz x per x plusz 4 
 
 ---
 
-## 15. dia – Mit vigyél magaddal?
+## 19. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **19**
 
 Foglaljuk össze! Paraméteres egyenlet: rendezd A-szor x egyenlő B alakra, és először vizsgáld az A egyenlő 0 esetet.
 <sub>🖥️ képernyőn: A · x = B: előbb A = 0, utána osztás</sub>
@@ -364,4 +448,4 @@ Foglaljuk össze! Paraméteres egyenlet: rendezd A-szor x egyenlő B alakra, és
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 13 perc.*

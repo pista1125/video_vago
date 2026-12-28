@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–13. dia)
+3. **A lecke** (02–14. dia)
 
 ---
 
@@ -54,7 +54,7 @@ Szia! István vagyok. Az emelt szintű hatványos videóban megnézted a bizony�
 
 🎙️ Hangfájl: **02**
 
-Bemelegítés: két egyszerűsítés tört kitevővel. Az elsőben számok vannak, a másodikban egy pozitív a betű. Állítsd meg a videót, és próbáld meg egyedül!
+Bemelegítés: két egyszerűsítés tört kitevővel. Az elsőben számok vannak, a másodikban egy pozitív a betű. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (Gyakorló feladat): Írd egyszerűbb alakba!
 a)   (82/3 · 4−1/2)/(163/4)        b)   (√a3 · 3√a2)/(6√a)   (a &gt; 0) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -77,7 +77,7 @@ a)   (82/3 · 4−1/2)/(163/4)        b)   (√a3 · 3√a2)/(6√a)   (a &gt; 0
 
 🎙️ Hangfájl: **03**
 
-Az első érettségi feladat a 2020. októberi emelt érettségi 6. feladatának a) része, 3 pontért. Egy városban a fertőzöttek számát egy képlet írja le. Hány beteg lesz 5 nap múlva? Állítsd meg a videót, és próbáld meg egyedül!
+Az első érettségi feladat a 2020. októberi emelt érettségi 6. feladatának a) része, 3 pontért. Egy városban a fertőzöttek számát egy képlet írja le. Hány beteg lesz 5 nap múlva? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2020. október · 6. a), 3 pont): Egyes kutatók szerint a városokban az influenzával fertőzött betegek száma a   B(t) = (L)/(1 + (L—B0) − 1) · 0,75t   formula szerint alakul. A képletben t az influenzajárvány kezdetétől eltelt idő napokban kifejezve (0 ≤ t &lt; 30), L a város lakosainak száma, B0 pedig a járvány kezdetekor a fertőzött betegek száma a városban (0 &lt; B0 &lt; L).
 Egy nagyvárosban L = 1,5 millió, B0 = 1000.
 a) A modell szerint hány fertőzött betegre lehet számítani ebben a városban a járvány kezdete után 5 nappal? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -107,7 +107,7 @@ Behelyettesítünk: t egyenlő 5. L per B nulla az 1500, a zárójelben 1499. A 
 
 🎙️ Hangfájl: **05**
 
-És itt a videó eleji kérdés! Mi a 3 a kétezer-huszonhatodikon plusz 7 a kétezer-huszonhatodikon utolsó számjegye? Állítsd meg a videót, és próbáld meg egyedül!
+És itt a videó eleji kérdés! Mi a 3 a kétezer-huszonhatodikon plusz 7 a kétezer-huszonhatodikon utolsó számjegye? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (Gyakorló feladat): Mi az utolsó számjegye a   32026 + 72026   számnak? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -132,7 +132,7 @@ Behelyettesítünk: t egyenlő 5. L per B nulla az 1500, a zárójelben 1499. A 
 
 🎙️ Hangfájl: **06**
 
-A második érettségi feladat a 2023. májusi emelt érettségi 4. feladatának b) része, 7 pontért. Egy mértani sorozat első tagja 3, hányadosa is 3, az első n tag szorzata 3 a négyszázharmincötödiken. Mennyi n? Állítsd meg a videót, és próbáld meg egyedül!
+A második érettségi feladat a 2023. májusi emelt érettségi 4. feladatának b) része, 7 pontért. Egy mértani sorozat első tagja 3, hányadosa is 3, az első n tag szorzata 3 a négyszázharmincötödiken. Mennyi n? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2023. május · 4. b), 7 pont): Egy mértani sorozat első tagja 3, és hányadosa is 3. A sorozat első n tagjának szorzata 3435.
 b) Számítsa ki n értékét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -144,16 +144,22 @@ b) Számítsa ki n értékét! | [⏸ Állítsd meg a videót! – 5 mp-es vissz
 🎙️ Hangfájl: **07**
 
 A sorozat tagjai: 3, 3 a négyzeten, 3 a köbön, egészen 3 az n-edikenig. A szorzatuk 3 a négyszázharmincötödiken.
-<sub>🖥️ képernyőn: 3 · 32 · 33 · … · 3n = 3435</sub>
+<sub>🖥️ képernyőn: 3 · 3² · 3³ · … · 3ⁿ = 3⁴³⁵   | szorzás: a kitevők összeadódnak</sub>
 
-▸ Azonos alapú hatványok szorzásánál a kitevők összeadódnak: 3 az 1 plusz 2 plusz egészen n-ediken.
-<sub>🖥️ képernyőn: [ábra: 3 a(z) 1 + 2 + … + n. hatványon = 3⁴³⁵] | 31 + 2 + … + n = 3435</sub>
+▸ Azonos alapú hatványok szorzásánál a kitevők összeadódnak: a bal oldalon 3 az 1 plusz 2 plusz egészen n-ediken áll.
+<sub>🖥️ képernyőn: 3^(1 + 2 + … + n) = 3⁴³⁵</sub>
 
-▸ Az exponenciális függvény kölcsönösen egyértelmű, ezért a kitevők egyenlők: 1 plusz 2 plusz egészen n egyenlő 435.
-<sub>🖥️ képernyőn: 1 + 2 + … + n = 435</sub>
+▸ A hatványalapok megegyeznek, és az exponenciális függvény kölcsönösen egyértelmű, ezért a kitevőknek is meg kell egyezniük: 1 plusz 2 plusz egészen n egyenlő 435.
+<sub>🖥️ képernyőn: A hatványalapok megegyeznek, ezért a kitevők is megegyeznek: | 1 + 2 + … + n = 435   | az első n szám összege</sub>
 
-▸ Az első n pozitív egész összege n-szer n plusz 1, per 2. Ebből másodfokú egyenlet lesz: n négyzet plusz n mínusz 870 egyenlő 0.
-<sub>🖥️ képernyőn: (n(n + 1))/(2) = 435   ⟹   n2 + n − 870 = 0   ⟹   n = −30  vagy  n = 29</sub>
+▸ Az első n pozitív egész összege n-szer n plusz 1, per 2. Szorozzuk meg mindkét oldalt 2-vel!
+<sub>🖥️ képernyőn: (n(n + 1))/(2) = 435   | · 2</sub>
+
+▸ Felbontjuk a zárójelet: n négyzet plusz n egyenlő 870. Kivonunk 870-et, hogy a jobb oldalon nulla legyen.
+<sub>🖥️ képernyőn: n² + n = 870   | − 870 | n² + n − 870 = 0   | megoldóképlet</sub>
+
+▸ A megoldóképletben a gyök alatt 1 plusz 4-szer 870 áll, az 3481, a gyöke 59. A két gyök 29 és mínusz 30.
+<sub>🖥️ képernyőn: n = (−1 ± √3481)/(2) = (−1 ± 59)/(2)   | n1 = 29,   n2 = −30</sub>
 
 ▸ n pozitív egész, ezért n egyenlő 29. Ellenőrzés: 29-szer 30 per 2 az 435.
 <sub>🖥️ képernyőn: ✓ n = 29      (29 · 30 : 2 = 435)</sub>
@@ -167,7 +173,7 @@ A sorozat tagjai: 3, 3 a négyzeten, 3 a köbön, egészen 3 az n-edikenig. A sz
 
 🎙️ Hangfájl: **08**
 
-Most egy nehéz összehasonlítás: melyik a nagyobb, 31 a tizenegyediken, vagy 17 a tizennegyediken? Itt a közös kitevő nem segít! Állítsd meg a videót, és próbáld meg egyedül!
+Most egy nehéz összehasonlítás: melyik a nagyobb, 31 a tizenegyediken, vagy 17 a tizennegyediken? Itt a közös kitevő nem segít! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★★ (Gyakorló feladat): Melyik a nagyobb?   3111   vagy   1714   (Számológép nélkül döntsd el!) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -189,7 +195,7 @@ Most egy nehéz összehasonlítás: melyik a nagyobb, 31 a tizenegyediken, vagy 
 
 🎙️ Hangfájl: **09**
 
-A harmadik érettségi feladat a 2024. októberi emelt érettségi 9. feladatának c) része, 6 pontért. Igazold az összefüggést! Állítsd meg a videót, és próbáld meg egyedül!
+A harmadik érettségi feladat a 2024. októberi emelt érettségi 9. feladatának c) része, 6 pontért. Igazold az összefüggést! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (2024. október · 9. c), 6 pont): Egy mértani sorozat n-edik tagja   an = 2 · (−(1)/(2))n   (n ∈ Z+).
 A {bn} sorozat n-edik tagja   bn = 2 · (−(1)/(2))n + 2   (n ∈ Z+).
 c) Igazolja, hogy (minden pozitív egész n-re)   2bn+2 − bn+1 − bn = 0. | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -225,30 +231,48 @@ Az ötlet: bontsuk a b n-et két részre! Egy állandó rész, a 2, és egy vál
 
 🎙️ Hangfájl: **11**
 
-Az utolsó feladat egy bizonyítás: igazold, hogy 2 az x-ediken plusz 2 a mínusz x-ediken legalább 2, minden valós x-re! Mikor áll fenn egyenlőség? Állítsd meg a videót, és próbáld meg egyedül!
+Az utolsó feladat egy bizonyítás: igazold, hogy 2 az x-ediken plusz 2 a mínusz x-ediken legalább 2, minden valós x-re! Mikor áll fenn egyenlőség? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Bizonyítsd be, hogy minden valós x-re   2x + 2−x ≥ 2.   Mikor áll fenn egyenlőség? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ Az ötlet: a 2 a mínusz x-ediken az 1 per 2 az x-ediken. Legyen t egyenlő 2 az x-ediken. Ez minden x-re pozitív.
-<sub>🖥️ képernyőn: t = 2x &gt; 0,      2−x = (1)/(t):      t + (1)/(t) ≥ 2 ?</sub>
+<sub>🖥️ képernyőn: 2ˣ + 2⁻ˣ ≥ 2   | t = 2ˣ &gt; 0 | t + (1)/(t) ≥ 2   | · t   (t &gt; 0)</sub>
 
-▸ Szorozzunk t-vel, ezt szabad, mert t pozitív, és az egyenlőtlenség iránya nem változik. Rendezve: t négyzet mínusz 2t plusz 1 legalább 0.
-<sub>🖥️ képernyőn: t2 + 1 ≥ 2t   ⟺   t2 − 2t + 1 ≥ 0   ⟺   (t − 1)2 ≥ 0</sub>
+▸ Szorozzunk t-vel! Ezt szabad, mert t pozitív, és az egyenlőtlenség iránya nem változik. Aztán kivonunk 2t-t.
+<sub>🖥️ képernyőn: t² + 1 ≥ 2t   | − 2t | t² − 2t + 1 ≥ 0   | teljes négyzet</sub>
+
+▸ A bal oldalon teljes négyzet áll: t mínusz 1, a négyzeten.
+<sub>🖥️ képernyőn: (t − 1)² ≥ 0   | mindig igaz</sub>
 
 ▸ Ez pedig igaz, mert egy szám négyzete sosem negatív. Mivel ekvivalens lépéseket tettünk, az eredeti állítás is igaz.
 <sub>🖥️ képernyőn: ✓ (t − 1)2 ≥ 0 igaz   ⟹   2x + 2−x ≥ 2   ∎</sub>
-
-▸ Egyenlőség akkor van, ha t egyenlő 1, vagyis 2 az x-ediken 1, tehát x egyenlő 0.
-<sub>🖥️ képernyőn: egyenlőség:   t = 1   ⟺   2x = 1   ⟺   x = 0</sub>
 
 ▸ A tipikus hiba: nem mondod ki, hogy t pozitív. Enélkül a t-vel való szorzás nem lenne jogos. Ugyanez a számtani és mértani közép közötti egyenlőtlenség is.
 <sub>🖥️ képernyőn: Kulcs: 2x &gt; 0, ezért szabad szorozni.   Másképp: számtani közép ≥ mértani közép.</sub>
 
 ---
 
-## 12. dia – Mire figyelj?
+## 12. dia – Mikor áll fenn egyenlőség?
 
 🎙️ Hangfájl: **12**
+
+Még egy kérdés maradt: mikor áll fenn egyenlőség? Akkor, ha t mínusz 1 négyzete pont nulla. Egy négyzet csak úgy lehet nulla, ha az alapja nulla.
+<sub>🖥️ képernyőn: (t − 1)² = 0   | √ | t − 1 = 0   | + 1</sub>
+
+▸ Tehát t egyenlő 1. A t a 2 az x-ediken volt, helyettesítsük vissza!
+<sub>🖥️ képernyőn: t = 1   | t = 2ˣ | 2ˣ = 1   | 1 = 2⁰</sub>
+
+▸ Az 1-et is felírjuk 2 hatványaként: 1 egyenlő 2 a nulladikon. A hatványalapok megegyeznek, ezért a kitevőknek is meg kell egyezniük: x egyenlő 0.
+<sub>🖥️ képernyőn: 2ˣ = 2⁰ | A hatványalapok megegyeznek, ezért a kitevők is megegyeznek: | x = 0</sub>
+
+▸ Ellenőrizzük: 2 a nulladikon plusz 2 a nulladikon, az 1 meg 1, vagyis 2. Stimmel!
+<sub>🖥️ képernyőn: ✓ egyenlőség:   x = 0      (20 + 20 = 2 ✓)</sub>
+
+---
+
+## 13. dia – Mire figyelj?
+
+🎙️ Hangfájl: **13**
 
 Nézzük, mit tanultunk! Tört kitevőnél írj mindent közös alapra, és hozd közös nevezőre a kitevőket.
 <sub>🖥️ képernyőn: a3/2 · a2/3 : a1/6 = a(9 + 4 − 1)/6 = a2</sub>
@@ -264,9 +288,9 @@ Nézzük, mit tanultunk! Tört kitevőnél írj mindent közös alapra, és hozd
 
 ---
 
-## 13. dia – Összegzés és házi kihívás
+## 14. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **14**
 
 Ügyes voltál, hét feladat, ebből három érettségi feladat, 16 pont! Jöjjön a házi kihívás: bizonyítsd be, hogy 3 az n plusz 2-ediken mínusz 2 az n plusz 2-ediken plusz 3 az n-ediken mínusz 2 az n-ediken minden pozitív egész n-re osztható 10-zel!
 <sub>🖥️ képernyőn: Feladat ★★★ (Gyakorló feladat): Bizonyítsd be, hogy minden pozitív egész n-re
@@ -280,4 +304,4 @@ Nézzük, mit tanultunk! Tört kitevőnél írj mindent közös alapra, és hozd
 
 ---
 
-*Becsült hossz: kb. 8 perc.*
+*Becsült hossz: kb. 10 perc.*

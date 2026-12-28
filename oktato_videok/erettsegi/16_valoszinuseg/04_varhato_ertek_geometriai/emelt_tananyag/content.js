@@ -153,7 +153,7 @@ module.exports = {
     ] },
     // 18
     { kicker: 'Próbáld ki', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! a) 1000 sorsjegyből 1 darab 100 000 forintot, 10 darab 5000 forintot, 100 darab 500 forintot nyer, a többi semmit. Egy sorsjegy 300 forint. Mennyi a nyereség várható értéke? b) Két véletlen számot választunk 0 és 6 között. Mennyi a valószínűsége, hogy legalább 3 a különbségük? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! a) 1000 sorsjegyből 1 darab 100 000 forintot, 10 darab 5000 forintot, 100 darab 500 forintot nyer, a többi semmit. Egy sorsjegy 300 forint. Mennyi a nyereség várható értéke? b) Két véletlen számot választunk 0 és 6 között. Mennyi a valószínűsége, hogy legalább 3 a különbségük? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  1000 sorsjegyből 1 darab 100 000 Ft-ot, 10 darab 5000 Ft-ot, 100 darab 500 Ft-ot nyer, a többi semmit. Egy sorsjegy ára 300 Ft. Mennyi egy sorsjegy nyereségének várható értéke?\nb)  Két számot választunk véletlenszerűen 0 és 6 között. Mennyi a valószínűsége, hogy a különbségük legalább 3?' }), telj(SZUNET().show)], pause: 5 },
     ] },
     // 19

@@ -189,7 +189,7 @@ module.exports = {
     ] },
     // 16
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Az a) részben mennyi a szinusz mínusz 870 fok? A b) részben a koszinusz alfa mínusz kétharmad, alfa pí és 3 pí ketted között van: mennyi a szinusza és a tangense? A c) részben egyszerűsítsd: koszinusz 270 fok plusz alfa, per szinusz 180 fok mínusz alfa! Állítsd meg a videót!',
+      { say: 'Most te jössz! Az a) részben mennyi a szinusz mínusz 870 fok? A b) részben a koszinusz alfa mínusz kétharmad, alfa pí és 3 pí ketted között van: mennyi a szinusza és a tangense? A c) részben egyszerűsítsd: koszinusz 270 fok plusz alfa, per szinusz 180 fok mínusz alfa! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a) sin(−870°) = ?            c) cos(270° + α) : sin(180° − α) = ?\nb) cos α = −2/3,   π &lt; α &lt; 3π/2:   sin α = ?   tg α = ?' }), telj(SZUNET().show)], pause: 5 },
       { say: 'A b) részben a szinusz négyzete öt kilenced. A harmadik negyedben a szinusz mínusz gyök 5 per 3, a tangens plusz gyök 5 per 2.', show: sor('red', 'b', `${S2} = ${tort(5, 9)},  III. negyed:   sin α = <b>−${tort('√5', 3)}</b>,   tg α = <b>${tort('√5', 2)}</b>`) },
       { say: 'A c) részben 270-nél a név cserél, a negyedik negyedben a koszinusz pozitív: szinusz alfa. A másik is szinusz alfa. A hányados 1, ha szinusz alfa nem nulla. Az a) részben pedig adj hozzá 3-szor 360 fokot: 210 fok, a szinusza mínusz egy ketted.',

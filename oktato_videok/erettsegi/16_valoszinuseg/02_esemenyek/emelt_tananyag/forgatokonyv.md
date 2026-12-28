@@ -411,7 +411,7 @@ Négy állítás! Az első: ha A és B független, és az esélyük 0,5 és 0,4,
 
 🎙️ Hangfájl: **19**
 
-Most te jössz! Egy webáruház csomagjainak 70 százalékát az A, 30 százalékát a B futárcég szállítja. Az A csomagjainak 4, a B csomagjainak 10 százaléka késik. Mekkora eséllyel késik egy csomag? Egy késő csomagot mekkora eséllyel szállított a B? És független-e a késés attól, hogy B szállítja? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Egy webáruház csomagjainak 70 százalékát az A, 30 százalékát a B futárcég szállítja. Az A csomagjainak 4, a B csomagjainak 10 százaléka késik. Mekkora eséllyel késik egy csomag? Egy késő csomagot mekkora eséllyel szállított a B? És független-e a késés attól, hogy B szállítja? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★★: Egy webáruház csomagjainak 70%-át az A, 30%-át a B futárcég szállítja. Az A csomagjainak 4%-a, a B csomagjainak 10%-a késik.
 a) Mekkora valószínűséggel késik egy véletlenül választott csomag?
 b) Egy csomag késett. Mekkora valószínűséggel szállította a B cég?

@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Most négy emelt szintű érettségi fel
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2024 októberéből. Tekintsük azokat a háromszögeket, amelyeknek az oldalaira centiméterben b egyenlő a plusz 4 és c egyenlő a plusz 8. Igazold, hogy minden ilyen háromszög kerülete nagyobb, mint 24 centiméter! Állítsd meg a videót, és próbáld meg!
+Az első feladat 2024 októberéből. Tekintsük azokat a háromszögeket, amelyeknek az oldalaira centiméterben b egyenlő a plusz 4 és c egyenlő a plusz 8. Igazold, hogy minden ilyen háromszög kerülete nagyobb, mint 24 centiméter! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2024. október · emelt, I. rész, 4. c), 4 pont): Tekintsük azokat a háromszögeket, amelyeknek a, b és c oldalaira teljesül, hogy (centiméterben mérve) b = a + 4 és c = a + 8.
 c) Igazolja, hogy minden ilyen tulajdonságú háromszög kerülete nagyobb, mint 24 cm! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -89,7 +89,7 @@ A leghosszabb oldal a c, az a plusz 8. A háromszög pontosan akkor létezik, ha
 
 🎙️ Hangfájl: **04**
 
-A második feladat 2024 májusából. Az ABCD négyzet AC átlóját a P és a Q pont három szakaszra bontja úgy, hogy AP : PQ : QC egyenlő 4 : 5 : 3. F az AB oldal felezőpontja, a négyzet oldala 24 egység. Igazold, hogy az FPQ háromszögben FP egyenlő 4 gyök 5 és QF egyenlő 6 gyök 10! Állítsd meg a videót, és próbáld meg!
+A második feladat 2024 májusából. Az ABCD négyzet AC átlóját a P és a Q pont három szakaszra bontja úgy, hogy AP : PQ : QC egyenlő 4 : 5 : 3. F az AB oldal felezőpontja, a négyzet oldala 24 egység. Igazold, hogy az FPQ háromszögben FP egyenlő 4 gyök 5 és QF egyenlő 6 gyök 10! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★ (2024. május · emelt, I. rész, 4. b), 6 pont): Az ábrán látható ABCD négyzet AC átlóját a P és a Q pont három szakaszra bontja, mégpedig úgy, hogy AP : PQ : QC = 4 : 5 : 3 teljesül. Jelölje F a négyzet AB oldalának felezőpontját.
 A négyzet oldala 24 egység hosszú.
 b) Igazolja, hogy az FPQ háromszögben FP = 4√5 és QF = 6√10. | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -125,7 +125,7 @@ Az átló 12 egyenlő részre oszlik: 4 rész az AP, 9 rész az AQ. Ezért P és
 
 🎙️ Hangfájl: **06**
 
-A harmadik egy gyakorló feladat. Egy derékszögű háromszög befogói AC egyenlő 6 és BC egyenlő 8 centiméter. Az A csúcsnál lévő szög felezője a BC befogót a D pontban metszi. Mekkora a CD és az AD szakasz? Állítsd meg a videót, és próbáld meg!
+A harmadik egy gyakorló feladat. Egy derékszögű háromszög befogói AC egyenlő 6 és BC egyenlő 8 centiméter. Az A csúcsnál lévő szög felezője a BC befogót a D pontban metszi. Mekkora a CD és az AD szakasz? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (Gyakorló feladat): Egy derékszögű háromszög befogói AC = 6 cm és BC = 8 cm. Az A csúcsnál lévő szög felezője a BC befogót a D pontban metszi.
 Számítsd ki a CD és az AD szakasz hosszát! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -160,7 +160,7 @@ Az átfogó gyök 36 plusz 64, vagyis 10. A szögfelező a BC oldalt a szomszéd
 
 🎙️ Hangfájl: **08**
 
-A negyedik feladat 2021 októberéből. Az ábrán látható ABCDEFGH kocka élhossza 10 egység. Számítsd ki az ABG háromszög beírt körének sugarát! Állítsd meg a videót, és próbáld meg!
+A negyedik feladat 2021 októberéből. Az ábrán látható ABCDEFGH kocka élhossza 10 egység. Számítsd ki az ABG háromszög beírt körének sugarát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2021. október · emelt, II. rész, 8. c), 6 pont): Az ábrán látható ABCDEFGH kocka élhosszúsága 10 egység.
 c) Számítsa ki az ABG háromszög beírt körének sugarát! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -213,7 +213,7 @@ Most rajzold le az ABG háromszöget síkban! A beírt kör az oldalakat érinti
 
 🎙️ Hangfájl: **11**
 
-Az ötödik feladat 2021 májusából. Egy teherautó raktere 2,4 méter széles, 2 méter magas és 7 méter hosszú. 24 centi átmérőjű, 7 méter hosszú henger alakú farönköket szállít, az ábrán látható elrendezésben. A rakomány nem nyúlhat ki a raktérből. Mutasd meg, hogy legfeljebb 86 farönk fér el így a raktérben! Állítsd meg a videót, és próbáld meg!
+Az ötödik feladat 2021 májusából. Egy teherautó raktere 2,4 méter széles, 2 méter magas és 7 méter hosszú. 24 centi átmérőjű, 7 méter hosszú henger alakú farönköket szállít, az ábrán látható elrendezésben. A rakomány nem nyúlhat ki a raktérből. Mutasd meg, hogy legfeljebb 86 farönk fér el így a raktérben! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★★ (2021. május · emelt, II. rész, 9. a), 8 pont): Egy teherautó raktere 2,4 méter széles, 2 méter magas és 7 méter hosszú. Ezzel a teherautóval kell olyan, méretre vágott farönköket szállítani, amelyek forgáshenger alakúak, 24 centiméter az átmérőjük, és 7 méter hosszúak. A rakomány biztonsági okokból nem nyúlhat túl a raktéren egyik irányban sem. A szállítócég az ábrán látható stratégiával rendezi el a farönköket.
 a) Mutassa meg, hogy legfeljebb 86 farönköt lehet így a raktérben elhelyezni! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -266,7 +266,7 @@ A 9 sorból 5 páratlan sorszámú, mindegyikben 10 rönk, ez 50. A 4 páros sor
 
 🎙️ Hangfájl: **14**
 
-A hatodik, a legnehezebb egy gyakorló bizonyítás. Az ABC háromszögben az A-ból és a B-ből induló súlyvonal merőleges egymásra. Bizonyítsd be, hogy a négyzet plusz b négyzet egyenlő 5-ször c négyzet! Állítsd meg a videót, és próbáld meg!
+A hatodik, a legnehezebb egy gyakorló bizonyítás. Az ABC háromszögben az A-ból és a B-ből induló súlyvonal merőleges egymásra. Bizonyítsd be, hogy a négyzet plusz b négyzet egyenlő 5-ször c négyzet! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): Az ABC háromszögben az A és a B csúcsból induló súlyvonal merőleges egymásra.
 Bizonyítsd be, hogy a² + b² = 5c²! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

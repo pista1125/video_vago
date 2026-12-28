@@ -15,7 +15,7 @@ const CM2 = 'cm<sup>2</sup>', M2 = 'm<sup>2</sup>';
 const GY = 'Gyakorló feladat';
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const GR = (id, o, L, leiras, w = 540) => ({ ...A.abra(id, H.rajz({ ...o, W: w }, L), leiras), bal: true, w });
-const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
+const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
   show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
 const O = [0, 0], s3 = Math.sqrt(3);
 

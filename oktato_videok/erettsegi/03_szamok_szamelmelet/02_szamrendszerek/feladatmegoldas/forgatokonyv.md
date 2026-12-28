@@ -54,7 +54,7 @@ Szia! István vagyok. Az előző videóban megnézted a számrendszereket. Most 
 
 🎙️ Hangfájl: **02**
 
-Kezdjük egy könnyűvel! Mennyi a 2, 1, 2 hármas számrendszerben, tízes számrendszerben felírva? Állítsd meg a videót, és próbáld meg!
+Kezdjük egy könnyűvel! Mennyi a 2, 1, 2 hármas számrendszerben, tízes számrendszerben felírva? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (Gyakorló feladat): Írja fel tízes számrendszerben a 2123 számot! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -73,7 +73,7 @@ Kezdjük egy könnyűvel! Mennyi a 2, 1, 2 hármas számrendszerben, tízes szá
 
 🎙️ Hangfájl: **03**
 
-És itt a videó eleji kérdés! Melyik nagyobb: az 1, 0, 0 hetes számrendszerben, vagy az 1, 0, 0, 0 hármas számrendszerben? Állítsd meg a videót, és próbáld meg!
+És itt a videó eleji kérdés! Melyik nagyobb: az 1, 0, 0 hetes számrendszerben, vagy az 1, 0, 0, 0 hármas számrendszerben? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (Gyakorló feladat): Melyik szám nagyobb: 1007 vagy 10003? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -95,7 +95,7 @@ Kezdjük egy könnyűvel! Mennyi a 2, 1, 2 hármas számrendszerben, tízes szá
 
 🎙️ Hangfájl: **04**
 
-Írd fel a 2026-ot kettes számrendszerben! Állítsd meg a videót, és próbáld meg!
+Írd fel a 2026-ot kettes számrendszerben! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (Gyakorló feladat): Írja fel a 2026-ot kettes számrendszerben! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -126,7 +126,7 @@ Most a hatványok levonását mutatom meg. Felírom a 2 hatványait 1024-ig, mer
 
 🎙️ Hangfájl: **06**
 
-Mennyit ér a 3-as jegy a 2, 3, 0, 1 négyes számrendszerbeli számban? És mennyi maga a szám tízesben? Állítsd meg a videót, és próbáld meg!
+Mennyit ér a 3-as jegy a 2, 3, 0, 1 négyes számrendszerbeli számban? És mennyi maga a szám tízesben? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★ (Gyakorló feladat): a) Mennyi a 3-as számjegy valódi értéke a 23014 számban?
 b) Írja fel a 23014 számot tízes számrendszerben! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -149,7 +149,7 @@ b) Írja fel a 23014 számot tízes számrendszerben! | [⏸ Állítsd meg a vid
 
 🎙️ Hangfájl: **07**
 
-Melyik a legkisebb és melyik a legnagyobb négyjegyű szám a hármas számrendszerben? Add meg őket tízesben is! Hány négyjegyű szám van a hármas számrendszerben? Állítsd meg a videót, és próbáld meg!
+Melyik a legkisebb és melyik a legnagyobb négyjegyű szám a hármas számrendszerben? Add meg őket tízesben is! Hány négyjegyű szám van a hármas számrendszerben? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): a) Melyik a legkisebb és melyik a legnagyobb négyjegyű szám a hármas számrendszerben? Adja meg őket tízes számrendszerben is!
 b) Hány négyjegyű szám van a hármas számrendszerben? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -175,7 +175,7 @@ b) Hány négyjegyű szám van a hármas számrendszerben? | [⏸ Állítsd meg 
 
 🎙️ Hangfájl: **08**
 
-Add össze az 1011-et és az 110-et kettes számrendszerben, és az eredményt is kettesben add meg! Állítsd meg a videót, és próbáld meg!
+Add össze az 1011-et és az 110-et kettes számrendszerben, és az eredményt is kettesben add meg! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (Gyakorló feladat): Számítsa ki: 10112 + 1102! Az eredményt kettes számrendszerben adja meg! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -206,7 +206,7 @@ Első út: tízesen keresztül. Az 1011 kettesben 8 meg 2 meg 1, az 11. Az 110 k
 
 🎙️ Hangfájl: **10**
 
-Melyik számrendszerben írjuk a tízes 22-t 3, 1 alakban? Állítsd meg a videót, és próbáld meg!
+Melyik számrendszerben írjuk a tízes 22-t 3, 1 alakban? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (Gyakorló feladat): Melyik alapú számrendszerben igaz, hogy a tízes számrendszerbeli 22 alakja 31? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -228,7 +228,7 @@ Melyik számrendszerben írjuk a tízes 22-t 3, 1 alakban? Állítsd meg a vide�
 
 🎙️ Hangfájl: **11**
 
-A négy szám közül három ugyanazt a számot jelöli, egy nem. Melyik a kakukktojás? Az 1, 0, 1, 1, 0, 1 kettesben, az 1, 2, 0, 0 hármasban, a 2E tizenhatosban, és az 1, 4, 0 ötösben. Állítsd meg a videót, és próbáld meg!
+A négy szám közül három ugyanazt a számot jelöli, egy nem. Melyik a kakukktojás? Az 1, 0, 1, 1, 0, 1 kettesben, az 1, 2, 0, 0 hármasban, a 2E tizenhatosban, és az 1, 4, 0 ötösben. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Az alábbi négy szám közül három egyenlő, egy különbözik a többitől. Melyik a „kakukktojás”?
 1011012      12003      2E16      1405 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -289,4 +289,4 @@ Nézzük, mit tanultunk! A helyiértékeket mindig jobbról, a nulladik hatvánn
 
 ---
 
-*Becsült hossz: kb. 7 perc.*
+*Becsült hossz: kb. 8 perc.*

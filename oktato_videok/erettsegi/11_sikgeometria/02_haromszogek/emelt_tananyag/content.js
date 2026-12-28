@@ -310,7 +310,7 @@ module.exports = {
     ] },
     // 16
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Az a) részben a háromszög oldalai a egyenlő 6, b egyenlő 9, c egyenlő 10. A C-ből húzott belső szögfelező mekkora darabokra osztja az AB oldalt? A b) részben egy derékszögű háromszög befogói 20 és 21. Mekkora a köré írt és a beírt kör sugara? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az a) részben a háromszög oldalai a egyenlő 6, b egyenlő 9, c egyenlő 10. A C-ből húzott belső szögfelező mekkora darabokra osztja az AB oldalt? A b) részben egy derékszögű háromszög befogói 20 és 21. Mekkora a köré írt és a beírt kör sugara? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  Az ABC háromszögben a = 6, b = 9, c = 10. A C-ből húzott belső szögfelező a D pontban metszi az AB oldalt. Mekkora BD és DA?\nb)  Egy derékszögű háromszög befogói 20 és 21. Mekkora a köré írt és a beírt körének sugara?' }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a) részben BD per DA egyenlő 6 per 9, vagyis 2 per 3. A 10-es oldal 5 részre oszlik: BD egyenlő 4, DA egyenlő 6.', show: sor('blue', 'a', `BD : DA = 6 : 9 = 2 : 3   ⟶   BD = 10 · ${tort(2, 5)} = 4,   DA = 6`) },
       { say: 'A b) részben az átfogó gyök 400 plusz 441, az gyök 841, vagyis 29. R az átfogó fele, 14,5.', show: sor('purple', 'b', `c = √(${N(20)} + ${N(21)}) = √841 = 29,   R = 14,5`) },
