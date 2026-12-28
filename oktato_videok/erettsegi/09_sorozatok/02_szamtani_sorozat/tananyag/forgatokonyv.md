@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–17. dia)
+3. **A lecke** (02–20. dia)
 
 ---
 
@@ -186,7 +186,7 @@ Miért számtani a neve? Nézd: 7, valami, 19. Mennyi a középső tag?
 
 🎙️ Hangfájl: **08**
 
-Most te jössz! Az a) részben egy számtani sorozat első tagja 4, a differenciája 7. Mennyi a 15. tag? A b) részben az 5. tag 23, a 12. tag 51. Mennyi a differencia és az első tag? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az a) részben egy számtani sorozat első tagja 4, a differenciája 7. Mennyi a 15. tag? A b) részben az 5. tag 23, a 12. tag 51. Mennyi a differencia és az első tag? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: a)  a1 = 4,  d = 7.   a15 = ?
 b)  a5 = 23,  a12 = 51.   d = ?   a1 = ? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -236,8 +236,8 @@ Ez minden számtani sorozatnál működik. Nézd a 2, 5, 8, 11, 14 tagokat oszlo
 ▸ Fordítsuk a másolatukat fejjel lefelé, és tegyük rájuk! Minden oszlop együtt 16 magas: 2 plusz 14, 5 plusz 11, és így tovább.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | minden oszlop: 2 + 14 = 5 + 11 = 8 + 8 = 16</sub>
 
-▸ Kész egy téglalap: 5 oszlop, mindegyik 16 magas. Ez kétszer az összeg. Tehát az összeg 5-ször 16 osztva 2-vel, az 40.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2 · S5 = 5 · 16   ⟶   S5 = 40</sub>
+▸ Kész egy téglalap: 5 oszlop, mindegyik 16 magas. Ez kétszer az összeg, vagyis 80. Osztok 2-vel: az összeg 40.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2 · S5 = 5 · 16   | : 2 | S5 = 40</sub>
 
 ▸ Általánosan: az első n tag összege az első és az utolsó tag átlaga, szorozva a tagok számával.
 <sub>🖥️ képernyőn: Sn = (a1 + an)/(2) · n</sub>
@@ -275,23 +275,38 @@ Mikor melyiket? Ha az utolsó tag megvan, az első alak a gyorsabb. Ha csak a 1 
 Sok feladat visszafelé kérdez: hányadik tag egy szám? Az első tag 3, a differencia 4. Tagja-e a 99?
 <sub>🖥️ képernyőn: a1 = 3,  d = 4:   tagja-e a 99?   és a 100?</sub>
 
-▸ Írd be a képletbe: 3 plusz n mínusz 1-szer 4 egyenlő 99. Ebből n mínusz 1 egyenlő 24, n egyenlő 25. A 99 a 25. tag.
-<sub>🖥️ képernyőn: 3 + (n − 1) · 4 = 99   ⟶   n − 1 = 24   ⟶   n = 25 ✓</sub>
+▸ Írd be a képletbe: 3 plusz n mínusz 1-szer 4 egyenlő 99. Kivonok 3-at: n mínusz 1-szer 4 egyenlő 96.
+<sub>🖥️ képernyőn: 3 + (n − 1) · 4 = 99   | − 3 | (n − 1) · 4 = 96   | : 4</sub>
 
-▸ A 100-ra n egyenlő 25,25 jönne ki. Ez nem lehet sorszám, tehát a 100 nem tagja a sorozatnak.
-<sub>🖥️ képernyőn: 3 + (n − 1) · 4 = 100   ⟶   n = 25,25   ⟶   nem egész: nem tag ✗</sub>
+▸ Osztok 4-gyel: n mínusz 1 egyenlő 24. Hozzáadok 1-et: n egyenlő 25. A 99 a 25. tag.
+<sub>🖥️ képernyőn: n − 1 = 24   | + 1 | n = 25   | a 25. tag ✓</sub>
 
-▸ Ha az összeg adott, másodfokú egyenlet jön. Első tag 5, differencia 2. Az első hány tag összege 192? A második alakkal: n plusz 4, szorozva n-nel, egyenlő 192.
-<sub>🖥️ képernyőn: (2 · 5 + (n − 1) · 2)/(2) · n = 192   ⟶   (n + 4) · n = 192   ⟶   n2 + 4n − 192 = 0</sub>
-
-▸ A megoldóképletből n egyenlő 12, vagy mínusz 16. A mínusz 16 nem lehet tagszám, ezt le is kell írnod! Az első 12 tag összege 192.
-<sub>🖥️ képernyőn: n = 12   vagy   n = −16 (nem lehet tagszám) | Ellenőrzés: a12 = 27,   S12 = (5 + 27)/(2) · 12 = 192 ✓</sub>
+▸ Ugyanez a 100-ra: n mínusz 1-szer 4 egyenlő 97. Osztok 4-gyel, és hozzáadok 1-et: n egyenlő 25,25. Ez nem lehet sorszám, tehát a 100 nem tagja a sorozatnak.
+<sub>🖥️ képernyőn: 3 + (n − 1) · 4 = 100   | − 3 | (n − 1) · 4 = 97   | : 4,   majd + 1 | n = 25,25   | nem egész: nem tag</sub>
 
 ---
 
-## 13. dia – Székek a nézőtéren
+## 13. dia – Ha az összeg adott, és az n kell
 
 🎙️ Hangfájl: **13**
+
+Ha az összeg adott, másodfokú egyenlet jön. Első tag 5, differencia 2. Az első hány tag összege 192?
+<sub>🖥️ képernyőn: a1 = 5,  d = 2:   Sn = 192,   n = ?</sub>
+
+▸ Beírom az adatokat a második alakba: 10 plusz n mínusz 1-szer 2, osztva 2-vel, szorozva n-nel, egyenlő 192. A tört egyszerűsítve n plusz 4.
+<sub>🖥️ képernyőn: (2 · 5 + (n − 1) · 2)/(2) · n = 192   | egyszerűsítés | (n + 4) · n = 192   | zárójelbontás,  − 192</sub>
+
+▸ Felbontom a zárójelet, és nullára rendezek: n négyzet plusz 4n mínusz 192 egyenlő nulla. Megoldóképlet: a gyökjel alatt 16 plusz 768, az 784, a gyöke 28.
+<sub>🖥️ képernyőn: n² + 4n − 192 = 0   | megoldóképlet | n1,2 = (−4 ± √(16 + 768))/(2) = (−4 ± 28)/(2)</sub>
+
+▸ A két gyök: 24 per 2, az 12, és mínusz 32 per 2, az mínusz 16. A mínusz 16 nem lehet tagszám, ezt le is kell írnod! Az első 12 tag összege 192.
+<sub>🖥️ képernyőn: n1 = 12 | n2 = −16   | nem lehet tagszám | Ellenőrzés: a12 = 27,   S12 = (5 + 27)/(2) · 12 = 192 ✓</sub>
+
+---
+
+## 14. dia – Székek a nézőtéren
+
+🎙️ Hangfájl: **14**
 
 Egy nézőtéren 24 sor van. Az első sorban 18 szék áll, és minden további sorban 2-vel több. Hány szék van az utolsó sorban, és hány a nézőtéren összesen?
 <sub>🖥️ képernyőn: Feladat ★: Egy nézőtéren 24 sor van. Az első sorban 18 szék áll, minden további sorban 2-vel több, mint az előtte lévőben.
@@ -314,32 +329,44 @@ Hány szék van az utolsó sorban? Hány szék van összesen?</sub>
 
 ---
 
-## 14. dia – Edzésterv: hányadik napon?
+## 15. dia – Edzésterv: hányadik napon?
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
 
 Réka futni kezd. Az első napon 3 kilométert fut, és minden nap fél kilométerrel többet. Hányadik napon fut először legalább 10 kilométert? És hányadik napon éri el az összesen 100 kilométert?
 <sub>🖥️ képernyőn: Feladat ★★: Réka az első napon 3 km-t fut, és minden nap 0,5 km-rel többet, mint előző nap.
 a) Hányadik napon fut először legalább 10 km-t?
 b) Hányadik napon éri el az addig lefutott táv összesen a 100 km-t?</sub>
 
-▸ Az a) rész egy napról szól, ez egy tag. 3 plusz n mínusz 1-szer 0,5 legalább 10. Ebből n mínusz 1 legalább 14, n legalább 15.
-<sub>🖥️ képernyőn: an = 3 + (n − 1) · 0,5 ≥ 10   ⟶   n − 1 ≥ 14   ⟶   n ≥ 15   ⟶   a 15. napon</sub>
+▸ Az a) rész egy napról szól, ez egy tag. 3 plusz n mínusz 1-szer 0,5 legalább 10. Kivonok 3-at: n mínusz 1-szer 0,5 legalább 7.
+<sub>🖥️ képernyőn: 3 + (n − 1) · 0,5 ≥ 10   | − 3 | (n − 1) · 0,5 ≥ 7   | : 0,5</sub>
 
-▸ A b) rész az összesen lefutott táv, ez az összeg. Kibontva egy másodfokú egyenlőtlenség jön: n négyzet plusz 11n mínusz 400 legalább nulla.
-<sub>🖥️ képernyőn: Sn = (6 + (n − 1) · 0,5)/(2) · n ≥ 100   ⟶   n2 + 11n − 400 ≥ 0</sub>
+▸ Osztok 0,5-del: n mínusz 1 legalább 14. Hozzáadok 1-et: n legalább 15. A 15. napon fut először legalább 10 kilométert.
+<sub>🖥️ képernyőn: n − 1 ≥ 14   | + 1 | n ≥ 15   | a 15. napon</sub>
 
-▸ Az egyenlet pozitív gyöke körülbelül 15,24. A sorszám egész, ezért a 16. napon éri el a 100 kilométert.
-<sub>🖥️ képernyőn: n ≈ 15,24   ⟶   a legkisebb jó egész: n = 16</sub>
+---
+
+## 16. dia – Edzésterv: a b) rész
+
+🎙️ Hangfájl: **16**
+
+A b) rész az összesen lefutott táv, ez az összeg. Hat plusz n mínusz 1-szer 0,5, osztva 2-vel, szorozva n-nel, legalább 100. A számláló 0,5n plusz 5,5. Szorzok 4-gyel, hogy eltűnjön a tört és a tizedesvessző.
+<sub>🖥️ képernyőn: (6 + (n − 1) · 0,5)/(2) · n ≥ 100   | összevonás | (0,5n + 5,5)/(2) · n ≥ 100   | · 4</sub>
+
+▸ n plusz 11, szorozva n-nel, legalább 400. Zárójelbontás, és kivonok 400-at: n négyzet plusz 11n mínusz 400 legalább nulla.
+<sub>🖥️ képernyőn: (n + 11) · n ≥ 400   | zárójelbontás,  − 400 | n² + 11n − 400 ≥ 0</sub>
+
+▸ Az egyenlet pozitív gyöke: mínusz 11 plusz gyök alatt 121 plusz 1600, per 2, ez körülbelül 15,24. A sorszám egész, ezért a 16. napon éri el a 100 kilométert.
+<sub>🖥️ képernyőn: n1 = (−11 + √(121 + 1600))/(2) ≈ 15,24   | a pozitív gyök | a legkisebb jó egész: n = 16</sub>
 
 ▸ Ellenőrizd a két szomszédos napra! A 15. napig 97,5 kilométer, ez még kevés. A 16. napig 108, ez már elég.
 <sub>🖥️ képernyőn: S15 = (3 + 10)/(2) · 15 = 97,5 16 = (3 + 10,5)/(2) · 16 = 108 ≥ 100 ✓ | ✓ a) a 15. napon      b) a 16. napon</sub>
 
 ---
 
-## 15. dia – Tipikus hibák
+## 17. dia – Tipikus hibák
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **17**
 
 Öt hiba, amit kerülj el! Az első: n-szer d az n mínusz 1-szer d helyett. A 20. tagig csak 19 lépés vezet.
 <sub>🖥️ képernyőn: a20 = a1 + 19d,   nem a1 + 20d</sub>
@@ -358,33 +385,48 @@ b) Hányadik napon éri el az addig lefutott táv összesen a 100 km-t?</sub>
 
 ---
 
-## 16. dia – Most te jössz! – 2.
+## 18. dia – Most te jössz! – 2.
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **18**
 
-Most te jössz! Egy számtani sorozat első tagja 7, a differenciája 4. Az a) részben: hányadik tagja a 99? A b) részben: az első hány tag összege 525? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Egy számtani sorozat első tagja 7, a differenciája 4. Az a) részben: hányadik tagja a 99? A b) részben: az első hány tag összege 525? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a1 = 7,  d = 4.
 a)  Hányadik tagja a sorozatnak a 99?
 b)  Az első hány tag összege 525? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben: 7 plusz n mínusz 1-szer 4 egyenlő 99. n mínusz 1 egyenlő 23, tehát n egyenlő 24. A 99 a 24. tag.
-<sub>🖥️ képernyőn: 7 + (n − 1) · 4 = 99   ⟶   n − 1 = 23   ⟶   n = 24</sub>
+▸ Az a) részben: 7 plusz n mínusz 1-szer 4 egyenlő 99. Kivonok 7-et, aztán osztok 4-gyel: n mínusz 1 egyenlő 23.
+<sub>🖥️ képernyőn: 7 + (n − 1) · 4 = 99   | − 7 | (n − 1) · 4 = 92   | : 4 | n − 1 = 23   | + 1</sub>
 
-▸ A b) részben: 14 plusz n mínusz 1-szer 4, osztva 2-vel, szorozva n-nel. Ez 2n plusz 5, szorozva n-nel, egyenlő 525.
-<sub>🖥️ képernyőn: (14 + (n − 1) · 4)/(2) · n = 525   ⟶   (2n + 5) · n = 525   ⟶   2n2 + 5n − 525 = 0</sub>
+▸ Hozzáadok 1-et: n egyenlő 24. A 99 a 24. tag.
+<sub>🖥️ képernyőn: n = 24   | a 24. tag</sub>
 
-▸ A megoldóképletből n egyenlő 15, vagy mínusz 17,5. Ez utóbbi nem lehet tagszám. Ellenőrzés: a 15. tag 63, 7 plusz 63 osztva 2-vel 35, szorozva 15-tel: 525.
-<sub>🖥️ képernyőn: n = (−5 ± 65)/(4):   n = 15   (n = −17,5 nem lehet) | Ellenőrzés: a15 = 63,   S15 = (7 + 63)/(2) · 15 = 525 ✓</sub>
+---
 
-▸ Ha a b) részben a 2-vel osztást elfelejtetted, n négyzetes egyenleted rossz lett. Írd ki a képletet lépésenként!
+## 19. dia – Most te jössz! – 2. b) megoldása
+
+🎙️ Hangfájl: **19**
+
+A b) részben: 14 plusz n mínusz 1-szer 4, osztva 2-vel, szorozva n-nel, egyenlő 525. A tört egyszerűsítve 2n plusz 5.
+<sub>🖥️ képernyőn: (14 + (n − 1) · 4)/(2) · n = 525   | egyszerűsítés | (2n + 5) · n = 525   | zárójelbontás,  − 525</sub>
+
+▸ Zárójelbontás, és nullára rendezek: 2n négyzet plusz 5n mínusz 525 egyenlő nulla. Megoldóképlet: a gyökjel alatt 25 plusz 4200, az 4225, a gyöke 65.
+<sub>🖥️ képernyőn: 2n² + 5n − 525 = 0   | megoldóképlet | n1,2 = (−5 ± √(25 + 4200))/(4) = (−5 ± 65)/(4)</sub>
+
+▸ A két gyök: n egyenlő 15, és mínusz 17,5. Ez utóbbi nem lehet tagszám.
+<sub>🖥️ képernyőn: n1 = 15 | n2 = −17,5   | nem lehet tagszám</sub>
+
+▸ Ellenőrzés: a 15. tag 63, 7 plusz 63 osztva 2-vel 35, szorozva 15-tel: 525.
+<sub>🖥️ képernyőn: Ellenőrzés: a15 = 63,   S15 = (7 + 63)/(2) · 15 = 525 ✓ | ✓ a) a 24. tag      b) az első 15 tag összege</sub>
+
+▸ Ha a b) részben a 2-vel osztást elfelejtetted, rossz másodfokú egyenletet kaptál. Írd ki a képletet lépésenként!
 <sub>🖥️ képernyőn: Az összegképletben ott a 2-vel osztás: írd ki lépésenként!</sub>
 
 ---
 
-## 17. dia – Mit vigyél magaddal?
+## 20. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **20**
 
 Foglaljuk össze! Számtani sorozat: minden tagból a következőt ugyanannak a d-nek a hozzáadásával kapod.
 <sub>🖥️ képernyőn: an+1 − an = d   (differencia)</sub>
@@ -403,4 +445,4 @@ Foglaljuk össze! Számtani sorozat: minden tagból a következőt ugyanannak a 
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 13 perc.*

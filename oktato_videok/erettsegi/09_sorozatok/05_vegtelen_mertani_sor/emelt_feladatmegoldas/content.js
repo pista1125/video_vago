@@ -4,8 +4,8 @@
 // (végtelen mértani sor: szakaszos tizedes tört, egymásba írt háromszögek, egyenlet hamis gyökkel) és a házi kihívás (Koch-hópehely).
 // Már más videóban szerepel (csak visszautalás): 2024. máj. 5. b), 2026. okt. 7. b) – 9.1 E FM; 2023. okt. 7. a) – 8.1 E FM;
 // 2020. okt. 6. a) – 4.1 E FM, 6. b) – 4.3 E FM. A 2026. okt. 7. d) valószínűség. Az emelt tananyag példáit nem ismétli.
-// Párja: ../emelt_tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 21. Ábrák: ../abrak95.js.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, tort, alatt, cs, SZUNET } = require('../../../../engine/elemek');
+// Párja: ../emelt_tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 24. Ábrák: ../abrak95.js.
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, tort, alatt, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const { harom } = require('../../../../engine/halmazabra');
 const A = require('../../../../engine/abrak');
 const V = require('../abrak95');
@@ -21,8 +21,8 @@ const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const GY = 'Gyakorló feladat';
 const GR = (id, svg, leiras, w) => ({ ...A.abra(id, svg, leiras), bal: true, w: w || 560 });
 const SZ = (s) => s.split('').map((c) => `<span class="szak">${c}</span>`).join('');
-const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
-  show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
+const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
+  show: [telj(feladat(n, szint, forras, pont, html)), telj({ ...SZUNET().show, eltunik: true })] });
 const FENYO = (x) => tort(30, `1 + 59 · ${K('0,905', x)}`);
 const INFL = (x) => tort('L', `1 + K · ${K('0,75', x)}`);
 
@@ -66,10 +66,10 @@ module.exports = {
     // 3
     { kicker: '1. feladat', title: '1. megoldás: két úton', steps: [
       { say: 'Az 1 határértéke 1, a 4 per n határértéke 0. Az összeg határértéke a határértékek összege: 1 plusz 0, az 1.',
-        show: sor('purple', '2', `${LIM(`(1 + ${tort(4, 'n')})`)} = ${LIM('1')} + ${LIM(tort(4, 'n'))} = 1 + 0 = 1`) },
+        show: sor('purple', '•', `${LIM(`(1 + ${tort(4, 'n')})`)} = ${LIM('1')} + ${LIM(tort(4, 'n'))} = 1 + 0 = 1`) },
       { say: 'A határérték 1.', show: valasz(`${LIM(a('n'))} = <b>1</b>`) },
-      { say: 'A második út a definícióval: az a n mínusz 1 abszolút értéke 4 per n. Ez kisebb epszilonnál, ha n nagyobb 4 per epszilonnál. Ilyen küszöb minden epszilonhoz van.',
-        show: sor('green', '3', `|${tort('n + 4', 'n')} − 1| = ${tort(4, 'n')} &lt; ε,   ha   n &gt; ${tort(4, 'ε')}`) },
+      { say: 'A második út a definícióval: az a n mínusz 1 abszolút értéke 4 per n. Legyen ez kisebb epszilonnál! Szorzok a pozitív n-nel, és osztok a pozitív epszilonnal: 4 per epszilon kisebb, mint n. Ilyen küszöb minden epszilonhoz van.',
+        show: [lev(`|${tort('n + 4', 'n')} − 1| = ${tort(4, 'n')}`, 'ε', '· n   (n &gt; 0)', { jel: '&lt;', tone: 'green' }), lev('4', 'εn', ': ε   (ε &gt; 0)', { jel: '&lt;', tone: 'green' }), lev(tort(4, 'ε'), 'n', null, { jel: '&lt;', tone: 'green' })] },
       { say: 'A pontozás: a szétbontás 1 pont, a határérték kiszámítása 2 pont. A definíciós úton: a sejtés 1, az egyenlőtlenség megoldása 2 pont.',
         show: telj(pontok(`1 + ${tort(4, 'n')}: 1 + határérték 1: 2   (vagy: sejtés: 1 + n &gt; ${tort(4, 'ε')}: 2)`)) },
       { say: 'Ellenőrzés: n egyenlő 1 milliónál a tag 1,000004.', show: ELL(`${a('1 000 000')} = 1,000004 ≈ 1 ✓`) },
@@ -179,54 +179,63 @@ module.exports = {
         6, 2, GY, null, `Írd fel két egész szám hányadosaként, végtelen mértani sor segítségével:   <b>2,3${SZ('18')}</b> = 2,3181818…`),
       { say: 'A 2,3 nem ismétlődik, válasszuk le! A maradék 0,018 plusz 0,00018, és így tovább. Az első tag 0,018, a hányados 0,01.',
         show: sor('blue', '1', `2,3${SZ('18')} = 2,3 + (0,018 + 0,00018 + …),      ${a(1)} = 0,018,   q = 0,01`) },
-      { say: 'A sor összege 0,018 per 0,99, vagyis 18 per 990, ami egy ötvenötöd. Hozzáadva a 23 tizedet: 253 per 110 plusz 2 per 110, az 255 per 110, egyszerűsítve 51 per 22.',
-        show: sor('purple', '2', `${tort('0,018', '0,99')} = ${tort(18, 990)} = ${tort(1, 55)};      ${tort(23, 10)} + ${tort(1, 55)} = ${tort(253, 110)} + ${tort(2, 110)} = ${tort(255, 110)}`) },
-      { say: 'Az eredmény 51 per 22. Ellenőrzés: 51 osztva 22-vel az 2,31818.', show: [valasz(`2,3${SZ('18')} = <b>${tort(51, 22)}</b>`), ELL('51 : 22 = 2,31818… ✓')] },
     ] },
     // 16
+    { kicker: '6. feladat', title: '6. megoldás', steps: [
+      { say: 'A sor összege 0,018 per 0,99, vagyis 18 per 990, ami egy ötvenötöd. Hozzáadom a 23 tizedet. A közös nevező 110: 253 per 110 plusz 2 per 110, az 255 per 110, 5-tel egyszerűsítve 51 per 22.',
+        show: [lev('S', `${tort('0,018', '0,99')} = ${tort(18, 990)}`, 'egyszerűsítve 18-cal', { tone: 'purple' }), lev('', tort(1, 55), null, { tone: 'purple' }), lev(`${tort(23, 10)} + ${tort(1, 55)}`, `${tort(253, 110)} + ${tort(2, 110)}`, 'közös nevező', { uj: true }), lev('', tort(255, 110), 'egyszerűsítve 5-tel')] },
+      { say: 'Az eredmény 51 per 22. Ellenőrzés: 51 osztva 22-vel az 2,31818.', show: [valasz(`2,3${SZ('18')} = <b>${tort(51, 22)}</b>`), ELL('51 : 22 = 2,31818… ✓')] },
+    ] },
+    // 17
     { kicker: '7. feladat', title: 'Egymásba írt szabályos háromszögek', steps: [
       KARTYA('A hetedik gyakorló feladat. Egy 10 centiméter oldalú szabályos háromszög oldalfelező pontjait összekötjük, a kapott háromszögben is, és így tovább, a végtelenségig. a) Mennyi a kerületek összege? b) És a területeké? c) Hányadik háromszög területe kisebb először 1 négyzetcentiméternél?',
         7, 2, GY, null, 'Egy <b>10 cm</b> oldalú szabályos háromszög oldalfelező pontjait összekötjük; az így kapott háromszögben ugyanígy járunk el, és így tovább, a végtelenségig.\na) Mennyi a háromszögek kerületének összege?      b) Mennyi a területük összege?\nc) Hányadik háromszög területe kisebb először 1 cm²-nél?'),
       { say: 'A középvonal fele akkora, mint a vele párhuzamos oldal. Ezért minden háromszög oldala az előző fele: lambda egy ketted.',
         show: [GR('t', HSZ, 'egymásba írt szabályos háromszögek, mindegyik a középvonalakból'), cs('t', { mutat: ['t1', 't2', 't3', 't4'] }), sor('blue', '1', `középvonal = ${tort(1, 2)} · oldal   ⟶   λ = ${tort(1, 2)}`)] },
     ] },
-    // 17
-    { kicker: '7. feladat', title: '7. megoldás: kerület, terület, hányadik', steps: [
+    // 18
+    { kicker: '7. feladat', title: '7. megoldás: kerület és terület', steps: [
       { say: 'a) Az első kerület 30, a hányados egy ketted. Az összeg 30 per egy ketted, vagyis 60 centiméter.',
         show: [GR('t', HSZ, 'egymásba írt szabályos háromszögek'), cs('t', { mutat: ['t1', 't2', 't3', 't4'] }), sor('blue', 'a', `K = ${tort(30, `1 − ${tort(1, 2)}`)} = <b>60 cm</b>`)] },
       { say: 'b) Az első terület 10 négyzet-szer gyök 3 per 4, az 25 gyök 3. A hányados lambda négyzet, vagyis egy negyed! Az összeg 25 gyök 3 per háromnegyed, 100 gyök 3 per 3, körülbelül 57,7.',
-        show: sor('purple', 'b', `${T(1)} = ${tort('10² √3', 4)} = 25√3,   q = ${tort(1, 4)}:   T = ${tort('25√3', tort(3, 4))} = ${tort('100√3', 3)} ≈ <b>57,7 cm²</b>`) },
-      { say: 'c) Az n-edik terület 25 gyök 3-szor egy negyed az n mínusz egyediken. Ez kisebb 1-nél, ha 4 az n mínusz egyediken nagyobb 25 gyök 3-nál, ami körülbelül 43,3.',
-        show: sor('green', 'c', `${T('n')} = 25√3 · ${K(`(${tort(1, 4)})`, 'n−1')} &lt; 1   ⟺   ${K(4, 'n−1')} &gt; 25√3 ≈ 43,3`) },
-      { say: 'A 4 a másodikon 16, a harmadikon 64. Tehát n mínusz 1 legalább 3, n legalább 4. A negyedik háromszög az első.',
-        show: [valasz('a) <b>60 cm</b>   b) <b>100√3/3 ≈ 57,7 cm²</b>   c) a <b>4.</b> háromszög'), ELL(`${T(3)} ≈ 2,71 &gt; 1,   ${T(4)} ≈ 0,68 &lt; 1 ✓`)] },
+        show: [lev(T(1), `${tort('10² √3', 4)} = 25√3`, 'b)', { tone: 'purple' }), lev('T', `${tort('25√3', `1 − ${tort(1, 4)}`)} = ${tort('100√3', 3)}`, `q = ${tort(1, 4)}`, { tone: 'purple' }), lev('', '57,7', 'cm²', { jel: '≈', tone: 'purple' })] },
     ] },
-    // 18
+    // 19
+    { kicker: '7. feladat', title: '7. megoldás: hányadik háromszög?', steps: [
+      { say: 'c) Az n-edik terület 25 gyök 3-szor egy negyed az n mínusz egyediken. Ez legyen kisebb 1-nél! Szorzok a pozitív 4 az n mínusz egyedikennel: 25 gyök 3 kisebb, mint 4 az n mínusz egyediken. A bal oldal körülbelül 43,3.',
+        show: [lev(`25√3 · ${K(`(${tort(1, 4)})`, 'n−1')}`, '1', `· ${K(4, 'n−1')}   (pozitív)`, { jel: '&lt;', tone: 'green' }), lev('25√3 ≈ 43,3', K(4, 'n−1'), null, { jel: '&lt;', tone: 'green' })] },
+      { say: 'A 4 a másodikon 16, a harmadikon 64. Tehát n mínusz 1 legalább 3, n legalább 4. A negyedik háromszög az első.',
+        show: [lev('3', 'n − 1', `${K(4, 2)} = 16,   ${K(4, 3)} = 64;   + 1`, { jel: '≤', tone: 'green' }), lev('4', 'n', null, { jel: '≤', tone: 'green' }), valasz('a) <b>60 cm</b>   b) <b>100√3/3 ≈ 57,7 cm²</b>   c) a <b>4.</b> háromszög'), ELL(`${T(3)} ≈ 2,71 &gt; 1,   ${T(4)} ≈ 0,68 &lt; 1 ✓`)] },
+    ] },
+    // 20
     { kicker: '8. feladat', title: 'Egyenlet végtelen mértani sorral', steps: [
       KARTYA('A nyolcadik, a legnehezebb gyakorló feladat. Oldd meg a valós számok halmazán: 2 plusz 2-szer x mínusz 1, plusz 2-szer x mínusz 1 a négyzeten, és így tovább, egyenlő x plusz 2.',
         8, 3, GY, null, `Oldd meg a valós számok halmazán:   2 + 2(x − 1) + 2${K('(x − 1)', 2)} + 2${K('(x − 1)', 3)} + … = x + 2`),
       { say: 'Az első tag 2, a hányados x mínusz 1. Először a kikötés: x mínusz 1 abszolút értéke kisebb 1-nél, vagyis x 0 és 2 között van.',
         show: sor('red', '!', `${a(1)} = 2,   q = x − 1;      kikötés: |x − 1| &lt; 1   ⟺   0 &lt; x &lt; 2`) },
     ] },
-    // 19
-    { kicker: '8. feladat', title: '8. megoldás: a hamis gyök', steps: [
-      { say: 'A bal oldal 2 per 1 mínusz x mínusz 1, vagyis 2 per 2 mínusz x. Ez egyenlő x plusz 2-vel. Szorozzunk 2 mínusz x-szel!',
-        show: sor('blue', '1', `${tort(2, '1 − (x − 1)')} = ${tort(2, '2 − x')} = x + 2   ⟶   2 = (2 − x)(2 + x) = 4 − ${K('x', 2)}`) },
-      { say: 'Ebből x négyzet egyenlő 2, a két gyök gyök 2 és mínusz gyök 2.', show: sor('purple', '2', `${K('x', 2)} = 2   ⟶   x = √2   vagy   x = −√2`) },
+    // 21
+    { kicker: '8. feladat', title: '8. megoldás: az egyenlet', steps: [
+      { say: 'A bal oldal a képlet szerint 2 per 1 mínusz x mínusz 1, vagyis 2 per 2 mínusz x. Ez egyenlő x plusz 2-vel. Szorzok 2 mínusz x-szel, ami a kikötés miatt nem nulla. A jobb oldalon két tag különbségének és összegének szorzata áll: 4 mínusz x négyzet.',
+        show: [lev(tort(2, '1 − (x − 1)'), 'x + 2', 'a nevező rendezése'), lev(tort(2, '2 − x'), 'x + 2', '· (2 − x)   (2 − x ≠ 0)'), lev('2', '(2 − x)(2 + x)', 'zárójelbontás'), lev('2', `4 − ${K('x', 2)}`, `+ ${K('x', 2)} − 2`)] },
+      { say: 'Hozzáadok x négyzetet, és kivonok 2-t: x négyzet egyenlő 2. Gyököt vonok: a két gyök gyök 2 és mínusz gyök 2.', show: [lev(K('x', 2), '2', '√   (két előjel: ±)', { tone: 'purple' }), lev('x<sub>1</sub>', '√2', null, { tone: 'purple' }), lev('x<sub>2</sub>', '−√2', null, { tone: 'purple' })] },
+    ] },
+    // 22
+    { kicker: '8. feladat', title: '8. megoldás: a hamis gyök kiszűrése', steps: [
       { say: 'A gyök 2 körülbelül 1,41, ez 0 és 2 között van, jó.', show: sor('green', '✓', 'x = √2 ≈ 1,41:   0 &lt; 1,41 &lt; 2   jó') },
       { say: 'A mínusz gyök 2 viszont negatív, kívül esik a kikötésen. Itt a hányados mínusz 2,41 lenne, a sor divergens. Ez hamis gyök!',
         show: sor('red', '✗', 'x = −√2:   q = −√2 − 1 ≈ −2,41,   |q| &gt; 1   ⟶   hamis gyök') },
       { say: 'Az egyetlen megoldás a gyök 2. Ellenőrzés: a hányados 0,414, és 2 per 0,586 az 3,414, ami tényleg gyök 2 plusz 2.',
         show: [valasz('x = <b>√2</b>'), ELL(`${tort(2, '2 − √2')} = 2 + √2 ≈ 3,414 = √2 + 2 ✓`)] },
     ] },
-    // 20
+    // 23
     { kicker: 'Vizsgatipp', title: 'Mire figyelj?', steps: [
       { say: 'Nézzük, mit tanultunk! Törtes sorozatnál oszd el a számlálót és a nevezőt a legnagyobb taggal, és írd le, hogy a nevező határértéke nem nulla.', show: sor('blue', '1', `${tort('an + b', 'cn + d')} = ${tort(`a + ${tort('b', 'n')}`, `c + ${tort('d', 'n')}`)} → ${tort('a', 'c')}   (c ≠ 0)`) },
       { say: 'Modelleknél a kulcs a q az n-ediken: ha q abszolút értéke kisebb 1-nél, nullához tart.', show: sor('purple', '2', `${K('0,905', 'n')}, ${K('0,75', 'n')} → 0`) },
       { say: 'Bizonyításnál mindhárom állítást külön igazold: korlát, monotonitás, határérték.', show: sor('green', '3', 'korlátos · monoton · határérték: külön-külön!') },
       { say: 'Végtelen mértani sornál: kikötés, képlet, és a végén a gyökök ellenőrzése. Területnél a hányados lambda négyzet.', show: sor('amber', '4', '|q| &lt; 1 · terület: λ² · hamis gyök kiszűrése') },
     ] },
-    // 21
+    // 24
     { kicker: 'Zárás', title: 'Összegzés és házi kihívás', steps: [
       { say: 'Ügyes voltál: öt emelt szintű érettségi feladat, 25 pont, és három gyakorló feladat! Jöjjön a házi kihívás: a Koch-hópehely. Egy szabályos háromszög minden oldalának középső harmadára kifelé egy kis szabályos háromszöget ragasztunk, és ezt minden új oldallal megismételjük, a végtelenségig. Mekkora a hópehely területe, ha a kiinduló háromszögé T? És a kerülete?',
         show: { t: 'feladat', cim: '🏠 Házi kihívás', n: 0, szint: 3, forras: GY, html: 'Koch-hópehely: egy T területű szabályos háromszög minden oldalának középső harmadára kifelé kis szabályos háromszöget ragasztunk, és ezt minden új oldalon megismételjük, a végtelenségig.\nMekkora a kapott alakzat területe? Mekkora a kerülete?' } },

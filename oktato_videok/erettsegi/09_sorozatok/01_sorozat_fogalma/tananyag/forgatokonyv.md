@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 35 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–17. dia)
+3. **A lecke** (02–19. dia)
 
 ---
 
@@ -159,26 +159,47 @@ A sorozatot többféleképpen megadhatjuk. Az első: képlettel. Ilyenkor a kép
 Gyakori kérdés: tagja-e a 125 az a n egyenlő 4n mínusz 7 sorozatnak? Ha igen, hányadik tagja?
 <sub>🖥️ képernyőn: an = 4n − 7.   Tagja-e a 125? És a 100?</sub>
 
-▸ Megoldjuk az a n egyenlő 125 egyenletet n-re: 4n egyenlő 132, n egyenlő 33. Ez pozitív egész, tehát a 125 a 33. tag.
-<sub>🖥️ képernyőn: 4n − 7 = 125   ⟶   4n = 132   ⟶   n = 33 ✓   (pozitív egész)</sub>
+▸ Megoldjuk az a n egyenlő 125 egyenletet: 4n mínusz 7 egyenlő 125. Mindkét oldalhoz hozzáadok 7-et: 4n egyenlő 132.
+<sub>🖥️ képernyőn: 4n − 7 = 125   | + 7 | 4n = 132   | : 4</sub>
+
+▸ Osztok 4-gyel: n egyenlő 33. Ez pozitív egész, tehát a 125 a 33. tag.
+<sub>🖥️ képernyőn: n = 33   | pozitív egész ✓</sub>
 
 ▸ Ellenőrzés: 4-szer 33 az 132, mínusz 7, az 125.
 <sub>🖥️ képernyőn: Ellenőrzés: a33 = 4 · 33 − 7 = 125 ✓</sub>
 
-▸ A 100-zal: 4n egyenlő 107, n egyenlő 26,75. Ez nem egész szám, tehát a 100 nem tagja a sorozatnak.
-<sub>🖥️ képernyőn: 4n − 7 = 100   ⟶   n = 26,75   ⟶   nem egész: nem tag</sub>
+▸ Most a 100-zal: 4n mínusz 7 egyenlő 100. Hozzáadok 7-et: 4n egyenlő 107.
+<sub>🖥️ képernyőn: 4n − 7 = 100   | + 7 | 4n = 107   | : 4</sub>
 
-▸ Másodfokú képletnél két megoldás is lehet. Az a n egyenlő n négyzet mínusz 7n plusz 10 sorozatban a mínusz 2: n négyzet mínusz 7n plusz 12 egyenlő nulla, a gyökök 3 és 4. A mínusz 2 kétszer is szerepel: ez a harmadik és a negyedik tag.
-<sub>🖥️ képernyőn: n2 − 7n + 10 = −2   ⟶   n = 3   vagy   n = 4:   kétszer is tag!</sub>
+▸ Osztok 4-gyel: n egyenlő 26,75. Ez nem egész szám, tehát a 100 nem tagja a sorozatnak.
+<sub>🖥️ képernyőn: n = 26,75   | nem egész: nem tag</sub>
+
+---
+
+## 08. dia – Másodfokú képletnél két megoldás is lehet
+
+🎙️ Hangfájl: **08**
+
+Másodfokú képletnél két megoldás is lehet. Nézd az a n egyenlő n négyzet mínusz 7n plusz 10 sorozatot! Tagja-e a mínusz 2?
+<sub>🖥️ képernyőn: an = n2 − 7n + 10.   Tagja-e a −2?</sub>
+
+▸ Felírom az egyenletet: n négyzet mínusz 7n plusz 10 egyenlő mínusz 2. Hozzáadok 2-t, hogy a jobb oldalon nulla legyen: n négyzet mínusz 7n plusz 12 egyenlő nulla.
+<sub>🖥️ képernyőn: n² − 7n + 10 = −2   | + 2 | n² − 7n + 12 = 0   | megoldóképlet</sub>
+
+▸ Megoldóképlet: 7 plusz-mínusz gyök alatt 49 mínusz 48, per 2. A gyökjel alatt 1 marad, a gyöke is 1.
+<sub>🖥️ képernyőn: n1,2 = (7 ± √(49 − 48))/(2) | n1,2 = (7 ± 1)/(2)</sub>
+
+▸ A plusz ággal 8 per 2, az 4. A mínusz ággal 6 per 2, az 3. Mindkettő pozitív egész! A mínusz 2 kétszer is szerepel: ez a harmadik és a negyedik tag.
+<sub>🖥️ képernyőn: n1 = 4   | pozitív egész ✓ | n2 = 3   | pozitív egész ✓</sub>
 
 ▸ A recept: oldd meg az a n egyenlő c egyenletet, és csak a pozitív egész gyököt fogadd el!
 <sub>🖥️ képernyőn: Tagja-e a c?: Oldd meg:   an = c.   Csak a pozitív egész n jó; negatív vagy tört gyököt indokolással vess el!</sub>
 
 ---
 
-## 08. dia – 2. megadás: rekurzióval
+## 09. dia – 2. megadás: rekurzióval
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
 
 A második megadási mód a rekurzió. Itt azt mondjuk meg, hogyan kapjuk a következő tagot az előzőből.
 <sub>🖥️ képernyőn: Rekurzív megadás: kezdőtag   +   szabály: hogyan jön a következő tag az előző(k)ből</sub>
@@ -197,9 +218,9 @@ A második megadási mód a rekurzió. Itt azt mondjuk meg, hogyan kapjuk a köv
 
 ---
 
-## 09. dia – Figyelj az indexre!
+## 10. dia – Figyelj az indexre!
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **10**
 
 Ha a szabályban az n is szerepel, figyelj! Legyen a egy egyenlő 4, és a n plusz egy egyenlő a n plusz 2n.
 <sub>🖥️ képernyőn: a1 = 4,      an+1 = an + 2n</sub>
@@ -215,9 +236,9 @@ Ha a szabályban az n is szerepel, figyelj! Legyen a egy egyenlő 4, és a n plu
 
 ---
 
-## 10. dia – A videó eleji fejtörő: Fibonacci
+## 11. dia – A videó eleji fejtörő: Fibonacci
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **11**
 
 És itt a videó eleji kérdés! 1, 1, 2, 3, 5, 8. Mi a következő?
 <sub>🖥️ képernyőn: [ábra: a Fibonacci-sorozat tagjai dobozokban]</sub>
@@ -236,9 +257,9 @@ Ha a szabályban az n is szerepel, figyelj! Legyen a egy egyenlő 4, és a n plu
 
 ---
 
-## 11. dia – Képlet az első tagokból
+## 12. dia – Képlet az első tagokból
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **12**
 
 Gyakori feladat: adott az első néhány tag, add meg a képletet! Ezeket érdemes felismerni.
 <sub>🖥️ képernyőn: Első tagok · Mi ez? · Képlet</sub>
@@ -260,9 +281,9 @@ Gyakori feladat: adott az első néhány tag, add meg a képletet! Ezeket érdem
 
 ---
 
-## 12. dia – Növekvő, csökkenő, nem monoton
+## 13. dia – Növekvő, csökkenő, nem monoton
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **13**
 
 Most nézzük meg, hogyan viselkedik a sorozat! Ha minden tag nagyobb az előzőnél, a sorozat szigorúan monoton növekvő.
 <sub>🖥️ képernyőn: [ábra: három kis grafikon: egy növekvő, egy csökkenő és egy váltakozó sorozat pontjai] | [ábra: új rész megjelenik] | szigorúan növekvő:   an+1 &gt; an   minden n-re</sub>
@@ -278,9 +299,9 @@ Most nézzük meg, hogyan viselkedik a sorozat! Ha minden tag nagyobb az előző
 
 ---
 
-## 13. dia – Nem elég az első három tag!
+## 14. dia – Nem elég az első három tag!
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **14**
 
 Vigyázz! Nézd az a n egyenlő n négyzet mínusz 6n plusz 10 sorozatot. Az első három tag: 5, 2, 1. Csökkenőnek látszik!
 <sub>🖥️ képernyőn: [ábra: a sorozat pontjai: lefelé, majd felfelé haladnak] | [ábra: új rész megjelenik] | a1 = 5,   a2 = 2,   a3 = 1   …   csökken?</sub>
@@ -296,9 +317,9 @@ Vigyázz! Nézd az a n egyenlő n négyzet mínusz 6n plusz 10 sorozatot. Az els
 
 ---
 
-## 14. dia – Korlátos sorozat
+## 15. dia – Korlátos sorozat
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
 
 Az utolsó fogalom a korlátosság. Nézd a 6 per n sorozatot: 6, 3, 2, 1,5, és így tovább.
 <sub>🖥️ képernyőn: [ábra: a hat per n sorozat pontjai, egy vízszintes sávban] | [ábra: új rész megjelenik] | an = (6)/(n):   6, 3, 2, 1,5, 1,2, …</sub>
@@ -317,9 +338,9 @@ Az utolsó fogalom a korlátosság. Nézd a 6 per n sorozatot: 6, 3, 2, 1,5, és
 
 ---
 
-## 15. dia – Tag az összegből
+## 16. dia – Tag az összegből
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **16**
 
 Néha nem a tagokat adják meg, hanem az első n tag összegét. Ezt S n-nel jelöljük.
 <sub>🖥️ képernyőn: Az első n tag összege: Sn = a1 + a2 + … + an</sub>
@@ -338,20 +359,35 @@ Néha nem a tagokat adják meg, hanem az első n tag összegét. Ezt S n-nel jel
 
 ---
 
-## 16. dia – Most te jössz!
+## 17. dia – Most te jössz!
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
-Most te jössz! Az a n egyenlő n négyzet mínusz 3n sorozatban mennyi az ötödik tag, és tagja-e a 40? A b sorozatban b egy egyenlő 2, és b n plusz egy egyenlő b n négyzet mínusz 1. Mennyi a b négy? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az a n egyenlő n négyzet mínusz 3n sorozatban mennyi az ötödik tag, és tagja-e a 40? A b sorozatban b egy egyenlő 2, és b n plusz egy egyenlő b n négyzet mínusz 1. Mennyi a b négy? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: a)  an = n2 − 3n.   Mennyi a5?   Tagja-e a 40 a sorozatnak? Ha igen, hányadik?
 b)  b1 = 2,   bn+1 = bn2 − 1.   Mennyi b4? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ Az ötödik tag: 25 mínusz 15, az 10.
-<sub>🖥️ képernyőn: a5 = 25 − 15 = 10</sub>
+<sub>🖥️ képernyőn: a5 = 52 − 3 · 5 = 25 − 15 = 10</sub>
 
-▸ A 40: n négyzet mínusz 3n mínusz 40 egyenlő nulla. A gyökök 8 és mínusz 5. A mínusz 5 nem lehet sorszám, tehát a 40 a nyolcadik tag.
-<sub>🖥️ képernyőn: n2 − 3n − 40 = 0   ⟶   n = 8   vagy   n = −5 (nem sorszám) | Ellenőrzés: a8 = 64 − 24 = 40 ✓</sub>
+---
+
+## 18. dia – Most te jössz! – megoldás
+
+🎙️ Hangfájl: **18**
+
+Tagja-e a 40? Az egyenlet: n négyzet mínusz 3n egyenlő 40. Kivonok 40-et, hogy a jobb oldalon nulla legyen.
+<sub>🖥️ képernyőn: n² − 3n = 40   | − 40 | n² − 3n − 40 = 0   | megoldóképlet</sub>
+
+▸ Megoldóképlet: 3 plusz-mínusz gyök alatt 9 plusz 160, per 2. A gyökjel alatt 169, a gyöke 13.
+<sub>🖥️ képernyőn: n1,2 = (3 ± √(9 + 160))/(2) | n1,2 = (3 ± 13)/(2)</sub>
+
+▸ A gyökök: 16 per 2, az 8, és mínusz 10 per 2, az mínusz 5. A mínusz 5 nem lehet sorszám, tehát a 40 a nyolcadik tag.
+<sub>🖥️ képernyőn: n1 = 8   | pozitív egész ✓ | n2 = −5   | nem sorszám ✗</sub>
+
+▸ Ellenőrzés: 64 mínusz 24, az 40.
+<sub>🖥️ képernyőn: Ellenőrzés: a8 = 64 − 24 = 40 ✓</sub>
 
 ▸ A b részben lépésenként: 2-ből 4 mínusz 1, az 3. 3-ból 9 mínusz 1, az 8. 8-ból 64 mínusz 1, az 63.
 <sub>🖥️ képernyőn: b2 = 4 − 1 = 3,   b3 = 9 − 1 = 8,   b4 = 64 − 1 = 63</sub>
@@ -361,9 +397,9 @@ b)  b1 = 2,   bn+1 = bn2 − 1.   Mennyi b4? | [⏸ Állítsd meg a videót! –
 
 ---
 
-## 17. dia – Mit vigyél magaddal?
+## 19. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **19**
 
 Foglaljuk össze! A sorozat függvény: a pozitív egész sorszámokhoz valós számokat rendel. A grafikonja különálló pontokból áll.
 <sub>🖥️ képernyőn: sorozat: n ⟼ an,   n pozitív egész;   grafikon: különálló pontok</sub>
@@ -382,4 +418,4 @@ Foglaljuk össze! A sorozat függvény: a pozitív egész sorszámokhoz valós s
 
 ---
 
-*Becsült hossz: kb. 10 perc.*
+*Becsült hossz: kb. 11 perc.*

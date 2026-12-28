@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–16. dia)
+3. **A lecke** (02–21. dia)
 
 ---
 
@@ -139,10 +139,10 @@ Lehet-e három szám egyszerre számtani és mértani sorozat, ugyanabban a sorr
 <sub>🖥️ képernyőn: 2b = a + c   és   b2 = ac   egyszerre?</sub>
 
 ▸ Emeljük négyzetre az első egyenletet: 4b négyzet egyenlő a plusz c a négyzeten. A bal oldalon b négyzet helyére ac-t írunk.
-<sub>🖥️ képernyőn: (a + c)2 = 4b2 = 4ac</sub>
+<sub>🖥️ képernyőn: 2b = a + c   | négyzetre emelés | 4b² = (a + c)²   | b² = ac | 4ac = (a + c)²   | zárójelbontás</sub>
 
-▸ Rendezve: a mínusz c a négyzeten egyenlő 0. Tehát a egyenlő c, és akkor b is ugyanannyi.
-<sub>🖥️ képernyőn: a2 − 2ac + c2 = 0   ⟶   (a − c)2 = 0   ⟶   a = b = c</sub>
+▸ Kibontom a jobb oldalt, és kivonok 4ac-t: 0 egyenlő a négyzet mínusz 2ac plusz c négyzet. Ez éppen a mínusz c a négyzeten. Egy négyzet csak úgy lehet 0, ha a egyenlő c, és akkor b is ugyanannyi.
+<sub>🖥️ képernyőn: 4ac = a² + 2ac + c²   | − 4ac | 0 = a² − 2ac + c²   | teljes négyzet | 0 = (a − c)²   | a = c,   és így b = a</sub>
 
 ▸ Csak az állandó sorozat ilyen. Ezért kell a feladatokban módosítani a számokat: különben nem lenne érdekes a feladat.
 <sub>🖥️ képernyőn: Egyszerre számtani és mértani: csak az állandó sorozat (a = b = c).</sub>
@@ -159,8 +159,8 @@ Három számhoz elsőre három ismeretlen kellene. De ha a jelölésbe beépíte
 ▸ Ha a három szám számtani, és az összegük adott: jelöld őket a mínusz d, a, a plusz d alakban! Az összeg 3a, így a középső tag azonnal megvan.
 <sub>🖥️ képernyőn: számtani, összeg adott:   a − d,  a,  a + d   ⟶   összeg = 3a</sub>
 
-▸ Például ha az összeg 18, akkor 3a egyenlő 18, a középső tag 6. Akármennyi is d!
-<sub>🖥️ képernyőn: 3a = 18   ⟶   a = 6:    6 − d,  6,  6 + d</sub>
+▸ Például ha az összeg 18, akkor 3a egyenlő 18. Osztok 3-mal: a középső tag 6. Akármennyi is d! A három szám 6 mínusz d, 6, 6 plusz d.
+<sub>🖥️ képernyőn: 3a = 18   | : 3 | a = 6   | a számok:   6 − d,  6,  6 + d</sub>
 
 ▸ Ha a három szám mértani, és az összegük adott: a, aq, aq négyzet.
 <sub>🖥️ képernyőn: mértani, összeg adott:   a,  aq,  aq2</sub>
@@ -175,19 +175,25 @@ Három számhoz elsőre három ismeretlen kellene. De ha a jelölésbe beépíte
 🎙️ Hangfájl: **08**
 
 Az első alaptípus. Három szám számtani sorozatot alkot, az összegük 18. Ha a harmadikhoz 8-at adunk, mértani sorozatot kapunk. Melyik ez a három szám?
-<sub>🖥️ képernyőn: [ábra: számtani sorozat, a harmadik taghoz 8-at adva mértani] | összeg 18;   harmadik + 8   ⟶   mértani</sub>
+<sub>🖥️ képernyőn: összeg 18;   harmadik + 8   ⟶   mértani</sub>
 
 ▸ A jelölés: 6 mínusz d, 6, 6 plusz d, mert az összeg 18. A harmadikhoz 8-at adunk: 6 mínusz d, 6, 14 plusz d.
 <sub>🖥️ képernyőn: eredeti:  6 − d,  6,  6 + d          módosítva:  6 − d,  6,  14 + d</sub>
 
-▸ A módosított számok mértani sorozatot alkotnak: a középső négyzete a két szélső szorzata.
-<sub>🖥️ képernyőn: 62 = (6 − d)(14 + d)   ⟶   d2 + 8d − 48 = 0</sub>
+▸ A módosított számok mértani sorozatot alkotnak: a középső négyzete a két szélső szorzata. Kibontom a zárójeleket: 36 egyenlő 84 mínusz 8d mínusz d négyzet. Mindent a bal oldalra rendezek: d négyzet plusz 8d mínusz 48 egyenlő 0.
+<sub>🖥️ képernyőn: 6² = (6 − d)(14 + d)   | zárójelbontás | 36 = 84 − 8d − d²   | + d² + 8d − 84 | d² + 8d − 48 = 0   | megoldóképlet</sub>
 
-▸ A gyökök: d egyenlő 4 és d egyenlő mínusz 12. Mindkettőt végig kell vinni!
-<sub>🖥️ képernyőn: (d − 4)(d + 12) = 0   ⟶   d = 4   vagy   d = −12</sub>
+▸ A megoldóképletben a gyökjel alatt 64 plusz 192 áll, az 256, a gyöke 16. A gyökök: d egyenlő 4 és d egyenlő mínusz 12. Mindkettőt végig kell vinni!
+<sub>🖥️ képernyőn: d1,2 = (−8 ± √(64 + 192))/(2) = (−8 ± 16)/(2) | d1 = 4 | d2 = −12</sub>
 
-▸ d egyenlő 4-nél a számok 2, 6, 10. A harmadikhoz 8-at adva 2, 6, 18, ez mértani, a hányados 3.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | d = 4:   2, 6, 10   ⟶   2, 6, 18   (q = 3)</sub>
+---
+
+## 09. dia – Számtaniból mértani: a két megoldás
+
+🎙️ Hangfájl: **09**
+
+d egyenlő 4-nél a számok 2, 6, 10. A harmadikhoz 8-at adva 2, 6, 18, ez mértani, a hányados 3.
+<sub>🖥️ képernyőn: [ábra: számtani sorozat, a harmadik taghoz 8-at adva mértani] | [ábra: új rész megjelenik] | d = 4:   2, 6, 10   ⟶   2, 6, 18   (q = 3)</sub>
 
 ▸ d egyenlő mínusz 12-nél a számok 18, 6, mínusz 6. Módosítva 18, 6, 2, ez is mértani, a hányados egyharmad.
 <sub>🖥️ képernyőn: d = −12:   18, 6, −6   ⟶   18, 6, 2   (q = 1/3)</sub>
@@ -197,21 +203,30 @@ Az első alaptípus. Három szám számtani sorozatot alkot, az összegük 18. H
 
 ---
 
-## 09. dia – A videó eleji fejtörő
+## 10. dia – A videó eleji fejtörő
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **10**
 
 És itt a videó eleji kérdés! Három szám számtani, az összegük 15. Az elsőhöz 1-et, a másodikhoz 1-et, a harmadikhoz 4-et adunk, és mértani sorozatot kapunk.
-<sub>🖥️ képernyőn: [ábra: 2, 5, 8 és a módosított 3, 6, 12] | összeg 15;   +1,  +1,  +4   ⟶   mértani</sub>
+<sub>🖥️ képernyőn: összeg 15;   +1,  +1,  +4   ⟶   mértani</sub>
 
 ▸ Az összegből a középső tag 5. A számok: 5 mínusz d, 5, 5 plusz d. Módosítva: 6 mínusz d, 6, 9 plusz d.
-<sub>🖥️ képernyőn: módosítva:   6 − d,   6,   9 + d</sub>
+<sub>🖥️ képernyőn: eredeti:  5 − d,  5,  5 + d          módosítva:  6 − d,   6,   9 + d</sub>
 
-▸ A mértani feltétel: 36 egyenlő 6 mínusz d szorozva 9 plusz d-vel. Rendezve d négyzet plusz 3d mínusz 18 egyenlő 0.
-<sub>🖥️ képernyőn: 62 = (6 − d)(9 + d)   ⟶   d2 + 3d − 18 = 0   ⟶   d = 3   vagy   d = −6</sub>
+▸ A mértani feltétel: 36 egyenlő 6 mínusz d szorozva 9 plusz d-vel. Kibontva a jobb oldal 54 mínusz 3d mínusz d négyzet. Mindent a bal oldalra rendezek: d négyzet plusz 3d mínusz 18 egyenlő 0.
+<sub>🖥️ képernyőn: 6² = (6 − d)(9 + d)   | zárójelbontás | 36 = 54 − 3d − d²   | + d² + 3d − 54 | d² + 3d − 18 = 0   | megoldóképlet</sub>
 
-▸ d egyenlő 3-nál a számok 2, 5, 8, módosítva 3, 6, 12, ez mértani, a hányados 2.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | d = 3:   2, 5, 8   ⟶   3, 6, 12   (q = 2)</sub>
+▸ A megoldóképletben a gyökjel alatt 9 plusz 72, az 81, a gyöke 9. Tehát d egyenlő 3, vagy d egyenlő mínusz 6.
+<sub>🖥️ képernyőn: d1,2 = (−3 ± √(9 + 72))/(2) = (−3 ± 9)/(2) | d1 = 3 | d2 = −6</sub>
+
+---
+
+## 11. dia – A videó eleji fejtörő: a két megoldás
+
+🎙️ Hangfájl: **11**
+
+d egyenlő 3-nál a számok 2, 5, 8, módosítva 3, 6, 12, ez mértani, a hányados 2.
+<sub>🖥️ képernyőn: [ábra: 2, 5, 8 és a módosított 3, 6, 12] | [ábra: új rész megjelenik] | d = 3:   2, 5, 8   ⟶   3, 6, 12   (q = 2)</sub>
 
 ▸ d egyenlő mínusz 6-nál a számok 11, 5, mínusz 1, módosítva 12, 6, 3. Ez is mértani, a hányados egy fél.
 <sub>🖥️ képernyőn: d = −6:   11, 5, −1   ⟶   12, 6, 3   (q = 1/2)</sub>
@@ -221,57 +236,69 @@ Az első alaptípus. Három szám számtani sorozatot alkot, az összegük 18. H
 
 ---
 
-## 10. dia – Mértaniból számtani
+## 12. dia – Mértaniból számtani
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **12**
 
 Most fordítva. Három szám mértani sorozatot alkot, az összegük 21. Ha a harmadikból 3-at kivonunk, számtani sorozatot kapunk.
-<sub>🖥️ képernyőn: [ábra: mértani sorozat, a harmadik tagból 3-at kivonva számtani] | mértani, összeg 21;   harmadik − 3   ⟶   számtani</sub>
+<sub>🖥️ képernyőn: mértani, összeg 21;   harmadik − 3   ⟶   számtani</sub>
 
-▸ Az összeg adott, ezért a jelölés: a, aq, aq négyzet. A módosított számok számtani sorozatot alkotnak: 2aq egyenlő a plusz aq négyzet mínusz 3.
-<sub>🖥️ képernyőn: a + aq + aq2 = 21          2aq = a + aq2 − 3</sub>
+▸ Az összeg adott, ezért a jelölés: a, aq, aq négyzet, az összegük 21. A módosított számok számtani sorozatot alkotnak: 2aq egyenlő a plusz aq négyzet mínusz 3.
+<sub>🖥️ képernyőn: a + aq + aq² = 21   | I.   (az összeg) | 2aq = a + aq² − 3   | II.   (számtani)</sub>
 
-▸ Itt egy szép trükk: a második egyenlet mindkét oldalához adj aq-t! A jobb oldalon megjelenik a teljes összeg, a 21.
-<sub>🖥️ képernyőn: 3aq = (a + aq + aq2) − 3 = 21 − 3 = 18   ⟶   aq = 6</sub>
+▸ Itt egy szép trükk: a második egyenlet mindkét oldalához adj aq-t! A jobb oldalon megjelenik a teljes összeg, a 21. Tehát 3aq egyenlő 21 mínusz 3, az 18.
+<sub>🖥️ képernyőn: 2aq = a + aq² − 3   | + aq | 3aq = (a + aq + aq²) − 3   | I. alapján az összeg 21 | 3aq = 21 − 3   | : 3</sub>
 
-▸ A középső tag 6. A két szélső összege 15, a szorzatuk a mértani tulajdonság miatt 36. Ez a 3 és a 12.
-<sub>🖥️ képernyőn: szélsők:  összeg 21 − 6 = 15,   szorzat 6² = 36   ⟶   3 és 12</sub>
+▸ Osztok 3-mal: a középső tag 6. A két szélső összege 15, a szorzatuk a mértani tulajdonság miatt 36. Ez a 3 és a 12.
+<sub>🖥️ képernyőn: aq = 6   | a középső tag | szélsők:  összeg 21 − 6 = 15,   szorzat 6² = 36   ⟶   3 és 12</sub>
 
-▸ Két megoldás: 3, 6, 12, a hányados 2, és 12, 6, 3, a hányados egy fél. Ellenőrzés: 3, 6, 9 számtani, és 12, 6, 0 is számtani.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 3, 6, 12 ⟶ 3, 6, 9  ✓          12, 6, 3 ⟶ 12, 6, 0  ✓</sub>
+---
+
+## 13. dia – Mértaniból számtani: a két megoldás
+
+🎙️ Hangfájl: **13**
+
+Két megoldás: 3, 6, 12, a hányados 2, és 12, 6, 3, a hányados egy fél. Ellenőrzés: 3, 6, 9 számtani, és 12, 6, 0 is számtani.
+<sub>🖥️ képernyőn: [ábra: mértani sorozat, a harmadik tagból 3-at kivonva számtani] | [ábra: új rész megjelenik] | 3, 6, 12 ⟶ 3, 6, 9  ✓ | 12, 6, 3 ⟶ 12, 6, 0  ✓</sub>
 
 ▸ A 12, 6, 0-ban van egy 0, de ez nem baj: az a számtani sorozat, és abban lehet 0 tag.
 <sub>🖥️ képernyőn: A 0 csak a mértani sorozatban tilos. Mindig nézd meg, melyik sorozatban van!</sub>
 
 ---
 
-## 11. dia – Ne ossz d-vel!
+## 14. dia – Ne ossz d-vel!
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **14**
 
 Egy számtani sorozat első tagja 4. Az első, a második és az ötödik tagja ebben a sorrendben mértani sorozatot alkot. Mennyi a különbség?
-<sub>🖥️ képernyőn: [ábra: a számtani sorozat 1., 2. és 5. tagja] | a1 = 4;   a1, a2, a5   mértani</sub>
+<sub>🖥️ képernyőn: a1 = 4;   a1, a2, a5   mértani</sub>
 
-▸ A tagok: 4, 4 plusz d, 4 plusz 4d. A mértani feltétel: 4 plusz d a négyzeten egyenlő 4-szer 4 plusz 4d.
-<sub>🖥️ képernyőn: (4 + d)2 = 4(4 + 4d)   ⟶   d2 = 8d</sub>
+▸ A tagok: 4, 4 plusz d, 4 plusz 4d. A mértani feltétel: 4 plusz d a négyzeten egyenlő 4-szer 4 plusz 4d. Kibontva 16 plusz 8d plusz d négyzet egyenlő 16 plusz 16d. Kivonok 16-ot és 8d-t: d négyzet egyenlő 8d.
+<sub>🖥️ képernyőn: (4 + d)² = 4(4 + 4d)   | zárójelbontás | 16 + 8d + d² = 16 + 16d   | − 16 − 8d | d² = 8d</sub>
 
 ▸ Itt jön a csapda! Ha osztasz d-vel, d egyenlő 8 marad, és elveszíted a d egyenlő 0 esetet.
-<sub>🖥️ képernyőn: d2 = 8d   | : d   ⟶   d = 8   –   elveszett a d = 0!</sub>
+<sub>🖥️ képernyőn: : d   ⟶   d = 8   –   elveszett a d = 0!</sub>
 
-▸ Helyesen: rendezz nullára, és emelj ki! d-szer d mínusz 8 egyenlő 0, tehát d egyenlő 0 vagy d egyenlő 8.
-<sub>🖥️ képernyőn: d(d − 8) = 0   ⟶   d = 0   vagy   d = 8</sub>
+▸ Helyesen: kivonok 8d-t, és kiemelek! d-szer d mínusz 8 egyenlő 0. Egy szorzat akkor 0, ha valamelyik tényezője 0, tehát d egyenlő 0 vagy d egyenlő 8.
+<sub>🖥️ képernyőn: d² = 8d   | − 8d,   kiemelés | d(d − 8) = 0   | szorzat = 0 | d1 = 0 | d2 = 8</sub>
 
-▸ d egyenlő 8-nál a sorozat 4, 12, 20, 28, 36, a kiemelt tagok 4, 12, 36, a hányados 3. d egyenlő 0-nál csupa 4: az állandó sorozat is jó, hacsak a feladat ki nem zárja.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik, kiszíneződik] | d = 8:  4, 12, 36  (q = 3)          d = 0:  4, 4, 4  (q = 1)</sub>
+---
+
+## 15. dia – Mindkét gyököt végigvisszük
+
+🎙️ Hangfájl: **15**
+
+d egyenlő 8-nál a sorozat 4, 12, 20, 28, 36, a kiemelt tagok 4, 12, 36, a hányados 3. d egyenlő 0-nál csupa 4: az állandó sorozat is jó, hacsak a feladat ki nem zárja.
+<sub>🖥️ képernyőn: [ábra: a számtani sorozat 1., 2. és 5. tagja] | [ábra: új rész megjelenik, kiszíneződik] | d = 8:  4, 12, 36  (q = 3) | d = 0:  4, 4, 4  (q = 1)</sub>
 
 ▸ Ha a feladat azt írja, hogy különböző számok, vagy nem állandó sorozat, akkor a d egyenlő 0-t indoklással kell kizárni. Ezért is jár pont!
 <sub>🖥️ képernyőn: „különböző”, „nem állandó”, „növekvő” ⟶ a d = 0 kiesik – de indokolva!</sub>
 
 ---
 
-## 12. dia – Négy szám lánca
+## 16. dia – Négy szám lánca
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **16**
 
 Kedvelt feladattípus: négy szám, az első három számtani, az utolsó három mértani sorozatot alkot.
 <sub>🖥️ képernyőn: [ábra: négy szám: az első három számtani, az utolsó három mértani] | első három: számtani,   utolsó három: mértani</sub>
@@ -290,9 +317,9 @@ Kedvelt feladattípus: négy szám, az első három számtani, az utolsó három
 
 ---
 
-## 13. dia – Melyik nő gyorsabban?
+## 17. dia – Melyik nő gyorsabban?
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **17**
 
 Két új videócsatorna. Az A-nak 200 követője van, és hetente 100-zal több lesz. A B-nek csak 20, de minden héten megduplázódik.
 <sub>🖥️ képernyőn: [ábra: a két csatorna követőinek száma hetenként] | A: 200, +100 hetente   ⟶   számtani, d = 100 | B: 20, ·2 hetente   ⟶   mértani, q = 2</sub>
@@ -314,19 +341,25 @@ Két új videócsatorna. Az A-nak 200 követője van, és hetente 100-zal több 
 
 ---
 
-## 14. dia – Most te jössz!
+## 18. dia – Most te jössz!
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **18**
 
-Most te jössz! Három szám számtani sorozatot alkot, az összegük 30. Ha a harmadikhoz 5-öt adunk, mértani sorozatot kapunk. Melyik ez a három szám? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Három szám számtani sorozatot alkot, az összegük 30. Ha a harmadikhoz 5-öt adunk, mértani sorozatot kapunk. Melyik ez a három szám? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Három szám ebben a sorrendben számtani sorozatot alkot, összegük 30. Ha a harmadikhoz 5-öt adunk, a kapott számok ebben a sorrendben mértani sorozatot alkotnak. Melyik ez a három szám? (Minden megoldást adj meg!) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ A középső tag 10. A módosított számok: 10 mínusz d, 10, 15 plusz d. A mértani feltétel: 100 egyenlő 10 mínusz d szorozva 15 plusz d-vel.
-<sub>🖥️ képernyőn: 102 = (10 − d)(15 + d)   ⟶   d2 + 5d − 50 = 0</sub>
+---
 
-▸ A gyökök: d egyenlő 5 és d egyenlő mínusz 10.
-<sub>🖥️ képernyőn: (d − 5)(d + 10) = 0   ⟶   d = 5   vagy   d = −10</sub>
+## 19. dia – Most te jössz! – megoldás
+
+🎙️ Hangfájl: **19**
+
+Az összeg 30, a középső tag 10. A módosított számok: 10 mínusz d, 10, 15 plusz d. A mértani feltétel: 100 egyenlő 10 mínusz d szorozva 15 plusz d-vel. Kibontva 150 mínusz 5d mínusz d négyzet, és nullára rendezve d négyzet plusz 5d mínusz 50 egyenlő 0.
+<sub>🖥️ képernyőn: 10² = (10 − d)(15 + d)   | zárójelbontás | 100 = 150 − 5d − d²   | + d² + 5d − 150 | d² + 5d − 50 = 0   | megoldóképlet</sub>
+
+▸ A gyökjel alatt 25 plusz 200, az 225, a gyöke 15. A gyökök: d egyenlő 5 és d egyenlő mínusz 10.
+<sub>🖥️ képernyőn: d1,2 = (−5 ± √(25 + 200))/(2) = (−5 ± 15)/(2) | d1 = 5 | d2 = −10</sub>
 
 ▸ d egyenlő 5-nél a számok 5, 10, 15, módosítva 5, 10, 20, a hányados 2. d egyenlő mínusz 10-nél 20, 10, 0, módosítva 20, 10, 5, a hányados egy fél.
 <sub>🖥️ képernyőn: 5, 10, 15 ⟶ 5, 10, 20  (q = 2)          20, 10, 0 ⟶ 20, 10, 5  (q = 1/2)</sub>
@@ -336,9 +369,9 @@ Most te jössz! Három szám számtani sorozatot alkot, az összegük 30. Ha a h
 
 ---
 
-## 15. dia – Tipikus hibák
+## 20. dia – Tipikus hibák
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **20**
 
 Öt hiba, amit kerülj el! Az első: rossz tagot emelsz négyzetre. A b négyzet egyenlő ac-ben mindig a középső tag kerül a négyzetre, akkor is, ha a szélsőt módosítottuk.
 <sub>🖥️ képernyőn: 4 − d, 5, 5 + d mértani:   52 = (4 − d)(5 + d),   nem (4 − d)2 = …</sub>
@@ -357,9 +390,9 @@ Most te jössz! Három szám számtani sorozatot alkot, az összegük 30. Ha a h
 
 ---
 
-## 16. dia – Mit vigyél magaddal?
+## 21. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **21**
 
 Foglaljuk össze! Három szám ebben a sorrendben számtani, ha 2b egyenlő a plusz c, és mértani, ha b négyzet egyenlő ac, és egyik sem 0.
 <sub>🖥️ képernyőn: számtani: 2b = a + c          mértani: b2 = ac,  nincs 0</sub>
@@ -378,4 +411,4 @@ Foglaljuk össze! Három szám ebben a sorrendben számtani, ha 2b egyenlő a pl
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 13 perc.*

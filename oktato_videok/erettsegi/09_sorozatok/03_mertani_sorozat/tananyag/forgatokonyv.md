@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–16. dia)
+3. **A lecke** (02–19. dia)
 
 ---
 
@@ -151,10 +151,16 @@ Gyakori érettségi feladat: egy mértani sorozat harmadik tagja 12, hatodik tag
 <sub>🖥️ képernyőn: [ábra: a harmadik és a hatodik tag, köztük két ismeretlen tag] | a3 = 12,   a6 = 96:      a1 = ?,   q = ?</sub>
 
 ▸ A harmadik tagtól a hatodikig három lépés van, mindegyik egy szorzás q-val. Tehát a hatodik tag a harmadik tag q köbszerese.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a6 = a3 · q3      (6 − 3 = 3 lépés)</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a6 = a3 · q³   | 6 − 3 = 3 lépés</sub>
 
-▸ 96 egyenlő 12-szer q köb, tehát q köb egyenlő 8, és q egyenlő 2. Köbgyöknél csak egy valós megoldás van.
-<sub>🖥️ képernyőn: 96 = 12 · q3   ⟶   q3 = 8   ⟶   q = 2</sub>
+---
+
+## 07. dia – Két tagból: a hányados és az első tag
+
+🎙️ Hangfájl: **07**
+
+Beírom a két tagot: 96 egyenlő 12-szer q köb. Osztok 12-vel: 8 egyenlő q köb. Köbgyököt vonok: q egyenlő 2. Köbgyöknél csak egy valós megoldás van.
+<sub>🖥️ képernyőn: 96 = 12 · q³   | : 12 | 8 = q³   | köbgyökvonás | 2 = q</sub>
 
 ▸ Az első tag: a harmadik tagtól kétszer lépünk vissza, vagyis kétszer osztunk 2-vel. 12 osztva 4-gyel az 3.
 <sub>🖥️ képernyőn: a1 = a3 : q2 = 12 : 4 = 3</sub>
@@ -167,15 +173,15 @@ Gyakori érettségi feladat: egy mértani sorozat harmadik tagja 12, hatodik tag
 
 ---
 
-## 07. dia – Vigyázz: két hányados is lehet!
+## 08. dia – Vigyázz: két hányados is lehet!
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **08**
 
-Most a második tag 5, a negyedik 45. Két lépés van, tehát q négyzet egyenlő 45 osztva 5-tel, vagyis 9.
-<sub>🖥️ képernyőn: a2 = 5,  a4 = 45:      a4 = a2 · q2   ⟶   q2 = 9</sub>
+Most a második tag 5, a negyedik 45. Két lépés van, tehát 45 egyenlő 5-ször q négyzet. Osztok 5-tel: 9 egyenlő q négyzet.
+<sub>🖥️ képernyőn: a4 = a2 · q²   | 4 − 2 = 2 lépés | 45 = 5 · q²   | : 5 | 9 = q²   | √   (két előjel: ±)</sub>
 
 ▸ Ennek két megoldása van: q egyenlő 3, és q egyenlő mínusz 3! Hiszen mínusz 3 négyzete is 9.
-<sub>🖥️ képernyőn: q = 3      vagy      q = −3</sub>
+<sub>🖥️ képernyőn: q1 = 3 | q2 = −3</sub>
 
 ▸ Ha q egyenlő 3, az első tag 5 osztva 3-mal, öt harmad. A sorozat: öt harmad, 5, 15, 45.
 <sub>🖥️ képernyőn: q = 3:      a1 = (5)/(3)      (5)/(3), 5, 15, 45, …</sub>
@@ -183,7 +189,13 @@ Most a második tag 5, a negyedik 45. Két lépés van, tehát q négyzet egyenl
 ▸ Ha q egyenlő mínusz 3, az első tag mínusz öt harmad. A sorozat: mínusz öt harmad, 5, mínusz 15, 45. Ennek is 5 a második és 45 a negyedik tagja!
 <sub>🖥️ képernyőn: q = −3:      a1 = −(5)/(3)      −(5)/(3), 5, −15, 45, …</sub>
 
-▸ Tehát két sorozat felel meg a feltételeknek, és mindkettőt meg kell adni.
+---
+
+## 09. dia – Két hányados: a válasz és a szabály
+
+🎙️ Hangfájl: **09**
+
+Tehát két sorozat felel meg a feltételeknek, és mindkettőt meg kell adni.
 <sub>🖥️ képernyőn: ✓ a1 = (5)/(3),  q = 3      vagy      a1 = −(5)/(3),  q = −3</sub>
 
 ▸ A szabály: ha q páros kitevőn áll, két hányados jön ki. Ha csak az egyiket írod le, pontot veszítesz. Páratlan kitevőnél csak egy van. Ha pedig a feladat azt mondja, hogy a sorozat pozitív tagú, csak a pozitív hányados marad.
@@ -191,9 +203,9 @@ Most a második tag 5, a negyedik 45. Két lépés van, tehát q négyzet egyenl
 
 ---
 
-## 08. dia – Az első n tag összege
+## 10. dia – Az első n tag összege
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **10**
 
 Ha sok tagot kell összeadni, ne egyenként add össze! Az első n tag összegére képlet van: S n egyenlő a₁-szer q az n-ediken mínusz 1, osztva q mínusz 1-gyel.
 <sub>🖥️ képernyőn: Sn = a1 · (qn − 1)/(q − 1)      (q ≠ 1)</sub>
@@ -215,9 +227,9 @@ Ha sok tagot kell összeadni, ne egyenként add össze! Az első n tag összegé
 
 ---
 
-## 09. dia – A videó eleji fejtörő: a sakktábla
+## 11. dia – A videó eleji fejtörő: a sakktábla
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **11**
 
 És itt a videó eleji kérdés! A sakktábla első mezőjén 1 búzaszem van, a másodikon 2, a harmadikon 4, a negyediken 8.
 <sub>🖥️ képernyőn: [ábra: sakktábla, az első mezőkön 1, 2, 4, 8 búzaszem] | [ábra: új rész megjelenik] | 1 + 2 + 4 + 8 + … = ?</sub>
@@ -239,9 +251,9 @@ Ha sok tagot kell összeadni, ne egyenként add össze! Az első n tag összegé
 
 ---
 
-## 10. dia – Felére csökkenő sorozat: a teniszverseny
+## 12. dia – Felére csökkenő sorozat: a teniszverseny
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **12**
 
 Egy teniszversenyre 64 játékos nevez. Egyenes kieséses rendszerben játszanak: minden mérkőzés vesztese kiesik. Hány mérkőzést játszanak összesen?
 <sub>🖥️ képernyőn: Példa: 64 játékos, egyenes kieséses verseny: minden mérkőzés vesztese kiesik. Hány mérkőzés lesz összesen?</sub>
@@ -257,9 +269,9 @@ Egy teniszversenyre 64 játékos nevez. Egyenes kieséses rendszerben játszanak
 
 ---
 
-## 11. dia – A teniszverseny: az eredmény
+## 13. dia – A teniszverseny: az eredmény
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **13**
 
 Összesen 63 mérkőzés lesz. Ellenőrzés: 32 plusz 16 plusz 8 plusz 4 plusz 2 plusz 1, az valóban 63.
 <sub>🖥️ képernyőn: ✓ 63 mérkőzés | Ellenőrzés: 32 + 16 + 8 + 4 + 2 + 1 = 63 ✓</sub>
@@ -275,9 +287,9 @@ Egy teniszversenyre 64 játékos nevez. Egyenes kieséses rendszerben játszanak
 
 ---
 
-## 12. dia – Százalékos növekedés: a könyvtár
+## 14. dia – Százalékos növekedés: a könyvtár
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **14**
 
 Egy iskolai könyvtár e-könyveket kölcsönöz. Az első hónapban 200 kölcsönzés volt, és azóta minden hónapban 5 százalékkal több, mint az előző hónapban. Hány kölcsönzés volt a 12. hónapban, és hány összesen az első évben?
 <sub>🖥️ képernyőn: Példa: Az 1. hónapban 200 kölcsönzés, utána minden hónapban 5%-kal több, mint előtte. Hány volt a 12. hónapban, és hány összesen az első 12 hónapban?</sub>
@@ -302,21 +314,21 @@ Egy iskolai könyvtár e-könyveket kölcsönöz. Az első hónapban 200 kölcs�
 
 ---
 
-## 13. dia – Hányadik tag? – logaritmussal
+## 15. dia – Hányadik tag? – logaritmussal
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **15**
 
 Egy mértani sorozat első tagja 5, hányadosa 3. Hányadik az első olyan tag, amely nagyobb, mint egymillió?
 <sub>🖥️ képernyőn: a1 = 5,  q = 3:   melyik az első tag, amely nagyobb, mint 1 000 000?</sub>
 
-▸ Felírjuk az n-edik tagot, és egyenlőtlenséget írunk. Utána osztunk 5-tel: 3 az n mínusz egyediken nagyobb, mint 200 ezer.
-<sub>🖥️ képernyőn: 5 · 3n − 1 &gt; 1 000 000      | : 5      3n − 1 &gt; 200 000</sub>
+▸ Felírjuk az n-edik tagot, és egyenlőtlenséget írunk: 5-ször 3 az n mínusz egyediken nagyobb, mint egymillió. Osztunk 5-tel: 3 az n mínusz egyediken nagyobb, mint 200 ezer.
+<sub>🖥️ képernyőn: 5 · 3ⁿ⁻¹ &gt; 1 000 000   | : 5 | 3ⁿ⁻¹ &gt; 200 000   | mindkét oldal lg-ja</sub>
 
 ▸ Vesszük mindkét oldal tízes alapú logaritmusát. A tízes alapú logaritmus szigorúan növő, így a reláció megmarad. A kitevő szorzóként lejön.
-<sub>🖥️ képernyőn: (n − 1) · lg 3 &gt; lg 200 000</sub>
+<sub>🖥️ képernyőn: lg 3ⁿ⁻¹ &gt; lg 200 000   | hatvány logaritmusa | (n − 1) · lg 3 &gt; lg 200 000   | : lg 3   (pozitív)</sub>
 
-▸ Osztunk lg 3-mal, ami pozitív: n mínusz 1 nagyobb, mint körülbelül 11,11. Tehát n nagyobb, mint 12,11.
-<sub>🖥️ képernyőn: n − 1 &gt; (lg 200 000)/(lg 3) ≈ 11,11      ⟶      n &gt; 12,11</sub>
+▸ Osztunk lg 3-mal, ami pozitív: n mínusz 1 nagyobb, mint körülbelül 11,11. Hozzáadunk 1-et: n nagyobb, mint 12,11.
+<sub>🖥️ képernyőn: n − 1 &gt; (lg 200 000)/(lg 3) ≈ 11,11   | + 1 | n &gt; 12,11</sub>
 
 ▸ Az n egész szám, ezért a legkisebb jó érték a 13. Itt felfelé kerekítünk, nem a kerekítés szabályai szerint!
 <sub>🖥️ képernyőn: ✓ a 13. tag</sub>
@@ -329,11 +341,11 @@ Egy mértani sorozat első tagja 5, hányadosa 3. Hányadik az első olyan tag, 
 
 ---
 
-## 14. dia – Most te jössz!
+## 16. dia – Most te jössz!
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **16**
 
-Most te jössz! a) Egy mértani sorozat első tagja 4, hányadosa mínusz 2. Mennyi a hatodik tag, és mennyi az első hat tag összege? b) Egy mértani sorozat harmadik tagja 20, ötödik tagja 80. Mennyi a hányados és az első tag? Állítsd meg a videót, és próbáld meg!
+Most te jössz! a) Egy mértani sorozat első tagja 4, hányadosa mínusz 2. Mennyi a hatodik tag, és mennyi az első hat tag összege? b) Egy mértani sorozat harmadik tagja 20, ötödik tagja 80. Mennyi a hányados és az első tag? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  Egy mértani sorozat első tagja 4, hányadosa −2. Mennyi a6 és S6?
 b)  Egy mértani sorozat harmadik tagja 20, ötödik tagja 80. Mennyi q és a1? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -342,19 +354,28 @@ b)  Egy mértani sorozat harmadik tagja 20, ötödik tagja 80. Mennyi q és a1? 
 <sub>🖥️ képernyőn: a6 = 4 · (−2)5 = 4 · (−32) = −128</sub>
 
 ▸ Az összeg: 4-szer, mínusz 2 a hatodikon mínusz 1, osztva mínusz 2 mínusz 1-gyel. 4-szer 63 osztva mínusz 3-mal, az mínusz 84.
-<sub>🖥️ képernyőn: S6 = 4 · ((−2)6 − 1)/(−2 − 1) = 4 · (63)/(−3) = −84 | Ellenőrzés: 4 − 8 + 16 − 32 + 64 − 128 = −84 ✓</sub>
+<sub>🖥️ képernyőn: S6 = 4 · ((−2)⁶ − 1)/(−2 − 1) | = 4 · (63)/(−3) = −84 | Ellenőrzés: 4 − 8 + 16 − 32 + 64 − 128 = −84 ✓</sub>
 
-▸ A b) részben két lépés van: q négyzet egyenlő 80 per 20, az 4. Tehát q egyenlő 2 vagy mínusz 2. Az első tag mindkét esetben 20 osztva 4-gyel, vagyis 5.
-<sub>🖥️ képernyőn: q2 = 80 : 20 = 4   ⟶   q = 2  vagy  q = −2;      a1 = 20 : q2 = 5</sub>
+---
+
+## 17. dia – Most te jössz! – b) megoldása
+
+🎙️ Hangfájl: **17**
+
+A b) részben két lépés van: 80 egyenlő 20-szor q négyzet. Osztok 20-szal: 4 egyenlő q négyzet. Tehát q egyenlő 2 vagy mínusz 2.
+<sub>🖥️ képernyőn: 80 = 20 · q²   | : 20 | 4 = q²   | √   (két előjel: ±) | q1 = 2 | q2 = −2</sub>
+
+▸ Az első tag: 20 egyenlő a₁-szer q négyzet, vagyis a₁-szer 4. Osztok 4-gyel: az első tag mindkét esetben 5.
+<sub>🖥️ képernyőn: 20 = a1 · 4   | : 4 | 5 = a1 | ✓ a) a6 = −128, S6 = −84      b) q = ±2, a1 = 5</sub>
 
 ▸ Az első tag itt mindkét esetben 5, de a két sorozat különböző: 5, 10, 20, 40, 80, és 5, mínusz 10, 20, mínusz 40, 80.
 <sub>🖥️ képernyőn: Két sorozat: 5, 10, 20, 40, 80, …   és   5, −10, 20, −40, 80, …</sub>
 
 ---
 
-## 15. dia – Tipikus hibák
+## 18. dia – Tipikus hibák
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **18**
 
 Öt hiba, amit kerülj el! Az első: rossz kitevő. Az n-edik tagnál a kitevő n mínusz 1, nem n.
 <sub>🖥️ képernyőn: an = a1 · qn − 1,   nem a1 · qn</sub>
@@ -376,9 +397,9 @@ b)  Egy mértani sorozat harmadik tagja 20, ötödik tagja 80. Mennyi q és a1? 
 
 ---
 
-## 16. dia – Mit vigyél magaddal?
+## 19. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **19**
 
 Foglaljuk össze! A mértani sorozatban minden tag az előző q-szorosa, és az n-edik tag a₁-szer q az n mínusz egyediken.
 <sub>🖥️ képernyőn: an + 1 = an · q      an = a1 · qn − 1</sub>
@@ -397,4 +418,4 @@ Foglaljuk össze! A mértani sorozatban minden tag az előző q-szorosa, és az 
 
 ---
 
-*Becsült hossz: kb. 13 perc.*
+*Becsült hossz: kb. 14 perc.*

@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–19. dia)
+3. **A lecke** (02–25. dia)
 
 ---
 
@@ -72,17 +72,17 @@ Mielőtt belevágunk: a vegyes feladatok ugyanazzal a recepttel mennek.
 
 🎙️ Hangfájl: **03**
 
-Az első feladat bemelegítés. Az 5, x, 20 számok ebben a sorrendben a) számtani, b) mértani sorozatot alkotnak. Mennyi lehet x? Állítsd meg a videót, és próbáld meg!
+Az első feladat bemelegítés. Az 5, x, 20 számok ebben a sorrendben a) számtani, b) mértani sorozatot alkotnak. Mennyi lehet x? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (Gyakorló feladat): Az 5, x, 20 számok ebben a sorrendben
 a) számtani sorozatot alkotnak;      b) mértani sorozatot alkotnak.
 Add meg x lehetséges értékeit! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben x a két szélső számtani közepe: 25 per 2, vagyis 12,5.
-<sub>🖥️ képernyőn: 2x = 5 + 20   ⟶   x = 12,5</sub>
+▸ Az a) részben a középső kétszerese a két szélső összege: 2x egyenlő 25. Osztok 2-vel: x egyenlő 12,5.
+<sub>🖥️ képernyőn: 2x = 5 + 20   | a)   : 2 | x = 12,5</sub>
 
-▸ A b) részben x négyzet egyenlő 5-ször 20, az 100. Ebből x egyenlő 10, vagy x egyenlő mínusz 10!
-<sub>🖥️ képernyőn: x2 = 5 · 20 = 100   ⟶   x = 10   vagy   x = −10</sub>
+▸ A b) részben x négyzet egyenlő 5-ször 20, az 100. Gyököt vonok, és két előjel lehet: x egyenlő 10, vagy x egyenlő mínusz 10!
+<sub>🖥️ képernyőn: x² = 5 · 20   | b)   √   (két előjel: ±) | x = ±10</sub>
 
 ▸ A mínusz 10 is jó: 5, mínusz 10, 20 mértani sorozat, a hányados mínusz 2.
 <sub>🖥️ képernyőn: Ellenőrzés: 5, 10, 20 (q = 2)  ✓      5, −10, 20 (q = −2)  ✓</sub>
@@ -96,15 +96,21 @@ Add meg x lehetséges értékeit! | [⏸ Állítsd meg a videót! – 5 mp-es vi
 
 🎙️ Hangfájl: **04**
 
-Három szám ebben a sorrendben számtani sorozatot alkot, az összegük 75. Ha a középsőből 5-öt kivonunk, mértani sorozatot kapunk. Melyik ez a három szám? Állítsd meg a videót, és próbáld meg!
+Három szám ebben a sorrendben számtani sorozatot alkot, az összegük 75. Ha a középsőből 5-öt kivonunk, mértani sorozatot kapunk. Melyik ez a három szám? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (Gyakorló feladat): Három szám ebben a sorrendben számtani sorozatot alkot, összegük 75. Ha a középső számból 5-öt kivonunk, a kapott számok ebben a sorrendben mértani sorozatot alkotnak. Melyik ez a három szám? (Minden megoldást adj meg!) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az összegből 3a egyenlő 75, a középső tag 25. A számok: 25 mínusz d, 25, 25 plusz d. A középsőből 5-öt kivonva: 25 mínusz d, 20, 25 plusz d.
-<sub>🖥️ képernyőn: 3a = 75 ⟶ a = 25:      módosítva:   25 − d,   20,   25 + d</sub>
+---
 
-▸ A mértani feltétel: 400 egyenlő 25 mínusz d szorozva 25 plusz d-vel. A jobb oldal 625 mínusz d négyzet, így d négyzet 225, d plusz-mínusz 15.
-<sub>🖥️ képernyőn: 202 = (25 − d)(25 + d) = 625 − d2   ⟶   d2 = 225   ⟶   d = ±15</sub>
+## 05. dia – 2. megoldás
+
+🎙️ Hangfájl: **05**
+
+A számok: a mínusz d, a, a plusz d. Az összegből 3a egyenlő 75, osztok 3-mal: a középső tag 25. A középsőből 5-öt kivonva: 25 mínusz d, 20, 25 plusz d.
+<sub>🖥️ képernyőn: 3a = 75   | : 3 | a = 25 | módosítva:   25 − d,   20,   25 + d</sub>
+
+▸ A mértani feltétel: 20 a négyzeten egyenlő 25 mínusz d szorozva 25 plusz d-vel. A jobb oldal 625 mínusz d négyzet. Hozzáadok d négyzetet, és kivonok 400-at: d négyzet egyenlő 225. Gyököt vonok: d plusz-mínusz 15.
+<sub>🖥️ képernyőn: 20² = (25 − d)(25 + d)   | zárójelbontás | 400 = 625 − d²   | + d² − 400 | d² = 225   | √   (két előjel: ±) | d = ±15</sub>
 
 ▸ d egyenlő 15-nél a számok 10, 25, 40, módosítva 10, 20, 40, a hányados 2. d egyenlő mínusz 15-nél 40, 25, 10, módosítva 40, 20, 10, a hányados egy fél.
 <sub>🖥️ képernyőn: Ellenőrzés: 10, 25, 40 ⟶ 10, 20, 40 (q = 2) ✓      40, 25, 10 ⟶ 40, 20, 10 (q = 1/2) ✓</sub>
@@ -114,11 +120,11 @@ Három szám ebben a sorrendben számtani sorozatot alkot, az összegük 75. Ha 
 
 ---
 
-## 05. dia – Mértaniból számtani, szorzattal
+## 06. dia – Mértaniból számtani, szorzattal
 
-🎙️ Hangfájl: **05**
+🎙️ Hangfájl: **06**
 
-Három szám ebben a sorrendben mértani sorozatot alkot, a szorzatuk 512. Ha a középsőhöz 2-t adunk, számtani sorozatot kapunk. Melyik ez a három szám? Állítsd meg a videót, és próbáld meg!
+Három szám ebben a sorrendben mértani sorozatot alkot, a szorzatuk 512. Ha a középsőhöz 2-t adunk, számtani sorozatot kapunk. Melyik ez a három szám? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (Gyakorló feladat): Három szám ebben a sorrendben mértani sorozatot alkot, szorzatuk 512. Ha a középső számhoz 2-t adunk, a kapott számok ebben a sorrendben számtani sorozatot alkotnak. Melyik ez a három szám? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -127,18 +133,24 @@ Három szám ebben a sorrendben mértani sorozatot alkot, a szorzatuk 512. Ha a 
 
 ---
 
-## 06. dia – 3. megoldás
+## 07. dia – 3. megoldás
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **07**
 
-b a köbön egyenlő 512, tehát b egyenlő 8. A középsőhöz 2-t adva: 8 per q, 10, 8q.
-<sub>🖥️ képernyőn: b3 = 512 ⟶ b = 8:      módosítva:   8/q,   10,   8q</sub>
+A három szám szorzata b a köbön, ez 512. Köbgyököt vonok: b egyenlő 8. A középsőhöz 2-t adva: 8 per q, 10, 8q.
+<sub>🖥️ képernyőn: (b)/(q) · b · bq = 512   | a q kiesik | b³ = 512   | köbgyökvonás | b = 8 | módosítva:   8/q,   10,   8q</sub>
 
-▸ Ez számtani sorozat: 2-szer 10 egyenlő 8 per q plusz 8q. Szorzunk q-val, ami nem lehet 0, és osztunk 4-gyel.
-<sub>🖥️ képernyőn: 20 = 8/q + 8q   | · q   ⟶   8q2 − 20q + 8 = 0   ⟶   2q2 − 5q + 2 = 0</sub>
+▸ Ez számtani sorozat: 2-szer 10 egyenlő 8 per q plusz 8q. Szorzok q-val, ami nem lehet 0. Kivonok 20q-t, és osztok 4-gyel: 2q négyzet mínusz 5q plusz 2 egyenlő 0.
+<sub>🖥️ képernyőn: 2 · 10 = (8)/(q) + 8q   | · q   (q ≠ 0) | 20q = 8 + 8q²   | − 20q,   majd : 4 | 0 = 2q² − 5q + 2   | megoldóképlet</sub>
 
-▸ A gyökök: q egyenlő 2, és q egyenlő egy fél.
-<sub>🖥️ képernyőn: q = 2   vagy   q = 1/2</sub>
+---
+
+## 08. dia – 3. megoldás: a két hányados
+
+🎙️ Hangfájl: **08**
+
+A gyökjel alatt 25 mínusz 16, az 9, a gyöke 3. A gyökök: q egyenlő 2, és q egyenlő egy fél.
+<sub>🖥️ képernyőn: q1,2 = (5 ± √(25 − 16))/(4) = (5 ± 3)/(4) | q1 = 2 | q2 = (1)/(2)</sub>
 
 ▸ q egyenlő 2-nél a számok 4, 8, 16, módosítva 4, 10, 16, a különbség 6. q egyenlő egy félnél 16, 8, 4, módosítva 16, 10, 4.
 <sub>🖥️ képernyőn: Ellenőrzés: 4 · 8 · 16 = 512;   4, 10, 16 (d = 6) ✓      16, 10, 4 (d = −6) ✓</sub>
@@ -151,31 +163,37 @@ b a köbön egyenlő 512, tehát b egyenlő 8. A középsőhöz 2-t adva: 8 per 
 
 ---
 
-## 07. dia – Háromszög szögei
+## 09. dia – Háromszög szögei
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **09**
 
-Egy háromszög belső szögei nagyság szerint növekvő számtani sorozatot alkotnak. Ha a legkisebb szöghöz 10 fokot adunk, a kapott három érték ebben a sorrendben mértani sorozatot alkot. Mekkorák a szögek? Állítsd meg a videót, és próbáld meg!
+Egy háromszög belső szögei nagyság szerint növekvő számtani sorozatot alkotnak. Ha a legkisebb szöghöz 10 fokot adunk, a kapott három érték ebben a sorrendben mértani sorozatot alkot. Mekkorák a szögek? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Egy háromszög belső szögei nagyság szerint növekvő számtani sorozatot alkotnak. Ha a legkisebb szöghöz 10°-ot adunk, a kapott három érték ebben a sorrendben mértani sorozatot alkot. Mekkorák a háromszög szögei? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ És itt a videó eleji kérdés! A szögek összege 180 fok. A mínusz d, a, a plusz d jelöléssel 3a egyenlő 180, tehát a középső szög biztosan 60 fok!
-<sub>🖥️ képernyőn: (60° − d) + 60° + (60° + d) = 180°   ⟶   a középső szög mindig 60°</sub>
+---
+
+## 10. dia – 4. megoldás: a videó eleji fejtörő
+
+🎙️ Hangfájl: **10**
+
+És itt a videó eleji kérdés! Legyenek a szögek a mínusz d, a, a plusz d. Az összegük 180 fok, a d kiesik: 3a egyenlő 180. Osztok 3-mal: a középső szög biztosan 60 fok!
+<sub>🖥️ képernyőn: (a − d) + a + (a + d) = 180°   | összevonás | 3a = 180°   | : 3 | a = 60° | a középső szög mindig 60°</sub>
+
+▸ A szögek: 60 mínusz d, 60, 60 plusz d, fokban. A legkisebbhez 10-et adva: 70 mínusz d, 60, 60 plusz d.
+<sub>🖥️ képernyőn: módosítva:   70 − d,   60,   60 + d</sub>
 
 ---
 
-## 08. dia – 4. megoldás
+## 11. dia – 4. megoldás: a különbség
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **11**
 
-A szögek: 60 mínusz d, 60, 60 plusz d, fokban. A legkisebbhez 10-et adva: 70 mínusz d, 60, 60 plusz d.
-<sub>🖥️ képernyőn: módosítva:   70 − d,   60,   60 + d</sub>
+A mértani feltétel: 3600 egyenlő 70 mínusz d szorozva 60 plusz d-vel. Kibontva a jobb oldal 4200 plusz 10d mínusz d négyzet. Mindent a bal oldalra rendezek: d négyzet mínusz 10d mínusz 600 egyenlő 0.
+<sub>🖥️ képernyőn: 60² = (70 − d)(60 + d)   | zárójelbontás | 3600 = 4200 + 10d − d²   | + d² − 10d − 4200 | d² − 10d − 600 = 0   | megoldóképlet</sub>
 
-▸ A mértani feltétel: 3600 egyenlő 70 mínusz d szorozva 60 plusz d-vel. Rendezve d négyzet mínusz 10d mínusz 600 egyenlő 0.
-<sub>🖥️ képernyőn: 602 = (70 − d)(60 + d)   ⟶   d2 − 10d − 600 = 0</sub>
-
-▸ A gyökök: d egyenlő 30 és d egyenlő mínusz 20. A sorozat növekvő, ezért a mínusz 20 kiesik.
-<sub>🖥️ képernyőn: (d − 30)(d + 20) = 0   ⟶   d = 30   vagy   d = −20 | d = −20: a sorozat nem lenne növekvő</sub>
+▸ A gyökjel alatt 100 plusz 2400, az 2500, a gyöke 50. A gyökök: d egyenlő 30 és d egyenlő mínusz 20. A sorozat növekvő, ezért a mínusz 20 kiesik.
+<sub>🖥️ képernyőn: d1,2 = (10 ± √(100 + 2400))/(2) = (10 ± 50)/(2) | d1 = 30 | d2 = −20   | nem növekvő: kiesik</sub>
 
 ▸ A szögek 30, 60 és 90 fok, ez egy derékszögű háromszög. Ellenőrzés: az összeg 180, és 40, 60, 90 mértani, a hányados 1,5.
 <sub>🖥️ képernyőn: ✓ 30°,  60°,  90° | Ellenőrzés: 30 + 60 + 90 = 180;   40, 60, 90 (q = 1,5) ✓</sub>
@@ -185,11 +203,11 @@ A szögek: 60 mínusz d, 60, 60 plusz d, fokban. A legkisebbhez 10-et adva: 70 m
 
 ---
 
-## 09. dia – Téglatest élei
+## 12. dia – Téglatest élei
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **12**
 
-Egy téglatest egy csúcsból induló három különböző éle mértani sorozatot alkot, a térfogata 64 köbcentiméter. Ha a leghosszabb élből 2 centimétert levágunk, a három hossz számtani sorozatot alkot. Mekkorák az élek, és mennyi a felszín? Állítsd meg a videót, és próbáld meg!
+Egy téglatest egy csúcsból induló három különböző éle mértani sorozatot alkot, a térfogata 64 köbcentiméter. Ha a leghosszabb élből 2 centimétert levágunk, a három hossz számtani sorozatot alkot. Mekkorák az élek, és mennyi a felszín? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Egy téglatest egy csúcsból induló, páronként különböző hosszúságú három éle (cm-ben mérve) növekvő sorrendben mértani sorozatot alkot, a téglatest térfogata 64 cm³. Ha a leghosszabb élből 2 cm-t levágunk, a három hosszúság ebben a sorrendben számtani sorozatot alkot. Mekkorák a téglatest élei, és mekkora a felszíne? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -198,18 +216,24 @@ Egy téglatest egy csúcsból induló három különböző éle mértani sorozat
 
 ---
 
-## 10. dia – 5. megoldás
+## 13. dia – 5. megoldás
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **13**
 
-b a köbön 64, így a középső él 4 centiméter. Az élek növekvő sorrendben 4 per q, 4, 4q, és q nagyobb 1-nél, mert az élek különbözők.
-<sub>🖥️ képernyőn: b3 = 64 ⟶ b = 4:      élek:  4/q,  4,  4q      (q > 1)</sub>
+A térfogat b a köbön, ez 64. Köbgyököt vonok: a középső él 4 centiméter. Az élek növekvő sorrendben 4 per q, 4, 4q, és q nagyobb 1-nél, mert az élek különbözők.
+<sub>🖥️ képernyőn: b³ = 64   | köbgyökvonás | b = 4 | élek:  4/q,  4,  4q      (q > 1)</sub>
 
-▸ A leghosszabbat 2-vel rövidítjük: 4 per q, 4, 4q mínusz 2 számtani. 8 egyenlő 4 per q plusz 4q mínusz 2.
-<sub>🖥️ képernyőn: 8 = 4/q + 4q − 2   ⟶   4q2 − 10q + 4 = 0   ⟶   q = 2   vagy   q = 1/2</sub>
+▸ A leghosszabbat 2-vel rövidítjük: 4 per q, 4, 4q mínusz 2 számtani. Tehát 2-szer 4 egyenlő 4 per q plusz 4q mínusz 2. Hozzáadok 2-t, és szorzok q-val: 10q egyenlő 4 plusz 4q négyzet. Kivonok 10q-t, és osztok 2-vel: 2q négyzet mínusz 5q plusz 2 egyenlő 0.
+<sub>🖥️ képernyőn: 2 · 4 = (4)/(q) + 4q − 2   | + 2 | 10 = (4)/(q) + 4q   | · q   (q ≠ 0) | 10q = 4 + 4q²   | − 10q,   majd : 2 | 0 = 2q² − 5q + 2   | megoldóképlet</sub>
 
-▸ q nagyobb 1-nél, ezért q egyenlő 2. Az élek 2, 4 és 8 centiméter.
-<sub>🖥️ képernyőn: q = 2 ⟶ élek:  2 cm,  4 cm,  8 cm</sub>
+---
+
+## 14. dia – 5. megoldás: az élek és a felszín
+
+🎙️ Hangfájl: **14**
+
+Ugyanez az egyenlet jött ki a harmadik feladatban is: a gyökök 2 és egy fél. De q nagyobb 1-nél, ezért q egyenlő 2. Az élek 2, 4 és 8 centiméter.
+<sub>🖥️ képernyőn: q1,2 = (5 ± √(25 − 16))/(4) = (5 ± 3)/(4) | q1 = 2   | élek:  2 cm,  4 cm,  8 cm | q2 = (1)/(2)   | q &gt; 1 miatt kiesik</sub>
 
 ▸ A felszín 2-szer 8 plusz 32 plusz 16, vagyis 112 négyzetcentiméter. Ellenőrzés: a térfogat 64, és 2, 4, 6 számtani.
 <sub>🖥️ képernyőn: ✓ élek: 2, 4, 8 cm      A = 2(8 + 32 + 16) = 112 cm² | Ellenőrzés: 2 · 4 · 8 = 64 ✓      2, 4, 6 (d = 2) ✓</sub>
@@ -219,11 +243,11 @@ b a köbön 64, így a középső él 4 centiméter. Az élek növekvő sorrendb
 
 ---
 
-## 11. dia – Négy szám
+## 15. dia – Négy szám
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **15**
 
-Négy szám közül az első három számtani, az utolsó három mértani sorozatot alkot. A két szélső szám összege 14, a két középsőé 12. Melyik ez a négy szám? Állítsd meg a videót, és próbáld meg!
+Négy szám közül az első három számtani, az utolsó három mértani sorozatot alkot. A két szélső szám összege 14, a két középsőé 12. Melyik ez a négy szám? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): Négy szám közül az első három ebben a sorrendben számtani, az utolsó három ebben a sorrendben mértani sorozatot alkot. A két szélső szám összege 14, a két középső szám összege 12. Melyik ez a négy szám? (Minden megoldást adj meg!) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -232,32 +256,47 @@ Négy szám közül az első három számtani, az utolsó három mértani soroza
 
 ---
 
-## 12. dia – 6. megoldás
+## 16. dia – 6. megoldás
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **16**
 
 A két feltétel: a középsők összege b-szer 1 plusz q egyenlő 12. A szélsőké b-szer 2 mínusz q plusz q négyzet egyenlő 14.
-<sub>🖥️ képernyőn: b(1 + q) = 12          b(2 − q + q2) = 14</sub>
+<sub>🖥️ képernyőn: b(1 + q) = 12   | I. | b(2 − q + q²) = 14   | II.</sub>
 
-▸ Osszuk el a második egyenletet az elsővel! Ezt szabad, mert b-szer 1 plusz q 12, nem 0. A b kiesik.
-<sub>🖥️ képernyőn: (2 − q + q2) / (1 + q) = 14/12 = 7/6   ⟶   6q2 − 13q + 5 = 0</sub>
+▸ Osszuk el a második egyenletet az elsővel! Ezt szabad, mert b-szer 1 plusz q 12, nem 0. A b kiesik, a jobb oldalon 14 per 12, vagyis hét hatod.
+<sub>🖥️ képernyőn: (2 − q + q²)/(1 + q) = (7)/(6)   | II. : I.,   majd · 6(1 + q) | 6(2 − q + q²) = 7(1 + q)   | zárójelbontás</sub>
 
-▸ A gyökök: q egyenlő 13 plusz-mínusz 7, per 12, vagyis öt harmad vagy egy fél.
-<sub>🖥️ képernyőn: q = (13 ± 7)/12   ⟶   q = 5/3   vagy   q = 1/2</sub>
+▸ Szorzok a nevezőkkel, és kibontom a zárójeleket: 12 mínusz 6q plusz 6q négyzet egyenlő 7 plusz 7q. Kivonok 7-et és 7q-t: 6q négyzet mínusz 13q plusz 5 egyenlő 0.
+<sub>🖥️ képernyőn: 12 − 6q + 6q² = 7 + 7q   | − 7 − 7q | 6q² − 13q + 5 = 0   | megoldóképlet</sub>
 
-▸ q egyenlő egy félnél b-szer 1,5 egyenlő 12, b egyenlő 8. A számok 12, 8, 4, 2. q egyenlő öt harmadnál b egyenlő 4,5, a számok 1,5; 4,5; 7,5; 12,5.
-<sub>🖥️ képernyőn: q = 1/2, b = 8:   12, 8, 4, 2          q = 5/3, b = 4,5:   1,5;  4,5;  7,5;  12,5</sub>
+---
 
-▸ Ellenőrzés: 12, 8, 4 számtani, 8, 4, 2 mértani, és az összegek 14 és 12. A másiknál 1,5, 4,5, 7,5 számtani, 4,5, 7,5, 12,5 mértani, a hányados öt harmad.
+## 17. dia – 6. megoldás: a hányados és a négy szám
+
+🎙️ Hangfájl: **17**
+
+A gyökjel alatt 169 mínusz 120, az 49, a gyöke 7. A gyökök: q egyenlő 13 plusz-mínusz 7, per 12, vagyis öt harmad vagy egy fél.
+<sub>🖥️ képernyőn: q1,2 = (13 ± √(169 − 120))/(12) = (13 ± 7)/(12) | q1 = (5)/(3) | q2 = (1)/(2)</sub>
+
+▸ Az első egyenletbe írom vissza. q egyenlő egy félnél b-szer 1,5 egyenlő 12, b egyenlő 8. A számok 12, 8, 4, 2. q egyenlő öt harmadnál b-szer nyolc harmad egyenlő 12, b egyenlő 4,5, a számok 1,5; 4,5; 7,5; 12,5.
+<sub>🖥️ képernyőn: b · 1,5 = 12   | q = 1/2:   osztok 1,5-del | b = 8   | a számok:  12, 8, 4, 2 | b · (8)/(3) = 12   | q = 5/3:   · 3/8 | b = 4,5   | a számok:  1,5;  4,5;  7,5;  12,5</sub>
+
+---
+
+## 18. dia – 6. megoldás: válasz és ellenőrzés
+
+🎙️ Hangfájl: **18**
+
+Ellenőrzés: 12, 8, 4 számtani, 8, 4, 2 mértani, és az összegek 14 és 12. A másiknál 1,5, 4,5, 7,5 számtani, 4,5, 7,5, 12,5 mértani, a hányados öt harmad.
 <sub>🖥️ képernyőn: ✓ 12, 8, 4, 2     vagy     1,5;  4,5;  7,5;  12,5 | Ellenőrzés: mindkét négyesnél: számtani + mértani, összegek 14 és 12 ✓</sub>
 
 ---
 
-## 13. dia – Érettségi feladat: úszóedzés
+## 19. dia – Érettségi feladat: úszóedzés
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **19**
 
-És most egy igazi érettségi feladat 2021 májusából, 8 pontért. Anna 21 napos edzéstervet készít. Az első napon 200 métert, a 21. napon 5200 métert úszik. Az egyik tervben a napi adagok számtani, a másikban jó közelítéssel mértani sorozatot alkotnak. Összesen hány métert úszna az egyik, illetve a másik változatban? Állítsd meg a videót, és próbáld meg!
+És most egy igazi érettségi feladat 2021 májusából, 8 pontért. Anna 21 napos edzéstervet készít. Az első napon 200 métert, a 21. napon 5200 métert úszik. Az egyik tervben a napi adagok számtani, a másikban jó közelítéssel mértani sorozatot alkotnak. Összesen hány métert úszna az egyik, illetve a másik változatban? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (2021. május · II. B rész, 17. b), 8 pont): Anna szeretne részt venni a Balaton-átúszáson, amelyhez két különböző 21 napos edzéstervet készít. Azt már elhatározta, hogy az első napon 200 métert, az utolsó, 21. napon pedig az átúszás teljes távját, 5200 métert úszik. Az egyik edzéstervben a napi úszásmennyiségek egy számtani sorozat egymást követő tagjai, a másik változatban pedig (jó közelítéssel) egy mértani sorozaté.
 b) A teljes felkészülés alatt összesen hány métert úszna Anna az egyik, illetve a másik változatban? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -267,27 +306,27 @@ b) A teljes felkészülés alatt összesen hány métert úszna Anna az egyik, i
 
 ---
 
-## 14. dia – 7. megoldás
+## 20. dia – 7. megoldás
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **20**
 
 A számtani változatban az összeg az első és az utolsó tag átlaga, szorozva 21-gyel: 200 plusz 5200, per 2, szorozva 21-gyel. Ez 56 700 méter.
-<sub>🖥️ képernyőn: számtani:   S21 = (200 + 5200)/2 · 21 = 56 700 m</sub>
+<sub>🖥️ képernyőn: S21 = (200 + 5200)/(2) · 21   | számtani | = 56 700   | méter</sub>
 
-▸ A mértani változatban az első tag 200, a 21. tag 5200. Tehát 200-szor q a huszadikon egyenlő 5200, q a huszadikon 26.
-<sub>🖥️ képernyőn: mértani:   200 · q20 = 5200   ⟶   q20 = 26   ⟶   q ≈ 1,177</sub>
+▸ A mértani változatban az első tag 200, a 21. tag 5200. Tehát 200-szor q a huszadikon egyenlő 5200. Osztok 200-zal: q a huszadikon 26.
+<sub>🖥️ képernyőn: 200 · q²⁰ = 5200   | mértani,   : 200 | q²⁰ = 26   | 20. gyök   (q &gt; 0)</sub>
 
 ▸ q a 26 huszadik gyöke, kerekítve 1,177. Az összegképlet: 200-szor 1,177 a 21-ediken mínusz 1, per 0,177. Ez körülbelül 33 500 méter.
-<sub>🖥️ képernyőn: S21 = 200 · (1,17721 − 1) / (1,177 − 1) ≈ 33 500 m</sub>
+<sub>🖥️ képernyőn: q ≈ 1,177 | S21 ≈ 200 · (1,177²¹ − 1)/(1,177 − 1) ≈ 33 500   | méter</sub>
 
 ▸ Meglepő? A mértani változat sokkal kevesebb! A két sorozat ugyanonnan indul, és ugyanoda érkezik, de a mértani eleinte nagyon lassan nő: a 11. napon még csak kb. 1000 méter, a számtaniban 2700.
 <sub>🖥️ képernyőn: 11. nap:   számtani 2700 m,   mértani ≈ 1020 m   –   a mértani csak a végén gyorsul</sub>
 
 ---
 
-## 15. dia – 7. válasz és pontozás
+## 21. dia – 7. válasz és pontozás
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **21**
 
 A válasz: a számtani változatban 56 700 métert, a mértaniban körülbelül 33 500 métert úszna Anna.
 <sub>🖥️ képernyőn: ✓ számtani: 56 700 m          mértani: ≈ 33 500 m</sub>
@@ -303,11 +342,11 @@ A válasz: a számtani változatban 56 700 métert, a mértaniban körülbelül 
 
 ---
 
-## 16. dia – Ki fut többet?
+## 22. dia – Ki fut többet?
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **22**
 
-Az utolsó feladat egy összehasonlítás. Dóra az első héten 10 kilométert fut, és minden héten 2 kilométerrel többet. Bence az első héten 6 kilométert fut, és minden héten 20 százalékkal többet, mint az előzőn. a) Hányadik héten fut Bence először többet, mint Dóra? b) Hányadik hét végére fut Bence összesen többet? Állítsd meg a videót, és próbáld meg!
+Az utolsó feladat egy összehasonlítás. Dóra az első héten 10 kilométert fut, és minden héten 2 kilométerrel többet. Bence az első héten 6 kilométert fut, és minden héten 20 százalékkal többet, mint az előzőn. a) Hányadik héten fut Bence először többet, mint Dóra? b) Hányadik hét végére fut Bence összesen többet? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Dóra az első héten 10 km-t fut, és minden héten 2 km-rel többet, mint az előző héten. Bence az első héten 6 km-t fut, és minden héten 20%-kal többet, mint az előző héten.
 a) Hányadik héten fut Bence először többet, mint Dóra azon a héten?
 b) Hányadik hét végére lesz először Bence összesen lefutott távja nagyobb, mint Dóráé? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -318,9 +357,9 @@ b) Hányadik hét végére lesz először Bence összesen lefutott távja nagyob
 
 ---
 
-## 17. dia – 8. megoldás
+## 23. dia – 8. megoldás
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **23**
 
 Dóra az n-edik héten 10 plusz 2-szer n mínusz 1 kilométert fut, Bence 6-szor 1,2 az n mínusz egyediken.
 <sub>🖥️ képernyőn: Dóra: an = 10 + 2(n − 1)          Bence: bn = 6 · 1,2n−1</sub>
@@ -342,9 +381,9 @@ Dóra az n-edik héten 10 plusz 2-szer n mínusz 1 kilométert fut, Bence 6-szor
 
 ---
 
-## 18. dia – Mire figyelj?
+## 24. dia – Mire figyelj?
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **24**
 
 Nézzük, mit tanultunk! Összeg adott: számtaninál a mínusz d, a, a plusz d. Szorzat adott, vagy térfogat: b per q, b, bq.
 <sub>🖥️ képernyőn: összeg ⟶ a − d, a, a + d          szorzat, térfogat ⟶ b/q, b, bq</sub>
@@ -360,9 +399,9 @@ Nézzük, mit tanultunk! Összeg adott: számtaninál a mínusz d, a, a plusz d.
 
 ---
 
-## 19. dia – Házi kihívás
+## 25. dia – Házi kihívás
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **25**
 
 Ügyes voltál! Jöjjön a házi kihívás. Négy szám közül az első három mértani, az utolsó három számtani sorozatot alkot. A két szélső összege 21, a két középsőé 18. Melyik ez a négy szám?
 <sub>🖥️ képernyőn: Feladat ★★★ (Gyakorló feladat): Négy szám közül az első három ebben a sorrendben mértani, az utolsó három ebben a sorrendben számtani sorozatot alkot. A két szélső szám összege 21, a két középső szám összege 18. Melyik ez a négy szám? (Minden megoldást adj meg!)</sub>
@@ -375,4 +414,4 @@ Nézzük, mit tanultunk! Összeg adott: számtaninál a mínusz d, a, a plusz d.
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 14 perc.*

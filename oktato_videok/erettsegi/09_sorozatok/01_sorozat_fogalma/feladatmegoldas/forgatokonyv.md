@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–18. dia)
+3. **A lecke** (02–19. dia)
 
 ---
 
@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Az előző videóban megismerted a soroz
 
 🎙️ Hangfájl: **02**
 
-Az első igazi érettségi feladat, 2021 októberéből. Egy sorozat első tagja 5. A második tagtól kezdve minden tag az előző tag mínusz 2-szeresénél 1-gyel nagyobb szám. Add meg a sorozat második és harmadik tagját! Állítsd meg a videót, és próbáld meg!
+Az első igazi érettségi feladat, 2021 októberéből. Egy sorozat első tagja 5. A második tagtól kezdve minden tag az előző tag mínusz 2-szeresénél 1-gyel nagyobb szám. Add meg a sorozat második és harmadik tagját! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2021. október · I. rész, 10. feladat, 2 pont): Egy sorozat első tagja 5.
 A második tagtól kezdve minden tag az előző tag (–2)-szeresénél 1-gyel nagyobb szám.
 Adja meg a sorozat második és harmadik tagját! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -87,7 +87,7 @@ A második tag: 5-ször mínusz 2, az mínusz 10, plusz 1, az mínusz 9.
 
 🎙️ Hangfájl: **04**
 
-A második egy gyors gyakorló feladat. Egy sorozat n-edik tagja 3n négyzet mínusz 2n. Számítsd ki az első három tagot és a tizedik tagot! Állítsd meg a videót, és próbáld meg!
+A második egy gyors gyakorló feladat. Egy sorozat n-edik tagja 3n négyzet mínusz 2n. Számítsd ki az első három tagot és a tizedik tagot! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (Gyakorló feladat): Egy sorozat n-edik tagja   an = 3n2 − 2n   (n ∈ ℕ⁺).
 Számítsd ki a sorozat első három tagját és a 10. tagját! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -113,16 +113,28 @@ Számítsd ki a sorozat első három tagját és a 10. tagját! | [⏸ Állítsd
 
 🎙️ Hangfájl: **05**
 
-A harmadik: tagja-e az 5n plusz 3 sorozatnak a 2026? És a 2028? Ha igen, hányadik tagja? Állítsd meg a videót, és próbáld meg!
+A harmadik: tagja-e az 5n plusz 3 sorozatnak a 2026? És a 2028? Ha igen, hányadik tagja? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (Gyakorló feladat): Egy sorozat n-edik tagja   an = 5n + 3.
 Tagja-e a sorozatnak a 2026, illetve a 2028? Ha igen, hányadik tagja? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Megoldjuk az 5n plusz 3 egyenlő 2026 egyenletet: 5n egyenlő 2023, n egyenlő 404,6. Ez nem egész, tehát a 2026 nem tagja a sorozatnak.
-<sub>🖥️ képernyőn: 5n + 3 = 2026   ⟶   5n = 2023   ⟶   n = 404,6   ⟶   nem tag</sub>
+▸ Megoldjuk az 5n plusz 3 egyenlő 2026 egyenletet. Kivonok 3-at: 5n egyenlő 2023.
+<sub>🖥️ képernyőn: 5n + 3 = 2026   | − 3 | 5n = 2023   | : 5</sub>
 
-▸ A 2028-cal: 5n egyenlő 2025, n egyenlő 405. Ez pozitív egész: a 2028 a 405. tag.
-<sub>🖥️ képernyőn: 5n + 3 = 2028   ⟶   5n = 2025   ⟶   n = 405 ✓</sub>
+▸ Osztok 5-tel: n egyenlő 404,6. Ez nem egész, tehát a 2026 nem tagja a sorozatnak.
+<sub>🖥️ képernyőn: n = 404,6   | nem egész: nem tag</sub>
+
+---
+
+## 06. dia – 3. megoldás: a 2028
+
+🎙️ Hangfájl: **06**
+
+Most a 2028-cal: 5n plusz 3 egyenlő 2028. Megint kivonok 3-at: 5n egyenlő 2025.
+<sub>🖥️ képernyőn: 5n + 3 = 2028   | − 3 | 5n = 2025   | : 5</sub>
+
+▸ Osztok 5-tel: n egyenlő 405. Ez pozitív egész: a 2028 a 405. tag.
+<sub>🖥️ képernyőn: n = 405   | pozitív egész ✓</sub>
 
 ▸ Ellenőrzés: 5-ször 405 az 2025, plusz 3, az 2028.
 <sub>🖥️ képernyőn: Ellenőrzés: a405 = 5 · 405 + 3 = 2028 ✓</sub>
@@ -135,11 +147,11 @@ Tagja-e a sorozatnak a 2026, illetve a 2028? Ha igen, hányadik tagja? | [⏸ Á
 
 ---
 
-## 06. dia – Képlet az első tagokból
+## 07. dia – Képlet az első tagokból
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **07**
 
-A negyedik: add meg a sorozatok egy lehetséges képletét az első tagokból, és számítsd ki a tizedik tagot! Az a sorozat: 3, 6, 11, 18, 27. A b sorozat: egy harmad, mínusz kettő ötöd, három heted, mínusz négy kilenced. Állítsd meg a videót, és próbáld meg!
+A negyedik: add meg a sorozatok egy lehetséges képletét az első tagokból, és számítsd ki a tizedik tagot! Az a sorozat: 3, 6, 11, 18, 27. A b sorozat: egy harmad, mínusz kettő ötöd, három heted, mínusz négy kilenced. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Adj meg egy-egy explicit képletet, és számítsd ki a 10. tagot!
 a)  3, 6, 11, 18, 27, …          b)  (1)/(3), (−2)/(5), (3)/(7), (−4)/(9), … | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -152,9 +164,9 @@ a)  3, 6, 11, 18, 27, …          b)  (1)/(3), (−2)/(5), (3)/(7), (−4)/(9),
 
 ---
 
-## 07. dia – 4. b) sorozat: előjel, számláló, nevező
+## 08. dia – 4. b) sorozat: előjel, számláló, nevező
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **08**
 
 A b sorozatban külön nézem az előjelet, a számlálót és a nevezőt. Az előjel plusszal indul és váltakozik: mínusz 1 az n plusz egyediken. A számláló n, a nevező a páratlan számok 3-tól: 2n plusz 1.
 <sub>🖥️ képernyőn: előjel: (−1)n+1,   számláló: n,   nevező: 2n + 1   ⟶   bn = (−1)n+1 · (n)/(2n + 1)</sub>
@@ -170,11 +182,11 @@ A b sorozatban külön nézem az előjelet, a számlálót és a nevezőt. Az el
 
 ---
 
-## 08. dia – Halak a tóban
+## 09. dia – Halak a tóban
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
 
-Az ötödik egy szöveges modell. Egy tóban az első év elején 200 hal él. Minden évben a halak száma másfélszeresére nő, majd az év végén 60 halat kifognak. a) Hány hal lesz a második, a harmadik és a negyedik év elején? b) Hányadik év elején lesz először 500-nál több hal a tóban? Állítsd meg a videót, és próbáld meg!
+Az ötödik egy szöveges modell. Egy tóban az első év elején 200 hal él. Minden évben a halak száma másfélszeresére nő, majd az év végén 60 halat kifognak. a) Hány hal lesz a második, a harmadik és a negyedik év elején? b) Hányadik év elején lesz először 500-nál több hal a tóban? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Egy tóban az 1. év elején 200 hal él. Minden évben a halak száma az év során 1,5-szeresére nő, majd az év végén 60 halat kifognak.
 a) Hány hal lesz a tóban a 2., a 3. és a 4. év elején?
 b) Hányadik év elején lesz a tóban először 500-nál több hal? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -185,9 +197,9 @@ b) Hányadik év elején lesz a tóban először 500-nál több hal? | [⏸ Áll
 
 ---
 
-## 09. dia – 5. megoldás: lépésről lépésre
+## 10. dia – 5. megoldás: lépésről lépésre
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **10**
 
 A második év elején: 300 mínusz 60, az 240. A harmadik: 360 mínusz 60, az 300. A negyedik: 450 mínusz 60, az 390.
 <sub>🖥️ képernyőn: [ábra: a halak száma évről évre, dobozokban, közöttük nyilak: másfélszeres mínusz 60] | [ábra: új rész megjelenik] | h2 = 300 − 60 = 240,   h3 = 360 − 60 = 300,   h4 = 450 − 60 = 390</sub>
@@ -203,9 +215,9 @@ A második év elején: 300 mínusz 60, az 240. A harmadik: 360 mínusz 60, az 3
 
 ---
 
-## 10. dia – A videó eleji fejtörő
+## 11. dia – A videó eleji fejtörő
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **11**
 
 És itt a videó eleji kérdés! 1, 11, 21, 1211, 111221. Mi a következő?
 <sub>🖥️ képernyőn: 1,   11,   21,   1211,   111221,   … ?</sub>
@@ -224,11 +236,11 @@ A második év elején: 300 mínusz 60, az 240. A harmadik: 360 mínusz 60, az 3
 
 ---
 
-## 11. dia – Monoton vagy nem?
+## 12. dia – Monoton vagy nem?
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **12**
 
-A hatodik: döntsd el a négy sorozatról, hogy monoton-e, és ha igen, növekvő vagy csökkenő! a n egyenlő 7 mínusz 2n; b n egyenlő mínusz 1 az n-ediken per n; c n egyenlő n négyzet mínusz 4n; d n egyenlő n per n plusz 1. Állítsd meg a videót, és próbáld meg!
+A hatodik: döntsd el a négy sorozatról, hogy monoton-e, és ha igen, növekvő vagy csökkenő! a n egyenlő 7 mínusz 2n; b n egyenlő mínusz 1 az n-ediken per n; c n egyenlő n négyzet mínusz 4n; d n egyenlő n per n plusz 1. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (Gyakorló feladat): Döntsd el, hogy monoton-e a sorozat! Ha igen, növekvő vagy csökkenő?
 an = 7 − 2n          bn = ((−1)n)/(n)          cn = n2 − 4n          dn = (n)/(n + 1) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -238,9 +250,9 @@ an = 7 − 2n          bn = ((−1)n)/(n)          cn = n2 − 4n          dn = 
 
 ---
 
-## 12. dia – 6. megoldás: b), c), d)
+## 13. dia – 6. megoldás: b), c), d)
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **13**
 
 A b sorozat: mínusz 1, egy ketted, mínusz egy harmad, egy negyed. Váltakozik az előjel, hol nő, hol csökken: nem monoton.
 <sub>🖥️ képernyőn: −1,   (1)/(2),   −(1)/(3),   (1)/(4), …   ⟶   nem monoton</sub>
@@ -256,11 +268,11 @@ A b sorozat: mínusz 1, egy ketted, mínusz egy harmad, egy negyed. Váltakozik 
 
 ---
 
-## 13. dia – Tag az összegből
+## 14. dia – Tag az összegből
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **14**
 
-A hetedik: egy sorozat első n tagjának összege 3n négyzet mínusz n. Mennyi az első, a második és a tizedik tag? Add meg az általános tagot is! Állítsd meg a videót, és próbáld meg!
+A hetedik: egy sorozat első n tagjának összege 3n négyzet mínusz n. Mennyi az első, a második és a tizedik tag? Add meg az általános tagot is! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Egy sorozat első n tagjának összege   Sn = 3n2 − n.
 Számítsd ki az a1, a2 és a10 tagot, és add meg az an képletét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -273,15 +285,18 @@ Számítsd ki az a1, a2 és a10 tagot, és add meg az an képletét! | [⏸ Áll
 
 ---
 
-## 14. dia – 7. megoldás: az általános tag
+## 15. dia – 7. megoldás: az általános tag
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
 
 A tizedik: S tíz mínusz S kilenc. S tíz az 300 mínusz 10, az 290. S kilenc az 243 mínusz 9, az 234. A különbség 56.
 <sub>🖥️ képernyőn: a10 = S10 − S9 = 290 − 234 = 56</sub>
 
-▸ Általában: S n mínusz S n mínusz egy. Bontsuk ki: 3n négyzet mínusz n, mínusz 3-szor n mínusz 1 a négyzeten, plusz n mínusz 1. Ez 6n mínusz 4.
-<sub>🖥️ képernyőn: an = 3n2 − n − [3(n − 1)2 − (n − 1)] = 6n − 4   (n ≥ 2)</sub>
+▸ Általában: a n egyenlő S n mínusz S n mínusz egy. Beírom a két összeget: 3n négyzet mínusz n, mínusz zárójelben 3-szor n mínusz 1 a négyzeten, mínusz n mínusz 1.
+<sub>🖥️ képernyőn: an = Sn − Sn−1   | n ≥ 2 | = 3n² − n − [3(n − 1)² − (n − 1)]</sub>
+
+▸ A szögletes zárójelben kibontva 3n négyzet mínusz 7n plusz 4 áll. Ezt kivonom: a 3n négyzet kiesik, és 6n mínusz 4 marad.
+<sub>🖥️ képernyőn: = 3n² − n − (3n² − 7n + 4) | an = 6n − 4</sub>
 
 ▸ Ez n egyenlő 1-re is jó: 6 mínusz 4, az 2. Ellenőrzés: a tizedik tag 60 mínusz 4, az 56.
 <sub>🖥️ képernyőn: Ellenőrzés: 6 · 1 − 4 = 2 = a1 ✓,      6 · 10 − 4 = 56 = a10 ✓ | ✓ a1 = 2,   a2 = 8,   a10 = 56,   an = 6n − 4</sub>
@@ -291,11 +306,11 @@ A tizedik: S tíz mínusz S kilenc. S tíz az 300 mínusz 10, az 290. S kilenc a
 
 ---
 
-## 15. dia – Ismétlődő sorozat
+## 16. dia – Ismétlődő sorozat
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **16**
 
-A nyolcadik a legnehezebb. Egy sorozat első tagja 2, a második 5, és minden további tag az előző tag és az azt megelőző tag különbsége. Mennyi a századik tag? Állítsd meg a videót, és próbáld meg!
+A nyolcadik a legnehezebb. Egy sorozat első tagja 2, a második 5, és minden további tag az előző tag és az azt megelőző tag különbsége. Mennyi a századik tag? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Egy sorozatban a1 = 2, a2 = 5, és minden n ≥ 1 esetén   an+2 = an+1 − an.
 Mennyi a sorozat 100. tagja? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -305,9 +320,9 @@ Mennyi a sorozat 100. tagja? | [⏸ Állítsd meg a videót! – 5 mp-es visszas
 
 ---
 
-## 16. dia – 8. megoldás: 6 tagonként
+## 17. dia – 8. megoldás: 6 tagonként
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
 A következő: mínusz 3 mínusz mínusz 5, az 2. Utána 2 mínusz mínusz 3, az 5. Visszajött a 2 és az 5! Innentől minden ismétlődik, 6 tagonként.
 <sub>🖥️ képernyőn: [ábra: a sorozat tagjai dobozokban] | [ábra: új rész megjelenik] | a7 = 2,   a8 = 5   ⟶   6 tagonként ismétlődik</sub>
@@ -323,9 +338,9 @@ A következő: mínusz 3 mínusz mínusz 5, az 2. Utána 2 mínusz mínusz 3, az
 
 ---
 
-## 17. dia – Mire figyelj?
+## 18. dia – Mire figyelj?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **18**
 
 Nézzük, mit tanultunk! Rekurziónál a negatív számot tedd zárójelbe, és figyelj a műveleti sorrendre.
 <sub>🖥️ képernyőn: rekurzió: (−9) · (−2) = +18;   a szöveg sorrendje = a műveletek sorrendje</sub>
@@ -341,9 +356,9 @@ Nézzük, mit tanultunk! Rekurziónál a negatív számot tedd zárójelbe, és 
 
 ---
 
-## 18. dia – Összegzés és házi kihívás
+## 19. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **19**
 
 Ügyes voltál: egy érettségi feladat és hét gyakorló feladat! Jöjjön a házi kihívás: az n négyzet mínusz 10n plusz 30 sorozatnak melyik a legkisebb tagja? És hányszor szerepel benne a 14?
 <sub>🖥️ képernyőn: Feladat ★★ (Gyakorló feladat): an = n2 − 10n + 30.
@@ -358,4 +373,4 @@ b) Tagja-e a 14 a sorozatnak? Ha igen, hányadik tagja?</sub>
 
 ---
 
-*Becsült hossz: kb. 10 perc.*
+*Becsült hossz: kb. 11 perc.*

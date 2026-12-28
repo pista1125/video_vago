@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 50 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–18. dia)
+3. **A lecke** (02–20. dia)
 
 ---
 
@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Az előző videóban megtanultad, hogyan
 
 🎙️ Hangfájl: **02**
 
-Az első 2025 májusából, 5 pontért. Egy sorozat tagjaira n legalább 2 esetén a n egyenlő a n mínusz egy plusz n. Egy négyszög belső szögei fokban a egy, a kettő, a három és a négy. Határozd meg a négyszög belső szögeit! Állítsd meg a videót, és próbáld meg!
+Az első 2025 májusából, 5 pontért. Egy sorozat tagjaira n legalább 2 esetén a n egyenlő a n mínusz egy plusz n. Egy négyszög belső szögei fokban a egy, a kettő, a három és a négy. Határozd meg a négyszög belső szögeit! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2025. május · emelt, I. rész, 3. a), 5 pont): Az {an} sorozat tagjaira n ≥ 2 esetén az   an = an−1 + n   összefüggés teljesül.
 Egy négyszög belső szögei (fokban mérve) a1, a2, a3 és a4.
 Határozza meg a négyszög belső szögeinek nagyságát! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -72,8 +72,17 @@ Határozza meg a négyszög belső szögeinek nagyságát! | [⏸ Állítsd meg 
 A második tag: a egy plusz 2. A harmadik: ehhez jön 3, vagyis a egy plusz 5. A negyedik: még 4, vagyis a egy plusz 9.
 <sub>🖥️ képernyőn: [ábra: a négy szög dobozokban: a egy, a egy plusz 2, plusz 5, plusz 9] | [ábra: új rész megjelenik] | a2 = a1 + 2,   a3 = a1 + 5,   a4 = a1 + 9</sub>
 
-▸ A négyszög belső szögeinek összege 360 fok. Összeadva: 4a egy plusz 16 egyenlő 360. Ebből a egy egyenlő 86.
-<sub>🖥️ képernyőn: 4a1 + 16 = 360   ⟶   a1 = 86</sub>
+---
+
+## 04. dia – 1. megoldás: az egyenlet
+
+🎙️ Hangfájl: **04**
+
+A négyszög belső szögeinek összege 360 fok. Összeadom a négy szöget: 4a egy plusz 16 egyenlő 360.
+<sub>🖥️ képernyőn: a1 + a2 + a3 + a4 = 360   | beírás, összevonás | 4a1 + 16 = 360   | − 16</sub>
+
+▸ Kivonok 16-ot: 4a egy egyenlő 344. Osztok 4-gyel: a egy egyenlő 86.
+<sub>🖥️ képernyőn: 4a1 = 344   | : 4 | a1 = 86</sub>
 
 ▸ A szögek: 86, 88, 91 és 95 fok. Ellenőrzés: az összegük 360.
 <sub>🖥️ képernyőn: ✓ 86°, 88°, 91° és 95° | Ellenőrzés: 86 + 88 + 91 + 95 = 360 ✓</sub>
@@ -86,9 +95,9 @@ A második tag: a egy plusz 2. A harmadik: ehhez jön 3, vagyis a egy plusz 5. A
 
 ---
 
-## 04. dia – A videó eleji fejtörő: egyenesek a síkon
+## 05. dia – A videó eleji fejtörő: egyenesek a síkon
 
-🎙️ Hangfájl: **04**
+🎙️ Hangfájl: **05**
 
 És itt a videó eleji kérdés! Legfeljebb hány részre osztja a síkot 10 egyenes? Legyen R n a részek száma n egyenesnél.
 <sub>🖥️ képernyőn: R1 = 2,   R2 = 4,   R3 = 7,   …,   R10 = ?</sub>
@@ -107,11 +116,11 @@ A második tag: a egy plusz 2. A harmadik: ehhez jön 3, vagyis a egy plusz 5. A
 
 ---
 
-## 05. dia – Korlátos, csökkenő, de nem nullához tart
+## 06. dia – Korlátos, csökkenő, de nem nullához tart
 
-🎙️ Hangfájl: **05**
+🎙️ Hangfájl: **06**
 
-A második 2026 októberéből, 2 pontért. H a nullához tartó sorozatok halmaza, K a korlátos, M a szigorúan monoton csökkenő sorozatoké. Adj meg egy sorozatot, amely benne van K és M metszetében, de nincs benne H-ban! Állítsd meg a videót, és próbáld meg!
+A második 2026 októberéből, 2 pontért. H a nullához tartó sorozatok halmaza, K a korlátos, M a szigorúan monoton csökkenő sorozatoké. Adj meg egy sorozatot, amely benne van K és M metszetében, de nincs benne H-ban! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★ (2026. október · emelt, II. rész, 7. b), 2 pont): Legyen az U alaphalmaz a valós számsorozatok halmaza, és
 H = {sorozatok, amelyeknek a határértéke 0},   K = {korlátos sorozatok},   M = {szigorúan monoton csökkenő sorozatok}.
 Hozzárendelési szabályával adjon meg egy olyan dn sorozatot, amely a (K ∩ M) \ H halmazba tartozik! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -122,9 +131,9 @@ Hozzárendelési szabályával adjon meg egy olyan dn sorozatot, amely a (K ∩ 
 
 ---
 
-## 06. dia – 2. megoldás: egy jó példa
+## 07. dia – 2. megoldás: egy jó példa
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **07**
 
 Az 1 plusz 1 per n szigorúan csökken, 1 és 2 között van, tehát korlátos, és az 1-hez tart, nem a nullához.
 <sub>🖥️ képernyőn: 2,   1,5,   1,33, …:   szig. csökkenő;   1 &lt; dn ≤ 2;   határértéke 1 ≠ 0</sub>
@@ -137,11 +146,11 @@ Az 1 plusz 1 per n szigorúan csökken, 1 és 2 között van, tehát korlátos, 
 
 ---
 
-## 07. dia – Szigorúan monoton csökkenő
+## 08. dia – Szigorúan monoton csökkenő
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **08**
 
-A harmadik 2024 májusából, 3 pontért. Igazold, hogy az n plusz 4 per n sorozat szigorúan monoton csökkenő! Állítsd meg a videót, és próbáld meg!
+A harmadik 2024 májusából, 3 pontért. Igazold, hogy az n plusz 4 per n sorozat szigorúan monoton csökkenő! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (2024. május · emelt, II. rész, 5. b), 3 pont): Adott az   an = (n + 4)/(n)   sorozat.
 Igazolja, hogy az {an} sorozat szigorúan monoton csökkenő! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -151,9 +160,9 @@ Igazolja, hogy az {an} sorozat szigorúan monoton csökkenő! | [⏸ Állítsd m
 
 ---
 
-## 08. dia – 3. megoldás: két úton
+## 09. dia – 3. megoldás: két úton
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
 
 Az n szigorúan nő, ezért az 1 per n szigorúan csökken. Akkor a 4 per n is, és az 1 plusz 4 per n is szigorúan csökken.
 <sub>🖥️ képernyőn: n nő ⟶ (1)/(n) szigorúan csökken ⟶ (4)/(n) és 1 + (4)/(n) is</sub>
@@ -166,11 +175,11 @@ Az n szigorúan nő, ezért az 1 per n szigorúan csökken. Akkor a 4 per n is, 
 
 ---
 
-## 09. dia – Monoton, korlátos, határérték
+## 10. dia – Monoton, korlátos, határérték
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **10**
 
-A negyedik 2022 októberéből, 5 pontért. Adott a 2 plusz 2 pi n per n sorozat. Igazold, hogy szigorúan monoton csökkenő és korlátos, és add meg a határértékét! Állítsd meg a videót, és próbáld meg!
+A negyedik 2022 októberéből, 5 pontért. Adott a 2 plusz 2 pi n per n sorozat. Igazold, hogy szigorúan monoton csökkenő és korlátos, és add meg a határértékét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2022. október · emelt, I. rész, 4. c), 5 pont): Adott az   an = (2 + 2πn)/(n)   sorozat (n ∈ N+).
 Igazolja, hogy ez a sorozat szigorúan monoton csökkenő és korlátos, és adja meg a sorozat határértékét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -183,9 +192,9 @@ Igazolja, hogy ez a sorozat szigorúan monoton csökkenő és korlátos, és adj
 
 ---
 
-## 10. dia – 4. megoldás: korlát és határérték
+## 11. dia – 4. megoldás: korlát és határérték
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **11**
 
 Korlátosság: a sorozat csökken, ezért az első tag felső korlát, 2 plusz 2 pi. Alulról is korlátos, mert minden tag pozitív, a 0 alsó korlát.
 <sub>🖥️ képernyőn: felső korlát: a1 = 2 + 2π;      alsó korlát: 0 (minden tag pozitív)</sub>
@@ -204,11 +213,11 @@ Korlátosság: a sorozat csökken, ezért az első tag felső korlát, 2 plusz 2
 
 ---
 
-## 11. dia – A legnagyobb tag
+## 12. dia – A legnagyobb tag
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **12**
 
-Az ötödik egy gyakorló feladat. Melyik a legnagyobb tagja az n per n négyzet plusz 20 sorozatnak? Állítsd meg a videót, és próbáld meg!
+Az ötödik egy gyakorló feladat. Melyik a legnagyobb tagja az n per n négyzet plusz 20 sorozatnak? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Határozd meg az   an = (n)/(n2 + 20)   sorozat legnagyobb tagját! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -217,9 +226,9 @@ Az ötödik egy gyakorló feladat. Melyik a legnagyobb tagja az n per n négyzet
 
 ---
 
-## 12. dia – 5. megoldás: két egész között
+## 13. dia – 5. megoldás: két egész között
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **13**
 
 A számtani és mértani közép közötti egyenlőtlenség szerint n plusz 20 per n legalább 2-szer gyök 20. Egyenlőség akkor lenne, ha n egyenlő gyök 20, ez körülbelül 4,47.
 <sub>🖥️ képernyőn: n + (20)/(n) ≥ 2√20,   egyenlőség: n = √20 ≈ 4,47   (nem egész)</sub>
@@ -238,23 +247,29 @@ A számtani és mértani közép közötti egyenlőtlenség szerint n plusz 20 p
 
 ---
 
-## 13. dia – Gyökös rekurzió
+## 14. dia – Gyökös rekurzió
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **14**
 
-A hatodik gyakorló feladat: a egy egyenlő 0, és a n plusz egy egyenlő gyök alatt a n plusz 6. Igazold, hogy minden tag kisebb 3-nál, és a sorozat szigorúan nő! Állítsd meg a videót, és próbáld meg!
+A hatodik gyakorló feladat: a egy egyenlő 0, és a n plusz egy egyenlő gyök alatt a n plusz 6. Igazold, hogy minden tag kisebb 3-nál, és a sorozat szigorúan nő! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): a1 = 0,      an+1 = √(an + 6)   (n ≥ 1).
 Igazold teljes indukcióval, hogy 0 ≤ an &lt; 3 minden n-re, és hogy a sorozat szigorúan monoton növekvő! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az első tagok: 0, gyök 6, ami 2,45, aztán 2,91, 2,98. Közelednek a 3-hoz. A fixpont: L egyenlő gyök alatt L plusz 6, vagyis L négyzet mínusz L mínusz 6 egyenlő 0, L egyenlő 3.
-<sub>🖥️ képernyőn: [ábra: a sorozat pontjai a 3-as vonal alatt közelednek] | [ábra: új rész megjelenik] | L = √(L + 6) ⟶ L2 − L − 6 = 0 ⟶ L = 3   (L = −2 nem jó)</sub>
+▸ Az első tagok: 0, gyök 6, ami 2,45, aztán 2,91, 2,98. Közelednek a 3-hoz.
+<sub>🖥️ képernyőn: [ábra: a sorozat pontjai a 3-as vonal alatt közelednek] | [ábra: új rész megjelenik] | 0;   √6 ≈ 2,45;   2,91;   2,98; …</sub>
+
+▸ Nézzük meg a fixpontot is: L egyenlő gyök alatt L plusz 6, ahol L nemnegatív. Négyzetre emelek, aztán nullára rendezek: L négyzet mínusz L mínusz 6 egyenlő 0.
+<sub>🖥️ képernyőn: L = √(L + 6)   | ( )²,  L ≥ 0 | L² = L + 6   | − L − 6 | L² − L − 6 = 0</sub>
+
+▸ A gyökök a 3 és a mínusz 2. A mínusz 2 nem jó, mert L nemnegatív. A fixpont tehát a 3.
+<sub>🖥️ képernyőn: L1 = 3 | L2 = −2   | nem jó: L ≥ 0</sub>
 
 ---
 
-## 14. dia – 6. megoldás: indukció, majd monotonitás
+## 15. dia – 6. megoldás: indukció, majd monotonitás
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
 
 Kezdőlépés: a egy egyenlő 0, ez legalább 0 és kisebb 3-nál.
 <sub>🖥️ képernyőn: n = 1:   0 ≤ a1 = 0 &lt; 3 ✓</sub>
@@ -262,8 +277,8 @@ Kezdőlépés: a egy egyenlő 0, ez legalább 0 és kisebb 3-nál.
 ▸ Indukciós lépés: ha a k legalább 0 és kisebb 3-nál, akkor a k plusz 6 legalább 6 és kisebb 9-nél. A gyöke legalább gyök 6, ami pozitív, és kisebb 3-nál.
 <sub>🖥️ képernyőn: 0 ≤ ak &lt; 3 ⟶ 6 ≤ ak + 6 &lt; 9 ⟶ 0 &lt; √6 ≤ ak+1 &lt; 3 ✓</sub>
 
-▸ Tehát minden tag 0 és 3 között van. Most a monotonitás. A tagok nemnegatívak, ezért elég a négyzeteket összehasonlítani.
-<sub>🖥️ képernyőn: an+12 − an2 = an + 6 − an2 = (3 − an)(2 + an)</sub>
+▸ Tehát minden tag 0 és 3 között van. Most a monotonitás. A tagok nemnegatívak, ezért elég a négyzeteket összehasonlítani. A különbségük a n plusz 6 mínusz a n négyzet, szorzattá alakítva 3 mínusz a n-szer 2 plusz a n.
+<sub>🖥️ képernyőn: an+1² − an² = an + 6 − an²   | szorzattá alakítás | = (3 − an)(2 + an)</sub>
 
 ▸ A 3 mínusz a n pozitív, mert a n kisebb 3-nál. A 2 plusz a n is pozitív. A szorzat pozitív, tehát a n plusz egy nagyobb, mint a n.
 <sub>🖥️ képernyőn: (3 − an) &gt; 0,   (2 + an) &gt; 0   ⟶   an+1 &gt; an</sub>
@@ -276,11 +291,11 @@ Kezdőlépés: a egy egyenlő 0, ez legalább 0 és kisebb 3-nál.
 
 ---
 
-## 15. dia – Gyógyszer a szervezetben
+## 16. dia – Gyógyszer a szervezetben
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **16**
 
-A hetedik, a legnehezebb gyakorló feladat. Egy beteg minden reggel 100 milligramm gyógyszert vesz be. A szervezete egy nap alatt a gyógyszer 40 százalékát lebontja. Legyen a n a gyógyszer mennyisége közvetlenül az n-edik bevétel után. a) Add meg a rekurziót és a zárt alakot! b) Hányadik bevétel után lesz először több 240 milligrammnál? Állítsd meg a videót, és próbáld meg!
+A hetedik, a legnehezebb gyakorló feladat. Egy beteg minden reggel 100 milligramm gyógyszert vesz be. A szervezete egy nap alatt a gyógyszer 40 százalékát lebontja. Legyen a n a gyógyszer mennyisége közvetlenül az n-edik bevétel után. a) Add meg a rekurziót és a zárt alakot! b) Hányadik bevétel után lesz először több 240 milligrammnál? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Egy beteg minden reggel 100 mg gyógyszert vesz be. A szervezete egy nap alatt a benne lévő gyógyszer 40%-át lebontja.
 Legyen an a gyógyszer mennyisége (mg) közvetlenül az n-edik bevétel után.
 a) Add meg a sorozatot rekurzióval és zárt alakban!      b) Hányadik bevétel után lesz először több 240 mg-nál? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -291,30 +306,42 @@ a) Add meg a sorozatot rekurzióval és zárt alakban!      b) Hányadik bevéte
 
 ---
 
-## 16. dia – 7. megoldás: zárt alak és egyenlőtlenség
+## 17. dia – 7. a): rekurzióból zárt alak
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
-A fixpont: c egyenlő 0,6c plusz 100, vagyis 0,4c egyenlő 100, c egyenlő 250. A b n egyenlő a n mínusz 250 mértani, hányadosa 0,6, első tagja mínusz 150.
-<sub>🖥️ képernyőn: [ábra: a gyógyszer mennyiségének pontjai, a 250-es vonal alatt közelednek] | [ábra: új rész megjelenik] | c = 250;   b1 = −150,   bn = −150 · 0,6n−1</sub>
+A fixpont: c egyenlő 0,6c plusz 100. Kivonok 0,6c-t: 0,4c egyenlő 100. Osztok 0,4-del: c egyenlő 250.
+<sub>🖥️ képernyőn: [ábra: a gyógyszer mennyiségének pontjai, a 250-es vonal alatt közelednek] | [ábra: új rész megjelenik] | c = 0,6c + 100   | − 0,6c | 0,4c = 100   | : 0,4 | c = 250</sub>
+
+▸ A b n egyenlő a n mínusz 250 mértani sorozat, a hányadosa 0,6, az első tagja 100 mínusz 250, az mínusz 150.
+<sub>🖥️ képernyőn: bn = an − 250:   b1 = −150,   bn = −150 · 0,6n−1</sub>
 
 ▸ Zárt alakban: a n egyenlő 250 mínusz 150-szer 0,6 az n mínusz egyediken. Ellenőrzés: a kettő 250 mínusz 90, az 160, és a rekurzióból is 60 plusz 100.
 <sub>🖥️ képernyőn: an = 250 − 150 · 0,6n−1 | Ellenőrzés: a2 = 250 − 90 = 160 = 0,6 · 100 + 100 ✓</sub>
 
-▸ A b rész: 250 mínusz 150-szer 0,6 az n mínusz egyediken nagyobb 240-nél. Vagyis 0,6 az n mínusz egyediken kisebb egy tizenötödnél.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 150 · 0,6n−1 &lt; 10   ⟺   0,6n−1 &lt; (1)/(15)</sub>
+---
 
-▸ Logaritmussal: n mínusz 1 nagyobb, mint lg 15 per lg egy 0,6-od, ami 5,3. Vigyázz, a 0,6 lg-je negatív, ezért fordul a reláció! Tehát n mínusz 1 legalább 6, n legalább 7.
-<sub>🖥️ képernyőn: n − 1 &gt; (lg 15)/(lg (1/0,6)) ≈ 5,3   ⟶   n ≥ 7</sub>
+## 18. dia – 7. b): mikor lesz több 240 mg-nál?
+
+🎙️ Hangfájl: **18**
+
+A b rész: 250 mínusz 150-szer 0,6 az n mínusz egyediken nagyobb 240-nél. Kivonok 250-et: a jobb oldalon mínusz 10 lesz.
+<sub>🖥️ képernyőn: 250 − 150 · 0,6ⁿ⁻¹ &gt; 240   | − 250 | −150 · 0,6ⁿ⁻¹ &gt; −10   | : (−150),  a jel megfordul</sub>
+
+▸ Osztok mínusz 150-nel, ezért a jel megfordul: 0,6 az n mínusz egyediken kisebb egy tizenötödnél. Veszem mindkét oldal tízes alapú logaritmusát. Az lg szigorúan nő, a jel marad.
+<sub>🖥️ képernyőn: 0,6ⁿ⁻¹ &lt; (1)/(15)   | mindkét oldal lg-ja | (n − 1) · lg 0,6 &lt; lg (1)/(15)   | : lg 0,6 &lt; 0,  a jel megfordul</sub>
+
+▸ A kitevő lejött szorzónak. Osztok lg 0,6-del. Vigyázz, ez negatív, ezért fordul a jel! n mínusz 1 nagyobb, mint kb. 5,3. Hozzáadok 1-et: n nagyobb, mint kb. 6,3. Az n egész, tehát legalább 7.
+<sub>🖥️ képernyőn: n − 1 &gt; 5,3   | + 1   (kerekítve) | n &gt; 6,3   | n egész, tehát n ≥ 7</sub>
 
 ▸ A hetedik bevétel után lesz először több 240 milligrammnál. Ellenőrzés: a hatodik után 238,3, a hetedik után 243 milligramm.
 <sub>🖥️ képernyőn: ✓ b) a 7. bevétel után | Ellenőrzés: a6 ≈ 238,3 &lt; 240,   a7 ≈ 243,0 &gt; 240 ✓</sub>
 
 ---
 
-## 17. dia – Mire figyelj?
+## 19. dia – Mire figyelj?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **19**
 
 Nézzük, mit tanultunk! Tört alakú sorozatnál bontsd szét a törtet: a monotonitás, a korlát és a határérték is leolvasható.
 <sub>🖥️ képernyőn: (n + 4)/(n) = 1 + (4)/(n),      (2 + 2πn)/(n) = (2)/(n) + 2π</sub>
@@ -330,9 +357,9 @@ Nézzük, mit tanultunk! Tört alakú sorozatnál bontsd szét a törtet: a mono
 
 ---
 
-## 18. dia – Összegzés és házi kihívás
+## 20. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **20**
 
 Ügyes voltál: négy emelt szintű érettségi feladat, 15 pont, és három gyakorló feladat! Jöjjön a házi kihívás: a egy egyenlő 1, és a n plusz egy egyenlő a n per 1 plusz a n. Számold ki az első tagokat, sejtsd meg a képletet, és igazold teljes indukcióval!
 <sub>🖥️ képernyőn: Feladat ★★★ (Gyakorló feladat): a1 = 1,      an+1 = (an)/(1 + an).
@@ -346,4 +373,4 @@ Számítsd ki az első négy tagot, sejtsd meg az an képletét, és igazold tel
 
 ---
 
-*Becsült hossz: kb. 10 perc.*
+*Becsült hossz: kb. 11 perc.*

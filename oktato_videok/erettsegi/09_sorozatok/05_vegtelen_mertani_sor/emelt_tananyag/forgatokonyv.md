@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–16. dia)
+3. **A lecke** (02–20. dia)
 
 ---
 
@@ -96,23 +96,29 @@ Nézzünk három sorozatot! Az 1 per n tagjai: 1, egy ketted, egy harmad, és í
 Mit jelent pontosan, hogy tetszőlegesen közel kerül? Vegyük a 2n plusz 1 per n sorozatot. Ez 2 plusz 1 per n, a tagjai a 2-höz közelednek.
 <sub>🖥️ képernyőn: [ábra: a sorozat pontjai a 2-es vonal fölött közelednek, körülötte egy keskeny sáv] | [ábra: új rész megjelenik] | an = (2n + 1)/(n) = 2 + (1)/(n)</sub>
 
-▸ Rajzoljunk a 2 köré egy sávot, mondjuk 0,15 szélesen felfelé és lefelé. Ez az epszilon. A hetedik tagtól kezdve minden tag a sávon belül van.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ε = 0,15:   (1)/(n) &lt; 0,15   ⟺   n &gt; 6,67   ⟶   a 7. tagtól bent</sub>
+▸ Rajzoljunk a 2 köré egy sávot, mondjuk 0,15 szélesen felfelé és lefelé. Ez az epszilon. A sávon belül van a tag, ha 1 per n kisebb 0,15-nél. Szorzok a pozitív n-nel, és osztok 0,15-dal: 6,67 kisebb, mint n. A hetedik tagtól kezdve minden tag a sávon belül van.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (1)/(n) &lt; 0,15   | · n | 1 &lt; 0,15n   | : 0,15 | 6,67 &lt; n   | a 7. tagtól</sub>
 
-▸ A definíció: az A szám a sorozat határértéke, ha bármilyen kicsi epszilonhoz van egy n nulla küszöbindex, hogy utána minden tag az A körüli sávban van.
+---
+
+## 05. dia – A definíció és a küszöbindex kiszámítása
+
+🎙️ Hangfájl: **05**
+
+A definíció: az A szám a sorozat határértéke, ha bármilyen kicsi epszilonhoz van egy n nulla küszöbindex, hogy utána minden tag az A körüli sávban van.
 <sub>🖥️ képernyőn: A határérték definíciója: minden ε &gt; 0-hoz van n₀, hogy minden n &gt; n₀ esetén   |an − A| &lt; ε</sub>
 
-▸ A feladatban ez egy egyenlőtlenség. Ha epszilon 0,01, akkor 1 per n kisebb 0,01-nél, vagyis n nagyobb 100-nál. A küszöbindex 100.
-<sub>🖥️ képernyőn: ε = 0,01:   |an − 2| = (1)/(n) &lt; 0,01   ⟺   n &gt; 100   ⟶   n₀ = 100</sub>
+▸ A feladatban ez egy egyenlőtlenség. Ha epszilon 0,01, akkor 1 per n kisebb 0,01-nél. Szorzok a pozitív n-nel: 1 kisebb, mint 0,01n. Osztok 0,01-dal: 100 kisebb, mint n. A küszöbindex 100.
+<sub>🖥️ képernyőn: |an − 2| = (1)/(n) &lt; 0,01   | · n   (n &gt; 0) | 1 &lt; 0,01n   | : 0,01 | 100 &lt; n   | n₀ = 100</sub>
 
 ▸ Általában: 1 per n kisebb epszilonnál, ha n nagyobb 1 per epszilonnál. Ilyen n nulla minden epszilonhoz van, tehát a határérték valóban 2.
 <sub>🖥️ képernyőn: ✓ (1)/(n) &lt; ε  ⟺  n &gt; (1)/(ε)   ⟶   lim an = 2</sub>
 
 ---
 
-## 05. dia – Nevezetes határértékek
+## 06. dia – Nevezetes határértékek
 
-🎙️ Hangfájl: **05**
+🎙️ Hangfájl: **06**
 
 Néhány határértéket fejből kell tudnod. Egy állandó sorozat határértéke önmaga. Az 1 per n, és bármely c per n a k-adikon, pozitív k-ra, a nullához tart.
 <sub>🖥️ képernyőn: lim c = c,      lim (1)/(n) = 0,      lim (c)/(nk) = 0   (k &gt; 0)</sub>
@@ -131,9 +137,9 @@ Néhány határértéket fejből kell tudnod. Egy állandó sorozat határérté
 
 ---
 
-## 06. dia – Törtes sorozat: osszunk a legnagyobb hatvánnyal!
+## 07. dia – Törtes sorozat: osszunk a legnagyobb hatvánnyal!
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **07**
 
 Mennyi a 3n négyzet mínusz 5n, per 2n négyzet plusz 7 határértéke? A számláló is, a nevező is végtelenbe tart. Ez határozatlan.
 <sub>🖥️ képernyőn: an = (3n2 − 5n)/(2n2 + 7)   ⟶   (∞)/(∞) ?</sub>
@@ -152,9 +158,9 @@ Mennyi a 3n négyzet mínusz 5n, per 2n négyzet plusz 7 határértéke? A szám
 
 ---
 
-## 07. dia – Hatványos és gyökös sorozat
+## 08. dia – Hatványos és gyökös sorozat
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **08**
 
 Ha hatványok vannak a törtben, a legnagyobb alap n-edik hatványával osztunk. Például 4 az n-ediken mínusz 3 az n-ediken, per 4 az n plusz egyediken plusz 2 az n-ediken.
 <sub>🖥️ képernyőn: an = (4n − 3n)/(4n+1 + 2n)   ⟶   osztunk 4n-nel</sub>
@@ -173,9 +179,9 @@ Ha hatványok vannak a törtben, a legnagyobb alap n-edik hatványával osztunk.
 
 ---
 
-## 08. dia – A videó eleji fejtörő: Akhilleusz célba ér?
+## 09. dia – A videó eleji fejtörő: Akhilleusz célba ér?
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
 
 És itt a videó eleji kérdés! Akhilleusz előbb az út felét futja le.
 <sub>🖥️ képernyőn: [ábra: az 1 hosszú út, rajta egymás után a fele, a negyede, a nyolcada] | [ábra: új rész megjelenik] | S1 = (1)/(2)</sub>
@@ -189,7 +195,13 @@ Ha hatványok vannak a törtben, a legnagyobb alap n-edik hatványával osztunk.
 ▸ Az első n szakasz összege 1 mínusz 1 per 2 az n-ediken. Ennek a határértéke 1. A végtelen sok szakasz összegét így értjük: a részösszegek határértéke.
 <sub>🖥️ képernyőn: ✓ (1)/(2) + (1)/(4) + (1)/(8) + … = lim Sn = 1</sub>
 
-▸ Tehát végtelen sok szakasz is adhat véges utat. Akhilleusz odaér, ráadásul véges idő alatt, mert a szakaszok ideje is feleződik.
+---
+
+## 10. dia – Akhilleusz és a teknős
+
+🎙️ Hangfájl: **10**
+
+Tehát végtelen sok szakasz is adhat véges utat. Akhilleusz odaér, ráadásul véges idő alatt, mert a szakaszok ideje is feleződik.
 <sub>🖥️ képernyőn: Végtelen sok tag – véges összeg. Zénón paradoxonát a határérték oldja fel.</sub>
 
 ▸ A híres változat, Akhilleusz és a teknős, ugyanígy működik. Ha Akhilleusz kétszer olyan gyors, és a teknős 1 kilométer előnnyel indul, akkor 1 plusz egy fél plusz egy negyed, és így tovább, vagyis 2 kilométer után éri utol.
@@ -197,9 +209,9 @@ Ha hatványok vannak a törtben, a legnagyobb alap n-edik hatványával osztunk.
 
 ---
 
-## 09. dia – Az összegképlet
+## 11. dia – Az összegképlet
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **11**
 
 Általában: egy mértani sorozat tagjait végtelen sokáig összeadjuk. Ez a végtelen mértani sor. Az első n tag összegét a 9.3-as videóból ismered.
 <sub>🖥️ képernyőn: a1 + a1q + a1q2 + …,      Sn = a1 · (1 − qn)/(1 − q)</sub>
@@ -218,9 +230,9 @@ Ha hatványok vannak a törtben, a legnagyobb alap n-edik hatványával osztunk.
 
 ---
 
-## 10. dia – Konvergens-e? Mennyi az összege?
+## 12. dia – Konvergens-e? Mennyi az összege?
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **12**
 
 Három sor. Az elsőben 18, 6, 2, és így tovább. A hányados egyharmad, ez kisebb 1-nél. Az összeg 18 per kétharmad, az 27.
 <sub>🖥️ képernyőn: 18 + 6 + 2 + …:   q = (1)/(3),   S = (18)/(1 − 1—3) = 27</sub>
@@ -239,9 +251,9 @@ Három sor. Az elsőben 18, 6, 2, és így tovább. A hányados egyharmad, ez ki
 
 ---
 
-## 11. dia – Szakaszos tizedes tört
+## 13. dia – Szakaszos tizedes tört
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **13**
 
 A 3.3-as videóban a 100x mínusz x módszerrel írtunk törtté szakaszos tizedes törtet. Most a végtelen mértani sor adja ugyanezt. Írjuk fel a 0,81 szakaszost!
 <sub>🖥️ képernyőn: 0,8̇1̇ = 0,81 + 0,0081 + 0,000081 + …</sub>
@@ -257,9 +269,9 @@ A 3.3-as videóban a 100x mínusz x módszerrel írtunk törtté szakaszos tized
 
 ---
 
-## 12. dia – Egymásba írt négyzetek
+## 14. dia – Egymásba írt négyzetek
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **14**
 
 Egy 6 centiméteres négyzet oldalfelező pontjait összekötjük: új négyzetet kapunk. Ebbe ugyanígy, a végtelenségig. Mennyi a kerületek és a területek összege?
 <sub>🖥️ képernyőn: [ábra: egymásba írt négyzetek, mindegyik 45 fokkal elforgatva] | [ábra: új rész megjelenik] | a = 6 cm,   a következő négyzet oldala: a sarokháromszög átfogója</sub>
@@ -278,9 +290,9 @@ Egy 6 centiméteres négyzet oldalfelező pontjait összekötjük: új négyzete
 
 ---
 
-## 13. dia – A pattogó labda
+## 15. dia – A pattogó labda
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **15**
 
 Egy labdát 5 méter magasról leejtünk. Minden pattanás után az előző magasság 60 százalékára pattan vissza. Mennyi utat tesz meg összesen?
 <sub>🖥️ képernyőn: [ábra: a labda útja: egy esés, utána egyre kisebb ívek] | [ábra: új rész megjelenik] | h₀ = 5 m,   q = 0,6</sub>
@@ -299,18 +311,27 @@ Egy labdát 5 méter magasról leejtünk. Minden pattanás után az előző maga
 
 ---
 
-## 14. dia – Egyenlet végtelen mértani sorral
+## 16. dia – Egyenlet végtelen mértani sorral
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **16**
 
 Oldjuk meg: 1 plusz 2x plusz 4x négyzet, és így tovább, egyenlő 2,5. A bal oldal egy végtelen mértani sor, az első tag 1, a hányados 2x.
 <sub>🖥️ képernyőn: 1 + 2x + 4x2 + … = 2,5:      a1 = 1,   q = 2x</sub>
 
 ▸ Először a kikötés! Csak akkor van összege, ha 2x abszolút értéke kisebb 1-nél, vagyis x mínusz egy ketted és egy ketted között van.
-<sub>🖥️ képernyőn: kikötés: |2x| &lt; 1   ⟺   (-1)/(2) &lt; x &lt; (1)/(2)</sub>
+<sub>🖥️ képernyőn: kikötés: |2x| &lt; 1   ⟺   −(1)/(2) &lt; x &lt; (1)/(2)</sub>
 
-▸ Most a képlet: 1 per 1 mínusz 2x egyenlő 2,5. Ebből 1 mínusz 2x egyenlő 0,4, vagyis x egyenlő 0,3.
-<sub>🖥️ képernyőn: (1)/(1 − 2x) = 2,5   ⟶   1 − 2x = 0,4   ⟶   x = 0,3</sub>
+---
+
+## 17. dia – Az egyenlet megoldása
+
+🎙️ Hangfájl: **17**
+
+Most a képlet: 1 per 1 mínusz 2x egyenlő 2,5. Szorzok a nevezővel, ami a kikötés miatt nem nulla. Osztok 2,5-del: 0,4 egyenlő 1 mínusz 2x.
+<sub>🖥️ képernyőn: (1)/(1 − 2x) = 2,5   | · (1 − 2x) | 1 = 2,5 · (1 − 2x)   | : 2,5 | 0,4 = 1 − 2x   | + 2x − 0,4</sub>
+
+▸ Hozzáadok 2x-et, és kivonok 0,4-et: 2x egyenlő 0,6. Osztok 2-vel: x egyenlő 0,3.
+<sub>🖥️ képernyőn: 2x = 0,6   | : 2 | x = 0,3</sub>
 
 ▸ Megfelel a kikötésnek? A 0,3 kisebb egy kettednél, tehát jó.
 <sub>🖥️ képernyőn: ✓ x = 0,3   (|2 · 0,3| = 0,6 &lt; 1 ✓)</sub>
@@ -323,30 +344,36 @@ Oldjuk meg: 1 plusz 2x plusz 4x négyzet, és így tovább, egyenlő 2,5. A bal 
 
 ---
 
-## 15. dia – Most te jössz!
+## 18. dia – Most te jössz!
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **18**
 
-Most te jössz! a) Írd fel törtként a 0,54 szakaszost! b) Mennyi a 20 mínusz 10 plusz 5, és így tovább, összege? c) Milyen x-re konvergens az 1 plusz x plusz 2 per 3, plusz ennek a négyzete, és így tovább? Állítsd meg a videót, és próbáld meg!
+Most te jössz! a) Írd fel törtként a 0,54 szakaszost! b) Mennyi a 20 mínusz 10 plusz 5, és így tovább, összege? c) Milyen x-re konvergens az 1 plusz x plusz 2 per 3, plusz ennek a négyzete, és így tovább? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  Írd fel két egész szám hányadosaként: 0,54
 b)  Mennyi a 20 − 10 + 5 − 2,5 + … végtelen mértani sor összege?
 c)  Mely x-re konvergens az   1 + (x + 2)/(3) + ((x + 2)/(3))2 + …   sor? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben az első tag 0,54, a hányados 0,01. 54 per 99, egyszerűsítve hat tizenegyed.
+---
+
+## 19. dia – Most te jössz! – megoldás
+
+🎙️ Hangfájl: **19**
+
+Az a) részben az első tag 0,54, a hányados 0,01. 54 per 99, egyszerűsítve hat tizenegyed.
 <sub>🖥️ képernyőn: 0,5̇4̇ = (0,54)/(0,99) = (54)/(99) = (6)/(11)</sub>
 
 ▸ A b) részben a hányados mínusz egy ketted. 20 per 1,5, az 40 harmad, körülbelül 13,33.
 <sub>🖥️ képernyőn: q = −(1)/(2):   S = (20)/(1,5) = (40)/(3) ≈ 13,33</sub>
 
-▸ A c) részben a hányados x plusz 2 per 3. Ennek abszolút értéke kisebb 1-nél, ha x plusz 2 mínusz 3 és 3 között van, vagyis x mínusz 5 és 1 között.
-<sub>🖥️ képernyőn: |(x + 2)/(3)| &lt; 1   ⟺   −3 &lt; x + 2 &lt; 3   ⟺   −5 &lt; x &lt; 1</sub>
+▸ A c) részben a hányados x plusz 2 per 3. Ennek abszolút értéke kisebb 1-nél. Szorzok 3-mal: x plusz 2 abszolút értéke kisebb 3-nál, vagyis x plusz 2 mínusz 3 és 3 között van. Kivonok 2-t: x mínusz 5 és 1 között van.
+<sub>🖥️ képernyőn: |(x + 2)/(3)| &lt; 1   | c)   · 3 | |x + 2| &lt; 3 | −3 &lt; x + 2 &lt; 3   | − 2 | −5 &lt; x &lt; 1</sub>
 
 ---
 
-## 16. dia – Mit vigyél magaddal?
+## 20. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **20**
 
 Foglaljuk össze! A határérték: minden epszilonhoz van küszöbindex, ami után minden tag az epszilon sávban van.
 <sub>🖥️ képernyőn: |an − A| &lt; ε,   ha n &gt; n₀</sub>
@@ -365,4 +392,4 @@ Foglaljuk össze! A határérték: minden epszilonhoz van küszöbindex, ami ut�
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 13 perc.*

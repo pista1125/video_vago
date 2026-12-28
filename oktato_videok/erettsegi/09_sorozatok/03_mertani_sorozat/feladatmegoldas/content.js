@@ -3,9 +3,9 @@
 // 2023. okt. 16. c), 2024. okt. 18. d), 2021. okt. 17. b); a házi kihívás: 2025. máj. 11. A szöveg a feladatlapokról, a pontozás a
 // javítási-értékelési útmutatókból. Már más videóban szerepel, ezért csak visszautalás: 2024. okt. 11. (4.1 FM), 2024. máj. 18. c)
 // és 2026. okt. 17. b) (6.6 FM), 2022. okt. 15. a) (7.4 FM), 2023. okt. 16. d) (7.3 FM). A vegyes 2021. máj. 17. b) a 9.4-é.
-// A tananyag példáit nem ismétli. Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 18
-// (a hosszú feladatdiák kettébontva, lásd a fájl végén).
-const { sor, jegyzet, eredmeny, valasz, feladat, pontok, igaz, tort, SZUNET } = require('../../../../engine/elemek');
+// A tananyag példáit nem ismétli. Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 19
+// (a hosszú feladatdiák kettébontva).
+const { sor, jegyzet, eredmeny, valasz, feladat, pontok, igaz, tort, SZUNET, lev } = require('../../../../engine/elemek');
 
 const T = tort;
 const telj = (e) => ({ ...e, teljes: true });
@@ -13,8 +13,8 @@ const H = (x, k) => `${x}<sup>${k}</sup>`;
 const a = (i) => `a<sub>${i}</sub>`;
 const S = (i) => `S<sub>${i}</sub>`;
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
-const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
-  show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
+const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
+  show: [telj(feladat(n, szint, forras, pont, html)), telj({ ...SZUNET().show, eltunik: true })] });
 
 const LECKE = {
   id: 'erettsegi_9_3_mertani_sorozat_feladatmegoldas',
@@ -69,9 +69,12 @@ const LECKE = {
       KARTYA('A harmadik feladat 2026 októberéből való, 3 pontért. Egy mértani sorozat első tagja 8, hányadosa 0,5. Számítsd ki a hetedik tagot és az első 7 tag összegét!',
         3, 1, '2026. október · I. rész, 4. feladat', 3, 'Egy mértani sorozat első tagja 8, hányadosa 0,5. Számítsa ki a sorozat hetedik tagját és az első 7 tag összegét!'),
       { say: 'A hetedik tag: 8-szor 0,5 a hatodikon. 0,5 a hatodikon egy hatvannegyed, 8 osztva 64-gyel az 0,125.',
-        show: sor('blue', '1', `${a(7)} = 8 · ${H('0,5', 6)} = ${T(8, 64)} = 0,125`) },
-      { say: 'Az összeg: 8-szor, 0,5 a hetediken mínusz 1, osztva 0,5 mínusz 1-gyel. Az eredmény 15,875.',
-        show: sor('purple', '2', `${S(7)} = 8 · ${T(`${H('0,5', 7)} − 1`, '0,5 − 1')} = 15,875`) },
+        show: sor('blue', '•', `${a(7)} = 8 · ${H('0,5', 6)} = ${T(8, 64)} = 0,125`) },
+      { say: 'Az összeg: 8-szor, 0,5 a hetediken mínusz 1, osztva 0,5 mínusz 1-gyel. A számláló kb. mínusz 0,9922, a nevező mínusz 0,5. Az eredmény 15,875.',
+        show: [lev(S(7), `8 · ${T(`${H('0,5', 7)} − 1`, '0,5 − 1')}`, null, { tone: 'purple' }), lev('', '15,875', null, { tone: 'purple' })] },
+    ] },
+    // 5
+    { kicker: '3. feladat', title: 'Hetedik tag és összeg – folytatás', steps: [
       { say: 'Ellenőrzés: a tagok 8, 4, 2, 1, fél, negyed, nyolcad. Az összegük 15,875.',
         show: ELL('8 + 4 + 2 + 1 + 0,5 + 0,25 + 0,125 = 15,875 ✓') },
       { say: 'A hetedik tag 0,125, az összeg 15,875. A hetedik tag 1 pont, az összeg 2 pont.',
@@ -79,16 +82,19 @@ const LECKE = {
       { say: 'A tipikus hiba: 0,5 a hetediken a hetedik tagnál. A kitevő mindig eggyel kisebb a sorszámnál!',
         show: jegyzet(`${a(7)} = ${a(1)} · ${H('q', 6)}: a kitevő 6, nem 7!`) },
     ] },
-    // 5
+    // 6
     { kicker: '4. feladat', title: 'A második tagból indulva', steps: [
       KARTYA('A negyedik feladat 2022 májusából való, 4 pontért. Egy mértani sorozat második tagja 1,5, hányadosa 3. Számítsd ki a hatodik tagot és az első tíz tag összegét! Részletezd a megoldást!',
         4, 2, '2022. május · I. rész, 7. feladat', 4, 'Egy mértani sorozat második tagja 1,5, hányadosa 3. Számítsa ki a sorozat hatodik tagját és az első tíz tagjának az összegét! Megoldását részletezze!'),
       { say: 'A hatodik tag a második tagból: négy lépés, tehát 1,5-szer 3 a negyediken. 3 a negyediken 81, 1,5-szer 81 az 121,5.',
-        show: sor('blue', '1', `${a(6)} = ${a(2)} · ${H(3, 4)} = 1,5 · 81 = 121,5`) },
-      { say: 'Az összeghez az első tag kell! A második tagból egyet visszalépünk: 1,5 osztva 3-mal, az 0,5.',
-        show: sor('purple', '2', `${a(1)} = ${a(2)} : q = 1,5 : 3 = 0,5`) },
+        show: sor('blue', '•', `${a(6)} = ${a(2)} · ${H('q', 4)} = 1,5 · ${H(3, 4)} = 1,5 · 81 = 121,5`) },
+      { say: 'Az összeghez az első tag kell! A második tag az első háromszorosa: a₁-szer 3 egyenlő 1,5. Osztok 3-mal: az első tag 0,5.',
+        show: [lev(`${a(1)} · 3`, '1,5', ': 3', { tone: 'purple' }), lev(a(1), '0,5', null, { tone: 'purple' })] },
+    ] },
+    // 7
+    { kicker: '4. feladat', title: 'A második tagból indulva – folytatás', steps: [
       { say: 'Az első tíz tag összege: 0,5-szer, 3 a tizediken mínusz 1, osztva 3 mínusz 1-gyel. 3 a tizediken 59 049, így 0,5-szer 59 048 per 2, az 14 762.',
-        show: sor('purple', '3', `${S(10)} = 0,5 · ${T(`${H(3, 10)} − 1`, '3 − 1')} = 0,5 · ${T('59 048', 2)} = 14 762`) },
+        show: [lev(S(10), `0,5 · ${T(`${H(3, 10)} − 1`, '3 − 1')}`, null, { tone: 'purple' }), lev('', `0,5 · ${T('59 048', 2)}`, null, { tone: 'purple' }), lev('', '14 762', null, { tone: 'purple' })] },
       { say: 'Ellenőrzés: az első tag 0,5, így a hatodik tag 0,5-szer 3 az ötödiken, 0,5-szer 243, az is 121,5.',
         show: ELL(`${a(6)} = 0,5 · ${H(3, 5)} = 121,5 ✓`) },
       { say: 'A hatodik tag 121,5, az összeg 14 762. A hatodik tag 2 pont, az első tag 1, az összeg 1.',
@@ -96,7 +102,7 @@ const LECKE = {
       { say: 'A tipikus hiba: az összegképletbe az 1,5 kerül első tagnak. A képletben mindig az első tag áll!',
         show: jegyzet(`Az összegképletben ${a(1)} áll: előbb vissza kell lépni a 2. tagról az 1.-re!`) },
     ] },
-    // 6
+    // 8
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: a felmenőid', steps: [
       { say: 'És itt a videó eleji kérdés! Két szülő, négy nagyszülő, nyolc dédszülő. Hány felmenőd van összesen, ha harminc nemzedéket mész vissza?',
         show: sor('blue', '❓', '2 + 4 + 8 + 16 + … (30 tag) = ?') },
@@ -109,14 +115,17 @@ const LECKE = {
       { say: 'A megoldás: a felmenők között sokan többször is szerepelnek, mert a családfa ágai összefutnak. A képlet a családfa helyeit számolja meg, nem a különböző embereket.',
         show: jegyzet('A családfa ágai összefutnak: ugyanaz az ős több helyen is szerepel. A modell feltételezése itt nem teljesül.') },
     ] },
-    // 7
+    // 9
     { kicker: '5. feladat', title: 'Két szomszédos tagból az összeg', steps: [
       KARTYA('Az ötödik feladat 2023 májusából való, 4 pontért. Egy mértani sorozat második tagja 6, harmadik tagja 9. Számítsd ki az első hat tag összegét! Részletezd a megoldást!',
         5, 2, '2023. május · I. rész, 7. feladat', 4, 'Egy mértani sorozat második tagja 6, harmadik tagja 9. Számítsa ki a sorozat első hat tagjának az összegét! Megoldását részletezze!'),
-      { say: 'Két szomszédos tag hányadosa a q: 9 osztva 6-tal, az 1,5. Az első tag: 6 osztva 1,5-del, az 4.',
-        show: sor('blue', '1', `q = 9 : 6 = 1,5      ${a(1)} = 6 : 1,5 = 4`) },
+      { say: 'Két szomszédos tag hányadosa a q: 9 osztva 6-tal, az 1,5. A második tag az első 1,5-szerese: a₁-szer 1,5 egyenlő 6. Osztok 1,5-del: az első tag 4.',
+        show: [sor('blue', '•', `q = ${a(3)} : ${a(2)} = 9 : 6 = 1,5`), lev(`${a(1)} · 1,5`, '6', ': 1,5'), lev(a(1), '4')] },
+    ] },
+    // 10
+    { kicker: '5. feladat', title: '5. megoldás: az összeg', steps: [
       { say: 'Az összeg: 4-szer, 1,5 a hatodikon mínusz 1, osztva 1,5 mínusz 1-gyel. 1,5 a hatodikon 11,390625, így az eredmény 83,125.',
-        show: sor('purple', '2', `${S(6)} = 4 · ${T(`${H('1,5', 6)} − 1`, '1,5 − 1')} = 4 · ${T('10,390625', '0,5')} = 83,125`) },
+        show: [lev(S(6), `4 · ${T(`${H('1,5', 6)} − 1`, '1,5 − 1')}`, null, { tone: 'purple' }), lev('', `4 · ${T('10,390625', '0,5')}`, null, { tone: 'purple' }), lev('', '83,125', null, { tone: 'purple' })] },
       { say: 'Ellenőrzés tagonként: 4, 6, 9, 13,5, 20,25, 30,375. Az összegük 83,125. Ezt az utat a javítókulcs is elfogadja.',
         show: ELL('4 + 6 + 9 + 13,5 + 20,25 + 30,375 = 83,125 ✓') },
       { say: 'Az első hat tag összege 83,125. A hányados 1 pont, az első tag 1, az összeg 2.',
@@ -124,16 +133,19 @@ const LECKE = {
       { say: 'A tipikus hiba: a 6-ot veszik első tagnak, mert az a kisebbik megadott szám. Pedig az a második tag!',
         show: jegyzet(`A 6 a <b>második</b> tag: ${a(1)} = 6 : 1,5 = 4.`) },
     ] },
-    // 8
+    // 11
     { kicker: '6. feladat', title: 'Az összegből az első tag', steps: [
       KARTYA('A hatodik feladat 2023 októberéből való, 4 pontért. Egy mértani sorozat hányadosa 3, az első kilenc tag összege 59 046. Határozd meg a sorozat első és kilencedik tagját!',
         6, 2, '2023. október · II. rész, 16. c)', 4, 'Egy mértani sorozat hányadosa 3, a sorozat első kilenc tagjának az összege 59 046.\nc) Határozza meg a sorozat első és kilencedik tagját!'),
       { say: 'Most az összeg ismert, az első tag nem. Írjuk fel az összegképletet! 3 a kilencediken 19 683, mínusz 1 az 19 682, osztva 2-vel 9841.',
-        show: sor('blue', '1', `${a(1)} · ${T(`${H(3, 9)} − 1`, '3 − 1')} = 59 046      ⟶      ${a(1)} · 9841 = 59 046`) },
+        show: [lev(`${a(1)} · ${T(`${H(3, 9)} − 1`, '3 − 1')}`, '59 046', 'összevonás'), lev(`${a(1)} · 9841`, '59 046', ': 9841')] },
       { say: 'Osztunk 9841-gyel: az első tag 6.',
-        show: sor('blue', '2', `${a(1)} = 59 046 : 9841 = 6`) },
+        show: lev(a(1), '6') },
+    ] },
+    // 12
+    { kicker: '6. feladat', title: 'Az összegből az első tag – folytatás', steps: [
       { say: 'A kilencedik tag: 6-szor 3 a nyolcadikon, 6-szor 6561, az 39 366.',
-        show: sor('purple', '3', `${a(9)} = 6 · ${H(3, 8)} = 6 · 6561 = 39 366`) },
+        show: [lev(a(9), `6 · ${H(3, 8)}`, null, { tone: 'purple' }), lev('', '6 · 6561 = 39 366', null, { tone: 'purple' })] },
       { say: 'Ellenőrzés: 6-szor, 3 a kilencediken mínusz 1, per 2: 6-szor 9841, az 59 046.',
         show: ELL(`6 · ${T(`${H(3, 9)} − 1`, 2)} = 6 · 9841 = 59 046 ✓`) },
       { say: 'Az első tag 6, a kilencedik 39 366. A pontozás: az összegképlet 1 pont, az egyenlet 1, az első tag 1, a kilencedik tag 1.',
@@ -141,18 +153,21 @@ const LECKE = {
       { say: 'Ugyanebben a feladatban a d) rész kamatos kamatról szólt, ugyanezzel a számmal, 59 046-tal. Azt a 7.3-as videóban oldottuk meg.',
         show: jegyzet('A d) rész (kamatos kamat, 59 046 Ft): a 7.3 videóban.') },
     ] },
-    // 9
+    // 13
     { kicker: '7. feladat', title: 'A borászat terve', steps: [
       KARTYA('A hetedik feladat 2024 októberéből való, 5 pontért. Egy új borászat vezetője úgy számol, hogy a második évtől kezdve minden évben 5 százalékkal több bort állít elő, mint az előző évben. Az első 10 évben összesen 1000 hektoliter bort szeretne előállítani. Hány hektoliter bort állít elő a tizedik évben?',
         7, 3, '2024. október · II. rész, 18. d)', 5, 'Egy új badacsonyi borászat vezetője üzleti tervet készít. Úgy számol, hogy a második évtől kezdve minden évben 5%-kal több bort fog előállítani, mint az előző évben. Az első 10 évben szeretne összesen 1000 hektoliter bort előállítani.\nd) Hány hektoliter bort fog előállítani a tizedik évben, ha a terv teljesül?'),
       { say: 'Az első lépés: felismerni, hogy az éves bormennyiségek mértani sorozatot alkotnak. A hányados 1,05, és az első tíz tag összege 1000. Már ezért a felismerésért pont jár!',
         show: sor('blue', '1', `mértani sorozat:   q = 1,05,   ${S(10)} = 1000,   ${a(1)} = ?`) },
+    ] },
+    // 14
+    { kicker: '7. feladat', title: '7. megoldás: az egyenlet', steps: [
       { say: 'Felírjuk az összegképletet. Az első tag az ismeretlen.',
-        show: sor('blue', '2', `${a(1)} · ${T(`${H('1,05', 10)} − 1`, '1,05 − 1')} = 1000`) },
+        show: lev(`${a(1)} · ${T(`${H('1,05', 10)} − 1`, '1,05 − 1')}`, '1000', 'a tört értéke') },
       { say: 'A tört értéke körülbelül 12,578. Osztunk vele: az első tag körülbelül 79,5 hektoliter.',
-        show: sor('purple', '3', `${a(1)} ≈ 1000 : 12,578 ≈ 79,5 hektoliter`) },
+        show: [lev(`${a(1)} · 12,578`, '1000', ': 12,578', { jel: '≈' }), lev(a(1), '79,5', 'hektoliter', { jel: '≈' })] },
       { say: 'A tizedik év: 79,5-szer 1,05 a kilencediken, körülbelül 123,3 hektoliter.',
-        show: sor('purple', '4', `${a(10)} = ${a(1)} · ${H('1,05', 9)} ≈ 79,5 · 1,551 ≈ 123,3 hektoliter`) },
+        show: [lev(a(10), `${a(1)} · ${H('1,05', 9)}`, null, { uj: true, tone: 'purple' }), lev('', '79,5 · 1,551 ≈ 123,3', 'hektoliter', { jel: '≈', tone: 'purple' })] },
       { say: 'Ellenőrzés: a tíz év átlaga 100 hektoliter. Az első év 79,5, a tizedik 123,3: az átlag valóban e kettő között van.',
         show: ELL('átlag 1000 : 10 = 100, és 79,5 &lt; 100 &lt; 123,3 ✓') },
       { say: 'A tizedik évben körülbelül 123,3 hektoliter bort állít elő. A felismerés 1 pont, az egyenlet 1, az első év 1, a tizedik év 2.',
@@ -160,20 +175,28 @@ const LECKE = {
       { say: 'A tipikus hiba: az 1000-et elosztani tízzel, és abból számolni. A 100 hektoliter az átlag, nem az első év!',
         show: jegyzet('1000 : 10 = 100 az <b>átlag</b>, nem az első év: az első tagot az összegképletből kapod.') },
     ] },
-    // 10
+    // 15
     { kicker: '8. feladat', title: 'Hány tag kisebb tízmilliónál?', steps: [
       KARTYA('Az utolsó feladat 2021 októberéből való, 9 pontért. Egy mértani sorozat második tagja 24, ötödik tagja 81. A sorozat tagjai között hány olyan van, amelyik kisebb, mint 10 millió?',
         8, 3, '2021. október · II. rész, 17. b)', 9, 'Egy mértani sorozat második tagja 24, ötödik tagja 81. A sorozat tagjai között hány olyan van, amelyik kisebb, mint 10 000 000?'),
-      { say: 'A második tagtól az ötödikig három lépés van. q köb egyenlő 81 per 24, az 3,375, és ennek köbgyöke 1,5.',
-        show: sor('blue', '1', `${a(5)} = ${a(2)} · ${H('q', 3)}   ⟶   ${H('q', 3)} = ${T(81, 24)} = 3,375   ⟶   q = 1,5`) },
+      { say: 'A második tagtól az ötödikig három lépés van: 81 egyenlő 24-szer q köb. Osztok 24-gyel: 3,375 egyenlő q köb.',
+        show: [lev('81', `24 · ${H('q', 3)}`, ': 24'), lev('3,375', H('q', 3), 'köbgyökvonás')] },
+      { say: 'Köbgyököt vonok: q egyenlő 1,5.', show: lev('1,5', 'q') },
+    ] },
+    // 16
+    { kicker: '8. feladat', title: '8. megoldás: hányadik tag éri el?', steps: [
       { say: 'Az első tag: 24 osztva 1,5-del, az 16. Így az n-edik tag 16-szor 1,5 az n mínusz egyediken.',
-        show: sor('blue', '2', `${a(1)} = 24 : 1,5 = 16      ${a('n')} = 16 · ${H('1,5', 'n − 1')}`) },
-      { say: 'Mikor éri el a tízmilliót? Megoldjuk az egyenletet: 16-szor 1,5 az n mínusz egyediken egyenlő 10 millió. Osztunk 16-tal: 625 ezer.',
-        show: sor('purple', '3', `16 · ${H('1,5', 'n − 1')} = 10 000 000      ⟶      ${H('1,5', 'n − 1')} = 625 000`) },
-      { say: 'Logaritmussal: n mínusz 1 egyenlő lg 625 ezer per lg 1,5, ez körülbelül 32,9. Tehát n körülbelül 33,9.',
-        show: sor('purple', '4', `n − 1 = ${T('lg 625 000', 'lg 1,5')} ≈ 32,9      ⟶      n ≈ 33,9`) },
+        show: sor('blue', '•', `${a(1)} = 24 : 1,5 = 16      ${a('n')} = 16 · ${H('1,5', 'n − 1')}`) },
+      { say: 'Mikor éri el a tízmilliót? Megoldjuk az egyenletet: 16-szor 1,5 az n mínusz egyediken egyenlő 10 millió. Osztunk 16-tal: a jobb oldalon 625 ezer lesz.',
+        show: [lev(`16 · ${H('1,5', 'n − 1')}`, '10 000 000', ': 16', { tone: 'purple' }), lev(H('1,5', 'n − 1'), '625 000', 'mindkét oldal lg-ja', { tone: 'purple' })] },
+      { say: 'Vesszük mindkét oldal tízes alapú logaritmusát. A kitevő szorzóként lejön: n mínusz 1-szer lg 1,5 egyenlő lg 625 ezer. Osztunk lg 1,5-del.',
+        show: [lev('(n − 1) · lg 1,5', 'lg 625 000', ': lg 1,5', { tone: 'purple' }), lev('n − 1', `${T('lg 625 000', 'lg 1,5')} ≈ 32,9`, '+ 1', { tone: 'purple' })] },
+      { say: 'n mínusz 1 körülbelül 32,9, tehát n körülbelül 33,9.', show: lev('n', '33,9', null, { jel: '≈', tone: 'purple' }) },
+    ] },
+    // 17
+    { kicker: '8. feladat', title: '8. megoldás: válasz és pontozás', steps: [
       { say: 'A sorozat szigorúan monoton nő, hiszen az első tag pozitív, és q nagyobb 1-nél. Tehát a 33. tagig minden tag kisebb tízmilliónál, a 34.-től kezdve már nagyobb.',
-        show: sor('green', '5', `szigorúan nő   ⟶   ${a(1)}, …, ${a(33)} &lt; ${H(10, 7)},   ${a(34)} &gt; ${H(10, 7)}`) },
+        show: sor('green', '•', `szigorúan nő   ⟶   ${a(1)}, …, ${a(33)} &lt; ${H(10, 7)},   ${a(34)} &gt; ${H(10, 7)}`) },
       { say: 'Ellenőrzés: a 33. tag körülbelül 6,9 millió, ez kisebb. A 34. tag körülbelül 10,4 millió, ez már nagyobb.',
         show: ELL(`${a(33)} = 16 · ${H('1,5', 32)} ≈ 6 903 038 &lt; ${H(10, 7)},   ${a(34)} ≈ 10 354 557 &gt; ${H(10, 7)} ✓`) },
       { say: 'A sorozatnak 33 tagja kisebb tízmilliónál.', show: valasz('<b>33</b> tag kisebb, mint 10 000 000') },
@@ -182,7 +205,7 @@ const LECKE = {
       { say: 'A tipikus hiba: a 33,9-ből 34 lesz kerekítéssel. De a 34. tag már nagyobb tízmilliónál! Itt a lefelé kerekített érték a válasz.',
         show: jegyzet('n ≈ 33,9: a 34. tag már túl nagy, ezért <b>33</b> a válasz. Ne kerekíts gépiesen, gondold végig!') },
     ] },
-    // 11
+    // 18
     { kicker: 'Vizsgatipp', title: 'Mire figyelj?', steps: [
       { say: 'Nézzük, mit tanultunk! Mindig derítsd ki az első tagot és a hányadost: ezekből minden kijön.',
         show: sor('blue', '1', `először: ${a(1)} és q      ⟶      ${a('n')} = ${a(1)} · ${H('q', 'n − 1')},   ${S('n')} = ${a(1)} · ${T(`${H('q', 'n')} − 1`, 'q − 1')}`) },
@@ -193,7 +216,7 @@ const LECKE = {
       { say: 'Más videókban is van mértani sorozatos érettségi feladat: a 2024. októberi 11. a 4.1-esben, a 2024. májusi és a 2026. októberi exponenciális modell a 6.6-osban, a 2022. októberi árbevétel-terv a 7.4-esben.',
         show: telj(jegyzet('Még: 2024. okt. 11. (4.1) · 2024. máj. 18. c), 2026. okt. 17. b) (6.6) · 2022. okt. 15. a) (7.4) · 2023. okt. 16. d) (7.3)')) },
     ] },
-    // 12
+    // 19
     { kicker: 'Zárás', title: 'Összegzés és házi kihívás', steps: [
       { say: 'Ügyes voltál: nyolc érettségi feladat! Jöjjön a házi kihívás, ez is igazi érettségi feladat 2025 májusából: egy mértani sorozat második tagja 24, harmadik tagja 36. Határozd meg az első hat tag összegét!',
         show: { t: 'feladat', cim: '🏠 Házi kihívás', n: 0, szint: 2, forras: '2025. május · I. rész, 11. feladat', pont: 3, html: 'Egy mértani sorozat második tagja 24, harmadik tagja 36.\nHatározza meg a sorozat első hat tagjának összegét! Megoldását részletezze!' } },
@@ -205,17 +228,4 @@ const LECKE = {
   ],
 };
 
-// A hosszú feladatdiákat kettébontjuk: az első dián a feladatkártya, a szünet és a megoldás első két lépése,
-// a másodikon a megoldás többi része (a kártya nélkül, így a sorok nem zsugorodnak össze).
-function bont(slides) {
-  const ki = [];
-  slides.forEach((d) => {
-    if (d.steps.length > 5 && d.steps[0].pause) {
-      ki.push({ ...d, steps: d.steps.slice(0, 3) });
-      ki.push({ kicker: d.kicker, title: d.title + ' – folytatás', steps: d.steps.slice(3) });
-    } else ki.push(d);
-  });
-  return ki;
-}
-LECKE.slides = bont(LECKE.slides);
 module.exports = LECKE;

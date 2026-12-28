@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–15. dia)
+3. **A lecke** (02–18. dia)
 
 ---
 
@@ -138,41 +138,59 @@ Három szám, x, y, z, ebben a sorrendben akkor és csak akkor alkot számtani s
 ▸ Mindkét irány igaz: 2y egyenlő x plusz z pontosan akkor, ha y mínusz x egyenlő z mínusz y. Ezért ezt egyenletként használhatod.
 <sub>🖥️ képernyőn: 2y = x + z   ⟺   y − x = z − y</sub>
 
-▸ Példa: melyik x esetén alkot számtani sorozatot az x plusz 1, az x négyzet és a 3x plusz 5? A feltétel: 2x négyzet egyenlő 4x plusz 6.
-<sub>🖥️ képernyőn: x + 1,  x2,  3x + 5:   2x2 = (x + 1) + (3x + 5)   ⟶   x2 − 2x − 3 = 0</sub>
+---
+
+## 07. dia – Számtani közép: egy egyenlet
+
+🎙️ Hangfájl: **07**
+
+Példa: melyik x esetén alkot számtani sorozatot az x plusz 1, az x négyzet és a 3x plusz 5? A középső kétszerese a két szélső összege: 2x négyzet egyenlő x plusz 1, plusz 3x plusz 5. Összevonva a jobb oldal 4x plusz 6.
+<sub>🖥️ képernyőn: x + 1,   x2,   3x + 5:   x = ? | 2x² = (x + 1) + (3x + 5)   | összevonás | 2x² = 4x + 6   | − 4x − 6,   majd : 2</sub>
+
+▸ Nullára rendezek, és osztok 2-vel: x négyzet mínusz 2x mínusz 3 egyenlő nulla. Megoldóképlet: 2 plusz-mínusz gyök alatt 4 plusz 12, per 2. A gyökjel alatt 16, a gyöke 4.
+<sub>🖥️ képernyőn: x² − 2x − 3 = 0   | megoldóképlet | x1,2 = (2 ± √(4 + 12))/(2) = (2 ± 4)/(2)</sub>
 
 ▸ A gyökök: x egyenlő 3, vagy x egyenlő mínusz 1.
-<sub>🖥️ képernyőn: x = 3   vagy   x = −1</sub>
+<sub>🖥️ képernyőn: x1 = 3 | x2 = −1</sub>
 
 ▸ Ellenőrzés: x egyenlő 3-ra 4, 9, 14, a differencia 5. x egyenlő mínusz 1-re 0, 1, 2, a differencia 1. Mindkettő jó!
 <sub>🖥️ képernyőn: x = 3: 4, 9, 14 (d = 5) ✓      x = −1: 0, 1, 2 (d = 1) ✓ | Ha a feladat növő vagy csökkenő sorozatot kér, a gyököket szűrni kell!</sub>
 
 ---
 
-## 07. dia – A videó eleji fejtörő: háromszögek
+## 08. dia – A videó eleji fejtörő: háromszögek
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **08**
 
-Ha egy háromszög szögei számtani sorozatot alkotnak, írd őket így: béta mínusz delta, béta, béta plusz delta. Az összegük 3 béta, ami 180 fok.
-<sub>🖥️ képernyőn: β − δ,  β,  β + δ:   3β = 180°   ⟶   β = 60°</sub>
+Ha egy háromszög szögei számtani sorozatot alkotnak, írd őket így: béta mínusz delta, béta, béta plusz delta. Az összegük 180 fok. A delta kiesik, 3 béta egyenlő 180 fok.
+<sub>🖥️ képernyőn: (β − δ) + β + (β + δ) = 180°   | összevonás | 3β = 180°   | : 3</sub>
 
-▸ A középső szög tehát mindig 60 fok, bármi legyen a többi adat.
-<sub>🖥️ képernyőn: A középső szög mindig 60°.</sub>
-
-▸ És itt a videó eleji kérdés! Egy derékszögű háromszög oldalai: a mínusz d, a, a plusz d, ahol d pozitív, és a leghosszabb az átfogó. Írjuk fel a Pitagorasz-tételt!
-<sub>🖥️ képernyőn: (a − d)2 + a2 = (a + d)2</sub>
-
-▸ Kibontva a négyzet mínusz 2ad plusz d négyzet plusz a négyzet egyenlő a négyzet plusz 2ad plusz d négyzet. Ebből a négyzet egyenlő 4ad, és mivel a nem nulla, a egyenlő 4d.
-<sub>🖥️ képernyőn: a2 = 4ad   ⟶   a = 4d   ⟶   oldalak: 3d,  4d,  5d</sub>
-
-▸ Az oldalak tehát 3d, 4d és 5d. Minden ilyen háromszög hasonló a 3, 4, 5 oldalú háromszöghöz!
-<sub>🖥️ képernyőn: ✓ Az oldalak aránya mindig 3 : 4 : 5.</sub>
+▸ Osztok 3-mal: béta egyenlő 60 fok. A középső szög tehát mindig 60 fok, bármi legyen a többi adat.
+<sub>🖥️ képernyőn: β = 60° | A középső szög mindig 60°.</sub>
 
 ---
 
-## 08. dia – Sₙ mint n másodfokú függvénye
+## 09. dia – A videó eleji fejtörő: a derékszögű háromszög
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
+
+És itt a videó eleji kérdés! Egy derékszögű háromszög oldalai: a mínusz d, a, a plusz d, ahol d pozitív, és a leghosszabb az átfogó. Írjuk fel a Pitagorasz-tételt!
+<sub>🖥️ képernyőn: (a − d)² + a² = (a + d)²   | zárójelbontás</sub>
+
+▸ Kibontva: a négyzet mínusz 2ad plusz d négyzet plusz a négyzet egyenlő a négyzet plusz 2ad plusz d négyzet. Kivonok a négyzetet és d négyzetet, hozzáadok 2ad-t: a négyzet egyenlő 4ad.
+<sub>🖥️ képernyőn: a² − 2ad + d² + a² = a² + 2ad + d²   | − a² − d² + 2ad | a² = 4ad   | : a   (a ≠ 0)</sub>
+
+▸ Az a nem nulla, tehát oszthatok vele: a egyenlő 4d.
+<sub>🖥️ képernyőn: a = 4d</sub>
+
+▸ Az oldalak tehát 3d, 4d és 5d. Minden ilyen háromszög hasonló a 3, 4, 5 oldalú háromszöghöz!
+<sub>🖥️ képernyőn: oldalak:   a − d = 3d,   a = 4d,   a + d = 5d | ✓ Az oldalak aránya mindig 3 : 4 : 5.</sub>
+
+---
+
+## 10. dia – Sₙ mint n másodfokú függvénye
+
+🎙️ Hangfájl: **10**
 
 Bontsuk ki a második összegképletet! d per 2-szer n négyzet, plusz a 1 mínusz d per 2, szorozva n-nel.
 <sub>🖥️ képernyőn: Sn = (2a1 + (n − 1)d)/(2) · n = (d)/(2)n2 + (a1 − (d)/(2))n</sub>
@@ -191,15 +209,15 @@ Bontsuk ki a második összegképletet! d per 2-szer n négyzet, plusz a 1 mínu
 
 ---
 
-## 09. dia – Tag az összegekből: két példa
+## 11. dia – Tag az összegekből: két példa
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **11**
 
 Egy sorozat első n tagjának összege S n egyenlő 2n négyzet mínusz 7n. Számtani-e?
 <sub>🖥️ képernyőn: Sn = 2n2 − 7n.   Számtani?</sub>
 
-▸ n legalább 2 esetén: 2n négyzet mínusz 7n, mínusz 2-szer n mínusz 1 a négyzeten plusz 7-szer n mínusz 1. Ez kibontva 4n mínusz 9.
-<sub>🖥️ képernyőn: an = 2n2 − 7n − (2(n − 1)2 − 7(n − 1)) = 4n − 9   (n ≥ 2)</sub>
+▸ n legalább 2 esetén: 2n négyzet mínusz 7n, mínusz zárójelben 2-szer n mínusz 1 a négyzeten mínusz 7-szer n mínusz 1. A zárójel kibontva 2n négyzet mínusz 11n plusz 9. Kivonom, és 4n mínusz 9 marad.
+<sub>🖥️ képernyőn: an = 2n² − 7n − [2(n − 1)² − 7(n − 1)]   | n ≥ 2 | = 2n² − 7n − (2n² − 11n + 9) | = 4n − 9</sub>
 
 ▸ Az első tag: S 1 egyenlő 2 mínusz 7, az mínusz 5. A 4n mínusz 9 képlet n egyenlő 1-re szintén mínusz 5-öt ad. Tehát minden n-re a n egyenlő 4n mínusz 9: számtani, d egyenlő 4.
 <sub>🖥️ képernyőn: a1 = S1 = −5 = 4 · 1 − 9 ✓   ⟶   számtani,   d = 4 | Ellenőrzés: −5, −1, 3, 7: összegek −5, −6, −3, 4 = 2n² − 7n ✓</sub>
@@ -212,15 +230,15 @@ Egy sorozat első n tagjának összege S n egyenlő 2n négyzet mínusz 7n. Szá
 
 ---
 
-## 10. dia – A legnagyobb összeg
+## 12. dia – A legnagyobb összeg
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **12**
 
 Egy csökkenő számtani sorozat első tagja 29, a differenciája mínusz 4. Melyik n-re legnagyobb az összeg?
 <sub>🖥️ képernyőn: [ábra: az összegek pontjai egy lefelé nyíló parabolán] | a1 = 29,  d = −4:   max Sn = ?</sub>
 
-▸ Az első módszer: az összeg addig nő, amíg pozitív tagot adunk hozzá. A n egyenlő 33 mínusz 4n pozitív, ha n kisebb 8,25-nél. Az utolsó pozitív tag a 8., az értéke 1.
-<sub>🖥️ képernyőn: an = 33 − 4n > 0  ⟺  n 8 = 1,   a9 = −3</sub>
+▸ Az első módszer: az összeg addig nő, amíg pozitív tagot adunk hozzá. Az n-edik tag 33 mínusz 4n. Mikor pozitív? Hozzáadok 4n-t, osztok 4-gyel: 8,25 nagyobb, mint n. Az utolsó pozitív tag a 8., az értéke 1.
+<sub>🖥️ képernyőn: 33 − 4n &gt; 0   | + 4n | 33 &gt; 4n   | : 4 | 8,25 &gt; n   | a8 = 1,  a9 = −3</sub>
 
 ▸ A második módszer: S n egyenlő mínusz 2n négyzet plusz 31n, egy lefelé nyíló parabola. A csúcs 31 per 4-nél, 7,75-nél van.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | Sn = −2n2 + 31n,   csúcs: n = (31)/(4) = 7,75</sub>
@@ -233,18 +251,21 @@ Egy csökkenő számtani sorozat első tagja 29, a differenciája mínusz 4. Mel
 
 ---
 
-## 11. dia – Ha az összegből kell az n
+## 13. dia – Ha az összegből kell az n
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **13**
 
 Egy számtani sorozat első tagja mínusz 10, a differenciája 3. Az első hány tag összege 78?
 <sub>🖥️ képernyőn: a1 = −10,  d = 3:   Sn = 78,   n = ?</sub>
 
-▸ A második alakkal: mínusz 20 plusz 3-szor n mínusz 1, osztva 2-vel, szorozva n-nel. Ebből 3n négyzet mínusz 23n mínusz 156 egyenlő nulla.
-<sub>🖥️ képernyőn: (−20 + 3(n − 1))/(2) · n = 78   ⟶   3n2 − 23n − 156 = 0</sub>
+▸ A második alakkal: mínusz 20 plusz 3-szor n mínusz 1, osztva 2-vel, szorozva n-nel egyenlő 78. Szorzok 2-vel, a számlálóban összevonok: 3n mínusz 23, szorozva n-nel, egyenlő 156.
+<sub>🖥️ képernyőn: (2 · (−10) + 3(n − 1))/(2) · n = 78   | · 2 | (3n − 23) · n = 156   | zárójelbontás,  − 156</sub>
 
-▸ A diszkrimináns 2401, a gyöke 49. A gyökök 12 és mínusz 13 harmad. Csak a 12 lehet tagszám.
-<sub>🖥️ képernyőn: n = (23 ± 49)/(6):   n = 12,   n = −(13)/(3) (nem tagszám)</sub>
+▸ Nullára rendezve 3n négyzet mínusz 23n mínusz 156 egyenlő nulla. A gyökjel alatt 529 plusz 1872, az 2401, a gyöke 49.
+<sub>🖥️ képernyőn: 3n² − 23n − 156 = 0   | megoldóképlet | n1,2 = (23 ± √(529 + 1872))/(6) = (23 ± 49)/(6)</sub>
+
+▸ A gyökök 12 és mínusz 13 harmad. Csak a 12 lehet tagszám.
+<sub>🖥️ képernyőn: n1 = 12 | n2 = −(13)/(3)   | nem tagszám</sub>
 
 ▸ Ellenőrzés: a 12. tag mínusz 10 plusz 33, az 23. Mínusz 10 plusz 23 az 13, a fele 6,5, szorozva 12-vel: 78.
 <sub>🖥️ képernyőn: Ellenőrzés: a12 = 23,   S12 = (−10 + 23)/(2) · 12 = 78 ✓</sub>
@@ -254,9 +275,9 @@ Egy számtani sorozat első tagja mínusz 10, a differenciája 3. Az első hány
 
 ---
 
-## 12. dia – Adott tulajdonságú számok összege
+## 14. dia – Adott tulajdonságú számok összege
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **14**
 
 Mennyi a 3-mal osztható kétjegyű számok összege? Ezek számtani sorozatot alkotnak, a differencia 3. Elég három adat: az első, az utolsó és a darabszám.
 <sub>🖥️ képernyőn: első: 12,   utolsó: 99,   lépésköz: 3</sub>
@@ -275,39 +296,48 @@ Mennyi a 3-mal osztható kétjegyű számok összege? Ezek számtani sorozatot a
 
 ---
 
-## 13. dia – Egyenlet gyökei számtani sorozatban
+## 15. dia – Egyenlet gyökei számtani sorozatban
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **15**
 
 Az x négyzet mínusz 12x plusz c egyenlő nulla egyenletnek két valós gyöke van, x 1 kisebb x 2-nél. Melyik c esetén alkot x 1, x 2 és 15 ebben a sorrendben számtani sorozatot?
 <sub>🖥️ képernyőn: x2 − 12x + c = 0,   x1 2:   x1, x2, 15 számtani sorozat.   c = ?</sub>
 
 ▸ Két feltételünk van. A Viète-formula szerint a gyökök összege 12. A számtani közép miatt 2x 2 egyenlő x 1 plusz 15.
-<sub>🖥️ képernyőn: x1 + x2 = 12,      2x2 = x1 + 15</sub>
+<sub>🖥️ képernyőn: Viète: x1 + x2 = 12          számtani közép: 2x2 = x1 + 15</sub>
 
-▸ Az első egyenletből x 1 egyenlő 12 mínusz x 2. Beírva: 2x 2 egyenlő 27 mínusz x 2, tehát x 2 egyenlő 9, x 1 egyenlő 3.
-<sub>🖥️ képernyőn: 2x2 = 27 − x2   ⟶   x2 = 9,   x1 = 3</sub>
+▸ Az első egyenletből x 1 egyenlő 12 mínusz x 2. Ezt beírom a másodikba: 2x 2 egyenlő 12 mínusz x 2, plusz 15. Hozzáadok x 2-t: 3x 2 egyenlő 27.
+<sub>🖥️ képernyőn: 2x2 = (12 − x2) + 15   | + x2 | 3x2 = 27   | : 3</sub>
+
+▸ Osztok 3-mal: x 2 egyenlő 9. Akkor x 1 egyenlő 12 mínusz 9, az 3.
+<sub>🖥️ képernyőn: x2 = 9 | x1 = 12 − 9 = 3</sub>
 
 ▸ A c a gyökök szorzata: 3-szor 9, az 27.
-<sub>🖥️ képernyőn: c = x1 · x2 = 27</sub>
+<sub>🖥️ képernyőn: c = x1 · x2 = 3 · 9 = 27   | Viète</sub>
 
 ▸ Ellenőrzés: x négyzet mínusz 12x plusz 27 gyökei 3 és 9, és 3, 9, 15 valóban számtani sorozat, a differencia 6.
 <sub>🖥️ képernyőn: Ellenőrzés: x2 − 12x + 27 = (x − 3)(x − 9);   3, 9, 15: d = 6 ✓ | ✓ c = 27</sub>
 
 ---
 
-## 14. dia – Most te jössz!
+## 16. dia – Most te jössz!
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **16**
 
-Most te jössz! Egy sorozat első n tagjának összege minden n-re 5n mínusz n négyzet. Az a) részben igazold, hogy számtani, és add meg az első tagot és a differenciát! A b) részben: melyik n-re legnagyobb az összeg? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Egy sorozat első n tagjának összege minden n-re 5n mínusz n négyzet. Az a) részben igazold, hogy számtani, és add meg az első tagot és a differenciát! A b) részben: melyik n-re legnagyobb az összeg? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Egy sorozat első n tagjának összege minden pozitív egész n-re Sn = 5n − n2.
 a)  Igazold, hogy a sorozat számtani! Add meg a1-et és d-t!
 b)  Melyik n esetén a legnagyobb Sn? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben: n legalább 2-re a n egyenlő 5n mínusz n négyzet, mínusz 5-ször n mínusz 1, plusz n mínusz 1 a négyzeten. Ez 6 mínusz 2n.
-<sub>🖥️ képernyőn: an = 5n − n2 − (5(n − 1) − (n − 1)2) = 6 − 2n   (n ≥ 2)</sub>
+---
+
+## 17. dia – Most te jössz! – megoldás
+
+🎙️ Hangfájl: **17**
+
+Az a) részben: n legalább 2-re a n egyenlő S n mínusz S n mínusz 1. Az S n mínusz 1-ben n helyére n mínusz 1-et írok: 5-ször n mínusz 1, mínusz n mínusz 1 a négyzeten, kibontva mínusz n négyzet plusz 7n mínusz 6. Kivonom, és 6 mínusz 2n marad.
+<sub>🖥️ képernyőn: Sn−1 = 5(n − 1) − (n − 1)²   | n ≥ 2 | = −n² + 7n − 6 | an = 5n − n² − (−n² + 7n − 6)   | Sn − Sn−1 | = 6 − 2n</sub>
 
 ▸ Az első tag: S 1 egyenlő 4, és a 6 mínusz 2n képlet n egyenlő 1-re is 4. Tehát minden n-re 6 mínusz 2n: számtani, az első tag 4, a differencia mínusz 2.
 <sub>🖥️ képernyőn: a1 = S1 = 4 = 6 − 2 ✓   ⟶   a1 = 4,   d = −2</sub>
@@ -320,9 +350,9 @@ b)  Melyik n esetén a legnagyobb Sn? | [⏸ Állítsd meg a videót! – 5 mp-e
 
 ---
 
-## 15. dia – Mit vigyél magaddal?
+## 18. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **18**
 
 Foglaljuk össze! A számtani sorozat egy lineáris függvény a pozitív egészeken: a n egyenlő pn plusz q.
 <sub>🖥️ képernyőn: an = pn + q   ⟺   számtani,  d = p</sub>
@@ -341,4 +371,4 @@ Foglaljuk össze! A számtani sorozat egy lineáris függvény a pozitív egész
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

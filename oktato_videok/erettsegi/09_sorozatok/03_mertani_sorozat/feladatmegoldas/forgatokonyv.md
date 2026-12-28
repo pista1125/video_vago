@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–18. dia)
+3. **A lecke** (02–19. dia)
 
 ---
 
@@ -54,7 +54,7 @@ Szia! István vagyok. Az előző videóban megismerted a mértani sorozatot. Mos
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2020 májusából való, 2 pontért. Egy mértani sorozat első tagja egyketted, második tagja 3. Határozd meg a harmadik tagot! Állítsd meg a videót, és próbáld meg!
+Az első feladat 2020 májusából való, 2 pontért. Egy mértani sorozat első tagja egyketted, második tagja 3. Határozd meg a harmadik tagot! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2020. május · I. rész, 11. feladat, 2 pont): Egy mértani sorozat első tagja (1)/(2), második tagja 3. Határozza meg a sorozat harmadik tagját! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -76,7 +76,7 @@ Az első feladat 2020 májusából való, 2 pontért. Egy mértani sorozat első
 
 🎙️ Hangfájl: **03**
 
-A második feladat 2020 októberéből való. Az egyik héten a 16, 24, 36, 54, 81 számokat húzták ki az ötös lottón. Igaz-e, hogy ez az öt szám egy mértani sorozat első öt tagja? Állítsd meg a videót, és próbáld meg!
+A második feladat 2020 októberéből való. Az egyik héten a 16, 24, 36, 54, 81 számokat húzták ki az ötös lottón. Igaz-e, hogy ez az öt szám egy mértani sorozat első öt tagja? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2020. október · I. rész, 5. feladat, C állítás): Az egyik héten a következő számokat húzták ki az ötös lottón: 16, 24, 36, 54, 81.
 Adja meg az alábbi állítás logikai értékét (igaz vagy hamis)!
 C: A héten kihúzott öt lottószám tekinthető egy mértani sorozat első öt tagjának. | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -100,15 +100,15 @@ C: A héten kihúzott öt lottószám tekinthető egy mértani sorozat első öt
 
 🎙️ Hangfájl: **04**
 
-A harmadik feladat 2026 októberéből való, 3 pontért. Egy mértani sorozat első tagja 8, hányadosa 0,5. Számítsd ki a hetedik tagot és az első 7 tag összegét! Állítsd meg a videót, és próbáld meg!
+A harmadik feladat 2026 októberéből való, 3 pontért. Egy mértani sorozat első tagja 8, hányadosa 0,5. Számítsd ki a hetedik tagot és az első 7 tag összegét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (2026. október · I. rész, 4. feladat, 3 pont): Egy mértani sorozat első tagja 8, hányadosa 0,5. Számítsa ki a sorozat hetedik tagját és az első 7 tag összegét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ A hetedik tag: 8-szor 0,5 a hatodikon. 0,5 a hatodikon egy hatvannegyed, 8 osztva 64-gyel az 0,125.
 <sub>🖥️ képernyőn: a7 = 8 · 0,56 = (8)/(64) = 0,125</sub>
 
-▸ Az összeg: 8-szor, 0,5 a hetediken mínusz 1, osztva 0,5 mínusz 1-gyel. Az eredmény 15,875.
-<sub>🖥️ képernyőn: S7 = 8 · (0,57 − 1)/(0,5 − 1) = 15,875</sub>
+▸ Az összeg: 8-szor, 0,5 a hetediken mínusz 1, osztva 0,5 mínusz 1-gyel. A számláló kb. mínusz 0,9922, a nevező mínusz 0,5. Az eredmény 15,875.
+<sub>🖥️ képernyőn: S7 = 8 · (0,5⁷ − 1)/(0,5 − 1) | = 15,875</sub>
 
 ---
 
@@ -131,15 +131,15 @@ Ellenőrzés: a tagok 8, 4, 2, 1, fél, negyed, nyolcad. Az összegük 15,875.
 
 🎙️ Hangfájl: **06**
 
-A negyedik feladat 2022 májusából való, 4 pontért. Egy mértani sorozat második tagja 1,5, hányadosa 3. Számítsd ki a hatodik tagot és az első tíz tag összegét! Részletezd a megoldást! Állítsd meg a videót, és próbáld meg!
+A negyedik feladat 2022 májusából való, 4 pontért. Egy mértani sorozat második tagja 1,5, hányadosa 3. Számítsd ki a hatodik tagot és az első tíz tag összegét! Részletezd a megoldást! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2022. május · I. rész, 7. feladat, 4 pont): Egy mértani sorozat második tagja 1,5, hányadosa 3. Számítsa ki a sorozat hatodik tagját és az első tíz tagjának az összegét! Megoldását részletezze! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ A hatodik tag a második tagból: négy lépés, tehát 1,5-szer 3 a negyediken. 3 a negyediken 81, 1,5-szer 81 az 121,5.
-<sub>🖥️ képernyőn: a6 = a2 · 34 = 1,5 · 81 = 121,5</sub>
+<sub>🖥️ képernyőn: a6 = a2 · q4 = 1,5 · 34 = 1,5 · 81 = 121,5</sub>
 
-▸ Az összeghez az első tag kell! A második tagból egyet visszalépünk: 1,5 osztva 3-mal, az 0,5.
-<sub>🖥️ képernyőn: a1 = a2 : q = 1,5 : 3 = 0,5</sub>
+▸ Az összeghez az első tag kell! A második tag az első háromszorosa: a₁-szer 3 egyenlő 1,5. Osztok 3-mal: az első tag 0,5.
+<sub>🖥️ képernyőn: a1 · 3 = 1,5   | : 3 | a1 = 0,5</sub>
 
 ---
 
@@ -148,7 +148,7 @@ A negyedik feladat 2022 májusából való, 4 pontért. Egy mértani sorozat má
 🎙️ Hangfájl: **07**
 
 Az első tíz tag összege: 0,5-szer, 3 a tizediken mínusz 1, osztva 3 mínusz 1-gyel. 3 a tizediken 59 049, így 0,5-szer 59 048 per 2, az 14 762.
-<sub>🖥️ képernyőn: S10 = 0,5 · (310 − 1)/(3 − 1) = 0,5 · (59 048)/(2) = 14 762</sub>
+<sub>🖥️ képernyőn: S10 = 0,5 · (3¹⁰ − 1)/(3 − 1) | = 0,5 · (59 048)/(2) | = 14 762</sub>
 
 ▸ Ellenőrzés: az első tag 0,5, így a hatodik tag 0,5-szer 3 az ötödiken, 0,5-szer 243, az is 121,5.
 <sub>🖥️ képernyőn: Ellenőrzés: a6 = 0,5 · 35 = 121,5 ✓</sub>
@@ -186,23 +186,23 @@ Az első tíz tag összege: 0,5-szer, 3 a tizediken mínusz 1, osztva 3 mínusz 
 
 🎙️ Hangfájl: **09**
 
-Az ötödik feladat 2023 májusából való, 4 pontért. Egy mértani sorozat második tagja 6, harmadik tagja 9. Számítsd ki az első hat tag összegét! Részletezd a megoldást! Állítsd meg a videót, és próbáld meg!
+Az ötödik feladat 2023 májusából való, 4 pontért. Egy mértani sorozat második tagja 6, harmadik tagja 9. Számítsd ki az első hat tag összegét! Részletezd a megoldást! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2023. május · I. rész, 7. feladat, 4 pont): Egy mértani sorozat második tagja 6, harmadik tagja 9. Számítsa ki a sorozat első hat tagjának az összegét! Megoldását részletezze! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Két szomszédos tag hányadosa a q: 9 osztva 6-tal, az 1,5. Az első tag: 6 osztva 1,5-del, az 4.
-<sub>🖥️ képernyőn: q = 9 : 6 = 1,5      a1 = 6 : 1,5 = 4</sub>
-
-▸ Az összeg: 4-szer, 1,5 a hatodikon mínusz 1, osztva 1,5 mínusz 1-gyel. 1,5 a hatodikon 11,390625, így az eredmény 83,125.
-<sub>🖥️ képernyőn: S6 = 4 · (1,56 − 1)/(1,5 − 1) = 4 · (10,390625)/(0,5) = 83,125</sub>
+▸ Két szomszédos tag hányadosa a q: 9 osztva 6-tal, az 1,5. A második tag az első 1,5-szerese: a₁-szer 1,5 egyenlő 6. Osztok 1,5-del: az első tag 4.
+<sub>🖥️ képernyőn: q = a3 : a2 = 9 : 6 = 1,5 | a1 · 1,5 = 6   | : 1,5 | a1 = 4</sub>
 
 ---
 
-## 10. dia – Két szomszédos tagból az összeg – folytatás
+## 10. dia – 5. megoldás: az összeg
 
 🎙️ Hangfájl: **10**
 
-Ellenőrzés tagonként: 4, 6, 9, 13,5, 20,25, 30,375. Az összegük 83,125. Ezt az utat a javítókulcs is elfogadja.
+Az összeg: 4-szer, 1,5 a hatodikon mínusz 1, osztva 1,5 mínusz 1-gyel. 1,5 a hatodikon 11,390625, így az eredmény 83,125.
+<sub>🖥️ képernyőn: S6 = 4 · (1,5⁶ − 1)/(1,5 − 1) | = 4 · (10,390625)/(0,5) | = 83,125</sub>
+
+▸ Ellenőrzés tagonként: 4, 6, 9, 13,5, 20,25, 30,375. Az összegük 83,125. Ezt az utat a javítókulcs is elfogadja.
 <sub>🖥️ képernyőn: Ellenőrzés: 4 + 6 + 9 + 13,5 + 20,25 + 30,375 = 83,125 ✓</sub>
 
 ▸ Az első hat tag összege 83,125. A hányados 1 pont, az első tag 1, az összeg 2.
@@ -217,16 +217,16 @@ Ellenőrzés tagonként: 4, 6, 9, 13,5, 20,25, 30,375. Az összegük 83,125. Ezt
 
 🎙️ Hangfájl: **11**
 
-A hatodik feladat 2023 októberéből való, 4 pontért. Egy mértani sorozat hányadosa 3, az első kilenc tag összege 59 046. Határozd meg a sorozat első és kilencedik tagját! Állítsd meg a videót, és próbáld meg!
+A hatodik feladat 2023 októberéből való, 4 pontért. Egy mértani sorozat hányadosa 3, az első kilenc tag összege 59 046. Határozd meg a sorozat első és kilencedik tagját! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (2023. október · II. rész, 16. c), 4 pont): Egy mértani sorozat hányadosa 3, a sorozat első kilenc tagjának az összege 59 046.
 c) Határozza meg a sorozat első és kilencedik tagját! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ Most az összeg ismert, az első tag nem. Írjuk fel az összegképletet! 3 a kilencediken 19 683, mínusz 1 az 19 682, osztva 2-vel 9841.
-<sub>🖥️ képernyőn: a1 · (39 − 1)/(3 − 1) = 59 046      ⟶      a1 · 9841 = 59 046</sub>
+<sub>🖥️ képernyőn: a1 · (3⁹ − 1)/(3 − 1) = 59 046   | összevonás | a1 · 9841 = 59 046   | : 9841</sub>
 
 ▸ Osztunk 9841-gyel: az első tag 6.
-<sub>🖥️ képernyőn: a1 = 59 046 : 9841 = 6</sub>
+<sub>🖥️ képernyőn: a1 = 6</sub>
 
 ---
 
@@ -235,7 +235,7 @@ c) Határozza meg a sorozat első és kilencedik tagját! | [⏸ Állítsd meg a
 🎙️ Hangfájl: **12**
 
 A kilencedik tag: 6-szor 3 a nyolcadikon, 6-szor 6561, az 39 366.
-<sub>🖥️ képernyőn: a9 = 6 · 38 = 6 · 6561 = 39 366</sub>
+<sub>🖥️ képernyőn: a9 = 6 · 3⁸ | = 6 · 6561 = 39 366</sub>
 
 ▸ Ellenőrzés: 6-szor, 3 a kilencediken mínusz 1, per 2: 6-szor 9841, az 59 046.
 <sub>🖥️ képernyőn: Ellenőrzés: 6 · (39 − 1)/(2) = 6 · 9841 = 59 046 ✓</sub>
@@ -252,7 +252,7 @@ A kilencedik tag: 6-szor 3 a nyolcadikon, 6-szor 6561, az 39 366.
 
 🎙️ Hangfájl: **13**
 
-A hetedik feladat 2024 októberéből való, 5 pontért. Egy új borászat vezetője úgy számol, hogy a második évtől kezdve minden évben 5 százalékkal több bort állít elő, mint az előző évben. Az első 10 évben összesen 1000 hektoliter bort szeretne előállítani. Hány hektoliter bort állít elő a tizedik évben? Állítsd meg a videót, és próbáld meg!
+A hetedik feladat 2024 októberéből való, 5 pontért. Egy új borászat vezetője úgy számol, hogy a második évtől kezdve minden évben 5 százalékkal több bort állít elő, mint az előző évben. Az első 10 évben összesen 1000 hektoliter bort szeretne előállítani. Hány hektoliter bort állít elő a tizedik évben? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (2024. október · II. rész, 18. d), 5 pont): Egy új badacsonyi borászat vezetője üzleti tervet készít. Úgy számol, hogy a második évtől kezdve minden évben 5%-kal több bort fog előállítani, mint az előző évben. Az első 10 évben szeretne összesen 1000 hektoliter bort előállítani.
 d) Hány hektoliter bort fog előállítani a tizedik évben, ha a terv teljesül? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -260,20 +260,20 @@ d) Hány hektoliter bort fog előállítani a tizedik évben, ha a terv teljesü
 ▸ Az első lépés: felismerni, hogy az éves bormennyiségek mértani sorozatot alkotnak. A hányados 1,05, és az első tíz tag összege 1000. Már ezért a felismerésért pont jár!
 <sub>🖥️ képernyőn: mértani sorozat:   q = 1,05,   S10 = 1000,   a1 = ?</sub>
 
-▸ Felírjuk az összegképletet. Az első tag az ismeretlen.
-<sub>🖥️ képernyőn: a1 · (1,0510 − 1)/(1,05 − 1) = 1000</sub>
-
 ---
 
-## 14. dia – A borászat terve – folytatás
+## 14. dia – 7. megoldás: az egyenlet
 
 🎙️ Hangfájl: **14**
 
-A tört értéke körülbelül 12,578. Osztunk vele: az első tag körülbelül 79,5 hektoliter.
-<sub>🖥️ képernyőn: a1 ≈ 1000 : 12,578 ≈ 79,5 hektoliter</sub>
+Felírjuk az összegképletet. Az első tag az ismeretlen.
+<sub>🖥️ képernyőn: a1 · (1,05¹⁰ − 1)/(1,05 − 1) = 1000   | a tört értéke</sub>
+
+▸ A tört értéke körülbelül 12,578. Osztunk vele: az első tag körülbelül 79,5 hektoliter.
+<sub>🖥️ képernyőn: a1 · 12,578 ≈ 1000   | : 12,578 | a1 ≈ 79,5   | hektoliter</sub>
 
 ▸ A tizedik év: 79,5-szer 1,05 a kilencediken, körülbelül 123,3 hektoliter.
-<sub>🖥️ képernyőn: a10 = a1 · 1,059 ≈ 79,5 · 1,551 ≈ 123,3 hektoliter</sub>
+<sub>🖥️ képernyőn: a10 = a1 · 1,05⁹ | ≈ 79,5 · 1,551 ≈ 123,3   | hektoliter</sub>
 
 ▸ Ellenőrzés: a tíz év átlaga 100 hektoliter. Az első év 79,5, a tizedik 123,3: az átlag valóban e kettő között van.
 <sub>🖥️ képernyőn: Ellenőrzés: átlag 1000 : 10 = 100, és 79,5 &lt; 100 &lt; 123,3 ✓</sub>
@@ -290,29 +290,41 @@ A tört értéke körülbelül 12,578. Osztunk vele: az első tag körülbelül 
 
 🎙️ Hangfájl: **15**
 
-Az utolsó feladat 2021 októberéből való, 9 pontért. Egy mértani sorozat második tagja 24, ötödik tagja 81. A sorozat tagjai között hány olyan van, amelyik kisebb, mint 10 millió? Állítsd meg a videót, és próbáld meg!
+Az utolsó feladat 2021 októberéből való, 9 pontért. Egy mértani sorozat második tagja 24, ötödik tagja 81. A sorozat tagjai között hány olyan van, amelyik kisebb, mint 10 millió? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (2021. október · II. rész, 17. b), 9 pont): Egy mértani sorozat második tagja 24, ötödik tagja 81. A sorozat tagjai között hány olyan van, amelyik kisebb, mint 10 000 000? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ A második tagtól az ötödikig három lépés van. q köb egyenlő 81 per 24, az 3,375, és ennek köbgyöke 1,5.
-<sub>🖥️ képernyőn: a5 = a2 · q3   ⟶   q3 = (81)/(24) = 3,375   ⟶   q = 1,5</sub>
+▸ A második tagtól az ötödikig három lépés van: 81 egyenlő 24-szer q köb. Osztok 24-gyel: 3,375 egyenlő q köb.
+<sub>🖥️ képernyőn: 81 = 24 · q³   | : 24 | 3,375 = q³   | köbgyökvonás</sub>
 
-▸ Az első tag: 24 osztva 1,5-del, az 16. Így az n-edik tag 16-szor 1,5 az n mínusz egyediken.
-<sub>🖥️ képernyőn: a1 = 24 : 1,5 = 16      an = 16 · 1,5n − 1</sub>
+▸ Köbgyököt vonok: q egyenlő 1,5.
+<sub>🖥️ képernyőn: 1,5 = q</sub>
 
 ---
 
-## 16. dia – Hány tag kisebb tízmilliónál? – folytatás
+## 16. dia – 8. megoldás: hányadik tag éri el?
 
 🎙️ Hangfájl: **16**
 
-Mikor éri el a tízmilliót? Megoldjuk az egyenletet: 16-szor 1,5 az n mínusz egyediken egyenlő 10 millió. Osztunk 16-tal: 625 ezer.
-<sub>🖥️ képernyőn: 16 · 1,5n − 1 = 10 000 000      ⟶      1,5n − 1 = 625 000</sub>
+Az első tag: 24 osztva 1,5-del, az 16. Így az n-edik tag 16-szor 1,5 az n mínusz egyediken.
+<sub>🖥️ képernyőn: a1 = 24 : 1,5 = 16      an = 16 · 1,5n − 1</sub>
 
-▸ Logaritmussal: n mínusz 1 egyenlő lg 625 ezer per lg 1,5, ez körülbelül 32,9. Tehát n körülbelül 33,9.
-<sub>🖥️ képernyőn: n − 1 = (lg 625 000)/(lg 1,5) ≈ 32,9      ⟶      n ≈ 33,9</sub>
+▸ Mikor éri el a tízmilliót? Megoldjuk az egyenletet: 16-szor 1,5 az n mínusz egyediken egyenlő 10 millió. Osztunk 16-tal: a jobb oldalon 625 ezer lesz.
+<sub>🖥️ képernyőn: 16 · 1,5ⁿ⁻¹ = 10 000 000   | : 16 | 1,5ⁿ⁻¹ = 625 000   | mindkét oldal lg-ja</sub>
 
-▸ A sorozat szigorúan monoton nő, hiszen az első tag pozitív, és q nagyobb 1-nél. Tehát a 33. tagig minden tag kisebb tízmilliónál, a 34.-től kezdve már nagyobb.
+▸ Vesszük mindkét oldal tízes alapú logaritmusát. A kitevő szorzóként lejön: n mínusz 1-szer lg 1,5 egyenlő lg 625 ezer. Osztunk lg 1,5-del.
+<sub>🖥️ képernyőn: (n − 1) · lg 1,5 = lg 625 000   | : lg 1,5 | n − 1 = (lg 625 000)/(lg 1,5) ≈ 32,9   | + 1</sub>
+
+▸ n mínusz 1 körülbelül 32,9, tehát n körülbelül 33,9.
+<sub>🖥️ képernyőn: n ≈ 33,9</sub>
+
+---
+
+## 17. dia – 8. megoldás: válasz és pontozás
+
+🎙️ Hangfájl: **17**
+
+A sorozat szigorúan monoton nő, hiszen az első tag pozitív, és q nagyobb 1-nél. Tehát a 33. tagig minden tag kisebb tízmilliónál, a 34.-től kezdve már nagyobb.
 <sub>🖥️ képernyőn: szigorúan nő   ⟶   a1, …, a33 &lt; 107,   a34 &gt; 107</sub>
 
 ▸ Ellenőrzés: a 33. tag körülbelül 6,9 millió, ez kisebb. A 34. tag körülbelül 10,4 millió, ez már nagyobb.
@@ -329,9 +341,9 @@ Mikor éri el a tízmilliót? Megoldjuk az egyenletet: 16-szor 1,5 az n mínusz 
 
 ---
 
-## 17. dia – Mire figyelj?
+## 18. dia – Mire figyelj?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **18**
 
 Nézzük, mit tanultunk! Mindig derítsd ki az első tagot és a hányadost: ezekből minden kijön.
 <sub>🖥️ képernyőn: először: a1 és q      ⟶      an = a1 · qn − 1,   Sn = a1 · (qn − 1)/(q − 1)</sub>
@@ -347,9 +359,9 @@ Nézzük, mit tanultunk! Mindig derítsd ki az első tagot és a hányadost: eze
 
 ---
 
-## 18. dia – Összegzés és házi kihívás
+## 19. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **19**
 
 Ügyes voltál: nyolc érettségi feladat! Jöjjön a házi kihívás, ez is igazi érettségi feladat 2025 májusából: egy mértani sorozat második tagja 24, harmadik tagja 36. Határozd meg az első hat tag összegét!
 <sub>🖥️ képernyőn: Feladat ★★ (2025. május · I. rész, 11. feladat, 3 pont): Egy mértani sorozat második tagja 24, harmadik tagja 36.
@@ -363,4 +375,4 @@ Határozza meg a sorozat első hat tagjának összegét! Megoldását részletez
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

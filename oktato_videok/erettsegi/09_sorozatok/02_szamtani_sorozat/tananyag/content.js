@@ -1,8 +1,8 @@
 // Érettségi · 9. Sorozatok · 9.2 Számtani sorozat · TANANYAG (középszint)
 // Forrás: skillup-academy/src/components/math/graduation/topics/09-sorozatok/02-szamtani-sorozat (theory.tsx, examples.tsx)
 // Csak elmélet és kidolgozott minták; a hivatalos érettségi feladatok a párjában vannak: ../feladatmegoldas.
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 20.
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const S = require('../abrak92');
 
@@ -105,8 +105,8 @@ module.exports = {
     ] },
     // 8
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 1.', steps: [
-      { say: 'Most te jössz! Az a) részben egy számtani sorozat első tagja 4, a differenciája 7. Mennyi a 15. tag? A b) részben az 5. tag 23, a 12. tag 51. Mennyi a differencia és az első tag? Állítsd meg a videót, és próbáld meg!',
-        show: [telj({ t: 'feladat', n: 0, szint: 1, html: `a)  ${a(1)} = 4,  d = 7.   ${a(15)} = ?\nb)  ${a(5)} = 23,  ${a(12)} = 51.   d = ?   ${a(1)} = ?` }), telj(SZUNET().show)], pause: 5 },
+      { say: 'Most te jössz! Az a) részben egy számtani sorozat első tagja 4, a differenciája 7. Mennyi a 15. tag? A b) részben az 5. tag 23, a 12. tag 51. Mennyi a differencia és az első tag? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
+        show: [telj({ t: 'feladat', n: 0, szint: 1, html: `a)  ${a(1)} = 4,  d = 7.   ${a(15)} = ?\nb)  ${a(5)} = 23,  ${a(12)} = 51.   d = ?   ${a(1)} = ?` }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
       { say: 'Az a) részben a 15. tagig 14 lépés vezet: 4 plusz 14-szer 7, az 102.', show: sor('blue', 'a', `${a(15)} = 4 + 14 · 7 = 102`) },
       { say: 'A b) részben az 5. tagtól a 12.-ig 7 lépés: 51 mínusz 23 az 28, osztva 7-tel, d egyenlő 4. Az első tag: 23 mínusz 4-szer 4, az 7.', show: sor('green', 'b', `d = ${tort('51 − 23', '12 − 5')} = ${tort('28', '7')} = 4,      ${a(1)} = 23 − 4 · 4 = 7`) },
       { say: 'Ellenőrzés: 7 plusz 4-szer 4 az 23, 7 plusz 11-szer 4 az 51. Stimmel!', show: sor('green', '✓', `Ellenőrzés: ${a(5)} = 7 + 16 = 23 ✓      ${a(12)} = 7 + 44 = 51 ✓`) },
@@ -129,8 +129,8 @@ module.exports = {
         show: [{ ...A.abra('o', S.oszlopok([2, 5, 8, 11, 14], { u: 20, bw: 90, sz: 560 }), 'öt oszlop: 2, 5, 8, 11, 14'), bal: true, w: 620 }, sor('blue', '1', `${Sn(5)} = 2 + 5 + 8 + 11 + 14`)] },
       { say: 'Fordítsuk a másolatukat fejjel lefelé, és tegyük rájuk! Minden oszlop együtt 16 magas: 2 plusz 14, 5 plusz 11, és így tovább.',
         show: [cs('o', { mutat: ['r', 'm'] }), sor('amber', '2', 'minden oszlop: 2 + 14 = 5 + 11 = 8 + 8 = 16')] },
-      { say: 'Kész egy téglalap: 5 oszlop, mindegyik 16 magas. Ez kétszer az összeg. Tehát az összeg 5-ször 16 osztva 2-vel, az 40.',
-        show: [cs('o', { mutat: ['sz'] }), sor('green', '3', `2 · ${Sn(5)} = 5 · 16   ⟶   ${Sn(5)} = 40`)] },
+      { say: 'Kész egy téglalap: 5 oszlop, mindegyik 16 magas. Ez kétszer az összeg, vagyis 80. Osztok 2-vel: az összeg 40.',
+        show: [cs('o', { mutat: ['sz'] }), lev(`2 · ${Sn(5)}`, '5 · 16', ': 2', { tone: 'green' }), lev(Sn(5), '40', null, { tone: 'green' })] },
       { say: 'Általánosan: az első n tag összege az első és az utolsó tag átlaga, szorozva a tagok számával.', show: eredmeny(`${Sn('n')} = ${tort(`${a(1)} + ${a('n')}`, '2')} · n`) },
       { say: 'Ha az utolsó tagot nem ismered, írd be a helyére az n-edik tag képletét. Így kapod a második alakot, amiben csak a 1, d és n szerepel.',
         show: telj(kiemelt('blue', 'A két alak', `${Sn('n')} = ${tort(`${a(1)} + ${a('n')}`, '2')} · n          ${Sn('n')} = ${tort(`2${a(1)} + (n − 1)d`, '2')} · n`)) },
@@ -147,14 +147,21 @@ module.exports = {
     // 12
     { kicker: 'Visszafelé', title: 'Ha az n az ismeretlen', steps: [
       { say: 'Sok feladat visszafelé kérdez: hányadik tag egy szám? Az első tag 3, a differencia 4. Tagja-e a 99?', show: sor('blue', '❓', `${a(1)} = 3,  d = 4:   tagja-e a 99?   és a 100?`) },
-      { say: 'Írd be a képletbe: 3 plusz n mínusz 1-szer 4 egyenlő 99. Ebből n mínusz 1 egyenlő 24, n egyenlő 25. A 99 a 25. tag.', show: sor('green', '1', `3 + (n − 1) · 4 = 99   ⟶   n − 1 = 24   ⟶   n = 25 ✓`) },
-      { say: 'A 100-ra n egyenlő 25,25 jönne ki. Ez nem lehet sorszám, tehát a 100 nem tagja a sorozatnak.', show: sor('red', '2', '3 + (n − 1) · 4 = 100   ⟶   n = 25,25   ⟶   nem egész: <b>nem tag</b> ✗') },
-      { say: 'Ha az összeg adott, másodfokú egyenlet jön. Első tag 5, differencia 2. Az első hány tag összege 192? A második alakkal: n plusz 4, szorozva n-nel, egyenlő 192.',
-        show: sor('purple', '3', `${tort('2 · 5 + (n − 1) · 2', '2')} · n = 192   ⟶   (n + 4) · n = 192   ⟶   ${N('n')} + 4n − 192 = 0`) },
-      { say: 'A megoldóképletből n egyenlő 12, vagy mínusz 16. A mínusz 16 nem lehet tagszám, ezt le is kell írnod! Az első 12 tag összege 192.',
-        show: [sor('green', '4', 'n = 12   vagy   n = −16 (nem lehet tagszám)'), sor('green', '✓', `Ellenőrzés: ${a(12)} = 27,   ${Sn(12)} = ${tort('5 + 27', '2')} · 12 = 192 ✓`)] },
+      { say: 'Írd be a képletbe: 3 plusz n mínusz 1-szer 4 egyenlő 99. Kivonok 3-at: n mínusz 1-szer 4 egyenlő 96.', show: [lev('3 + (n − 1) · 4', '99', '− 3', { tone: 'green' }), lev('(n − 1) · 4', '96', ': 4', { tone: 'green' })] },
+      { say: 'Osztok 4-gyel: n mínusz 1 egyenlő 24. Hozzáadok 1-et: n egyenlő 25. A 99 a 25. tag.', show: [lev('n − 1', '24', '+ 1', { tone: 'green' }), lev('n', '25', 'a 25. tag ✓', { tone: 'green' })] },
+      { say: 'Ugyanez a 100-ra: n mínusz 1-szer 4 egyenlő 97. Osztok 4-gyel, és hozzáadok 1-et: n egyenlő 25,25. Ez nem lehet sorszám, tehát a 100 nem tagja a sorozatnak.', show: [lev('3 + (n − 1) · 4', '100', '− 3', { uj: true, tone: 'red' }), lev('(n − 1) · 4', '97', ': 4,   majd + 1', { tone: 'red' }), lev('n', '25,25', 'nem egész: <b>nem tag</b>', { tone: 'red' })] },
     ] },
     // 13
+    { kicker: 'Visszafelé', title: 'Ha az összeg adott, és az n kell', steps: [
+      { say: 'Ha az összeg adott, másodfokú egyenlet jön. Első tag 5, differencia 2. Az első hány tag összege 192?', show: sor('blue', '❓', `${a(1)} = 5,  d = 2:   ${Sn('n')} = 192,   n = ?`) },
+      { say: 'Beírom az adatokat a második alakba: 10 plusz n mínusz 1-szer 2, osztva 2-vel, szorozva n-nel, egyenlő 192. A tört egyszerűsítve n plusz 4.',
+        show: [lev(`${tort('2 · 5 + (n − 1) · 2', '2')} · n`, '192', 'egyszerűsítés', { tone: 'purple' }), lev('(n + 4) · n', '192', 'zárójelbontás,  − 192', { tone: 'purple' })] },
+      { say: 'Felbontom a zárójelet, és nullára rendezek: n négyzet plusz 4n mínusz 192 egyenlő nulla. Megoldóképlet: a gyökjel alatt 16 plusz 768, az 784, a gyöke 28.',
+        show: [lev(`${N('n')} + 4n − 192`, '0', 'megoldóképlet', { tone: 'purple' }), lev('n<sub>1,2</sub>', `${tort('−4 ± √(16 + 768)', '2')} = ${tort('−4 ± 28', '2')}`, null, { tone: 'purple' })] },
+      { say: 'A két gyök: 24 per 2, az 12, és mínusz 32 per 2, az mínusz 16. A mínusz 16 nem lehet tagszám, ezt le is kell írnod! Az első 12 tag összege 192.',
+        show: [lev('n<sub>1</sub>', '12', null, { tone: 'purple' }), lev('n<sub>2</sub>', '−16', 'nem lehet tagszám', { tone: 'purple' }), sor('green', '✓', `Ellenőrzés: ${a(12)} = 27,   ${Sn(12)} = ${tort('5 + 27', '2')} · 12 = 192 ✓`)] },
+    ] },
+    // 14
     { kicker: 'Szöveges feladat', title: 'Székek a nézőtéren', steps: [
       { say: 'Egy nézőtéren 24 sor van. Az első sorban 18 szék áll, és minden további sorban 2-vel több. Hány szék van az utolsó sorban, és hány a nézőtéren összesen?',
         show: telj({ t: 'feladat', n: 0, szint: 1, html: 'Egy nézőtéren 24 sor van. Az első sorban 18 szék áll, minden további sorban 2-vel több, mint az előtte lévőben.\nHány szék van az utolsó sorban? Hány szék van összesen?' }) },
@@ -165,19 +172,24 @@ module.exports = {
       { say: 'A kulcsszavak: „az utolsó sorban” egy tag, „összesen” az összeg. Ha összeget kérdeznek, és te csak egy tagot számolsz, a pontok nagy része elvész.',
         show: jegyzet('„a 24. sorban” ⟶ egy tag      „összesen”, „a nézőtéren” ⟶ összeg') },
     ] },
-    // 14
+    // 15
     { kicker: 'Szöveges feladat', title: 'Edzésterv: hányadik napon?', steps: [
       { say: 'Réka futni kezd. Az első napon 3 kilométert fut, és minden nap fél kilométerrel többet. Hányadik napon fut először legalább 10 kilométert? És hányadik napon éri el az összesen 100 kilométert?',
         show: telj({ t: 'feladat', n: 0, szint: 2, html: 'Réka az első napon 3 km-t fut, és minden nap 0,5 km-rel többet, mint előző nap.\na) Hányadik napon fut először legalább 10 km-t?\nb) Hányadik napon éri el az addig lefutott táv összesen a 100 km-t?' }) },
-      { say: 'Az a) rész egy napról szól, ez egy tag. 3 plusz n mínusz 1-szer 0,5 legalább 10. Ebből n mínusz 1 legalább 14, n legalább 15.',
-        show: sor('blue', 'a', `${a('n')} = 3 + (n − 1) · 0,5 ≥ 10   ⟶   n − 1 ≥ 14   ⟶   n ≥ 15   ⟶   a <b>15. napon</b>`) },
-      { say: 'A b) rész az összesen lefutott táv, ez az összeg. Kibontva egy másodfokú egyenlőtlenség jön: n négyzet plusz 11n mínusz 400 legalább nulla.',
-        show: sor('purple', 'b', `${Sn('n')} = ${tort('6 + (n − 1) · 0,5', '2')} · n ≥ 100   ⟶   ${N('n')} + 11n − 400 ≥ 0`) },
-      { say: 'Az egyenlet pozitív gyöke körülbelül 15,24. A sorszám egész, ezért a 16. napon éri el a 100 kilométert.', show: sor('purple', '→', 'n ≈ 15,24   ⟶   a legkisebb jó egész: n = 16') },
+      { say: 'Az a) rész egy napról szól, ez egy tag. 3 plusz n mínusz 1-szer 0,5 legalább 10. Kivonok 3-at: n mínusz 1-szer 0,5 legalább 7.',
+        show: [lev('3 + (n − 1) · 0,5', '10', '− 3', { jel: '≥' }), lev('(n − 1) · 0,5', '7', ': 0,5', { jel: '≥' })] },
+      { say: 'Osztok 0,5-del: n mínusz 1 legalább 14. Hozzáadok 1-et: n legalább 15. A 15. napon fut először legalább 10 kilométert.', show: [lev('n − 1', '14', '+ 1', { jel: '≥' }), lev('n', '15', 'a <b>15. napon</b>', { jel: '≥' })] },
+    ] },
+    // 16
+    { kicker: 'Szöveges feladat', title: 'Edzésterv: a b) rész', steps: [
+      { say: 'A b) rész az összesen lefutott táv, ez az összeg. Hat plusz n mínusz 1-szer 0,5, osztva 2-vel, szorozva n-nel, legalább 100. A számláló 0,5n plusz 5,5. Szorzok 4-gyel, hogy eltűnjön a tört és a tizedesvessző.',
+        show: [lev(`${tort('6 + (n − 1) · 0,5', '2')} · n`, '100', 'összevonás', { jel: '≥', tone: 'purple' }), lev(`${tort('0,5n + 5,5', '2')} · n`, '100', '· 4', { jel: '≥', tone: 'purple' })] },
+      { say: 'n plusz 11, szorozva n-nel, legalább 400. Zárójelbontás, és kivonok 400-at: n négyzet plusz 11n mínusz 400 legalább nulla.', show: [lev('(n + 11) · n', '400', 'zárójelbontás,  − 400', { jel: '≥', tone: 'purple' }), lev(`${N('n')} + 11n − 400`, '0', null, { jel: '≥', tone: 'purple' })] },
+      { say: 'Az egyenlet pozitív gyöke: mínusz 11 plusz gyök alatt 121 plusz 1600, per 2, ez körülbelül 15,24. A sorszám egész, ezért a 16. napon éri el a 100 kilométert.', show: [lev('n<sub>1</sub>', `${tort('−11 + √(121 + 1600)', '2')} ≈ 15,24`, 'a pozitív gyök', { uj: true, tone: 'purple' }), sor('purple', '→', 'a legkisebb jó egész: n = 16')] },
       { say: 'Ellenőrizd a két szomszédos napra! A 15. napig 97,5 kilométer, ez még kevés. A 16. napig 108, ez már elég.',
         show: [sor('green', '✓', `${Sn(15)} = ${tort('3 + 10', '2')} · 15 = 97,5 < 100      ${Sn(16)} = ${tort('3 + 10,5', '2')} · 16 = 108 ≥ 100 ✓`), valasz('a) a <b>15.</b> napon      b) a <b>16.</b> napon')] },
     ] },
-    // 15
+    // 17
     { kicker: 'Csapdák', title: 'Tipikus hibák', steps: [
       { say: 'Öt hiba, amit kerülj el! Az első: n-szer d az n mínusz 1-szer d helyett. A 20. tagig csak 19 lépés vezet.', show: sor('red', '1', `${a(20)} = ${a(1)} + <b>19</b>d,   nem ${a(1)} + 20d`) },
       { say: 'A második: rossz tagszám. A 8. tagtól a 30.-ig 23 tag van, nem 22.', show: sor('red', '2', `${a(8)} + … + ${a(30)}:   30 − 8 + 1 = <b>23</b> tag`) },
@@ -185,17 +197,23 @@ module.exports = {
       { say: 'A negyedik: elfogadod a negatív vagy a nem egész n-et. A tagszám csak pozitív egész lehet.', show: sor('red', '4', 'n = −16 vagy n = 25,25: <b>nem</b> lehet tagszám') },
       { say: 'Az ötödik: lemarad a 2-vel osztás az összegképletből. 1-től 40-ig az összeg 820, nem 1640.', show: sor('red', '5', `${Sn(40)} = ${tort('1 + 40', '2')} · 40 = 820,   nem 1640`) },
     ] },
-    // 16
+    // 18
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 2.', steps: [
-      { say: 'Most te jössz! Egy számtani sorozat első tagja 7, a differenciája 4. Az a) részben: hányadik tagja a 99? A b) részben: az első hány tag összege 525? Állítsd meg a videót, és próbáld meg!',
-        show: [telj({ t: 'feladat', n: 0, szint: 2, html: `${a(1)} = 7,  d = 4.\na)  Hányadik tagja a sorozatnak a 99?\nb)  Az első hány tag összege 525?` }), telj(SZUNET().show)], pause: 5 },
-      { say: 'Az a) részben: 7 plusz n mínusz 1-szer 4 egyenlő 99. n mínusz 1 egyenlő 23, tehát n egyenlő 24. A 99 a 24. tag.', show: sor('blue', 'a', '7 + (n − 1) · 4 = 99   ⟶   n − 1 = 23   ⟶   n = 24') },
-      { say: 'A b) részben: 14 plusz n mínusz 1-szer 4, osztva 2-vel, szorozva n-nel. Ez 2n plusz 5, szorozva n-nel, egyenlő 525.', show: sor('purple', 'b', `${tort('14 + (n − 1) · 4', '2')} · n = 525   ⟶   (2n + 5) · n = 525   ⟶   2${N('n')} + 5n − 525 = 0`) },
-      { say: 'A megoldóképletből n egyenlő 15, vagy mínusz 17,5. Ez utóbbi nem lehet tagszám. Ellenőrzés: a 15. tag 63, 7 plusz 63 osztva 2-vel 35, szorozva 15-tel: 525.',
-        show: [sor('green', '→', `n = ${tort('−5 ± 65', '4')}:   n = 15   (n = −17,5 nem lehet)`), sor('green', '✓', `Ellenőrzés: ${a(15)} = 63,   ${Sn(15)} = ${tort('7 + 63', '2')} · 15 = 525 ✓`)] },
-      { say: 'Ha a b) részben a 2-vel osztást elfelejtetted, n négyzetes egyenleted rossz lett. Írd ki a képletet lépésenként!', show: jegyzet('Az összegképletben ott a 2-vel osztás: írd ki lépésenként!') },
+      { say: 'Most te jössz! Egy számtani sorozat első tagja 7, a differenciája 4. Az a) részben: hányadik tagja a 99? A b) részben: az első hány tag összege 525? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
+        show: [telj({ t: 'feladat', n: 0, szint: 2, html: `${a(1)} = 7,  d = 4.\na)  Hányadik tagja a sorozatnak a 99?\nb)  Az első hány tag összege 525?` }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
+      { say: 'Az a) részben: 7 plusz n mínusz 1-szer 4 egyenlő 99. Kivonok 7-et, aztán osztok 4-gyel: n mínusz 1 egyenlő 23.', show: [lev('7 + (n − 1) · 4', '99', '− 7'), lev('(n − 1) · 4', '92', ': 4'), lev('n − 1', '23', '+ 1')] },
+      { say: 'Hozzáadok 1-et: n egyenlő 24. A 99 a 24. tag.', show: lev('n', '24', 'a 24. tag') },
     ] },
-    // 17
+    // 19
+    { kicker: 'Gyakorlás', title: 'Most te jössz! – 2. b) megoldása', steps: [
+      { say: 'A b) részben: 14 plusz n mínusz 1-szer 4, osztva 2-vel, szorozva n-nel, egyenlő 525. A tört egyszerűsítve 2n plusz 5.', show: [lev(`${tort('14 + (n − 1) · 4', '2')} · n`, '525', 'egyszerűsítés', { tone: 'purple' }), lev('(2n + 5) · n', '525', 'zárójelbontás,  − 525', { tone: 'purple' })] },
+      { say: 'Zárójelbontás, és nullára rendezek: 2n négyzet plusz 5n mínusz 525 egyenlő nulla. Megoldóképlet: a gyökjel alatt 25 plusz 4200, az 4225, a gyöke 65.', show: [lev(`2${N('n')} + 5n − 525`, '0', 'megoldóképlet', { tone: 'purple' }), lev('n<sub>1,2</sub>', `${tort('−5 ± √(25 + 4200)', '4')} = ${tort('−5 ± 65', '4')}`, null, { tone: 'purple' })] },
+      { say: 'A két gyök: n egyenlő 15, és mínusz 17,5. Ez utóbbi nem lehet tagszám.', show: [lev('n<sub>1</sub>', '15', null, { tone: 'purple' }), lev('n<sub>2</sub>', '−17,5', 'nem lehet tagszám', { tone: 'purple' })] },
+      { say: 'Ellenőrzés: a 15. tag 63, 7 plusz 63 osztva 2-vel 35, szorozva 15-tel: 525.',
+        show: [sor('green', '✓', `Ellenőrzés: ${a(15)} = 63,   ${Sn(15)} = ${tort('7 + 63', '2')} · 15 = 525 ✓`), valasz('a) a <b>24.</b> tag      b) az első <b>15</b> tag összege')] },
+      { say: 'Ha a b) részben a 2-vel osztást elfelejtetted, rossz másodfokú egyenletet kaptál. Írd ki a képletet lépésenként!', show: jegyzet('Az összegképletben ott a 2-vel osztás: írd ki lépésenként!') },
+    ] },
+    // 20
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! Számtani sorozat: minden tagból a következőt ugyanannak a d-nek a hozzáadásával kapod.', show: sor('blue', '1', `${a('n+1')} − ${a('n')} = d   (differencia)`) },
       { say: 'Az n-edik tag: a 1 plusz n mínusz 1-szer d. Két tagból: a tagok különbsége osztva a sorszámok különbségével.', show: sor('purple', '2', `${a('n')} = ${a(1)} + (n − 1)d          d = ${tort(`${a('m')} − ${a('k')}`, 'm − k')}`) },

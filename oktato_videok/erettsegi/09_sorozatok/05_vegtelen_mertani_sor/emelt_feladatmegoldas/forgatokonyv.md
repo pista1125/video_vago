@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–21. dia)
+3. **A lecke** (02–24. dia)
 
 ---
 
@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Most öt emelt szintű érettségi felad
 
 🎙️ Hangfájl: **02**
 
-Az első 2024 májusából, 3 pontért. Határozd meg az n plusz 4 per n sorozat határértékét! Állítsd meg a videót, és próbáld meg!
+Az első 2024 májusából, 3 pontért. Határozd meg az n plusz 4 per n sorozat határértékét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2024. május · emelt, II. rész, 5. a), 3 pont): Határozza meg az   an = (n + 4)/(n)   sorozat határértékét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -73,8 +73,8 @@ Az 1 határértéke 1, a 4 per n határértéke 0. Az összeg határértéke a h
 ▸ A határérték 1.
 <sub>🖥️ képernyőn: ✓ lim an = 1</sub>
 
-▸ A második út a definícióval: az a n mínusz 1 abszolút értéke 4 per n. Ez kisebb epszilonnál, ha n nagyobb 4 per epszilonnál. Ilyen küszöb minden epszilonhoz van.
-<sub>🖥️ képernyőn: |(n + 4)/(n) − 1| = (4)/(n) &lt; ε,   ha   n &gt; (4)/(ε)</sub>
+▸ A második út a definícióval: az a n mínusz 1 abszolút értéke 4 per n. Legyen ez kisebb epszilonnál! Szorzok a pozitív n-nel, és osztok a pozitív epszilonnal: 4 per epszilon kisebb, mint n. Ilyen küszöb minden epszilonhoz van.
+<sub>🖥️ képernyőn: |(n + 4)/(n) − 1| = (4)/(n) &lt; ε   | · n   (n &gt; 0) | 4 &lt; εn   | : ε   (ε &gt; 0) | (4)/(ε) &lt; n</sub>
 
 ▸ A pontozás: a szétbontás 1 pont, a határérték kiszámítása 2 pont. A definíciós úton: a sejtés 1, az egyenlőtlenség megoldása 2 pont.
 <sub>🖥️ képernyőn: Pontozás: 1 + (4)/(n): 1 + határérték 1: 2   (vagy: sejtés: 1 + n &gt; (4)/(ε): 2)</sub>
@@ -88,7 +88,7 @@ Az 1 határértéke 1, a 4 per n határértéke 0. Az összeg határértéke a h
 
 🎙️ Hangfájl: **04**
 
-A második 2023 októberéből, 3 pontért. Egy fenyőfa magasságát méterben a 30 per 1 plusz 59-szer 0,905 a t-ediken képlettel becsülik. Számítsd ki az a n egyenlő 30 per 1 plusz 59-szer 0,905 az n-ediken sorozat határértékét! Állítsd meg a videót, és próbáld meg!
+A második 2023 októberéből, 3 pontért. Egy fenyőfa magasságát méterben a 30 per 1 plusz 59-szer 0,905 a t-ediken képlettel becsülik. Számítsd ki az a n egyenlő 30 per 1 plusz 59-szer 0,905 az n-ediken sorozat határértékét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2023. október · emelt, II. rész, 7. c), 3 pont): Egy bizonyos fenyőfa (méterben mért) várható magasságának becslésére az alábbi képletet használják:
 h(t) = (30)/(1 + 59 · 0,905t),   ahol t a megfigyelés kezdetétől eltelt idő években számítva.
 c) Számítsa ki az {an} sorozat határértékét, ha   an = (30)/(1 + 59 · 0,905n). | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -136,7 +136,7 @@ Ezért a nevező az 1 plusz 59-szer 0-hoz, vagyis az 1-hez tart. Nem nullához, 
 
 🎙️ Hangfájl: **07**
 
-A harmadik 2021 októberéből, 4 pontért. Az a n sorozat: n plusz 1 alatt a 2. A b n az a n plusz egy per a n. Mennyi a b n sorozat határértéke? Állítsd meg a videót, és próbáld meg!
+A harmadik 2021 októberéből, 4 pontért. Az a n sorozat: n plusz 1 alatt a 2. A b n az a n plusz egy per a n. Mennyi a b n sorozat határértéke? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (2021. október · emelt, II. rész, 5. b), 4 pont): Tekintsük az (an) sorozatot:   a1 = (2 alatt a 2) = 1,   a2 = (3 alatt a 2) = 3,   a3 = (4 alatt a 2) = 6   és így tovább,   an = (n + 1 alatt a 2)   (n ∈ ℕ⁺).
 b) A fenti (an) sorozatból képezzük a (bn) sorozatot:   bn = (an+1)/(an).
 Mennyi a (bn) sorozat határértéke? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -172,7 +172,7 @@ A hányadosban a kettes nevezők és az n plusz 1 kiesnek. Marad n plusz 2 per n
 
 🎙️ Hangfájl: **09**
 
-A negyedik 2026 októberéből, 6 plusz 2 pontért. H a nullához tartó, K a korlátos, M a szigorúan monoton csökkenő sorozatok halmaza. a) Helyezd el a mínusz 1 per n, a 0,4 az n-ediken és az n a köbön sorozatot! c) Igazold, hogy az a n plusz b per c n plusz d sorozat határértéke a per c! Állítsd meg a videót, és próbáld meg!
+A negyedik 2026 októberéből, 6 plusz 2 pontért. H a nullához tartó, K a korlátos, M a szigorúan monoton csökkenő sorozatok halmaza. a) Helyezd el a mínusz 1 per n, a 0,4 az n-ediken és az n a köbön sorozatot! c) Igazold, hogy az a n plusz b per c n plusz d sorozat határértéke a per c! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2026. október · emelt, II. rész, 7. a), c), 6 + 2 pont): Legyen az U alaphalmaz a valós számsorozatok halmaza.   H = {sorozatok, amelyeknek a határértéke 0},   K = {korlátos sorozatok},   M = {szigorúan monoton csökkenő sorozatok}.
 a) Helyezze el az alábbi hozzárendelésekkel megadott sorozatok betűjelét az ábra megfelelő részébe! (n ∈ Z+)
 an = −(1)/(n),      bn = 0,4n,      cn = n3
@@ -225,7 +225,7 @@ A c) rész: osszuk el a számlálót és a nevezőt is n-nel! A számláló a pl
 
 🎙️ Hangfájl: **12**
 
-Az ötödik 2020 októberéből, 7 pontért. Egy járványmodellből jön a b n egyenlő L per 1 plusz K-szor 0,75 az n-ediken sorozat. Igazold, hogy ha L és K pozitív, akkor a sorozat korlátos, szigorúan monoton növekvő, és a határértéke L! Állítsd meg a videót, és próbáld meg!
+Az ötödik 2020 októberéből, 7 pontért. Egy járványmodellből jön a b n egyenlő L per 1 plusz K-szor 0,75 az n-ediken sorozat. Igazold, hogy ha L és K pozitív, akkor a sorozat korlátos, szigorúan monoton növekvő, és a határértéke L! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★★ (2020. október · emelt, II. rész, 6. c), 7 pont): Egyes kutatók szerint a városokban az influenzával fertőzött betegek száma a   B(t) = (L)/(1 + (L—B0) − 1) · 0,75t   formula szerint alakul.
 c) Igazolja, hogy ha L és K adott pozitív számok, n ∈ N+, akkor a   bn = (L)/(1 + K · 0,75n)   képlettel megadott sorozat korlátos, szigorúan monoton növekedő, és   lim bn = L. | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -278,26 +278,32 @@ A 0,75 az n-ediken szigorúan csökken, hiszen mértani sorozat, a hányados 0 �
 
 🎙️ Hangfájl: **15**
 
-Most jönnek a gyakorló feladatok a végtelen mértani sorra. A hatodik: írd fel két egész szám hányadosaként a 2,3 egy-nyolc szakaszos számot, végtelen mértani sorral! Állítsd meg a videót, és próbáld meg!
+Most jönnek a gyakorló feladatok a végtelen mértani sorra. A hatodik: írd fel két egész szám hányadosaként a 2,3 egy-nyolc szakaszos számot, végtelen mértani sorral! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (Gyakorló feladat): Írd fel két egész szám hányadosaként, végtelen mértani sor segítségével:   2,318 = 2,3181818… | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ A 2,3 nem ismétlődik, válasszuk le! A maradék 0,018 plusz 0,00018, és így tovább. Az első tag 0,018, a hányados 0,01.
 <sub>🖥️ képernyőn: 2,31̇8̇ = 2,3 + (0,018 + 0,00018 + …),      a1 = 0,018,   q = 0,01</sub>
 
-▸ A sor összege 0,018 per 0,99, vagyis 18 per 990, ami egy ötvenötöd. Hozzáadva a 23 tizedet: 253 per 110 plusz 2 per 110, az 255 per 110, egyszerűsítve 51 per 22.
-<sub>🖥️ képernyőn: (0,018)/(0,99) = (18)/(990) = (1)/(55);      (23)/(10) + (1)/(55) = (253)/(110) + (2)/(110) = (255)/(110)</sub>
+---
+
+## 16. dia – 6. megoldás
+
+🎙️ Hangfájl: **16**
+
+A sor összege 0,018 per 0,99, vagyis 18 per 990, ami egy ötvenötöd. Hozzáadom a 23 tizedet. A közös nevező 110: 253 per 110 plusz 2 per 110, az 255 per 110, 5-tel egyszerűsítve 51 per 22.
+<sub>🖥️ képernyőn: S = (0,018)/(0,99) = (18)/(990)   | egyszerűsítve 18-cal | = (1)/(55) | (23)/(10) + (1)/(55) = (253)/(110) + (2)/(110)   | közös nevező | = (255)/(110)   | egyszerűsítve 5-tel</sub>
 
 ▸ Az eredmény 51 per 22. Ellenőrzés: 51 osztva 22-vel az 2,31818.
 <sub>🖥️ képernyőn: ✓ 2,318 = (51)/(22) | Ellenőrzés: 51 : 22 = 2,31818… ✓</sub>
 
 ---
 
-## 16. dia – Egymásba írt szabályos háromszögek
+## 17. dia – Egymásba írt szabályos háromszögek
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
-A hetedik gyakorló feladat. Egy 10 centiméter oldalú szabályos háromszög oldalfelező pontjait összekötjük, a kapott háromszögben is, és így tovább, a végtelenségig. a) Mennyi a kerületek összege? b) És a területeké? c) Hányadik háromszög területe kisebb először 1 négyzetcentiméternél? Állítsd meg a videót, és próbáld meg!
+A hetedik gyakorló feladat. Egy 10 centiméter oldalú szabályos háromszög oldalfelező pontjait összekötjük, a kapott háromszögben is, és így tovább, a végtelenségig. a) Mennyi a kerületek összege? b) És a területeké? c) Hányadik háromszög területe kisebb először 1 négyzetcentiméternél? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (Gyakorló feladat): Egy 10 cm oldalú szabályos háromszög oldalfelező pontjait összekötjük; az így kapott háromszögben ugyanígy járunk el, és így tovább, a végtelenségig.
 a) Mennyi a háromszögek kerületének összege?      b) Mennyi a területük összege?
 c) Hányadik háromszög területe kisebb először 1 cm²-nél? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -308,29 +314,35 @@ c) Hányadik háromszög területe kisebb először 1 cm²-nél? | [⏸ Állíts
 
 ---
 
-## 17. dia – 7. megoldás: kerület, terület, hányadik
+## 18. dia – 7. megoldás: kerület és terület
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **18**
 
 a) Az első kerület 30, a hányados egy ketted. Az összeg 30 per egy ketted, vagyis 60 centiméter.
 <sub>🖥️ képernyőn: [ábra: egymásba írt szabályos háromszögek] | [ábra: új rész megjelenik] | K = (30)/(1 − 1—2) = 60 cm</sub>
 
 ▸ b) Az első terület 10 négyzet-szer gyök 3 per 4, az 25 gyök 3. A hányados lambda négyzet, vagyis egy negyed! Az összeg 25 gyök 3 per háromnegyed, 100 gyök 3 per 3, körülbelül 57,7.
-<sub>🖥️ képernyőn: T1 = (10² √3)/(4) = 25√3,   q = (1)/(4):   T = (25√3)/(3—4) = (100√3)/(3) ≈ 57,7 cm²</sub>
-
-▸ c) Az n-edik terület 25 gyök 3-szor egy negyed az n mínusz egyediken. Ez kisebb 1-nél, ha 4 az n mínusz egyediken nagyobb 25 gyök 3-nál, ami körülbelül 43,3.
-<sub>🖥️ képernyőn: Tn = 25√3 · ((1)/(4))n−1 &lt; 1   ⟺   4n−1 &gt; 25√3 ≈ 43,3</sub>
-
-▸ A 4 a másodikon 16, a harmadikon 64. Tehát n mínusz 1 legalább 3, n legalább 4. A negyedik háromszög az első.
-<sub>🖥️ képernyőn: ✓ a) 60 cm   b) 100√3/3 ≈ 57,7 cm²   c) a 4. háromszög | Ellenőrzés: T3 ≈ 2,71 &gt; 1,   T4 ≈ 0,68 &lt; 1 ✓</sub>
+<sub>🖥️ képernyőn: T1 = (10² √3)/(4) = 25√3   | b) | T = (25√3)/(1 − 1—4) = (100√3)/(3)   | q = (1)/(4) | ≈ 57,7   | cm²</sub>
 
 ---
 
-## 18. dia – Egyenlet végtelen mértani sorral
+## 19. dia – 7. megoldás: hányadik háromszög?
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **19**
 
-A nyolcadik, a legnehezebb gyakorló feladat. Oldd meg a valós számok halmazán: 2 plusz 2-szer x mínusz 1, plusz 2-szer x mínusz 1 a négyzeten, és így tovább, egyenlő x plusz 2. Állítsd meg a videót, és próbáld meg!
+c) Az n-edik terület 25 gyök 3-szor egy negyed az n mínusz egyediken. Ez legyen kisebb 1-nél! Szorzok a pozitív 4 az n mínusz egyedikennel: 25 gyök 3 kisebb, mint 4 az n mínusz egyediken. A bal oldal körülbelül 43,3.
+<sub>🖥️ képernyőn: 25√3 · ((1)/(4))ⁿ⁻¹ &lt; 1   | · 4ⁿ⁻¹   (pozitív) | 25√3 ≈ 43,3 &lt; 4ⁿ⁻¹</sub>
+
+▸ A 4 a másodikon 16, a harmadikon 64. Tehát n mínusz 1 legalább 3, n legalább 4. A negyedik háromszög az első.
+<sub>🖥️ képernyőn: 3 ≤ n − 1   | 4² = 16,   4³ = 64;   + 1 | 4 ≤ n | ✓ a) 60 cm   b) 100√3/3 ≈ 57,7 cm²   c) a 4. háromszög | Ellenőrzés: T3 ≈ 2,71 &gt; 1,   T4 ≈ 0,68 &lt; 1 ✓</sub>
+
+---
+
+## 20. dia – Egyenlet végtelen mértani sorral
+
+🎙️ Hangfájl: **20**
+
+A nyolcadik, a legnehezebb gyakorló feladat. Oldd meg a valós számok halmazán: 2 plusz 2-szer x mínusz 1, plusz 2-szer x mínusz 1 a négyzeten, és így tovább, egyenlő x plusz 2. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Oldd meg a valós számok halmazán:   2 + 2(x − 1) + 2(x − 1)2 + 2(x − 1)3 + … = x + 2 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -339,17 +351,23 @@ A nyolcadik, a legnehezebb gyakorló feladat. Oldd meg a valós számok halmazá
 
 ---
 
-## 19. dia – 8. megoldás: a hamis gyök
+## 21. dia – 8. megoldás: az egyenlet
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **21**
 
-A bal oldal 2 per 1 mínusz x mínusz 1, vagyis 2 per 2 mínusz x. Ez egyenlő x plusz 2-vel. Szorozzunk 2 mínusz x-szel!
-<sub>🖥️ képernyőn: (2)/(1 − (x − 1)) = (2)/(2 − x) = x + 2   ⟶   2 = (2 − x)(2 + x) = 4 − x2</sub>
+A bal oldal a képlet szerint 2 per 1 mínusz x mínusz 1, vagyis 2 per 2 mínusz x. Ez egyenlő x plusz 2-vel. Szorzok 2 mínusz x-szel, ami a kikötés miatt nem nulla. A jobb oldalon két tag különbségének és összegének szorzata áll: 4 mínusz x négyzet.
+<sub>🖥️ képernyőn: (2)/(1 − (x − 1)) = x + 2   | a nevező rendezése | (2)/(2 − x) = x + 2   | · (2 − x)   (2 − x ≠ 0) | 2 = (2 − x)(2 + x)   | zárójelbontás | 2 = 4 − x²   | + x² − 2</sub>
 
-▸ Ebből x négyzet egyenlő 2, a két gyök gyök 2 és mínusz gyök 2.
-<sub>🖥️ képernyőn: x2 = 2   ⟶   x = √2   vagy   x = −√2</sub>
+▸ Hozzáadok x négyzetet, és kivonok 2-t: x négyzet egyenlő 2. Gyököt vonok: a két gyök gyök 2 és mínusz gyök 2.
+<sub>🖥️ képernyőn: x² = 2   | √   (két előjel: ±) | x1 = √2 | x2 = −√2</sub>
 
-▸ A gyök 2 körülbelül 1,41, ez 0 és 2 között van, jó.
+---
+
+## 22. dia – 8. megoldás: a hamis gyök kiszűrése
+
+🎙️ Hangfájl: **22**
+
+A gyök 2 körülbelül 1,41, ez 0 és 2 között van, jó.
 <sub>🖥️ képernyőn: x = √2 ≈ 1,41:   0 &lt; 1,41 &lt; 2   jó</sub>
 
 ▸ A mínusz gyök 2 viszont negatív, kívül esik a kikötésen. Itt a hányados mínusz 2,41 lenne, a sor divergens. Ez hamis gyök!
@@ -360,9 +378,9 @@ A bal oldal 2 per 1 mínusz x mínusz 1, vagyis 2 per 2 mínusz x. Ez egyenlő x
 
 ---
 
-## 20. dia – Mire figyelj?
+## 23. dia – Mire figyelj?
 
-🎙️ Hangfájl: **20**
+🎙️ Hangfájl: **23**
 
 Nézzük, mit tanultunk! Törtes sorozatnál oszd el a számlálót és a nevezőt a legnagyobb taggal, és írd le, hogy a nevező határértéke nem nulla.
 <sub>🖥️ képernyőn: (an + b)/(cn + d) = (a + b)/(n)—c + (d)/(n) → (a)/(c)   (c ≠ 0)</sub>
@@ -378,9 +396,9 @@ Nézzük, mit tanultunk! Törtes sorozatnál oszd el a számlálót és a nevez�
 
 ---
 
-## 21. dia – Összegzés és házi kihívás
+## 24. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **21**
+🎙️ Hangfájl: **24**
 
 Ügyes voltál: öt emelt szintű érettségi feladat, 25 pont, és három gyakorló feladat! Jöjjön a házi kihívás: a Koch-hópehely. Egy szabályos háromszög minden oldalának középső harmadára kifelé egy kis szabályos háromszöget ragasztunk, és ezt minden új oldallal megismételjük, a végtelenségig. Mekkora a hópehely területe, ha a kiinduló háromszögé T? És a kerülete?
 <sub>🖥️ képernyőn: Feladat ★★★ (Gyakorló feladat): Koch-hópehely: egy T területű szabályos háromszög minden oldalának középső harmadára kifelé kis szabályos háromszöget ragasztunk, és ezt minden új oldalon megismételjük, a végtelenségig.
@@ -394,4 +412,4 @@ Mekkora a kapott alakzat területe? Mekkora a kerülete?</sub>
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 13 perc.*

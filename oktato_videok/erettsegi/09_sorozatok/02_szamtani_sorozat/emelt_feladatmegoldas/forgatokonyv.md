@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–15. dia)
+3. **A lecke** (02–18. dia)
 
 ---
 
@@ -54,7 +54,7 @@ Szia! István vagyok. Az előző videóban a számtani sorozat emelt szintű esz
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2026 májusából. Egy számtani sorozat differenciája 6. Igazold, hogy a sorozat bármely három egymást követő tagjának a szórása 2 gyök 6! Állítsd meg a videót, és próbáld meg!
+Az első feladat 2026 májusából. Egy számtani sorozat differenciája 6. Igazold, hogy a sorozat bármely három egymást követő tagjának a szórása 2 gyök 6! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2026. május · emelt, II. rész, 5. a), 3 pont): Egy számtani sorozat differenciája 6.
 Igazolja, hogy ekkor a sorozat bármely három egymást követő tagjának a szórása 2√6. | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -77,7 +77,7 @@ Igazolja, hogy ekkor a sorozat bármely három egymást követő tagjának a sz�
 
 🎙️ Hangfájl: **03**
 
-A második feladat 2020 májusából. Egy számtani sorozat első és harmadik tagjának összege 26, a második és negyedik tagjának összege 130. Add meg a sorozat ötödik tagját! Állítsd meg a videót, és próbáld meg!
+A második feladat 2020 májusából. Egy számtani sorozat első és harmadik tagjának összege 26, a második és negyedik tagjának összege 130. Add meg a sorozat ötödik tagját! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2020. május · emelt, I. rész, 1. a), 5 pont): Az {an} számtani sorozat első és harmadik tagjának összege 26, a második és negyedik tagjának összege pedig 130.
 Adja meg a sorozat ötödik tagját! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -106,16 +106,25 @@ Ellenőrzés: az első tag 13 mínusz 52, az mínusz 39. A tagok mínusz 39, 13,
 
 🎙️ Hangfájl: **05**
 
-A harmadik feladat 2023 májusából. Egy számtani sorozat 20. tagja 108, az első 20 tag összege 1115. Számítsd ki a sorozat első tagját és differenciáját! Állítsd meg a videót, és próbáld meg!
+A harmadik feladat 2023 májusából. Egy számtani sorozat 20. tagja 108, az első 20 tag összege 1115. Számítsd ki a sorozat első tagját és differenciáját! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (2023. május · emelt, I. rész, 4. a), 5 pont): Egy számtani sorozat 20. tagja 108. A sorozat első 20 tagjának összege 1115.
 Számítsa ki a sorozat első tagját és differenciáját! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az utolsó tag megvan, ezért az első összegképlet kell: a 1 plusz 108, osztva 2-vel, szorozva 20-szal, egyenlő 1115.
-<sub>🖥️ képernyőn: (a1 + 108)/(2) · 20 = 1115   ⟶   a1 + 108 = 111,5   ⟶   a1 = 3,5</sub>
+▸ Az utolsó tag megvan, ezért az első összegképlet kell. Az n egyenlő 20.
+<sub>🖥️ képernyőn: n = 20,   a20 = 108,   S20 = 1115</sub>
 
-▸ A differencia: a 20. tagig 19 lépés. 108 mínusz 3,5, az 104,5, osztva 19-cel: 5,5.
-<sub>🖥️ képernyőn: d = (108 − 3,5)/(19) = (104,5)/(19) = 5,5</sub>
+---
+
+## 06. dia – 3. megoldás: két egyenlet egymás után
+
+🎙️ Hangfájl: **06**
+
+a 1 plusz 108, osztva 2-vel, szorozva 20-szal, egyenlő 1115. A 20 per 2 az 10, ezzel osztok: a 1 plusz 108 egyenlő 111,5. Kivonok 108-at: az első tag 3,5.
+<sub>🖥️ képernyőn: (a1 + 108)/(2) · 20 = 1115   | : 10 | a1 + 108 = 111,5   | − 108 | a1 = 3,5</sub>
+
+▸ A differencia: a 20. tagig 19 lépés. 3,5 plusz 19d egyenlő 108. Kivonok 3,5-et: 19d egyenlő 104,5. Osztok 19-cel: d egyenlő 5,5.
+<sub>🖥️ képernyőn: 3,5 + 19d = 108   | − 3,5 | 19d = 104,5   | : 19 | d = 5,5</sub>
 
 ▸ Ellenőrzés: 3,5 plusz 19-szer 5,5, az 3,5 plusz 104,5, éppen 108.
 <sub>🖥️ képernyőn: Ellenőrzés: a20 = 3,5 + 19 · 5,5 = 108 ✓ | ✓ a1 = 3,5,   d = 5,5</sub>
@@ -125,11 +134,11 @@ Számítsa ki a sorozat első tagját és differenciáját! | [⏸ Állítsd meg
 
 ---
 
-## 06. dia – Felülések két héten át
+## 07. dia – Felülések két héten át
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **07**
 
-A negyedik feladat 2024 májusából. Domi két héten át felüléseket végzett, a második naptól minden reggel 5-tel többet, mint előző nap. A két hét alatt összesen 1001 felülést végzett. Hányat végzett az első és hányat az utolsó napon? Állítsd meg a videót, és próbáld meg!
+A negyedik feladat 2024 májusából. Domi két héten át felüléseket végzett, a második naptól minden reggel 5-tel többet, mint előző nap. A két hét alatt összesen 1001 felülést végzett. Hányat végzett az első és hányat az utolsó napon? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2024. május · emelt, II. rész, 6. a), 5 pont): Domi két héten keresztül felüléseket végzett reggeli tornaként. A második naptól kezdve minden reggel 5-tel több felülést végzett, mint az előző napon. A két hét alatt összesen 1001 felülést végzett.
 Hány felülést végzett Domi a legelső napon, és hányat a legutolsón? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -137,19 +146,22 @@ Hány felülést végzett Domi a legelső napon, és hányat a legutolsón? | [�
 ▸ Két hét 14 nap. A napi felülések számtani sorozatot alkotnak: d egyenlő 5, n egyenlő 14, az összeg 1001.
 <sub>🖥️ képernyőn: d = 5,   n = 14,   S14 = 1001</sub>
 
-▸ A második alakkal: 2a 1 plusz 13-szor 5, osztva 2-vel, szorozva 14-gyel. Ez 7-szer 2a 1 plusz 65, egyenlő 1001. Osztva 7-tel: 2a 1 plusz 65 egyenlő 143.
-<sub>🖥️ képernyőn: (2a1 + 13 · 5)/(2) · 14 = 1001   ⟶   2a1 + 65 = 143   ⟶   a1 = 39</sub>
+---
+
+## 08. dia – 4. megoldás: az egyenlet
+
+🎙️ Hangfájl: **08**
+
+A második alakkal: 2a 1 plusz 13-szor 5, osztva 2-vel, szorozva 14-gyel, egyenlő 1001. A 14 per 2 az 7, ezzel osztok: 2a 1 plusz 65 egyenlő 143.
+<sub>🖥️ képernyőn: (2a1 + 13 · 5)/(2) · 14 = 1001   | : 7 | 2a1 + 65 = 143   | − 65</sub>
+
+▸ Kivonok 65-öt: 2a 1 egyenlő 78. Osztok 2-vel: az első napon 39 felülés volt.
+<sub>🖥️ képernyőn: 2a1 = 78   | : 2 | a1 = 39</sub>
 
 ▸ Az utolsó nap: 39 plusz 13-szor 5, az 104.
 <sub>🖥️ képernyőn: a14 = 39 + 13 · 5 = 104</sub>
 
----
-
-## 07. dia – 4. megoldás: ellenőrzés és pontozás
-
-🎙️ Hangfájl: **07**
-
-Ellenőrzés: 39 plusz 104 az 143, a fele 71,5, szorozva 14-gyel: 1001.
+▸ Ellenőrzés: 39 plusz 104 az 143, a fele 71,5, szorozva 14-gyel: 1001.
 <sub>🖥️ képernyőn: Ellenőrzés: (39 + 104)/(2) · 14 = 1001 ✓ | ✓ az első napon 39, az utolsón 104 felülés</sub>
 
 ▸ Ez 5 pont. A tipikus hiba: két hét helyett 15 nappal, vagy 14 lépéssel számolnak. 14 nap, 13 lépés!
@@ -157,31 +169,37 @@ Ellenőrzés: 39 plusz 104 az 143, a fele 71,5, szorozva 14-gyel: 1001.
 
 ---
 
-## 08. dia – Hány tag összege 4900?
+## 09. dia – Hány tag összege 4900?
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
 
-Az ötödik feladat 2022 májusából. Egy számtani sorozat első tagja 5, differenciája 3, az első n tag összege 4900. Határozd meg n értékét! Állítsd meg a videót, és próbáld meg!
+Az ötödik feladat 2022 májusából. Egy számtani sorozat első tagja 5, differenciája 3, az első n tag összege 4900. Határozd meg n értékét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2022. május · emelt, I. rész, 2. a), 5 pont): Egy számtani sorozat első tagja 5, differenciája 3, az első n tag összege pedig 4900.
 Határozza meg n értékét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az n az ismeretlen, ezért a második alak kell: 10 plusz 3-szor n mínusz 1, osztva 2-vel, szorozva n-nel egyenlő 4900.
-<sub>🖥️ képernyőn: (2 · 5 + 3(n − 1))/(2) · n = 4900   ⟶   (3n + 7) · n = 9800</sub>
-
-▸ Nullára rendezve: 3n négyzet plusz 7n mínusz 9800 egyenlő nulla.
-<sub>🖥️ képernyőn: 3n2 + 7n − 9800 = 0</sub>
-
-▸ A megoldóképlet: a diszkrimináns 49 plusz 117 600, az 117 649, ennek a gyöke 343. Az egyik gyök mínusz 7 plusz 343, osztva 6-tal: 56. A másik negatív, az nem lehet tagszám.
-<sub>🖥️ képernyőn: n = (−7 ± √117 649)/(6) = (−7 ± 343)/(6):   n = 56,   n ≈ −58,3 (nem lehet)</sub>
+▸ Az n az ismeretlen, ezért a második alak kell: abban az a 1, a d és az n szerepel.
+<sub>🖥️ képernyőn: a1 = 5,   d = 3,   Sn = 4900,   n = ?</sub>
 
 ---
 
-## 09. dia – 5. megoldás: ellenőrzés és pontozás
+## 10. dia – 5. megoldás: az egyenlet
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **10**
 
-Ellenőrzés: az 56. tag 5 plusz 55-ször 3, az 170. 5 plusz 170 az 175, a fele 87,5, szorozva 56-tal: 4900.
+10 plusz 3-szor n mínusz 1, osztva 2-vel, szorozva n-nel, egyenlő 4900. Szorzok 2-vel, a számlálóban összevonok: 3n plusz 7, szorozva n-nel, egyenlő 9800.
+<sub>🖥️ képernyőn: (2 · 5 + 3(n − 1))/(2) · n = 4900   | · 2 | (3n + 7) · n = 9800   | zárójelbontás,  − 9800</sub>
+
+▸ Nullára rendezve: 3n négyzet plusz 7n mínusz 9800 egyenlő nulla.
+<sub>🖥️ képernyőn: 3n² + 7n − 9800 = 0   | megoldóképlet</sub>
+
+▸ A megoldóképlet: a gyökjel alatt 49 plusz 117 600, az 117 649, ennek a gyöke 343.
+<sub>🖥️ képernyőn: n1,2 = (−7 ± √(49 + 117 600))/(6) = (−7 ± 343)/(6)</sub>
+
+▸ Az egyik gyök mínusz 7 plusz 343, osztva 6-tal: 56. A másik kb. mínusz 58,3: negatív, az nem lehet tagszám.
+<sub>🖥️ képernyőn: n1 = 56 | n2 ≈ −58,3   | nem lehet tagszám</sub>
+
+▸ Ellenőrzés: az 56. tag 5 plusz 55-ször 3, az 170. 5 plusz 170 az 175, a fele 87,5, szorozva 56-tal: 4900.
 <sub>🖥️ képernyőn: Ellenőrzés: a56 = 170,   S56 = (5 + 170)/(2) · 56 = 4900 ✓ | ✓ n = 56</sub>
 
 ▸ Ez 5 pont: a képlet 1, az egyenlet 2, a pozitív gyök 1, és a negatív gyök elvetése 1 pont. Ezt az utolsó mondatot ne hagyd ki!
@@ -189,32 +207,44 @@ Ellenőrzés: az 56. tag 5 plusz 55-ször 3, az 170. 5 plusz 170 az 175, a fele 
 
 ---
 
-## 10. dia – Az első n és az első 2n tag
+## 11. dia – Az első n és az első 2n tag
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **11**
 
-A hatodik feladat 2021 októberéből. A c n számtani sorozat differenciája 0,25. Az első n tag összege 100, az első 2n tag összege 300. Határozd meg n értékét! Állítsd meg a videót, és próbáld meg!
+A hatodik feladat 2021 októberéből. A c n számtani sorozat differenciája 0,25. Az első n tag összege 100, az első 2n tag összege 300. Határozd meg n értékét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (2021. október · emelt, II. rész, 5. c), 8 pont): A (cn) számtani sorozat differenciája 0,25. A sorozat első n tagjának összege 100, első 2n tagjának összege 300 (n ∈ ℕ⁺).
 Határozza meg n értékét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ Két ismeretlenünk van: az első tag és az n. Írjuk fel mindkét összeget a második alakkal!
-<sub>🖥️ képernyőn: (2c1 + (n − 1) · 0,25)/(2) · n = 100,      (2c1 + (2n − 1) · 0,25)/(2) · 2n = 300</sub>
+<sub>🖥️ képernyőn: két ismeretlen: c1 és n;      Sn = 100,   S2n = 300</sub>
 
-▸ Szorozzunk be, és bontsuk ki! Az első: 2c 1 n plusz 0,25n négyzet mínusz 0,25n egyenlő 200. A második: 2c 1 n plusz 0,5n négyzet mínusz 0,25n egyenlő 300.
-<sub>🖥️ képernyőn: 2c1n + 0,25n2 − 0,25n = 200 / 2c1n + 0,5n2 − 0,25n = 300</sub>
+---
+
+## 12. dia – 6. megoldás: két egyenlet, kivonás
+
+🎙️ Hangfájl: **12**
+
+Az első: 2c 1 plusz n mínusz 1-szer 0,25, osztva 2-vel, szorozva n-nel, egyenlő 100. A második ugyanez 2n taggal, és egyenlő 300.
+<sub>🖥️ képernyőn: (2c1 + (n − 1) · 0,25)/(2) · n = 100   | · 2 | (2c1 + (2n − 1) · 0,25)/(2) · 2n = 300   | egyszerűsítés 2-vel</sub>
+
+▸ Az elsőt szorzom 2-vel, a másodikban egyszerűsítek 2-vel, és kibontom a zárójeleket. Az első: 2c 1 n plusz 0,25n négyzet mínusz 0,25n egyenlő 200. A második: 2c 1 n plusz 0,5n négyzet mínusz 0,25n egyenlő 300.
+<sub>🖥️ képernyőn: 2c1n + 0,25n² − 0,25n = 200   | I. | 2c1n + 0,5n² − 0,25n = 300   | II.</sub>
 
 ▸ Most jön a trükk: vonjuk ki az elsőt a másodikból! A 2c 1 n és a 0,25n kiesik, csak 0,25n négyzet egyenlő 100 marad.
-<sub>🖥️ képernyőn: 0,25n2 = 100   ⟶   n2 = 400   ⟶   n = 20   (n = −20 nem lehet)</sub>
+<sub>🖥️ képernyőn: 0,25n² = 100   | II. − I.,   majd : 0,25</sub>
+
+▸ Osztok 0,25-dal: n négyzet egyenlő 400. Gyököt vonok: n egyenlő 20. A mínusz 20 nem lehet, mert n pozitív.
+<sub>🖥️ képernyőn: n² = 400   | √   (n &gt; 0) | n = 20   | n = −20 nem lehet</sub>
 
 ▸ Ellenőrzés: n egyenlő 20-ra az első egyenletből az első tag 2,625. Akkor az első 20 tag összege 100, az első 40-é 300.
 <sub>🖥️ képernyőn: Ellenőrzés: c1 = 2,625:   S20 = 100 ✓   S40 = 300 ✓ | ✓ n = 20</sub>
 
 ---
 
-## 11. dia – 6. megoldás: pontozás és tanulság
+## 13. dia – 6. megoldás: pontozás és tanulság
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **13**
 
 Ez 8 pont: a két egyenlet 2-2 pont, a kibontás és a kivonás 2 pont, az n négyzet egyenlő 400 1 pont, és n egyenlő 20 a negatív gyök elvetésével 1 pont.
 <sub>🖥️ képernyőn: Pontozás: első egyenlet: 2 + második egyenlet: 2 + kibontás, kivonás: 2 + n² = 400: 1 + n = 20 (−20 nem): 1</sub>
@@ -226,15 +256,15 @@ Ez 8 pont: a két egyenlet 2-2 pont, a kibontás és a kivonás 2 pont, az n né
 <sub>🖥️ képernyőn: Két egyenlet, két ismeretlen: kivonással tüntesd el az egyiket!</sub>
 
 ▸ Egy elegánsabb út: a második n tag mindegyike n-szer d-vel nagyobb, mint a neki megfelelő tag az első n-ből. Ezért 300 mínusz kétszer 100, vagyis 100 egyenlő n-szer n-szer 0,25-tel. Ebből megint n négyzet egyenlő 400.
-<sub>🖥️ képernyőn: S2n − 2Sn = n · n · d   ⟶   300 − 200 = 0,25n2   ⟶   n = 20</sub>
+<sub>🖥️ képernyőn: S2n − 2 · Sn = n · n · d   | beírás | 300 − 200 = 0,25n²   | : 0,25 | 400 = n²   | n = 20</sub>
 
 ---
 
-## 12. dia – Szabályos háromszög adatai sorozatban
+## 14. dia – Szabályos háromszög adatai sorozatban
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **14**
 
-A hetedik feladat 2026 októberéből. Egy szabályos háromszög centiméterben mért magassága, beírt körének sugara, köréírt körének sugara, és négyzetcentiméterben mért területe valamilyen sorrendben egy számtani sorozat első négy tagja. Hány centiméter a háromszög oldala? Állítsd meg a videót, és próbáld meg!
+A hetedik feladat 2026 októberéből. Egy szabályos háromszög centiméterben mért magassága, beírt körének sugara, köréírt körének sugara, és négyzetcentiméterben mért területe valamilyen sorrendben egy számtani sorozat első négy tagja. Hány centiméter a háromszög oldala? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (2026. október · emelt, II. rész, 8. b), 8 pont): Egy szabályos háromszög centiméterben mért magassága, beírt körének sugara, köréírt körének sugara, valamint négyzetcentiméterben mért területe valamilyen sorrendben egy számtani sorozat első négy tagja.
 Hány centiméter hosszú a szabályos háromszög oldala? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -242,20 +272,29 @@ Hány centiméter hosszú a szabályos háromszög oldala? | [⏸ Állítsd meg 
 ▸ Legyen az oldal a. A magasság gyök 3 per 2-szer a. A beírt kör sugara a magasság harmada, a köré írt köré a magasság kétharmada. A terület gyök 3 per 4-szer a négyzet.
 <sub>🖥️ képernyőn: m = (√3)/(2)a,   r = (m)/(3) = (√3)/(6)a,   R = (2m)/(3) = (√3)/(3)a,   T = (√3)/(4)a2</sub>
 
-▸ A kulcs: R egyenlő 2r, és m egyenlő 3r. Tehát r, R, m sorban egy r differenciájú számtani sorozat!
+---
+
+## 15. dia – 7. megoldás: hol áll a terület?
+
+🎙️ Hangfájl: **15**
+
+A kulcs: R egyenlő 2r, és m egyenlő 3r. Tehát r, R, m sorban egy r differenciájú számtani sorozat!
 <sub>🖥️ képernyőn: R = 2r,   m = 3r   ⟶   r,  2r,  3r:   számtani sorozat, d = r</sub>
 
 ▸ A terület csak a sorozat valamelyik végére kerülhet. Ha az elején állna, r mínusz r, vagyis 0 lenne, ez lehetetlen. Tehát a terület a negyedik tag: T egyenlő m plusz r.
-<sub>🖥️ képernyőn: T az elején: T = r − r = 0 ✗      T a végén: T = m + r = 4r = (2√3)/(3)a</sub>
+<sub>🖥️ képernyőn: T az elején: T = r − r = 0 ✗          T a végén: T = m + r = 3r + r = 4r</sub>
 
-▸ Az egyenlet: gyök 3 per 4-szer a négyzet egyenlő 2 gyök 3 per 3-szor a. Osztva gyök 3 per 4-szer a-val: a egyenlő 8 harmad.
-<sub>🖥️ képernyőn: (√3)/(4)a2 = (2√3)/(3)a   ⟶   a = (8)/(3) cm</sub>
+▸ Az egyenlet: T egyenlő 4r. Beírom a képleteket: gyök 3 per 4-szer a négyzet egyenlő 4-szer gyök 3 per 6-szor a. A jobb oldal egyszerűsítve 2 gyök 3 per 3-szor a.
+<sub>🖥️ képernyőn: T = 4r   | beírás | (√3)/(4)a² = 4 · (√3)/(6)a   | egyszerűsítés | (√3)/(4)a² = (2√3)/(3)a   | : √3,   : a   (a &gt; 0)</sub>
+
+▸ Osztok gyök 3-mal és a-val, az a pozitív: a negyed egyenlő 2 harmad. Szorzok 4-gyel: a egyenlő 8 harmad.
+<sub>🖥️ képernyőn: (a)/(4) = (2)/(3)   | · 4 | a = (8)/(3)   | cm</sub>
 
 ---
 
-## 13. dia – 7. megoldás: ellenőrzés és pontozás
+## 16. dia – 7. megoldás: ellenőrzés és pontozás
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **16**
 
 Ellenőrzés számokkal: a egyenlő 8 harmadnál r körülbelül 0,770, R 1,540, m 2,309, T 3,079. A különbségek mind körülbelül 0,770. Stimmel!
 <sub>🖥️ képernyőn: Ellenőrzés: r ≈ 0,770,  R ≈ 1,540,  m ≈ 2,309,  T ≈ 3,079:  d ≈ 0,770 ✓</sub>
@@ -274,27 +313,30 @@ Ellenőrzés számokkal: a egyenlő 8 harmadnál r körülbelül 0,770, R 1,540,
 
 ---
 
-## 14. dia – A videó eleji fejtörő: 2026
+## 17. dia – A videó eleji fejtörő: 2026
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **17**
 
 És itt a videó eleji kérdés! Felírható-e a 2026 egymást követő pozitív egészek összegeként? Legyen k darab tag, az első m.
 <sub>🖥️ képernyőn: m + (m + 1) + … + (m + k − 1) = 2026,   k ≥ 2</sub>
 
-▸ Ez egy 1 differenciájú számtani sorozat k tagja. Az összeg képletéből k-szor 2m plusz k mínusz 1 egyenlő 4052.
-<sub>🖥️ képernyőn: (2m + (k − 1))/(2) · k = 2026   ⟶   k · (2m + k − 1) = 4052 = 4 · 1013</sub>
+▸ Ez egy 1 differenciájú számtani sorozat k tagja. Az összegképletből: 2m plusz k mínusz 1, osztva 2-vel, szorozva k-val, egyenlő 2026. Szorzok 2-vel: a jobb oldal 4052, ami 4-szer 1013.
+<sub>🖥️ képernyőn: (2m + (k − 1))/(2) · k = 2026   | · 2 | (2m + k − 1) · k = 4052 = 4 · 1013</sub>
 
-▸ Az 1013 prímszám. A két tényező közül az egyik páros, a másik páratlan, és a k a kisebbik. Így k egyenlő 4, és 2m plusz 3 egyenlő 1013, m egyenlő 505.
-<sub>🖥️ képernyőn: k = 4:   2m + 3 = 1013   ⟶   m = 505</sub>
+▸ Az 1013 prímszám. A két tényező közül az egyik páros, a másik páratlan, és a k a kisebbik. Mivel k legalább 2, csak k egyenlő 4 lehet. Ekkor 2m plusz 3 egyenlő 1013.
+<sub>🖥️ képernyőn: k = 4   | k &lt; 2m + k − 1,   k ≥ 2 | 2m + 3 = 1013   | − 3</sub>
+
+▸ Kivonok 3-at: 2m egyenlő 1010. Osztok 2-vel: m egyenlő 505.
+<sub>🖥️ képernyőn: 2m = 1010   | : 2 | m = 505</sub>
 
 ▸ Tehát igen: 505 plusz 506 plusz 507 plusz 508 az 2026. És ez az egyetlen ilyen felbontás.
 <sub>🖥️ képernyőn: ✓ 2026 = 505 + 506 + 507 + 508   (és csak így)</sub>
 
 ---
 
-## 15. dia – Összegzés és házi kihívás
+## 18. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **18**
 
 Ügyes voltál: hét emelt szintű érettségi feladat, 39 pont! Jöjjön a házi kihívás: egy számtani sorozat első 7 tagjának összege 98, az első 14 tagjáé 392. Add meg a sorozat első tagját és differenciáját!
 <sub>🖥️ képernyőn: Feladat ★★★ (Gyakorló feladat): Egy számtani sorozat első 7 tagjának összege 98, első 14 tagjának összege 392.
@@ -308,4 +350,4 @@ Add meg a sorozat első tagját és differenciáját!</sub>
 
 ---
 
-*Becsült hossz: kb. 10 perc.*
+*Becsült hossz: kb. 12 perc.*

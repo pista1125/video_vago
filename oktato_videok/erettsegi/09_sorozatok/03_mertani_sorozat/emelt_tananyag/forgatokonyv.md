@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–15. dia)
+3. **A lecke** (02–20. dia)
 
 ---
 
@@ -105,8 +105,8 @@ Most az első n tag összege. Írjuk fel az összeget a₁ és q segítségével
 ▸ Szorozzuk meg az egész egyenlőséget q-val! Minden tag eggyel arrébb csúszik.
 <sub>🖥️ képernyőn: q · Sn = a1q + a1q2 + … + a1qn − 1 + a1qn</sub>
 
-▸ Vonjuk ki az első egyenlőséget a másodikból! A középső tagok mind kiesnek, csak a₁-szer q az n-ediken és mínusz a₁ marad.
-<sub>🖥️ képernyőn: q · Sn − Sn = a1qn − a1      ⟶      Sn(q − 1) = a1(qn − 1)</sub>
+▸ Vonjuk ki az első egyenlőséget a másodikból! A középső tagok mind kiesnek, csak a₁-szer q az n-ediken és mínusz a₁ marad. Mindkét oldalon kiemelek.
+<sub>🖥️ képernyőn: q · Sn − Sn = a1qⁿ − a1   | kiemelés | Sn · (q − 1) = a1(qⁿ − 1)   | : (q − 1),   ha q ≠ 1</sub>
 
 ▸ Ha q nem 1, oszthatunk q mínusz 1-gyel, és kész a képlet.
 <sub>🖥️ képernyőn: Sn = a1 · (qn − 1)/(q − 1)      (q ≠ 1)</sub>
@@ -148,15 +148,21 @@ Melyik x-re alkot ebben a sorrendben mértani sorozatot az x mínusz 4, az x plu
 <sub>🖥️ képernyőn: x − 4,   x + 2,   3x + 6   – mikor mértani sorozat?</sub>
 
 ▸ A mértani közép tulajdonság: a középső négyzete egyenlő a két szélső szorzatával.
-<sub>🖥️ képernyőn: (x + 2)2 = (x − 4)(3x + 6)</sub>
+<sub>🖥️ képernyőn: (x + 2)² = (x − 4)(3x + 6)   | zárójelbontás</sub>
 
-▸ Kibontva: x négyzet plusz 4x plusz 4 egyenlő 3x négyzet mínusz 6x mínusz 24. Rendezve és 2-vel osztva: x négyzet mínusz 5x mínusz 14 egyenlő 0.
-<sub>🖥️ képernyőn: x2 + 4x + 4 = 3x2 − 6x − 24   ⟶   x2 − 5x − 14 = 0</sub>
+▸ Kibontva: x négyzet plusz 4x plusz 4 egyenlő 3x négyzet mínusz 6x mínusz 24. Mindent a jobb oldalra rendezek: 0 egyenlő 2x négyzet mínusz 10x mínusz 28. Osztok 2-vel: x négyzet mínusz 5x mínusz 14 egyenlő 0.
+<sub>🖥️ képernyőn: x² + 4x + 4 = 3x² − 6x − 24   | − x² − 4x − 4 | 0 = 2x² − 10x − 28   | : 2 | x² − 5x − 14 = 0   | megoldóképlet</sub>
 
-▸ A gyökök: x egyenlő 7 és x egyenlő mínusz 2.
-<sub>🖥️ képernyőn: x = 7   vagy   x = −2</sub>
+▸ Megoldóképlet: 5 plusz-mínusz gyök alatt 25 plusz 56, per 2. A gyökjel alatt 81, a gyöke 9. A gyökök: x egyenlő 7 és x egyenlő mínusz 2.
+<sub>🖥️ képernyőn: x1,2 = (5 ± √(25 + 56))/(2) = (5 ± 9)/(2) | x1 = 7 | x2 = −2</sub>
 
-▸ Ellenőrzés! x egyenlő 7-nél a tagok 3, 9, 27: ez mértani sorozat, q egyenlő 3. x egyenlő mínusz 2-nél viszont mínusz 6, 0, 0. Ez nem mértani sorozat, mert a tagja nem lehet 0!
+---
+
+## 07. dia – Ellenőrzés: van-e nulla tag?
+
+🎙️ Hangfájl: **07**
+
+Ellenőrzés! x egyenlő 7-nél a tagok 3, 9, 27: ez mértani sorozat, q egyenlő 3. x egyenlő mínusz 2-nél viszont mínusz 6, 0, 0. Ez nem mértani sorozat, mert a tagja nem lehet 0!
 <sub>🖥️ képernyőn: Ellenőrzés: x = 7:   3, 9, 27   (q = 3) ✓ | x = −2:   −6, 0, 0   – nulla tag nem lehet: hamis gyök</sub>
 
 ▸ Tehát csak x egyenlő 7 jó. A mértani közép egyenlet a 0-t nem szűri ki, ezért kell mindig ellenőrizni.
@@ -164,21 +170,30 @@ Melyik x-re alkot ebben a sorrendben mértani sorozatot az x mínusz 4, az x plu
 
 ---
 
-## 07. dia – A videó eleji fejtörő: szimmetrikus felírás
+## 08. dia – A videó eleji fejtörő: szimmetrikus felírás
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **08**
 
 És itt a videó eleji kérdés! Három szám egy mértani sorozat egymást követő tagjai, a szorzatuk 1000, az összegük 35.
 <sub>🖥️ képernyőn: mértani sorozat 3 tagja:   szorzat 1000,   összeg 35</sub>
 
-▸ Az ügyes jelölés: a középső tag legyen b, a két szélső b per q és bq. Így a szorzatból a q kiesik: b a köbön egyenlő 1000, tehát b egyenlő 10.
-<sub>🖥️ képernyőn: (b)/(q),   b,   bq      ⟶      (b)/(q) · b · bq = b3 = 1000   ⟶   b = 10</sub>
+▸ Az ügyes jelölés: a középső tag legyen b, a két szélső b per q és bq. A szorzatból a q kiesik: b a köbön egyenlő 1000. Köbgyököt vonok: b egyenlő 10.
+<sub>🖥️ képernyőn: (b)/(q) · b · bq = 1000   | a q kiesik | b³ = 1000   | köbgyökvonás | b = 10</sub>
 
-▸ Az összeg: 10 per q plusz 10 plusz 10q egyenlő 35. Szorozva q-val és rendezve: 2q négyzet mínusz 5q plusz 2 egyenlő 0.
-<sub>🖥️ képernyőn: (10)/(q) + 10 + 10q = 35   ⟶   2q2 − 5q + 2 = 0</sub>
+▸ Az összeg: 10 per q plusz 10 plusz 10q egyenlő 35. Szorzok q-val, ami nem nulla: 10 plusz 10q plusz 10q négyzet egyenlő 35q.
+<sub>🖥️ képernyőn: (10)/(q) + 10 + 10q = 35   | · q   (q ≠ 0) | 10 + 10q + 10q² = 35q   | − 35q,   majd : 5</sub>
+
+---
+
+## 09. dia – A videó eleji fejtörő: a hányados
+
+🎙️ Hangfájl: **09**
+
+Kivonok 35q-t, és osztok 5-tel: 2q négyzet mínusz 5q plusz 2 egyenlő 0. Megoldóképlet: a gyökjel alatt 25 mínusz 16, az 9, a gyöke 3.
+<sub>🖥️ képernyőn: 2q² − 5q + 2 = 0   | megoldóképlet | q1,2 = (5 ± √(25 − 16))/(4) = (5 ± 3)/(4)</sub>
 
 ▸ A gyökök: q egyenlő 2 és q egyenlő egyketted. Az első esetben a számok 5, 10, 20, a másodikban 20, 10, 5.
-<sub>🖥️ képernyőn: q = 2:   5, 10, 20          q = (1)/(2):   20, 10, 5</sub>
+<sub>🖥️ képernyőn: q1 = 2   | a számok: 5, 10, 20 | q2 = (1)/(2)   | a számok: 20, 10, 5</sub>
 
 ▸ Ellenőrzés: 5-ször 10-szer 20 az 1000, és 5 plusz 10 plusz 20 az 35.
 <sub>🖥️ képernyőn: Ellenőrzés: 5 · 10 · 20 = 1000,   5 + 10 + 20 = 35 ✓ | ✓ 5, 10, 20   (vagy fordított sorrendben: 20, 10, 5)</sub>
@@ -188,21 +203,27 @@ Melyik x-re alkot ebben a sorrendben mértani sorozatot az x mínusz 4, az x plu
 
 ---
 
-## 08. dia – Két feltétel: osztással
+## 10. dia – Két feltétel: osztással
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **10**
 
 Egy mértani sorozat második és első tagjának különbsége 6, a negyedik és a harmadik tag különbsége 54. Mennyi az első tag és a hányados?
 <sub>🖥️ képernyőn: a2 − a1 = 6,      a4 − a3 = 54</sub>
 
 ▸ Írjuk fel a₁-gyel és q-val, és emeljük ki, ami közös! Az első egyenlet a₁-szer q mínusz 1, a második a₁-szer q négyzet szer q mínusz 1.
-<sub>🖥️ képernyőn: a1(q − 1) = 6,      a1q2(q − 1) = 54</sub>
+<sub>🖥️ képernyőn: a1(q − 1) = 6   | I. | a1q²(q − 1) = 54   | II.</sub>
 
-▸ Osszuk el a második egyenletet az elsővel! Ez szabad, mert az első egyenlet szerint a₁-szer q mínusz 1 nem nulla. Az a₁ és a q mínusz 1 kiesik, marad q négyzet egyenlő 9.
-<sub>🖥️ képernyőn: (a1q2(q − 1))/(a1(q − 1)) = (54)/(6)   ⟶   q2 = 9   ⟶   q = ±3</sub>
+▸ Osszuk el a második egyenletet az elsővel! Ez szabad, mert az első egyenlet szerint a₁-szer q mínusz 1 nem nulla. Az a₁ és a q mínusz 1 kiesik, marad q négyzet egyenlő 9. Két gyök van: 3 és mínusz 3.
+<sub>🖥️ képernyőn: (a1q²(q − 1))/(a1(q − 1)) = (54)/(6)   | II. : I.,   egyszerűsítés | q² = 9   | √   (két előjel: ±) | q = ±3</sub>
 
-▸ Ha q egyenlő 3, az első tag 6 per 2, az 3. Ha q egyenlő mínusz 3, az első tag 6 per mínusz 4, vagyis mínusz 1,5.
-<sub>🖥️ képernyőn: q = 3:   a1 = 6 : 2 = 3          q = −3:   a1 = 6 : (−4) = −1,5</sub>
+---
+
+## 11. dia – Két feltétel: az első tag
+
+🎙️ Hangfájl: **11**
+
+Az első egyenletbe írom vissza. Ha q egyenlő 3, akkor a₁-szer 2 egyenlő 6, tehát az első tag 3. Ha q egyenlő mínusz 3, akkor a₁-szer mínusz 4 egyenlő 6, tehát az első tag mínusz 1,5.
+<sub>🖥️ képernyőn: a1 · (3 − 1) = 6   | : 2 | a1 = 3   | ha q = 3 | a1 · (−3 − 1) = 6   | : (−4) | a1 = −1,5   | ha q = −3</sub>
 
 ▸ Ellenőrzés: 3, 9, 27, 81: 9 mínusz 3 az 6, 81 mínusz 27 az 54. És mínusz 1,5, 4,5, mínusz 13,5, 40,5: a különbségek ismét 6 és 54.
 <sub>🖥️ képernyőn: Ellenőrzés: 3, 9, 27, 81: 6 és 54 ✓      −1,5; 4,5; −13,5; 40,5: 6 és 54 ✓</sub>
@@ -212,18 +233,18 @@ Egy mértani sorozat második és első tagjának különbsége 6, a negyedik é
 
 ---
 
-## 09. dia – Hány tagot kell összeadni?
+## 12. dia – Hány tagot kell összeadni?
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **12**
 
 A fejtörő sorozatát folytatjuk: 5, 10, 20, és így tovább. Hány tagját kell összeadni, hogy az összeg meghaladja a tízmilliót?
 <sub>🖥️ képernyőn: 5, 10, 20, …:   mikor lesz Sn &gt; 10 000 000?</sub>
 
-▸ Az összegképlet: 5-ször 2 az n-ediken mínusz 1. Ennek kell nagyobbnak lennie tízmilliónál.
-<sub>🖥️ képernyőn: Sn = 5 · (2n − 1) &gt; 107   ⟶   2n &gt; 2 000 001</sub>
+▸ Az összegképlet: 5-ször 2 az n-ediken mínusz 1. Ennek kell nagyobbnak lennie tízmilliónál. Osztok 5-tel, és hozzáadok 1-et: 2 az n-ediken nagyobb, mint 2 000 001.
+<sub>🖥️ képernyőn: 5 · (2ⁿ − 1) &gt; 10 000 000   | : 5 | 2ⁿ − 1 &gt; 2 000 000   | + 1 | 2ⁿ &gt; 2 000 001   | mindkét oldal log2-je</sub>
 
 ▸ A kettes alapú logaritmus szigorúan növő, így n nagyobb, mint log 2 alapon 2 000 001, ez körülbelül 20,93.
-<sub>🖥️ képernyőn: n &gt; log2 2 000 001 ≈ 20,93</sub>
+<sub>🖥️ képernyőn: n &gt; log2 2 000 001 ≈ 20,93   | a jel marad</sub>
 
 ▸ A legkisebb ilyen egész a 21. Ellenőrzés: az első 20 tag összege 5 242 875, a 21-é már 10 485 755.
 <sub>🖥️ képernyőn: ✓ 21 tagot | Ellenőrzés: S20 = 5 242 875 &lt; 107,      S21 = 10 485 755 &gt; 107 ✓</sub>
@@ -233,9 +254,9 @@ A fejtörő sorozatát folytatjuk: 5, 10, 20, és így tovább. Hány tagját ke
 
 ---
 
-## 10. dia – Mikor nő, mikor csökken?
+## 13. dia – Mikor nő, mikor csökken?
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **13**
 
 Mikor monoton egy mértani sorozat? Nézzük két szomszédos tag különbségét! a n plusz 1 mínusz a n egyenlő a₁-szer q az n mínusz egyediken, szorozva q mínusz 1-gyel.
 <sub>🖥️ képernyőn: an + 1 − an = a1 · qn − 1 · (q − 1)</sub>
@@ -260,9 +281,9 @@ Mikor monoton egy mértani sorozat? Nézzük két szomszédos tag különbségé
 
 ---
 
-## 11. dia – Exponenciális folyamat mint mértani sorozat
+## 14. dia – Exponenciális folyamat mint mértani sorozat
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **14**
 
 Egy városban 2020-ban 1200 háztartásban volt napelem, és a számuk évente 15 százalékkal nő. Melyik évben haladja meg először a tízezret?
 <sub>🖥️ képernyőn: Példa: 2020-ban 1200 háztartás, évente 15%-os növekedés. Melyik évben haladja meg először a 10 000-et?</sub>
@@ -270,8 +291,17 @@ Egy városban 2020-ban 1200 háztartásban volt napelem, és a számuk évente 1
 ▸ Az évenkénti értékek mértani sorozatot alkotnak: az első tag 1200, ez 2020, a hányados 1,15. Az n-edik tag az n mínusz 1-edik év után.
 <sub>🖥️ képernyőn: an = 1200 · 1,15n − 1,   a1 ↔ 2020,   an ↔ 2019 + n</sub>
 
-▸ Az egyenlőtlenség: 1,15 az n mínusz egyediken nagyobb, mint 10 000 per 1200, vagyis körülbelül 8,33. Logaritmussal n mínusz 1 nagyobb, mint körülbelül 15,17.
-<sub>🖥️ képernyőn: 1,15n − 1 &gt; (10 000)/(1200) ≈ 8,33   ⟶   n − 1 &gt; (lg 8,33)/(lg 1,15) ≈ 15,17</sub>
+---
+
+## 15. dia – A napelemek: az egyenlőtlenség
+
+🎙️ Hangfájl: **15**
+
+Az egyenlőtlenség: 1200-szor 1,15 az n mínusz egyediken nagyobb, mint 10 000. Osztok 1200-zal: a jobb oldal körülbelül 8,33.
+<sub>🖥️ képernyőn: 1200 · 1,15ⁿ⁻¹ &gt; 10 000   | : 1200 | 1,15ⁿ⁻¹ &gt; (10 000)/(1200) ≈ 8,33   | mindkét oldal lg-ja</sub>
+
+▸ Veszem mindkét oldal tízes alapú logaritmusát, ez szigorúan növő, a jel marad. A kitevő lejön szorzónak. Osztok lg 1,15-dal, ami pozitív: n mínusz 1 nagyobb, mint körülbelül 15,17, vagyis n nagyobb, mint 16,17.
+<sub>🖥️ képernyőn: (n − 1) · lg 1,15 &gt; lg (10 000)/(1200)   | : lg 1,15   (pozitív) | n − 1 &gt; 15,17   | + 1   (kerekítve) | n &gt; 16,17</sub>
 
 ▸ Tehát n legalább 17, ez a 2036-os év. Ellenőrzés: 2035-ben körülbelül 9764, 2036-ban körülbelül 11 229.
 <sub>🖥️ képernyőn: ✓ 2036-ban (n = 17) | Ellenőrzés: a16 ≈ 9764 &lt; 10 000,   a17 ≈ 11 229 &gt; 10 000 ✓</sub>
@@ -281,18 +311,18 @@ Egy városban 2020-ban 1200 háztartásban volt napelem, és a számuk évente 1
 
 ---
 
-## 12. dia – Mértani sorozat paraméterrel
+## 16. dia – Mértani sorozat paraméterrel
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **16**
 
 Mely q értékekre igaz, hogy a 2, 2q, 2q négyzet mértani sorozat első három tagjának összege kisebb, mint 14?
 <sub>🖥️ képernyőn: 2 + 2q + 2q2 &lt; 14   – mely q-ra?</sub>
 
-▸ Rendezve és 2-vel osztva: q négyzet plusz q mínusz 6 kisebb, mint 0. A bal oldal gyökei mínusz 3 és 2.
-<sub>🖥️ képernyőn: q2 + q − 6 &lt; 0      (q + 3)(q − 2) &lt; 0</sub>
+▸ Kivonok 14-et, és osztok 2-vel: q négyzet plusz q mínusz 6 kisebb, mint 0. A bal oldal gyökei mínusz 3 és 2, így szorzattá alakítható.
+<sub>🖥️ képernyőn: 2 + 2q + 2q² &lt; 14   | − 14,   majd : 2 | q² + q − 6 &lt; 0   | gyökök: −3 és 2 | (q + 3)(q − 2) &lt; 0</sub>
 
 ▸ Felfelé nyíló parabola, a két gyök között negatív: mínusz 3 kisebb q kisebb 2.
-<sub>🖥️ képernyőn: −3 &lt; q &lt; 2</sub>
+<sub>🖥️ képernyőn: felfelé nyíló parabola:   −3 &lt; q &lt; 2</sub>
 
 ▸ De vigyázz: q nem lehet 0, mert mértani sorozatról van szó! Ezt az értéket ki kell venni.
 <sub>🖥️ képernyőn: ✓ −3 &lt; q &lt; 2   és   q ≠ 0</sub>
@@ -305,32 +335,41 @@ Mely q értékekre igaz, hogy a 2, 2q, 2q négyzet mértani sorozat első három
 
 ---
 
-## 13. dia – Most te jössz!
+## 17. dia – Most te jössz!
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **17**
 
-Most te jössz! Egy pozitív tagú mértani sorozatban a második és a hatodik tag szorzata 36, a harmadik és az ötödik tag összege 20. Mennyi az első tag és a hányados? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Egy pozitív tagú mértani sorozatban a második és a hatodik tag szorzata 36, a harmadik és az ötödik tag összege 20. Mennyi az első tag és a hányados? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★★: Egy pozitív tagú mértani sorozatban a2 · a6 = 36 és a3 + a5 = 20.
 Határozd meg a sorozat első tagját és hányadosát! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ A kulcs a mértani közép: a negyedik tag négyzete a második és a hatodik tag szorzata, 36. Pozitív tagú a sorozat, így a negyedik tag 6.
-<sub>🖥️ képernyőn: a42 = a2 · a6 = 36   ⟶   a4 = 6</sub>
+<sub>🖥️ képernyőn: a4² = a2 · a6 = 36   | √   (pozitív tagok) | a4 = 6</sub>
 
-▸ A harmadik tag 6 per q, az ötödik 6q. Az összegük 20: rendezve 3q négyzet mínusz 10q plusz 3 egyenlő 0, a gyökök 3 és egyharmad.
-<sub>🖥️ képernyőn: (6)/(q) + 6q = 20   ⟶   3q2 − 10q + 3 = 0   ⟶   q = 3  vagy  q = (1)/(3)</sub>
+---
 
-▸ Ha q egyenlő 3, az első tag 6 per 27, vagyis kétkilenced. Ha q egyharmad, az első tag 6-szor 27, az 162.
-<sub>🖥️ képernyőn: ✓ q = 3,  a1 = (2)/(9)      vagy      q = (1)/(3),  a1 = 162</sub>
+## 18. dia – Most te jössz! – megoldás
+
+🎙️ Hangfájl: **18**
+
+A harmadik tag 6 per q, az ötödik 6q. Az összegük 20. Szorzok q-val, és nullára rendezek; 2-vel osztva 3q négyzet mínusz 10q plusz 3 egyenlő 0.
+<sub>🖥️ képernyőn: (6)/(q) + 6q = 20   | · q   (q &gt; 0) | 6 + 6q² = 20q   | − 20q,   majd : 2 | 3q² − 10q + 3 = 0   | megoldóképlet</sub>
+
+▸ Megoldóképlet: a gyökjel alatt 100 mínusz 36, az 64, a gyöke 8. A gyökök 3 és egyharmad.
+<sub>🖥️ képernyőn: q1,2 = (10 ± √(100 − 36))/(6) = (10 ± 8)/(6) | q1 = 3 | q2 = (1)/(3)</sub>
+
+▸ A negyedik tag a₁-szer q köb, tehát az első tag 6 osztva q köbbel. Ha q egyenlő 3, ez 6 per 27, vagyis kétkilenced. Ha q egyharmad, akkor 6-szor 27, az 162.
+<sub>🖥️ képernyőn: ✓ q = 3,  a1 = 6 : 27 = (2)/(9)      vagy      q = (1)/(3),  a1 = 6 · 27 = 162</sub>
 
 ▸ Ellenőrzés az első esetre: a tagok kétkilenced, kétharmad, 2, 6, 18, 54. Kétharmad szer 54 az 36, 2 plusz 18 az 20.
 <sub>🖥️ képernyőn: Ellenőrzés: (2)/(9), (2)/(3), 2, 6, 18, 54:   (2)/(3) · 54 = 36,   2 + 18 = 20 ✓</sub>
 
 ---
 
-## 14. dia – Tipikus hibák emelt szinten
+## 19. dia – Tipikus hibák emelt szinten
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **19**
 
 Öt csapda emelt szinten. Az első: az összegképlet bizonyításában kimarad a q egyenlő 1 eset.
 <sub>🖥️ képernyőn: q = 1 esetén Sn = n · a1: külön ki kell mondani!</sub>
@@ -349,9 +388,9 @@ Határozd meg a sorozat első tagját és hányadosát! | [⏸ Állítsd meg a v
 
 ---
 
-## 15. dia – Mit vigyél magaddal?
+## 20. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **20**
 
 Foglaljuk össze! Az n-edik tag képletét teljes indukcióval, az összegképletet q-val szorzással és kivonással bizonyítjuk.
 <sub>🖥️ képernyőn: bizonyítás: indukció (aₙ), q-val szorzás és kivonás (Sₙ), q = 1 külön</sub>
@@ -370,4 +409,4 @@ Foglaljuk össze! Az n-edik tag képletét teljes indukcióval, az összegképle
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 13 perc.*
