@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Az előző videóban megismerted az ará
 
 🎙️ Hangfájl: **02**
 
-Az első 2022 októberéből. Egy 35 grammos csokiszelet csomagolásán az áll, hogy 100 gramm 520 kilokalóriát tartalmaz. Hány kilokalória van a szeletben? Állítsd meg a videót, és próbáld meg!
+Az első 2022 októberéből. Egy 35 grammos csokiszelet csomagolásán az áll, hogy 100 gramm 520 kilokalóriát tartalmaz. Hány kilokalória van a szeletben? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2022. október · I. rész, 4. feladat, 2 pont): Egy 35 g tömegű csokoládészelet csomagolásán az olvasható, hogy 100 g termék 520 kcal energiát tartalmaz. Hány kcal energiát tartalmaz ez a csokoládészelet? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -73,7 +73,7 @@ Az első 2022 októberéből. Egy 35 grammos csokiszelet csomagolásán az áll,
 
 🎙️ Hangfájl: **03**
 
-A második 2024 októberéből. Elsőfokú viharjelzésnél a lámpák percenként 45-ször, másodfokúnál 90-szer villannak fel. Milyen jelzés van érvényben, ha 12 másodperc alatt 9 felvillanást látunk? Állítsd meg a videót, és próbáld meg!
+A második 2024 októberéből. Elsőfokú viharjelzésnél a lámpák percenként 45-ször, másodfokúnál 90-szer villannak fel. Milyen jelzés van érvényben, ha 12 másodperc alatt 9 felvillanást látunk? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2024. október · II. rész, 18. a), 2 pont): A viharjelzésnek három fokozata van. Ha a szél sebessége 45–60 km/h között várható, akkor elsőfokú viharjelzés van, a lámpák percenként 45-ször villannak fel, egyenlő időközönként. 60 km/h-nál erősebb várható széllökések esetén másodfokú viharjelzés van, a lámpák percenként 90-szer villannak fel, egyenlő időközönként.
 a) Milyen viharjelzési fokozat van érvényben, ha 12 másodperc alatt 9 felvillanást látunk? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -93,7 +93,7 @@ a) Milyen viharjelzési fokozat van érvényben, ha 12 másodperc alatt 9 felvil
 
 🎙️ Hangfájl: **04**
 
-A harmadik 2023 októberéből. Öt egyforma teherautó mindegyikének nyolcszor kellene fordulnia, hogy az összes homokot odaszállítsák. Hány fordulóval tudná ezt négy ugyanekkora teherautó? Állítsd meg a videót, és próbáld meg!
+A harmadik 2023 októberéből. Öt egyforma teherautó mindegyikének nyolcszor kellene fordulnia, hogy az összes homokot odaszállítsák. Hány fordulóval tudná ezt négy ugyanekkora teherautó? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (2023. október · I. rész, 2. feladat, 2 pont): Egy építkezésre teherautókkal szállítják a homokot. Öt egyforma teherautó mindegyikének nyolcszor kellene fordulnia, hogy az összes homokot odaszállítsák. Hány fordulóval tudná odaszállítani ugyanezt a mennyiségű homokot négy ugyanekkora teherautó? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -112,15 +112,15 @@ A harmadik 2023 októberéből. Öt egyforma teherautó mindegyikének nyolcszor
 
 🎙️ Hangfájl: **05**
 
-A negyedik 2024 októberéből. Bélának 4-szer annyi pontja van, mint Andrásnak, és együtt 6500 pontjuk van. Hány pontja van Bélának? Állítsd meg a videót, és próbáld meg!
+A negyedik 2024 októberéből. Bélának 4-szer annyi pontja van, mint Andrásnak, és együtt 6500 pontjuk van. Hány pontja van Bélának? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★ (2024. október · I. rész, 9. feladat, 2 pont): Egy számítógépes játékban Bélának 4-szer annyi pontja van, mint Andrásnak. Hány pontja van Bélának, ha kettejüknek együtt 6500 pontjuk van? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Ez rejtett arányos osztás: Béla és András pontjainak aránya 4 az 1-hez. Összesen 5 rész, egy rész 6500 osztva 5-tel, 1300.
-<sub>🖥️ képernyőn: Béla : András = 4 : 1   ⟶   5 rész = 6500   ⟶   1 rész = 1300</sub>
+▸ Ez rejtett arányos osztás: Béla és András pontjainak aránya 4 az 1-hez. Legyen András pontszáma x, akkor Béláé 4x. Együtt 6500: x plusz 4x egyenlő 6500.
+<sub>🖥️ képernyőn: András: x,   Béla: 4x | x + 4x = 6500   | összevonás</sub>
 
-▸ Béla 4 részt kap: 4-szer 1300, az 5200.
-<sub>🖥️ képernyőn: Béla: 4 · 1300 = 5200 | Ellenőrzés: 5200 + 1300 = 6500,   5200 = 4 · 1300 ✓</sub>
+▸ Vagyis 5x egyenlő 6500. Osztunk 5-tel: x egyenlő 1300. Béla 4x-et kap: 4-szer 1300, az 5200.
+<sub>🖥️ képernyőn: 5x = 6500   | : 5 | x = 1300 | 4x = 5200   | Béla pontjai | Ellenőrzés: 5200 + 1300 = 6500,   5200 = 4 · 1300 ✓</sub>
 
 ▸ Bélának 5200 pontja van. A tipikus hiba: 6500-at osztani 4-gyel. A 4-szeres azt jelenti, hogy 5 egyforma rész van!
 <sub>🖥️ képernyőn: ✓ Bélának 5200 pontja van          (2 pont)</sub>
@@ -131,7 +131,7 @@ A negyedik 2024 októberéből. Bélának 4-szer annyi pontja van, mint Andrásn
 
 🎙️ Hangfájl: **06**
 
-Az ötödik 2023 októberéből. Legfeljebb 5 napra 7500 forint a napi díj, legalább 6 napra 6300 forint. Mennyivel magasabb a teljes díj, ha 5 helyett 6 napra béreljük az autót? Állítsd meg a videót, és próbáld meg!
+Az ötödik 2023 októberéből. Legfeljebb 5 napra 7500 forint a napi díj, legalább 6 napra 6300 forint. Mennyivel magasabb a teljes díj, ha 5 helyett 6 napra béreljük az autót? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★ (2023. október · I. rész, 5. feladat, 2 pont): Egy autók bérbeadásával foglalkozó cég honlapja szerint ha legfeljebb 5 napra bérlünk egy bizonyos típust, akkor a bérlés díja 7500 Ft/nap. Ha legalább 6 napra béreljük ugyanezt a típust, akkor a bérlés díja csak 6300 Ft/nap. Mennyivel magasabb a teljes bérleti díj, ha 5 nap helyett 6 napra béreljük ezt a típust? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -153,7 +153,7 @@ Az ötödik 2023 októberéből. Legfeljebb 5 napra 7500 forint a napi díj, leg
 
 🎙️ Hangfájl: **07**
 
-A hatodik 2021 májusából. Egy négyszög belső szögeinek aránya 1 a 2-höz a 3-hoz a 4-hez. Hány fokos a legnagyobb szög? Indokolj! Állítsd meg a videót, és próbáld meg!
+A hatodik 2021 májusából. Egy négyszög belső szögeinek aránya 1 a 2-höz a 3-hoz a 4-hez. Hány fokos a legnagyobb szög? Indokolj! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (2021. május · I. rész, 4. feladat, 4 pont): Egy négyszög belső szögeinek aránya 1 : 2 : 3 : 4.
 Hány fokos a négyszög legnagyobb szöge? Válaszát indokolja! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -167,11 +167,11 @@ Hány fokos a négyszög legnagyobb szöge? Válaszát indokolja! | [⏸ Állít
 A rejtett összeg: egy négyszög belső szögeinek összege 360 fok. Ezt le kell írnod, mert az indoklás része!
 <sub>🖥️ képernyőn: négyszög belső szögeinek összege:   360°</sub>
 
-▸ Legyen a legkisebb szög alfa. Akkor a többi 2 alfa, 3 alfa és 4 alfa, és ezek összege 360 fok.
-<sub>🖥️ képernyőn: α + 2α + 3α + 4α = 360°   ⟶   10α = 360°</sub>
+▸ Legyen a legkisebb szög alfa. Akkor a többi 2 alfa, 3 alfa és 4 alfa, és ezek összege 360 fok. Összevonva 10 alfa egyenlő 360 fok.
+<sub>🖥️ képernyőn: α + 2α + 3α + 4α = 360°   | összevonás | 10α = 360°   | : 10</sub>
 
-▸ Ebből alfa egyenlő 36 fok. A legnagyobb szög ennek négyszerese: 144 fok.
-<sub>🖥️ képernyőn: α = 36°   ⟶   4α = 144°</sub>
+▸ Osztunk 10-zel: alfa egyenlő 36 fok. A legnagyobb szög ennek négyszerese: 144 fok.
+<sub>🖥️ képernyőn: α = 36°   | · 4 | 4α = 144°</sub>
 
 ▸ Ellenőrzés: a négy szög 36, 72, 108 és 144 fok. Az összegük 360.
 <sub>🖥️ képernyőn: Ellenőrzés: 36° + 72° + 108° + 144° = 360° ✓</sub>
@@ -188,7 +188,7 @@ A rejtett összeg: egy négyszög belső szögeinek összege 360 fok. Ezt le kel
 
 🎙️ Hangfájl: **09**
 
-A hetedik egy gyakorló feladat. Egy 1 a 25 ezerhez méretarányú térképen egy tó hossza 9,6 centi. Hány kilométer a tó valódi hossza? És hány centi lesz a tó egy 1 a 60 ezerhez méretarányú térképen? Állítsd meg a videót, és próbáld meg!
+A hetedik egy gyakorló feladat. Egy 1 a 25 ezerhez méretarányú térképen egy tó hossza 9,6 centi. Hány kilométer a tó valódi hossza? És hány centi lesz a tó egy 1 a 60 ezerhez méretarányú térképen? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (Gyakorló feladat): Egy 1 : 25 000 méretarányú turistatérképen egy tó hossza 9,6 cm.
 a) Hány km a tó valódi hossza?
 b) Hány cm hosszú a tó egy 1 : 60 000 méretarányú térképen? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -224,7 +224,7 @@ Az a) részben térképről valóságra megyünk: szorzunk 25 ezerrel. 9,6-szor 
 
 🎙️ Hangfájl: **11**
 
-A nyolcadik 2021 októberéből, 5 pontért. Egy online órán 24 egybevágó kis téglalap tölti ki a képernyőt, 4 sorban és 6 oszlopban. A képernyő vízszintes és függőleges oldalának aránya 16 a 9-hez. Mi egy kis téglalap oldalainak aránya? Állítsd meg a videót, és próbáld meg!
+A nyolcadik 2021 októberéből, 5 pontért. Egy online órán 24 egybevágó kis téglalap tölti ki a képernyőt, 4 sorban és 6 oszlopban. A képernyő vízszintes és függőleges oldalának aránya 16 a 9-hez. Mi egy kis téglalap oldalainak aránya? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (2021. október · II. rész, 18. b), 5 pont): A távoktatás időszakában ennek az osztálynak a tagjai a tanárral együtt 24-en vesznek részt az alap-matematikaórákon. Az órákon használt online alkalmazás 4 sorban és 6 oszlopban rendezi el a résztvevőket megjelenítő egybevágó kis téglalapokat úgy, hogy ezek kitöltik a teljes képernyőt. Stefi számítógépén a képernyő vízszintes és függőleges oldalának aránya 16 : 9.
 b) Adja meg egy kis téglalap vízszintes és függőleges oldalának arányát két egész szám hányadosaként! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -259,7 +259,7 @@ Rajzoljuk le! A képernyő oldalai legyenek 16a és 9a, így az arányuk biztosa
 
 🎙️ Hangfájl: **13**
 
-A kilencedik 2022 májusából, 6 pontért. Bálint telke téglalap alakú, a szomszédos oldalak aránya 3 a 4-hez, a területe 1,47 hektár. Mekkora a telek kerülete? Állítsd meg a videót, és próbáld meg!
+A kilencedik 2022 májusából, 6 pontért. Bálint telke téglalap alakú, a szomszédos oldalak aránya 3 a 4-hez, a területe 1,47 hektár. Mekkora a telek kerülete? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 9. feladat ★★★ (2022. május · II. rész, 15. c), 6 pont): Bálint telke téglalap alakú. A telek szomszédos oldalainak aránya 3 : 4, területe 1,47 hektár (1 hektár = 10 000 m2).
 c) Mekkora ennek a teleknek a kerülete? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -276,11 +276,14 @@ Először a mértékegység: 1,47 hektár az 14 700 négyzetméter.
 ▸ Az oldalak aránya 3 a 4-hez, ezért legyenek az oldalak 3a és 4a méter.
 <sub>🖥️ képernyőn: oldalak:   3a  és  4a   (méterben)</sub>
 
-▸ Most nem az összeg adott, hanem a szorzat, a terület! 3a-szor 4a, az 12a négyzet, egyenlő 14 700.
-<sub>🖥️ képernyőn: 3a · 4a = 12a² = 14 700   ⟶   a² = 1225   ⟶   a = 35</sub>
+▸ Most nem az összeg adott, hanem a szorzat, a terület! 3a-szor 4a egyenlő 14 700, vagyis 12a négyzet egyenlő 14 700.
+<sub>🖥️ képernyőn: 3a · 4a = 14 700   | beszorzás | 12a² = 14 700   | : 12</sub>
 
-▸ Az oldalak: 105 és 140 méter. A kerület 2-szer 245, az 490 méter.
-<sub>🖥️ képernyőn: 3 · 35 = 105 m,   4 · 35 = 140 m   ⟶   K = 2 · (105 + 140) = 490 m</sub>
+▸ Osztunk 12-vel: a négyzet egyenlő 1225. Gyököt vonunk, és mivel a pozitív, a egyenlő 35.
+<sub>🖥️ képernyőn: a² = 1225   | √   (a > 0) | a = 35</sub>
+
+▸ Az oldalak: 3-szor 35, az 105, és 4-szer 35, az 140 méter. A kerület 2-szer 245, az 490 méter.
+<sub>🖥️ képernyőn: 3a = 3 · 35 = 105 m,   4a = 4 · 35 = 140 m | K = 2 · (105 + 140) = 490 m</sub>
 
 ▸ Ellenőrzés: 105-ször 140 az 14 700 négyzetméter, és 105 a 140-hez, osztva 35-tel, 3 a 4-hez.
 <sub>🖥️ képernyőn: Ellenőrzés: 105 · 140 = 14 700 m²,   105 : 140 = 3 : 4 ✓</sub>
@@ -363,4 +366,4 @@ Mekkora a háromszög területe?</sub>
 
 ---
 
-*Becsült hossz: kb. 10 perc.*
+*Becsült hossz: kb. 11 perc.*

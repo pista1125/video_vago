@@ -1,8 +1,8 @@
 // Érettségi · 15. Statisztika · 15.2 Középértékek és szóródás · TANANYAG (középszint)
 // Átlag, súlyozott átlag, medián, módusz, terjedelem, szórás (definíció, táblázat, számológép), hiányzó adat, a dobozdiagram leolvasása.
-// A hivatalos (OH) feladatok a párjában vannak: ../feladatmegoldas. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 20.
+// A hivatalos (OH) feladatok a párjában vannak: ../feladatmegoldas. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 21.
 // Ábrák: ../abrak152.js és a közös ../../diagram.js. Minden adat kitalált.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, igaz, hamis, tort, cs, SZUNET, D, telj, S, TR, SZ, M, ELL, OTLET, MIT } = require('../../kozos15');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, igaz, hamis, tort, cs, SZUNET, D, telj, S, TR, SZ, M, ELL, OTLET, MIT, lev } = require('../../kozos15');
 const { sorK, szorT, halmozott } = require('../abrak152');
 const { atlagMedian } = require('../../03_statisztikai_elemzes/abrak153');
 const gy = (s) => `√${s}`;
@@ -147,12 +147,20 @@ module.exports = {
     // 15
     { kicker: 'Visszafelé', title: 'A hiányzó adat', steps: [
       S('Négy dolgozatod pontszáma 78, 85, 90 és 74. Hány pont kell az ötödikre, hogy 82 legyen az átlagod?', sor('blue', '?', '78, 85, 90, 74, x      átlag: 82')),
-      S('Emlékszel a trükkre? Átlagból összeg! 5-ször 82, az 410. Eddig 327 pontod van, tehát 83 kell.', sor('purple', '1', '5 · 82 = 410      410 − 327 = <b>83 pont</b>')),
-      S('Most nehezebb! Öt egész szám növekvő sorban. A medián 5, az egyetlen módusz 7, a terjedelem 5, az átlag is 5. A medián a középső helyre kerül. A módusz 7, ezért legalább két 7-es kell, és csak a medián után férnek el.', SZ('a', F15, 'öt számkártya: a, b, 5, 7, 7'), M('a', 'a2', 'a3+a4')),
-      S('A legnagyobb 7, a terjedelem 5, tehát a legkisebb szám 2. Az összeg 25, ebből hiányzik még 4.', M('a', 'a0', 'a1'), sor('green', '2', 'a = 7 − 5 = 2      b = 25 − (2 + 5 + 7 + 7) = 4')),
-      S('A számok tehát 2, 4, 5, 7, 7. Ez a módszer: helyek felrajzolása, medián a közepére, módusz többször, a végén az átlagból az összeg.', valasz('<b>2, 4, 5, 7, 7</b>'), jegyzet('Rajzold fel az üres helyeket, és haladj a biztostól!')),
+      S('Jelöld a hiányzó pontszámot x-szel, és írd fel az átlagot! 78 meg 85 meg 90 meg 74 meg x, osztva 5-tel, egyenlő 82.', lev(tort('78 + 85 + 90 + 74 + x', 5), '82', '· 5')),
+      S('Emlékszel a trükkre? Átlagból összeg! Szorozzunk 5-tel: a pontok összege 410. A négy ismert dolgozat összesen 327 pont, tehát 327 plusz x egyenlő 410.', lev('327 + x', '410', '− 327')),
+      S('Mindkét oldalból kivonunk 327-et: x egyenlő 83. Ennyi pont kell az ötödik dolgozatra.', lev('x', '83'), valasz('<b>83 pont</b> kell az ötödik dolgozatra')),
+      S('Ellenőrzés: 327 meg 83 az 410, osztva 5-tel, tényleg 82.', ELL('(327 + 83) : 5 = 410 : 5 = 82')),
     ] },
     // 16
+    { kicker: 'Visszafelé', title: 'Öt titokzatos szám', steps: [
+      S('Most nehezebb! Öt egész szám növekvő sorban. A medián 5, az egyetlen módusz 7, a terjedelem 5, az átlag is 5. A medián a középső helyre kerül. A módusz 7, ezért legalább két 7-es kell, és csak a medián után férnek el.', SZ('a', F15, 'öt számkártya: a, b, 5, 7, 7'), M('a', 'a2', 'a3+a4'), sor('blue', '?', 'medián: 5,   egyetlen módusz: 7,   terjedelem: 5,   átlag: 5')),
+      S('A legnagyobb szám 7, a terjedelem 5. Tehát 7 mínusz a egyenlő 5. Hozzáadunk a-t, és kivonunk 5-öt: 2 egyenlő a. Ez a legkisebb szám.', M('a', 'a0'), lev('7 − a', '5', '+ a − 5'), lev('2', 'a')),
+      S('Az átlag 5, ezért az összeg 5-ször 5, vagyis 25. Tehát 2 meg b meg 5 meg 7 meg 7 egyenlő 25. Összevonva: b plusz 21 egyenlő 25.', lev('2 + b + 5 + 7 + 7', '25', 'összevonás', { uj: true }), lev('b + 21', '25', '− 21')),
+      S('Kivonunk 21-et: b egyenlő 4.', M('a', 'a1'), lev('b', '4')),
+      S('A számok tehát 2, 4, 5, 7, 7. Ez a módszer: helyek felrajzolása, medián a közepére, módusz többször, a végén az átlagból az összeg.', valasz('<b>2, 4, 5, 7, 7</b>'), jegyzet('Rajzold fel az üres helyeket, és haladj a biztostól!')),
+    ] },
+    // 17
     { kicker: 'Dobozdiagram', title: 'A dobozdiagram leolvasása', steps: [
       S('Ez a dobozdiagram, másik nevén sodrófadiagram. Azt mutatja, hány perc alatt érnek be a diákok az iskolába. Öt számot olvasunk le róla.', TR('d', F16, 'dobozdiagram: minimum 10, alsó kvartilis 18, medián 24, felső kvartilis 30, maximum 44', 680), sor('blue', '1', 'öt szám, balról jobbra')),
       S('A két szélső vonal a minimum, 10 perc, és a maximum, 44 perc. A dobozban lévő vonal a medián: 24 perc.', M('d', 'd0_f0+d0_f4', 'd0_f2'), sor('purple', '2', 'min = 10,   medián = 24,   max = 44')),
@@ -160,7 +168,7 @@ module.exports = {
       S('A terjedelem 44 mínusz 10, vagyis 34 perc. A két kvartilis között 12 perc van.', M('d', 'd0_te'), sor('green', '4', 'terjedelem: 44 − 10 = 34 perc')),
       S('Az öt szám négy részre vágja az adatokat, és mindegyik részbe az adatok körülbelül negyede esik. A diákok fele tehát 18 és 30 perc között ér be.', telj(kiemelt('blue', 'Négy rész, mindegyikben kb. 25%', 'a dobozban van az adatok középső fele (kb. 50%)'))),
     ] },
-    // 17
+    // 18
     { kicker: 'Döntsd el!', title: 'Igaz vagy hamis?', steps: [
       S('Négy állítás jön, dönts te is, mielőtt kimondom! Az első: a dobozdiagram hosszabb részében több adat van. Minden részben körülbelül az adatok negyede van. A hosszabb rész csak ritkábbat jelent. Hamis.', hamis('dobozdiagram: hosszabb rész ⟶ több adat')),
       S('A második: a szórás lehet 0. Ha minden adat egyforma, akkor nincs eltérés az átlagtól. Ez igaz.', igaz('a szórás lehet 0')),
@@ -168,20 +176,20 @@ module.exports = {
       S('A negyedik: a szórás lehet negatív. Négyzetek átlagából vonunk gyököt, az nem lehet negatív. Hamis.', hamis('a szórás lehet negatív')),
       S('A harmadik a kedvenc csapda, a hivatalos feladatsorban is szerepelt. Az átlagról a doboz semmit nem mond!', jegyzet('A dobozban lévő vonal a medián, nem az átlag!')),
     ] },
-    // 18
+    // 19
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
       { say: 'Most te jössz! Hat egymást követő napon ennyi üzenetet kaptál: 5, 9, 3, 8, 6, 5. a) Mennyi az adatok átlaga, mediánja, módusza és terjedelme? b) Mennyi a szórásuk? c) Hány üzenet kell a hetedik napon, hogy a napi átlag 7 legyen? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'Hat egymást követő napon ennyi üzenetet kaptál: 5, 9, 3, 8, 6, 5.\na)  Mennyi az adatok átlaga, mediánja, módusza és terjedelme?\nb)  Mennyi az adatok szórása?\nc)  Hány üzenet kell a hetedik napon, hogy a napi átlag 7 legyen?' }), telj(SZUNET().show)], pause: 5 },
     ] },
-    // 19
+    // 20
     { kicker: 'Gyakorlás', title: 'Megoldás: üzenetek', steps: [
       S('Nézzük! Először rendezzük sorba: 3, 5, 5, 6, 8, 9.', SZ('a', F19, 'számkártyák: 5, 9, 3, 8, 6, 5'), cs('a', { mozgat: D.rendez([5, 9, 3, 8, 6, 5], { s: 84 }) })),
       S('a) Az összeg 36, az átlag 6. A két középső az 5 és a 6, tehát a medián 5,5. A módusz 5, a terjedelem 9 mínusz 3, vagyis 6.', M('a', 'med'), sor('blue', 'a', 'átlag: 6,   medián: 5,5,   módusz: 5,   terjedelem: 6')),
       S('b) Az eltérések négyzete: 9, 1, 1, 0, 4, 9. Az összegük 24, osztva 6-tal 4, a gyöke 2.', sor('purple', 'b', `${tort('9 + 1 + 1 + 0 + 4 + 9', 6)} = 4      ${gy('4')} = 2`)),
-      S('c) A hetes átlaghoz 7-szer 7, vagyis 49 üzenet kell. Eddig 36 volt, tehát 13 hiányzik.', sor('green', 'c', '7 · 7 = 49      49 − 36 = 13')),
+      S('c) Legyen a hetedik napon x üzenet! Eddig 36 volt, tehát 36 meg x, osztva 7-tel, egyenlő 7. Szorzunk 7-tel: 36 plusz x egyenlő 49. Kivonunk 36-ot: x egyenlő 13.', lev(tort('36 + x', 7), '7', '· 7'), lev('36 + x', '49', '− 36'), lev('x', '13')),
       S('Ha a c) részben 8-at írtál, akkor a 6-ot és a 8-at átlagoltad. De a 6-os átlag mögött hat nap áll, nem egy!', valasz('a) <b>6;  5,5;  5;  6</b>     b) <b>2</b>     c) <b>13 üzenet</b>'), jegyzet('(6 + 8) : 2 = 7? A 6 hat nap átlaga!')),
     ] },
-    // 20
+    // 21
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       S('Foglaljuk össze! Az átlag az összeg osztva a darabszámmal, és visszafelé is használd: összeg egyenlő átlagszor darabszám.', sor('blue', '1', 'összeg = átlag · darabszám')),
       S('A mediánhoz mindig rendezni kell. A módusz a leggyakoribb adat.', sor('green', '2', 'medián: rendezés, középső;      módusz: leggyakoribb')),

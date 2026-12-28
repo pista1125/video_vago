@@ -1,16 +1,16 @@
 // Érettségi · 7. Arány, százalék, pénzügyek · 7.1 Egyenes és fordított arányosság, arányos osztás · FELADATMEGOLDÁS (középszint)
 // Nyolc hivatalos (OH) érettségi feladat (25 pont), a szöveg a feladatlapokról, a pontozás a javítási-értékelési útmutatókból;
 // egy saját gyakorló feladat (méretarány) és a házi kihívás. A tananyag példáit nem ismétli.
-// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 19.
-const { sor, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, SZUNET } = require('../../../../engine/elemek');
+// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 18.
+const { sor, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const T = tort;
 const telj = (e) => ({ ...e, teljes: true });
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const GY = 'Gyakorló feladat';
-const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
-  show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
+const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
+  show: [telj(feladat(n, szint, forras, pont, html)), telj({ ...SZUNET().show, eltunik: true })] });
 const VON = A.VON;
 
 // ---- a képernyő: 16 : 9 arányú téglalap, 6 oszlop és 4 sor; kulcsok: keret (látszik), c (egy kis téglalap kiemelve), m (16a, 9a), k (16a/6, 9a/4) ----
@@ -73,8 +73,8 @@ module.exports = {
     { kicker: '4. feladat', title: 'Négyszer annyi pont', steps: [
       KARTYA('A negyedik 2024 októberéből. Bélának 4-szer annyi pontja van, mint Andrásnak, és együtt 6500 pontjuk van. Hány pontja van Bélának?', 4, 1, '2024. október · I. rész, 9. feladat', 2,
         'Egy számítógépes játékban Bélának 4-szer annyi pontja van, mint Andrásnak. Hány pontja van Bélának, ha kettejüknek együtt 6500 pontjuk van?'),
-      { say: 'Ez rejtett arányos osztás: Béla és András pontjainak aránya 4 az 1-hez. Összesen 5 rész, egy rész 6500 osztva 5-tel, 1300.', show: sor('blue', '1', 'Béla : András = 4 : 1   ⟶   5 rész = 6500   ⟶   1 rész = 1300') },
-      { say: 'Béla 4 részt kap: 4-szer 1300, az 5200.', show: [sor('green', '2', 'Béla: 4 · 1300 = 5200'), ELL('5200 + 1300 = 6500,   5200 = 4 · 1300 ✓')] },
+      { say: 'Ez rejtett arányos osztás: Béla és András pontjainak aránya 4 az 1-hez. Legyen András pontszáma x, akkor Béláé 4x. Együtt 6500: x plusz 4x egyenlő 6500.', show: [sor('blue', '•', 'András: x,   Béla: 4x'), lev('x + 4x', '6500', 'összevonás')] },
+      { say: 'Vagyis 5x egyenlő 6500. Osztunk 5-tel: x egyenlő 1300. Béla 4x-et kap: 4-szer 1300, az 5200.', show: [lev('5x', '6500', ': 5'), lev('x', '1300'), lev('4x', '5200', 'Béla pontjai'), ELL('5200 + 1300 = 6500,   5200 = 4 · 1300 ✓')] },
       { say: 'Bélának 5200 pontja van. A tipikus hiba: 6500-at osztani 4-gyel. A 4-szeres azt jelenti, hogy 5 egyforma rész van!', show: valasz('Bélának <b>5200</b> pontja van          (2 pont)') },
     ] },
     // 6
@@ -94,8 +94,8 @@ module.exports = {
     // 8
     { kicker: '6. feladat', title: '6. megoldás', steps: [
       { say: 'A rejtett összeg: egy négyszög belső szögeinek összege 360 fok. Ezt le kell írnod, mert az indoklás része!', show: sor('blue', '1', 'négyszög belső szögeinek összege:   360°') },
-      { say: 'Legyen a legkisebb szög alfa. Akkor a többi 2 alfa, 3 alfa és 4 alfa, és ezek összege 360 fok.', show: sor('blue', '2', 'α + 2α + 3α + 4α = 360°   ⟶   10α = 360°') },
-      { say: 'Ebből alfa egyenlő 36 fok. A legnagyobb szög ennek négyszerese: 144 fok.', show: sor('green', '3', 'α = 36°   ⟶   4α = 144°') },
+      { say: 'Legyen a legkisebb szög alfa. Akkor a többi 2 alfa, 3 alfa és 4 alfa, és ezek összege 360 fok. Összevonva 10 alfa egyenlő 360 fok.', show: [lev('α + 2α + 3α + 4α', '360°', 'összevonás'), lev('10α', '360°', ': 10')] },
+      { say: 'Osztunk 10-zel: alfa egyenlő 36 fok. A legnagyobb szög ennek négyszerese: 144 fok.', show: [lev('α', '36°', '· 4'), lev('4α', '144°')] },
       { say: 'Ellenőrzés: a négy szög 36, 72, 108 és 144 fok. Az összegük 360.', show: ELL('36° + 72° + 108° + 144° = 360° ✓') },
       { say: 'A legnagyobb szög 144 fokos.', show: valasz('a legnagyobb szög <b>144°</b>') },
       { say: 'Ez 4 pont: az egyenlet 2, az alfa 1, a legnagyobb szög 1. Ha csak az eredményt írod le, kevesebbet kapsz, mert indoklást kértek.', show: pontok('α + 2α + 3α + 4α = 360°: 2 pont + α = 36°: 1 pont + 144°: 1 pont') },
@@ -137,8 +137,9 @@ module.exports = {
     { kicker: '9. feladat', title: '9. megoldás', steps: [
       { say: 'Először a mértékegység: 1,47 hektár az 14 700 négyzetméter.', show: sor('blue', '1', '1,47 ha = 1,47 · 10 000 m² = 14 700 m²') },
       { say: 'Az oldalak aránya 3 a 4-hez, ezért legyenek az oldalak 3a és 4a méter.', show: sor('blue', '2', 'oldalak:   3a  és  4a   (méterben)') },
-      { say: 'Most nem az összeg adott, hanem a szorzat, a terület! 3a-szor 4a, az 12a négyzet, egyenlő 14 700.', show: sor('purple', '3', '3a · 4a = 12a² = 14 700   ⟶   a² = 1225   ⟶   a = 35') },
-      { say: 'Az oldalak: 105 és 140 méter. A kerület 2-szer 245, az 490 méter.', show: sor('green', '4', '3 · 35 = 105 m,   4 · 35 = 140 m   ⟶   K = 2 · (105 + 140) = 490 m') },
+      { say: 'Most nem az összeg adott, hanem a szorzat, a terület! 3a-szor 4a egyenlő 14 700, vagyis 12a négyzet egyenlő 14 700.', show: [lev('3a · 4a', '14 700', 'beszorzás'), lev('12a²', '14 700', ': 12')] },
+      { say: 'Osztunk 12-vel: a négyzet egyenlő 1225. Gyököt vonunk, és mivel a pozitív, a egyenlő 35.', show: [lev('a²', '1225', '√   (a > 0)'), lev('a', '35')] },
+      { say: 'Az oldalak: 3-szor 35, az 105, és 4-szer 35, az 140 méter. A kerület 2-szer 245, az 490 méter.', show: [sor('green', '3', '3a = 3 · 35 = 105 m,   4a = 4 · 35 = 140 m'), sor('green', '4', 'K = 2 · (105 + 140) = 490 m')] },
       { say: 'Ellenőrzés: 105-ször 140 az 14 700 négyzetméter, és 105 a 140-hez, osztva 35-tel, 3 a 4-hez.', show: ELL('105 · 140 = 14 700 m²,   105 : 140 = 3 : 4 ✓') },
       { say: 'A telek kerülete 490 méter.', show: valasz('K = <b>490 m</b>') },
     ] },

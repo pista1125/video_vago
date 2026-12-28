@@ -214,8 +214,11 @@ A hetedik feladat a videó eleji fejtörő. Van-e két egymást követő pozití
 ▸ A 2n plusz 1 mindig páratlan, a 100 pedig páros. Tehát sosem lehet 100.
 <sub>🖥️ képernyőn: 2n + 1 páratlan,   a 100 páros</sub>
 
-▸ Nincs ilyen két szám. Ha egyenletet írsz fel, ugyanez jön ki: 2n plusz 1 egyenlő 100-ból n egyenlő 49,5, ami nem egész.
-<sub>🖥️ képernyőn: ✓ Nincs ilyen.      2n + 1 = 100   ⟹   n = 49,5   nem egész</sub>
+▸ Ha egyenletet írsz fel, ugyanez jön ki. 2n plusz 1 egyenlő 100, kivonunk 1-et: 2n egyenlő 99. Osztunk 2-vel: n egyenlő 49,5, ami nem egész.
+<sub>🖥️ képernyőn: 2n + 1 = 100   | − 1 | 2n = 99   | : 2 | n = 49,5   | nem egész</sub>
+
+▸ Tehát nincs ilyen két szám.
+<sub>🖥️ képernyőn: ✓ Nincs ilyen két szám.</sub>
 
 ▸ Figyeld meg: a „nincs” válaszhoz indoklás kell, a „van” válaszhoz elég egy példa.
 <sub>🖥️ képernyőn: „Van-e?”   igen ⟶ egy példa;   nem ⟶ bizonyítás</sub>

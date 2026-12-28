@@ -75,8 +75,8 @@ A nevezetes azonosságok szinte minden algebrai feladatban előjönnek, akkor is
 
 🎙️ Hangfájl: **03**
 
-Mi a különbség egyenlet és azonosság között? Az x plusz 3 egyenlő 7 egy egyenlet: csak egyetlen számra igaz, a 4-re.
-<sub>🖥️ képernyőn: egyenlet:   x + 3 = 7   ⟶   csak x = 4-re igaz</sub>
+Mi a különbség egyenlet és azonosság között? Az x plusz 3 egyenlő 7 egy egyenlet. Mindkét oldalból kivonunk 3-at: x egyenlő 4. Csak erre az egyetlen számra igaz.
+<sub>🖥️ képernyőn: x + 3 = 7   | − 3 | x = 4 | egyenlet:   csak x = 4-re igaz</sub>
 
 ▸ Az azonosság viszont minden számra igaz. Például: 2-szer x plusz 3 egyenlő 2x plusz 6. Bármit írsz x helyére, a két oldal egyenlő.
 <sub>🖥️ képernyőn: azonosság:   2(x + 3) = 2x + 6   ⟶   minden x-re igaz</sub>
@@ -219,7 +219,7 @@ Nézzük meg számolással is! Minden tagot minden taggal szorzunk: a-szor a, a-
 
 🎙️ Hangfájl: **09**
 
-Most te jössz! Bontsd fel a zárójeleket: x plusz 4 a négyzeten, 5 mínusz a szorozva 5 plusz a-val, és 2a mínusz 3b a négyzeten. Állítsd meg a videót, és próbáld meg!
+Most te jössz! Bontsd fel a zárójeleket: x plusz 4 a négyzeten, 5 mínusz a szorozva 5 plusz a-val, és 2a mínusz 3b a négyzeten. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: Bontsd fel a zárójeleket!
 a)  (x + 4)2          b)  (5 − a)(5 + a)          c)  (2a − 3b)2 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -246,10 +246,10 @@ a)  (x + 4)2          b)  (5 − a)(5 + a)          c)  (2a − 3b)2 | [⏸ Áll
 <sub>🖥️ képernyőn: 49 · 51 = ?          1032 = ?</sub>
 
 ▸ A 49 és az 51 az 50 két oldalán van: 50 mínusz 1 és 50 plusz 1. Ez pont az összeg és a különbség szorzata! 50 a négyzeten 2500, mínusz 1, az 2499.
-<sub>🖥️ képernyőn: 49 · 51 = (50 − 1)(50 + 1) = 502 − 12 = 2500 − 1 = 2499</sub>
+<sub>🖥️ képernyőn: 49 · 51 = (50 − 1)(50 + 1) | = 50² − 1² | = 2500 − 1 = 2499</sub>
 
 ▸ A 103 az 100 plusz 3. Az összeg négyzete: 10 ezer, plusz 2-szer 100-szor 3, az 600, plusz 9. Ez 10 609.
-<sub>🖥️ képernyőn: 1032 = (100 + 3)2 = 10 000 + 600 + 9 = 10 609</sub>
+<sub>🖥️ képernyőn: 103² = (100 + 3)² | = 100² + 2 · 100 · 3 + 3² | = 10 000 + 600 + 9 = 10 609</sub>
 
 ▸ Két másodperc mindkettő, ha látod az azonosságot.
 <sub>🖥️ képernyőn: ✓ 49 · 51 = 2499          1032 = 10 609</sub>
@@ -359,7 +359,7 @@ Alakítsd szorzattá: 2x négyzet mínusz 18! Sokan azt mondják, ez nem két n�
 
 🎙️ Hangfájl: **15**
 
-Most te jössz! Alakítsd szorzattá: 5x négyzet mínusz 20, 4a négyzet plusz 4a plusz 1, és x a köbön mínusz x. Állítsd meg a videót, és próbáld meg!
+Most te jössz! Alakítsd szorzattá: 5x négyzet mínusz 20, 4a négyzet plusz 4a plusz 1, és x a köbön mínusz x. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Alakítsd szorzattá!
 a)  5x2 − 20          b)  4a2 + 4a + 1          c)  x3 − x | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

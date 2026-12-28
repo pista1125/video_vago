@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Most nyolc pénzügyi feladaton gyakorol
 
 🎙️ Hangfájl: **02**
 
-Lili 5 éven át minden év elején 60 ezer forintot tesz egy évi 4 százalékos kamatos kamatot fizető számlára. Mennyi pénze lesz az 5. év végén, és ebből mennyi a kamat? Állítsd meg a videót, és próbáld meg!
+Lili 5 éven át minden év elején 60 ezer forintot tesz egy évi 4 százalékos kamatos kamatot fizető számlára. Mennyi pénze lesz az 5. év végén, és ebből mennyi a kamat? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (Gyakorló feladat): Lili 5 éven át minden év elején 60 000 Ft-ot tesz egy évi 4%-os kamatos kamatot fizető számlára.
 Mennyi pénze lesz az 5. év végén, és ebből mennyi a kamat? (Forintra kerekítve.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -63,7 +63,7 @@ Mennyi pénze lesz az 5. év végén, és ebből mennyi a kamat? (Forintra kerek
 <sub>🖥️ képernyőn: év eleje:   S = x · q · (qn − 1)/(q − 1)      x = 60 000,   q = 1,04,   n = 5</sub>
 
 ▸ Behelyettesítve: 60 ezer szorozva 1,04, szorozva 1,04 az ötödiken mínusz 1, osztva 0,04-dal.
-<sub>🖥️ képernyőn: S = 60 000 · 1,04 · (1,045 − 1)/(0,04) ≈ 337 978,5</sub>
+<sub>🖥️ képernyőn: S = 60 000 · 1,04 · (1,04⁵ − 1)/(0,04)</sub>
 
 ---
 
@@ -71,8 +71,8 @@ Mennyi pénze lesz az 5. év végén, és ebből mennyi a kamat? (Forintra kerek
 
 🎙️ Hangfájl: **03**
 
-Az eredmény tehát 337 978,5, forintra kerekítve 337 979.
-<sub>🖥️ képernyőn: S ≈ 337 978,5 ≈ 337 979 Ft</sub>
+Az eredmény 337 978,5, forintra kerekítve 337 979.
+<sub>🖥️ képernyőn: S = 60 000 · 1,04 · (1,04⁵ − 1)/(0,04) | S ≈ 337 978,5   | kerekítés forintra | S ≈ 337 979   | Ft</sub>
 
 ▸ Befizetett ötször 60 ezret, 300 ezer forintot. A kamat 37 979 forint.
 <sub>🖥️ képernyőn: ✓ S ≈ 337 979 Ft      kamat: 337 979 − 300 000 = 37 979 Ft</sub>
@@ -89,7 +89,7 @@ Az eredmény tehát 337 978,5, forintra kerekítve 337 979.
 
 🎙️ Hangfájl: **04**
 
-Egy szülő a gyermeke születésekor és utána minden születésnapján befizet 50 ezer forintot egy évi 5 százalékos számlára. Az utolsót a 17. születésnapon fizeti be. Mennyi lesz a számlán a 18. születésnapon? Állítsd meg a videót, és próbáld meg!
+Egy szülő a gyermeke születésekor és utána minden születésnapján befizet 50 ezer forintot egy évi 5 százalékos számlára. Az utolsót a 17. születésnapon fizeti be. Mennyi lesz a számlán a 18. születésnapon? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (Gyakorló feladat): Egy szülő gyermeke születésekor, majd minden születésnapján 50 000 Ft-ot fizet be egy évi 5%-os kamatos kamatot fizető számlára. Az utolsó befizetés a 17. születésnapon történik.
 Mennyi pénz lesz a számlán a gyermek 18. születésnapján? (Forintra kerekítve.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -107,7 +107,7 @@ Rajzoljuk fel! Az első befizetés a születéskor, az utolsó a 17. születésn
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | befizetések: születés + 17 születésnap = 18;   az utolsó is kamatozik 1 évet</sub>
 
 ▸ Ez tehát év eleji befizetés, n egyenlő 18-cal.
-<sub>🖥️ képernyőn: S = 50 000 · 1,05 · (1,0518 − 1)/(0,05) ≈ 1 476 950,2</sub>
+<sub>🖥️ képernyőn: S = 50 000 · 1,05 · (1,0518 − 1)/(0,05)</sub>
 
 ---
 
@@ -115,8 +115,8 @@ Rajzoljuk fel! Az első befizetés a születéskor, az utolsó a 17. születésn
 
 🎙️ Hangfájl: **06**
 
-A képlet még egyszer: 50 ezer szorozva 1,05, szorozva 1,05 a tizennyolcadikon mínusz 1, osztva 0,05-dal.
-<sub>🖥️ képernyőn: S = 50 000 · 1,05 · (1,0518 − 1)/(0,05) ≈ 1 476 950,2</sub>
+Számoljuk ki a képletet: 50 ezer szorozva 1,05, szorozva 1,05 a tizennyolcadikon mínusz 1, osztva 0,05-dal. Ez 1 476 950,2.
+<sub>🖥️ képernyőn: S = 50 000 · 1,05 · (1,05¹⁸ − 1)/(0,05) | S ≈ 1 476 950,2</sub>
 
 ▸ A 18. születésnapon 1 476 950 forint lesz a számlán. A szülő 900 ezret fizetett be.
 <sub>🖥️ képernyőn: ✓ 1 476 950 Ft      (befizetés: 18 · 50 000 = 900 000 Ft)</sub>
@@ -154,7 +154,7 @@ A képlet még egyszer: 50 ezer szorozva 1,05, szorozva 1,05 a tizennyolcadikon 
 
 🎙️ Hangfájl: **08**
 
-András üzleti tervet készít. Az első félévben havonta 300 ezer forint az árbevétele, a 7. hónaptól a második év végéig minden hónapban 5 százalékkal több, mint az előző hónapban. Mennyi lesz a 24. hónapban, és mennyi összesen a két év alatt? Állítsd meg a videót, és próbáld meg!
+András üzleti tervet készít. Az első félévben havonta 300 ezer forint az árbevétele, a 7. hónaptól a második év végéig minden hónapban 5 százalékkal több, mint az előző hónapban. Mennyi lesz a 24. hónapban, és mennyi összesen a két év alatt? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (2022. október · II. rész, 15. a), 9 pont): Most induló kisvállalkozásához András üzleti tervet készít. Tervei szerint az első félévben minden hónapban 300 000 Ft lesz a havi árbevétele. Arra számít, hogy a 7. hónaptól kezdve egészen a második év végéig minden hónapban az előző hónaphoz képest 5%-os havi árbevétel-növekedést ér majd el.
 a) A terv szerint mennyi lesz András havi árbevétele a 24. hónapban, és mennyi összesen a két év alatt? Válaszait tízezer forintra kerekítve adja meg! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -210,24 +210,24 @@ A két év összesen: 1,8 millió plusz 8 861 701, az 10 661 701 forint. Tízeze
 
 🎙️ Hangfájl: **11**
 
-Mennyit kell 8 éven át minden év végén befizetni egy évi 4,5 százalékos számlára, hogy a 8. befizetés után legalább 4 millió forint legyen rajta? Állítsd meg a videót, és próbáld meg!
+Mennyit kell 8 éven át minden év végén befizetni egy évi 4,5 százalékos számlára, hogy a 8. befizetés után legalább 4 millió forint legyen rajta? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Legalább mekkora összeget kell 8 éven át minden év végén befizetni egy évi 4,5%-os kamatos kamatot fizető számlára, hogy közvetlenül a 8. befizetés után legalább 4 000 000 Ft legyen rajta? (Egész forintra.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Év végén fizet be, és közvetlenül az utolsó befizetés után kérdeznek: ez az év végi képlet, extra q nélkül.
-<sub>🖥️ képernyőn: év vége:   4 000 000 = x · (1,0458 − 1)/(0,045)</sub>
-
-▸ A tört értéke körülbelül 9,3800. Ezzel osztunk: x körülbelül 426 438,6.
-<sub>🖥️ képernyőn: 4 000 000 = x · 9,3800…      ⟶      x ≈ 426 438,6</sub>
+▸ Év végén fizet be, és közvetlenül az utolsó befizetés után kérdeznek: ez az év végi képlet, extra q nélkül. A végösszeg 4 millió, q egyenlő 1,045, n egyenlő 8, és x az ismeretlen.
+<sub>🖥️ képernyőn: év vége:   S = x · (qn − 1)/(q − 1)      S = 4 000 000,   q = 1,045,   n = 8</sub>
 
 ---
 
-## 12. dia – 4. megoldás: kerekítés és ellenőrzés
+## 12. dia – 4. megoldás: a befizetés
 
 🎙️ Hangfájl: **12**
 
-Ott tartunk, hogy x körülbelül 426 438,6.
-<sub>🖥️ képernyőn: x = 4 000 000 : 9,3800… ≈ 426 438,6</sub>
+Behelyettesítünk: x szorozva 1,045 a nyolcadikon mínusz 1, osztva 0,045-del egyenlő 4 millió. A tört értéke körülbelül 9,38.
+<sub>🖥️ képernyőn: x · (1,045⁸ − 1)/(0,045) = 4 000 000   | a tört kiszámítása | x · 9,3800… = 4 000 000   | : 9,3800…</sub>
+
+▸ Mindkét oldalt elosztjuk ezzel a számmal: x körülbelül 426 438,6.
+<sub>🖥️ képernyőn: x ≈ 426 438,6</sub>
 
 ▸ Legalább 4 millió kell, ezért felfelé kerekítünk: 426 439 forint.
 <sub>🖥️ képernyőn: ✓ évente legalább 426 439 Ft</sub>
@@ -244,16 +244,13 @@ Ott tartunk, hogy x körülbelül 426 438,6.
 
 🎙️ Hangfájl: **13**
 
-Valaki minden év elején 400 ezer forintot tesz egy évi 5 százalékos számlára. Legalább hány év kell ahhoz, hogy az év végén több mint 5 millió forint legyen rajta? Állítsd meg a videót, és próbáld meg!
+Valaki minden év elején 400 ezer forintot tesz egy évi 5 százalékos számlára. Legalább hány év kell ahhoz, hogy az év végén több mint 5 millió forint legyen rajta? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Valaki minden év elején 400 000 Ft-ot tesz egy évi 5%-os kamatos kamatot fizető számlára.
 Legalább hány év kell ahhoz, hogy valamelyik év végén több mint 5 000 000 Ft legyen a számláján? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Év eleji befizetés, és most az n az ismeretlen. Felírjuk az egyenlőtlenséget.
-<sub>🖥️ képernyőn: 400 000 · 1,05 · (1,05n − 1)/(0,05) > 5 000 000</sub>
-
-▸ Osztunk 420 ezerrel, szorzunk 0,05-dal, és hozzáadunk 1-et. 1,05 az n-ediken nagyobb, mint körülbelül 1,5952.
-<sub>🖥️ képernyőn: 1,05n − 1 > (5 000 000 · 0,05)/(420 000) ≈ 0,5952      ⟶      1,05n > 1,5952</sub>
+▸ Év eleji befizetés, és most az n az ismeretlen. A végösszegnek 5 milliónál többnek kell lennie.
+<sub>🖥️ képernyőn: év eleje:   S = x · q · (qn − 1)/(q − 1) > 5 000 000      x = 400 000,   q = 1,05,   n = ?</sub>
 
 ---
 
@@ -261,11 +258,14 @@ Legalább hány év kell ahhoz, hogy valamelyik év végén több mint 5 000 000
 
 🎙️ Hangfájl: **14**
 
-Ott tartunk, hogy 1,05 az n-ediken nagyobb, mint 1,5952.
-<sub>🖥️ képernyőn: 1,05n > 1,5952</sub>
+Felírjuk az egyenlőtlenséget. Osztunk 400 ezerszer 1,05-tel, vagyis 420 ezerrel.
+<sub>🖥️ képernyőn: 400 000 · 1,05 · (1,05ⁿ − 1)/(0,05) &gt; 5 000 000   | : 420 000 | (1,05ⁿ − 1)/(0,05) &gt; (5 000 000)/(420 000)   | · 0,05</sub>
 
-▸ Logaritmussal: n nagyobb, mint lg 1,5952 osztva lg 1,05-tel, ez körülbelül 9,57. Mivel az lg 1,05 pozitív, a reláció nem fordul meg.
-<sub>🖥️ képernyőn: n > (lg 1,5952)/(lg 1,05) ≈ 9,57</sub>
+▸ Szorzunk 0,05-dal, és hozzáadunk 1-et: 1,05 az n-ediken nagyobb, mint körülbelül 1,5952.
+<sub>🖥️ képernyőn: 1,05ⁿ − 1 &gt; 0,5952   | + 1 | 1,05ⁿ &gt; 1,5952   | mindkét oldal lg-ja</sub>
+
+▸ Mindkét oldal logaritmusát vesszük: n-szer lg 1,05 nagyobb, mint lg 1,5952. Osztunk lg 1,05-tel. Ez pozitív, ezért a reláció nem fordul meg: n nagyobb, mint körülbelül 9,57.
+<sub>🖥️ képernyőn: n · lg 1,05 &gt; lg 1,5952   | : lg 1,05 &gt; 0 | n &gt; (lg 1,5952)/(lg 1,05) ≈ 9,57</sub>
 
 ▸ Az n egész, ezért legalább 10 év kell.
 <sub>🖥️ képernyőn: ✓ legalább 10 év</sub>
@@ -279,7 +279,7 @@ Ott tartunk, hogy 1,05 az n-ediken nagyobb, mint 1,5952.
 
 🎙️ Hangfájl: **15**
 
-Bence 2,5 millió forint kölcsönt vesz fel évi 6 százalékra, és minden év végén 600 ezer forintot fizet vissza. Mennyi a tartozása a 3. törlesztés után? Hányadik évben fizeti vissza, és mennyi az utolsó részlet? Állítsd meg a videót, és próbáld meg!
+Bence 2,5 millió forint kölcsönt vesz fel évi 6 százalékra, és minden év végén 600 ezer forintot fizet vissza. Mennyi a tartozása a 3. törlesztés után? Hányadik évben fizeti vissza, és mennyi az utolsó részlet? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (Gyakorló feladat): Bence 2 500 000 Ft kölcsönt vesz fel évi 6%-os kamatra. Minden év végén 600 000 Ft-ot fizet vissza (az utolsó részlet kisebb lehet).
 a) Mennyi a tartozása közvetlenül a 3. törlesztés után?
 b) Hányadik év végén fizeti vissza a teljes tartozást, és mekkora az utolsó részlet? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -321,7 +321,7 @@ Az a) válasz 1 067 380 forint. A b) válasz: az 5. év végén fizeti vissza, a
 
 🎙️ Hangfájl: **18**
 
-3 millió forintos autóhitel. Az A bank: 4 év, évi 8 százalék. A B bank: 5 év, évi 6 százalék, de egyszeri 80 ezer forintos díjat is kér. Mindkettő év végi egyenlő részletekkel. Mennyi az éves részlet? Melyik az olcsóbb összesen? Péter évente legfeljebb 800 ezer forintot tud fizetni: melyiket választhatja? Állítsd meg a videót, és próbáld meg!
+3 millió forintos autóhitel. Az A bank: 4 év, évi 8 százalék. A B bank: 5 év, évi 6 százalék, de egyszeri 80 ezer forintos díjat is kér. Mindkettő év végi egyenlő részletekkel. Mennyi az éves részlet? Melyik az olcsóbb összesen? Péter évente legfeljebb 800 ezer forintot tud fizetni: melyiket választhatja? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): 3 000 000 Ft-os autóhitelre két ajánlat van, mindkettő év végi, egyenlő részletekkel:
 A bank: 4 év, évi 8%.      B bank: 5 év, évi 6%, és a felvételkor egyszeri 80 000 Ft díj.
 a) Mekkora az éves részlet az egyes bankoknál? (Forintra.)
@@ -377,7 +377,7 @@ Hiába kisebb a B kamata, a hosszabb futamidő és a díj miatt összesen az A a
 
 🎙️ Hangfájl: **21**
 
-Egy család 2 millió forintos konyhabútort venne. Az egyik lehetőség: most veszik meg hitelből, 3 évre, évi 9 százalékra, év végi egyenlő részletekkel. A másik: 3 évig minden év elején félretesznek egy összeget évi 4 százalékra, és a 3. év végén veszik meg. Mennyi az egyes esetekben az éves összeg, és mennyivel fizetnek többet összesen a hitellel? Állítsd meg a videót, és próbáld meg!
+Egy család 2 millió forintos konyhabútort venne. Az egyik lehetőség: most veszik meg hitelből, 3 évre, évi 9 százalékra, év végi egyenlő részletekkel. A másik: 3 évig minden év elején félretesznek egy összeget évi 4 százalékra, és a 3. év végén veszik meg. Mennyi az egyes esetekben az éves összeg, és mennyivel fizetnek többet összesen a hitellel? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Egy család 2 000 000 Ft-os konyhabútort venne (az ár 3 év múlva is ennyi).
 I. Most veszik meg hitelből: 3 év, évi 9%, év végi egyenlő részletek.
 II. 3 évig minden év elején ugyanannyit tesznek félre évi 4%-ra, és a 3. év végén veszik meg.
@@ -393,8 +393,11 @@ Mennyi az éves részlet, illetve az éves befizetés? Mennyivel fizetnek többe
 Az I. eset hitel: T egyenlő 2 millió szorozva 1,09 a harmadikon, szorozva 0,09, osztva 1,09 a harmadikon mínusz 1. Ez 790 110 forint, összesen 2 370 330 forint.
 <sub>🖥️ képernyőn: T = 2 000 000 · 1,093 · (0,09)/(1,093 − 1) ≈ 790 110 Ft      összesen: 2 370 330 Ft</sub>
 
-▸ A II. eset év eleji megtakarítás, az x az ismeretlen. 2 millió egyenlő x szorozva 1,04, szorozva a törttel.
-<sub>🖥️ képernyőn: 2 000 000 = x · 1,04 · (1,043 − 1)/(0,04) = x · 3,2465…      ⟶      x ≈ 616 054,9</sub>
+▸ A II. eset év eleji megtakarítás, az x az ismeretlen. x szorozva 1,04, szorozva a törttel egyenlő 2 millió. A szorzó körülbelül 3,2465.
+<sub>🖥️ képernyőn: év eleji megtakarítás:   q = 1,04,   n = 3,   S = 2 000 000 Ft | x · 1,04 · (1,04³ − 1)/(0,04) = 2 000 000   | a szorzó kiszámítása | x · 3,2465… = 2 000 000   | : 3,2465…</sub>
+
+▸ Mindkét oldalt elosztjuk ezzel: x körülbelül 616 054,9.
+<sub>🖥️ képernyőn: x ≈ 616 054,9</sub>
 
 ▸ Felfelé kerekítve 616 055 forint évente, összesen 1 848 165 forint.
 <sub>🖥️ képernyőn: x = 616 055 Ft      összesen: 3 · 616 055 = 1 848 165 Ft</sub>

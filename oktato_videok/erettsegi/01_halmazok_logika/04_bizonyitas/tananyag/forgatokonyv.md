@@ -220,23 +220,23 @@ Egy másik hasznos eszköz: bármely valós szám négyzete nagyobb vagy egyenl�
 🎙️ Hangfájl: **10**
 
 Most bebizonyítom neked, hogy 2 egyenlő 1. Figyelj, és keresd a hibát! Legyen a egyenlő b, és egyik sem nulla.
-<sub>🖥️ képernyőn: a = b      (a, b ≠ 0)</sub>
+<sub>🖥️ képernyőn: a, b ≠ 0 | a = b   | · a</sub>
 
-▸ Szorozzuk meg mindkét oldalt a-val, aztán vonjunk ki b négyzetet!
-<sub>🖥️ képernyőn: a2 = ab | a2 − b2 = ab − b2</sub>
+▸ Szorozzuk meg mindkét oldalt a-val: a négyzet egyenlő a-szor b. Vonjunk ki mindkét oldalból b négyzetet!
+<sub>🖥️ képernyőn: a² = ab   | − b² | a² − b² = ab − b²   | szorzattá alakítás</sub>
 
-▸ Alakítsuk szorzattá mindkét oldalt, és osszunk a mínusz b-vel!
-<sub>🖥️ képernyőn: (a + b)(a − b) = b(a − b) | a + b = b</sub>
+▸ Alakítsuk szorzattá mindkét oldalt: a plusz b, szorozva a mínusz b-vel, egyenlő b-szer a mínusz b. Osszunk a mínusz b-vel: a plusz b egyenlő b.
+<sub>🖥️ képernyőn: (a + b)(a − b) = b(a − b)   | : (a − b) | a + b = b   | a = b</sub>
 
-▸ Mivel a egyenlő b, ez azt jelenti, hogy 2b egyenlő b, tehát 2 egyenlő 1. Na, hol a hiba?
-<sub>🖥️ képernyőn: 2b = b   ⟹   2 = 1   ???</sub>
+▸ Mivel a egyenlő b, a bal oldal 2b: 2b egyenlő b. Osztunk b-vel: 2 egyenlő 1. Na, hol a hiba?
+<sub>🖥️ képernyőn: 2b = b   | : b | 2 = 1   | ???</sub>
 
 ▸ Keresd meg a hibás lépést! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az ötödik lépés a hibás! a egyenlő b, tehát a mínusz b az nulla. Nullával osztottunk, azt pedig sosem szabad!
-<sub>🖥️ képernyőn: ✓ a − b = 0,   az 5. lépésben nullával osztottunk!</sub>
+▸ Az a mínusz b-vel való osztás a hibás! a egyenlő b, tehát a mínusz b az nulla. Nullával osztottunk, azt pedig sosem szabad!
+<sub>🖥️ képernyőn: ✓ a − b = 0,   tehát az a − b-vel való osztásnál nullával osztottunk!</sub>
 
 ---
 

@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–17. dia)
+3. **A lecke** (02–18. dia)
 
 ---
 
@@ -255,8 +255,8 @@ A természettudományos feladatokban gyakran nem százalékot adnak meg, hanem f
 Néha a végső értéket ismered, és a kezdőt kérdezik. Egy betét 5 év alatt, évi 6 százalékkal kamatozva 1 338 226 forintra nőtt. Mennyit tettek be?
 <sub>🖥️ képernyőn: 5 év, évi 6%, a végén 1 338 226 Ft   ⟶   T0 = ?</sub>
 
-▸ A képletben most T nulla az ismeretlen. Szorzás helyett osztunk: a végső értéket elosztjuk 1,06 az ötödikennel.
-<sub>🖥️ képernyőn: T0 · 1,065 = 1 338 226      ⟶      T0 = (1 338 226)/(1,065)</sub>
+▸ A képletben most T nulla az ismeretlen: T nulla szorozva 1,06 az ötödikennel egyenlő 1 338 226. Mindkét oldalt elosztjuk 1,06 az ötödikennel.
+<sub>🖥️ képernyőn: T0 · 1,06⁵ = 1 338 226   | : 1,06⁵ | T0 = (1 338 226)/(1,06⁵)</sub>
 
 ▸ Az eredmény kb. egymillió forint.
 <sub>🖥️ képernyőn: ✓ T0 ≈ 1 000 000 Ft</sub>
@@ -277,10 +277,10 @@ Most a szorzó az ismeretlen. Egy lakás ára 4 év alatt 30 millióról 42 mill
 <sub>🖥️ képernyőn: 4 év alatt: 30 millió ⟶ 42 millió Ft   ⟶   évi p% = ?</sub>
 
 ▸ Felírjuk: 30-szor q a negyediken egyenlő 42. Osztunk 30-cal: q a negyediken 1,4.
-<sub>🖥️ képernyőn: 30 · q4 = 42      ⟶      q4 = 1,4</sub>
+<sub>🖥️ képernyőn: 30 · q⁴ = 42   | : 30 | q⁴ = 1,4   | ⁴√   (q > 0)</sub>
 
 ▸ Negyedik gyököt vonunk. A számológépen: 1,4 a 0,25-ödiken, vagy a negyedik gyök gomb. q kb. 1,0878.
-<sub>🖥️ képernyőn: q = 4√1,4 ≈ 1,0878</sub>
+<sub>🖥️ képernyőn: q = ⁴√1,4 | q ≈ 1,0878</sub>
 
 ▸ Tehát évente kb. 8,78 százalékkal nőtt az ára.
 <sub>🖥️ képernyőn: ✓ Évente kb. 8,78%-kal nőtt.</sub>
@@ -303,14 +303,23 @@ A legfontosabb fordulat: amikor az idő az ismeretlen. A 4.3-as videóban már l
 ▸ Kétmillió forintot teszel be évi 7 százalékra. Hány év múlva lesz legalább hárommillió?
 <sub>🖥️ képernyőn: 2 000 000 Ft, évi 7%   ⟶   mikor lesz legalább 3 000 000 Ft?</sub>
 
-▸ Felírjuk, és osztunk kétmillióval: 1,07 az n-ediken legalább 1,5.
-<sub>🖥️ képernyőn: 2 000 000 · 1,07n ≥ 3 000 000      ⟶      1,07n ≥ 1,5</sub>
+▸ Felírjuk az egyenlőtlenséget: kétmillió szorozva 1,07 az n-ediken legalább hárommillió. Osztunk kétmillióval: 1,07 az n-ediken legalább 1,5.
+<sub>🖥️ képernyőn: 2 000 000 · 1,07ⁿ ≥ 3 000 000   | : 2 000 000 | 1,07ⁿ ≥ 1,5   | mindkét oldal lg-ja</sub>
 
-▸ Mindkét oldal tízes alapú logaritmusát vesszük, és osztunk lg 1,07-tel. Ez pozitív szám, ezért a reláció marad.
+▸ Mindkét oldal tízes alapú logaritmusát vesszük. A hatvány logaritmusánál a kitevő szorzóként előre kerül: n-szer lg 1,07 legalább lg 1,5.
+<sub>🖥️ képernyőn: n · lg 1,07 ≥ lg 1,5   | : lg 1,07   (pozitív)</sub>
+
+▸ Osztunk lg 1,07-tel. Ez pozitív szám, ezért a reláció marad: n legalább lg 1,5 per lg 1,07, az kb. 5,99.
 <sub>🖥️ képernyőn: n ≥ (lg 1,5)/(lg 1,07) ≈ 5,99</sub>
 
-▸ Az n egész szám, és legalább 5,99, tehát 6 év. Ellenőrizzük a két szomszédos évet! 5 év után 2 805 103, ez még kevés. 6 év után 3 001 461, ez már elég.
-<sub>🖥️ képernyőn: 2 000 000 · 1,075 ≈ 2 805 103 Ft   –   még kevés | 2 000 000 · 1,076 ≈ 3 001 461 Ft   –   már elég ✓</sub>
+---
+
+## 14. dia – Hány év múlva? – döntés és ellenőrzés
+
+🎙️ Hangfájl: **14**
+
+Az n egész szám, és legalább 5,99, tehát 6 év. Ellenőrizzük a két szomszédos évet! 5 év után 2 805 103, ez még kevés. 6 év után 3 001 461, ez már elég.
+<sub>🖥️ képernyőn: n ≥ 5,99   és   n egész   ⟶   n = 6 | 2 000 000 · 1,075 ≈ 2 805 103 Ft   –   még kevés | 2 000 000 · 1,076 ≈ 3 001 461 Ft   –   már elég ✓</sub>
 
 ▸ Tehát a 6. év végén lesz először legalább hárommillió forint.
 <sub>🖥️ képernyőn: ✓ A 6. év végén.</sub>
@@ -320,21 +329,21 @@ A legfontosabb fordulat: amikor az idő az ismeretlen. A 4.3-as videóban már l
 
 ---
 
-## 14. dia – Csökkenésnél megfordul a reláció
+## 15. dia – Csökkenésnél megfordul a reláció
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
 
 Vissza az autóhoz: 6,5 millió forint, évente 14 százalékkal csökken. Hány év múlva ér kevesebbet hárommilliónál?
 <sub>🖥️ képernyőn: 6 500 000 Ft, évi −14%   ⟶   mikor lesz 3 000 000 Ft alatt?</sub>
 
 ▸ Felírjuk, és osztunk 6,5 millióval: 0,86 az n-ediken kisebb, mint kb. 0,4615.
-<sub>🖥️ képernyőn: 6 500 000 · 0,86n &lt; 3 000 000      ⟶      0,86n &lt; (3)/(6,5) ≈ 0,4615</sub>
+<sub>🖥️ képernyőn: 6 500 000 · 0,86ⁿ &lt; 3 000 000   | : 6 500 000 | 0,86ⁿ &lt; 0,4615   | mindkét oldal lg-ja</sub>
 
-▸ Logaritmust veszünk: n-szer lg 0,86 kisebb, mint lg 0,4615. De az lg 0,86 negatív szám! Negatív számmal osztva a reláció megfordul.
-<sub>🖥️ képernyőn: n · lg 0,86 &lt; lg 0,4615      | : lg 0,86 &lt; 0   ⟶   a reláció megfordul!</sub>
+▸ Logaritmust veszünk: n-szer lg 0,86 kisebb, mint lg 0,4615. Most lg 0,86-tal osztunk. De az lg 0,86 negatív szám! Negatív számmal osztva a reláció megfordul.
+<sub>🖥️ képernyőn: n · lg 0,86 &lt; lg 0,4615   | : lg 0,86 &lt; 0,  a jel megfordul</sub>
 
 ▸ Így n nagyobb, mint kb. 5,13. Tehát 6 év.
-<sub>🖥️ képernyőn: n &gt; (lg 0,4615)/(lg 0,86) ≈ 5,13   ⟶   n = 6</sub>
+<sub>🖥️ képernyőn: n &gt; (lg 0,4615)/(lg 0,86) ≈ 5,13 | n &gt; 5,13   és   n egész   ⟶   6 év múlva</sub>
 
 ▸ Ellenőrzés: 5 év múlva 3 057 776 forint, ez még több hárommilliónál. 6 év múlva 2 629 687, ez már kevesebb.
 <sub>🖥️ képernyőn: Ellenőrzés: 5 év: ≈ 3 057 776 Ft (még felette)      6 év: ≈ 2 629 687 Ft (már alatta) ✓</sub>
@@ -344,9 +353,9 @@ Vissza az autóhoz: 6,5 millió forint, évente 14 százalékkal csökken. Hány
 
 ---
 
-## 15. dia – A 72-es szabály
+## 16. dia – A 72-es szabály
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **16**
 
 Egy gyors becslés: évi p százalékos kamatnál a pénz kb. 72 per p év alatt duplázódik.
 <sub>🖥️ képernyőn: A 72-es szabály (becslés): duplázódási idő ≈ (72)/(p) év</sub>
@@ -365,11 +374,11 @@ Egy gyors becslés: évi p százalékos kamatnál a pénz kb. 72 per p év alatt
 
 ---
 
-## 16. dia – Most te jössz!
+## 17. dia – Most te jössz!
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
-Most te jössz! a) 250 ezer forintot teszel be 3 évre évi 8 százalékra. Mennyi lesz a végén? b) Egy 180 ezer forintos telefon értéke évente 25 százalékkal csökken. Mennyit ér 2 év múlva?
+Most te jössz! a) 250 ezer forintot teszel be 3 évre évi 8 százalékra. Mennyi lesz a végén? b) Egy 180 ezer forintos telefon értéke évente 25 százalékkal csökken. Mennyit ér 2 év múlva? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: a) 250 000 Ft-ot 3 évre évi 8%-os kamatos kamatra teszel. Mennyi lesz a végén?
 b) Egy 180 000 Ft-os telefon értéke évente 25%-kal csökken. Mennyit ér 2 év múlva? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -385,9 +394,9 @@ b) Egy 180 000 Ft-os telefon értéke évente 25%-kal csökken. Mennyit ér 2 é
 
 ---
 
-## 17. dia – Mit tanultunk?
+## 18. dia – Mit tanultunk?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **18**
 
 Foglaljuk össze! A képlet: T n egyenlő T nulla szorozva q az n-ediken. Növekedésnél q egy plusz p per 100, csökkenésnél egy mínusz p per 100.
 <sub>🖥️ képernyőn: Tn = T0 · qn      q = 1 ± (p)/(100)</sub>

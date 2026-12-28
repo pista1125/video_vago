@@ -1,11 +1,13 @@
 // Érettségi · 1. Halmazok és logika · 1.2 Számhalmazok, intervallumok · FELADATMEGOLDÁS (középszint)
 // A feladattérkép szerint 2020 óta nem volt önálló középszintű feladat ebből az altémából, ezért ez a videó
 // saját, érettségi szintű GYAKORLÓ feladatokból áll. Az 1. és 2. feladat korábban a tananyagvideó végén volt („Most te jössz!”).
-// Párja: ../tananyag. Hangfájlok: 02 … 11.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, tort, SZUNET } = require('../../../../engine/elemek');
+// Párja: ../tananyag. Hangfájlok: 02 … 13.
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, tort, SZUNET, lev, indok, ALAPOK } = require('../../../../engine/elemek');
 
 const VONAL = (id, from, to, big) => ({ t: 'szamegyenes', id, from, to, h: 310, axisY: 220, padL: 230, koz: 80, big });
 const GY = 'Gyakorló feladat';
+// egyenlőtlenség egy sora: bal oldal, jobb oldal, reláció, művelet
+const EGY = (b, j, jel, muv, o) => lev(b, j, muv, { jel, ...o });
 
 module.exports = {
   id: 'erettsegi_1_2_szamhalmazok_feladatmegoldas',
@@ -35,7 +37,7 @@ module.exports = {
     { kicker: 'Intervallumok', title: '1. feladat: Metszet, unió, különbség', steps: [
       { say: 'Az első feladat: A a mínusz 1-től 4-ig tartó, balról nyílt, jobbról zárt intervallum. B a 2-től 7-ig tartó, balról zárt, jobbról nyílt intervallum. Add meg a metszetüket, az uniójukat és az A mínusz B halmazt!',
         show: feladat(1, 1, GY, null, 'A = ]−1; 4]      B = [2; 7[\nAdd meg:   A ∩ B,   A ∪ B,   A \\ B') },
-      SZUNET('Rajzolj számegyenest! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
+      { ...SZUNET('Rajzolj számegyenest! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'), show: { ...SZUNET().show, eltunik: true } },
       { say: 'Rajzoljuk fel! Felül az A, alatta a B.',
         show: [VONAL('g', -3, 9, [-1, 2, 4, 7]),
           { t: 'do', id: 'g', szakasz: [{ a: -1, b: 4, za: false, zb: true, tone: 'blue', szint: 2, nev: 'A' }, { a: 2, b: 7, za: true, zb: false, tone: 'green', szint: 1, nev: 'B' }], delay: 2 }] },
@@ -49,19 +51,21 @@ module.exports = {
     { kicker: 'Intervallumok', title: '2. feladat: Egészek és részhalmazok', steps: [
       { say: 'Két rövid kérdés! Az első: az előbbi metszetben, a 2-től 4-ig tartó zárt intervallumban hány egész szám van? A második: egy halmaznak 32 részhalmaza van. Hány eleme van a halmaznak?',
         show: feladat(2, 1, GY, null, 'a)  Hány egész szám van a [2; 4] intervallumban?\nb)  Egy halmaznak 32 részhalmaza van. Hány eleme van?') },
-      SZUNET(),
+      { ...SZUNET(), show: { ...SZUNET().show, eltunik: true } },
       { say: 'Az első: a 2, a 3 és a 4, tehát három egész szám. A két végpont is számít, mert zárt az intervallum.',
         show: sor('green', 'a', '2;  3;  4      ⟶      <b>3</b> egész szám') },
       { say: 'Valós számból viszont végtelen sok van benne! Ha egész számokat kérdeznek, azokat fel kell sorolni.',
         show: jegyzet('Valós szám végtelen sok van benne, egész csak 3.') },
-      { say: 'A második: 2 hányadik hatványa a 32? 2, 4, 8, 16, 32: az ötödik. Tehát 5 eleme van.',
-        show: sor('green', 'b', '2<sup>n</sup> = 32 = 2<sup>5</sup>      ⟶      <b>5</b> elem') },
+      { say: 'A második: egy n elemű halmaznak 2 az n-ediken részhalmaza van, tehát 2 az n-ediken egyenlő 32. A 32-t is felírjuk 2 hatványaként: 2, 4, 8, 16, 32, ez az ötödik hatvány.',
+        show: [lev('2<sup>n</sup>', '32', '32 = 2<sup>5</sup>'), lev('2<sup>n</sup>', '2<sup>5</sup>')] },
+      { say: 'A hatványalapok megegyeznek, ezért a kitevőknek is meg kell egyezniük: n egyenlő 5. A halmaznak tehát 5 eleme van.',
+        show: [indok(ALAPOK), lev('n', '5'), sor('green', 'b', 'a halmaznak <b>5</b> eleme van')] },
     ] },
     // 4
     { kicker: 'Számhalmazok', title: '3. feladat: Hová tartozik?', steps: [
       { say: 'A harmadik feladat: helyezd el a számhalmazok ábráján ezt a hat számot! 0, gyök 16, mínusz 7, három nyolcad, gyök 20, és gyök 2-ször gyök 18.',
         show: feladat(3, 1, GY, null, 'Írd be a számokat a halmazábra (ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ) megfelelő részébe!\n0      √16      −7      ⅜      √20      √2 · √18') },
-      SZUNET(),
+      { ...SZUNET(), show: { ...SZUNET().show, eltunik: true } },
       { say: 'Kezdjük! A 0 természetes szám. A gyök 16 az 4, ez is természetes szám.',
         show: [{ t: 'venn', id: 'sz', h: 480, pool: false, u: { label: 'ℝ', x: 10, y: 10, w: 1660, h: 460, lx: 1590, ly: 75 },
           sets: [{ name: 'Q', label: 'ℚ', cx: 740, cy: 240, rx: 660, ry: 215, tone: 'purple', lx: 1230, ly: 160 },
@@ -79,7 +83,7 @@ module.exports = {
     { kicker: 'Egyenlőtlenségek', title: '4. feladat: Írd fel intervallummal!', steps: [
       { say: 'A negyedik feladat: írd fel intervallummal ezeket a halmazokat! Az utolsónál fordítva: az intervallumot írd fel egyenlőtlenséggel!',
         show: feladat(4, 2, GY, null, 'Írd fel intervallummal!\na)  −2 &lt; x ≤ 5      b)  x ≥ −1      c)  x &lt; 0 vagy x ≥ 4\nd)  Írd fel egyenlőtlenséggel:   [−3; 1[') },
-      SZUNET(),
+      { ...SZUNET(), show: { ...SZUNET().show, eltunik: true } },
       { say: 'Az a): a mínusz 2 nem tartozik bele, az 5 igen. Mínusz 2-től 5-ig, balról nyílt, jobbról zárt.', show: sor('blue', 'a', '−2 &lt; x ≤ 5      ⟶      <b>]−2; 5]</b>') },
       { say: 'A b): mínusz 1-től végtelenig. A mínusz 1 benne van, a végtelen felől pedig mindig nyílt.', show: sor('blue', 'b', 'x ≥ −1      ⟶      <b>[−1; ∞[</b>') },
       { say: 'A c): itt két darab van, mert a „vagy” két külön részt jelent. A 0 nincs benne, a 4 benne van.', show: sor('purple', 'c', 'x &lt; 0 vagy x ≥ 4      ⟶      <b>]−∞; 0[ ∪ [4; ∞[</b>') },
@@ -90,7 +94,7 @@ module.exports = {
     { kicker: 'Intervallumok', title: '5. feladat: Komplementer is van benne', steps: [
       { say: 'Az ötödik feladat. Az alaphalmaz a valós számok halmaza. A a mínusz 2-től 3-ig tartó zárt intervallum, B a pozitív számok halmaza. Add meg az A metszet B, az A mínusz B, a B mínusz A halmazt, és A komplementerét!',
         show: feladat(5, 2, GY, null, 'U = ℝ,      A = [−2; 3],      B = ]0; ∞[\nAdd meg:   A ∩ B,   A \\ B,   B \\ A,   <span class="kom">A</span>') },
-      SZUNET(),
+      { ...SZUNET(), show: { ...SZUNET().show, eltunik: true } },
       { say: 'Rajzoljuk fel! A felül, B alatta. A B a 0-tól jobbra tart a végtelenig, a 0 nincs benne.',
         show: [VONAL('k', -4, 6, [-2, 0, 3]),
           { t: 'do', id: 'k', szakasz: [{ a: -2, b: 3, za: true, zb: true, tone: 'blue', szint: 2, nev: 'A' }, { a: 0, b: null, za: false, tone: 'green', szint: 1, nev: 'B' }], delay: 2 }] },
@@ -107,35 +111,48 @@ module.exports = {
       SZUNET(),
     ] },
     // 8
-    { kicker: 'Értelmezési tartomány', title: '6. megoldás', steps: [
-      { say: 'Az a): x mínusz 2 legalább 0, tehát x legalább 2.', show: sor('blue', 'a', 'x − 2 ≥ 0   ⟹   x ≥ 2      ⟶      <b>[2; ∞[</b>') },
-      { say: 'A b): a nevező nem lehet 0, tehát x nem lehet mínusz 3. Minden más valós szám jó.', show: sor('blue', 'b', 'x + 3 ≠ 0   ⟹   x ≠ −3      ⟶      <b>ℝ \\ {−3}</b>') },
-      { say: 'A c): 6 mínusz 2x legalább 0. Vigyázz, a 2x-et átvisszük: 6 legalább 2x, tehát x legfeljebb 3.', show: sor('purple', 'c', '6 − 2x ≥ 0   ⟹   x ≤ 3      ⟶      <b>]−∞; 3]</b>') },
-      { say: 'A d): két feltétel egyszerre. A gyök miatt x legalább mínusz 1, a nevező miatt x nem 4. A 4-et ki kell venni az intervallumból!',
-        show: sor('green', 'd', 'x ≥ −1   és   x ≠ 4      ⟶      <b>[−1; 4[ ∪ ]4; ∞[</b>') },
-      { say: 'A tipikus hiba a c) részben, hogy az előjelet elrontják: ha negatív számmal osztasz, megfordul a reláció. Itt mínusz 2x legalább mínusz 6, osztva mínusz 2-vel: x legfeljebb 3.', show: jegyzet('Negatív számmal osztva a reláció <b>megfordul</b>!') },
+    { kicker: 'Értelmezési tartomány', title: '6. megoldás: a) és b)', steps: [
+      { say: 'Az a) részben gyök van: x mínusz 2 legalább 0. Mindkét oldalhoz hozzáadunk 2-t: x legalább 2.', show: [EGY('x − 2', '0', '≥', '+ 2'), EGY('x', '2', '≥')] },
+      { say: 'Intervallummal: 2-től végtelenig, a 2 beletartozik.', show: sor('blue', 'a', '<b>[2; ∞[</b>') },
+      { say: 'A b) részben a nevező nem lehet 0: x plusz 3 nem egyenlő 0. Kivonunk 3-at: x nem lehet mínusz 3.', show: [EGY('x + 3', '0', '≠', '− 3'), EGY('x', '−3', '≠')] },
+      { say: 'Minden más valós szám jó.', show: sor('blue', 'b', '<b>ℝ \\ {−3}</b>') },
     ] },
     // 9
+    { kicker: 'Értelmezési tartomány', title: '6. megoldás: c) és d)', steps: [
+      { say: 'A c) részben 6 mínusz 2x legalább 0. Kivonunk 6-ot: mínusz 2x legalább mínusz 6. Osztunk mínusz 2-vel. Negatív számmal osztunk, ezért a reláció megfordul: x legfeljebb 3.',
+        show: [EGY('6 − 2x', '0', '≥', '− 6'), EGY('−2x', '−6', '≥', ': (−2),  <b>a jel megfordul</b>'), EGY('x', '3', '≤')] },
+      { say: 'Intervallummal: mínusz végtelentől 3-ig, a 3 beletartozik. A tipikus hiba, hogy a reláció megfordítását elfelejtik!', show: [sor('purple', 'c', '<b>]−∞; 3]</b>'), jegyzet('Negatív számmal osztva a reláció <b>megfordul</b>!')] },
+      { say: 'A d) részben két feltétel van egyszerre. A gyök miatt x plusz 1 legalább 0, vagyis x legalább mínusz 1.', show: [EGY('x + 1', '0', '≥', '− 1'), EGY('x', '−1', '≥')] },
+      { say: 'A nevező miatt x mínusz 4 nem lehet 0, vagyis x nem lehet 4.', show: [EGY('x − 4', '0', '≠', '+ 4', { uj: true }), EGY('x', '4', '≠')] },
+      { say: 'Mindkét feltételnek teljesülnie kell, ezért a 4-et ki kell venni az intervallumból!', show: sor('green', 'd', '<b>[−1; 4[ ∪ ]4; ∞[</b>') },
+    ] },
+    // 10
     { kicker: 'Egyenlőtlenségek', title: '7. feladat: Két egyenlőtlenség egyszerre', steps: [
       { say: 'Az utolsó feladat a legnehezebb. A az x plusz 4 nagyobb, mint 2x mínusz 1 egyenlőtlenség valós megoldásainak halmaza. B a 3x plusz 6 legalább 0 egyenlőtlenségé. Add meg intervallummal az A metszet B halmazt, és sorold fel az egész elemeit!',
         show: feladat(7, 3, GY, null, 'A = {x ∈ ℝ | x + 4 &gt; 2x − 1}      B = {x ∈ ℝ | 3x + 6 ≥ 0}\nAdd meg intervallummal az A ∩ B halmazt, és sorold fel az <b>egész</b> elemeit!') },
-      SZUNET(),
-      { say: 'Az A: x plusz 4 nagyobb, mint 2x mínusz 1. Vigyük át az x-eket: 5 nagyobb, mint x. Tehát x kisebb, mint 5.', show: sor('blue', '1', 'x + 4 &gt; 2x − 1   ⟹   5 &gt; x      A = ]−∞; 5[') },
-      { say: 'A B: 3x legalább mínusz 6, x legalább mínusz 2.', show: sor('green', '2', '3x + 6 ≥ 0   ⟹   x ≥ −2      B = [−2; ∞[') },
+      { ...SZUNET(), show: { ...SZUNET().show, eltunik: true } },
+      { say: 'Az A: x plusz 4 nagyobb, mint 2x mínusz 1. Mindkét oldalból kivonunk x-et: 4 nagyobb, mint x mínusz 1. Hozzáadunk 1-et: 5 nagyobb, mint x. Tehát x kisebb, mint 5.',
+        show: [EGY('x + 4', '2x − 1', '&gt;', '− x'), EGY('4', 'x − 1', '&gt;', '+ 1'), EGY('5', 'x', '&gt;', 'A = ]−∞; 5[')] },
+      { say: 'A B: 3x plusz 6 legalább 0. Kivonunk 6-ot: 3x legalább mínusz 6. Osztunk 3-mal: x legalább mínusz 2.',
+        show: [EGY('3x + 6', '0', '≥', '− 6', { uj: true }), EGY('3x', '−6', '≥', ': 3'), EGY('x', '−2', '≥', 'B = [−2; ∞[')] },
+    ] },
+    // 11
+    { kicker: 'Egyenlőtlenségek', title: '7. megoldás: a metszet', steps: [
+      { say: 'Jöhet a metszet! Az A mínusz végtelentől 5-ig tart, az 5 nincs benne. A B mínusz 2-től végtelenig, a mínusz 2 benne van.', show: sor('blue', '•', 'A = ]−∞; 5[      B = [−2; ∞[') },
       { say: 'A metszet: mínusz 2-től 5-ig, a mínusz 2 benne van, az 5 nincs.',
         show: [VONAL('e', -4, 7, [-2, 5]),
           { t: 'do', id: 'e', szakasz: [{ a: null, b: 5, zb: false, tone: 'blue', szint: 2, nev: 'A' }, { a: -2, b: null, za: true, tone: 'green', szint: 1, nev: 'B' }] }] },
       { say: 'Az egész elemek: mínusz 2, mínusz 1, 0, 1, 2, 3, 4. Ez hét szám. Az 5 nincs benne!',
         show: valasz('A ∩ B = <b>[−2; 5[</b>      egész elemei:  −2; −1; 0; 1; 2; 3; 4') },
     ] },
-    // 10
+    // 12
     { kicker: 'Vizsgatipp', title: 'Mire figyelj?', steps: [
       { say: 'Nézzük, mit tanultunk! Intervallumos műveletnél rajzolj sávokat egymás fölé, és a végpontokat külön vizsgáld.', show: sor('blue', '1', 'sávok egymás fölé, a végpontokat <b>külön</b> nézd meg') },
       { say: 'A gyökjel nem jelent irracionális számot: előbb számold ki!', show: sor('purple', '2', 'gyökös szám: előbb egyszerűsíts, aztán dönts') },
       { say: 'Értelmezési tartománynál: gyök alatt legalább 0, nevezőben nem 0.', show: sor('amber', '3', 'gyök alatt ≥ 0,   nevező ≠ 0') },
       { say: 'És ha egész számokat kérdeznek, sorold fel őket, a végpontokra figyelve.', show: sor('green', '4', '„egész elemek” ⟶ felsorolás, a végpontokra figyelve') },
     ] },
-    // 11
+    // 13
     { kicker: 'Zárás', title: 'Összegzés és házi kihívás', steps: [
       { say: 'Ügyes voltál, hét gyakorló feladatot oldottál meg! Jöjjön a házi kihívás: az A halmaz elemei azok az egész számok, amelyek nagyobbak mínusz 2-nél, és legfeljebb 2. Hány részhalmaza van A-nak? És hány olyan, amelyben benne van a 0?',
         show: { ...feladat(0, 2, GY, null, 'A = {x ∈ ℤ | −2 &lt; x ≤ 2}.\nHány részhalmaza van A-nak? Hány olyan részhalmaza van, amelyben <b>benne van a 0</b>?'), cim: '🏠 Házi kihívás' } },

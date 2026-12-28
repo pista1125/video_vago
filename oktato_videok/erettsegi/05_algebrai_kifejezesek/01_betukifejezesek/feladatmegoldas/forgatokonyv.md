@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 35 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–10. dia)
+3. **A lecke** (02–11. dia)
 
 ---
 
@@ -141,36 +141,50 @@ b)   V = r2πm   ⟶   r = ?   (r > 0)</sub>
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben kívülről befelé haladunk. Szorzunk 2-vel, osztunk m-mel, végül levonjuk az a-t.
-<sub>🖥️ képernyőn: 2T = (a + c) · m   ⟶   (2T)/(m) = a + c</sub>
+▸ Az a) részben kívülről befelé haladunk. Először mindkét oldalt szorozzuk 2-vel, így eltűnik a tört. Utána osztunk m-mel.
+<sub>🖥️ képernyőn: T = ((a + c) · m)/(2)   | · 2 | 2T = (a + c) · m   | : m</sub>
 
-▸ A b) részben az r négyzet pí m-mel van szorozva. Osztunk pí m-mel, és mivel r pozitív, gyököt vonunk.
-<sub>🖥️ képernyőn: r2 = (V)/(πm)</sub>
-
-▸ A két eredmény: c egyenlő 2T per m mínusz a, és r egyenlő gyök alatt V per pí m.
-<sub>🖥️ képernyőn: ✓ c = (2T)/(m) − a          r = √(V)/(πm)</sub>
+▸ 2T per m egyenlő a plusz c. Végül levonjuk az a-t: c egyenlő 2T per m mínusz a.
+<sub>🖥️ képernyőn: (2T)/(m) = a + c   | − a | (2T)/(m) − a = c</sub>
 
 ▸ A tipikus hiba az a) részben: 2T per m mínusz a helyett 2T mínusz a per m. Az osztás az egész 2T-re vonatkozik, a levonás csak utána jön.
 <sub>🖥️ képernyőn: Tipikus hiba: c = 2T − a/m. A sorrend: előbb oszd el az egészet m-mel, csak utána vond le az a-t!</sub>
 
 ---
 
-## 06. dia – Párhuzamos kapcsolás
+## 06. dia – A henger sugara
 
 🎙️ Hangfájl: **06**
 
+A b) részben a henger térfogatából kell az r. Az r négyzet pí m-mel van szorozva. Osztunk pí m-mel: V per pí m egyenlő r négyzet.
+<sub>🖥️ képernyőn: V = r²πm   | : (πm) | (V)/(πm) = r²   | √   (r > 0)</sub>
+
+▸ Mivel r pozitív, gyököt vonunk: r egyenlő gyök alatt V per pí m.
+<sub>🖥️ képernyőn: ✓ r = √(V)/(πm)</sub>
+
+▸ Próba: legyen r egyenlő 2, m egyenlő 5. Ekkor V egyenlő 20 pí. A képlet: 20 pí per 5 pí, az 4, a gyöke 2. Visszakaptuk az r-t!
+<sub>🖥️ képernyőn: Próba: r = 2, m = 5 → V = 20π;   r = √(20π : 5π) = √4 = 2 ✓</sub>
+
+---
+
+## 07. dia – Párhuzamos kapcsolás
+
+🎙️ Hangfájl: **07**
+
 Ötödik feladat, a fizikából. Két párhuzamosan kapcsolt ellenállás eredője: egy per R egyenlő egy per R1 plusz egy per R2. Fejezd ki az R2-t!
-<sub>🖥️ képernyőn: 5. feladat ★★★ (Gyakorló feladat): Párhuzamos kapcsolásnál:   (1)/(R) = (1)/(R1) + (1)/(R2)
-Fejezd ki R2-t!   (R1 > R > 0)</sub>
+<sub>🖥️ képernyőn: 5. feladat ★★★ (Gyakorló feladat): Párhuzamos kapcsolásnál:   (1)/(R) = (1)/(R1) + (1)/(R2)      Fejezd ki R2-t!   (R1 > R > 0)</sub>
 
 ▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Előbb az egy per R2 maradjon egyedül, a reciprokot csak a végén vesszük. Kivonjuk az egy per R1-et, és közös nevezőre hozunk: R1 mínusz R, per R-szer R1.
-<sub>🖥️ képernyőn: (1)/(R2) = (1)/(R) − (1)/(R1) = (R1 − R)/(R · R1)</sub>
+▸ Előbb az egy per R2 maradjon egyedül, a reciprokot csak a végén vesszük. Mindkét oldalból kivonjuk az egy per R1-et.
+<sub>🖥️ képernyőn: (1)/(R) = (1)/(R1) + (1)/(R2)   | − (1)/(R1) | (1)/(R) − (1)/(R1) = (1)/(R2)   | közös nevező</sub>
 
-▸ Most mindkét oldalon egyetlen tört áll, vehetjük a reciprokot.
+▸ A bal oldalt közös nevezőre hozzuk: R1 mínusz R, per R-szer R1.
+<sub>🖥️ képernyőn: (R1 − R)/(R · R1) = (1)/(R2)   | reciprok</sub>
+
+▸ Most mindkét oldalon egyetlen tört áll, vehetjük a reciprokot. R2 egyenlő R-szer R1, per R1 mínusz R.
 <sub>🖥️ képernyőn: ✓ R2 = (R · R1)/(R1 − R)</sub>
 
 ▸ Próba: R1 egyenlő 6, R2 egyenlő 3. Ekkor egy per R az egyhatod plusz egyharmad, az egyketted, tehát R egyenlő 2. A képletünk: 12 per 4, az 3. Visszakaptuk!
@@ -181,9 +195,9 @@ Fejezd ki R2-t!   (R1 > R > 0)</sub>
 
 ---
 
-## 07. dia – Szöveges feladat: téglalap
+## 08. dia – Szöveges feladat: téglalap
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **08**
 
 Hatodik feladat. Egy téglalap egyik oldala x centiméter, a másik 3 centiméterrel hosszabb. A kerülete 26 centiméter. Mekkorák az oldalai, és mekkora a területe?
 <sub>🖥️ képernyőn: 6. feladat ★★ (Gyakorló feladat): Egy téglalap egyik oldala x cm, a másik 3 cm-rel hosszabb.
@@ -193,11 +207,11 @@ A kerülete 26 cm. Mekkorák az oldalai, és mekkora a területe?</sub>
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Rajzoljuk le! Az egyik oldal x, a másik x plusz 3. A kerület kétszer az oldalak összege: 2-szer, zárójelben x plusz x plusz 3. Ez 4x plusz 6, és ennek kell 26-nak lennie.
-<sub>🖥️ képernyőn: [ábra: téglalap: oldalai x és x + 3, kerülete 26] | 2(x + x + 3) = 4x + 6 = 26</sub>
+▸ Rajzoljuk le! Az egyik oldal x, a másik x plusz 3. A kerület kétszer az oldalak összege: 2-szer, zárójelben x plusz x plusz 3, és ennek kell 26-nak lennie. Felbontjuk a zárójelet: 4x plusz 6 egyenlő 26.
+<sub>🖥️ képernyőn: [ábra: téglalap: oldalai x és x + 3, kerülete 26] | 2(x + x + 3) = 26   | zárójelbontás | 4x + 6 = 26   | − 6</sub>
 
-▸ Tehát 4x egyenlő 20, x egyenlő 5. A másik oldal 8 centiméter.
-<sub>🖥️ képernyőn: 4x = 20   ⟶   x = 5,   x + 3 = 8 | [ábra: új rész megjelenik]</sub>
+▸ Kivonunk 6-ot: 4x egyenlő 20. Osztunk 4-gyel: x egyenlő 5. A másik oldal 5 meg 3, vagyis 8 centiméter.
+<sub>🖥️ képernyőn: 4x = 20   | : 4 | x = 5 | a másik oldal:   x + 3 = 8 | [ábra: új rész megjelenik]</sub>
 
 ▸ A terület 5-ször 8, az 40 négyzetcentiméter. Ellenőrzés: 2-szer 13 az 26. Stimmel!
 <sub>🖥️ képernyőn: ✓ 5 cm és 8 cm,   T = 40 cm²</sub>
@@ -207,9 +221,9 @@ A kerülete 26 cm. Mekkorák az oldalai, és mekkora a területe?</sub>
 
 ---
 
-## 08. dia – Betűs egyenlet: x kifejezése
+## 09. dia – Betűs egyenlet: x kifejezése
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
 
 Hetedik feladat, a legnehezebb. Fejezd ki az x-et: a-szor x plusz b egyenlő c-szer x plusz d. Milyen feltétel kell?
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Fejezd ki x-et az alábbi egyenletből!   ax + b = cx + d
@@ -219,8 +233,11 @@ Milyen feltétel mellett teheted meg?</sub>
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az x két helyen szerepel. Gyűjtsük az x-es tagokat bal oldalra, a többit jobbra! Aztán kiemeljük az x-et.
-<sub>🖥️ képernyőn: ax − cx = d − b   ⟶   x(a − c) = d − b</sub>
+▸ Az x két helyen szerepel. Gyűjtsük az x-es tagokat bal oldalra, a többit jobbra! Kivonunk mindkét oldalból c x-et, aztán b-t.
+<sub>🖥️ képernyőn: ax + b = cx + d   | − cx | ax − cx + b = d   | − b | ax − cx = d − b   | kiemelés</sub>
+
+▸ A bal oldalon kiemeljük az x-et: x-szer, zárójelben a mínusz c, egyenlő d mínusz b.
+<sub>🖥️ képernyőn: x(a − c) = d − b   | : (a − c)</sub>
 
 ▸ Osztunk a mínusz c-vel. De csak akkor szabad, ha a mínusz c nem nulla, vagyis a nem egyenlő c-vel!
 <sub>🖥️ képernyőn: ✓ x = (d − b)/(a − c),   ha a ≠ c</sub>
@@ -233,9 +250,9 @@ Milyen feltétel mellett teheted meg?</sub>
 
 ---
 
-## 09. dia – Mire figyelj?
+## 10. dia – Mire figyelj?
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **10**
 
 Nézzük, mit gyakoroltunk! Negatív számot zárójelben helyettesíts.
 <sub>🖥️ képernyőn: helyettesítés zárójellel:   (−2)2 = 4</sub>
@@ -254,9 +271,9 @@ Nézzük, mit gyakoroltunk! Negatív számot zárójelben helyettesíts.
 
 ---
 
-## 10. dia – Házi kihívás
+## 11. dia – Házi kihívás
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **11**
 
 Jöjjön a házi kihívás! A Fahrenheit-fokot így számoljuk Celsiusból: F egyenlő 1,8-szor C plusz 32. Fejezd ki a C-t! És melyik az a hőmérséklet, amely Celsiusban és Fahrenheitben ugyanannyi?
 <sub>🖥️ képernyőn: Feladat ★★ (Gyakorló feladat): F = 1,8 · C + 32
@@ -271,4 +288,4 @@ b)   Melyik hőmérséklet ugyanannyi °C-ban és °F-ben?</sub>
 
 ---
 
-*Becsült hossz: kb. 7 perc.*
+*Becsült hossz: kb. 8 perc.*

@@ -190,11 +190,11 @@ A 12.B-ben 24 fiú és 6 lány van, összesen 30-an. Átlagból összeget csiná
 ▸ Az egész osztály jegyeinek összege 30-szor 4,1, az 123.
 <sub>🖥️ képernyőn: osztály: 30 · 4,1 = 123</sub>
 
-▸ A lányoké 6-szor 4,5, az 27. A fiúknak marad 96.
-<sub>🖥️ képernyőn: lányok: 6 · 4,5 = 27      fiúk: 123 − 27 = 96</sub>
+▸ A lányoké 6-szor 4,5, az 27. Ha a fiúk átlaga x, akkor a 24 fiú jegyeinek összege 24x. A kettő együtt az osztály összege: 27 plusz 24x egyenlő 123.
+<sub>🖥️ képernyőn: lányok: 6 · 4,5 = 27      fiúk: 24 · x | 27 + 24x = 123   | − 27</sub>
 
-▸ 96 osztva 24-gyel, pontosan 4.
-<sub>🖥️ képernyőn: ✓ 96 : 24 = 4</sub>
+▸ Kivonunk 27-et: 24x egyenlő 96. Osztunk 24-gyel: x egyenlő 4. A fiúk átlaga pontosan 4.
+<sub>🖥️ képernyőn: 24x = 96   | : 24 | x = 4 | ✓ a fiúk átlaga 4</sub>
 
 ▸ Tipikus hiba: azt mondják, a 4,1 középen van, tehát a fiúké 3,7. De négyszer annyi fiú van, mint lány, ezért az osztályátlag közelebb áll a fiúkéhoz!
 <sub>🖥️ képernyőn: 3,7? Az csak ugyanannyi fiúnál és lánynál lenne igaz! | Pontozás: négy lépés, 1–1 pont</sub>
@@ -369,11 +369,11 @@ b) Adja meg a hiányzó pontszámokat, a kvartiliseket, és készítsen dobozdia
 a) Összegekkel: 25-ször 74, meg 15-ször 66, az 2840. Osztva 40-nel: 71 pont. Nem 70, mert a 12.a-ban többen vannak.
 <sub>🖥️ képernyőn: (25 · 74 + 15 · 66)/(40) = (2840)/(40) = 71 pont</sub>
 
-▸ b) Itt a 18 szám, három lyukkal. A legkönnyebb az utolsó: a terjedelem 58, tehát a maximum 38 meg 58, az 96.
-<sub>🖥️ képernyőn: [ábra: a 18 rendezett pontszám] | [ábra: új rész megjelenik]</sub>
+▸ b) Itt a 18 szám, három lyukkal. A legkönnyebb az utolsó, jelöljük z-vel! A terjedelem 58, tehát z mínusz 38 egyenlő 58. Hozzáadunk 38-at: z egyenlő 96.
+<sub>🖥️ képernyőn: [ábra: a 18 rendezett pontszám] | [ábra: új rész megjelenik] | z − 38 = 58   | + 38 | z = 96</sub>
 
-▸ 18 adatnál a kilencedik és a tizedik átlaga a medián. 77-nek és a hiányzónak az átlaga 74, az összegük 148, tehát a hiányzó 71.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2 · 74 = 148      148 − 77 = 71</sub>
+▸ 18 adatnál a kilencedik és a tizedik átlaga a medián. A hiányzó kilencedik legyen x: x meg 77, osztva 2-vel, egyenlő 74. Szorzunk 2-vel: x plusz 77 egyenlő 148. Kivonunk 77-et: x egyenlő 71.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (x + 77)/(2) = 74   | · 2 | x + 77 = 148   | − 77 | x = 71</sub>
 
 ▸ A tizenharmadik 81 és 84 közé esik. Eddig két 60-as és két 81-es van. Hogy a 81 legyen az egyetlen módusz, ide is 81 kell!
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | két 60-as, két 81-es   ⟶   kell egy harmadik 81</sub>

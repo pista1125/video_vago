@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–21. dia)
+3. **A lecke** (02–22. dia)
 
 ---
 
@@ -54,7 +54,7 @@ Szia! István vagyok. Az előző videóban megtanultad a kamatos kamatot. Most n
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2022 májusából való, 7 pontért. Ennek a c) részét a 4.3-as videóban házi kihívásként kaptad. Egy 6 millió forintos új autó értékét két modellel becsüljük. a) A lineáris modell szerint 5 év alatt a felére csökken: hány forinttal csökken havonta? b) Az exponenciális modell szerint havonta 1 százalékkal csökken: mennyit ér két év múlva, és ez hány százalékos csökkenés? Állítsd meg a videót, és próbáld meg!
+Az első feladat 2022 májusából való, 7 pontért. Ennek a c) részét a 4.3-as videóban házi kihívásként kaptad. Egy 6 millió forintos új autó értékét két modellel becsüljük. a) A lineáris modell szerint 5 év alatt a felére csökken: hány forinttal csökken havonta? b) Az exponenciális modell szerint havonta 1 százalékkal csökken: mennyit ér két év múlva, és ez hány százalékos csökkenés? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2022. május · II. rész, 16. a), b), 7 pont): Az új autók értéke a megvásárlás pillanatától kezdve csökken. A csökkenés mértékét különböző modellekkel lehet becsülni. A lineáris becslési módszer szerint az autó minden hónapban ugyanannyi forintot veszít az értékéből.
 a) Egy újonnan 6 millió forintba kerülő autó értéke a lineáris becslési módszer szerint 5 év alatt csökken a felére. Hány forinttal csökken az autó értéke egy hónap alatt?
 Az exponenciális modell szerint az új autó értéke havonta 1%-kal csökken.
@@ -112,15 +112,15 @@ Figyelj: havonta csökken, és két évet kérdeznek! Két év az 24 hónap, a s
 
 🎙️ Hangfájl: **05**
 
-A második egy gyakorló feladat. Szeretnél 4 év múlva egymillió forintot felvenni a bankból. Mennyit kell most betenned, ha a bank évi 6 százalékos kamatos kamatot ad? A választ forintra kerekítve add meg! Állítsd meg a videót, és próbáld meg!
+A második egy gyakorló feladat. Szeretnél 4 év múlva egymillió forintot felvenni a bankból. Mennyit kell most betenned, ha a bank évi 6 százalékos kamatos kamatot ad? A választ forintra kerekítve add meg! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (Gyakorló feladat): 4 év múlva 1 000 000 Ft-ot szeretnél felvenni a bankból. Mennyit kell most betenned, ha a bank évi 6%-os kamatos kamatot fizet? Válaszodat egész forintra kerekítve add meg! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Most a kezdőérték az ismeretlen. Felírjuk: x szorozva 1,06 a negyediken egyenlő egymillió.
-<sub>🖥️ képernyőn: x · 1,064 = 1 000 000</sub>
+▸ Most a kezdőérték az ismeretlen, legyen x. Felírjuk: x szorozva 1,06 a negyediken egyenlő egymillió.
+<sub>🖥️ képernyőn: x · 1,06⁴ = 1 000 000   | : 1,06⁴</sub>
 
-▸ Osztunk: egymillió osztva 1,06 a negyedikennel, kb. 792 093,66.
-<sub>🖥️ képernyőn: x = (1 000 000)/(1,064) ≈ 792 093,66</sub>
+▸ Mindkét oldalt elosztjuk 1,06 a negyedikennel: x egyenlő egymillió osztva 1,06 a negyedikennel, kb. 792 093,66.
+<sub>🖥️ képernyőn: x = (1 000 000)/(1,06⁴) | x ≈ 792 093,66</sub>
 
 ---
 
@@ -143,7 +143,7 @@ A második egy gyakorló feladat. Szeretnél 4 év múlva egymillió forintot fe
 
 🎙️ Hangfájl: **07**
 
-A harmadik 2023 októberéből való, 5 pontért. 50 ezer forintot teszünk be évi p százalékos kamatos kamatra. Három év múlva a kamatokkal növelt összeg 59 046 forint. Számítsd ki p értékét! Állítsd meg a videót, és próbáld meg!
+A harmadik 2023 októberéből való, 5 pontért. 50 ezer forintot teszünk be évi p százalékos kamatos kamatra. Három év múlva a kamatokkal növelt összeg 59 046 forint. Számítsd ki p értékét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (2023. október · II. rész, 16. d), 5 pont): Egy bankban 50 000 Ft-ot helyezünk el évi p százalékos kamatos kamatra. Három év elteltével a kamatokkal növelt összeg 59 046 Ft.
 d) Számítsa ki p értékét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -151,17 +151,17 @@ d) Számítsa ki p értékét! | [⏸ Állítsd meg a videót! – 5 mp-es vissz
 ▸ Rajzoljuk fel az idővonalat! Az elején 50 ezer, a harmadik év végén 59 046. Minden év végén ugyanazzal a q-val szorzunk.
 <sub>🖥️ képernyőn: [ábra: idővonal: 50 000 Ft, három év, minden évben q-szoros, a végén 59 046 Ft] | [ábra: új rész megjelenik]</sub>
 
-▸ Az egyenlet: 50 ezer szorozva q a harmadikon egyenlő 59 046. Osztunk 50 ezerrel: q a köbön 1,18092.
-<sub>🖥️ képernyőn: 50 000 · q3 = 59 046      ⟶      q3 = 1,18092</sub>
-
 ---
 
 ## 08. dia – Mennyi volt a kamatláb? – folytatás
 
 🎙️ Hangfájl: **08**
 
-Köbgyököt vonunk: q kb. 1,057. Tehát p kb. 5,7.
-<sub>🖥️ képernyőn: q = 3√1,18092 ≈ 1,057      ⟶      p ≈ 5,7</sub>
+Az egyenlet: 50 ezer szorozva q a harmadikon egyenlő 59 046. Osztunk 50 ezerrel: q a köbön 1,18092.
+<sub>🖥️ képernyőn: 50 000 · q³ = 59 046   | : 50 000 | q³ = 1,18092   | ³√</sub>
+
+▸ Köbgyököt vonunk: q kb. 1,057. Ez évi 5,7 százalékos növekedés, tehát p kb. 5,7.
+<sub>🖥️ képernyőn: q ≈ 1,057   | 105,7% | p ≈ 5,7</sub>
 
 ▸ Ellenőrzés: 50 ezer szorozva 1,057 a köbön kb. 59 047. Stimmel.
 <sub>🖥️ képernyőn: Ellenőrzés: 50 000 · 1,0573 ≈ 59 047 ≈ 59 046 ✓</sub>
@@ -199,7 +199,7 @@ Köbgyököt vonunk: q kb. 1,057. Tehát p kb. 5,7.
 
 🎙️ Hangfájl: **10**
 
-A negyedik 2023 májusából való, 4 pontért. Ennek az a) és b) részét a 4.3-as videóban már megoldottuk. 2022 végén 8 milliárd ember élt a Földön. Az ENSZ szerint 2100 végére 10,35 milliárd lesz. Évente hány százalékkal kellene nőnie a népességnek? Állítsd meg a videót, és próbáld meg!
+A negyedik 2023 májusából való, 4 pontért. Ennek az a) és b) részét a 4.3-as videóban már megoldottuk. 2022 végén 8 milliárd ember élt a Földön. Az ENSZ szerint 2100 végére 10,35 milliárd lesz. Évente hány százalékkal kellene nőnie a népességnek? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2023. május · II. rész, 15. c), 4 pont): Az ENSZ felmérése szerint a Föld népessége 8 milliárd fő volt 2022 végén. […]
 Az ENSZ becslése szerint 2100 végére 10,35 milliárd fő lesz a Föld népessége.
 c) 2022 végétől kezdve évente hány százalékkal kellene növekednie a népességnek ennek eléréséhez, ha minden évben ugyanannyi százalékkal nőne a népesség? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -208,17 +208,17 @@ c) 2022 végétől kezdve évente hány százalékkal kellene növekednie a nép
 ▸ Először: hány év telik el? 2100 mínusz 2022, az 78 év.
 <sub>🖥️ képernyőn: 2100 − 2022 = 78 év</sub>
 
-▸ Ha q az éves szorzó: 8-szor q a hetvennyolcadikon egyenlő 10,35. Milliárdban számolhatunk, a mértékegység mindkét oldalon ugyanaz.
-<sub>🖥️ képernyőn: 8 · q78 = 10,35      ⟶      q78 = (10,35)/(8) ≈ 1,2938</sub>
-
 ---
 
 ## 11. dia – A Föld népessége 2100-ban – folytatás
 
 🎙️ Hangfájl: **11**
 
-Hetvennyolcadik gyököt vonunk. Számológépen: 1,2938 az 1 per 78-adikon. q kb. 1,0033.
-<sub>🖥️ képernyőn: q = 78√1,2938 ≈ 1,0033</sub>
+Ha q az éves szorzó: 8-szor q a hetvennyolcadikon egyenlő 10,35. Milliárdban számolhatunk, a mértékegység mindkét oldalon ugyanaz. Osztunk 8-cal: q a hetvennyolcadikon kb. 1,2938.
+<sub>🖥️ képernyőn: 8 · q⁷⁸ = 10,35   | : 8 | q⁷⁸ ≈ 1,2938   | ⁷⁸√   (q > 0)</sub>
+
+▸ Hetvennyolcadik gyököt vonunk. Számológépen: 1,2938 az 1 per 78-adikon. q kb. 1,0033.
+<sub>🖥️ képernyőn: q ≈ ⁷⁸√1,2938 | q ≈ 1,0033</sub>
 
 ▸ Ellenőrzés: 8 szorozva 1,0033 a hetvennyolcadikon kb. 10,34. A kerekítés miatt nem pontosan 10,35, de stimmel.
 <sub>🖥️ képernyőn: Ellenőrzés: 8 · 1,003378 ≈ 10,34 ≈ 10,35 ✓</sub>
@@ -235,7 +235,7 @@ Hetvennyolcadik gyököt vonunk. Számológépen: 1,2938 az 1 per 78-adikon. q k
 
 🎙️ Hangfájl: **12**
 
-Az ötödik 2026 májusából való, 5 pontért. 2025-ben 1554 felnőtt futballcsapat volt Magyarországon. Ha ezután évről évre 2 százalékkal nő a számuk, melyik évben éri el újra az 1800-at? Állítsd meg a videót, és próbáld meg!
+Az ötödik 2026 májusából való, 5 pontért. 2025-ben 1554 felnőtt futballcsapat volt Magyarországon. Ha ezután évről évre 2 százalékkal nő a számuk, melyik évben éri el újra az 1800-at? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2026. május · II. rész, 17. c), 5 pont): A táblázat szerint 2025-ben 1554 nagypályás, felnőtt korosztályú férfi futballcsapat szerepelt az országos bajnokságokban. […]
 c) Azt feltételezve, hogy 2025-öt követően évről évre 2%-kal nő majd a csapatok száma, melyik évben éri el a csapatok száma ismét az 1800-at? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -243,17 +243,17 @@ c) Azt feltételezve, hogy 2025-öt követően évről évre 2%-kal nő majd a c
 ▸ Egy év alatt 1,02-szeresére, n év alatt 1,02 az n-edikenszeresére változik a csapatok száma.
 <sub>🖥️ képernyőn: n év alatt:   1554 · 1,02n</sub>
 
-▸ Az egyenlet: 1554-szer 1,02 az n-ediken egyenlő 1800. Osztunk: 1,02 az n-ediken kb. 1,158.
-<sub>🖥️ képernyőn: 1554 · 1,02n = 1800      ⟶      1,02n = (1800)/(1554) ≈ 1,158</sub>
-
 ---
 
 ## 13. dia – Mikor lesz újra 1800 csapat? – folytatás
 
 🎙️ Hangfájl: **13**
 
-Logaritmussal: n egyenlő lg 1,158 per lg 1,02, kb. 7,41.
-<sub>🖥️ képernyőn: n = (lg 1,158)/(lg 1,02) ≈ 7,41</sub>
+Az egyenlet: 1554-szer 1,02 az n-ediken egyenlő 1800. Osztunk 1554-gyel: 1,02 az n-ediken kb. 1,158.
+<sub>🖥️ képernyőn: 1554 · 1,02ⁿ = 1800   | : 1554 | 1,02ⁿ ≈ 1,158   | mindkét oldal lg-ja</sub>
+
+▸ Mindkét oldal logaritmusát vesszük, a kitevő előre kerül: n-szer lg 1,02 egyenlő lg 1,158. Osztunk lg 1,02-dal: n kb. 7,41.
+<sub>🖥️ képernyőn: n · lg 1,02 ≈ lg 1,158   | : lg 1,02 | n ≈ (lg 1,158)/(lg 1,02) ≈ 7,41</sub>
 
 ▸ Most jön a csapda! 7,41 év: ez nem egész év. 7 év után, 2032-ben még csak kb. 1785 csapat lenne, ez kevés. 8 év után, 2033-ban kb. 1821, ez már elég.
 <sub>🖥️ képernyőn: 2032:   1554 · 1,027 ≈ 1785   –   még kevés | 2033:   1554 · 1,028 ≈ 1821   –   már elérte ✓</sub>
@@ -270,24 +270,24 @@ Logaritmussal: n egyenlő lg 1,158 per lg 1,02, kb. 7,41.
 
 🎙️ Hangfájl: **14**
 
-A hatodik egy gyakorló feladat. Egy gyártósor 12 millió forintba került, és az értéke évente 18 százalékkal csökken. Hány év múlva lesz az értéke először kevesebb 3 millió forintnál? Állítsd meg a videót, és próbáld meg!
+A hatodik egy gyakorló feladat. Egy gyártósor 12 millió forintba került, és az értéke évente 18 százalékkal csökken. Hány év múlva lesz az értéke először kevesebb 3 millió forintnál? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (Gyakorló feladat): Egy gyártósor 12 millió Ft-ba került, és az értéke évente 18%-kal csökken. Hány év múlva lesz az értéke először kevesebb 3 millió Ft-nál? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ A szorzó 0,82. Felírjuk az egyenlőtlenséget, és osztunk 12 millióval: 0,82 az n-ediken kisebb, mint 0,25.
-<sub>🖥️ képernyőn: 12 000 000 · 0,82n &lt; 3 000 000      ⟶      0,82n &lt; 0,25</sub>
-
-▸ Logaritmust veszünk. Az lg 0,82 negatív, ezért amikor osztunk vele, a reláció megfordul!
-<sub>🖥️ képernyőn: n · lg 0,82 &lt; lg 0,25      | : lg 0,82 &lt; 0   ⟶   megfordul!</sub>
-
 ---
 
-## 15. dia – A gép értékcsökkenése – folytatás
+## 15. dia – A gép értékcsökkenése – megoldás
 
 🎙️ Hangfájl: **15**
 
-n nagyobb, mint kb. 6,99. Ez nagyon közel van a 7-hez, ezért mindenképpen ellenőrizzük!
-<sub>🖥️ képernyőn: n &gt; (lg 0,25)/(lg 0,82) ≈ 6,99   ⟶   n = 7</sub>
+A szorzó 0,82. Felírjuk az egyenlőtlenséget: 12 millió szorozva 0,82 az n-ediken kisebb, mint 3 millió. Osztunk 12 millióval: 0,82 az n-ediken kisebb, mint 0,25.
+<sub>🖥️ képernyőn: 12 000 000 · 0,82ⁿ &lt; 3 000 000   | : 12 000 000 | 0,82ⁿ &lt; 0,25   | mindkét oldal lg-ja</sub>
+
+▸ Logaritmust veszünk, a kitevő előre kerül: n-szer lg 0,82 kisebb, mint lg 0,25. Az lg 0,82 negatív, ezért amikor osztunk vele, a reláció megfordul!
+<sub>🖥️ képernyőn: n · lg 0,82 &lt; lg 0,25   | : lg 0,82 &lt; 0,  a jel megfordul</sub>
+
+▸ n nagyobb, mint kb. 6,99. Ez nagyon közel van a 7-hez, ezért mindenképpen ellenőrizzük!
+<sub>🖥️ képernyőn: n &gt; (lg 0,25)/(lg 0,82) ≈ 6,99 | n &gt; 6,99   és   n egész   ⟶   n = 7</sub>
 
 ▸ 6 év múlva kb. 3 648 080 forint, ez még több. 7 év múlva kb. 2 991 426, ez már kevesebb 3 milliónál.
 <sub>🖥️ képernyőn: Ellenőrzés: 6 év: ≈ 3 648 080 Ft (még felette)      7 év: ≈ 2 991 426 Ft (már alatta) ✓</sub>
@@ -304,7 +304,7 @@ n nagyobb, mint kb. 6,99. Ez nagyon közel van a 7-hez, ezért mindenképpen ell
 
 🎙️ Hangfájl: **16**
 
-A hetedik egy háromrészes gyakorló feladat. Egy beteg 800 milligramm gyógyszert kap. A hatóanyag felezési ideje 5 óra. a) Mennyi marad 12 óra múlva? b) Hány óra múlva csökken 50 milligramm alá? c) Óránként hány százalékkal csökken? Állítsd meg a videót, és próbáld meg!
+A hetedik egy háromrészes gyakorló feladat. Egy beteg 800 milligramm gyógyszert kap. A hatóanyag felezési ideje 5 óra. a) Mennyi marad 12 óra múlva? b) Hány óra múlva csökken 50 milligramm alá? c) Óránként hány százalékkal csökken? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Egy beteg 800 mg gyógyszert kap. A hatóanyag mennyisége a szervezetben exponenciálisan csökken, a felezési ideje 5 óra.
 a) Mennyi hatóanyag marad a szervezetben 12 óra múlva? (Egy tizedesjegyre kerekíts!)
 b) Hány óra múlva csökken a hatóanyag mennyisége 50 mg alá?
@@ -317,20 +317,32 @@ c) Óránként hány százalékkal csökken a hatóanyag mennyisége? | [⏸ Ál
 ▸ Becslés: 10 óra múlva 200, 15 óra múlva 100 milligramm. A 151,6 közöttük van, jó.
 <sub>🖥️ képernyőn: Ellenőrzés: 10 óra: 200 mg,  15 óra: 100 mg   ⟶   151,6 közöttük ✓</sub>
 
-▸ A b) részben: 800 milligrammból 50 az tizenhatod rész. 800, 400, 200, 100, 50: ez pontosan 4 felezés, vagyis 20 óra.
-<sub>🖥️ képernyőn: 800 · 0,5t / 5 &lt; 50   ⟶   0,5t / 5 &lt; (1)/(16) = 0,54   ⟶   (t)/(5) &gt; 4   ⟶   t &gt; 20</sub>
-
 ---
 
-## 17. dia – 7. megoldás: óránkénti csökkenés
+## 17. dia – 7. megoldás: mikor csökken 50 mg alá?
 
 🎙️ Hangfájl: **17**
 
-Itt nem kellett logaritmus: a 16-od a 0,5 negyedik hatványa. Az alap 0,5, ezért a kitevők összehasonlításakor a reláció megfordul. 20 óra múlva pontosan 50 milligramm, utána kevesebb.
-<sub>🖥️ képernyőn: Pontosan 20 óra múlva 50 mg   ⟶   20 óra után csökken 50 mg alá.</sub>
+A b) részben: 800-szor 0,5 a t per 5-ödiken kisebb, mint 50. Osztunk 800-zal: 0,5 a t per 5-ödiken kisebb, mint egy tizenhatod.
+<sub>🖥️ képernyőn: 800 · 0,5^(t / 5) &lt; 50   | : 800 | 0,5^(t / 5) &lt; (1)/(16)   | (1)/(16) = 0,5⁴</sub>
 
-▸ A c) részben az egy órára jutó szorzó kell. 5 óra alatt a felére csökken, tehát q az ötödiken 0,5. Ötödik gyököt vonunk: q kb. 0,8706.
-<sub>🖥️ képernyőn: q5 = 0,5      ⟶      q = 5√0,5 ≈ 0,8706</sub>
+▸ Az egy tizenhatod a 0,5 negyedik hatványa. Így mindkét oldalon 0,5 az alap, elég a kitevőket összehasonlítani. De az alap kisebb egynél, ezért a reláció megfordul: t per 5 nagyobb, mint 4.
+<sub>🖥️ képernyőn: 0,5^(t / 5) &lt; 0,5⁴ | Az alap 0 és 1 között van, ezért a kitevőknél a jel megfordul: | (t)/(5) &gt; 4   | · 5</sub>
+
+▸ Szorzunk 5-tel: t nagyobb, mint 20.
+<sub>🖥️ képernyőn: t &gt; 20   | óra</sub>
+
+▸ Itt nem kellett logaritmus. Fejben is ellenőrizheted: 800, 400, 200, 100, 50, ez pontosan 4 felezés, vagyis 20 óra. 20 óra múlva pontosan 50 milligramm, utána kevesebb.
+<sub>🖥️ képernyőn: Ellenőrzés: 800 ⟶ 400 ⟶ 200 ⟶ 100 ⟶ 50:   4 felezés = 20 óra ✓ | Pontosan 20 óra múlva 50 mg   ⟶   20 óra után csökken 50 mg alá.</sub>
+
+---
+
+## 18. dia – 7. megoldás: óránkénti csökkenés
+
+🎙️ Hangfájl: **18**
+
+A c) részben az egy órára jutó szorzó kell. 5 óra alatt a felére csökken, tehát q az ötödiken 0,5. Ötödik gyököt vonunk: q kb. 0,8706.
+<sub>🖥️ képernyőn: q⁵ = 0,5   | ⁵√ | q ≈ 0,8706</sub>
 
 ▸ Óránként a 87,06 százaléka marad meg, tehát kb. 12,9 százalékkal csökken.
 <sub>🖥️ képernyőn: 100% − 87,06% ≈ 12,9%</sub>
@@ -346,11 +358,11 @@ Itt nem kellett logaritmus: a 16-od a 0,5 negyedik hatványa. Az alap 0,5, ezér
 
 ---
 
-## 18. dia – Egyszerű vagy kamatos?
+## 19. dia – Egyszerű vagy kamatos?
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **19**
 
-Az utolsó is gyakorló feladat. Anna 500 ezer forintot köt le. Az A bank évi 7 százalékos egyszerű kamatot ad, a B bank évi 6 százalékos kamatos kamatot. a) Melyik ad többet 8 év alatt? b) Legalább hány évre kell lekötni, hogy a B bank legyen a jobb? Állítsd meg a videót, és próbáld meg!
+Az utolsó is gyakorló feladat. Anna 500 ezer forintot köt le. Az A bank évi 7 százalékos egyszerű kamatot ad, a B bank évi 6 százalékos kamatos kamatot. a) Melyik ad többet 8 év alatt? b) Legalább hány évre kell lekötni, hogy a B bank legyen a jobb? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Anna 500 000 Ft-ot köt le. Az A bank évi 7%-os egyszerű kamatot fizet (a kamat nem kamatozik tovább), a B bank évi 6%-os kamatos kamatot.
 a) Melyik bankban lesz több pénze 8 év múlva, és mennyivel?
 b) Legalább hány évre kell lekötnie a pénzt, hogy a B bankban legyen több? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -367,9 +379,9 @@ b) Legalább hány évre kell lekötnie a pénzt, hogy a B bankban legyen több?
 
 ---
 
-## 19. dia – 8. megoldás: mikor előzi meg?
+## 20. dia – 8. megoldás: mikor előzi meg?
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **20**
 
 A b) részhez nézzük évről évre! Az egyszerű kamat egyenletesen nő, a kamatos egyre gyorsabban.
 <sub>🖥️ képernyőn: év · A: egyszerű 7% · B: kamatos 6%</sub>
@@ -394,9 +406,9 @@ A b) részhez nézzük évről évre! Az egyszerű kamat egyenletesen nő, a kam
 
 ---
 
-## 20. dia – Mire figyelj?
+## 21. dia – Mire figyelj?
 
-🎙️ Hangfájl: **20**
+🎙️ Hangfájl: **21**
 
 Nézzük, mit tanultunk! A kitevő ugyanabban az időegységben legyen, mint a szorzó: havi szorzónál hónap.
 <sub>🖥️ képernyőn: havi 1% ⟶ 0,9924 két évre, nem 0,992</sub>
@@ -412,9 +424,9 @@ Nézzük, mit tanultunk! A kitevő ugyanabban az időegységben legyen, mint a s
 
 ---
 
-## 21. dia – Összegzés és házi kihívás
+## 22. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **21**
+🎙️ Hangfájl: **22**
 
 Ügyes voltál: négy érettségi feladat, 21 pont, és négy gyakorló feladat! Jöjjön a házi kihívás: évi 9 százalékos kamatos kamat mellett hány év alatt háromszorozódik meg egy összeg?
 <sub>🖥️ képernyőn: Feladat ★★ (Gyakorló feladat): Évi 9%-os kamatos kamat mellett legalább hány év alatt háromszorozódik meg egy betét?</sub>
@@ -427,4 +439,4 @@ Nézzük, mit tanultunk! A kitevő ugyanabban az időegységben legyen, mint a s
 
 ---
 
-*Becsült hossz: kb. 13 perc.*
+*Becsült hossz: kb. 14 perc.*

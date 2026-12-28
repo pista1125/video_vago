@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–20. dia)
+3. **A lecke** (02–21. dia)
 
 ---
 
@@ -331,23 +331,44 @@ Az érettségin a szórást számológéppel is kiszámolhatod, az útmutató el
 Négy dolgozatod pontszáma 78, 85, 90 és 74. Hány pont kell az ötödikre, hogy 82 legyen az átlagod?
 <sub>🖥️ képernyőn: 78, 85, 90, 74, x      átlag: 82</sub>
 
-▸ Emlékszel a trükkre? Átlagból összeg! 5-ször 82, az 410. Eddig 327 pontod van, tehát 83 kell.
-<sub>🖥️ képernyőn: 5 · 82 = 410      410 − 327 = 83 pont</sub>
+▸ Jelöld a hiányzó pontszámot x-szel, és írd fel az átlagot! 78 meg 85 meg 90 meg 74 meg x, osztva 5-tel, egyenlő 82.
+<sub>🖥️ képernyőn: (78 + 85 + 90 + 74 + x)/(5) = 82   | · 5</sub>
 
-▸ Most nehezebb! Öt egész szám növekvő sorban. A medián 5, az egyetlen módusz 7, a terjedelem 5, az átlag is 5. A medián a középső helyre kerül. A módusz 7, ezért legalább két 7-es kell, és csak a medián után férnek el.
-<sub>🖥️ képernyőn: [ábra: öt számkártya: a, b, 5, 7, 7] | [ábra: új rész megjelenik]</sub>
+▸ Emlékszel a trükkre? Átlagból összeg! Szorozzunk 5-tel: a pontok összege 410. A négy ismert dolgozat összesen 327 pont, tehát 327 plusz x egyenlő 410.
+<sub>🖥️ képernyőn: 327 + x = 410   | − 327</sub>
 
-▸ A legnagyobb 7, a terjedelem 5, tehát a legkisebb szám 2. Az összeg 25, ebből hiányzik még 4.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a = 7 − 5 = 2      b = 25 − (2 + 5 + 7 + 7) = 4</sub>
+▸ Mindkét oldalból kivonunk 327-et: x egyenlő 83. Ennyi pont kell az ötödik dolgozatra.
+<sub>🖥️ képernyőn: x = 83 | ✓ 83 pont kell az ötödik dolgozatra</sub>
+
+▸ Ellenőrzés: 327 meg 83 az 410, osztva 5-tel, tényleg 82.
+<sub>🖥️ képernyőn: Ellenőrzés: (327 + 83) : 5 = 410 : 5 = 82</sub>
+
+---
+
+## 16. dia – Öt titokzatos szám
+
+🎙️ Hangfájl: **16**
+
+Most nehezebb! Öt egész szám növekvő sorban. A medián 5, az egyetlen módusz 7, a terjedelem 5, az átlag is 5. A medián a középső helyre kerül. A módusz 7, ezért legalább két 7-es kell, és csak a medián után férnek el.
+<sub>🖥️ képernyőn: [ábra: öt számkártya: a, b, 5, 7, 7] | [ábra: új rész megjelenik] | medián: 5,   egyetlen módusz: 7,   terjedelem: 5,   átlag: 5</sub>
+
+▸ A legnagyobb szám 7, a terjedelem 5. Tehát 7 mínusz a egyenlő 5. Hozzáadunk a-t, és kivonunk 5-öt: 2 egyenlő a. Ez a legkisebb szám.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 7 − a = 5   | + a − 5 | 2 = a</sub>
+
+▸ Az átlag 5, ezért az összeg 5-ször 5, vagyis 25. Tehát 2 meg b meg 5 meg 7 meg 7 egyenlő 25. Összevonva: b plusz 21 egyenlő 25.
+<sub>🖥️ képernyőn: 2 + b + 5 + 7 + 7 = 25   | összevonás | b + 21 = 25   | − 21</sub>
+
+▸ Kivonunk 21-et: b egyenlő 4.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | b = 4</sub>
 
 ▸ A számok tehát 2, 4, 5, 7, 7. Ez a módszer: helyek felrajzolása, medián a közepére, módusz többször, a végén az átlagból az összeg.
 <sub>🖥️ képernyőn: ✓ 2, 4, 5, 7, 7 | Rajzold fel az üres helyeket, és haladj a biztostól!</sub>
 
 ---
 
-## 16. dia – A dobozdiagram leolvasása
+## 17. dia – A dobozdiagram leolvasása
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
 Ez a dobozdiagram, másik nevén sodrófadiagram. Azt mutatja, hány perc alatt érnek be a diákok az iskolába. Öt számot olvasunk le róla.
 <sub>🖥️ képernyőn: [ábra: dobozdiagram: minimum 10, alsó kvartilis 18, medián 24, felső kvartilis 30, maximum 44] | öt szám, balról jobbra</sub>
@@ -366,9 +387,9 @@ Ez a dobozdiagram, másik nevén sodrófadiagram. Azt mutatja, hány perc alatt 
 
 ---
 
-## 17. dia – Igaz vagy hamis?
+## 18. dia – Igaz vagy hamis?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **18**
 
 Négy állítás jön, dönts te is, mielőtt kimondom! Az első: a dobozdiagram hosszabb részében több adat van. Minden részben körülbelül az adatok negyede van. A hosszabb rész csak ritkábbat jelent. Hamis.
 <sub>🖥️ képernyőn: dobozdiagram: hosszabb rész ⟶ több adat [Hamis]</sub>
@@ -387,9 +408,9 @@ Négy állítás jön, dönts te is, mielőtt kimondom! Az első: a dobozdiagram
 
 ---
 
-## 18. dia – Most te jössz!
+## 19. dia – Most te jössz!
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **19**
 
 Most te jössz! Hat egymást követő napon ennyi üzenetet kaptál: 5, 9, 3, 8, 6, 5. a) Mennyi az adatok átlaga, mediánja, módusza és terjedelme? b) Mennyi a szórásuk? c) Hány üzenet kell a hetedik napon, hogy a napi átlag 7 legyen? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Hat egymást követő napon ennyi üzenetet kaptál: 5, 9, 3, 8, 6, 5.
@@ -400,9 +421,9 @@ c)  Hány üzenet kell a hetedik napon, hogy a napi átlag 7 legyen? | [⏸ Áll
 
 ---
 
-## 19. dia – Megoldás: üzenetek
+## 20. dia – Megoldás: üzenetek
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **20**
 
 Nézzük! Először rendezzük sorba: 3, 5, 5, 6, 8, 9.
 <sub>🖥️ képernyőn: [ábra: számkártyák: 5, 9, 3, 8, 6, 5] | [ábra: elmozdulás]</sub>
@@ -413,17 +434,17 @@ Nézzük! Először rendezzük sorba: 3, 5, 5, 6, 8, 9.
 ▸ b) Az eltérések négyzete: 9, 1, 1, 0, 4, 9. Az összegük 24, osztva 6-tal 4, a gyöke 2.
 <sub>🖥️ képernyőn: (9 + 1 + 1 + 0 + 4 + 9)/(6) = 4      √4 = 2</sub>
 
-▸ c) A hetes átlaghoz 7-szer 7, vagyis 49 üzenet kell. Eddig 36 volt, tehát 13 hiányzik.
-<sub>🖥️ képernyőn: 7 · 7 = 49      49 − 36 = 13</sub>
+▸ c) Legyen a hetedik napon x üzenet! Eddig 36 volt, tehát 36 meg x, osztva 7-tel, egyenlő 7. Szorzunk 7-tel: 36 plusz x egyenlő 49. Kivonunk 36-ot: x egyenlő 13.
+<sub>🖥️ képernyőn: (36 + x)/(7) = 7   | · 7 | 36 + x = 49   | − 36 | x = 13</sub>
 
 ▸ Ha a c) részben 8-at írtál, akkor a 6-ot és a 8-at átlagoltad. De a 6-os átlag mögött hat nap áll, nem egy!
 <sub>🖥️ képernyőn: ✓ a) 6;  5,5;  5;  6     b) 2     c) 13 üzenet | (6 + 8) : 2 = 7? A 6 hat nap átlaga!</sub>
 
 ---
 
-## 20. dia – Mit vigyél magaddal?
+## 21. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **20**
+🎙️ Hangfájl: **21**
 
 Foglaljuk össze! Az átlag az összeg osztva a darabszámmal, és visszafelé is használd: összeg egyenlő átlagszor darabszám.
 <sub>🖥️ képernyőn: összeg = átlag · darabszám</sub>
@@ -442,4 +463,4 @@ Foglaljuk össze! Az átlag az összeg osztva a darabszámmal, és visszafelé i
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 13 perc.*

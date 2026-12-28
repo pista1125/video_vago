@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–11. dia)
+3. **A lecke** (02–13. dia)
 
 ---
 
@@ -94,8 +94,11 @@ b)  Egy halmaznak 32 részhalmaza van. Hány eleme van?</sub>
 ▸ Valós számból viszont végtelen sok van benne! Ha egész számokat kérdeznek, azokat fel kell sorolni.
 <sub>🖥️ képernyőn: Valós szám végtelen sok van benne, egész csak 3.</sub>
 
-▸ A második: 2 hányadik hatványa a 32? 2, 4, 8, 16, 32: az ötödik. Tehát 5 eleme van.
-<sub>🖥️ képernyőn: 2n = 32 = 25      ⟶      5 elem</sub>
+▸ A második: egy n elemű halmaznak 2 az n-ediken részhalmaza van, tehát 2 az n-ediken egyenlő 32. A 32-t is felírjuk 2 hatványaként: 2, 4, 8, 16, 32, ez az ötödik hatvány.
+<sub>🖥️ képernyőn: 2ⁿ = 32   | 32 = 2⁵ | 2ⁿ = 2⁵</sub>
+
+▸ A hatványalapok megegyeznek, ezért a kitevőknek is meg kell egyezniük: n egyenlő 5. A halmaznak tehát 5 eleme van.
+<sub>🖥️ képernyőn: A hatványalapok megegyeznek, ezért a kitevők is megegyeznek: | n = 5 | a halmaznak 5 eleme van</sub>
 
 ---
 
@@ -195,30 +198,48 @@ a)  √(x − 2)      b)  1 : (x + 3)      c)  √(6 − 2x)      d)  √(x + 1)
 
 ---
 
-## 08. dia – 6. megoldás
+## 08. dia – 6. megoldás: a) és b)
 
 🎙️ Hangfájl: **08**
 
-Az a): x mínusz 2 legalább 0, tehát x legalább 2.
-<sub>🖥️ képernyőn: x − 2 ≥ 0   ⟹   x ≥ 2      ⟶      [2; ∞[</sub>
+Az a) részben gyök van: x mínusz 2 legalább 0. Mindkét oldalhoz hozzáadunk 2-t: x legalább 2.
+<sub>🖥️ képernyőn: x − 2 ≥ 0   | + 2 | x ≥ 2</sub>
 
-▸ A b): a nevező nem lehet 0, tehát x nem lehet mínusz 3. Minden más valós szám jó.
-<sub>🖥️ képernyőn: x + 3 ≠ 0   ⟹   x ≠ −3      ⟶      ℝ \ {−3}</sub>
+▸ Intervallummal: 2-től végtelenig, a 2 beletartozik.
+<sub>🖥️ képernyőn: [2; ∞[</sub>
 
-▸ A c): 6 mínusz 2x legalább 0. Vigyázz, a 2x-et átvisszük: 6 legalább 2x, tehát x legfeljebb 3.
-<sub>🖥️ képernyőn: 6 − 2x ≥ 0   ⟹   x ≤ 3      ⟶      ]−∞; 3]</sub>
+▸ A b) részben a nevező nem lehet 0: x plusz 3 nem egyenlő 0. Kivonunk 3-at: x nem lehet mínusz 3.
+<sub>🖥️ képernyőn: x + 3 ≠ 0   | − 3 | x ≠ −3</sub>
 
-▸ A d): két feltétel egyszerre. A gyök miatt x legalább mínusz 1, a nevező miatt x nem 4. A 4-et ki kell venni az intervallumból!
-<sub>🖥️ képernyőn: x ≥ −1   és   x ≠ 4      ⟶      [−1; 4[ ∪ ]4; ∞[</sub>
-
-▸ A tipikus hiba a c) részben, hogy az előjelet elrontják: ha negatív számmal osztasz, megfordul a reláció. Itt mínusz 2x legalább mínusz 6, osztva mínusz 2-vel: x legfeljebb 3.
-<sub>🖥️ képernyőn: Negatív számmal osztva a reláció megfordul!</sub>
+▸ Minden más valós szám jó.
+<sub>🖥️ képernyőn: ℝ \ {−3}</sub>
 
 ---
 
-## 09. dia – 7. feladat: Két egyenlőtlenség egyszerre
+## 09. dia – 6. megoldás: c) és d)
 
 🎙️ Hangfájl: **09**
+
+A c) részben 6 mínusz 2x legalább 0. Kivonunk 6-ot: mínusz 2x legalább mínusz 6. Osztunk mínusz 2-vel. Negatív számmal osztunk, ezért a reláció megfordul: x legfeljebb 3.
+<sub>🖥️ képernyőn: 6 − 2x ≥ 0   | − 6 | −2x ≥ −6   | : (−2),  a jel megfordul | x ≤ 3</sub>
+
+▸ Intervallummal: mínusz végtelentől 3-ig, a 3 beletartozik. A tipikus hiba, hogy a reláció megfordítását elfelejtik!
+<sub>🖥️ képernyőn: ]−∞; 3] | Negatív számmal osztva a reláció megfordul!</sub>
+
+▸ A d) részben két feltétel van egyszerre. A gyök miatt x plusz 1 legalább 0, vagyis x legalább mínusz 1.
+<sub>🖥️ képernyőn: x + 1 ≥ 0   | − 1 | x ≥ −1</sub>
+
+▸ A nevező miatt x mínusz 4 nem lehet 0, vagyis x nem lehet 4.
+<sub>🖥️ képernyőn: x − 4 ≠ 0   | + 4 | x ≠ 4</sub>
+
+▸ Mindkét feltételnek teljesülnie kell, ezért a 4-et ki kell venni az intervallumból!
+<sub>🖥️ képernyőn: [−1; 4[ ∪ ]4; ∞[</sub>
+
+---
+
+## 10. dia – 7. feladat: Két egyenlőtlenség egyszerre
+
+🎙️ Hangfájl: **10**
 
 Az utolsó feladat a legnehezebb. A az x plusz 4 nagyobb, mint 2x mínusz 1 egyenlőtlenség valós megoldásainak halmaza. B a 3x plusz 6 legalább 0 egyenlőtlenségé. Add meg intervallummal az A metszet B halmazt, és sorold fel az egész elemeit!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): A = {x ∈ ℝ | x + 4 &gt; 2x − 1}      B = {x ∈ ℝ | 3x + 6 ≥ 0}
@@ -228,11 +249,20 @@ Add meg intervallummal az A ∩ B halmazt, és sorold fel az egész elemeit!</su
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az A: x plusz 4 nagyobb, mint 2x mínusz 1. Vigyük át az x-eket: 5 nagyobb, mint x. Tehát x kisebb, mint 5.
-<sub>🖥️ képernyőn: x + 4 &gt; 2x − 1   ⟹   5 &gt; x      A = ]−∞; 5[</sub>
+▸ Az A: x plusz 4 nagyobb, mint 2x mínusz 1. Mindkét oldalból kivonunk x-et: 4 nagyobb, mint x mínusz 1. Hozzáadunk 1-et: 5 nagyobb, mint x. Tehát x kisebb, mint 5.
+<sub>🖥️ képernyőn: x + 4 &gt; 2x − 1   | − x | 4 &gt; x − 1   | + 1 | 5 &gt; x   | A = ]−∞; 5[</sub>
 
-▸ A B: 3x legalább mínusz 6, x legalább mínusz 2.
-<sub>🖥️ képernyőn: 3x + 6 ≥ 0   ⟹   x ≥ −2      B = [−2; ∞[</sub>
+▸ A B: 3x plusz 6 legalább 0. Kivonunk 6-ot: 3x legalább mínusz 6. Osztunk 3-mal: x legalább mínusz 2.
+<sub>🖥️ képernyőn: 3x + 6 ≥ 0   | − 6 | 3x ≥ −6   | : 3 | x ≥ −2   | B = [−2; ∞[</sub>
+
+---
+
+## 11. dia – 7. megoldás: a metszet
+
+🎙️ Hangfájl: **11**
+
+Jöhet a metszet! Az A mínusz végtelentől 5-ig tart, az 5 nincs benne. A B mínusz 2-től végtelenig, a mínusz 2 benne van.
+<sub>🖥️ képernyőn: A = ]−∞; 5[      B = [−2; ∞[</sub>
 
 ▸ A metszet: mínusz 2-től 5-ig, a mínusz 2 benne van, az 5 nincs.
 <sub>🖥️ képernyőn: [számegyenes -4-tól 7-ig] | [ábra: ]</sub>
@@ -242,9 +272,9 @@ Add meg intervallummal az A ∩ B halmazt, és sorold fel az egész elemeit!</su
 
 ---
 
-## 10. dia – Mire figyelj?
+## 12. dia – Mire figyelj?
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **12**
 
 Nézzük, mit tanultunk! Intervallumos műveletnél rajzolj sávokat egymás fölé, és a végpontokat külön vizsgáld.
 <sub>🖥️ képernyőn: sávok egymás fölé, a végpontokat külön nézd meg</sub>
@@ -260,9 +290,9 @@ Nézzük, mit tanultunk! Intervallumos műveletnél rajzolj sávokat egymás fö
 
 ---
 
-## 11. dia – Összegzés és házi kihívás
+## 13. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **13**
 
 Ügyes voltál, hét gyakorló feladatot oldottál meg! Jöjjön a házi kihívás: az A halmaz elemei azok az egész számok, amelyek nagyobbak mínusz 2-nél, és legfeljebb 2. Hány részhalmaza van A-nak? És hány olyan, amelyben benne van a 0?
 <sub>🖥️ képernyőn: Feladat ★★ (Gyakorló feladat): A = {x ∈ ℤ | −2 &lt; x ≤ 2}.
@@ -276,4 +306,4 @@ Hány részhalmaza van A-nak? Hány olyan részhalmaza van, amelyben benne van a
 
 ---
 
-*Becsült hossz: kb. 7 perc.*
+*Becsült hossz: kb. 8 perc.*

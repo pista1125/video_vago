@@ -201,11 +201,14 @@ Most már meg tudjuk oldani a videó eleji kérdést! 100 ember, 70 kávés, 60 
 ▸ Mivel mindenki szeret legalább egyet, az unió maga a 100 ember.
 <sub>🖥️ képernyőn: |K ∪ T| = 100</sub>
 
-▸ Írjuk be a szitába: 100 egyenlő 70 meg 60 mínusz a metszet.
-<sub>🖥️ képernyőn: 100 = 70 + 60 − |K ∩ T|</sub>
+▸ Írjuk be a szitába: 100 egyenlő 70 meg 60 mínusz a metszet. Vagyis 100 egyenlő 130 mínusz a metszet.
+<sub>🖥️ képernyőn: 100 = 70 + 60 − |K ∩ T|   | összevonás | 100 = 130 − |K ∩ T|   | + |K ∩ T|</sub>
 
-▸ A metszet tehát 130 mínusz 100, vagyis 30. Ennyi embert számoltunk kétszer, ezért jött ki 130.
-<sub>🖥️ képernyőn: ✓ |K ∩ T| = 130 − 100 = 30 ember szereti mindkettőt</sub>
+▸ Mindkét oldalhoz hozzáadjuk a metszetet: 100 meg a metszet egyenlő 130. Aztán kivonunk 100-at: a metszet 30.
+<sub>🖥️ képernyőn: 100 + |K ∩ T| = 130   | − 100 | |K ∩ T| = 30</sub>
+
+▸ Tehát 30 ember szereti mindkettőt. Ennyi embert számoltunk kétszer, ezért jött ki 130.
+<sub>🖥️ képernyőn: ✓ 30 ember szereti mindkettőt</sub>
 
 ▸ Csak kávét így 40-en, csak teát 30-an szeretnek. Ellenőrizzük: 40 meg 30 meg 30 az pontosan 100.
 <sub>🖥️ képernyőn: Ellenőrzés:  40 + 30 + 30 = 100</sub>

@@ -1,7 +1,7 @@
 // Érettségi · 1. Halmazok és logika · 1.1 Halmazok, halmazműveletek, Venn-diagram · TANANYAG (középszint)
 // Forrás: skillup-academy/src/components/math/graduation/topics/01-halmazok-logika/01-halmazmuveletek (theory.tsx)
 // Párja: ../feladatmegoldas. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, SZUNET, lev } = require('../../../../engine/elemek');
 const { ket, harom } = require('../../../../engine/halmazabra');
 
 // a végig használt példa: A = {1; 2; 4; 6}, B = {2; 3; 6; 9}, U = {1; …; 10}
@@ -123,11 +123,13 @@ module.exports = {
       { say: 'Most már meg tudjuk oldani a videó eleji kérdést! 100 ember, 70 kávés, 60 teás, és mindenki szereti legalább az egyiket. Hányan szeretik mindkettőt?',
         show: kiemelt('blue', '☕ 🍵 A fejtörő', '100 ember, 70 kávés, 60 teás, mindenki szereti legalább az egyiket. Hányan szeretik <b>mindkettőt</b>?') },
       { say: 'Mivel mindenki szeret legalább egyet, az unió maga a 100 ember.',
-        show: sor('blue', '1', '|K ∪ T| = 100') },
-      { say: 'Írjuk be a szitába: 100 egyenlő 70 meg 60 mínusz a metszet.',
-        show: sor('indigo', '2', '100 = 70 + 60 − |K ∩ T|') },
-      { say: 'A metszet tehát 130 mínusz 100, vagyis 30. Ennyi embert számoltunk kétszer, ezért jött ki 130.',
-        show: valasz('|K ∩ T| = 130 − 100 = <b>30</b> ember szereti mindkettőt') },
+        show: sor('blue', '•', '|K ∪ T| = 100') },
+      { say: 'Írjuk be a szitába: 100 egyenlő 70 meg 60 mínusz a metszet. Vagyis 100 egyenlő 130 mínusz a metszet.',
+        show: [lev('100', '70 + 60 − |K ∩ T|', 'összevonás'), lev('100', '130 − |K ∩ T|', '+ |K ∩ T|')] },
+      { say: 'Mindkét oldalhoz hozzáadjuk a metszetet: 100 meg a metszet egyenlő 130. Aztán kivonunk 100-at: a metszet 30.',
+        show: [lev('100 + |K ∩ T|', '130', '− 100'), lev('|K ∩ T|', '30')] },
+      { say: 'Tehát 30 ember szereti mindkettőt. Ennyi embert számoltunk kétszer, ezért jött ki 130.',
+        show: valasz('<b>30</b> ember szereti mindkettőt') },
       { say: 'Csak kávét így 40-en, csak teát 30-an szeretnek. Ellenőrizzük: 40 meg 30 meg 30 az pontosan 100.',
         show: sor('green', '✓', 'Ellenőrzés:  40 + 30 + 30 = 100') },
     ] },

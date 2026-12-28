@@ -1,7 +1,7 @@
 // Érettségi · 5. Algebrai kifejezések · 5.2 Nevezetes azonosságok, szorzattá alakítás · TANANYAG (középszint)
 // Forrás: skillup-academy/src/components/math/graduation/topics/05-algebrai-kifejezesek/02-nevezetes-azonossagok (theory.tsx)
 // Párja: ../feladatmegoldas. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 16.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const telj = (e) => ({ ...e, teljes: true });
@@ -97,7 +97,7 @@ module.exports = {
     ] },
     // 3
     { kicker: 'Alapok', title: 'Mi az azonosság?', steps: [
-      { say: 'Mi a különbség egyenlet és azonosság között? Az x plusz 3 egyenlő 7 egy egyenlet: csak egyetlen számra igaz, a 4-re.', show: sor('blue', '1', 'egyenlet:   x + 3 = 7   ⟶   csak x = 4-re igaz') },
+      { say: 'Mi a különbség egyenlet és azonosság között? Az x plusz 3 egyenlő 7 egy egyenlet. Mindkét oldalból kivonunk 3-at: x egyenlő 4. Csak erre az egyetlen számra igaz.', show: [lev('x + 3', '7', '− 3'), lev('x', '4'), sor('blue', '1', 'egyenlet:   csak x = 4-re igaz')] },
       { say: 'Az azonosság viszont minden számra igaz. Például: 2-szer x plusz 3 egyenlő 2x plusz 6. Bármit írsz x helyére, a két oldal egyenlő.', show: sor('green', '2', 'azonosság:   2(x + 3) = 2x + 6   ⟶   minden x-re igaz') },
       { say: 'Az azonosság tehát két kifejezés egyenlősége, amely a változók minden értékére igaz.', show: kiemelt('blue', 'Azonosság', 'Két kifejezés egyenlősége, amely a változók <b>minden</b> értékére igaz.') },
       { say: 'Ebből jön a legjobb ellenőrzés: helyettesíts be egy számot a régi és az új alakba is! x egyenlő 2-nél mindkettő 10. Ha egyezik, valószínűleg jó.', show: sor('green', '✓', 'Próba: x = 2 → régi alak: 10, új alak: 10 ✓') },
@@ -162,7 +162,7 @@ module.exports = {
     ] },
     // 9
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 1.', steps: [
-      { say: 'Most te jössz! Bontsd fel a zárójeleket: x plusz 4 a négyzeten, 5 mínusz a szorozva 5 plusz a-val, és 2a mínusz 3b a négyzeten. Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Bontsd fel a zárójeleket: x plusz 4 a négyzeten, 5 mínusz a szorozva 5 plusz a-val, és 2a mínusz 3b a négyzeten. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 1, html: `Bontsd fel a zárójeleket!\na)  ${N('(x + 4)')}          b)  (5 − a)(5 + a)          c)  ${N('(2a − 3b)')}` }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a) részben: x négyzet, plusz 2-szer x-szer 4, az 8x, plusz 16.', show: sor('blue', 'a', `${N('(x + 4)')} = ${N('x')} + 8x + 16`) },
       { say: 'A b) részben az a szerepét az 5 játssza: 25 mínusz a négyzet.', show: sor('green', 'b', `(5 − a)(5 + a) = 25 − ${N('a')}`) },
@@ -173,9 +173,9 @@ module.exports = {
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: fejszámolás', steps: [
       { say: 'És itt a videó eleji kérdés! 49-szer 51, és 103 a négyzeten, fejben.', show: sor('blue', '❓', `49 · 51 = ?          ${N('103')} = ?`) },
       { say: 'A 49 és az 51 az 50 két oldalán van: 50 mínusz 1 és 50 plusz 1. Ez pont az összeg és a különbség szorzata! 50 a négyzeten 2500, mínusz 1, az 2499.',
-        show: sor('green', '1', `49 · 51 = (50 − 1)(50 + 1) = ${N('50')} − ${N('1')} = 2500 − 1 = 2499`) },
+        show: [lev('49 · 51', '(50 − 1)(50 + 1)'), lev('', `${N('50')} − ${N('1')}`), lev('', '2500 − 1 = 2499')] },
       { say: 'A 103 az 100 plusz 3. Az összeg négyzete: 10 ezer, plusz 2-szer 100-szor 3, az 600, plusz 9. Ez 10 609.',
-        show: sor('purple', '2', `${N('103')} = ${N('(100 + 3)')} = 10 000 + 600 + 9 = 10 609`) },
+        show: [lev(N('103'), N('(100 + 3)'), null, { uj: true }), lev('', `${N('100')} + 2 · 100 · 3 + ${N('3')}`), lev('', '10 000 + 600 + 9 = 10 609')] },
       { say: 'Két másodperc mindkettő, ha látod az azonosságot.', show: valasz(`49 · 51 = <b>2499</b>          ${N('103')} = <b>10 609</b>`) },
       { say: 'Gyakorold: 31-szer 29, és 52 a négyzeten. Az eredmény: 899 és 2704.', show: jegyzet(`Gyakorold: 31 · 29 = 899,   ${N('52')} = 2704`) },
     ] },
@@ -222,7 +222,7 @@ module.exports = {
     ] },
     // 15
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 2.', steps: [
-      { say: 'Most te jössz! Alakítsd szorzattá: 5x négyzet mínusz 20, 4a négyzet plusz 4a plusz 1, és x a köbön mínusz x. Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Alakítsd szorzattá: 5x négyzet mínusz 20, 4a négyzet plusz 4a plusz 1, és x a köbön mínusz x. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: `Alakítsd szorzattá!\na)  5${N('x')} − 20          b)  4${N('a')} + 4a + 1          c)  ${K('x', 3)} − x` }), telj(SZUNET().show)], pause: 5 },
       { say: 'Az a) részben kiemelem az 5-öt, és marad x négyzet mínusz 4.', show: sor('blue', 'a', `5${N('x')} − 20 = 5(${N('x')} − 4) = 5(x − 2)(x + 2)`) },
       { say: 'A b) rész három tag: 2a a négyzeten, 1 a négyzeten, és a középső 2-szer 2a-szor 1, vagyis 4a. Teljes négyzet!', show: sor('green', 'b', `4${N('a')} + 4a + 1 = ${N('(2a + 1)')}`) },

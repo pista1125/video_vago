@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–22. dia)
+3. **A lecke** (02–23. dia)
 
 ---
 
@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Az előző videóban megismerted a száz
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2026 októberéből való. Egy 35 ezer forintos cipőt leáraznak 30 százalékkal. Mennyibe kerül a cipő a leárazás után? Állítsd meg a videót, és próbáld meg!
+Az első feladat 2026 októberéből való. Egy 35 ezer forintos cipőt leáraznak 30 százalékkal. Mennyibe kerül a cipő a leárazás után? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2026. október · I. rész, 1. feladat, 2 pont): Egy 35 000 Ft-os cipőt leáraznak 30%-kal. Mennyibe kerül a cipő a leárazás után? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -82,7 +82,7 @@ Az első feladat 2026 októberéből való. Egy 35 ezer forintos cipőt leárazn
 
 🎙️ Hangfájl: **04**
 
-A második 2021 májusából. Egy egészségpénztári befizetésből először levonnak 6 százalék működési költséget, a maradékot jóváírják. Hány forintot írnak jóvá 150 ezer forint befizetésekor? Állítsd meg a videót, és próbáld meg!
+A második 2021 májusából. Egy egészségpénztári befizetésből először levonnak 6 százalék működési költséget, a maradékot jóváírják. Hány forintot írnak jóvá 150 ezer forint befizetésekor? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2021. május · I. rész, 7. feladat, 2 pont): Ha egy egészségpénztári számlára befizetünk egy összeget, akkor abból először levonnak 6% működési költséget, és a fennmaradó összeget írják jóvá a számlán.
 Hány forintot írnak jóvá a számlán 150 000 Ft befizetése esetén? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -111,7 +111,7 @@ Hány forintot írnak jóvá a számlán 150 000 Ft befizetése esetén? | [⏸ 
 
 🎙️ Hangfájl: **06**
 
-A harmadik 2024 májusából. A polgármester-választáson a győztes jelöltre a résztvevők 55 százaléka szavazott, így 10 593 szavazatot kapott. Hányan vettek részt a szavazáson? Állítsd meg a videót, és próbáld meg!
+A harmadik 2024 májusából. A polgármester-választáson a győztes jelöltre a résztvevők 55 százaléka szavazott, így 10 593 szavazatot kapott. Hányan vettek részt a szavazáson? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (2024. május · I. rész, 9. feladat, 2 pont): Egy városban a polgármester-választáson a győztes jelöltre a szavazáson résztvevők 55%-a szavazott, így 10 593 szavazatot kapott. Hányan vettek részt ebben a városban a szavazáson? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -124,8 +124,8 @@ A harmadik 2024 májusából. A polgármester-választáson a győztes jelöltre
 
 🎙️ Hangfájl: **07**
 
-Az alap egyenlő a százalékérték osztva p századdal: 10 593 osztva 0,55-tel, az 19 260.
-<sub>🖥️ képernyőn: A = 10 593 : 0,55 = 19 260</sub>
+Az alapot jelölje A. Ennek az 55 százaléka 10 593: A-szor 0,55 egyenlő 10 593. Mindkét oldalt elosztjuk 0,55-tel: A egyenlő 19 260.
+<sub>🖥️ képernyőn: A · 0,55 = 10 593   | : 0,55 | A = 19 260</sub>
 
 ▸ Ellenőrzés: 19 260-nak az 55 százaléka valóban 10 593.
 <sub>🖥️ képernyőn: Ellenőrzés: 19 260 · 0,55 = 10 593 ✓</sub>
@@ -142,13 +142,13 @@ Az alap egyenlő a százalékérték osztva p századdal: 10 593 osztva 0,55-tel
 
 🎙️ Hangfájl: **08**
 
-A negyedik 2021 októberéből. Egy pulóver árát 15 százalékkal csökkentették, így most 10 200 forintba kerül. Hány forint volt az ára a csökkentés előtt? Állítsd meg a videót, és próbáld meg!
+A negyedik 2021 októberéből. Egy pulóver árát 15 százalékkal csökkentették, így most 10 200 forintba kerül. Hány forint volt az ára a csökkentés előtt? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★ (2021. október · I. rész, 4. feladat, 2 pont): Egy pulóver árát 15%-kal csökkentették, így most 10 200 Ft-ba kerül.
 Hány Ft volt a pulóver ára az árcsökkentés előtt? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az eredeti ár az alap. Ezt szorozták 0,85-tal, és lett 10 200. Visszafelé tehát osztunk a szorzóval.
-<sub>🖥️ képernyőn: eredeti ár · 0,85 = 10 200   ⟶   visszafelé: osztás 0,85-tel</sub>
+▸ Az eredeti ár az alap, legyen ez x. Ezt szorozták 0,85-tel, és lett 10 200: x-szer 0,85 egyenlő 10 200.
+<sub>🖥️ képernyőn: x:   az eredeti ár | x · 0,85 = 10 200   | : 0,85</sub>
 
 ---
 
@@ -156,8 +156,8 @@ Hány Ft volt a pulóver ára az árcsökkentés előtt? | [⏸ Állítsd meg a 
 
 🎙️ Hangfájl: **09**
 
-10 200 osztva 0,85-tel, az 12 ezer forint.
-<sub>🖥️ képernyőn: [ábra: szorzó-doboz: 12 000 Ft → 10 200 Ft] | 10 200 : 0,85 = 12 000 Ft</sub>
+Visszafelé osztunk a szorzóval. 10 200 osztva 0,85-tel: x egyenlő 12 ezer forint.
+<sub>🖥️ képernyőn: x · 0,85 = 10 200   | : 0,85 | x = 12 000   | Ft | [ábra: szorzó-doboz: 12 000 Ft → 10 200 Ft]</sub>
 
 ▸ Ellenőrzés: 12 ezernek a 85 százaléka 10 200.
 <sub>🖥️ képernyőn: Ellenőrzés: 12 000 · 0,85 = 10 200 ✓</sub>
@@ -174,13 +174,13 @@ Hány Ft volt a pulóver ára az árcsökkentés előtt? | [⏸ Állítsd meg a 
 
 🎙️ Hangfájl: **10**
 
-Az ötödik feladat 2023 októberéből való, egy hosszabb feladat b) része. Ha jegykiadó automatából vesszük a vonatjegyet, 5 százalék kedvezményt kapunk. Mennyi annak a jegynek a kedvezmény nélküli ára, amelyért automatából 3040 forintot fizettünk? Állítsd meg a videót, és próbáld meg!
+Az ötödik feladat 2023 októberéből való, egy hosszabb feladat b) része. Ha jegykiadó automatából vesszük a vonatjegyet, 5 százalék kedvezményt kapunk. Mennyi annak a jegynek a kedvezmény nélküli ára, amelyért automatából 3040 forintot fizettünk? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2023. október · II. rész, 17. b), 2 pont): Ha jegykiadó automatából vásároljuk meg a vonatjegyünket, akkor a jegy árából 5% kedvezményt kapunk.
 b) Hány Ft annak a vonatjegynek a kedvezmény nélküli ára, melyért (jegykiadó automatából vásárolva) 3040 Ft-ot fizettünk? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Ez megint visszaszámolás. A kedvezmény nélküli ár az alap; 5 százalék kedvezmény után a 95 százalékát fizetjük. A szorzó 0,95.
-<sub>🖥️ képernyőn: teljes ár · 0,95 = 3040   ⟶   visszafelé: osztás 0,95-tel</sub>
+▸ Ez megint visszaszámolás. A kedvezmény nélküli ár az alap, legyen ez x. 5 százalék kedvezmény után a 95 százalékát fizetjük: x-szer 0,95 egyenlő 3040.
+<sub>🖥️ képernyőn: x:   a kedvezmény nélküli ár | x · 0,95 = 3040   | : 0,95</sub>
 
 ---
 
@@ -188,8 +188,8 @@ b) Hány Ft annak a vonatjegynek a kedvezmény nélküli ára, melyért (jegykia
 
 🎙️ Hangfájl: **11**
 
-3040 osztva 0,95-tel, az 3200 forint.
-<sub>🖥️ képernyőn: [ábra: szorzó-doboz: 3200 Ft → 3040 Ft] | 3040 : 0,95 = 3200 Ft</sub>
+Osztunk 0,95-tel: x egyenlő 3200 forint.
+<sub>🖥️ képernyőn: x · 0,95 = 3040   | : 0,95 | x = 3200   | Ft | [ábra: szorzó-doboz: 3200 Ft → 3040 Ft]</sub>
 
 ▸ Ellenőrzés: 3200 forint 5 százaléka 160 forint, és 3200 mínusz 160 valóban 3040.
 <sub>🖥️ képernyőn: Ellenőrzés: 3200 · 0,05 = 160,   3200 − 160 = 3040 ✓</sub>
@@ -203,7 +203,7 @@ b) Hány Ft annak a vonatjegynek a kedvezmény nélküli ára, melyért (jegykia
 
 🎙️ Hangfájl: **12**
 
-A hatodik 2020 októberéből. Egy 15 ezer forintos termék árát október végén 25 százalékkal felemelték. Hány százalékos kedvezménnyel adják a november végi leárazáskor, ha ekkor újra 15 ezer forintért hirdetik? Részletezd a megoldást! Állítsd meg a videót, és próbáld meg!
+A hatodik 2020 októberéből. Egy 15 ezer forintos termék árát október végén 25 százalékkal felemelték. Hány százalékos kedvezménnyel adják a november végi leárazáskor, ha ekkor újra 15 ezer forintért hirdetik? Részletezd a megoldást! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (2020. október · I. rész, 7. feladat, 3 pont): Egy 15 000 Ft-os termék árát a kereskedő október végén 25%-kal felemelte.
 Hány százalékos „kedvezménnyel” adja a terméket a november végi leárazáskor, ha ekkor újra 15 000 Ft-os áron hirdeti?
 Megoldását részletezze! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -218,8 +218,8 @@ Megoldását részletezze! | [⏸ Állítsd meg a videót! – 5 mp-es visszasz�
 
 🎙️ Hangfájl: **13**
 
-A kedvezményt már a megemelt árból adják! Tehát most a 18 750 az alap. Hány százaléka ennek a 15 ezer? 15 ezer osztva 18 750-nel, az 0,8, vagyis 80 százalék.
-<sub>🖥️ képernyőn: [ábra: szorzó-doboz: 15 000 Ft → 18 750 Ft → 15 000 Ft] | (15 000)/(18 750) = 0,8 = 80%</sub>
+A kedvezményt már a megemelt árból adják! Tehát most a 18 750 az alap. Mi a szorzó? 18 750-szer q egyenlő 15 ezer. Osztunk 18 750-nel: q egyenlő 0,8, vagyis 80 százalék.
+<sub>🖥️ képernyőn: [ábra: szorzó-doboz: 15 000 Ft → 18 750 Ft → 15 000 Ft] | 18 750 · q = 15 000   | : 18 750 | q = 0,8 = 80%</sub>
 
 ▸ Ha 80 százalékot fizetünk, a kedvezmény 20 százalékos. Nem 25!
 <sub>🖥️ képernyőn: 100% − 80% = 20% kedvezmény</sub>
@@ -236,7 +236,7 @@ A kedvezményt már a megemelt árból adják! Tehát most a 18 750 az alap. Há
 
 🎙️ Hangfájl: **14**
 
-A hetedik feladat 2026 májusából való. A táblázat a nagypályás, felnőtt férfi futballcsapatok számát mutatja 2000 és 2025 között. A 2000-es adathoz viszonyítva hány százalékkal csökkent a csapatok száma 2025-re? Állítsd meg a videót, és próbáld meg!
+A hetedik feladat 2026 májusából való. A táblázat a nagypályás, felnőtt férfi futballcsapatok számát mutatja 2000 és 2025 között. A 2000-es adathoz viszonyítva hány százalékkal csökkent a csapatok száma 2025-re? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (2026. május · II. rész, 17. b), 2 pont): A táblázat a nagypályás országos bajnokságokban szereplő felnőtt korosztályú férfi futballcsapatok számát mutatja.
 2000: 2272   2005: 2135   2010: 2009   2015: 1960   2020: 1774   2025: 1554
 b) A 2000-es adathoz viszonyítva hány százalékkal csökkent a csapatok száma 2025-re? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -251,8 +251,8 @@ b) A 2000-es adathoz viszonyítva hány százalékkal csökkent a csapatok szám
 
 🎙️ Hangfájl: **15**
 
-Melyik a szorzó? 1554 osztva 2272-vel, kb. 0,684.
-<sub>🖥️ képernyőn: (1554)/(2272) ≈ 0,684</sub>
+Mi a szorzó? 2272-szer q egyenlő 1554. Osztunk 2272-vel: q kb. 0,684.
+<sub>🖥️ képernyőn: 2272 · q = 1554   | : 2272 | q ≈ 0,684</sub>
 
 ▸ A szorzóból vonjunk ki egyet: 0,684 mínusz 1, az mínusz 0,316. Ez kb. 31,6 százalékos csökkenés.
 <sub>🖥️ képernyőn: 0,684 − 1 = −0,316   ⟶   kb. 31,6%-os csökkenés</sub>
@@ -290,13 +290,13 @@ Melyik a szorzó? 1554 osztva 2272-vel, kb. 0,684.
 
 🎙️ Hangfájl: **17**
 
-A nyolcadik 2023 májusából. A középszintű érettségin minden vizsgázó pontosan két feladatot választ a 16-os, 17-es és 18-as közül. Egy 24 fős csoportban a vizsgázók 75 százaléka választotta a 16-ost, 62,5 százaléka a 17-est. A vizsgázók hány százaléka választotta a 18-ast? Állítsd meg a videót, és próbáld meg!
+A nyolcadik 2023 májusából. A középszintű érettségin minden vizsgázó pontosan két feladatot választ a 16-os, 17-es és 18-as közül. Egy 24 fős csoportban a vizsgázók 75 százaléka választotta a 16-ost, 62,5 százaléka a 17-est. A vizsgázók hány százaléka választotta a 18-ast? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★ (2023. május · II. rész, 16. a), 4 pont): A középszintű matematika érettségi vizsgán minden vizsgázó pontosan két feladatot választ a 16–17–18. feladatok közül. Az egyik 24 fős érettségiző csoportban a vizsgázók 75%-a választotta a 16-os, 62,5%-a pedig a 17-es feladatot.
 a) A csoportban a vizsgázók hány százaléka választotta a 18-as feladatot? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ Az ötlet: mindenki pontosan két feladatot választott. Ha összeadjuk a három százalékot, minden vizsgázót kétszer számolunk. Az összegnek tehát 200 százaléknak kell lennie.
-<sub>🖥️ képernyőn: mindenki 2 feladatot választ   ⟶   75% + 62,5% + x = 200%</sub>
+<sub>🖥️ képernyőn: mindenki 2 feladatot választ   ⟶   az összeg 200% | 75% + 62,5% + x = 200%</sub>
 
 ---
 
@@ -304,8 +304,8 @@ a) A csoportban a vizsgázók hány százaléka választotta a 18-as feladatot? 
 
 🎙️ Hangfájl: **18**
 
-x egyenlő 200 mínusz 75 mínusz 62,5, az 62,5 százalék.
-<sub>🖥️ képernyőn: x = 200 − 75 − 62,5 = 62,5%</sub>
+Összeadjuk az ismert részeket: 137,5 százalék plusz x egyenlő 200 százalék. Kivonunk 137,5-öt: x egyenlő 62,5 százalék.
+<sub>🖥️ képernyőn: 137,5% + x = 200%   | − 137,5% | x = 62,5%</sub>
 
 ▸ Másképp: a 16-ost a vizsgázók 25 százaléka nem választotta, a 17-est 37,5 százaléka. Aki nem a 16-ost hagyta ki, az a 18-at hagyta ki: ez 100 mínusz 25 mínusz 37,5, vagyis 37,5 százalék. A 18-ast tehát 62,5 százalék választotta.
 <sub>🖥️ képernyőn: kihagyta: a 16-ost 25%, a 17-est 37,5%, a 18-ast 100 − 25 − 37,5 = 37,5%   ⟶   választotta: 62,5%</sub>
@@ -322,28 +322,34 @@ x egyenlő 200 mínusz 75 mínusz 62,5, az 62,5 százalék.
 
 🎙️ Hangfájl: **19**
 
-Az utolsó, a legnehezebb, 2021 októberéből. Egy számtani sorozat második tagja 24, ötödik tagja 81. Hány százalékkal nagyobb a sorozat első 16 tagjának összege a sorozat 106. tagjánál? Állítsd meg a videót, és próbáld meg!
+Az utolsó, a legnehezebb, 2021 októberéből. Egy számtani sorozat második tagja 24, ötödik tagja 81. Hány százalékkal nagyobb a sorozat első 16 tagjának összege a sorozat 106. tagjánál? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 9. feladat ★★★ (2021. október · II. rész, 17. a), 8 pont): Egy számtani sorozat második tagja 24, ötödik tagja 81.
 Hány százalékkal nagyobb a sorozat első 16 tagjának összege a sorozat 106. tagjánál? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Ez sorozatos feladat, de a végén százalék a kérdés. A sorozatokról a 9. témakörben lesz részletesen szó; itt csak a két alapképletet használjuk. A második és az ötödik tag között háromszor lépünk d-t.
-<sub>🖥️ képernyőn: a5 = a2 + 3d   ⟶   81 = 24 + 3d   ⟶   d = (81 − 24)/(3) = 19</sub>
+---
 
-▸ Az első tag: 24 mínusz 19, az 5.
-<sub>🖥️ képernyőn: a1 = 24 − 19 = 5</sub>
+## 20. dia – 9. megoldás: a sorozat
 
-▸ Az első 16 tag összege: 2-szer 5 plusz 15-ször 19, osztva 2-vel, szorozva 16-tal. Ez 2360.
-<sub>🖥️ képernyőn: S16 = (2 · 5 + 15 · 19)/(2) · 16 = (295)/(2) · 16 = 2360</sub>
+🎙️ Hangfájl: **20**
+
+Ez sorozatos feladat, de a végén százalék a kérdés. A sorozatokról a 9. témakörben lesz részletesen szó; itt csak a két alapképletet használjuk. A második és az ötödik tag között háromszor lépünk d-t: 81 egyenlő 24 plusz 3d.
+<sub>🖥️ képernyőn: a5 = a2 + 3d   | behelyettesítés | 81 = 24 + 3d   | − 24</sub>
+
+▸ Kivonunk 24-et: 57 egyenlő 3d. Osztunk 3-mal: d egyenlő 19. Az első tag: 24 mínusz 19, az 5.
+<sub>🖥️ képernyőn: 57 = 3d   | : 3 | 19 = d | a1 = a2 − d = 24 − 19 = 5</sub>
+
+▸ Az első 16 tag összege: 2-szer 5 plusz 15-ször 19, osztva 2-vel, szorozva 16-tal. A számláló 295, az összeg 2360.
+<sub>🖥️ képernyőn: S16 = (2 · 5 + 15 · 19)/(2) · 16 | S16 = (295)/(2) · 16 | S16 = 2360</sub>
 
 ▸ A 106. tag: 5 plusz 105-ször 19, az 2000.
-<sub>🖥️ képernyőn: a106 = 5 + 105 · 19 = 2000</sub>
+<sub>🖥️ képernyőn: a106 = a1 + 105d = 5 + 105 · 19 = 2000</sub>
 
 ---
 
-## 20. dia – 9. megoldás: a százalék
+## 21. dia – 9. megoldás: a százalék
 
-🎙️ Hangfájl: **20**
+🎙️ Hangfájl: **21**
 
 Most jön a százalék. „Nagyobb a 106. tagnál”: a 106. tag az alap, a 2000.
 <sub>🖥️ képernyőn: alap: a106 = 2000   („a 106. tagjánál”)</sub>
@@ -362,9 +368,9 @@ Most jön a százalék. „Nagyobb a 106. tagnál”: a 106. tag az alap, a 2000
 
 ---
 
-## 21. dia – Mire figyelj?
+## 22. dia – Mire figyelj?
 
-🎙️ Hangfájl: **21**
+🎙️ Hangfájl: **22**
 
 Nézzük, mit tanultunk! Az első kérdés mindig: mi az alap? Minek a része, mihez viszonyítunk?
 <sub>🖥️ képernyőn: alap: „minek a …-a?”, „mihez viszonyítva?”, „-nál, -nél”</sub>
@@ -383,9 +389,9 @@ Nézzük, mit tanultunk! Az első kérdés mindig: mi az alap? Minek a része, m
 
 ---
 
-## 22. dia – Összegzés és házi kihívás
+## 23. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **22**
+🎙️ Hangfájl: **23**
 
 Ügyes voltál: kilenc érettségi feladat, 27 pont! Jöjjön a házi kihívás: egy farmer árát 20 százalékkal csökkentették, majd az új árat 10 százalékkal megemelték, így 13 200 forint lett. Mennyi volt az eredeti ár, és összesen hány százalékkal változott?
 <sub>🖥️ képernyőn: Feladat ★★ (Gyakorló feladat): Egy farmer árát 20%-kal csökkentették, majd az új árat 10%-kal megemelték, így 13 200 Ft lett.
@@ -399,4 +405,4 @@ Mennyi volt az eredeti ár? Összesen hány százalékkal változott az ár?</su
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

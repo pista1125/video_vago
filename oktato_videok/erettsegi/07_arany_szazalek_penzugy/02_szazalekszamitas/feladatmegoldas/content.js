@@ -2,16 +2,16 @@
 // Hivatalos (OH) érettségi feladatok (9 feladat, 27 pont): 2026. okt. 1., 2021. máj. 7., 2024. máj. 9., 2021. okt. 4., 2023. okt. 17. b),
 // 2020. okt. 7., 2026. máj. 17. b), 2023. máj. 16. a), 2021. okt. 17. a); a pontozás a javítási-értékelési útmutatókból. A házi kihívás saját feladat.
 // A tananyagvideó példáit nem ismétli. Visszatérő elem: a szorzó-doboz (ugyanaz, mint a tananyagban).
-// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 22. (A hosszabb feladatok két diára bontva: kártya + ötlet, majd a megoldás.)
-const { sor, jegyzet, eredmeny, valasz, feladat, pontok, cs, tort, SZUNET } = require('../../../../engine/elemek');
+// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 23. (A hosszabb feladatok két diára bontva: kártya + ötlet, majd a megoldás.)
+const { sor, jegyzet, eredmeny, valasz, feladat, pontok, cs, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const telj = (e) => ({ ...e, teljes: true });
 const T = tort;
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 // kártya + megállás egy lépésben
-const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
-  show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
+const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
+  show: [telj(feladat(n, szint, forras, pont, html)), telj({ ...SZUNET().show, eltunik: true })] });
 // egy feladat két diára: az első k lépés (kártya + ötlet) az első dián, a többi (megoldás) a másodikon
 const BONT = (s, k, cim2) => [{ kicker: s.kicker, title: s.title, steps: s.steps.slice(0, k) }, { kicker: s.kicker, title: cim2, steps: s.steps.slice(k) }];
 
@@ -83,7 +83,7 @@ module.exports = {
       KARTYA('A harmadik 2024 májusából. A polgármester-választáson a győztes jelöltre a résztvevők 55 százaléka szavazott, így 10 593 szavazatot kapott. Hányan vettek részt a szavazáson?', 3, 1, '2024. május · I. rész, 9. feladat', 2,
         'Egy városban a polgármester-választáson a győztes jelöltre a szavazáson résztvevők <b>55%</b>-a szavazott, így <b>10 593</b> szavazatot kapott. Hányan vettek részt ebben a városban a szavazáson?'),
       { say: 'Minek az 55 százaléka a 10 593? A résztvevőké. Tehát a résztvevők száma az alap, és ezt keressük. A 10 593 a százalékérték.', show: sor('blue', '1', 'alap: a résztvevők száma (?)      É = 10 593,   p = 55') },
-      { say: 'Az alap egyenlő a százalékérték osztva p századdal: 10 593 osztva 0,55-tel, az 19 260.', show: sor('green', '2', `A = 10 593 : 0,55 = <b>19 260</b>`) },
+      { say: 'Az alapot jelölje A. Ennek az 55 százaléka 10 593: A-szor 0,55 egyenlő 10 593. Mindkét oldalt elosztjuk 0,55-tel: A egyenlő 19 260.', show: [lev('A · 0,55', '10 593', ': 0,55'), lev('A', '<b>19 260</b>')] },
       { say: 'Ellenőrzés: 19 260-nak az 55 százaléka valóban 10 593.', show: ELL('19 260 · 0,55 = 10 593 ✓') },
       { say: '19 260-an vettek részt a szavazáson. Ez 2 pont.', show: [valasz('<b>19 260</b> fő vett részt a szavazáson'), pontok('(10 593 : 0,55 =) 19 260: 2 pont')] },
       { say: 'Ha valaki 10 593-at szoroz 0,55-tel, 5826 jön ki: ez kevesebb, mint a győztes szavazatainak száma. Ez nem lehet!', show: jegyzet('10 593 · 0,55 ≈ 5826? Kevesebb, mint a győztes szavazatai: biztosan rossz!') },
@@ -91,8 +91,8 @@ module.exports = {
     ...BONT({ kicker: '4. feladat', title: 'Ár a csökkentés előtt', steps: [
       KARTYA('A negyedik 2021 októberéből. Egy pulóver árát 15 százalékkal csökkentették, így most 10 200 forintba kerül. Hány forint volt az ára a csökkentés előtt?', 4, 1, '2021. október · I. rész, 4. feladat', 2,
         'Egy pulóver árát <b>15%</b>-kal csökkentették, így most <b>10 200 Ft</b>-ba kerül.\nHány Ft volt a pulóver ára az árcsökkentés előtt?'),
-      { say: 'Az eredeti ár az alap. Ezt szorozták 0,85-tal, és lett 10 200. Visszafelé tehát osztunk a szorzóval.', show: sor('blue', '1', 'eredeti ár · 0,85 = 10 200   ⟶   visszafelé: osztás 0,85-tel') },
-      { say: '10 200 osztva 0,85-tel, az 12 ezer forint.', show: [SZD('v', ['12 000 Ft', '10 200 Ft'], ['0,85'], { vissza: true, latszik: true, cim: ['eredeti ár', 'csökkentett ár'] }), sor('green', '2', '10 200 : 0,85 = <b>12 000 Ft</b>')] },
+      { say: 'Az eredeti ár az alap, legyen ez x. Ezt szorozták 0,85-tel, és lett 10 200: x-szer 0,85 egyenlő 10 200.', show: [sor('blue', '•', 'x:   az eredeti ár'), lev('x · 0,85', '10 200', ': 0,85')] },
+      { say: 'Visszafelé osztunk a szorzóval. 10 200 osztva 0,85-tel: x egyenlő 12 ezer forint.', show: [lev('x · 0,85', '10 200', ': 0,85'), lev('x', '<b>12 000</b>', 'Ft'), SZD('v', ['12 000 Ft', '10 200 Ft'], ['0,85'], { vissza: true, latszik: true, cim: ['eredeti ár', 'csökkentett ár'] })] },
       { say: 'Ellenőrzés: 12 ezernek a 85 százaléka 10 200.', show: ELL('12 000 · 0,85 = 10 200 ✓') },
       { say: 'A pulóver 12 ezer forint volt. Ez 2 pont.', show: [valasz('<b>12 000 Ft</b>'), pontok('(10 200 : 0,85 =) 12 000 Ft: 2 pont')] },
       { say: 'A tipikus hiba: 10 200-hoz hozzáadni 15 százalékot. Az 11 730, és a visszaszorzás azonnal lebuktatja: 11 730-szor 0,85 csak 9970,5.', show: sor('red', '✗', '10 200 · 1,15 = 11 730?   Ellenőrzés: 11 730 · 0,85 = 9970,5 ≠ 10 200 ✗') },
@@ -100,8 +100,8 @@ module.exports = {
     ...BONT({ kicker: '5. feladat', title: 'Kedvezményes vonatjegy', steps: [
       KARTYA('Az ötödik feladat 2023 októberéből való, egy hosszabb feladat b) része. Ha jegykiadó automatából vesszük a vonatjegyet, 5 százalék kedvezményt kapunk. Mennyi annak a jegynek a kedvezmény nélküli ára, amelyért automatából 3040 forintot fizettünk?', 5, 2, '2023. október · II. rész, 17. b)', 2,
         'Ha jegykiadó automatából vásároljuk meg a vonatjegyünket, akkor a jegy árából <b>5%</b> kedvezményt kapunk.\nb) Hány Ft annak a vonatjegynek a kedvezmény nélküli ára, melyért (jegykiadó automatából vásárolva) <b>3040 Ft</b>-ot fizettünk?'),
-      { say: 'Ez megint visszaszámolás. A kedvezmény nélküli ár az alap; 5 százalék kedvezmény után a 95 százalékát fizetjük. A szorzó 0,95.', show: sor('blue', '1', 'teljes ár · 0,95 = 3040   ⟶   visszafelé: osztás 0,95-tel') },
-      { say: '3040 osztva 0,95-tel, az 3200 forint.', show: [SZD('j', ['3200 Ft', '3040 Ft'], ['0,95'], { vissza: true, latszik: true, cim: ['teljes ár', 'automatából'] }), sor('green', '2', '3040 : 0,95 = <b>3200 Ft</b>')] },
+      { say: 'Ez megint visszaszámolás. A kedvezmény nélküli ár az alap, legyen ez x. 5 százalék kedvezmény után a 95 százalékát fizetjük: x-szer 0,95 egyenlő 3040.', show: [sor('blue', '•', 'x:   a kedvezmény nélküli ár'), lev('x · 0,95', '3040', ': 0,95')] },
+      { say: 'Osztunk 0,95-tel: x egyenlő 3200 forint.', show: [lev('x · 0,95', '3040', ': 0,95'), lev('x', '<b>3200</b>', 'Ft'), SZD('j', ['3200 Ft', '3040 Ft'], ['0,95'], { vissza: true, latszik: true, cim: ['teljes ár', 'automatából'] })] },
       { say: 'Ellenőrzés: 3200 forint 5 százaléka 160 forint, és 3200 mínusz 160 valóban 3040.', show: ELL('3200 · 0,05 = 160,   3200 − 160 = 3040 ✓') },
       { say: 'A jegy kedvezmény nélküli ára 3200 forint. Ez 2 pont. A feladat c) és d) részét a 6.1 és a 6.2 videóban oldottuk meg.', show: [valasz('<b>3200 Ft</b>'), pontok('3040 : 0,95: 1 pont + 3200 Ft: 1 pont')] },
     ] }, 2, '5. megoldás: osztás a szorzóval'),
@@ -109,8 +109,8 @@ module.exports = {
       KARTYA('A hatodik 2020 októberéből. Egy 15 ezer forintos termék árát október végén 25 százalékkal felemelték. Hány százalékos kedvezménnyel adják a november végi leárazáskor, ha ekkor újra 15 ezer forintért hirdetik? Részletezd a megoldást!', 6, 2, '2020. október · I. rész, 7. feladat', 3,
         'Egy <b>15 000 Ft</b>-os termék árát a kereskedő október végén <b>25%</b>-kal felemelte.\nHány százalékos „kedvezménnyel” adja a terméket a november végi leárazáskor, ha ekkor újra <b>15 000 Ft</b>-os áron hirdeti?\nMegoldását részletezze!'),
       { say: 'Először az emelés: 15 ezerszer 1,25, az 18 750 forint.', show: sor('blue', '1', '15 000 · 1,25 = 18 750 Ft') },
-      { say: 'A kedvezményt már a megemelt árból adják! Tehát most a 18 750 az alap. Hány százaléka ennek a 15 ezer? 15 ezer osztva 18 750-nel, az 0,8, vagyis 80 százalék.', show: [SZD('k', ['15 000 Ft', '18 750 Ft', '15 000 Ft'], ['1,25', '0,8'], { bw: 260, latszik: true, cim: ['eredeti', 'október vége', 'november vége'] }), sor('purple', '2', `${T('15 000', '18 750')} = 0,8 = 80%`)] },
-      { say: 'Ha 80 százalékot fizetünk, a kedvezmény 20 százalékos. Nem 25!', show: sor('green', '3', '100% − 80% = <b>20%</b> kedvezmény') },
+      { say: 'A kedvezményt már a megemelt árból adják! Tehát most a 18 750 az alap. Mi a szorzó? 18 750-szer q egyenlő 15 ezer. Osztunk 18 750-nel: q egyenlő 0,8, vagyis 80 százalék.', show: [SZD('k', ['15 000 Ft', '18 750 Ft', '15 000 Ft'], ['1,25', '0,8'], { bw: 260, latszik: true, cim: ['eredeti', 'október vége', 'november vége'] }), lev('18 750 · q', '15 000', ': 18 750'), lev('q', '0,8 = 80%')] },
+      { say: 'Ha 80 százalékot fizetünk, a kedvezmény 20 százalékos. Nem 25!', show: sor('green', '2', '100% − 80% = <b>20%</b> kedvezmény') },
       { say: 'Ellenőrzés: 18 750-szer 0,8 valóban 15 ezer.', show: ELL('18 750 · 0,8 = 15 000 ✓      (szorzók: 1,25 · 0,8 = 1)') },
       { say: 'A kedvezmény 20 százalékos. Ez 3 pont: a megemelt ár, a 80 százalék és a válasz 1-1 pont.', show: [valasz('<b>20%</b>-os kedvezménnyel'), pontok('18 750 Ft: 1 pont + 15 000 : 18 750 = 0,8: 1 pont + 20%: 1 pont')] },
     ] }, 2, '6. megoldás: az új alap'),
@@ -118,8 +118,8 @@ module.exports = {
       KARTYA('A hetedik feladat 2026 májusából való. A táblázat a nagypályás, felnőtt férfi futballcsapatok számát mutatja 2000 és 2025 között. A 2000-es adathoz viszonyítva hány százalékkal csökkent a csapatok száma 2025-re?', 7, 2, '2026. május · II. rész, 17. b)', 2,
         'A táblázat a nagypályás országos bajnokságokban szereplő felnőtt korosztályú férfi futballcsapatok számát mutatja.\n<b>2000: 2272</b>   2005: 2135   2010: 2009   2015: 1960   2020: 1774   <b>2025: 1554</b>\nb) A 2000-es adathoz viszonyítva hány százalékkal csökkent a csapatok száma 2025-re?'),
       { say: '„A 2000-es adathoz viszonyítva”: a szöveg megmondja, mi az alap. A 2272 a 100 százalék. A többi adatra nincs is szükség.', show: sor('blue', '1', 'alap: a 2000-es adat, 2272      (a közbülső évek nem kellenek)') },
-      { say: 'Melyik a szorzó? 1554 osztva 2272-vel, kb. 0,684.', show: sor('purple', '2', `${T('1554', '2272')} ≈ 0,684`) },
-      { say: 'A szorzóból vonjunk ki egyet: 0,684 mínusz 1, az mínusz 0,316. Ez kb. 31,6 százalékos csökkenés.', show: sor('green', '3', '0,684 − 1 = −0,316   ⟶   kb. <b>31,6%</b>-os csökkenés') },
+      { say: 'Mi a szorzó? 2272-szer q egyenlő 1554. Osztunk 2272-vel: q kb. 0,684.', show: [lev('2272 · q', '1554', ': 2272'), lev('q', '0,684', null, { jel: '≈' })] },
+      { say: 'A szorzóból vonjunk ki egyet: 0,684 mínusz 1, az mínusz 0,316. Ez kb. 31,6 százalékos csökkenés.', show: sor('green', '2', '0,684 − 1 = −0,316   ⟶   kb. <b>31,6%</b>-os csökkenés') },
       { say: 'Ellenőrzés: 2272-nek a 68,4 százaléka kb. 1554.', show: ELL('2272 · 0,684 ≈ 1554 ✓') },
       { say: 'A csapatok száma kb. 31,6 százalékkal csökkent. Ez 2 pont.', show: [valasz('kb. <b>31,6%</b>-kal csökkent'), pontok('1554 : 2272 ≈ 0,684: 1 pont + kb. 31,6%: 1 pont')] },
       { say: 'Ha valaki a különbséget az 1554-gyel osztja, 46 százalék jön ki. Az rossz: a 2000-es adathoz kell viszonyítani!', show: jegyzet('718 : 1554 ≈ 46%? Rossz alap: a 2000-es adathoz viszonyítunk!') },
@@ -133,8 +133,8 @@ module.exports = {
     ...BONT({ kicker: '8. feladat', title: 'Ki melyik feladatot választotta?', steps: [
       KARTYA('A nyolcadik 2023 májusából. A középszintű érettségin minden vizsgázó pontosan két feladatot választ a 16-os, 17-es és 18-as közül. Egy 24 fős csoportban a vizsgázók 75 százaléka választotta a 16-ost, 62,5 százaléka a 17-est. A vizsgázók hány százaléka választotta a 18-ast?', 8, 2, '2023. május · II. rész, 16. a)', 4,
         'A középszintű matematika érettségi vizsgán minden vizsgázó <b>pontosan két</b> feladatot választ a 16–17–18. feladatok közül. Az egyik <b>24 fős</b> érettségiző csoportban a vizsgázók <b>75%</b>-a választotta a 16-os, <b>62,5%</b>-a pedig a 17-es feladatot.\na) A csoportban a vizsgázók hány százaléka választotta a 18-as feladatot?'),
-      { say: 'Az ötlet: mindenki pontosan két feladatot választott. Ha összeadjuk a három százalékot, minden vizsgázót kétszer számolunk. Az összegnek tehát 200 százaléknak kell lennie.', show: sor('blue', '💡', 'mindenki 2 feladatot választ   ⟶   75% + 62,5% + x = <b>200%</b>') },
-      { say: 'x egyenlő 200 mínusz 75 mínusz 62,5, az 62,5 százalék.', show: sor('green', '1', 'x = 200 − 75 − 62,5 = <b>62,5%</b>') },
+      { say: 'Az ötlet: mindenki pontosan két feladatot választott. Ha összeadjuk a három százalékot, minden vizsgázót kétszer számolunk. Az összegnek tehát 200 százaléknak kell lennie.', show: [sor('blue', '💡', 'mindenki 2 feladatot választ   ⟶   az összeg <b>200%</b>'), lev('75% + 62,5% + x', '200%')] },
+      { say: 'Összeadjuk az ismert részeket: 137,5 százalék plusz x egyenlő 200 százalék. Kivonunk 137,5-öt: x egyenlő 62,5 százalék.', show: [lev('137,5% + x', '200%', '− 137,5%'), lev('x', '<b>62,5%</b>')] },
       { say: 'Másképp: a 16-ost a vizsgázók 25 százaléka nem választotta, a 17-est 37,5 százaléka. Aki nem a 16-ost hagyta ki, az a 18-at hagyta ki: ez 100 mínusz 25 mínusz 37,5, vagyis 37,5 százalék. A 18-ast tehát 62,5 százalék választotta.',
         show: sor('purple', '2', 'kihagyta: a 16-ost 25%, a 17-est 37,5%, a 18-ast 100 − 25 − 37,5 = 37,5%   ⟶   választotta: 62,5%') },
       { say: 'Ellenőrzés fejben: a 24 fő 75 százaléka 18 fő, 62,5 százaléka 15 fő, és 18 plusz 15 plusz 15, az 48, vagyis éppen 2-szer 24.', show: ELL('18 + 15 + 15 = 48 = 2 · 24 ✓') },
@@ -143,10 +143,12 @@ module.exports = {
     { kicker: '9. feladat', title: 'Százalék egy sorozatban', steps: [
       KARTYA('Az utolsó, a legnehezebb, 2021 októberéből. Egy számtani sorozat második tagja 24, ötödik tagja 81. Hány százalékkal nagyobb a sorozat első 16 tagjának összege a sorozat 106. tagjánál?', 9, 3, '2021. október · II. rész, 17. a)', 8,
         'Egy számtani sorozat második tagja <b>24</b>, ötödik tagja <b>81</b>.\nHány százalékkal nagyobb a sorozat első 16 tagjának összege a sorozat 106. tagjánál?'),
-      { say: 'Ez sorozatos feladat, de a végén százalék a kérdés. A sorozatokról a 9. témakörben lesz részletesen szó; itt csak a két alapképletet használjuk. A második és az ötödik tag között háromszor lépünk d-t.', show: sor('blue', '1', `a<sub>5</sub> = a<sub>2</sub> + 3d   ⟶   81 = 24 + 3d   ⟶   d = ${T('81 − 24', '3')} = 19`) },
-      { say: 'Az első tag: 24 mínusz 19, az 5.', show: sor('blue', '2', 'a<sub>1</sub> = 24 − 19 = 5') },
-      { say: 'Az első 16 tag összege: 2-szer 5 plusz 15-ször 19, osztva 2-vel, szorozva 16-tal. Ez 2360.', show: sor('purple', '3', `S<sub>16</sub> = ${T('2 · 5 + 15 · 19', '2')} · 16 = ${T('295', '2')} · 16 = 2360`) },
-      { say: 'A 106. tag: 5 plusz 105-ször 19, az 2000.', show: sor('purple', '4', 'a<sub>106</sub> = 5 + 105 · 19 = 2000') },
+    ] },
+    { kicker: '9. feladat', title: '9. megoldás: a sorozat', steps: [
+      { say: 'Ez sorozatos feladat, de a végén százalék a kérdés. A sorozatokról a 9. témakörben lesz részletesen szó; itt csak a két alapképletet használjuk. A második és az ötödik tag között háromszor lépünk d-t: 81 egyenlő 24 plusz 3d.', show: [lev('a<sub>5</sub>', 'a<sub>2</sub> + 3d', 'behelyettesítés'), lev('81', '24 + 3d', '− 24')] },
+      { say: 'Kivonunk 24-et: 57 egyenlő 3d. Osztunk 3-mal: d egyenlő 19. Az első tag: 24 mínusz 19, az 5.', show: [lev('57', '3d', ': 3'), lev('19', 'd'), sor('blue', '1', 'a<sub>1</sub> = a<sub>2</sub> − d = 24 − 19 = 5')] },
+      { say: 'Az első 16 tag összege: 2-szer 5 plusz 15-ször 19, osztva 2-vel, szorozva 16-tal. A számláló 295, az összeg 2360.', show: [lev('S<sub>16</sub>', `${T('2 · 5 + 15 · 19', '2')} · 16`), lev('S<sub>16</sub>', `${T('295', '2')} · 16`), lev('S<sub>16</sub>', '2360')] },
+      { say: 'A 106. tag: 5 plusz 105-ször 19, az 2000.', show: sor('purple', '2', 'a<sub>106</sub> = a<sub>1</sub> + 105d = 5 + 105 · 19 = 2000') },
     ] },
     { kicker: '9. feladat', title: '9. megoldás: a százalék', steps: [
       { say: 'Most jön a százalék. „Nagyobb a 106. tagnál”: a 106. tag az alap, a 2000.', show: sor('blue', '1', 'alap: a<sub>106</sub> = 2000   („a 106. tagjánál”)') },

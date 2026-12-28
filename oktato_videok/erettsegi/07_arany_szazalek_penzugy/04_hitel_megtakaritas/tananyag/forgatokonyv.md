@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–17. dia)
+3. **A lecke** (02–18. dia)
 
 ---
 
@@ -165,11 +165,11 @@ Most általánosan! n éven át minden év elején x forintot fizetsz be, a kama
 És itt a videó eleji kérdés! 40 éven át minden év elején 100 ezer forint, évi 5 százalékos kamatra. Mennyi lesz a 40. év végén?
 <sub>🖥️ képernyőn: 40 éven át minden év elején 100 000 Ft, évi 5%   ⟶   a 40. év végén?</sub>
 
-▸ Év eleji befizetés: x egyenlő 100 ezer, q egyenlő 1,05, n egyenlő 40.
-<sub>🖥️ képernyőn: S = 100 000 · 1,05 · (1,0540 − 1)/(0,05)</sub>
+▸ Év eleji befizetés: x egyenlő 100 ezer, q egyenlő 1,05, n egyenlő 40. Behelyettesítünk a képletbe.
+<sub>🖥️ képernyőn: S = 100 000 · 1,05 · (1,05⁴⁰ − 1)/(0,05)</sub>
 
 ▸ A számológépen: 1,05 a negyvenediken körülbelül 7,04. Ebből 1-et kivonsz, osztod 0,05-dal, szorzod 105 ezerrel.
-<sub>🖥️ képernyőn: 1,0540 ≈ 7,04   ⟶   105 000 · (7,04 − 1)/(0,05) ≈ 12 683 976 Ft</sub>
+<sub>🖥️ képernyőn: S ≈ 105 000 · (7,04 − 1)/(0,05) | S ≈ 12 683 976   | Ft</sub>
 
 ▸ Közel 12,7 millió forint! Befizetni csak 4 milliót fizettél be. Több mint 8,6 millió forint a kamat: a kamat kétszer annyi, mint a befizetés.
 <sub>🖥️ képernyőn: ✓ ≈ 12 683 976 Ft      befizetés: 4 000 000 Ft,   kamat: ≈ 8 683 976 Ft</sub>
@@ -231,11 +231,11 @@ A szövegből kell kiolvasnod, melyik képlet kell. Ha minden év elején, janu�
 Gyakran visszafelé kérdeznek: mennyit kell évente félretenni, hogy összegyűljön egy adott összeg? Például 5 év múlva 2 millió forint kell, minden év elején fizetsz be, évi 5 százalékra.
 <sub>🖥️ képernyőn: 5 év múlva 2 000 000 Ft kell;   minden év elején x Ft,   évi 5%   ⟶   x = ?</sub>
 
-▸ Felírjuk a képletet, és az ismeretlen most az x.
-<sub>🖥️ képernyőn: 2 000 000 = x · 1,05 · (1,055 − 1)/(0,05)</sub>
+▸ Felírjuk a képletet, és az ismeretlen most az x: x szorozva 1,05, szorozva a törttel egyenlő 2 millió.
+<sub>🖥️ képernyőn: x · 1,05 · (1,05⁵ − 1)/(0,05) = 2 000 000   | a szorzó kiszámítása</sub>
 
-▸ A jobb oldalon x-en kívül minden szám. 1,05-ször a tört körülbelül 5,8019. Ezzel osztunk.
-<sub>🖥️ képernyőn: 2 000 000 = x · 5,8019…      ⟶      x = 2 000 000 : 5,8019… ≈ 344 713,9</sub>
+▸ A bal oldalon x-en kívül minden szám. 1,05-ször a tört körülbelül 5,8019. Mindkét oldalt elosztjuk ezzel: x kb. 344 713,9.
+<sub>🖥️ képernyőn: x · 5,8019… = 2 000 000   | : 5,8019… | x ≈ 344 713,9</sub>
 
 ▸ Kerekítés! Ha 344 713 forintot fizetsz be, egy hajszállal kevesebb gyűlik össze. Ezért itt felfelé kerekítünk: 344 714 forint.
 <sub>🖥️ képernyőn: ✓ évente legalább 344 714 Ft   (felfelé kerekítve!)</sub>
@@ -255,13 +255,16 @@ Gyakran visszafelé kérdeznek: mennyit kell évente félretenni, hogy összegy�
 A másik visszafelé kérdés: hány évig kell gyűjteni? Minden év elején 300 ezer forint, évi 6 százalék. Legalább hány év alatt gyűlik össze 3 millió?
 <sub>🖥️ képernyőn: minden év elején 300 000 Ft, évi 6%   ⟶   legalább hány év alatt lesz 3 000 000 Ft?</sub>
 
-▸ Most az n az ismeretlen, a kitevőben. Először fejezzük ki a hatványt! Osztunk 300 ezerszer 1,06-tal, szorzunk 0,06-dal, és hozzáadunk 1-et.
-<sub>🖥️ képernyőn: 3 000 000 = 300 000 · 1,06 · (1,06n − 1)/(0,06)      ⟶      1,06n − 1 = (3 000 000 · 0,06)/(318 000) ≈ 0,566</sub>
+▸ Most az n az ismeretlen, a kitevőben. Felírjuk az egyenletet, és először a hatványt fejezzük ki. Osztunk 300 ezerszer 1,06-tal, vagyis 318 ezerrel.
+<sub>🖥️ képernyőn: 300 000 · 1,06 · (1,06ⁿ − 1)/(0,06) = 3 000 000   | : 318 000 | (1,06ⁿ − 1)/(0,06) = (3 000 000)/(318 000)   | · 0,06</sub>
 
-▸ Tehát 1,06 az n-ediken körülbelül 1,566. Ebből logaritmussal kapjuk az n-et. Ezt a 4.3-as videóban tanultad.
-<sub>🖥️ képernyőn: 1,06n ≈ 1,566      ⟶      n = (lg 1,566)/(lg 1,06) ≈ 7,70</sub>
+▸ Szorzunk 0,06-dal: 1,06 az n-ediken mínusz 1 körülbelül 0,566. Hozzáadunk 1-et: 1,06 az n-ediken körülbelül 1,566.
+<sub>🖥️ képernyőn: 1,06ⁿ − 1 ≈ 0,566   | + 1 | 1,06ⁿ ≈ 1,566   | mindkét oldal lg-ja</sub>
 
-▸ n körülbelül 7,7. De csak egész években fizetünk be! 7 év után még nincs meg, ezért 8 év kell. Itt is felfelé kerekítünk.
+▸ Mindkét oldal logaritmusát vesszük, a kitevő előre kerül. Ezt a 4.3-as videóban tanultad. Osztunk lg 1,06-tal: n körülbelül 7,7.
+<sub>🖥️ képernyőn: n · lg 1,06 ≈ lg 1,566   | : lg 1,06 | n ≈ (lg 1,566)/(lg 1,06) ≈ 7,70</sub>
+
+▸ De csak egész években fizetünk be! 7 év után még nincs meg, ezért 8 év kell. Itt is felfelé kerekítünk.
 <sub>🖥️ képernyőn: ✓ legalább 8 év   (7,70 ⟶ felfelé!)</sub>
 
 ▸ Ellenőrzés a két szomszédos évvel: 7 év után 2 669 240 forint, ez kevés. 8 év után 3 147 395 forint, ez már elég.
@@ -310,31 +313,43 @@ A bankok általában egyenlő részleteket kérnek. Mekkora legyen a részlet? F
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik]</sub>
 
 ▸ A hitel akkor fogy el, ha a két oldal egyenlő. Ez az egyensúly egyenlete.
-<sub>🖥️ képernyőn: Egyenlő részletek (annuitás): a két oldal egyenlő: H · qn = T · (qn − 1)/(q − 1)      ⟶      T = H · qn · (q − 1)/(qn − 1)</sub>
+<sub>🖥️ képernyőn: Egyenlő részletek (annuitás): a két oldal egyenlő: H · qn = T · (qn − 1)/(q − 1)</sub>
 
-▸ Behelyettesítve: 2 662 000 egyenlő T szorozva 3,31. Ebből T körülbelül 804 230 forint évente.
-<sub>🖥️ képernyőn: 2 662 000 = T · (1,13 − 1)/(0,1) = T · 3,31      ⟶      T ≈ 804 230 Ft</sub>
+---
+
+## 14. dia – Egyenlő részletek: a számolás
+
+🎙️ Hangfájl: **14**
+
+Számoljuk ki a részletet! Az egyensúly egyenlete: T szorozva a törttel egyenlő 2 millió szorozva 1,1 a harmadikon. A tört értéke 3,31, a jobb oldal 2 662 000.
+<sub>🖥️ képernyőn: T · (1,1³ − 1)/(0,1) = 2 000 000 · 1,1³   | kiszámítás | T · 3,31 = 2 662 000   | : 3,31</sub>
+
+▸ Mindkét oldalt elosztjuk 3,31-gyel: T körülbelül 804 230 forint évente.
+<sub>🖥️ képernyőn: T ≈ 804 230   | Ft</sub>
 
 ▸ Összesen háromszor 804 230, vagyis 2 412 690 forintot fizetsz vissza. Ebből 412 690 forint a kamat.
 <sub>🖥️ képernyőn: ✓ T ≈ 804 230 Ft/év      összesen 2 412 690 Ft,   kamat: 412 690 Ft</sub>
+
+▸ Általánosan is így fejezzük ki a T-t: mindkét oldalt elosztjuk a törttel, vagyis a reciprokával szorzunk. H szorozva q az n-ediken, szorozva q mínusz 1 per q az n-ediken mínusz 1, egyenlő T. Ez a törlesztőrészlet képlete.
+<sub>🖥️ képernyőn: H · qⁿ = T · (qⁿ − 1)/(q − 1)   | · (q − 1)/(qⁿ − 1) | H · qⁿ · (q − 1)/(qⁿ − 1) = T</sub>
 
 ▸ Ellenőrzés a tartozással: 2 millió szorozva 1,1 mínusz T az 1 395 770. Ugyanígy tovább: 731 117, és a harmadik év végén nulla, a kerekítés miatt néhány forint eltéréssel.
 <sub>🖥️ képernyőn: Ellenőrzés: 2 000 000 ⟶ 1 395 770 ⟶ 731 117 ⟶ ≈ 0 ✓</sub>
 
 ---
 
-## 14. dia – Két hitelajánlat: a futamidő hatása
+## 15. dia – Két hitelajánlat: a futamidő hatása
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
 
 1,5 millió forintot kell felvenned. Az A bank 3 évre ad hitelt, évi 9 százalékra. A B bank 5 évre, évi 7 százalékra. Melyik a jobb?
 <sub>🖥️ képernyőn: 1 500 000 Ft hitel:      A: 3 év, évi 9%      B: 5 év, évi 7%      (év végi egyenlő részletek)</sub>
 
-▸ Mindkettőre kiszámoljuk a részletet a képlettel. Az A banknál évente 592 582 forint.
-<sub>🖥️ képernyőn: T = 1 500 000 · 1,093 · (0,09)/(1,093 − 1) ≈ 592 582 Ft,      összesen ≈ 1 777 746 Ft</sub>
+▸ Mindkettőre kiszámoljuk a részletet a képlettel. Az A banknál évente 592 582 forint, három év alatt összesen 1 777 746.
+<sub>🖥️ képernyőn: TA = 1 500 000 · 1,09³ · (0,09)/(1,09³ − 1) | TA ≈ 592 582   | összesen: 3 · 592 582 = 1 777 746 Ft</sub>
 
-▸ A B banknál a részlet csak 365 836 forint, de öt évig fizeted.
-<sub>🖥️ képernyőn: T = 1 500 000 · 1,075 · (0,07)/(1,075 − 1) ≈ 365 836 Ft,      összesen ≈ 1 829 180 Ft</sub>
+▸ A B banknál a részlet csak 365 836 forint, de öt évig fizeted: összesen 1 829 180 forint.
+<sub>🖥️ képernyőn: TB = 1 500 000 · 1,07⁵ · (0,07)/(1,07⁵ − 1) | TB ≈ 365 836   | összesen: 5 · 365 836 = 1 829 180 Ft</sub>
 
 ▸ Hiába kisebb a B kamata, összesen mégis több mint 50 ezer forinttal többet fizetsz vissza, mert két évvel tovább tart.
 <sub>🖥️ képernyőn: ✓ összesen az A olcsóbb (≈ 51 434 Ft-tal),   de a B éves részlete kisebb</sub>
@@ -344,9 +359,9 @@ A bankok általában egyenlő részleteket kérnek. Mekkora legyen a részlet? F
 
 ---
 
-## 15. dia – Kockázatok
+## 16. dia – Kockázatok
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **16**
 
 Az érettségin szövegesen is értékelni kell egy döntést. Az alapszabály: a nagyobb várható hozam szinte mindig nagyobb kockázattal jár.
 <sub>🖥️ képernyőn: Hozam és kockázat: Nagyobb várható hozam ⟶ nagyobb kockázat. Biztos és kiugróan magas hozam nincs.</sub>
@@ -365,11 +380,11 @@ Az érettségin szövegesen is értékelni kell egy döntést. Az alapszabály: 
 
 ---
 
-## 16. dia – Most te jössz!
+## 17. dia – Most te jössz!
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
-Most te jössz! 6 éven át minden év végén 250 ezer forintot fizetsz be évi 5 százalékra. Mennyi lesz a 6. befizetés után? És mennyi lenne, ha minden év elején fizetnél be? Állítsd meg a videót, és próbáld meg!
+Most te jössz! 6 éven át minden év végén 250 ezer forintot fizetsz be évi 5 százalékra. Mennyi lesz a 6. befizetés után? És mennyi lenne, ha minden év elején fizetnél be? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: 6 éven át minden év végén 250 000 Ft, évi 5% kamat.
 a) Mennyi pénz van a számlán közvetlenül a 6. befizetés után?
 b) Mennyi lenne a 6. év végén, ha minden év elején fizetnél be? (Forintra kerekítve.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -386,9 +401,9 @@ b) Mennyi lenne a 6. év végén, ha minden év elején fizetnél be? (Forintra 
 
 ---
 
-## 17. dia – Mit vigyél magaddal?
+## 18. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **18**
 
 Foglaljuk össze! Rendszeres befizetésnél a befizetések különböző ideig kamatoznak, és a végértékeik mértani sorozatot alkotnak.
 <sub>🖥️ képernyőn: mértani sorozat összege:   Sn = a1 · (qn − 1)/(q − 1)</sub>
@@ -407,4 +422,4 @@ Foglaljuk össze! Rendszeres befizetésnél a befizetések különböző ideig k
 
 ---
 
-*Becsült hossz: kb. 13 perc.*
+*Becsült hossz: kb. 14 perc.*

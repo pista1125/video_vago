@@ -4,7 +4,7 @@
 // és a törlesztés hivatalos feladatait a mértani sorozathoz sorolja; 2020–2026 között csak a 2022. okt. 15. a) pénzügyi szövegű:
 // a 9.3 (mértani sorozat) erre visszautal. A tananyag példáit nem ismétli. Párja: ../tananyag. Ábra: ../abrak74.js.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 25.
-const { sor, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, fej, tabla, SZUNET } = require('../../../../engine/elemek');
+const { sor, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, fej, tabla, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const P = require('../abrak74');
 
@@ -13,10 +13,12 @@ const telj = (e) => ({ ...e, teljes: true });
 const H = (a, k) => `${a}<sup>${k}</sup>`;
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const GY = 'Gyakorló feladat';
-const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
-  show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
+const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
+  show: [telj(feladat(n, szint, forras, pont, html)), telj({ ...SZUNET().show, eltunik: true })] });
 const O5 = '0.6fr 1.1fr 1fr 1fr 1.1fr';
 const TORT = (n) => T(`${H('q', n)} − 1`, 'q − 1');
+// egyenlőtlenség egy sora: bal oldal, jobb oldal, reláció, művelet
+const EGY = (b, j, jel, muv, o) => lev(b, j, muv, { jel, ...o });
 
 // születéstől a 17. születésnapig 18 befizetés (az ábrán csak az első kettő és az utolsó kettő, a közepe kipontozva)
 const SZUL = P.befizetesek({ n: 4, x: '50 000', q: '1,05', eleje: true, kit: [18, 17, 2, 1],
@@ -49,11 +51,11 @@ module.exports = {
         'Lili 5 éven át minden év elején 60 000 Ft-ot tesz egy évi 4%-os kamatos kamatot fizető számlára.\nMennyi pénze lesz az 5. év végén, és ebből mennyi a kamat? (Forintra kerekítve.)'),
       { say: 'Minden év elején fizet be, és az 5. év végén kérdezik: ez az év eleji képlet, az extra q szorzóval. x egyenlő 60 ezer, q egyenlő 1,04, n egyenlő 5.',
         show: sor('blue', '1', `év eleje:   S = x · q · ${TORT('n')}      x = 60 000,   q = 1,04,   n = 5`) },
-      { say: 'Behelyettesítve: 60 ezer szorozva 1,04, szorozva 1,04 az ötödiken mínusz 1, osztva 0,04-dal.', show: sor('blue', '2', `S = 60 000 · 1,04 · ${T(`${H('1,04', 5)} − 1`, '0,04')} ≈ 337 978,5`) },
+      { say: 'Behelyettesítve: 60 ezer szorozva 1,04, szorozva 1,04 az ötödiken mínusz 1, osztva 0,04-dal.', show: lev('S', `60 000 · 1,04 · ${T(`${H('1,04', 5)} − 1`, '0,04')}`) },
     ] },
     // 3
     { kicker: '1. feladat', title: '1. megoldás: végösszeg és kamat', steps: [
-      { say: 'Az eredmény tehát 337 978,5, forintra kerekítve 337 979.', show: sor('blue', '=', 'S ≈ 337 978,5 ≈ 337 979 Ft') },
+      { say: 'Az eredmény 337 978,5, forintra kerekítve 337 979.', show: [lev('S', `60 000 · 1,04 · ${T(`${H('1,04', 5)} − 1`, '0,04')}`), lev('S', '337 978,5', 'kerekítés forintra', { jel: '≈' }), lev('S', '337 979', 'Ft', { jel: '≈' })] },
       { say: 'Befizetett ötször 60 ezret, 300 ezer forintot. A kamat 37 979 forint.', show: valasz('S ≈ <b>337 979 Ft</b>      kamat: 337 979 − 300 000 = <b>37 979 Ft</b>') },
       { say: 'Ellenőrzés tagonként: 60 ezer szorozva 1,04 az ötödiken, a negyediken, egészen az elsőig. Ezek összege is 337 979 forint.',
         show: ELL('73 000 + 70 192 + 67 492 + 64 896 + 62 400 ≈ 337 979 ✓') },
@@ -69,11 +71,11 @@ module.exports = {
       { say: 'Rajzoljuk fel! Az első befizetés a születéskor, az utolsó a 17. születésnapon. A 18. születésnapon nincs befizetés, akkor nézzük az egyenleget.',
         show: telj(A.abra('g', SZUL, 'idővonal: befizetés a születéskor és minden születésnapon a 17.-ig, az egyenleg a 18. születésnapon')) },
       { say: 'Az első befizetés 18 évig kamatozik, az utolsó egy évig. Hány befizetés van? A születés, plusz 17 születésnap: 18.', show: [cs('g', { mutat: ['cel', 'r1', 'r2', 'r3', 'r4'] }), sor('blue', '1', 'befizetések: születés + 17 születésnap = <b>18</b>;   az utolsó is kamatozik 1 évet')] },
-      { say: 'Ez tehát év eleji befizetés, n egyenlő 18-cal.', show: sor('blue', '2', `S = 50 000 · 1,05 · ${T(`${H('1,05', 18)} − 1`, '0,05')} ≈ 1 476 950,2`) },
+      { say: 'Ez tehát év eleji befizetés, n egyenlő 18-cal.', show: sor('blue', '2', `S = 50 000 · 1,05 · ${T(`${H('1,05', 18)} − 1`, '0,05')}`) },
     ] },
     // 6
     { kicker: '2. feladat', title: '2. megoldás: az eredmény', steps: [
-      { say: 'A képlet még egyszer: 50 ezer szorozva 1,05, szorozva 1,05 a tizennyolcadikon mínusz 1, osztva 0,05-dal.', show: sor('blue', '2', `S = 50 000 · 1,05 · ${T(`${H('1,05', 18)} − 1`, '0,05')} ≈ 1 476 950,2`) },
+      { say: 'Számoljuk ki a képletet: 50 ezer szorozva 1,05, szorozva 1,05 a tizennyolcadikon mínusz 1, osztva 0,05-dal. Ez 1 476 950,2.', show: [lev('S', `50 000 · 1,05 · ${T(`${H('1,05', 18)} − 1`, '0,05')}`), lev('S', '1 476 950,2', null, { jel: '≈' })] },
       { say: 'A 18. születésnapon 1 476 950 forint lesz a számlán. A szülő 900 ezret fizetett be.', show: valasz('<b>1 476 950 Ft</b>      (befizetés: 18 · 50 000 = 900 000 Ft)') },
       { say: 'Ellenőrzés: az utolsó befizetésből egy év alatt 52 500 lesz, az elsőből 50 ezer szorozva 1,05 a tizennyolcadikon, körülbelül 120 330. Ezek egy mértani sorozat két vége, n egyenlő 18.',
         show: ELL('a₁ = 52 500,   a₁₈ = 50 000 · 1,05¹⁸ ≈ 120 330,   18 tag ✓') },
@@ -120,12 +122,12 @@ module.exports = {
     { kicker: '4. feladat', title: 'Mennyit kell évente félretenni?', steps: [
       KARTYA('Mennyit kell 8 éven át minden év végén befizetni egy évi 4,5 százalékos számlára, hogy a 8. befizetés után legalább 4 millió forint legyen rajta?', 4, 2, GY, null,
         'Legalább mekkora összeget kell 8 éven át minden év végén befizetni egy évi 4,5%-os kamatos kamatot fizető számlára, hogy közvetlenül a 8. befizetés után legalább 4 000 000 Ft legyen rajta? (Egész forintra.)'),
-      { say: 'Év végén fizet be, és közvetlenül az utolsó befizetés után kérdeznek: ez az év végi képlet, extra q nélkül.', show: sor('blue', '1', `év vége:   4 000 000 = x · ${T(`${H('1,045', 8)} − 1`, '0,045')}`) },
-      { say: 'A tört értéke körülbelül 9,3800. Ezzel osztunk: x körülbelül 426 438,6.', show: sor('blue', '2', '4 000 000 = x · 9,3800…      ⟶      x ≈ 426 438,6') },
+      { say: 'Év végén fizet be, és közvetlenül az utolsó befizetés után kérdeznek: ez az év végi képlet, extra q nélkül. A végösszeg 4 millió, q egyenlő 1,045, n egyenlő 8, és x az ismeretlen.', show: sor('blue', '1', `év vége:   S = x · ${TORT('n')}      S = 4 000 000,   q = 1,045,   n = 8`) },
     ] },
     // 12
-    { kicker: '4. feladat', title: '4. megoldás: kerekítés és ellenőrzés', steps: [
-      { say: 'Ott tartunk, hogy x körülbelül 426 438,6.', show: sor('blue', '2', 'x = 4 000 000 : 9,3800… ≈ 426 438,6') },
+    { kicker: '4. feladat', title: '4. megoldás: a befizetés', steps: [
+      { say: 'Behelyettesítünk: x szorozva 1,045 a nyolcadikon mínusz 1, osztva 0,045-del egyenlő 4 millió. A tört értéke körülbelül 9,38.', show: [lev(`x · ${T(`${H('1,045', 8)} − 1`, '0,045')}`, '4 000 000', 'a tört kiszámítása'), lev('x · 9,3800…', '4 000 000', ': 9,3800…')] },
+      { say: 'Mindkét oldalt elosztjuk ezzel a számmal: x körülbelül 426 438,6.', show: lev('x', '426 438,6', null, { jel: '≈' }) },
       { say: 'Legalább 4 millió kell, ezért felfelé kerekítünk: 426 439 forint.', show: valasz('évente legalább <b>426 439 Ft</b>') },
       { say: 'Ellenőrzés: 426 439 forinttal 4 000 004 forint gyűlik össze, ez elég. 426 438 forinttal csak 3 999 994, ez kevés.', show: ELL('426 439 Ft ⟶ 4 000 004 Ft ✓      426 438 Ft ⟶ 3 999 994 Ft ✗') },
       { say: 'Ha a szöveg nem mondja meg, hogyan kerekíts, a célösszegnél akkor is felfelé kerekíts, és írd le, miért.', show: jegyzet('Célösszeg ⟶ a befizetést felfelé kerekítjük, és megindokoljuk.') },
@@ -134,13 +136,13 @@ module.exports = {
     { kicker: '5. feladat', title: 'Hány év alatt gyűlik össze?', steps: [
       KARTYA('Valaki minden év elején 400 ezer forintot tesz egy évi 5 százalékos számlára. Legalább hány év kell ahhoz, hogy az év végén több mint 5 millió forint legyen rajta?', 5, 2, GY, null,
         'Valaki minden év elején 400 000 Ft-ot tesz egy évi 5%-os kamatos kamatot fizető számlára.\nLegalább hány év kell ahhoz, hogy valamelyik év végén több mint 5 000 000 Ft legyen a számláján?'),
-      { say: 'Év eleji befizetés, és most az n az ismeretlen. Felírjuk az egyenlőtlenséget.', show: sor('blue', '1', `400 000 · 1,05 · ${T(`${H('1,05', 'n')} − 1`, '0,05')} > 5 000 000`) },
-      { say: 'Osztunk 420 ezerrel, szorzunk 0,05-dal, és hozzáadunk 1-et. 1,05 az n-ediken nagyobb, mint körülbelül 1,5952.', show: sor('blue', '2', `${H('1,05', 'n')} − 1 > ${T('5 000 000 · 0,05', '420 000')} ≈ 0,5952      ⟶      ${H('1,05', 'n')} > 1,5952`) },
+      { say: 'Év eleji befizetés, és most az n az ismeretlen. A végösszegnek 5 milliónál többnek kell lennie.', show: sor('blue', '1', `év eleje:   S = x · q · ${TORT('n')} > 5 000 000      x = 400 000,   q = 1,05,   n = ?`) },
     ] },
     // 14
     { kicker: '5. feladat', title: '5. megoldás: logaritmus és ellenőrzés', steps: [
-      { say: 'Ott tartunk, hogy 1,05 az n-ediken nagyobb, mint 1,5952.', show: sor('blue', '2', `${H('1,05', 'n')} > 1,5952`) },
-      { say: 'Logaritmussal: n nagyobb, mint lg 1,5952 osztva lg 1,05-tel, ez körülbelül 9,57. Mivel az lg 1,05 pozitív, a reláció nem fordul meg.', show: sor('purple', '3', `n > ${T('lg 1,5952', 'lg 1,05')} ≈ 9,57`) },
+      { say: 'Felírjuk az egyenlőtlenséget. Osztunk 400 ezerszer 1,05-tel, vagyis 420 ezerrel.', show: [EGY(`400 000 · 1,05 · ${T(`${H('1,05', 'n')} − 1`, '0,05')}`, '5 000 000', '&gt;', ': 420 000'), EGY(T(`${H('1,05', 'n')} − 1`, '0,05'), T('5 000 000', '420 000'), '&gt;', '· 0,05')] },
+      { say: 'Szorzunk 0,05-dal, és hozzáadunk 1-et: 1,05 az n-ediken nagyobb, mint körülbelül 1,5952.', show: [EGY(`${H('1,05', 'n')} − 1`, '0,5952', '&gt;', '+ 1'), EGY(H('1,05', 'n'), '1,5952', '&gt;', 'mindkét oldal lg-ja')] },
+      { say: 'Mindkét oldal logaritmusát vesszük: n-szer lg 1,05 nagyobb, mint lg 1,5952. Osztunk lg 1,05-tel. Ez pozitív, ezért a reláció nem fordul meg: n nagyobb, mint körülbelül 9,57.', show: [EGY('n · lg 1,05', 'lg 1,5952', '&gt;', ': lg 1,05 &gt; 0'), EGY('n', `${T('lg 1,5952', 'lg 1,05')} ≈ 9,57`, '&gt;')] },
       { say: 'Az n egész, ezért legalább 10 év kell.', show: valasz('legalább <b>10 év</b>') },
       { say: 'Ellenőrzés: 9 év után 4 631 157 forint, ez kevés. 10 év után 5 282 715 forint, ez már több mint 5 millió.', show: ELL('n = 9 ⟶ 4 631 157 Ft ✗      n = 10 ⟶ 5 282 715 Ft ✓') },
     ] },
@@ -197,7 +199,8 @@ module.exports = {
     { kicker: '8. feladat', title: '8. megoldás: hitel és megtakarítás', steps: [
       { say: 'Az I. eset hitel: T egyenlő 2 millió szorozva 1,09 a harmadikon, szorozva 0,09, osztva 1,09 a harmadikon mínusz 1. Ez 790 110 forint, összesen 2 370 330 forint.',
         show: sor('blue', 'I.', `T = 2 000 000 · ${H('1,09', 3)} · ${T('0,09', `${H('1,09', 3)} − 1`)} ≈ 790 110 Ft      összesen: 2 370 330 Ft`) },
-      { say: 'A II. eset év eleji megtakarítás, az x az ismeretlen. 2 millió egyenlő x szorozva 1,04, szorozva a törttel.', show: sor('purple', 'II.', `2 000 000 = x · 1,04 · ${T(`${H('1,04', 3)} − 1`, '0,04')} = x · 3,2465…      ⟶      x ≈ 616 054,9`) },
+      { say: 'A II. eset év eleji megtakarítás, az x az ismeretlen. x szorozva 1,04, szorozva a törttel egyenlő 2 millió. A szorzó körülbelül 3,2465.', show: [sor('purple', 'II.', 'év eleji megtakarítás:   q = 1,04,   n = 3,   S = 2 000 000 Ft'), lev(`x · 1,04 · ${T(`${H('1,04', 3)} − 1`, '0,04')}`, '2 000 000', 'a szorzó kiszámítása'), lev('x · 3,2465…', '2 000 000', ': 3,2465…')] },
+      { say: 'Mindkét oldalt elosztjuk ezzel: x körülbelül 616 054,9.', show: lev('x', '616 054,9', null, { jel: '≈' }) },
       { say: 'Felfelé kerekítve 616 055 forint évente, összesen 1 848 165 forint.', show: sor('purple', '', 'x = 616 055 Ft      összesen: 3 · 616 055 = 1 848 165 Ft') },
     ] },
     // 23

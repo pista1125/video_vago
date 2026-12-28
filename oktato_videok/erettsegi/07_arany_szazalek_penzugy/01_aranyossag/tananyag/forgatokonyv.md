@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–17. dia)
+3. **A lecke** (02–20. dia)
 
 ---
 
@@ -108,17 +108,32 @@ Két egyenlő arány együtt az aránypár. Például 4 a 7-hez úgy, mint x a 2
 ▸ Az aránypár alaptulajdonsága: a külső tagok szorzata egyenlő a belső tagok szorzatával. Ez a keresztbeszorzás.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a · d = b · c</sub>
 
-▸ Itt 4-szer 21, az 84, egyenlő 7x. Tehát x egyenlő 12.
-<sub>🖥️ képernyőn: 84 = 7x   ⟶   x = 12</sub>
-
-▸ Tipp: egyszerűsíts szorzás előtt! 15 a 25-höz úgy, mint x a 40-hez. A 15 a 25-höz az 3 az 5-höz, így x a 40-nek a háromötöde, 24.
-<sub>🖥️ képernyőn: 15 : 25 = x : 40   ⟶   3 : 5 = x : 40   ⟶   x = (3 · 40)/(5) = 24</sub>
+▸ Itt a külső tagok szorzata 4-szer 21, a belsőké 7-szer x. Tehát 84 egyenlő 7x. Mindkét oldalt elosztjuk 7-tel: x egyenlő 12.
+<sub>🖥️ képernyőn: 4 · 21 = 7 · x | 84 = 7x   | : 7 | 12 = x</sub>
 
 ---
 
-## 05. dia – Egyenes arányosság: a hányados állandó
+## 05. dia – Egyszerűsíts szorzás előtt!
 
 🎙️ Hangfájl: **05**
+
+Egy jó tipp: egyszerűsíts szorzás előtt! 15 a 25-höz úgy, mint x a 40-hez. A 15 a 25-höz az 3 az 5-höz.
+<sub>🖥️ képernyőn: 15 : 25 = x : 40   | egyszerűsítés 5-tel | 3 : 5 = x : 40   | keresztbeszorzás</sub>
+
+▸ Most jön a keresztbeszorzás: 3-szor 40 egyenlő 5-ször x, vagyis 120 egyenlő 5x.
+<sub>🖥️ képernyőn: 3 · 40 = 5 · x | 120 = 5x   | : 5</sub>
+
+▸ Osztunk 5-tel: x egyenlő 24.
+<sub>🖥️ képernyőn: 24 = x</sub>
+
+▸ Ellenőrzés: 24 a 40-hez, osztva 8-cal, az 3 az 5-höz. Stimmel.
+<sub>🖥️ képernyőn: Ellenőrzés: 24 : 40 = 3 : 5 = 15 : 25 ✓</sub>
+
+---
+
+## 06. dia – Egyenes arányosság: a hányados állandó
+
+🎙️ Hangfájl: **06**
 
 A piacon a szőlő ára egyenesen arányos a tömegével. Nézzük a táblázatot: 2 kiló 1400 forint, 3 kiló 2100, 5 kiló 3500, 8 kiló 5600.
 <sub>🖥️ képernyőn: tömeg (kg) · 2 · 3 · 5 · 8 | ár (Ft) · 1400 · 2100 · 3500 · 5600</sub>
@@ -140,9 +155,9 @@ A piacon a szőlő ára egyenesen arányos a tömegével. Nézzük a táblázato
 
 ---
 
-## 06. dia – Grafikonja: origón átmenő egyenes
+## 07. dia – Grafikonja: origón átmenő egyenes
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **07**
 
 Ábrázoljuk a táblázat pontjait! A vízszintes tengelyen a tömeg, a függőlegesen az ár.
 <sub>🖥️ képernyőn: [ábra: koordináta-rendszer, a tömeg és az ár] | pontok: (2; 1400), (3; 2100), (5; 3500), (8; 5600)</sub>
@@ -164,9 +179,9 @@ A piacon a szőlő ára egyenesen arányos a tömegével. Nézzük a táblázato
 
 ---
 
-## 07. dia – Fordított arányosság: a szorzat állandó
+## 08. dia – Fordított arányosság: a szorzat állandó
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **08**
 
 Egy házat 4 festő 9 nap alatt fest ki. Ha több festő dolgozik, kevesebb nap kell. Nézzük a táblázatot!
 <sub>🖥️ képernyőn: festők · 2 · 3 · 4 · 6 · 9 | napok · 18 · 12 · 9 · 6 · 4</sub>
@@ -188,9 +203,9 @@ Egy házat 4 festő 9 nap alatt fest ki. Ha több festő dolgozik, kevesebb nap 
 
 ---
 
-## 08. dia – Grafikonja: hiperbola
+## 09. dia – Grafikonja: hiperbola
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
 
 Ábrázoljuk ezt is! A pontok most nem egy egyenesen vannak.
 <sub>🖥️ képernyőn: [ábra: koordináta-rendszer, a festők száma és a napok száma] | [ábra: új rész megjelenik]</sub>
@@ -209,9 +224,9 @@ Egy házat 4 festő 9 nap alatt fest ki. Ha több festő dolgozik, kevesebb nap 
 
 ---
 
-## 09. dia – Egyenes, fordított, vagy egyik sem?
+## 10. dia – Egyenes, fordított, vagy egyik sem?
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **10**
 
 A legbiztosabb próba a duplázás: ha x a kétszeresére nő, mi lesz y-nal? Ha kétszeres, egyenes. Ha a fele, fordított. Ha egyik sem, nem arányosság.
 <sub>🖥️ képernyőn: Duplázási próba: x kétszeres ⟶ y kétszeres: egyenes;   y fele: fordított;   máskülönben: egyik sem</sub>
@@ -233,11 +248,11 @@ A legbiztosabb próba a duplázás: ha x a kétszeresére nő, mi lesz y-nal? Ha
 
 ---
 
-## 10. dia – Most te jössz! – 1.
+## 11. dia – Most te jössz! – 1.
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **11**
 
-Most te jössz! Három táblázat, mindegyikben x és y. Melyikben egyenes, melyikben fordított az arányosság, és melyikben egyik sem? Számolj hányadost és szorzatot! Állítsd meg a videót!
+Most te jössz! Három táblázat, mindegyikben x és y. Melyikben egyenes, melyikben fordított az arányosság, és melyikben egyik sem? Számolj hányadost és szorzatot! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: x · 2 · 4 · 5 · 10 | A: y · 30 · 15 · 12 · 6 | B: y · 5 · 10 · 12,5 · 25 | C: y · 7 · 11 · 13 · 23 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -252,9 +267,9 @@ Most te jössz! Három táblázat, mindegyikben x és y. Melyikben egyenes, mely
 
 ---
 
-## 11. dia – Arányos osztás: a részek módszere
+## 12. dia – Arányos osztás: a részek módszere
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **12**
 
 Három testvér, Anna, Bence és Csilla 84 ezer forintot oszt el 2 a 5-höz a 7-hez arányban. Mennyit kap egyenként?
 <sub>🖥️ képernyőn: [ábra: egy szalag 14 egyenlő részre osztva] | 84 000 Ft,   2 : 5 : 7   arányban</sub>
@@ -271,28 +286,49 @@ Három testvér, Anna, Bence és Csilla 84 ezer forintot oszt el 2 a 5-höz a 7-
 ▸ Ellenőrzés: a három rész összege 84 ezer. Mindig add össze a végén!
 <sub>🖥️ képernyőn: Ellenőrzés: 12 000 + 30 000 + 42 000 = 84 000 ✓</sub>
 
-▸ Ha nem az összeget, hanem a különbséget adják meg, ugyanígy megy. Ha Csilla 25 ezerrel kapna többet Annánál: 7 rész mínusz 2 rész, 5 rész az 25 ezer, egy rész 5000.
-<sub>🖥️ képernyőn: Különbség adott: 7x − 2x = 25 000 ⟶ 5x = 25 000 ⟶ x = 5000 Ft</sub>
+---
+
+## 13. dia – Ha a különbség adott
+
+🎙️ Hangfájl: **13**
+
+Ha nem az összeget, hanem a különbséget adják meg, ugyanígy megy. Az arány most is 2 az 5-höz a 7-hez, de azt tudjuk, hogy Csilla 25 ezer forinttal kap többet Annánál. Egy rész legyen x: 7x mínusz 2x egyenlő 25 ezer.
+<sub>🖥️ képernyőn: 2 : 5 : 7 arányban,   Csilla 25 000 Ft-tal kap többet Annánál | 7x − 2x = 25 000   | összevonás</sub>
+
+▸ Vagyis 5x egyenlő 25 ezer. Osztunk 5-tel: egy rész 5000 forint.
+<sub>🖥️ képernyőn: 5x = 25 000   | : 5 | x = 5000</sub>
+
+▸ Anna így 10 ezer, Bence 25 ezer, Csilla 35 ezer forintot kap. Ellenőrzés: 35 ezer mínusz 10 ezer valóban 25 ezer.
+<sub>🖥️ képernyőn: 2x = 10 000 Ft,   5x = 25 000 Ft,   7x = 35 000 Ft | Ellenőrzés: 35 000 − 10 000 = 25 000 ✓</sub>
 
 ---
 
-## 12. dia – Rejtett összeg: szögek, kerület
+## 14. dia – Rejtett összeg: a háromszög szögei
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **14**
 
 A geometriai feladatokban az összeget nem mondják ki, neked kell tudnod. Egy háromszög szögeinek aránya 1 a 3-hoz az 5-höz. Mekkorák a szögek?
 <sub>🖥️ képernyőn: háromszög szögei:   1 : 3 : 5</sub>
 
-▸ A háromszög szögeinek összege 180 fok. 1 plusz 3 plusz 5, az 9 rész, egy rész 20 fok.
-<sub>🖥️ képernyőn: 9 rész = 180°   ⟶   1 rész = 20°</sub>
+▸ A háromszög szögeinek összege 180 fok. Egy rész legyen x: x plusz 3x plusz 5x egyenlő 180 fok. Ez 9x, osztunk 9-cel: x egyenlő 20 fok.
+<sub>🖥️ képernyőn: x + 3x + 5x = 180°   | összevonás | 9x = 180°   | : 9 | x = 20°</sub>
 
 ▸ A szögek: 20, 60 és 100 fok. Ellenőrzés: összesen 180.
-<sub>🖥️ képernyőn: 20°,   60°,   100° | Ellenőrzés: 20° + 60° + 100° = 180° ✓</sub>
+<sub>🖥️ képernyőn: a szögek:   20°,   60°,   100° | Ellenőrzés: 20° + 60° + 100° = 180° ✓</sub>
 
-▸ Egy téglalap kerülete 72 centi, a szomszédos oldalak aránya 4 az 5-höz. Vigyázz: két szomszédos oldal együtt csak a fél kerület, 36 centi!
+---
+
+## 15. dia – Rejtett összeg: a téglalap kerülete
+
+🎙️ Hangfájl: **15**
+
+Egy téglalap kerülete 72 centi, a szomszédos oldalak aránya 4 az 5-höz. Vigyázz: két szomszédos oldal együtt csak a fél kerület, 36 centi!
 <sub>🖥️ képernyőn: K = 72 cm,   a : b = 4 : 5   ⟶   a + b = 36 cm</sub>
 
-▸ 9 rész az 36, egy rész 4 centi. Az oldalak 16 és 20 centi. Ellenőrzés: 2-szer 36 az 72.
+▸ A két oldal 4x és 5x: 9x egyenlő 36. Osztunk 9-cel, x egyenlő 4 centi.
+<sub>🖥️ képernyőn: 4x + 5x = 36   | összevonás | 9x = 36   | : 9 | x = 4</sub>
+
+▸ Az oldalak 4-szer 4, vagyis 16, és 5-ször 4, vagyis 20 centi. Ellenőrzés: 2-szer 36 az 72.
 <sub>🖥️ képernyőn: a = 16 cm,   b = 20 cm | Ellenőrzés: 2 · (16 + 20) = 72 cm ✓</sub>
 
 ▸ A tipikus hiba: a teljes kerületet osztják 9 részre, és 32 meg 40 centi jön ki. Azok kerülete 144 lenne!
@@ -300,9 +336,9 @@ A geometriai feladatokban az összeget nem mondják ki, neked kell tudnod. Egy h
 
 ---
 
-## 13. dia – Méretarány: térkép és alaprajz
+## 16. dia – Méretarány: térkép és alaprajz
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **16**
 
 A térkép méretaránya 1 az M-hez: a térképen 1 centi a valóságban M centi. Térképről valóságra szorzunk M-mel, visszafelé osztunk.
 <sub>🖥️ képernyőn: Méretarány 1 : M: térkép ⟶ valóság: · M          valóság ⟶ térkép: : M      (mindkettő ugyanabban a mértékegységben!)</sub>
@@ -324,9 +360,9 @@ A térkép méretaránya 1 az M-hez: a térképen 1 centi a valóságban M centi
 
 ---
 
-## 14. dia – A videó eleji fejtörő: a kerítések
+## 17. dia – A videó eleji fejtörő: a kerítések
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **17**
 
 És itt a videó eleji kérdés! 3 ember 3 nap alatt 3 kerítést fest le. Hány kerítést fest le 6 ember 6 nap alatt?
 <sub>🖥️ képernyőn: 3 ember · 3 nap → 3 kerítés;      6 ember · 6 nap → ?</sub>
@@ -345,11 +381,11 @@ A térkép méretaránya 1 az M-hez: a térképen 1 centi a valóságban M centi
 
 ---
 
-## 15. dia – Most te jössz! – 2.
+## 18. dia – Most te jössz! – 2.
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **18**
 
-Most te jössz! Három rövid feladat. Hozd a legegyszerűbb alakra: 1,2 méter a 80 centihez. 9 kombájn 8 óra alatt arat le egy földet: hány óra alatt végez 12? És ossz el 36 ezer forintot 2 a 3-hoz a 4-hez arányban! Állítsd meg a videót!
+Most te jössz! Három rövid feladat. Hozd a legegyszerűbb alakra: 1,2 méter a 80 centihez. 9 kombájn 8 óra alatt arat le egy földet: hány óra alatt végez 12? És ossz el 36 ezer forintot 2 a 3-hoz a 4-hez arányban! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: a)  Hozd a legegyszerűbb alakra:   1,2 m : 80 cm
 b)  9 kombájn 8 óra alatt arat le egy földet. Hány óra alatt végez vele 12 ilyen kombájn?
 c)  Ossz el 36 000 Ft-ot 2 : 3 : 4 arányban! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -369,9 +405,9 @@ c)  Ossz el 36 000 Ft-ot 2 : 3 : 4 arányban! | [⏸ Állítsd meg a videót! �
 
 ---
 
-## 16. dia – Tipikus hibák
+## 19. dia – Tipikus hibák
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **19**
 
 Hat hiba, amit kerülj el! Az első: fordított arányosságot egyenessel számolni. Mindig kérdezd meg: több festő több vagy kevesebb nap?
 <sub>🖥️ képernyőn: fordított arányosság egyenessel számolva</sub>
@@ -393,9 +429,9 @@ Hat hiba, amit kerülj el! Az első: fordított arányosságot egyenessel számo
 
 ---
 
-## 17. dia – Mit vigyél magaddal?
+## 20. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **20**
 
 Foglaljuk össze! Arány: azonos mértékegységben, egyszerűsíthető. Aránypárnál keresztbe szorzunk.
 <sub>🖥️ képernyőn: a : b = c : d   ⟺   a · d = b · c</sub>
@@ -414,4 +450,4 @@ Foglaljuk össze! Arány: azonos mértékegységben, egyszerűsíthető. Arányp
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 13 perc.*

@@ -166,11 +166,11 @@ Negyedik feladat, 2026 októberéből. Egy 67 fős évfolyamból 40-en sportolna
 ▸ Nem ismerjük a létszámokat, ezért jelöljük a fizikásokat x-szel! A matekosok kétszer ennyien vannak: 2x.
 <sub>🖥️ képernyőn: fizika: x       matematika: 2x</sub>
 
-▸ A szita szerint 2x plusz x mínusz 6 egyenlő 15.
-<sub>🖥️ képernyőn: 2x + x − 6 = 15</sub>
+▸ A szita szerint 2x plusz x mínusz 6 egyenlő 15. Összevonjuk az x-eket: 3x mínusz 6 egyenlő 15.
+<sub>🖥️ képernyőn: 2x + x − 6 = 15   | összevonás | 3x − 6 = 15   | + 6</sub>
 
-▸ Vagyis 3x egyenlő 21, x egyenlő 7. Matekra így 14-en járnak.
-<sub>🖥️ képernyőn: 3x = 21   ⟹   x = 7,   matematika: 14</sub>
+▸ Mindkét oldalhoz hozzáadunk 6-ot: 3x egyenlő 21. Osztunk 3-mal: x egyenlő 7. Ennyi a fizikás, matekra pedig kétszer 7, vagyis 14-en járnak.
+<sub>🖥️ képernyőn: 3x = 21   | : 3 | x = 7   | matematika:  2 · 7 = 14</sub>
 
 ▸ Vigyázz, még nem ez a válasz! A csak matekosok kellenek: 14 mínusz 6, az 8.
 <sub>🖥️ képernyőn: ✓ 14 − 6 = 8 diák</sub>
@@ -308,14 +308,17 @@ Középre tehát x kerül.
 
 🎙️ Hangfájl: **14**
 
-Mindenki ott volt valahol, ezért az összes rész összege 33.
+Mindenki ott volt valahol, ezért az összes rész összege 33. Négy, plusz 13 mínusz x, plusz 12 mínusz x, plusz 10 mínusz x, plusz x egyenlő 33.
 <sub>🖥️ képernyőn: 4 + (13 − x) + (12 − x) + (10 − x) + x = 33</sub>
 
-▸ Összevonva: 39 mínusz 2x egyenlő 33.
-<sub>🖥️ képernyőn: 39 − 2x = 33</sub>
+▸ Összevonjuk a bal oldalt. A számok összege 39, az x-ekből mínusz 2x marad: 39 mínusz 2x egyenlő 33.
+<sub>🖥️ képernyőn: 39 − 2x = 33   | + 2x</sub>
 
-▸ Tehát 2x egyenlő 6, vagyis x egyenlő 3.
-<sub>🖥️ képernyőn: ✓ x = 3 diák vett részt mindhárom programon</sub>
+▸ Mindkét oldalhoz hozzáadunk 2x-et: 39 egyenlő 33 plusz 2x. Kivonunk 33-at: 6 egyenlő 2x.
+<sub>🖥️ képernyőn: 39 = 33 + 2x   | − 33 | 6 = 2x   | : 2</sub>
+
+▸ Osztunk 2-vel: 3 egyenlő x. Tehát hárman vettek részt mindhárom programon.
+<sub>🖥️ képernyőn: 3 = x | ✓ 3 diák vett részt mindhárom programon</sub>
 
 ▸ Ellenőrzés: 4 meg 10 meg 9 meg 7 meg 3, az pontosan 33.
 <sub>🖥️ képernyőn: Ellenőrzés:  4 + 10 + 9 + 7 + 3 = 33</sub>
@@ -344,4 +347,4 @@ Akik csak az Alfánál voltak, kétszer annyian vannak, mint akik csak a Bétán
 
 ---
 
-*Becsült hossz: kb. 9 perc.*
+*Becsült hossz: kb. 10 perc.*

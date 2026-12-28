@@ -72,7 +72,7 @@ Mielőtt belevágunk: minden feladat ugyanazzal a recepttel megy.
 
 🎙️ Hangfájl: **03**
 
-Add meg az x plusz 2, per x négyzet mínusz 5x tört értelmezési tartományát! Állítsd meg a videót, és próbáld meg!
+Add meg az x plusz 2, per x négyzet mínusz 5x tört értelmezési tartományát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (Gyakorló feladat): Adja meg az alábbi algebrai tört értelmezési tartományát a valós számok halmazán!
 (x + 2)/(x2 − 5x) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -86,11 +86,11 @@ Add meg az x plusz 2, per x négyzet mínusz 5x tört értelmezési tartományá
 Nézzük a megoldást! Itt a tört még egyszer.
 <sub>🖥️ képernyőn: (x + 2)/(x2 − 5x)</sub>
 
-▸ Csak a nevező számít. Kiemelünk x-et: x szorozva x mínusz 5-tel.
-<sub>🖥️ képernyőn: x2 − 5x = x(x − 5)</sub>
+▸ Csak a nevező számít: mikor nulla? x négyzet mínusz 5x egyenlő nulla. Kiemelünk x-et: x szorozva x mínusz 5-tel egyenlő nulla.
+<sub>🖥️ képernyőn: x² − 5x = 0   | kiemelés | x(x − 5) = 0   | valamelyik tényező 0</sub>
 
-▸ Egy szorzat akkor nulla, ha valamelyik tényezője nulla: x egyenlő 0, vagy x egyenlő 5.
-<sub>🖥️ képernyőn: x(x − 5) = 0   ⟶   x = 0   vagy   x = 5</sub>
+▸ Egy szorzat akkor nulla, ha valamelyik tényezője nulla. Az első tényezőből x egyenlő 0. A másodikból x mínusz 5 egyenlő nulla, vagyis x egyenlő 5.
+<sub>🖥️ képernyőn: x1 = 0 | x − 5 = 0   | + 5 | x2 = 5</sub>
 
 ▸ Ezt a két számot kizárjuk. Az értelmezési tartomány a valós számok, a 0 és az 5 kivételével.
 <sub>🖥️ képernyőn: ✓ x ≠ 0   és   x ≠ 5</sub>
@@ -104,7 +104,7 @@ Nézzük a megoldást! Itt a tört még egyszer.
 
 🎙️ Hangfájl: **05**
 
-Egyszerűsítsd az x négyzet mínusz 6x plusz 9, per x négyzet mínusz 9 törtet, aztán számold ki az értékét x egyenlő 5-nél! Állítsd meg a videót, és próbáld meg!
+Egyszerűsítsd az x négyzet mínusz 6x plusz 9, per x négyzet mínusz 9 törtet, aztán számold ki az értékét x egyenlő 5-nél! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (Gyakorló feladat): Egyszerűsítse az alábbi törtet! Számítsa ki az értékét, ha x = 5!
 (x2 − 6x + 9)/(x2 − 9) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -139,7 +139,7 @@ Nézzük a megoldást!
 
 🎙️ Hangfájl: **07**
 
-Végezd el a szorzást, és egyszerűsíts! Állítsd meg a videót, és próbáld meg!
+Végezd el a szorzást, és egyszerűsíts! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (Gyakorló feladat): Végezze el a kijelölt műveletet, és hozza a legegyszerűbb alakra! Adja meg a kikötést is!
 (x2 − 4)/(x + 1) · (x2 + x)/(x − 2) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -174,7 +174,7 @@ Lássuk a megoldást! Itt a szorzat még egyszer.
 
 🎙️ Hangfájl: **09**
 
-Végezd el a kivonást: 3 per x, mínusz 2 per x plusz 2! Állítsd meg a videót, és próbáld meg!
+Végezd el a kivonást: 3 per x, mínusz 2 per x plusz 2! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Végezze el a kijelölt műveletet! Adja meg a kikötést is!
 (3)/(x) − (2)/(x + 2) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -209,7 +209,7 @@ Lássuk a megoldást!
 
 🎙️ Hangfájl: **11**
 
-És most egy igazi érettségi feladat, 2020 májusából, 6 pontért. Oldd meg az egyenletet a valós számok halmazán: x négyzet mínusz 4x plusz 4, per x négyzet mínusz 4, egyenlő 2. Állítsd meg a videót, és próbáld meg!
+És most egy igazi érettségi feladat, 2020 májusából, 6 pontért. Oldd meg az egyenletet a valós számok halmazán: x négyzet mínusz 4x plusz 4, per x négyzet mínusz 4, egyenlő 2. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2020. május · II. A rész, 13. a), 6 pont): Oldja meg az alábbi egyenletet a valós számok halmazán!
 (x2 − 4x + 4)/(x2 − 4) = 2 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -227,16 +227,16 @@ Az első lépés a kikötés, ez az első pont. A nevező x négyzet mínusz 4, 
 <sub>🖥️ képernyőn: Kikötés:  x2 − 4 ≠ 0   ⟶   x ≠ 2,   x ≠ −2</sub>
 
 ▸ Szorzattá alakítjuk a számlálót és a nevezőt. Felül x mínusz 2 a négyzeten, alul x plusz 2-szer x mínusz 2.
-<sub>🖥️ képernyőn: ((x − 2)2)/((x + 2)(x − 2)) = 2</sub>
+<sub>🖥️ képernyőn: (x² − 4x + 4)/(x² − 4) = 2   | szorzattá alakítás | ((x − 2)²)/((x + 2)(x − 2)) = 2   | egyszerűsítés (x − 2)-vel</sub>
 
-▸ Egyszerűsítünk az x mínusz 2-vel. Ezt szabad, mert x nem 2.
-<sub>🖥️ képernyőn: (x − 2)/(x + 2) = 2</sub>
+▸ Egyszerűsítünk az x mínusz 2-vel. Ezt szabad, mert x nem 2. Marad x mínusz 2 per x plusz 2, egyenlő 2.
+<sub>🖥️ képernyőn: (x − 2)/(x + 2) = 2   | · (x + 2)</sub>
 
-▸ Mindkét oldalt megszorozzuk x plusz 2-vel: x mínusz 2 egyenlő 2x plusz 4.
-<sub>🖥️ képernyőn: x − 2 = 2x + 4</sub>
+▸ Mindkét oldalt megszorozzuk x plusz 2-vel: x mínusz 2 egyenlő 2-szer x plusz 2, vagyis 2x plusz 4.
+<sub>🖥️ képernyőn: x − 2 = 2(x + 2)   | zárójelbontás | x − 2 = 2x + 4   | − x</sub>
 
-▸ Rendezzük: x egyenlő mínusz 6.
-<sub>🖥️ képernyőn: x = −6</sub>
+▸ Kivonunk x-et mindkét oldalból: mínusz 2 egyenlő x plusz 4. Aztán kivonunk 4-et: mínusz 6 egyenlő x.
+<sub>🖥️ képernyőn: −2 = x + 4   | − 4 | −6 = x</sub>
 
 ▸ Végül az ellenőrzés: a mínusz 6 nem kizárt szám. Behelyettesítve a számláló 64, a nevező 32, a hányados 2. Jó!
 <sub>🖥️ képernyőn: ellenőrzés:  x = −6 → (36 + 24 + 4)/(36 − 4) = (64)/(32) = 2 ✓</sub>
@@ -268,7 +268,7 @@ Az egyenlet egyetlen megoldása a mínusz 6.
 
 🎙️ Hangfájl: **14**
 
-Az utolsó feladat egy emeletes tört: 1 mínusz 1 per x, osztva x mínusz 1 per x-szel. Hozd a legegyszerűbb alakra! Állítsd meg a videót, és próbáld meg!
+Az utolsó feladat egy emeletes tört: 1 mínusz 1 per x, osztva x mínusz 1 per x-szel. Hozd a legegyszerűbb alakra! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): Hozza a legegyszerűbb alakra! Adja meg a kikötést is!
 (1 − 1)/(x)—x − (1)/(x) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -330,4 +330,4 @@ Nézzük, mit tanultunk! A kikötés mindig az első sor, és a végén ellenőr
 
 ---
 
-*Becsült hossz: kb. 8 perc.*
+*Becsült hossz: kb. 9 perc.*

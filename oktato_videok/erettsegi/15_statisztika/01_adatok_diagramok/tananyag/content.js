@@ -2,7 +2,7 @@
 // Gyakoriság, relatív gyakoriság, oszlop-, sáv-, kör- és vonaldiagram készítése és leolvasása, középponti szög, osztályba sorolás.
 // A hivatalos (OH) feladatok a párjában vannak: ../feladatmegoldas. Átlag, medián, szórás: 15.2; félrevezető diagramok: 15.3.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 19. Ábrák: ../abrak151.js és a közös ../../diagram.js. Minden adat kitalált.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, igaz, hamis, cs, tort, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, igaz, hamis, cs, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const D = require('../../diagram');
 const { strigula, ikonok } = require('../abrak151');
 
@@ -79,10 +79,10 @@ module.exports = {
     // 5
     { kicker: 'Visszafelé', title: 'Hiányos táblázat', steps: [
       { say: 'Az érettségin gyakran hiányos a táblázat, és neked kell kitöltened. Itt azt kérdezték, ki hány könyvet olvasott nyáron. Hol kezdenéd?', show: [TR('t', F5, 'hiányos gyakorisági táblázat: 0 könyv 12 fő, 15%; 1 könyv 35%; 2 könyv 24 fő'), sor('blue', '?', 'hány diákot kérdeztek meg?')] },
-      { say: 'Keresd meg azt a sort, ahol a darab és a százalék is megvan! Ez az első: 12 fő a 15 százalék. Az egész tehát 12 osztva 0,15-tel, 80 fő.', show: [cs('t', { szin: [['h1_1+h1_2', 'sarga']], mutat: ['c5_1'] }), sor('amber', '1', '12 : 0,15 = 80 fő')] },
-      { say: 'Innen már könnyű. A 80-nak a 35 százaléka 28 fő.', show: [cs('t', { mutat: ['c2_1'] }), sor('purple', '2', '80 · 0,35 = 28 fő')] },
-      { say: '24 osztva 80-nal az 0,3, tehát 30 százalék.', show: [cs('t', { mutat: ['c3_2'] }), sor('purple', '3', '24 : 80 = 0,3 = 30%')] },
-      { say: 'Az utolsó sorba az jön, ami kimaradt: 16 fő és 20 százalék. A 16 a 80-nak tényleg a 20 százaléka, minden stimmel.', show: [cs('t', { mutat: ['c4_1', 'c4_2'] }), sor('green', '4', '80 − 12 − 28 − 24 = 16 fő,   20%'), ELL('16 : 80 = 0,2')] },
+      { say: 'Keresd meg azt a sort, ahol a darab és a százalék is megvan! Ez az első: 12 fő a 15 százalék. Legyen az összes diák x! Ennek a 0,15-szorosa 12. Osztunk 0,15-dal: x egyenlő 80. Tehát 80 diákot kérdeztek meg.', show: [cs('t', { szin: [['h1_1+h1_2', 'sarga']], mutat: ['c5_1'] }), lev('0,15 · x', '12', ': 0,15'), lev('x', '80')] },
+      { say: 'Innen már könnyű. A 80-nak a 35 százaléka 28 fő.', show: [cs('t', { mutat: ['c2_1'] }), sor('purple', '1', '80 · 0,35 = 28 fő')] },
+      { say: '24 osztva 80-nal az 0,3, tehát 30 százalék.', show: [cs('t', { mutat: ['c3_2'] }), sor('purple', '2', '24 : 80 = 0,3 = 30%')] },
+      { say: 'Az utolsó sorba az jön, ami kimaradt: 16 fő és 20 százalék. A 16 a 80-nak tényleg a 20 százaléka, minden stimmel.', show: [cs('t', { mutat: ['c4_1', 'c4_2'] }), sor('green', '3', '80 − 12 − 28 − 24 = 16 fő,   20%'), ELL('16 : 80 = 0,2')] },
     ] },
     // 6
     { kicker: 'Oszlopdiagram', title: 'Így készül az oszlopdiagram', steps: [
@@ -136,7 +136,7 @@ module.exports = {
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: 126° = 14 diák', steps: [
       { say: 'És itt a videó eleji kérdés! A busszal járók cikke 126 fokos, és ez 14 diák. Hányan vannak összesen?', show: [TR('k', F12, 'kördiagram: a busszal járók cikke 126°'), cs('k', { mutat: ['f0'] }), sor('blue', '?', '126° ⟶ 14 diák,      360° ⟶ ?')] },
       { say: 'Most visszafelé megyünk: szögből arány. 126 osztva 360-nal az 0,35. Tehát a diákok 35 százaléka jár busszal.', show: sor('purple', '1', `${tort('126°', '360°')} = 0,35 = 35%`) },
-      { say: 'Ha 14 diák a 35 százalék, akkor az egész 14 osztva 0,35-tel: 40 diák.', show: valasz('14 : 0,35 = <b>40 diák</b>') },
+      { say: 'Legyen az összes diák x! Ennek a 0,35-szorosa 14. Osztunk 0,35-dal: x egyenlő 40. Tehát 40 diák van.', show: [lev('0,35 · x', '14', ': 0,35'), lev('x', '40'), valasz('<b>40 diák</b>')] },
       { say: 'Van egy másik út is. 126 fok 14 diák, tehát egy diákra 9 fok jut. A 360 fokban a 9 fok pedig 40-szer van meg.', show: sor('green', '2', '126° : 14 = 9°,      360° : 9° = 40') },
       { say: 'Ha 5 jött ki, akkor szoroztál osztás helyett. Az összes mindig több, mint a rész!', show: telj(jegyzet('14 · 0,35 ≈ 5? Az egész nem lehet kisebb a résznél!')) },
     ] },

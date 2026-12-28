@@ -171,8 +171,8 @@ A nagy láda háromszor olyan magas, és háromszor olyan széles.
 ▸ a) Kilenc kis láda fér rá: 3 a négyzeten, az 9.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 3² = 9-szeres terület</sub>
 
-▸ b) Olyan k kell, aminek a négyzete 3. Ez gyök 3, körülbelül 1,73.
-<sub>🖥️ képernyőn: k² = 3   ⟶   k = √3 ≈ 1,73</sub>
+▸ b) Ha k-szorosára nagyítunk, a terület k a négyzeten-szeres lesz. Ennek kell 3-nak lennie: k a négyzeten egyenlő 3. Gyököt vonunk. A k pozitív, ezért k egyenlő gyök 3, körülbelül 1,73.
+<sub>🖥️ képernyőn: k² = 3   | √   (k &gt; 0) | k = √3 ≈ 1,73</sub>
 
 ▸ Tehát alig kétszeresére kellett volna nagyítani.
 <sub>🖥️ képernyőn: ✓ a) 9-szeres      b) √3 ≈ 1,73-szoros</sub>
@@ -373,4 +373,4 @@ Foglaljuk össze! Diagramnál először a tengelyt nézd, és az indoklásba ír
 
 ---
 
-*Becsült hossz: kb. 10 perc.*
+*Becsült hossz: kb. 11 perc.*

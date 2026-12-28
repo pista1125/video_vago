@@ -129,11 +129,11 @@ Ha a zárójel előtt plusz áll, egyszerűen elhagyhatod, semmi nem változik.
 ▸ Szám a zárójel előtt: minden tagot megszorzunk vele. Mínusz 3-szor x az mínusz 3x, mínusz 3-szor mínusz 2 az plusz 6.
 <sub>🖥️ képernyőn: −3(x − 2) = −3x + 6</sub>
 
-▸ Ha több zárójel van egymásban, belülről kifelé haladj! 2x mínusz, szögletes zárójelben 3x mínusz x mínusz 4. Előbb a belső: 3x mínusz x plusz 4, az 2x plusz 4.
-<sub>🖥️ képernyőn: 2x − [3x − (x − 4)] = 2x − [3x − x + 4] = 2x − [2x + 4]</sub>
+▸ Ha több zárójel van egymásban, belülről kifelé haladj! 2x mínusz, szögletes zárójelben 3x mínusz x mínusz 4. Előbb a belső zárójel: a mínusz miatt 3x mínusz x plusz 4 lesz. Összevonva 2x plusz 4.
+<sub>🖥️ képernyőn: 2x − [3x − (x − 4)] = 2x − [3x − x + 4]   | belső zárójel | = 2x − [2x + 4]   | összevonás</sub>
 
 ▸ Aztán a szögletes: 2x mínusz 2x mínusz 4. Az eredmény mínusz 4.
-<sub>🖥️ képernyőn: = 2x − 2x − 4 = −4 | ✓ 2x − [3x − (x − 4)] = −4</sub>
+<sub>🖥️ képernyőn: = 2x − 2x − 4   | szögletes zárójel | = −4</sub>
 
 ---
 
@@ -216,8 +216,8 @@ Képletátrendezés: egy képletből egy másik betűt kell kifejezni. Ugyanúgy
 ▸ Három: oszd el az egészet azzal, amivel a keresett betű szorozva van. Négy: ha négyzeten van, vonj gyököt.
 <sub>🖥️ képernyőn: oszd el a keresett betű szorzójával | négyzeten van? vonj gyököt (ha pozitív)</sub>
 
-▸ Például a téglatest térfogata: V egyenlő a-szor b-szer c. Fejezzük ki a c-t! A c az a-szor b-vel van szorozva, ezért osztunk a-szor b-vel.
-<sub>🖥️ képernyőn: ✓ V = a · b · c   ⟶   c = (V)/(a · b)</sub>
+▸ Például a téglatest térfogata: V egyenlő a-szor b-szer c. Fejezzük ki a c-t! A c az a-szor b-vel van szorozva, ezért mindkét oldalt elosztjuk a-szor b-vel. V per a-szor b egyenlő c.
+<sub>🖥️ képernyőn: V = a · b · c   | : (a · b) | (V)/(a · b) = c</sub>
 
 ---
 
@@ -225,17 +225,17 @@ Képletátrendezés: egy képletből egy másik betűt kell kifejezni. Ugyanúgy
 
 🎙️ Hangfájl: **10**
 
-A legegyszerűbb: s egyenlő v-szer t. Ha az időt keresed, oszd el mindkét oldalt v-vel.
-<sub>🖥️ képernyőn: s = v · t   ⟶   t = (s)/(v)</sub>
+A legegyszerűbb: s egyenlő v-szer t. Ha az időt keresed, oszd el mindkét oldalt v-vel: s per v egyenlő t.
+<sub>🖥️ képernyőn: s = v · t   | : v | (s)/(v) = t</sub>
 
-▸ Most a trapéz területe: T egyenlő a plusz c, szorozva m-mel, osztva 2-vel. Fejezzük ki a c-t! Először szorzunk 2-vel, eltűnik a tört.
-<sub>🖥️ képernyőn: T = ((a + c) · m)/(2)   ⟶   2T = (a + c) · m</sub>
+▸ Most a trapéz területe: T egyenlő a plusz c, szorozva m-mel, osztva 2-vel. Fejezzük ki a c-t! Először mindkét oldalt szorozzuk 2-vel, eltűnik a tört: 2T egyenlő a plusz c, szorozva m-mel.
+<sub>🖥️ képernyőn: T = ((a + c) · m)/(2)   | · 2 | 2T = (a + c) · m   | : m</sub>
 
 ▸ Aztán osztunk m-mel: 2T per m egyenlő a plusz c.
-<sub>🖥️ képernyőn: (2T)/(m) = a + c</sub>
+<sub>🖥️ képernyőn: (2T)/(m) = a + c   | − a</sub>
 
-▸ Végül levonjuk az a-t. Kívülről befelé haladtunk: mindig az utolsó műveletet csináljuk vissza.
-<sub>🖥️ képernyőn: ✓ c = (2T)/(m) − a</sub>
+▸ Végül mindkét oldalból levonjuk az a-t: 2T per m mínusz a egyenlő c. Kívülről befelé haladtunk: mindig az utolsó műveletet csináljuk vissza.
+<sub>🖥️ képernyőn: (2T)/(m) − a = c</sub>
 
 ▸ Próba: legyen a egyenlő 6, c egyenlő 4, m egyenlő 3. Ekkor T egyenlő 15. A képletünk: 30 per 3, mínusz 6, az 4. Visszakaptuk a c-t!
 <sub>🖥️ képernyőn: Próba: a = 6, c = 4, m = 3 → T = 15;   c = 30 : 3 − 6 = 4 ✓</sub>
@@ -249,17 +249,20 @@ A legegyszerűbb: s egyenlő v-szer t. Ha az időt keresed, oszd el mindkét old
 Mi van, ha a keresett betű két helyen is szerepel? Például: a-szor x plusz b egyenlő c-szer x. Fejezzük ki az x-et!
 <sub>🖥️ képernyőn: Feladat: ax + b = cx   ⟶   x = ?</sub>
 
-▸ Az x-es tagokat egy oldalra gyűjtjük: b egyenlő c x mínusz a x.
-<sub>🖥️ képernyőn: b = cx − ax</sub>
+▸ Az x-es tagokat egy oldalra gyűjtjük: mindkét oldalból kivonunk a x-et. Marad b egyenlő c x mínusz a x.
+<sub>🖥️ képernyőn: ax + b = cx   | − ax | b = cx − ax   | kiemelés</sub>
 
 ▸ Most jön a kulcslépés, a kiemelés! Az x-et kiemeljük: x-szer, zárójelben c mínusz a.
-<sub>🖥️ képernyőn: b = x(c − a)      kiemelés!</sub>
+<sub>🖥️ képernyőn: b = x(c − a)   | : (c − a)</sub>
 
 ▸ Végül osztunk c mínusz a-val. De csak akkor szabad, ha c mínusz a nem nulla, vagyis c nem egyenlő a-val!
 <sub>🖥️ képernyőn: ✓ x = (b)/(c − a),   ha c ≠ a</sub>
 
-▸ Számokkal: 3x plusz 8 egyenlő 5x. Itt x egyenlő 8 per 5 mínusz 3, az 4. Próba: 12 plusz 8 az 20, és 5-ször 4 is 20.
-<sub>🖥️ képernyőn: Próba: 3x + 8 = 5x → x = 8 : (5 − 3) = 4;   3 · 4 + 8 = 20,   5 · 4 = 20 ✓</sub>
+▸ Számokkal ugyanez: 3x plusz 8 egyenlő 5x. Kivonunk 3x-et: 8 egyenlő 2x.
+<sub>🖥️ képernyőn: 3x + 8 = 5x   | − 3x | 8 = 2x   | : 2</sub>
+
+▸ Osztunk 2-vel: 4 egyenlő x. Próba: 12 plusz 8 az 20, és 5-ször 4 is 20.
+<sub>🖥️ képernyőn: 4 = x | Próba:   3 · 4 + 8 = 20,   5 · 4 = 20 ✓</sub>
 
 ---
 
@@ -276,8 +279,8 @@ Négy hiba, amit kerülj el! Az első: a mínusz x négyzet helyettesítése. Ha
 ▸ A harmadik: a mínuszos zárójelnél csak az első tag előjelét fordítják meg. Mínusz, zárójelben 2a mínusz 3, az mínusz 2a plusz 3!
 <sub>🖥️ képernyőn: −(2a − 3) = −2a + 3,   nem −2a − 3</sub>
 
-▸ A negyedik: átrendezésnél csak az egyik tagot osztják el. Ha 2T egyenlő a plusz c, akkor mindkét tagot osztod, nem csak az egyiket.
-<sub>🖥️ képernyőn: (2T)/(m) = a + c,   nem   2T = (a)/(m) + c</sub>
+▸ A negyedik: átrendezésnél csak az egyik tagot osztják el. Ha P egyenlő 2a plusz 2b, és 2-vel osztasz, akkor mindkét tagot osztod: P per 2 egyenlő a plusz b, nem pedig a plusz 2b.
+<sub>🖥️ képernyőn: P = 2a + 2b:   (P)/(2) = a + b,   nem   a + 2b</sub>
 
 ---
 
@@ -303,8 +306,8 @@ c)   P = 2(a + b)   ⟶   b = ?</sub>
 ▸ Az x négyzetes tagok kiesnek, és az x-esek is. Marad x a köbön mínusz 1.
 <sub>🖥️ képernyőn: [ábra: kiszíneződik] | x3 + x2 + x − x2 − x − 1 = x3 − 1</sub>
 
-▸ A c) részben osztunk 2-vel, aztán levonjuk az a-t: b egyenlő P per 2 mínusz a.
-<sub>🖥️ képernyőn: (P)/(2) = a + b   ⟶   b = (P)/(2) − a</sub>
+▸ A c) részben mindkét oldalt elosztjuk 2-vel: P per 2 egyenlő a plusz b. Aztán levonjuk az a-t: b egyenlő P per 2 mínusz a.
+<sub>🖥️ képernyőn: P = 2(a + b)   | : 2 | (P)/(2) = a + b   | − a | (P)/(2) − a = b</sub>
 
 ---
 

@@ -3,7 +3,7 @@
 // 2026. máj. 6. (4), 2024. máj. 15. c) (4), 2026. okt. 15. a), b) (3 + 7) – a pontozás a javítási-értékelési útmutatókból; házi kihívás, a kimaradók egy „További gyakorlásra” dián.
 // Már más videóban szerepel: 2023. okt. 16. a) – 6.1, 2026. máj. 16. b) – 3.4; a 2022. máj. 14. a) – 15.1.
 // Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 24. Ábrák: ../abrak152.js és ../../diagram.js.
-const { sor, jegyzet, eredmeny, valasz, igaz, hamis, pontok, tort, cs, D, telj, S, KARTYA, TR, SZ, M, ELL, OTLET, MIT, KEZD } = require('../../kozos15');
+const { sor, jegyzet, eredmeny, valasz, igaz, hamis, pontok, tort, cs, D, telj, S, KARTYA, TR, SZ, M, ELL, OTLET, MIT, KEZD, lev } = require('../../kozos15');
 const { sorK, szorT, halmozott, atul, atulMozg } = require('../abrak152');
 const gy = (s) => `√${s}`;
 
@@ -90,8 +90,8 @@ module.exports = {
     { kicker: '4. feladat', title: '4. megoldás: c) rész, a fiúk átlaga', steps: [
       S('A 12.B-ben 24 fiú és 6 lány van, összesen 30-an. Átlagból összeget csinálunk!', TR('o', F4(560), 'oszlopdiagram a négy osztályról'), M('o', 'e0_1+e1_1'), OTLET('összeg = átlag · létszám')),
       S('Az egész osztály jegyeinek összege 30-szor 4,1, az 123.', sor('blue', '1', 'osztály: 30 · 4,1 = 123')),
-      S('A lányoké 6-szor 4,5, az 27. A fiúknak marad 96.', sor('purple', '2', 'lányok: 6 · 4,5 = 27      fiúk: 123 − 27 = 96')),
-      S('96 osztva 24-gyel, pontosan 4.', valasz('96 : 24 = <b>4</b>')),
+      S('A lányoké 6-szor 4,5, az 27. Ha a fiúk átlaga x, akkor a 24 fiú jegyeinek összege 24x. A kettő együtt az osztály összege: 27 plusz 24x egyenlő 123.', sor('purple', '2', 'lányok: 6 · 4,5 = 27      fiúk: 24 · x'), lev('27 + 24x', '123', '− 27')),
+      S('Kivonunk 27-et: 24x egyenlő 96. Osztunk 24-gyel: x egyenlő 4. A fiúk átlaga pontosan 4.', lev('24x', '96', ': 24'), lev('x', '4'), valasz('a fiúk átlaga <b>4</b>')),
       S('Tipikus hiba: azt mondják, a 4,1 középen van, tehát a fiúké 3,7. De négyszer annyi fiú van, mint lány, ezért az osztályátlag közelebb áll a fiúkéhoz!', telj(jegyzet('3,7? Az csak ugyanannyi fiúnál és lánynál lenne igaz!')), telj(pontok('négy lépés, 1–1 pont'))),
     ] },
     // 11–13
@@ -153,8 +153,8 @@ module.exports = {
     ] },
     { kicker: '8. feladat', title: '8. megoldás: a) és a hiányzó számok', steps: [
       S('a) Összegekkel: 25-ször 74, meg 15-ször 66, az 2840. Osztva 40-nel: 71 pont. Nem 70, mert a 12.a-ban többen vannak.', sor('blue', 'a', `${tort('25 · 74 + 15 · 66', 40)} = ${tort(2840, 40)} = 71 pont`)),
-      S('b) Itt a 18 szám, három lyukkal. A legkönnyebb az utolsó: a terjedelem 58, tehát a maximum 38 meg 58, az 96.', SZ('a', F8, 'a 18 rendezett pontszám'), M('a', 'a17')),
-      S('18 adatnál a kilencedik és a tizedik átlaga a medián. 77-nek és a hiányzónak az átlaga 74, az összegük 148, tehát a hiányzó 71.', M('a', 'a8', 'med'), sor('purple', 'b', '2 · 74 = 148      148 − 77 = 71')),
+      S('b) Itt a 18 szám, három lyukkal. A legkönnyebb az utolsó, jelöljük z-vel! A terjedelem 58, tehát z mínusz 38 egyenlő 58. Hozzáadunk 38-at: z egyenlő 96.', SZ('a', F8, 'a 18 rendezett pontszám'), M('a', 'a17'), lev('z − 38', '58', '+ 38'), lev('z', '96')),
+      S('18 adatnál a kilencedik és a tizedik átlaga a medián. A hiányzó kilencedik legyen x: x meg 77, osztva 2-vel, egyenlő 74. Szorzunk 2-vel: x plusz 77 egyenlő 148. Kivonunk 77-et: x egyenlő 71.', M('a', 'a8', 'med'), lev(tort('x + 77', 2), '74', '· 2', { uj: true }), lev('x + 77', '148', '− 77'), lev('x', '71')),
       S('A tizenharmadik 81 és 84 közé esik. Eddig két 60-as és két 81-es van. Hogy a 81 legyen az egyetlen módusz, ide is 81 kell!', M('a', 'a12'), sor('green', 'b', 'két 60-as, két 81-es   ⟶   kell egy harmadik 81')),
       S('A hiányzó pontszámok tehát 71, 81 és 96.', valasz('a) <b>71 pont</b>      b) <b>71, 81, 96</b>')),
     ] },

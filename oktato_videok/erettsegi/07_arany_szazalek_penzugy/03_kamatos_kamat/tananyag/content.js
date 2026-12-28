@@ -4,8 +4,8 @@
 // A logaritmust a 4.3, az exponenciális egyenletet a 6.6 tanítja; a 4.3 bankos példája (évi 5% → a 15. év végére duplázódik)
 // és a képletes modellek (népesség, baktérium, légnyomás, kutyaév) ott vannak: itt csak visszautalunk rájuk.
 // A rendszeres befizetés és a hitel (mértani sorozat összege) a 7.4 videóé. Ábrák: ../abrak73.js (idővonal), ../../../08_fuggvenyek/grafikon.js.
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, fej, tabla, SZUNET } = require('../../../../engine/elemek');
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 18.
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, fej, tabla, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const G = require('../../../08_fuggvenyek/grafikon');
 const K = require('../abrak73');
@@ -14,6 +14,8 @@ const T = tort;
 const telj = (e) => ({ ...e, teljes: true });
 const H = (a, k) => `${a}<sup>${k}</sup>`;
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
+// egyenlőtlenség egy sora: bal oldal, jobb oldal, reláció, művelet
+const EGY = (b, j, jel, muv, o) => lev(b, j, muv, { jel, ...o });
 const O4 = '1.1fr 1fr 1fr 1fr';
 
 // 1 000 000 Ft évi 10%-kal: kamatos kamat idővonalon (0–3. év)
@@ -153,7 +155,7 @@ module.exports = {
     { kicker: 'Visszaszámolás', title: 'Mennyi volt az elején?', steps: [
       { say: 'Néha a végső értéket ismered, és a kezdőt kérdezik. Egy betét 5 év alatt, évi 6 százalékkal kamatozva 1 338 226 forintra nőtt. Mennyit tettek be?',
         show: sor('blue', '?', '5 év, évi 6%, a végén 1 338 226 Ft   ⟶   T<sub>0</sub> = ?') },
-      { say: 'A képletben most T nulla az ismeretlen. Szorzás helyett osztunk: a végső értéket elosztjuk 1,06 az ötödikennel.', show: sor('purple', '1', `T<sub>0</sub> · ${H('1,06', 5)} = 1 338 226      ⟶      T<sub>0</sub> = ${T('1 338 226', H('1,06', 5))}`) },
+      { say: 'A képletben most T nulla az ismeretlen: T nulla szorozva 1,06 az ötödikennel egyenlő 1 338 226. Mindkét oldalt elosztjuk 1,06 az ötödikennel.', show: [lev(`T<sub>0</sub> · ${H('1,06', 5)}`, '1 338 226', `: ${H('1,06', 5)}`), lev('T<sub>0</sub>', T('1 338 226', H('1,06', 5)))] },
       { say: 'Az eredmény kb. egymillió forint.', show: valasz('T<sub>0</sub> ≈ <b>1 000 000 Ft</b>') },
       { say: 'Ellenőrzés: egymillió szorozva 1,06 az ötödikennel kb. 1 338 226. Stimmel.', show: ELL(`1 000 000 · ${H('1,06', 5)} ≈ 1 338 226 ✓`) },
       { say: 'A képlet tehát: a kezdőérték a végső érték osztva q az n-edikennel.', show: eredmeny(`T<sub>0</sub> = ${T('T<sub>n</sub>', H('q', 'n'))}`) },
@@ -161,8 +163,8 @@ module.exports = {
     // 12
     { kicker: 'Visszaszámolás', title: 'Hány százalékkal nőtt évente?', steps: [
       { say: 'Most a szorzó az ismeretlen. Egy lakás ára 4 év alatt 30 millióról 42 millió forintra nőtt. Évente átlagosan hány százalékkal nőtt?', show: sor('blue', '?', '4 év alatt: 30 millió ⟶ 42 millió Ft   ⟶   évi p% = ?') },
-      { say: 'Felírjuk: 30-szor q a negyediken egyenlő 42. Osztunk 30-cal: q a negyediken 1,4.', show: sor('purple', '1', `30 · ${H('q', 4)} = 42      ⟶      ${H('q', 4)} = 1,4`) },
-      { say: 'Negyedik gyököt vonunk. A számológépen: 1,4 a 0,25-ödiken, vagy a negyedik gyök gomb. q kb. 1,0878.', show: sor('purple', '2', `q = <sup>4</sup>√1,4 ≈ 1,0878`) },
+      { say: 'Felírjuk: 30-szor q a negyediken egyenlő 42. Osztunk 30-cal: q a negyediken 1,4.', show: [lev(`30 · ${H('q', 4)}`, '42', ': 30'), lev(H('q', 4), '1,4', '<sup>4</sup>√   (q > 0)')] },
+      { say: 'Negyedik gyököt vonunk. A számológépen: 1,4 a 0,25-ödiken, vagy a negyedik gyök gomb. q kb. 1,0878.', show: [lev('q', '<sup>4</sup>√1,4'), lev('q', '1,0878', null, { jel: '≈' })] },
       { say: 'Tehát évente kb. 8,78 százalékkal nőtt az ára.', show: valasz('Évente kb. <b>8,78%</b>-kal nőtt.') },
       { say: 'Ellenőrzés: 30 millió szorozva 1,0878 a negyediken kb. 42 millió.', show: ELL(`30 · ${H('1,0878', 4)} ≈ 42,0 ✓`) },
       { say: 'Tipikus hiba: 40 százalék osztva 4-gyel, az 10 százalék. Ez rossz! A százalékok szorzódnak, ezért gyököt kell vonni, nem osztani.', show: jegyzet('40% : 4 = 10% – rossz! Gyököt vonunk: <sup>4</sup>√1,4 − 1 ≈ 8,78%.') },
@@ -172,25 +174,29 @@ module.exports = {
       { say: 'A legfontosabb fordulat: amikor az idő az ismeretlen. A 4.3-as videóban már láttad: évi 5 százaléknál a pénz a 15. év végére duplázódik. Most egy újabb példa.',
         show: jegyzet('A logaritmust a 4.3-as videó tanítja: évi 5% ⟶ a 15. év végére duplázódik.') },
       { say: 'Kétmillió forintot teszel be évi 7 százalékra. Hány év múlva lesz legalább hárommillió?', show: sor('blue', '?', '2 000 000 Ft, évi 7%   ⟶   mikor lesz legalább 3 000 000 Ft?') },
-      { say: 'Felírjuk, és osztunk kétmillióval: 1,07 az n-ediken legalább 1,5.', show: sor('purple', '1', `2 000 000 · ${H('1,07', 'n')} ≥ 3 000 000      ⟶      ${H('1,07', 'n')} ≥ 1,5`) },
-      { say: 'Mindkét oldal tízes alapú logaritmusát vesszük, és osztunk lg 1,07-tel. Ez pozitív szám, ezért a reláció marad.', show: sor('purple', '2', `n ≥ ${T('lg 1,5', 'lg 1,07')} ≈ 5,99`) },
+      { say: 'Felírjuk az egyenlőtlenséget: kétmillió szorozva 1,07 az n-ediken legalább hárommillió. Osztunk kétmillióval: 1,07 az n-ediken legalább 1,5.', show: [EGY(`2 000 000 · ${H('1,07', 'n')}`, '3 000 000', '≥', ': 2 000 000'), EGY(H('1,07', 'n'), '1,5', '≥', 'mindkét oldal lg-ja')] },
+      { say: 'Mindkét oldal tízes alapú logaritmusát vesszük. A hatvány logaritmusánál a kitevő szorzóként előre kerül: n-szer lg 1,07 legalább lg 1,5.', show: EGY('n · lg 1,07', 'lg 1,5', '≥', ': lg 1,07   (pozitív)') },
+      { say: 'Osztunk lg 1,07-tel. Ez pozitív szám, ezért a reláció marad: n legalább lg 1,5 per lg 1,07, az kb. 5,99.', show: EGY('n', `${T('lg 1,5', 'lg 1,07')} ≈ 5,99`, '≥') },
+    ] },
+    // 14
+    { kicker: 'Időtartam', title: 'Hány év múlva? – döntés és ellenőrzés', steps: [
       { say: 'Az n egész szám, és legalább 5,99, tehát 6 év. Ellenőrizzük a két szomszédos évet! 5 év után 2 805 103, ez még kevés. 6 év után 3 001 461, ez már elég.',
-        show: [sor('red', '5', `2 000 000 · ${H('1,07', 5)} ≈ 2 805 103 Ft   –   még kevés`), sor('green', '6', `2 000 000 · ${H('1,07', 6)} ≈ 3 001 461 Ft   –   már elég ✓`)] },
+        show: [sor('blue', '•', 'n ≥ 5,99   és   n egész   ⟶   n = 6'), sor('red', '5', `2 000 000 · ${H('1,07', 5)} ≈ 2 805 103 Ft   –   még kevés`), sor('green', '6', `2 000 000 · ${H('1,07', 6)} ≈ 3 001 461 Ft   –   már elég ✓`)] },
       { say: 'Tehát a 6. év végén lesz először legalább hárommillió forint.', show: valasz('A <b>6. év</b> végén.') },
       { say: 'Számológép-tipp: lg 1,5 osztva lg 1,07-tel. Ne az lg 1,5 per 1,07-et üsd be, az egészen más szám!', show: jegyzet(`${T('lg 1,5', 'lg 1,07')} ≠ lg ${T('1,5', '1,07')}   – két külön logaritmus!`) },
     ] },
-    // 14
+    // 15
     { kicker: 'Időtartam', title: 'Csökkenésnél megfordul a reláció', steps: [
       { say: 'Vissza az autóhoz: 6,5 millió forint, évente 14 százalékkal csökken. Hány év múlva ér kevesebbet hárommilliónál?', show: sor('blue', '?', '6 500 000 Ft, évi −14%   ⟶   mikor lesz 3 000 000 Ft alatt?') },
-      { say: 'Felírjuk, és osztunk 6,5 millióval: 0,86 az n-ediken kisebb, mint kb. 0,4615.', show: sor('purple', '1', `6 500 000 · ${H('0,86', 'n')} &lt; 3 000 000      ⟶      ${H('0,86', 'n')} &lt; ${T('3', '6,5')} ≈ 0,4615`) },
-      { say: 'Logaritmust veszünk: n-szer lg 0,86 kisebb, mint lg 0,4615. De az lg 0,86 negatív szám! Negatív számmal osztva a reláció megfordul.', show: sor('red', '2', `n · lg 0,86 &lt; lg 0,4615      | : lg 0,86 &lt; 0   ⟶   a reláció <b>megfordul</b>!`) },
-      { say: 'Így n nagyobb, mint kb. 5,13. Tehát 6 év.', show: sor('purple', '3', `n &gt; ${T('lg 0,4615', 'lg 0,86')} ≈ 5,13   ⟶   n = 6`) },
+      { say: 'Felírjuk, és osztunk 6,5 millióval: 0,86 az n-ediken kisebb, mint kb. 0,4615.', show: [EGY(`6 500 000 · ${H('0,86', 'n')}`, '3 000 000', '&lt;', ': 6 500 000'), EGY(H('0,86', 'n'), '0,4615', '&lt;', 'mindkét oldal lg-ja')] },
+      { say: 'Logaritmust veszünk: n-szer lg 0,86 kisebb, mint lg 0,4615. Most lg 0,86-tal osztunk. De az lg 0,86 negatív szám! Negatív számmal osztva a reláció megfordul.', show: EGY('n · lg 0,86', 'lg 0,4615', '&lt;', ': lg 0,86 &lt; 0,  <b>a jel megfordul</b>') },
+      { say: 'Így n nagyobb, mint kb. 5,13. Tehát 6 év.', show: [EGY('n', `${T('lg 0,4615', 'lg 0,86')} ≈ 5,13`, '&gt;'), sor('purple', '•', 'n &gt; 5,13   és   n egész   ⟶   <b>6 év</b> múlva')] },
       { say: 'Ellenőrzés: 5 év múlva 3 057 776 forint, ez még több hárommilliónál. 6 év múlva 2 629 687, ez már kevesebb.',
         show: ELL(`5 év: ≈ 3 057 776 Ft (még felette)      6 év: ≈ 2 629 687 Ft (már alatta) ✓`) },
       { say: 'Ha bizonytalan vagy a reláció irányában, oldd meg egyenletként, és döntsd el a két szomszédos egész évvel! Ezt a javítási útmutató is elfogadja.',
         show: kiemelt('amber', 'Biztos módszer', 'Egyenlettel: n ≈ 5,13   ⟶   próbáld ki az <b>5</b>-öt és a <b>6</b>-ot, és a kérdés dönt.') },
     ] },
-    // 15
+    // 16
     { kicker: 'Becslés', title: 'A 72-es szabály', steps: [
       { say: 'Egy gyors becslés: évi p százalékos kamatnál a pénz kb. 72 per p év alatt duplázódik.',
         show: kiemelt('green', 'A 72-es szabály (becslés)', `duplázódási idő ≈ ${T('72', 'p')} év`) },
@@ -199,15 +205,15 @@ module.exports = {
       { say: 'És a 4.3-as videó 5 százaléka? 72 osztva 5-tel 14,4 év, a pontos 14,21. Ott a 15. év végére duplázódott: stimmel.', show: sor('green', '5%', `${T('72', '5')} = 14,4 év      pontosan: ≈ 14,21 év   ⟶   a 15. év végére ✓`) },
       { say: 'Ez jó ellenőrzésnek, de az érettségin a logaritmusos számolást kell leírni.', show: jegyzet('A 72-es szabály csak ellenőrzés: a dolgozatba a logaritmusos megoldás kell!') },
     ] },
-    // 16
+    // 17
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! a) 250 ezer forintot teszel be 3 évre évi 8 százalékra. Mennyi lesz a végén? b) Egy 180 ezer forintos telefon értéke évente 25 százalékkal csökken. Mennyit ér 2 év múlva?',
-        show: [telj({ t: 'feladat', n: 0, szint: 1, html: 'a) 250 000 Ft-ot 3 évre évi 8%-os kamatos kamatra teszel. Mennyi lesz a végén?\nb) Egy 180 000 Ft-os telefon értéke évente 25%-kal csökken. Mennyit ér 2 év múlva?' }), telj(SZUNET().show)], pause: 5 },
+      { say: 'Most te jössz! a) 250 ezer forintot teszel be 3 évre évi 8 százalékra. Mennyi lesz a végén? b) Egy 180 ezer forintos telefon értéke évente 25 százalékkal csökken. Mennyit ér 2 év múlva? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
+        show: [telj({ t: 'feladat', n: 0, szint: 1, html: 'a) 250 000 Ft-ot 3 évre évi 8%-os kamatos kamatra teszel. Mennyi lesz a végén?\nb) Egy 180 000 Ft-os telefon értéke évente 25%-kal csökken. Mennyit ér 2 év múlva?' }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
       { say: 'Az a) rész: 250 ezer szorozva 1,08 a harmadikon, az 314 928 forint.', show: sor('blue', 'a', `250 000 · ${H('1,08', 3)} = <b>314 928 Ft</b>`) },
       { say: 'A b) részben a szorzó 0,75: 180 ezer szorozva 0,75 a négyzeten, az 101 250 forint.', show: sor('purple', 'b', `180 000 · ${H('0,75', 2)} = <b>101 250 Ft</b>`) },
       { say: 'Ha a b) részre 90 ezer jött ki, akkor kétszer 25, vagyis 50 százalékot vontál le. A százalékok szorzódnak!', show: jegyzet('90 000 Ft? Két év alatt nem 50%-ot veszít: 0,75 · 0,75 = 0,5625.') },
     ] },
-    // 17
+    // 18
     { kicker: 'Összefoglalás', title: 'Mit tanultunk?', steps: [
       { say: 'Foglaljuk össze! A képlet: T n egyenlő T nulla szorozva q az n-ediken. Növekedésnél q egy plusz p per 100, csökkenésnél egy mínusz p per 100.', show: sor('blue', '1', `T<sub>n</sub> = T<sub>0</sub> · ${H('q', 'n')}      q = 1 ± ${T('p', '100')}`) },
       { say: 'Felezési időnél 0,5, duplázódásnál 2 az alap, a kitevő az eltelt idő osztva a felezési idővel.', show: sor('purple', '2', `N(t) = N<sub>0</sub> · ${H('0,5', 't / T')}`) },

@@ -1,7 +1,7 @@
 // Érettségi · 5. Algebrai kifejezések · 5.1 Műveletek betűkifejezésekkel · TANANYAG (középszint)
 // Forrás: skillup-academy/src/components/math/graduation/topics/05-algebrai-kifejezesek/01-betukifejezesek (theory.tsx)
 // Párja: ../feladatmegoldas (gyakorló feladatok) és ../emelt_tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 14.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, fej, tabla, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, fej, tabla, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const telj = (e) => ({ ...e, teljes: true });
@@ -108,9 +108,9 @@ module.exports = {
       { say: 'Ha a zárójel előtt plusz áll, egyszerűen elhagyhatod, semmi nem változik.', show: sor('green', '+', '+(2a − 3) = 2a − 3') },
       { say: 'Ha mínusz áll előtte, az mínusz eggyel szorzást jelent: minden tag előjele megfordul. Mínusz 2a lesz, és plusz 3!', show: sor('red', '−', `−(2a − 3) = −2a ${K('+ 3', 'piros')}`) },
       { say: 'Szám a zárójel előtt: minden tagot megszorzunk vele. Mínusz 3-szor x az mínusz 3x, mínusz 3-szor mínusz 2 az plusz 6.', show: sor('blue', '·', '−3(x − 2) = −3x + 6') },
-      { say: 'Ha több zárójel van egymásban, belülről kifelé haladj! 2x mínusz, szögletes zárójelben 3x mínusz x mínusz 4. Előbb a belső: 3x mínusz x plusz 4, az 2x plusz 4.',
-        show: sor('purple', '1', '2x − [3x − (x − 4)] = 2x − [3x − x + 4] = 2x − [2x + 4]') },
-      { say: 'Aztán a szögletes: 2x mínusz 2x mínusz 4. Az eredmény mínusz 4.', show: [sor('purple', '2', '= 2x − 2x − 4 = −4'), valasz('2x − [3x − (x − 4)] = <b>−4</b>')] },
+      { say: 'Ha több zárójel van egymásban, belülről kifelé haladj! 2x mínusz, szögletes zárójelben 3x mínusz x mínusz 4. Előbb a belső zárójel: a mínusz miatt 3x mínusz x plusz 4 lesz. Összevonva 2x plusz 4.',
+        show: [lev('2x − [3x − (x − 4)]', '2x − [3x − x + 4]', 'belső zárójel'), lev('', '2x − [2x + 4]', 'összevonás')] },
+      { say: 'Aztán a szögletes: 2x mínusz 2x mínusz 4. Az eredmény mínusz 4.', show: [lev('', '2x − 2x − 4', 'szögletes zárójel'), lev('', '<b>−4</b>')] },
     ] },
     // 6
     { kicker: 'Szorzás', title: 'Polinom szorzása polinommal', steps: [
@@ -143,41 +143,42 @@ module.exports = {
       { say: 'Képletátrendezés: egy képletből egy másik betűt kell kifejezni. Ugyanúgy megy, mint egy egyenlet megoldása: amit keresel, az maradjon egyedül!', show: kiemelt('blue', 'A cél', 'Amit keresel, az maradjon <b>egyedül</b> az egyik oldalon.') },
       { say: 'Négy lépés. Egy: ha tört van, szorozz a nevezővel. Kettő: a keresett betűt tartalmazó tagokat gyűjtsd egy oldalra.', show: [sor('blue', '1', 'tört van? szorozz a nevezővel'), sor('green', '2', 'a keresett betűs tagok egy oldalra, a többi a másikra')] },
       { say: 'Három: oszd el az egészet azzal, amivel a keresett betű szorozva van. Négy: ha négyzeten van, vonj gyököt.', show: [sor('purple', '3', 'oszd el a keresett betű szorzójával'), sor('amber', '4', 'négyzeten van? vonj gyököt (ha pozitív)')] },
-      { say: 'Például a téglatest térfogata: V egyenlő a-szor b-szer c. Fejezzük ki a c-t! A c az a-szor b-vel van szorozva, ezért osztunk a-szor b-vel.', show: valasz(`V = a · b · c   ⟶   c = ${tort('V', 'a · b')}`) },
+      { say: 'Például a téglatest térfogata: V egyenlő a-szor b-szer c. Fejezzük ki a c-t! A c az a-szor b-vel van szorozva, ezért mindkét oldalt elosztjuk a-szor b-vel. V per a-szor b egyenlő c.', show: [lev('V', 'a · b · c', ': (a · b)'), lev(tort('V', 'a · b'), '<b>c</b>')] },
     ] },
     // 10
     { kicker: 'Képletek', title: 'Fizikai és geometriai képletek', steps: [
-      { say: 'A legegyszerűbb: s egyenlő v-szer t. Ha az időt keresed, oszd el mindkét oldalt v-vel.', show: sor('blue', '1', `s = v · t   ⟶   t = ${tort('s', 'v')}`) },
-      { say: 'Most a trapéz területe: T egyenlő a plusz c, szorozva m-mel, osztva 2-vel. Fejezzük ki a c-t! Először szorzunk 2-vel, eltűnik a tört.', show: sor('green', '2', `T = ${tort('(a + c) · m', '2')}   ⟶   2T = (a + c) · m`) },
-      { say: 'Aztán osztunk m-mel: 2T per m egyenlő a plusz c.', show: sor('green', '3', `${tort('2T', 'm')} = a + c`) },
-      { say: 'Végül levonjuk az a-t. Kívülről befelé haladtunk: mindig az utolsó műveletet csináljuk vissza.', show: valasz(`c = ${tort('2T', 'm')} − a`) },
+      { say: 'A legegyszerűbb: s egyenlő v-szer t. Ha az időt keresed, oszd el mindkét oldalt v-vel: s per v egyenlő t.', show: [lev('s', 'v · t', ': v'), lev(tort('s', 'v'), '<b>t</b>')] },
+      { say: 'Most a trapéz területe: T egyenlő a plusz c, szorozva m-mel, osztva 2-vel. Fejezzük ki a c-t! Először mindkét oldalt szorozzuk 2-vel, eltűnik a tört: 2T egyenlő a plusz c, szorozva m-mel.', show: [lev('T', tort('(a + c) · m', '2'), '· 2', { uj: true }), lev('2T', '(a + c) · m', ': m')] },
+      { say: 'Aztán osztunk m-mel: 2T per m egyenlő a plusz c.', show: lev(tort('2T', 'm'), 'a + c', '− a') },
+      { say: 'Végül mindkét oldalból levonjuk az a-t: 2T per m mínusz a egyenlő c. Kívülről befelé haladtunk: mindig az utolsó műveletet csináljuk vissza.', show: lev(`${tort('2T', 'm')} − a`, '<b>c</b>') },
       { say: 'Próba: legyen a egyenlő 6, c egyenlő 4, m egyenlő 3. Ekkor T egyenlő 15. A képletünk: 30 per 3, mínusz 6, az 4. Visszakaptuk a c-t!', show: sor('green', '✓', 'Próba: a = 6, c = 4, m = 3 → T = 15;   c = 30 : 3 − 6 = 4 ✓') },
     ] },
     // 11
     { kicker: 'Képletek', title: 'Ha a keresett betű többször szerepel', steps: [
       { say: 'Mi van, ha a keresett betű két helyen is szerepel? Például: a-szor x plusz b egyenlő c-szer x. Fejezzük ki az x-et!', show: kiemelt('blue', 'Feladat', 'ax + b = cx   ⟶   x = ?') },
-      { say: 'Az x-es tagokat egy oldalra gyűjtjük: b egyenlő c x mínusz a x.', show: sor('blue', '1', 'b = cx − ax') },
-      { say: 'Most jön a kulcslépés, a kiemelés! Az x-et kiemeljük: x-szer, zárójelben c mínusz a.', show: sor('purple', '2', `b = ${K('x', 'lila')}(c − a)      <i>kiemelés!</i>`) },
+      { say: 'Az x-es tagokat egy oldalra gyűjtjük: mindkét oldalból kivonunk a x-et. Marad b egyenlő c x mínusz a x.', show: [lev('ax + b', 'cx', '− ax'), lev('b', 'cx − ax', 'kiemelés')] },
+      { say: 'Most jön a kulcslépés, a kiemelés! Az x-et kiemeljük: x-szer, zárójelben c mínusz a.', show: lev('b', `${K('x', 'lila')}(c − a)`, ': (c − a)') },
       { say: 'Végül osztunk c mínusz a-val. De csak akkor szabad, ha c mínusz a nem nulla, vagyis c nem egyenlő a-val!', show: valasz(`x = ${tort('b', 'c − a')},   ha c ≠ a`) },
-      { say: 'Számokkal: 3x plusz 8 egyenlő 5x. Itt x egyenlő 8 per 5 mínusz 3, az 4. Próba: 12 plusz 8 az 20, és 5-ször 4 is 20.', show: sor('green', '✓', 'Próba: 3x + 8 = 5x → x = 8 : (5 − 3) = 4;   3 · 4 + 8 = 20,   5 · 4 = 20 ✓') },
+      { say: 'Számokkal ugyanez: 3x plusz 8 egyenlő 5x. Kivonunk 3x-et: 8 egyenlő 2x.', show: [lev('3x + 8', '5x', '− 3x'), lev('8', '2x', ': 2')] },
+      { say: 'Osztunk 2-vel: 4 egyenlő x. Próba: 12 plusz 8 az 20, és 5-ször 4 is 20.', show: [lev('4', 'x'), sor('green', '✓', 'Próba:   3 · 4 + 8 = 20,   5 · 4 = 20 ✓')] },
     ] },
     // 12
     { kicker: 'Csapdák', title: 'Tipikus hibák', steps: [
       { say: 'Négy hiba, amit kerülj el! Az első: a mínusz x négyzet helyettesítése. Ha x egyenlő mínusz 3, akkor ez mínusz 9, nem plusz 9.', show: sor('red', '1', `x = −3:   −${H('x', 2)} = −9,   nem 9`) },
       { say: 'A második: a plusz b a négyzeten nem a négyzet plusz b négyzet! Kimarad a középső tag. Erről a következő videóban lesz szó részletesen.', show: sor('red', '2', `${H('(a + b)', 2)} ≠ ${H('a', 2)} + ${H('b', 2)}`) },
       { say: 'A harmadik: a mínuszos zárójelnél csak az első tag előjelét fordítják meg. Mínusz, zárójelben 2a mínusz 3, az mínusz 2a plusz 3!', show: sor('red', '3', '−(2a − 3) = −2a <b>+</b> 3,   nem −2a − 3') },
-      { say: 'A negyedik: átrendezésnél csak az egyik tagot osztják el. Ha 2T egyenlő a plusz c, akkor mindkét tagot osztod, nem csak az egyiket.', show: sor('red', '4', `${tort('2T', 'm')} = a + c,   nem   2T = ${tort('a', 'm')} + c`) },
+      { say: 'A negyedik: átrendezésnél csak az egyik tagot osztják el. Ha P egyenlő 2a plusz 2b, és 2-vel osztasz, akkor mindkét tagot osztod: P per 2 egyenlő a plusz b, nem pedig a plusz 2b.', show: sor('red', '4', `P = 2a + 2b:   ${tort('P', '2')} = a + b,   nem   a + 2b`) },
     ] },
     // 13
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
       { say: 'Most te jössz! Három feladat. Vond össze: 3-szor x mínusz 2, mínusz 2-szer x plusz 1. Szorozd ki: x mínusz 1, szorozva x négyzet plusz x plusz 1. És fejezd ki a b-t a téglalap kerületéből: P egyenlő 2-szer a plusz b.',
         show: telj({ t: 'feladat', n: 0, szint: 1, html: `a)   3(x − 2) − 2(x + 1)\nb)   (x − 1)(${H('x', 2)} + x + 1)\nc)   P = 2(a + b)   ⟶   b = ?` }) },
-      SZUNET(),
+      { ...SZUNET(), show: { ...SZUNET().show, eltunik: true } },
       { say: 'Az a) rész: 3x mínusz 6 mínusz 2x mínusz 2. A mínusz 2 a plusz 1-et is mínuszba fordítja! Az eredmény x mínusz 8.', show: sor('blue', 'a', `3x − 6 − 2x − 2 = ${K('x − 8', 'kek')}`) },
       { say: 'A b) részhez téglalap: két sor, három oszlop, vagyis hat cella. Az első sor: x a köbön, x négyzet, x. A második: mínusz x négyzet, mínusz x, mínusz 1.',
         show: [{ ...A.abra('m', SZORZAT2, 'téglalap: felül x², +x, +1, balra x és −1'), bal: true, w: 620 }, cs('m', { mutat: ['c00+c01+c02', 'c10+c11+c12'] })] },
       { say: 'Az x négyzetes tagok kiesnek, és az x-esek is. Marad x a köbön mínusz 1.', show: [cs('m', { szin: [['c01+c10', 'zold'], ['c02+c11', 'sarga']] }), sor('green', 'b', `${H('x', 3)} + ${H('x', 2)} + x − ${H('x', 2)} − x − 1 = ${K(`${H('x', 3)} − 1`, 'zold')}`)] },
-      { say: 'A c) részben osztunk 2-vel, aztán levonjuk az a-t: b egyenlő P per 2 mínusz a.', show: sor('purple', 'c', `${tort('P', '2')} = a + b   ⟶   b = ${tort('P', '2')} − a`) },
+      { say: 'A c) részben mindkét oldalt elosztjuk 2-vel: P per 2 egyenlő a plusz b. Aztán levonjuk az a-t: b egyenlő P per 2 mínusz a.', show: [lev('P', '2(a + b)', ': 2'), lev(tort('P', '2'), 'a + b', '− a'), lev(`${tort('P', '2')} − a`, K('b', 'lila'))] },
     ] },
     // 14
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [

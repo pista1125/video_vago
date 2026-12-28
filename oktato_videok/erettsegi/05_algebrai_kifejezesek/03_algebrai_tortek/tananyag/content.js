@@ -1,7 +1,7 @@
 // Érettségi · 5. Algebrai kifejezések · 5.3 Algebrai törtek · TANANYAG (középszint)
 // Forrás: skillup-academy/src/components/math/graduation/topics/05-algebrai-kifejezesek/03-algebrai-tortek (theory.tsx)
 // Párja: ../feladatmegoldas (és az emelt kiegészítő: ../emelt_tananyag). Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, tort, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const T = tort;
@@ -62,7 +62,7 @@ module.exports = {
       { say: 'Az algebrai tört olyan tört, amelynek a számlálójában és a nevezőjében betűs kifejezés áll. Ugyanúgy működik, mint a közönséges tört.',
         show: kiemelt('blue', 'Algebrai tört', `két betűs kifejezés hányadosa, például   ${T('x + 1', `${x2} − 4`)}`) },
       { say: 'Egy újdonság van: a nevező értéke x-től függ. Nullával pedig nem osztunk, ezért a nevező nem lehet nulla.', show: sor('red', '!', 'a nevező <b>nem lehet 0</b>   –   nullával nem osztunk') },
-      { say: 'Mikor nulla ez a nevező? Ha x négyzet egyenlő 4, vagyis ha x egyenlő 2 vagy mínusz 2.', show: sor('indigo', '1', `${x2} − 4 = 0   ⟶   x = 2   vagy   x = −2`) },
+      { say: 'Mikor nulla ez a nevező? Oldjuk meg: x négyzet mínusz 4 egyenlő nulla. Mindkét oldalhoz hozzáadunk 4-et: x négyzet egyenlő 4. Ez kétféleképpen lehet: x egyenlő 2 vagy mínusz 2.', show: [lev(`${x2} − 4`, '0', '+ 4'), lev(x2, '4', '√'), lev('x<sub>1</sub>', '2'), lev('x<sub>2</sub>', '−2')] },
       { say: 'Ezt a két számot ki kell zárni. Ez a kikötés. Az összes többi szám az értelmezési tartomány.', show: KIK('x ≠ 2   és   x ≠ −2') },
       { say: 'A számláló viszont nyugodtan lehet nulla. Mínusz 1-nél a tört értéke egyszerűen nulla. Ha pedig a nevező x négyzet plusz 1, az sosem nulla, ott nincs mit kizárni.',
         show: sor('amber', '💡', `a számláló lehet 0;   ${T('1', `${x2} + 1`)}:  nincs kikötés, mert ${x2} + 1 > 0`) },
@@ -175,8 +175,8 @@ module.exports = {
     ] },
     // 15
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Egyszerűsítsd az x négyzet mínusz 1, per x négyzet plusz x törtet! Aztán végezd el a kivonást: 2 per x mínusz 1, mínusz 1 per x. A kikötést se felejtsd! Állítsd meg a videót, és próbáld meg!',
-        pause: 5, show: [telj(feladat(0, 1, null, null, `a)   ${T(`${x2} − 1`, `${x2} + x`)} = ?            b)   ${T('2', 'x − 1')} − ${T('1', 'x')} = ?\nMindkettőnél add meg a kikötést is!`)), telj(SZUNET().show)] },
+      { say: 'Most te jössz! Egyszerűsítsd az x négyzet mínusz 1, per x négyzet plusz x törtet! Aztán végezd el a kivonást: 2 per x mínusz 1, mínusz 1 per x. A kikötést se felejtsd! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
+        pause: 5, show: [telj(feladat(0, 1, null, null, `a)   ${T(`${x2} − 1`, `${x2} + x`)} = ?            b)   ${T('2', 'x − 1')} − ${T('1', 'x')} = ?\nMindkettőnél add meg a kikötést is!`)), telj({ ...SZUNET().show, eltunik: true })] },
     ] },
     // 16
     { kicker: 'Gyakorlás', title: 'Most te jössz! – megoldás', steps: [

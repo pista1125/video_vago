@@ -1,7 +1,7 @@
 // Érettségi · 1. Halmazok és logika · 1.4 Tételek és bizonyítások · TANANYAG (középszint)
 // Forrás: skillup-academy/src/components/math/graduation/topics/01-halmazok-logika/04-bizonyitas (theory.tsx)
 // Párja: ../feladatmegoldas (gyakorló feladatok és a 2026. májusi 14. d)). Hangfájlok: 02 … 11.
-const { sor, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, SZUNET } = require('../../../../engine/elemek');
+const { sor, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, SZUNET, lev } = require('../../../../engine/elemek');
 
 module.exports = {
   id: 'erettsegi_1_4_bizonyitas',
@@ -116,13 +116,13 @@ module.exports = {
     // 10
     { kicker: 'Keresd a hibát!', title: 'Hol a hiba? 2 = 1', steps: [
       { say: 'Most bebizonyítom neked, hogy 2 egyenlő 1. Figyelj, és keresd a hibát! Legyen a egyenlő b, és egyik sem nulla.',
-        show: sor('blue', '1', 'a = b      (a, b ≠ 0)') },
-      { say: 'Szorozzuk meg mindkét oldalt a-val, aztán vonjunk ki b négyzetet!', show: [sor('blue', '2', 'a<sup>2</sup> = ab'), sor('blue', '3', 'a<sup>2</sup> − b<sup>2</sup> = ab − b<sup>2</sup>')] },
-      { say: 'Alakítsuk szorzattá mindkét oldalt, és osszunk a mínusz b-vel!', show: [sor('blue', '4', '(a + b)(a − b) = b(a − b)'), sor('blue', '5', 'a + b = b')] },
-      { say: 'Mivel a egyenlő b, ez azt jelenti, hogy 2b egyenlő b, tehát 2 egyenlő 1. Na, hol a hiba?', show: sor('amber', '6', '2b = b   ⟹   2 = 1   ???') },
-      SZUNET('Keresd meg a hibás lépést! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
-      { say: 'Az ötödik lépés a hibás! a egyenlő b, tehát a mínusz b az nulla. Nullával osztottunk, azt pedig sosem szabad!',
-        show: valasz('a − b = 0,   az 5. lépésben <b>nullával osztottunk!</b>') },
+        show: [sor('blue', '•', 'a, b ≠ 0'), lev('a', 'b', '· a')] },
+      { say: 'Szorozzuk meg mindkét oldalt a-val: a négyzet egyenlő a-szor b. Vonjunk ki mindkét oldalból b négyzetet!', show: [lev('a<sup>2</sup>', 'ab', '− b<sup>2</sup>'), lev('a<sup>2</sup> − b<sup>2</sup>', 'ab − b<sup>2</sup>', 'szorzattá alakítás')] },
+      { say: 'Alakítsuk szorzattá mindkét oldalt: a plusz b, szorozva a mínusz b-vel, egyenlő b-szer a mínusz b. Osszunk a mínusz b-vel: a plusz b egyenlő b.', show: [lev('(a + b)(a − b)', 'b(a − b)', ': (a − b)'), lev('a + b', 'b', 'a = b')] },
+      { say: 'Mivel a egyenlő b, a bal oldal 2b: 2b egyenlő b. Osztunk b-vel: 2 egyenlő 1. Na, hol a hiba?', show: [lev('2b', 'b', ': b'), lev('2', '1', '???')] },
+      { ...SZUNET('Keresd meg a hibás lépést! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'), show: { ...SZUNET().show, eltunik: true } },
+      { say: 'Az a mínusz b-vel való osztás a hibás! a egyenlő b, tehát a mínusz b az nulla. Nullával osztottunk, azt pedig sosem szabad!',
+        show: valasz('a − b = 0,   tehát az a − b-vel való osztásnál <b>nullával osztottunk!</b>') },
     ] },
     // 11
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [

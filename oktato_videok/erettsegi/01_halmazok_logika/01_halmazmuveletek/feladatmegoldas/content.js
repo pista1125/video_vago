@@ -1,7 +1,7 @@
 // Érettségi · 1. Halmazok és logika · 1.1 Halmazok, halmazműveletek, Venn-diagram · FELADATMEGOLDÁS (középszint)
 // Valódi érettségi feladatok (OH, 2020–2026); a végeredmények és a pontozás a hivatalos javítási útmutatóból.
 // Párja: ../tananyag. Hangfájlok: 02 … 15.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, SZUNET, lev } = require('../../../../engine/elemek');
 const { ket, harom } = require('../../../../engine/halmazabra');
 
 const FA = (id) => harom({ id, u: '3000 fa', nevek: ['N', 'B', 'F'], cimkek: ['N (45)', 'B (30)', 'F (20)'],
@@ -33,7 +33,7 @@ module.exports = {
     { kicker: 'I. rész', title: '1. feladat: A három alapművelet', steps: [
       { say: 'Bemelegítésnek egy igazi ajándékfeladat 2024-ből. Adott az A halmaz: 1, 2, 3, 4, és a B halmaz: 1, 2, 4, 8. Add meg a metszetüket, az uniójukat és az A mínusz B halmazt!',
         show: feladat(1, 1, '2024. október · I. rész, 1.', 3, 'Adott az A = {1; 2; 3; 4} és a B = {1; 2; 4; 8} halmaz. Elemei felsorolásával adja meg az A ∩ B, az A ∪ B és az A \\ B halmazokat!') },
-      SZUNET(),
+      { ...SZUNET(), show: { ...SZUNET().show, eltunik: true } },
       { say: 'Metszet: ami mindkettőben benne van. Ez az 1, a 2 és a 4.', show: sor('indigo', '∩', 'A ∩ B = {1; 2; 4}') },
       { say: 'Unió: minden, ami legalább az egyikben benne van: 1, 2, 3, 4 és 8.', show: sor('purple', '∪', 'A ∪ B = {1; 2; 3; 4; 8}') },
       { say: 'A mínusz B: az A elemei közül kihúzzuk a közöseket. Egyedül a 3 marad.', show: sor('red', '\\', 'A \\ B = {<s>1</s>; <s>2</s>; 3; <s>4</s>} = {3}') },
@@ -43,7 +43,7 @@ module.exports = {
     { kicker: 'I. rész', title: '2. feladat: Van benne komplementer is!', steps: [
       { say: 'Második feladat. Az alaphalmaz az egyjegyű pozitív egész számok halmaza. A a prímszámok, B a 3-mal osztható számok halmaza. Add meg B komplementerét, és az A mínusz B halmazt!',
         show: feladat(2, 1, '2023. május · I. rész, 3.', 3, 'Alaphalmaz: az egyjegyű pozitív egész számok.   A: a prímszámok,   B: a 3-mal osztható számok halmaza.\nElemei felsorolásával adja meg a <span class="kom">B</span> és az A \\ B halmazt!') },
-      SZUNET(),
+      { ...SZUNET(), show: { ...SZUNET().show, eltunik: true } },
       { say: 'Először írjuk fel a két halmazt! Egyjegyű prímek: 2, 3, 5, 7. Az 1 nem prímszám! 3-mal oszthatók: 3, 6, 9.',
         show: sor('blue', '1', 'A = {2; 3; 5; 7}       B = {3; 6; 9}') },
       { say: 'B komplementere: az alaphalmazból, vagyis az 1-től 9-ig terjedő számokból kivesszük a 3-at, a 6-ot és a 9-et.',
@@ -56,7 +56,7 @@ module.exports = {
     { kicker: 'I. rész', title: '3. feladat: Keressük meg B-t!', steps: [
       { say: 'Harmadik feladat: most visszafelé kell gondolkodni. Ismerjük A-t, a metszetet és az uniót. Mi lehet a B halmaz?',
         show: feladat(3, 2, '2022. május · I. rész, 1.', 2, 'A = {2; 3; 5},   A ∩ B = {2; 3},   A ∪ B = {1; 2; 3; 4; 5}.\nElemei felsorolásával adja meg a B halmazt!') },
-      SZUNET(),
+      { ...SZUNET(), show: { ...SZUNET().show, eltunik: true } },
       { say: 'A metszet elemei biztosan benne vannak B-ben: a 2 és a 3.', show: sor('indigo', '1', 'A ∩ B-ből:   2, 3 ∈ B') },
       { say: 'Az unióban ott van az 1 és a 4 is, de ezek nincsenek A-ban. Akkor csak B-ből jöhettek!', show: sor('purple', '2', '1 és 4 nincs A-ban   ⟹   1, 4 ∈ B') },
       { say: 'És az 5? Az benne van A-ban, de nincs a metszetben. Tehát B-ben nincs benne.', show: sor('red', '3', '5 ∈ A, de 5 ∉ A ∩ B   ⟹   5 ∉ B') },
@@ -67,7 +67,7 @@ module.exports = {
     { kicker: 'I. rész', title: '4. feladat: Se nem sportol, se nem zenél', steps: [
       { say: 'Negyedik feladat, 2026 októberéből. Egy 67 fős évfolyamból 40-en sportolnak, 24-en zenélnek, 10-en mindkettőt csinálják. Hányan vannak, akik se nem sportolnak, se nem zenélnek? Itt az indoklást is kérik!',
         show: feladat(4, 1, '2026. október · I. rész, 5.', 3, '67 fős évfolyam: 40-en sportolnak, 24-en zenélnek, közöttük 10-en sportolnak és zenélnek is. Hányan vannak, akik <b>se nem sportolnak, se nem zenélnek</b>? Válaszát indokolja!') },
-      SZUNET(),
+      { ...SZUNET(), show: { ...SZUNET().show, eltunik: true } },
       { say: 'Logikai szita: 40 meg 24 mínusz 10, az 54. Ennyien csinálnak legalább egyet.', show: sor('blue', '1', '40 + 24 − 10 = 54   legalább az egyiket') },
       { say: 'A többiek egyiket sem: 67 mínusz 54, az 13.', show: valasz('67 − 54 = <b>13</b> tanuló') },
       { say: 'Tipikus hiba: 67 mínusz 40 mínusz 24, az 3. Itt elfelejtették, hogy 10 embert kétszer vontak le.', show: sor('red', '✗', '<s>67 − 40 − 24 = 3</s>     10 embert kétszer vontunk le!') },
@@ -77,10 +77,10 @@ module.exports = {
     { kicker: 'II. rész', title: '5. feladat: Kétszer annyian', steps: [
       { say: 'Ötödik feladat, már a második részből. Egy osztályban kétszer annyian járnak matekfakultációra, mint fizikára. Összesen 15 diák jár valamelyikre, és 6-an mindkettőre. Hányan járnak matekra, de fizikára nem?',
         show: feladat(5, 2, '2021. október · II. rész, 18. a)', 4, 'Kétszer annyian járnak matematikafakultációra, mint fizikára. Összesen 15 diák jár a kettő közül valamelyikre, közülük 6-an mindkettőre. Hányan járnak <b>matematikára, de fizikára nem</b>?') },
-      SZUNET(),
-      { say: 'Nem ismerjük a létszámokat, ezért jelöljük a fizikásokat x-szel! A matekosok kétszer ennyien vannak: 2x.', show: sor('blue', '1', 'fizika: x       matematika: 2x') },
-      { say: 'A szita szerint 2x plusz x mínusz 6 egyenlő 15.', show: sor('indigo', '2', '2x + x − 6 = 15') },
-      { say: 'Vagyis 3x egyenlő 21, x egyenlő 7. Matekra így 14-en járnak.', show: sor('indigo', '3', '3x = 21   ⟹   x = 7,   matematika: 14') },
+      { ...SZUNET(), show: { ...SZUNET().show, eltunik: true } },
+      { say: 'Nem ismerjük a létszámokat, ezért jelöljük a fizikásokat x-szel! A matekosok kétszer ennyien vannak: 2x.', show: sor('blue', '•', 'fizika: x       matematika: 2x') },
+      { say: 'A szita szerint 2x plusz x mínusz 6 egyenlő 15. Összevonjuk az x-eket: 3x mínusz 6 egyenlő 15.', show: [lev('2x + x − 6', '15', 'összevonás'), lev('3x − 6', '15', '+ 6')] },
+      { say: 'Mindkét oldalhoz hozzáadunk 6-ot: 3x egyenlő 21. Osztunk 3-mal: x egyenlő 7. Ennyi a fizikás, matekra pedig kétszer 7, vagyis 14-en járnak.', show: [lev('3x', '21', ': 3'), lev('x', '7', 'matematika:  2 · 7 = 14')] },
       { say: 'Vigyázz, még nem ez a válasz! A csak matekosok kellenek: 14 mínusz 6, az 8.', show: valasz('14 − 6 = <b>8</b> diák') },
       { say: 'Ellenőrzés: 8 csak matekos, 6 közös, 1 csak fizikás, az összesen 15. Stimmel!', show: sor('green', '✓', 'Ellenőrzés:  8 + 6 + 1 = 15') },
     ] },
@@ -103,7 +103,7 @@ module.exports = {
     { kicker: 'II. rész', title: '6. b) Olvasd le az ábrát!', steps: [
       { say: 'És most a b) rész. Ezt a tartományt satírozták be. Hogyan írnád le halmazműveletekkel?',
         show: [harom({ id: 'p', u: 'H', ertek: {} }), { t: 'do', id: 'p', shade: '(A∩B)\\C', tone: 'amber', delay: 5.2 }] },
-      SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
+      { ...SZUNET('Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'), show: { ...SZUNET().show, eltunik: true } },
       { say: 'Kérdezd meg minden halmaznál: benne van vagy nincs? A-ban benne van, B-ben benne van, C-ben nincs. Tehát A metszet B, mínusz C.',
         show: valasz('(A ∩ B) \\ C') },
       { say: 'Más helyes felírás is létezik, mindegyik teljes pontot ér. A satírozás 2, a felsorolás 2, a felírás is 2 pont.',
@@ -144,9 +144,10 @@ module.exports = {
     ] },
     // 14
     { kicker: 'II. rész', title: '8. megoldás: az egyenlet', steps: [
-      { say: 'Mindenki ott volt valahol, ezért az összes rész összege 33.', show: sor('blue', '1', '4 + (13 − x) + (12 − x) + (10 − x) + x = 33') },
-      { say: 'Összevonva: 39 mínusz 2x egyenlő 33.', show: sor('indigo', '2', '39 − 2x = 33') },
-      { say: 'Tehát 2x egyenlő 6, vagyis x egyenlő 3.', show: valasz('x = <b>3</b> diák vett részt mindhárom programon') },
+      { say: 'Mindenki ott volt valahol, ezért az összes rész összege 33. Négy, plusz 13 mínusz x, plusz 12 mínusz x, plusz 10 mínusz x, plusz x egyenlő 33.', show: sor('blue', '•', '4 + (13 − x) + (12 − x) + (10 − x) + x = 33') },
+      { say: 'Összevonjuk a bal oldalt. A számok összege 39, az x-ekből mínusz 2x marad: 39 mínusz 2x egyenlő 33.', show: lev('39 − 2x', '33', '+ 2x') },
+      { say: 'Mindkét oldalhoz hozzáadunk 2x-et: 39 egyenlő 33 plusz 2x. Kivonunk 33-at: 6 egyenlő 2x.', show: [lev('39', '33 + 2x', '− 33'), lev('6', '2x', ': 2')] },
+      { say: 'Osztunk 2-vel: 3 egyenlő x. Tehát hárman vettek részt mindhárom programon.', show: [lev('3', 'x'), valasz('<b>3</b> diák vett részt mindhárom programon')] },
       { say: 'Ellenőrzés: 4 meg 10 meg 9 meg 7 meg 3, az pontosan 33.', show: sor('green', '✓', 'Ellenőrzés:  4 + 10 + 9 + 7 + 3 = 33') },
       { say: 'Az ellenőrzésért itt külön 1 pont járt! És ha valaki csak a kitöltött ábrát adta be indoklás nélkül, a 7 pontból legfeljebb 4-et kapott. Írd le az egyenletet!',
         show: pontok('az ellenőrzés is 1 pont! Indoklás nélkül legfeljebb 4 pont jár.') },

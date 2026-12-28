@@ -78,8 +78,8 @@ Az algebrai tört olyan tört, amelynek a számlálójában és a nevezőjében 
 ▸ Egy újdonság van: a nevező értéke x-től függ. Nullával pedig nem osztunk, ezért a nevező nem lehet nulla.
 <sub>🖥️ képernyőn: a nevező nem lehet 0   –   nullával nem osztunk</sub>
 
-▸ Mikor nulla ez a nevező? Ha x négyzet egyenlő 4, vagyis ha x egyenlő 2 vagy mínusz 2.
-<sub>🖥️ képernyőn: x2 − 4 = 0   ⟶   x = 2   vagy   x = −2</sub>
+▸ Mikor nulla ez a nevező? Oldjuk meg: x négyzet mínusz 4 egyenlő nulla. Mindkét oldalhoz hozzáadunk 4-et: x négyzet egyenlő 4. Ez kétféleképpen lehet: x egyenlő 2 vagy mínusz 2.
+<sub>🖥️ képernyőn: x² − 4 = 0   | + 4 | x² = 4   | √ | x1 = 2 | x2 = −2</sub>
 
 ▸ Ezt a két számot ki kell zárni. Ez a kikötés. Az összes többi szám az értelmezési tartomány.
 <sub>🖥️ képernyőn: Kikötés:  x ≠ 2   és   x ≠ −2</sub>
@@ -324,7 +324,7 @@ Négy hiba, amit kerülj el! Az első: a kikötést a végső alakból írják f
 
 🎙️ Hangfájl: **15**
 
-Most te jössz! Egyszerűsítsd az x négyzet mínusz 1, per x négyzet plusz x törtet! Aztán végezd el a kivonást: 2 per x mínusz 1, mínusz 1 per x. A kikötést se felejtsd! Állítsd meg a videót, és próbáld meg!
+Most te jössz! Egyszerűsítsd az x négyzet mínusz 1, per x négyzet plusz x törtet! Aztán végezd el a kivonást: 2 per x mínusz 1, mínusz 1 per x. A kikötést se felejtsd! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: a)   (x2 − 1)/(x2 + x) = ?            b)   (2)/(x − 1) − (1)/(x) = ?
 Mindkettőnél add meg a kikötést is! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>

@@ -120,8 +120,8 @@ Nyolc diáknak van egy testvére. Ez sok vagy kevés? Attól függ, hány emberb
 Az érettségin gyakran hiányos a táblázat, és neked kell kitöltened. Itt azt kérdezték, ki hány könyvet olvasott nyáron. Hol kezdenéd?
 <sub>🖥️ képernyőn: [ábra: hiányos gyakorisági táblázat: 0 könyv 12 fő, 15%; 1 könyv 35%; 2 könyv 24 fő] | hány diákot kérdeztek meg?</sub>
 
-▸ Keresd meg azt a sort, ahol a darab és a százalék is megvan! Ez az első: 12 fő a 15 százalék. Az egész tehát 12 osztva 0,15-tel, 80 fő.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik, kiszíneződik] | 12 : 0,15 = 80 fő</sub>
+▸ Keresd meg azt a sort, ahol a darab és a százalék is megvan! Ez az első: 12 fő a 15 százalék. Legyen az összes diák x! Ennek a 0,15-szorosa 12. Osztunk 0,15-dal: x egyenlő 80. Tehát 80 diákot kérdeztek meg.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik, kiszíneződik] | 0,15 · x = 12   | : 0,15 | x = 80</sub>
 
 ▸ Innen már könnyű. A 80-nak a 35 százaléka 28 fő.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 80 · 0,35 = 28 fő</sub>
@@ -270,8 +270,8 @@ Nézzük a rajzolást! Vegyél körzőt, és húzz egy kört! A sugara legyen le
 ▸ Most visszafelé megyünk: szögből arány. 126 osztva 360-nal az 0,35. Tehát a diákok 35 százaléka jár busszal.
 <sub>🖥️ képernyőn: (126°)/(360°) = 0,35 = 35%</sub>
 
-▸ Ha 14 diák a 35 százalék, akkor az egész 14 osztva 0,35-tel: 40 diák.
-<sub>🖥️ képernyőn: ✓ 14 : 0,35 = 40 diák</sub>
+▸ Legyen az összes diák x! Ennek a 0,35-szorosa 14. Osztunk 0,35-dal: x egyenlő 40. Tehát 40 diák van.
+<sub>🖥️ képernyőn: 0,35 · x = 14   | : 0,35 | x = 40 | ✓ 40 diák</sub>
 
 ▸ Van egy másik út is. 126 fok 14 diák, tehát egy diákra 9 fok jut. A 360 fokban a 9 fok pedig 40-szer van meg.
 <sub>🖥️ képernyőn: 126° : 14 = 9°,      360° : 9° = 40</sub>

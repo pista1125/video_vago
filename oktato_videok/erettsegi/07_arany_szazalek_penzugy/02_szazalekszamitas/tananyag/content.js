@@ -3,7 +3,7 @@
 // Csak elmélet és kidolgozott minták (saját számokkal); a hivatalos érettségi feladatok a párjában vannak: ../feladatmegoldas.
 // Visszatérő elem: a szorzó-doboz (régi érték → × q → új érték), ugyanez a feladatmegoldó és az emelt videókban.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const telj = (e) => ({ ...e, teljes: true });
@@ -110,7 +110,7 @@ module.exports = {
     { kicker: 'Alapok', title: 'Melyik az alap?', steps: [
       { say: 'Az alap mindig az, amihez viszonyítunk. A szövegben a birtokos szerkezet és a -nál, -nél rag árulja el.', show: kiemelt('purple', 'Az alap nyomában', '„a <b>fizetésének</b> 15%-a”      „a <b>tavalyi ár</b> 120%-a”      „hány százalékkal több, mint <b>B</b>” / „<b>B-nél</b>”') },
       { say: 'Egy 28 fős osztályban 7-en szemüvegesek. Hány százalékuk szemüveges? Az egész az osztály, tehát 7 osztva 28-cal, az 0,25, vagyis 25 százalék.', show: sor('blue', '1', `${T('7', '28')} = 0,25 = <b>25%</b>      (alap: az osztály, 28 fő)`) },
-      { say: 'Egy másik osztályban 12 fiú van, ez az osztály 40 százaléka. Hányan járnak az osztályba? Itt a 12 a rész, az alap a kérdés: 12 osztva 0,4-del, az 30.', show: sor('green', '2', `12 = A · 0,4   ⟶   A = 12 : 0,4 = <b>30 fő</b>`) },
+      { say: 'Egy másik osztályban 12 fiú van, ez az osztály 40 százaléka. Hányan járnak az osztályba? Itt a 12 a rész, az alap a kérdés: A-szor 0,4 egyenlő 12. Mindkét oldalt elosztjuk 0,4-del: A egyenlő 30.', show: [lev('A · 0,4', '12', ': 0,4'), lev('A', '30', 'fő')] },
       { say: 'Ellenőrizd mindig: 30-nak a 40 százaléka valóban 12.', show: ELL('30 · 0,4 = 12 ✓') },
       { say: 'Ha nem tudod, melyik szám az alap, kérdezd meg: minek a része ez a szám? Az az egész, az a 100 százalék.', show: jegyzet('Kérdezd meg: <b>minek</b> a része? Az az alap, az a 100%.') },
     ] },
@@ -135,8 +135,8 @@ module.exports = {
     { kicker: 'Visszaszámolás', title: 'Vissza az eredeti árhoz', steps: [
       { say: 'Az érettségi egyik kedvenc kérdése: egy kabátot 25 százalékos engedménnyel 18 ezer forintért adnak. Mennyi volt az eredeti ára?',
         show: [SZD('v', ['?', '18 000 Ft'], ['0,75'], { vissza: true, cim: ['eredeti ár', 'akciós ár'] }), sor('blue', '❓', '25% engedmény után 18 000 Ft. Mennyi volt az eredeti ár?')] },
-      { say: 'Az eredeti árat szoroztuk 0,75-tel, és lett 18 ezer. Az eredeti ár az alap, a 100 százalék.', show: [cs('v', { mutat: ['n1', 'b1'] }), sor('blue', '1', 'eredeti ár · 0,75 = 18 000')] },
-      { say: 'Visszafelé a szorzás ellentétét végezzük: osztunk a szorzóval. 18 ezer osztva 0,75-tel, az 24 ezer forint.', show: [cs('v', { mutat: ['vissza'] }), sor('green', '2', 'eredeti ár = 18 000 : 0,75 = <b>24 000 Ft</b>')] },
+      { say: 'Legyen az eredeti ár x, ez az alap, a 100 százalék. Ezt szorozták 0,75-tel, és lett 18 ezer: x-szer 0,75 egyenlő 18 ezer.', show: [cs('v', { mutat: ['n1', 'b1'] }), lev('x · 0,75', '18 000', ': 0,75')] },
+      { say: 'Visszafelé a szorzás ellentétét végezzük: mindkét oldalt elosztjuk a szorzóval. 18 ezer osztva 0,75-tel, x egyenlő 24 ezer forint.', show: [cs('v', { mutat: ['vissza'] }), lev('x', '<b>24 000</b>', 'Ft, az eredeti ár')] },
       { say: 'Ellenőrzés: 24 ezernek a 75 százaléka valóban 18 ezer.', show: ELL('24 000 · 0,75 = 18 000 ✓') },
       { say: 'A tipikus hiba: valaki a 18 ezerhez hozzáad 25 százalékot, és 22 500 jön ki. De akkor a 25 százalékos engedmény után 16 875 lenne az ár, nem 18 ezer! Az engedményt az eredeti árból számolták, nem az akciósból.',
         show: sor('red', '✗', '18 000 · 1,25 = 22 500?   Ellenőrzés: 22 500 · 0,75 = 16 875 ≠ 18 000 ✗') },
@@ -154,10 +154,10 @@ module.exports = {
     ] },
     // 9
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 1.', steps: [
-      { say: 'Most te jössz! Három rövid kérdés. a) Egy 8000 forintos könyv ára 15 százalékkal nő. Mennyi az új ár? b) 30 százalékos engedménnyel 5600 forintért adnak egy táskát. Mennyi volt az eredeti ára? c) Egy árat 25 százalékkal emelnek, majd 20 százalékkal csökkentenek. Hogyan változott? Állítsd meg a videót, és próbáld meg!',
-        show: [telj({ t: 'feladat', n: 0, szint: 1, html: 'a)  Egy 8000 Ft-os könyv ára 15%-kal nő. Mennyi az új ár?\nb)  30%-os engedménnyel 5600 Ft egy táska. Mennyi volt az eredeti ára?\nc)  Egy árat 25%-kal emelnek, majd 20%-kal csökkentenek. Hány %-kal változott?' }), telj(SZUNET().show)], pause: 5 },
+      { say: 'Most te jössz! Három rövid kérdés. a) Egy 8000 forintos könyv ára 15 százalékkal nő. Mennyi az új ár? b) 30 százalékos engedménnyel 5600 forintért adnak egy táskát. Mennyi volt az eredeti ára? c) Egy árat 25 százalékkal emelnek, majd 20 százalékkal csökkentenek. Hogyan változott? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
+        show: [telj({ t: 'feladat', n: 0, szint: 1, html: 'a)  Egy 8000 Ft-os könyv ára 15%-kal nő. Mennyi az új ár?\nb)  30%-os engedménnyel 5600 Ft egy táska. Mennyi volt az eredeti ára?\nc)  Egy árat 25%-kal emelnek, majd 20%-kal csökkentenek. Hány %-kal változott?' }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
       { say: 'Az a) részben a szorzó 1,15: 8000-szer 1,15, az 9200 forint.', show: sor('blue', 'a', '8000 · 1,15 = <b>9200 Ft</b>') },
-      { say: 'A b) részben visszafelé számolunk: a szorzó 0,7, ezért 5600 osztva 0,7-del, az 8000 forint. Ellenőrzés: 8000-szer 0,7 valóban 5600.', show: [sor('green', 'b', '5600 : 0,7 = <b>8000 Ft</b>'), ELL('8000 · 0,7 = 5600 ✓')] },
+      { say: 'A b) részben visszafelé számolunk: a szorzó 0,7, tehát x-szer 0,7 egyenlő 5600. Osztunk 0,7-del: x egyenlő 8000 forint. Ellenőrzés: 8000-szer 0,7 valóban 5600.', show: [lev('x · 0,7', '5600', ': 0,7'), lev('x', '<b>8000</b>', 'Ft'), ELL('8000 · 0,7 = 5600 ✓')] },
       { say: 'A c) rész meglepő: 1,25-ször 0,8 pontosan 1. Itt tényleg visszajön az eredeti ár! Mert a 25 százalékos emelés után a 20 százalék éppen annyi, amennyivel nőtt.', show: sor('purple', 'c', '1,25 · 0,8 = <b>1</b>   ⟶   nem változott') },
       { say: 'Látod? Nem a két százalék egyenlősége számít, hanem a szorzók szorzata.', show: jegyzet('A szorzók szorzata dönt: 1,2 · 0,8 = 0,96, de 1,25 · 0,8 = 1.') },
     ] },
@@ -173,7 +173,7 @@ module.exports = {
     { kicker: 'Áfa', title: 'Nettó ár, áfa, bruttó ár', steps: [
       { say: 'Az áfa, vagyis az általános forgalmi adó, a nettó árra rakódik rá. Magyarországon általában 27 százalék. A nettó ár az alap, a 100 százalék.', show: kiemelt('blue', 'Az áfa alapja a nettó ár', 'bruttó = nettó · 1,27          nettó = bruttó : 1,27          áfa = bruttó − nettó') },
       { say: 'Egy 40 ezer forint nettó árú termék bruttó ára 40 ezerszer 1,27, az 50 800 forint. Az áfa 10 800 forint.', show: sor('blue', '1', '40 000 · 1,27 = <b>50 800 Ft</b>      áfa: 10 800 Ft') },
-      { say: 'Visszafelé: egy termék bruttó ára 63 500 forint. Mennyi a nettó ár? Osztunk 1,27-tel: 50 ezer forint. Az áfa 13 500 forint.', show: [SZD('a', ['50 000 Ft', '63 500 Ft'], ['1,27'], { cim: ['nettó', 'bruttó'], latszik: true }), sor('green', '2', '63 500 : 1,27 = <b>50 000 Ft</b>      áfa: 13 500 Ft')] },
+      { say: 'Visszafelé: egy termék bruttó ára 63 500 forint. Mennyi a nettó ár? Legyen a nettó ár x: x-szer 1,27 egyenlő 63 500. Osztunk 1,27-tel: x egyenlő 50 ezer forint. Az áfa 13 500 forint.', show: [SZD('a', ['50 000 Ft', '63 500 Ft'], ['1,27'], { cim: ['nettó', 'bruttó'], latszik: true }), lev('x · 1,27', '63 500', ': 1,27'), lev('x', '<b>50 000</b>', 'Ft nettó;   áfa: 13 500 Ft')] },
       { say: 'Ellenőrzés: 50 ezerszer 1,27 valóban 63 500.', show: ELL('50 000 · 1,27 = 63 500 ✓') },
       { say: 'A csapda: a bruttó árból 27 százalékot levonni hibás! 63 500-szor 0,73 csak 46 355. Mert a 27 százalék a nettó árra vonatkozik, a bruttónak csak kb. 21,3 százaléka.',
         show: sor('red', '✗', `63 500 · 0,73 = 46 355 ✗      a bruttó ár áfatartalma: ${T('27', '127')} ≈ 21,3%`) },
@@ -213,9 +213,9 @@ module.exports = {
     ] },
     // 16
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 2.', steps: [
-      { say: 'Most te jössz! a) Egy termék bruttó ára 31 750 forint. Mennyi a nettó ár és az áfa? b) Egy párt támogatottsága 30 százalékról 36 százalékra nőtt. Hány százalékponttal, és hány százalékkal? c) Egy ház ára 20 százalékkal több, mint egy másiké. Hány százalékkal olcsóbb a másik? Állítsd meg a videót, és próbáld meg!',
-        show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  Egy termék bruttó ára 31 750 Ft (27% áfa). Mennyi a nettó ár és az áfa?\nb)  Egy párt támogatottsága 30%-ról 36%-ra nőtt. Hány százalékponttal, és hány százalékkal?\nc)  Az A ház 20%-kal drágább a B háznál. Hány százalékkal olcsóbb B az A-nál?' }), telj(SZUNET().show)], pause: 5 },
-      { say: 'Az a) részben osztunk 1,27-tel: a nettó ár 25 ezer forint, az áfa 6750 forint. Ellenőrzés: 25 ezerszer 1,27 valóban 31 750.', show: sor('blue', 'a', '31 750 : 1,27 = <b>25 000 Ft</b>,   áfa: <b>6750 Ft</b>      (ellenőrzés: 25 000 · 1,27 = 31 750 ✓)') },
+      { say: 'Most te jössz! a) Egy termék bruttó ára 31 750 forint. Mennyi a nettó ár és az áfa? b) Egy párt támogatottsága 30 százalékról 36 százalékra nőtt. Hány százalékponttal, és hány százalékkal? c) Egy ház ára 20 százalékkal több, mint egy másiké. Hány százalékkal olcsóbb a másik? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
+        show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  Egy termék bruttó ára 31 750 Ft (27% áfa). Mennyi a nettó ár és az áfa?\nb)  Egy párt támogatottsága 30%-ról 36%-ra nőtt. Hány százalékponttal, és hány százalékkal?\nc)  Az A ház 20%-kal drágább a B háznál. Hány százalékkal olcsóbb B az A-nál?' }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
+      { say: 'Az a) részben a nettó ár x: x-szer 1,27 egyenlő 31 750. Osztunk 1,27-tel: a nettó ár 25 ezer forint, az áfa 6750 forint. Ellenőrzés: 25 ezerszer 1,27 valóban 31 750.', show: [lev('x · 1,27', '31 750', ': 1,27'), lev('x', '<b>25 000</b>', 'Ft nettó;   áfa: <b>6750 Ft</b>'), ELL('25 000 · 1,27 = 31 750 ✓')] },
       { say: 'A b) részben: 36 mínusz 30, az 6 százalékpont. 6 osztva 30-cal, az 0,2, vagyis 20 százalék.', show: sor('green', 'b', `<b>6 százalékpont</b>,      ${T('6', '30')} = 0,2 = <b>20%</b>`) },
       { say: 'A c) részben legyen a B háza 100. Akkor az A-é 120. A különbség 20, és most az A az alap: 20 osztva 120-szal, kb. 16,7 százalék.', show: sor('purple', 'c', `B = 100, A = 120:   ${T('20', '120')} ≈ <b>16,7%</b>-kal olcsóbb`) },
       { say: 'Ha a c) részben 20 százalék jött ki, rossz volt az alap!', show: jegyzet('20%-kal drágább, de csak 16,7%-kal olcsóbb: más az alap!') },

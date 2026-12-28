@@ -2,7 +2,7 @@
 // Két hivatalos (OH) feladat, 4 pont: 2024. máj. I. rész 4. (2 p), 2026. máj. II. rész 17. a) (2 p), a pontozás a javítási-értékelési útmutatókból;
 // hat saját gyakorló feladat és házi kihívás. Párja: ../tananyag, a példáit nem ismétli. A gyakorló feladatok adatai kitaláltak.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 20. Ábrák: ../abrak153.js és ../../diagram.js.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, igaz, hamis, pontok, tort, cs, D, telj, S, KARTYA, GY, TR, SZ, M, ELL, OTLET, MIT, KEZD } = require('../../kozos15');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, igaz, hamis, pontok, tort, cs, D, telj, S, KARTYA, GY, TR, SZ, M, ELL, OTLET, MIT, KEZD, lev } = require('../../kozos15');
 const X = require('../abrak153');
 
 const F1 = (r, W) => D.oszlop({ cimkek: ['2022', '2023'], ertekek: [1000, 1200], min: 900, max: 1250, lepes: 50, y: 'Darab', szinek: ['ink', 'szurke'], W, r });
@@ -76,7 +76,7 @@ module.exports = {
     { kicker: '4. feladat', title: '4. megoldás: a terület négyzetesen nő', steps: [
       S('A nagy láda háromszor olyan magas, és háromszor olyan széles.', TR('h', F4, 'két láda: a második háromszoros nagyítás'), M('h', 'meret'), sor('blue', '1', '3-szor magas, 3-szor széles')),
       S('a) Kilenc kis láda fér rá: 3 a négyzeten, az 9.', M('h', 'racs'), sor('red', 'a', '3² = 9-szeres terület')),
-      S('b) Olyan k kell, aminek a négyzete 3. Ez gyök 3, körülbelül 1,73.', sor('green', 'b', 'k² = 3   ⟶   k = √3 ≈ 1,73')),
+      S('b) Ha k-szorosára nagyítunk, a terület k a négyzeten-szeres lesz. Ennek kell 3-nak lennie: k a négyzeten egyenlő 3. Gyököt vonunk. A k pozitív, ezért k egyenlő gyök 3, körülbelül 1,73.', lev('k<sup>2</sup>', '3', '√   (k &gt; 0)'), lev('k', '√3 ≈ 1,73')),
       S('Tehát alig kétszeresére kellett volna nagyítani.', valasz('a) <b>9-szeres</b>      b) <b>√3 ≈ 1,73-szoros</b>')),
       S('Vagy még egyszerűbben: három egyforma ládát rajzolunk egymás mellé. Azt senki nem érti félre!', telj(jegyzet('A legjobb piktogram: egyforma képek, több darab.'))),
     ] },

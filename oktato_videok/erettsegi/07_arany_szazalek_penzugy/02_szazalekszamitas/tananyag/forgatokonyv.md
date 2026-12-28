@@ -102,8 +102,8 @@ Az alap mindig az, amihez viszonyítunk. A szövegben a birtokos szerkezet és a
 ▸ Egy 28 fős osztályban 7-en szemüvegesek. Hány százalékuk szemüveges? Az egész az osztály, tehát 7 osztva 28-cal, az 0,25, vagyis 25 százalék.
 <sub>🖥️ képernyőn: (7)/(28) = 0,25 = 25%      (alap: az osztály, 28 fő)</sub>
 
-▸ Egy másik osztályban 12 fiú van, ez az osztály 40 százaléka. Hányan járnak az osztályba? Itt a 12 a rész, az alap a kérdés: 12 osztva 0,4-del, az 30.
-<sub>🖥️ képernyőn: 12 = A · 0,4   ⟶   A = 12 : 0,4 = 30 fő</sub>
+▸ Egy másik osztályban 12 fiú van, ez az osztály 40 százaléka. Hányan járnak az osztályba? Itt a 12 a rész, az alap a kérdés: A-szor 0,4 egyenlő 12. Mindkét oldalt elosztjuk 0,4-del: A egyenlő 30.
+<sub>🖥️ képernyőn: A · 0,4 = 12   | : 0,4 | A = 30   | fő</sub>
 
 ▸ Ellenőrizd mindig: 30-nak a 40 százaléka valóban 12.
 <sub>🖥️ képernyőn: Ellenőrzés: 30 · 0,4 = 12 ✓</sub>
@@ -159,11 +159,11 @@ Fordítva is működik: ha a végén azt kapod, hogy az új érték a régi 1,34
 Az érettségi egyik kedvenc kérdése: egy kabátot 25 százalékos engedménnyel 18 ezer forintért adnak. Mennyi volt az eredeti ára?
 <sub>🖥️ képernyőn: [ábra: szorzó-doboz: ? → 18 000 Ft] | 25% engedmény után 18 000 Ft. Mennyi volt az eredeti ár?</sub>
 
-▸ Az eredeti árat szoroztuk 0,75-tel, és lett 18 ezer. Az eredeti ár az alap, a 100 százalék.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | eredeti ár · 0,75 = 18 000</sub>
+▸ Legyen az eredeti ár x, ez az alap, a 100 százalék. Ezt szorozták 0,75-tel, és lett 18 ezer: x-szer 0,75 egyenlő 18 ezer.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x · 0,75 = 18 000   | : 0,75</sub>
 
-▸ Visszafelé a szorzás ellentétét végezzük: osztunk a szorzóval. 18 ezer osztva 0,75-tel, az 24 ezer forint.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | eredeti ár = 18 000 : 0,75 = 24 000 Ft</sub>
+▸ Visszafelé a szorzás ellentétét végezzük: mindkét oldalt elosztjuk a szorzóval. 18 ezer osztva 0,75-tel, x egyenlő 24 ezer forint.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x = 24 000   | Ft, az eredeti ár</sub>
 
 ▸ Ellenőrzés: 24 ezernek a 75 százaléka valóban 18 ezer.
 <sub>🖥️ képernyőn: Ellenőrzés: 24 000 · 0,75 = 18 000 ✓</sub>
@@ -204,7 +204,7 @@ Az érettségi egyik kedvenc kérdése: egy kabátot 25 százalékos engedménny
 
 🎙️ Hangfájl: **09**
 
-Most te jössz! Három rövid kérdés. a) Egy 8000 forintos könyv ára 15 százalékkal nő. Mennyi az új ár? b) 30 százalékos engedménnyel 5600 forintért adnak egy táskát. Mennyi volt az eredeti ára? c) Egy árat 25 százalékkal emelnek, majd 20 százalékkal csökkentenek. Hogyan változott? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Három rövid kérdés. a) Egy 8000 forintos könyv ára 15 százalékkal nő. Mennyi az új ár? b) 30 százalékos engedménnyel 5600 forintért adnak egy táskát. Mennyi volt az eredeti ára? c) Egy árat 25 százalékkal emelnek, majd 20 százalékkal csökkentenek. Hogyan változott? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★: a)  Egy 8000 Ft-os könyv ára 15%-kal nő. Mennyi az új ár?
 b)  30%-os engedménnyel 5600 Ft egy táska. Mennyi volt az eredeti ára?
 c)  Egy árat 25%-kal emelnek, majd 20%-kal csökkentenek. Hány %-kal változott? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -213,8 +213,8 @@ c)  Egy árat 25%-kal emelnek, majd 20%-kal csökkentenek. Hány %-kal változot
 ▸ Az a) részben a szorzó 1,15: 8000-szer 1,15, az 9200 forint.
 <sub>🖥️ képernyőn: 8000 · 1,15 = 9200 Ft</sub>
 
-▸ A b) részben visszafelé számolunk: a szorzó 0,7, ezért 5600 osztva 0,7-del, az 8000 forint. Ellenőrzés: 8000-szer 0,7 valóban 5600.
-<sub>🖥️ képernyőn: 5600 : 0,7 = 8000 Ft | Ellenőrzés: 8000 · 0,7 = 5600 ✓</sub>
+▸ A b) részben visszafelé számolunk: a szorzó 0,7, tehát x-szer 0,7 egyenlő 5600. Osztunk 0,7-del: x egyenlő 8000 forint. Ellenőrzés: 8000-szer 0,7 valóban 5600.
+<sub>🖥️ képernyőn: x · 0,7 = 5600   | : 0,7 | x = 8000   | Ft | Ellenőrzés: 8000 · 0,7 = 5600 ✓</sub>
 
 ▸ A c) rész meglepő: 1,25-ször 0,8 pontosan 1. Itt tényleg visszajön az eredeti ár! Mert a 25 százalékos emelés után a 20 százalék éppen annyi, amennyivel nőtt.
 <sub>🖥️ képernyőn: 1,25 · 0,8 = 1   ⟶   nem változott</sub>
@@ -255,8 +255,8 @@ Az áfa, vagyis az általános forgalmi adó, a nettó árra rakódik rá. Magya
 ▸ Egy 40 ezer forint nettó árú termék bruttó ára 40 ezerszer 1,27, az 50 800 forint. Az áfa 10 800 forint.
 <sub>🖥️ képernyőn: 40 000 · 1,27 = 50 800 Ft      áfa: 10 800 Ft</sub>
 
-▸ Visszafelé: egy termék bruttó ára 63 500 forint. Mennyi a nettó ár? Osztunk 1,27-tel: 50 ezer forint. Az áfa 13 500 forint.
-<sub>🖥️ képernyőn: [ábra: szorzó-doboz: 50 000 Ft → 63 500 Ft] | 63 500 : 1,27 = 50 000 Ft      áfa: 13 500 Ft</sub>
+▸ Visszafelé: egy termék bruttó ára 63 500 forint. Mennyi a nettó ár? Legyen a nettó ár x: x-szer 1,27 egyenlő 63 500. Osztunk 1,27-tel: x egyenlő 50 ezer forint. Az áfa 13 500 forint.
+<sub>🖥️ képernyőn: [ábra: szorzó-doboz: 50 000 Ft → 63 500 Ft] | x · 1,27 = 63 500   | : 1,27 | x = 50 000   | Ft nettó;   áfa: 13 500 Ft</sub>
 
 ▸ Ellenőrzés: 50 ezerszer 1,27 valóban 63 500.
 <sub>🖥️ képernyőn: Ellenőrzés: 50 000 · 1,27 = 63 500 ✓</sub>
@@ -354,14 +354,14 @@ A második részben gyakran kérnek kördiagramot. Egy osztály 40 tanulóját k
 
 🎙️ Hangfájl: **16**
 
-Most te jössz! a) Egy termék bruttó ára 31 750 forint. Mennyi a nettó ár és az áfa? b) Egy párt támogatottsága 30 százalékról 36 százalékra nőtt. Hány százalékponttal, és hány százalékkal? c) Egy ház ára 20 százalékkal több, mint egy másiké. Hány százalékkal olcsóbb a másik? Állítsd meg a videót, és próbáld meg!
+Most te jössz! a) Egy termék bruttó ára 31 750 forint. Mennyi a nettó ár és az áfa? b) Egy párt támogatottsága 30 százalékról 36 százalékra nőtt. Hány százalékponttal, és hány százalékkal? c) Egy ház ára 20 százalékkal több, mint egy másiké. Hány százalékkal olcsóbb a másik? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  Egy termék bruttó ára 31 750 Ft (27% áfa). Mennyi a nettó ár és az áfa?
 b)  Egy párt támogatottsága 30%-ról 36%-ra nőtt. Hány százalékponttal, és hány százalékkal?
 c)  Az A ház 20%-kal drágább a B háznál. Hány százalékkal olcsóbb B az A-nál? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben osztunk 1,27-tel: a nettó ár 25 ezer forint, az áfa 6750 forint. Ellenőrzés: 25 ezerszer 1,27 valóban 31 750.
-<sub>🖥️ képernyőn: 31 750 : 1,27 = 25 000 Ft,   áfa: 6750 Ft      (ellenőrzés: 25 000 · 1,27 = 31 750 ✓)</sub>
+▸ Az a) részben a nettó ár x: x-szer 1,27 egyenlő 31 750. Osztunk 1,27-tel: a nettó ár 25 ezer forint, az áfa 6750 forint. Ellenőrzés: 25 ezerszer 1,27 valóban 31 750.
+<sub>🖥️ képernyőn: x · 1,27 = 31 750   | : 1,27 | x = 25 000   | Ft nettó;   áfa: 6750 Ft | Ellenőrzés: 25 000 · 1,27 = 31 750 ✓</sub>
 
 ▸ A b) részben: 36 mínusz 30, az 6 százalékpont. 6 osztva 30-cal, az 0,2, vagyis 20 százalék.
 <sub>🖥️ képernyőn: 6 százalékpont,      (6)/(30) = 0,2 = 20%</sub>
