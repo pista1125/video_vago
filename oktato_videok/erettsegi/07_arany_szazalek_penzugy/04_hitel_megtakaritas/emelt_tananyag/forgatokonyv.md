@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–15. dia)
+3. **A lecke** (02–19. dia)
 
 ---
 
@@ -75,13 +75,19 @@ A középszintű videóban megvolt az év eleji és az év végi befizetés, és
 Legyen H a hitel, T az éves részlet, q a kamattényező. Az első év végén a tartozás H szorozva q, mínusz T.
 <sub>🖥️ képernyőn: H1 = Hq − T</sub>
 
-▸ A második év végén ezt szorzom q-val, és levonom T-t: H q négyzet mínusz Tq mínusz T.
-<sub>🖥️ képernyőn: H2 = H1q − T = Hq2 − Tq − T</sub>
+▸ A második év végén ezt szorzom q-val, és levonom T-t. A H1 helyére beírom, hogy Hq mínusz T, és felbontom a zárójelet: H q négyzet mínusz Tq mínusz T.
+<sub>🖥️ képernyőn: H2 = H1 · q − T   | H1 = Hq − T | = (Hq − T) · q − T   | zárójelbontás | = Hq² − Tq − T</sub>
 
-▸ A harmadik év végén: H q a köbön, mínusz T q négyzet, mínusz Tq, mínusz T. Látod a mintát?
-<sub>🖥️ képernyőn: H3 = Hq3 − Tq2 − Tq − T</sub>
+▸ A harmadik évben ugyanígy: H q a köbön, mínusz T q négyzet, mínusz Tq, mínusz T. Látod a mintát?
+<sub>🖥️ képernyőn: H3 = H2 · q − T   | H2 = Hq² − Tq − T | = (Hq² − Tq − T) · q − T   | zárójelbontás | = Hq³ − Tq² − Tq − T</sub>
 
-▸ Az idővonalon: a hitel k évig kamatozik, a részletek pedig rendre k mínusz 1, k mínusz 2 évig, és így tovább. Az utolsó semennyit.
+---
+
+## 04. dia – A tartozás képlete
+
+🎙️ Hangfájl: **04**
+
+Az idővonalon: a hitel k évig kamatozik, a részletek pedig rendre k mínusz 1, k mínusz 2 évig, és így tovább. Az utolsó semennyit.
 <sub>🖥️ képernyőn: [ábra: a hitel és a részletek felkamatozva a k. év végéig]</sub>
 
 ▸ A felkamatozott hitelből levonjuk a felkamatozott részletek összegét. Ez egy év végi befizetés összege.
@@ -92,30 +98,42 @@ Legyen H a hitel, T az éves részlet, q a kamattényező. Az első év végén 
 
 ---
 
-## 04. dia – Az egyensúly és az átrendezések
+## 05. dia – Az egyensúly: részlet és hitelösszeg
 
-🎙️ Hangfájl: **04**
+🎙️ Hangfájl: **05**
 
-A futamidő végén, az n-edik részlet után a tartozás nulla. Ebből jön a középszintről ismert egyensúly.
-<sub>🖥️ képernyőn: Hn = 0      ⟶      H · qn = T · (qn − 1)/(q − 1)</sub>
+A futamidő végén, az n-edik részlet után a tartozás nulla. A levont tagot átvisszük a másik oldalra, és megkapjuk a középszintről ismert egyensúlyt.
+<sub>🖥️ képernyőn: H · qⁿ − T · (qⁿ − 1)/(q − 1) = 0   | + T · (qⁿ − 1)/(q − 1) | H · qⁿ = T · (qⁿ − 1)/(q − 1)</sub>
 
-▸ Ebből háromféle kérdést lehet feltenni. Ha a részlet kell: T egyenlő H szorozva q az n-ediken, szorozva q mínusz 1, osztva q az n-ediken mínusz 1.
-<sub>🖥️ képernyőn: T = H · qn · (q − 1)/(qn − 1)</sub>
+▸ Ebből háromféle kérdést lehet feltenni. Ha a részlet kell, a tört reciprokával szorzunk: T egyenlő H szorozva q az n-ediken, szorozva q mínusz 1, osztva q az n-ediken mínusz 1.
+<sub>🖥️ képernyőn: H · qⁿ = T · (qⁿ − 1)/(q − 1)   | · (q − 1)/(qⁿ − 1) | H · qⁿ · (q − 1)/(qⁿ − 1) = T   | a részlet</sub>
 
-▸ Ha azt kérdezik, mekkora hitelt vehetsz fel egy adott részlettel: H egyenlő T szorozva 1 mínusz q a mínusz n-ediken, osztva q mínusz 1-gyel.
-<sub>🖥️ képernyőn: H = T · (1 − q−n)/(q − 1)</sub>
+▸ Ha azt kérdezik, mekkora hitelt vehetsz fel egy adott részlettel, az egyensúlyt q az n-edikennel osztjuk. A számlálóban 1 mínusz q a mínusz n-ediken marad: H egyenlő T szorozva ezzel, osztva q mínusz 1-gyel.
+<sub>🖥️ képernyőn: H · qⁿ = T · (qⁿ − 1)/(q − 1)   | : qⁿ | H = T · (1 − q⁻ⁿ)/(q − 1)   | a hitelösszeg</sub>
 
-▸ Ha a futamidő kell: kifejezzük q az n-ediket. Az egyensúlyból q az n-ediken egyenlő T osztva T mínusz H szorozva q mínusz 1.
-<sub>🖥️ képernyőn: qn = (T)/(T − H(q − 1))      ⟶      n = (lg T − lg(T − H(q − 1)))/(lg q)</sub>
+---
+
+## 06. dia – Az egyensúly: a futamidő
+
+🎙️ Hangfájl: **06**
+
+Ha a futamidő kell, q az n-ediket fejezzük ki. Az egyensúlyt q mínusz 1-gyel szorozzuk, a jobb oldalon felbontjuk a zárójelet.
+<sub>🖥️ képernyőn: H · qⁿ = T · (qⁿ − 1)/(q − 1)   | · (q − 1) | H(q − 1) · qⁿ = T · qⁿ − T   | + T,   − H(q − 1) · qⁿ</sub>
+
+▸ A q az n-edikes tagokat a jobb oldalra gyűjtjük, a T-t a balra, és kiemeljük a q az n-ediket.
+<sub>🖥️ képernyőn: T = T · qⁿ − H(q − 1) · qⁿ   | kiemelés | T = (T − H(q − 1)) · qⁿ   | : (T − H(q − 1))</sub>
+
+▸ Osztunk a zárójellel: q az n-ediken egyenlő T osztva T mínusz H szorozva q mínusz 1. Logaritmust veszünk, és osztunk lg q-val: megvan az n.
+<sub>🖥️ képernyőn: (T)/(T − H(q − 1)) = qⁿ   | mindkét oldal lg-ja,   : lg q | (lg T − lg(T − H(q − 1)))/(lg q) = n   | a futamidő</sub>
 
 ▸ Figyeld a nevezőt: H szorozva q mínusz 1 az első év kamata. Ha a részlet ennyi vagy kevesebb, a tartozás soha nem fogy el.
 <sub>🖥️ képernyőn: Ha T ≤ H(q − 1), a részlet a kamatot sem fedezi: a tartozás soha nem fogy el!</sub>
 
 ---
 
-## 05. dia – A videó eleji fejtörő: a félidő
+## 07. dia – A videó eleji fejtörő: a félidő
 
-🎙️ Hangfájl: **05**
+🎙️ Hangfájl: **07**
 
 És itt a videó eleji kérdés! Egy 20 éves hitel felénél elfogyott-e a tartozás fele? Legyen 10 millió forint, évi 6 százalék.
 <sub>🖥️ képernyőn: 10 000 000 Ft,   20 év,   évi 6%,   egyenlő részletek   ⟶   10 év után mennyi a tartozás?</sub>
@@ -134,9 +152,9 @@ A futamidő végén, az n-edik részlet után a tartozás nulla. Ebből jön a k
 
 ---
 
-## 06. dia – Mekkora hitelt vehetek fel?
+## 08. dia – Mekkora hitelt vehetek fel?
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **08**
 
 A bankok havonta törlesztetnek. Évi 7,2 százalékos névleges kamatnál a havi kamattényező 1 plusz 7,2 osztva 1200, vagyis 1,006. 15 év az 180 hónap.
 <sub>🖥️ képernyőn: havi kamattényező:   q = 1 + (7,2)/(1200) = 1,006;      n = 15 · 12 = 180 hónap</sub>
@@ -158,9 +176,9 @@ A bankok havonta törlesztetnek. Évi 7,2 százalékos névleges kamatnál a hav
 
 ---
 
-## 07. dia – Hány év alatt fizetem vissza?
+## 09. dia – Hány év alatt fizetem vissza?
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **09**
 
 5 millió forint hitel, évi 8 százalék, és évente 900 ezer forintot tudsz fizetni. Hány év alatt fizeted vissza?
 <sub>🖥️ képernyőn: H = 5 000 000 Ft,   q = 1,08,   T = 900 000 Ft   ⟶   n = ?</sub>
@@ -168,11 +186,26 @@ A bankok havonta törlesztetnek. Évi 7,2 százalékos névleges kamatnál a hav
 ▸ Először nézzük meg, fedezi-e a részlet a kamatot! Az első év kamata 400 ezer, a részlet 900 ezer. Rendben.
 <sub>🖥️ képernyőn: első évi kamat: H(q − 1) = 400 000 < 900 000 ✓</sub>
 
-▸ q az n-ediken egyenlő 900 ezer osztva 900 ezer mínusz 400 ezer, vagyis 1,8. n egyenlő lg 1,8 osztva lg 1,08, körülbelül 7,64.
-<sub>🖥️ képernyőn: 1,08n = (900 000)/(900 000 − 400 000) = 1,8      ⟶      n = (lg 1,8)/(lg 1,08) ≈ 7,64</sub>
+▸ q az n-ediken egyenlő 900 ezer osztva 900 ezer mínusz 400 ezer, vagyis 1,8. Mindkét oldal logaritmusát vesszük.
+<sub>🖥️ képernyőn: 1,08ⁿ = (900 000)/(900 000 − 400 000) | 1,08ⁿ = 1,8   | mindkét oldal lg-ja</sub>
 
-▸ Ez 7 teljes részletet és egy kisebb nyolcadikat jelent. A 7. részlet után 538 598 forint marad, ennek egyéves kamatos értéke az utolsó részlet: 581 686 forint.
-<sub>🖥️ képernyőn: H7 = 5 000 000 · 1,087 − 900 000 · (1,087 − 1)/(0,08) ≈ 538 598   ⟶   utolsó: 538 598 · 1,08 ≈ 581 686 Ft</sub>
+▸ A kitevő előre kerül: n-szer lg 1,08 egyenlő lg 1,8. Osztunk lg 1,08-dal: n körülbelül 7,64.
+<sub>🖥️ képernyőn: n · lg 1,08 = lg 1,8   | : lg 1,08 | n = (lg 1,8)/(lg 1,08) ≈ 7,64</sub>
+
+▸ Ez 7 teljes részletet és egy kisebb nyolcadikat jelent.
+<sub>🖥️ képernyőn: n ≈ 7,64   ⟶   7 teljes részlet + egy kisebb 8. részlet</sub>
+
+---
+
+## 10. dia – Mennyi az utolsó részlet?
+
+🎙️ Hangfájl: **10**
+
+A tartozás képletével számolunk: a 7. részlet után 538 598 forint marad.
+<sub>🖥️ képernyőn: H7 = 5 000 000 · 1,08⁷ − 900 000 · (1,08⁷ − 1)/(0,08) | H7 ≈ 538 598   | Ft</sub>
+
+▸ Ennek egyéves kamatos értéke az utolsó részlet: 538 598 szorozva 1,08-dal, az 581 686 forint.
+<sub>🖥️ képernyőn: az utolsó részlet:   538 598 · 1,08 ≈ 581 686 Ft</sub>
 
 ▸ Tehát 8 év alatt fizeted vissza: 7-szer 900 ezer, és a végén 581 686 forint.
 <sub>🖥️ képernyőn: ✓ 8 év:   7 · 900 000 Ft + 581 686 Ft</sub>
@@ -182,9 +215,9 @@ A bankok havonta törlesztetnek. Évi 7,2 százalékos névleges kamatnál a hav
 
 ---
 
-## 08. dia – Törlesztési terv
+## 11. dia – Törlesztési terv
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **11**
 
 A törlesztési terv minden évre megmutatja: mennyi a tartozás, mennyi a kamat, és a részletből mennyi csökkenti a tőkét. 1,2 millió forint, 4 év, évi 9 százalék: a részlet 370 402 forint.
 <sub>🖥️ képernyőn: T = 1 200 000 · 1,094 · (0,09)/(1,094 − 1) ≈ 370 402 Ft | év · tartozás · kamat (9%) · tőkerész · marad</sub>
@@ -203,9 +236,9 @@ A törlesztési terv minden évre megmutatja: mennyi a tartozás, mennyi a kamat
 
 ---
 
-## 09. dia – Előtörlesztés: két út
+## 12. dia – Előtörlesztés: két út
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **12**
 
 Az előző hitelnél a 2. év végén 651 580 forint a tartozás. Ekkor előtörlesztesz 300 ezer forintot. Marad 351 580.
 <sub>🖥️ képernyőn: a 2. év végén:   651 580 − 300 000 = 351 580 Ft marad</sub>
@@ -217,7 +250,7 @@ Az előző hitelnél a 2. év végén 651 580 forint a tartozás. Ekkor előtör
 <sub>🖥️ képernyőn: 2 · 370 402 − 300 000 − 399 724 = 41 080 Ft kamat megtakarítás</sub>
 
 ▸ A második út: a részlet marad 370 402, és a futamidő rövidül. A 3. évben kifizeted a részletet, és csak 12 820 forint marad. A 4. évben ennek kamatos értéke, 13 974 forint az utolsó részlet.
-<sub>🖥️ képernyőn: 351 580 · 1,09 − 370 402 = 12 820   ⟶   4. évben: 12 820 · 1,09 ≈ 13 974 Ft      (összesen 384 376 Ft)</sub>
+<sub>🖥️ képernyőn: 3. év végén:   351 580 · 1,09 − 370 402 = 12 820 Ft marad | 4. év végén:   12 820 · 1,09 ≈ 13 974 Ft      (összesen 384 376 Ft)</sub>
 
 ▸ A második út még 15 348 forinttal olcsóbb, mert gyorsabban fogy a tőke. Cserébe a 3. évben nagyobb a teher.
 <sub>🖥️ képernyőn: ✓ futamidő-rövidítés: még 15 348 Ft-tal kevesebb kamat</sub>
@@ -227,9 +260,9 @@ Az előző hitelnél a 2. év végén 651 580 forint a tartozás. Ekkor előtör
 
 ---
 
-## 10. dia – Két ajánlat díjakkal: a THM
+## 13. dia – Két ajánlat díjakkal: a THM
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **13**
 
 4 millió forintra van szükséged, 5 évre, év végi részletekkel. Az A bank kamata 6,9 százalék, de a folyósításkor 3 százalék díjat levon. A B bank kamata 7,8 százalék, díj nélkül.
 <sub>🖥️ képernyőn: kell: 4 000 000 Ft kézbe, 5 év:      A: 6,9% + 3% folyósítási díj (levonják)      B: 7,8%, nincs díj</sub>
@@ -248,18 +281,33 @@ Az előző hitelnél a 2. év végén 651 580 forint a tartozás. Ekkor előtör
 
 ---
 
-## 11. dia – Induló tőke és rendszeres befizetés
+## 14. dia – Induló tőke és rendszeres befizetés
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **14**
 
 Megtakarítás induló tőkével: 800 ezer forinttal nyitod a számlát, és minden év elején még 360 ezret befizetsz, évi 4 százalékra. A két rész külön kamatozik, és a végén összeadódik.
-<sub>🖥️ képernyőn: Sn = 800 000 · 1,04n + 360 000 · 1,04 · (1,04n − 1)/(0,04)</sub>
+<sub>🖥️ képernyőn: induló tőke: 800 000 Ft,   minden év elején 360 000 Ft,   évi 4%   ⟶   mikor lesz 6 000 000 Ft? | Sn = 800 000 · 1,04ⁿ + 360 000 · 1,04 · (1,04ⁿ − 1)/(0,04)</sub>
 
-▸ Mikor éri el a 6 millió forintot? Itt két helyen is ott a q az n-ediken. Emeljük ki! 360 ezerszer 1,04 osztva 0,04 az 9 360 000.
-<sub>🖥️ képernyőn: Sn = (800 000 + 9 360 000) · 1,04n − 9 360 000</sub>
+▸ Itt két helyen is ott a q az n-ediken. 360 ezerszer 1,04 osztva 0,04 az 9 360 000. Ezzel beszorozzuk a zárójelet.
+<sub>🖥️ képernyőn: Sn = 800 000 · 1,04ⁿ + 9 360 000 · (1,04ⁿ − 1)   | zárójelbontás | Sn = 800 000 · 1,04ⁿ + 9 360 000 · 1,04ⁿ − 9 360 000   | összevonás</sub>
 
-▸ Az egyenlőtlenség: 10 160 000 szorozva 1,04 az n-ediken, mínusz 9 360 000 legalább 6 millió. Így 1,04 az n-ediken legalább 1,5118.
-<sub>🖥️ képernyőn: 1,04n ≥ (15 360 000)/(10 160 000) ≈ 1,5118      ⟶      n ≥ (lg 1,5118)/(lg 1,04) ≈ 10,54</sub>
+▸ Összevonjuk az 1,04 az n-edikes tagokat: 10 160 000 szorozva 1,04 az n-ediken, mínusz 9 360 000.
+<sub>🖥️ képernyőn: Sn = 10 160 000 · 1,04ⁿ − 9 360 000</sub>
+
+---
+
+## 15. dia – Mikor éri el a 6 millió forintot?
+
+🎙️ Hangfájl: **15**
+
+Az egyenlőtlenség: 10 160 000 szorozva 1,04 az n-ediken, mínusz 9 360 000 legalább 6 millió. Hozzáadunk 9 360 000-et.
+<sub>🖥️ képernyőn: 10 160 000 · 1,04ⁿ − 9 360 000 ≥ 6 000 000   | + 9 360 000 | 10 160 000 · 1,04ⁿ ≥ 15 360 000   | : 10 160 000</sub>
+
+▸ Osztunk 10 160 000-rel: 1,04 az n-ediken legalább 1,5118. Mindkét oldal logaritmusát vesszük; az lg függvény szigorúan nő, a reláció marad.
+<sub>🖥️ képernyőn: 1,04ⁿ ≥ 1,5118   | mindkét oldal lg-ja | n · lg 1,04 ≥ lg 1,5118   | : lg 1,04 &gt; 0</sub>
+
+▸ Az lg 1,04 pozitív, osztunk vele, a reláció most is marad: n legalább 10,54.
+<sub>🖥️ képernyőn: n ≥ (lg 1,5118)/(lg 1,04) ≈ 10,54</sub>
 
 ▸ Tehát legalább 11 év kell.
 <sub>🖥️ képernyőn: ✓ legalább 11 év</sub>
@@ -269,9 +317,9 @@ Megtakarítás induló tőkével: 800 ezer forinttal nyitod a számlát, és min
 
 ---
 
-## 12. dia – Kamatadó
+## 16. dia – Kamatadó
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **16**
 
 A kamat után adót kell fizetni. Ha a feladat azt mondja, hogy évente a kamat 15 százalékát levonják, akkor a kamatnak csak a 85 százaléka marad.
 <sub>🖥️ képernyőn: kamatadó 15%:   a kamatból 85% marad   ⟶   5% helyett 0,85 · 5% = 4,25%</sub>
@@ -290,9 +338,9 @@ A kamat után adót kell fizetni. Ha a feladat azt mondja, hogy évente a kamat 
 
 ---
 
-## 13. dia – Gyűjtés után: kifizetés
+## 17. dia – Gyűjtés után: kifizetés
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **17**
 
 Mi van, ha a pénzt nem gyűjtöd, hanem éveken át felveszed? Van 10 millió forintod évi 4 százalékon, és 15 éven át minden év végén ugyanannyit veszel fel. Mennyit?
 <sub>🖥️ képernyőn: 10 000 000 Ft,   évi 4%,   15 éven át minden év végén x Ft felvétel   ⟶   x = ?</sub>
@@ -311,11 +359,11 @@ Mi van, ha a pénzt nem gyűjtöd, hanem éveken át felveszed? Van 10 millió f
 
 ---
 
-## 14. dia – Most te jössz!
+## 18. dia – Most te jössz!
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **18**
 
-Most te jössz! 3 millió forint hitel 10 évre, évi 8 százalékra, év végi egyenlő részletekkel. Mennyi a részlet, és mennyi a tartozás a 4. részlet után? Állítsd meg a videót, és próbáld meg!
+Most te jössz! 3 millió forint hitel 10 évre, évi 8 százalékra, év végi egyenlő részletekkel. Mennyi a részlet, és mennyi a tartozás a 4. részlet után? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: 3 000 000 Ft hitel, 10 év, évi 8%, év végi egyenlő részletek.
 a) Mekkora az éves részlet? (Forintra.)
 b) Mennyi a tartozás közvetlenül a 4. részlet után? (A képlettel, forintra.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -332,9 +380,9 @@ b) Mennyi a tartozás közvetlenül a 4. részlet után? (A képlettel, forintra
 
 ---
 
-## 15. dia – Mit vigyél magaddal?
+## 19. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **19**
 
 Foglaljuk össze! A tartozás a k-adik részlet után: H q a k-adikon mínusz T szorozva a törttel. A végén nulla: ez az egyensúly.
 <sub>🖥️ képernyőn: Hk = Hqk − T · (qk − 1)/(q − 1);      Hn = 0</sub>
@@ -353,4 +401,4 @@ Foglaljuk össze! A tartozás a k-adik részlet után: H q a k-adikon mínusz T 
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

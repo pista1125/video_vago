@@ -183,8 +183,8 @@ Egy játékot akkor nevezünk igazságosnak, ha hosszú távon senki sem jár j�
 ▸ Fordítsuk meg! 100 forintért dobsz egy kockával, és csak a hatosra kapsz pénzt. Mennyit kellene fizetniük a hatosra, hogy igazságos legyen?
 <sub>🖥️ képernyőn: tét: 100 Ft,   a hatosra x Ft jár.   x = ?</sub>
 
-▸ A várható nyeremény x hatoda. Ez legyen 100. Tehát x egyenlő 600 forint.
-<sub>🖥️ képernyőn: ✓ (x)/(6) = 100      x = 600 Ft</sub>
+▸ Egyhatod eséllyel kapsz x forintot, a várható nyeremény tehát x hatoda. Ez legyen 100 forint, amennyi a tét. Szorzunk 6-tal: x egyenlő 600 forint.
+<sub>🖥️ képernyőn: (x)/(6) = 100   | · 6 | x = 600 | ✓ a hatosra 600 Ft jár</sub>
 
 ▸ Tipikus hiba, hogy 500 forintot írnak, mert a saját tétedet is visszakapod. A nyereséged valóban 500 forint, de a kifizetett összeg 600.
 <sub>🖥️ képernyőn: Kifizetés: 600 Ft, ebből a nyereség 500 Ft. Olvasd el, melyiket kérdezik!</sub>
@@ -220,10 +220,10 @@ Számoljuk ki a szerencsekerékét is! A várható érték 375 volt. Három lép
 <sub>🖥️ képernyőn: eltérések:   −375,   125,   625</sub>
 
 ▸ Második: a négyzeteik, súlyozva a valószínűségekkel. Az összeg 171 875. Ez a szórásnégyzet.
-<sub>🖥️ képernyőn: (1)/(2) · 375² + (1)/(4) · 125² + (1)/(4) · 625² = 171 875</sub>
+<sub>🖥️ képernyőn: D² = (1)/(2) · 375² + (1)/(4) · 125² + (1)/(4) · 625² | = 171 875   | √</sub>
 
 ▸ Harmadik: gyököt vonunk. A szórás körülbelül 415 forint.
-<sub>🖥️ képernyőn: ✓ D = √171 875 ≈ 415 Ft</sub>
+<sub>🖥️ képernyőn: D = √171 875 ≈ 415 Ft</sub>
 
 ▸ Pontosan ugyanaz, mint a statisztikában, csak a relatív gyakoriságok helyén valószínűségek állnak. A gyökvonást ne felejtsd el!
 <sub>🖥️ képernyőn: Mint a statisztikában, csak a súlyok valószínűségek. Gyökvonás!</sub>
@@ -348,7 +348,7 @@ A sáv területét kivonással kapjuk meg a legkönnyebben: a négyzetből levá
 
 🎙️ Hangfájl: **17**
 
-Négy állítás jön. Döntsd el, melyik igaz és melyik hamis! Állítsd meg, ha gondolkodnál!
+Négy állítás jön. Döntsd el te is, melyik igaz és melyik hamis, mielőtt kimondom!
 <sub>🖥️ képernyőn: Négy állítás: várható érték és geometriai valószínűség</sub>
 
 ▸ Az első: a várható érték mindig a lehetséges értékek egyike. Ez hamis, gondolj a kocka 3,5-ére!

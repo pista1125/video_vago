@@ -144,13 +144,16 @@ Hogyan hasonlítasz össze két ajánlatot, ha az egyik évente, a másik havont
 Tipikus emelt feladat: két folyamat, más kezdőértékkel és más szorzóval. Az A város lakossága 30 ezer, és évente 3 százalékkal nő. A B városé 45 ezer, és évente 1 százalékkal nő. Mikor lesz több lakosa az A városnak?
 <sub>🖥️ képernyőn: A: 30 000 fő, évi +3%      B: 45 000 fő, évi +1%      mikor lesz A &gt; B?</sub>
 
-▸ Felírjuk: 30 ezer szorozva 1,03 az n-ediken nagyobb, mint 45 ezer szorozva 1,01 az n-ediken.
-<sub>🖥️ képernyőn: 30 000 · 1,03n &gt; 45 000 · 1,01n</sub>
+▸ Felírjuk: 30 ezer szorozva 1,03 az n-ediken nagyobb, mint 45 ezer szorozva 1,01 az n-ediken. Osztunk 30 ezerrel: a jobb oldalon 1,5-szer 1,01 az n-ediken marad.
+<sub>🖥️ képernyőn: 30 000 · 1,03ⁿ &gt; 45 000 · 1,01ⁿ   | : 30 000 | 1,03ⁿ &gt; 1,5 · 1,01ⁿ   | : 1,01ⁿ</sub>
 
-▸ A trükk: a hatványokat az egyik oldalra, a számokat a másikra. Osztunk 30 ezerrel és 1,01 az n-edikennel. Ezek pozitívak, a reláció marad.
-<sub>🖥️ képernyőn: ((1,03)/(1,01))n &gt; (45 000)/(30 000) = 1,5</sub>
+▸ A trükk: a hatványokat az egyik oldalra gyűjtjük. Osztunk 1,01 az n-edikennel is. Ez pozitív, a reláció marad: 1,03 per 1,01 az n-ediken nagyobb, mint 1,5.
+<sub>🖥️ képernyőn: ((1,03)/(1,01))ⁿ &gt; 1,5   | mindkét oldal lg-ja</sub>
 
-▸ Logaritmust veszünk; az lg függvény szigorúan nő. Az lg 1,03 per 1,01 pozitív, mert a hányados egynél nagyobb, így a reláció marad. n nagyobb, mint kb. 20,68.
+▸ Logaritmust veszünk; az lg függvény szigorúan nő, ezért a reláció marad. A kitevő előre kerül: n-szer lg 1,03 per 1,01 nagyobb, mint lg 1,5.
+<sub>🖥️ képernyőn: n · lg (1,03)/(1,01) &gt; lg 1,5   | : lg (1,03)/(1,01) &gt; 0</sub>
+
+▸ Az lg 1,03 per 1,01 pozitív, mert a hányados egynél nagyobb. Pozitív számmal osztunk, így a reláció marad. n nagyobb, mint kb. 20,68.
 <sub>🖥️ képernyőn: n &gt; (lg 1,5)/(lg (1,03 : 1,01)) ≈ 20,68</sub>
 
 ▸ Ellenőrzés: 20 év múlva az A város kb. 54 183, a B kb. 54 909 fős: még a B nagyobb. 21 év múlva 55 809 és 55 458: már az A.
@@ -187,16 +190,16 @@ Nézzük meg grafikonon! A B város magasabbról indul, de lassabban nő.
 🎙️ Hangfájl: **08**
 
 Gyakran a modell alakját tudjuk, de az állandókat nem. Egy bejegyzés megosztásainak száma t nappal a közzététel után jó közelítéssel N t egyenlő a-szor b a t-ediken.
-<sub>🖥️ képernyőn: Exponenciális modell: N(t) = a · bt      a: kezdőérték,  b: a napi szorzó</sub>
+<sub>🖥️ képernyőn: modell:   N(t) = a · bt      a: kezdőérték,  b: a napi szorzó</sub>
 
-▸ Tudjuk: a második napon 1800, az ötödik napon 6075 megosztás volt. Két adat, két ismeretlen.
-<sub>🖥️ képernyőn: N(2) = a · b2 = 1800      N(5) = a · b5 = 6075</sub>
+▸ Tudjuk: a második napon 1800, az ötödik napon 6075 megosztás volt. Két adat, két ismeretlen: a-szor b az ötödiken egyenlő 6075, és a-szor b a négyzeten egyenlő 1800.
+<sub>🖥️ képernyőn: a · b⁵ = 6075   | N(5) | a · b² = 1800   | N(2);   osztjuk a két egyenletet</sub>
 
-▸ A trükk: elosztjuk a két egyenletet egymással. Az a kiesik: b a köbön egyenlő 6075 per 1800, az 3,375.
-<sub>🖥️ képernyőn: (a · b5)/(a · b2) = b3 = (6075)/(1800) = 3,375      ⟶      b = 1,5</sub>
+▸ A trükk: elosztjuk a két egyenletet egymással. Az a kiesik: b a köbön egyenlő 6075 per 1800, az 3,375. Köbgyököt vonunk: b egyenlő 1,5.
+<sub>🖥️ képernyőn: b³ = (6075)/(1800) = 3,375   | ∛ | b = 1,5</sub>
 
-▸ Visszahelyettesítve: a-szor 2,25 egyenlő 1800, tehát a egyenlő 800.
-<sub>🖥️ képernyőn: a · 1,52 = 1800      ⟶      a = 800</sub>
+▸ Visszahelyettesítünk a második napra: a-szor 1,5 a négyzeten, vagyis a-szor 2,25 egyenlő 1800. Osztunk 2,25-dal: a egyenlő 800.
+<sub>🖥️ képernyőn: a · 1,5² = 1800   | 1,5² = 2,25 | a · 2,25 = 1800   | : 2,25 | a = 800</sub>
 
 ▸ A modell: N t egyenlő 800-szor 1,5 a t-ediken. Naponta másfélszeresére, vagyis 50 százalékkal nő.
 <sub>🖥️ képernyőn: N(t) = 800 · 1,5t   –   naponta +50%</sub>
@@ -216,11 +219,11 @@ A radioaktív bomlást a felezési idővel adják meg. A szén-14 felezési idej
 ▸ Egy csontban a szén-14 eredeti mennyiségének már csak 30 százaléka van meg. Milyen régi?
 <sub>🖥️ képernyőn: megmaradt: 30%   ⟶   t = ?</sub>
 
-▸ Felírjuk: 0,5 a t per 5730-adikon egyenlő 0,3. Logaritmust veszünk.
-<sub>🖥️ képernyőn: 0,5t / 5730 = 0,3      ⟶      (t)/(5730) · lg 0,5 = lg 0,3</sub>
+▸ Felírjuk: 0,5 a t per 5730-adikon egyenlő 0,3. Mindkét oldal logaritmusát vesszük, a kitevő előre kerül.
+<sub>🖥️ képernyőn: 0,5^(t / 5730) = 0,3   | mindkét oldal lg-ja | (t)/(5730) · lg 0,5 = lg 0,3   | : lg 0,5</sub>
 
-▸ Itt osztunk lg 0,5-tel, ami negatív, de egyenletnél ez nem gond. t kb. 9953 év.
-<sub>🖥️ képernyőn: t = 5730 · (lg 0,3)/(lg 0,5) ≈ 9953 év</sub>
+▸ Osztunk lg 0,5-tel. Ez negatív, de egyenletnél ez nem gond. Aztán szorzunk 5730-cal: t kb. 9953 év.
+<sub>🖥️ képernyőn: (t)/(5730) = (lg 0,3)/(lg 0,5)   | · 5730 | t ≈ 9953   | év</sub>
 
 ▸ Ellenőrzés: két felezési idő, 11 460 év után 25 százalék maradna. A 30 százalék ennél kicsit több, tehát kicsit fiatalabb a csont. Stimmel.
 <sub>🖥️ képernyőn: Ellenőrzés: 2 felezési idő (11 460 év) ⟶ 25%;  30% &gt; 25% ⟶ fiatalabb ✓</sub>
@@ -294,7 +297,7 @@ Az adónál fontos, mikor vonják le. Ha minden év végén, akkor a nettó kama
 
 🎙️ Hangfájl: **13**
 
-Most te jössz! Egy betét névleges kamata évi 8 százalék, és negyedévente tőkésítenek. Mennyi az effektív kamatláb? És mennyi lesz 500 ezer forintból 3 év alatt?
+Most te jössz! Egy betét névleges kamata évi 8 százalék, és negyedévente tőkésítenek. Mennyi az effektív kamatláb? És mennyi lesz 500 ezer forintból 3 év alatt? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Egy betét névleges kamata évi 8%, a bank negyedévente tőkésít.
 a) Mennyi az effektív éves kamatláb?
 b) Mennyi lesz 500 000 Ft-ból 3 év alatt? (Forintra kerekíts!) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>

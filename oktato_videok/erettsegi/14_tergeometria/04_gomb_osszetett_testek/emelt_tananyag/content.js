@@ -2,9 +2,11 @@
 // Forrás: skillup-academy/src/components/math/graduation/topics/14-tergeometria/04-gomb-osszetett-testek (theory.tsx, examples.tsx); weboldal-kulcs: e-gomb-osszetett-testek.
 // Csak elmélet és kidolgozott minták; a hivatalos érettségi feladatok a párjában vannak: ../emelt_feladatmegoldas.
 // Visszautalás: gömb, félgömb, összetett és hasonló testek – 14.4 közép; Cavalieri-elv – 14.2 emelt; szélsőérték deriválással, a félgömb alá írt torta – 10.3.
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 18. Ábrák: ../abrak144.js és a közös ../../ter.js.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, tort, cs, SZUNET } = require('../../../../engine/elemek');
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 22. Ábrák: ../abrak144.js és a közös ../../ter.js.
+const { sor, kiemelt, jegyzet, eredmeny, valasz, tort, lev, cs, SZUNET } = require('../../../../engine/elemek');
 const { T, J, eltol, ivPontok, telj, N, K, ELL, OTLET } = require('../abrak144');
+// levezetéssor széles bal oldallal (a kártya minden sora ugyanazzal a szélességgel, hogy az egyenlőségjelek egymás alatt maradjanak)
+const szl = (w) => (b, j, muv, o) => lev(`<span style="display:inline-block;min-width:${w}px;text-align:right;white-space:nowrap">${b}</span>`, j, muv, o);
 const O = [0, 0, 0], q3 = Math.sqrt(3), q6 = Math.sqrt(6);
 
 // 3. téglatest 2 × 3 × 6 a gömbben (R = 3,5)
@@ -112,163 +114,184 @@ module.exports = {
         show: [T.TR('t', F3, '6 × 3 × 2 cm-es téglatest', 500), sor('blue', '1', 'köré írt gömb: minden csúcs rajta van')] },
       { say: 'A téglatest középpontja minden csúcstól ugyanolyan messze van, tehát ez a gömb középpontja. Az átmérő a testátló.',
         show: [cs('t', { mutat: ['d', 'g'] }), sor('red', '2', '2R = testátló')] },
-      { say: 'A testátló gyök 36 plusz 9 plusz 4, vagyis gyök 49, az 7. A sugár tehát 3,5 centi.', show: sor('purple', '3', `2R = √(${N(6)} + ${N(3)} + ${N(2)}) = 7   ⟶   R = 3,5 cm`) },
+      { say: 'A testátló négyzete 36 plusz 9 plusz 4, vagyis 49. Gyököt vonunk: a testátló 7. Ez 2R, a fele tehát a sugár: 3,5 centi.', show: [lev(N('(2R)'), `${N(6)} + ${N(3)} + ${N(2)} = 49`, '√'), lev('2R', '7 cm', ': 2'), lev('R', '3,5 cm')] },
       { say: 'Az a élű kocka testátlója a gyök 3, a sugár ennek a fele.', show: telj(kiemelt('purple', 'A köré írt gömb sugara', `téglatest: R = ${tort(`√(${N('a')} + ${N('b')} + ${N('c')})`, 2)}          kocka: R = ${tort('a√3', 2)}`)) },
       { say: 'Fordítva is hasznos: ha egy gömbbe kockát írsz, a kocka éle 2R per gyök 3.', show: telj(jegyzet(`gömbbe írt kocka éle:   a = ${tort('2R', '√3')}`)) },
     ] },
     // 4
     { kicker: 'Köré írt gömb', title: 'Henger a gömbben', steps: [
       { say: 'Most egy henger: a sugara 6, a magassága 16 centi. Vágd el egy olyan síkkal, amely átmegy a tengelyén! A gömbből főkör, a hengerből téglalap lesz.',
-        show: [T.TR('h', F4, 'a tengelymetszet: kör, benne 12 × 16-os téglalap', 470), sor('blue', '1', 'tengelymetszet: 12 × 16-os téglalap a körben')] },
-      { say: 'A középpont a tengely felénél van, 8 centire az alaplaptól. Kész a derékszögű háromszög.', show: [cs('h', { mutat: ['h'] }), sor('purple', '2', `${N('R')} = ${N('r')} + ${N(`(${tort('m', 2)})`)}`)] },
-      { say: 'R egyenlő gyök 36 plusz 64, az 10 centi.', show: valasz(`R = √(${N(6)} + ${N(8)}) = <b>10 cm</b>`) },
+        show: [T.TR('h', F4, 'a tengelymetszet: kör, benne 12 × 16-os téglalap', 470), sor('blue', '•', 'tengelymetszet: 12 × 16-os téglalap a körben')] },
+      { say: 'A középpont a tengely felénél van, 8 centire az alaplaptól. Kész a derékszögű háromszög: R négyzet egyenlő r négyzet plusz m fele a négyzeten.', show: [cs('h', { mutat: ['h'] }), lev(N('R'), `${N('r')} + ${N(`(${tort('m', 2)})`)}`)] },
+      { say: 'Beírva: 36 plusz 64, az 100. Gyököt vonunk, az R 10 centi.', show: [lev('', `${N(6)} + ${N(8)} = 100`, '√'), valasz('R = <b>10 cm</b>')] },
       { say: 'Ellenőrzés: a 12-szer 16-os téglalap átlója 20, ez valóban az átmérő.', show: ELL(`√(${N(12)} + ${N(16)}) = 20 = 2R`) },
       { say: 'Figyelj: a téglalap egyik oldala az átmérő, 2r, nem a sugár! Ez a leggyakoribb elírás.', show: telj(jegyzet('A tengelymetszet oldalai: <b>2r</b> és m, nem r és m!')) },
     ] },
     // 5
     { kicker: 'Köré írt gömb', title: 'Kúp a gömbben', steps: [
       { say: 'Egy kúp alapkörének sugara 12, a magassága 18 centi. A tengelymetszet egy egyenlő szárú háromszög, a gömbé a köré írt kör.',
-        show: [T.TR('k', F5, 'a kúp tengelymetszete a köré írt körben', 490), sor('blue', '1', 'r = 12,   m = 18,   R = ?')] },
+        show: [T.TR('k', F5, 'a kúp tengelymetszete a köré írt körben', 490), sor('blue', '•', 'r = 12,   m = 18,   R = ?')] },
       { say: 'A középpont a tengelyen van. A csúcstól R-re, tehát az alaplaptól 18 mínusz R-re. Pitagorasz-tétel!',
-        show: [cs('k', { mutat: ['h'] }), sor('purple', '2', `${N(12)} + ${N('(18 − R)')} = ${N('R')}`)] },
-      { say: 'Kibontva az R négyzet kiesik: 144 plusz 324 egyenlő 36 R. Ebből R egyenlő 13.', show: sor('purple', '3', '144 + 324 = 36R   ⟶   R = 13 cm') },
-      { say: 'És ha a kúp lapos? Sugár 12, magasság 8. Most a középpont a kúpon kívül van, a távolság R mínusz 8. A négyzete ugyanaz, ezért ugyanaz az egyenlet jó.',
-        show: [cs('k', { rejt: ['h'], mutat: ['l'] }), sor('green', '4', `${N(12)} + ${N('(8 − R)')} = ${N('R')}   ⟶   R = 13 cm`)] },
-      { say: 'Ugyanaz a gömb! A két kúp együtt kiadja az átmérőt: 18 plusz 8 az 26.', show: ELL('18 + 8 = 26 = 2R') },
-      { say: 'Általánosan: R egyenlő r négyzet plusz m négyzet per 2m, vagyis az alkotó négyzete osztva a magasság kétszeresével.',
-        show: telj(kiemelt('purple', 'Kúp köré írt gömb', `${N('r')} + ${N('(m − R)')} = ${N('R')}   ⟶   R = ${tort(`${N('r')} + ${N('m')}`, '2m')} = ${tort(N('a'), '2m')}`)) },
+        show: [cs('k', { mutat: ['h'] }), szl(410)(`${N(12)} + ${N('(18 − R)')}`, N('R'), 'Pitagorasz-tétel')] },
+      { say: 'Felbontjuk a zárójelet: 144 plusz 324 mínusz 36R plusz R négyzet. Mindkét oldalból kivonunk R négyzetet, így az R négyzet kiesik.', show: [szl(410)(`144 + 324 − 36R + ${N('R')}`, N('R'), `− ${N('R')}`), szl(410)('468 − 36R', '0', '+ 36R')] },
+      { say: 'Hozzáadunk 36R-t: 468 egyenlő 36R. Osztunk 36-tal, az R 13 centi.', show: [szl(410)('468', '36R', ': 36'), valasz('R = <b>13 cm</b>')] },
     ] },
     // 6
+    { kicker: 'Köré írt gömb', title: 'Lapos kúp, és az általános képlet', steps: [
+      { say: 'És ha a kúp lapos? Sugár 12, magasság 8. Most a középpont a kúpon kívül van, a távolság R mínusz 8. A négyzete ugyanaz, mint a 8 mínusz R-é, ezért ugyanaz az egyenlet jó.',
+        show: [T.TR('k', F5, 'a kúp tengelymetszete a köré írt körben', 490), cs('k', { mutat: ['l'] }), lev(`${N(12)} + ${N('(8 − R)')}`, N('R'))] },
+      { say: 'Felbontva az R négyzet megint kiesik: 208 mínusz 16R egyenlő nulla. Hozzáadunk 16R-t, osztunk 16-tal: az R megint 13 centi.', show: [lev('144 + 64 − 16R', '0', '+ 16R,   : 16'), lev('13 cm', 'R')] },
+      { say: 'Ugyanaz a gömb! A két kúp együtt kiadja az átmérőt: 18 plusz 8 az 26.', show: ELL('18 + 8 = 26 = 2R') },
+      { say: 'Általánosan is így megy. Ha az R négyzet kiesett, ez marad: r négyzet plusz m négyzet egyenlő 2mR. Osztunk 2m-mel.',
+        show: [lev(`${N('r')} + ${N('m')} − 2mR`, '0', '+ 2mR,   : 2m'), lev(tort(`${N('r')} + ${N('m')}`, '2m'), 'R')] },
+      { say: 'A számláló éppen az alkotó négyzete, tehát R egyenlő az alkotó négyzete osztva a magasság kétszeresével.',
+        show: telj(kiemelt('purple', 'Kúp köré írt gömb', `R = ${tort(`${N('r')} + ${N('m')}`, '2m')} = ${tort(N('a'), '2m')}`)) },
+    ] },
+    // 7
     { kicker: 'Köré írt gömb', title: 'Szabályos gúla a gömbben', steps: [
       { say: 'Egy szabályos négyoldalú gúla alapéle 8, a magassága is 8 centi. Mekkora a köré írt gömb sugara? Melyik síkmetszet kell?',
-        show: [T.TR('g', F6, 'négyzet alapú gúla a köré írt gömbben', 480), sor('blue', '1', 'a = 8,   m = 8,   R = ?')] },
-      { say: 'Olyan, amelyik átmegy a csúcsokon! Az oldalélen és a magasságon át vágj, ne az oldalfelezőn.', show: [cs('g', { mutat: ['h'] }), sor('purple', '2', 'sík: oldalél + magasság')] },
-      { say: 'Az alap középpontja és egy csúcs távolsága a négyzet átlójának a fele: 4 gyök 2. A négyzete 32.', show: sor('purple', '3', `r₀ = ${tort('8√2', 2)} = 4√2,   ${N('r₀')} = 32`) },
-      { say: 'Innen ugyanaz, mint a kúpnál: 32 plusz 64 osztva 16-tal, az 6. A sugár 6 centi.', show: valasz(`R = ${tort('32 + 64', 16)} = <b>6 cm</b>`) },
+        show: [T.TR('g', F6, 'négyzet alapú gúla a köré írt gömbben', 480), sor('blue', '•', 'a = 8,   m = 8,   R = ?')] },
+      { say: 'Olyan, amelyik átmegy a csúcsokon! Az oldalélen és a magasságon át vágj, ne az oldalfelezőn.', show: [cs('g', { mutat: ['h'] }), sor('purple', '•', 'sík: oldalél + magasság')] },
+      { say: 'Az alap középpontja és egy csúcs távolsága a négyzet átlójának a fele: 4 gyök 2. A négyzete 32.', show: [lev('r₀', `${tort('8√2', 2)} = 4√2`, '( )²'), lev(N('r₀'), '32')] },
+      { say: 'Innen ugyanaz, mint a kúpnál: 32 plusz 8 mínusz R a négyzeten egyenlő R négyzettel. Az R négyzet kiesik: 32 plusz 64 mínusz 16R egyenlő nulla. Hozzáadunk 16R-t, osztunk 16-tal: a sugár 6 centi.', show: [lev(`32 + ${N('(8 − R)')}`, N('R'), 'felbontás', { uj: true }), lev('32 + 64 − 16R', '0', '+ 16R,   : 16'), valasz('R = <b>6 cm</b>')] },
       { say: 'Ellenőrzés: a középpont 2 centire van az alaptól. 32 plusz 4 az 36, ez tényleg 6 a négyzeten.', show: ELL(`${N('r₀')} + ${N('(8 − 6)')} = 32 + 4 = ${N(6)}`) },
       { say: 'A tipikus hiba, hogy r nullának az alapél felét, 4-et írnak. Az a beírt kör sugara, a köré írt gömbhöz a csúcsok kellenek.', show: telj(jegyzet('köré írt gömb: metszet a <b>csúcsokon</b> át          beírt gömb: metszet az <b>oldalfelezőkön</b> át')) },
     ] },
-    // 7
+    // 8
     { kicker: 'Beírt gömb', title: 'A legerősebb eszköz: V = A · ρ / 3', steps: [
       { say: 'A beírt gömb belülről minden lapot érint. Tehát a középpontja minden laptól ugyanolyan messze van, éppen a sugárnyira. A sugarat róval jelöljük.',
         show: [T.TR('b', F7, 'gúla a beírt gömbjével', 520), sor('blue', '1', 'O minden laptól ρ távolságra van')] },
       { say: 'Kösd össze a középpontot a csúcsokkal! A test annyi gúlára esik szét, ahány lapja van.', show: [cs('b', { mutat: ['b', 'e'] }), sor('purple', '2', 'laponként egy gúla, csúcsa az O')] },
       { say: 'Mindegyiknek ró a magassága. A térfogatuk tehát egyharmadszor a lap területe szor ró.', show: sor('purple', '3', `egy gúla: ${tort(1, 3)} · T<sub>lap</sub> · ρ`) },
-      { say: 'Add össze az összeset! A lapok területének összege a felszín. Megvan a képlet.',
-        show: telj(kiemelt('purple', 'Beírt gömb sugara', `V = ${tort(1, 3)} · A · ρ          ⟶          ρ = ${tort('3V', 'A')}`)) },
-      { say: 'Példa: az alapél 6, a magasság 4, ekkor az oldallap magassága 5. A térfogat 48, a felszín 36 plusz 60, az 96. Ró egyenlő 144 osztva 96-tal, az 1,5 centi.',
-        show: telj(sor('green', '4', `a = 6, m = 4:   V = 48,   A = 36 + 4 · ${tort('6 · 5', 2)} = 96   ⟶   ρ = ${tort(144, 96)} = 1,5 cm`)) },
+      { say: 'Add össze az összeset! A lapok területének összege a felszín: V egyenlő egyharmad A-szor ró. Szorzunk 3-mal, osztunk A-val, és megvan a ró.',
+        show: [lev('V', `${tort(1, 3)} · A · ρ`, '· 3,   : A'), lev(tort('3V', 'A'), 'ρ')] },
       { say: 'Csak olyan testre jó, amelybe tényleg írható minden lapot érintő gömb! Egy lapos téglatestnél például nincs ilyen.', show: telj(jegyzet('Csak akkor használd, ha <b>van</b> beírt gömb! Szabályos gúlába és kúpba mindig írható.')) },
     ] },
-    // 8
-    { kicker: 'Beírt gömb', title: 'Gömb a kúpban: két út', steps: [
-      { say: 'Egy kúp sugara 8, magassága 15 centi. Az alkotója gyök 64 plusz 225, az 17. Mekkora gömb fér bele?',
-        show: [T.TR('c', F8, 'a kúp tengelymetszete a beírt körrel', 440), sor('blue', '1', 'r = 8,   m = 15,   a = 17')] },
-      { say: 'Az első út hasonlósággal megy. Az érintési ponthoz húzott sugár merőleges az alkotóra. A kis háromszög hasonló a nagyhoz, mert a csúcsnál közös a szögük.',
-        show: [cs('c', { mutat: ['h'] }), sor('purple', '2', `${tort('ρ', '15 − ρ')} = ${tort(8, 17)}`)] },
-      { say: 'Átszorozva 17 ró egyenlő 120 mínusz 8 ró, ebből 25 ró egyenlő 120. Ró egyenlő 4,8 centi.', show: sor('purple', '3', '17ρ = 120 − 8ρ   ⟶   ρ = 4,8 cm') },
-      { say: 'A második út a képlet. A kúpra is igaz! A térfogat 320 pi, a felszín 8 pi szor 8 plusz 17, az 200 pi. 960 osztva 200-zal szintén 4,8.',
-        show: sor('green', '4', `ρ = ${tort('3V', 'A')} = ${tort('960π', '200π')} = 4,8 cm`) },
-      { say: 'Kúpnál tehát ró egyenlő r-szer m per r plusz a. Ha a vizsgán használod, írd le, honnan jön!', show: telj(kiemelt('purple', 'Kúpba írt gömb', `ρ = ${tort('r · m', 'r + a')} = ${tort('8 · 15', '8 + 17')} = 4,8 cm`)) },
-    ] },
     // 9
-    { kicker: 'Mindkettő', title: 'A szabályos tetraéder két gömbje', steps: [
-      { say: 'A szabályos tetraédernél a köré írt és a beírt gömb középpontja ugyanaz a pont. Miért? Mert mind a négy lapja és csúcsa egyforma szerepű.',
-        show: [T.TR('t', F9, 'szabályos tetraéder a magasságával és a középpontjával', 480), sor('blue', '1', 'közös középpont')] },
-      { say: 'A középpontból négy egyforma kis gúlára bomlik. Egynek a térfogata az egész negyede, és az alapja ugyanaz. Tehát a magassága is negyede a testmagasságnak.',
-        show: [cs('t', { mutat: ['e'] }), sor('amber', '2', `ρ = ${tort('m', 4)}`)] },
-      { say: 'A középponttól a csúcsig a maradék háromnegyed van. A köré írt gömb sugara tehát háromszorosa a beírténak.',
-        show: [cs('t', { mutat: ['r'] }), sor('purple', '3', `R = ${tort('3m', 4)} = 3ρ`)] },
-      { say: 'A testmagasság a gyök 6 per 3. Ha az él 12, ez 4 gyök 6. A beírt gömb sugara gyök 6, körülbelül 2,45, a köré írté 3 gyök 6, körülbelül 7,35 centi.',
-        show: sor('green', '4', 'a = 12:   m = 4√6,   ρ = √6 ≈ 2,45,\nR = 3√6 ≈ 7,35 cm') },
-      { say: 'Egy vizsgán nem kell kívülről tudnod a két képletet. Elég, ha emlékszel: negyed és háromnegyed.', show: telj(kiemelt('purple', 'Szabályos tetraéder', `m = ${tort('a√6', 3)}          ρ = ${tort('m', 4)}          R = ${tort('3m', 4)}`)) },
+    { kicker: 'Beírt gömb', title: 'Példa: gömb a szabályos gúlában', steps: [
+      { say: 'Példa: egy szabályos négyoldalú gúla alapéle 6, a magassága 4 centi. A térfogata 36-szor 4 per 3, az 48.',
+        show: [T.TR('b', F7, 'gúla a beírt gömbjével', 520), sor('blue', '•', 'a = 6,   m = 4,   ρ = ?'), lev('V', `${tort(`${N(6)} · 4`, 3)} = 48 cm³`)] },
+      { say: 'A felszínhez az oldallap magassága kell. A négyzete 3 a négyzeten plusz 4 a négyzeten, az 25, tehát a magasság 5.', show: [lev(N('m<sub>o</sub>'), `${N(3)} + ${N(4)} = 25`, '√', { uj: true }), lev('m<sub>o</sub>', '5 cm')] },
+      { say: 'A felszín 36 plusz négyszer 6-szor 5 per 2, vagyis 36 plusz 60, az 96.', show: [lev('A', `${N(6)} + 4 · ${tort('6 · 5', 2)}`, '', { uj: true }), lev('', '36 + 60 = 96 cm²')] },
+      { say: 'Ró egyenlő 3V per A, vagyis 144 osztva 96-tal, az 1,5 centi.', show: [lev('ρ', `${tort('3 · 48', 96)} = ${tort(144, 96)}`, tort('3V', 'A'), { uj: true }), valasz('ρ = <b>1,5 cm</b>')] },
     ] },
     // 10
+    { kicker: 'Beírt gömb', title: 'Gömb a kúpban: két út', steps: [
+      { say: 'Egy kúp sugara 8, magassága 15 centi. Az alkotó négyzete 64 plusz 225, az 289, tehát az alkotó 17. Mekkora gömb fér bele?',
+        show: [T.TR('c', F8, 'a kúp tengelymetszete a beírt körrel', 440), lev('a', `√(${N(8)} + ${N(15)}) = 17 cm`, 'alkotó')] },
+      { say: 'Az első út hasonlósággal megy. Az érintési ponthoz húzott sugár merőleges az alkotóra. A kis háromszög hasonló a nagyhoz, mert a csúcsnál közös a szögük.',
+        show: [cs('c', { mutat: ['h'] }), lev(tort('ρ', '15 − ρ'), tort(8, 17), '· 17(15 − ρ)', { uj: true })] },
+      { say: 'Átszorozva 17 ró egyenlő 120 mínusz 8 ró. Hozzáadunk 8 rót: 25 ró egyenlő 120. Osztunk 25-tel, a ró 4,8 centi.', show: [lev('17ρ', '120 − 8ρ', '+ 8ρ'), lev('25ρ', '120', ': 25'), lev('ρ', '<b>4,8 cm</b>')] },
+      { say: 'A második út a képlet. A kúpra is igaz! A térfogat 64 pi-szer 15 per 3, az 320 pi. A felszín 8 pi szor 8 plusz 17, az 200 pi. A 3V per A 960 pi osztva 200 pi-vel, ez szintén 4,8.',
+        show: [lev('V', `${tort(`${N(8)}π · 15`, 3)} = 320π`, '', { uj: true }), lev('A', '8π · (8 + 17) = 200π'), lev('ρ', `${tort('960π', '200π')} = <b>4,8 cm</b>`, tort('3V', 'A'))] },
+      { say: 'Kúpnál tehát ró egyenlő r-szer m per r plusz a. Ha a vizsgán használod, írd le, honnan jön!', show: telj(valasz(`kúpba írt gömb:   ρ = ${tort('r · m', 'r + a')} = ${tort('8 · 15', '8 + 17')} = <b>4,8 cm</b>`)) },
+    ] },
+    // 11
+    { kicker: 'Mindkettő', title: 'A szabályos tetraéder két gömbje', steps: [
+      { say: 'A szabályos tetraédernél a köré írt és a beírt gömb középpontja ugyanaz a pont. Miért? Mert mind a négy lapja és csúcsa egyforma szerepű.',
+        show: [T.TR('t', F9, 'szabályos tetraéder a magasságával és a középpontjával', 480), sor('blue', '•', 'közös középpont')] },
+      { say: 'A középpontból négy egyforma kis gúlára bomlik. Egynek a térfogata az egész negyede, és az alapja ugyanaz. Tehát a magassága is negyede a testmagasságnak.',
+        show: [cs('t', { mutat: ['e'] }), lev('ρ', tort('m', 4))] },
+      { say: 'A középponttól a csúcsig a maradék háromnegyed van. A köré írt gömb sugara tehát háromszorosa a beírténak.',
+        show: [cs('t', { mutat: ['r'] }), lev('R', `m − ${tort('m', 4)} = ${tort('3m', 4)}`), lev('', '3ρ')] },
+      { say: 'A testmagasság a gyök 6 per 3. Ha az él 12, ez 4 gyök 6. A beírt gömb sugara ennek a negyede: gyök 6, körülbelül 2,45. A köré írté 3 gyök 6, körülbelül 7,35 centi.',
+        show: [lev('m', `${tort('12√6', 3)} = 4√6`, 'a = 12 cm', { uj: true }), lev('ρ', '√6 ≈ 2,45 cm'), lev('R', '3√6 ≈ 7,35 cm')] },
+      { say: 'Egy vizsgán nem kell kívülről tudnod a két képletet. Elég, ha emlékszel: negyed és háromnegyed.', show: telj(kiemelt('purple', 'Szabályos tetraéder', `m = ${tort('a√6', 3)}          ρ = ${tort('m', 4)}          R = ${tort('3m', 4)}`)) },
+    ] },
+    // 12
     { kicker: 'Forgástestek', title: 'Derékszögű háromszög az átfogó körül', steps: [
       { say: 'Forgatásnál az első lépés: tükrözd az idomot a tengelyre! Így azonnal látod a test tengelymetszetét. Itt egy 7, 24, 25 oldalú derékszögű háromszög, a tengely az átfogó.',
-        show: [T.TR('f', F10, '7, 24, 25 oldalú háromszög, a tengely a 25-ös oldal', 380), cs('f', { mutat: ['f'] }), sor('blue', '1', 'két kúp, közös alapkörrel')] },
-      { say: 'A közös sugár az átfogóhoz tartozó magasság. A területből: 7-szer 24 osztva 25-tel, az 6,72.',
-        show: [cs('f', { mutat: ['r'] }), sor('purple', '2', `r = ${tort('7 · 24', 25)} = 6,72 cm`)] },
-      { say: 'A két kúp magassága együtt éppen az átfogó. Ezért nem kell külön kiszámolnod őket!', show: sor('purple', '3', `V = ${tort(1, 3)}${N('r')}π(m₁ + m₂) = ${tort(1, 3)}${N('r')}π · 25`) },
+        show: [T.TR('f', F10, '7, 24, 25 oldalú háromszög, a tengely a 25-ös oldal', 380), cs('f', { mutat: ['f'] }), sor('blue', '•', 'két kúp, közös alapkörrel')] },
+      { say: 'A közös sugár az átfogóhoz tartozó magasság. A terület kétszerese kétféleképpen: 25-ször r egyenlő 7-szer 24, vagyis 168. Osztunk 25-tel: az r 6,72 centi.',
+        show: [cs('f', { mutat: ['r'] }), lev('25 · r', '7 · 24 = 168', ': 25'), lev('r', '6,72 cm')] },
+      { say: 'A két kúp térfogatát összeadjuk, és kiemelünk. A két magasság együtt éppen az átfogó, 25 centi. Ezért nem kell külön kiszámolnod őket!', show: [lev('V', `${tort(1, 3)}${N('r')}π(m₁ + m₂)`, 'két kúp', { uj: true }), lev('', `${tort(1, 3)} · ${N('6,72')}π · 25`)] },
       { say: 'A térfogat körülbelül 1182 köbcentiméter.', show: valasz('V ≈ <b>1182 cm³</b>') },
-      { say: 'A felszín a két palást: r pi szor 7 plusz 24. Körülbelül 654,5 négyzetcentiméter. A közös körlap belül van, nem számít.',
-        show: sor('green', '4', 'A = rπ(7 + 24) ≈ 654,5 cm²') },
+      { say: 'A felszín a két palást: r pi szor 7, meg r pi szor 24, vagyis 6,72 pi-szer 31. Körülbelül 654,5 négyzetcentiméter. A közös körlap belül van, nem számít.',
+        show: [lev('A', 'rπ · 7 + rπ · 24', 'két palást'), lev('', '6,72π · 31'), lev('', '<b>654,5 cm²</b>', '', { jel: '≈' })] },
       { say: 'Ez a trükk bármilyen háromszögre jó, ha a leghosszabb oldala körül forgatod: egyharmad, a magasság négyzete, pi, és az oldal.',
         show: telj(jegyzet(`A leghosszabb oldal körül forgatva:   V = ${tort(1, 3)} · ${N('(magasság)')} · π · oldal`)) },
     ] },
-    // 11
+    // 13
     { kicker: 'Forgástestek', title: 'Amikor a forgatás kivájást ad', steps: [
       { say: 'Egy háromszög oldalai 7, 15 és 20 centi. Forgasd meg a 7-es oldala körül! Itt a harmadik csúcs a tengelydarabon túlra esik, mert tompaszögű.',
         show: [T.TR('f', F11, 'tompaszögű háromszög a 7-es oldala mint tengely körül', 490), OTLET('a C csúcs a 7-es szakaszon túl van')] },
       { say: 'A C csúcs távolsága a tengelytől 12, és a talppont 9-re van a B-től. Ellenőrizd: 9, 12, 15, és 16, 12, 20.',
-        show: [cs('f', { mutat: ['r'] }), sor('purple', '1', `${N(9)} + ${N(12)} = ${N(15)},   ${N(16)} + ${N(12)} = ${N(20)}`)] },
-      { say: 'A test egy 16 magas kúp, amelyből ki van vájva egy 9 magas kúp. Az alapkörük közös.', show: [cs('f', { mutat: ['f'] }), sor('blue', '2', `V = ${tort(1, 3)} · 144π · (16 − 9)`)] },
-      { say: 'A térfogat 336 pi, körülbelül 1055,6 köbcentiméter.', show: valasz('V = 336π ≈ <b>1055,6 cm³</b>') },
+        show: [cs('f', { mutat: ['r'] }), sor('purple', '•', `${N(9)} + ${N(12)} = ${N(15)},   ${N(16)} + ${N(12)} = ${N(20)}`)] },
+      { say: 'A test egy 16 magas kúp, amelyből ki van vájva egy 9 magas kúp. Az alapkörük közös. A két térfogatot kivonjuk: egyharmad 144 pi-szer 16 mínusz 9.', show: [cs('f', { mutat: ['f'] }), lev('V', `${tort(1, 3)} · ${N(12)}π · (16 − 9)`, 'különbség'), lev('', '48π · 7 = 336π')] },
+      { say: 'A térfogat 336 pi, körülbelül 1055,6 köbcentiméter.', show: valasz('V ≈ <b>1055,6 cm³</b>') },
       { say: 'A felszínnél viszont összeadsz! Kívül a nagy kúp palástja, belül a kicsié. 12 pi szor 20 plusz 15, az 420 pi, körülbelül 1319,5 négyzetcentiméter.',
-        show: telj(sor('green', '3', 'A = 12π · 20 + 12π · 15 = 420π ≈ 1319,5 cm²')) },
+        show: [lev('A', '12π · 20 + 12π · 15', 'összeg'), lev('', '420π ≈ <b>1319,5 cm²</b>')] },
       { say: 'Körlap itt sincs: a nyílás szélén csak egy körvonal van.', show: telj(jegyzet('Kivájásnál: térfogat <b>különbség</b>, felszín <b>összeg</b>. Körlap nincs!')) },
     ] },
-    // 12
+    // 14
     { kicker: 'Gömb térfogata', title: 'Honnan jön a gömb térfogata?', steps: [
       { say: 'A Cavalieri-elv azt mondja: ha két testet minden magasságban egyforma területű síkmetszetekre vágsz, a térfogatuk is egyenlő. A 14.2-es emelt videóban találkozhattál vele.',
-        show: [T.TR('c', F12, 'balra félgömb, jobbra henger, amelyből kúp van kivágva', 640), sor('blue', '1', 'félgömb, mellette egy r sugarú, r magas henger, kúp kivágva')] },
+        show: [T.TR('c', F12, 'balra félgömb, jobbra henger, amelyből kúp van kivágva', 640), sor('blue', '•', 'félgömb, mellette egy r sugarú, r magas henger, kúp kivágva')] },
       { say: 'Vágd el mindkettőt h magasságban! A félgömb metszete kör, a sugarának négyzete r négyzet mínusz h négyzet.',
-        show: [cs('c', { mutat: ['s'] }), sor('purple', '2', `félgömb:  (${N('r')} − ${N('h')})π`)] },
+        show: [cs('c', { mutat: ['s'] }), lev('félgömb', `(${N('r')} − ${N('h')})π`)] },
       { say: 'A másik testé körgyűrű. A külső sugár r, a belső h, mert a kúp 45 fokos. A területe r négyzet pi mínusz h négyzet pi. Ugyanannyi!',
-        show: sor('purple', '3', `körgyűrű:  ${N('r')}π − ${N('h')}π`) },
+        show: [lev('körgyűrű', `${N('r')}π − ${N('h')}π`, '', { uj: true }), lev('', `(${N('r')} − ${N('h')})π`, 'egyenlők!')] },
       { say: 'Tehát a félgömb térfogata a henger mínusz a kúp: r köb pi mínusz egyharmad r köb pi. Ez kétharmad r köb pi.',
-        show: telj(valasz(`V<sub>félgömb</sub> = ${K('r')}π − ${tort(1, 3)}${K('r')}π = <b>${tort(2, 3)}${K('r')}π</b>`)) },
+        show: [lev('V<sub>félgömb</sub>', `${K('r')}π − ${tort(1, 3)}${K('r')}π`, 'henger − kúp', { uj: true }), telj(valasz(`V<sub>félgömb</sub> = <b>${tort(2, 3)}${K('r')}π</b>`))] },
       { say: 'Az egész gömb ennek a kétszerese: négyharmad r köb pi. Ez Arkhimédész kedvenc felfedezése volt.', show: telj(jegyzet('Arkhimédész a sírkövére is ezt kérte: egy gömböt a hengerében.')) },
     ] },
-    // 13
+    // 15
     { kicker: 'Gömbszelet', title: 'Gömbszelet és gömbsüveg', steps: [
       { say: 'Ha a gömbből egy síkkal levágsz egy darabot, gömbszeletet kapsz. A magassága m.',
-        show: [T.TR('s', F13, 'R sugarú gömb, a tetején m magas gömbszelet', 460), sor('amber', '1', 'gömbszelet: a levágott rész, magassága m')] },
+        show: [T.TR('s', F13, 'R sugarú gömb, a tetején m magas gömbszelet', 460), sor('amber', '•', 'gömbszelet: a levágott rész, magassága m')] },
       { say: 'A képletei a függvénytáblázatban vannak. A térfogatban figyelj: a zárójelben 3R mínusz m áll, ahol nagy R a gömb sugara, nem a metszetköré.',
         show: telj(kiemelt('purple', 'Gömbszelet, gömbsüveg', `V = ${tort(`π${N('m')}`, 3)}(3R − m)          A<sub>süveg</sub> = 2Rπm`)) },
-      { say: 'Legyen a gömb sugara 10, a szelet magassága 4 centi. A térfogat pi szor 16 harmadszor 26, körülbelül 435,6 köbcentiméter.',
-        show: sor('blue', '2', `V = ${tort('16π', 3)} · 26 ≈ 435,6 cm³`) },
-      { say: 'A süveg, vagyis a görbe felület 2-szer 10-szer pi szer 4, az 80 pi, körülbelül 251,3 négyzetcentiméter.', show: sor('blue', '3', 'A<sub>süveg</sub> = 80π ≈ 251,3 cm²') },
-      { say: 'A metszetkör sugara a szokásos háromszögből: gyök 100 mínusz 36, az 8 centi.', show: [cs('s', { mutat: ['h'] }), sor('purple', '4', `r = √(${N(10)} − ${N(6)}) = 8 cm`)] },
       { say: 'Próba: ha m egyenlő R, félgömböt kapsz. Pi R négyzet harmadszor 2R, az tényleg kétharmad R köb pi.', show: telj(ELL(`m = R:   ${tort(`π${N('R')}`, 3)} · 2R = ${tort(2, 3)}${K('R')}π   (félgömb)`)) },
     ] },
-    // 14
+    // 16
+    { kicker: 'Gömbszelet', title: 'Példa: egy 4 cm magas gömbszelet', steps: [
+      { say: 'Legyen a gömb sugara 10, a szelet magassága 4 centi. A térfogat pi szor 16 harmadszor 30 mínusz 4, vagyis 26. Ez körülbelül 435,6 köbcentiméter.',
+        show: [T.TR('s', F13, 'R sugarú gömb, a tetején m magas gömbszelet', 460), sor('amber', '•', 'R = 10 cm,   m = 4 cm'), lev('V', `${tort(`π · ${N(4)}`, 3)} · (30 − 4)`), lev('', `${tort('16π', 3)} · 26`, '≈ 435,6 cm³')] },
+      { say: 'A süveg, vagyis a görbe felület 2-szer 10-szer pi szer 4, az 80 pi, körülbelül 251,3 négyzetcentiméter.', show: [lev('A<sub>süveg</sub>', '2 · 10 · π · 4', '', { uj: true }), lev('', '80π ≈ 251,3 cm²')] },
+      { say: 'A metszetkör sugara a szokásos háromszögből: r négyzet plusz 6 a négyzeten egyenlő 10 a négyzeten. Kivonunk 36-ot: r négyzet egyenlő 64, az r tehát 8 centi.', show: [cs('s', { mutat: ['h'] }), lev(`${N('r')} + ${N(6)}`, N(10), '− 36', { uj: true }), lev(N('r'), '64', '√'), lev('r', '8 cm')] },
+    ] },
+    // 17
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: a kifúrt golyó', steps: [
-      { say: 'És itt a videó eleji kérdés! A golyót a közepén átfúrtuk, a maradék gyűrű 6 centi magas. A gömb sugarát nem tudjuk, legyen nagy R. A furaté legyen kis f.',
-        show: [T.TR('y', F14, 'a kifúrt golyó metszete, a gyűrű 6 cm magas', 500), cs('y', { mutat: ['h'] }), sor('purple', '1', `${N('R')} = ${N('f')} + ${N(3)}`)] },
+      { say: 'És itt a videó eleji kérdés! A golyót a közepén átfúrtuk, a maradék gyűrű 6 centi magas. A gömb sugarát nem tudjuk, legyen nagy R. A furaté legyen kis f. A derékszögű háromszögből R négyzet egyenlő f négyzet plusz 9. Kivonunk f négyzetet.',
+        show: [T.TR('y', F14, 'a kifúrt golyó metszete, a gyűrű 6 cm magas', 500), cs('y', { mutat: ['h'] }), lev(N('R'), `${N('f')} + ${N(3)}`, `− ${N('f')}`), lev(`${N('R')} − ${N('f')}`, '9')] },
       { say: 'Vágd el a gyűrűt a közepétől h magasságban! Körgyűrűt kapsz: a külső sugár négyzete R négyzet mínusz h négyzet, a belsőé f négyzet.',
-        show: sor('blue', '2', `körgyűrű: (${N('R')} − ${N('h')} − ${N('f')})π`) },
-      { say: 'De R négyzet mínusz f négyzet pontosan 9! Marad 9 mínusz h négyzet szer pi. Sem R, sem f nincs benne.', show: sor('purple', '3', `= (9 − ${N('h')})π`) },
-      { say: 'Ez éppen egy 3 centi sugarú gömb metszete h magasságban. A Cavalieri-elv miatt a térfogatuk is egyenlő.', show: sor('green', '4', 'mint egy 3 cm sugarú gömbé!') },
-      { say: 'A térfogat tehát 36 pi, körülbelül 113,1 köbcentiméter, akármekkora volt a golyó. Akár a Földet is átfúrhatnád!', show: telj(valasz(`V = ${tort(4, 3)} · ${K(3)} · π = 36π ≈ <b>113,1 cm³</b>`)) },
+        show: [lev('körgyűrű', `(${N('R')} − ${N('h')})π − ${N('f')}π`, '', { uj: true }), lev('', `(${N('R')} − ${N('f')} − ${N('h')})π`)] },
+      { say: 'De R négyzet mínusz f négyzet pontosan 9! Marad 9 mínusz h négyzet szer pi. Sem R, sem f nincs benne.', show: lev('', `(9 − ${N('h')})π`, `${N('R')} − ${N('f')} = 9`) },
+      { say: 'Ez éppen egy 3 centi sugarú gömb metszete h magasságban. A Cavalieri-elv miatt a térfogatuk is egyenlő.', show: sor('green', '•', 'mint egy 3 cm sugarú gömbé!') },
+      { say: 'A térfogat tehát 36 pi, körülbelül 113,1 köbcentiméter, akármekkora volt a golyó. Akár a Földet is átfúrhatnád!', show: [lev('V', `${tort(4, 3)} · ${K(3)}π = 36π`), telj(valasz('V ≈ <b>113,1 cm³</b>'))] },
       { say: 'Ha nagyobb a golyó, a furat is nagyobb, a gyűrű pedig vékonyabb. A kettő pontosan kiegyenlíti egymást.', show: telj(jegyzet('Nagyobb golyó ⟶ nagyobb furat ⟶ vékonyabb gyűrű: ugyanannyi fa.')) },
     ] },
-    // 15
+    // 18
     { kicker: 'Szélsőérték', title: 'A legnagyobb kúp a gömbben', steps: [
       { say: 'Egy 6 centi sugarú gömbbe kúpot írunk. Mikor a legnagyobb a térfogata? A módszer a 10.3-ból ismerős: egy változó, derivált, igazolás.',
-        show: [T.TR('m', F15, 'a gömb és a beírt kúp tengelymetszete', 460), sor('blue', '1', 'változó: m,   0 &lt; m &lt; 12')] },
-      { say: 'A derékszögű háromszögből r négyzet egyenlő 36 mínusz m mínusz 6 a négyzeten, vagyis 12m mínusz m négyzet.',
-        show: [cs('m', { mutat: ['h'] }), sor('purple', '2', `${N('r')} = 36 − ${N('(m − 6)')} = 12m − ${N('m')}`)] },
-      { say: 'A térfogat egyharmad r négyzet pi m, vagyis pi harmadszor 12 m négyzet mínusz m köb.', show: sor('blue', '3', `V(m) = ${tort('π', 3)}(12${N('m')} − ${K('m')})`) },
-      { say: 'A derivált pi harmadszor 24m mínusz 3 m négyzet, szorzattá alakítva pi m szer 8 mínusz m. Nulla, ha m egyenlő 8.', show: sor('purple', '4', `V′(m) = ${tort('π', 3)}(24m − 3${N('m')}) = πm(8 − m)`) },
-      { say: 'Nyolc előtt a derivált pozitív, utána negatív, tehát itt maximum van. Ekkor r négyzet 32, a térfogat 256 pi harmad, körülbelül 268,1 köbcentiméter.',
-        show: telj(valasz(`m = <b>8 cm</b>,   V<sub>max</sub> = ${tort('32π · 8', 3)} ≈ <b>268,1 cm³</b>`)) },
+        show: [T.TR('m', F15, 'a gömb és a beírt kúp tengelymetszete', 460), sor('blue', '•', 'változó: m,   0 &lt; m &lt; 12')] },
+      { say: 'A derékszögű háromszögből r négyzet plusz m mínusz 6 a négyzeten egyenlő 36. Kivonjuk a négyzetes tagot, és felbontjuk: 36 mínusz m négyzet plusz 12m mínusz 36. Az r négyzet tehát 12m mínusz m négyzet.',
+        show: [cs('m', { mutat: ['h'] }), lev(`${N('r')} + ${N('(m − 6)')}`, '36', `− ${N('(m − 6)')}`), lev(N('r'), `36 − ${N('(m − 6)')}`, 'felbontás'), lev('', `12m − ${N('m')}`)] },
+      { say: 'A térfogat egyharmad r négyzet pi m. Az r négyzet helyére beírjuk, amit kaptunk: pi harmadszor 12 m négyzet mínusz m köb.', show: [lev('V', `${tort(1, 3)}${N('r')}π · m`, '', { uj: true }), lev('V(m)', `${tort('π', 3)}(12${N('m')} − ${K('m')})`)] },
+    ] },
+    // 19
+    { kicker: 'Szélsőérték', title: 'A legnagyobb kúp a gömbben – a derivált', steps: [
+      { say: 'A derivált pi harmadszor 24m mínusz 3 m négyzet, szorzattá alakítva pi m szer 8 mínusz m.', show: [T.TR('m', F15, 'a gömb és a beírt kúp tengelymetszete', 460), lev('V′(m)', `${tort('π', 3)}(24m − 3${N('m')})`, 'kiemelés'), lev('', 'πm(8 − m)')] },
+      { say: 'Hol nulla a derivált? Az m pozitív, tehát oszthatunk pi m-mel: 8 mínusz m egyenlő nulla, az m tehát 8.', show: [lev('πm(8 − m)', '0', ': πm   (m &gt; 0)', { uj: true }), lev('8 − m', '0', '+ m'), lev('8', 'm')] },
+      { say: 'Nyolc előtt a derivált pozitív, utána negatív, tehát itt maximum van.', show: sor('green', '•', 'V′ előjele m = 8-nál: + ⟶ −, ez maximum') },
+      { say: 'Ekkor r négyzet 12-szer 8 mínusz 64, az 32. A térfogat 32 pi-szer 8 per 3, vagyis 256 pi harmad, körülbelül 268,1 köbcentiméter.',
+        show: [lev(N('r'), `12 · 8 − ${N(8)} = 32`), lev('V', `${tort('32π · 8', 3)} = ${tort('256π', 3)}`), telj(valasz('m = <b>8 cm</b>,   V<sub>max</sub> ≈ <b>268,1 cm³</b>'))] },
       { say: 'Három dolog hozza a pontot: az értelmezési tartomány, a derivált nullahelye, és a maximum igazolása. Egyiket se hagyd ki!', show: telj(jegyzet('Kötelező: 0 &lt; m &lt; 2R   ·   V′ = 0   ·   előjelváltás + ⟶ −')) },
     ] },
-    // 16
+    // 20
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
       { say: 'Most te jössz! Egy kockába beírsz egy gömböt, és köré is írsz egyet. a) Hányszorosa a nagy gömb térfogata a kicsiének? b) A kocka hány százalékát tölti ki a beírt gömb? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'Egy kocka beírt gömbje érinti a lapokat, a köré írt gömbje átmegy a csúcsokon.\na) Hányszorosa a köré írt gömb térfogata a beírt gömb térfogatának?\nb) A kocka térfogatának hány százalékát tölti ki a beírt gömb?' }), telj(SZUNET().show)] },
     ] },
-    // 17
+    // 21
     { kicker: 'Gyakorlás', title: 'Megoldás: kocka két gömbbel', steps: [
-      { say: 'Legyen a kocka éle a. A beírt gömb átmérője az él, tehát ró egyenlő a per 2.', show: [T.TR('k', F17, 'kocka', 440), cs('k', { mutat: ['b'] }), sor('green', '1', `ρ = ${tort('a', 2)}`)] },
-      { say: 'A köré írt gömb átmérője a testátló: R egyenlő a gyök 3 per 2.', show: [cs('k', { mutat: ['k'] }), sor('amber', '2', `R = ${tort('a√3', 2)}`)] },
-      { say: 'A két gömb hasonló, az arány gyök 3. A térfogatok aránya gyök 3 a köbön, az 3 gyök 3, körülbelül 5,2.', show: valasz(`a) ${K('(√3)')} = 3√3 ≈ <b>5,2-szerese</b>`) },
-      { say: 'b) A beírt gömb térfogata négyharmad pi szer a köb per 8, vagyis pi hatodszor a köb. Ez a kocka 52,4 százaléka.', show: valasz(`b) ${tort('π', 6)} ≈ 0,524   ⟶   <b>52,4%</b>`) },
+      { say: 'Legyen a kocka éle a. A beírt gömb átmérője az él, tehát ró egyenlő a per 2.', show: [T.TR('k', F17, 'kocka', 440), cs('k', { mutat: ['b'] }), lev('ρ', tort('a', 2), 'átmérő: a')] },
+      { say: 'A köré írt gömb átmérője a testátló: R egyenlő a gyök 3 per 2.', show: [cs('k', { mutat: ['k'] }), lev('R', tort('a√3', 2), 'átmérő: a√3')] },
+      { say: 'A két gömb hasonló, az arány gyök 3. A térfogatok aránya gyök 3 a köbön, az 3 gyök 3, körülbelül 5,2.', show: [lev('R : ρ', '√3', '( )³', { uj: true }), lev('térfogatarány', `${K('(√3)')} = 3√3`), valasz('a) ≈ <b>5,2-szerese</b>')] },
+      { say: 'b) A beírt gömb térfogata négyharmad pi szer a köb per 8, vagyis pi hatodszor a köb. Ez a kocka 52,4 százaléka.', show: [lev('V<sub>beírt</sub>', `${tort(4, 3)}π · ${tort(K('a'), 8)}`), lev('', `${tort('π', 6)}${K('a')} ≈ 0,524${K('a')}`), valasz('b) <b>52,4%</b>')] },
       { say: 'Ha neked 3 jött ki az a) részben, a felszínek arányát számoltad. A térfogathoz köb kell.', show: telj(jegyzet('3? Az a felszínek aránya. A térfogatokhoz a <b>köb</b> kell!')) },
     ] },
-    // 18
+    // 22
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! Köré írt gömb: a csúcsokon átmenő síkmetszet, és egy derékszögű háromszög, amelynek az átfogója R.', show: sor('blue', '1', `köré írt gömb:  ${N('r₀')} + ${N('(m − R)')} = ${N('R')};   téglatestnél a testátló fele`) },
       { say: 'Beírt gömb: háromszor a térfogat osztva a felszínnel, vagy hasonló háromszögek a tengelymetszetben.', show: sor('green', '2', `beírt gömb:  ρ = ${tort('3V', 'A')}   vagy hasonló háromszögek`) },

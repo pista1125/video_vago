@@ -1,8 +1,8 @@
 // Érettségi · 2. Kombinatorika és gráfok · 2.2 Permutáció és variáció · EMELT SZINTŰ FELADATMEGOLDÁS
 // 7 hivatalos (OH) emelt szintű feladat (29 pont, a pontozás a javítási-értékelési útmutatókból) és 1 saját gyakorló feladat; a házi kihívás is gyakorló feladat.
 // Párja: ../emelt_tananyag (onnan került ide a 2024. okt. 5. b), a 2022. máj. 5. c), a 2024. máj. 5. c) és a 2024. okt. 7. c)).
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 18.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, rekesz, ir, cs, tort, alatt, SZUNET } = require('../../../../engine/elemek');
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17.
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, rekesz, ir, cs, tort, alatt, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const { piros: P, kek: K, zold: Z, sarga: S } = A.C;
@@ -91,9 +91,11 @@ module.exports = {
     ] },
     // 9
     { kicker: '6. feladat', title: '6. megoldás: egyszerűsíts!', steps: [
-      { say: 'A számláló első négy tényezője n plusz 4, n plusz 3, n plusz 2, n plusz 1, utána pedig n faktoriális jön. Azzal egyszerűsítünk.', show: sor('blue', '1', '(n + 4)(n + 3)(n + 2)(n + 1) = 24(n + 1)(n + 3)') },
-      { say: 'Mivel n pozitív, sem n plusz 1, sem n plusz 3 nem nulla, oszthatunk velük.', show: sor('purple', '2', '(n + 4)(n + 2) = 24            (n > 0, ezért oszthatunk)') },
-      { say: 'Kibontva, rendezve egy másodfokú egyenlet.', show: sor('blue', '3', 'n<sup>2</sup> + 6n − 16 = 0      ⟶      n = 2   vagy   n = −8') },
+      { say: 'A számláló első négy tényezője n plusz 4, n plusz 3, n plusz 2, n plusz 1, utána pedig n faktoriális jön. Azzal egyszerűsítünk.', show: [lev(tort('(n + 4)!', 'n!'), '24(n + 1)(n + 3)', 'egyszerűsítés n!-sal'), lev('(n + 4)(n + 3)(n + 2)(n + 1)', '24(n + 1)(n + 3)', ': (n + 1)(n + 3)')] },
+      { say: 'Mivel n pozitív, sem n plusz 1, sem n plusz 3 nem nulla, oszthatunk velük. Marad n plusz 4-szer n plusz 2 egyenlő 24.', show: lev('(n + 4)(n + 2)', '24', 'n > 0, ezért oszthattunk') },
+      { say: 'Kibontjuk a zárójelet: n négyzet plusz 6n plusz 8 egyenlő 24. Elveszünk 24-et, és nullára rendeztük.', show: [lev('n<sup>2</sup> + 6n + 8', '24', '− 24'), lev('n<sup>2</sup> + 6n − 16', '0', 'megoldóképlet')] },
+      { say: 'A megoldóképletbe írva: mínusz 6 plusz-mínusz gyök alatt 36 plusz 64, osztva 2-vel. A gyök alatt 100 van, a gyöke 10.', show: lev('n', `${tort('−6 ± √(36 + 64)', '2')} = ${tort('−6 ± 10', '2')}`) },
+      { say: 'Az egyik gyök 4 per 2, vagyis 2. A másik mínusz 16 per 2, vagyis mínusz 8.', show: [lev('n<sub>1</sub>', '2'), lev('n<sub>2</sub>', '−8', 'nem pozitív')] },
       { say: 'A mínusz 8 nem pozitív. Marad az n egyenlő 2. Ellenőrzés: 6 faktoriális per 2 faktoriális 360, és 24-szer 3-szor 5 is 360.', show: valasz('<b>n = 2</b>            ellenőrzés:   360 = 24 · 3 · 5 ✓') },
       { say: 'Pontonként halad: egyszerűsítés, osztás, rendezés, megoldás, ellenőrzés.', show: pontok('egyszerűsítés 1 + osztás 1 + rendezés 1 + a gyök 1 + ellenőrzés 1') },
     ] },

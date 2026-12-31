@@ -2,7 +2,7 @@
 // Forrás: skillup-academy/src/components/math/graduation/topics/13-koordinatageometria-vektorok/02-pontok-tavolsag (theory.tsx, examples.tsx, EMELT részek); weboldal-kulcs: e-pontok-tavolsag.
 // A pont–egyenes távolsághoz az egyenes normálvektoros egyenlete kell: ezt a 13.3 tanítja, itt csak rövid emlékeztető van.
 // Párja: ../emelt_feladatmegoldas. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 16. Ábrák: ../abrak132.js, ../../koordgeo.js.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
+const { sor, lev, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
 const { telj, ELL, GR, AV, V, kk, pt, sik, kocka, G } = require('../abrak132');
 const { vet } = require('../../01_vektorok/abrak131');
 
@@ -64,6 +64,8 @@ const F13 = kocka([szak(M13, 'G', { k: 'd', r: true, szin: 'red', w: 7 }), { t: 
 const F15 = G.koord({ x: [-5, 7], y: [-3, 6], W: 600, szam: 2, kihagyY: [4], P: { A: [-3, -2], B: [5, 4], C: [-2, 5], H: [3, 2.5], T: [1, 1] } }, [
   { t: 'sokszog', p: ['A', 'B', 'C'], fill: 'kek', szin: 'blue', op: 0.3 }, pont('H', 'lj', { k: 'h', r: true, szin: 'purple' }),
   szak('C', 'T', { k: 'm', r: true, szin: 'red', w: 7 }), { t: 'derek', k: 'm', r: true, c: 'T', a: 'C', b: 'B', m: 22 }, { t: 'tx', k: 'm', r: true, p: [-0.5, 3], s: '5', szin: 'red', d: [24, -8], m: 40 }, nev('A', 'b'), nev('B', 'f'), nev('C', 'f')]);
+
+const jh = (s) => `<span style="white-space:nowrap;margin-right:-400px">${s}</span>`;
 
 module.exports = {
   id: 'erettsegi_13_2_emelt_pontok_tavolsag',
@@ -150,10 +152,10 @@ module.exports = {
     ] },
     // 8
     { kicker: 'Pont és egyenes', title: 'Recept: nullára rendez, beír, eloszt', steps: [
-      { say: 'Példa: a P 6; 2 pont, az egyenes 3x mínusz 4y egyenlő mínusz 15. Az első lépés: rendezd nullára! 3x mínusz 4y plusz 15 egyenlő nulla.',
-        show: [GR('r', F8, 'az e egyenes és a P(6; 2) pont', 600), sor('blue', '1', '3x − 4y + 15 = 0')] },
-      { say: 'A normálvektor 3; mínusz 4, a hossza 5. Ez kerül a nevezőbe.', show: [cs('r', { mutat: ['n'] }), sor('green', '2', `${V('n')}${kk(3, -4)},   |${V('n')}| = √(9 + 16) = 5`)] },
-      { say: 'Írd be a pont koordinátáit! 18 mínusz 8 plusz 15 az 25, osztva 5-tel 5.', show: [cs('r', { mutat: ['d'] }), sor('purple', '3', `d = ${tort('|3 · 6 − 4 · 2 + 15|', 5)} = ${tort(25, 5)} = <b>5</b>`)] },
+      { say: 'Példa: a P 6; 2 pont, az egyenes 3x mínusz 4y egyenlő mínusz 15. Az első lépés: rendezd nullára! Hozzáadok 15-öt: 3x mínusz 4y plusz 15 egyenlő nulla.',
+        show: [GR('r', F8, 'az e egyenes és a P(6; 2) pont', 600), lev('3x − 4y', '−15', '+ 15'), lev('3x − 4y + 15', '0')] },
+      { say: 'A normálvektor 3; mínusz 4, a hossza 5. Ez kerül a nevezőbe.', show: [cs('r', { mutat: ['n'] }), sor('green', '1', `${V('n')}${kk(3, -4)},   |${V('n')}| = √(9 + 16) = 5`)] },
+      { say: 'Írd be a pont koordinátáit! 18 mínusz 8 plusz 15 az 25, osztva 5-tel 5.', show: [cs('r', { mutat: ['d'] }), sor('purple', '2', `d = ${tort('|3 · 6 − 4 · 2 + 15|', 5)} = ${tort(25, 5)} = <b>5</b>`)] },
       { say: 'Ellenőrzés az ábrán: a merőleges talppontja 3; 6. Innen a P-ig 3; mínusz 4 a vektor, és ennek a hossza tényleg 5.', show: ELL(`T${kk(3, 6)},   ${AV('TP')} = ${kk(3, -4)}`) },
       { say: 'Két csapda van. Az egyenletet előbb nullára kell rendezni, mert a C előjele számít. És a nevezőben az egyenes együtthatói állnak, nem a pont koordinátái!',
         show: telj(jegyzet('3x − 4y = −15 ⟶ C = <b>+15</b>!       Nevező: √(A² + B²), nem √(x₀² + y₀²)!')) },
@@ -172,8 +174,8 @@ module.exports = {
     { kicker: 'Párhuzamosok', title: 'Két párhuzamos egyenes távolsága', steps: [
       { say: 'Az első egyenes 4x plusz 3y egyenlő 12, a második 8x plusz 6y egyenlő mínusz 6. Párhuzamosak, mert a normálvektoraik egymás számszorosai.',
         show: [GR('p', F10, 'két párhuzamos egyenes', 560), sor('blue', '1', '4x + 3y − 12 = 0,\n8x + 6y + 6 = 0')] },
-      { say: 'Oszd el a másodikat 2-vel, hogy az x és az y együtthatója megegyezzen!', show: sor('purple', '2', '4x + 3y + 3 = 0') },
-      { say: 'Most válassz egy kényelmes pontot az elsőn: a 3; 0-t. Ennek a távolsága a másodiktól 12 plusz 3, osztva 5-tel, vagyis 3.', show: [cs('p', { mutat: ['d'] }), sor('red', '3', `d = ${tort('|4 · 3 + 3 · 0 + 3|', 5)} = ${tort(15, 5)} = <b>3</b>`)] },
+      { say: 'Oszd el a másodikat 2-vel, hogy az x és az y együtthatója megegyezzen! 4x plusz 3y plusz 3 egyenlő nulla.', show: [lev('8x + 6y + 6', '0', ': 2'), lev('4x + 3y + 3', '0')] },
+      { say: 'Most válassz egy kényelmes pontot az elsőn: a 3; 0-t. Ennek a távolsága a másodiktól 12 plusz 3, osztva 5-tel, vagyis 3.', show: [cs('p', { mutat: ['d'] }), sor('red', '2', `d = ${tort('|4 · 3 + 3 · 0 + 3|', 5)} = ${tort(15, 5)} = <b>3</b>`)] },
       { say: 'Vagy rögtön: a két konstans különbsége osztva a normálvektor hosszával. Mínusz 12 és 3 különbsége 15, osztva 5-tel 3.',
         show: telj(kiemelt('blue', 'Párhuzamos egyenesek távolsága', `d = ${tort('|C₁ − C₂|', '√(A² + B²)')}     csak azonos A-val és B-vel!`)) },
       { say: 'Ha elfelejted a 2-vel való osztást, a mínusz 12 és a plusz 6 különbségével rossz eredményt kapsz!', show: telj(jegyzet('Előbb hozd azonos együtthatókra a két egyenletet!')) },
@@ -182,8 +184,10 @@ module.exports = {
     { kicker: 'Terület', title: 'A háromszög magassága és területe', steps: [
       { say: 'Az A mínusz 2; mínusz 1, B 6; 5, C mínusz 4; 5 háromszög területe a kérdés. Az AB oldal vektora 8; 6, a hossza 10.',
         show: [GR('t', F11, 'az A(−2; −1), B(6; 5), C(−4; 5) háromszög'), cs('t', { mutat: ['ab'] }), sor('blue', '1', `${AV('AB')} = ${kk(8, 6)},   AB = 10`)] },
-      { say: 'Az AB egyenes irányvektora egyszerűsítve 4; 3, a normálvektora 3; mínusz 4. Az A pontot beírva az egyenlet 3x mínusz 4y plusz 2 egyenlő nulla.',
-        show: sor('green', '2', `${V('n')}${kk(3, -4)}   ⟶   3x − 4y + 2 = 0`) },
+      { say: 'Az AB egyenes irányvektora egyszerűsítve 4; 3, a normálvektora 3; mínusz 4. Az egyenlet jobb oldalára az A pont koordinátáit írom: 3-szor mínusz 2, mínusz 4-szer mínusz 1, az mínusz 2.',
+        show: [sor('green', '2', `${V('n')}${kk(3, -4)},   az ${pt('A', -2, -1)} rajta van`), lev('3x − 4y', jh('3 · (−2) − 4 · (−1)')), lev('3x − 4y', '−2', '+ 2')] },
+      { say: 'Nullára rendezem: hozzáadok 2-t. 3x mínusz 4y plusz 2 egyenlő nulla.',
+        show: lev('3x − 4y + 2', '0') },
       { say: 'A C távolsága ettől az egyenestől a magasság: mínusz 12 mínusz 20 plusz 2, az mínusz 30, abszolút értékben 30, osztva 5-tel 6.',
         show: [cs('t', { mutat: ['m'] }), sor('red', '3', `m = ${tort('|3 · (−4) − 4 · 5 + 2|', 5)} = ${tort(30, 5)} = 6`)] },
       { say: 'A terület 10-szer 6 fele, vagyis 30.', show: valasz(`T = ${tort('10 · 6', 2)} = <b>30</b>`) },
@@ -212,14 +216,15 @@ module.exports = {
     ] },
     // 14
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Az ABC háromszög csúcsai A mínusz 3; mínusz 2, B 5; 4, C mínusz 2; 5. a) Hol van az AB oldalon az a H pont, amelyre AH a HB-hez úgy aránylik, mint 3 az 1-hez? b) Mekkora a C-hez tartozó magasság? c) Mekkora a háromszög területe? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az ABC háromszög csúcsai A mínusz 3; mínusz 2, B 5; 4, C mínusz 2; 5. a) Hol van az AB oldalon az a H pont, amelyre AH a HB-hez úgy aránylik, mint 3 az 1-hez? b) Mekkora a C-hez tartozó magasság? c) Mekkora a háromszög területe? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: `${pt('A', -3, -2)},   ${pt('B', 5, 4)},   ${pt('C', -2, 5)}\na)  H az AB oldalon van, AH : HB = 3 : 1.   H = ?\nb)  A C csúcshoz tartozó magasság:   m = ?\nc)  T = ?` }), telj(SZUNET().show)], pause: 5 },
     ] },
     // 15
     { kicker: 'Gyakorlás', title: 'Megoldás: osztópont, magasság, terület', steps: [
       { say: 'Négy rész van, a H a B-hez van közelebb, tehát a B kap 3-as szorzót. Mínusz 3 plusz 15 az 12, osztva 4-gyel 3. Mínusz 2 plusz 12 az 10, osztva 4-gyel 2,5.',
         show: [GR('m', F15, 'az A(−3; −2), B(5; 4), C(−2; 5) háromszög'), cs('m', { mutat: ['h'] }), sor('purple', 'a', `H = ${kk(tort('−3 + 3 · 5', 4), tort('−2 + 3 · 4', 4))} = <b>${kk(3, 2.5)}</b>`)] },
-      { say: 'Az AB vektor 8; 6, a normálvektor 3; mínusz 4. Az egyenlet: 3x mínusz 4y plusz 1 egyenlő nulla.', show: sor('green', 'b', 'AB:   3x − 4y + 1 = 0') },
+      { say: 'Az AB vektor 8; 6, a normálvektor 3; mínusz 4. Az A pontot beírva: 3-szor mínusz 3, mínusz 4-szer mínusz 2, az mínusz 1. Nullára rendezve: 3x mínusz 4y plusz 1 egyenlő nulla.',
+        show: [lev('3x − 4y', jh('3 · (−3) − 4 · (−2)')), lev('3x − 4y', '−1', '+ 1'), lev('3x − 4y + 1', '0')] },
       { say: 'A C távolsága: mínusz 6 mínusz 20 plusz 1, az mínusz 25, abszolút értékben 25, osztva 5-tel 5.', show: [cs('m', { mutat: ['m'] }), sor('red', 'b', `m = ${tort('|3 · (−2) − 4 · 5 + 1|', 5)} = <b>5</b>`)] },
       { say: 'Az AB hossza 10, így a terület 25.', show: sor('blue', 'c', `T = ${tort('10 · 5', 2)} = <b>25</b>`) },
       { say: 'Ellenőrzés az egysoros képlettel: 8-szor 7 mínusz 6-szor 1, az 50, a fele 25.', show: telj(ELL(`${AV('AB')} = ${kk(8, 6)},   ${AV('AC')} = ${kk(1, 7)}:      ${tort('|8 · 7 − 6 · 1|', 2)} = 25`)) },

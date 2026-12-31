@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 50 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–14. dia)
+3. **A lecke** (02–15. dia)
 
 ---
 
@@ -239,7 +239,19 @@ c)  Fogalmazza meg az állítás megfordítását! Igaz-e? Válaszát indokolja!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ A zérushelyek: 2 és 7. A parabola felfelé nyitott, tehát a két gyökön kívül pozitív. Ha x nagyobb, mint 7, akkor f x tényleg pozitív. Az állítás igaz.
+---
+
+## 11. dia – 7. megoldás: hol pozitív a függvény?
+
+🎙️ Hangfájl: **11**
+
+A b) részhez keressük meg a zérushelyeket! Megoldjuk az x négyzet mínusz 9x plusz 14 egyenlő 0 egyenletet. A megoldóképletbe írva: 9 plusz-mínusz gyök alatt 81 mínusz 56, osztva 2-vel.
+<sub>🖥️ képernyőn: x² − 9x + 14 = 0   | megoldóképlet | x = (9 ± √(81 − 56))/(2)</sub>
+
+▸ A gyök alatt 25 van, a gyöke 5. Az egyik zérushely 9 mínusz 5 per 2, vagyis 2, a másik 9 plusz 5 per 2, vagyis 7.
+<sub>🖥️ képernyőn: = (9 ± 5)/(2) | x1 = 2 | x2 = 7</sub>
+
+▸ A parabola felfelé nyitott, tehát a két gyökön kívül pozitív. Ha x nagyobb, mint 7, akkor f x tényleg pozitív. Az állítás igaz.
 <sub>🖥️ képernyőn: b) zérushelyek: 2 és 7, felfelé nyitott parabola [Igaz]</sub>
 
 ▸ A megfordítás: ha f x pozitív, akkor x nagyobb, mint 7. Ez hamis! Mert 2-től balra is pozitív a függvény. Például f 0 egyenlő 14.
@@ -250,9 +262,9 @@ c)  Fogalmazza meg az állítás megfordítását! Igaz-e? Válaszát indokolja!
 
 ---
 
-## 11. dia – 8. feladat: Logika és valószínűség
+## 12. dia – 8. feladat: Logika és valószínűség
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **12**
 
 Az utolsó feladat 2021 májusából való, és két témát köt össze. Az A, B, C kijelentések mindegyike 0,6 valószínűséggel igaz és 0,4 valószínűséggel hamis. Mennyi a valószínűsége, hogy az A és B, vagy C kijelentés igaz?
 <sub>🖥️ képernyőn: 8. feladat ★★★ (2021. május · II. rész, 5. c), 5 pont): Tudjuk, hogy az A, B, C kijelentések mindegyike 0,6 valószínűséggel igaz és 0,4 valószínűséggel hamis. Ebben az esetben mennyi annak a valószínűsége, hogy az (A ∧ B) ∨ C kijelentés igaz?</sub>
@@ -266,9 +278,9 @@ Az utolsó feladat 2021 májusából való, és két témát köt össze. Az A, 
 
 ---
 
-## 12. dia – 8. megoldás: a komplementer
+## 13. dia – 8. megoldás: a komplementer
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **13**
 
 A „vagy” csak akkor hamis, ha mindkét oldala hamis: A és B hamis, és C is hamis.
 <sub>🖥️ képernyőn: (A ∧ B) ∨ C hamis   ⟺   A ∧ B hamis   és   C hamis</sub>
@@ -287,9 +299,9 @@ A „vagy” csak akkor hamis, ha mindkét oldala hamis: A és B hamis, és C is
 
 ---
 
-## 13. dia – Mire figyelj?
+## 14. dia – Mire figyelj?
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **14**
 
 Nézzük, mit tanultunk! A „minden” vagy „bármely” tagadása: „van olyan”, és nem „egyik sem”.
 <sub>🖥️ képernyőn: „bármely, minden” ⟶ „van olyan …, amely nem”</sub>
@@ -305,9 +317,9 @@ Nézzük, mit tanultunk! A „minden” vagy „bármely” tagadása: „van ol
 
 ---
 
-## 14. dia – Összegzés és házi kihívás
+## 15. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
 
 Ügyes voltál, hét emelt szintű érettségi feladat, 27 pont! Jöjjön a házi kihívás: mikor hamis az a kijelentés, hogy ha A, akkor B, vagy ha B, akkor A?
 <sub>🖥️ képernyőn: Feladat ★★★ (Gyakorló feladat): Készíts igazságtáblázatot! Mikor hamis az   (A ⟹ B) ∨ (B ⟹ A)   kijelentés?</sub>

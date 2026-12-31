@@ -199,13 +199,19 @@ Mely pozitív egész n számokra igaz, hogy n plusz 4 faktoriális per n faktori
 🎙️ Hangfájl: **09**
 
 A számláló első négy tényezője n plusz 4, n plusz 3, n plusz 2, n plusz 1, utána pedig n faktoriális jön. Azzal egyszerűsítünk.
-<sub>🖥️ képernyőn: (n + 4)(n + 3)(n + 2)(n + 1) = 24(n + 1)(n + 3)</sub>
+<sub>🖥️ képernyőn: ((n + 4)!)/(n!) = 24(n + 1)(n + 3)   | egyszerűsítés n!-sal | (n + 4)(n + 3)(n + 2)(n + 1) = 24(n + 1)(n + 3)   | : (n + 1)(n + 3)</sub>
 
-▸ Mivel n pozitív, sem n plusz 1, sem n plusz 3 nem nulla, oszthatunk velük.
-<sub>🖥️ képernyőn: (n + 4)(n + 2) = 24            (n > 0, ezért oszthatunk)</sub>
+▸ Mivel n pozitív, sem n plusz 1, sem n plusz 3 nem nulla, oszthatunk velük. Marad n plusz 4-szer n plusz 2 egyenlő 24.
+<sub>🖥️ képernyőn: (n + 4)(n + 2) = 24   | n > 0, ezért oszthattunk</sub>
 
-▸ Kibontva, rendezve egy másodfokú egyenlet.
-<sub>🖥️ képernyőn: n2 + 6n − 16 = 0      ⟶      n = 2   vagy   n = −8</sub>
+▸ Kibontjuk a zárójelet: n négyzet plusz 6n plusz 8 egyenlő 24. Elveszünk 24-et, és nullára rendeztük.
+<sub>🖥️ képernyőn: n² + 6n + 8 = 24   | − 24 | n² + 6n − 16 = 0   | megoldóképlet</sub>
+
+▸ A megoldóképletbe írva: mínusz 6 plusz-mínusz gyök alatt 36 plusz 64, osztva 2-vel. A gyök alatt 100 van, a gyöke 10.
+<sub>🖥️ képernyőn: n = (−6 ± √(36 + 64))/(2) = (−6 ± 10)/(2)</sub>
+
+▸ Az egyik gyök 4 per 2, vagyis 2. A másik mínusz 16 per 2, vagyis mínusz 8.
+<sub>🖥️ képernyőn: n1 = 2 | n2 = −8   | nem pozitív</sub>
 
 ▸ A mínusz 8 nem pozitív. Marad az n egyenlő 2. Ellenőrzés: 6 faktoriális per 2 faktoriális 360, és 24-szer 3-szor 5 is 360.
 <sub>🖥️ képernyőn: ✓ n = 2            ellenőrzés:   360 = 24 · 3 · 5 ✓</sub>
@@ -352,4 +358,4 @@ Az első hiba: a kockapókerben az összes esetet sorrenddel, a kedvezőt sorren
 
 ---
 
-*Becsült hossz: kb. 9 perc.*
+*Becsült hossz: kb. 10 perc.*

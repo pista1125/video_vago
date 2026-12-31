@@ -1,8 +1,8 @@
 // Érettségi · 3. Számok és számelmélet · 3.2 Számrendszerek · EMELT SZINTŰ FELADATMEGOLDÁS
 // Hivatalos (OH) érettségi feladat: 2021. október, emelt 3. b) (7 pont, az emelt tananyagból áthelyezve), a pontozás a javítási útmutatóból.
 // A 2024. május, emelt 2. a) (2.3 E) és a 2021. október, emelt 3. a) (3.1 E) már szerepelt: csak visszautalás. A többi saját, emelt szintű gyakorló feladat.
-// Párja: ../emelt_tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 13.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, cs, tort, SZUNET } = require('../../../../engine/elemek');
+// Párja: ../emelt_tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 14.
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, cs, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const telj = (e) => ({ ...e, teljes: true });
@@ -121,20 +121,24 @@ module.exports = {
       { say: 'Meglepő: mindkettőre ugyanaz a jegy! Ellenőrzés tízesben: az 5731 kilencesben 4240, ami 8-cal is és 10-zel is osztható.',
         show: valasz('x = <b>7</b>      5731<sub>9</sub> = 4240 = 8 · 530 = 10 · 424 ✓') },
     ] },
-    // 7
-    { kicker: '5. feladat', title: 'Ismeretlen alap szorzással', steps: [
+    // 7–8
+    ...ket({ kicker: '5. feladat', title: 'Ismeretlen alap szorzással', steps: [
       KARTYA('Melyik számrendszerben igaz, hogy 3, 5 szorozva 4-gyel egyenlő 1, 5, 2?', 5, 2, GY, null,
         'Melyik <b>a</b> alapú számrendszerben igaz:   <b>35<sub>a</sub> · 4 = 152<sub>a</sub></b> ?'),
       { say: 'Először a kikötés: a legnagyobb jegy az 5, tehát az alap legalább 6, és egész.',
         show: sor('red', '!', 'kikötés:   a &gt; 5,   a egész') },
       { say: 'Tízesbe írva: 3a meg 5, szorozva 4-gyel, egyenlő a négyzet meg 5a meg 2.',
-        show: sor('blue', '1', '(3a + 5) · 4 = a<sup>2</sup> + 5a + 2') },
-      { say: 'Rendezve: a négyzet mínusz 7a mínusz 18 egyenlő 0. A gyökök 9 és mínusz 2.',
-        show: sor('blue', '2', 'a<sup>2</sup> − 7a − 18 = 0   ⟶   a = 9   vagy   a = −2') },
+        show: lev('(3a + 5) · 4', 'a<sup>2</sup> + 5a + 2', 'zárójelbontás') },
+      { say: 'Kibontjuk a zárójelet: 12a plusz 20. Aztán mindkét oldalból elveszünk 12a-t és 20-at.',
+        show: lev('12a + 20', 'a<sup>2</sup> + 5a + 2', '− 12a,   − 20') },
+      { say: 'Marad 0 egyenlő a négyzet mínusz 7a mínusz 18. A megoldóképletben a gyök alatt 49 plusz 72, vagyis 121 áll, a gyöke 11.',
+        show: [lev('0', 'a<sup>2</sup> − 7a − 18', 'megoldóképlet'), lev('a', `${tort('7 ± √(49 + 72)', '2')} = ${tort('7 ± 11', '2')}`)] },
+      { say: 'Az egyik gyök 18 per 2, vagyis 9, a másik mínusz 4 per 2, vagyis mínusz 2.',
+        show: [lev('a<sub>1</sub>', '9'), lev('a<sub>2</sub>', '−2', 'a kikötés kizárja')] },
       { say: 'A mínusz 2-t a kikötés kizárja. Marad a 9. Ellenőrzés: 32-szer 4 az 128, és az 1, 5, 2 kilencesben 81 meg 45 meg 2, szintén 128.',
         show: valasz('a = <b>9</b>      35<sub>9</sub> · 4 = 32 · 4 = 128 = 81 + 45 + 2 = 152<sub>9</sub> ✓') },
-    ] },
-    // 8–9
+    ] }),
+    // 9–10
     ...ket({ kicker: '6. feladat', title: 'Nyolcasban és kilencesben is háromjegyű', steps: [
       KARTYA('Jöjjön egy érettségi feladat 7 pontért! A nyolcas számrendszerben háromjegyű számok közül választunk egyet. Mennyi a valószínűsége, hogy a kilences számrendszerben is háromjegyű? Tipp: írd fel a határokat tízesben.', 6, 3, '2021. október · emelt 3. b)', 7,
         'A 8-as számrendszerben háromjegyű pozitív egész számok közül véletlenszerűen kiválasztunk egyet. Mennyi a valószínűsége annak, hogy a kiválasztott szám a <b>9-es számrendszerben is háromjegyű</b>?'),
@@ -149,7 +153,7 @@ module.exports = {
       { say: 'A tipikus hiba: a 9-es felső határt elfelejteni megnézni, vagy a darabszámnál a plusz 1-et lehagyni.',
         show: jegyzet('Darabszám: utolsó − első + 1. És mindkét határt ellenőrizd!') },
     ] }),
-    // 10–11
+    // 11–12
     ...ket({ kicker: '7. feladat', title: 'A videó eleji fejtörő: 1001ₐ és 11ₐ', steps: [
       KARTYA('És itt a videó eleji kérdés! Bizonyítsd be, hogy bármely, legalább 2 alapú számrendszerben az 1, 0, 0, 1 osztható az 1, 1-gyel!', 7, 3, GY, null,
         'Igazolja, hogy bármely <b>a ≥ 2</b> alapú számrendszerben az <b>1001<sub>a</sub></b> szám osztható a <b>11<sub>a</sub></b> számmal!'),
@@ -164,7 +168,7 @@ module.exports = {
       { say: 'A szorzattá alakítás a kulcs. Ha nem jut eszedbe, próbáld ki a polinomosztást: a köb meg 1 osztva a meg 1-gyel.',
         show: jegyzet('a<sup>3</sup> + b<sup>3</sup> = (a + b)(a<sup>2</sup> − ab + b<sup>2</sup>)') },
     ] }),
-    // 12
+    // 13
     { kicker: 'Visszautalás', title: 'Emlékszel még?', steps: [
       { say: 'Két emelt szintű érettségi feladat már szerepelt más videóban. Az egyik: hány hétjegyű kettes számrendszerbeli szám van, amelyben legfeljebb két 0 jegy áll?',
         show: kiemelt('blue', '2024. május · emelt 2. a)', 'Hány olyan hétjegyű szám van a kettes számrendszerben, amelyben legfeljebb két darab 0 számjegy található?') },
@@ -173,7 +177,7 @@ module.exports = {
       { say: 'A másik a 2021. októberi feladat a) része: a háromjegyű számok közül hány osztható 8-cal vagy 9-cel. Az az oszthatósági emelt feladatmegoldó videóban volt.',
         show: sor('purple', '↩', '2021. október · emelt 3. a): 8-cal vagy 9-cel osztható háromjegyűek: 200   (a 3.1 emelt feladatmegoldó videóban)') },
     ] },
-    // 13
+    // 14
     { kicker: 'Zárás', title: 'Összegzés és házi kihívás', steps: [
       { say: 'Ügyes voltál, hét feladat! Jöjjön a házi kihívás: hány olyan pozitív egész szám van, amely kettes számrendszerben tízjegyű, hármasban pedig hatjegyű?',
         show: { t: 'feladat', cim: '🏠 Házi kihívás', n: 0, szint: 2, forras: GY, html: 'Hány olyan pozitív egész szám van, amely a <b>kettes</b> számrendszerben <b>tízjegyű</b>, a <b>hármas</b> számrendszerben pedig <b>hatjegyű</b>?' } },

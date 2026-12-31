@@ -209,11 +209,14 @@ Gyakorló feladat jön. Egy fának van legalább 3 fokú pontja. Bizonyítsd be,
 ▸ Legyen n pont és L levél. Az n pontú fának n mínusz 1 éle van, ezért a fokszámok összege 2n mínusz 2.
 <sub>🖥️ képernyőn: n pont, n − 1 él   ⟶   fokszámösszeg = 2n − 2</sub>
 
-▸ Becsüljük alulról! A levelek 1-et adnak, a nagy pont legalább 3-at, a többi n mínusz L mínusz 1 pont legalább 2-t, hiszen nem levél.
-<sub>🖥️ képernyőn: fokszámösszeg ≥ L · 1 + 3 + 2 · (n − L − 1) = 2n + 1 − L</sub>
+▸ Becsüljük alulról! A levelek 1-et adnak, a nagy pont legalább 3-at, a többi n mínusz L mínusz 1 pont legalább 2-t, hiszen nem levél. Összevonva: 2n plusz 1 mínusz L.
+<sub>🖥️ képernyőn: fokszámösszeg ≥ L · 1 + 3 + 2 · (n − L − 1)   | összevonás | = 2n + 1 − L</sub>
 
-▸ Tehát 2n plusz 1 mínusz L legfeljebb 2n mínusz 2. Rendezve: L legalább 3.
-<sub>🖥️ képernyőn: ✓ 2n + 1 − L ≤ 2n − 2   ⟶   L ≥ 3 ∎</sub>
+▸ Az összeg 2n mínusz 2, ez tehát legalább 2n plusz 1 mínusz L. Elveszünk mindkét oldalból 2n-et, aztán hozzáadunk L-et és 2-t.
+<sub>🖥️ képernyőn: 2n − 2 ≥ 2n + 1 − L   | − 2n | −2 ≥ 1 − L   | + L,   + 2</sub>
+
+▸ Azt kaptuk, hogy L legalább 3. Vagyis a fának legalább 3 levele van.
+<sub>🖥️ képernyőn: L ≥ 3 | ✓ a fának legalább 3 levele van ∎</sub>
 
 ▸ A becslésnél ne felejtsd el kimondani: aki nem levél, annak a foka legalább 2. Fában nincs 0 fokú pont, ha legalább két pontja van.
 <sub>🖥️ képernyőn: Kulcs: aki nem levél, annak a foka legalább 2</sub>

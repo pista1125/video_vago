@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–17. dia)
+3. **A lecke** (02–18. dia)
 
 ---
 
@@ -99,8 +99,8 @@ Bizonyítsuk be az első irányt! Kösd össze a kör O középpontját a B és 
 ▸ A gamma a másik íven, a BAD íven nyugszik. Ahhoz a középponti szög 2 gamma, ez a 180 foknál nagyobb, homorú szög.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | γ a BAD ívhez tartozó kerületi szög  ⟶  középponti szög: 2γ</sub>
 
-▸ A két középponti szög együtt teljes szög: 2 alfa plusz 2 gamma egyenlő 360 fok. Kettővel osztva: alfa plusz gamma egyenlő 180 fok.
-<sub>🖥️ képernyőn: 2α + 2γ = 360°   ⟶   α + γ = 180° ∎</sub>
+▸ A két középponti szög együtt teljes szög: 2 alfa plusz 2 gamma egyenlő 360 fok. Kettővel osztva: alfa plusz gamma egyenlő 180 fok. Ezt kellett bizonyítani.
+<sub>🖥️ képernyőn: 2α + 2γ = 360°   | : 2 | α + γ = 180°</sub>
 
 ▸ A kerületi szögek tétele a kör témakörében, a 11.4-es videóban szerepel.
 <sub>🖥️ képernyőn: Kerületi és középponti szög: a 11.4-es videó</sub>
@@ -132,8 +132,11 @@ Most a megfordítás: ha alfa plusz gamma 180 fok, akkor a négyszög húrnégys
 Példa: egy ABCD húrnégyszögben az alfa, béta, gamma szögek aránya 2 az 5-höz a 7-hez. Mekkorák a szögek?
 <sub>🖥️ képernyőn: húrnégyszög:  α : β : γ = 2 : 5 : 7</sub>
 
-▸ Legyen alfa 2x, béta 5x, gamma 7x. Alfa és gamma szemközti, így 9x egyenlő 180 fok, x egyenlő 20 fok.
-<sub>🖥️ képernyőn: α + γ = 2x + 7x = 9x = 180°   ⟶   x = 20°</sub>
+▸ Legyen alfa 2x, béta 5x, gamma 7x. Alfa és gamma szemközti, az összegük 180 fok: 2x plusz 7x egyenlő 180 fok.
+<sub>🖥️ képernyőn: α + γ = 180°   | α = 2x,  γ = 7x | 2x + 7x = 180°   | összevonás</sub>
+
+▸ Összevonok: 9x egyenlő 180 fok. Osztok 9-cel: x egyenlő 20 fok.
+<sub>🖥️ képernyőn: 9x = 180°   | : 9 | x = 20°</sub>
 
 ▸ Alfa 40, béta 100, gamma 140 fok. A delta a béta kiegészítője: 180 mínusz 100, az 80 fok.
 <sub>🖥️ képernyőn: α = 40°,  β = 100°,  γ = 140°,  δ = 180° − 100° = 80° | Ellenőrzés: 40° + 100° + 140° + 80° = 360° ✓</sub>
@@ -174,8 +177,11 @@ Kösd össze a beírt kör középpontját a négy csúccsal! Négy háromszög 
 ▸ Így a terület r-szer s, ahol s a félkerület. Ugyanúgy, mint a háromszögnél! Érintőnégyszögben a félkerület a plusz c.
 <sub>🖥️ képernyőn: T = r · s,   ahol s = a + c = b + d</sub>
 
-▸ Példa: egy érintőnégyszög három egymást követő oldala 9, 12 és 15 centi, a beírt kör sugara 4 centi. A negyedik oldal: 9 plusz 15 mínusz 12, az 12 centi.
-<sub>🖥️ képernyőn: a = 9, b = 12, c = 15:   d = a + c − b = 9 + 15 − 12 = 12 cm</sub>
+▸ Példa: egy érintőnégyszög három egymást követő oldala 9, 12 és 15 centi, a beírt kör sugara 4 centi. Mekkora a negyedik oldal? A szemközti oldalak összege egyenlő: 9 plusz 15 egyenlő 12 plusz d. A bal oldal 24.
+<sub>🖥️ képernyőn: 9 + 15 = 12 + d   | a + c = b + d | 24 = 12 + d   | − 12</sub>
+
+▸ Kivonok 12-t: d egyenlő 12 centi.
+<sub>🖥️ képernyőn: 12 = d</sub>
 
 ▸ A félkerület 9 plusz 15, az 24. A terület 4-szer 24, vagyis 96 négyzetcenti.
 <sub>🖥️ képernyőn: s = 9 + 15 = 24 cm   ⟶   T = 4 · 24 = 96 cm² | ✓ d = 12 cm,   T = 96 cm²</sub>
@@ -213,11 +219,11 @@ Döntsük el! Minden húrtrapéz húrnégyszög? Az egy alapon fekvő szögei eg
 Az emelt feladatok kedvence az érintő húrtrapéz. Legyenek az alapjai 18 és 8 centi. Mekkora a szára, a beírt kör sugara és a területe?
 <sub>🖥️ képernyőn: [ábra: érintő húrtrapéz a beírt körrel: alapjai 18 és 8] | húrtrapéz + érintőnégyszög:  a = 18,  c = 8</sub>
 
-▸ Érintőnégyszög, ezért a plusz c egyenlő 2b. A szár az alapok átlaga, a középvonal: 13 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a + c = 2b   ⟶   b = (18 + 8)/(2) = 13 cm</sub>
+▸ Érintőnégyszög, ezért a két alap összege a két szár összege: 18 plusz 8 egyenlő 2b. Osztok 2-vel: a szár 13 centi. Ez éppen az alapok átlaga, a középvonal.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 18 + 8 = 2b   | : 2 | 13 = b</sub>
 
-▸ A levágott derékszögű háromszögben a vízszintes befogó 18 mínusz 8, osztva 2-vel, az 5. A magasság: 169 mínusz 25, az 144, a gyöke 12.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | m = √(132 − 52) = 12 cm</sub>
+▸ A levágott derékszögű háromszögben a vízszintes befogó 18 mínusz 8, osztva 2-vel, az 5. Pitagorasz-tétel: m négyzet plusz 5 négyzet egyenlő 13 négyzet. Kivonok 25-öt: m négyzet egyenlő 144. Gyököt vonok: m egyenlő 12.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | m² + 5² = 13²   | − 25 | m² = 144   | √ | m = 12</sub>
 
 ▸ A beírt kör az alapokat érinti, ezért az átmérője a magasság: r egyenlő 6. A terület: 13-szor 12, az 156 négyzetcenti.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | r = m : 2 = 6 cm      T = 13 · 12 = 156 cm²   (= r · s = 6 · 26 ✓)</sub>
@@ -237,20 +243,32 @@ b)  Húrnégyszög: α = 64°, β = 117°.   γ = ?   δ = ?
 c)  Érintő húrtrapéz: a = 25 cm, c = 4 cm.   b = ?   m = ?   T = ? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben 5 plusz 11 egyenlő 8 plusz d, tehát d egyenlő 8 centi.
-<sub>🖥️ képernyőn: 5 + 11 = 8 + d   ⟶   d = 8 cm</sub>
+▸ Az a) részben a szemközti oldalak összege egyenlő: 5 plusz 11 egyenlő 8 plusz d, vagyis 16 egyenlő 8 plusz d. Kivonok 8-at: d egyenlő 8 centi.
+<sub>🖥️ képernyőn: érintőnégyszög:   a + c = b + d | 5 + 11 = 8 + d   | összevonás | 16 = 8 + d   | − 8 | 8 = d</sub>
 
 ▸ A b) részben a gamma az alfával szemközti: 180 mínusz 64, az 116 fok. A delta a béta mellé: 180 mínusz 117, az 63 fok.
 <sub>🖥️ képernyőn: γ = 180° − 64° = 116°,   δ = 180° − 117° = 63°</sub>
 
-▸ A c) részben a szár 25 plusz 4 per 2, az 14,5 centi. A magasság gyök 25-ször 4, az gyök 100, vagyis 10 centi. A terület 14,5-ször 10, az 145 négyzetcenti.
-<sub>🖥️ képernyőn: b = (25 + 4)/(2) = 14,5 cm,   m = √(25 · 4) = 10 cm,   T = 14,5 · 10 = 145 cm² | Ellenőrzés: 102 + 10,52 = 210,25 = 14,52 ✓</sub>
+---
+
+## 12. dia – Most te jössz! – 1., a c) rész megoldása
+
+🎙️ Hangfájl: **12**
+
+A c) részben az érintő húrtrapéz alapjai 25 és 4 centi. A két szár összege az alapok összege: 2b egyenlő 25 plusz 4, az 29. Osztok 2-vel: b egyenlő 14,5 centi.
+<sub>🖥️ képernyőn: érintő húrtrapéz:   a = 25,   c = 4 | 2b = 25 + 4   | összevonás | 2b = 29   | : 2 | b = 14,5</sub>
+
+▸ A magasság az alapok mértani közepe: m négyzet egyenlő 25-ször 4, az 100. Gyököt vonok: m egyenlő 10 centi.
+<sub>🖥️ képernyőn: m² = 25 · 4   | mértani közép | m² = 100   | √ | m = 10</sub>
+
+▸ A terület a középvonalszor magasság: 14,5-ször 10, az 145 négyzetcenti. Ellenőrzés Pitagorasz-tétellel: a levágott befogó 10,5, és 100 plusz 110,25 az 210,25, ez éppen 14,5 négyzete.
+<sub>🖥️ képernyőn: Ellenőrzés: 102 + 10,52 = 210,25 = 14,52 ✓ | ✓ b = 14,5 cm,   m = 10 cm,   T = 14,5 · 10 = 145 cm²</sub>
 
 ---
 
-## 12. dia – Négyszög a szabályos 12-szög csúcsaiból
+## 13. dia – Négyszög a szabályos 12-szög csúcsaiból
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **13**
 
 Egy szabályos tizenkétszög csúcsai közül kiválasztjuk az A1, A3, A7, A10 pontokat. Mekkorák a négyszög szögei?
 <sub>🖥️ képernyőn: [ábra: szabályos tizenkétszög, benne az A1 A3 A7 A10 négyszög] | a szabályos sokszög csúcsai egy körön vannak: a négyszög húrnégyszög</sub>
@@ -269,9 +287,9 @@ Egy szabályos tizenkétszög csúcsai közül kiválasztjuk az A1, A3, A7, A10 
 
 ---
 
-## 13. dia – Bizonyítás: legfeljebb három hegyesszög
+## 14. dia – Bizonyítás: legfeljebb három hegyesszög
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **14**
 
 Egy tipikus bizonyítási feladat: igazold, hogy egy konvex sokszögnek legfeljebb három hegyesszöge lehet!
 <sub>🖥️ képernyőn: Állítás: egy konvex sokszögnek legfeljebb 3 hegyesszöge van.</sub>
@@ -290,9 +308,9 @@ Egy tipikus bizonyítási feladat: igazold, hogy egy konvex sokszögnek legfelje
 
 ---
 
-## 14. dia – A videó eleji fejtörő: az ötágú csillag
+## 15. dia – A videó eleji fejtörő: az ötágú csillag
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
 
 És itt a videó eleji kérdés! Mennyi egy ötágú csillag öt csúcsszögének összege? Nézzünk egy ferde csillagot!
 <sub>🖥️ képernyőn: [ábra: egy nem szabályos ötágú csillag] | A + B + C + D + E = ?  (a csúcsoknál lévő szögek)</sub>
@@ -311,9 +329,9 @@ Egy tipikus bizonyítási feladat: igazold, hogy egy konvex sokszögnek legfelje
 
 ---
 
-## 15. dia – Tipikus hibák
+## 16. dia – Tipikus hibák
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **16**
 
 Öt hiba, amit kerülj el! Az első: összekevered a két tételt. Húrnégyszögnél a szögekről, érintőnégyszögnél az oldalakról szól.
 <sub>🖥️ képernyőn: húrnégyszög: szögek (α + γ = 180°)      érintőnégyszög: oldalak (a + c = b + d)</sub>
@@ -332,9 +350,9 @@ Egy tipikus bizonyítási feladat: igazold, hogy egy konvex sokszögnek legfelje
 
 ---
 
-## 16. dia – Most te jössz! – 2.
+## 17. dia – Most te jössz! – 2.
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
 Most te jössz! Az a) részben egy szabályos tízszög csúcsai közül kiválasztjuk az A1, A4 és A8 pontokat. Mekkorák a háromszög szögei? A b) részben: lehet-e egy konvex hatszögnek négy hegyesszöge? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★★: a)  Az A₁A₂…A₁₀ szabályos tízszög csúcsai közül kiválasztjuk az A₁, A₄, A₈ pontokat. Mekkorák az A₁A₄A₈ háromszög szögei?
@@ -352,9 +370,9 @@ b)  Lehet-e egy konvex hatszögnek négy hegyesszöge? | [⏸ Állítsd meg a vi
 
 ---
 
-## 17. dia – Mit vigyél magaddal?
+## 18. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **18**
 
 Foglaljuk össze! Húrnégyszög: a szemközti szögek összege 180 fok, oda-vissza. Bizonyítás: középponti szögekkel, a megfordítás indirekt.
 <sub>🖥️ képernyőn: húrnégyszög ⟺ α + γ = 180°;   bizonyítás: 2α + 2γ = 360°, megfordítás: indirekt, külső szög</sub>
@@ -373,4 +391,4 @@ Foglaljuk össze! Húrnégyszög: a szemközti szögek összege 180 fok, oda-vis
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 13 perc.*

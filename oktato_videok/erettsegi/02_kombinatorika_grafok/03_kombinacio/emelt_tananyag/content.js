@@ -1,7 +1,7 @@
 // Érettségi · 2. Kombinatorika és gráfok · 2.3 Kombináció · EMELT SZINTŰ KIEGÉSZÍTŐ (tananyag + feladatok)
 // Forrás: skillup-academy …/graduation/topics/02-kombinatorika-grafok/03-kombinacio (emelt rész).
 // Az érettségi feladatok a ../emelt_feladatmegoldas videóban vannak. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 13.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, alatt, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, alatt, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const { piros: P, kek: K, zold: Z, sarga: S } = A.C;
@@ -93,9 +93,10 @@ module.exports = {
     // 10
     { kicker: 'Binomiális tétel', title: 'Egyetlen tag megkeresése', steps: [
       { say: 'Tipikus kérdés: mennyi az állandó tag, vagyis az x nélküli, ebben a hatodik hatványban?', show: kiemelt('blue', 'Feladat', `Mennyi   (2x − ${tort('1', 'x')})<sup>6</sup>   állandó tagja?`) },
-      { say: 'Nem bontjuk ki az egészet! Felírjuk az általános tagot.', show: sor('blue', '1', `általános tag:   ${alatt(6, 'k')} · (2x)<sup>6−k</sup> · (−${tort('1', 'x')})<sup>k</sup>`) },
-      { say: 'Az x kitevője 6 mínusz k, mínusz még k, vagyis 6 mínusz 2k. Akkor nulla, ha k egyenlő 3.', show: sor('purple', '2', 'x kitevője:   6 − k − k = 6 − 2k = 0      ⟶      k = 3') },
-      { say: 'Behelyettesítünk: 6 alatt a 3, az 20. 2 a harmadikon, az 8. Mínusz 1 a harmadikon, az mínusz 1.', show: sor('green', '3', `${alatt(6, 3)} · 2<sup>3</sup> · (−1)<sup>3</sup> = 20 · 8 · (−1)`) },
+      { say: 'Nem bontjuk ki az egészet! Felírjuk az általános tagot.', show: sor('blue', '•', `általános tag:   ${alatt(6, 'k')} · (2x)<sup>6−k</sup> · (−${tort('1', 'x')})<sup>k</sup>`) },
+      { say: 'Az x kitevője 6 mínusz k, mínusz még k. Az állandó tagban nincs x, tehát ennek 0-nak kell lennie.', show: lev('6 − k − k', '0', 'x kitevője az állandó tagban') },
+      { say: '6 mínusz 2k egyenlő 0. Hozzáadunk 2k-t, és osztunk 2-vel: k egyenlő 3.', show: [lev('6 − 2k', '0', '+ 2k'), lev('6', '2k', ': 2'), lev('3', 'k')] },
+      { say: 'Behelyettesítünk: 6 alatt a 3, az 20. 2 a harmadikon, az 8. Mínusz 1 a harmadikon, az mínusz 1.', show: lev(`${alatt(6, 3)} · 2<sup>3</sup> · (−1)<sup>3</sup>`, '20 · 8 · (−1)', null, { uj: true }) },
       { say: 'Az állandó tag mínusz 160. Az előjelet ne felejtsd le!', show: valasz('az állandó tag:   <b>−160</b>') },
     ] },
     // 11

@@ -1,13 +1,14 @@
 // Érettségi · Emelt szint · 12. Trigonometria · 12.4 Trigonometrikus függvények és egyenletek · EMELT TANANYAG
 // Forrás: skillup-academy/src/components/math/graduation/topics/12-trigonometria/04-trig-fuggvenyek-egyenletek (theory.tsx, examples.tsx – emelt részek)
 // Csak elmélet és kidolgozott minták; a hivatalos feladatok a párjában vannak: ../emelt_feladatmegoldas. Az addíciós tételek és a kétszeres szög: 12.5.
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17. Ábrák: ../abrak124.js.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, tort, cs, SZUNET } = require('../../../../engine/elemek');
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 23. Ábrák: ../abrak124.js.
+const { lev, indok, sor, kiemelt, jegyzet, eredmeny, valasz, tort, cs, SZUNET } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const T = require('../abrak124');
 
 const PI = Math.PI, telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
+const NW = (x) => `<span style="display:inline-block;width:0;white-space:nowrap">${x}</span>`;   // a jobb oldal ne törjön két sorba
 const GR = (id, svg, leiras, w) => ({ ...A.abra(id, svg, leiras), bal: true, w: w || 760 });
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const KZ = ',   k ∈ ℤ';
@@ -28,10 +29,10 @@ const EL = T.graf({ from: -0.3, to: 2 * PI + 0.5, lo: -1.5, hi: 1.5, w: 760, h: 
 const HUL = T.graf({ from: -0.2, to: 4 * PI + 0.6, w: 900, h: 440, lo: -1.5, hi: 1.5, oszt: [[PI, 'π'], [2 * PI, '2π'], [3 * PI, '3π'], [4 * PI, '4π']],
   gorbek: [{ k: 'a', f: Math.sin, szin: 'kek', from: 0, to: 4 * PI, nev: 'zaj', nevX: PI / 2 + 0.6 }, { k: 'b', f: (x) => Math.sin(x + PI), szin: 'piros', szag: true, from: 0, to: 4 * PI, nev: 'ellenhang', nevX: 3 * PI / 2 + 0.5 }],
   szint: [{ k: 'o', y: 0, szin: 'zold' }] });
-const ARG = T.graf({ from: -0.2, to: 2 * PI + 0.9, gorbek: [{ k: 'f', f: (x) => Math.sin(2 * x + PI / 6), szin: 'lila', from: 0, to: 2 * PI }], oszt: [[PI / 2, 'π/2'], [3 * PI / 2, '3π/2'], [2 * PI, '2π']],
+const ARG = T.graf({ w: 600, h: 440, from: -0.2, to: 2 * PI + 0.9, gorbek: [{ k: 'f', f: (x) => Math.sin(2 * x + PI / 6), szin: 'lila', from: 0, to: 2 * PI }], oszt: [[PI / 2, 'π/2'], [3 * PI / 2, '3π/2'], [2 * PI, '2π']],
   szint: [{ k: 'a', y: Math.sqrt(3) / 2, nev: 'y = √3/2' }],
   pontok: [PI / 12, 13 * PI / 12].map((x) => ({ k: 'p', x, y: Math.sqrt(3) / 2, szin: 'piros' })).concat([PI / 4, 5 * PI / 4].map((x) => ({ k: 'q', x, y: Math.sqrt(3) / 2, szin: 'kek' }))) });
-const MF = T.graf({ from: -0.2, to: 2 * PI + 0.9, lo: -1.5, hi: 2.6, h: 440, gorbek: [{ k: 'f', f: Math.sin, szin: 'lila', from: 0, to: 2 * PI, latszik: true }],
+const MF = T.graf({ w: 600, from: -0.2, to: 2 * PI + 0.9, lo: -1.5, hi: 2.6, h: 440, gorbek: [{ k: 'f', f: Math.sin, szin: 'lila', from: 0, to: 2 * PI, latszik: true }],
   szint: [{ k: 'a', y: 2, nev: 'y = 2', szin: 'piros' }, { k: 'b', y: 0.5, nev: 'y = 1/2', szin: 'zold' }], gyok: [{ k: 'g', x: PI / 6, y: 0.5, nev: 'π/6' }, { k: 'g', x: 5 * PI / 6, y: 0.5, nev: '5π/6', dx: -12 }] });
 const E14 = T.egyutt({ fv: 'sin', a: -Math.SQRT1_2, aNev: '−√2/2', from: -90, to: 360, oszt: [[180, 'π'], [360, '2π']], gyok: [[-45, '−π/4'], [225, '5π/4'], [315, '7π/4', null]],
   iv: [[-45, 225, 1, 1], [315, 360, 1, null]], kiv: [[-45, 225]] });
@@ -105,7 +106,7 @@ module.exports = {
     // 7
     { kicker: 'Transzformált hullám', title: 'Az eltolás csapdája', steps: [
       { say: 'Mennyivel van eltolva a szinusz 2x mínusz pí per 3 a szinusz 2x-hez képest? A legtöbben rávágják, hogy pí per 3-mal.', show: [GR('l', EL, 'a sin 2x és az eltolt hullám'), cs('l', { mutat: ['s'] }), sor('red', '?', 'sin (2x − π/3): eltolás π/3?')] },
-      { say: 'Emeld ki a 2-est! A zárójelben x mínusz pí per 6 marad, tehát az eltolás csak pí per 6, jobbra.', show: [cs('l', { mutat: ['f', 'g'] }), sor('green', '✓', `2x − ${tort('π', 3)} = 2 · (x − ${tort('π', 6)})\njobbra <b>π/6</b>-tal`)] },
+      { say: 'Emeld ki a 2-est! A zárójelben x mínusz pí per 6 marad, tehát az eltolás csak pí per 6, jobbra.', show: [cs('l', { mutat: ['f', 'g'] }), lev('2x − π/3', '2 · x − 2 · π/6', '2 kiemelése'), lev('', '2 · (x − π/6)'), sor('green', '✓', 'eltolás: jobbra <b>π/6</b>-tal')] },
       { say: 'Ellenőrzés: x egyenlő pí per 6-nál a belső rész 0, tényleg itt indul a hullám.', show: telj(ELL('x = π/6:   2 · π/6 − π/3 = 0 ✓')) },
       { say: 'Jegyezd meg: előbb emeld ki b-t, csak utána olvasd le az eltolást!', show: telj(kiemelt('blue', 'Kiemelés után olvasd le', `sin (bx + c) = sin [ b · (x + ${tort('c', 'b')}) ]      eltolás: −${tort('c', 'b')}`)) },
     ] },
@@ -121,67 +122,95 @@ module.exports = {
     { kicker: 'Gyakorlás', title: 'Most te jössz! – Hullámok és tangens', steps: [
       { say: 'Most te jössz! Az a) részben: mi a periódusa és az értékkészlete az 5 mínusz 3 koszinusz 4x függvénynek? A b) részben: oldd meg a valós számok halmazán a tangens 2x egyenlő 1 egyenletet! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  f(x) = 5 − 3 cos 4x:   periódus?   értékkészlet?\nb)  tg 2x = 1,   x ∈ ℝ' }), telj(SZUNET().show)], pause: 5 },
-      { say: 'A periódus 2 pí per 4, vagyis pí per 2. A középvonal 5, az amplitúdó 3: az értékkészlet 2-től 8-ig tart.', show: sor('blue', 'a', '2π/4 = π/2      ÉK = [5 − 3; 5 + 3] = [2; 8]') },
-      { say: 'A b) részben a 2x egyenlő pí per 4 plusz k pí. 2-vel osztunk, a periódust is: x egyenlő pí per 8 plusz k pí per 2.', show: sor('purple', 'b', `2x = π/4 + kπ   ⟶   x = π/8 + kπ/2${KZ}`) },
-      { say: 'Ha nálad pí per 8 plusz k pí van, a periódust elfelejtetted 2-vel osztani. Így a megoldások fele elveszik.', show: jegyzet('A periódust is oszd el: kπ/2, nem kπ!') },
     ] },
     // 10
+    { kicker: 'Gyakorlás', title: 'Megoldás: hullám és tangens', steps: [
+      { say: 'Az a) részben a periódus 2 pí per 4, vagyis pí per 2. A középvonal 5, az amplitúdó 3: az értékkészlet 2-től 8-ig tart.', show: sor('blue', 'a', 'periódus: 2π/4 = <b>π/2</b>      ÉK = [5 − 3; 5 + 3] = <b>[2; 8]</b>') },
+      { say: 'A b) részben a tangens 1, ezért 2x egyenlő pí per 4 plusz k pí.', show: [lev('tg 2x', '1'), lev('2x', 'π/4 + kπ', ': 2   (a periódust is!)')] },
+      { say: '2-vel osztunk, a periódust is: x egyenlő pí per 8 plusz k pí per 2.', show: valasz(`x = <b>π/8 + kπ/2</b>${KZ}`) },
+      { say: 'Ha nálad pí per 8 plusz k pí van, a periódust elfelejtetted 2-vel osztani. Így a megoldások fele elveszik.', show: jegyzet('A periódust is oszd el: kπ/2, nem kπ!') },
+    ] },
+    // 11
     { kicker: 'Egyenletek', title: 'Összetett belső: sin (2x + π/6) = √3/2', steps: [
       { say: 'A szinusz belsejében most egy egész kifejezés áll. Kezeld egyetlen szögként! Szinusz valami egyenlő gyök 3 per 2: a valami pí per 3, vagy 2 pí per 3, plusz 2k pí.',
-        show: [GR('q', ARG, 'a sin (2x + π/6) grafikonja és az y = √3/2 egyenes'), cs('q', { mutat: ['f', 'a'] }), sor('blue', '1', '2x + π/6 = π/3 + 2kπ\n2x + π/6 = 2π/3 + 2kπ')] },
-      { say: 'Az első esetben kivonunk pí per 6-ot: 2x egyenlő pí per 6 plusz 2k pí. Osztunk 2-vel: x egyenlő pí per 12 plusz k pí.', show: [cs('q', { mutat: ['p'] }), sor('red', '2', '2x = π/6 + 2kπ\nx = π/12 + kπ')] },
-      { say: 'A másodikban 2 pí per 3 mínusz pí per 6 az pí per 2. Tehát x egyenlő pí per 4 plusz k pí.', show: [cs('q', { mutat: ['q'] }), sor('blue', '3', '2x = π/2 + 2kπ\nx = π/4 + kπ')] },
+        show: [GR('q', ARG, 'a sin (2x + π/6) grafikonja és az y = √3/2 egyenes', 645), cs('q', { mutat: ['f', 'a'] }), lev('sin (2x + π/6)', '√3/2')] },
+      { say: 'Az első esetben a belső szög pí per 3 plusz 2k pí. Kivonunk pí per 6-ot: 2x egyenlő pí per 6 plusz 2k pí. Osztunk 2-vel, a periódust is: x egyenlő pí per 12 plusz k pí.', show: [cs('q', { mutat: ['p'] }), lev('2x + π/6', 'π/3 + 2kπ', '− π/6', { uj: true }), lev('2x', 'π/6 + 2kπ', ': 2'), lev('x', 'π/12 + kπ', 'k ∈ ℤ')] },
+      { say: 'A második esetben a belső szög 2 pí per 3 plusz 2k pí. Kivonunk pí per 6-ot, marad pí per 2. Osztunk 2-vel: x egyenlő pí per 4 plusz k pí.', show: [cs('q', { mutat: ['q'] }), lev('2x + π/6', '2π/3 + 2kπ', '− π/6', { uj: true }), lev('2x', 'π/2 + 2kπ', ': 2'), lev('x', 'π/4 + kπ', 'k ∈ ℤ')] },
       { say: 'A két sorozat együtt a megoldás. A grafikonon is látszik: egy 2 pí hosszú szakaszon négy metszéspont van.', show: telj(valasz(`x = <b>π/12 + kπ</b>   vagy   x = <b>π/4 + kπ</b>${KZ}`)) },
       { say: 'A sorrend fontos: először írd ki a periódust, és csak utána rendezz x-re!', show: telj(jegyzet('Előbb a + 2kπ, utána a kivonás és az osztás!')) },
     ] },
-    // 11
-    { kicker: 'Egyenletek', title: 'Másodfokúra visszavezethető egyenlet', steps: [
-      { say: `Oldjuk meg: 2 koszinusz négyzet x plusz 5 szinusz x mínusz 4 egyenlő 0! Kétféle szögfüggvény van benne, ez a baj.`, show: [GR('m', MF, 'a szinuszgörbe, az y = 2 és az y = 1/2 egyenes'), sor('blue', '1', `2 ${N('cos')} x + 5 sin x − 4 = 0`)] },
-      { say: 'A koszinusz négyzet helyére írj 1 mínusz szinusz négyzetet! Rendezve: 2 szinusz négyzet x mínusz 5 szinusz x plusz 2 egyenlő 0.', show: sor('purple', '2', `2(1 − ${N('sin')} x) + 5 sin x − 4 = 0\n2 ${N('sin')} x − 5 sin x + 2 = 0`) },
-      { say: 'Ez szinusz x-re másodfokú. A megoldóképletből szinusz x egyenlő 2, vagy egy ketted.', show: sor('purple', '3', 'sin x = 2   vagy   sin x = 1/2') },
-      { say: 'A 2 nem lehet szinuszérték, ez az ág kiesik. Az indoklást írd is le!', show: [cs('m', { mutat: ['a'] }), telj(sor('red', '4', 'sin x = 2:   nincs megoldás, mert −1 ≤ sin x ≤ 1'))] },
-      { say: 'Marad az egy ketted: pí per 6 vagy 5 pí per 6, plusz 2k pí.', show: [cs('m', { mutat: ['b', 'g'] }), telj(valasz(`x = <b>π/6 + 2kπ</b>   vagy   x = <b>5π/6 + 2kπ</b>${KZ}`))] },
-    ] },
     // 12
+    { kicker: 'Egyenletek', title: 'Másodfokúra visszavezethető egyenlet', steps: [
+      { say: 'Oldjuk meg: 2 koszinusz négyzet x plusz 5 szinusz x mínusz 4 egyenlő 0! Kétféle szögfüggvény van benne, ez a baj.', show: lev('0', `2 ${N('cos')} x + 5 sin x − 4`, `${N('cos')} x = 1 − ${N('sin')} x`) },
+      { say: 'A koszinusz négyzet helyére írj 1 mínusz szinusz négyzetet!', show: lev('0', NW(`2(1 − ${N('sin')} x) + 5 sin x − 4`)) },
+      { say: 'Felbontjuk a zárójelet, és összevonunk. Aztán szorzunk mínusz 1-gyel, hogy a főegyüttható pozitív legyen: 2 szinusz négyzet x mínusz 5 szinusz x plusz 2 egyenlő 0.', show: [lev('0', `−2 ${N('sin')} x + 5 sin x − 2`, '· (−1)'), lev('0', `2 ${N('sin')} x − 5 sin x + 2`, 'megoldóképlet')] },
+      { say: 'Ez szinusz x-re másodfokú. A megoldóképletből 5 plusz-mínusz gyök 25 mínusz 16, per 4, vagyis 5 plusz-mínusz 3, per 4.', show: lev('sin x', NW(`${tort('5 ± √(25 − 16)', 4)} = ${tort('5 ± 3', 4)}`)) },
+      { say: 'Tehát szinusz x egyenlő 2, vagy egy ketted.', show: [lev('sin x', '2', '1. eset', { uj: true }), lev('sin x', '1/2', '2. eset')] },
+    ] },
+    // 13
+    { kicker: 'Egyenletek', title: 'A két eset: van-e ilyen szinusz?', steps: [
+      { say: 'A 2 nem lehet szinuszérték, mert a szinusz legfeljebb 1. Ez az ág kiesik. Az indoklást írd is le!', show: [GR('m', MF, 'a szinuszgörbe, az y = 2 és az y = 1/2 egyenes', 645), cs('m', { mutat: ['a'] }), lev('sin x', '2', 'nincs megoldás'), indok('mert −1 ≤ sin x ≤ 1')] },
+      { say: 'Marad az egy ketted: pí per 6 vagy 5 pí per 6, plusz 2k pí.', show: [cs('m', { mutat: ['b', 'g'] }), lev('sin x', '1/2', null, { uj: true }), lev('x', 'π/6 + 2kπ', 'k ∈ ℤ'), lev('x', '5π/6 + 2kπ', 'k ∈ ℤ'), telj(valasz(`x = <b>π/6 + 2kπ</b>   vagy   x = <b>5π/6 + 2kπ</b>${KZ}`))] },
+    ] },
+    // 14
     { kicker: 'Egyenletek', title: 'Kiemelés: sin x · tg x = sin x', steps: [
-      { say: 'Szinusz x-szer tangens x egyenlő szinusz x. A tangens miatt először kikötést írunk: x nem lehet pí per 2 plusz k pí.', show: sor('blue', '!', 'Kikötés:   cos x ≠ 0   ⟶   x ≠ π/2 + kπ') },
+      { say: 'Szinusz x-szer tangens x egyenlő szinusz x. A tangens miatt először kikötést írunk: x nem lehet pí per 2 plusz k pí.', show: [sor('blue', '❓', 'sin x · tg x = sin x'), sor('blue', '!', 'Kikötés:   cos x ≠ 0   ⟶   x ≠ π/2 + kπ')] },
       { say: 'Csábító lenne szinusz x-szel osztani. Ne tedd! Ha a szinusz x 0, az osztás nem végezhető el, és éppen azokat a megoldásokat veszted el.', show: sor('red', '✗', 'osztás sin x-szel   ⟶   tg x = 1   ⟶   elveszik a sin x = 0 eset!') },
-      { say: 'Rendezd nullára, és emelj ki: szinusz x, szorozva tangens x mínusz 1, egyenlő 0.', show: sor('purple', '1', 'sin x · tg x − sin x = 0   ⟶   sin x · (tg x − 1) = 0') },
-      { say: 'Az első tényező 0, ha x egyenlő k pí. A második, ha tangens x egyenlő 1, vagyis x egyenlő pí per 4 plusz k pí.', show: sor('purple', '2', 'sin x = 0:   x = kπ            tg x = 1:   x = π/4 + kπ') },
+      { say: 'Vonj ki inkább szinusz x-et mindkét oldalból, és emelj ki: szinusz x, szorozva tangens x mínusz 1, egyenlő 0.', show: [lev('sin x · tg x', 'sin x', '− sin x'), lev('sin x · tg x − sin x', '0', 'kiemelés'), lev('sin x · (tg x − 1)', '0')] },
+    ] },
+    // 15
+    { kicker: 'Egyenletek', title: 'Kiemelés után: két eset', steps: [
+      { say: 'Egy szorzat akkor 0, ha valamelyik tényezője 0. Az első tényező, a szinusz x 0, ha x egyenlő k pí.', show: [lev('sin x', '0', '1. eset'), lev('x', 'kπ', 'k ∈ ℤ')] },
+      { say: 'A második tényező 0, ha tangens x egyenlő 1, vagyis x egyenlő pí per 4 plusz k pí.', show: [lev('tg x − 1', '0', '+ 1,   2. eset', { uj: true }), lev('tg x', '1'), lev('x', 'π/4 + kπ', 'k ∈ ℤ')] },
       { say: 'Egyik sem ütközik a kikötésbe, tehát mindkét sorozat jó.', show: valasz(`x = <b>kπ</b>   vagy   x = <b>π/4 + kπ</b>${KZ}`) },
       { say: 'Ellenőrzés: x egyenlő pí-nél mindkét oldal 0. Pí per 4-nél mindkét oldal gyök 2 per 2.', show: ELL('x = π:   0 = 0 ✓            x = π/4:   √2/2 · 1 = √2/2 ✓') },
     ] },
-    // 13
+    // 16
     { kicker: 'Egyenletek', title: 'Amikor szabad osztani: homogén egyenlet', steps: [
-      { say: 'Gyök 3-szor szinusz x plusz koszinusz x egyenlő 0. Itt minden tag elsőfokú a szögfüggvényekben. Itt osztunk koszinusz x-szel, de előbb megindokoljuk.', show: sor('blue', '1', '√3 · sin x + cos x = 0') },
+      { say: 'Gyök 3-szor szinusz x plusz koszinusz x egyenlő 0. Itt minden tag elsőfokú a szögfüggvényekben. Itt osztunk koszinusz x-szel, de előbb megindokoljuk.', show: sor('blue', '❓', '√3 · sin x + cos x = 0') },
       { say: 'Ha koszinusz x 0 lenne, az egyenletből a szinusz x is 0 lenne. De a kettő négyzetösszege 1, egyszerre nem lehetnek 0-k. Tehát a koszinusz x nem 0, oszthatunk vele.', show: kiemelt('amber', 'Az indoklás is pontot ér', `cos x = 0 esetén sin x = 0 is teljesülne, de ${N('sin')} x + ${N('cos')} x = 1.   Ezért cos x ≠ 0.`) },
-      { say: 'Osztás után: gyök 3 tangens x plusz 1 egyenlő 0, tangens x egyenlő mínusz gyök 3 per 3. Ezt már megoldottuk: mínusz pí per 6 plusz k pí.', show: valasz(`tg x = −√3/3   ⟶   x = <b>−π/6 + kπ</b>${KZ}`) },
-      { say: 'Ugyanez működik, ha minden tag másodfokú. Például szinusz négyzet x, plusz 2 szinusz x koszinusz x, mínusz 3 koszinusz négyzet x egyenlő 0. Koszinusz négyzettel osztunk.', show: sor('purple', '2', `${N('sin')} x + 2 sin x cos x − 3 ${N('cos')} x = 0   ⟶   ${N('tg')} x + 2 tg x − 3 = 0`) },
-      { say: 'A gyökök: tangens x egyenlő 1, vagy mínusz 3. Az utóbbi nem nevezetes, a számológép radiánban mínusz 1,249-et ad.', show: sor('green', '→', 'tg x = 1:   x = π/4 + kπ            tg x = −3:   x ≈ −1,249 + kπ') },
+      { say: 'Osztás után: gyök 3 tangens x plusz 1 egyenlő 0. Kivonunk 1-et, és osztunk gyök 3-mal: tangens x egyenlő mínusz gyök 3 per 3.', show: [lev('√3 · sin x + cos x', '0', ': cos x'), lev('√3 · tg x + 1', '0', '− 1,   : √3'), lev('tg x', '−1/√3 = −√3/3')] },
+      { say: 'Ezt már megoldottuk: mínusz pí per 6 plusz k pí.', show: valasz(`x = <b>−π/6 + kπ</b>${KZ}`) },
     ] },
-    // 14
+    // 17
+    { kicker: 'Egyenletek', title: 'Másodfokú homogén egyenlet', steps: [
+      { say: 'Ugyanez működik, ha minden tag másodfokú. Például szinusz négyzet x, plusz 2 szinusz x koszinusz x, mínusz 3 koszinusz négyzet x egyenlő 0. A koszinusz most sem lehet 0, ezért koszinusz négyzettel osztunk.', show: [sor('amber', '!', 'cos x = 0 esetén sin x = 0 is kellene: lehetetlen   ⟶   cos x ≠ 0'), lev('0', NW(`${N('sin')} x + 2 sin x cos x − 3 ${N('cos')} x`)), indok(`: ${N('cos')} x   (nem nulla)`)] },
+      { say: 'Tangens négyzet x plusz 2 tangens x mínusz 3 egyenlő 0. Ez tangens x-re másodfokú, jöhet a megoldóképlet: mínusz 2 plusz-mínusz 4, per 2.', show: [lev('0', `${N('tg')} x + 2 tg x − 3`, 'megoldóképlet'), lev('tg x', NW(`${tort('−2 ± √(4 + 12)', 2)} = ${tort('−2 ± 4', 2)}`))] },
+      { say: 'Az egyik gyök 1: x egyenlő pí per 4 plusz k pí.', show: [lev('tg x', '1', '1. eset', { uj: true }), lev('x', 'π/4 + kπ', 'k ∈ ℤ')] },
+      { say: 'A másik mínusz 3. Ez nem nevezetes, a számológép radiánban mínusz 1,249-et ad.', show: [lev('tg x', '−3', '2. eset', { uj: true }), lev('x', '−1,249 + kπ', 'k ∈ ℤ', { jel: '≈' })] },
+    ] },
+    // 18
     { kicker: 'Egyenlőtlenségek', title: 'sin x ≥ −√2/2', steps: [
       { say: 'Egyenlőtlenségnél először mindig az egyenletet oldd meg, aztán rajzolj! Szinusz x legyen legalább mínusz gyök 2 per 2.', show: [telj(A.abra('u', E14, 'egységkör és szinuszgörbe')), cs('u', { mutat: ['f', 'a'] })] },
       { say: 'A határszögek: mínusz pí per 4 és 5 pí per 4.', show: cs('u', { mutat: ['p1+g1', 'p2+g2', 'g3'] }) },
       { say: 'Az egyenes fölötti ív kell: mínusz pí per 4-től felfelé, át a kör tetején, 5 pí per 4-ig.', show: [cs('u', { mutat: ['iv', 'ivg'] }), sor('blue', '1', 'a jó ív:   −π/4-től 5π/4-ig (a határok is jók, mert ≥)')] },
       { say: 'Mindkét végponthoz hozzáírjuk a periódust.', show: valasz(`<b>−π/4 + 2kπ ≤ x ≤ 5π/4 + 2kπ</b>${KZ}`) },
     ] },
-    // 15
+    // 19
     { kicker: 'Egyenlőtlenségek', title: 'cos x > √3/2: a kettévágott intervallum', steps: [
       { say: 'Most a koszinusz x legyen nagyobb gyök 3 per 2-nél. Az egységkörön a függőleges egyenestől jobbra lévő ív kell.', show: [telj(A.abra('v', E15, 'egységkör és koszinuszgörbe')), cs('v', { mutat: ['f', 'a', 'p1+g1', 'p2+g2'] })] },
       { say: 'Ez mínusz pí per 6-tól pí per 6-ig tart, a határok nem tartoznak bele. A valós számokon tehát így írjuk.', show: [cs('v', { mutat: ['iv', 'ivg'] }), valasz(`<b>−π/6 + 2kπ &lt; x &lt; π/6 + 2kπ</b>${KZ}`)] },
       { say: 'Ha viszont csak a 0-tól 2 pí-ig tartó intervallumon kérik, a jó ív kettészakad: egy darab az elején, egy a végén.', show: [cs('v', { mutat: ['g3'] }), sor('purple', '!', 'a [0; 2π] intervallumon:   [0; π/6[  ∪  ]11π/6; 2π]')] },
     ] },
-    // 16
+    // 20
     { kicker: 'Gyakorlás', title: 'Most te jössz! – Egyenlet és egyenlőtlenség', steps: [
       { say: 'Most te jössz! Oldd meg a valós számok halmazán! Az a) rész: 2 szinusz négyzet x plusz 3 koszinusz x egyenlő 0. A b) rész: szinusz x kisebb, mint egy ketted. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 3, html: `a)  2 ${N('sin')} x + 3 cos x = 0            b)  sin x &lt; 1/2` }), telj(SZUNET().show)], pause: 5 },
-      { say: 'Az a) részben a szinusz négyzetet cseréljük: 2 koszinusz négyzet x mínusz 3 koszinusz x mínusz 2 egyenlő 0. A gyökök 2 és mínusz egy ketted, a 2 kiesik.', show: sor('blue', 'a', `2 ${N('cos')} x − 3 cos x − 2 = 0   ⟶   cos x = 2 (nem lehet)   vagy   cos x = −1/2`) },
-      { say: 'A koszinusz mínusz egy ketted: plusz-mínusz 2 pí per 3 plusz 2k pí.', show: sor('blue', '→', `x = ±2π/3 + 2kπ${KZ}`) },
-      { say: 'A b) részben az egyenes alatti ív kell. Ez 5 pí per 6-tól a kör alján át 13 pí per 6-ig tart.', show: sor('purple', 'b', `5π/6 + 2kπ &lt; x &lt; 13π/6 + 2kπ${KZ}`) },
+    ] },
+    // 21
+    { kicker: 'Gyakorlás', title: 'Megoldás: a) az egyenlet', steps: [
+      { say: 'Az a) részben a szinusz négyzetet cseréljük 1 mínusz koszinusz négyzetre.', show: [lev('0', `2 ${N('sin')} x + 3 cos x`, `${N('sin')} x = 1 − ${N('cos')} x`), lev('0', `2(1 − ${N('cos')} x) + 3 cos x`)] },
+      { say: 'Felbontjuk a zárójelet, és szorzunk mínusz 1-gyel: 2 koszinusz négyzet x mínusz 3 koszinusz x mínusz 2 egyenlő 0.', show: [lev('0', `−2 ${N('cos')} x + 3 cos x + 2`, '· (−1)'), lev('0', `2 ${N('cos')} x − 3 cos x − 2`, 'megoldóképlet')] },
+      { say: 'A megoldóképlettel 3 plusz-mínusz 5, per 4. A gyökök 2 és mínusz egy ketted, a 2 kiesik.', show: [lev('cos x', NW(`${tort('3 ± √(9 + 16)', 4)} = ${tort('3 ± 5', 4)}`)), lev('cos x', '2', 'nincs megoldás', { uj: true }), lev('cos x', '−1/2')] },
+      { say: 'A koszinusz mínusz egy ketted: plusz-mínusz 2 pí per 3 plusz 2k pí.', show: valasz(`x = <b>±2π/3 + 2kπ</b>${KZ}`) },
+    ] },
+    // 22
+    { kicker: 'Gyakorlás', title: 'Megoldás: b) az egyenlőtlenség', steps: [
+      { say: 'A b) részben először az egyenletet oldjuk meg: szinusz x egyenlő egy ketted. A határszögek pí per 6 és 5 pí per 6.', show: [lev('sin x', '1/2', 'határszögek'), lev('x<sub>1</sub>', 'π/6'), lev('x<sub>2</sub>', '5π/6')] },
+      { say: 'Az egyenes alatti ív kell. Ez 5 pí per 6-tól a kör alján át megy, a jobb vége pí per 6 plusz 2 pí, vagyis 13 pí per 6.', show: valasz(`<b>5π/6 + 2kπ &lt; x &lt; 13π/6 + 2kπ</b>${KZ}`) },
       { say: 'Ha a b) részben az 5 pí per 6-tól pí per 6-ig írtad, a bal vég nagyobb a jobbnál. Adj hozzá 2 pí-t!', show: jegyzet('5π/6 &lt; x &lt; π/6 üres! A jobb végpont π/6 + 2π = 13π/6.') },
     ] },
-    // 17
+    // 23
     { kicker: 'Összefoglalás', title: 'Tipikus hibák és összefoglalás', steps: [
       { say: 'Három hibát kerülj el! Az első: szögfüggvénnyel osztasz, és gyököt vesztesz. Emelj ki, vagy indokold meg, hogy nem 0!', show: sor('red', '1', 'osztás sin x-szel vagy cos x-szel indoklás nélkül   ⟶   <b>gyökvesztés</b>') },
       { say: 'A második: az osztásnál a periódust elfelejted. A harmadik: szinusz x egyenlő 2-vel számolsz tovább.', show: sor('red', '2', '2x = α + 2kπ   ⟶   x = α/2 + <b>kπ</b>            sin x = 2: nincs megoldás') },

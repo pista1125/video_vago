@@ -210,8 +210,11 @@ Emelten a faktoriális algebrai kifejezésekben is megjelenik. A kulcs: a nagyob
 ▸ Betűkkel ugyanígy. N plusz 1 faktoriális per n mínusz 1 faktoriális: kiírom az n plusz 1-et és az n-et, utána jön az n mínusz 1 faktoriális, azzal egyszerűsítek.
 <sub>🖥️ képernyőn: ((n + 1)!)/((n − 1)!) = ((n + 1) · n · (n − 1)!)/((n − 1)!) = (n + 1) · n</sub>
 
-▸ Most már egyenletet is meg tudsz oldani. Mennyi n, ha ez a tört 30? N plusz 1-szer n egyenlő 30, és két szomszédos egész szám szorzata 30: 6-szor 5.
-<sub>🖥️ képernyőn: ((n + 1)!)/((n − 1)!) = 30   ⟶   (n + 1) · n = 30   ⟶   n = 5</sub>
+▸ Most már egyenletet is meg tudsz oldani. Mennyi n, ha ez a tört 30? Az előbb láttuk, hogy a tört n plusz 1-szer n.
+<sub>🖥️ képernyőn: ((n + 1)!)/((n − 1)!) = 30   | egyszerűsítés | (n + 1) · n = 30   | 30 = 6 · 5</sub>
+
+▸ Két szomszédos egész szám szorzata 30: 6-szor 5. Tehát n egyenlő 5.
+<sub>🖥️ képernyőn: n = 5</sub>
 
 ▸ A másodfokú egyenletnek van egy negatív gyöke is, a mínusz 6. De a faktoriális csak nemnegatív egészre értelmes, ezért kiesik.
 <sub>🖥️ képernyőn: ✓ n = 5      (a −6 kiesik: n nemnegatív egész)</sub>

@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–21. dia)
+3. **A lecke** (02–25. dia)
 
 ---
 
@@ -67,14 +67,23 @@ a) Mekkora a kert kerülete és területe? | [⏸ Állítsd meg a videót! – 5
 
 ---
 
-## 03. dia – 1. megoldás: kerület és terület
+## 03. dia – 1. megoldás: a két szár
 
 🎙️ Hangfájl: **03**
 
-Pitagorasz-tétellel: BC négyzet egyenlő 36 négyzet plusz 11 négyzet, ez 1417, a BC körülbelül 37,6 méter. Az AD négyzet 64 plusz 121, az 185, az AD körülbelül 13,6 méter.
-<sub>🖥️ képernyőn: BC = √(362 + 112) = √1417 ≈ 37,6 m      AD = √(82 + 112) = √185 ≈ 13,6 m</sub>
+Az ABC háromszögben a BC az átfogó. BC négyzet egyenlő 36 négyzet plusz 11 négyzet, az 1417. Gyököt vonok: BC körülbelül 37,6 méter.
+<sub>🖥️ képernyőn: [ábra: trapéz: AB = 36, CD = 8, az AC átló merőleges az alapokra] | [ábra: új rész megjelenik] | BC² = 36² + 11²   | ABC △ | BC² = 1417   | √ | BC = √1417   | ≈ 37,6 m</sub>
 
-▸ A kerület: 36 plusz 37,6 plusz 8 plusz 13,6, az 95,2 méter.
+▸ Az ACD háromszögben az AD az átfogó. AD négyzet egyenlő 8 négyzet plusz 11 négyzet, vagyis 64 plusz 121, az 185. Gyököt vonok: AD körülbelül 13,6 méter.
+<sub>🖥️ képernyőn: AD² = 8² + 11²   | ACD △ | AD² = 185   | √ | AD = √185   | ≈ 13,6 m</sub>
+
+---
+
+## 04. dia – 1. megoldás: kerület és terület
+
+🎙️ Hangfájl: **04**
+
+A kerület: 36 plusz 37,6 plusz 8 plusz 13,6, az 95,2 méter.
 <sub>🖥️ képernyőn: K = 36 + 37,6 + 8 + 13,6 ≈ 95,2 m</sub>
 
 ▸ A terület: az alapok átlaga 22, szorozva a 11 méteres magassággal, az 242 négyzetméter. Ellenőrzés: a két háromszög területe 198 és 44, összesen szintén 242.
@@ -88,9 +97,9 @@ Pitagorasz-tétellel: BC négyzet egyenlő 36 négyzet plusz 11 négyzet, ez 141
 
 ---
 
-## 04. dia – Ötszög húrtrapézzal
+## 05. dia – Ötszög húrtrapézzal
 
-🎙️ Hangfájl: **04**
+🎙️ Hangfájl: **05**
 
 A második 2023 októberéből, 4 pontért. Az ABCDE konvex ötszögben AB egyenlő AE egyenlő 20 centi, és BC egyenlő CD egyenlő DE. A BCDE négyszög egy húrtrapéz, amelynek a B-nél fekvő belső szöge 40 fokos. Az A csúcs és az EB átló távolsága 10 centi. Mekkorák az ötszög belső szögei? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★ (2023. október · emelt, II. rész, 5. a), 4 pont): Az ABCDE konvex ötszögben AB = AE = 20 cm és BC = CD = DE. A BCDE négyszög egy húrtrapéz, amelynek a B-nél fekvő belső szöge 40°-os. Az A csúcs és az EB átló távolsága 10 cm.
@@ -105,9 +114,9 @@ a) Mekkorák az ötszög (belső) szögei? | [⏸ Állítsd meg a videót! – 5
 
 ---
 
-## 05. dia – 2. megoldás: az öt szög
+## 06. dia – 2. megoldás: az öt szög
 
-🎙️ Hangfájl: **05**
+🎙️ Hangfájl: **06**
 
 Ezért az A-nál a szög fele 60 fok, a B-nél pedig 30 fok. Az ötszög A-nál lévő szöge 120 fok, az ABE és az AEB szög 30-30 fok.
 <sub>🖥️ képernyőn: [ábra: ötszög a szögekkel] | [ábra: új rész megjelenik] | BAF∢ = 60°  ⟶  BAE∢ = 120°;   ABE∢ = AEB∢ = 30°</sub>
@@ -126,9 +135,9 @@ Ezért az A-nál a szög fele 60 fok, a B-nél pedig 30 fok. Az ötszög A-nál 
 
 ---
 
-## 06. dia – Húrnégyszög szögfelező átlóval
+## 07. dia – Húrnégyszög szögfelező átlóval
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **07**
 
 A harmadik egy gyakorló feladat. Az ABCD húrnégyszögben a BAD szög 70 fok, az ABC szög 100 fok, és az AC átló felezi a BAD szöget. Az a) részben számítsd ki a másik két szöget! A b) részben igazold, hogy BC egyenlő CD! A c) részben: mekkora szöget zárnak be az átlók? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (Gyakorló feladat): Az ABCD húrnégyszögben BAD∢ = 70°, ABC∢ = 100°, és az AC átló felezi a BAD szöget.
@@ -145,9 +154,9 @@ c) Mekkora szöget zár be a két átló? | [⏸ Állítsd meg a videót! – 5 
 
 ---
 
-## 07. dia – 3. megoldás: kerületi szögekkel
+## 08. dia – 3. megoldás: kerületi szögekkel
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **08**
 
 A BDC szög ugyanazon a BC íven nyugszik, mint a BAC: 35 fok. A DBC szög a CD íven nyugszik, mint a CAD: szintén 35 fok.
 <sub>🖥️ képernyőn: [ábra: húrnégyszög mindkét átlóval] | [ábra: új rész megjelenik] | BDC∢ = BAC∢ = 35°,   DBC∢ = CAD∢ = 35°</sub>
@@ -162,13 +171,13 @@ A BDC szög ugyanazon a BC íven nyugszik, mint a BAC: 35 fok. A DBC szög a CD 
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AMB∢ = 180° − 35° − 65° = 80° | ✓ γ = 110°, δ = 80°;   BC = CD;   az átlók szöge 80°</sub>
 
 ▸ Ellenőrzés: az ABD és a DBC szög együtt 65 plusz 35, az 100 fok, ez éppen a béta. A tipikus hiba: a 100 fokos szöget szemközti szögnek veszed a 70 fokkal, pedig szomszédosak.
-<sub>🖥️ képernyőn: Ellenőrzés: ABD∢ + DBC∢ = 65° + 35° = 100° = β ✓ | α és β szomszédosak: α + β ≠ 180° kell, hanem α + γ = 180°!</sub>
+<sub>🖥️ képernyőn: Ellenőrzés: ABD∢ + DBC∢ = 65° + 35° = 100° = β ✓ | α és β szomszédosak: nem α + β = 180°, hanem α + γ = 180°!</sub>
 
 ---
 
-## 08. dia – A derékszögű deltoid
+## 09. dia – A derékszögű deltoid
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
 
 A negyedik is gyakorló feladat. Az ABCD deltoidban AB és AD 15 centi, CB és CD 20 centi, és az ABC szög derékszög. Az a) részben igazold, hogy a deltoid húrnégyszög, és számítsd ki a köré írt kör sugarát! A b) részben a BD átló hosszát, a c) részben a beírt kör sugarát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Az ABCD deltoidban AB = AD = 15 cm, CB = CD = 20 cm, és az ABC szög derékszög.
@@ -180,32 +189,44 @@ c) Számítsd ki a deltoid beírt körének sugarát! | [⏸ Állítsd meg a vid
 ▸ A deltoid az AC átlóra szimmetrikus, ezért az ADC szög is derékszög. A két szemközti szög összege 180 fok, tehát húrnégyszög.
 <sub>🖥️ képernyőn: [ábra: derékszögű deltoid: AB = AD = 15, CB = CD = 20] | [ábra: új rész megjelenik] | ADC∢ = ABC∢ = 90°  ⟶  90° + 90° = 180°:  húrnégyszög ✓</sub>
 
-▸ A köré írt kör a B-n és D-n át megy, ahol derékszög van: Thalész-tétel szerint az AC az átmérő! Az AC: 225 plusz 400, az 625, a gyöke 25. A sugár 12,5 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AC = √(152 + 202) = 25 cm   ⟶   R = 12,5 cm</sub>
+▸ A köré írt kör a B-n és D-n át megy, ahol derékszög van: Thalész-tétel szerint az AC az átmérő! AC négyzet egyenlő 15 négyzet plusz 20 négyzet, vagyis 225 plusz 400, az 625. Gyököt vonok: AC egyenlő 25. A sugár ennek a fele, 12,5 centi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AC² = 15² + 20²   | AC az átmérő | AC² = 625   | √ | AC = 25   | R = 25 : 2 = 12,5 cm</sub>
 
 ---
 
-## 09. dia – 4. megoldás: átló és beírt kör
+## 10. dia – 4. megoldás: b) a BD átló
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **10**
 
-A b) részben az ABC derékszögű háromszög területét kétféleképpen írjuk fel: a befogókkal 15-ször 20 per 2, az 150. Az AC-hez tartozó magassággal 25-ször BE per 2.
-<sub>🖥️ képernyőn: [ábra: derékszögű deltoid a köré írt körrel és a BD átlóval] | [ábra: új rész megjelenik] | (15 · 20)/(2) = (25 · BE)/(2)   ⟶   BE = 12 cm   ⟶   BD = 24 cm</sub>
+A b) részben az ABC derékszögű háromszög területét kétféleképpen írjuk fel: a befogókkal 15-ször 20 per 2, az AC-hez tartozó BE magassággal 25-ször BE per 2. Szorzok 2-vel: 300 egyenlő 25-ször BE.
+<sub>🖥️ képernyőn: [ábra: derékszögű deltoid a köré írt körrel és a BD átlóval] | [ábra: új rész megjelenik] | (15 · 20)/(2) = (25 · BE)/(2)   | · 2 | 300 = 25 · BE   | : 25</sub>
 
-▸ Tehát BE egyenlő 12, és mivel az AC felezi a BD-t, a BD 24 centi.
+▸ Osztok 25-tel: BE egyenlő 12. Mivel az AC felezi a BD-t, a BD ennek a kétszerese, 24 centi.
+<sub>🖥️ képernyőn: 12 = BE | BD = 2 · BE = 2 · 12 = 24 cm</sub>
+
+▸ Ellenőrzés: Pitagorasz-tétellel AE 9, EC 16, az összegük 25, ez éppen az AC. Stimmel!
 <sub>🖥️ képernyőn: Ellenőrzés: AE = √(152 − 122) = 9,   EC = √(202 − 122) = 16,   9 + 16 = 25 ✓</sub>
 
-▸ A c) részben: minden deltoid érintőnégyszög, így T egyenlő r-szer s. A terület kétszer 150, az 300, a félkerület 15 plusz 20, az 35. Az r egyenlő 300 per 35, vagyis 60 heted, körülbelül 8,57 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T = 2 · 150 = 300 cm²,   s = 15 + 20 = 35 cm   ⟶   r = (300)/(35) = (60)/(7) ≈ 8,57 cm</sub>
+---
+
+## 11. dia – 4. megoldás: c) a beírt kör
+
+🎙️ Hangfájl: **11**
+
+A c) részben: minden deltoid érintőnégyszög, így T egyenlő r-szer s. A terület kétszer 150, az 300, a félkerület 15 plusz 20, az 35.
+<sub>🖥️ képernyőn: [ábra: derékszögű deltoid a beírt körrel] | [ábra: új rész megjelenik] | T = 2 · 150 = 300 cm²,   s = 15 + 20 = 35 cm</sub>
+
+▸ Beírom: 300 egyenlő r-szer 35. Osztok 35-tel: r egyenlő 300 per 35, egyszerűsítve 60 heted, körülbelül 8,57 centi.
+<sub>🖥️ képernyőn: T = r · s   | T = 300,  s = 35 | 300 = r · 35   | : 35 | (300)/(35) = r | (60)/(7) = r   | ≈ 8,57 cm</sub>
 
 ▸ A válaszok: a köré írt kör sugara 12,5, a BD átló 24, a beírt kör sugara körülbelül 8,57 centi. Ez a deltoid bicentrikus: húr- és érintőnégyszög is.
 <sub>🖥️ képernyőn: ✓ R = 12,5 cm,   BD = 24 cm,   r = 60/7 ≈ 8,57 cm | Tipikus hiba: a félkerület helyett a teljes kerülettel osztasz – akkor r fele akkora lenne.</sub>
 
 ---
 
-## 10. dia – A kilátó merevítése
+## 12. dia – A kilátó merevítése
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **12**
 
 Az ötödik 2026 októberéből, 7 pontért. Egy kilátó merevítő elemeinek végpontjai szimmetrikus trapézt alkotnak. A trapéz alapjai 3 és 2,5 méter hosszúak, az átlók 120 fokos szöget zárnak be egymással. Határozd meg a trapéz átlóinak hosszát és a trapéz területét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★★ (2026. október · emelt, I. rész, 3. b), 7 pont): Kilátók építésekor gyakran alkalmaznak olyan átlós áthidaló elemeket a szerkezet megerősítésére, amelyeknek végpontjai trapézt alkotnak. Az ábrán látható szimmetrikus trapéz alapjai 3 és 2,5 méter hosszúak, az átlók pedig 120°-os szöget zárnak be egymással.
@@ -220,24 +241,27 @@ b) Határozza meg a trapéz átlóinak hosszát és a trapéz területét! | [�
 
 ---
 
-## 11. dia – 5. megoldás: az átlók
+## 13. dia – 5. megoldás: az átlók
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **13**
 
-Szögfüggvény nélkül is megy! A 30 fokkal szemközti befogó az átfogó fele: EF egyenlő EB per 2. Pitagorasz-tétellel: EB négyzet egyenlő 1,5 négyzet plusz EB per 2 négyzet.
-<sub>🖥️ képernyőn: [ábra: a két derékszögű háromszög a magassággal] | [ábra: új rész megjelenik] | EB2 = 1,52 + (EB/2)2   ⟶   (3)/(4)EB2 = 2,25   ⟶   EB = √3 ≈ 1,73 m</sub>
+Szögfüggvény nélkül is megy! A 30 fokkal szemközti befogó az átfogó fele: EF egyenlő EB per 2. Pitagorasz-tétellel: EB négyzet egyenlő 1,5 négyzet plusz EB per 2 a négyzeten, vagyis 2,25 plusz 0,25 EB négyzet.
+<sub>🖥️ képernyőn: [ábra: a két derékszögű háromszög a magassággal] | [ábra: új rész megjelenik] | EB² = 1,5² + (EB/2)²   | EFB △ | EB² = 2,25 + 0,25 · EB²   | − 0,25 · EB²</sub>
 
-▸ Ugyanígy a felső háromszögben: EC négyzet háromnegyede 1,25 négyzet, EC körülbelül 1,44 méter.
-<sub>🖥️ képernyőn: (3)/(4)EC2 = 1,252   ⟶   EC = (2,5)/(√3) ≈ 1,44 m</sub>
+▸ Kivonok 0,25 EB négyzetet: 0,75 EB négyzet egyenlő 2,25. Osztok 0,75-dal: EB négyzet egyenlő 3. Gyököt vonok: EB egyenlő gyök 3, körülbelül 1,73 méter.
+<sub>🖥️ képernyőn: 0,75 · EB² = 2,25   | : 0,75 | EB² = 3   | √ | EB = √3   | ≈ 1,73 m</sub>
 
-▸ Az átló a két darab összege: 1,73 plusz 1,44, körülbelül 3,18 méter. Pontosabban 5,5 per gyök 3.
+▸ Ugyanígy a felső háromszögben: 0,75 EC négyzet egyenlő 1,25 négyzet. Osztok 0,75-dal: EC négyzet körülbelül 2,083. Gyököt vonok: EC körülbelül 1,44 méter.
+<sub>🖥️ képernyőn: 0,75 · EC² = 1,25²   | : 0,75 | EC² ≈ 2,083   | √ | EC ≈ 1,44   | méter</sub>
+
+▸ Az átló a két darab összege, a kerekítés nélküli értékekkel körülbelül 3,18 méter. Pontosan 5,5 per gyök 3.
 <sub>🖥️ képernyőn: AC = BD = EB + EC = (5,5)/(√3) ≈ 3,18 m | Ellenőrzés: az átló hosszabb a hosszabb alapnál (3 m) ✓</sub>
 
 ---
 
-## 12. dia – 5. megoldás: a terület
+## 14. dia – 5. megoldás: a terület
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **14**
 
 A magasság: EF az EB fele, 0,87 méter, EG az EC fele, 0,72 méter. Együtt körülbelül 1,59 méter.
 <sub>🖥️ képernyőn: [ábra: a trapéz magassága: FG = EF + EG] | [ábra: új rész megjelenik] | m = EF + EG = 0,87 + 0,72 ≈ 1,59 m</sub>
@@ -253,9 +277,9 @@ A magasság: EF az EB fele, 0,87 méter, EG az EC fele, 0,72 méter. Együtt kö
 
 ---
 
-## 13. dia – A bicentrikus négyszög
+## 15. dia – A bicentrikus négyszög
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **15**
 
 A hatodik 2026 májusából, 7 pontért. A húrnégyszögek területe kiszámítható a gyök alatt s mínusz a, szorozva s mínusz b, s mínusz c, s mínusz d képlettel, ahol s a félkerület. A bicentrikus négyszög húr- és érintőnégyszög is. A c) részben igazold, hogy a bicentrikus négyszög területe gyök alatt a-szor b-szer c-szer d! A d) részben az EFGH bicentrikus négyszög három oldala 21, 56 és 42 centi. Határozd meg a területét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (2026. május · emelt, I. rész, 4. c), d), 7 pont): A húrnégyszögek területe kiszámítható a T = √((s − a)(s − b)(s − c)(s − d)) képlettel, ahol a, b, c és d a négyszög oldalainak a hosszát jelöli, s pedig a négyszög kerületének a fele. Vannak olyan négyszögek, amelyek érintőnégyszögek és húrnégyszögek is egyben. Ezeket bicentrikus négyszögnek nevezzük.
@@ -269,27 +293,33 @@ d) Határozza meg a négyszög területét!   (2 pont) | [⏸ Állítsd meg a vi
 
 ---
 
-## 14. dia – 6. megoldás: a c) rész bizonyítása
+## 16. dia – 6. megoldás: a c) rész bizonyítása
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **16**
 
 Ezért a félkerület a plusz c, és b plusz d is.
 <sub>🖥️ képernyőn: a + c = b + d   ⟶   s = (a + b + c + d) : 2 = a + c = b + d</sub>
 
-▸ Ebből s mínusz a egyenlő c. Ugyanígy s mínusz b egyenlő d, s mínusz c egyenlő a, és s mínusz d egyenlő b.
-<sub>🖥️ képernyőn: s − a = c,   s − b = d,   s − c = a,   s − d = b</sub>
+▸ Az s egyenlő a plusz c egyenletből kivonok a-t: s mínusz a egyenlő c.
+<sub>🖥️ képernyőn: s = a + c   | − a | s − a = c</sub>
 
-▸ Ezt beírjuk a húrnégyszög képletébe: gyök alatt c-szer d-szer a-szor b, vagyis gyök alatt a-szor b-szer c-szer d. Ezt kellett igazolni.
-<sub>🖥️ képernyőn: T = √((s − a)(s − b)(s − c)(s − d)) = √(c · d · a · b) = √(abcd) ∎</sub>
+▸ Ugyanígy s mínusz b egyenlő d, s mínusz c egyenlő a, és s mínusz d egyenlő b.
+<sub>🖥️ képernyőn: s − b = d,   s − c = a,   s − d = b</sub>
+
+▸ Ezt beírjuk a húrnégyszög képletébe: T egyenlő gyök alatt c-szer d-szer a-szor b, vagyis gyök alatt a-szor b-szer c-szer d. Ezt kellett igazolni.
+<sub>🖥️ képernyőn: T = √((s − a)(s − b)(s − c)(s − d))   | behelyettesítés | T = √(c · d · a · b) | T = √(abcd)</sub>
 
 ---
 
-## 15. dia – 6. megoldás: a d) rész
+## 17. dia – 6. megoldás: a d) rész
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **17**
 
-A d) részben hiányzik a negyedik oldal. Érintőnégyszög: EF plusz GH egyenlő FG plusz HE. 21 plusz 42 az 63, mínusz 56, a HE 7 centi.
-<sub>🖥️ képernyőn: [ábra: az EFGH bicentrikus négyszög a köré írt és a beírt körrel] | [ábra: új rész megjelenik] | HE = EF + GH − FG = 21 + 42 − 56 = 7 cm</sub>
+A d) részben hiányzik a negyedik oldal. Érintőnégyszög, ezért EF plusz GH egyenlő FG plusz HE. Beírom a számokat: 21 plusz 42 egyenlő 56 plusz HE.
+<sub>🖥️ képernyőn: [ábra: az EFGH bicentrikus négyszög a köré írt és a beírt körrel] | EF + GH = FG + HE | 21 + 42 = 56 + HE   | összevonás</sub>
+
+▸ A bal oldal 63. Kivonok 56-ot: HE egyenlő 7 centi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 63 = 56 + HE   | − 56 | 7 = HE</sub>
 
 ▸ A terület: gyök alatt 21-szer 56-szor 42-szer 7, az gyök 345 744, vagyis 588 négyzetcenti.
 <sub>🖥️ képernyőn: T = √(21 · 56 · 42 · 7) = √345 744 = 588 cm²</sub>
@@ -302,9 +332,9 @@ A d) részben hiányzik a negyedik oldal. Érintőnégyszög: EF plusz GH egyenl
 
 ---
 
-## 16. dia – Az érintő húrtrapéz két köre
+## 18. dia – Az érintő húrtrapéz két köre
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **18**
 
 A hetedik, az utolsó egy gyakorló feladat. Egy ABCD érintő húrtrapéz alapjai AB 32 és CD 18 centi. Az a) részben számítsd ki a szárát, a magasságát, a beírt kör sugarát és a területét! A b) részben: mekkora a köré írt kör sugara? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Egy ABCD érintő húrtrapéz alapjai AB = 32 cm és CD = 18 cm.
@@ -312,26 +342,50 @@ a) Számítsd ki a trapéz szárát, magasságát, beírt körének sugarát és
 b) Mekkora a trapéz köré írt körének sugara? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben a szár az alapok átlaga: 25 centi. A levágott darab 7, a magasság gyök alatt 625 mínusz 49, az gyök 576, vagyis 24 centi. Ez megegyezik a gyök alatt 32-szer 18-cal.
-<sub>🖥️ képernyőn: [ábra: érintő húrtrapéz: alapjai 32 és 18, a beírt körrel] | [ábra: új rész megjelenik] | b = (32 + 18)/(2) = 25,   m = √(252 − 72) = 24 = √(32 · 18) ✓</sub>
-
-▸ A beírt kör sugara a magasság fele, 12 centi. A terület 25-ször 24, az 600 négyzetcenti.
-<sub>🖥️ képernyőn: r = 24 : 2 = 12 cm,   T = 25 · 24 = 600 cm²</sub>
+▸ Az ötlet: az érintő húrtrapézban a két alap összege egyenlő a két szár összegével. A magassághoz a levágott derékszögű háromszög kell, a köré írt körhöz pedig a szimmetriatengely.
+<sub>🖥️ képernyőn: a + c = 2b;   levágott derékszögű háromszög;   O a szimmetriatengelyen</sub>
 
 ---
 
-## 17. dia – 7. megoldás: a köré írt kör
+## 19. dia – 7. megoldás: a) szár, magasság, terület
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **19**
+
+Az a) részben a két szár összege az alapok összege: 2b egyenlő 32 plusz 18, az 50. Osztok 2-vel: b egyenlő 25 centi.
+<sub>🖥️ képernyőn: [ábra: érintő húrtrapéz: alapjai 32 és 18, a beírt körrel] | [ábra: új rész megjelenik] | 2b = 32 + 18 = 50   | : 2 | b = 25</sub>
+
+▸ A levágott darab 32 mínusz 18 fele, az 7. Pitagorasz-tétel: m négyzet plusz 7 négyzet egyenlő 25 négyzet. Kivonok 49-et: m négyzet egyenlő 576. Gyököt vonok: m egyenlő 24 centi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | m² + 7² = 25²   | − 49 | m² = 576   | √ | m = 24</sub>
+
+▸ Ellenőrzés: ez megegyezik a gyök alatt 32-szer 18-cal, az alapok mértani közepével.
+<sub>🖥️ képernyőn: Ellenőrzés: √(32 · 18) = √576 = 24 ✓</sub>
+
+▸ A beírt kör sugara a magasság fele, 12 centi. A terület 25-ször 24, az 600 négyzetcenti.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | r = 24 : 2 = 12 cm,   T = 25 · 24 = 600 cm²</sub>
+
+---
+
+## 20. dia – 7. megoldás: b) a köré írt kör középpontja
+
+🎙️ Hangfájl: **20**
 
 A b) rész: a húrtrapéz húrnégyszög, a köré írt kör középpontja a szimmetriatengelyen van. Legyen a hosszabb alaptól y távolságra.
 <sub>🖥️ képernyőn: [ábra: érintő húrtrapéz a beírt és a köré írt körrel] | [ábra: új rész megjelenik] | O a szimmetriatengelyen, AB-től y távolságra:  OA = OD = R</sub>
 
-▸ Az O az A-tól és a D-től is R távolságra van. Pitagorasz-tétellel: 16 négyzet plusz y négyzet egyenlő 9 négyzet plusz 24 mínusz y a négyzeten.
-<sub>🖥️ képernyőn: 162 + y2 = 92 + (24 − y)2   ⟶   256 = 657 − 48y   ⟶   y = (401)/(48) ≈ 8,35</sub>
+▸ Az O az A-tól és a D-től is R távolságra van. Pitagorasz-tétellel: 16 négyzet plusz y négyzet egyenlő 9 négyzet plusz 24 mínusz y a négyzeten. Kibontom: 256 plusz y négyzet egyenlő 81 plusz 576 mínusz 48y plusz y négyzet.
+<sub>🖥️ képernyőn: 16² + y² = 9² + (24 − y)²   | zárójelbontás | 256 + y² = 81 + 576 − 48y + y²   | − y²</sub>
 
-▸ A sugár: gyök alatt 256 plusz 8,35 négyzet, körülbelül 18,05 centi.
-<sub>🖥️ képernyőn: R = √(162 + 8,352) ≈ 18,05 cm</sub>
+▸ Kivonok y négyzetet, a négyzetes tag kiesik: 256 egyenlő 657 mínusz 48y. Hozzáadok 48y-t, és kivonok 256-ot: 48y egyenlő 401. Osztok 48-cal: y körülbelül 8,35.
+<sub>🖥️ képernyőn: 256 = 657 − 48y   | + 48y − 256 | 48y = 401   | : 48 | y ≈ 8,35</sub>
+
+---
+
+## 21. dia – 7. megoldás: b) a köré írt kör sugara
+
+🎙️ Hangfájl: **21**
+
+Megvan az y, jöhet a sugár. R négyzet egyenlő 16 négyzet plusz y négyzet, ez körülbelül 325,8. Gyököt vonok: R körülbelül 18,05 centi.
+<sub>🖥️ képernyőn: [ábra: érintő húrtrapéz a beírt és a köré írt körrel] | [ábra: új rész megjelenik] | R² = 16² + y²   | y ≈ 8,35 | R² ≈ 325,8   | √ | R ≈ 18,05   | cm</sub>
 
 ▸ Ellenőrzés: a sugár nagyobb, mint a hosszabb alap fele, 16, és a középpont a trapéz belsejében van, mert y kisebb a 24-nél.
 <sub>🖥️ képernyőn: Ellenőrzés: 16 &lt; 18,05;  0 &lt; y ≈ 8,35 &lt; 24 ✓ | ✓ b = 25 cm, m = 24 cm, r = 12 cm, T = 600 cm²;   R ≈ 18,05 cm</sub>
@@ -341,9 +395,9 @@ A b) rész: a húrtrapéz húrnégyszög, a köré írt kör középpontja a szi
 
 ---
 
-## 18. dia – A videó eleji fejtörő: az oldalfelező pontok
+## 22. dia – A videó eleji fejtörő: az oldalfelező pontok
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **22**
 
 És itt a videó eleji kérdés! Egy tetszőleges négyszög oldalfelező pontjait összekötve mindig paralelogrammát kapsz. Miért?
 <sub>🖥️ képernyőn: [ábra: tetszőleges négyszög az oldalfelező pontokkal] | [ábra: új rész megjelenik] | KLMP mindig paralelogramma?</sub>
@@ -359,9 +413,9 @@ A b) rész: a húrtrapéz húrnégyszög, a köré írt kör középpontja a szi
 
 ---
 
-## 19. dia – További gyakorlásra és visszautalások
+## 23. dia – További gyakorlásra és visszautalások
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **23**
 
 A 2025. májusi emelt 3. a) feladatban egy négyszög szögei rekurzív sorozatot alkotnak. Ezt a 9.1-es emelt videóban már megoldottuk.
 <sub>🖥️ képernyőn: 2025. máj. emelt 3. a) (négyszög szögei sorozattal) – a 9.1-es emelt feladatvideóban</sub>
@@ -374,9 +428,9 @@ A 2025. májusi emelt 3. a) feladatban egy négyszög szögei rekurzív sorozato
 
 ---
 
-## 20. dia – Mire figyelj?
+## 24. dia – Mire figyelj?
 
-🎙️ Hangfájl: **20**
+🎙️ Hangfájl: **24**
 
 Nézzük, mit tanultunk! Nagy, pontos ábra kell, rajta az egyenlő szakaszok, a derékszögek és a köré írt vagy beírt kör.
 <sub>🖥️ képernyőn: ábra – adatok – összefüggés – számolás – válasz</sub>
@@ -392,9 +446,9 @@ Nézzük, mit tanultunk! Nagy, pontos ábra kell, rajta az egyenlő szakaszok, a
 
 ---
 
-## 21. dia – Összegzés és házi kihívás
+## 25. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **21**
+🎙️ Hangfájl: **25**
 
 Ügyes voltál: négy emelt szintű érettségi feladat, 22 pont, és három gyakorló feladat! Jöjjön a házi kihívás: egy szabályos nyolcszög csúcsai közül kiválasztjuk az A1, A4 és A6 pontokat. Mekkorák a háromszög szögei?
 <sub>🖥️ képernyőn: Feladat ★★ (Gyakorló feladat): Az A₁A₂…A₈ szabályos nyolcszög csúcsai közül kiválasztjuk az A₁, A₄ és A₆ pontokat.
@@ -408,4 +462,4 @@ Mekkorák az A₁A₄A₆ háromszög szögei?</sub>
 
 ---
 
-*Becsült hossz: kb. 14 perc.*
+*Becsült hossz: kb. 16 perc.*

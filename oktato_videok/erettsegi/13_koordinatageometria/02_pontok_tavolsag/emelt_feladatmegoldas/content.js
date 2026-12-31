@@ -2,8 +2,8 @@
 // Emelten ebben az altémában nincs szabad hivatalos feladat, ezért mind a hét feladat (és a házi kihívás) saját, érettségi szintű gyakorló feladat.
 // Már más videóban szerepel (csak visszautalás): 2022. máj. 6. b) (12.1 emelt feladatmegoldó); a 2024. máj. 8. b) a 13.3 emelt feladatmegoldójáé.
 // Az egyenes normálvektoros egyenletét a 13.3 tanítja, itt csak használjuk. Az emelt tananyag példáit nem ismétli.
-// Párja: ../emelt_tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 18. Ábrák: ../abrak132.js, ../../koordgeo.js.
-const { sor, jegyzet, eredmeny, valasz, tort, cs } = require('../../../../engine/elemek');
+// Párja: ../emelt_tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 19. Ábrák: ../abrak132.js, ../../koordgeo.js.
+const { sor, lev, jegyzet, eredmeny, valasz, tort, cs } = require('../../../../engine/elemek');
 const { KARTYA, telj, ELL, GR, GY, AV, V, kk, pt, G } = require('../abrak132');
 
 const szak = (a, b, o) => ({ t: 'szak', a, b, ...o });
@@ -45,6 +45,9 @@ const F7 = G.koord({ x: [-5, 8], y: [-3, 8], W: 560, szam: 2, kihagyY: [4], P: {
   { t: 'sokszog', p: ['A', 'B', 'C'], fill: 'kek', szin: 'blue', op: 0.3 }, { t: 'sokszog', k: 'pqr', r: true, p: ['P', 'Q', 'R'], fill: 'sarga', szin: 'amber', op: 0.7, w: 6 },
   { t: 'pont', k: 'pqr', r: true, p: 'P', nev: 'P', d: 'lj', szin: 'amber' }, { t: 'pont', k: 'pqr', r: true, p: 'Q', nev: 'Q', d: 'fj', szin: 'amber' }, { t: 'pont', k: 'pqr', r: true, p: 'R', nev: 'R', d: 'b', szin: 'amber' },
   { t: 'pont', k: 's', r: true, p: 'S', nev: 'S', d: 'j', szin: 'purple', pr: 11, dd: 38 }, nev('A', 'b'), nev('B', 'j'), nev('C', 'fj')]);
+
+const bh = (s) => `<span style="white-space:nowrap;margin-left:-400px">${s}</span>`;   // hosszú bal, illetve jobb oldal egy sorban
+const jh = (s) => `<span style="white-space:nowrap;margin-right:-400px">${s}</span>`;
 
 module.exports = {
   id: 'erettsegi_13_2_emelt_pontok_tavolsag_feladatmegoldas',
@@ -107,10 +110,13 @@ module.exports = {
     // 7
     { kicker: '3. feladat', title: '3. megoldás: két párhuzamos egyenes', steps: [
       { say: 'A normálvektor 5; 12, a hossza 13. Ez is pitagoraszi számhármas. A számlálóba 10 mínusz 12 plusz c kerül.',
-        show: [GR('a', F3, 'a P(2; −1) pont és körülötte a 3 egység sugarú kör'), sor('blue', '1', `${tort('|5 · 2 + 12 · (−1) + c|', 13)} = 3`)] },
-      { say: 'Szorozz 13-mal: c mínusz 2 abszolút értéke 39.', show: sor('blue', '2', '|c − 2| = 39') },
-      { say: 'Az első eset: c mínusz 2 egyenlő mínusz 39, ebből c egyenlő mínusz 37.', show: [cs('a', { mutat: ['e'] }), sor('blue', '3', 'c − 2 = −39   ⟶   c = −37')] },
-      { say: 'A második: c mínusz 2 egyenlő 39, ebből c egyenlő 41.', show: [cs('a', { mutat: ['f'] }), sor('purple', '4', 'c − 2 = 39   ⟶   c = 41')] },
+        show: [GR('a', F3, 'a P(2; −1) pont és körülötte a 3 egység sugarú kör'), lev(tort('|10 − 12 + c|', 13), '3', '· 13')] },
+      { say: 'Szorzok 13-mal, és összevonok: c mínusz 2 abszolút értéke 39. Ez két eset: a c mínusz 2 lehet mínusz 39 vagy plusz 39.',
+        show: lev('|c − 2|', '39', '2 eset') },
+      { say: 'Az első eset: c mínusz 2 egyenlő mínusz 39. Hozzáadok 2-t: c egyenlő mínusz 37.',
+        show: [cs('a', { mutat: ['e'] }), lev('c − 2', '−39', '+ 2', { uj: true }), lev('c', '−37')] },
+      { say: 'A második: c mínusz 2 egyenlő 39. Hozzáadok 2-t: c egyenlő 41.',
+        show: [cs('a', { mutat: ['f'] }), lev('c − 2', '39', '+ 2', { uj: true, tone: 'purple' }), lev('c', '41', null, { tone: 'purple' })] },
       { say: 'Két ilyen egyenes van, a P két oldalán. Mindkettő érinti a P körüli 3 egység sugarú kört.', show: valasz('c = <b>−37</b>   vagy   c = <b>41</b>') },
       { say: 'A tipikus hiba: elhagyják az abszolút értéket, és csak a 41 jön ki.', show: telj(jegyzet('Az abszolút érték nélkül elveszíted az egyik egyenest!')) },
     ] },
@@ -125,7 +131,8 @@ module.exports = {
       { say: 'Az AB vektor 8; 6, a DC vektor 4; 3. Az első a második kétszerese, tehát a két oldal párhuzamos: a négyszög trapéz.',
         show: [GR('a', F4, 'az ABCD négyszög'), cs('a', { mutat: ['p'] }), sor('green', 'a', `${AV('AB')} = ${kk(8, 6)} = 2 · ${kk(4, 3)} = 2 · ${AV('DC')}`)] },
       { say: 'Az alapok hossza 10 és 5.', show: [cs('a', { mutat: ['h'] }), sor('green', 'b', 'AB = √(64 + 36) = 10,   DC = 5')] },
-      { say: 'Az AB egyenes normálvektora 3; mínusz 4, az egyenlete 3x mínusz 4y plusz 8 egyenlő nulla.', show: sor('blue', 'b', 'AB:   3x − 4y + 8 = 0') },
+      { say: 'Az AB egyenes normálvektora 3; mínusz 4. Az A pontot beírva a jobb oldal mínusz 12 plusz 4, az mínusz 8. Nullára rendezve: 3x mínusz 4y plusz 8 egyenlő nulla.',
+        show: [lev('3x − 4y', jh('3 · (−4) − 4 · (−1)')), lev('3x − 4y', '−8', '+ 8'), lev('3x − 4y + 8', '0')] },
       { say: 'A D távolsága: 3 plusz 4 plusz 8, az 15, osztva 5-tel 3. Ez a magasság.', show: [cs('a', { mutat: ['m'] }), sor('red', 'b', `m = ${tort('|3 · 1 − 4 · (−1) + 8|', 5)} = 3`)] },
       { say: 'A terület: 10 plusz 5 fele, szorozva 3-mal, az 22,5.', show: telj(valasz(`m = <b>3</b>,      T = ${tort('10 + 5', 2)} · 3 = <b>22,5</b>`)) },
       { say: 'Ellenőrizd le a C pontot is: 15 mínusz 8 plusz 8, az 15. Ugyanakkora a távolsága, ahogy a párhuzamosnál lennie kell.', show: telj(ELL(`C távolsága: ${tort('|3 · 5 − 4 · 2 + 8|', 5)} = 3`)) },
@@ -137,16 +144,29 @@ module.exports = {
       { say: 'Az ötlet: az x tengelyen a második koordináta nulla, így egyetlen ismeretlen marad. A területből megvan a magasság is.', show: sor('blue', '💡', `${pt('C', 'c', 0)};      T-ből és AB-ből ⟶ magasság`) },
     ] },
     // 11
+    { kicker: '5. feladat', title: '5. megoldás: magasság és egyenes', steps: [
+      { say: 'Az AB vektor 4; 3, a hossza 5. A terület az alap és a magasság szorzatának a fele: 5m per 2 egyenlő 7,5.',
+        show: [GR('a', F5, 'az A(1; 3) és a B(5; 6) pont', 620), sor('blue', '•', `${AV('AB')} = ${kk(4, 3)},   AB = 5`), lev(tort('5 · m', 2), '7,5', '· 2')] },
+      { say: 'Szorzok 2-vel: 5m egyenlő 15. Osztok 5-tel: a magasság 3.',
+        show: [lev('5m', '15', ': 5'), lev('m', '3')] },
+      { say: 'Kell még az AB egyenes. A normálvektora 3; mínusz 4, az A pontot beírva a jobb oldal 3 mínusz 12, az mínusz 9.',
+        show: [cs('a', { mutat: ['e'] }), lev('3x − 4y', '3 · 1 − 4 · 3', null, { uj: true, tone: 'purple' }), lev('3x − 4y', '−9', '+ 9', { tone: 'purple' })] },
+      { say: 'Nullára rendezve: 3x mínusz 4y plusz 9 egyenlő nulla.',
+        show: lev('3x − 4y + 9', '0', null, { tone: 'purple' }) },
+    ] },
+    // 12
     { kicker: '5. feladat', title: '5. megoldás: két lehetséges csúcs', steps: [
-      { say: 'Az AB vektor 4; 3, a hossza 5. A terület 7,5, ezért a magasság 15 osztva 5-tel, vagyis 3.', show: [GR('a', F5, 'az A(1; 3) és a B(5; 6) pont', 620), sor('blue', '1', `AB = 5,   m = ${tort('2 · 7,5', 5)} = 3`)] },
-      { say: 'Az AB egyenes egyenlete 3x mínusz 4y plusz 9 egyenlő nulla.', show: [cs('a', { mutat: ['e'] }), sor('blue', '2', '3x − 4y + 9 = 0')] },
-      { say: 'A C távolsága tőle 3: 3c plusz 9 abszolút értéke 15.', show: sor('purple', '3', `${tort('|3c + 9|', 5)} = 3   ⟶   |3c + 9| = 15`) },
-      { say: 'Az egyik eset: 3c egyenlő 6, c egyenlő 2. A másik: 3c egyenlő mínusz 24, c egyenlő mínusz 8.', show: [cs('a', { mutat: ['c1', 'c2'] }), sor('green', '4', 'c = 2   vagy   c = −8')] },
+      { say: 'A C a c; 0 pont, és a távolsága az egyenestől 3. A képletbe írva 3c plusz 9 abszolút értéke osztva 5-tel egyenlő 3. Szorzok 5-tel: az abszolút érték 15.',
+        show: [GR('a', F5, 'az A(1; 3) és a B(5; 6) pont, köztük az AB egyenes', 560), cs('a', { mutat: ['e'] }), lev(tort('|3c + 9|', 5), '3', '· 5'), lev('|3c + 9|', '15', '2 eset')] },
+      { say: 'Az egyik eset: 3c plusz 9 egyenlő 15. Kivonok 9-et: 3c egyenlő 6, c egyenlő 2.',
+        show: [cs('a', { mutat: ['c1'] }), lev('3c + 9', '15', '− 9', { uj: true }), lev('3c', '6', ': 3'), lev('c', '2')] },
+      { say: 'A másik: 3c plusz 9 egyenlő mínusz 15. Kivonok 9-et: 3c egyenlő mínusz 24, c egyenlő mínusz 8.',
+        show: [cs('a', { mutat: ['c2'] }), lev('3c + 9', '−15', '− 9', { uj: true, tone: 'purple' }), lev('3c', '−24', ': 3', { tone: 'purple' }), lev('c', '−8', null, { tone: 'purple' })] },
       { say: 'Két megoldás van: a 2; 0 és a mínusz 8; 0 pont.', show: telj(valasz(`<b>${pt('C₁', 2, 0)}</b>,      <b>${pt('C₂', -8, 0)}</b>`)) },
       { say: 'Ellenőrzés az egysoros területképlettel. Az első csúcsnál: 4-szer mínusz 3 mínusz 3-szor 1, az mínusz 15. Abszolút értékben a fele 7,5. A másiknál mínusz 12 plusz 27, az is 15.',
         show: telj(ELL(`${tort('|4 · (−3) − 3 · 1|', 2)} = 7,5;      ${tort('|4 · (−3) − 3 · (−9)|', 2)} = 7,5`)) },
     ] },
-    // 12
+    // 13
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: a telek', steps: [
       { say: 'És itt a videó eleji kérdés! A telek sarkai 0; 0, 8; 1, 10; 6 és 3; 8, egy egység 10 méter. Vágd ketté az AC átlóval!',
         show: [GR('t', FT, 'négyszög alakú telek a koordináta-rendszerben', 560), cs('t', { mutat: ['a'] }), sor('blue', '1', `${AV('AB')}${kk(8, 1)},   ${AV('AC')}${kk(10, 6)},   ${AV('AD')}${kk(3, 8)}`)] },
@@ -155,27 +175,29 @@ module.exports = {
       { say: 'Összesen 50 területegység. De vigyázz: egy területegység 10-szer 10, vagyis 100 négyzetméter! A telek 5000 négyzetméter, fél hektár.', show: valasz('50 · 100 m² = <b>5000 m²</b>') },
       { say: 'Így dolgoznak a térképprogramok is: a sokszöget háromszögekre bontják, és összeadják a területüket.', show: telj(jegyzet('1 egység = 10 m   ⟶   1 területegység = 100 m², nem 10 m²!')) },
     ] },
-    // 13
+    // 14
     { kicker: '6. feladat', title: 'A parabola legközelebbi pontja', steps: [
       KARTYA('A hatodik feladat. Az y egyenlő x négyzet egyenletű parabolának melyik pontja van a legközelebb az y egyenlő 2x mínusz 4 egyeneshez, és mekkora ez a távolság?',
         6, 3, GY, null, 'Az y = x² egyenletű parabola melyik pontja van a legközelebb az y = 2x − 4 egyenletű egyeneshez? Mekkora ez a legkisebb távolság?'),
       { say: 'Az ötlet: a parabola egy pontja x; x négyzet. Írd fel ennek a távolságát az egyenestől, és keresd a legkisebb értéket!', show: sor('blue', '💡', `a pont: ${kk('x', 'x²')}   ⟶   d(x)   ⟶   minimum`) },
     ] },
-    // 14
+    // 15
     { kicker: '6. feladat', title: '6. megoldás: teljes négyzet a számlálóban', steps: [
-      { say: 'Rendezd nullára az egyenest: 2x mínusz y mínusz 4 egyenlő nulla. A normálvektor hossza gyök 5.', show: [GR('a', F6, 'az y = x² parabola és az y = 2x − 4 egyenes', 540), sor('blue', '1', `2x − y − 4 = 0,   |${V('n')}| = √5`)] },
+      { say: 'Rendezd nullára az egyenest! Kivonok y-t: 2x mínusz y mínusz 4 egyenlő nulla. A normálvektor 2; mínusz 1, a hossza gyök 5.',
+        show: [GR('a', F6, 'az y = x² parabola és az y = 2x − 4 egyenes', 540), lev('y', '2x − 4', '− y'), lev('0', '2x − y − 4', `|${V('n')}| = √5`)] },
       { say: 'Az y helyére x négyzetet írva a számláló 2x mínusz x négyzet mínusz 4 abszolút értéke. Ez ugyanaz, mint x négyzet mínusz 2x plusz 4 abszolút értéke.',
-        show: sor('purple', '2', `d(x) = ${tort('|2x − x² − 4|', '√5')} = ${tort('|x² − 2x + 4|', '√5')}`) },
-      { say: 'Teljes négyzet: x mínusz 1 a négyzeten, plusz 3. Ez mindig pozitív, ezért az abszolút érték elhagyható.', show: sor('purple', '3', `= ${tort('(x − 1)² + 3', '√5')}`) },
+        show: [lev('d(x)', tort('|2x − x² − 4|', '√5'), null, { uj: true, tone: 'purple' }), lev('', tort('|x² − 2x + 4|', '√5'), 'teljes négyzet', { tone: 'purple' })] },
+      { say: 'Teljes négyzet: x mínusz 1 a négyzeten, plusz 3. Ez mindig pozitív, ezért az abszolút érték elhagyható.',
+        show: lev('', tort('(x − 1)² + 3', '√5'), null, { tone: 'purple' }) },
       { say: 'Akkor a legkisebb, ha x egyenlő 1. A pont az 1; 1, a távolság 3 per gyök 5, körülbelül 1,34.', show: [cs('a', { mutat: ['d'] }), valasz(`<b>${pt('P', 1, 1)}</b>,   d = ${tort(3, '√5')} ≈ <b>1,34</b>`)] },
       { say: 'Ellenőrzés: a legközelebbi pontban az érintő párhuzamos az egyenessel. Az x négyzet deriváltja 2x, és ez x egyenlő 1-nél tényleg 2.', show: [cs('a', { mutat: ['er'] }), telj(ELL('az érintő meredeksége 2x = 2   ⟶   x = 1;   párhuzamos az egyenessel'))] },
     ] },
-    // 15
+    // 16
     { kicker: '7. feladat', title: 'Háromszög a háromszögben', steps: [
       KARTYA('A hetedik a legösszetettebb. Az ABC háromszög csúcsai A mínusz 3; mínusz 2, B 6; 1, C 0; 7. A P az AB oldal A-hoz, a Q a BC oldal B-hez, az R a CA oldal C-hez közelebbi harmadolópontja. a) Add meg a P, Q, R pontot! b) Hányad része a PQR háromszög területe az ABC-ének? c) Igazold, hogy a két háromszög súlypontja ugyanaz!',
         7, 3, GY, null, 'Az ABC háromszög csúcsai A(−3; −2), B(6; 1), C(0; 7). Az AB, BC, CA oldalnak rendre az A-hoz, B-hez, C-hez közelebbi harmadolópontja P, Q, R.\na)  Add meg a P, Q és R pont koordinátáit!\nb)  Hányad része a PQR háromszög területe az ABC háromszög területének?\nc)  Igazold, hogy a két háromszög súlypontja ugyanaz a pont!'),
     ] },
-    // 16
+    // 17
     { kicker: '7. feladat', title: '7. megoldás: harmadok körben', steps: [
       { say: 'Lépj minden oldalon egy harmadot! Az AB harmada 3; 1, így P 0; mínusz 1. A BC harmada mínusz 2; 2, így Q 4; 3. A CA harmada mínusz 1; mínusz 3, így R mínusz 1; 4.',
         show: [GR('a', F7, 'az A(−3; −2), B(6; 1), C(0; 7) háromszög', 560), cs('a', { mutat: ['pqr'] }), sor('amber', 'a', `<b>${pt('P', 0, -1)},   ${pt('Q', 4, 3)},   ${pt('R', -1, 4)}</b>`)] },
@@ -186,7 +208,7 @@ module.exports = {
         show: [cs('a', { mutat: ['s'] }), telj(sor('purple', 'c', `${kk(tort('−3 + 6 + 0', 3), tort('−2 + 1 + 7', 3))} = ${kk(tort('0 + 4 − 1', 3), tort('−1 + 3 + 4', 3))} = <b>${kk(1, 2)}</b>`))] },
       { say: 'És ez nem véletlen: minden háromszögnél egyharmad jön ki, és a súlypont is közös marad. Ezt helyvektorokkal általánosan is be tudod bizonyítani.', show: telj(jegyzet('Minden háromszögre igaz! Próbáld ki helyvektorokkal: p + q + r = a + b + c.')) },
     ] },
-    // 17
+    // 18
     { kicker: 'Vizsgatipp', title: 'Mire figyelj?', steps: [
       { say: 'Nézzük, mit tanultunk! Az osztópontnál keresztbe súlyozz, és nézd meg az ábrán, a jó végponthoz van-e közelebb.', show: sor('purple', '1', 'osztópont: a <b>közelebbi</b> végpont kapja a nagyobb szorzót') },
       { say: 'A távolságképlet előtt rendezz nullára, és az abszolút értékből mindig két esetet nézz meg!', show: sor('blue', '2', 'távolság: nullára rendezés, abszolút érték ⟶ <b>két eset</b>') },
@@ -194,7 +216,7 @@ module.exports = {
       { say: 'Hivatalos feladatot is találsz hozzá: a 2022. májusi hatos b) részét a 12.1-es emelt feladatvideóban oldottuk meg, a 2024. májusi nyolcas b) része pedig a 13.3-as emelt videóban jön.',
         show: sor('amber', '📚', '2022. máj. 6. b) (12.1),      2024. máj. 8. b) (13.3)      (emelt)') },
     ] },
-    // 18
+    // 19
     { kicker: 'Zárás', title: 'Összegzés és házi kihívás', steps: [
       { say: 'Ügyes voltál, hét feladat! Jöjjön a házi kihívás. Az ABC háromszög csúcsai A mínusz 2; 1, B 4; 9 és C 5; 2. a) Mekkora a C-hez tartozó magasság és a terület? b) Az AB oldal melyik H pontjára igaz, hogy a CH szakasz levágja a háromszög területének a negyedét, az A csúcs felől?',
         show: telj({ t: 'feladat', cim: '🏠 Házi kihívás', n: 0, szint: 3, forras: GY, html: 'Az ABC háromszög csúcsai A(−2; 1), B(4; 9) és C(5; 2).\na)  Mekkora a C csúcshoz tartozó magasság és a háromszög területe?\nb)  Az AB oldal melyik H pontjára igaz, hogy az AHC háromszög területe az ABC háromszög területének a negyede?' }) },

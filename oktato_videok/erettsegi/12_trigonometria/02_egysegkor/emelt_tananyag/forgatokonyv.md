@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–17. dia)
+3. **A lecke** (02–18. dia)
 
 ---
 
@@ -226,15 +226,15 @@ Hol látszik a tangens? Húzzunk függőleges érintőt a körhöz az 1; 0 pontb
 🎙️ Hangfájl: **10**
 
 Indulj ki abból, hogy szinusz négyzet plusz koszinusz négyzet egyenlő 1! Ez minden valós szögre igaz.
-<sub>🖥️ képernyőn: sin2 α + cos2 α = 1</sub>
+<sub>🖥️ képernyőn: sin² α + cos² α = 1   | : cos² α   (cos α ≠ 0)</sub>
 
 ▸ Oszd el mindkét oldalt koszinusz négyzettel, ha az nem nulla! Tangens négyzet plusz 1 egyenlő 1 per koszinusz négyzet.
-<sub>🖥️ képernyőn: : cos2 α      ⟶      tg2 α + 1 = (1)/(cos2 α)      (cos α ≠ 0)</sub>
+<sub>🖥️ képernyőn: (sin² α)/(cos² α) + 1 = (1)/(cos² α) | tg² α + 1 = (1)/(cos² α)</sub>
 
 ▸ Ugyanígy szinusz négyzettel osztva: 1 plusz kotangens négyzet egyenlő 1 per szinusz négyzet.
-<sub>🖥️ képernyőn: : sin2 α      ⟶      1 + ctg2 α = (1)/(sin2 α)      (sin α ≠ 0)</sub>
+<sub>🖥️ képernyőn: sin² α + cos² α = 1   | : sin² α   (sin α ≠ 0) | 1 + ctg² α = (1)/(sin² α)</sub>
 
-▸ Az elsőből rögtön megkapod a koszinusz négyzetét a tangensből. Ezt mindjárt használjuk.
+▸ Az elsőben vedd mindkét oldal reciprokát! Rögtön megkapod a koszinusz négyzetét a tangensből. Ezt mindjárt használjuk.
 <sub>🖥️ képernyőn: cos2 α = (1)/(1 + tg2 α)</sub>
 
 ▸ Ellenőrzés 60 fokra: a tangens négyzete 3, a koszinusz négyzete 1 per 4. Stimmel!
@@ -249,14 +249,14 @@ Indulj ki abból, hogy szinusz négyzet plusz koszinusz négyzet egyenlő 1! Ez 
 Tudjuk, hogy a tangens alfa mínusz 3, és alfa pí ketted és pí között van. Mennyi a pontos koszinusz és szinusz?
 <sub>🖥️ képernyőn: [ábra: egységkör, a sugár a második negyedben] | [ábra: a sugár a második negyedbe fordul] | tg α = −3,   (π)/(2) &lt; α &lt; π</sub>
 
-▸ A koszinusz négyzete 1 per 1 plusz 9, vagyis egy tized.
-<sub>🖥️ képernyőn: cos2 α = (1)/(1 + 9) = (1)/(10)</sub>
+▸ A koszinusz négyzete 1 per 1 plusz tangens négyzet. Behelyettesítve 1 per 1 plusz 9, vagyis egy tized.
+<sub>🖥️ képernyőn: cos² α = (1)/(1 + tg² α) | cos² α = (1)/(1 + 9) = (1)/(10)   | √   (cos α &lt; 0)</sub>
 
-▸ A második negyedben a koszinusz negatív: mínusz 1 per gyök 10, gyöktelenítve mínusz gyök 10 per 10.
+▸ Gyököt vonunk. A második negyedben a koszinusz negatív: mínusz 1 per gyök 10, gyöktelenítve mínusz gyök 10 per 10.
 <sub>🖥️ képernyőn: cos α = −(1)/(√10) = −(√10)/(10)</sub>
 
 ▸ A szinusz a tangens szorozva a koszinusszal: mínusz 3-szor mínusz gyök 10 per 10, az 3 gyök 10 per 10. Pozitív, ahogy kell.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | sin α = tg α · cos α = (3√10)/(10)</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | sin α = tg α · cos α | sin α = −3 · (−(√10)/(10)) = (3√10)/(10)</sub>
 
 ▸ Ellenőrzés: a négyzetek összege egy tized plusz kilenc tized, az 1.
 <sub>🖥️ képernyőn: Ellenőrzés: (1)/(10) + (9)/(10) = 1 ✓      (sin α-hoz ne vonj újra gyököt!)</sub>
@@ -268,16 +268,16 @@ Tudjuk, hogy a tangens alfa mínusz 3, és alfa pí ketted és pí között van.
 🎙️ Hangfájl: **12**
 
 Tangens alfa egyenlő 2. Mennyi a 3 szinusz plusz koszinusz per szinusz mínusz 4 koszinusz? Alfát nem is kell kiszámolni!
-<sub>🖥️ képernyőn: tg α = 2:      (3 sin α + cos α)/(sin α − 4 cos α) = ?</sub>
+<sub>🖥️ képernyőn: tg α = 2,      A = ? | A = (3 sin α + cos α)/(sin α − 4 cos α)   | tagonként : cos α ≠ 0</sub>
 
-▸ Oszd el a számlálót és a nevezőt is koszinusz alfával! Ez nem nulla, mert létezik a tangens.
-<sub>🖥️ képernyőn: : cos α ≠ 0      ⟶      (3 tg α + 1)/(tg α − 4) = (6 + 1)/(2 − 4) = −3,5</sub>
+▸ Oszd el a számlálót és a nevezőt is koszinusz alfával! Ez nem nulla, mert létezik a tangens. Mindenhol tangens lesz, a helyére 2-t írunk: 7 per mínusz 2, vagyis mínusz 3,5.
+<sub>🖥️ képernyőn: = (3 tg α + 1)/(tg α − 4) | = (6 + 1)/(2 − 4) = −3,5</sub>
 
-▸ Ha négyzetes tagok vannak, és nincs nevező, akkor oszd el 1-gyel, vagyis szinusz négyzet plusz koszinusz négyzettel!
-<sub>🖥️ képernyőn: sin2 α + sin α · cos α = (sin2 α + sin α · cos α)/(sin2 α + cos2 α)</sub>
+▸ Nézzünk egy másikat: szinusz négyzet plusz szinusz szorozva koszinusszal. Négyzetes tagok vannak, és nincs nevező. Oszd el 1-gyel, vagyis szinusz négyzet plusz koszinusz négyzettel!
+<sub>🖥️ képernyőn: B = sin² α + sin α · cos α   | : 1 | = (sin² α + sin α · cos α)/(sin² α + cos² α)   | tagonként : cos² α</sub>
 
 ▸ Most oszthatunk koszinusz négyzettel: tangens négyzet plusz tangens, per tangens négyzet plusz 1. Ez 6 ötöd, vagyis 1,2.
-<sub>🖥️ képernyőn: : cos2 α      ⟶      (tg2 α + tg α)/(tg2 α + 1) = (4 + 2)/(4 + 1) = 1,2</sub>
+<sub>🖥️ képernyőn: = (tg² α + tg α)/(tg² α + 1) | = (4 + 2)/(4 + 1) = 1,2</sub>
 
 ▸ Ez csak akkor működik, ha minden tag ugyanannyiadfokú. Ezt hívjuk homogén kifejezésnek.
 <sub>🖥️ képernyőn: Feltétel: minden tag azonos fokú (homogén kifejezés).</sub>
@@ -289,16 +289,16 @@ Tangens alfa egyenlő 2. Mennyi a 3 szinusz plusz koszinusz per szinusz mínusz 
 🎙️ Hangfájl: **13**
 
 Tudjuk, hogy szinusz alfa plusz koszinusz alfa egyenlő 1,2. Mennyi a szorzatuk? Emeld négyzetre az összeget!
-<sub>🖥️ képernyőn: sin α + cos α = 1,2      ⟶      (sin α + cos α)2 = 1,44</sub>
+<sub>🖥️ képernyőn: 1,2 = sin α + cos α   | ( … )² | 1,44 = (sin α + cos α)²   | kifejtés</sub>
 
-▸ A bal oldalon a két négyzet összege 1, és marad a kétszeres szorzat. Tehát 1 plusz 2-szer a szorzat egyenlő 1,44.
-<sub>🖥️ képernyőn: sin2 α + cos2 α + 2 sin α · cos α = 1 + 2 sin α · cos α = 1,44</sub>
+▸ A jobb oldalon a két négyzet összege 1, és marad a kétszeres szorzat. Tehát 1 plusz 2-szer a szorzat egyenlő 1,44.
+<sub>🖥️ képernyőn: 1,44 = sin² α + cos² α + 2 sin α cos α   | sin² α + cos² α = 1 | 1,44 = 1 + 2 sin α · cos α   | − 1</sub>
 
-▸ A szorzat tehát 0,22.
-<sub>🖥️ képernyőn: ✓ sin α · cos α = 0,22</sub>
+▸ Kivonunk 1-et, és osztunk 2-vel: a szorzat tehát 0,22.
+<sub>🖥️ képernyőn: 0,44 = 2 sin α · cos α   | : 2 | ✓ sin α · cos α = 0,22</sub>
 
 ▸ És a köbök összege? Szorzattá alakítjuk: az összeg szorozva 1 mínusz a szorzattal. 1,2-szer 0,78, az 0,936.
-<sub>🖥️ képernyőn: sin3 α + cos3 α = (sin α + cos α)(1 − sin α · cos α) = 1,2 · 0,78 = 0,936</sub>
+<sub>🖥️ képernyőn: sin³ α + cos³ α = (sin α + cos α)(1 − sin α · cos α) | = 1,2 · (1 − 0,22) = 0,936</sub>
 
 ▸ Lehet egyáltalán 1,2 az összeg? Igen, mert a legnagyobb értéke gyök 2, körülbelül 1,41, ezt 45 foknál veszi fel. Ha 1,5-öt adnának meg, nem létezne ilyen szög.
 <sub>🖥️ képernyőn: −√2 ≤ sin α + cos α ≤ √2   (bizonyítás: 12.5)</sub>
@@ -334,13 +334,13 @@ Egyszerűsítsük! A számlálóban 1 mínusz koszinusz négyzet pí plusz alfa.
 <sub>🖥️ képernyőn: E = (1 − cos2(π + α))/(sin(−α) · cos(π/2 − α))</sub>
 
 ▸ A számlálóban a koszinusz pí plusz alfa mínusz koszinusz alfa. Négyzetre emelve a mínusz eltűnik. Marad 1 mínusz koszinusz négyzet, vagyis szinusz négyzet alfa.
-<sub>🖥️ képernyőn: számláló:   1 − (−cos α)2 = 1 − cos2 α = sin2 α</sub>
+<sub>🖥️ képernyőn: 1 − cos²(π + α) = 1 − (−cos α)²   | számláló | = 1 − cos² α = sin² α</sub>
 
-▸ A nevezőben a szinusz páratlan: mínusz szinusz alfa. A pótszög miatt a másik tényező szinusz alfa.
-<sub>🖥️ képernyőn: nevező:   (−sin α) · sin α = −sin2 α</sub>
+▸ A nevezőben a szinusz páratlan: mínusz szinusz alfa. A pótszög miatt a másik tényező szinusz alfa. A szorzat mínusz szinusz négyzet alfa.
+<sub>🖥️ képernyőn: sin(−α) · cos(π/2 − α) = (−sin α) · sin α   | nevező | = −sin² α</sub>
 
 ▸ A hányados mínusz 1. De ez csak akkor igaz, ha a nevező nem nulla: szinusz alfa nem nulla, vagyis alfa nem k pí.
-<sub>🖥️ képernyőn: ✓ E = −1,   ha α ≠ k · π   (k ∈ ℤ)</sub>
+<sub>🖥️ képernyőn: E = (sin² α)/(−sin² α) = −1   | sin α ≠ 0 | ✓ E = −1,   ha α ≠ k · π   (k ∈ ℤ)</sub>
 
 ▸ Az értelmezési tartományt az eredeti kifejezésből olvasd le, még az egyszerűsítés előtt! A mínusz 1-ből már nem látszik.
 <sub>🖥️ képernyőn: Értelmezési tartomány: az eredeti alakból, egyszerűsítés előtt!</sub>
@@ -356,17 +356,29 @@ Most te jössz! Az a) részben mennyi a szinusz mínusz 870 fok? A b) részben a
 b) cos α = −2/3,   π &lt; α &lt; 3π/2:   sin α = ?   tg α = ? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ A b) részben a szinusz négyzete öt kilenced. A harmadik negyedben a szinusz mínusz gyök 5 per 3, a tangens plusz gyök 5 per 2.
-<sub>🖥️ képernyőn: sin2 α = (5)/(9),  III. negyed:   sin α = −(√5)/(3),   tg α = (√5)/(2)</sub>
+---
 
-▸ A c) részben 270-nél a név cserél, a negyedik negyedben a koszinusz pozitív: szinusz alfa. A másik is szinusz alfa. A hányados 1, ha szinusz alfa nem nulla. Az a) részben pedig adj hozzá 3-szor 360 fokot: 210 fok, a szinusza mínusz egy ketted.
-<sub>🖥️ képernyőn: a) sin 210° = −(1)/(2)            c) (sin α)/(sin α) = 1   (α ≠ k · 180°)</sub>
+## 17. dia – Megoldás: három rövid feladat
+
+🎙️ Hangfájl: **17**
+
+Az a) részben adj hozzá 3-szor 360 fokot: 210 fok, a szinusza mínusz egy ketted.
+<sub>🖥️ képernyőn: sin(−870°) = sin(−870° + 3 · 360°)   | a) | = sin 210° = −(1)/(2)</sub>
+
+▸ A b) részben a szinusz négyzete 1 mínusz négy kilenced, vagyis öt kilenced. A harmadik negyedben a szinusz negatív: mínusz gyök 5 per 3.
+<sub>🖥️ képernyőn: sin² α = 1 − (4)/(9) = (5)/(9)   | √   (sin α &lt; 0) | sin α = −(√5)/(3)</sub>
+
+▸ A tangens a kettő hányadosa: mínusz gyök 5 harmad osztva mínusz kétharmaddal, az plusz gyök 5 per 2.
+<sub>🖥️ képernyőn: tg α = (−(√5)/(3)) : (−(2)/(3)) = (√5)/(2)</sub>
+
+▸ A c) részben 270-nél a név cserél, a negyedik negyedben a koszinusz pozitív: szinusz alfa. A másik is szinusz alfa. A hányados 1, ha szinusz alfa nem nulla.
+<sub>🖥️ képernyőn: (cos(270° + α))/(sin(180° − α)) = (sin α)/(sin α) = 1   | α ≠ k · 180°</sub>
 
 ---
 
-## 17. dia – Mit vigyél magaddal?
+## 18. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **18**
 
 Foglaljuk össze! A szinusz és a koszinusz periódusa 2 pí, a tangensé pí. A k egész számot mindig írd oda!
 <sub>🖥️ képernyőn: periódus: sin, cos: 2π;   tg, ctg: π   (k ∈ ℤ)</sub>
@@ -388,4 +400,4 @@ Foglaljuk össze! A szinusz és a koszinusz periódusa 2 pí, a tangensé pí. A
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

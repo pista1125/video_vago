@@ -62,11 +62,11 @@ Első feladat, bemelegítés. Írd fel a lehető legegyszerűbb alakban: 2a mín
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az első szorzat: 2a négyzet plusz 4ab mínusz 3ab mínusz 6b négyzet, vagyis 2a négyzet plusz ab mínusz 6b négyzet.
-<sub>🖥️ képernyőn: (2a − 3b)(a + 2b) = 2a2 + ab − 6b2</sub>
+▸ Az első szorzat: 2a négyzet plusz 4ab mínusz 3ab mínusz 6b négyzet. A második szorzat a négyzet mínusz b négyzet, ezt zárójelben hagyom a mínusz 2 után.
+<sub>🖥️ képernyőn: (2a − 3b)(a + 2b) − 2(a − b)(a + b)   | szorzás | = 2a² + 4ab − 3ab − 6b² − 2(a² − b²)   | zárójelbontás</sub>
 
-▸ A második szorzatot zárójelben hagyom, és csak utána bontom fel a mínusz 2-vel: mínusz 2a négyzet plusz 2b négyzet.
-<sub>🖥️ képernyőn: − 2(a2 − b2) = − 2a2 + 2b2</sub>
+▸ A 4ab mínusz 3ab az ab. Csak most bontom fel a zárójelet a mínusz 2-vel: mínusz 2a négyzet plusz 2b négyzet.
+<sub>🖥️ képernyőn: = 2a² + ab − 6b² − 2a² + 2b²   | összevonás</sub>
 
 ▸ Összevonva az a négyzetek kiesnek. Marad ab mínusz 4b négyzet.
 <sub>🖥️ képernyőn: ✓ ab − 4b2</sub>
@@ -100,8 +100,8 @@ a) Határozza meg a sorsjegyek eladásából származó havi bevételt, ha a sor
 Először írjuk fel betűkkel! n lépés után az ár 500 mínusz 10n forint, az eladott darabszám 5000 plusz 10 n négyzet.
 <sub>🖥️ képernyőn: ár: 500 − 10n Ft,      darabszám: 5000 + 10n2</sub>
 
-▸ Az ár 200 forinttal csökkent, ez 20-szor 10 forint. Tehát n egyenlő 20.
-<sub>🖥️ képernyőn: 500 − 300 = 200 = 20 · 10   ⟶   n = 20</sub>
+▸ Az új ár 300 forint: 500 mínusz 10n egyenlő 300. Mindkét oldalból kivonunk 500-at: mínusz 10n egyenlő mínusz 200. Osztunk mínusz 10-zel: n egyenlő 20.
+<sub>🖥️ képernyőn: 500 − 10n = 300   | − 500 | −10n = −200   | : (−10) | n = 20</sub>
 
 ▸ Az eladott darabszám: 10-szer 20 a négyzeten, az 4000-rel több, vagyis 9000 darab.
 <sub>🖥️ képernyőn: 5000 + 10 · 202 = 5000 + 4000 = 9000 db</sub>
@@ -133,10 +133,13 @@ Harmadik feladat. Határozd meg az a, b, c értékét, ha minden x-re igaz: x m�
 <sub>🖥️ képernyőn: [ábra: téglalap: felül ax², +bx, +c, balra x és −2] | [ábra: új rész megjelenik]</sub>
 
 ▸ Az egynemű tagokat összevonjuk, és összehasonlítjuk az együtthatókat. A köbös tagból a egyenlő 3.
-<sub>🖥️ képernyőn: [ábra: kiszíneződik] | x3:  a = 3      x2:  b − 2a = −5</sub>
+<sub>🖥️ képernyőn: [ábra: kiszíneződik] | a = 3   | az x³-ös tagból</sub>
 
-▸ Az x négyzeteseknél b mínusz 6 egyenlő mínusz 5, tehát b egyenlő 1. Az x-eseknél c mínusz 2 egyenlő mínusz 4, tehát c egyenlő mínusz 2.
-<sub>🖥️ képernyőn: b = 1;      x:  c − 2b = −4  ⟶  c = −2</sub>
+▸ Az x négyzeteseknél b mínusz 2a egyenlő mínusz 5. Az a helyére 3-at írunk: b mínusz 6 egyenlő mínusz 5, tehát b egyenlő 1.
+<sub>🖥️ képernyőn: b − 2a = −5   | az x²-es tagból | b − 6 = −5   | + 6 | b = 1</sub>
+
+▸ Az x-eseknél c mínusz 2b egyenlő mínusz 4. A b helyére 1-et írunk: c mínusz 2 egyenlő mínusz 4, tehát c egyenlő mínusz 2.
+<sub>🖥️ képernyőn: c − 2b = −4   | az x-es tagból | c − 2 = −4   | + 2 | c = −2</sub>
 
 ▸ Ellenőrzés a konstans taggal: mínusz 2c az plusz 4. Stimmel!
 <sub>🖥️ képernyőn: ✓ a = 3,  b = 1,  c = −2      (−2c = 4 ✓)</sub>
@@ -158,14 +161,14 @@ Negyedik feladat. Igazold, hogy ennek a kifejezésnek az értéke nem függ x-t�
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az első szorzat: x négyzet mínusz x plusz 3x mínusz 3, vagyis x négyzet plusz 2x mínusz 3.
-<sub>🖥️ képernyőn: (x + 3)(x − 1) = x2 + 2x − 3</sub>
+▸ Az első szorzat: x négyzet mínusz x plusz 3x mínusz 3, vagyis x négyzet plusz 2x mínusz 3. A második: x négyzet mínusz 3x plusz 5x mínusz 15, vagyis x négyzet plusz 2x mínusz 15. Ezt zárójelben vonjuk ki!
+<sub>🖥️ képernyőn: (x + 3)(x − 1) − (x + 5)(x − 3)   | szorzás | = (x² + 2x − 3) − (x² + 2x − 15)   | zárójelbontás</sub>
 
-▸ A második: x négyzet mínusz 3x plusz 5x mínusz 15, vagyis x négyzet plusz 2x mínusz 15. Ezt zárójelben vonjuk ki!
-<sub>🖥️ képernyőn: x2 + 2x − 3 − (x2 + 2x − 15) = x2 + 2x − 3 − x2 − 2x + 15</sub>
+▸ Felbontjuk a zárójeleket: a másodikban minden előjel megfordul. Mínusz x négyzet, mínusz 2x, plusz 15.
+<sub>🖥️ képernyőn: = x² + 2x − 3 − x² − 2x + 15   | összevonás</sub>
 
 ▸ Az x négyzetek és az x-es tagok is kiesnek. Marad mínusz 3 plusz 15, az 12. Minden x-re 12, tehát nem függ x-től.
-<sub>🖥️ képernyőn: ✓ = 12   minden x-re</sub>
+<sub>🖥️ képernyőn: = 12 | ✓ az érték 12 minden x-re, tehát nem függ x-től</sub>
 
 ▸ Próba x egyenlő 0-val: mínusz 3 mínusz mínusz 15, az 12. 
 <sub>🖥️ képernyőn: Próba: x = 0 → régi alak: (−3) − (−15) = 12, új alak: 12 ✓</sub>
@@ -180,18 +183,17 @@ Negyedik feladat. Igazold, hogy ennek a kifejezésnek az értéke nem függ x-t�
 🎙️ Hangfájl: **07**
 
 Ötödik feladat. A téglatest felszíne A egyenlő 2-szer, zárójelben ab plusz bc plusz ca. Fejezd ki a c-t!
-<sub>🖥️ képernyőn: 5. feladat ★★★ (Gyakorló feladat): A téglatest felszíne:   A = 2(ab + bc + ca).
-Fejezd ki c-t!   (a, b, c > 0)</sub>
+<sub>🖥️ képernyőn: 5. feladat ★★★ (Gyakorló feladat): A téglatest felszíne:   A = 2(ab + bc + ca).      Fejezd ki c-t!   (a, b, c > 0)</sub>
 
 ▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ A c két tagban szerepel. Először osztunk 2-vel, és a c nélküli tagot átvisszük.
-<sub>🖥️ képernyőn: (A)/(2) − ab = bc + ca</sub>
+▸ A c két tagban szerepel. Először osztunk 2-vel: A per 2 egyenlő ab plusz bc plusz ca. Aztán a c nélküli tagot, az ab-t kivonjuk mindkét oldalból.
+<sub>🖥️ képernyőn: A = 2(ab + bc + ca)   | : 2 | (A)/(2) = ab + bc + ca   | − ab</sub>
 
-▸ Most kiemeljük a c-t a jobb oldalon: c-szer, zárójelben b plusz a.
-<sub>🖥️ képernyőn: (A − 2ab)/(2) = c(a + b)</sub>
+▸ A bal oldalon A per 2 mínusz ab áll, közös nevezővel A mínusz 2ab, per 2. A jobb oldalon kiemeljük a c-t: c-szer, zárójelben a plusz b.
+<sub>🖥️ képernyőn: (A)/(2) − ab = bc + ca   | kiemelés | (A − 2ab)/(2) = c(a + b)   | : (a + b)</sub>
 
 ▸ Végül osztunk a plusz b-vel. Ez pozitív, tehát nem nulla.
 <sub>🖥️ képernyőn: ✓ c = (A − 2ab)/(2(a + b))</sub>
@@ -217,13 +219,13 @@ n(n + 1)(n + 2)(n + 3) + 1  négyzetszám!</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ A trükk: párosítsunk ügyesen! A szélső kettő, n-szer n plusz 3, az n négyzet plusz 3n. A középső kettő, n plusz 1-szer n plusz 2, az n négyzet plusz 3n plusz 2.
-<sub>🖥️ képernyőn: n(n + 3) = n2 + 3n,      (n + 1)(n + 2) = n2 + 3n + 2</sub>
+<sub>🖥️ képernyőn: [n(n + 3)] · [(n + 1)(n + 2)] + 1   | szorzás | = (n² + 3n)(n² + 3n + 2) + 1   | y = n² + 3n</sub>
 
-▸ Mindkettőben ott az n négyzet plusz 3n! Nevezzük el y-nak. A kifejezés: y-szor y plusz 2, plusz 1.
-<sub>🖥️ képernyőn: y = n2 + 3n:      y(y + 2) + 1 = y2 + 2y + 1 = (y + 1)(y + 1)</sub>
+▸ Mindkettőben ott az n négyzet plusz 3n! Nevezzük el y-nak. A kifejezés: y-szor y plusz 2, plusz 1. Kibontva y négyzet plusz 2y plusz 1.
+<sub>🖥️ képernyőn: = y(y + 2) + 1   | zárójelbontás | = y² + 2y + 1   | szorzattá alakítás</sub>
 
-▸ Tehát a kifejezés y plusz 1 a négyzeten, vagyis n négyzet plusz 3n plusz 1, a négyzeten. Ez egész szám négyzete!
-<sub>🖥️ képernyőn: ✓ n(n + 1)(n + 2)(n + 3) + 1 = (n2 + 3n + 1)2</sub>
+▸ Ez y plusz 1-szer y plusz 1, vagyis y plusz 1 a négyzeten. Az y helyére visszaírjuk: n négyzet plusz 3n plusz 1, a négyzeten. Ez egész szám négyzete!
+<sub>🖥️ képernyőn: = (y + 1)² | ✓ n(n + 1)(n + 2)(n + 3) + 1 = (n2 + 3n + 1)2</sub>
 
 ▸ Próba n egyenlő 2-vel: 4 plusz 6 plusz 1 az 11, és 11 a négyzeten 121. Pont ez volt a fejtörőben!
 <sub>🖥️ képernyőn: Próba: n = 2 → régi alak: 2 · 3 · 4 · 5 + 1 = 121, új alak: 11² = 121 ✓</sub>
@@ -267,4 +269,4 @@ Jöjjön a házi kihívás! Határozd meg az a és b értékét, ha minden x-re 
 
 ---
 
-*Becsült hossz: kb. 7 perc.*
+*Becsült hossz: kb. 8 perc.*

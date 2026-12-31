@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–17. dia)
+3. **A lecke** (02–23. dia)
 
 ---
 
@@ -158,8 +158,7 @@ Mennyivel van eltolva a szinusz 2x mínusz pí per 3 a szinusz 2x-hez képest? A
 <sub>🖥️ képernyőn: [ábra: a sin 2x és az eltolt hullám] | [ábra: új rész megjelenik] | sin (2x − π/3): eltolás π/3?</sub>
 
 ▸ Emeld ki a 2-est! A zárójelben x mínusz pí per 6 marad, tehát az eltolás csak pí per 6, jobbra.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2x − (π)/(3) = 2 · (x − (π)/(6))
-jobbra π/6-tal</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2x − π/3 = 2 · x − 2 · π/6   | 2 kiemelése | = 2 · (x − π/6) | eltolás: jobbra π/6-tal</sub>
 
 ▸ Ellenőrzés: x egyenlő pí per 6-nál a belső rész 0, tényleg itt indul a hullám.
 <sub>🖥️ képernyőn: Ellenőrzés: x = π/6:   2 · π/6 − π/3 = 0 ✓</sub>
@@ -199,32 +198,38 @@ Most te jössz! Az a) részben: mi a periódusa és az értékkészlete az 5 mí
 b)  tg 2x = 1,   x ∈ ℝ | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ A periódus 2 pí per 4, vagyis pí per 2. A középvonal 5, az amplitúdó 3: az értékkészlet 2-től 8-ig tart.
-<sub>🖥️ képernyőn: 2π/4 = π/2      ÉK = [5 − 3; 5 + 3] = [2; 8]</sub>
+---
 
-▸ A b) részben a 2x egyenlő pí per 4 plusz k pí. 2-vel osztunk, a periódust is: x egyenlő pí per 8 plusz k pí per 2.
-<sub>🖥️ képernyőn: 2x = π/4 + kπ   ⟶   x = π/8 + kπ/2,   k ∈ ℤ</sub>
+## 10. dia – Megoldás: hullám és tangens
+
+🎙️ Hangfájl: **10**
+
+Az a) részben a periódus 2 pí per 4, vagyis pí per 2. A középvonal 5, az amplitúdó 3: az értékkészlet 2-től 8-ig tart.
+<sub>🖥️ képernyőn: periódus: 2π/4 = π/2      ÉK = [5 − 3; 5 + 3] = [2; 8]</sub>
+
+▸ A b) részben a tangens 1, ezért 2x egyenlő pí per 4 plusz k pí.
+<sub>🖥️ képernyőn: tg 2x = 1 | 2x = π/4 + kπ   | : 2   (a periódust is!)</sub>
+
+▸ 2-vel osztunk, a periódust is: x egyenlő pí per 8 plusz k pí per 2.
+<sub>🖥️ képernyőn: ✓ x = π/8 + kπ/2,   k ∈ ℤ</sub>
 
 ▸ Ha nálad pí per 8 plusz k pí van, a periódust elfelejtetted 2-vel osztani. Így a megoldások fele elveszik.
 <sub>🖥️ képernyőn: A periódust is oszd el: kπ/2, nem kπ!</sub>
 
 ---
 
-## 10. dia – Összetett belső: sin (2x + π/6) = √3/2
+## 11. dia – Összetett belső: sin (2x + π/6) = √3/2
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **11**
 
 A szinusz belsejében most egy egész kifejezés áll. Kezeld egyetlen szögként! Szinusz valami egyenlő gyök 3 per 2: a valami pí per 3, vagy 2 pí per 3, plusz 2k pí.
-<sub>🖥️ képernyőn: [ábra: a sin (2x + π/6) grafikonja és az y = √3/2 egyenes] | [ábra: új rész megjelenik] | 2x + π/6 = π/3 + 2kπ
-2x + π/6 = 2π/3 + 2kπ</sub>
+<sub>🖥️ képernyőn: [ábra: a sin (2x + π/6) grafikonja és az y = √3/2 egyenes] | [ábra: új rész megjelenik] | sin (2x + π/6) = √3/2</sub>
 
-▸ Az első esetben kivonunk pí per 6-ot: 2x egyenlő pí per 6 plusz 2k pí. Osztunk 2-vel: x egyenlő pí per 12 plusz k pí.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2x = π/6 + 2kπ
-x = π/12 + kπ</sub>
+▸ Az első esetben a belső szög pí per 3 plusz 2k pí. Kivonunk pí per 6-ot: 2x egyenlő pí per 6 plusz 2k pí. Osztunk 2-vel, a periódust is: x egyenlő pí per 12 plusz k pí.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2x + π/6 = π/3 + 2kπ   | − π/6 | 2x = π/6 + 2kπ   | : 2 | x = π/12 + kπ   | k ∈ ℤ</sub>
 
-▸ A másodikban 2 pí per 3 mínusz pí per 6 az pí per 2. Tehát x egyenlő pí per 4 plusz k pí.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2x = π/2 + 2kπ
-x = π/4 + kπ</sub>
+▸ A második esetben a belső szög 2 pí per 3 plusz 2k pí. Kivonunk pí per 6-ot, marad pí per 2. Osztunk 2-vel: x egyenlő pí per 4 plusz k pí.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2x + π/6 = 2π/3 + 2kπ   | − π/6 | 2x = π/2 + 2kπ   | : 2 | x = π/4 + kπ   | k ∈ ℤ</sub>
 
 ▸ A két sorozat együtt a megoldás. A grafikonon is látszik: egy 2 pí hosszú szakaszon négy metszéspont van.
 <sub>🖥️ képernyőn: ✓ x = π/12 + kπ   vagy   x = π/4 + kπ,   k ∈ ℤ</sub>
@@ -234,43 +239,63 @@ x = π/4 + kπ</sub>
 
 ---
 
-## 11. dia – Másodfokúra visszavezethető egyenlet
-
-🎙️ Hangfájl: **11**
-
-Oldjuk meg: 2 koszinusz négyzet x plusz 5 szinusz x mínusz 4 egyenlő 0! Kétféle szögfüggvény van benne, ez a baj.
-<sub>🖥️ képernyőn: [ábra: a szinuszgörbe, az y = 2 és az y = 1/2 egyenes] | 2 cos2 x + 5 sin x − 4 = 0</sub>
-
-▸ A koszinusz négyzet helyére írj 1 mínusz szinusz négyzetet! Rendezve: 2 szinusz négyzet x mínusz 5 szinusz x plusz 2 egyenlő 0.
-<sub>🖥️ képernyőn: 2(1 − sin2 x) + 5 sin x − 4 = 0
-2 sin2 x − 5 sin x + 2 = 0</sub>
-
-▸ Ez szinusz x-re másodfokú. A megoldóképletből szinusz x egyenlő 2, vagy egy ketted.
-<sub>🖥️ képernyőn: sin x = 2   vagy   sin x = 1/2</sub>
-
-▸ A 2 nem lehet szinuszérték, ez az ág kiesik. Az indoklást írd is le!
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | sin x = 2:   nincs megoldás, mert −1 ≤ sin x ≤ 1</sub>
-
-▸ Marad az egy ketted: pí per 6 vagy 5 pí per 6, plusz 2k pí.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ x = π/6 + 2kπ   vagy   x = 5π/6 + 2kπ,   k ∈ ℤ</sub>
-
----
-
-## 12. dia – Kiemelés: sin x · tg x = sin x
+## 12. dia – Másodfokúra visszavezethető egyenlet
 
 🎙️ Hangfájl: **12**
 
+Oldjuk meg: 2 koszinusz négyzet x plusz 5 szinusz x mínusz 4 egyenlő 0! Kétféle szögfüggvény van benne, ez a baj.
+<sub>🖥️ képernyőn: 0 = 2 cos² x + 5 sin x − 4   | cos² x = 1 − sin² x</sub>
+
+▸ A koszinusz négyzet helyére írj 1 mínusz szinusz négyzetet!
+<sub>🖥️ képernyőn: 0 = 2(1 − sin² x) + 5 sin x − 4</sub>
+
+▸ Felbontjuk a zárójelet, és összevonunk. Aztán szorzunk mínusz 1-gyel, hogy a főegyüttható pozitív legyen: 2 szinusz négyzet x mínusz 5 szinusz x plusz 2 egyenlő 0.
+<sub>🖥️ képernyőn: 0 = −2 sin² x + 5 sin x − 2   | · (−1) | 0 = 2 sin² x − 5 sin x + 2   | megoldóképlet</sub>
+
+▸ Ez szinusz x-re másodfokú. A megoldóképletből 5 plusz-mínusz gyök 25 mínusz 16, per 4, vagyis 5 plusz-mínusz 3, per 4.
+<sub>🖥️ képernyőn: sin x = (5 ± √(25 − 16))/(4) = (5 ± 3)/(4)</sub>
+
+▸ Tehát szinusz x egyenlő 2, vagy egy ketted.
+<sub>🖥️ képernyőn: sin x = 2   | 1. eset | sin x = 1/2   | 2. eset</sub>
+
+---
+
+## 13. dia – A két eset: van-e ilyen szinusz?
+
+🎙️ Hangfájl: **13**
+
+A 2 nem lehet szinuszérték, mert a szinusz legfeljebb 1. Ez az ág kiesik. Az indoklást írd is le!
+<sub>🖥️ képernyőn: [ábra: a szinuszgörbe, az y = 2 és az y = 1/2 egyenes] | [ábra: új rész megjelenik] | sin x = 2   | nincs megoldás | mert −1 ≤ sin x ≤ 1</sub>
+
+▸ Marad az egy ketted: pí per 6 vagy 5 pí per 6, plusz 2k pí.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | sin x = 1/2 | x = π/6 + 2kπ   | k ∈ ℤ | x = 5π/6 + 2kπ   | k ∈ ℤ | ✓ x = π/6 + 2kπ   vagy   x = 5π/6 + 2kπ,   k ∈ ℤ</sub>
+
+---
+
+## 14. dia – Kiemelés: sin x · tg x = sin x
+
+🎙️ Hangfájl: **14**
+
 Szinusz x-szer tangens x egyenlő szinusz x. A tangens miatt először kikötést írunk: x nem lehet pí per 2 plusz k pí.
-<sub>🖥️ képernyőn: Kikötés:   cos x ≠ 0   ⟶   x ≠ π/2 + kπ</sub>
+<sub>🖥️ képernyőn: sin x · tg x = sin x | Kikötés:   cos x ≠ 0   ⟶   x ≠ π/2 + kπ</sub>
 
 ▸ Csábító lenne szinusz x-szel osztani. Ne tedd! Ha a szinusz x 0, az osztás nem végezhető el, és éppen azokat a megoldásokat veszted el.
 <sub>🖥️ képernyőn: osztás sin x-szel   ⟶   tg x = 1   ⟶   elveszik a sin x = 0 eset!</sub>
 
-▸ Rendezd nullára, és emelj ki: szinusz x, szorozva tangens x mínusz 1, egyenlő 0.
-<sub>🖥️ képernyőn: sin x · tg x − sin x = 0   ⟶   sin x · (tg x − 1) = 0</sub>
+▸ Vonj ki inkább szinusz x-et mindkét oldalból, és emelj ki: szinusz x, szorozva tangens x mínusz 1, egyenlő 0.
+<sub>🖥️ képernyőn: sin x · tg x = sin x   | − sin x | sin x · tg x − sin x = 0   | kiemelés | sin x · (tg x − 1) = 0</sub>
 
-▸ Az első tényező 0, ha x egyenlő k pí. A második, ha tangens x egyenlő 1, vagyis x egyenlő pí per 4 plusz k pí.
-<sub>🖥️ képernyőn: sin x = 0:   x = kπ            tg x = 1:   x = π/4 + kπ</sub>
+---
+
+## 15. dia – Kiemelés után: két eset
+
+🎙️ Hangfájl: **15**
+
+Egy szorzat akkor 0, ha valamelyik tényezője 0. Az első tényező, a szinusz x 0, ha x egyenlő k pí.
+<sub>🖥️ képernyőn: sin x = 0   | 1. eset | x = kπ   | k ∈ ℤ</sub>
+
+▸ A második tényező 0, ha tangens x egyenlő 1, vagyis x egyenlő pí per 4 plusz k pí.
+<sub>🖥️ képernyőn: tg x − 1 = 0   | + 1,   2. eset | tg x = 1 | x = π/4 + kπ   | k ∈ ℤ</sub>
 
 ▸ Egyik sem ütközik a kikötésbe, tehát mindkét sorozat jó.
 <sub>🖥️ képernyőn: ✓ x = kπ   vagy   x = π/4 + kπ,   k ∈ ℤ</sub>
@@ -280,9 +305,9 @@ Szinusz x-szer tangens x egyenlő szinusz x. A tangens miatt először kikötés
 
 ---
 
-## 13. dia – Amikor szabad osztani: homogén egyenlet
+## 16. dia – Amikor szabad osztani: homogén egyenlet
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **16**
 
 Gyök 3-szor szinusz x plusz koszinusz x egyenlő 0. Itt minden tag elsőfokú a szögfüggvényekben. Itt osztunk koszinusz x-szel, de előbb megindokoljuk.
 <sub>🖥️ képernyőn: √3 · sin x + cos x = 0</sub>
@@ -290,20 +315,35 @@ Gyök 3-szor szinusz x plusz koszinusz x egyenlő 0. Itt minden tag elsőfokú a
 ▸ Ha koszinusz x 0 lenne, az egyenletből a szinusz x is 0 lenne. De a kettő négyzetösszege 1, egyszerre nem lehetnek 0-k. Tehát a koszinusz x nem 0, oszthatunk vele.
 <sub>🖥️ képernyőn: Az indoklás is pontot ér: cos x = 0 esetén sin x = 0 is teljesülne, de sin2 x + cos2 x = 1.   Ezért cos x ≠ 0.</sub>
 
-▸ Osztás után: gyök 3 tangens x plusz 1 egyenlő 0, tangens x egyenlő mínusz gyök 3 per 3. Ezt már megoldottuk: mínusz pí per 6 plusz k pí.
-<sub>🖥️ képernyőn: ✓ tg x = −√3/3   ⟶   x = −π/6 + kπ,   k ∈ ℤ</sub>
+▸ Osztás után: gyök 3 tangens x plusz 1 egyenlő 0. Kivonunk 1-et, és osztunk gyök 3-mal: tangens x egyenlő mínusz gyök 3 per 3.
+<sub>🖥️ képernyőn: √3 · sin x + cos x = 0   | : cos x | √3 · tg x + 1 = 0   | − 1,   : √3 | tg x = −1/√3 = −√3/3</sub>
 
-▸ Ugyanez működik, ha minden tag másodfokú. Például szinusz négyzet x, plusz 2 szinusz x koszinusz x, mínusz 3 koszinusz négyzet x egyenlő 0. Koszinusz négyzettel osztunk.
-<sub>🖥️ képernyőn: sin2 x + 2 sin x cos x − 3 cos2 x = 0   ⟶   tg2 x + 2 tg x − 3 = 0</sub>
-
-▸ A gyökök: tangens x egyenlő 1, vagy mínusz 3. Az utóbbi nem nevezetes, a számológép radiánban mínusz 1,249-et ad.
-<sub>🖥️ képernyőn: tg x = 1:   x = π/4 + kπ            tg x = −3:   x ≈ −1,249 + kπ</sub>
+▸ Ezt már megoldottuk: mínusz pí per 6 plusz k pí.
+<sub>🖥️ képernyőn: ✓ x = −π/6 + kπ,   k ∈ ℤ</sub>
 
 ---
 
-## 14. dia – sin x ≥ −√2/2
+## 17. dia – Másodfokú homogén egyenlet
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **17**
+
+Ugyanez működik, ha minden tag másodfokú. Például szinusz négyzet x, plusz 2 szinusz x koszinusz x, mínusz 3 koszinusz négyzet x egyenlő 0. A koszinusz most sem lehet 0, ezért koszinusz négyzettel osztunk.
+<sub>🖥️ képernyőn: cos x = 0 esetén sin x = 0 is kellene: lehetetlen   ⟶   cos x ≠ 0 | 0 = sin² x + 2 sin x cos x − 3 cos² x | : cos² x   (nem nulla)</sub>
+
+▸ Tangens négyzet x plusz 2 tangens x mínusz 3 egyenlő 0. Ez tangens x-re másodfokú, jöhet a megoldóképlet: mínusz 2 plusz-mínusz 4, per 2.
+<sub>🖥️ képernyőn: 0 = tg² x + 2 tg x − 3   | megoldóképlet | tg x = (−2 ± √(4 + 12))/(2) = (−2 ± 4)/(2)</sub>
+
+▸ Az egyik gyök 1: x egyenlő pí per 4 plusz k pí.
+<sub>🖥️ képernyőn: tg x = 1   | 1. eset | x = π/4 + kπ   | k ∈ ℤ</sub>
+
+▸ A másik mínusz 3. Ez nem nevezetes, a számológép radiánban mínusz 1,249-et ad.
+<sub>🖥️ képernyőn: tg x = −3   | 2. eset | x ≈ −1,249 + kπ   | k ∈ ℤ</sub>
+
+---
+
+## 18. dia – sin x ≥ −√2/2
+
+🎙️ Hangfájl: **18**
 
 Egyenlőtlenségnél először mindig az egyenletet oldd meg, aztán rajzolj! Szinusz x legyen legalább mínusz gyök 2 per 2.
 <sub>🖥️ képernyőn: [ábra: egységkör és szinuszgörbe] | [ábra: új rész megjelenik]</sub>
@@ -319,9 +359,9 @@ Egyenlőtlenségnél először mindig az egyenletet oldd meg, aztán rajzolj! Sz
 
 ---
 
-## 15. dia – cos x > √3/2: a kettévágott intervallum
+## 19. dia – cos x > √3/2: a kettévágott intervallum
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **19**
 
 Most a koszinusz x legyen nagyobb gyök 3 per 2-nél. Az egységkörön a függőleges egyenestől jobbra lévő ív kell.
 <sub>🖥️ képernyőn: [ábra: egységkör és koszinuszgörbe] | [ábra: új rész megjelenik]</sub>
@@ -334,31 +374,52 @@ Most a koszinusz x legyen nagyobb gyök 3 per 2-nél. Az egységkörön a függ�
 
 ---
 
-## 16. dia – Most te jössz! – Egyenlet és egyenlőtlenség
+## 20. dia – Most te jössz! – Egyenlet és egyenlőtlenség
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **20**
 
 Most te jössz! Oldd meg a valós számok halmazán! Az a) rész: 2 szinusz négyzet x plusz 3 koszinusz x egyenlő 0. A b) rész: szinusz x kisebb, mint egy ketted. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★★: a)  2 sin2 x + 3 cos x = 0            b)  sin x &lt; 1/2 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben a szinusz négyzetet cseréljük: 2 koszinusz négyzet x mínusz 3 koszinusz x mínusz 2 egyenlő 0. A gyökök 2 és mínusz egy ketted, a 2 kiesik.
-<sub>🖥️ képernyőn: 2 cos2 x − 3 cos x − 2 = 0   ⟶   cos x = 2 (nem lehet)   vagy   cos x = −1/2</sub>
+---
+
+## 21. dia – Megoldás: a) az egyenlet
+
+🎙️ Hangfájl: **21**
+
+Az a) részben a szinusz négyzetet cseréljük 1 mínusz koszinusz négyzetre.
+<sub>🖥️ képernyőn: 0 = 2 sin² x + 3 cos x   | sin² x = 1 − cos² x | 0 = 2(1 − cos² x) + 3 cos x</sub>
+
+▸ Felbontjuk a zárójelet, és szorzunk mínusz 1-gyel: 2 koszinusz négyzet x mínusz 3 koszinusz x mínusz 2 egyenlő 0.
+<sub>🖥️ képernyőn: 0 = −2 cos² x + 3 cos x + 2   | · (−1) | 0 = 2 cos² x − 3 cos x − 2   | megoldóképlet</sub>
+
+▸ A megoldóképlettel 3 plusz-mínusz 5, per 4. A gyökök 2 és mínusz egy ketted, a 2 kiesik.
+<sub>🖥️ képernyőn: cos x = (3 ± √(9 + 16))/(4) = (3 ± 5)/(4) | cos x = 2   | nincs megoldás | cos x = −1/2</sub>
 
 ▸ A koszinusz mínusz egy ketted: plusz-mínusz 2 pí per 3 plusz 2k pí.
-<sub>🖥️ képernyőn: x = ±2π/3 + 2kπ,   k ∈ ℤ</sub>
+<sub>🖥️ képernyőn: ✓ x = ±2π/3 + 2kπ,   k ∈ ℤ</sub>
 
-▸ A b) részben az egyenes alatti ív kell. Ez 5 pí per 6-tól a kör alján át 13 pí per 6-ig tart.
-<sub>🖥️ képernyőn: 5π/6 + 2kπ &lt; x &lt; 13π/6 + 2kπ,   k ∈ ℤ</sub>
+---
+
+## 22. dia – Megoldás: b) az egyenlőtlenség
+
+🎙️ Hangfájl: **22**
+
+A b) részben először az egyenletet oldjuk meg: szinusz x egyenlő egy ketted. A határszögek pí per 6 és 5 pí per 6.
+<sub>🖥️ képernyőn: sin x = 1/2   | határszögek | x1 = π/6 | x2 = 5π/6</sub>
+
+▸ Az egyenes alatti ív kell. Ez 5 pí per 6-tól a kör alján át megy, a jobb vége pí per 6 plusz 2 pí, vagyis 13 pí per 6.
+<sub>🖥️ képernyőn: ✓ 5π/6 + 2kπ &lt; x &lt; 13π/6 + 2kπ,   k ∈ ℤ</sub>
 
 ▸ Ha a b) részben az 5 pí per 6-tól pí per 6-ig írtad, a bal vég nagyobb a jobbnál. Adj hozzá 2 pí-t!
 <sub>🖥️ képernyőn: 5π/6 &lt; x &lt; π/6 üres! A jobb végpont π/6 + 2π = 13π/6.</sub>
 
 ---
 
-## 17. dia – Tipikus hibák és összefoglalás
+## 23. dia – Tipikus hibák és összefoglalás
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **23**
 
 Három hibát kerülj el! Az első: szögfüggvénnyel osztasz, és gyököt vesztesz. Emelj ki, vagy indokold meg, hogy nem 0!
 <sub>🖥️ képernyőn: osztás sin x-szel vagy cos x-szel indoklás nélkül   ⟶   gyökvesztés</sub>
@@ -380,4 +441,4 @@ Három hibát kerülj el! Az első: szögfüggvénnyel osztasz, és gyököt ves
 
 ---
 
-*Becsült hossz: kb. 10 perc.*
+*Becsült hossz: kb. 12 perc.*

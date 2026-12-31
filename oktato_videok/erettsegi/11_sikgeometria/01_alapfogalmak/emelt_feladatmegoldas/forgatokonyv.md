@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–19. dia)
+3. **A lecke** (02–20. dia)
 
 ---
 
@@ -68,11 +68,14 @@ Mekkorák a szögek? Vizsgáld meg az összes lehetőséget! | [⏸ Állítsd me
 
 🎙️ Hangfájl: **03**
 
-Az első eset: a két szög egyenlő. Akkor alfa egyenlő 3 alfa, ebből alfa nulla fok jönne. Ez nem lehet, hiszen akkor nincs is szög: ez az eset kiesik.
-<sub>🖥️ képernyőn: [ábra: két merőleges szárú szög, egy hegyes és egy tompa] | β = α és β = 3α   ⟶   α = 0°:   nem lehet</sub>
+Az első eset: a két szög egyenlő. A másik szög a háromszorosa, tehát alfa egyenlő 3 alfa. Kivonok alfát: nulla egyenlő 2 alfa, ebből alfa nulla fok. Ez nem lehet, hiszen akkor nincs is szög: ez az eset kiesik.
+<sub>🖥️ képernyőn: [ábra: két merőleges szárú szög, egy hegyes és egy tompa] | α = 3α   | − α | 0° = 2α   | : 2 | 0° = α   | nem lehet ✗</sub>
 
-▸ A második eset: az összegük 180 fok. Alfa plusz 3 alfa egyenlő 180, alfa 45 fok, a másik 135 fok.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | α + 3α = 180°   ⟶   α = 45°,   β = 135°</sub>
+▸ A második eset: az összegük 180 fok. Alfa plusz 3 alfa egyenlő 180. Összevonok: 4 alfa egyenlő 180. Osztok 4-gyel: alfa 45 fok.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | α + 3α = 180°   | összevonás | 4α = 180°   | : 4 | α = 45°</sub>
+
+▸ A másik szög ennek a háromszorosa, 135 fok.
+<sub>🖥️ képernyőn: β = 3 · 45° = 135°</sub>
 
 ▸ Az ábrán a szárak egy négyszöget fognak közre, két derékszöggel. Ezért a két szög összege valóban 180 fok.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 45° + 90° + 135° + 90° = 360° ✓</sub>
@@ -103,14 +106,17 @@ Add meg az időpontot másodpercre kerekítve! | [⏸ Állítsd meg a videót! �
 2 órakor a kismutató 60 foknál áll. t perc múlva a kismutató 60 plusz fél t foknál, a nagymutató 6t foknál jár.
 <sub>🖥️ képernyőn: [ábra: óralap 2 óra 27 perc körül, a mutatók merőlegesek] | [ábra: új rész megjelenik] | kismutató: 60° + 0,5t;   nagymutató: 6t</sub>
 
-▸ Először akkor merőlegesek, amikor a nagymutató 90 fokkal a kismutató előtt jár: 6t mínusz 60 mínusz fél t egyenlő 90. Ebből 5,5t egyenlő 150.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 6t − (60 + 0,5t) = 90   ⟶   5,5t = 150   ⟶   t = 300/11 ≈ 27,27 perc</sub>
+▸ Először akkor merőlegesek, amikor a nagymutató 90 fokkal a kismutató előtt jár: 6t mínusz zárójelben 60 plusz fél t egyenlő 90. Felbontom a zárójelet, és összevonok: 5,5t mínusz 60 egyenlő 90.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 6t − (60 + 0,5t) = 90   | zárójelbontás | 6t − 60 − 0,5t = 90   | összevonás | 5,5t − 60 = 90   | + 60</sub>
+
+▸ Hozzáadok 60-at: 5,5t egyenlő 150. Osztok 5,5-del: t egyenlő 300 tizenegyed, körülbelül 27,27 perc.
+<sub>🖥️ képernyőn: 5,5t = 150   | : 5,5 | t = 300/11   | ≈ 27,27 perc</sub>
 
 ▸ Ez 27 egész 3 tizenegyed perc. A törtrész 3 tizenegyed perc, szorozva 60-nal, az körülbelül 16,4 másodperc.
-<sub>🖥️ képernyőn: 3/11 perc = 180/11 mp ≈ 16,36 mp ≈ 16 mp</sub>
+<sub>🖥️ képernyőn: 27 3/11 perc:   3/11 perc = 180/11 mp ≈ 16,36 mp ≈ 16 mp</sub>
 
 ▸ Miért ez az első? Ha a nagymutató lenne 90 fokkal lemaradva, az 2 óra előtt történt. Ellenőrzésül: a második merőleges helyzet 3 órakor van, akkor 270 fok a különbség.
-<sub>🖥️ képernyőn: ✓ először 2 óra 27 perc 16 másodperckor | Ellenőrzés: 3:00-kor 180° − 90° = 90° (a következő merőleges helyzet).</sub>
+<sub>🖥️ képernyőn: ✓ először 2 óra 27 perc 16 másodperckor | Ellenőrzés: 3:00-kor 360° − 90° = 270°, ez a következő merőleges helyzet.</sub>
 
 ---
 
@@ -139,8 +145,11 @@ A középpont mindkét egyenestől egyenlő messze van, ezért a két szögfelez
 ▸ Az egyik szögfelező 30 fokot zár be az e-vel. A középpontból e-re bocsátott merőleges 3, és ez egy 30 fokos derékszögű háromszögben a 30 fokkal szemközti befogó. Ez a háromszög egy szabályos háromszög fele, ezért az átfogó a befogó kétszerese: 6 centi.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 30°–60°–90° háromszög: átfogó = 2 · 3 = 6 cm   (zöld körök)</sub>
 
-▸ A másik szögfelező 60 fokot zár be az e-vel. Itt a 3 centi a 60 fokkal szemközti befogó, a rövidebb befogó x, az átfogó 2x. Pitagorasz-tétellel 4x négyzet egyenlő x négyzet plusz 9, x egyenlő gyök 3, az átfogó 2 gyök 3, körülbelül 3,46 centi.
-<sub>🖥️ képernyőn: (2x)² = x² + 3²   ⟶   x = √3   ⟶   átfogó = 2√3 ≈ 3,46 cm   (sárga körök)</sub>
+▸ A másik szögfelező 60 fokot zár be az e-vel. Itt a 3 centi a 60 fokkal szemközti befogó, a rövidebb befogó x, az átfogó 2x. Pitagorasz-tétel: x négyzet plusz 3 négyzet egyenlő 2x a négyzeten.
+<sub>🖥️ képernyőn: x² + 3² = (2x)²   | négyzetre emelés | x² + 9 = 4x²   | − x²</sub>
+
+▸ Kivonok x négyzetet: 9 egyenlő 3x négyzet. Osztok 3-mal: 3 egyenlő x négyzet. Gyököt vonok: x egyenlő gyök 3. Az átfogó 2 gyök 3, körülbelül 3,46 centi.
+<sub>🖥️ képernyőn: 9 = 3x²   | : 3 | 3 = x²   | √   (x > 0) | √3 = x   | átfogó: 2√3 ≈ 3,46</sub>
 
 ▸ Tehát négy kör van: kettőnek a középpontja 6 centire, kettőnek 2 gyök 3 centire van O-tól.
 <sub>🖥️ képernyőn: ✓ 4 kör; középpontjuk O-tól 6 cm (2 kör) és 2√3 ≈ 3,46 cm (2 kör)</sub>
@@ -190,11 +199,14 @@ A keresett pontok az f egyenes és a k kör közös pontjai. Az O távolsága f-
 ▸ Ha r kisebb, mint 5, a kör nem éri el az egyenest: nincs megoldás. Ha r egyenlő 5, a kör érinti: egy megoldás. Ha r nagyobb, mint 5, két pontban metszi: két megoldás.
 <sub>🖥️ képernyőn: 0 0      r = 5: 1      r > 5: 2</sub>
 
-▸ A b) részben r egyenlő 13. A T talppontnál derékszög van, OT 5, OP 13. TP egyenlő gyök alatt 169 mínusz 25, gyök 144, az 12.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | TP₁ = √(13² − 5²) = √144 = 12 cm</sub>
+▸ A b) részben r egyenlő 13. A T talppontnál derékszög van, OT 5, OP 13. Pitagorasz-tétel: TP négyzet plusz 5 négyzet egyenlő 13 négyzet.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | TP₁² + 5² = 13²   | − 25</sub>
+
+▸ Kivonok 25-öt: TP négyzet egyenlő 144. Gyököt vonok: TP egyenlő 12 centi.
+<sub>🖥️ képernyőn: TP₁² = 144   | √ | TP₁ = 12</sub>
 
 ▸ A két pont T két oldalán van, egymástól 24 centire.
-<sub>🖥️ képernyőn: ✓ a) r  5: 2 pont;    b) P₁P₂ = 24 cm</sub>
+<sub>🖥️ képernyőn: ✓ a) r  5: 2 pont;    b) P₁P₂ = 24&nbsp;cm</sub>
 
 ▸ Figyeld meg: az AB 12 centis hossza itt nem kellett! A felezőmerőleges helye és az O távolsága elég.
 <sub>🖥️ képernyőn: Az AB hossza fölösleges adat: csak d(O; f) és r számít.</sub>
@@ -229,8 +241,11 @@ Legyen e a vízszintes tengely, A 4 egységgel fölötte. Az e-vel párhuzamos k
 ▸ A felső egyenes A-tól 4 mínusz r abszolút értékre van. Ez akkor legfeljebb r, ha r legalább 2. Ha r kisebb, mint 2, nincs megoldás, ha r egyenlő 2, a kör érinti: egy pont, ha r nagyobb, két pont.
 <sub>🖥️ képernyőn: |4 − r| ≤ r ⟺ r ≥ 2:    r 0      r = 2: 1      r > 2: 2</sub>
 
-▸ A b) részben r egyenlő 5. A P pont 5 magasan van, és A-tól 5-re. A vízszintes eltérés x: x négyzet plusz 1 négyzet egyenlő 25, x egyenlő gyök 24, az 2 gyök 6.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x² + (5 − 4)² = 5²   ⟶   x = √24 = 2√6</sub>
+▸ A b) részben r egyenlő 5. A P pont 5 magasan van, és A-tól 5-re. A vízszintes eltérés x. Pitagorasz-tétel: x négyzet plusz 5 mínusz 4 a négyzeten egyenlő 5 négyzet, vagyis x négyzet plusz 1 egyenlő 25.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x² + (5 − 4)² = 5²   | négyzetre emelés | x² + 1 = 25   | − 1</sub>
+
+▸ Kivonok 1-et: x négyzet egyenlő 24. Gyököt vonok: x egyenlő gyök 24, az 2 gyök 6.
+<sub>🖥️ képernyőn: x² = 24   | √ | x = √24 | x = 2√6</sub>
 
 ▸ A két pont távolsága kétszer x, 4 gyök 6, körülbelül 9,80 centi.
 <sub>🖥️ képernyőn: ✓ a) r  2: 2;    b) 4√6 ≈ 9,80 cm</sub>
@@ -260,19 +275,34 @@ Az elemzés: C az F körüli 5 centis körön, és az AB-vel párhuzamos két eg
 <sub>🖥️ képernyőn: [ábra: az AB szakasz, a felezőpont körüli kör, a két párhuzamos és a négy C pont] | [ábra: új rész megjelenik] | k(F; 5) ∩ párhuzamos egyenespár:   C₁, C₂, C₃, C₄</sub>
 
 ▸ A négy pont egymás tükörképe: az AB egyenesre és az AB felezőmerőlegesére. A tükrözés egybevágó háromszöget ad, ezért mind a négy háromszög egybevágó. Egy megoldás van.
-<sub>🖥️ képernyőn: tükrözés AB-re és a felezőmerőlegesre ⟶ mind egybevágó:   1 háromszög</sub>
+<sub>🖥️ képernyőn: tükörképek ⟶ mind egybevágó:   1 háromszög</sub>
 
-▸ A b) részben: F-től a C vízszintesen 3 centire van, mert 3, 4, 5 egy derékszögű háromszög. Legyen C egy 7 és 4 koordinátájú pont, A az origó, B a 8.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | C₁ vetülete F-től √(5² − 4²) = 3-ra:   A(0; 0), B(8; 0), C₁(7; 4)</sub>
-
-▸ Pitagorasz-tétellel BC egyenlő gyök alatt 1 plusz 16, gyök 17, körülbelül 4,12 centi. AC egyenlő gyök alatt 49 plusz 16, gyök 65, körülbelül 8,06 centi.
-<sub>🖥️ képernyőn: BC = √(1² + 4²) = √17 ≈ 4,12 cm;      AC = √(7² + 4²) = √65 ≈ 8,06 cm | ✓ 1 háromszög;   a = √17 ≈ 4,12 cm,   b = √65 ≈ 8,06 cm</sub>
+▸ A b) részben legyen x a C vetületének távolsága F-től. Pitagorasz-tétel: x négyzet plusz 4 négyzet egyenlő 5 négyzet, ebből x négyzet egyenlő 9, x egyenlő 3.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x² + 4² = 5²   | − 16 | x² = 9   | √ | x = 3</sub>
 
 ---
 
-## 15. dia – 6. megoldás: c) a diszkusszió
+## 15. dia – 6. megoldás: b) a hiányzó oldalak
 
 🎙️ Hangfájl: **15**
+
+Jöhetnek az oldalak! Az x egyenlő 3, és F az A-tól 4 centire van. A vetület így A-tól 4 plusz 3, vagyis 7 centire, B-től pedig 8 mínusz 7, vagyis 1 centire esik.
+<sub>🖥️ képernyőn: [ábra: az AB szakasz, a felezőpont körüli kör és az ABC háromszög] | [ábra: új rész megjelenik] | a vetület A-tól 4 + 3 = 7 cm-re, B-től 8 − 7 = 1 cm-re van</sub>
+
+▸ Újra Pitagorasz-tétel. BC négyzet egyenlő 1 négyzet plusz 4 négyzet, az 17, tehát BC gyök 17, körülbelül 4,12 centi.
+<sub>🖥️ képernyőn: BC² = 1² + 4²   | összevonás | BC² = 17   | √ | BC = √17   | ≈ 4,12 cm</sub>
+
+▸ AC négyzet egyenlő 7 négyzet plusz 4 négyzet, az 65, tehát AC gyök 65, körülbelül 8,06 centi.
+<sub>🖥️ képernyőn: AC² = 7² + 4²   | összevonás | AC² = 65   | √ | AC = √65   | ≈ 8,06 cm</sub>
+
+▸ Tehát egy háromszög van, és a másik két oldala gyök 17 és gyök 65 centi.
+<sub>🖥️ képernyőn: ✓ 1 háromszög;   a = √17 ≈ 4,12,   b = √65 ≈ 8,06  (cm)</sub>
+
+---
+
+## 16. dia – 6. megoldás: c) a diszkusszió
+
+🎙️ Hangfájl: **16**
 
 A c) részben: a kör sugara a súlyvonal, a párhuzamosok távolsága a magasság. Ha a súlyvonal nagyobb a magasságnál, a kör metszi a párhuzamosokat: négy pont, de egy háromszög.
 <sub>🖥️ képernyőn: sc > mc:   4 metszéspont, egybevágók ⟶ 1 háromszög</sub>
@@ -288,9 +318,9 @@ A c) részben: a kör sugara a súlyvonal, a párhuzamosok távolsága a magass�
 
 ---
 
-## 16. dia – Szögfelezőpár és kör
+## 17. dia – Szögfelezőpár és kör
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
 Az utolsó, legnehezebb feladat. Az e és az f egyenes az O pontban 60 fokos szöget zár be. Az e-n van az A pont, OA egyenlő 12 centi. Az a) részben add meg az e-től és f-től egyenlő távolságra lévő pontok H halmazát! A b) részben számítsd ki A távolságát H mindkét egyenesétől! A c) részben: az r pozitív paraméter függvényében hány olyan P pont van H-ban, amelyre AP egyenlő r? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Az e és f egyenesek az O pontban 60°-os szöget zárnak be. Az e egyenesen van az A pont, OA = 12 cm.
@@ -304,9 +334,9 @@ c)  Az r > 0 paraméter függvényében hány olyan P ∈ H pont van, amelyre AP
 
 ---
 
-## 17. dia – 7. megoldás: a) és b)
+## 18. dia – 7. megoldás: a) és b)
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **18**
 
 Az a) részben H a két szögfelező egyenes: s egy a 60 fokos szögeket, s kettő a 120 fokosakat felezi. Egymásra merőlegesek, mert 30 plusz 60 az 90.
 <sub>🖥️ képernyőn: [ábra: a két egyenes, a két szögfelező, az A pont és a merőlegesek] | [ábra: új rész megjelenik] | H = s₁ ∪ s₂;   30° + 60° = 90° ⟶ s₁ ⊥ s₂</sub>
@@ -314,17 +344,20 @@ Az a) részben H a két szögfelező egyenes: s egy a 60 fokos szögeket, s kett
 ▸ A b) részben az A-ból s egyre bocsátott merőleges egy 30 fokos derékszögű háromszöget ad, az átfogó OA, 12 centi. A 30 fokkal szemközti befogó az átfogó fele: 6 centi.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | d(A; s₁) = 12 : 2 = 6 cm   (30°–60°–90° háromszög)</sub>
 
-▸ Az s kettőre bocsátott merőlegesnél a 60 fokkal szemközti befogó kell. Az átfogó 12, a rövidebb befogó 6, Pitagorasz-tétellel gyök alatt 144 mínusz 36, gyök 108, az 6 gyök 3, körülbelül 10,39 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | d(A; s₂) = √(12² − 6²) = √108 = 6√3 ≈ 10,39 cm</sub>
+▸ Az s kettőre bocsátott merőlegesnél a 60 fokkal szemközti befogó kell, legyen ez x. Az átfogó 12, a rövidebb befogó 6. Pitagorasz-tétel: x négyzet plusz 6 négyzet egyenlő 12 négyzet.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x² + 6² = 12²   | − 36</sub>
+
+▸ Kivonok 36-ot: x négyzet egyenlő 108. Gyököt vonok: x egyenlő gyök 108, az 6 gyök 3, körülbelül 10,39 centi.
+<sub>🖥️ képernyőn: x² = 108   | √ | x = √108 | x = 6√3   | ≈ 10,39 cm</sub>
 
 ▸ Ennyi az a) és a b) rész. Most jöhet a diszkusszió, ott ezt a két számot és az OA hosszát kell összevetni a sugárral.
 <sub>🖥️ képernyőn: ✓ H = s₁ ∪ s₂;   d(A; s₁) = 6 cm,   d(A; s₂) = 6√3 ≈ 10,39 cm</sub>
 
 ---
 
-## 18. dia – 7. megoldás: c) hét eset
+## 19. dia – 7. megoldás: c) hét eset
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **19**
 
 Az s eggyel a kör r kisebb, mint 6 esetén 0, r egyenlő 6 esetén 1, nagyobb r-re 2 pontban találkozik. Az s kettővel ugyanígy, csak a határ 6 gyök 3.
 <sub>🖥️ képernyőn: [ábra: a két szögfelező és egy 11 cm sugarú kör négy metszésponttal] | [ábra: új rész megjelenik] | s₁: határ 6;   s₂: határ 6√3 ≈ 10,39;   a két darabszám összeadódik</sub>
@@ -340,9 +373,9 @@ Az s eggyel a kör r kisebb, mint 6 esetén 0, r egyenlő 6 esetén 1, nagyobb r
 
 ---
 
-## 19. dia – Vizsgatipp és házi kihívás
+## 20. dia – Vizsgatipp és házi kihívás
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **20**
 
 Ügyes voltál, hét emelt szintű feladat! A tanulság: minden feltételhez egy ponthalmaz, a megoldás a metszetük, és a diszkusszióban a különleges esetek a legfontosabbak: érintés, párhuzamosság, közös pont.
 <sub>🖥️ képernyőn: feltétel ⟶ ponthalmaz ⟶ metszet ⟶ diszkusszió (érintés, párhuzamos, közös pont)</sub>
@@ -359,4 +392,4 @@ Hány olyan kör van, amely mindkét egyenest érinti, és átmegy A-n? Milyen m
 
 ---
 
-*Becsült hossz: kb. 13 perc.*
+*Becsült hossz: kb. 14 perc.*

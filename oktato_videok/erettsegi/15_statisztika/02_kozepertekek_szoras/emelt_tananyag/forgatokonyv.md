@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–19. dia)
+3. **A lecke** (02–20. dia)
 
 ---
 
@@ -222,17 +222,17 @@ Most szorozzuk meg mindegyiket 2-vel!
 
 🎙️ Hangfájl: **10**
 
-Három adattal vezetjük le, de bármennyivel ugyanígy megy. Az adatok a, b, c, az átlaguk m. A szórásnégyzet az eltérések négyzetének átlaga.
-<sub>🖥️ képernyőn: σ² = ((a − m)² + (b − m)² + (c − m)²)/(3)</sub>
+Három adattal vezetjük le, de bármennyivel ugyanígy megy. Az adatok a, b, c, az átlaguk m. A szórásnégyzet az eltérések négyzetének átlaga. Ezeket a négyzeteket fogjuk felbontani.
+<sub>🖥️ képernyőn: σ² = ((a − m)² + (b − m)² + (c − m)²)/(3)   | zárójelbontás</sub>
 
-▸ Bontsuk fel a négyzeteket! Lesz a négyzet, b négyzet, c négyzet, aztán mínusz 2m-szer a összeg, és 3-szor m négyzet.
-<sub>🖥️ képernyőn: σ² = (a² + b² + c² − 2m(a + b + c) + 3m²)/(3)</sub>
+▸ Lesz a négyzet, b négyzet, c négyzet, aztán mínusz 2m-szer az összeg, és 3-szor m négyzet. Az összeg viszont, a meg b meg c, pont 3m, mert m az átlag.
+<sub>🖥️ képernyőn: = (a² + b² + c² − 2m(a + b + c) + 3m²)/(3)   | a + b + c = 3m</sub>
 
-▸ Az a meg b meg c pont 3m, mert m az átlag. A középső tag így mínusz 6 m négyzet.
-<sub>🖥️ képernyőn: a + b + c = 3m   ⟶   −2m · 3m = −6m²</sub>
+▸ Az összeg helyére 3m-et írunk: mínusz 2m-szer 3m, az mínusz 6 m négyzet.
+<sub>🖥️ képernyőn: = (a² + b² + c² − 6m² + 3m²)/(3)   | összevonás</sub>
 
 ▸ Mínusz 6 meg 3, az mínusz 3 m négyzet. Osztva 3-mal: mínusz m négyzet.
-<sub>🖥️ képernyőn: σ² = (a² + b² + c²)/(3) − m²</sub>
+<sub>🖥️ képernyőn: = (a² + b² + c²)/(3) − m²</sub>
 
 ▸ Szavakkal: a négyzetek átlaga mínusz az átlag négyzete. Ezt jegyezd meg, mert rengeteget spórol!
 <sub>🖥️ képernyőn: Gyorsított képlet: σ² = (a négyzetek átlaga) − (az átlag négyzete)</sub>
@@ -249,8 +249,8 @@ Három adattal vezetjük le, de bármennyivel ugyanígy megy. Az adatok a, b, c,
 ▸ Az adatok összege 25, a négyzeteké 155.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | átlag: 25 : 5 = 5,      négyzetek átlaga: 155 : 5 = 31</sub>
 
-▸ 31 mínusz 5 a négyzeten, az 6. A szórás gyök 6, körülbelül 2,45.
-<sub>🖥️ képernyőn: ✓ σ² = 31 − 25 = 6   ⟶   σ = √6 ≈ 2,45</sub>
+▸ A szórásnégyzet 31 mínusz 5 a négyzeten, az 6. Gyököt vonunk: a szórás gyök 6, körülbelül 2,45.
+<sub>🖥️ képernyőn: σ² = 31 − 5² | = 6   | √ | σ = √6 ≈ 2,45</sub>
 
 ▸ Ellenőrizzük a régi módon! Az eltérések mínusz 3, mínusz 2, 0, 1 és 4. A négyzetösszeg 30, osztva 5-tel 6. Stimmel!
 <sub>🖥️ képernyőn: Ellenőrzés: (9 + 4 + 0 + 1 + 16) : 5 = 6</sub>
@@ -294,8 +294,8 @@ Az A csoport szórása 6, a B-é 4. A közös szórás talán 5? Vagy a súlyozo
 ▸ A négyzetek átlagát már lehet súlyozni. 12-szer 4936 meg 18-szor 3616, osztva 30-cal, az 4144.
 <sub>🖥️ képernyőn: (12 · 4936 + 18 · 3616)/(30) = 4144</sub>
 
-▸ Ebből levonjuk a közös átlag, a 64 négyzetét. Marad 48, a gyöke körülbelül 6,93.
-<sub>🖥️ képernyőn: ✓ 4144 − 64² = 48   ⟶   σ ≈ 6,93</sub>
+▸ Ebből levonjuk a közös átlag, a 64 négyzetét. Marad 48, ez a szórásnégyzet. Gyököt vonunk: a közös szórás körülbelül 6,93.
+<sub>🖥️ képernyőn: σ² = 4144 − 64² | = 48   | √ | σ = √48 ≈ 6,93</sub>
 
 ▸ Nézd csak: nagyobb, mint mindkét csoporté! Mert a két csoport átlaga is távol van egymástól, és ez is szóródás.
 <sub>🖥️ képernyőn: 6,93 > 6 > 4: a két átlag távolsága is növeli a szórást!</sub>
@@ -315,8 +315,8 @@ Ha csak osztályokat ismersz, a pontos adatok elvesztek. Ilyenkor mindenkit az o
 ▸ A négyzetek összege: 4-szer 100, 8-szor 900, 14-szer 2500, 10-szer 4900 és 4-szer 8100. Ez 124 ezer, osztva 40-nel 3100.
 <sub>🖥️ képernyőn: 124 000 : 40 = 3100</sub>
 
-▸ 3100 mínusz 51 a négyzeten, az 499. A szórás körülbelül 22,3 pont.
-<sub>🖥️ képernyőn: ✓ √(3100 − 51²) = √499 ≈ 22,3</sub>
+▸ A szórásnégyzet 3100 mínusz 51 a négyzeten, az 499. Gyököt vonunk: a szórás körülbelül 22,3 pont.
+<sub>🖥️ képernyőn: σ² = 3100 − 51² | = 499   | √ | σ = √499 ≈ 22,3</sub>
 
 ▸ Ez csak becslés, hiszen a valódi adatokat nem ismerjük. A gyakoriságokkal szorozni ne felejts el!
 <sub>🖥️ képernyőn: Becsült érték! Minden közepet a gyakorisággal szorozz!</sub>
@@ -330,23 +330,44 @@ Ha csak osztályokat ismersz, a pontos adatok elvesztek. Ilyenkor mindenkit az o
 Öt adatból hármat ismersz: 3, 6 és 7. Az átlag 6, a szórás 2. Mi a másik kettő?
 <sub>🖥️ képernyőn: 3,  6,  7,  x,  y      átlag: 6,   szórás: 2</sub>
 
-▸ Az átlagból jön az összeg: 5-ször 6, az 30. Ebből 16 megvan, tehát x meg y 14.
-<sub>🖥️ képernyőn: x + y = 30 − 16 = 14</sub>
+▸ Az első egyenletet az átlag adja: az öt adat összege osztva 5-tel, az 6. Szorzunk 5-tel: az összeg 30.
+<sub>🖥️ képernyőn: (3 + 6 + 7 + x + y)/(5) = 6   | · 5 | 16 + x + y = 30   | − 16</sub>
 
-▸ A szórásból jön a négyzetösszeg. A négyzetek átlaga 4 meg 36, vagyis 40, az összegük 200. Az ismerteké 9 meg 36 meg 49, az 94. Marad 106.
-<sub>🖥️ képernyőn: x² + y² = 5 · (2² + 6²) − 94 = 106</sub>
+▸ Kivonjuk az ismertek összegét, a 16-ot: x meg y egyenlő 14.
+<sub>🖥️ képernyőn: x + y = 14</sub>
 
-▸ Behelyettesítve y helyére 14 mínusz x-et: x négyzet mínusz 14x plusz 45 egyenlő 0. A gyökök 5 és 9.
-<sub>🖥️ képernyőn: x² + (14 − x)² = 106   ⟶   x² − 14x + 45 = 0</sub>
+▸ A második egyenletet a szórás adja, a gyorsított képlettel: a négyzetek átlaga mínusz 6 a négyzeten, az 2 a négyzeten. Az ismertek négyzete 9, 36 és 49, az összegük 94. Hozzáadunk 36-ot: a négyzetek átlaga 40.
+<sub>🖥️ képernyőn: (94 + x² + y²)/(5) − 6² = 2²   | + 36 | (94 + x² + y²)/(5) = 40   | · 5</sub>
 
-▸ A két hiányzó adat 5 és 9. Ellenőrzés: az eltérések négyzete 9, 0, 1, 1 és 9, ez összesen 20, osztva 5-tel 4, és a gyöke 2.
+▸ Szorzunk 5-tel: a négyzetösszeg 200. Kivonunk 94-et: x négyzet meg y négyzet egyenlő 106.
+<sub>🖥️ képernyőn: 94 + x² + y² = 200   | − 94 | x² + y² = 106</sub>
+
+---
+
+## 16. dia – Az egyenletrendszer megoldása
+
+🎙️ Hangfájl: **16**
+
+Két egyenletünk van: x meg y egyenlő 14, és x négyzet meg y négyzet egyenlő 106. Az elsőből y egyenlő 14 mínusz x.
+<sub>🖥️ képernyőn: x + y = 14   | − x | y = 14 − x</sub>
+
+▸ Ezt beírjuk a másodikba y helyére, és felbontjuk a zárójelet: 196 mínusz 28x meg x négyzet.
+<sub>🖥️ képernyőn: x² + (14 − x)² = 106   | zárójelbontás | x² + 196 − 28x + x² = 106   | − 106</sub>
+
+▸ Kivonunk 106-ot, és összevonunk: 2 x négyzet mínusz 28x meg 90 egyenlő 0. Osztunk 2-vel: x négyzet mínusz 14x meg 45 egyenlő 0.
+<sub>🖥️ képernyőn: 2x² − 28x + 90 = 0   | : 2 | x² − 14x + 45 = 0</sub>
+
+▸ Jöhet a megoldóképlet! A gyök alatt 196 mínusz 180, az 16, a gyöke 4. 14 meg 4 fele 9, 14 mínusz 4 fele 5.
+<sub>🖥️ képernyőn: x1,2 = (14 ± √(14² − 4 · 45))/(2) = (14 ± 4)/(2) | x1 = 9,      x2 = 5</sub>
+
+▸ Ha x egyenlő 9, akkor y 5, és fordítva. A két hiányzó adat tehát 5 és 9. Ellenőrzés: az eltérések négyzete 9, 0, 1, 1 és 9, ez összesen 20, osztva 5-tel 4, és a gyöke 2.
 <sub>🖥️ képernyőn: ✓ a hiányzó adatok: 5 és 9 | Ellenőrzés: (9 + 0 + 1 + 1 + 9) : 5 = 4 = 2²</sub>
 
 ---
 
-## 16. dia – Négy állítás a mutatókról
+## 17. dia – Négy állítás a mutatókról
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
 Négy állítás jön, dönts te is! Az első: ha minden adatot megszorzunk mínusz 3-mal, a szórás mínusz 3-szoros lesz. A szórás sosem negatív: 3-szoros lesz. Hamis.
 <sub>🖥️ képernyőn: minden adat · (−3)   ⟶   a szórás is · (−3) [Hamis]</sub>
@@ -365,9 +386,9 @@ Négy állítás jön, dönts te is! Az első: ha minden adatot megszorzunk mín
 
 ---
 
-## 17. dia – Most te jössz!
+## 18. dia – Most te jössz!
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **18**
 
 Most te jössz! Hat adat: 2, 4, 4, 5, 7, 14. a) Add meg a mediánt és a kvartiliseket! b) Kiugró érték-e a 14? c) Számítsd ki az átlagot és a szórást a gyorsított képlettel! d) Mennyi lesz az átlag és a szórás, ha minden adatot megszorzunk 2-vel, és hozzáadunk 1-et? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Hat adat:  2, 4, 4, 5, 7, 14.
@@ -379,9 +400,9 @@ d)  Mennyi lesz az átlag és a szórás, ha minden x adat helyett 2x + 1 áll? 
 
 ---
 
-## 18. dia – Megoldás: hat adat
+## 19. dia – Megoldás: hat adat
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **19**
 
 Nézzük! a) A medián a 4 és az 5 átlaga, 4,5. Az alsó fél 2, 4, 4: Q1 4. A felső fél 5, 7, 14: Q3 7.
 <sub>🖥️ képernyőn: [ábra: dobozdiagram: 2; 4; 4,5; 7, kiugró érték: 14] | medián: 4,5,   Q₁ = 4,   Q₃ = 7</sub>
@@ -389,8 +410,8 @@ Nézzük! a) A medián a 4 és az 5 átlaga, 4,5. Az alsó fél 2, 4, 4: Q1 4. A
 ▸ b) A doboz hossza 3, a másfélszerese 4,5. A határ 7 meg 4,5, vagyis 11,5. A 14 kiugró.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 7 + 1,5 · 3 = 11,5 < 14   ⟶   kiugró</sub>
 
-▸ c) Az átlag 36 osztva 6-tal, 6. A négyzetek összege 306, az átlaguk 51. 51 mínusz 36, az 15, a szórás körülbelül 3,87.
-<sub>🖥️ képernyőn: átlag: 6,   σ = √(51 − 36) = √15 ≈ 3,87</sub>
+▸ c) Az átlag 36 osztva 6-tal, 6. A négyzetek összege 306, az átlaguk 51. A szórásnégyzet 51 mínusz 36, az 15. Gyököt vonunk: a szórás körülbelül 3,87.
+<sub>🖥️ képernyőn: átlag: 36 : 6 = 6 | σ² = 51 − 6² | = 15   | √ | σ = √15 ≈ 3,87</sub>
 
 ▸ d) Nem kell újraszámolni! Az átlag 2-ször 6 meg 1, az 13. A szórás kétszeres, körülbelül 7,75.
 <sub>🖥️ képernyőn: 2 · 6 + 1 = 13,      2 · √15 ≈ 7,75</sub>
@@ -400,9 +421,9 @@ Nézzük! a) A medián a 4 és az 5 átlaga, 4,5. Az alsó fél 2, 4, 4: Q1 4. A
 
 ---
 
-## 19. dia – Mit vigyél magaddal?
+## 20. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **20**
 
 Foglaljuk össze! A kvartilisek a két fél mediánjai, páratlan elemszámnál a középső kimarad.
 <sub>🖥️ képernyőn: Q₁, Q₃: az alsó és a felső fél mediánja</sub>
@@ -421,4 +442,4 @@ Foglaljuk össze! A kvartilisek a két fél mediánjai, páratlan elemszámnál 
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–18. dia)
+3. **A lecke** (02–19. dia)
 
 ---
 
@@ -54,7 +54,7 @@ Szia! István vagyok. Hét emelt szintű gyakorló feladat jön: osztópont, pon
 
 🎙️ Hangfájl: **02**
 
-Az első feladat. Adott az A mínusz 7; 5 és a B 8; mínusz 5 pont. a) Add meg az AB szakasznak azt a H pontját, amelyre AH a HB-hez úgy aránylik, mint 2 a 3-hoz! b) Igazold, hogy a K 5; mínusz 3 pont is a szakaszon van, és add meg, milyen arányban osztja! Állítsd meg a videót, és próbáld meg!
+Az első feladat. Adott az A mínusz 7; 5 és a B 8; mínusz 5 pont. a) Add meg az AB szakasznak azt a H pontját, amelyre AH a HB-hez úgy aránylik, mint 2 a 3-hoz! b) Igazold, hogy a K 5; mínusz 3 pont is a szakaszon van, és add meg, milyen arányban osztja! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (Gyakorló feladat): Adott az A(−7; 5) és a B(8; −5) pont.
 a)  Add meg az AB szakasznak azt a H pontját, amelyre AH : HB = 2 : 3!
 b)  Igazold, hogy a K(5; −3) pont az AB szakaszon van! Milyen arányban osztja a szakaszt? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -90,7 +90,7 @@ b)  Igazold, hogy a K(5; −3) pont az AB szakaszon van! Milyen arányban osztja
 
 🎙️ Hangfájl: **04**
 
-A második feladat. Az A mínusz 4; 6 és a B 8; mínusz 3 pontot szakasz köti össze. Bizonyítsd be, hogy a két koordinátatengely három egyenlő részre osztja a szakaszt! Állítsd meg a videót, és próbáld meg!
+A második feladat. Az A mínusz 4; 6 és a B 8; mínusz 3 pontot szakasz köti össze. Bizonyítsd be, hogy a két koordinátatengely három egyenlő részre osztja a szakaszt! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★ (Gyakorló feladat): Az A(−4; 6) és a B(8; −3) pontot szakasz köti össze.
 Bizonyítsd be, hogy a két koordinátatengely három egyenlő részre osztja a szakaszt! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -128,7 +128,7 @@ Az AB vektor 12; mínusz 9, a harmada 4; mínusz 3.
 
 🎙️ Hangfájl: **06**
 
-A harmadik feladat paraméteres. A c valós szám milyen értékeire lesz a P 2; mínusz 1 pont 3 egységre az 5x plusz 12y plusz c egyenlő nulla egyenestől? Állítsd meg a videót, és próbáld meg!
+A harmadik feladat paraméteres. A c valós szám milyen értékeire lesz a P 2; mínusz 1 pont 3 egységre az 5x plusz 12y plusz c egyenlő nulla egyenestől? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (Gyakorló feladat): Határozd meg a c valós paraméter összes olyan értékét, amelyre a P(2; −1) pont távolsága az 5x + 12y + c = 0 egyenletű egyenestől 3 egység! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -142,16 +142,16 @@ A harmadik feladat paraméteres. A c valós szám milyen értékeire lesz a P 2;
 🎙️ Hangfájl: **07**
 
 A normálvektor 5; 12, a hossza 13. Ez is pitagoraszi számhármas. A számlálóba 10 mínusz 12 plusz c kerül.
-<sub>🖥️ képernyőn: [ábra: a P(2; −1) pont és körülötte a 3 egység sugarú kör] | (|5 · 2 + 12 · (−1) + c|)/(13) = 3</sub>
+<sub>🖥️ képernyőn: [ábra: a P(2; −1) pont és körülötte a 3 egység sugarú kör] | (|10 − 12 + c|)/(13) = 3   | · 13</sub>
 
-▸ Szorozz 13-mal: c mínusz 2 abszolút értéke 39.
-<sub>🖥️ képernyőn: |c − 2| = 39</sub>
+▸ Szorzok 13-mal, és összevonok: c mínusz 2 abszolút értéke 39. Ez két eset: a c mínusz 2 lehet mínusz 39 vagy plusz 39.
+<sub>🖥️ képernyőn: |c − 2| = 39   | 2 eset</sub>
 
-▸ Az első eset: c mínusz 2 egyenlő mínusz 39, ebből c egyenlő mínusz 37.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | c − 2 = −39   ⟶   c = −37</sub>
+▸ Az első eset: c mínusz 2 egyenlő mínusz 39. Hozzáadok 2-t: c egyenlő mínusz 37.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | c − 2 = −39   | + 2 | c = −37</sub>
 
-▸ A második: c mínusz 2 egyenlő 39, ebből c egyenlő 41.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | c − 2 = 39   ⟶   c = 41</sub>
+▸ A második: c mínusz 2 egyenlő 39. Hozzáadok 2-t: c egyenlő 41.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | c − 2 = 39   | + 2 | c = 41</sub>
 
 ▸ Két ilyen egyenes van, a P két oldalán. Mindkettő érinti a P körüli 3 egység sugarú kört.
 <sub>🖥️ képernyőn: ✓ c = −37   vagy   c = 41</sub>
@@ -165,7 +165,7 @@ A normálvektor 5; 12, a hossza 13. Ez is pitagoraszi számhármas. A számlál�
 
 🎙️ Hangfájl: **08**
 
-A negyedik feladat. Az ABCD négyszög csúcsai A mínusz 4; mínusz 1, B 4; 5, C 5; 2 és D 1; mínusz 1. a) Igazold, hogy trapéz! b) Számítsd ki a magasságát és a területét! Állítsd meg a videót, és próbáld meg!
+A negyedik feladat. Az ABCD négyszög csúcsai A mínusz 4; mínusz 1, B 4; 5, C 5; 2 és D 1; mínusz 1. a) Igazold, hogy trapéz! b) Számítsd ki a magasságát és a területét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Az ABCD négyszög csúcsai A(−4; −1), B(4; 5), C(5; 2) és D(1; −1).
 a)  Igazold, hogy a négyszög trapéz!
 b)  Számítsd ki a trapéz magasságát és területét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -186,8 +186,8 @@ Az AB vektor 8; 6, a DC vektor 4; 3. Az első a második kétszerese, tehát a k
 ▸ Az alapok hossza 10 és 5.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AB = √(64 + 36) = 10,   DC = 5</sub>
 
-▸ Az AB egyenes normálvektora 3; mínusz 4, az egyenlete 3x mínusz 4y plusz 8 egyenlő nulla.
-<sub>🖥️ képernyőn: AB:   3x − 4y + 8 = 0</sub>
+▸ Az AB egyenes normálvektora 3; mínusz 4. Az A pontot beírva a jobb oldal mínusz 12 plusz 4, az mínusz 8. Nullára rendezve: 3x mínusz 4y plusz 8 egyenlő nulla.
+<sub>🖥️ képernyőn: 3x − 4y = 3 · (−4) − 4 · (−1) | 3x − 4y = −8   | + 8 | 3x − 4y + 8 = 0</sub>
 
 ▸ A D távolsága: 3 plusz 4 plusz 8, az 15, osztva 5-tel 3. Ez a magasság.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | m = (|3 · 1 − 4 · (−1) + 8|)/(5) = 3</sub>
@@ -204,7 +204,7 @@ Az AB vektor 8; 6, a DC vektor 4; 3. Az első a második kétszerese, tehát a k
 
 🎙️ Hangfájl: **10**
 
-Az ötödik feladat. Az ABC háromszög két csúcsa A 1; 3 és B 5; 6. A C csúcs az x tengelyen van, a háromszög területe 7,5. Hol lehet a C? Állítsd meg a videót, és próbáld meg!
+Az ötödik feladat. Az ABC háromszög két csúcsa A 1; 3 és B 5; 6. A C csúcs az x tengelyen van, a háromszög területe 7,5. Hol lehet a C? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Az ABC háromszög két csúcsa A(1; 3) és B(5; 6). A C csúcs az x tengelyre illeszkedik, a háromszög területe 7,5 területegység.
 Határozd meg a C csúcs lehetséges koordinátáit! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -214,21 +214,36 @@ Határozd meg a C csúcs lehetséges koordinátáit! | [⏸ Állítsd meg a vide
 
 ---
 
-## 11. dia – 5. megoldás: két lehetséges csúcs
+## 11. dia – 5. megoldás: magasság és egyenes
 
 🎙️ Hangfájl: **11**
 
-Az AB vektor 4; 3, a hossza 5. A terület 7,5, ezért a magasság 15 osztva 5-tel, vagyis 3.
-<sub>🖥️ képernyőn: [ábra: az A(1; 3) és a B(5; 6) pont] | AB = 5,   m = (2 · 7,5)/(5) = 3</sub>
+Az AB vektor 4; 3, a hossza 5. A terület az alap és a magasság szorzatának a fele: 5m per 2 egyenlő 7,5.
+<sub>🖥️ képernyőn: [ábra: az A(1; 3) és a B(5; 6) pont] | AB⟶ = (4; 3),   AB = 5 | (5 · m)/(2) = 7,5   | · 2</sub>
 
-▸ Az AB egyenes egyenlete 3x mínusz 4y plusz 9 egyenlő nulla.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 3x − 4y + 9 = 0</sub>
+▸ Szorzok 2-vel: 5m egyenlő 15. Osztok 5-tel: a magasság 3.
+<sub>🖥️ képernyőn: 5m = 15   | : 5 | m = 3</sub>
 
-▸ A C távolsága tőle 3: 3c plusz 9 abszolút értéke 15.
-<sub>🖥️ képernyőn: (|3c + 9|)/(5) = 3   ⟶   |3c + 9| = 15</sub>
+▸ Kell még az AB egyenes. A normálvektora 3; mínusz 4, az A pontot beírva a jobb oldal 3 mínusz 12, az mínusz 9.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 3x − 4y = 3 · 1 − 4 · 3 | 3x − 4y = −9   | + 9</sub>
 
-▸ Az egyik eset: 3c egyenlő 6, c egyenlő 2. A másik: 3c egyenlő mínusz 24, c egyenlő mínusz 8.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | c = 2   vagy   c = −8</sub>
+▸ Nullára rendezve: 3x mínusz 4y plusz 9 egyenlő nulla.
+<sub>🖥️ képernyőn: 3x − 4y + 9 = 0</sub>
+
+---
+
+## 12. dia – 5. megoldás: két lehetséges csúcs
+
+🎙️ Hangfájl: **12**
+
+A C a c; 0 pont, és a távolsága az egyenestől 3. A képletbe írva 3c plusz 9 abszolút értéke osztva 5-tel egyenlő 3. Szorzok 5-tel: az abszolút érték 15.
+<sub>🖥️ képernyőn: [ábra: az A(1; 3) és a B(5; 6) pont, köztük az AB egyenes] | [ábra: új rész megjelenik] | (|3c + 9|)/(5) = 3   | · 5 | |3c + 9| = 15   | 2 eset</sub>
+
+▸ Az egyik eset: 3c plusz 9 egyenlő 15. Kivonok 9-et: 3c egyenlő 6, c egyenlő 2.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 3c + 9 = 15   | − 9 | 3c = 6   | : 3 | c = 2</sub>
+
+▸ A másik: 3c plusz 9 egyenlő mínusz 15. Kivonok 9-et: 3c egyenlő mínusz 24, c egyenlő mínusz 8.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 3c + 9 = −15   | − 9 | 3c = −24   | : 3 | c = −8</sub>
 
 ▸ Két megoldás van: a 2; 0 és a mínusz 8; 0 pont.
 <sub>🖥️ képernyőn: ✓ C₁(2; 0),      C₂(−8; 0)</sub>
@@ -238,9 +253,9 @@ Az AB vektor 4; 3, a hossza 5. A terület 7,5, ezért a magasság 15 osztva 5-te
 
 ---
 
-## 12. dia – A videó eleji fejtörő: a telek
+## 13. dia – A videó eleji fejtörő: a telek
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **13**
 
 És itt a videó eleji kérdés! A telek sarkai 0; 0, 8; 1, 10; 6 és 3; 8, egy egység 10 méter. Vágd ketté az AC átlóval!
 <sub>🖥️ képernyőn: [ábra: négyszög alakú telek a koordináta-rendszerben] | [ábra: új rész megjelenik] | AB⟶(8; 1),   AC⟶(10; 6),   AD⟶(3; 8)</sub>
@@ -259,11 +274,11 @@ Az AB vektor 4; 3, a hossza 5. A terület 7,5, ezért a magasság 15 osztva 5-te
 
 ---
 
-## 13. dia – A parabola legközelebbi pontja
+## 14. dia – A parabola legközelebbi pontja
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **14**
 
-A hatodik feladat. Az y egyenlő x négyzet egyenletű parabolának melyik pontja van a legközelebb az y egyenlő 2x mínusz 4 egyeneshez, és mekkora ez a távolság? Állítsd meg a videót, és próbáld meg!
+A hatodik feladat. Az y egyenlő x négyzet egyenletű parabolának melyik pontja van a legközelebb az y egyenlő 2x mínusz 4 egyeneshez, és mekkora ez a távolság? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): Az y = x² egyenletű parabola melyik pontja van a legközelebb az y = 2x − 4 egyenletű egyeneshez? Mekkora ez a legkisebb távolság? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -272,15 +287,15 @@ A hatodik feladat. Az y egyenlő x négyzet egyenletű parabolának melyik pontj
 
 ---
 
-## 14. dia – 6. megoldás: teljes négyzet a számlálóban
+## 15. dia – 6. megoldás: teljes négyzet a számlálóban
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
 
-Rendezd nullára az egyenest: 2x mínusz y mínusz 4 egyenlő nulla. A normálvektor hossza gyök 5.
-<sub>🖥️ képernyőn: [ábra: az y = x² parabola és az y = 2x − 4 egyenes] | 2x − y − 4 = 0,   |n| = √5</sub>
+Rendezd nullára az egyenest! Kivonok y-t: 2x mínusz y mínusz 4 egyenlő nulla. A normálvektor 2; mínusz 1, a hossza gyök 5.
+<sub>🖥️ képernyőn: [ábra: az y = x² parabola és az y = 2x − 4 egyenes] | y = 2x − 4   | − y | 0 = 2x − y − 4   | |n| = √5</sub>
 
 ▸ Az y helyére x négyzetet írva a számláló 2x mínusz x négyzet mínusz 4 abszolút értéke. Ez ugyanaz, mint x négyzet mínusz 2x plusz 4 abszolút értéke.
-<sub>🖥️ képernyőn: d(x) = (|2x − x² − 4|)/(√5) = (|x² − 2x + 4|)/(√5)</sub>
+<sub>🖥️ képernyőn: d(x) = (|2x − x² − 4|)/(√5) | = (|x² − 2x + 4|)/(√5)   | teljes négyzet</sub>
 
 ▸ Teljes négyzet: x mínusz 1 a négyzeten, plusz 3. Ez mindig pozitív, ezért az abszolút érték elhagyható.
 <sub>🖥️ képernyőn: = ((x − 1)² + 3)/(√5)</sub>
@@ -293,11 +308,11 @@ Rendezd nullára az egyenest: 2x mínusz y mínusz 4 egyenlő nulla. A normálve
 
 ---
 
-## 15. dia – Háromszög a háromszögben
+## 16. dia – Háromszög a háromszögben
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **16**
 
-A hetedik a legösszetettebb. Az ABC háromszög csúcsai A mínusz 3; mínusz 2, B 6; 1, C 0; 7. A P az AB oldal A-hoz, a Q a BC oldal B-hez, az R a CA oldal C-hez közelebbi harmadolópontja. a) Add meg a P, Q, R pontot! b) Hányad része a PQR háromszög területe az ABC-ének? c) Igazold, hogy a két háromszög súlypontja ugyanaz! Állítsd meg a videót, és próbáld meg!
+A hetedik a legösszetettebb. Az ABC háromszög csúcsai A mínusz 3; mínusz 2, B 6; 1, C 0; 7. A P az AB oldal A-hoz, a Q a BC oldal B-hez, az R a CA oldal C-hez közelebbi harmadolópontja. a) Add meg a P, Q, R pontot! b) Hányad része a PQR háromszög területe az ABC-ének? c) Igazold, hogy a két háromszög súlypontja ugyanaz! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Az ABC háromszög csúcsai A(−3; −2), B(6; 1), C(0; 7). Az AB, BC, CA oldalnak rendre az A-hoz, B-hez, C-hez közelebbi harmadolópontja P, Q, R.
 a)  Add meg a P, Q és R pont koordinátáit!
 b)  Hányad része a PQR háromszög területe az ABC háromszög területének?
@@ -306,9 +321,9 @@ c)  Igazold, hogy a két háromszög súlypontja ugyanaz a pont! | [⏸ Állíts
 
 ---
 
-## 16. dia – 7. megoldás: harmadok körben
+## 17. dia – 7. megoldás: harmadok körben
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
 Lépj minden oldalon egy harmadot! Az AB harmada 3; 1, így P 0; mínusz 1. A BC harmada mínusz 2; 2, így Q 4; 3. A CA harmada mínusz 1; mínusz 3, így R mínusz 1; 4.
 <sub>🖥️ képernyőn: [ábra: az A(−3; −2), B(6; 1), C(0; 7) háromszög] | [ábra: új rész megjelenik] | P(0; −1),   Q(4; 3),   R(−1; 4)</sub>
@@ -330,9 +345,9 @@ Lépj minden oldalon egy harmadot! Az AB harmada 3; 1, így P 0; mínusz 1. A BC
 
 ---
 
-## 17. dia – Mire figyelj?
+## 18. dia – Mire figyelj?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **18**
 
 Nézzük, mit tanultunk! Az osztópontnál keresztbe súlyozz, és nézd meg az ábrán, a jó végponthoz van-e közelebb.
 <sub>🖥️ képernyőn: osztópont: a közelebbi végpont kapja a nagyobb szorzót</sub>
@@ -348,9 +363,9 @@ Nézzük, mit tanultunk! Az osztópontnál keresztbe súlyozz, és nézd meg az 
 
 ---
 
-## 18. dia – Összegzés és házi kihívás
+## 19. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **19**
 
 Ügyes voltál, hét feladat! Jöjjön a házi kihívás. Az ABC háromszög csúcsai A mínusz 2; 1, B 4; 9 és C 5; 2. a) Mekkora a C-hez tartozó magasság és a terület? b) Az AB oldal melyik H pontjára igaz, hogy a CH szakasz levágja a háromszög területének a negyedét, az A csúcs felől?
 <sub>🖥️ képernyőn: Feladat ★★★ (Gyakorló feladat): Az ABC háromszög csúcsai A(−2; 1), B(4; 9) és C(5; 2).
@@ -365,4 +380,4 @@ b)  Az AB oldal melyik H pontjára igaz, hogy az AHC háromszög területe az AB
 
 ---
 
-*Becsült hossz: kb. 10 perc.*
+*Becsült hossz: kb. 11 perc.*

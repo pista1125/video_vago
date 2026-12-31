@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–17. dia)
+3. **A lecke** (02–19. dia)
 
 ---
 
@@ -97,10 +97,16 @@ Koordinátákkal ez egy egyenletrendszer. Bontsd fel a v 1; 8 vektort az a 2; 1 
 <sub>🖥️ képernyőn: [ábra: az a(2; 1), a b(−1; 2) és a v(1; 8) vektor] | λ · (2; 1) + μ · (−1; 2) = (1; 8)</sub>
 
 ▸ Az első koordinátákból 2 lambda mínusz mű egyenlő 1, a másodikakból lambda plusz 2 mű egyenlő 8.
-<sub>🖥️ képernyőn: 2λ − μ = 1   és   λ + 2μ = 8</sub>
+<sub>🖥️ képernyőn: 2λ − μ = 1 | λ + 2μ = 8</sub>
 
-▸ Az elsőből mű egyenlő 2 lambda mínusz 1. Behelyettesítve 5 lambda mínusz 2 egyenlő 8, tehát lambda 2, mű pedig 3.
-<sub>🖥️ képernyőn: μ = 2λ − 1   ⟶   5λ − 2 = 8 / λ = 2,   μ = 3</sub>
+▸ Az elsőt rendezem mű-re: hozzáadok mű-t, és kivonok 1-et. 2 lambda mínusz 1 egyenlő mű.
+<sub>🖥️ képernyőn: 2λ − μ = 1   | + μ,  − 1 | 2λ − 1 = μ</sub>
+
+▸ Ezt beírom a másodikba, zárójelben: lambda plusz 2-szer 2 lambda mínusz 1 egyenlő 8. Összevonva 5 lambda mínusz 2 egyenlő 8.
+<sub>🖥️ képernyőn: λ + 2(2λ − 1) = 8   | zárójelbontás | 5λ − 2 = 8   | + 2</sub>
+
+▸ 5 lambda egyenlő 10, tehát lambda egyenlő 2. A mű pedig 2-ször 2 mínusz 1, az 3.
+<sub>🖥️ képernyőn: 5λ = 10   | : 5 | λ = 2 | μ = 2 · 2 − 1 = 3</sub>
 
 ▸ Vagyis v egyenlő 2a plusz 3b. Az ábrán: két a lépés, aztán három b lépés, és ott vagy a v végén.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ v = 2a + 3b</sub>
@@ -123,17 +129,32 @@ Tegyük fel, hogy ugyanazt a vektort kétféleképpen is felírtad a-val és b-v
 ▸ A bal oldal a-val, a jobb oldal b-vel párhuzamos. Az a és a b nem párhuzamos, ezért ez csak úgy lehet, ha mindkét oldal nullvektor.
 <sub>🖥️ képernyőn: bal: ∥ a,   jobb: ∥ b   ⟶   mindkettő 0,   az együtthatók is 0</sub>
 
-▸ Egy vektoregyenletből így két számegyenlet lesz. Például ha x plusz y-szor a plusz 7b egyenlő 5a plusz 3x mínusz 2y-szor b, akkor x plusz y egyenlő 5, és 3x mínusz 2y egyenlő 7.
-<sub>🖥️ képernyőn: (x + y)a + 7b = 5a + (3x − 2y)b   ⟶   x + y = 5,   3x − 2y = 7</sub>
+---
 
-▸ Ennek a megoldása 3,4 és 1,6. Ez lesz a bizonyítások egyik fő eszköze.
-<sub>🖥️ képernyőn: ✓ x = 3,4,   y = 1,6</sub>
+## 06. dia – Együtthatók összehasonlítása: egy példa
+
+🎙️ Hangfájl: **06**
+
+Egy vektoregyenletből így két számegyenlet lesz. Nézd ezt a példát!
+<sub>🖥️ képernyőn: (x + y)a + 7b = 5a + (3x − 2y)b</sub>
+
+▸ Az a együtthatói: x plusz y egyenlő 5. A b együtthatói: 3x mínusz 2y egyenlő 7.
+<sub>🖥️ képernyőn: x + y = 5   | az a együtthatói | 3x − 2y = 7   | a b együtthatói</sub>
+
+▸ Az elsőből y egyenlő 5 mínusz x. Beírom a másodikba: 3x mínusz 2-ször, zárójel, 5 mínusz x, egyenlő 7.
+<sub>🖥️ képernyőn: y = 5 − x | 3x − 2(5 − x) = 7   | zárójelbontás</sub>
+
+▸ Összevonva 5x mínusz 10 egyenlő 7. Hozzáadok 10-et: 5x egyenlő 17, x egyenlő 3,4.
+<sub>🖥️ képernyőn: 5x − 10 = 7   | + 10 | 5x = 17   | : 5 | x = 3,4</sub>
+
+▸ Az y pedig 5 mínusz 3,4, az 1,6. Az együtthatók összehasonlítása lesz a bizonyítások egyik fő eszköze.
+<sub>🖥️ képernyőn: ✓ x = 3,4,   y = 5 − 3,4 = 1,6</sub>
 
 ---
 
-## 06. dia – Kétféle út ugyanahhoz a ponthoz
+## 07. dia – Kétféle út ugyanahhoz a ponthoz
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **07**
 
 Az ABCD paralelogrammában F a BC oldal felezőpontja. Az AF szakasz a BD átlót a P pontban metszi. Milyen arányban osztják egymást?
 <sub>🖥️ képernyőn: [ábra: az ABCD paralelogramma, F a BC felezőpontja, P az AF és a BD metszéspontja] | AB⟶ = a,   AD⟶ = b</sub>
@@ -152,15 +173,18 @@ Az ABCD paralelogrammában F a BC oldal felezőpontja. Az AF szakasz a BD átló
 
 ---
 
-## 07. dia – Az arány kiszámítása
+## 08. dia – Az arány kiszámítása
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **08**
 
 Az a együtthatói: lambda egyenlő 1 mínusz mű. A b együtthatói: lambda per 2 egyenlő mű.
-<sub>🖥️ képernyőn: [ábra: az ABCD paralelogramma a P ponttal] | [ábra: új rész megjelenik] | λ = 1 − μ   és   (λ)/(2) = μ</sub>
+<sub>🖥️ képernyőn: [ábra: az ABCD paralelogramma a P ponttal] | [ábra: új rész megjelenik] | λ = 1 − μ | (λ)/(2) = μ</sub>
 
-▸ Ebből lambda egyenlő 1 mínusz lambda per 2, tehát lambda kétharmad, mű pedig egyharmad.
-<sub>🖥️ képernyőn: λ = (2)/(3),   μ = (1)/(3)</sub>
+▸ A mű helyére lambda per 2-t írok az elsőbe: lambda egyenlő 1 mínusz lambda per 2. Szorzok 2-vel: 2 lambda egyenlő 2 mínusz lambda.
+<sub>🖥️ képernyőn: λ = 1 − (λ)/(2)   | · 2 | 2λ = 2 − λ   | + λ</sub>
+
+▸ Hozzáadok lambdát: 3 lambda egyenlő 2, vagyis lambda egyenlő kétharmad. A mű ennek a fele, egyharmad.
+<sub>🖥️ képernyőn: 3λ = 2   | : 3 | λ = (2)/(3) | μ = (1)/(3)</sub>
 
 ▸ AP az AF kétharmada, így AP úgy aránylik PF-hez, mint 2 az 1-hez. BP a BD egyharmada, tehát BP és PD aránya 1 a 2-höz.
 <sub>🖥️ képernyőn: ✓ AP : PF = 2 : 1 | ✓ BP : PD = 1 : 2</sub>
@@ -170,9 +194,9 @@ Az a együtthatói: lambda egyenlő 1 mínusz mű. A b együtthatói: lambda per
 
 ---
 
-## 08. dia – Melyik szabály marad érvényben?
+## 09. dia – Melyik szabály marad érvényben?
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
 
 A skaláris szorzatra nem minden szorzási szabály vihető át. Nézzünk négy állítást, te is dönts! Az első: a tényezők felcserélhetők. A két hossz és a szög ugyanaz marad, tehát ez igaz.
 <sub>🖥️ képernyőn: a · b = b · a [Igaz]</sub>
@@ -191,9 +215,9 @@ A skaláris szorzatra nem minden szorzási szabály vihető át. Nézzünk négy
 
 ---
 
-## 09. dia – Hossz koordináták nélkül
+## 10. dia – Hossz koordináták nélkül
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **10**
 
 Az a hossza 3, a b hossza 2, a szögük 120 fok. Milyen hosszú a 2a plusz 3b vektor? Koordináták nincsenek!
 <sub>🖥️ képernyőn: [ábra: az a és a b vektor, hajlásszögük 120 fok] | [ábra: új rész megjelenik] | |a| = 3,   |b| = 2,   γ = 120°</sub>
@@ -202,19 +226,19 @@ Az a hossza 3, a b hossza 2, a szögük 120 fok. Milyen hosszú a 2a plusz 3b ve
 <sub>🖥️ képernyőn: a · b = 3 · 2 · (−(1)/(2)) = −3</sub>
 
 ▸ A trükk: a hossz négyzetét számold! 4-szer a négyzet, plusz 12-szer a szorzat, plusz 9-szer b négyzet.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (2a + 3b)2 = 4a2 + 12a · b + 9b2</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (2a + 3b)² = 4a² + 12ab + 9b²</sub>
 
 ▸ Behelyettesítve 36 mínusz 36 plusz 36, az 36. A hossz tehát 6.
-<sub>🖥️ képernyőn: = 4 · 9 + 12 · (−3) + 9 · 4 = 36 | ✓ |2a + 3b| = 6</sub>
+<sub>🖥️ képernyőn: = 4 · 9 + 12 · (−3) + 9 · 4 | = 36   | √ | ✓ |2a + 3b| = 6</sub>
 
 ▸ Az ábrán is stimmel: a 2a és a 3b is 6 hosszú, 120 fokos szöggel, így az összegük két szabályos háromszögből álló rombusz átlója. A tipikus hiba: egyszerűen összeadják a hosszakat, és 12-t írnak.
 <sub>🖥️ képernyőn: Vektorösszeg hossza: emeld négyzetre, a végén gyök!   Nem 6 + 6 = 12.</sub>
 
 ---
 
-## 10. dia – Thalész tétele két sorban
+## 11. dia – Thalész tétele két sorban
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **11**
 
 Bizonyítsuk be Thalész tételét vektorokkal! Az O a kör középpontja, AB az átmérő, P a körvonal egy másik pontja. Az O-ból B-be mutasson az r, a P-be a p vektor.
 <sub>🖥️ képernyőn: [ábra: kör O középponttal, AB átmérővel és a P kerületi ponttal] | OB⟶ = r,   OP⟶ = p,   |r| = |p|</sub>
@@ -233,9 +257,9 @@ Bizonyítsuk be Thalész tételét vektorokkal! Az O a kör középpontja, AB az
 
 ---
 
-## 11. dia – A magasságvonalak egy pontban metszik egymást
+## 12. dia – A magasságvonalak egy pontban metszik egymást
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **12**
 
 Legyen M az A-ból és a B-ből induló magasságvonal metszéspontja. Azt kell belátni, hogy a harmadik is átmegy rajta. A jó ötlet: minden vektor az M-ből induljon!
 <sub>🖥️ képernyőn: [ábra: az ABC háromszög, két magasságvonala és a metszéspontjuk, M] | [ábra: új rész megjelenik] | MA⟶ = a,   MB⟶ = b,   MC⟶ = c</sub>
@@ -257,9 +281,9 @@ Legyen M az A-ból és a B-ből induló magasságvonal metszéspontja. Azt kell 
 
 ---
 
-## 12. dia – Három koordináta, ugyanazok a képletek
+## 13. dia – Három koordináta, ugyanazok a képletek
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **13**
 
 A térben három koordináta van: x, y és z. Egy vektor egy téglatest testátlója: ennyit mész jobbra, hátra és fölfelé.
 <sub>🖥️ képernyőn: [ábra: térbeli koordináta-rendszer és egy téglatest] | [ábra: új rész megjelenik] | v(v₁; v₂; v₃)</sub>
@@ -278,9 +302,9 @@ A térben három koordináta van: x, y és z. Egy vektor egy téglatest testátl
 
 ---
 
-## 13. dia – A videó eleji fejtörő: a drón
+## 14. dia – A videó eleji fejtörő: a drón
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **14**
 
 És itt a videó eleji kérdés! Tedd a raktárat koordináta-rendszerbe: az A sarok legyen az origó. A szemközti felső sarok ekkor G 12; 4; 3.
 <sub>🖥️ képernyőn: [ábra: a 12 × 4 × 3 méteres raktár] | [ábra: új rész megjelenik] | AG⟶ = (12; 4; 3)</sub>
@@ -292,16 +316,16 @@ A térben három koordináta van: x, y és z. Egy vektor egy téglatest testátl
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AC⟶ = (12; 4; 0),   hossza √160</sub>
 
 ▸ A skaláris szorzat 144 plusz 16, az 160. A koszinusz 160 per 13-szor gyök 160, körülbelül 0,973. A szög 13,3 fok.
-<sub>🖥️ képernyőn: cos φ = (144 + 16 + 0)/(13 · √160) ≈ 0,9730   ⟶   φ ≈ 13,3°</sub>
+<sub>🖥️ képernyőn: cos φ = (144 + 16 + 0)/(13 · √160) | cos φ ≈ 0,9730   | cos⁻¹ | φ ≈ 13,3°</sub>
 
 ▸ Tehát 13 métert repül, 13,3 fokos szögben. Ellenőrzés: a 3 méter magasság osztva 13-mal a szög szinusza, ebből is 13,3 fok jön ki.
-<sub>🖥️ képernyőn: ✓ 13 m,   φ ≈ 13,3° | Ellenőrzés: sin φ = (3)/(13)   ⟶   φ ≈ 13,3°</sub>
+<sub>🖥️ képernyőn: ✓ 13 m,   φ ≈ 13,3° | Ellenőrzés: sin φ = (3)/(13) ≈ 0,2308,   φ ≈ 13,3°</sub>
 
 ---
 
-## 14. dia – Kocka: szögek ránézés nélkül
+## 15. dia – Kocka: szögek ránézés nélkül
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
 
 Legyen a kocka éle 1, az A az origó. Ekkor B 1; 0; 0, D 0; 1; 0, G 1; 1; 1, H 0; 1; 1. A szög nem függ az él hosszától, ezért vehetjük 1-nek.
 <sub>🖥️ képernyőn: [ábra: az ABCDEFGH kocka az AG testátlóval] | AG⟶ = (1; 1; 1),   hossza √3</sub>
@@ -321,11 +345,11 @@ AG⟶ · BD⟶ = −1 + 1 + 0 = 0   ⟶   ⊥</sub>
 
 ---
 
-## 15. dia – Most te jössz!
+## 16. dia – Most te jössz!
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **16**
 
-Most te jössz! Az első: adott a térben három pont, A 1; 2; 0, B 3; 5; 6 és C 4; 0; 0. Igazold, hogy a háromszög derékszögű, és számítsd ki a területét! A második: a p hossza 5, a q hossza 4, a p plusz q hossza 7. Mekkora a p és a q szöge? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az első: adott a térben három pont, A 1; 2; 0, B 3; 5; 6 és C 4; 0; 0. Igazold, hogy a háromszög derékszögű, és számítsd ki a területét! A második: a p hossza 5, a q hossza 4, a p plusz q hossza 7. Mekkora a p és a q szöge? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  A(1; 2; 0),   B(3; 5; 6),   C(4; 0; 0).
 Igazold, hogy az ABC háromszög derékszögű! Mekkora a területe?
 b)  |p| = 5,   |q| = 4,   |p + q| = 7.   Mekkora szöget zár be p és q? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -333,9 +357,9 @@ b)  |p| = 5,   |q| = 4,   |p + q| = 7.   Mekkora szöget zár be p és q? | [⏸
 
 ---
 
-## 16. dia – Megoldás: derékszög a térben, szög a hosszakból
+## 17. dia – Megoldás: derékszög a térben
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
 a) AB egyenlő 2; 3; 6, a hossza gyök 49, vagyis 7. AC egyenlő 3; mínusz 2; 0, a hossza gyök 13.
 <sub>🖥️ képernyőn: AB⟶ = (2; 3; 6),   hossza 7;      AC⟶ = (3; −2; 0),   hossza √13</sub>
@@ -343,20 +367,29 @@ a) AB egyenlő 2; 3; 6, a hossza gyök 49, vagyis 7. AC egyenlő 3; mínusz 2; 0
 ▸ A skaláris szorzat 6 mínusz 6 plusz 0, az nulla, tehát az A csúcsnál derékszög van. A terület 7-szer gyök 13 per 2, körülbelül 12,6.
 <sub>🖥️ képernyőn: 2 · 3 + 3 · (−2) + 6 · 0 = 0   ⟶   derékszög A-nál,   T = (7 · √13)/(2) ≈ 12,6</sub>
 
-▸ b) Emeld négyzetre a p plusz q hosszát! 49 egyenlő 25 plusz kétszer a skaláris szorzat plusz 16. Ebből a skaláris szorzat 4.
-<sub>🖥️ képernyőn: 49 = 25 + 2p · q + 16   ⟶   p · q = 4</sub>
+---
+
+## 18. dia – Megoldás: szög a hosszakból
+
+🎙️ Hangfájl: **18**
+
+b) Emeld négyzetre a p plusz q hosszát! p négyzet, plusz kétszer a skaláris szorzat, plusz q négyzet egyenlő 49. Beírva a hosszakat: 25 plusz 2pq plusz 16 egyenlő 49.
+<sub>🖥️ képernyőn: p² + 2pq + q² = 7² | 25 + 2pq + 16 = 49   | − 41</sub>
+
+▸ Kivonok 41-et: 2pq egyenlő 8. Osztok 2-vel: a skaláris szorzat 4.
+<sub>🖥️ képernyőn: 2pq = 8   | : 2 | pq = 4</sub>
 
 ▸ A koszinusz 4 per 5-ször 4, vagyis 0,2. A szög körülbelül 78,5 fok.
-<sub>🖥️ képernyőn: cos γ = (4)/(5 · 4) = 0,2   ⟶   γ ≈ 78,5°</sub>
+<sub>🖥️ képernyőn: cos γ = (4)/(5 · 4) = 0,2   | cos⁻¹ | γ ≈ 78,5°</sub>
 
 ▸ Ha a b)-ben 101,5 fok jött ki, a koszinusztételt használtad, és a háromszög szögét kaptad meg. A két vektor szöge annak a kiegészítő szöge.
 <sub>🖥️ képernyőn: ✓ a) T ≈ 12,6      b) γ ≈ 78,5° | 101,5°? Az a háromszög szöge, nem a két vektoré!</sub>
 
 ---
 
-## 17. dia – Mit vigyél magaddal?
+## 19. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **19**
 
 Foglaljuk össze! Két nem párhuzamos vektorral a sík minden vektora egyértelműen felírható. Szakaszaránynál írd fel ugyanazt a vektort kétféle úton!
 <sub>🖥️ képernyőn: v = λa + μb egyértelmű   ⟶   két út, együtthatók egyenlők</sub>
@@ -375,4 +408,4 @@ Foglaljuk össze! Két nem párhuzamos vektorral a sík minden vektora egyértel
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

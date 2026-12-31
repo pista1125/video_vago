@@ -2,7 +2,7 @@
 // Valószínűségi változó, eloszlás, várható érték, igazságos játék, szórás, várható darabszám, geometriai valószínűség szakaszon és területen, a találkozási feladat.
 // Hivatalos feladat nincs benne. Párja: ../emelt_feladatmegoldas. Binomiális eloszlás várható értéke: 16.3; geometriai valószínűség integrállal (2021. máj. emelt 4. b): 10.4.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 20. Ábrák: ../abrak164.js és ../../valszin.js. Minden játék és ár kitalált.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, igaz, hamis, SZUNET, V, telj, S, TR, SZ, M, SZIN, P, OSSZ, ELL, OTLET, MIT, KEZD } = require('../../kozos16');
+const { sor, lev, NB, kiemelt, jegyzet, eredmeny, valasz, igaz, hamis, SZUNET, V, telj, S, TR, SZ, M, SZIN, P, OSSZ, ELL, OTLET, MIT, KEZD } = require('../../kozos16');
 const { celtabla, negyzet } = require('../abrak164');
 
 const F3 = V.kockak({ mezo: (a, b) => Math.max(a, b), sor: '1.', oszlop: '2.' });
@@ -81,7 +81,7 @@ module.exports = {
       S('Egy játékot akkor nevezünk igazságosnak, ha hosszú távon senki sem jár jól: a nyereség várható értéke 0.', kiemelt('blue', 'Igazságos játék', 'a nyereség várható értéke 0,   azaz   a tét = a nyeremény várható értéke')),
       S('A keréknél tehát 375 forint lenne az igazságos ár.', sor('green', '1', 'a szerencsekerék igazságos ára: 375 Ft')),
       S('Fordítsuk meg! 100 forintért dobsz egy kockával, és csak a hatosra kapsz pénzt. Mennyit kellene fizetniük a hatosra, hogy igazságos legyen?', sor('purple', '2', 'tét: 100 Ft,   a hatosra x Ft jár.   x = ?')),
-      S('A várható nyeremény x hatoda. Ez legyen 100. Tehát x egyenlő 600 forint.', valasz(`${P('x', 6)} = 100      x = <b>600 Ft</b>`)),
+      S('Egyhatod eséllyel kapsz x forintot, a várható nyeremény tehát x hatoda. Ez legyen 100 forint, amennyi a tét. Szorzunk 6-tal: x egyenlő 600 forint.', lev(P('x', 6), '100', '· 6'), lev('x', '600'), valasz('a hatosra <b>600 Ft</b> jár')),
       S('Tipikus hiba, hogy 500 forintot írnak, mert a saját tétedet is visszakapod. A nyereséged valóban 500 forint, de a kifizetett összeg 600.', jegyzet('Kifizetés: 600 Ft, ebből a nyereség 500 Ft. Olvasd el, melyiket kérdezik!')),
     ] },
     // 9
@@ -95,8 +95,8 @@ module.exports = {
     { kicker: 'Szórás', title: 'A szerencsekerék szórása', steps: [
       S('Számoljuk ki a szerencsekerékét is! A várható érték 375 volt. Három lépés lesz.', sor('blue', 'E', 'E = 375 Ft;   értékek: 0, 500, 1000 Ft')),
       S('Első: az eltérések. 0-nál mínusz 375, 500-nál 125, 1000-nél 625.', sor('cyan', '1', 'eltérések:   −375,   125,   625')),
-      S('Második: a négyzeteik, súlyozva a valószínűségekkel. Az összeg 171 875. Ez a szórásnégyzet.', sor('green', '2', `${P(1, 2)} · 375² + ${P(1, 4)} · 125² + ${P(1, 4)} · 625² = 171 875`)),
-      S('Harmadik: gyököt vonunk. A szórás körülbelül 415 forint.', valasz('D = √<span style="text-decoration:overline">171 875</span> ≈ <b>415 Ft</b>')),
+      S('Második: a négyzeteik, súlyozva a valószínűségekkel. Az összeg 171 875. Ez a szórásnégyzet.', lev('D²', NB(`<span style="font-size:.82em">${P(1, 2)} · 375² + ${P(1, 4)} · 125² + ${P(1, 4)} · 625²</span>`)), lev('', '171 875', '√')),
+      S('Harmadik: gyököt vonunk. A szórás körülbelül 415 forint.', lev('D', '√<span style="text-decoration:overline">171 875</span> ≈ <b>415 Ft</b>')),
       S('Pontosan ugyanaz, mint a statisztikában, csak a relatív gyakoriságok helyén valószínűségek állnak. A gyökvonást ne felejtsd el!', jegyzet('Mint a statisztikában, csak a súlyok valószínűségek. Gyökvonás!')),
     ] },
     // 11
@@ -145,7 +145,7 @@ module.exports = {
     ] },
     // 17
     { kicker: 'Fogalmak', title: 'Jól gondolod?', steps: [
-      S('Négy állítás jön. Döntsd el, melyik igaz és melyik hamis! Állítsd meg, ha gondolkodnál!', kiemelt('blue', 'Négy állítás', 'várható érték és geometriai valószínűség')),
+      S('Négy állítás jön. Döntsd el te is, melyik igaz és melyik hamis, mielőtt kimondom!', kiemelt('blue', 'Négy állítás', 'várható érték és geometriai valószínűség')),
       S('Az első: a várható érték mindig a lehetséges értékek egyike. Ez hamis, gondolj a kocka 3,5-ére!', hamis('A várható érték mindig a lehetséges értékek egyike.')),
       S('A második: ha minden nyereményt megduplázunk, a várható nyeremény is duplázódik. Ez igaz, minden tagból kiemelhető a kettes.', igaz('Ha minden nyeremény duplázódik, a várható nyeremény is.')),
       S('A harmadik: igazságos játékban a nyerés esélye pontosan egyketted. Ez hamis! A hatosra 600 forintot fizető játék is igazságos, pedig csak egyhatod eséllyel nyersz.', hamis('Igazságos játékban a nyerés esélye pontosan 1/2.')),

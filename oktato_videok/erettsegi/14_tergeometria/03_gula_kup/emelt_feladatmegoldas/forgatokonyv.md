@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–23. dia)
+3. **A lecke** (02–24. dia)
 
 ---
 
@@ -69,10 +69,10 @@ Egyenes és sík szöge: az egyenes és a merőleges vetülete közti szög. A g
 <sub>🖥️ képernyőn: [ábra: gúla, alapéle 4, magassága 10 méter; alatta később: az OAS derékszögű háromszög] | [ábra: új rész megjelenik] | szög: a gerenda és az AO vetület közt</sub>
 
 ▸ Az AO az alapnégyzet átlójának a fele: 4 gyök 2 per 2, az 2 gyök 2 méter.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AO = (4√2)/(2) = 2√2 ≈ 2,83 m</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AO = (4√2)/(2)   | a fél átló | = 2√2 ≈ 2,83 m</sub>
 
-▸ Az OAS háromszög derékszögű, a tangens 10 per 2 gyök 2, körülbelül 3,536.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | tg α = (10)/(2√2) ≈ 3,536</sub>
+▸ Az OAS háromszög derékszögű. A tangens SO per AO, vagyis 10 per 2 gyök 2, körülbelül 3,536.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | tg α = (SO)/(AO) = (10)/(2√2) | ≈ 3,536</sub>
 
 ▸ A szög körülbelül 74,2 fok.
 <sub>🖥️ képernyőn: ✓ α ≈ 74,2°</sub>
@@ -98,7 +98,7 @@ b) Igazolja, hogy ekkor a vályúban (egészre kerekítve) 15 liter víz van! | 
 🎙️ Hangfájl: **05**
 
 Kezdetben a víz hasáb. Nézd meg, mi marad, amikor a bal végét megemelik!
-<sub>🖥️ képernyőn: [ábra: a vízszintes vályú tele vízzel; alatta később: a megdöntött vályú] | milyen test a megmaradt víz?</sub>
+<sub>🖥️ képernyőn: [ábra: a vízszintes vályú tele vízzel; alatta később: a megdöntött vályú]</sub>
 
 ▸ A víz a jobb oldali háromszöget teljesen kitölti, bal felé pedig egyetlen ponttá szűkül. Ez egy gúla! Az alapja a szabályos háromszög, a magassága a vályú hossza, 72 centi.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | [ábra: új rész megjelenik] | gúla: alap a háromszög, m = 72 cm</sub>
@@ -107,10 +107,10 @@ Kezdetben a víz hasáb. Nézd meg, mi marad, amikor a bal végét megemelik!
 <sub>🖥️ képernyőn: 72 cm-es él ⊥ háromszög síkja</sub>
 
 ▸ A háromszög területe 38 négyzetszer gyök 3 per 4, körülbelül 625,3 négyzetcenti.
-<sub>🖥️ képernyőn: t = (382 · √3)/(4) ≈ 625,3 cm²</sub>
+<sub>🖥️ képernyőn: t = (38² · √3)/(4) ≈ 625,3 cm²   | szabályos háromszög</sub>
 
 ▸ A gúla térfogata t-szer 72 per 3, körülbelül 15 006 köbcenti. Ez egészre kerekítve valóban 15 liter.
-<sub>🖥️ képernyőn: ✓ V = (t · 72)/(3) ≈ 15 006 cm³ ≈ 15 liter</sub>
+<sub>🖥️ képernyőn: V = (t · 72)/(3)   | gúla | ≈ 15 006 cm³ | ✓ V ≈ 15 liter</sub>
 
 ▸ A gúla felismerése 2 pont, a többi lépés 1-1. Gyorsabban: a gúla a 45 literes hasáb harmada. A c) részt, a visszafektetett vályú vízszintjét a 11.6-os emelt feladatvideóban oldottuk meg.
 <sub>🖥️ képernyőn: Pontozás: a víz gúla: 2 + t: 1 + térfogat: 1 + 15 liter: 1 | c) rész: a 11.6-os emelt feladatvideóban</sub>
@@ -132,14 +132,14 @@ c) Határozza meg Géza közelítésének relatív hibáját! (Relatív hibának
 
 🎙️ Hangfájl: **07**
 
-A tengelymetszet húrtrapéz. A szélső háromszög átfogója 10, a vízszintes befogója 14 mínusz 8, vagyis 6. A magasság 8 centi.
-<sub>🖥️ képernyőn: [ábra: csonka kúp, sugarai 14 és 8; alatta: a tengelymetszet: húrtrapéz] | [ábra: új rész megjelenik] | [ábra: új rész megjelenik] | m = √(102 − 62) = 8 cm</sub>
+A tengelymetszet húrtrapéz. A szélső háromszög átfogója 10, a vízszintes befogója 14 mínusz 8, vagyis 6. Így m négyzet plusz 36 egyenlő 100. Kivonunk 36-ot: m négyzet egyenlő 64, a magasság 8 centi.
+<sub>🖥️ képernyőn: [ábra: csonka kúp, sugarai 14 és 8; alatta: a tengelymetszet: húrtrapéz] | [ábra: új rész megjelenik] | [ábra: új rész megjelenik] | m² + 6² = 10²   | − 36 | m² = 64   | √ | m = 8 cm</sub>
 
-▸ A csonka kúp pontos térfogata 8 pí per 3, szorozva 196 plusz 112 plusz 64-gyel. Ez 992 pí, körülbelül 3116 köbcenti.
-<sub>🖥️ képernyőn: Vcs = (8π)/(3) · (196 + 112 + 64) / = 992π ≈ 3116 cm³</sub>
+▸ A csonka kúp pontos térfogata 8 pí per 3, szorozva 196 plusz 112 plusz 64-gyel. A zárójel értéke 372, így a térfogat 992 pí, körülbelül 3116 köbcenti.
+<sub>🖥️ képernyőn: Vcs = (8π)/(3) · 372   | 196 + 112 + 64 = 372 | = 992π   | ≈ 3116 cm³</sub>
 
 ▸ A henger sugara 14 plusz 8 per 2, az 11. A térfogata 121-szer 8 pí, vagyis 968 pí, körülbelül 3041.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | r = 11:   Vh = 112 · 8π = 968π / ≈ 3041 cm³</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | r = (14 + 8)/(2) = 11 cm   | a henger sugara | Vh = 11²π · 8 = 968π   | ≈ 3041 cm³</sub>
 
 ▸ A két térfogatot pí-vel hagyd meg, mert az arányból a pí kiesik.
 <sub>🖥️ képernyőn: Hagyd π-vel! Az arányból kiesik, és nincs kerekítési hiba.</sub>
@@ -150,11 +150,11 @@ A tengelymetszet húrtrapéz. A szélső háromszög átfogója 10, a vízszinte
 
 🎙️ Hangfájl: **08**
 
-A relatív hibánál a pontos értékhez viszonyítasz. 968 per 992 körülbelül 0,976, tehát a henger a pontos érték 97,6 százaléka.
-<sub>🖥️ képernyőn: (968π)/(992π) = (121)/(124) ≈ 0,976   ⟶   97,6%</sub>
+A relatív hibánál a pontos értékhez viszonyítasz. 968 pí per 992 pí: a pí kiesik, és körülbelül 0,976 marad. A henger a pontos érték 97,6 százaléka.
+<sub>🖥️ képernyőn: (Vh)/(Vcs) = (968π)/(992π)   | egyszerűsítés 8π-vel | = (121)/(124) ≈ 0,976</sub>
 
-▸ A relatív hiba mínusz 2,4 százalék. Az útmutató a 2,4 százalékot is elfogadja.
-<sub>🖥️ képernyőn: ✓ a relatív hiba −2,4%</sub>
+▸ A pontos érték az 1, vagyis a 100 százalék. A 0,976 mínusz 1 az mínusz 0,024, tehát a relatív hiba mínusz 2,4 százalék. Az útmutató a 2,4 százalékot is elfogadja.
+<sub>🖥️ képernyőn: eltérés = 0,976 − 1 = −0,024 | ✓ a relatív hiba −2,4%</sub>
 
 ▸ Géza módszere mindig kisebbet ad, mint a valódi. A csonka kúpnál a sugarak négyzete számít, és a négyzetek átlaga nagyobb az átlag négyzeténél.
 <sub>🖥️ képernyőn: a henger mindig kisebb, ha a két sugár különbözik</sub>
@@ -172,16 +172,16 @@ A relatív hibánál a pontos értékhez viszonyítasz. 968 per 992 körülbelü
 🎙️ Hangfájl: **09**
 
 És itt a videó eleji kérdés! Csúcsával lefelé a víz kis kúp, félmagasságig. Az arány egyketted, a térfogata az üveg nyolcada.
-<sub>🖥️ képernyőn: [ábra: kúp alakú üveg a csúcsával lefelé, félmagasságig vízzel; alatta később: a megfordított üveg, alul vékony vízréteg] | víz: ((1)/(2))3 = (1)/(8)</sub>
+<sub>🖥️ képernyőn: [ábra: kúp alakú üveg a csúcsával lefelé, félmagasságig vízzel; alatta később: a megfordított üveg, alul vékony vízréteg] | víz = ((1)/(2))³ = (1)/(8)</sub>
 
 ▸ A levegő tehát hétnyolcad. Megfordítva a levegő kerül a csúcshoz, most az a hasonló kúp!
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | [ábra: új rész megjelenik] | levegő: (7)/(8) rész, ez kúp</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | [ábra: új rész megjelenik] | levegő = 1 − (1)/(8) = (7)/(8)   | ez kúp</sub>
 
-▸ A levegő magassága 20-szor köbgyök hétnyolcad, körülbelül 19,13 centi.
-<sub>🖥️ képernyőn: 20 · 3√0,875 ≈ 19,13 cm</sub>
+▸ Legyen a levegő magassága y. Az y per 20 köbe hétnyolcad, azaz 0,875. Köbgyököt vonunk, és szorzunk 20-szal: az y 20-szor köbgyök 0,875, körülbelül 19,13 centi.
+<sub>🖥️ képernyőn: ((y)/(20))³ = 0,875   | ³√,   · 20 | y = 20 · ³√0,875 | ≈ 19,13 cm</sub>
 
 ▸ A víznek 20 mínusz 19,13, azaz csak 0,87 centi marad!
-<sub>🖥️ képernyőn: ✓ x ≈ 0,87 cm</sub>
+<sub>🖥️ képernyőn: x ≈ 20 − 19,13 | ✓ x ≈ 0,87 cm</sub>
 
 ▸ Tíz centiből nem egészen egy lett, pedig egy csepp sem veszett el. A kúp alja nagyon széles!
 <sub>🖥️ képernyőn: 10 cm-ből 0,87 cm – ugyanannyi víz!</sub>
@@ -207,13 +207,13 @@ Az alaplap adott, csak az oldallapok magassága változhat. Legyen ez h. Minél 
 <sub>🖥️ képernyőn: [ábra: a lemez és a háló; alatta később: lapos gúla, az oldallap magassága h] | [ábra: új rész megjelenik] | minden a h lapmagasságon múlik</sub>
 
 ▸ A hulladék a négy szélső négyzet mínusz a négy háromszög: 400 mínusz négyszer 10h per 2, vagyis 400 mínusz 20h.
-<sub>🖥️ képernyőn: H = 400 − 4 · (10h)/(2) = 400 − 20h</sub>
+<sub>🖥️ képernyőn: H = 400 − 4 · (10h)/(2) | = 400 − 20h</sub>
 
-▸ A lemezen a h legfeljebb 10 lehet. Ekkor a hulladék éppen 200, tehát mindig legalább 200.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | h ≤ 10   ⟶   H ≥ 400 − 200 = 200</sub>
+▸ A lemezen a h legfeljebb 10 lehet. Szorzunk mínusz 20-szal, ekkor a jel megfordul: mínusz 20h legalább mínusz 200. Hozzáadunk 400-at: a hulladék mindig legalább 200.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | h ≤ 10   | · (−20),  a jel megfordul | −20h ≥ −200   | + 400 | H ≥ 200</sub>
 
-▸ Milyen kicsi lehet a h? Nézd meg a kész gúlát! A h átfogó, a vetülete a fél alapél, 5 centi. Az átfogó hosszabb a befogónál, tehát h nagyobb, mint 5.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | [ábra: új rész megjelenik] | h &gt; 5   ⟶   H &lt; 400 − 100 = 300</sub>
+▸ Milyen kicsi lehet a h? Nézd meg a kész gúlát! A h átfogó, a vetülete a fél alapél, 5 centi. Az átfogó hosszabb a befogónál, tehát h nagyobb, mint 5. Ugyanaz a két lépés: mínusz 20h kisebb mínusz 100-nál, a hulladék pedig kisebb 300-nál.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | [ábra: új rész megjelenik] | h &gt; 5   | · (−20),  a jel megfordul | −20h &lt; −100   | + 400 | H &lt; 300</sub>
 
 ▸ A hulladék tehát legalább 200, és kevesebb, mint 300 négyzetcenti.
 <sub>🖥️ képernyőn: ✓ 200 cm² ≤ H &lt; 300 cm²</sub>
@@ -235,21 +235,36 @@ b) Milyen magasan áll a víz a vödörben, ha a térfogatának pontosan a felé
 
 ---
 
-## 13. dia – 5. megoldás: egészítsd ki kúppá!
+## 13. dia – 5. megoldás: a) hány literes?
 
 🎙️ Hangfájl: **13**
 
-a) A térfogat 20 pí per 3, szorozva 225 plusz 150 plusz 100-zal. Ez körülbelül 9948 köbcenti, tehát majdnem 10 liter.
-<sub>🖥️ képernyőn: [ábra: a vödör, benne víz; alatta később: a vödör tengelymetszete kúppá kiegészítve] | V = (20π)/(3) · 475 ≈ 9948 cm³ ≈ 9,95 liter</sub>
+a) A csonka kúp képletébe helyettesítünk. A nagy sugár 15, a kicsi 10. A zárójelbe 225 plusz 150 plusz 100 kerül, ez 475.
+<sub>🖥️ képernyőn: [ábra: a vödör, benne víz] | R² + Rr + r² = 225 + 150 + 100 | = 475</sub>
 
-▸ b) A víz is csonka kúp, ezért közvetlenül nem hasonló a vödörhöz. Egészítsd ki lefelé teljes kúppá! A kiegészítés magassága mr per R mínusz r: 20-szor 10 per 5, az 40 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | h = (20 · 10)/(15 − 10) = 40 cm</sub>
+▸ Ezt szorozzuk 20 pí per 3-mal, mert a magasság 20 centi. A térfogat körülbelül 9948 köbcenti.
+<sub>🖥️ képernyőn: V = (20π)/(3) · 475   | (πm)/(3) · zárójel | ≈ 9948 cm³   | : 1000</sub>
 
-▸ Most minden kúp hasonló, a térfogatuk a magasság köbével arányos. Alul 40 a köbön, fölül 60 a köbön. A félig töltött szint x köbe a kettő átlaga.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x3 = (403 + 603)/(2) = 140 000</sub>
+▸ Ez 9,95 liter, tehát majdnem 10 literes a vödör.
+<sub>🖥️ képernyőn: ✓ a) V ≈ 9,95 liter</sub>
 
-▸ x egyenlő köbgyök 140 000, körülbelül 51,92. Ebből le kell vonni a 40 centi kiegészítést: 11,92 centi.
-<sub>🖥️ képernyőn: ✓ 3√140 000 − 40 ≈ 11,9 cm</sub>
+▸ A b) részhez a víz térfogata ennek a fele. De a víz is csonka kúp, ezért közvetlenül nem hasonló a vödörhöz!
+<sub>🖥️ képernyőn: A víz csonka kúp: nem hasonló a vödörhöz!</sub>
+
+---
+
+## 14. dia – 5. megoldás: b) egészítsd ki kúppá!
+
+🎙️ Hangfájl: **14**
+
+b) Egészítsd ki a vödröt lefelé teljes kúppá! A kiegészítés magassága mr per R mínusz r: 20-szor 10 per 5, az 40 centi.
+<sub>🖥️ képernyőn: [ábra: a vödör tengelymetszete kúppá kiegészítve] | h = (20 · 10)/(15 − 10) = 40 cm   | (mr)/(R − r)</sub>
+
+▸ Most minden kúp hasonló, a térfogatuk a magasság köbével arányos. Alul 40 a köbön, fölül 60 a köbön. A félig töltött szint x köbe a kettő átlaga, 140 000.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x³ = (40³ + 60³)/(2) | = 140 000   | ³√</sub>
+
+▸ Köbgyököt vonunk: az x körülbelül 51,92. Ebből le kell vonni a 40 centi kiegészítést: 11,92 centi.
+<sub>🖥️ képernyőn: x ≈ 51,92   | − 40 | x − 40 ≈ 11,92 | ✓ b) ≈ 11,9 cm</sub>
 
 ▸ Hihető? Igen: a fél magasság 10 lenne, de a vödör alul keskenyebb, ezért kicsit magasabbra kell tölteni.
 <sub>🖥️ képernyőn: Ellenőrzés: 11,9 cm &gt; 10 cm, mert a vödör alul keskenyebb</sub>
@@ -259,9 +274,9 @@ a) A térfogat 20 pí per 3, szorozva 225 plusz 150 plusz 100-zal. Ez körülbel
 
 ---
 
-## 14. dia – Ferde sík vágja ketté a gúlát
+## 15. dia – Ferde sík vágja ketté a gúlát
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
 
 A hatodik is gyakorló feladat, ez már nehezebb. Az ABCDS szabályos négyoldalú gúla alapéle 8, a magassága 6 centi. Az SC él felezőpontja M, az SD élé N. A gúlát elvágjuk az A, B, M, N pontokon átmenő síkkal. a) Milyen négyszög a metszet, és mekkora a területe? b) Mekkora a két rész térfogata? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): Az ABCDS szabályos négyoldalú gúla alapéle 8 cm, magassága 6 cm. Az SC él felezőpontja M, az SD élé N. A gúlát elvágjuk az A, B, M és N pontokon átmenő síkkal.
@@ -271,9 +286,9 @@ b) Mekkora a keletkező két rész térfogata? | [⏸ Állítsd meg a videót! �
 
 ---
 
-## 15. dia – 6. megoldás: a) a metszet területe
+## 16. dia – 6. megoldás: a) a metszet területe
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **16**
 
 Az MN az SCD háromszög középvonala: párhuzamos a CD-vel, tehát az AB-vel is, és a hossza 4. Ezért van a négy pont egy síkban, és a metszet trapéz. A szimmetria miatt húrtrapéz.
 <sub>🖥️ képernyőn: [ábra: az ABCDS gúla, M és N az SC és SD él felezőpontja; alatta később: síkmetszet az AB és a CD felezőpontján át] | [ábra: új rész megjelenik] | MN ∥ CD ∥ AB,   MN = 4   ⟶   húrtrapéz</sub>
@@ -281,38 +296,38 @@ Az MN az SCD háromszög középvonala: párhuzamos a CD-vel, tehát az AB-vel i
 ▸ Kell a trapéz magassága. Vágd el a gúlát középen, merőlegesen az AB-re! Az E az AB felezőpontja, a G az MN-é.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | [ábra: új rész megjelenik] | a trapéz magassága: EG</sub>
 
-▸ A G félmagasságban van, 3 centi magasan. Vízszintesen az E-től 4 plusz 2, vagyis 6 centire. Pitagorasszal EG egyenlő gyök 45, körülbelül 6,71.
-<sub>🖥️ képernyőn: EG = √(62 + 32) = √45 ≈ 6,71 cm</sub>
+▸ A G félmagasságban van, 3 centi magasan. Vízszintesen az E-től 4 plusz 2, vagyis 6 centire. Pitagorasz-tétellel az EG négyzete 36 plusz 9, az 45. Az EG gyök 45, körülbelül 6,71.
+<sub>🖥️ képernyőn: EG² = 6² + 3² = 45   | √ | EG = √45 ≈ 6,71 cm</sub>
 
 ▸ A terület 8 plusz 4 per 2, szorozva gyök 45-tel, körülbelül 40,2 négyzetcenti.
-<sub>🖥️ képernyőn: ✓ a) T = (8 + 4)/(2) · √45 ≈ 40,2 cm²</sub>
+<sub>🖥️ képernyőn: T = (8 + 4)/(2) · √45   | trapéz | ✓ a) T ≈ 40,2 cm²</sub>
 
 ---
 
-## 16. dia – 6. megoldás: b) a két térfogat
+## 17. dia – 6. megoldás: b) a két térfogat
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
 Az egész gúla 64-szer 6 per 3, az 128 köbcenti. A felső részt nem lehet egy lépésben kiszámolni. Bontsd ketté a gúlát az SAC síkkal!
-<sub>🖥️ képernyőn: [ábra: a gúla az ABMN metszettel] | [ábra: új rész megjelenik] | V = (64 · 6)/(3) = 128,   két fél: 64 és 64 cm³</sub>
+<sub>🖥️ képernyőn: [ábra: a gúla az ABMN metszettel] | [ábra: új rész megjelenik] | V = (64 · 6)/(3) = 128 cm³   | : 2 | fél gúla = 64 cm³</sub>
 
 ▸ Az SABC félben a felső rész az SABM. Az SA és az SB él egész, az SC-nek csak a fele van meg. Az arány 1-szer 1-szer egyketted, a térfogat 32.
-<sub>🖥️ képernyőn: SABM:   1 · 1 · (1)/(2)   ⟶   64 · (1)/(2) = 32 cm³</sub>
+<sub>🖥️ képernyőn: VSABM = 64 · 1 · 1 · (1)/(2) = 32   | SABC félben</sub>
 
 ▸ Az SACD félben a felső rész az SAMN. Itt az SA egész, az SC és az SD is feleződik. Az arány egynegyed, a térfogat 16.
-<sub>🖥️ képernyőn: SAMN:   1 · (1)/(2) · (1)/(2)   ⟶   64 · (1)/(4) = 16 cm³</sub>
+<sub>🖥️ képernyőn: VSAMN = 64 · 1 · (1)/(2) · (1)/(2) = 16   | SACD félben</sub>
 
-▸ A felső rész 48, az alsó 128 mínusz 48, vagyis 80 köbcenti. Az arányuk 3 az 5-höz.
-<sub>🖥️ képernyőn: ✓ b) fölül 48 cm³, alul 80 cm³</sub>
+▸ A felső rész 32 plusz 16, vagyis 48, az alsó 128 mínusz 48, vagyis 80 köbcenti. Az arányuk 3 az 5-höz.
+<sub>🖥️ képernyőn: fölül = 32 + 16 = 48 | alul = 128 − 48 = 80 | ✓ b) fölül 48 cm³, alul 80 cm³</sub>
 
 ▸ A tipikus hiba: a felezőpontok miatt felezik a térfogatot, vagy nyolcaddal számolnak. Az élarányok szabálya csak háromszög alapú gúlára igaz, ezért kellett kettébontani!
 <sub>🖥️ képernyőn: Nem 1/2 és nem 1/8! Előbb háromszög alapú gúlákra bonts!</sub>
 
 ---
 
-## 17. dia – A homokkupac
+## 18. dia – A homokkupac
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **18**
 
 Az utolsó 2024 májusából, 3 plusz 8 pontért. Egy homokkupac 1,8 méter alkotójú forgáskúpnak tekinthető. b) Mekkora a térfogata, ha az alapkör átmérője 3,1 méter? c) Az 1,8 méter alkotójú forgáskúpok közül mekkora a sugara és a magassága annak, amelyiknek a térfogata maximális? Mekkora ez a térfogat? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (2024. május · emelt, II. rész, 7. b)–c), 11 pont): […] A homok megérkezett, és lerakás után a homokkupac jó közelítéssel egy 1,8 méter alkotójú forgáskúpnak tekinthető.
@@ -322,18 +337,18 @@ c) Határozza meg az 1,8 méter alkotójú forgáskúpok közül annak a sugará
 
 ---
 
-## 18. dia – 7. megoldás: b) a kupac térfogata
+## 19. dia – 7. megoldás: b) a kupac térfogata
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **19**
 
 Megint átmérő az adat. A sugár 3,1 fele, 1,55 méter.
 <sub>🖥️ képernyőn: [ábra: kúp alakú homokkupac] | r = 3,1 : 2 = 1,55 m</sub>
 
-▸ Az alkotó az átfogó. A magasság gyök 1,8 négyzet mínusz 1,55 négyzet, körülbelül 0,915 méter.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | m = √(1,82 − 1,552) ≈ 0,915 m</sub>
+▸ Az alkotó az átfogó: m négyzet plusz 1,55 négyzete egyenlő 1,8 négyzetével. Kivonunk 2,4025-öt: m négyzet egyenlő 0,8375. Gyököt vonunk, a magasság körülbelül 0,915 méter.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | m² + 1,55² = 1,8²   | − 2,4025 | m² = 0,8375   | √ | m ≈ 0,915 m</sub>
 
 ▸ A térfogat 1,55 négyzet pí-szer 0,915 per 3, körülbelül 2,3 köbméter.
-<sub>🖥️ képernyőn: ✓ b) V = (1,552π · 0,915)/(3) ≈ 2,3 m³</sub>
+<sub>🖥️ képernyőn: V ≈ (1,55²π · 0,915)/(3)   | (r²π · m)/(3) | ✓ b) V ≈ 2,3 m³</sub>
 
 ▸ Mindhárom lépés 1 pont. A tipikus hiba: az 1,8-at magasságnak veszik. Az alkotó a kupac oldalán fut le.
 <sub>🖥️ képernyőn: Pontozás: sugár: 1 + magasság: 1 + térfogat: 1</sub>
@@ -343,48 +358,48 @@ Megint átmérő az adat. A sugár 3,1 fele, 1,55 méter.
 
 ---
 
-## 19. dia – 7. megoldás: c) egy változó marad
+## 20. dia – 7. megoldás: c) egy változó marad
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **20**
 
 Két ismeretlen van, r és m, de összeköti őket a Pitagorasz-tétel: r négyzet plusz m négyzet egyenlő 3,24.
-<sub>🖥️ képernyőn: [ábra: kúp, alkotója 1,8 méter] | [ábra: új rész megjelenik] | r2 + m2 = 1,82 = 3,24</sub>
+<sub>🖥️ képernyőn: [ábra: kúp, alkotója 1,8 méter] | [ábra: új rész megjelenik] | r² + m² = 1,8² = 3,24</sub>
 
-▸ Melyiket fejezd ki? A térfogatban r négyzet szerepel, ezért r négyzetet! Így nem lesz gyök a függvényben.
-<sub>🖥️ képernyőn: r² helyére írj m-et: gyök nélkül megy! | r2 = 3,24 − m2</sub>
+▸ Melyiket fejezd ki? A térfogatban r négyzet szerepel, ezért r négyzetet! Kivonunk m négyzetet: r négyzet egyenlő 3,24 mínusz m négyzet. Így nem lesz gyök a függvényben.
+<sub>🖥️ képernyőn: r²-et fejezd ki: gyök nélkül megy! | r² + m² = 3,24   | − m² | r² = 3,24 − m²</sub>
 
-▸ A térfogat: pí per 3, szorozva 3,24m mínusz m köbbel. Az m 0 és 1,8 között lehet.
-<sub>🖥️ képernyőn: V(m) = (π)/(3)(3,24m − m3),   0 &lt; m &lt; 1,8</sub>
+▸ A térfogat r négyzet pí-szer m per 3. Az r négyzet helyére beírjuk, amit kaptunk: pí per 3, szorozva 3,24m mínusz m köbbel. Az m 0 és 1,8 között lehet.
+<sub>🖥️ képernyőn: V = (r²π · m)/(3) | V(m) = (π)/(3)(3,24m − m³)   | 0 &lt; m &lt; 1,8</sub>
 
 ▸ Az értelmezési tartományt mindig írd oda, mert abból derül ki, hogy a negatív gyök kiesik.
 <sub>🖥️ képernyőn: Értelmezési tartomány nélkül a megoldás hiányos!</sub>
 
 ---
 
-## 20. dia – 7. megoldás: c) a maximum
+## 21. dia – 7. megoldás: c) a maximum
 
-🎙️ Hangfájl: **20**
+🎙️ Hangfájl: **21**
 
 Ez a függvény képe. Ott lehet maximuma, ahol a derivált nulla. Pí per 3-szor 3,24 mínusz 3m négyzet egyenlő nulla.
-<sub>🖥️ képernyőn: [ábra: a térfogat grafikonja az m függvényében] | V’(m) = (π)/(3)(3,24 − 3m2) = 0</sub>
+<sub>🖥️ képernyőn: [ábra: a térfogat grafikonja az m függvényében] | V’(m) = (π)/(3)(3,24 − 3m²) | (π)/(3)(3,24 − 3m²) = 0   | : (π)/(3)</sub>
 
-▸ Az m négyzet 1,08, az m pozitív, tehát gyök 1,08, körülbelül 1,04 méter.
-<sub>🖥️ képernyőn: m2 = 1,08   ⟶   m = √1,08 ≈ 1,04 m</sub>
+▸ Osztunk pí harmaddal, és hozzáadunk 3m négyzetet: 3,24 egyenlő 3m négyzet. Osztunk 3-mal: m négyzet 1,08. Az m pozitív, tehát gyök 1,08, körülbelül 1,04 méter.
+<sub>🖥️ képernyőn: 3,24 − 3m² = 0   | + 3m²,   : 3 | 1,08 = m²   | √   (m &gt; 0) | √1,08 ≈ 1,04 m = m</sub>
 
 ▸ Itt a derivált pozitívból negatívba vált, tehát ez valóban maximum. Ezt le kell írni, 1 pontot ér.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | V’ előjele + ⟶ −,   tehát maximum</sub>
 
-▸ Az r négyzet 3,24 mínusz 1,08, az 2,16, a sugár körülbelül 1,47 méter.
-<sub>🖥️ képernyőn: r = √(3,24 − 1,08) = √2,16 ≈ 1,47 m</sub>
+▸ Az r négyzet 3,24 mínusz 1,08, az 2,16. Gyököt vonunk: a sugár körülbelül 1,47 méter.
+<sub>🖥️ képernyőn: r² = 3,24 − 1,08 = 2,16   | √ | r = √2,16 ≈ 1,47 m</sub>
 
 ▸ A maximális térfogat pí per 3-szor 2,16-szor gyök 1,08, körülbelül 2,35 köbméter.
-<sub>🖥️ képernyőn: ✓ c) r ≈ 1,47 m,   m ≈ 1,04 m,   V ≈ 2,35 m³</sub>
+<sub>🖥️ képernyőn: V = (π)/(3) · 2,16 · √1,08 | ✓ c) r ≈ 1,47 m,   m ≈ 1,04 m,   V ≈ 2,35 m³</sub>
 
 ---
 
-## 21. dia – 7. feladat: mire ment el a pont?
+## 22. dia – 7. feladat: mire ment el a pont?
 
-🎙️ Hangfájl: **21**
+🎙️ Hangfájl: **22**
 
 A c) rész 8 pontja: a Pitagorasz-összefüggés, a térfogat egy változóval, a derivált nullhelyének gondolata, a derivált, az m, a maximum indoklása, az r és a térfogat. Mind 1-1 pont.
 <sub>🖥️ képernyőn: Pontozás: r² kifejezve: 1 + V(m): 1 + V’ = 0 elve: 1 + V’: 1 + m: 1 + indoklás: 1 + r: 1 + V: 1</sub>
@@ -392,8 +407,8 @@ A c) rész 8 pontja: a Pitagorasz-összefüggés, a térfogat egy változóval, 
 ▸ Ellenőrzés: a b) rész kupaca 2,30, a maximum 2,35 köbméter. A maximum valóban nagyobb, de alig. Szabó úr kupaca majdnem a legnagyobb volt.
 <sub>🖥️ képernyőn: Ellenőrzés: b) 2,30 m³ &lt; c) 2,35 m³</sub>
 
-▸ Szép összefüggés: az r négyzet a duplája az m négyzetnek, tehát r egyenlő gyök 2-ször m. Ez bármekkora alkotónál így van.
-<sub>🖥️ képernyőn: r2 = 2,16 = 2 · 1,08 = 2m2   ⟶   r = √2 · m   (mindig!)</sub>
+▸ Szép összefüggés: az r négyzet, a 2,16, a duplája az m négyzetnek, az 1,08-nak. Gyököt vonva r egyenlő gyök 2-ször m. Ez bármekkora alkotónál így van.
+<sub>🖥️ képernyőn: r² = 2 · 1,08 = 2m²   | √ | r = √2 · m   | mindig így van!</sub>
 
 ▸ Megoldható az alkotó hajlásszögével is: az útmutató második megoldása így halad. Deriválni viszont az első út könnyebb.
 <sub>🖥️ képernyőn: másik út: r = 1,8 cos α,   m = 1,8 sin α</sub>
@@ -403,9 +418,9 @@ A c) rész 8 pontja: a Pitagorasz-összefüggés, a térfogat egy változóval, 
 
 ---
 
-## 22. dia – Mire figyelj?
+## 23. dia – Mire figyelj?
 
-🎙️ Hangfájl: **22**
+🎙️ Hangfájl: **23**
 
 Nézzük, mit tanultunk! Hajlásszögnél először rajzold meg a merőleges vetületet.
 <sub>🖥️ képernyőn: egyenes és sík szöge: az egyenes és a merőleges vetülete</sub>
@@ -424,9 +439,9 @@ Nézzük, mit tanultunk! Hajlásszögnél először rajzold meg a merőleges vet
 
 ---
 
-## 23. dia – Összegzés és házi kihívás
+## 24. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **23**
+🎙️ Hangfájl: **24**
 
 Ügyes voltál: hat érettségi feladatrész, 34 pont! Jöjjön a házi kihívás. Egy kúp alakú, csúcsával lefelé álló tartály 2 méter mély, a nyílásának sugara 1 méter. a) Hány liter víz van benne, ha 1 méter magasan áll a víz? b) Hány centivel emelkedik a vízszint, ha még 100 liter vizet öntünk bele?
 <sub>🖥️ képernyőn: Feladat ★★★ (Gyakorló feladat): Egy forgáskúp alakú, csúcsával lefelé álló tartály 2 m mély, nyílásának sugara 1 m.
@@ -441,4 +456,4 @@ b) Hány centiméterrel emelkedik a vízszint, ha még 100 liter vizet öntünk 
 
 ---
 
-*Becsült hossz: kb. 14 perc.*
+*Becsült hossz: kb. 16 perc.*

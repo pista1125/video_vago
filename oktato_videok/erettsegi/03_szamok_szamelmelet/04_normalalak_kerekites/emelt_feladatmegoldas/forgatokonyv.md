@@ -153,8 +153,11 @@ Figyeld, hogy itt fordított a mennyiség: a mérföld per gallon azt mondja, me
 ▸ Egy gallonnal 25,4 mérföldet, vagyis 25,4-szer 1,61, kb. 40,89 kilométert tesz meg.
 <sub>🖥️ képernyőn: 25,4 · 1,61 ≈ 40,89 km / gallon</sub>
 
-▸ 100 kilométerhez 100 osztva 40,89, kb. 2,45 gallon kell. Ez 2,45-ször 3,79, kb. 9,29 liter.
-<sub>🖥️ képernyőn: 100 : 40,89 ≈ 2,45 gallon   ⟶   2,45 · 3,79 ≈ 9,29 liter</sub>
+▸ 100 kilométerhez 100 osztva 40,89, kb. 2,45 gallon kell.
+<sub>🖥️ képernyőn: 100 : 40,89 ≈ 2,45 gallon</sub>
+
+▸ Ez 2,45-ször 3,79, kb. 9,29 liter.
+<sub>🖥️ képernyőn: 2,45 · 3,79 ≈ 9,29 liter</sub>
 
 ▸ Egy tizedesjegyre: 9,3 liter per 100 kilométer. Reális, egy átlagos autó ennyit fogyaszt.
 <sub>🖥️ képernyőn: ✓ ≈ 9,3 liter / 100 km</sub>
@@ -178,8 +181,11 @@ Egy vízcsepp térfogata kb. 0,05 milliliter. A Balaton víztérfogata kb. 1,9 k
 ▸ Egy köbméter 1000 liter, egy liter 1000 milliliter. Tehát egy köbméter 10 a hatodikon milliliter.
 <sub>🖥️ képernyőn: 1 m³ = 103 l = 106 ml   ⟶   1,9 · 1015 ml</sub>
 
-▸ Osztva 0,05-tel, vagyis szorozva 20-szal: 38-szor 10 a tizenötödiken, normálalakban 3,8-szor 10 a tizenhatodikon.
-<sub>🖥️ képernyőn: ✓ 1,9 · 1015 : 0,05 = 38 · 1015 = 3,8 · 1016 csepp</sub>
+▸ Osztunk 0,05-tel, ez ugyanaz, mint 20-szal szorozni: 38-szor 10 a tizenötödiken.
+<sub>🖥️ képernyőn: 1,9 · 10¹⁵ : 0,05 = 1,9 · 10¹⁵ · 20 | = 38 · 10¹⁵   | 38 = 3,8 · 10</sub>
+
+▸ Normálalakban 3,8-szer 10 a tizenhatodikon csepp.
+<sub>🖥️ képernyőn: ✓ ≈ 3,8 · 1016 csepp</sub>
 
 ▸ A tipikus hiba: a köbkilométert úgy váltani, mintha hosszúság lenne, ezerrel szorozva. A köbös egységnél a váltószám is köbre emelkedik!
 <sub>🖥️ képernyőn: km → m: 103,   km² → m²: 106,   km³ → m³: 109</sub>
@@ -236,8 +242,11 @@ A térfogat 4 a köbön, 64 köbcentiméter. A sűrűség tömeg per térfogat: 
 Egy homokszem térfogata: négyharmad pí r köb, kb. 0,00419 köbmilliméter.
 <sub>🖥️ képernyőn: Vszem = (4 · 0,1³ · π)/(3) ≈ 0,00419 mm³</sub>
 
-▸ A homok 2 deciliter 60 százaléka, 1,2 deciliter, vagyis 0,12 köbdeciméter. Köbmilliméterben? Egy deciméter 100 milliméter, így egy köbdeciméter 10 a hatodikon köbmilliméter. Ez 120 ezer köbmilliméter.
-<sub>🖥️ képernyőn: 0,6 · 2 dl = 0,12 dm³ = 0,12 · 106 mm³ = 120 000 mm³</sub>
+▸ A homok 2 deciliter 60 százaléka, 1,2 deciliter, vagyis 0,12 köbdeciméter.
+<sub>🖥️ képernyőn: 0,6 · 2 dl = 1,2 dl = 0,12 dm³   | 1 dm³ = 10⁶ mm³</sub>
+
+▸ Köbmilliméterben? Egy deciméter 100 milliméter, így egy köbdeciméter 10 a hatodikon köbmilliméter. Ez 120 ezer köbmilliméter.
+<sub>🖥️ képernyőn: = 0,12 · 10⁶ mm³ | = 120 000 mm³</sub>
 
 ▸ Becslés: 120 ezer osztva kb. 0,004-del, az 3-szor 10 a hetediken, vagyis kb. 30 millió.
 <sub>🖥️ képernyőn: Becslés: 1,2 · 105 : (4 · 10−3) = 3 · 107</sub>

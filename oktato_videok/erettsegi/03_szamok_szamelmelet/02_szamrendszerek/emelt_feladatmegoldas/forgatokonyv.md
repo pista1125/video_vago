@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–13. dia)
+3. **A lecke** (02–14. dia)
 
 ---
 
@@ -155,23 +155,35 @@ Melyik számrendszerben igaz, hogy 3, 5 szorozva 4-gyel egyenlő 1, 5, 2? Állí
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Melyik a alapú számrendszerben igaz:   35a · 4 = 152a ? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Először a kikötés: a legnagyobb jegy az 5, tehát az alap legalább 6, és egész.
+---
+
+## 08. dia – Ismeretlen alap szorzással – megoldás
+
+🎙️ Hangfájl: **08**
+
+Először a kikötés: a legnagyobb jegy az 5, tehát az alap legalább 6, és egész.
 <sub>🖥️ képernyőn: kikötés:   a &gt; 5,   a egész</sub>
 
 ▸ Tízesbe írva: 3a meg 5, szorozva 4-gyel, egyenlő a négyzet meg 5a meg 2.
-<sub>🖥️ képernyőn: (3a + 5) · 4 = a2 + 5a + 2</sub>
+<sub>🖥️ képernyőn: (3a + 5) · 4 = a² + 5a + 2   | zárójelbontás</sub>
 
-▸ Rendezve: a négyzet mínusz 7a mínusz 18 egyenlő 0. A gyökök 9 és mínusz 2.
-<sub>🖥️ képernyőn: a2 − 7a − 18 = 0   ⟶   a = 9   vagy   a = −2</sub>
+▸ Kibontjuk a zárójelet: 12a plusz 20. Aztán mindkét oldalból elveszünk 12a-t és 20-at.
+<sub>🖥️ képernyőn: 12a + 20 = a² + 5a + 2   | − 12a,   − 20</sub>
+
+▸ Marad 0 egyenlő a négyzet mínusz 7a mínusz 18. A megoldóképletben a gyök alatt 49 plusz 72, vagyis 121 áll, a gyöke 11.
+<sub>🖥️ képernyőn: 0 = a² − 7a − 18   | megoldóképlet | a = (7 ± √(49 + 72))/(2) = (7 ± 11)/(2)</sub>
+
+▸ Az egyik gyök 18 per 2, vagyis 9, a másik mínusz 4 per 2, vagyis mínusz 2.
+<sub>🖥️ képernyőn: a1 = 9 | a2 = −2   | a kikötés kizárja</sub>
 
 ▸ A mínusz 2-t a kikötés kizárja. Marad a 9. Ellenőrzés: 32-szer 4 az 128, és az 1, 5, 2 kilencesben 81 meg 45 meg 2, szintén 128.
 <sub>🖥️ képernyőn: ✓ a = 9      359 · 4 = 32 · 4 = 128 = 81 + 45 + 2 = 1529 ✓</sub>
 
 ---
 
-## 08. dia – Nyolcasban és kilencesben is háromjegyű
+## 09. dia – Nyolcasban és kilencesben is háromjegyű
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
 
 Jöjjön egy érettségi feladat 7 pontért! A nyolcas számrendszerben háromjegyű számok közül választunk egyet. Mennyi a valószínűsége, hogy a kilences számrendszerben is háromjegyű? Tipp: írd fel a határokat tízesben. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (2021. október · emelt 3. b), 7 pont): A 8-as számrendszerben háromjegyű pozitív egész számok közül véletlenszerűen kiválasztunk egyet. Mennyi a valószínűsége annak, hogy a kiválasztott szám a 9-es számrendszerben is háromjegyű? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -179,9 +191,9 @@ Jöjjön egy érettségi feladat 7 pontért! A nyolcas számrendszerben háromje
 
 ---
 
-## 09. dia – Nyolcasban és kilencesben is háromjegyű – megoldás
+## 10. dia – Nyolcasban és kilencesben is háromjegyű – megoldás
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **10**
 
 Nyolcasban a háromjegyűek az 1, 0, 0-tól, vagyis 64-től, a 7, 7, 7-ig, vagyis 511-ig tartanak. Ez 511 mínusz 63, vagyis 448 szám. Ez az összes eset.
 <sub>🖥️ képernyőn: 8-asban háromjegyű:   1008 = 64   …   7778 = 511   ⟶   511 − 63 = 448</sub>
@@ -200,9 +212,9 @@ Nyolcasban a háromjegyűek az 1, 0, 0-tól, vagyis 64-től, a 7, 7, 7-ig, vagyi
 
 ---
 
-## 10. dia – A videó eleji fejtörő: 1001ₐ és 11ₐ
+## 11. dia – A videó eleji fejtörő: 1001ₐ és 11ₐ
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **11**
 
 És itt a videó eleji kérdés! Bizonyítsd be, hogy bármely, legalább 2 alapú számrendszerben az 1, 0, 0, 1 osztható az 1, 1-gyel! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Igazolja, hogy bármely a ≥ 2 alapú számrendszerben az 1001a szám osztható a 11a számmal! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -210,9 +222,9 @@ Nyolcasban a háromjegyűek az 1, 0, 0-tól, vagyis 64-től, a 7, 7, 7-ig, vagyi
 
 ---
 
-## 11. dia – A videó eleji fejtörő: 1001ₐ és 11ₐ – megoldás
+## 12. dia – A videó eleji fejtörő: 1001ₐ és 11ₐ – megoldás
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **12**
 
 Írjuk fel tízesben, a-val: az 1, 0, 0, 1 az a köb meg 1. Az 1, 1 az a meg 1.
 <sub>🖥️ képernyőn: 1001a = a3 + 1      11a = a + 1</sub>
@@ -231,9 +243,9 @@ Nyolcasban a háromjegyűek az 1, 0, 0-tól, vagyis 64-től, a 7, 7, 7-ig, vagyi
 
 ---
 
-## 12. dia – Emlékszel még?
+## 13. dia – Emlékszel még?
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **13**
 
 Két emelt szintű érettségi feladat már szerepelt más videóban. Az egyik: hány hétjegyű kettes számrendszerbeli szám van, amelyben legfeljebb két 0 jegy áll?
 <sub>🖥️ képernyőn: 2024. május · emelt 2. a): Hány olyan hétjegyű szám van a kettes számrendszerben, amelyben legfeljebb két darab 0 számjegy található?</sub>
@@ -246,9 +258,9 @@ Két emelt szintű érettségi feladat már szerepelt más videóban. Az egyik: 
 
 ---
 
-## 13. dia – Összegzés és házi kihívás
+## 14. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **14**
 
 Ügyes voltál, hét feladat! Jöjjön a házi kihívás: hány olyan pozitív egész szám van, amely kettes számrendszerben tízjegyű, hármasban pedig hatjegyű?
 <sub>🖥️ képernyőn: Feladat ★★ (Gyakorló feladat): Hány olyan pozitív egész szám van, amely a kettes számrendszerben tízjegyű, a hármas számrendszerben pedig hatjegyű?</sub>

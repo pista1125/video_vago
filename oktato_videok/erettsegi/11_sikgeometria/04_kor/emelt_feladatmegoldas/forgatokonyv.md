@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 55 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–19. dia)
+3. **A lecke** (02–21. dia)
 
 ---
 
@@ -71,8 +71,8 @@ a) Mekkora a 2000 Ft-os nyereményt tartalmazó, 36°-os középponti szögű k�
 A kerék tíz 36 fokos cikkből áll. A külső sugár 100 per 2, az 50 centi, a belső 50 mínusz 20, az 30 centi.
 <sub>🖥️ képernyőn: [ábra: körgyűrű alakú szerencsekerék tíz 36 fokos cikkel] | [ábra: új rész megjelenik] | R = 100 : 2 = 50 cm,   r = 50 − 20 = 30 cm</sub>
 
-▸ A 36 fok a teljes kör tizede. A körgyűrű területe pí szorozva 2500 mínusz 900-zal, ennek a tizede 160 pí, körülbelül 503 négyzetcenti.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T = π(502 − 302) · (36°)/(360°) = 1600π : 10 = 160π | ✓ T = 160π ≈ 503 cm2</sub>
+▸ A 36 fok a teljes kör tizede. A körgyűrű területe pí szorozva 2500 mínusz 900-zal, ez 1600 pí. Ennek a tizede 160 pí, körülbelül 503 négyzetcenti.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T = π(50² − 30²) · (36°)/(360°) | T = 1600π · (1)/(10) | T = 160π   | ≈ 502,7 cm² | ✓ T = 160π ≈ 503 cm2</sub>
 
 ▸ A pontozás: a külső sugár 1, a belső sugár 1, a terület 1 pont. A feladat többi része valószínűség, az egy másik témakörbe tartozik.
 <sub>🖥️ képernyőn: Pontozás: R = 50 cm: 1 + r = 30 cm: 1 + T = 160π ≈ 503 cm²: 1</sub>
@@ -133,27 +133,39 @@ c) Határozza meg a háromszög köré írható kör sugarának hosszát! | [⏸
 
 ---
 
-## 07. dia – 3. megoldás: tengelymetszetek és Thalész
+## 07. dia – 3. megoldás: az egyenes és a tengelymetszetek
 
 🎙️ Hangfájl: **07**
 
-A C, P egyenes egy irányvektora a 3; 4 vektor, így egy normálvektora a 4; mínusz 3. Az egyenes egyenlete: 4x mínusz 3y egyenlő mínusz 18.
-<sub>🖥️ képernyőn: [ábra: a CP egyenes és a két tengely derékszögű háromszöge, köré írt körével] | irányvektor CP(3; 4)   ⟶   4x − 3y = −18</sub>
+A C, P egyenes egy irányvektora a 3; 4 vektor, így egy normálvektora a 4; mínusz 3. A C koordinátáit beírva: 4x mínusz 3y egyenlő 4-szer mínusz 6, mínusz 3-szor mínusz 2, az mínusz 18.
+<sub>🖥️ képernyőn: [ábra: a CP egyenes és a két tengely derékszögű háromszöge, köré írt körével] | irányvektor: CP(3; 4)   ⟶   normálvektor: n(4; −3) | 4x − 3y = 4 · (−6) − 3 · (−2)   | C(−6; −2) | 4x − 3y = −18</sub>
 
-▸ Az y egyenlő 0 helyettesítéssel az x tengelyt a mínusz 4,5-nél, az x egyenlő 0-val az y tengelyt a 6-nál metszi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | y = 0: x = −4,5;    x = 0: y = 6</sub>
+▸ Az x tengelyen y egyenlő 0: 4x egyenlő mínusz 18. Osztok 4-gyel: x egyenlő mínusz 4,5.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 4x = −18   | : 4   (y = 0) | x = −4,5</sub>
 
-▸ Pitagorasz-tétellel az átfogó: 4,5 négyzet plusz 6 négyzet gyöke, az 7,5. A Thalész-tétel megfordítása miatt a köré írt kör sugara az átfogó fele: 3,75.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | √(4,5² + 62) = √56,25 = 7,5   ⟶   R = (7,5)/(2) = 3,75 | ✓ R = 3,75 egység</sub>
+▸ Az y tengelyen x egyenlő 0: mínusz 3y egyenlő mínusz 18. Osztok mínusz 3-mal: y egyenlő 6. A két tengelymetszet tehát a mínusz 4,5; 0 és a 0; 6 pont.
+<sub>🖥️ képernyőn: −3y = −18   | : (−3)   (x = 0) | y = 6</sub>
+
+---
+
+## 08. dia – 3. megoldás: Pitagorasz és Thalész
+
+🎙️ Hangfájl: **08**
+
+A háromszög befogói 4,5 és 6. Pitagorasz-tétellel az átfogó négyzete 20,25 plusz 36, az 56,25. Gyököt vonok: az átfogó 7,5.
+<sub>🖥️ képernyőn: [ábra: a CP egyenes és a két tengely derékszögű háromszöge, köré írt körével] | [ábra: új rész megjelenik] | c² = 4,5² + 6²   | c az átfogó | c² = 56,25   | √ | c = 7,5</sub>
+
+▸ A Thalész-tétel megfordítása miatt a köré írt kör sugara az átfogó fele: 3,75.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | Thalész megfordítása:   R = (c)/(2) = (7,5)/(2) = 3,75 | ✓ R = 3,75 egység</sub>
 
 ▸ A pontozás: az irányvektor 1, az egyenlet 1, a két tengelymetszet 1-1, az átfogó 1, a sugár 1 pont. Az útmutató az R egyenlő a-szor b-szer c per 4T képletet is elfogadja.
 <sub>🖥️ képernyőn: Pontozás: irányvektor: 1 + egyenlet: 1 + (−4,5; 0): 1 + (0; 6): 1 + átfogó 7,5: 1 + R = 3,75: 1      (vagy R = (abc)/(4T) = (4,5 · 6 · 7,5)/(4 · 13,5))</sub>
 
 ---
 
-## 08. dia – Bizonyítás: merőlegesek az érintőre
+## 09. dia – Bizonyítás: merőlegesek az érintőre
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
 
 A negyedik egy bizonyítás, gyakorló feladat. Az A, B átmérőjű kör egy C pontjában érintőt húzunk. A-ból és B-ből merőlegest bocsátunk az érintőre, a talppontok P és Q. Bizonyítsd be, hogy A, P plusz B, Q egyenlő A, B! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Az AB átmérőjű kör C pontjában érintőt húzunk. Az A és a B pontból merőlegest bocsátunk az érintőre, a talppontok P és Q.
@@ -165,9 +177,9 @@ Bizonyítsd be, hogy AP + BQ = AB! | [⏸ Állítsd meg a videót! – 5 mp-es v
 
 ---
 
-## 09. dia – 4. megoldás: a trapéz középvonala
+## 10. dia – 4. megoldás: a trapéz középvonala
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **10**
 
 Az ábrán A, P és B, Q merőleges az érintőre, tehát párhuzamosak. Az A, B, Q, P négyszög derékszögű trapéz.
 <sub>🖥️ képernyőn: [ábra: AB átmérőjű kör, a C-beli érintő, A-ból és B-ből merőlegesek az érintőre] | [ábra: új rész megjelenik] | AP ⊥ e,  BQ ⊥ e   ⟶   AP ∥ BQ:   ABQP trapéz</sub>
@@ -178,17 +190,20 @@ Az ábrán A, P és B, Q merőleges az érintőre, tehát párhuzamosak. Az A, B
 ▸ O az A, B felezőpontja. A párhuzamos szelők tétele miatt az O-n átmenő párhuzamos a P, Q szárat is felezi: C a P, Q felezőpontja. Tehát O, C a trapéz középvonala.
 <sub>🖥️ képernyőn: AO = OB ⟶ PC = CQ   ⟶   OC a trapéz középvonala</sub>
 
-▸ A középvonal hossza a két alap számtani közepe: O, C egyenlő A, P plusz B, Q per 2. De O, C sugár, a sugár kétszerese pedig az átmérő. Kész!
-<sub>🖥️ képernyőn: r = OC = (AP + BQ)/(2)   ⟶   AP + BQ = 2r = AB ✓ | AP + BQ = AB  ∎</sub>
+▸ A középvonal hossza a két alap számtani közepe: O, C egyenlő A, P plusz B, Q per 2. De O, C sugár, tehát r egyenlő A, P plusz B, Q per 2.
+<sub>🖥️ képernyőn: r = OC = (AP + BQ)/(2)   | · 2</sub>
+
+▸ Szorzok 2-vel: 2r egyenlő A, P plusz B, Q. A sugár kétszerese pedig az átmérő, az A, B. Kész!
+<sub>🖥️ képernyőn: 2r = AP + BQ   | 2r = AB | AP + BQ = AB  ∎</sub>
 
 ▸ Ellenőrzés egy konkrét esettel: 5 sugárnál és 60 fokos helyzetnél A, P 7,5, B, Q 2,5, az összegük 10, az átmérő.
 <sub>🖥️ képernyőn: Ellenőrzés: r = 5, C a 60°-os helyen: AP = 7,5, BQ = 2,5 ⟶ 10 = AB ✓</sub>
 
 ---
 
-## 10. dia – Háromszög szerkesztése látószögkörívvel
+## 11. dia – Háromszög szerkesztése látószögkörívvel
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **11**
 
 Az ötödik gyakorló feladat. Szerkeszd meg azt a háromszöget, amelynek egyik oldala c egyenlő 6 centi, a vele szemközti szög 60 fok, és a c oldalhoz tartozó magasság 4 centi! Hány megoldás van? Mekkora lehet legfeljebb a magasság? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Szerkeszd meg azt az ABC háromszöget, amelyben c = 6 cm, γ = 60° és mc = 4 cm!
@@ -200,9 +215,9 @@ Hány (nem egybevágó) megoldás van? Legfeljebb mekkora lehet mc (c = 6 cm és
 
 ---
 
-## 11. dia – 5. megoldás: két ponthalmaz metszete
+## 12. dia – 5. megoldás: két ponthalmaz metszete
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **12**
 
 Vedd fel az A, B szakaszt, és szerkeszd meg a 60 fokos látószögkörívét, ahogy a tananyagban. A sugara 2 gyök 3, a középpont gyök 3 távolságra van A, B-től.
 <sub>🖥️ képernyőn: [ábra: az AB szakasz 60 fokos látószögköríve és a tőle 4 egységre húzott párhuzamosok] | [ábra: új rész megjelenik] | R = (6)/(√3) = 2√3 ≈ 3,46,   O₁ távolsága AB-től: √3 ≈ 1,73</sub>
@@ -221,9 +236,9 @@ Vedd fel az A, B szakaszt, és szerkeszd meg a 60 fokos látószögkörívét, a
 
 ---
 
-## 12. dia – A videó eleji fejtörő: a legjobb szög
+## 13. dia – A videó eleji fejtörő: a legjobb szög
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **13**
 
 És itt a videó eleji kérdés! A futás vonala a kapufáktól 9 és 16 méterre metszi a gólvonalat. Hol látszik a kapu a legnagyobb szögben?
 <sub>🖥️ képernyőn: [ábra: a kapufák a gólvonalon, a futás vonala merőleges rá; a kapufákon átmenő, a vonalat érintő kör] | kapufák a gólvonalon: 9 m és 16 m a futás vonalától</sub>
@@ -231,17 +246,20 @@ Vedd fel az A, B szakaszt, és szerkeszd meg a 60 fokos látószögkörívét, a
 ▸ A kapufákon át rajzolj olyan kört, amely érinti a futás vonalát! A T érintési pontból a kapu valamekkora szögben látszik. A vonal minden más pontja a körön kívül van, onnan kisebb szögben látszik.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a vonalat érintő kör: a többi pont kívül van ⟶ ott kisebb a látószög</sub>
 
-▸ A kör középpontja a kapufák felezőmerőlegesén van, 12,5 méterre a futás vonalától, és ez a sugár is. A középpontból a közelebbi kapufáig is sugár: Pitagorasszal 12,5 négyzet mínusz 3,5 négyzet gyöke, az 12 méter.
-<sub>🖥️ képernyőn: R = (9 + 16)/(2) = 12,5;   √(12,5² − 3,5²) = √144 = 12</sub>
+▸ A kör középpontja a kapufák felezőmerőlegesén van, 12,5 méterre a futás vonalától, és ez a sugár is. A kapu 7 méter széles, a fele 3,5. Legyen x a középpont távolsága a gólvonaltól! Pitagorasz-tétel: x négyzet plusz 3,5 négyzet egyenlő 12,5 négyzet.
+<sub>🖥️ képernyőn: R = (9 + 16)/(2) = 12,5;   a fél kapu: (16 − 9) : 2 = 3,5 | x² + 3,5² = 12,5²   | − 12,25</sub>
+
+▸ Kivonok 12,25-ot: x négyzet egyenlő 144. Gyököt vonok: x egyenlő 12 méter. Ugyanilyen messze van a gólvonaltól a T pont is.
+<sub>🖥️ képernyőn: x² = 144   | √ | x = 12</sub>
 
 ▸ Tehát a gólvonaltól 12 méterre a legnagyobb a szög, körülbelül 16,3 fok. Általánosan: 9-szer 16 gyöke. Például 21 méternél csak 14,1 fok.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ a gólvonaltól 12 m-re (= √(9 · 16)), ≈ 16,3°</sub>
 
 ---
 
-## 13. dia – Az akvárium
+## 14. dia – Az akvárium
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **14**
 
 A hatodik 2026 májusából, 8 pontért. Egy akvárium alaplapja egy A, B, C, D téglalapból és a téglalap C, D élére illeszkedő körszeletből áll. A, B egyenlő 80, B, C egyenlő 30 centi. A körszelet körívének középpontja az A, B szakasz felezőpontja. Az akvárium 35 centi magas. Határozd meg az akvárium térfogatát literben, egészre kerekítve! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (2026. május · emelt, II. rész, 9. a), 8 pont): A bal oldali ábrán látható akvárium alaplapja a jobb oldali vázlatos ábrán látható síkidom. Az alaplap az ABCD téglalapból és a téglalap CD élére illeszkedő körszeletből áll. A téglalap oldalai AB = 80 cm és BC = 30 cm hosszúak. A körszelet körívének középpontja az AB szakasz felezőpontja. Az akvárium 35 cm magas. (Az akváriumot alkotó test bármely, az alaplappal párhuzamos síkmetszete egybevágó az alaplappal. Az akvárium oldalélei merőlegesek az alaplapra.)
@@ -253,24 +271,24 @@ a) Határozza meg az akvárium térfogatát! Válaszát literben, egészre kerek
 
 ---
 
-## 14. dia – 6. megoldás: a körív sugara és szöge
+## 15. dia – 6. megoldás: a körív sugara és szöge
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
 
-Az F, B, C háromszög derékszögű: F, B 40, B, C 30. Pitagorasz-tétellel F, C egyenlő 50 centi. Ez a körív sugara, ismerős 3, 4, 5 arány!
-<sub>🖥️ képernyőn: [ábra: az akvárium alaplapja: téglalap és a CD húrra illeszkedő körszelet, a körív középpontja az AB felezőpontja] | [ábra: új rész megjelenik] | r = FC = √(402 + 302) = 50 cm</sub>
+Az F, B, C háromszög derékszögű: F, B 40, B, C 30. Pitagorasz-tétellel F, C négyzet egyenlő 40 négyzet plusz 30 négyzet, az 2500. Gyököt vonok: F, C egyenlő 50 centi. Ez a körív sugara, ismerős 3, 4, 5 arány!
+<sub>🖥️ képernyőn: [ábra: az akvárium alaplapja: téglalap és a CD húrra illeszkedő körszelet, a körív középpontja az AB felezőpontja] | [ábra: új rész megjelenik] | FC² = 40² + 30²   | FBC △ | FC² = 2500   | √ | FC = 50   | r = 50 cm</sub>
 
-▸ A C, D ívhez tartozó középponti szög legyen alfa. Az F-ből a C, D-re bocsátott merőleges felezi. A fél szög tangense 40 per 30.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | tg (α)/(2) = (40)/(30)   ⟶   (α)/(2) ≈ 53,13°   ⟶   α ≈ 106,3°</sub>
+▸ A C, D ívhez tartozó középponti szög legyen alfa. Az F-ből a C, D-re bocsátott merőleges felezi. A fél szög tangense 40 per 30, ebből a fél szög körülbelül 53,13 fok. Szorzok 2-vel: alfa körülbelül 106,3 fok.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | tg (α)/(2) = (40)/(30)   | visszakeresés | (α)/(2) ≈ 53,13°   | · 2 | α ≈ 106,3°</sub>
 
 ▸ A körcikk területe: 106,3 per 360, szorozva 2500 pível, körülbelül 2319 négyzetcenti. Az F, C, D háromszög területe 80-szor 30 per 2, az 1200.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | Tcikk = (106,3°)/(360°) · 502π ≈ 2319 cm2;   TFCD = (80 · 30)/(2) = 1200 cm2</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | Tcikk = (106,3°)/(360°) · 502π ≈ 2319;   TFCD = (80 · 30)/(2) = 1200  (cm2)</sub>
 
 ---
 
-## 15. dia – 6. megoldás: térfogat és pontozás
+## 16. dia – 6. megoldás: térfogat és pontozás
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **16**
 
 A körszelet a körcikk mínusz a háromszög: 2319 mínusz 1200, az 1119. Az alaplap ehhez hozzá a téglalap 2400 négyzetcentije: 3519 négyzetcenti.
 <sub>🖥️ képernyőn: Tszelet ≈ 2319 − 1200 = 1119;   Talap ≈ 2400 + 1119 = 3519 cm2</sub>
@@ -289,9 +307,9 @@ A körszelet a körcikk mínusz a háromszög: 2319 mínusz 1200, az 1119. Az al
 
 ---
 
-## 16. dia – Két érintkező kör és a közös érintő
+## 17. dia – Két érintkező kör és a közös érintő
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
 A hetedik gyakorló feladat. Két kör sugara 6 és 2 centi, kívülről érintik egymást az E pontban. Egyik közös külső érintőjük a nagy kört A-ban, a kicsit B-ben érinti. Milyen hosszú az A, B szakasz? Mekkora a két kör és az A, B szakasz által közrezárt terület? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Két kör, k₁ (R = 6 cm) és k₂ (r = 2 cm) kívülről érinti egymást az E pontban. Egyik közös külső érintőjük k₁-et A-ban, k₂-t B-ben érinti.
@@ -304,30 +322,42 @@ b) Mekkora a két kör és az AB szakasz által közrezárt (kis, görbe oldalú
 
 ---
 
-## 17. dia – 7. megoldás: trapéz mínusz két körcikk
+## 18. dia – 7. megoldás: a) az AB szakasz
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **18**
 
-Az O 1, O 2 távolság 6 plusz 2, az 8. Az O 2-ből húzott párhuzamos egy derékszögű háromszöget vág le: az átfogója 8, a befogója 6 mínusz 2, vagyis 4. A, B tehát 8 négyzet mínusz 4 négyzet gyöke, 4 gyök 3, körülbelül 6,93 centi.
-<sub>🖥️ képernyőn: [ábra: két kívülről érintkező kör, a közös külső érintő és a köztük lévő hézag] | [ábra: új rész megjelenik] | AB = √(82 − 42) = √48 = 4√3 ≈ 6,93 cm</sub>
+Az O 1, O 2 távolság 6 plusz 2, az 8. Az O 2-ből húzott párhuzamos egy derékszögű háromszöget vág le: az átfogója 8, a befogója 6 mínusz 2, vagyis 4. A másik befogó éppen A, B hosszú.
+<sub>🖥️ képernyőn: [ábra: két kívülről érintkező kör, a közös külső érintő és a köztük lévő hézag] | [ábra: új rész megjelenik] | O₁O₂ = 6 + 2 = 8,   a befogó: 6 − 2 = 4</sub>
+
+▸ Pitagorasz-tétel: A, B négyzet plusz 4 négyzet egyenlő 8 négyzet. Kivonok 16-ot: A, B négyzet egyenlő 48. Gyököt vonok: A, B egyenlő gyök 48, vagyis 4 gyök 3, körülbelül 6,93 centi.
+<sub>🖥️ képernyőn: AB² + 4² = 8²   | − 16 | AB² = 48   | √ | AB = √48 = 4√3   | ≈ 6,93 cm</sub>
 
 ▸ A szögek: a derékszögű háromszögben a 4-es befogó a 8-as átfogó fele, ezért az O 1-nél lévő fi szög 60 fok. Az O 2-nél a trapéz szöge 180 mínusz 60, az 120 fok.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | cos φ = (4)/(8) ⟶ φ = 60°;   az O₂-nél: 180° − 60° = 120°</sub>
 
-▸ A trapéz területe: 6 plusz 2 per 2, szorozva a magassággal, 4 gyök 3-mal: 16 gyök 3. A nagy körcikk 60 fokos: 36 pí per 6, az 6 pí. A kis körcikk 120 fokos: 4 pí per 3.
-<sub>🖥️ képernyőn: Ttrapéz = (6 + 2)/(2) · 4√3 = 16√3;   (60°)/(360°) · 36π = 6π;   (120°)/(360°) · 4π = (4π)/(3)</sub>
+---
 
-▸ A hézag: 16 gyök 3 mínusz 6 pí mínusz 4 pí per 3, vagyis 16 gyök 3 mínusz 22 pí per 3. Ez körülbelül 4,67 négyzetcenti.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T = 16√3 − (22π)/(3) ≈ 27,71 − 23,04 ≈ 4,67 cm2</sub>
+## 19. dia – 7. megoldás: b) trapéz mínusz két körcikk
+
+🎙️ Hangfájl: **19**
+
+A trapéz területe: 6 plusz 2 per 2, szorozva a magassággal, 4 gyök 3-mal: 16 gyök 3.
+<sub>🖥️ képernyőn: [ábra: két kívülről érintkező kör, a közös külső érintő és a köztük lévő hézag] | [ábra: új rész megjelenik] | Ttrapéz = (6 + 2)/(2) · 4√3 = 16√3</sub>
+
+▸ A nagy körcikk 60 fokos: 36 pí per 6, az 6 pí. A kis körcikk 120 fokos: 4 pí per 3.
+<sub>🖥️ képernyőn: körcikkek:   (60°)/(360°) · 36π = 6π;   (120°)/(360°) · 4π = (4π)/(3)</sub>
+
+▸ A hézag: 16 gyök 3 mínusz 6 pí mínusz 4 pí per 3. Összevonva 16 gyök 3 mínusz 22 pí per 3. Ez körülbelül 4,67 négyzetcenti.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T = 16√3 − 6π − (4π)/(3)   | összevonás | T = 16√3 − (22π)/(3)   | ≈ 4,67 cm²</sub>
 
 ▸ A válasz: A, B körülbelül 6,93 centi, a hézag körülbelül 4,67 négyzetcenti. A csapda: a kis körnél a cikk nem 60, hanem 120 fokos!
 <sub>🖥️ képernyőn: ✓ AB = 4√3 ≈ 6,93 cm,   T ≈ 4,67 cm2 | A két cikk szöge kiegészíti egymást: 60° és 120° (a trapéz szögei).</sub>
 
 ---
 
-## 18. dia – Mire figyelj?
+## 20. dia – Mire figyelj?
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **20**
 
 Nézzük, mit tanultunk! Mindig rajzold be a sugarakat: az érintési pontba húzott sugár derékszöget ad, a húrhoz húzott két sugár egyenlő szárú háromszöget.
 <sub>🖥️ képernyőn: sugár az érintési pontba: 90°;   két sugár a húrhoz: egyenlő szárú háromszög</sub>
@@ -343,9 +373,9 @@ Nézzük, mit tanultunk! Mindig rajzold be a sugarakat: az érintési pontba hú
 
 ---
 
-## 19. dia – Összegzés és házi kihívás
+## 21. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **21**
 
 Ügyes voltál: három emelt szintű érettségi feladat, 17 pont, és négy gyakorló feladat! Jöjjön a házi kihívás: egy 10 centi sugarú körben egy húr 10 gyök 3 centi hosszú. Mekkora a két körszelet területe?
 <sub>🖥️ képernyőn: Feladat ★★★ (Gyakorló feladat): Egy 10 cm sugarú körben egy húr hossza 10√3 cm.
@@ -359,4 +389,4 @@ Mekkora a húr által létrehozott két körszelet területe? (Két tizedesjegyr
 
 ---
 
-*Becsült hossz: kb. 13 perc.*
+*Becsült hossz: kb. 14 perc.*

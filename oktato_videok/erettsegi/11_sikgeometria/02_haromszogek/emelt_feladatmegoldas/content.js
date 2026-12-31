@@ -4,10 +4,12 @@
 // merőleges súlyvonalak: a² + b² = 5c²), fejtörő (szabályos háromszög, Viviani) és házi kihívás (5, 5, 6 oldalú háromszög köre).
 // Már más videóban szerepel (csak visszautalás): 2024. okt. 4. a) – 6.3 E FM; 2026. okt. 8. b) – 9.2 E FM; 2021. máj. 9. b) a térgeometriáé.
 // Más témakörnek hagyva: 2025. máj. 3. b) (koszinusztétel) és 2023. okt. 2. a) (tetőfelület, cos 42°) – 12. témakör. Az emelt tananyag példáit nem ismétli.
-// Párja: ../emelt_tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 20. Ábrák: ../abrak112.js (G.rajz, G.ronkok).
-const { sor, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, SZUNET } = require('../../../../engine/elemek');
+// Párja: ../emelt_tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 19. Ábrák: ../abrak112.js (G.rajz, G.ronkok).
+const { sor, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const G = require('../abrak112');
+// széles levezetés: a bal (és ha kell, a jobb) hasáb minden sorban ugyanakkora, így az egyenlőségjelek egymás alatt maradnak
+const SZ = (w, wj) => (b, j, muv, o) => lev(`<span style="display:inline-block;min-width:${w}px;white-space:nowrap">${b}</span>`, wj ? `<span style="display:inline-block;min-width:${wj}px;white-space:nowrap">${j}</span>` : j, muv, o);
 
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
@@ -129,7 +131,9 @@ module.exports = {
     { kicker: '1. feladat', title: '1. megoldás', steps: [
       { say: 'A leghosszabb oldal a c, az a plusz 8. A háromszög pontosan akkor létezik, ha a két rövidebb oldal összege nagyobb nála.',
         show: [GR('h', F1, 'az a, a + 4, a + 8 oldalú háromszög és a = 4 esetén a lelapuló szakaszok', 620), sor('blue', '1', 'c = a + 8 a leghosszabb   ⟶   kell: a + b &gt; c')] },
-      { say: 'a plusz a plusz 4 nagyobb, mint a plusz 8. Ebből a nagyobb 4.', show: sor('purple', '2', 'a + (a + 4) &gt; a + 8   ⟶   a &gt; 4') },
+      { say: 'a plusz a plusz 4 nagyobb, mint a plusz 8. Összevonok: 2a plusz 4 nagyobb, mint a plusz 8.',
+        show: [lev('a + (a + 4)', 'a + 8', 'összevonás', { jel: '&gt;' }), lev('2a + 4', 'a + 8', '− a', { jel: '&gt;' })] },
+      { say: 'Kivonok a-t: a plusz 4 nagyobb, mint 8. Kivonok 4-et: a nagyobb, mint 4.', show: [lev('a + 4', '8', '− 4', { jel: '&gt;' }), lev('a', '4', null, { jel: '&gt;' })] },
       { say: 'Ha a pont 4 lenne, a 4 és a 8 centis oldal együtt éppen 12, a háromszög lelapulna.', show: [cs('h', { mutat: ['lap'] }), sor('red', '!', 'a = 4:   4 + 8 = 12 ⟶ nem háromszög')] },
       { say: 'A kerület a plusz a plusz 4 plusz a plusz 8, vagyis 3a plusz 12. Mivel a nagyobb 4-nél, ez nagyobb, mint 12 plusz 12, vagyis 24. Ezt kellett igazolni.', show: valasz('K = 3a + 12 &gt; 3 · 4 + 12 = <b>24 cm</b> ✓') },
       { say: 'Ez 4 pont: a feltétel kimondása, az egyenlőtlenség, az a nagyobb 4, és a következtetés 1-1 pont. A feladat a) részét, a 120 fokos háromszöget, a 6.3-as emelt videóban már megoldottuk.',
@@ -145,10 +149,10 @@ module.exports = {
     { kicker: '2. feladat', title: '2. megoldás', steps: [
       { say: 'Az átló 12 egyenlő részre oszlik: 4 rész az AP, 9 rész az AQ. Ezért P és Q vetülete az AB-n 24-nek a 4 tizenketted, illetve a 9 tizenketted része: AT egyenlő 8, AU egyenlő 18.',
         show: [GR('n', F2, 'a 24 oldalú négyzet az AC átlóval, a P, Q, F pontokkal és a merőlegesekkel', 560), sor('blue', '1', `AT = 24 · ${tort(4, 12)} = 8,   AU = 24 · ${tort(9, 12)} = 18`)] },
-      { say: 'Az APT háromszög egyenlő szárú derékszögű, ezért TP is 8. A TF szakasz 12 mínusz 8, az 4. A Pitagorasz-tétellel FP egyenlő gyök 64 plusz 16, vagyis gyök 80, ami 4 gyök 5.',
-        show: [cs('n', { mutat: ['ptf'] }), sor('purple', '2', `TP = 8,  TF = 4:   FP = √(${N(8)} + ${N(4)}) = √80 = 4√5`)] },
-      { say: 'Ugyanígy az AQU háromszögben UQ egyenlő 18, az FU egyenlő 18 mínusz 12, vagyis 6. QF egyenlő gyök 324 plusz 36, vagyis gyök 360, ami 6 gyök 10.',
-        show: [cs('n', { mutat: ['quf'] }), sor('purple', '3', `UQ = 18,  FU = 6:   QF = √(${N(18)} + ${N(6)}) = √360 = 6√10`)] },
+      { say: 'Az APT háromszög egyenlő szárú derékszögű, ezért TP is 8. A TF szakasz 12 mínusz 8, az 4. A Pitagorasz-tétel a PTF háromszögben: FP négyzet egyenlő 8 négyzet plusz 4 négyzet, az 80. Gyököt vonok: FP egyenlő gyök 80, ami 4 gyök 5.',
+        show: [cs('n', { mutat: ['ptf'] }), lev(N('FP'), `${N(8)} + ${N(4)}`, 'TP = 8,  TF = 4'), lev(N('FP'), '80', '√'), lev('FP', '√80 = 4√5')] },
+      { say: 'Ugyanígy az AQU háromszögben UQ egyenlő 18, az FU egyenlő 18 mínusz 12, vagyis 6. QF négyzet egyenlő 18 négyzet plusz 6 négyzet, vagyis 324 plusz 36, az 360. Gyököt vonok: QF egyenlő gyök 360, ami 6 gyök 10.',
+        show: [cs('n', { mutat: ['quf'] }), lev(N('QF'), `${N(18)} + ${N(6)}`, 'UQ = 18,  FU = 6', { uj: true }), lev(N('QF'), '360', '√'), lev('QF', '√360 = 6√10')] },
       { say: 'Mindkét állítás igaz. Ez 6 pont: a merőlegesek és a 8, 18 kettő, FP kettő, QF kettő pont.', show: [valasz('FP = √80 = <b>4√5</b>,   QF = √360 = <b>6√10</b> ✓'), pontok('AT = TP = 8, AU = UQ = 18: 2 + FP: 2 + QF: 2')] },
       { say: 'Vigyázz: az útmutató szerint, ha közelítő értékekkel számolsz, legfeljebb 4 pontot kaphatsz. Igazolásnál pontos értékek kellenek! A feladat másik két része a hasonlóságról és a területről szól.', show: jegyzet('„Igazolja”: pontos értékekkel, √80 = 4√5 – nem 8,94!') },
     ] },
@@ -160,10 +164,11 @@ module.exports = {
     ] },
     // 7
     { kicker: '3. feladat', title: '3. megoldás', steps: [
-      { say: 'Az átfogó gyök 36 plusz 64, vagyis 10. A szögfelező a BC oldalt a szomszédos oldalak, AC és AB arányában osztja: CD per DB egyenlő 6 per 10, vagyis 3 per 5.',
-        show: [GR('d', F3, 'derékszögű háromszög 6 és 8 befogóval, az A-ból húzott szögfelezővel', 560), cs('d', { mutat: ['ab'] }), sor('blue', '1', 'AB = 10,   CD : DB = AC : AB = 6 : 10 = 3 : 5')] },
-      { say: 'A 8 centis befogó 8 részre oszlik: CD egyenlő 3, DB egyenlő 5.', show: [cs('d', { mutat: ['cd'] }), sor('purple', '2', `CD = 8 · ${tort(3, 8)} = 3,   DB = 5`)] },
-      { say: 'Az ACD háromszög derékszögű a C-nél, a befogói 6 és 3. Az AD egyenlő gyök 36 plusz 9, vagyis gyök 45, ami 3 gyök 5, körülbelül 6,71 centiméter.', show: [cs('d', { mutat: ['acd'] }), sor('purple', '3', `AD = √(${N(6)} + ${N(3)}) = √45 = 3√5 ≈ 6,71`)] },
+      { say: 'Először az átfogó. AB négyzet egyenlő 6 négyzet plusz 8 négyzet, az 100, tehát AB egyenlő 10.',
+        show: [GR('d', F3, 'derékszögű háromszög 6 és 8 befogóval, az A-ból húzott szögfelezővel', 560), cs('d', { mutat: ['ab'] }), lev(N('AB'), `${N(6)} + ${N(8)}`, 'Pitagorasz-tétel'), lev(N('AB'), '100', '√'), lev('AB', '10')] },
+      { say: 'A szögfelező a BC oldalt a szomszédos oldalak, AC és AB arányában osztja: CD per DB egyenlő 6 per 10, vagyis 3 per 5.', show: sor('blue', '•', 'CD : DB = AC : AB = 6 : 10 = 3 : 5   (8 rész)') },
+      { say: 'A 8 centis befogó 8 részre oszlik: CD ebből 3 rész, az 3 centi, DB pedig 5 rész, az 5 centi.', show: [cs('d', { mutat: ['cd'] }), lev('CD', `8 · ${tort(3, 8)} = 3`, 'DB = 5')] },
+      { say: 'Az ACD háromszög derékszögű a C-nél, a befogói 6 és 3. AD négyzet egyenlő 6 négyzet plusz 3 négyzet, az 45. Gyököt vonok: AD egyenlő gyök 45, ami 3 gyök 5, körülbelül 6,71 centiméter.', show: [cs('d', { mutat: ['acd'] }), lev(N('AD'), `${N(6)} + ${N(3)}`, 'Pitagorasz-tétel', { uj: true }), lev(N('AD'), '45', '√'), lev('AD', '√45 = 3√5', '≈ 6,71')] },
       { say: 'A válasz: CD egyenlő 3 centi, AD egyenlő 3 gyök 5, körülbelül 6,71 centiméter.', show: valasz('CD = <b>3 cm</b>,   AD = 3√5 ≈ <b>6,71 cm</b>') },
       { say: 'A tipikus hiba: a 6 : 8 arányt használod, mert az a két befogó. De a szögfelező A-ból indul, a szomszédos oldalak az AC és az AB!', show: jegyzet('A-ból indul ⟶ az A-nál lévő oldalak: AC és AB (6 : 10), nem 6 : 8!') },
     ] },
@@ -177,16 +182,18 @@ module.exports = {
     { kicker: '4. feladat', title: '4. megoldás: az ABG háromszög oldalai', steps: [
       { say: 'Az ABG háromszög oldalai: AB egy él, 10. BG a jobb oldali lap átlója, 10 gyök 2. AG a test átlója.',
         show: [GR('k', F4a, 'az ABCDEFGH kocka a kiemelt ABG háromszöggel', 560), cs('k', { mutat: ['abg'] }), sor('blue', '1', 'AB = 10,   BG = 10√2   (lapátló)')] },
-      { say: 'A testátló a térbeli Pitagorasz-tétellel gyök 100 plusz 100 plusz 100, vagyis 10 gyök 3.', show: [cs('k', { mutat: ['ag'] }), sor('purple', '2', `AG = √(${N(10)} + ${N(10)} + ${N(10)}) = 10√3`)] },
-      { say: 'És a lényeg: az AB él merőleges a BCGF lapra, ezért annak minden egyenesére, így a BG-re is. Az ABG háromszög a B-nél derékszögű.', show: sor('green', '3', 'AB ⊥ BCGF lap   ⟶   AB ⊥ BG   ⟶   ABG∠ = 90°') },
+      { say: 'A testátló a térbeli Pitagorasz-tétellel: AG négyzet egyenlő 100 plusz 100 plusz 100, az 300. Gyököt vonok: AG egyenlő gyök 300, vagyis 10 gyök 3.', show: [cs('k', { mutat: ['ag'] }), SZ(120, 330)(N('AG'), `${N(10)} + ${N(10)} + ${N(10)}`, 'testátló'), SZ(120, 330)(N('AG'), '300', '√'), SZ(120, 330)('AG', '√300 = 10√3')] },
+      { say: 'És a lényeg: az AB él merőleges a BCGF lapra, ezért annak minden egyenesére, így a BG-re is. Az ABG háromszög a B-nél derékszögű.', show: sor('green', '2', 'AB ⊥ BCGF lap   ⟶   AB ⊥ BG   ⟶   ABG∠ = 90°') },
       { say: 'Ellenőrzés a Pitagorasz-tétel megfordításával: 100 plusz 200 egyenlő 300. Stimmel!', show: ELL(`${N('AB')} + ${N('BG')} = 100 + 200 = 300 = ${N('AG')} ✓`) },
     ] },
     // 10
     { kicker: '4. feladat', title: '4. megoldás: a beírt kör sugara', steps: [
       { say: 'Most rajzold le az ABG háromszöget síkban! A beírt kör az oldalakat érinti, és a derékszögnél egy r oldalú négyzetet vág ki.',
         show: [GR('b', F4b, 'az ABG derékszögű háromszög a beírt körrel', 520), cs('b', { mutat: ['kor'] }), sor('blue', '1', 'a derékszögnél: r oldalú négyzet')] },
-      { say: 'A csúcsokból húzott érintőszakaszok egyenlők: A-ból 10 mínusz r, G-ből 10 gyök 2 mínusz r. Az átfogó a kettő összege.', show: [cs('b', { mutat: ['ers'] }), sor('purple', '2', '10√3 = (10 − r) + (10√2 − r)')] },
-      { say: 'Ebből 2r egyenlő 10 plusz 10 gyök 2 mínusz 10 gyök 3. Az r egyenlő 5-ször 1 plusz gyök 2 mínusz gyök 3, körülbelül 3,41.', show: sor('purple', '3', `r = ${tort('10 + 10√2 − 10√3', 2)} = 5(1 + √2 − √3) ≈ 3,41`) },
+      { say: 'A csúcsokból húzott érintőszakaszok egyenlők: A-ból 10 mínusz r, G-ből 10 gyök 2 mínusz r. Az átfogó a kettő összege. Összevonok: 10 gyök 3 egyenlő 10 plusz 10 gyök 2 mínusz 2r.',
+        show: [cs('b', { mutat: ['ers'] }), lev('10√3', '(10 − r) + (10√2 − r)', 'összevonás'), lev('10√3', '10 + 10√2 − 2r', '+ 2r − 10√3')] },
+      { say: 'Hozzáadok 2r-et, és kivonok 10 gyök 3-at: 2r egyenlő 10 plusz 10 gyök 2 mínusz 10 gyök 3. Osztok 2-vel: r egyenlő 5-ször 1 plusz gyök 2 mínusz gyök 3, körülbelül 3,41.',
+        show: [lev('2r', '10 + 10√2 − 10√3', ': 2'), lev('r', '5(1 + √2 − √3)', '≈ 3,41')] },
       { say: 'A beírt kör sugara körülbelül 3,41 egység. Ellenőrzés a T per s képlettel: a terület 50 gyök 2, a félkerület 5 plusz 5 gyök 2 plusz 5 gyök 3, a hányados megint 3,41.', show: [valasz('r = 5(1 + √2 − √3) ≈ <b>3,41</b> egység'), ELL(`${tort('50√2', '5 + 5√2 + 5√3')} ≈ 3,41 ✓`)] },
       { say: 'Ez 6 pont: a két oldal 1, a derékszög indoklása 1, az érintőszakaszok és a négyzet 2, az egyenlet 1, az eredmény 1 pont. Ha a derékszöget nem indokolod, pontot veszítesz!', show: pontok('BG, AG: 1 + derékszög (indoklással): 1 + érintőszakaszok: 2 + egyenlet: 1 + r ≈ 3,41: 1') },
     ] },
@@ -201,12 +208,14 @@ module.exports = {
       { say: 'Az alsó sorban 240 per 24, vagyis 10 kör fér el. A következő sor a körök közötti mélyedésekbe ül: ott csak 9 fér el. Így váltakoznak: 10, 9, 10, 9.',
         show: [{ ...A.abra('rk', G.ronkok({ sz: 600 }), 'a raktér keresztmetszete a farönkök soraival'), bal: true, w: 600 }, sor('blue', '1', 'páratlan sorokban 10, párosakban 9 kör')] },
       { say: 'Három szomszédos kör középpontja egy 24 centi oldalú szabályos háromszöget alkot. Ennek a magassága 12 gyök 3, körülbelül 20,78 centi: ennyivel van feljebb minden következő sor.', show: [cs('rk', { mutat: ['s2', 'hsz', 'm'] }), sor('purple', '2', 'középpontok: 24 oldalú szabályos háromszög,   m = 12√3 ≈ 20,78 cm')] },
-      { say: 'Ha k sor van, a rakomány magassága k mínusz 1-szer 12 gyök 3, plusz alul és felül egy-egy sugár, vagyis 24 centi. Ez legfeljebb 200 lehet.', show: sor('purple', '3', '(k − 1) · 12√3 + 2 · 12 ≤ 200') },
-      { say: 'Ebből k mínusz 1 legfeljebb 176 per 12 gyök 3, vagyis k legfeljebb 9,47. Legfeljebb 9 sor fér el.', show: [cs('rk', { mutat: ['s3+s4+s5+s6+s7+s8+s9', 'fel'] }), sor('green', '4', `k ≤ ${tort(176, '12√3')} + 1 ≈ 9,47   ⟶   legfeljebb 9 sor`)] },
+      { say: 'Ha k sor van, a rakomány magassága k mínusz 1-szer 12 gyök 3, plusz alul és felül egy-egy sugár, vagyis 24 centi. Ez legfeljebb 200 lehet.', show: SZ(370)('(k − 1) · 12√3 + 24', '200', '− 24', { jel: '≤' }) },
+      { say: 'Kivonok 24-et: k mínusz 1-szer 12 gyök 3 legfeljebb 176. Osztok 12 gyök 3-mal, ez pozitív, a jel nem fordul: k mínusz 1 legfeljebb körülbelül 8,47.',
+        show: [SZ(370)('(k − 1) · 12√3', '176', ': 12√3', { jel: '≤' }), SZ(370)('k − 1', '8,47', '+ 1', { jel: '≤' })] },
+      { say: 'Hozzáadok 1-et: k legfeljebb 9,47. A k egész szám, ezért legfeljebb 9 sor fér el.', show: [cs('rk', { mutat: ['s3+s4+s5+s6+s7+s8+s9', 'fel'] }), SZ(370)('k', '9,47', 'k egész', { jel: '≤' }), sor('green', '✓', 'legfeljebb <b>9 sor</b> fér el')] },
     ] },
     // 13
     { kicker: '5. feladat', title: '5. megoldás: hány farönk?', steps: [
-      { say: 'A 9 sorból 5 páratlan sorszámú, mindegyikben 10 rönk, ez 50. A 4 páros sorban 9-9 rönk, ez 36. Összesen 86.', show: sor('blue', '5', '5 · 10 + 4 · 9 = 50 + 36 = 86') },
+      { say: 'A 9 sorból 5 páratlan sorszámú, mindegyikben 10 rönk, ez 50. A 4 páros sorban 9-9 rönk, ez 36. Összesen 86.', show: sor('blue', '•', '5 · 10 + 4 · 9 = 50 + 36 = 86') },
       { say: 'Ellenőrzés: 9 sor magassága 8-szor 12 gyök 3 plusz 24, körülbelül 190,3 centi, ez befér. 10 sor már körülbelül 211,1 centi lenne, ez nem fér be.', show: ELL('9 sor ≈ 190,3 cm ≤ 200 ✓      10 sor ≈ 211,1 cm &gt; 200 ✗') },
       { say: 'Legfeljebb 86 farönk fér el. Ezt kellett megmutatni.', show: valasz('legfeljebb <b>9 sor</b>, azaz <b>86</b> farönk ✓') },
       { say: 'Ez 8 pont: a 10 és 9 kör 1, a szabályos háromszög és a 12 gyök 3 kettő, a magasság képlete, az egyenlőtlenség, a 9,47, a 9 sor és a 86 egy-egy pont.', show: pontok('10 és 9: 1 + 12√3: 2 + magasság: 1 + ≤ 200: 1 + 9,47: 1 + 9 sor: 1 + 86: 1') },
@@ -222,11 +231,13 @@ module.exports = {
     { kicker: '6. feladat', title: '6. megoldás: három Pitagorasz-tétel', steps: [
       { say: 'Legyen S F a egyenlő x, akkor AS egyenlő 2x. Legyen S F b egyenlő y, akkor BS egyenlő 2y. Az S-nél derékszög van.',
         show: [GR('m', F6, 'az ABC háromszög két merőleges súlyvonallal, a súlypontnál 2x, x, 2y, y darabokkal', 600), sor('blue', '1', 'AS = 2x,  SF<sub>a</sub> = x,  BS = 2y,  SF<sub>b</sub> = y,   S-nél 90°')] },
-      { say: 'Az ABS háromszögben: c négyzet egyenlő 4x négyzet plusz 4y négyzet.', show: [cs('m', { mutat: ['h1'] }), sor('purple', '2', `ABS:   ${N('c')} = 4${N('x')} + 4${N('y')}`)] },
-      { say: 'Az AS F b háromszögben az átfogó a b oldal fele: b per 2 a négyzeten egyenlő 4x négyzet plusz y négyzet.', show: [cs('m', { mutat: ['h2'] }), sor('purple', '3', `ASF<sub>b</sub>:   ${N('(b/2)')} = 4${N('x')} + ${N('y')}`)] },
-      { say: 'A BS F a háromszögben: a per 2 a négyzeten egyenlő x négyzet plusz 4y négyzet.', show: [cs('m', { mutat: ['h3'] }), sor('purple', '4', `BSF<sub>a</sub>:   ${N('(a/2)')} = ${N('x')} + 4${N('y')}`)] },
-      { say: 'Add össze az utolsó kettőt: a négyzet plusz b négyzet per 4 egyenlő 5x négyzet plusz 5y négyzet. Ez éppen 5-ször c négyzet per 4. Szorozz 4-gyel, és kész!',
-        show: [sor('green', '+', `${tort(`${N('a')} + ${N('b')}`, 4)} = 5(${N('x')} + ${N('y')}) = ${tort(`5${N('c')}`, 4)}`), eredmeny(`${N('a')} + ${N('b')} = 5${N('c')}  ■`)] },
+      { say: 'Az ABS háromszögben: c négyzet egyenlő 2x a négyzeten plusz 2y a négyzeten, vagyis 4x négyzet plusz 4y négyzet.', show: [cs('m', { mutat: ['h1'] }), lev(N('c'), `4${N('x')} + 4${N('y')}`, 'ABS háromszög')] },
+      { say: 'Az AS F b háromszögben az átfogó a b oldal fele: b per 2 a négyzeten egyenlő 4x négyzet plusz y négyzet.', show: [cs('m', { mutat: ['h2'] }), lev(N('(b/2)'), `4${N('x')} + ${N('y')}`, 'ASF<sub>b</sub> háromszög')] },
+      { say: 'A BS F a háromszögben: a per 2 a négyzeten egyenlő x négyzet plusz 4y négyzet.', show: [cs('m', { mutat: ['h3'] }), lev(N('(a/2)'), `${N('x')} + 4${N('y')}`, 'BSF<sub>a</sub> háromszög')] },
+      { say: 'Add össze az utolsó kettőt! A bal oldal a négyzet plusz b négyzet, osztva 4-gyel, a jobb oldal 5x négyzet plusz 5y négyzet.',
+        show: lev(tort(`${N('a')} + ${N('b')}`, 4), `5${N('x')} + 5${N('y')}`, '· 4', { uj: true }) },
+      { say: 'Szorozz 4-gyel: a négyzet plusz b négyzet egyenlő 5-ször 4x négyzet plusz 4y négyzet. A zárójelben éppen c négyzet áll, tehát a négyzet plusz b négyzet egyenlő 5c négyzet. Kész!',
+        show: [lev(`${N('a')} + ${N('b')}`, `5 · (4${N('x')} + 4${N('y')})`, `4${N('x')} + 4${N('y')} = ${N('c')}`), lev(`${N('a')} + ${N('b')}`, `5${N('c')}`, '■')] },
     ] },
     // 16
     { kicker: '6. feladat', title: '6. megoldás: ellenőrzés', steps: [
@@ -240,7 +251,7 @@ module.exports = {
       { say: 'És itt a videó eleji kérdés! Egy szabályos háromszög belsejében állsz a P pontban. A három faltól mért távolságod d 1, d 2 és d 3.',
         show: [GR('v', VIV, 'szabályos háromszög egy belső P ponttal és a három oldaltól mért távolsággal', 560), sor('blue', '1', 'P belső pont,   távolságok: d<sub>1</sub>, d<sub>2</sub>, d<sub>3</sub>')] },
       { say: 'Kösd össze P-t a csúcsokkal! Három háromszög keletkezik, mindegyik alapja a, a magasságuk d 1, d 2 és d 3.', show: [cs('v', { mutat: ['h'] }), sor('purple', '2', `T = ${tort(`a · d<sub>1</sub>`, 2)} + ${tort(`a · d<sub>2</sub>`, 2)} + ${tort(`a · d<sub>3</sub>`, 2)}`)] },
-      { say: 'A nagy háromszög területe másképp a-szor m per 2. A kettőt egyenlővé téve az a per 2 kiesik.', show: [cs('v', { mutat: ['m'] }), sor('purple', '3', `${tort('a', 2)} (d<sub>1</sub> + d<sub>2</sub> + d<sub>3</sub>) = ${tort('a · m', 2)}`)] },
+      { say: 'A nagy háromszög területe másképp a-szor m per 2. A kettő egyenlő. Szorzok 2-vel, aztán osztok a-val: d 1 plusz d 2 plusz d 3 egyenlő m.', show: [cs('v', { mutat: ['m'] }), lev(`${tort('a · d<sub>1</sub>', 2)} + ${tort('a · d<sub>2</sub>', 2)} + ${tort('a · d<sub>3</sub>', 2)}`, tort('a · m', 2), '· 2'), lev('a · d<sub>1</sub> + a · d<sub>2</sub> + a · d<sub>3</sub>', 'a · m', ': a'), lev('d<sub>1</sub> + d<sub>2</sub> + d<sub>3</sub>', 'm')] },
       { say: 'Tehát a három távolság összege mindig a háromszög magassága, bárhol állsz. Egy 10 méteres oldalú teremben ez 5 gyök 3, körülbelül 8,66 méter.', show: valasz('d<sub>1</sub> + d<sub>2</sub> + d<sub>3</sub> = <b>m</b>   (a = 10 m: 5√3 ≈ 8,66 m)') },
       { say: 'A rajzon a távolságok 3, 3,70 és 1,96 méter, összesen 8,66. Ugyanaz a trükk, mint a beírt kör sugaránál: a területet felosztjuk.', show: ELL('3 + 3,70 + 1,96 ≈ 8,66 ✓') },
     ] },

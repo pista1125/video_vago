@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–21. dia)
+3. **A lecke** (02–25. dia)
 
 ---
 
@@ -63,20 +63,27 @@ Az első 2022 májusából, 5 pontért. Oldd meg a valós számok halmazán: egy
 
 ---
 
-## 03. dia – 1. megoldás
+## 03. dia – 1. megoldás: rendezés
 
 🎙️ Hangfájl: **03**
 
-Az egy nyolcadot átvisszük, és szorzunk 4-gyel: a szinusz egy ketted.
-<sub>🖥️ képernyőn: [ábra: a sin (2x − π/3) grafikonja és az y = 1/2 egyenes] | [ábra: új rész megjelenik] | sin (2x − π/3) = 1/2</sub>
+Hozzáadunk egy nyolcadot, és szorzunk 4-gyel: a szinusz egy ketted.
+<sub>🖥️ képernyőn: [ábra: a sin (2x − π/3) grafikonja és az y = 1/2 egyenes] | [ábra: új rész megjelenik] | 0 = 1/4 · sin (2x − π/3) − 1/8 | 1/8 = 1/4 · sin (2x − π/3) | 1/2 = sin (2x − π/3)</sub>
 
 ▸ A belső szög pí per 6, vagy 5 pí per 6, plusz 2k pí.
-<sub>🖥️ képernyőn: 2x − π/3 = π/6 + 2kπ
-2x − π/3 = 5π/6 + 2kπ</sub>
+<sub>🖥️ képernyőn: 2x − π/3 = π/6 + 2kπ   | 1. eset | 2x − π/3 = 5π/6 + 2kπ   | 2. eset</sub>
 
-▸ Hozzáadunk pí per 3-at, és osztunk 2-vel. Az első: pí per 4 plusz k pí. A második: 7 pí per 12 plusz k pí.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2x = π/2 + 2kπ
-2x = 7π/6 + 2kπ</sub>
+---
+
+## 04. dia – 1. megoldás: a két eset
+
+🎙️ Hangfájl: **04**
+
+Az első esetben hozzáadunk pí per 3-at: 2x egyenlő pí per 2 plusz 2k pí. Osztunk 2-vel: x egyenlő pí per 4 plusz k pí.
+<sub>🖥️ képernyőn: [ábra: a sin (2x − π/3) grafikonja és az y = 1/2 egyenes] | [ábra: új rész megjelenik] | 2x − π/3 = π/6 + 2kπ   | + π/3 | 2x = π/2 + 2kπ   | : 2 | x = π/4 + kπ   | k ∈ ℤ</sub>
+
+▸ A második esetben ugyanígy: 2x egyenlő 7 pí per 6 plusz 2k pí, tehát x egyenlő 7 pí per 12 plusz k pí.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2x − π/3 = 5π/6 + 2kπ   | + π/3 | 2x = 7π/6 + 2kπ   | : 2 | x = 7π/12 + kπ   | k ∈ ℤ</sub>
 
 ▸ A végeredmény két sorozat.
 <sub>🖥️ képernyőn: ✓ x = π/4 + kπ   vagy   x = 7π/12 + kπ,   k ∈ ℤ</sub>
@@ -86,9 +93,9 @@ Az egy nyolcadot átvisszük, és szorzunk 4-gyel: a szinusz egy ketted.
 
 ---
 
-## 04. dia – Szinusz négyzet, koszinusz négyzet
+## 05. dia – Szinusz négyzet, koszinusz négyzet
 
-🎙️ Hangfájl: **04**
+🎙️ Hangfájl: **05**
 
 A második 2022 októberéből, 6 pontért. Oldd meg a valós számok halmazán: szinusz négyzet x egyenlő 3 koszinusz négyzet x. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2022. október · emelt, I. rész, 2. a), 6 pont): Oldja meg az alábbi egyenletet a valós számok halmazán!      sin2 x = 3 cos2 x | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -99,20 +106,18 @@ A második 2022 októberéből, 6 pontért. Oldd meg a valós számok halmazán:
 
 ---
 
-## 05. dia – 2. megoldás: két úton
+## 06. dia – 2. megoldás: osztás után tangens
 
-🎙️ Hangfájl: **05**
+🎙️ Hangfájl: **06**
 
-Ha a koszinusz x 0 lenne, a szinusz x is 0 lenne, ez lehetetlen. Oszthatunk: tangens négyzet x egyenlő 3.
-<sub>🖥️ képernyőn: [ábra: négy pont az egységkörön] | cos x = 0 esetén sin x = 0 is kellene ✗
-cos x ≠ 0:   tg2 x = 3</sub>
+Ha a koszinusz x 0 lenne, a szinusz x is 0 lenne, ez lehetetlen. Oszthatunk koszinusz négyzet x-szel: tangens négyzet x egyenlő 3.
+<sub>🖥️ képernyőn: [ábra: négy pont az egységkörön] | cos x = 0 esetén sin x = 0 is kellene ✗ | sin² x = 3 cos² x   | : cos² x   (≠ 0) | tg² x = 3   | √   (két eset)</sub>
 
-▸ Gyökvonásnál két eset van: tangens x gyök 3, vagy mínusz gyök 3. Az első pí per 3 plusz k pí, a második mínusz pí per 3 plusz k pí.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | tg x = √3:   x = π/3 + kπ
-tg x = −√3:   x = −π/3 + kπ</sub>
+▸ Gyökvonásnál két eset van. Ha tangens x gyök 3, akkor x egyenlő pí per 3 plusz k pí.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | tg x = √3   | 1. eset | x = π/3 + kπ   | k ∈ ℤ</sub>
 
-▸ A másik út: a szinusz négyzet helyére 1 mínusz koszinusz négyzetet írsz. Ebből a koszinusz négyzet egy negyed, a koszinusz plusz-mínusz egy ketted. Ugyanaz a négy pont.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | vagy:   1 = 4 cos2 x   ⟶   cos x = ±1/2</sub>
+▸ Ha tangens x mínusz gyök 3, akkor x egyenlő mínusz pí per 3 plusz k pí.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | tg x = −√3   | 2. eset | x = −π/3 + kπ   | k ∈ ℤ</sub>
 
 ▸ Ez a megoldás.
 <sub>🖥️ képernyőn: ✓ x = π/3 + kπ   vagy   x = −π/3 + kπ,   k ∈ ℤ</sub>
@@ -122,9 +127,24 @@ tg x = −√3:   x = −π/3 + kπ</sub>
 
 ---
 
-## 06. dia – Egy hasonló, konstans taggal
+## 07. dia – 2. megoldás: a másik út
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **07**
+
+Van másik út is: a szinusz négyzet helyére 1 mínusz koszinusz négyzetet írsz.
+<sub>🖥️ képernyőn: [ábra: négy pont az egységkörön] | [ábra: új rész megjelenik] | sin² x = 3 cos² x   | sin² x = 1 − cos² x | 1 − cos² x = 3 cos² x   | + cos² x</sub>
+
+▸ Hozzáadunk koszinusz négyzet x-et, és osztunk 4-gyel: a koszinusz négyzet egy negyed.
+<sub>🖥️ képernyőn: 1 = 4 cos² x   | : 4 | 1/4 = cos² x   | √   (két eset)</sub>
+
+▸ A koszinusz tehát plusz-mínusz egy ketted. Ugyanaz a négy pont!
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ±1/2 = cos x | Ugyanaz a négy pont: ±π/3 + kπ</sub>
+
+---
+
+## 08. dia – Egy hasonló, konstans taggal
+
+🎙️ Hangfájl: **08**
 
 A harmadik 2023 májusából, 7 pontért. Oldd meg a valós számok halmazán: 4 szinusz négyzet x mínusz 16 koszinusz négyzet x egyenlő mínusz 1. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (2023. május · emelt, I. rész, 1. b), 7 pont): Oldja meg a valós számok halmazán az alábbi egyenletet!      4 sin2 x − 16 cos2 x = −1 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -135,20 +155,18 @@ A harmadik 2023 májusából, 7 pontért. Oldd meg a valós számok halmazán: 4
 
 ---
 
-## 07. dia – 3. megoldás
+## 09. dia – 3. megoldás
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **09**
 
-Behelyettesítünk: 4-szer 1 mínusz koszinusz négyzet x, mínusz 16 koszinusz négyzet x egyenlő mínusz 1. Rendezve 20 koszinusz négyzet x egyenlő 5.
-<sub>🖥️ képernyőn: [ábra: négy pont az egységkörön] | 4(1 − cos2 x) − 16 cos2 x = −1
-20 cos2 x = 5</sub>
+Behelyettesítünk: 4-szer 1 mínusz koszinusz négyzet x, mínusz 16 koszinusz négyzet x egyenlő mínusz 1. Összevonva 4 mínusz 20 koszinusz négyzet x.
+<sub>🖥️ képernyőn: [ábra: négy pont az egységkörön] | −1 = 4 sin² x − 16 cos² x | −1 = 4(1 − cos² x) − 16 cos² x | −1 = 4 − 20 cos² x   | + 20 cos² x,  + 1</sub>
 
-▸ A koszinusz négyzet egy negyed, tehát a koszinusz egy ketted vagy mínusz egy ketted.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | cos2 x = 1/4   ⟶   cos x = ±1/2</sub>
+▸ Rendezve 20 koszinusz négyzet x egyenlő 5. Osztunk 20-szal: a koszinusz négyzet egy negyed, tehát a koszinusz egy ketted vagy mínusz egy ketted.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 20 cos² x = 5   | : 20 | cos² x = 1/4   | √   (két eset)</sub>
 
 ▸ Az egy kettedhez plusz-mínusz pí per 3, a mínusz egy kettedhez plusz-mínusz 2 pí per 3 tartozik, plusz 2k pí.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | cos x = 1/2:   x = ±π/3 + 2kπ
-cos x = −1/2:   x = ±2π/3 + 2kπ</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | cos x = 1/2   | 1. eset | x = ±π/3 + 2kπ   | k ∈ ℤ | cos x = −1/2   | 2. eset | x = ±2π/3 + 2kπ   | k ∈ ℤ</sub>
 
 ▸ Ismerős? Ugyanaz a négy pont, mint az előző feladatban! Ezért rövidebben is írhatod: plusz-mínusz pí per 3 plusz k pí.
 <sub>🖥️ képernyőn: ✓ x = ±π/3 + 2kπ  vagy  x = ±2π/3 + 2kπ,   k ∈ ℤ</sub>
@@ -158,9 +176,9 @@ cos x = −1/2:   x = ±2π/3 + 2kπ</sub>
 
 ---
 
-## 08. dia – Negyedik hatványok
+## 10. dia – Negyedik hatványok
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **10**
 
 A negyedik, gyakorló feladat. Oldd meg a valós számok halmazán: szinusz a negyediken x mínusz koszinusz a negyediken x egyenlő egy ketted. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Oldd meg a valós számok halmazán!      sin4 x − cos4 x = (1)/(2) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -171,15 +189,18 @@ A negyedik, gyakorló feladat. Oldd meg a valós számok halmazán: szinusz a ne
 
 ---
 
-## 09. dia – 4. megoldás
+## 11. dia – 4. megoldás
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **11**
 
 Szorzattá alakítva: szinusz négyzet mínusz koszinusz négyzet, szorozva szinusz négyzet plusz koszinusz négyzet. A második zárójel értéke 1!
-<sub>🖥️ képernyőn: (sin2 x − cos2 x)(sin2 x + cos2 x) = 1/2   ⟶   sin2 x − cos2 x = 1/2</sub>
+<sub>🖥️ képernyőn: 1/2 = sin⁴ x − cos⁴ x   | szorzattá alakítás | 1/2 = (sin² x − cos² x)(sin² x + cos² x) | 1/2 = sin² x − cos² x   | cos² x = 1 − sin² x</sub>
 
-▸ A koszinusz négyzet helyére 1 mínusz szinusz négyzetet írunk: 2 szinusz négyzet x mínusz 1 egyenlő egy ketted.
-<sub>🖥️ képernyőn: 2 sin2 x − 1 = 1/2   ⟶   sin2 x = 3/4   ⟶   sin x = ±√3/2</sub>
+▸ A koszinusz négyzet helyére 1 mínusz szinusz négyzetet írunk: 2 szinusz négyzet x mínusz 1 egyenlő egy ketted. Hozzáadunk 1-et, és osztunk 2-vel.
+<sub>🖥️ képernyőn: 1/2 = 2 sin² x − 1   | + 1 | 3/2 = 2 sin² x   | : 2 | 3/4 = sin² x   | √   (két eset)</sub>
+
+▸ A szinusz négyzet háromnegyed, tehát a szinusz plusz vagy mínusz gyök 3 per 2.
+<sub>🖥️ képernyőn: ±√3/2 = sin x</sub>
 
 ▸ Négy pont a körön, és megint ugyanazok: plusz-mínusz pí per 3 plusz k pí.
 <sub>🖥️ képernyőn: ✓ x = ±π/3 + kπ,   k ∈ ℤ</sub>
@@ -192,9 +213,9 @@ Szorzattá alakítva: szinusz négyzet mínusz koszinusz négyzet, szorozva szin
 
 ---
 
-## 10. dia – A videó eleji fejtörő: sin x = x/10
+## 12. dia – A videó eleji fejtörő: sin x = x/10
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **12**
 
 És itt a videó eleji kérdés! Rajzoljuk közös ábrára a szinuszgörbét és az x tized egyenest!
 <sub>🖥️ képernyőn: [ábra: a szinuszgörbe és az y = x/10 egyenes] | [ábra: új rész megjelenik]</sub>
@@ -210,9 +231,9 @@ Szorzattá alakítva: szinusz négyzet mínusz koszinusz négyzet, szorozva szin
 
 ---
 
-## 11. dia – Egyenlet integrállal
+## 13. dia – Egyenlet integrállal
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **13**
 
 Az ötödik 2025 májusából, 5 pontért. Határozd meg azokat a 0 és 2 pí közötti p értékeket, amelyekre a szinusz x integrálja 0-tól p-ig egy ketted! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2025. május · emelt, II. rész, 6. d), 5 pont): Határozza meg azokat a p ∈ [0; 2π] értékeket, amelyekre   ∫p0sin x dx = (1)/(2). | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -223,16 +244,15 @@ Az ötödik 2025 májusából, 5 pontért. Határozd meg azokat a 0 és 2 pí k�
 
 ---
 
-## 12. dia – 5. megoldás
+## 14. dia – 5. megoldás
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **14**
 
 A szinusz primitív függvénye a mínusz koszinusz. Behelyettesítve: mínusz koszinusz p, plusz koszinusz 0, vagyis 1 mínusz koszinusz p.
-<sub>🖥️ képernyőn: [ábra: az 1 − cos p függvény grafikonja] | [ábra: új rész megjelenik] | −cos p − (−cos 0) = 1 − cos p</sub>
+<sub>🖥️ képernyőn: [ábra: az 1 − cos p függvény grafikonja] | [ábra: új rész megjelenik] | ∫p0sin x dx = −cos p − (−cos 0) | = 1 − cos p</sub>
 
-▸ Ez egyenlő egy kettednél, tehát koszinusz p egyenlő egy ketted.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 1 − cos p = 1/2
-cos p = 1/2</sub>
+▸ Ez egyenlő egy kettednél. Kivonunk 1-et, és szorzunk mínusz 1-gyel: koszinusz p egyenlő egy ketted.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 1 − cos p = 1/2   | − 1 | −cos p = −1/2   | · (−1) | cos p = 1/2</sub>
 
 ▸ A 0-tól 2 pí-ig tartó intervallumon két megoldás van: pí per 3, és 2 pí mínusz pí per 3, vagyis 5 pí per 3.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ p₁ = π/3,   p₂ = 5π/3</sub>
@@ -245,9 +265,9 @@ cos p = 1/2</sub>
 
 ---
 
-## 13. dia – A nappalok hossza
+## 15. dia – A nappalok hossza
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **15**
 
 A hatodik 2020 májusából való, két részlettel, összesen 10 pontért. Az 50. szélességi körön az év n-edik napján a nappal hossza órában: mínusz 5,2-szer koszinusz n plusz 8 per 58, plusz 11,2. A b) rész 3 pont: milyen hosszú a nappal az 50. napon? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (2020. május · emelt, II. rész, 5. b), 3 pont): Az északi félteke 50. szélességi körén egy adott napon a nappal hosszát (a napkelte és a napnyugta között eltelt időt) jó közelítéssel a következő f függvénnyel lehet modellezni:   f(n) = −5,2 cos (n + 8)/(58) + 11,2,   ahol n az adott nap sorszáma, f(n) a nappal hossza órában (1 ≤ n ≤ 365).
@@ -256,18 +276,18 @@ b)  Számítsa ki a modell alapján, hogy az év 50. napján milyen hosszú a na
 
 ---
 
-## 14. dia – 6. megoldás: b) rész
+## 16. dia – 6. megoldás: b) rész
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **16**
 
 Itt a modell grafikonja: egy lefelé fordított koszinuszhullám. Januárban rövidek a nappalok, nyáron hosszúak.
 <sub>🖥️ képernyőn: [ábra: a nappal hossza a nap sorszámának függvényében] | fokjel nincs   ⟶   radián</sub>
 
 ▸ Az 50. napon a koszinusz belsejében 58 per 58, vagyis 1 áll. Ez 1 radián!
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | f(50) = −5,2 · cos 1 + 11,2</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | f(50) = −5,2 · cos (50 + 8)/(58) + 11,2 | = −5,2 · cos 1 + 11,2</sub>
 
 ▸ A koszinusz 1 radián 0,5403, így a nappal hossza 8,39 óra.
-<sub>🖥️ képernyőn: f(50) ≈ 8,39 óra</sub>
+<sub>🖥️ képernyőn: ≈ −5,2 · 0,5403 + 11,2 | ≈ 8,39 óra</sub>
 
 ▸ A 0,39 óra nem 39 perc! 0,39-szer 60, az 23 perc. A nappal tehát 8 óra 23 perc hosszú.
 <sub>🖥️ képernyőn: ✓ b)   0,39 · 60 ≈ 23   ⟶   8:23   (8 óra 23 perc)</sub>
@@ -277,9 +297,9 @@ Itt a modell grafikonja: egy lefelé fordított koszinuszhullám. Januárban rö
 
 ---
 
-## 15. dia – A nappalok hossza: 164 nap
+## 17. dia – A nappalok hossza: 164 nap
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **17**
 
 Jöjjön ugyanennek a feladatnak a c) része, 7 pontért. Igazold, hogy a modell szerint egy évben 164 olyan nappal van, amelyik 12 óránál hosszabb! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (2020. május · emelt, II. rész, 5. c), 7 pont): f(n) = −5,2 cos (n + 8)/(58) + 11,2      (1 ≤ n ≤ 365, n ∈ ℕ)
@@ -291,30 +311,36 @@ c)  Igazolja, hogy (a modell szerint) egy évben 164 olyan nappal van, amelyik 1
 
 ---
 
-## 16. dia – 6. megoldás: c) rész, az egyenlet
+## 18. dia – 6. megoldás: c) rész, az egyenlet
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **18**
 
 A c) részben először azt keressük, mikor éppen 12 óra a nappal. Ezt a valós számok között oldjuk meg.
-<sub>🖥️ képernyőn: [ábra: a nappal hossza és a 12 órás szint] | [ábra: új rész megjelenik] | −5,2 · cos (x + 8)/(58) + 11,2 = 12</sub>
+<sub>🖥️ képernyőn: [ábra: a nappal hossza és a 12 órás szint] | [ábra: új rész megjelenik] | f(x) = 12,   x ∈ ℝ | −5,2 · cos (x + 8)/(58) + 11,2 = 12   | − 11,2</sub>
 
-▸ Rendezve a koszinusz mínusz 0,8 per 5,2, körülbelül mínusz 0,1538.
-<sub>🖥️ képernyőn: cos (x + 8)/(58) ≈ −0,1538</sub>
+▸ Kivonunk 11,2-t, és osztunk mínusz 5,2-vel: a koszinusz körülbelül mínusz 0,1538.
+<sub>🖥️ képernyőn: −5,2 · cos (x + 8)/(58) = 0,8   | : (−5,2) | cos (x + 8)/(58) ≈ −0,1538</sub>
 
-▸ Radián módban a gép 1,7253-at ad. A párja 2 pí mínusz 1,7253, az 4,5579.
-<sub>🖥️ képernyőn: (x + 8)/(58) ≈ 1,7253   vagy   4,5579</sub>
+---
 
-▸ Szorzunk 58-cal, és kivonunk 8-at: x körülbelül 92,06, vagy 256,36. Több megoldás nincs, mert a belső szög 0,16 és 6,43 között marad.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x ≈ 1,7253 · 58 − 8 ≈ 92,06      vagy      x ≈ 4,5579 · 58 − 8 ≈ 256,36</sub>
+## 19. dia – 6. megoldás: c) rész, a két időpont
+
+🎙️ Hangfájl: **19**
+
+Radián módban a gép 1,7253-at ad. Szorzunk 58-cal, és kivonunk 8-at: x körülbelül 92,06.
+<sub>🖥️ képernyőn: cos (x + 8)/(58) ≈ −0,1538   | radián mód! | (x + 8)/(58) ≈ 1,7253   | · 58,   − 8 | x ≈ 92,06</sub>
+
+▸ A párja 2 pí mínusz 1,7253, az 4,5579. Ugyanígy x körülbelül 256,36. Több megoldás nincs, mert a belső szög 0,16 és 6,43 között marad.
+<sub>🖥️ képernyőn: (x + 8)/(58) ≈ 2π − 1,7253 ≈ 4,5579   | · 58,   − 8 | x ≈ 256,36</sub>
 
 ▸ A 6,43 nagyobb 2 pí-nél, ezért nem árt megnézni a következő kört is. De ott a legkisebb megoldás 2 pí plusz 1,7 lenne, az már bőven kívül esik.
 <sub>🖥️ képernyőn: 9/58 ≈ 0,16 ≤ (x + 8)/58 ≤ 373/58 ≈ 6,43:   ebben csak két megoldás van.</sub>
 
 ---
 
-## 17. dia – 6. megoldás: c) rész, a napok száma
+## 20. dia – 6. megoldás: c) rész, a napok száma
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **20**
 
 A két hely között a grafikon a 12 órás egyenes fölött van. Az n egész, ezért a 93. naptól a 256. napig hosszabb a nappal 12 óránál.
 <sub>🖥️ képernyőn: [ábra: a 12 óránál hosszabb nappalok időszaka kiemelve] | [ábra: új rész megjelenik] | 92,06 &lt; n &lt; 256,36
@@ -334,9 +360,9 @@ A két hely között a grafikon a 12 órás egyenes fölött van. Az n egész, e
 
 ---
 
-## 18. dia – Másodfokú egyenlőtlenség koszinusszal
+## 21. dia – Másodfokú egyenlőtlenség koszinusszal
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **21**
 
 A hetedik, gyakorló feladat. Oldd meg a valós számok halmazán: 2 koszinusz négyzet x plusz koszinusz x mínusz 1 kisebb vagy egyenlő 0. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Oldd meg a valós számok halmazán!      2 cos2 x + cos x − 1 ≤ 0 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -347,15 +373,27 @@ A hetedik, gyakorló feladat. Oldd meg a valós számok halmazán: 2 koszinusz n
 
 ---
 
-## 19. dia – 7. megoldás
+## 22. dia – 7. megoldás: másodfokú rész
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **22**
 
-A 2y négyzet plusz y mínusz 1 gyökei mínusz 1 és egy ketted. Felfelé nyíló parabola, tehát a két gyök között nem pozitív.
-<sub>🖥️ képernyőn: [ábra: egységkör és koszinuszgörbe] | gyökök: −1 és 1/2   ⟶   −1 ≤ cos x ≤ 1/2</sub>
+Először az egyenletet oldjuk meg: 2y négyzet plusz y mínusz 1 egyenlő 0. A megoldóképlettel mínusz 1 plusz-mínusz 3, per 4.
+<sub>🖥️ képernyőn: 2y² + y − 1 = 0   | megoldóképlet | y1,2 = (−1 ± √(1 + 8))/(4) = (−1 ± 3)/(4)</sub>
 
-▸ A mínusz 1-es határ mindig teljesül. Marad: koszinusz x legfeljebb egy ketted. Az egységkörön a függőleges egyenestől balra lévő ív: pí per 3-tól 5 pí per 3-ig.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik]</sub>
+▸ A gyökök mínusz 1 és egy ketted.
+<sub>🖥️ képernyőn: y1 = −1 | y2 = 1/2</sub>
+
+▸ Felfelé nyíló parabola, tehát a két gyök között nem pozitív.
+<sub>🖥️ képernyőn: felfelé nyíló parabola   ⟶   a két gyök között ≤ 0 | −1 ≤ cos x ≤ 1/2</sub>
+
+---
+
+## 23. dia – 7. megoldás: vissza az x-re
+
+🎙️ Hangfájl: **23**
+
+A mínusz 1-es határ mindig teljesül. Marad: koszinusz x legfeljebb egy ketted. Az egységkörön a függőleges egyenestől balra lévő ív: pí per 3-tól 5 pí per 3-ig.
+<sub>🖥️ képernyőn: [ábra: egységkör és koszinuszgörbe] | [ábra: új rész megjelenik]</sub>
 
 ▸ Hozzáírjuk a periódust, és kész.
 <sub>🖥️ képernyőn: ✓ π/3 + 2kπ ≤ x ≤ 5π/3 + 2kπ,   k ∈ ℤ</sub>
@@ -365,9 +403,9 @@ A 2y négyzet plusz y mínusz 1 gyökei mínusz 1 és egy ketted. Felfelé nyíl
 
 ---
 
-## 20. dia – Mire figyelj emelt szinten?
+## 24. dia – Mire figyelj emelt szinten?
 
-🎙️ Hangfájl: **20**
+🎙️ Hangfájl: **24**
 
 Szedjük össze! Kétféle szögfüggvény: írd át egyfélére a négyzetes azonossággal, vagy ossz, és térj át tangensre.
 <sub>🖥️ képernyőn: sin2 x és cos2 x együtt   ⟶   azonosság, vagy osztás cos2 x-szel (indokolva)</sub>
@@ -386,9 +424,9 @@ Szedjük össze! Kétféle szögfüggvény: írd át egyfélére a négyzetes az
 
 ---
 
-## 21. dia – Összegzés és házi kihívás
+## 25. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **21**
+🎙️ Hangfájl: **25**
 
 Ügyes voltál: öt érettségi feladat, 33 pont, és két gyakorló feladat! Jöjjön a házi kihívás. Az a) rész: abszolút érték 2 koszinusz x mínusz 1, egyenlő 1. A b) rész: hány megoldása van a szinusz x egyenlő tízes alapú logaritmus x egyenletnek?
 <sub>🖥️ képernyőn: Feladat ★★★ (Gyakorló feladat): a)  Oldd meg a valós számok halmazán!      |2 cos x − 1| = 1
@@ -402,4 +440,4 @@ b)  Hány megoldása van a   sin x = lg x   egyenletnek?</sub>
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 13 perc.*

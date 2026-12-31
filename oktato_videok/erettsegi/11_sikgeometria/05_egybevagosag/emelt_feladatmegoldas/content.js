@@ -1,8 +1,8 @@
 // Érettségi · Emelt szint · 11. Síkgeometria · 11.5 Egybevágósági transzformációk · EMELT FELADATMEGOLDÁS
 // Emelt szinten 2020–2026 között nem volt ide tartozó hivatalos feladat (0/13), ezért mind a hét feladat saját, emelt szintű gyakorló feladat
 // (forrás és pont nélkül), plusz a házi kihívás. Az emelt tananyag (../emelt_tananyag) és a 11.1–11.4 példáit nem ismétli.
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 20. Ábrák: ../abrak115.js (GR, mozdul).
-const { sor, jegyzet, valasz, eredmeny, feladat, tort, cs, SZUNET } = require('../../../../engine/elemek');
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 27. Ábrák: ../abrak115.js (GR, mozdul).
+const { sor, jegyzet, valasz, eredmeny, feladat, tort, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const T = require('../abrak115');
 
 const { GR, U } = T;
@@ -140,43 +140,70 @@ module.exports = {
       { say: 'A b) rész: az y egyenlő mínusz 1-re tükrözve 1; mínusz 4, majd az x egyenlő 3-ra 5; mínusz 4.', show: [cs('k', { rejt: ['a', 'av'], mutat: ['b'] }), sor('amber', 'b', '(1; 2) → (1; −4) → <b>(5; −4)</b>')] },
       { say: 'A két tengely merőleges, a metszéspontjuk 3; mínusz 1. Erre a pontra való középpontos tükrözés az eredmény. A PQ 2 szakasz felezőpontja valóban ez.',
         show: [cs('k', { mutat: ['bm'] }), valasz('b) középpontos tükrözés az <b>M(3; −1)</b> pontra')] },
-      { say: 'A c) részben az eltolás 10 egység jobbra, tehát a tengelyek távolsága 5: x egyenlő 8. Ellenőrzés: 1-ből 5, abból kétszer 8 mínusz 5, vagyis 11.',
-        show: [valasz('c) 11 − 1 = 10 = 2d ⟶ d = 5 ⟶ <b>x = 8</b>'), ELL('1 → 5 → 2 · 8 − 5 = 11 ✓')] },
     ] },
     // 4
+    { kicker: '1. feladat', title: '1. megoldás: c) a második tengely', steps: [
+      { say: 'A c) részben megint párhuzamos a két tengely, tehát az eredmény eltolás. Az első tengely az x egyenlő 3, a második legyen az x egyenlő k!',
+        show: sor('blue', 'c', 'P(1; 2) ⟶ (11; 2),   t₁: x = 3,   t₂: x = k,   d = k − 3') },
+      { say: 'Az eltolás hossza a tengelyek távolságának kétszerese. A P az 1-ből a 11-be jut, tehát 2d egyenlő 11 mínusz 1, vagyis 10.', show: [lev('2d', '11 − 1', 'összevonás'), lev('2d', '10', ': 2')] },
+      { say: 'Osztok 2-vel: a tengelyek távolsága 5.', show: lev('d', '5') },
+      { say: 'Jobbra toltunk, ezért a második tengely 5-tel jobbra van az elsőtől: k egyenlő 3 meg 5, az 8.', show: [lev('k', '3 + 5', null, { uj: true }), lev('k', '8'), valasz('c) az <b>x = 8</b> egyenesre')] },
+      { say: 'Ellenőrzés: az 1-ből az x egyenlő 3-ra tükrözve 5 lesz, abból kétszer 8 mínusz 5, vagyis 11. Stimmel!', show: ELL('1 → 5 → 2 · 8 − 5 = 11 ✓') },
+    ] },
+    // 5
     { kicker: '2. feladat', title: 'Háromszög a háromszögben', steps: [
       KARTYA('A második feladat. A 6 centi oldalú ABC szabályos háromszög AB, BC és CA oldalán rendre az F, a D és az E pontra AF, BD és CE is 2 centi. a) Bizonyítsd be, hogy a DEF háromszög szabályos! b) Mekkora a DEF háromszög oldala? c) Hányad része a területe az ABC háromszög területének?',
         2, 2, 'Az ABC szabályos háromszög oldala 6 cm. Az AB, BC, CA oldalon rendre az F, D, E pontra AF = BD = CE = 2 cm.\na) Bizonyítsd be, hogy a DEF háromszög szabályos!\nb) Mekkora a DEF háromszög oldala? (Két tizedesjegyre is add meg!)\nc) Hányad része a DEF területe az ABC területének?'),
       { say: 'Az ötlet: a sarkokban három kis háromszög marad. Vagy: forgasd el az egész ábrát a középpont körül 120 fokkal!', show: sor('blue', '💡', 'három sarokháromszög, vagy 120°-os forgatás') },
     ] },
-    // 5
-    { kicker: '2. feladat', title: '2. megoldás: egybevágó sarkok', steps: [
+    // 6
+    { kicker: '2. feladat', title: '2. megoldás: a) egybevágó sarkok', steps: [
       { say: 'A sarokháromszögek: AFE, BDF és CED. Mindegyikben van egy 2 centis oldal, egy 6 mínusz 2, vagyis 4 centis oldal, és köztük 60 fok. Tehát egybevágók.',
         show: [F2, cs('s', { mutat: ['h', 'v'] }), sor('amber', '1', '2 cm, 4 cm és közte 60° ⟶ AFE ≅ BDF ≅ CED')] },
       { say: 'Ezért a harmadik oldalaik is egyenlők: FE, DF és ED. A DEF háromszög szabályos.', show: valasz('a) FE = DF = ED ⟶ DEF <b>szabályos</b>') },
       { say: 'Transzformációval: a középpont körüli 120 fokos forgatás A-t B-be, B-t C-be viszi, és ugyanígy F-et D-be, D-t E-be. A DEF háromszög tehát önmagába megy át.',
         show: [cs('s', { mutat: ['o'] }), ...T.mozdul('s', 'g', null, 'az AFE sarok 120 fokkal elfordulva a BDF helyére kerül', 'purple', 0.8), sor('purple', '2', '120°-os forgatás O körül:   F → D → E → F')] },
-      { say: 'A b) részben nézd a BDF sarkot! A 4 centis oldal és a 2 centis között 60 fok van: ez egy 4 centi oldalú szabályos háromszög fele, a D-nél derékszöggel. DF tehát 16 mínusz 4, vagyis 12 gyöke.',
-        show: [cs('s', { mutat: ['d'] }), valasz(`b) DF = √(${N(4)} − ${N(2)}) = √12 = 2√3 ≈ <b>3,46 cm</b>`)] },
-      { say: 'A szabályos háromszögek területe úgy aránylik, mint az oldalak négyzete: 12 a 36-hoz, vagyis egyharmad.', show: valasz(`c) ${tort(12, 36)} = <b>${tort(1, 3)}</b> része`) },
     ] },
-    // 6
+    // 7
+    { kicker: '2. feladat', title: '2. megoldás: b) az oldal hossza', steps: [
+      { say: 'A b) részben nézd a BDF sarkot! BF 4, BD 2 centi, és köztük 60 fok van: ez egy 4 centi oldalú szabályos háromszög fele. Ezért a D-nél derékszög van.',
+        show: [{ ...F2, id: 's2' }, cs('s2', { mutat: ['v', 'd'] }), sor('red', 'b', 'BDF derékszögű a D-nél,   átfogó: BF = 4')] },
+      { say: 'Írjuk fel a Pitagorasz-tételt a DF befogóra! DF négyzet egyenlő 4 négyzet mínusz 2 négyzet, az 12.', show: [lev(N('DF'), `${N(4)} − ${N(2)}`), lev(N('DF'), '12', '√   (DF &gt; 0)')] },
+      { say: 'Gyököt vonok: DF egyenlő gyök 12, vagyis 2 gyök 3, körülbelül 3,46 centi.', show: [lev('DF', '√12 = 2√3'), valasz('b) DF = 2√3 ≈ <b>3,46 cm</b>')] },
+    ] },
+    // 8
+    { kicker: '2. feladat', title: '2. megoldás: c) a területek aránya', steps: [
+      { say: 'A c) rész: mindkét háromszög szabályos, tehát hasonlók. A területük úgy aránylik, mint az oldalak négyzete: DF négyzet az AB négyzethez.',
+        show: [{ ...F2, id: 's3' }, sor('blue', 'c', 'két szabályos háromszög ⟶ hasonlók'), lev(tort('T(DEF)', 'T(ABC)'), tort(N('DF'), N('AB')))] },
+      { say: 'DF négyzet 12, AB négyzet 36. A hányados 12 harminchatod, egyszerűsítve egyharmad.', show: [lev(tort('T(DEF)', 'T(ABC)'), tort(12, 36), 'egyszerűsítés 12-vel'), valasz(`c) az <b>${tort(1, 3)}</b> része`)] },
+    ] },
+    // 9
     { kicker: '3. feladat', title: 'Hol épüljön a híd?', steps: [
       KARTYA('A harmadik feladat. Egy folyó két partja párhuzamos egyenes, a folyó 1 kilométer széles. Az A város 4 kilométerre van az egyik parttól, a B város a túloldalon 3 kilométerre a másik parttól. A partok irányában mérve 24 kilométerre vannak egymástól. A hídnak merőlegesnek kell lennie a partokra. Hol épüljön, hogy az A-ból B-be vezető út a legrövidebb legyen, és mennyi ez az út?',
         3, 2, 'Egy folyó két partja párhuzamos, a folyó 1 km széles. Az A város 4 km-re van az egyik parttól, a B város a túloldalon 3 km-re a másik parttól. A partok irányában mérve A és B távolsága 24 km. A híd merőleges a partokra.\na) Milyen hosszú a legrövidebb út A-ból B-be a hídon át?\nb) A partok irányában mérve hány km-re legyen a híd az A várostól? (Egy tizedesjegyre kerekíts!)'),
       { say: 'Az ötlet: a híd hossza mindig 1 kilométer, bárhová épül. Ha ezt az egy kilométert előre megteszed, a folyó el is tűnik. Ez egy eltolás!', show: sor('blue', '💡', 'a híd mindig 1 km ⟶ tedd meg <b>előre</b>: told el A-t!') },
     ] },
-    // 7
+    // 10
     { kicker: '3. feladat', title: '3. megoldás: eltolás a folyó szélességével', steps: [
       { say: 'Told el az A pontot 1 kilométerrel a folyó felé, merőlegesen! Így kapod az A vesszőt.', show: [F3, ...T.mozdul('h', 'g', ['a'], 'az A pont és az út eleje 1 km-rel a folyó felé csúszik', 'purple'), sor('purple', '1', 'AA′ = a híd vektora (1 km)')] },
       { say: 'Az A, P, Q, A vessző négyszög paralelogramma, ezért AP egyenlő A vessző Q. Az út tehát 1 meg A vessző Q meg QB.', show: sor('blue', '2', 'út = AP + PQ + QB = 1 + (A′Q + QB)') },
       { say: 'A zárójel akkor a legkisebb, ha A vessző, Q és B egy egyenesen van. Ahol ez az egyenes a túlsó partot metszi, ott végződik a híd.',
         show: [cs('h', { mutat: ['e', 'hid', 'hid2', 'hid3'] }), sor('red', '3', 'Q = A′B és a túlsó part metszéspontja')] },
-      { say: 'Az A vessző 4, a B 3 kilométerre van a túlsó parttól, összesen 7. Pitagorasz-tétellel 24 négyzet meg 7 négyzet, az 625, a gyöke 25. Az egész út 26 kilométer.',
-        show: [cs('h', { mutat: ['m'] }), valasz(`a) 1 + √(${N(24)} + ${N(7)}) = <b>26 km</b>`)] },
-      { say: 'A b) részben az egyenes 24 kilométer alatt 7-et süllyed, a partig 4-et kell. Ez 24-nek a négyheted része, körülbelül 13,7 kilométer.', show: valasz(`b) 24 · ${tort(4, 7)} ≈ <b>13,7 km</b>`) },
     ] },
-    // 8
+    // 11
+    { kicker: '3. feladat', title: '3. megoldás: a) az út hossza', steps: [
+      { say: 'Az A vessző 4, a B 3 kilométerre van a túlsó parttól, ez összesen 7. Vízszintesen 24 kilométer a távolság. Az A vessző B szakasz tehát egy 7 és 24 befogójú derékszögű háromszög átfogója.',
+        show: [{ ...F3, id: 'h2' }, cs('h2', { mutat: ['a', 'e', 'hid', 'hid2', 'hid3', 'm'] }), sor('green', 'a', 'befogók: 24 és 4 + 3 = 7')] },
+      { say: 'A Pitagorasz-tétel: A vessző B négyzete egyenlő 24 négyzet meg 7 négyzet. Ez 576 meg 49, vagyis 625.', show: [lev(N('A′B'), `${N(24)} + ${N(7)}`), lev(N('A′B'), '625', '√   (A′B &gt; 0)')] },
+      { say: 'Gyököt vonok: A vessző B egyenlő 25. Ehhez jön még a híd, 1 kilométer: az egész út 26 kilométer.', show: [lev('A′B', '25'), valasz('a) az út: 1 + 25 = <b>26 km</b>')] },
+    ] },
+    // 12
+    { kicker: '3. feladat', title: '3. megoldás: b) hol legyen a híd?', steps: [
+      { say: 'A b) részben legyen a híd és az A távolsága a part mentén x! A kis és a nagy derékszögű háromszög hasonló: x úgy aránylik a 24-hez, mint a 4 a 7-hez.',
+        show: [{ ...F3, id: 'h3' }, cs('h3', { mutat: ['a', 'e', 'hid', 'hid2', 'hid3', 'm'] }), sor('blue', 'b', 'két hasonló derékszögű háromszög'), lev(tort('x', 24), tort(4, 7), '· 24')] },
+      { say: 'Szorzok 24-gyel: x egyenlő 96 heted, ami körülbelül 13,7 kilométer.', show: [lev('x', tort(96, 7)), valasz('b) x ≈ <b>13,7 km</b>')] },
+    ] },
+    // 13
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: nagyapa ládája', steps: [
       { say: 'És itt a videó eleji kérdés! Tegyük fel, hogy itt állt a fa. A kútnál jobbra fordulva, ugyanannyit menve kapjuk az első karót. Ez a fa 90 fokos elforgatottja a kút körül.',
         show: [F0, cs('l', { mutat: ['x'] }), sor('amber', '1', '1. karó = a fa elforgatottja a <b>kút</b> körül +90°-kal')] },
@@ -188,28 +215,37 @@ module.exports = {
       { say: 'A helye: a kút és a pad felezőpontjából merőlegesen indulj, és menj fele annyit, mint a kút és a pad távolsága. A láda megvan, fa nélkül is!',
         show: [cs('l', { rejt: ['x', 'x2', 'y'], mutat: ['hol'] }), valasz('<b>igen</b>: a felezőponttól merőlegesen, a kút–pad távolság felére')] },
     ] },
-    // 9
+    // 14
     { kicker: '4. feladat', title: 'Háromszög az oldalfelező pontokból', steps: [
       KARTYA('A negyedik feladat. Egy háromszögnek csak az oldalfelező pontjait ismerjük: az AB oldalé K 2; 1, a BC oldalé L 5; 2, a CA oldalé M 3; 4. Határozd meg a háromszög csúcsait középpontos tükrözések segítségével!',
         4, 2, 'Az ABC háromszög oldalfelező pontjai: K(2; 1) az AB, L(5; 2) a BC, M(3; 4) a CA oldalon.\nHatározd meg a háromszög csúcsainak koordinátáit!'),
       { say: 'Az ötlet: K-ra tükrözve A-ból B lesz, L-re tükrözve B-ből C, M-re tükrözve C-ből megint A. Az A pont tehát három tükrözés után önmagába jut!', show: sor('blue', '💡', 'A → B → C → A:   az A a három tükrözés <b>fixpontja</b>') },
     ] },
-    // 10
+    // 15
     { kicker: '4. feladat', title: '4. megoldás: a fixpont', steps: [
       { say: 'Legyen A az x; y. K-ra tükrözve: 4 mínusz x; 2 mínusz y. Ez a B.', show: [F4, sor('blue', '1', 'B = (4 − x; 2 − y)')] },
       { say: 'B-t az L-re tükrözve: 10 mínusz 4 meg x, vagyis 6 meg x, és 4 mínusz 2 meg y, vagyis 2 meg y. Ez a C.', show: sor('blue', '2', 'C = (10 − (4 − x); 4 − (2 − y)) = (6 + x; 2 + y)') },
-      { say: 'C-t az M-re tükrözve: 6 mínusz 6 mínusz x, vagyis mínusz x, és 8 mínusz 2 mínusz y, vagyis 6 mínusz y. Ennek kell az eredeti A-nak lennie.', show: sor('purple', '3', '(−x; 6 − y) = (x; y)   ⟶   x = 0,   y = 3') },
-      { say: 'Tehát A a 0; 3, és ebből B 4; mínusz 1, C pedig 6; 5.', show: [cs('f', { mutat: ['a', 'b', 'c', 'z'] }), valasz('A<b>(0; 3)</b>,   B<b>(4; −1)</b>,   C<b>(6; 5)</b>')] },
+      { say: 'C-t az M-re tükrözve: 6 mínusz 6 mínusz x, vagyis mínusz x, és 8 mínusz 2 mínusz y, vagyis 6 mínusz y. Ennek kell az eredeti A-nak lennie, tehát mindkét koordináta egyenlő.',
+        show: sor('purple', '3', '(−x; 6 − y) = (x; y)   ⟶   két egyenlet') },
+      { say: 'Az első koordináta: mínusz x egyenlő x. Hozzáadok x-et: 0 egyenlő 2x. Osztok 2-vel: x egyenlő 0.', show: [lev('−x', 'x', '+ x'), lev('0', '2x', ': 2'), lev('0', 'x')] },
+      { say: 'A második koordináta: 6 mínusz y egyenlő y. Hozzáadok y-t: 6 egyenlő 2y. Osztok 2-vel: y egyenlő 3.', show: [lev('6 − y', 'y', '+ y', { uj: true }), lev('6', '2y', ': 2'), lev('3', 'y')] },
+    ] },
+    // 16
+    { kicker: '4. feladat', title: '4. megoldás: a csúcsok', steps: [
+      { say: 'Az A pont tehát a 0; 3.', show: [{ ...F4, id: 'f2' }, cs('f2', { mutat: ['a'] }), sor('blue', '•', 'A = (x; y) = <b>(0; 3)</b>')] },
+      { say: 'Ezt beírom a másik két pontba. A B: 4 mínusz 0; 2 mínusz 3, vagyis 4; mínusz 1. A C: 6 meg 0; 2 meg 3, vagyis 6; 5.',
+        show: [cs('f2', { mutat: ['b', 'c', 'z'] }), sor('blue', '•', 'B = (4 − 0; 2 − 3) = <b>(4; −1)</b>'), sor('blue', '•', 'C = (6 + 0; 2 + 3) = <b>(6; 5)</b>')] },
+      { say: 'A háromszög csúcsai tehát megvannak.', show: valasz('A<b>(0; 3)</b>,   B<b>(4; −1)</b>,   C<b>(6; 5)</b>') },
       { say: 'Ellenőrzés: CA felezőpontja 3; 4, ez az M. Érdekes: három középpontos tükrözés egymás után megint középpontos tükrözés, és a középpontja éppen az A.',
         show: [ELL('CA felezőpontja: (3; 4) = M ✓'), jegyzet('Három középpontos tükrözés = egy középpontos tükrözés (itt az A-ra).')] },
     ] },
-    // 11
+    // 17
     { kicker: '5. feladat', title: 'A legrövidebb körút', steps: [
       KARTYA('Az ötödik feladat. Egy 30 fokos szög csúcsa O, a szög belsejében lévő P pontra OP 10 centi. Az egyik száron az X, a másikon az Y pontot úgy választjuk, hogy a PXY háromszög kerülete a lehető legkisebb legyen. Mekkora ez a legkisebb kerület?',
         5, 3, 'Egy 30°-os szög csúcsa O. A szög belsejében lévő P pontra OP = 10 cm. Az egyik szárról az X, a másikról az Y pontot választjuk.\nMekkora a PXY háromszög legkisebb lehetséges kerülete? Válaszodat indokold!'),
       { say: 'Az ötlet: mint a folyónál, csak itt két folyó van. Tükrözd P-t mindkét szárra!', show: sor('blue', '💡', 'két szár ⟶ <b>két</b> tükrözés: P₁ és P₂') },
     ] },
-    // 12
+    // 18
     { kicker: '5. feladat', title: '5. megoldás: két tükörkép', steps: [
       { say: 'Vegyünk fel egy tetszőleges X-et és Y-t. Tükrözzük P-t az X szárára: P 1. A tükrözés miatt PX egyenlő P 1 X.', show: [F5, cs('u', { mutat: ['q'] }), ...T.mozdul('u', 'g1', ['p1'], 'a P pont átfordul az alsó száron', 'purple', 0.8), sor('purple', '1', 'PX = P₁X')] },
       { say: 'A másik szárra tükrözve P 2, és PY egyenlő P 2 Y.', show: [...T.mozdul('u', 'g2', ['p2'], 'a P pont átfordul a felső száron', 'purple'), sor('purple', '2', 'PY = P₂Y')] },
@@ -218,13 +254,13 @@ module.exports = {
         show: [cs('u', { mutat: ['o'] }), sor('green', '4', '∠P₁OP₂ = 2 · 30° = 60°,   OP₁ = OP₂ = 10 ⟶ szabályos')] },
       { say: 'A legkisebb kerület tehát 10 centi, akárhol is van P a szög belsejében, ha OP 10 centi.', show: valasz('a legkisebb kerület: P₁P₂ = <b>10 cm</b>') },
     ] },
-    // 13
+    // 19
     { kicker: '6. feladat', title: '45 fok a négyzetben', steps: [
       KARTYA('A hatodik feladat egy klasszikus. Az ABCD négyzet BC oldalán az E, a CD oldalán az F pontra az EAF szög 45 fok. a) Bizonyítsd be, hogy BE meg DF egyenlő EF! b) A négyzet oldala 6 centi, BE 2 centi. Milyen hosszú a DF és az EF szakasz?',
         6, 3, 'Az ABCD négyzet BC oldalán az E, CD oldalán az F pontot úgy vettük fel, hogy ∠EAF = 45°.\na) Bizonyítsd be, hogy BE + DF = EF!\nb) A négyzet oldala 6 cm, BE = 2 cm. Milyen hosszú a DF és az EF szakasz?'),
       { say: 'Az ötlet: a BE és a DF messze van egymástól. Vidd őket egymás mellé egy 90 fokos forgatással az A körül!', show: sor('blue', '💡', 'négyzet ⟶ 90°-os forgatás az A csúcs körül: BE a DF mellé kerül') },
     ] },
-    // 14
+    // 20
     { kicker: '6. feladat', title: '6. megoldás: a) a bizonyítás', steps: [
       { say: 'Forgassuk el az ABE háromszöget az A körül 90 fokkal! B a D-be kerül, E az E vesszőbe.', show: [F6, ...T.mozdul('n', 'g', ['kep'], 'az ABE háromszög negyed fordulattal az AD oldalhoz kerül'), sor('amber', '1', 'forgatás A körül +90°-kal:   B → D,   E → E′')] },
       { say: 'A D-nél két derékszög van egymás mellett, ezért E vessző, D és F egy egyenesen van. DE vessző egyenlő BE.', show: sor('green', '2', '∠E′DF = 90° + 90° = 180° ⟶ E′F = BE + DF') },
@@ -233,21 +269,24 @@ module.exports = {
         show: [cs('n', { mutat: ['h'] }), sor('purple', '4', 'AE′ = AE,   AF közös,   45° = 45° ⟶ AE′F ≅ AEF')] },
       { say: 'Összerakva: EF egyenlő E vessző F, ami BE meg DF. Kész!', show: valasz('a) EF = E′F = <b>BE + DF</b> ✓') },
     ] },
-    // 15
+    // 21
     { kicker: '6. feladat', title: '6. megoldás: b) a számolás', steps: [
       { say: 'A b) részben legyen DF egyenlő x. Az a) rész miatt EF egyenlő 2 meg x.', show: [{ ...F6, id: 'n2' }, cs('n2', { mutat: ['kep', 'sm'] }), sor('blue', '1', 'DF = x   ⟶   EF = 2 + x')] },
-      { say: 'Az ECF háromszög derékszögű: EC 6 mínusz 2, vagyis 4, CF pedig 6 mínusz x. Írjuk fel a Pitagorasz-tételt!', show: sor('purple', '2', `${N(4)} + ${N('(6 − x)')} = ${N('(2 + x)')}`) },
-      { say: 'Kibontva: 16 meg 36 mínusz 12x meg x négyzet egyenlő 4 meg 4x meg x négyzet. Az x négyzet kiesik: 48 egyenlő 16x, tehát x egyenlő 3.', show: sor('green', '3', `52 − 12x = 4 + 4x   ⟶   16x = 48   ⟶   x = 3`) },
+      { say: 'Az ECF háromszög derékszögű: EC 6 mínusz 2, vagyis 4, CF pedig 6 mínusz x. Írjuk fel a Pitagorasz-tételt: 4 négyzet meg 6 mínusz x a négyzeten egyenlő 2 meg x a négyzeten.',
+        show: lev(`${N(4)} + ${N('(6 − x)')}`, N('(2 + x)'), 'négyzetre emelés') },
+      { say: 'Kibontom a két négyzetet: 16 meg 36 mínusz 12x meg x négyzet egyenlő 4 meg 4x meg x négyzet. Kivonok x négyzetet, és a négyzetes tag kiesik.',
+        show: [lev(`16 + 36 − 12x + ${N('x')}`, `4 + 4x + ${N('x')}`, `− ${N('x')}`), lev('52 − 12x', '4 + 4x', '+ 12x')] },
+      { say: 'Hozzáadok 12x-et: 52 egyenlő 4 meg 16x. Kivonok 4-et: 48 egyenlő 16x. Osztok 16-tal: x egyenlő 3.', show: [lev('52', '4 + 16x', '− 4'), lev('48', '16x', ': 16'), lev('3', 'x')] },
       { say: 'DF 3 centi, EF 5 centi. Ellenőrzés: az ECF háromszög oldalai 4, 3 és 5. Stimmel!', show: [valasz('b) DF = <b>3 cm</b>,   EF = <b>5 cm</b>'), ELL('4² + 3² = 5² ✓')] },
       { say: 'A tipikus hiba, hogy a mérőszámokból az a) részt is igazoltnak tekinted. Egy példa nem bizonyítás! A bizonyításhoz a forgatás kell.', show: jegyzet('Egy számpélda <b>nem</b> bizonyítás: az a) részhez általános érvelés kell.') },
     ] },
-    // 16
+    // 22
     { kicker: '7. feladat', title: 'Távolságok: 3, 4, 5', steps: [
       KARTYA('A hetedik, a legnehezebb. Az ABC szabályos háromszög belsejében lévő P pontra PA egyenlő 3, PB egyenlő 4, PC egyenlő 5 centi. a) Bizonyítsd be, hogy az APB szög 150 fok! b) Mekkora a háromszög oldala?',
         7, 3, 'Az ABC szabályos háromszög belsejében lévő P pontra PA = 3 cm, PB = 4 cm és PC = 5 cm.\na) Bizonyítsd be, hogy ∠APB = 150°!\nb) Mekkora a háromszög oldala? (Két tizedesjegyre kerekíts!)'),
       { say: 'Az ötlet: 3, 4, 5, ez derékszögű háromszöget sugall! De a három szakasz egy pontból indul. Hozd össze őket egy háromszögbe egy 60 fokos forgatással!', show: sor('blue', '💡', 'szabályos háromszög ⟶ 60°-os forgatás az A csúcs körül') },
     ] },
-    // 17
+    // 23
     { kicker: '7. feladat', title: '7. megoldás: a) a 60°-os forgatás', steps: [
       { say: 'Forgassuk el az APB háromszöget az A körül 60 fokkal! B a C-be, P a P vesszőbe kerül. Így P vessző C egyenlő PB, vagyis 4.',
         show: [F7, cs('z', { mutat: ['l'] }), ...T.mozdul('z', 'g', ['kep'], 'az APB háromszög 60 fokkal elfordul az A körül', 'amber', 0.9), sor('amber', '1', 'B → C,   P → P′   ⟶   P′C = 4,   AP′ = 3')] },
@@ -255,16 +294,25 @@ module.exports = {
       { say: 'A PP vessző C háromszög oldalai 3, 4 és 5. A Pitagorasz-tétel megfordítása miatt a P vesszőnél derékszög van.', show: [cs('z', { mutat: ['sz'] }), sor('purple', '3', '3² + 4² = 5² ⟶ ∠PP′C = 90°')] },
       { say: 'Az AP vessző C szög tehát 60 meg 90, vagyis 150 fok. Ennek az eredetije az APB szög, tehát az is 150 fok.', show: valasz('a) ∠APB = ∠AP′C = 60° + 90° = <b>150°</b> ✓') },
     ] },
-    // 18
-    { kicker: '7. feladat', title: '7. megoldás: b) az oldal hossza', steps: [
+    // 24
+    { kicker: '7. feladat', title: '7. megoldás: b) a segédháromszög', steps: [
       { say: 'Az APB háromszögben az APB szög 150 fok. Húzzunk merőlegest A-ból a PB egyenesére, a talppont T. Az APT szög 180 mínusz 150, vagyis 30 fok.',
         show: [{ ...F7, id: 'z2' }, cs('z2', { mutat: ['l', 't'] }), sor('cyan', '1', 'AT ⊥ BP,   ∠APT = 30°')] },
-      { say: 'Egy 30 fokos derékszögű háromszögben a 30 fokkal szemközti befogó az átfogó fele: AT 1,5. A PT pedig 3 gyök 3 per 2, körülbelül 2,60.',
-        show: sor('purple', '2', `AT = ${tort(3, 2)} = 1,5,   PT = ${tort('3√3', 2)} ≈ 2,60`) },
-      { say: 'Az ABT háromszögben a befogók 1,5 és 4 meg 2,6. Pontosan számolva az AB négyzete 25 meg 12 gyök 3.', show: sor('green', '3', `${N('AB')} = ${N('1,5')} + ${N(`(4 + ${tort('3√3', 2)})`)} = 25 + 12√3 ≈ 45,78`) },
-      { say: 'Az oldal ennek a gyöke, körülbelül 6,77 centi. A 12. témakörben a koszinusztétellel ez egy sor lesz.', show: [valasz('b) AB = √(25 + 12√3) ≈ <b>6,77 cm</b>'), jegyzet('Koszinusztétellel (12. témakör) egyetlen sor – de nélküle is megy!')] },
+      { say: 'Egy 30 fokos derékszögű háromszögben a 30 fokkal szemközti befogó az átfogó fele. AP 3, tehát AT 3 ketted, vagyis 1,5.', show: sor('purple', '2', `AT = ${tort('AP', 2)} = ${tort(3, 2)}`) },
+      { say: 'A PT a másik befogó. A Pitagorasz-tétellel: PT négyzet egyenlő 3 négyzet mínusz 3 ketted a négyzeten. Ez 9 mínusz 9 negyed, vagyis 27 negyed.',
+        show: [lev(N('PT'), `${N(3)} − (${tort(3, 2)})<sup>2</sup>`), lev(N('PT'), tort(27, 4), '√   (PT &gt; 0)')] },
+      { say: 'Gyököt vonok: PT egyenlő 3 gyök 3 per 2, körülbelül 2,60.', show: [lev('PT', tort('3√3', 2)), sor('green', '✓', 'PT ≈ 2,60')] },
     ] },
-    // 19
+    // 25
+    { kicker: '7. feladat', title: '7. megoldás: b) az oldal hossza', steps: [
+      { say: 'Most nézd az ABT háromszöget! Ez is derékszögű, a befogói AT és TB. A TB a PT és a PB összege: 3 gyök 3 per 2, meg 4.',
+        show: [{ ...F7, id: 'z3' }, cs('z3', { mutat: ['l', 't'] }), sor('cyan', '3', `AT = ${tort(3, 2)},   TB = 4 + ${tort('3√3', 2)}`)] },
+      { say: 'A Pitagorasz-tétel: AB négyzet egyenlő 3 ketted a négyzeten, meg a TB négyzete.', show: lev(N('AB'), `(${tort(3, 2)})<sup>2</sup> + (4 + ${tort('3√3', 2)})<sup>2</sup>`, 'négyzetre emelés') },
+      { say: 'Kibontom a négyzeteket: 9 negyed, meg 16, meg 12 gyök 3, meg 27 negyed. A 9 negyed meg a 27 negyed az 9, tehát AB négyzet egyenlő 25 meg 12 gyök 3.',
+        show: [lev(N('AB'), `${tort(9, 4)} + 16 + 12√3 + ${tort(27, 4)}`, 'összevonás'), lev(N('AB'), '25 + 12√3', '√   (AB &gt; 0)')] },
+      { say: 'Gyököt vonok: az oldal körülbelül 6,77 centi. A 12. témakörben a koszinusztétellel ez egy sor lesz.', show: [lev('AB', '√(25 + 12√3)'), valasz('b) AB ≈ <b>6,77 cm</b>'), jegyzet('Koszinusztétellel (12. témakör) egyetlen sor – de nélküle is megy!')] },
+    ] },
+    // 26
     { kicker: 'Vizsgatipp', title: 'Melyik transzformációt válaszd?', steps: [
       { say: 'Gyűjtsük össze, mikor mire gondolj! Legrövidebb út, amely egy egyenest érint: tengelyes tükrözés.', show: sor('blue', '1', 'legrövidebb út egyenes érintésével ⟶ <b>tengelyes tükrözés</b>') },
       { say: 'Állandó hosszúságú, állandó irányú szakasz, mint a híd: eltolás.', show: sor('green', '2', 'állandó szakasz (híd) ⟶ <b>eltolás</b>') },
@@ -272,7 +320,7 @@ module.exports = {
       { say: 'Négyzet: 90 fokos, szabályos háromszög: 60 vagy 120 fokos forgatás.', show: sor('purple', '4', 'négyzet ⟶ <b>90°</b>;   szabályos háromszög ⟶ <b>60°</b> vagy <b>120°</b> forgatás') },
       { say: 'A leírásban mindig add meg a transzformációt pontosan, és sorold fel, melyik pontnak mi a képe!', show: jegyzet('Írd le: középpont vagy tengely, szög, és minden pont képe.') },
     ] },
-    // 20
+    // 27
     { kicker: 'Zárás', title: 'Összegzés és házi kihívás', steps: [
       { say: 'Ügyes voltál, ez hét komoly feladat volt! A házi kihívás: egy ABC háromszög AB és AC oldalára kifelé megrajzoljuk az ABD és az ACE szabályos háromszöget. Bizonyítsd be, hogy CD egyenlő BE!',
         show: { t: 'feladat', cim: '🏠 Házi kihívás', n: 0, szint: 2, forras: GY, html: 'Az ABC háromszög AB és AC oldalára kifelé megrajzoljuk az ABD és az ACE szabályos háromszöget.\nBizonyítsd be, hogy CD = BE!' } },

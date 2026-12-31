@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–17. dia)
+3. **A lecke** (02–22. dia)
 
 ---
 
@@ -100,13 +100,13 @@ A tétel: bármely háromszögben az oldalak aránya a szemközti szögek szinus
 <sub>🖥️ képernyőn: Tétel (szinusztétel): a : b : c = sin α : sin β : sin γ,   másképp   (a)/(sin α) = (b)/(sin β) = (c)/(sin γ)</sub>
 
 ▸ Írjuk fel a területet kétféleképpen, a c oldallal és a két mellette fekvő szöggel!
-<sub>🖥️ képernyőn: 2T = b · c · sin α      2T = a · c · sin β</sub>
+<sub>🖥️ képernyőn: 2T = b · c · sin α | 2T = a · c · sin β</sub>
 
 ▸ A két jobb oldal egyenlő. Osztunk c-vel, ami pozitív: b szinusz alfa egyenlő a szinusz béta.
-<sub>🖥️ képernyőn: b · c · sin α = a · c · sin β   | : c   ⟶   b · sin α = a · sin β</sub>
+<sub>🖥️ képernyőn: b · c · sin α = a · c · sin β   | : c   (c &gt; 0) | b · sin α = a · sin β   | : (sin α · sin β)</sub>
 
 ▸ Osztunk a két szinusszal. Ezt szabad, mert a háromszög szögei 0 és 180 fok között vannak, ott a szinusz pozitív.
-<sub>🖥️ képernyőn: sin α &gt; 0,  sin β &gt; 0   ⟶   (a)/(sin α) = (b)/(sin β)</sub>
+<sub>🖥️ képernyőn: (b)/(sin β) = (a)/(sin α)   | sin α &gt; 0,  sin β &gt; 0</sub>
 
 ▸ Ugyanígy a másik párral. Esetekre bontani nem kellett, mert azt a területképletnél már elintéztük. Kész a bizonyítás.
 <sub>🖥️ képernyőn: ugyanígy a (b; c) párra – kész ✓</sub>
@@ -129,8 +129,8 @@ De mennyi ez a közös hányados? Az állítás: a köré írt kör átmérője.
 ▸ Thalész tétele miatt a B-nél derékszög van.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ∠A′BC = 90°   (Thalész)</sub>
 
-▸ Az A vessző B C derékszögű háromszögben szinusz alfa egyenlő a per 2R. Ebből a per szinusz alfa egyenlő 2R.
-<sub>🖥️ képernyőn: sin α = (a)/(2R)   ⟶   (a)/(sin α) = 2R</sub>
+▸ Az A vessző B C derékszögű háromszögben szinusz alfa egyenlő a per 2R. Szorzunk 2R-rel, és osztunk szinusz alfával: a per szinusz alfa egyenlő 2R.
+<sub>🖥️ képernyőn: sin α = (a)/(2R)   | · 2R,  : sin α | 2R = (a)/(sin α)</sub>
 
 ---
 
@@ -148,7 +148,7 @@ Ha alfa derékszög, akkor a maga az átmérő, és szinusz 90 egyenlő 1. Rendb
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ∠BA′C = 180° − α</sub>
 
 ▸ Szinusz 180 mínusz alfa egyenlő a per 2R. De ez ugyanaz, mint szinusz alfa. Kész!
-<sub>🖥️ képernyőn: (a)/(2R) = sin(180° − α) = sin α ✓</sub>
+<sub>🖥️ képernyőn: sin(180° − α) = (a)/(2R) | sin α = (a)/(2R)  ✓   | · R,  : sin α</sub>
 
 ▸ A köré írt kör sugara tehát egy oldalból és a szemközti szögből azonnal megvan.
 <sub>🖥️ képernyőn: R = (a)/(2 · sin α)</sub>
@@ -162,8 +162,11 @@ Ha alfa derékszög, akkor a maga az átmérő, és szinusz 90 egyenlő 1. Rendb
 És itt a videó eleji kérdés! A perem három pontja egy háromszög, az oldalai 7, 8 és 13 centi. A tányér széle ennek a háromszögnek a köré írt köre.
 <sub>🖥️ képernyőn: [ábra: háromszög 7, 8 és 13 cm-es oldalakkal és a köré írt kör] | [ábra: új rész megjelenik] | a tányér pereme = a köré írt kör</sub>
 
-▸ Három oldalból szög: koszinusztétel. A 13-mal szemben: 49 plusz 64 mínusz 169, per 112. Ez mínusz egy ketted, a szög 120 fok.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | cos γ = (72 + 82 − 132)/(2 · 7 · 8) = (-56)/(112) = −0,5   ⟶   γ = 120°</sub>
+▸ Három oldalból szög: koszinusztétel. A 13-mal szemben: 49 plusz 64 mínusz 169, per 112. Ez mínusz egy ketted.
+<sub>🖥️ képernyőn: cos γ = (7² + 8² − 13²)/(2 · 7 · 8) | cos γ = (-56)/(112) = −0,5   | visszakeresés</sub>
+
+▸ A szög tehát 120 fok.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | γ = 120°</sub>
 
 ▸ A szinusztétel adja az átmérőt: 13 per szinusz 120, körülbelül 15 centi.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2R = (13)/(sin 120°) ≈ 15,01</sub>
@@ -181,15 +184,15 @@ Ha alfa derékszög, akkor a maga az átmérő, és szinusz 90 egyenlő 1. Rendb
 🎙️ Hangfájl: **08**
 
 A koszinusztétel legrövidebb bizonyítása vektorokkal megy. A C csúcsból induljon az a vektor a B-be és a b vektor az A-ba. Az A-ból B-be mutató c vektor a mínusz b.
-<sub>🖥️ képernyőn: [ábra: háromszög a C-ből induló a és b vektorral és az AB vektorral] | [ábra: új rész megjelenik] | c = a − b</sub>
+<sub>🖥️ képernyőn: [ábra: háromszög a C-ből induló a és b vektorral és az AB vektorral] | [ábra: új rész megjelenik] | c = a − b   | ( … )²</sub>
 
-▸ Szorozzuk össze önmagával, skalárisan!
-<sub>🖥️ képernyőn: c2 = (a − b)2 = a2 − 2ab + b2</sub>
+▸ Szorozzuk össze önmagával, skalárisan! C négyzet egyenlő a négyzet, mínusz 2-szer a skalárszor b, plusz b négyzet.
+<sub>🖥️ képernyőn: c² = (a − b)² | c² = a² − 2ab + b²</sub>
 
 ▸ Egy vektor önmagával vett skaláris szorzata a hosszának a négyzete. Az a és a b skaláris szorzata pedig a-szor b-szer koszinusz gamma, mert a két vektor közös kezdőpontú, a szögük éppen gamma.
 <sub>🖥️ képernyőn: a2 = a2,   b2 = b2,   ab = ab · cos γ</sub>
 
-▸ Kész! És itt nem kellett esetekre bontani: a skaláris szorzat tompaszögre is ugyanígy működik.
+▸ Beírjuk ezeket, és kész a tétel! Itt nem kellett esetekre bontani: a skaláris szorzat tompaszögre is ugyanígy működik.
 <sub>🖥️ képernyőn: c2 = a2 + b2 − 2ab · cos γ</sub>
 
 ▸ Arra figyelj, hogy a két vektor a C-ből induljon! Csak így lesz a szögük gamma.
@@ -202,13 +205,16 @@ A koszinusztétel legrövidebb bizonyítása vektorokkal megy. A C csúcsból in
 🎙️ Hangfájl: **09**
 
 A másik bizonyításhoz csak Pitagorasz kell. Húzzuk be az A-ból a magasságot! Hegyesszögnél a talppont két részre vágja az a oldalt.
-<sub>🖥️ képernyőn: [ábra: hegyesszögű háromszög magassággal, az a oldal két része] | [ábra: új rész megjelenik] | m = b · sin γ,   CT = b · cos γ</sub>
+<sub>🖥️ képernyőn: [ábra: hegyesszögű háromszög magassággal, az a oldal két része] | [ábra: új rész megjelenik] | m = b · sin γ,   CT = b · cos γ | BT = a − b · cos γ</sub>
 
 ▸ A másik darab a mínusz b koszinusz gamma. Az ABT háromszögben Pitagorasz: c négyzet egyenlő m négyzet plusz ennek a négyzete.
-<sub>🖥️ képernyőn: c2 = (b · sin γ)2 + (a − b · cos γ)2</sub>
+<sub>🖥️ képernyőn: c² = (b · sin γ)² + (a − b · cos γ)²</sub>
 
-▸ Kibontjuk. A b négyzetes tagokban szinusz négyzet plusz koszinusz négyzet az 1.
-<sub>🖥️ képernyőn: c2 = b2(sin2γ + cos2γ) + a2 − 2ab · cos γ</sub>
+▸ Kibontjuk a zárójeleket.
+<sub>🖥️ képernyőn: = b² · sin²γ + a² − 2ab · cos γ + b² · cos²γ</sub>
+
+▸ A b négyzetet kiemeljük. A zárójelben szinusz négyzet plusz koszinusz négyzet az 1.
+<sub>🖥️ képernyőn: = b² · (sin²γ + cos²γ) + a² − 2ab · cos γ | = a² + b² − 2ab · cos γ  ✓</sub>
 
 ▸ És ott a koszinusztétel. Mi van, ha gamma tompa? Akkor a T a C-n túl van, és a BT hossza a plusz b-szer koszinusz 180 mínusz gamma. Ez megint a mínusz b koszinusz gamma, tehát a számolás ugyanaz.
 <sub>🖥️ képernyőn: γ &gt; 90°:   BT = a + b · cos(180° − γ) = a − b · cos γ   – innen ugyanaz</sub>
@@ -218,20 +224,35 @@ A másik bizonyításhoz csak Pitagorasz kell. Húzzuk be az A-ból a magasságo
 
 ---
 
-## 10. dia – Hérón-képlet és T = abc / 4R
+## 10. dia – Terület a köré írt körrel
 
 🎙️ Hangfájl: **10**
 
-Két gyors következmény. Az első: a területképletbe írjuk be, hogy szinusz gamma egyenlő c per 2R. A terület a-szor b-szer c, per 4R.
-<sub>🖥️ képernyőn: sin γ = (c)/(2R)   ⟶   T = (ab · sin γ)/(2) = (abc)/(4R)</sub>
+Két gyors következmény. Az első: a szinusztételből c per szinusz gamma egyenlő 2R. Rendezve szinusz gamma egyenlő c per 2R.
+<sub>🖥️ képernyőn: (c)/(sin γ) = 2R   | · sin γ,  : 2R | (c)/(2R) = sin γ</sub>
 
-▸ A második a Hérón-képlet. A 11.7-es emelt videóban Pitagorasszal bizonyítottuk, a két új tétellel rövidebb. 4T egyenlő 2ab szinusz gamma. Négyzetre emelünk, és a szinusz négyzet helyére 1 mínusz koszinusz négyzetet írunk.
-<sub>🖥️ képernyőn: 16T2 = (2ab)2 · (1 − cos2γ) = (2ab)2 − (2ab · cos γ)2</sub>
+▸ Ezt beírjuk a területképletbe. A terület a-szor b-szer c, per 4R.
+<sub>🖥️ képernyőn: T = (a · b · sin γ)/(2)   | sin γ = (c)/(2R) | T = (a · b · c)/(4R)</sub>
+
+▸ Így a három oldalból és a területből a köré írt kör sugara is megvan.
+<sub>🖥️ képernyőn: T = (abc)/(4R)   ⟶   R = (abc)/(4T)</sub>
+
+---
+
+## 11. dia – A Hérón-képlet két tétellel
+
+🎙️ Hangfájl: **11**
+
+A második a Hérón-képlet. A 11.7-es emelt videóban Pitagorasszal bizonyítottuk, a két új tétellel rövidebb. 4T egyenlő 2ab szinusz gamma. Négyzetre emelünk, és a szinusz négyzet helyére 1 mínusz koszinusz négyzetet írunk.
+<sub>🖥️ képernyőn: 4T = 2ab · sin γ   | ( … )² | 16T² = (2ab)² · (1 − cos²γ) | = (2ab)² − (2ab · cos γ)²   | koszinusztétel</sub>
 
 ▸ A koszinusztételből 2ab koszinusz gamma egyenlő a négyzet plusz b négyzet mínusz c négyzet. Két négyzet különbsége, szorzattá alakítjuk.
-<sub>🖥️ képernyőn: 16T2 = [(a + b)2 − c2] · [c2 − (a − b)2]</sub>
+<sub>🖥️ képernyőn: = (2ab)² − (a² + b² − c²)² | = [(a + b)² − c²] · [c² − (a − b)²]</sub>
 
-▸ Még egyszer szorzattá alakítunk, és bevezetjük az s félkerületet. Ez a Hérón-képlet.
+▸ Mindkét zárójelben megint két négyzet különbsége áll, szorzattá alakítjuk. Az s félkerülettel a négy tényező: 2s, 2-szer s mínusz c, 2-szer s mínusz b, 2-szer s mínusz a.
+<sub>🖥️ képernyőn: = (a + b + c)(a + b − c)(c + a − b)(c − a + b) | = 2s · 2(s − c) · 2(s − b) · 2(s − a)   | : 16,   √</sub>
+
+▸ Osztunk 16-tal, és gyököt vonunk. Ez a Hérón-képlet.
 <sub>🖥️ képernyőn: T = √(s(s − a)(s − b)(s − c)),   s = (a + b + c) : 2</sub>
 
 ▸ Próba a 7, 8, 9 oldalú háromszögre: s egyenlő 12, a terület gyök 720, körülbelül 26,8. A köré írt kör sugara 504 per 4T, körülbelül 4,7.
@@ -239,9 +260,9 @@ Két gyors következmény. Az első: a területképletbe írjuk be, hogy szinusz
 
 ---
 
-## 11. dia – Hány háromszög van?
+## 12. dia – Hány háromszög van?
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **12**
 
 Adott két oldal, a és b, és az a-val szemközti alfa hegyesszög. Hány ilyen háromszög van? Mérd fel a b-t a szög szárára, és a C pontból körzőzz a sugárral! Itt b egyenlő 10, alfa 30 fok.
 <sub>🖥️ képernyőn: [ábra: 30 fokos szög, a szárán 10 cm, a C pontból a sugarú körív] | [ábra: új rész megjelenik] | m = b · sin α = 10 · sin 30° = 5</sub>
@@ -260,18 +281,18 @@ Adott két oldal, a és b, és az a-val szemközti alfa hegyesszög. Hány ilyen
 
 ---
 
-## 12. dia – Két megoldás koszinusztétellel
+## 13. dia – Két megoldás koszinusztétellel
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **13**
 
 A harmadik oldalt közvetlenül is megkaphatod. Legyen b egyenlő 10, a egyenlő 9, alfa 60 fok. Mekkora a c oldal?
 <sub>🖥️ képernyőn: [ábra: 60 fokos szög, a szárán 10 cm, a szemközti oldal 9 cm] | b = 10,   a = 9,   α = 60°,   c = ?</sub>
 
-▸ Írd fel a koszinusztételt a 60 fokkal szemközti oldalra, a 9-re! Az ismeretlen a c.
-<sub>🖥️ képernyőn: 92 = 102 + c2 − 2 · 10 · c · cos 60°</sub>
+▸ Írd fel a koszinusztételt a 60 fokkal szemközti oldalra, a 9-re! Az ismeretlen a c. A koszinusz 60 fok egy ketted, így 20-szor c-szer egy ketted, az 10c.
+<sub>🖥️ képernyőn: 9² = 10² + c² − 2 · 10 · c · cos 60° | 81 = 100 + c² − 10c   | − 81</sub>
 
-▸ Rendezve: c négyzet mínusz 10c plusz 19 egyenlő nulla. Ez egy másodfokú egyenlet!
-<sub>🖥️ képernyőn: c2 − 10c + 19 = 0   ⟶   c = 5 ± √6</sub>
+▸ Kivonunk 81-et: 0 egyenlő c négyzet mínusz 10c plusz 19. Ez egy másodfokú egyenlet! A megoldóképlettel 5 plusz-mínusz gyök 6.
+<sub>🖥️ képernyőn: 0 = c² − 10c + 19   | megoldóképlet | c1,2 = (10 ± √(100 − 76))/(2) = 5 ± √6</sub>
 
 ▸ Mindkét gyök pozitív, tehát két háromszög van: c körülbelül 7,45 vagy 2,55 centi.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ c ≈ 7,45 vagy 2,55</sub>
@@ -281,71 +302,110 @@ A harmadik oldalt közvetlenül is megkaphatod. Legyen b egyenlő 10, a egyenlő
 
 ---
 
-## 13. dia – Húrnégyszög: egy átló, kétszer felírva
+## 14. dia – Húrnégyszög: egy átló, kétszer felírva
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **14**
 
 Egy húrnégyszög oldalai sorban 8, 5, 3 és 3 centi. Mekkora az AB és az AD oldal alfa szöge, és a területe? Szöget egyet sem ismerünk!
 <sub>🖥️ képernyőn: [ábra: ABCD húrnégyszög a köré írt körrel, a BD átlóval] | BD átló, két háromszög;   ∠C = 180° − α</sub>
 
 ▸ Az átló négyzetét kétszer írjuk fel. Az ABD háromszögből: 64 plusz 9 mínusz 48 koszinusz alfa.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | BD2 = 82 + 32 − 48 · cos α</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | BD² = 8² + 3² − 2 · 8 · 3 · cos α | BD² = 73 − 48 · cos α</sub>
 
 ▸ A BCD háromszögben 180 mínusz alfa van, a koszinusza mínusz koszinusz alfa. Így 25 plusz 9 plusz 30 koszinusz alfa.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | BD2 = 52 + 32 + 30 · cos α</sub>
-
-▸ 73 mínusz 48 koszinusz alfa egyenlő 34 plusz 30 koszinusz alfa. Ebből koszinusz alfa egy ketted, alfa 60 fok.
-<sub>🖥️ képernyőn: 73 − 48 · cos α = 34 + 30 · cos α   ⟶   cos α = 0,5</sub>
-
-▸ Az átló 7 centi, a terület a két háromszögé együtt: 24-szer szinusz 60 meg 15-ször szinusz 120, per 2, körülbelül 16,9 négyzetcenti.
-<sub>🖥️ képernyőn: ✓ α = 60°,   BD = 7 cm,   T = (24 · sin 60° + 15 · sin 120°)/(2) ≈ 16,9 cm²</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | BD² = 5² + 3² + 2 · 5 · 3 · cos α | BD² = 34 + 30 · cos α</sub>
 
 ---
 
-## 14. dia – Két elérhetetlen pont távolsága
+## 15. dia – Húrnégyszög: a szög és a terület
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
+
+A két kifejezés egyenlő: 73 mínusz 48 koszinusz alfa egyenlő 34 plusz 30 koszinusz alfa. Hozzáadunk 48 koszinusz alfát, és kivonunk 34-et.
+<sub>🖥️ képernyőn: [ábra: ABCD húrnégyszög a köré írt körrel, a BD átlóval] | [ábra: új rész megjelenik] | 73 − 48 · cos α = 34 + 30 · cos α   | + 48 · cos α,  − 34 | 39 = 78 · cos α   | : 78</sub>
+
+▸ Osztunk 78-cal: koszinusz alfa egy ketted, alfa 60 fok.
+<sub>🖥️ képernyőn: 0,5 = cos α   | visszakeresés | 60° = α</sub>
+
+▸ Visszahelyettesítünk: az átló négyzete 73 mínusz 24, vagyis 49. Az átló 7 centi.
+<sub>🖥️ képernyőn: BD² = 73 − 48 · 0,5 = 49   | √   (BD &gt; 0) | BD = 7 cm</sub>
+
+▸ A terület a két háromszögé együtt: 24-szer szinusz 60 meg 15-ször szinusz 120, per 2, körülbelül 16,9 négyzetcenti.
+<sub>🖥️ képernyőn: T = (8 · 3 · sin 60°)/(2) + (5 · 3 · sin 120°)/(2) ≈ 16,9 | ✓ α = 60°,   BD = 7 cm,   T ≈ 16,9 cm²</sub>
+
+---
+
+## 16. dia – Két elérhetetlen pont távolsága
+
+🎙️ Hangfájl: **16**
 
 A folyó túlpartján két torony áll, C és D. Átkelni nem tudsz. Kimérsz a te oldaladon egy 200 méteres AB szakaszt, és a két végéből szögeket mérsz. Mekkora CD?
 <sub>🖥️ képernyőn: [ábra: folyó, az innenső parton a 200 m-es AB alap, a túlparton a C és a D torony] | CAB∠ = 80°, CBA∠ = 45° / DAB∠ = 35°, DBA∠ = 100°</sub>
 
-▸ Az ABC háromszögben a harmadik szög 55 fok. Szinusztétellel AC egyenlő 200-szor szinusz 45, per szinusz 55, körülbelül 172,6 méter.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AC = (200 · sin 45°)/(sin 55°) ≈ 172,6 m</sub>
+▸ Az ABC háromszögben a harmadik szög 55 fok. Szinusztétellel AC per szinusz 45 egyenlő 200 per szinusz 55. Szorzunk szinusz 45-tel: AC körülbelül 172,6 méter.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (AC)/(sin 45°) = (200)/(sin 55°)   | · sin 45° | AC ≈ 172,6 m</sub>
 
-▸ Az ABD háromszögben a harmadik szög 45 fok. AD egyenlő 200-szor szinusz 100, per szinusz 45, körülbelül 278,5 méter.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AD = (200 · sin 100°)/(sin 45°) ≈ 278,5 m</sub>
+▸ Az ABD háromszögben a harmadik szög 45 fok. Ugyanígy AD per szinusz 100 egyenlő 200 per szinusz 45. AD körülbelül 278,5 méter.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (AD)/(sin 100°) = (200)/(sin 45°)   | · sin 100° | AD ≈ 278,5 m</sub>
 
-▸ Az ACD háromszögben az A-nál 80 mínusz 35, vagyis 45 fok van. Két oldal és a közbezárt szög: koszinusztétel.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | CD2 ≈ 172,62 + 278,52 − 2 · 172,6 · 278,5 · cos 45°</sub>
+---
+
+## 17. dia – Két elérhetetlen pont: a CD távolság
+
+🎙️ Hangfájl: **17**
+
+Az ACD háromszögben az A-nál 80 mínusz 35, vagyis 45 fok van. Két oldal és a közbezárt szög: koszinusztétel.
+<sub>🖥️ képernyőn: [ábra: folyó, az innenső parton a 200 m-es AB alap, a túlparton a C és a D torony] | [ábra: új rész megjelenik] | CAD∠ = 80° − 35° = 45° | CD² ≈ 172,6² + 278,5² − 2 · 172,6 · 278,5 · cos 45°</sub>
+
+▸ Ez körülbelül 39 400. Gyököt vonunk.
+<sub>🖥️ képernyőn: CD² ≈ 39 400   | √   (CD &gt; 0)</sub>
 
 ▸ A két torony körülbelül 198 méterre van egymástól. Így térképezték fel az országokat a műholdak előtt: háromszögeléssel.
 <sub>🖥️ képernyőn: ✓ CD ≈ 198 m   (háromszögelés)</sub>
 
 ---
 
-## 15. dia – Most te jössz!
+## 18. dia – Most te jössz!
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **18**
 
 Most te jössz! Az a) részben egy háromszög oldalai 5, 7 és 8 centi. Mekkora a köré írt körének sugara? A b) részben egy háromszögben a egyenlő 6, b egyenlő 9 centi, és alfa 35 fok. Hány ilyen háromszög van, és mekkora lehet béta? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  Egy háromszög oldalai 5, 7 és 8 cm. Mekkora a köré írt kör sugara?
 b)  a = 6 cm, b = 9 cm, α = 35°. Hány ilyen háromszög van? Mekkora lehet β? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben a 7-tel szemközti szög szép: koszinusza 25 plusz 64 mínusz 49, per 80, vagyis 0,5. A szög 60 fok, és R egyenlő 7 per 2 szinusz 60, körülbelül 4,04 centi.
-<sub>🖥️ képernyőn: cos β = (25 + 64 − 49)/(80) = 0,5   ⟶   β = 60°,   R = (7)/(2 · sin 60°) ≈ 4,04 cm</sub>
+---
 
-▸ A b) részben a magasság 9-szer szinusz 35, körülbelül 5,16. A 6 ennél nagyobb, de kisebb a 9-nél, tehát két háromszög van.
-<sub>🖥️ képernyőn: m = 9 · sin 35° ≈ 5,16 &lt; 6 &lt; 9   ⟶   2 háromszög</sub>
+## 19. dia – Megoldás: a) a köré írt kör
 
-▸ Szinusz béta 9-szer szinusz 35, per 6, körülbelül 0,8604. Béta 59,4 vagy 120,6 fok.
-<sub>🖥️ képernyőn: sin β = (9 · sin 35°)/(6) ≈ 0,8604   ⟶   β ≈ 59,4° vagy 120,6°</sub>
+🎙️ Hangfájl: **19**
+
+Az a) részben a 7-tel szemközti szög szép: koszinusza 25 plusz 64 mínusz 49, per 80, vagyis 0,5. A szög 60 fok.
+<sub>🖥️ képernyőn: cos β = (5² + 8² − 7²)/(2 · 5 · 8) | cos β = (40)/(80) = 0,5   | visszakeresés | β = 60°</sub>
+
+▸ A szinusztétel adja a sugarat: 2R egyenlő 7 per szinusz 60. Osztunk 2-vel: R körülbelül 4,04 centi.
+<sub>🖥️ képernyőn: 2R = (7)/(sin 60°)   | : 2 | R ≈ 4,04 cm | ✓ R ≈ 4,04 cm</sub>
 
 ---
 
-## 16. dia – Tipikus hibák
+## 20. dia – Megoldás: b) hány háromszög van?
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **20**
+
+A b) részben a magasság 9-szer szinusz 35, körülbelül 5,16. A 6 ennél nagyobb, de kisebb a 9-nél, tehát két háromszög van.
+<sub>🖥️ képernyőn: m = 9 · sin 35° ≈ 5,16 &lt; 6 &lt; 9   ⟶   2 háromszög</sub>
+
+▸ A szinusztétel: szinusz béta per 9 egyenlő szinusz 35 per 6. Szorzunk 9-cel: szinusz béta körülbelül 0,8604.
+<sub>🖥️ képernyőn: (sin β)/(9) = (sin 35°)/(6)   | · 9 | sin β = (9 · sin 35°)/(6) ≈ 0,8604   | visszakeresés</sub>
+
+▸ Béta 59,4 fok, vagy a kiegészítője, 120,6 fok.
+<sub>🖥️ képernyőn: β1 ≈ 59,4° | β2 ≈ 180° − 59,4° = 120,6° | ✓ 2 háromszög:   β ≈ 59,4° vagy 120,6°</sub>
+
+---
+
+## 21. dia – Tipikus hibák
+
+🎙️ Hangfájl: **21**
 
 Öt hiba, ami pontot visz! Az első: a bizonyításban csak a hegyesszögű háromszöget nézed. A tompaszög külön eset!
 <sub>🖥️ képernyőn: bizonyítás csak hegyesszögű ábrára: a tompaszögű eset hiányzik</sub>
@@ -364,9 +424,9 @@ b)  a = 6 cm, b = 9 cm, α = 35°. Hány ilyen háromszög van? Mekkora lehet β
 
 ---
 
-## 17. dia – Mit vigyél magaddal?
+## 22. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **22**
 
 Foglaljuk össze! A szinusztétel a területképletből következik, a közös érték a köré írt kör átmérője.
 <sub>🖥️ képernyőn: (a)/(sin α) = (b)/(sin β) = (c)/(sin γ) = 2R</sub>
@@ -385,4 +445,4 @@ Foglaljuk össze! A szinusztétel a területképletből következik, a közös �
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 13 perc.*

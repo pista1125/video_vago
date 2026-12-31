@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–20. dia)
+3. **A lecke** (02–21. dia)
 
 ---
 
@@ -357,14 +357,14 @@ Hogyan döntsd el? Három jelet keress a szövegben!
 Hányszor dobjunk egy kockával, hogy legalább 95 százalék eséllyel legyen köztük hatos? Most az n az ismeretlen.
 <sub>🖥️ képernyőn: Hány próba kell?: legalább egy hatos, legalább 0,95 valószínűséggel</sub>
 
-▸ Legalább egy: ez a komplementer iskolapéldája. 1 mínusz öthatod az n-ediken legyen legalább 0,95.
-<sub>🖥️ képernyőn: 1 − ((5)/(6))n ≥ 0,95</sub>
+▸ Legalább egy: ez a komplementer iskolapéldája. 1 mínusz öthatod az n-ediken legyen legalább 0,95. Kivonunk 1-et mindkét oldalból: mínusz öthatod az n-ediken legalább mínusz 0,05.
+<sub>🖥️ képernyőn: 1 − ((5)/(6))ⁿ ≥ 0,95   | − 1 | −((5)/(6))ⁿ ≥ −0,05   | · (−1),   a jel megfordul</sub>
 
-▸ Átrendezve: öthatod az n-ediken legfeljebb 0,05.
-<sub>🖥️ képernyőn: ((5)/(6))n ≤ 0,05</sub>
+▸ Szorzunk mínusz 1-gyel, ezért a jel megfordul: öthatod az n-ediken legfeljebb 0,05. Vesszük mindkét oldal tízes alapú logaritmusát. Ez a függvény szigorúan növő, a jel marad. A kitevő szorzóként előre kerül.
+<sub>🖥️ képernyőn: ((5)/(6))ⁿ ≤ 0,05   | lg | n · lg (5)/(6) ≤ lg 0,05   | : lg (5)/(6) &lt; 0,   a jel megfordul</sub>
 
-▸ Logaritmust veszünk. Vigyázz: az öthatod logaritmusa negatív, ezért az osztásnál megfordul a jel! n legalább 16,43.
-<sub>🖥️ képernyőn: n ≥ (lg 0,05)/(lg (5/6)) ≈ 16,43</sub>
+▸ Vigyázz: az öthatod logaritmusa negatív, ezért az osztásnál újra megfordul a jel! n legalább 16,43.
+<sub>🖥️ képernyőn: n ≥ 16,43…</sub>
 
 ▸ Mivel n egész, legalább 17 dobás kell. Ellenőrzés: 17 dobásnál 0,955, 16-nál még csak 0,946.
 <sub>🖥️ képernyőn: ✓ n = 17 dobás      (16: 0,946;   17: 0,955)</sub>
@@ -381,23 +381,44 @@ Hányszor dobjunk egy kockával, hogy legalább 95 százalék eséllyel legyen k
 Az is előfordul, hogy a p az ismeretlen. Egy játékos 3 dobásból 0,784 valószínűséggel talál legalább egyszer. Mennyi az esélye egyetlen dobásnál?
 <sub>🖥️ képernyőn: Mekkora a siker esélye?: 3 dobás, legalább 1 találat: 0,784</sub>
 
-▸ A komplementer: mindhárom dobás mellémegy. Ennek a valószínűsége 1 mínusz 0,784, az 0,216.
-<sub>🖥️ képernyőn: (1 − p)3 = 1 − 0,784 = 0,216</sub>
+▸ Egy dobás egy mínusz p eséllyel megy mellé, mindhárom egy mínusz p a köbön eséllyel. Ezt levonjuk 1-ből, és ez 0,784. Hozzáadjuk mindkét oldalhoz az egy mínusz p köbét, aztán kivonunk 0,784-et.
+<sub>🖥️ képernyőn: 1 − (1 − p)³ = 0,784   | + (1 − p)³ | 1 = 0,784 + (1 − p)³   | − 0,784</sub>
 
-▸ Köbgyököt vonunk: 1 mínusz p egyenlő 0,6. Tehát p egyenlő 0,4.
-<sub>🖥️ képernyőn: ✓ 1 − p = 0,6      p = 0,4</sub>
+▸ Marad: 0,216 egyenlő egy mínusz p a köbön. Köbgyököt vonunk: 0,6 egyenlő egy mínusz p.
+<sub>🖥️ képernyőn: 0,216 = (1 − p)³   | ³√ | 0,6 = 1 − p   | + p</sub>
 
-▸ Másik változat: egy binomiális eloszlás várható értéke 12, a szórásnégyzete 4,8. Mennyi n és p?
-<sub>🖥️ képernyőn: Két ismeretlen: n · p = 12      n · p · (1 − p) = 4,8</sub>
+▸ Hozzáadunk p-t, kivonunk 0,6-ot: p egyenlő 0,4.
+<sub>🖥️ képernyőn: 0,6 + p = 1   | − 0,6 | p = 0,4</sub>
 
-▸ A két egyenletet elosztjuk: 1 mínusz p egyenlő 4,8 osztva 12-vel, az 0,4. Ezért p 0,6, és n egyenlő 12 osztva 0,6-del, az 20.
-<sub>🖥️ képernyőn: ✓ 1 − p = 4,8 : 12 = 0,4      p = 0,6,   n = 20</sub>
+▸ Ellenőrzés: 1 mínusz 0,6 a köbön, az 1 mínusz 0,216, tényleg 0,784.
+<sub>🖥️ képernyőn: Ellenőrzés: 1 − 0,63 = 0,784</sub>
 
 ---
 
-## 18. dia – Most te jössz!
+## 18. dia – Két ismeretlen: n és p
 
 🎙️ Hangfájl: **18**
+
+Másik változat: egy binomiális eloszlás várható értéke 12, a szórásnégyzete 4,8. Mennyi n és p?
+<sub>🖥️ képernyőn: Két ismeretlen: várható érték: n · p = 12      szórásnégyzet: n · p · (1 − p) = 4,8</sub>
+
+▸ A második egyenletben ott van az n-szer p, a helyére 12-t írhatunk. 12-szer egy mínusz p egyenlő 4,8.
+<sub>🖥️ képernyőn: n · p · (1 − p) = 4,8   | n · p = 12 | 12 · (1 − p) = 4,8   | : 12</sub>
+
+▸ Osztunk 12-vel: egy mínusz p egyenlő 0,4. Hozzáadunk p-t, kivonunk 0,4-et: p egyenlő 0,6.
+<sub>🖥️ képernyőn: 1 − p = 0,4   | + p,   − 0,4 | 0,6 = p</sub>
+
+▸ Ezt visszaírjuk az elsőbe: n-szer 0,6 egyenlő 12. Osztunk 0,6-del: n egyenlő 20.
+<sub>🖥️ képernyőn: n · 0,6 = 12   | : 0,6 | n = 20</sub>
+
+▸ Ellenőrzés: 20-szor 0,6 az 12, és 12-szer 0,4 az 4,8. Mindkettő stimmel.
+<sub>🖥️ képernyőn: ✓ p = 0,6,   n = 20 | Ellenőrzés: 20 · 0,6 = 12,      12 · 0,4 = 4,8</sub>
+
+---
+
+## 19. dia – Most te jössz!
+
+🎙️ Hangfájl: **19**
 
 Most te jössz! Egy gép a termékeket 0,05 valószínűséggel gyártja hibásra. 20 terméket vizsgálunk. a) Mennyi az esélye, hogy pontosan 2 hibás? b) Mennyi az esélye, hogy legalább 2 hibás? c) Mennyi a hibásak számának várható értéke és szórása? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Egy gép minden terméket 0,05 valószínűséggel gyárt hibásra. 20 terméket vizsgálunk meg.
@@ -408,15 +429,15 @@ c)  Mennyi a hibásak számának várható értéke és szórása? | [⏸ Állí
 
 ---
 
-## 19. dia – A megoldás
+## 20. dia – A megoldás
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **20**
 
 Lássuk! Pontosan kettő: 20 alatt a 2, az 190. Szorozva 0,05 négyzetével és 0,95 a tizennyolcadikonnal: 0,189.
 <sub>🖥️ képernyőn: (20 alatt a 2) · 0,05² · 0,9518 ≈ 0,189</sub>
 
-▸ Legalább kettő: 1-ből levonjuk a nullát, 0,358-at, és az egyet, 0,377-et. Marad 0,264.
-<sub>🖥️ képernyőn: 1 − 0,9520 − 20 · 0,05 · 0,9519 ≈ 0,264</sub>
+▸ Legalább kettő: 1-ből levonjuk a nulla és az egy hibás esélyét. Nulla hibás: 0,95 a huszadikon, ez 0,3585. Egy hibás: 20-szor 0,05-ször 0,95 a tizenkilencediken, ez 0,3774. Marad körülbelül 0,264.
+<sub>🖥️ képernyőn: b)   P(X ≥ 2) = 1 − P(0) − P(1) | = 1 − 0,95²⁰ − 20 · 0,05 · 0,95¹⁹ | ≈ 1 − 0,3585 − 0,3774 ≈ 0,264</sub>
 
 ▸ A várható érték 20-szor 0,05, az 1. A szórás gyök 0,95, körülbelül 0,97.
 <sub>🖥️ képernyőn: E(X) = 20 · 0,05 = 1,      D(X) = √0,95 ≈ 0,97</sub>
@@ -426,9 +447,9 @@ Lássuk! Pontosan kettő: 20 alatt a 2, az 190. Szorozva 0,05 négyzetével és 
 
 ---
 
-## 20. dia – Mit vigyél magaddal?
+## 21. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **20**
+🎙️ Hangfájl: **21**
 
 Foglaljuk össze! Először a modell: ha a siker esélye minden próbánál ugyanaz, akkor binomiális. Ha visszatevés nélkül húzunk, kombinációk hányadosa.
 <sub>🖥️ képernyőn: visszatevéssel: binomiális;   nélküle: kombinációk</sub>
@@ -447,4 +468,4 @@ Foglaljuk össze! Először a modell: ha a siker esélye minden próbánál ugya
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 13 perc.*

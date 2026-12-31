@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–18. dia)
+3. **A lecke** (02–21. dia)
 
 ---
 
@@ -84,11 +84,11 @@ Vegyél egy a plusz b oldalú négyzetet, és mindegyik oldalát oszd fel egy a 
 ▸ A két hegyesszög összege 90 fok. A nagy négyzet oldalán a három szög együtt 180 fok, ezért a belső négyszög szöge 180 mínusz 90, vagyis 90 fok. Tehát a belső négyszög c oldalú négyzet.
 <sub>🖥️ képernyőn: α + β = 90°   ⟶   a belső szög: 180° − (α + β) = 90°   ⟶   négyzet</sub>
 
-▸ Most írd fel a nagy négyzet területét kétféleképpen: egyszer a plusz b a négyzeten, másszor c négyzet plusz a négy háromszög.
-<sub>🖥️ képernyőn: (a + b)2 = c2 + 4 · (ab)/(2)</sub>
+▸ Most írd fel a nagy négyzet területét kétféleképpen: egyszer a plusz b a négyzeten, másszor c négyzet plusz a négy háromszög, egyenként ab per 2.
+<sub>🖥️ képernyőn: (a + b)² = c² + 4 · (ab)/(2)   | négyzetre emelés</sub>
 
-▸ Bontsd ki: a négyzet plusz 2ab plusz b négyzet egyenlő c négyzet plusz 2ab. A 2ab kiesik, és megkaptuk a tételt.
-<sub>🖥️ képernyőn: a2 + 2ab + b2 = c2 + 2ab   ⟹   a2 + b2 = c2</sub>
+▸ Bontsd ki: a négyzet plusz 2ab plusz b négyzet egyenlő c négyzet plusz 2ab. Vonj ki mindkét oldalból 2ab-t, és megkaptuk a tételt: a négyzet plusz b négyzet egyenlő c négyzet.
+<sub>🖥️ képernyőn: a² + 2ab + b² = c² + 2ab   | − 2ab | a² + b² = c²</sub>
 
 ---
 
@@ -261,8 +261,8 @@ A szögfelezőtétel: a belső szögfelező a szemközti oldalt a szomszédos ol
 Példa: az oldalak a egyenlő 10, b egyenlő 14, c egyenlő 12. A C-ből húzott szögfelező hol metszi az AB oldalt?
 <sub>🖥️ képernyőn: [ábra: a 12, 10, 14 oldalú háromszög a C-ből húzott szögfelezővel] | a = 10,   b = 14,   c = 12</sub>
 
-▸ A darabok aránya 10 : 14, vagyis 5 : 7. A 12 centis oldal 12 részre oszlik: BD egyenlő 5, DA egyenlő 7.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | BD : DA = 10 : 14 = 5 : 7   ⟶   BD = 12 · (5)/(12) = 5,   DA = 7</sub>
+▸ A darabok aránya 10 : 14, vagyis 5 : 7. A 12 centis oldal 5 meg 7, azaz 12 részre oszlik. BD ebből 5 rész, az 5 centi, DA pedig 7 rész, az 7 centi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | BD : DA = 10 : 14 = 5 : 7   (összesen 12 rész) | BD = 12 · (5)/(12) = 5 | DA = 12 · (7)/(12) = 7</sub>
 
 ▸ A BCD és az ACD háromszög területe hogyan aránylik? A C-ből húzott magasságuk közös, ezért a területük úgy aránylik, mint az alapjuk: 5 : 7.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | közös magasság ⟶   TBCD : TACD = BD : DA = 5 : 7</sub>
@@ -282,85 +282,130 @@ Példa: az oldalak a egyenlő 10, b egyenlő 14, c egyenlő 12. A C-ből húzott
 Ismerjük a háromszög három oldalát: 13, 14 és 15. Mekkora a 14-es oldalhoz tartozó magasság? Húzd be, és jelöld a talppont előtti darabot x-szel!
 <sub>🖥️ képernyőn: [ábra: a 13, 14, 15 oldalú háromszög a 14-es oldalhoz tartozó magassággal] | [ábra: új rész megjelenik] | BT = x,   TC = 14 − x,   AT = m</sub>
 
-▸ Két derékszögű háromszöget kapsz, közös befogóval: az m-mel. Írd fel mindkettőben a Pitagorasz-tételt!
-<sub>🖥️ képernyőn: m2 = 132 − x2 = 152 − (14 − x)2</sub>
+▸ Két derékszögű háromszöget kapsz, közös befogóval: az m-mel. Írd fel mindkettőben a Pitagorasz-tételt! Az egyikből m négyzet egyenlő 13 négyzet mínusz x négyzet, a másikból m négyzet egyenlő 15 négyzet mínusz 14 mínusz x a négyzeten.
+<sub>🖥️ képernyőn: m² = 13² − x²   | ABT △ | m² = 15² − (14 − x)²   | ATC △</sub>
 
-▸ Kibontva: 169 mínusz x négyzet egyenlő 225 mínusz 196 plusz 28x mínusz x négyzet. Az x négyzet kiesik: 28x egyenlő 140, x egyenlő 5.
-<sub>🖥️ képernyőn: 169 = 29 + 28x   ⟶   x = 5</sub>
+▸ A két bal oldal ugyanaz, tehát a jobb oldalak is egyenlők. Kibontom a négyzetet, vigyázva az előjelekre: 169 mínusz x négyzet egyenlő 225 mínusz 196 plusz 28x mínusz x négyzet.
+<sub>🖥️ képernyőn: 13² − x² = 15² − (14 − x)²   | zárójelbontás | 169 − x² = 225 − 196 + 28x − x²   | + x²</sub>
 
-▸ A magasság gyök 169 mínusz 25, az gyök 144, vagyis 12. A terület 14-szer 12 per 2, az 84.
-<sub>🖥️ képernyőn: m = √(169 − 25) = 12,   T = (14 · 12)/(2) = 84</sub>
+▸ Hozzáadok x négyzetet, és a négyzetes tag kiesik: 169 egyenlő 29 plusz 28x. Kivonok 29-et: 140 egyenlő 28x. Osztok 28-cal: x egyenlő 5.
+<sub>🖥️ képernyőn: 169 = 29 + 28x   | − 29 | 140 = 28x   | : 28 | 5 = x</sub>
+
+---
+
+## 14. dia – Magasság az oldalakból – folytatás
+
+🎙️ Hangfájl: **14**
+
+Megvan az x, jöhet a magasság! Az ABT háromszögben m négyzet egyenlő 13 négyzet mínusz 5 négyzet, az 144. Gyököt vonok: m egyenlő 12.
+<sub>🖥️ képernyőn: [ábra: a 13, 14, 15 oldalú háromszög a 14-es oldalhoz tartozó magassággal] | [ábra: új rész megjelenik] | m² = 13² − 5²   | x = 5 | m² = 144   | √   (m > 0) | m = 12</sub>
+
+▸ A terület 14-szer 12 per 2, az 84.
+<sub>🖥️ képernyőn: T = (14 · 12)/(2) = 84</sub>
 
 ▸ Ebből rögtön a beírt kör sugara is: a félkerület 21, r egyenlő 84 per 21, vagyis 4. Ellenőrzésként a Hérón-képlet is 84-et ad.
 <sub>🖥️ képernyőn: ✓ m = 12,   T = 84,   r = 84 / 21 = 4 | Hérón: √(21 · 8 · 7 · 6) = √7056 = 84 ✓</sub>
 
 ---
 
-## 14. dia – A súlyvonal hossza az oldalakból
+## 15. dia – A súlyvonal hossza az oldalakból
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
 
 Ugyanezzel a módszerrel a súlyvonal hossza is kijön az oldalakból. Az A-ból húzott súlyvonal az a oldal F felezőpontjába fut. Legyen a magasság talppontja és F távolsága d!
 <sub>🖥️ képernyőn: [ábra: háromszög a magassággal és az a oldalhoz tartozó súlyvonallal] | [ábra: új rész megjelenik] | F a BC felezőpontja,   TF = d,   AT = m</sub>
 
-▸ Három derékszögű háromszög van, mindegyikben az m a közös befogó. b négyzet egyenlő m négyzet plusz a per 2 plusz d a négyzeten. c négyzet egyenlő m négyzet plusz a per 2 mínusz d a négyzeten.
-<sub>🖥️ képernyőn: b2 = m2 + (a/2 + d)2,     c2 = m2 + (a/2 − d)2</sub>
+▸ Az m két derékszögű háromszögnek is a közös befogója. b négyzet egyenlő m négyzet plusz a per 2 plusz d a négyzeten. c négyzet egyenlő m négyzet plusz a per 2 mínusz d a négyzeten.
+<sub>🖥️ képernyőn: b² = m² + (a/2 + d)²   | ATC háromszög | c² = m² + (a/2 − d)²   | ABT háromszög</sub>
 
-▸ A kettőt összeadva a 2-szer a per 2-szer d tagok kiesnek: b négyzet plusz c négyzet egyenlő 2m négyzet plusz 2d négyzet plusz a négyzet per 2.
-<sub>🖥️ képernyőn: b2 + c2 = 2(m2 + d2) + (a2)/(2)</sub>
+▸ Összeadom a két egyenletet. A kibontásnál a plusz ad és a mínusz ad kiesik: b négyzet plusz c négyzet egyenlő 2-szer m négyzet plusz d négyzet, plusz a négyzet per 2.
+<sub>🖥️ képernyőn: b² + c² = 2(m² + d²) + (a²)/(2)   | m² + d² = sa²</sub>
 
-▸ De m négyzet plusz d négyzet éppen a súlyvonal négyzete. Ebből kifejezve kapjuk a súlyvonal képletét.
-<sub>🖥️ képernyőn: sa2 = (2b2 + 2c2 − a2)/(4)</sub>
+▸ De m négyzet plusz d négyzet éppen a súlyvonal négyzete, mert az ATF háromszög is derékszögű. Beírom, aztán szorzok 2-vel, hogy a tört eltűnjön.
+<sub>🖥️ képernyőn: b² + c² = 2sa² + (a²)/(2)   | · 2 | 2b² + 2c² = 4sa² + a²   | − a²</sub>
 
-▸ A 13, 14, 15-ös háromszögben a 14-es oldalhoz: 2-szer 225 plusz 2-szer 169 mínusz 196, osztva 4-gyel, az 148. A súlyvonal gyök 148, körülbelül 12,17. Közvetlenül is: d egyenlő 2, és 144 plusz 4 az 148.
-<sub>🖥️ képernyőn: sa2 = (450 + 338 − 196)/(4) = 148   ⟶   sa = √148 ≈ 12,17 | közvetlenül: d = 7 − 5 = 2,   122 + 22 = 148 ✓</sub>
+▸ Kivonok a négyzetet, majd osztok 4-gyel, és megvan a súlyvonal képlete: s a négyzet egyenlő 2b négyzet plusz 2c négyzet mínusz a négyzet, osztva 4-gyel.
+<sub>🖥️ képernyőn: 2b² + 2c² − a² = 4sa²   | : 4 | (2b² + 2c² − a²)/(4) = sa²</sub>
 
 ---
 
-## 15. dia – A köré írt és a beírt kör: 2R + 2r = a + b
+## 16. dia – A súlyvonal képlete számokkal
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **16**
+
+Próbáljuk ki a képletet a 13, 14, 15-ös háromszögben, a 14-es oldalhoz! Itt a egyenlő 14, b egyenlő 15, c egyenlő 13.
+<sub>🖥️ képernyőn: [ábra: háromszög a magassággal és az a oldalhoz tartozó súlyvonallal] | [ábra: új rész megjelenik] | a = 14,   b = 15,   c = 13</sub>
+
+▸ Behelyettesítek: 2-szer 225 plusz 2-szer 169 mínusz 196, osztva 4-gyel. A számláló 592, a negyede 148.
+<sub>🖥️ képernyőn: sa² = (2 · 225 + 2 · 169 − 196)/(4) | sa² = (592)/(4) = 148   | √</sub>
+
+▸ Gyököt vonok: a súlyvonal gyök 148, körülbelül 12,17.
+<sub>🖥️ képernyőn: sa = √148   | ≈ 12,17</sub>
+
+▸ Ellenőrzés közvetlenül: a talppont B-től 5-re, a felezőpont 7-re van, tehát d egyenlő 2. A magasság 12, és 144 plusz 4 az 148. Stimmel!
+<sub>🖥️ képernyőn: közvetlenül: d = 7 − 5 = 2,   122 + 22 = 148 ✓</sub>
+
+---
+
+## 17. dia – A köré írt és a beírt kör: 2R + 2r = a + b
+
+🎙️ Hangfájl: **17**
 
 Derékszögű háromszögben a köré írt kör középpontja az átfogó felezőpontja, ez Thalész tétele. Ezért R az átfogó fele: 2R egyenlő c.
 <sub>🖥️ képernyőn: [ábra: az 5, 12, 13 oldalú derékszögű háromszög a köré írt és a beírt körrel] | [ábra: új rész megjelenik] | Thalész: O az átfogó felezőpontja   ⟶   2R = c</sub>
 
-▸ A beírt kör a derékszögnél egy r oldalú négyzetet vág ki. A csúcsokból húzott érintőszakaszok egyenlők, ezért az átfogó a mínusz r plusz b mínusz r.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | érintőszakaszok:   c = (a − r) + (b − r)   ⟶   2r = a + b − c</sub>
+▸ A beírt kör a derékszögnél egy r oldalú négyzetet vág ki. A csúcsokból húzott érintőszakaszok egyenlők, ezért az átfogó a mínusz r plusz b mínusz r. Összevonva: c egyenlő a plusz b mínusz 2r.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | c = (a − r) + (b − r)   | összevonás | c = a + b − 2r   | + 2r − c</sub>
 
-▸ Adjuk össze a kettőt: 2R plusz 2r egyenlő c plusz a plusz b mínusz c, vagyis a plusz b. Ezt kellett bizonyítani.
-<sub>🖥️ képernyőn: 2R + 2r = c + (a + b − c) = a + b</sub>
+▸ Hozzáadok 2r-et, és kivonok c-t: 2r egyenlő a plusz b mínusz c.
+<sub>🖥️ képernyőn: 2r = a + b − c</sub>
+
+▸ Adjuk össze a kettőt: 2R plusz 2r egyenlő c plusz a plusz b mínusz c. A c kiesik, marad a plusz b. Ezt kellett bizonyítani.
+<sub>🖥️ képernyőn: 2R + 2r = c + (a + b − c)   | c kiesik | 2R + 2r = a + b</sub>
 
 ▸ Ellenőrzés az 5, 12, 13-as háromszögön: R egyenlő 6,5, r egyenlő 2. 13 plusz 4 az 17, és 5 plusz 12 is 17.
 <sub>🖥️ képernyőn: R = 6,5,   r = (5 + 12 − 13) : 2 = 2:   13 + 4 = 17 = 5 + 12 ✓</sub>
 
 ---
 
-## 16. dia – Most te jössz!
+## 18. dia – Most te jössz!
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **18**
 
 Most te jössz! Az a) részben a háromszög oldalai a egyenlő 6, b egyenlő 9, c egyenlő 10. A C-ből húzott belső szögfelező mekkora darabokra osztja az AB oldalt? A b) részben egy derékszögű háromszög befogói 20 és 21. Mekkora a köré írt és a beírt kör sugara? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  Az ABC háromszögben a = 6, b = 9, c = 10. A C-ből húzott belső szögfelező a D pontban metszi az AB oldalt. Mekkora BD és DA?
 b)  Egy derékszögű háromszög befogói 20 és 21. Mekkora a köré írt és a beírt körének sugara? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben BD per DA egyenlő 6 per 9, vagyis 2 per 3. A 10-es oldal 5 részre oszlik: BD egyenlő 4, DA egyenlő 6.
-<sub>🖥️ képernyőn: BD : DA = 6 : 9 = 2 : 3   ⟶   BD = 10 · (2)/(5) = 4,   DA = 6</sub>
+▸ Az a) részben BD per DA egyenlő 6 per 9, vagyis 2 per 3. A 10-es oldal 5 részre oszlik: BD ebből 2 rész, az 4, DA pedig 3 rész, az 6.
+<sub>🖥️ képernyőn: BD : DA = 6 : 9 = 2 : 3   (összesen 5 rész) | BD = 10 · (2)/(5) = 4 | DA = 10 · (3)/(5) = 6</sub>
 
-▸ A b) részben az átfogó gyök 400 plusz 441, az gyök 841, vagyis 29. R az átfogó fele, 14,5.
-<sub>🖥️ képernyőn: c = √(202 + 212) = √841 = 29,   R = 14,5</sub>
-
-▸ A beírt kör sugara 20 plusz 21 mínusz 29, osztva 2-vel, az 6. Ellenőrzés: 2R plusz 2r egyenlő 29 plusz 12, az 41, és 20 plusz 21 is 41.
-<sub>🖥️ képernyőn: r = (20 + 21 − 29)/(2) = 6 | 2R + 2r = 29 + 12 = 41 = 20 + 21 ✓</sub>
-
-▸ Ha az a) részben BD-re 6 jött ki, felcserélted a darabokat. A BD a 6-os BC oldal mellett van, ez a rövidebb darab.
+▸ Ha BD-re 6 jött ki, felcserélted a darabokat. A BD a 6-os BC oldal mellett van, ez a rövidebb darab.
 <sub>🖥️ képernyőn: BD = 6? A rövidebb darab a rövidebb oldal mellé esik!</sub>
 
 ---
 
-## 17. dia – Tipikus hibák a bizonyításokban
+## 19. dia – Most te jössz! – a b) rész megoldása
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **19**
+
+Jöhet a b) rész: a befogók 20 és 21. Az átfogó négyzete 20 négyzet plusz 21 négyzet, vagyis 400 plusz 441, az 841. Gyököt vonok: az átfogó 29.
+<sub>🖥️ képernyőn: derékszögű háromszög, befogók: 20 és 21 | c² = 20² + 21²   | Pitagorasz-tétel | c² = 841   | √ | c = 29</sub>
+
+▸ R az átfogó fele, 14,5.
+<sub>🖥️ képernyőn: R = 29 : 2 = 14,5   | 2R = c</sub>
+
+▸ A beírt kör sugara 20 plusz 21 mínusz 29, osztva 2-vel, az 6.
+<sub>🖥️ képernyőn: r = (20 + 21 − 29) : 2 = 6   | 2r = a + b − c</sub>
+
+▸ Ellenőrzés: 2R plusz 2r egyenlő 29 plusz 12, az 41, és 20 plusz 21 is 41. A válasz: R egyenlő 14,5 és r egyenlő 6.
+<sub>🖥️ képernyőn: 2R + 2r = 29 + 12 = 41 = 20 + 21 ✓ | ✓ R = 14,5,   r = 6</sub>
+
+---
+
+## 20. dia – Tipikus hibák a bizonyításokban
+
+🎙️ Hangfájl: **20**
 
 Öt hiba, amit kerülj el! Az első: az átdarabolásnál nem indokolod, hogy a belső négyszög négyzet. Négy egyenlő oldal csak rombuszt ad.
 <sub>🖥️ képernyőn: c, c, c, c ⟶ csak rombusz: kell az α + β = 90° indoklás</sub>
@@ -379,9 +424,9 @@ b)  Egy derékszögű háromszög befogói 20 és 21. Mekkora a köré írt és 
 
 ---
 
-## 18. dia – Mit vigyél magaddal?
+## 21. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **21**
 
 Foglaljuk össze! A Pitagorasz-tétel átdarabolással: a plusz b a négyzeten egyenlő c négyzet plusz 2ab. A megfordítás egybevágósággal.
 <sub>🖥️ képernyőn: (a + b)2 = c2 + 2ab   ⟹   a2 + b2 = c2;   megfordítás: egybevágóság</sub>
@@ -400,4 +445,4 @@ Foglaljuk össze! A Pitagorasz-tétel átdarabolással: a plusz b a négyzeten e
 
 ---
 
-*Becsült hossz: kb. 14 perc.*
+*Becsült hossz: kb. 15 perc.*

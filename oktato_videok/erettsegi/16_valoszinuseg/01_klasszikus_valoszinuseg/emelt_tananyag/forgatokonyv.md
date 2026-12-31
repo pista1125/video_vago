@@ -120,8 +120,8 @@ Mit várunk el a valószínűségtől? Három szabály elég, ezek az axiómák.
 Ebből a három szabályból minden más levezethető. Nézzük az ellentett eseményt! A és a komplementere kizárja egymást, és együtt kiadják az egészet.
 <sub>🖥️ képernyőn: A ∩ A̅ = ∅,      A ∪ A̅ = Ω</sub>
 
-▸ Tehát a valószínűségük összege 1. Ebből a komplementer valószínűsége 1 mínusz P A.
-<sub>🖥️ képernyőn: P(A) + P(A̅) = 1   ⟹   P(A̅) = 1 − P(A)</sub>
+▸ Tehát a valószínűségük összege 1. Mindkét oldalból kivonjuk P A-t: a komplementer valószínűsége 1 mínusz P A.
+<sub>🖥️ képernyőn: P(A) + P(A̅) = 1   | − P(A) | P(A̅) = 1 − P(A)</sub>
 
 ▸ A lehetetlen esemény a biztos ellentettje: a valószínűsége 0.
 <sub>🖥️ képernyőn: P(∅) = 1 − P(Ω) = 0</sub>
@@ -144,8 +144,8 @@ Az axiómák akkor is igazak, ha a kimenetelek nem egyenlő esélyűek. Egy cink
 ▸ Legyen az egyes valószínűsége x. Akkor a többi 2x, 3x, egészen 6x-ig.
 <sub>🖥️ képernyőn: P(k) = k · x</sub>
 
-▸ A hat kimenetel kizárja egymást, és együtt a biztos eseményt adja. Az összegük tehát 1: 21x egyenlő 1.
-<sub>🖥️ képernyőn: x + 2x + … + 6x = 21x = 1   ⟹   x = (1)/(21)</sub>
+▸ A hat kimenetel kizárja egymást, és együtt a biztos eseményt adja. A valószínűségek összege tehát 1. A bal oldalt összevonjuk: 1 meg 2, egészen 6-ig, az 21, vagyis 21x egyenlő 1. Osztunk 21-gyel.
+<sub>🖥️ képernyőn: x + 2x + … + 6x = 1   | összevonás | 21x = 1   | : 21 | x = (1)/(21)</sub>
 
 ▸ A hatos esélye 6 huszonegyed, vagyis 2 heted, körülbelül 0,286.
 <sub>🖥️ képernyőn: ✓ P(6) = (6)/(21) = (2)/(7) ≈ 0,286</sub>

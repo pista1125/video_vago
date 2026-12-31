@@ -1,7 +1,7 @@
 // Érettségi · 15. Statisztika · 15.3 Statisztikai elemzés és manipuláció · EMELT FELADATMEGOLDÁS
 // Hét saját, emelt szintű gyakorló feladat és házi kihívás (nincs szabad hivatalos feladat; 2021. okt. emelt 7. b): 8.4 emelt feladatmegoldás, csak visszautalás).
 // Párja: ../emelt_tananyag, a példáit nem ismétli. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 18. Minden adat kitalált.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, igaz, hamis, tort, cs, D, telj, S, KARTYA, GY, TR, SZ, M, ELL, OTLET, MIT, KEZD } = require('../../kozos15');
+const { sor, lev, kiemelt, jegyzet, eredmeny, valasz, igaz, hamis, tort, cs, D, telj, S, KARTYA, GY, TR, SZ, M, ELL, OTLET, MIT, KEZD } = require('../../kozos15');
 const X = require('../abrak153');
 
 const T1 = D.tabla([['terület', 'létszám', 'minta'], ['gyártás', 540, 45], ['iroda', 420, 35], ['szállítás', 240, 20], ['összesen', 1200, 100]], { fej: 'mind', szel: [180, 150, 130], r: ['c1_2', 'c2_2', 'c3_2'] });
@@ -59,7 +59,7 @@ module.exports = {
       S('a) Az 1000 milliliter 5-tel van az átlag alatt, ez két szórás.', TR('h', F3, 'haranggörbe: átlag 1005 ml, szórás 2,5 ml'), sor('amber', '1', `${tort('1005 − 1000', '2,5')} = 2 szórás`)),
       S('Két szóráson kívül 5 százalék van, alul ennek a fele, 2,5 százalék. Tehát 97,5 százalékban megvan az 1000 milliliter.', M('h', 'rossz', 'jo'), sor('green', 'a', '100% − 2,5% = 97,5%')),
       S('b) 8000-nek a 2,5 százaléka 200 doboz.', sor('red', 'b', '8000 · 0,025 = 200 doboz')),
-      S('c) Három szóráson kívül 0,3 százalék van, alul a fele: 0,15. Az átlagnak tehát három szórással kell 1000 fölött lennie.', sor('purple', 'c', '1000 + 3 · 2,5 = 1007,5 ml')),
+      S('c) Három szóráson kívül 0,3 százalék van, alul a fele: 0,15. Tehát az 1000 milliliter három szórással legyen az új átlag, az m alatt. Mindkét oldalhoz hozzáadunk 7,5-öt: m egyenlő 1007,5 milliliter.', lev('c)   m − 3 · 2,5', '1000', '+ 7,5'), lev('m', '1007,5')),
       S('Tipikus hiba: az a) részre 95 százalékot írnak. De az átlagnál több tej nem baj, csak az alsó szél számít!', telj(valasz('a) <b>97,5%</b>    b) <b>200 doboz</b>    c) <b>1007,5 ml</b>')), telj(jegyzet('95%? Akkor a túl sok tejet is hibának vetted!'))),
     ] },
     { kicker: '4. feladat', title: 'Két vizsga, két skála', steps: [
@@ -70,7 +70,7 @@ module.exports = {
       S('a) Magyarból 12 ponttal van az átlag fölött. Ez másfél szórás.', TR('h', F4, 'két haranggörbe: magyar 60 ± 8, matematika 50 ± 7'), M('h', 'a_p'), sor('blue', 'a', `magyar:   ${tort('72 − 60', 8)} = 1,5`)),
       S('Matematikából 14 ponttal, ami két szórás. Tehát matekból volt jobb, pedig kevesebb pontja lett!', M('h', 'b_p'), sor('green', 'a', `matek:   ${tort('64 − 50', 7)} = 2   ⟶   ez a jobb`)),
       S('b) Két szórással az átlag fölött már csak a legjobb 2,5 százalék van.', sor('purple', 'b', '(100% − 95%) : 2 = 2,5%')),
-      S('c) Magyarból is két szórás kellene: 60 meg 2-ször 8, az 76 pont.', sor('amber', 'c', '60 + 2 · 8 = 76 pont')),
+      S('c) Magyarból is két szórás kellene. Legyen a pontszám x: x mínusz 60, osztva 8-cal, az 2. Szorzunk 8-cal: x mínusz 60 egyenlő 16. Hozzáadunk 60-at: x egyenlő 76 pont.', lev('c)   ' + tort('x − 60', 8), '2', '· 8'), lev('x − 60', '16', '+ 60'), lev('x', '76')),
       S('A nyers pontszám önmagában semmit sem mond. Csak az átlaggal és a szórással együtt van jelentése.', telj(valasz('a) <b>matematikából</b>    b) <b>kb. 2,5%</b>    c) <b>76 pont</b>'))),
     ] },
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: 20 vagy 25?', steps: [
@@ -98,7 +98,8 @@ module.exports = {
     { kicker: '6. feladat', title: '6. megoldás: abszolút és relatív növekedés', steps: [
       S('a) Az elnök a darabot nézi: évente plusz 50 fő. Ez valóban egyenletes.', TR('v', F6, 'taglétszám: 100, 150, 200, 250'), sor('blue', 'a', 'elnök: +50, +50, +50 fő')),
       S('A pénztáros a százalékot nézi: 50 a 100-hoz, 50 a 150-hez, 50 a 200-hoz. 50, 33,3 és 25 százalék. Ez valóban csökken.', sor('purple', 'a', 'pénztáros: 50%,   33,3%,   25%')),
-      S('b) Ha 2020 után k évvel a létszám 100 meg 50k, akkor a következő évi növekedés 50 osztva ezzel. Legyen kisebb, mint 0,1!', sor('amber', 'b', `${tort(50, '100 + 50k')} < 0,1   ⟶   50k > 400   ⟶   k > 8`)),
+      S('b) 2020 után k évvel a létszám 100 meg 50k, a következő évi növekedés tehát 50 osztva ezzel. Legyen kisebb, mint 0,1! A nevező pozitív, ezért szorzunk vele, és a jel marad: 50 kisebb, mint 10 meg 5k.', lev('b)   ' + tort(50, '100 + 50k'), '0,1', '· (100 + 50k)', { jel: '&lt;' }), lev('50', '10 + 5k', '− 10', { jel: '&lt;' })),
+      S('Kivonunk 10-et: 40 kisebb, mint 5k. Osztunk 5-tel: 8 kisebb, mint k.', lev('40', '5k', ': 5', { jel: '&lt;' }), lev('8', 'k', null, { jel: '&lt;' })),
       S('A legkisebb jó k a 9: 2029 végén 550 tag van, 2030-ban lesz belőle 600. Ez 9,1 százalék.', ELL(`2030:   ${tort(50, 550)} ≈ 9,1%`)),
       S('Vigyázz: k egyenlő 8-nál még pontosan 10 százalék, az nem kisebb! És a 9 az alapév, a növekedés a következő évé.', telj(valasz('a) <b>mindkettőjüknek</b>, mást mérnek      b) <b>2030</b>-ban')), telj(jegyzet('2029-ben: 50 : 500 = 10%, még nem kisebb!'))),
     ] },

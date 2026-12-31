@@ -2,11 +2,13 @@
 // Forrás: skillup-academy/src/components/math/graduation/topics/11-sikgeometria/07-kerulet-terulet (theory.tsx emelt része); weboldal-kulcs: e-kerulet-terulet.
 // Csak elmélet, bizonyítás és kidolgozott minták; a hivatalos feladatok a párjában: ../emelt_feladatmegoldas.
 // Visszautalás: T = r · s érintősokszögre – 11.3 emelt; hasonlóság – 11.6; középszintű képletek – ../tananyag; a szinuszos területképlet – 12.
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 18. Ábrák: ../abrak117.js (gr).
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 29. Ábrák: ../abrak117.js (gr).
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const T = require('../abrak117');
 const { gr, telj, N, CM2, M2, ELL, oszt, keret } = T;
 
+// széles levezetés: a bal és a jobb hasáb minden sorban ugyanakkora, így egyik sor sem törik meg, és az egyenlőségjelek egymás alatt maradnak
+const SZL = (w, wj) => (b, j, muv, o) => lev(`<span style="display:inline-block;min-width:${w}px;white-space:nowrap">${b}</span>`, `<span style="display:inline-block;min-width:${wj}px;white-space:nowrap">${j}</span>`, muv, o);
 const O = [0, 0], S3 = Math.sqrt(3);
 const pontok_ = (L) => L.map(([p, d, o]) => ({ t: 'pont', p, nev: p, d, ...o }));
 
@@ -166,53 +168,86 @@ module.exports = {
         show: eredmeny('T<sub>paralelogramma</sub> = T<sub>téglalap</sub> = a · m ✓') },
     ] },
     // 4
-    { kicker: 'Bizonyítás', title: 'Háromszög, trapéz, merőleges átlók', steps: [
+    { kicker: 'Bizonyítás', title: 'Háromszög és trapéz', steps: [
       { say: 'Innen már gyors a lánc. A háromszöget az egyik oldalának felezőpontjára tükrözöd: paralelogrammát kapsz, a háromszög ennek a fele.',
         show: [TRNE, sor('blue', '1', `háromszög + tükörképe = paralelogramma<br>⟶   T = ${tort('a · m', 2)}`)] },
-      { say: 'A trapézt az egyik átlója két háromszögre bontja. Az alapjuk a és c, a magasságuk közös, m.',
-        show: [cs('t', { mutat: ['a1', 'a2'] }), sor('green', '2', `trapéz:   T = ${tort('a · m', 2)} + ${tort('c · m', 2)} = ${tort('a + c', 2)} · m`)] },
-      { say: 'Ha egy konvex négyszög átlói merőlegesek, az e átló két háromszögre bontja. A magasságaik f egy és f kettő, ezek összege f.',
-        show: [cs('t', { mutat: ['n'] }), sor('purple', '3', `e ⊥ f:   T = ${tort('e · f<sub>1</sub>', 2)} + ${tort('e · f<sub>2</sub>', 2)} = ${tort('e · f', 2)}`)] },
+      { say: 'A trapézt az egyik átlója két háromszögre bontja. Az alapjuk a és c, a magasságuk közös, m. A két területet összeadom.',
+        show: [cs('t', { mutat: ['a1', 'a2'] }), sor('green', '2', 'trapéz = két háromszög, közös m magassággal'), lev('T', `${tort('a · m', 2)} + ${tort('c · m', 2)}`, 'kiemelés')] },
+      { say: 'Kiemelem az m-et: a plusz c per 2, szorozva m-mel. Ez a trapéz területképlete.', show: lev('T', `${tort('a + c', 2)} · m`) },
+    ] },
+    // 5
+    { kicker: 'Bizonyítás', title: 'Ha az átlók merőlegesek', steps: [
+      { say: 'Ha egy konvex négyszög átlói merőlegesek, az e átló két háromszögre bontja. A magasságaik f egy és f kettő, ezek összege f. Összeadom a két területet.',
+        show: [{ ...TRNE, id: 't2' }, cs('t2', { mutat: ['a1', 'a2', 'n'] }), sor('purple', '3', 'e ⊥ f:   két háromszög, közös alap: e'), lev('T', `${tort('e · f<sub>1</sub>', 2)} + ${tort('e · f<sub>2</sub>', 2)}`, 'kiemelés')] },
+      { say: 'Kiemelem az e felét: e per 2, szorozva f egy plusz f kettővel. A zárójelben éppen f áll, tehát a terület e-szer f per 2.',
+        show: [lev('T', `${tort('e', 2)} · (f<sub>1</sub> + f<sub>2</sub>)`, 'f<sub>1</sub> + f<sub>2</sub> = f'), lev('T', tort('e · f', 2))] },
       { say: 'Vedd észre: ehhez a felezés nem kellett, csak a merőlegesség. Ezért deltoidra, rombuszra, négyzetre is igaz.', show: jegyzet('Csak a <b>merőlegesség</b> kell: deltoid, rombusz, négyzet is ilyen.') },
       { say: 'A szóbelin mindig mondd ki, mire építesz: téglalap, paralelogramma, háromszög, trapéz.', show: telj(eredmeny('téglalap ⟶ paralelogramma ⟶ háromszög ⟶ trapéz, négyszög')) },
     ] },
-    // 5
-    { kicker: 'Hérón-képlet', title: 'Három oldalból: terület, magasság, beírt kör', steps: [
+    // 6
+    { kicker: 'Hérón-képlet', title: 'Három oldalból terület', steps: [
       { say: 'Egy háromszög oldalai 17, 25 és 28 centisek. Mekkora a területe? A Hérón-képlethez a félkerület kell: 70 fele, 35.',
         show: [HERON, sor('blue', '1', `s = ${tort('17 + 25 + 28', 2)} = <b>35</b>   (a kerület <b>fele</b>!)`)] },
-      { say: 'A gyök alatt: 35-ször 18-szor 10-szer 7, ez 44 ezer 100. A gyöke pontosan 210.',
-        show: sor('green', '2', `T = √(35 · 18 · 10 · 7) = √44 100 = <b>210 ${CM2}</b>`) },
-      { say: 'Ha megvan a terület, minden magasság megvan. A 28 centis oldalhoz: 420 per 28, az 15 centi.',
-        show: [cs('h', { mutat: ['m'] }), sor('red', '3', `m<sub>c</sub> = ${tort('2T', 'c')} = ${tort(420, 28)} = <b>15 cm</b>`)] },
-      { say: 'A beírt kör sugara a T egyenlő r-szer s képletből: 210 per 35, az 6 centi. Ezt a képletet a 11.3-as emelt videóban bizonyítottuk.',
-        show: [cs('h', { mutat: ['kor'] }), sor('green', '4', `T = r · s   ⟶   r = ${tort(210, 35)} = <b>6 cm</b>`)] },
-      { say: 'A tipikus hiba: 35 helyett 70-et írni. Akkor a gyök alatt hatalmas szám lesz. Ellenőrzés: 28-szor 15 per 2 is 210.', show: ELL(`${tort('28 · 15', 2)} = 210 ✓      (s = 35, nem 70!)`) },
-    ] },
-    // 6
-    { kicker: 'Hérón-képlet', title: 'Miért igaz? Két Pitagorasz-tétel', steps: [
-      { say: 'Bizonyítsuk be! A C-ből induló magasság a c oldalt x és c mínusz x részre osztja. Vegyük a leghosszabb oldalt c-nek, így a talppont biztosan belül van.',
-        show: [BIZ, cs('b', { mutat: ['x'] }), sor('blue', '1', `${N('m')} = ${N('b')} − ${N('x')} = ${N('a')} − ${N('(c − x)')}`)] },
-      { say: 'Az x négyzet kiesik, és x kifejezhető.', show: sor('purple', '2', `x = ${tort(`${N('b')} + ${N('c')} − ${N('a')}`, '2c')}`) },
-      { say: 'Az m négyzet szorzattá alakítható: b mínusz x-szer b plusz x. Behelyettesítve mindkét tényező egy-egy négyzetek különbsége.',
-        show: sor('purple', '3', `b + x = ${tort(`${N('(b + c)')} − ${N('a')}`, '2c')},   b − x = ${tort(`${N('a')} − ${N('(b − c)')}`, '2c')}`) },
-      { say: 'Mivel 4T egyenlő 2-szer c-szer m, a négyzete éppen a két számláló szorzata. Mindkettőt még egyszer szorzattá alakítjuk.',
-        show: telj(sor('green', '4', `16${N('T')} = 4${N('c')}${N('m')} = (a + b + c)(b + c − a)(a + b − c)(a − b + c)`)) },
-      { say: 'A négy tényező: 2s, 2-ször s mínusz a, 2-ször s mínusz c, 2-ször s mínusz b. 16-tal osztva készen vagyunk.',
-        show: telj(eredmeny(`16${N('T')} = 2s · 2(s − a) · 2(s − c) · 2(s − b)   ⟶   T = √(s(s − a)(s − b)(s − c))`)) },
+      { say: 'A Hérón-képlet: T egyenlő gyök alatt s-szer s mínusz a, szorozva s mínusz b-vel és s mínusz c-vel. Behelyettesítek: 35-ször 18-szor 10-szer 7.',
+        show: [SZL(40, 440)('T', '√(s(s − a)(s − b)(s − c))'), SZL(40, 440)('T', '√(35 · 18 · 10 · 7)')] },
+      { say: 'Ez 44 ezer 100. A gyöke pontosan 210.', show: [SZL(40, 440)('T', '√44 100'), SZL(40, 440)('T', '210'), valasz(`T = <b>210 ${CM2}</b>`)] },
     ] },
     // 7
+    { kicker: 'Hérón-képlet', title: 'A területből: magasság és beírt kör', steps: [
+      { say: 'Ha megvan a terület, minden magasság megvan. A 28 centis oldallal felírva: 28-szor m per 2 egyenlő 210. Szorzok 2-vel: 28-szor m egyenlő 420.',
+        show: [{ ...HERON, id: 'h2' }, cs('h2', { mutat: ['m'] }), lev(tort('28 · m<sub>c</sub>', 2), '210', '· 2'), lev('28 · m<sub>c</sub>', '420', ': 28')] },
+      { say: 'Osztok 28-cal: a magasság 15 centi.', show: lev('m<sub>c</sub>', '<b>15</b>') },
+      { say: 'A beírt kör sugarához a T egyenlő r-szer s képlet kell, ezt a 11.3-as emelt videóban bizonyítottuk. Behelyettesítek: 210 egyenlő r-szer 35. Osztok 35-tel: r egyenlő 6 centi.',
+        show: [cs('h2', { mutat: ['kor'] }), lev('T', 'r · s', null, { uj: true }), lev('210', 'r · 35', ': 35'), lev('6', 'r')] },
+      { say: 'A magasság tehát 15, a beírt kör sugara 6 centi.', show: valasz('m<sub>c</sub> = <b>15 cm</b>,   r = <b>6 cm</b>') },
+      { say: 'A tipikus hiba: 35 helyett 70-et írni. Akkor a gyök alatt hatalmas szám lesz. Ellenőrzés: 28-szor 15 per 2 is 210.', show: ELL(`${tort('28 · 15', 2)} = 210 ✓      (s = 35, nem 70!)`) },
+    ] },
+    // 8
+    { kicker: 'Hérón-képlet', title: 'Miért igaz? Két Pitagorasz-tétel', steps: [
+      { say: 'Bizonyítsuk be! A C-ből induló magasság a c oldalt x és c mínusz x részre osztja. Vegyük a leghosszabb oldalt c-nek, így a talppont biztosan belül van. A két derékszögű háromszögből kétféleképpen kapjuk meg az m négyzetet.',
+        show: [BIZ, cs('b', { mutat: ['x'] }), sor('blue', '1', `${N('m')} = ${N('b')} − ${N('x')}   és   ${N('m')} = ${N('a')} − ${N('(c − x)')}`)] },
+      { say: 'A két jobb oldal egyenlő. Kibontom a négyzetet, vigyázva az előjelekre: b négyzet mínusz x négyzet egyenlő a négyzet mínusz c négyzet plusz 2cx mínusz x négyzet.',
+        show: [SZL(240, 330)(`${N('b')} − ${N('x')}`, `${N('a')} − ${N('(c − x)')}`, 'zárójelbontás'), SZL(240, 330)(`${N('b')} − ${N('x')}`, `${N('a')} − ${N('c')} + 2cx − ${N('x')}`, `+ ${N('x')}`)] },
+      { say: 'Hozzáadok x négyzetet, és a négyzetes tag kiesik. Aztán hozzáadok c négyzetet, és kivonok a négyzetet: a jobb oldalon csak 2cx marad.',
+        show: [SZL(240, 330)(N('b'), `${N('a')} − ${N('c')} + 2cx`, `+ ${N('c')} − ${N('a')}`), SZL(240, 330)(`${N('b')} + ${N('c')} − ${N('a')}`, '2cx', ': 2c')] },
+      { say: 'Osztok 2c-vel, és megvan az x.', show: SZL(240, 330)(tort(`${N('b')} + ${N('c')} − ${N('a')}`, '2c'), 'x') },
+    ] },
+    // 9
+    { kicker: 'Hérón-képlet', title: 'A magasság négyzete szorzatként', steps: [
+      { say: 'Az m négyzet két négyzet különbsége, ezért szorzattá alakítható: b plusz x-szer b mínusz x. Kiszámoljuk mindkét tényezőt.',
+        show: [sor('purple', '2', `${N('m')} = ${N('b')} − ${N('x')} = (b + x)(b − x)`), lev('b + x', `b + ${tort(`${N('b')} + ${N('c')} − ${N('a')}`, '2c')}`, 'közös nevező')] },
+      { say: 'Közös nevezőn a számlálóban 2bc plusz b négyzet plusz c négyzet mínusz a négyzet áll. Az első három tag b plusz c a négyzeten.',
+        show: [lev('b + x', tort(`2bc + ${N('b')} + ${N('c')} − ${N('a')}`, '2c'), 'teljes négyzet'), lev('b + x', tort(`${N('(b + c)')} − ${N('a')}`, '2c'))] },
+      { say: 'A másik tényező ugyanígy megy: 2bc mínusz b négyzet mínusz c négyzet plusz a négyzet per 2c, vagyis a négyzet mínusz b mínusz c a négyzeten, per 2c.',
+        show: [lev('b − x', tort(`2bc − ${N('b')} − ${N('c')} + ${N('a')}`, '2c'), 'teljes négyzet', { uj: true }), lev('b − x', tort(`${N('a')} − ${N('(b − c)')}`, '2c'))] },
+    ] },
+    // 10
+    { kicker: 'Hérón-képlet', title: 'Összerakjuk a képletet', steps: [
+      { say: 'A terület c-szer m per 2, tehát 4T egyenlő 2-szer c-szer m. Négyzetre emelek: 16-szor T négyzet egyenlő 4-szer c négyzet-szer m négyzet.', show: [SZL(80, 800)('4T', '2cm', 'négyzetre emelés'), SZL(80, 800)(`16${N('T')}`, `4${N('c')}${N('m')}`, `${N('m')} = (b + x)(b − x)`)] },
+      { say: 'Az m négyzet helyére beírom a szorzatot. A nevezők szorzata 4-szer c négyzet, ez éppen kiesik, és marad a két számláló szorzata.', show: SZL(80, 800)(`16${N('T')}`, `(${N('(b + c)')} − ${N('a')}) · (${N('a')} − ${N('(b − c)')})`, 'szorzattá alakítás') },
+      { say: 'Mindkettő megint két négyzet különbsége. Így négy tényezőt kapunk.', show: SZL(80, 800)(`16${N('T')}`, '(a + b + c)(b + c − a)(a + b − c)(a − b + c)', 'a + b + c = 2s') },
+      { say: 'A négy tényező: 2s, 2-ször s mínusz a, 2-ször s mínusz c, 2-ször s mínusz b. Osztok 16-tal, majd gyököt vonok, és készen vagyunk.',
+        show: [SZL(80, 800)(`16${N('T')}`, '2s · 2(s − a) · 2(s − c) · 2(s − b)', ': 16'), SZL(80, 800)(N('T'), 's(s − a)(s − b)(s − c)', '√   (T &gt; 0)')] },
+      { say: 'Ez a Hérón-képlet.', show: eredmeny('T = √(s(s − a)(s − b)(s − c))   ∎') },
+    ] },
+    // 11
     { kicker: 'Köré írt kör', title: 'A köré írt kör sugara a területből', steps: [
       { say: 'A beírt kör sugarát a területből kaptuk. És a köré írté? Húzd meg a C-ből induló átmérőt, a másik vége K! Az A-nál Thalész miatt derékszög van.',
         show: [KORE, cs('k', { mutat: ['ck'] }), sor('blue', '1', 'CK = 2R átmérő   ⟶   ∠CAK = 90°')] },
       { say: 'A C-ből induló magasság is derékszöget ad, az alapnál.', show: [cs('k', { mutat: ['m'] }), sor('green', '2', 'm ⊥ AB:   itt is derékszög')] },
       { say: 'A K-nál és a B-nél lévő szög ugyanahhoz az A, C ívhez tartozó kerületi szög, tehát egyenlő. A két derékszögű háromszög hasonló!',
         show: [cs('k', { mutat: ['sz'] }), sor('red', '3', 'azonos íven lévő kerületi szögek ⟶ <b>hasonló</b> háromszögek')] },
-      { say: 'Ezért m per a egyenlő b per 2R. A magasság tehát a-szor b per 2R, és ezt beírjuk a területképletbe.',
-        show: [sor('purple', '4', `${tort('m', 'a')} = ${tort('b', '2R')}   ⟶   m = ${tort('ab', '2R')}`), eredmeny(`T = ${tort('c · m', 2)} = ${tort('abc', '4R')}`)] },
-      { say: 'A 17, 25, 28-as háromszögnél: a három oldal szorzata 11 ezer 900, osztva 4-szer 210-zel, körülbelül 14,17 centi. Ha a B-nél tompaszög van, a két szög 180 fokra egészíti ki egymást, de a számolás ugyanígy megy.',
-        show: telj(valasz(`R = ${tort('abc', '4T')} = ${tort('17 · 25 · 28', '4 · 210')} = ${tort('11 900', 840)} ≈ <b>14,17 cm</b>`)) },
+      { say: 'Ezért m per a egyenlő b per 2R. Szorzok a-val: a magasság a-szor b per 2R.', show: [lev(tort('m', 'a'), tort('b', '2R'), '· a'), lev('m', tort('ab', '2R'))] },
+      { say: 'Ezt beírjuk a területképletbe: c-szer m per 2, vagyis a-szor b-szer c per 4R.', show: [lev('T', tort('c · m', 2), `m = ${tort('ab', '2R')}`, { uj: true }), lev('T', `<b>${tort('abc', '4R')}</b>`)] },
     ] },
-    // 8
+    // 12
+    { kicker: 'Köré írt kör', title: 'Számoljunk a képlettel!', steps: [
+      { say: 'Fejezzük ki a sugarat! T egyenlő abc per 4R. Szorzok 4R-rel, aztán osztok 4T-vel: R egyenlő abc per 4T.',
+        show: [{ ...KORE, id: 'k2' }, cs('k2', { mutat: ['ck', 'm'] }), lev('T', tort('abc', '4R'), '· 4R'), lev('4R · T', 'abc', ': 4T'), lev('R', tort('abc', '4T'))] },
+      { say: 'A 17, 25, 28-as háromszög területe 210. A három oldal szorzata 11 ezer 900, a nevező 4-szer 210, vagyis 840.', show: [lev('R', tort('17 · 25 · 28', '4 · 210'), null, { uj: true }), lev('R', tort('11 900', 840))] },
+      { say: 'A sugár körülbelül 14,17 centi. Ha a B-nél tompaszög van, a két szög 180 fokra egészíti ki egymást, de a számolás ugyanígy megy.', show: valasz('R ≈ <b>14,17 cm</b>') },
+    ] },
+    // 13
     { kicker: 'Területarányok', title: 'Közös magasság: az alapok aránya számít', steps: [
       { say: 'Az A, B, C háromszög területe 60. A D pont az A, B oldalt 2 a 3-hoz arányban osztja. Mekkora a két rész területe?',
         show: [KOZM, sor('blue', '❓', 'T = 60,   AD : DB = 2 : 3')] },
@@ -223,19 +258,23 @@ module.exports = {
       { say: 'Külön eset, ha D felezőpont: a súlyvonal mindig felezi a területet.', show: sor('purple', '!', 'súlyvonal: 1 : 1   ⟶   <b>felezi</b> a területet') },
       { say: 'Figyelj: a 2 a 3-hoz arány nem azt jelenti, hogy a kis háromszög kétharmada az egésznek! Az egész 5 rész.', show: jegyzet(`2 : 3 ⟶ ${tort(2, 5)} és ${tort(3, 5)},   nem ${tort(2, 3)}!`) },
     ] },
-    // 9
+    // 14
     { kicker: 'Területarányok', title: 'Három súlyvonal, hat egyenlő rész', steps: [
       { say: 'Húzd be mindhárom súlyvonalat! Hat kis háromszög keletkezik. Az állítás: mind a hat területe egyenlő.',
         show: [SULY, sor('blue', '❓', 'a hat kis háromszög területe egyenlő – miért?')] },
       { say: 'Az azonos színűek egyenlők, mert közös a súlypontból induló magasságuk, és az alapjuk egyforma, egy oldal fele. Legyenek x, y és z.',
         show: [cs('s', { mutat: ['xyz'] }), sor('purple', '1', 'egyenlő alap, közös magasság:   x, x,  y, y,  z, z')] },
-      { say: 'A C, F súlyvonal felezi az egész háromszöget: x plusz 2z egyenlő x plusz 2y. Ebből y egyenlő z.',
-        show: sor('purple', '2', 'CF felez:   x + 2z = x + 2y   ⟶   y = z') },
-      { say: 'Az A, D súlyvonallal ugyanígy: y plusz 2x egyenlő y plusz 2z, tehát x is ugyanannyi.', show: sor('purple', '3', 'AD felez:   y + 2x = y + 2z   ⟶   x = z') },
+      { say: 'A C, F súlyvonal felezi az egész háromszöget: x plusz 2z egyenlő x plusz 2y. Kivonok x-et, aztán osztok 2-vel: z egyenlő y.',
+        show: [sor('purple', '2', 'a CF súlyvonal felezi a területet:'), lev('x + 2z', 'x + 2y', '− x'), lev('2z', '2y', ': 2'), lev('z', 'y')] },
+    ] },
+    // 15
+    { kicker: 'Területarányok', title: 'Hat egyenlő rész: a másik súlyvonal', steps: [
+      { say: 'Az A, D súlyvonallal ugyanígy: y plusz 2x egyenlő y plusz 2z. Kivonok y-t, osztok 2-vel: x egyenlő z.',
+        show: [{ ...SULY, id: 's2' }, cs('s2', { mutat: ['xyz'] }), sor('purple', '3', 'az AD súlyvonal is felezi:'), lev('y + 2x', 'y + 2z', '− y'), lev('2x', '2z', ': 2'), lev('x', 'z')] },
       { say: 'Mind a hat rész a terület hatoda. A súlypontot csak a csúcsokkal összekötve három egyenlő rész lesz, mindegyik a terület harmada.',
         show: eredmeny(`x = y = z = ${tort('T', 6)}      T<sub>ABS</sub> = T<sub>BCS</sub> = T<sub>CAS</sub> = ${tort('T', 3)}`) },
     ] },
-    // 10
+    // 16
     { kicker: 'Területarányok', title: 'Közös szög: két arány szorzata', steps: [
       { say: 'Ugyanaz a háromszög, T egyenlő 60. A D az A, B oldalon van, A, D az A, B kétötöde. Az E az A, C oldalon, A, E az A, C háromnegyede. Mekkora az A, D, E háromszög?',
         show: [KOZSZ, sor('blue', '❓', `AD = ${tort(2, 5)} AB,   AE = ${tort(3, 4)} AC,   T<sub>ADE</sub> = ?`)] },
@@ -246,7 +285,7 @@ module.exports = {
         show: eredmeny(`${tort('T<sub>ADE</sub>', 'T<sub>ABC</sub>')} = ${tort('AD', 'AB')} · ${tort('AE', 'AC')} = ${tort(2, 5)} · ${tort(3, 4)} = ${tort(3, 10)}`) },
       { say: 'A maradék négyszög területe 60 mínusz 18, az 42. Négyszögnél szinte mindig ez a leggyorsabb: az egészből vond ki a háromszöget.', show: jegyzet('A DBCE négyszög: 60 − 18 = <b>42</b> – kivonással a leggyorsabb.') },
     ] },
-    // 11
+    // 17
     { kicker: 'Területarányok', title: 'Párhuzamos egyenesek: λ²', steps: [
       { say: 'Ha párhuzamost húzol az alappal, a levágott kis háromszög hasonló az egészhez. Hasonlóságnál a terület az arány négyzetével változik, ezt a 11.6-os videóban láttad.',
         show: [HARMAD, sor('blue', '1', 'párhuzamos ⟶ hasonló háromszögek ⟶ a terület λ<sup>2</sup>-szeres')] },
@@ -256,19 +295,24 @@ module.exports = {
       { say: 'Az egész 9-szer T egy, tehát az alsó sáv 5-ször T egy. A három sáv aránya 1, 3, 5!', show: [cs('l', { mutat: ['s3'] }), valasz('T<sub>1</sub> : T<sub>2</sub> : T<sub>3</sub> = <b>1 : 3 : 5</b>')] },
       { say: 'Mikor kell négyzetre emelni? Ha az alap és a magasság is változik. Ha a magasság közös, az arány sima.', show: jegyzet('Közös magasság: <b>λ</b>.   Hasonló háromszögek: <b>λ<sup>2</sup></b>.') },
     ] },
-    // 12
+    // 18
     { kicker: 'Területarányok', title: 'A trapéz átlói', steps: [
       { say: 'Egy trapéz alapjai 20 és 12, a magassága 8 centi, a területe 128. Az átlók négy háromszögre bontják. Melyik mekkora?',
         show: [TRATL, sor('blue', '❓', `a = 20,  c = 12,  m = 8   ⟶   T = 16 · 8 = 128 ${CM2}`)] },
       { say: 'Az alapokon fekvő két háromszög hasonló, az arányuk 20 a 12-höz, vagyis 5 a 3-hoz. A 8 centis magasság is így oszlik: 5 és 3. A területek 50 és 18.',
         show: [cs('r', { mutat: ['fa'] }), sor('amber', '1', `${tort('20 · 5', 2)} = <b>50</b>,   ${tort('12 · 3', 2)} = <b>18</b>   (arányuk 25 : 9)`)] },
       { say: 'A két oldalsó mindig egyenlő! Az A, B, C és az A, B, D háromszög területe ugyanaz, 80, és mindkettőből ugyanazt az 50-et vesszük el. Marad 30 és 30.',
-        show: [cs('r', { mutat: ['ol'] }), sor('blue', '2', 'T<sub>ABC</sub> = T<sub>ABD</sub> = 80   ⟶   80 − 50 = <b>30</b> mindkettő')] },
-      { say: 'És egy szép összefüggés: a 30 éppen az 50 és a 18 mértani közepe. Mert közös magassággal 50 a 30-hoz ugyanaz az arány, mint 30 a 18-hoz.',
-        show: sor('purple', '3', `50 : 30 = 30 : 18   ⟶   T<sub>oldalsó</sub> = √(T<sub>1</sub>T<sub>2</sub>) = √900 = 30`) },
+        show: [cs('r', { mutat: ['ol'] }), sor('blue', '2', `T<sub>ABC</sub> = T<sub>ABD</sub> = ${tort('20 · 8', 2)} = 80`), lev('T<sub>oldalsó</sub>', '80 − 50'), lev('T<sub>oldalsó</sub>', '<b>30</b>')] },
+    ] },
+    // 19
+    { kicker: 'Területarányok', title: 'A trapéz átlói: a mértani közép', steps: [
+      { say: 'És egy szép összefüggés! Az alsó és az oldalsó háromszög aránya közös magassággal ugyanaz, mint az oldalsó és a felső háromszög aránya. Legyen az oldalsó területe t!',
+        show: [{ ...TRATL, id: 'r2' }, cs('r2', { mutat: ['fa', 'ol'] }), sor('purple', '3', 'T<sub>1</sub>, T<sub>2</sub>: az alapokon,   t: oldalt'), lev(tort('T<sub>1</sub>', 't'), tort('t', 'T<sub>2</sub>'), '· t · T<sub>2</sub>')] },
+      { say: 'Szorzok a nevezőkkel: T egy-szer T kettő egyenlő t négyzet. Gyököt vonok: t a két terület mértani közepe.', show: [lev('T<sub>1</sub> · T<sub>2</sub>', N('t'), '√   (t &gt; 0)'), lev('√(T<sub>1</sub>T<sub>2</sub>)', 't')] },
+      { say: 'Nálunk 50-szer 18, az 900, a gyöke 30. Stimmel!', show: sor('green', '✓', 't = √(50 · 18) = √900 = 30') },
       { say: 'Az egész trapéz ezért gyök T egy plusz gyök T kettő a négyzeten. Így két részterületből megvan az egész.', show: telj(eredmeny(`T = T<sub>1</sub> + T<sub>2</sub> + 2√(T<sub>1</sub>T<sub>2</sub>) = ${N('(√T<sub>1</sub> + √T<sub>2</sub>)')}      50 + 18 + 60 = 128 ✓`)) },
     ] },
-    // 13
+    // 20
     { kicker: 'Szélsőérték', title: 'Két adott oldal: mikor a legnagyobb?', steps: [
       { say: 'Egy háromszög két oldala 10 és 8 centi. Mekkora lehet legfeljebb a területe? A 10 centis oldal legyen az alap. A harmadik csúcs egy 8 centi sugarú körön mozog.',
         show: [KETO, sor('blue', '1', `T = ${tort('10 · m', 2)} = 5m   ⟶   minél nagyobb m kell`)] },
@@ -278,39 +322,62 @@ module.exports = {
       { say: 'Ugyanígy a négyszögnél: adott e és f átlóval a terület legfeljebb e-szer f per 2, és ez éppen a merőleges átlóknál jön ki.', show: sor('green', '3', `négyszög adott átlókkal:   T ≤ ${tort('e · f', 2)},   egyenlőség: e ⊥ f`) },
       { say: 'Egy ilyen feladatnál mindig két dolgot írj le: a becslést, és hogy mikor teljesül az egyenlőség.', show: jegyzet('Két pont jár érte: a <b>becslés</b> ÉS az <b>egyenlőség</b> esete!') },
     ] },
-    // 14
-    { kicker: 'Szélsőérték', title: 'Háromszögbe írt téglalap', steps: [
+    // 21
+    { kicker: 'Szélsőérték', title: 'Háromszögbe írt téglalap: az összefüggés', steps: [
       { say: 'Egy háromszög alapja 12, a magassága 8 centi. Téglalapot írunk bele úgy, hogy az egyik oldala az alapon van. Mekkora lehet legfeljebb a területe?',
         show: [BEIRT, sor('blue', '1', 'a = 12,   m = 8,   T(téglalap) = x · y')] },
-      { say: 'A téglalap fölötti kis háromszög hasonló az egészhez, a magassága 8 mínusz y. Ebből x kifejezhető.',
-        show: [cs('i', { mutat: ['m'] }), sor('purple', '2', `${tort('x', 12)} = ${tort('8 − y', 8)}   ⟶   x = 12 − 1,5y`)] },
-      { say: 'A terület y függvényében másodfokú. Alakítsuk teljes négyzetté!', show: sor('purple', '3', `T = 12y − 1,5${N('y')} = 24 − 1,5${N('(y − 4)')}`) },
-      { say: 'A legnagyobb érték 24, ha y egyenlő 4. Ekkor x egyenlő 6: a téglalap a magasság felénél áll meg.', show: valasz(`T<sub>max</sub> = <b>24 ${CM2}</b>, ha y = 4 cm, x = 6 cm`) },
+      { say: 'A téglalap fölötti kis háromszög hasonló az egészhez, a magassága 8 mínusz y. Az alapok aránya egyenlő a magasságok arányával: x per 12 egyenlő 8 mínusz y per 8.',
+        show: [cs('i', { mutat: ['m'] }), sor('purple', '2', 'kis háromszög ~ egész,   magassága 8 − y'), lev(tort('x', 12), tort('8 − y', 8), '· 12')] },
+      { say: 'Szorzok 12-vel. 12 per 8 az 1,5, tehát x egyenlő 1,5-ször 8 mínusz y, vagyis 12 mínusz 1,5y.', show: [lev('x', '1,5 · (8 − y)', 'zárójelbontás'), lev('x', '12 − 1,5y')] },
+    ] },
+    // 22
+    { kicker: 'Szélsőérték', title: 'Mikor legnagyobb a téglalap?', steps: [
+      { say: 'A terület x-szer y. Beírom az x-et: 12 mínusz 1,5y, szorozva y-nal. Ez 12y mínusz 1,5y négyzet, az y másodfokú függvénye.',
+        show: [{ ...BEIRT, id: 'i2' }, cs('i2', { mutat: ['m'] }), SZL(40, 340)('T', 'x · y', 'x = 12 − 1,5y'), SZL(40, 340)('T', '(12 − 1,5y) · y', 'zárójelbontás'), SZL(40, 340)('T', `−1,5${N('y')} + 12y`, 'kiemelés')] },
+      { say: 'Alakítsuk teljes négyzetté! Kiemelek mínusz 1,5-öt: y négyzet mínusz 8y marad. Ez y mínusz 4 a négyzeten, mínusz 16.',
+        show: [SZL(40, 340)('T', `−1,5(${N('y')} − 8y)`, 'teljes négyzet'), SZL(40, 340)('T', `−1,5(${N('(y − 4)')} − 16)`, 'zárójelbontás')] },
+      { say: 'Felbontom a külső zárójelet: mínusz 1,5-ször y mínusz 4 a négyzeten, plusz 24. A négyzetes tag legfeljebb nulla.', show: SZL(40, 340)('T', `−1,5${N('(y − 4)')} + 24`) },
+      { say: 'A legnagyobb érték 24, ha y egyenlő 4. Ekkor x egyenlő 12 mínusz 1,5-ször 4, az 6: a téglalap a magasság felénél áll meg.', show: valasz(`T<sub>max</sub> = <b>24 ${CM2}</b>, ha y = 4 cm, x = 6 cm`) },
       { say: 'Érdekes: a háromszög területe 48, a legnagyobb téglalap ennek pontosan a fele. Ez minden háromszögnél így van!', show: jegyzet('A legnagyobb beírt téglalap <b>mindig</b> a háromszög fele.') },
     ] },
-    // 15
+    // 23
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: Didó telke', steps: [
       { say: 'És itt a videó eleji kérdés! 120 méter szíj, a legnagyobb telket keressük. A szabályos háromszög oldala 40 méter, a területe 1600 gyök 3 per 4, körülbelül 693 négyzetméter.',
         show: [DIDO, cs('d', { mutat: ['d3'] }), sor('blue', '3', `a = 40:   ${tort('1600√3', 4)} ≈ <b>693 ${M2}</b>`)] },
       { say: 'A négyzet oldala 30 méter, a területe már 900.', show: [cs('d', { mutat: ['d4'] }), sor('green', '4', `a = 30:   ${N(30)} = <b>900 ${M2}</b>`)] },
       { say: 'A szabályos hatszögé 20 méter: hat szabályos háromszög, 600 gyök 3, körülbelül 1039.', show: [cs('d', { mutat: ['d6'] }), sor('purple', '6', `a = 20:   6 · ${tort('400√3', 4)} ≈ <b>1039 ${M2}</b>`)] },
-      { say: 'Minél több az oldal, annál nagyobb a terület. A határeset a kör: a sugara 60 per pí, körülbelül 19,1 méter, a területe 3600 per pí, körülbelül 1146.',
-        show: [cs('d', { mutat: ['d0'] }), sor('amber', '∞', `r = ${tort(60, 'π')} ≈ 19,1:   ${tort(3600, 'π')} ≈ <b>1146 ${M2}</b>`)] },
+    ] },
+    // 24
+    { kicker: 'A fejtörő', title: 'Didó telke: a kör', steps: [
+      { say: 'Minél több az oldal, annál nagyobb a terület. A határeset a kör, a kerülete 120 méter: 2-ször r-szer pí egyenlő 120. Osztok 2 pível: r egyenlő 60 per pí, körülbelül 19,1 méter.',
+        show: [{ ...DIDO, id: 'd2' }, cs('d2', { mutat: ['d3', 'd4', 'd6', 'd0'] }), lev('2rπ', '120', ': 2π'), lev('r', tort(60, 'π')), lev('r', '19,1', null, { jel: '≈' })] },
+      { say: 'A területe r négyzet pí: 3600 per pí négyzet, szorozva pível. Egyszerűsítek: 3600 per pí, körülbelül 1146 négyzetméter.',
+        show: [lev('T', `${N('r')}π`, null, { uj: true }), lev('T', `${tort(3600, N('π'))} · π`, 'egyszerűsítés π-vel'), lev('T', tort(3600, 'π')), sor('amber', '∞', `kör:   T ≈ <b>1146 ${M2}</b>`)] },
       { say: 'Tehát kör alakú telket kerítsen! Azonos kerületű síkidomok közül a körnek a legnagyobb a területe. Ennek a teljes bizonyítása már egyetemi anyag, a négy számot viszont te is ki tudod számolni.',
         show: valasz('adott kerületnél a <b>kör</b> területe a legnagyobb') },
       { say: 'És ha a tengerpart egyenes, és ott nem kell szíj, akkor félkört érdemes keríteni. Didó a legenda szerint ezt is tudta!', show: jegyzet('A tengerparton: <b>félkör</b> – ott a part az átmérő.') },
     ] },
-    // 16
+    // 25
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
       { say: 'Most te jössz! Az a) részben egy háromszög oldalai 10, 17 és 21 centisek. Mekkora a területe, a beírt és a köré írt körének sugara? A b) részben egy trapéz átlói négy háromszögre bontják a trapézt. Az alapokon fekvő kettő területe 36 és 16. Mekkora a trapéz? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
-        show: [telj({ t: 'feladat', n: 0, szint: 2, html: `a)  Háromszög: 10 cm, 17 cm, 21 cm.   T = ?   r = ?   R = ?\nb)  Trapéz átlói: az alapokon fekvő háromszögek területe 36 ${CM2} és 16 ${CM2}.   T(trapéz) = ?` }), telj(SZUNET().show)], pause: 5 },
-      { say: 'Az a) részben s egyenlő 24. A gyök alatt 24-szer 14-szer 7-szer 3, az 7056, a gyöke 84.', show: sor('blue', 'a', `s = 24:   T = √(24 · 14 · 7 · 3) = √7056 = <b>84 ${CM2}</b>`) },
-      { say: 'A beírt kör sugara 84 per 24, az 3,5. A köré írté 10-szer 17-szer 21 per 4-szer 84, körülbelül 10,63 centi.', show: sor('blue', '→', `r = ${tort(84, 24)} = <b>3,5 cm</b>,   R = ${tort('10 · 17 · 21', '4 · 84')} = ${tort(3570, 336)} ≈ <b>10,63 cm</b>`) },
-      { say: 'A b) részben az oldalsók területe 36-szor 16 gyöke, az 24. Összesen 36 plusz 16 plusz kétszer 24, az 100. Vagy rövidebben: 6 plusz 4 a négyzeten.',
-        show: sor('green', 'b', `√(36 · 16) = 24;   T = 36 + 16 + 48 = <b>100 ${CM2}</b> = ${N('(6 + 4)')}`) },
+        show: [telj({ t: 'feladat', n: 0, szint: 2, html: `a)  Háromszög: 10 cm, 17 cm, 21 cm.   T = ?   r = ?   R = ?\nb)  Trapéz átlói: az alapokon fekvő háromszögek területe 36 ${CM2} és 16 ${CM2}.   T(trapéz) = ?` }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
+      { say: 'Az a) részben a félkerület 48 fele, 24. A gyök alatt 24-szer 14-szer 7-szer 3, az 7056, a gyöke 84.',
+        show: [sor('blue', 'a', `s = ${tort('10 + 17 + 21', 2)} = 24`), lev('T', '√(24 · 14 · 7 · 3)'), lev('T', '√7056'), lev('T', `<b>84</b>`)] },
+    ] },
+    // 26
+    { kicker: 'Gyakorlás', title: 'Most te jössz! – a) a két kör sugara', steps: [
+      { say: 'A beírt kör: T egyenlő r-szer s, vagyis 84 egyenlő r-szer 24. Osztok 24-gyel: r egyenlő 3,5 centi.', show: [sor('blue', 'a', `T = 84 ${CM2},   s = 24 cm`), lev('84', 'r · 24', ': 24'), lev('3,5', 'r')] },
+      { say: 'A köré írt kör: T egyenlő abc per 4R, vagyis 84 egyenlő 3570 per 4R. Szorzok 4R-rel: 336R egyenlő 3570. Osztok 336-tal: R körülbelül 10,63 centi.',
+        show: [lev('84', tort('10 · 17 · 21', '4R'), '· 4R', { uj: true }), lev('336R', '3570', ': 336'), lev('R', '10,63', null, { jel: '≈' })] },
+      { say: 'Megvan a két sugár.', show: valasz('r = <b>3,5 cm</b>,   R ≈ <b>10,63 cm</b>') },
+    ] },
+    // 27
+    { kicker: 'Gyakorlás', title: 'Most te jössz! – b) a trapéz', steps: [
+      { say: 'A b) részben az oldalsó háromszög területe a másik kettő mértani közepe: 36-szor 16 gyöke, az 24.', show: sor('green', 'b', 'T<sub>oldalsó</sub> = √(36 · 16) = √576 = 24') },
+      { say: 'A trapéz a négy háromszög összege: 36 plusz 16 plusz kétszer 24, az 100. Vagy rövidebben: 6 plusz 4 a négyzeten.', show: [lev('T', '36 + 16 + 2 · 24'), lev('T', '100'), valasz(`T = <b>100 ${CM2}</b>   (= ${N('(6 + 4)')})`)] },
       { say: 'Ha 52 jött ki, a két oldalsó háromszöget hagytad le.', show: jegyzet(`52 ${CM2}? Hiányzik a két oldalsó háromszög!`) },
     ] },
-    // 17
+    // 28
     { kicker: 'Csapdák', title: 'Tipikus hibák emelt szinten', steps: [
       { say: 'Öt hiba, amit kerülj el! Az első: a Hérón-képletbe a kerület kerül a félkerület helyére.', show: sor('red', '1', `Hérón és T = r · s:   s a kerület <b>fele</b>`) },
       { say: 'A második: 2 a 3-hoz aránynál kétharmaddal számolsz kétötöd helyett.', show: sor('red', '2', `AD : DB = 2 : 3   ⟶   AD az oldal ${tort(2, 5)} része`) },
@@ -318,7 +385,7 @@ module.exports = {
       { say: 'A negyedik: a szélsőértéknél nem írod le, mikor teljesül az egyenlőség.', show: sor('red', '4', 'szélsőérték: becslés + <b>mikor egyenlő</b>') },
       { say: 'Az ötödik: a bizonyításnál csak azt az esetet nézed, amikor a magasság belül van.', show: sor('red', '5', 'bizonyítás: gondolj a <b>tompaszögű</b> esetre is') },
     ] },
-    // 18
+    // 29
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! A képletek lánca a téglalapból indul: paralelogramma, háromszög, trapéz.', show: sor('blue', '1', 'téglalap ⟶ paralelogramma ⟶ háromszög ⟶ trapéz') },
       { say: 'Három oldalból Hérón-képlet, a területből pedig megvan a magasság, a beírt és a köré írt kör sugara.', show: sor('purple', '2', `T = √(s(s − a)(s − b)(s − c)) = r · s = ${tort('abc', '4R')}`) },

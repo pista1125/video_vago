@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 35 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–15. dia)
+3. **A lecke** (02–22. dia)
 
 ---
 
@@ -111,29 +111,35 @@ Minden alapintegrál egy deriválási szabály, visszafelé olvasva. Az első a 
 
 🎙️ Hangfájl: **05**
 
-Az integrálás tagonként végezhető, és a konstans szorzót kiemelhetjük. 3x négyzetből x a köbön lesz, mínusz 4x-ből mínusz 2x négyzet, 1-ből x.
-<sub>🖥️ képernyőn: ∫ (3x² − 4x + 1) dx = 3 · (x³)/(3) − 4 · (x²)/(2) + x + C = x³ − 2x² + x + C</sub>
+Az integrálás tagonként végezhető, és a konstans szorzót kiemelhetjük. 3-szor x köb per 3, mínusz 4-szer x négyzet per 2, plusz x, plusz C. Egyszerűsítve x a köbön mínusz 2x négyzet plusz x plusz C.
+<sub>🖥️ képernyőn: ∫ (3x² − 4x + 1) dx = 3 · (x³)/(3) − 4 · (x²)/(2) + x + C   | tagonként | = x³ − 2x² + x + C   | egyszerűsítés</sub>
 
 ▸ Ellenőrzés: deriválj vissza! 3x négyzet mínusz 4x plusz 1, pontosan az eredeti. Ez 10 másodperc, mindig csináld meg!
 <sub>🖥️ képernyőn: Ellenőrzés: (x³ − 2x² + x + C)′ = 3x² − 4x + 1 ✓</sub>
 
 ▸ A gyököt írd hatványalakba! A gyök x az x az egyketteediken, integrálja x a háromketteediken per háromketted, vagyis kétharmad x gyök x.
-<sub>🖥️ képernyőn: ∫ √x dx = ∫ x1/2 dx = (x3/2)/(3—2) + C = (2)/(3) x√x + C</sub>
+<sub>🖥️ képernyőn: ∫ √x dx = ∫ x^(1/2) dx   | hatványalak | = (x^(3/2))/(3—2) + C   | kitevő + 1, osztás | = (2)/(3) x√x + C</sub>
 
-▸ Ha x helyett a x plusz b áll, el kell osztani a belső függvény deriváltjával, az a-val. A 2x plusz 5 a negyediken integrálja: az ötödik hatvány per 5, és még per 2.
-<sub>🖥️ képernyőn: ∫ (2x + 5)4 dx = ((2x + 5)5)/(5 · 2) + C = ((2x + 5)5)/(10) + C</sub>
+---
+
+## 06. dia – Ha a belső függvény ax + b
+
+🎙️ Hangfájl: **06**
+
+Ha x helyett a x plusz b áll, el kell osztani a belső függvény deriváltjával, az a-val. A 2x plusz 5 a negyediken integrálja: az ötödik hatvány per 5, és még per 2, vagyis az ötödik hatvány per 10.
+<sub>🖥️ képernyőn: ∫ (2x + 5)⁴ dx = ((2x + 5)⁵)/(5 · 2) + C   | a belső derivált: 2 | = ((2x + 5)⁵)/(10) + C</sub>
 
 ▸ Ugyanígy a koszinusz 2x integrálja egyketted szinusz 2x.
-<sub>🖥️ képernyőn: ∫ cos 2x dx = (1)/(2) sin 2x + C</sub>
+<sub>🖥️ képernyőn: ∫ cos 2x dx = (1)/(2) sin 2x + C   | a belső derivált: 2</sub>
 
 ▸ Vigyázz: szorzatra és hányadosra nincs ilyen egyszerű szabály. Előbb bontsd fel a zárójelet, vagy oszd el tagonként a törtet!
 <sub>🖥️ képernyőn: Szorzatot, törtet előbb bonts fel: nincs „külön-külön integrálom” szabály!</sub>
 
 ---
 
-## 06. dia – Az adott ponton átmenő primitív függvény
+## 07. dia – Az adott ponton átmenő primitív függvény
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **07**
 
 Egy tipikus érettségi kérdés: határozd meg az f egyenlő 3x négyzet mínusz 4x plusz 1 függvény azon primitív függvényét, amelynek a grafikonja átmegy a P 2; 5 ponton!
 <sub>🖥️ képernyőn: Feladat: Határozd meg az f(x) = 3x² − 4x + 1 függvény azon F primitív függvényét, amelynek grafikonja átmegy a P(2; 5) ponton!</sub>
@@ -141,8 +147,8 @@ Egy tipikus érettségi kérdés: határozd meg az f egyenlő 3x négyzet mínus
 ▸ Az összes primitív függvényt már ismerjük: x a köbön mínusz 2x négyzet plusz x plusz C.
 <sub>🖥️ képernyőn: F(x) = x³ − 2x² + x + C</sub>
 
-▸ A pont rajta van a grafikonon, tehát F 2 egyenlő 5. Behelyettesítve: 8 mínusz 8 plusz 2 plusz C, vagyis 2 plusz C egyenlő 5. Ebből C egyenlő 3.
-<sub>🖥️ képernyőn: F(2) = 8 − 8 + 2 + C = 2 + C = 5   ⟶   C = 3</sub>
+▸ A pont rajta van a grafikonon, tehát F 2 egyenlő 5. Behelyettesítve: 8 mínusz 8 plusz 2 plusz C egyenlő 5. Összevonva 2 plusz C egyenlő 5. Kivonunk 2-t: C egyenlő 3.
+<sub>🖥️ képernyőn: 8 − 8 + 2 + C = 5   | F(2) = 5 | 2 + C = 5   | − 2 | C = 3</sub>
 
 ▸ A keresett primitív függvény: x a köbön mínusz 2x négyzet plusz x plusz 3.
 <sub>🖥️ képernyőn: ✓ F(x) = x³ − 2x² + x + 3</sub>
@@ -152,9 +158,9 @@ Egy tipikus érettségi kérdés: határozd meg az f egyenlő 3x négyzet mínus
 
 ---
 
-## 07. dia – Terület téglalapokkal
+## 08. dia – Terület téglalapokkal
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **08**
 
 Most jön a másik nagy kérdés: a terület. Vegyük a videó eleji fejtörőt, az x négyzet alatti területet 0 és 1 között. Osszuk a szakaszt 4 egyenlő részre, és rajzoljunk a görbe alá téglalapokat! A magasság a részek bal végén vett függvényérték.
 <sub>🖥️ képernyőn: [ábra: az x² görbe a [0; 1] szakasz fölött, alatta 4 téglalap] | [ábra: új rész megjelenik] | alsó összeg: (0 + 1 + 4 + 9)/(64) = (14)/(64) ≈ 0,219</sub>
@@ -173,9 +179,9 @@ Most jön a másik nagy kérdés: a terület. Vegyük a videó eleji fejtörőt,
 
 ---
 
-## 08. dia – A Newton–Leibniz-tétel
+## 09. dia – A Newton–Leibniz-tétel
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
 
 Szerencsére nem kell téglalapokat számolni. Ha f folytonos, és F egy primitív függvénye, akkor az a-tól b-ig vett határozott integrál egyszerűen F b mínusz F a. Ez a Newton–Leibniz-tétel.
 <sub>🖥️ képernyőn: Newton–Leibniz-tétel: ∫baf(x) dx = [F(x)]ba = F(b) − F(a)</sub>
@@ -183,23 +189,29 @@ Szerencsére nem kell téglalapokat számolni. Ha f folytonos, és F egy primit�
 ▸ Itt nem kell a plusz C, mert a kivonásnál úgyis kiesik.
 <sub>🖥️ képernyőn: (F(b) + C) − (F(a) + C) = F(b) − F(a):   a C kiesik</sub>
 
-▸ Egy példa: 3x négyzet mínusz 2x, 1-től 3-ig. A primitív függvény x a köbön mínusz x négyzet. 3-nál 27 mínusz 9, 1-nél 1 mínusz 1. Az eredmény 18.
-<sub>🖥️ képernyőn: ∫31(3x² − 2x) dx = [x³ − x²]31 = (27 − 9) − (1 − 1) = 18</sub>
+---
+
+## 10. dia – Két példa a Newton–Leibniz-tételre
+
+🎙️ Hangfájl: **10**
+
+Egy példa: 3x négyzet mínusz 2x, 1-től 3-ig. A primitív függvény x a köbön mínusz x négyzet. 3-nál 27 mínusz 9, 1-nél 1 mínusz 1. Az eredmény 18.
+<sub>🖥️ képernyőn: ∫31(3x² − 2x) dx = [x³ − x²]31   | primitív függvény | = (27 − 9) − (1 − 1)   | F(3) − F(1) | = 18</sub>
 
 ▸ Mindig tegyél zárójelet, és mindig a felső határnál vett értékből vond ki az alsónál vettet!
 <sub>🖥️ képernyőn: F(b) − F(a): felső mínusz alsó, zárójelben!</sub>
 
 ▸ Még egy: az 1 per x integrálja 1-től e-ig: ellen e mínusz ellen 1, vagyis 1 mínusz 0, az 1.
-<sub>🖥️ képernyőn: ∫e1(1)/(x) dx = [ln |x|]e1 = ln e − ln 1 = 1 − 0 = 1</sub>
+<sub>🖥️ képernyőn: ∫e1(1)/(x) dx = [ln |x|]e1   | primitív függvény | = ln e − ln 1   | F(e) − F(1) | = 1 − 0 = 1</sub>
 
 ---
 
-## 09. dia – A videó eleji fejtörő: a parabola alatti terület
+## 11. dia – A videó eleji fejtörő: a parabola alatti terület
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **11**
 
 És itt a videó eleji kérdés! Az x négyzet primitív függvénye x a köbön per 3. A Newton–Leibniz-tétellel: egyharmad mínusz 0.
-<sub>🖥️ képernyőn: [ábra: az x² alatti terület a [0; 1] szakaszon, zölddel színezve] | [ábra: új rész megjelenik] | ∫10x² dx = [(x³)/(3)]10 = (1)/(3) − 0</sub>
+<sub>🖥️ képernyőn: [ábra: az x² alatti terület a [0; 1] szakaszon, zölddel színezve] | [ábra: új rész megjelenik] | ∫10x² dx = [(x³)/(3)]10   | primitív függvény | = (1)/(3) − 0   | F(1) − F(0)</sub>
 
 ▸ A terület pontosan egyharmad. Nem a fele, nem a negyede: az egységnégyzet harmada.
 <sub>🖥️ képernyőn: ✓ T = (1)/(3) ≈ 0,333</sub>
@@ -212,9 +224,9 @@ Szerencsére nem kell téglalapokat számolni. Ha f folytonos, és F egy primit�
 
 ---
 
-## 10. dia – Hasznos tulajdonságok
+## 12. dia – Hasznos tulajdonságok
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **12**
 
 Ha a két határ egyenlő, az integrál 0. Ha felcseréled a határokat, az előjel megfordul.
 <sub>🖥️ képernyőn: ∫aaf(x) dx = 0;      ∫abf(x) dx = −∫baf(x) dx</sub>
@@ -225,26 +237,44 @@ Ha a két határ egyenlő, az integrál 0. Ha felcseréled a határokat, az elő
 ▸ Szimmetrikus határoknál, mínusz a-tól a-ig, a páratlan függvény integrálja 0, a párosé a 0-tól a-ig vett integrál kétszerese.
 <sub>🖥️ képernyőn: ∫a−apáratlan dx = 0;      ∫a−apáros dx = 2 · ∫a0páros dx</sub>
 
-▸ Például az x a köbön plusz 3x négyzet integrálja mínusz 1-től 1-ig: az x köb páratlan, kiesik. Marad a 3x négyzet kétszerese 0-tól 1-ig: 2-szer 1, az 2.
-<sub>🖥️ képernyőn: ∫1-1(x³ + 3x²) dx = 0 + 2 · [x³]10 = 2 · 1 = 2</sub>
+---
+
+## 13. dia – Példa: szimmetrikus határok
+
+🎙️ Hangfájl: **13**
+
+Például az x a köbön plusz 3x négyzet integrálja mínusz 1-től 1-ig. Tagonként két integrál lesz belőle. Az x köb páratlan, az integrálja 0. A 3x négyzet páros: a 0-tól 1-ig vett integrál kétszerese.
+<sub>🖥️ képernyőn: ∫1−1(x³ + 3x²) dx = ∫1−1x³ dx + ∫1−13x² dx   | tagonként | = 0 + 2 · ∫103x² dx   | páratlan + páros</sub>
+
+▸ A 3x négyzet primitív függvénye x a köbön. Ez 1-nél 1, 0-nál 0. Marad 2-szer 1, az 2.
+<sub>🖥️ képernyőn: = 2 · [x³]10   | primitív függvény | = 2 · (1 − 0) = 2</sub>
 
 ▸ Ellenőrzés a teljes számolással: x a negyediken per 4 plusz x a köbön, 1-nél 1,25, mínusz 1-nél mínusz 0,75. A különbség 2.
-<sub>🖥️ képernyőn: Ellenőrzés: [(x⁴)/(4) + x³]1-1 = 1,25 − (−0,75) = 2 ✓</sub>
+<sub>🖥️ képernyőn: Ellenőrzés: [(x⁴)/(4) + x³]1−1 = 1,25 − (−0,75) = 2 ✓</sub>
 
 ---
 
-## 11. dia – Vigyázz: az integrál előjeles!
+## 14. dia – Vigyázz: az integrál előjeles!
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **14**
 
 Számoljuk ki az x négyzet mínusz 1 integrálját 0-tól 2-ig! A primitív függvény x a köbön per 3 mínusz x. Az eredmény 8 harmad mínusz 2, vagyis kétharmad.
-<sub>🖥️ képernyőn: [ábra: az x² − 1 grafikonja: 0 és 1 között az x tengely alatt, 1 és 2 között fölötte] | [ábra: új rész megjelenik] | ∫20(x² − 1) dx = [(x³)/(3) − x]20 = (8)/(3) − 2 = (2)/(3)</sub>
+<sub>🖥️ képernyőn: [ábra: az x² − 1 grafikonja: 0 és 1 között az x tengely alatt, 1 és 2 között fölötte] | [ábra: új rész megjelenik] | ∫20(x² − 1) dx = [(x³)/(3) − x]20 | = ((8)/(3) − 2) − 0   | F(2) − F(0) | = (2)/(3)</sub>
 
 ▸ De nézd meg a grafikont! 0 és 1 között a görbe az x tengely alatt van. Ott az integrál negatív: egyharmad mínusz 1, mínusz kétharmad.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ∫10(x² − 1) dx = (1)/(3) − 1 = −(2)/(3)</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ∫10(x² − 1) dx = ((1)/(3) − 1) − 0   | F(1) − F(0) | = −(2)/(3)</sub>
 
-▸ 1 és 2 között a görbe fölötte van, ott az integrál négyharmad. Az előjeles integrál a kettőt összevonta: négyharmad mínusz kétharmad, ez volt a kétharmad.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ∫21(x² − 1) dx = (2)/(3) − (−(2)/(3)) = (4)/(3)</sub>
+▸ 1 és 2 között a görbe fölötte van, ott az integrál kétharmad mínusz mínusz kétharmad, vagyis négyharmad.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ∫21(x² − 1) dx = (2)/(3) − (−(2)/(3))   | F(2) − F(1) | = (4)/(3)</sub>
+
+---
+
+## 15. dia – Az előjeles integrál és a valódi terület
+
+🎙️ Hangfájl: **15**
+
+Az előjeles integrál a két részt összevonta: négyharmad mínusz kétharmad, ez volt a kétharmad. Ez nem a terület!
+<sub>🖥️ képernyőn: [ábra: az x² − 1 grafikonja a két színezett területtel] | [ábra: új rész megjelenik] | előjeles integrál:   −(2)/(3) + (4)/(3) = (2)/(3)</sub>
 
 ▸ A valódi terület a darabok abszolút értékének összege: kétharmad plusz négyharmad, az 2.
 <sub>🖥️ képernyőn: ✓ T = (2)/(3) + (4)/(3) = 2</sub>
@@ -254,30 +284,42 @@ Számoljuk ki az x négyzet mínusz 1 integrálját 0-tól 2-ig! A primitív fü
 
 ---
 
-## 12. dia – Két görbe közötti terület: felső mínusz alsó
+## 16. dia – Két görbe közötti terület: felső mínusz alsó
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **16**
 
-Mekkora az x négyzet parabola és az x plusz 2 egyenes által közrezárt terület? Először a metszéspontok: x négyzet egyenlő x plusz 2, ebből x egyenlő mínusz 1 vagy 2.
-<sub>🖥️ képernyőn: [ábra: az x² parabola és az x + 2 egyenes, a metszéspontjaik (−1; 1) és (2; 4)] | [ábra: új rész megjelenik] | x² = x + 2   ⟺   x² − x − 2 = 0   ⟶   x = −1,   x = 2</sub>
+Mekkora az x négyzet parabola és az x plusz 2 egyenes által közrezárt terület? Először a metszéspontok: x négyzet egyenlő x plusz 2. Nullára rendezünk: x négyzet mínusz x mínusz 2 egyenlő 0.
+<sub>🖥️ képernyőn: [ábra: az x² parabola és az x + 2 egyenes, a metszéspontjaik (−1; 1) és (2; 4)] | [ábra: új rész megjelenik] | x² = x + 2   | − x − 2 | x² − x − 2 = 0   | megoldóképlet</sub>
+
+▸ A megoldóképlettel 1 plusz-mínusz gyök alatt 1 plusz 8, per 2, vagyis 1 plusz-mínusz 3, per 2. A gyökök mínusz 1 és 2.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x = (1 ± √(1 + 8))/(2) | = (1 ± 3)/(2) | x = −1  vagy  2</sub>
 
 ▸ Melyik van felül? Nézzük meg egy köztes helyen! x egyenlő 0-nál az egyenes 2, a parabola 0. Az egyenes van felül.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x = 0:   0 + 2 = 2 &gt; 0² = 0   ⟶   az egyenes van felül</sub>
 
-▸ A terület a felső mínusz alsó integrálja mínusz 1-től 2-ig. A primitív függvény x négyzet per 2 plusz 2x mínusz x köb per 3.
-<sub>🖥️ képernyőn: T = ∫2-1(x + 2 − x²) dx = [(x²)/(2) + 2x − (x³)/(3)]2-1</sub>
+---
 
-▸ 2-nél 2 plusz 4 mínusz 8 harmad, az 10 harmad. Mínusz 1-nél egyketted mínusz 2 plusz egyharmad, az mínusz 7 hatod. A különbség 27 hatod, vagyis 4,5.
-<sub>🖥️ képernyőn: ✓ T = (10)/(3) − (−(7)/(6)) = (27)/(6) = (9)/(2)</sub>
+## 17. dia – Két görbe között: az integrál kiszámítása
+
+🎙️ Hangfájl: **17**
+
+A terület a felső mínusz alsó integrálja mínusz 1-től 2-ig. A primitív függvény x négyzet per 2 plusz 2x mínusz x köb per 3.
+<sub>🖥️ képernyőn: T = ∫2−1(x + 2 − x²) dx   | felső − alsó | = [(x²)/(2) + 2x − (x³)/(3)]2−1   | primitív függvény</sub>
+
+▸ 2-nél 2 plusz 4 mínusz 8 harmad, az 10 harmad. Mínusz 1-nél egyketted mínusz 2 plusz egyharmad, az mínusz 7 hatod.
+<sub>🖥️ képernyőn: F(2) = 2 + 4 − (8)/(3) = (10)/(3)   | x = 2 | F(−1) = (1)/(2) − 2 + (1)/(3) = −(7)/(6)   | x = −1</sub>
+
+▸ A különbség 27 hatod, vagyis 4,5.
+<sub>🖥️ képernyőn: T = (10)/(3) − (−(7)/(6)) = (27)/(6)   | F(2) − F(−1) | ✓ T = (9)/(2) = 4,5</sub>
 
 ▸ Ellenőrzés egy gyorsképlettel: parabola és egyenes között a terület a főegyüttható abszolút értéke per 6, szorozva a metszéspontok távolságának köbével. 1 per 6-szor 27, az 27 hatod. Ezt a képletet csak ellenőrzésre használd, a dolgozatban integrálj!
 <sub>🖥️ képernyőn: Ellenőrzés: (|a|)/(6) · (x₂ − x₁)3 = (1)/(6) · 33 = (27)/(6) ✓</sub>
 
 ---
 
-## 13. dia – Az integrálás hat csapdája
+## 18. dia – Az integrálás hat csapdája
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **18**
 
 Most nézzük a leggyakoribb hibákat! Az első: a határozatlan integrálnál lemarad a plusz C.
 <sub>🖥️ képernyőn: ∫ 2x dx = x²   ⟶   helyesen: x² + C</sub>
@@ -299,30 +341,48 @@ Most nézzük a leggyakoribb hibákat! Az első: a határozatlan integrálnál l
 
 ---
 
-## 14. dia – Most te jössz!
+## 19. dia – Most te jössz!
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **19**
 
-Most te jössz! a) Határozd meg a 6x négyzet mínusz 2 határozatlan integrálját! b) Számítsd ki a 4x a köbön mínusz 2x integrálját 1-től 2-ig! c) Mekkora az x négyzet parabola és a 2x egyenes által közrezárt terület? Állítsd meg a videót, és próbáld meg!
+Most te jössz! a) Határozd meg a 6x négyzet mínusz 2 határozatlan integrálját! b) Számítsd ki a 4x a köbön mínusz 2x integrálját 1-től 2-ig! c) Mekkora az x négyzet parabola és a 2x egyenes által közrezárt terület? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  ∫ (6x² − 2) dx = ?
 b)  ∫21(4x³ − 2x) dx = ?
 c)  Mekkora az y = x² parabola és az y = 2x egyenes által közrezárt terület? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben a 6x négyzetből 2x a köbön lesz, a mínusz 2-ből mínusz 2x. És a plusz C!
-<sub>🖥️ képernyőn: ∫ (6x² − 2) dx = 2x³ − 2x + C</sub>
+---
+
+## 20. dia – Most te jössz! – az a) és a b) megoldása
+
+🎙️ Hangfájl: **20**
+
+Az a) részben a 6x négyzetből 6-szor x köb per 3, vagyis 2x a köbön lesz, a mínusz 2-ből mínusz 2x. És a plusz C!
+<sub>🖥️ képernyőn: a)   ∫ (6x² − 2) dx = 6 · (x³)/(3) − 2x + C   | tagonként | = 2x³ − 2x + C   | egyszerűsítés</sub>
 
 ▸ A b) részben a primitív függvény x a negyediken mínusz x négyzet. 2-nél 16 mínusz 4, 1-nél 1 mínusz 1. Az eredmény 12.
-<sub>🖥️ képernyőn: [x⁴ − x²]21 = (16 − 4) − (1 − 1) = 12</sub>
-
-▸ A c) részben a metszéspontok 0 és 2, közöttük az egyenes van felül. A 2x mínusz x négyzet integrálja 0-tól 2-ig: 4 mínusz 8 harmad, az négyharmad.
-<sub>🖥️ képernyőn: x² = 2x ⟶ x = 0, x = 2:   ∫20(2x − x²) dx = [x² − (x³)/(3)]20 = 4 − (8)/(3) = (4)/(3)</sub>
+<sub>🖥️ képernyőn: b)   ∫21(4x³ − 2x) dx = [x⁴ − x²]21   | primitív függvény | = (16 − 4) − (1 − 1)   | F(2) − F(1) | = 12</sub>
 
 ---
 
-## 15. dia – Mit vigyél magaddal?
+## 21. dia – Most te jössz! – a c) megoldása
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **21**
+
+A c) részben először a metszéspontok: x négyzet egyenlő 2x. Kivonunk 2x-et, és kiemelünk x-et: x-szer x mínusz 2 egyenlő 0.
+<sub>🖥️ képernyőn: x² = 2x   | − 2x | x² − 2x = 0   | x kiemelése | x(x − 2) = 0</sub>
+
+▸ A metszéspontok 0 és 2, közöttük az egyenes van felül, hiszen 1-nél a 2 nagyobb, mint az 1.
+<sub>🖥️ képernyőn: x = 0  vagy  2   | x = 1:  2 &gt; 1, az egyenes van felül</sub>
+
+▸ A 2x mínusz x négyzet integrálja 0-tól 2-ig: 4 mínusz 8 harmad, az négyharmad.
+<sub>🖥️ képernyőn: T = ∫20(2x − x²) dx   | felső − alsó | = [x² − (x³)/(3)]20   | primitív függvény | = 4 − (8)/(3) = (4)/(3)   | F(2) − F(0)</sub>
+
+---
+
+## 22. dia – Mit vigyél magaddal?
+
+🎙️ Hangfájl: **22**
 
 Foglaljuk össze! A primitív függvény deriváltja az eredeti függvény. A határozatlan integrálnál ott a plusz C, és mindig deriválj vissza ellenőrzésként.
 <sub>🖥️ képernyőn: F′ = f;   ∫ f(x) dx = F(x) + C;   ellenőrzés: deriválj vissza!</sub>
@@ -341,4 +401,4 @@ Foglaljuk össze! A primitív függvény deriváltja az eredeti függvény. A ha
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

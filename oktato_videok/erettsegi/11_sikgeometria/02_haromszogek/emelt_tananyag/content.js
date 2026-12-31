@@ -3,10 +3,12 @@
 // A Pitagorasz-tétel bizonyítása átdarabolással és a megfordítása, a nevezetes pontok tételei bizonyítással, a súlypont 2 : 1 aránya,
 // a szögfelezőtétel, magasság és súlyvonal az oldalakból (két Pitagorasz-tétel), derékszögű háromszögben 2R + 2r = a + b.
 // Csak elmélet és kidolgozott minták; a hivatalos emelt szintű feladatok a párjában vannak: ../emelt_feladatmegoldas.
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 18. Ábrák: ../abrak112.js (G.rajz, G.atdarabolas).
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 21. Ábrák: ../abrak112.js (G.rajz, G.atdarabolas).
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const G = require('../abrak112');
+// széles levezetés: a bal (és ha kell, a jobb) hasáb minden sorban ugyanakkora, így az egyenlőségjelek egymás alatt maradnak
+const SZL = (w, wj) => (b, j, muv, o) => lev(`<span style="display:inline-block;min-width:${w}px;white-space:nowrap">${b}</span>`, wj ? `<span style="display:inline-block;min-width:${wj}px;white-space:nowrap">${j}</span>` : j, muv, o);
 
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
@@ -195,8 +197,9 @@ module.exports = {
       { say: 'A középső négyszög mind a négy oldala c. De ettől még csak rombusz! Azt is be kell látni, hogy a szögei derékszögek.', show: [cs('p', { mutat: ['c2'] }), sor('purple', '2', 'a belső négyszög oldalai: c, c, c, c   ⟶   még csak rombusz!')] },
       { say: 'A két hegyesszög összege 90 fok. A nagy négyzet oldalán a három szög együtt 180 fok, ezért a belső négyszög szöge 180 mínusz 90, vagyis 90 fok. Tehát a belső négyszög c oldalú négyzet.',
         show: sor('purple', '3', 'α + β = 90°   ⟶   a belső szög: 180° − (α + β) = 90°   ⟶   négyzet') },
-      { say: 'Most írd fel a nagy négyzet területét kétféleképpen: egyszer a plusz b a négyzeten, másszor c négyzet plusz a négy háromszög.', show: sor('green', '4', `${N('(a + b)')} = ${N('c')} + 4 · ${tort('ab', 2)}`) },
-      { say: 'Bontsd ki: a négyzet plusz 2ab plusz b négyzet egyenlő c négyzet plusz 2ab. A 2ab kiesik, és megkaptuk a tételt.', show: eredmeny(`${N('a')} + 2ab + ${N('b')} = ${N('c')} + 2ab   ⟹   ${N('a')} + ${N('b')} = ${N('c')}`) },
+      { say: 'Most írd fel a nagy négyzet területét kétféleképpen: egyszer a plusz b a négyzeten, másszor c négyzet plusz a négy háromszög, egyenként ab per 2.', show: lev(N('(a + b)'), `${N('c')} + 4 · ${tort('ab', 2)}`, 'négyzetre emelés') },
+      { say: 'Bontsd ki: a négyzet plusz 2ab plusz b négyzet egyenlő c négyzet plusz 2ab. Vonj ki mindkét oldalból 2ab-t, és megkaptuk a tételt: a négyzet plusz b négyzet egyenlő c négyzet.',
+        show: [lev(`${N('a')} + 2ab + ${N('b')}`, `${N('c')} + 2ab`, '− 2ab'), lev(`${N('a')} + ${N('b')}`, N('c'))] },
     ] },
     // 4
     { kicker: 'Bizonyítás', title: 'Ugyanaz a négy háromszög, máshogy', steps: [
@@ -275,7 +278,8 @@ module.exports = {
     { kicker: 'Szögfelezőtétel', title: 'Alkalmazás: szakaszok és területek', steps: [
       { say: 'Példa: az oldalak a egyenlő 10, b egyenlő 14, c egyenlő 12. A C-ből húzott szögfelező hol metszi az AB oldalt?',
         show: [GR('a', SFA, 'a 12, 10, 14 oldalú háromszög a C-ből húzott szögfelezővel', 600), sor('blue', '1', 'a = 10,   b = 14,   c = 12')] },
-      { say: 'A darabok aránya 10 : 14, vagyis 5 : 7. A 12 centis oldal 12 részre oszlik: BD egyenlő 5, DA egyenlő 7.', show: [cs('a', { mutat: ['xy'] }), sor('purple', '2', `BD : DA = 10 : 14 = 5 : 7   ⟶   BD = 12 · ${tort(5, 12)} = 5,   DA = 7`)] },
+      { say: 'A darabok aránya 10 : 14, vagyis 5 : 7. A 12 centis oldal 5 meg 7, azaz 12 részre oszlik. BD ebből 5 rész, az 5 centi, DA pedig 7 rész, az 7 centi.',
+        show: [cs('a', { mutat: ['xy'] }), sor('purple', '2', 'BD : DA = 10 : 14 = 5 : 7   (összesen 12 rész)'), lev('BD', `12 · ${tort(5, 12)} = 5`), lev('DA', `12 · ${tort(7, 12)} = 7`)] },
       { say: 'A BCD és az ACD háromszög területe hogyan aránylik? A C-ből húzott magasságuk közös, ezért a területük úgy aránylik, mint az alapjuk: 5 : 7.', show: [cs('a', { mutat: ['ter'] }), sor('green', '3', 'közös magasság ⟶   T<sub>BCD</sub> : T<sub>ACD</sub> = BD : DA = 5 : 7')] },
       { say: 'Ellenőrzés: 5 per 7 egyenlő 10 per 14. Stimmel. És a nagyobb darab a nagyobb oldal mellé esik: a 7 a 14-es oldal mellé.', show: sor('green', '✓', `${tort(5, 7)} = ${tort(10, 14)} ✓   a hosszabb darab a hosszabb oldal mellett`) },
       { say: 'Vigyázz: a szomszédos darab a szomszédos oldalhoz tartozik! Aki felcseréli, annak BD 7 lesz.', show: jegyzet('BD a BC-hez, DA az AC-hez tartozik – ne cseréld fel!') },
@@ -284,40 +288,70 @@ module.exports = {
     { kicker: 'Két Pitagorasz-tétel', title: 'Magasság az oldalakból', steps: [
       { say: 'Ismerjük a háromszög három oldalát: 13, 14 és 15. Mekkora a 14-es oldalhoz tartozó magasság? Húzd be, és jelöld a talppont előtti darabot x-szel!',
         show: [GR('h', H13, 'a 13, 14, 15 oldalú háromszög a 14-es oldalhoz tartozó magassággal', 600), cs('h', { mutat: ['x'] }), sor('blue', '1', 'BT = x,   TC = 14 − x,   AT = m')] },
-      { say: 'Két derékszögű háromszöget kapsz, közös befogóval: az m-mel. Írd fel mindkettőben a Pitagorasz-tételt!', show: sor('purple', '2', `${N('m')} = ${N(13)} − ${N('x')} = ${N(15)} − ${N('(14 − x)')}`) },
-      { say: 'Kibontva: 169 mínusz x négyzet egyenlő 225 mínusz 196 plusz 28x mínusz x négyzet. Az x négyzet kiesik: 28x egyenlő 140, x egyenlő 5.', show: sor('purple', '3', '169 = 29 + 28x   ⟶   x = 5') },
-      { say: 'A magasság gyök 169 mínusz 25, az gyök 144, vagyis 12. A terület 14-szer 12 per 2, az 84.', show: sor('green', '4', `m = √(169 − 25) = 12,   T = ${tort('14 · 12', 2)} = 84`) },
-      { say: 'Ebből rögtön a beírt kör sugara is: a félkerület 21, r egyenlő 84 per 21, vagyis 4. Ellenőrzésként a Hérón-képlet is 84-et ad.', show: [valasz('m = 12,   T = 84,   r = 84 / 21 = 4'), sor('green', '✓', 'Hérón: √(21 · 8 · 7 · 6) = √7056 = 84 ✓')] },
+      { say: 'Két derékszögű háromszöget kapsz, közös befogóval: az m-mel. Írd fel mindkettőben a Pitagorasz-tételt! Az egyikből m négyzet egyenlő 13 négyzet mínusz x négyzet, a másikból m négyzet egyenlő 15 négyzet mínusz 14 mínusz x a négyzeten.',
+        show: [SZL(290, 380)(N('m'), `${N(13)} − ${N('x')}`, 'ABT △'), SZL(290, 380)(N('m'), `${N(15)} − ${N('(14 − x)')}`, 'ATC △')] },
+      { say: 'A két bal oldal ugyanaz, tehát a jobb oldalak is egyenlők. Kibontom a négyzetet, vigyázva az előjelekre: 169 mínusz x négyzet egyenlő 225 mínusz 196 plusz 28x mínusz x négyzet.',
+        show: [SZL(290, 380)(`${N(13)} − ${N('x')}`, `${N(15)} − ${N('(14 − x)')}`, 'zárójelbontás', { uj: true }), SZL(290, 380)(`169 − ${N('x')}`, `225 − 196 + 28x − ${N('x')}`, `+ ${N('x')}`)] },
+      { say: 'Hozzáadok x négyzetet, és a négyzetes tag kiesik: 169 egyenlő 29 plusz 28x. Kivonok 29-et: 140 egyenlő 28x. Osztok 28-cal: x egyenlő 5.',
+        show: [SZL(290, 380)('169', '29 + 28x', '− 29'), SZL(290, 380)('140', '28x', ': 28'), SZL(290, 380)('5', 'x')] },
     ] },
     // 14
+    { kicker: 'Két Pitagorasz-tétel', title: 'Magasság az oldalakból – folytatás', steps: [
+      { say: 'Megvan az x, jöhet a magasság! Az ABT háromszögben m négyzet egyenlő 13 négyzet mínusz 5 négyzet, az 144. Gyököt vonok: m egyenlő 12.',
+        show: [GR('h', H13, 'a 13, 14, 15 oldalú háromszög a 14-es oldalhoz tartozó magassággal', 600), cs('h', { mutat: ['x'] }), lev(N('m'), `${N(13)} − ${N(5)}`, 'x = 5'), lev(N('m'), '144', '√   (m > 0)'), lev('m', '12')] },
+      { say: 'A terület 14-szer 12 per 2, az 84.', show: sor('purple', '•', `T = ${tort('14 · 12', 2)} = 84`) },
+      { say: 'Ebből rögtön a beírt kör sugara is: a félkerület 21, r egyenlő 84 per 21, vagyis 4. Ellenőrzésként a Hérón-képlet is 84-et ad.', show: [valasz('m = 12,   T = 84,   r = 84 / 21 = 4'), sor('green', '✓', 'Hérón: √(21 · 8 · 7 · 6) = √7056 = 84 ✓')] },
+    ] },
+    // 15
     { kicker: 'Két Pitagorasz-tétel', title: 'A súlyvonal hossza az oldalakból', steps: [
       { say: 'Ugyanezzel a módszerrel a súlyvonal hossza is kijön az oldalakból. Az A-ból húzott súlyvonal az a oldal F felezőpontjába fut. Legyen a magasság talppontja és F távolsága d!',
         show: [GR('s', H14, 'háromszög a magassággal és az a oldalhoz tartozó súlyvonallal', 600), cs('s', { mutat: ['sa', 'd'] }), sor('blue', '1', `F a BC felezőpontja,   TF = d,   AT = m`)] },
-      { say: 'Három derékszögű háromszög van, mindegyikben az m a közös befogó. b négyzet egyenlő m négyzet plusz a per 2 plusz d a négyzeten. c négyzet egyenlő m négyzet plusz a per 2 mínusz d a négyzeten.',
-        show: sor('purple', '2', `${N('b')} = ${N('m')} + ${N('(a/2 + d)')},     ${N('c')} = ${N('m')} + ${N('(a/2 − d)')}`) },
-      { say: 'A kettőt összeadva a 2-szer a per 2-szer d tagok kiesnek: b négyzet plusz c négyzet egyenlő 2m négyzet plusz 2d négyzet plusz a négyzet per 2.', show: sor('purple', '3', `${N('b')} + ${N('c')} = 2(${N('m')} + ${N('d')}) + ${tort(N('a'), 2)}`) },
-      { say: 'De m négyzet plusz d négyzet éppen a súlyvonal négyzete. Ebből kifejezve kapjuk a súlyvonal képletét.', show: eredmeny(`${N(s_('a'))} = ${tort(`2${N('b')} + 2${N('c')} − ${N('a')}`, 4)}`) },
-      { say: 'A 13, 14, 15-ös háromszögben a 14-es oldalhoz: 2-szer 225 plusz 2-szer 169 mínusz 196, osztva 4-gyel, az 148. A súlyvonal gyök 148, körülbelül 12,17. Közvetlenül is: d egyenlő 2, és 144 plusz 4 az 148.',
-        show: [sor('green', '4', `${N(s_('a'))} = ${tort('450 + 338 − 196', 4)} = 148   ⟶   ${s_('a')} = √148 ≈ 12,17`), sor('green', '✓', `közvetlenül: d = 7 − 5 = 2,   ${N(12)} + ${N(2)} = 148 ✓`)] },
+      { say: 'Az m két derékszögű háromszögnek is a közös befogója. b négyzet egyenlő m négyzet plusz a per 2 plusz d a négyzeten. c négyzet egyenlő m négyzet plusz a per 2 mínusz d a négyzeten.',
+        show: [lev(N('b'), `${N('m')} + ${N('(a/2 + d)')}`, 'ATC háromszög'), lev(N('c'), `${N('m')} + ${N('(a/2 − d)')}`, 'ABT háromszög')] },
+      { say: 'Összeadom a két egyenletet. A kibontásnál a plusz ad és a mínusz ad kiesik: b négyzet plusz c négyzet egyenlő 2-szer m négyzet plusz d négyzet, plusz a négyzet per 2.',
+        show: lev(`${N('b')} + ${N('c')}`, `2(${N('m')} + ${N('d')}) + ${tort(N('a'), 2)}`, `${N('m')} + ${N('d')} = ${N(s_('a'))}`, { uj: true }) },
+      { say: 'De m négyzet plusz d négyzet éppen a súlyvonal négyzete, mert az ATF háromszög is derékszögű. Beírom, aztán szorzok 2-vel, hogy a tört eltűnjön.',
+        show: [lev(`${N('b')} + ${N('c')}`, `2${N(s_('a'))} + ${tort(N('a'), 2)}`, '· 2'), lev(`2${N('b')} + 2${N('c')}`, `4${N(s_('a'))} + ${N('a')}`, `− ${N('a')}`)] },
+      { say: 'Kivonok a négyzetet, majd osztok 4-gyel, és megvan a súlyvonal képlete: s a négyzet egyenlő 2b négyzet plusz 2c négyzet mínusz a négyzet, osztva 4-gyel.',
+        show: [lev(`2${N('b')} + 2${N('c')} − ${N('a')}`, `4${N(s_('a'))}`, ': 4'), lev(tort(`2${N('b')} + 2${N('c')} − ${N('a')}`, 4), N(s_('a')))] },
     ] },
-    // 15
+    // 16
+    { kicker: 'Két Pitagorasz-tétel', title: 'A súlyvonal képlete számokkal', steps: [
+      { say: 'Próbáljuk ki a képletet a 13, 14, 15-ös háromszögben, a 14-es oldalhoz! Itt a egyenlő 14, b egyenlő 15, c egyenlő 13.',
+        show: [GR('s', H14, 'háromszög a magassággal és az a oldalhoz tartozó súlyvonallal', 600), cs('s', { mutat: ['sa', 'd'] }), sor('blue', '1', 'a = 14,   b = 15,   c = 13')] },
+      { say: 'Behelyettesítek: 2-szer 225 plusz 2-szer 169 mínusz 196, osztva 4-gyel. A számláló 592, a negyede 148.',
+        show: [SZL(60, 480)(N(s_('a')), tort('2 · 225 + 2 · 169 − 196', 4)), SZL(60, 480)(N(s_('a')), `${tort('592', 4)} = 148`, '√')] },
+      { say: 'Gyököt vonok: a súlyvonal gyök 148, körülbelül 12,17.', show: SZL(60, 480)(s_('a'), '√148', '≈ 12,17') },
+      { say: 'Ellenőrzés közvetlenül: a talppont B-től 5-re, a felezőpont 7-re van, tehát d egyenlő 2. A magasság 12, és 144 plusz 4 az 148. Stimmel!',
+        show: sor('green', '✓', `közvetlenül: d = 7 − 5 = 2,   ${N(12)} + ${N(2)} = 148 ✓`) },
+    ] },
+    // 17
     { kicker: 'Derékszögű háromszög', title: 'A köré írt és a beírt kör: 2R + 2r = a + b', steps: [
       { say: 'Derékszögű háromszögben a köré írt kör középpontja az átfogó felezőpontja, ez Thalész tétele. Ezért R az átfogó fele: 2R egyenlő c.',
         show: [GR('r', DRR, 'az 5, 12, 13 oldalú derékszögű háromszög a köré írt és a beírt körrel', 600), cs('r', { mutat: ['kk'] }), sor('blue', '1', 'Thalész: O az átfogó felezőpontja   ⟶   2R = c')] },
-      { say: 'A beírt kör a derékszögnél egy r oldalú négyzetet vág ki. A csúcsokból húzott érintőszakaszok egyenlők, ezért az átfogó a mínusz r plusz b mínusz r.', show: [cs('r', { mutat: ['bk'] }), sor('purple', '2', 'érintőszakaszok:   c = (a − r) + (b − r)   ⟶   2r = a + b − c')] },
-      { say: 'Adjuk össze a kettőt: 2R plusz 2r egyenlő c plusz a plusz b mínusz c, vagyis a plusz b. Ezt kellett bizonyítani.', show: eredmeny('2R + 2r = c + (a + b − c) = a + b') },
+      { say: 'A beírt kör a derékszögnél egy r oldalú négyzetet vág ki. A csúcsokból húzott érintőszakaszok egyenlők, ezért az átfogó a mínusz r plusz b mínusz r. Összevonva: c egyenlő a plusz b mínusz 2r.',
+        show: [cs('r', { mutat: ['bk'] }), SZL(230, 330)('c', '(a − r) + (b − r)', 'összevonás'), SZL(230, 330)('c', 'a + b − 2r', '+ 2r − c')] },
+      { say: 'Hozzáadok 2r-et, és kivonok c-t: 2r egyenlő a plusz b mínusz c.', show: SZL(230, 330)('2r', 'a + b − c') },
+      { say: 'Adjuk össze a kettőt: 2R plusz 2r egyenlő c plusz a plusz b mínusz c. A c kiesik, marad a plusz b. Ezt kellett bizonyítani.', show: [SZL(230, 330)('2R + 2r', 'c + (a + b − c)', 'c kiesik', { uj: true }), SZL(230, 330)('2R + 2r', 'a + b')] },
       { say: 'Ellenőrzés az 5, 12, 13-as háromszögön: R egyenlő 6,5, r egyenlő 2. 13 plusz 4 az 17, és 5 plusz 12 is 17.', show: sor('green', '✓', 'R = 6,5,   r = (5 + 12 − 13) : 2 = 2:   13 + 4 = 17 = 5 + 12 ✓') },
     ] },
-    // 16
+    // 18
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
       { say: 'Most te jössz! Az a) részben a háromszög oldalai a egyenlő 6, b egyenlő 9, c egyenlő 10. A C-ből húzott belső szögfelező mekkora darabokra osztja az AB oldalt? A b) részben egy derékszögű háromszög befogói 20 és 21. Mekkora a köré írt és a beírt kör sugara? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
-        show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  Az ABC háromszögben a = 6, b = 9, c = 10. A C-ből húzott belső szögfelező a D pontban metszi az AB oldalt. Mekkora BD és DA?\nb)  Egy derékszögű háromszög befogói 20 és 21. Mekkora a köré írt és a beírt körének sugara?' }), telj(SZUNET().show)], pause: 5 },
-      { say: 'Az a) részben BD per DA egyenlő 6 per 9, vagyis 2 per 3. A 10-es oldal 5 részre oszlik: BD egyenlő 4, DA egyenlő 6.', show: sor('blue', 'a', `BD : DA = 6 : 9 = 2 : 3   ⟶   BD = 10 · ${tort(2, 5)} = 4,   DA = 6`) },
-      { say: 'A b) részben az átfogó gyök 400 plusz 441, az gyök 841, vagyis 29. R az átfogó fele, 14,5.', show: sor('purple', 'b', `c = √(${N(20)} + ${N(21)}) = √841 = 29,   R = 14,5`) },
-      { say: 'A beírt kör sugara 20 plusz 21 mínusz 29, osztva 2-vel, az 6. Ellenőrzés: 2R plusz 2r egyenlő 29 plusz 12, az 41, és 20 plusz 21 is 41.', show: [sor('green', 'b', `r = ${tort('20 + 21 − 29', 2)} = 6`), sor('green', '✓', '2R + 2r = 29 + 12 = 41 = 20 + 21 ✓')] },
-      { say: 'Ha az a) részben BD-re 6 jött ki, felcserélted a darabokat. A BD a 6-os BC oldal mellett van, ez a rövidebb darab.', show: jegyzet('BD = 6? A rövidebb darab a rövidebb oldal mellé esik!') },
+        show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  Az ABC háromszögben a = 6, b = 9, c = 10. A C-ből húzott belső szögfelező a D pontban metszi az AB oldalt. Mekkora BD és DA?\nb)  Egy derékszögű háromszög befogói 20 és 21. Mekkora a köré írt és a beírt körének sugara?' }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
+      { say: 'Az a) részben BD per DA egyenlő 6 per 9, vagyis 2 per 3. A 10-es oldal 5 részre oszlik: BD ebből 2 rész, az 4, DA pedig 3 rész, az 6.',
+        show: [sor('blue', 'a', 'BD : DA = 6 : 9 = 2 : 3   (összesen 5 rész)'), lev('BD', `10 · ${tort(2, 5)} = 4`), lev('DA', `10 · ${tort(3, 5)} = 6`)] },
+      { say: 'Ha BD-re 6 jött ki, felcserélted a darabokat. A BD a 6-os BC oldal mellett van, ez a rövidebb darab.', show: jegyzet('BD = 6? A rövidebb darab a rövidebb oldal mellé esik!') },
     ] },
-    // 17
+    // 19
+    { kicker: 'Gyakorlás', title: 'Most te jössz! – a b) rész megoldása', steps: [
+      { say: 'Jöhet a b) rész: a befogók 20 és 21. Az átfogó négyzete 20 négyzet plusz 21 négyzet, vagyis 400 plusz 441, az 841. Gyököt vonok: az átfogó 29.',
+        show: [sor('blue', 'b', 'derékszögű háromszög, befogók: 20 és 21'), lev(N('c'), `${N(20)} + ${N(21)}`, 'Pitagorasz-tétel'), lev(N('c'), '841', '√'), lev('c', '29')] },
+      { say: 'R az átfogó fele, 14,5.', show: lev('R', '29 : 2 = 14,5', '2R = c', { uj: true }) },
+      { say: 'A beírt kör sugara 20 plusz 21 mínusz 29, osztva 2-vel, az 6.', show: lev('r', '(20 + 21 − 29) : 2 = 6', '2r = a + b − c') },
+      { say: 'Ellenőrzés: 2R plusz 2r egyenlő 29 plusz 12, az 41, és 20 plusz 21 is 41. A válasz: R egyenlő 14,5 és r egyenlő 6.', show: [sor('green', '✓', '2R + 2r = 29 + 12 = 41 = 20 + 21 ✓'), valasz('R = <b>14,5</b>,   r = <b>6</b>')] },
+    ] },
+    // 20
     { kicker: 'Csapdák', title: 'Tipikus hibák a bizonyításokban', steps: [
       { say: 'Öt hiba, amit kerülj el! Az első: az átdarabolásnál nem indokolod, hogy a belső négyszög négyzet. Négy egyenlő oldal csak rombuszt ad.', show: sor('red', '1', 'c, c, c, c ⟶ csak rombusz: kell az α + β = 90° indoklás') },
       { say: 'A második: a megfordítást a tétellel bizonyítod. A tétel csak derékszögű háromszögre szól, a megfordításhoz az egybevágóság kell.', show: sor('red', '2', 'megfordítás: segédháromszög + egybevágóság, nem maga a tétel') },
@@ -325,7 +359,7 @@ module.exports = {
       { say: 'A negyedik: a szögfelezőtételben felcseréled az arányt. A szomszédos darab a szomszédos oldalhoz tartozik.', show: sor('red', '4', 'BD : DA = a : b   (BD a BC mellett)') },
       { say: 'Az ötödik: a súlypont 2 : 1 arányánál nem mondod ki, honnan számítasz. A csúcstól 2, a felezőponttól 1.', show: sor('red', '5', 'AS : SF<sub>a</sub> = 2 : 1 – a csúcs felől a hosszabb') },
     ] },
-    // 18
+    // 21
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! A Pitagorasz-tétel átdarabolással: a plusz b a négyzeten egyenlő c négyzet plusz 2ab. A megfordítás egybevágósággal.', show: sor('blue', '1', `${N('(a + b)')} = ${N('c')} + 2ab   ⟹   ${N('a')} + ${N('b')} = ${N('c')};   megfordítás: egybevágóság`) },
       { say: 'Az O és az I mértani helyekkel: két egyenes metszéspontja a harmadikon is rajta van. Az S a középvonallal és hasonlósággal, az M a nagy háromszög oldalfelező merőlegeseivel.', show: sor('purple', '2', 'O, I: mértani hely · S: középvonal + hasonlóság (2 : 1) · M: A′B′C′') },

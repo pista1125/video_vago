@@ -2,7 +2,7 @@
 // Forrás: skillup-academy …/graduation/topics/03-szamok-szamelmelet/01-oszthatosag (emelt rész: tulajdonságok, maradékos osztás,
 // alaptétel, osztók száma, Euklidesz). Érettségi feladat: 2020. május emelt 6. a) (OH feladatlap és útmutató).
 // Párja: ../emelt_feladatmegoldas. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 19.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, fej, tabla, rekesz, ir, cs, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, fej, tabla, rekesz, ir, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const { harom } = require('../../../../engine/halmazabra');
 const A = require('../../../../engine/abrak');
 
@@ -66,8 +66,9 @@ module.exports = {
     { kicker: 'Bizonyítás', title: 'Szorzattá alakítás', steps: [
       { say: 'Egy klasszikus bizonyítás: mutasd meg, hogy n a köbön mínusz n minden egész n-re osztható 6-tal!', show: kiemelt('purple', 'Állítás', 'Minden egész n-re   <b>6 | n<sup>3</sup> − n</b>') },
       { say: 'Próbáld ki: n egyenlő 2-nél 6 jön ki, 3-nál 24, 4-nél 60. Mindegyik osztható 6-tal. De néhány példa még nem bizonyítás!', show: sor('blue', '?', 'n = 2:  6       n = 3:  24       n = 4:  60        …de a példa nem bizonyítás!') },
-      { say: 'Alakítsuk szorzattá! Az n-t kiemeljük, és az n négyzet mínusz 1 nevezetes azonosság.', show: sor('green', '1', 'n<sup>3</sup> − n = n(n<sup>2</sup> − 1) = <b>(n − 1) · n · (n + 1)</b>') },
-      { say: 'Ez három egymást követő egész szám szorzata. Köztük mindig van páros, és mindig van 3-mal osztható.', show: sor('green', '2', 'három szomszédos egész:   van köztük <b>páros</b>, és van <b>3-mal osztható</b>') },
+      { say: 'Alakítsuk szorzattá! Először az n-t kiemeljük: marad n négyzet mínusz 1.', show: lev('n<sup>3</sup> − n', 'n(n<sup>2</sup> − 1)', 'nevezetes azonosság') },
+      { say: 'Az n négyzet mínusz 1 nevezetes azonosság: n mínusz 1-szer n plusz 1. Növekvő sorrendben írjuk le a három tényezőt.', show: lev('', '<b>(n − 1) · n · (n + 1)</b>') },
+      { say: 'Ez három egymást követő egész szám szorzata. Köztük mindig van páros, és mindig van 3-mal osztható.', show: sor('green', '•', 'három szomszédos egész:   van köztük <b>páros</b>, és van <b>3-mal osztható</b>') },
       { say: 'A 2 és a 3 relatív prímek, ezért a szorzat 6-tal is osztható. Kész!', show: valasz('2 | szorzat,   3 | szorzat,   LNKO(2; 3) = 1   ⟹   <b>6 | n<sup>3</sup> − n</b>  ∎') },
       { say: 'Vigyázz, ez csak relatív prímekre működik! A 12 osztható 4-gyel is és 6-tal is, 24-gyel mégsem.', show: jegyzet('Csak <b>relatív prímekre</b> igaz:  4 | 12  és  6 | 12, de a 24 nem osztója a 12-nek!') },
     ] },

@@ -2,7 +2,7 @@
 // Forrás: skillup-academy …/graduation/topics/03-szamok-szamelmelet/04-normalalak-kerekites (theory.tsx, emelt rész)
 // Az érettségi feladatok (2023. máj. 2. a), 2024. okt. 8. a), 2026. okt. 2. b), 2024. máj. 7. a) – 15 pont) a ../emelt_feladatmegoldas videóba kerültek.
 // A középszintű párja: ../tananyag és ../feladatmegoldas. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 11.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const telj = (e) => ({ ...e, teljes: true });
@@ -109,11 +109,13 @@ module.exports = {
       { say: 'Emelten az átváltás gyakran összetett egységgel jön: kilométer per óra, gramm per köbcentiméter. A módszer: a számlálót és a nevezőt külön váltod át.',
         show: kiemelt('purple', 'A módszer', 'számláló és nevező <b>külön</b>, aztán osztás') },
       { say: 'Hány méter per másodperc a 90 kilométer per óra? 90 kilométer az 90 ezer méter, egy óra 3600 másodperc. Osztva: 25 méter per másodperc.',
-        show: sor('blue', '1', `90 km/h = ${tort('90 000 m', '3600 s')} = 25 m/s`) },
+        show: sor('blue', '•', `90 km/h = ${tort('90 000 m', '3600 s')} = 25 m/s`) },
       { say: 'Innen jön a gyors szabály: kilométer per órából méter per másodpercbe 3,6-tal osztunk.',
         show: jegyzet('km/h ⟶ m/s:  : 3,6        m/s ⟶ km/h:  · 3,6') },
       { say: 'Most a sűrűség: a vas 7,8 gramm per köbcentiméter. Mennyi ez kilogramm per köbméterben? A gramm ezred kilogramm, a köbcentiméter pedig milliomod köbméter.',
-        show: sor('green', '2', `7,8 g/cm³ = ${tort('7,8 · 10<sup>−3</sup> kg', '10<sup>−6</sup> m³')} = 7,8 · ${T(3)} kg/m³ = 7800 kg/m³`) },
+        show: lev('7,8 g/cm³', tort('7,8 · 10<sup>−3</sup> kg', '10<sup>−6</sup> m³'), '−3 − (−6) = 3') },
+      { say: 'Osztásnál a kitevőket kivonjuk: mínusz 3 mínusz mínusz 6, az 3. Tehát 7,8-szer 10 a harmadikon.',
+        show: lev('', `7,8 · ${T(3)} kg/m³`) },
       { say: 'Gyors ellenőrzés: egy köbméter víz egy tonna, ezer kilogramm. A vas ennél nehezebb, tehát a 7800 reális.',
         show: valasz('7,8 g/cm³ = <b>7800 kg/m³</b>   (víz: 1000 kg/m³)') },
     ] },

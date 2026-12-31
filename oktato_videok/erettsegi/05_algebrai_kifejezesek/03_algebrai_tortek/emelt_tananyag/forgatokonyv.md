@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–12. dia)
+3. **A lecke** (02–13. dia)
 
 ---
 
@@ -68,7 +68,7 @@ Az alapok ugyanazok, mint középszinten: kikötés, szorzattá alakítás, egys
 
 ---
 
-## 03. dia – Emeletes törtek: két módszer
+## 03. dia – Emeletes törtek: osztással
 
 🎙️ Hangfájl: **03**
 
@@ -78,20 +78,32 @@ Itt egy emeletes tört: 1 mínusz 1 per a négyzet, osztva 1 plusz 1 per a-val. 
 ▸ Kikötés: a kis törtek miatt a nem lehet 0. A főtörtvonal alatt 1 plusz 1 per a áll, ez sem lehet nulla, tehát a nem lehet mínusz 1.
 <sub>🖥️ képernyőn: Kikötés:  a ≠ 0;   1 + (1)/(a) ≠ 0  ⟶  a ≠ −1</sub>
 
-▸ Első módszer: felül és alul külön közös nevezőre hozunk, aztán a főtörtvonalat osztásnak olvassuk, és a reciprokkal szorzunk.
-<sub>🖥️ képernyőn: (a2 − 1)/(a2) : (a + 1)/(a) = ((a − 1)(a + 1))/(a2) · (a)/(a + 1) = (a − 1)/(a)</sub>
+▸ Első módszer: felül és alul külön közös nevezőre hozunk, és a főtörtvonalat osztásnak olvassuk: a négyzet mínusz 1 per a négyzet, osztva a plusz 1 per a-val.
+<sub>🖥️ képernyőn: (1 − 1)/(a²)—1 + (1)/(a) = (a² − 1)/(a²) : (a + 1)/(a)   | reciprokkal szorzunk</sub>
 
-▸ Második módszer, a gyorsabb: felül és alul minden tagot megszorzunk a belső nevezők közös többszörösével, itt a négyzettel. Egy lépésben eltűnnek az emeletek.
-<sub>🖥️ képernyőn: · a2:   (a2 − 1)/(a2 + a) = ((a − 1)(a + 1))/(a(a + 1)) = (a − 1)/(a)</sub>
+▸ A reciprokkal szorzunk, és a számlálót szorzattá alakítjuk. Kiesik az a plusz 1 és egy a. Marad a mínusz 1 per a.
+<sub>🖥️ képernyőn: = ((a − 1)(a + 1))/(a · a) · (a)/(a + 1)   | egyszerűsítés | = (a − 1)/(a)</sub>
+
+---
+
+## 04. dia – Emeletes törtek: bővítéssel
+
+🎙️ Hangfájl: **04**
+
+Második módszer, a gyorsabb: felül és alul minden tagot megszorzunk a belső nevezők közös többszörösével, itt a négyzettel. Egy lépésben eltűnnek az emeletek.
+<sub>🖥️ képernyőn: (1 − 1)/(a²)—1 + (1)/(a)   | bővítés a²-tel | = (a² − 1)/(a² + a)   | szorzattá alakítás</sub>
+
+▸ Felül két négyzet különbsége áll, alul kiemeljük az a-t. Egyszerűsítünk az a plusz 1-gyel, és újra a mínusz 1 per a jön ki.
+<sub>🖥️ képernyőn: = ((a − 1)(a + 1))/(a(a + 1))   | egyszerűsítés | = (a − 1)/(a)</sub>
 
 ▸ Mindkét út ugyanoda vezet. Próba: a egyenlő 2-nél felül háromnegyed, alul három ketted, a hányados egy fél. Az a mínusz 1 per a is egy fél.
 <sub>🖥️ képernyőn: Próba: a = 2 → régi alak: (1)/(2), új alak: (1)/(2) ✓</sub>
 
 ---
 
-## 04. dia – Kikötés emeletes törtnél
+## 05. dia – Kikötés emeletes törtnél
 
-🎙️ Hangfájl: **04**
+🎙️ Hangfájl: **05**
 
 Az emeletes törtnél két helyen bújik kikötés. Nézzük ezt: 1, osztva 1 mínusz 1 per x-szel.
 <sub>🖥️ képernyőn: (1)/(1 − 1—x)</sub>
@@ -103,16 +115,16 @@ Az emeletes törtnél két helyen bújik kikötés. Nézzük ezt: 1, osztva 1 m�
 <sub>🖥️ képernyőn: Kikötés:  főnevező:   1 − (1)/(x) ≠ 0   ⟶   x ≠ 1</sub>
 
 ▸ Bővítünk x-szel, és x per x mínusz 1 jön ki. Ebből a végső alakból csak az x nem 1 látszik. Az x nem 0 elveszne! Ezért kell a kikötés az elején.
-<sub>🖥️ képernyőn: (x)/(x − 1)   –   ebből az x ≠ 0 már nem látszik! | ✓ (x)/(x − 1),   ha  x ≠ 0,  x ≠ 1</sub>
+<sub>🖥️ képernyőn: (1)/(1 − 1—x)   | bővítés x-szel | = (x)/(x − 1)   | ebből az x ≠ 0 már nem látszik! | ✓ (x)/(x − 1),   ha  x ≠ 0,  x ≠ 1</sub>
 
 ▸ Ugyanez osztásnál: az osztó tört számlálója is kikötést ad, mert a reciprokban nevező lesz. És a dolgozatban a főtörtvonalat mindig húzd hosszabbra, az egyenlőségjel magasságában!
 <sub>🖥️ képernyőn: Osztásnál az osztó számlálója is ≠ 0. A főtörtvonal legyen a leghosszabb!</sub>
 
 ---
 
-## 05. dia – Egész rész leválasztása
+## 06. dia – Egész rész leválasztása
 
-🎙️ Hangfájl: **05**
+🎙️ Hangfájl: **06**
 
 Mely n egész számokra lesz egész a 2n plusz 7, per n plusz 1? A trükk: a számlálóban kialakítjuk a nevező többszörösét.
 <sub>🖥️ képernyőn: (2n + 7)/(n + 1)   egész,  n ∈ ℤ,  n ≠ −1</sub>
@@ -121,7 +133,7 @@ Mely n egész számokra lesz egész a 2n plusz 7, per n plusz 1? A trükk: a sz�
 <sub>🖥️ képernyőn: 2n + 7 = 2(n + 1) + 5</sub>
 
 ▸ Így a tört szétesik: 2, plusz 5 per n plusz 1. Ez az egész rész leválasztása. Felül már csak egy szám maradt!
-<sub>🖥️ képernyőn: (2n + 7)/(n + 1) = (2(n + 1) + 5)/(n + 1) = 2 + (5)/(n + 1)</sub>
+<sub>🖥️ képernyőn: (2n + 7)/(n + 1) = (2(n + 1) + 5)/(n + 1)   | tagonként osztunk | = 2 + (5)/(n + 1)</sub>
 
 ▸ A 2 egész. Tehát az egész kifejezés pontosan akkor egész, ha az 5 per n plusz 1 egész, vagyis ha n plusz 1 osztója az 5-nek.
 <sub>🖥️ képernyőn: egész  ⟺  n + 1  osztója az 5-nek</sub>
@@ -131,9 +143,9 @@ Mely n egész számokra lesz egész a 2n plusz 7, per n plusz 1? A trükk: a sz�
 
 ---
 
-## 06. dia – A negatív osztók
+## 07. dia – A negatív osztók
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **07**
 
 Nézzük meg táblázatban mind a négy esetet!
 <sub>🖥️ képernyőn: n + 1 · 1 · 5 · −1 · −5</sub>
@@ -152,9 +164,9 @@ Nézzük meg táblázatban mind a négy esetet!
 
 ---
 
-## 07. dia – A videó eleji fejtörő
+## 08. dia – A videó eleji fejtörő
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **08**
 
 És itt a videó eleji kérdés! Mely n egészekre egész az n négyzet plusz 5, per n plusz 1?
 <sub>🖥️ képernyőn: (n2 + 5)/(n + 1)   egész,  n ∈ ℤ,  n ≠ −1</sub>
@@ -163,7 +175,7 @@ Nézzük meg táblázatban mind a négy esetet!
 <sub>🖥️ képernyőn: n2 + 5 = (n + 1)(n − 1) + 6</sub>
 
 ▸ Így a tört: n mínusz 1, plusz 6 per n plusz 1. Az n mínusz 1 egész, tehát n plusz 1-nek a 6 osztójának kell lennie.
-<sub>🖥️ képernyőn: (n2 + 5)/(n + 1) = n − 1 + (6)/(n + 1)</sub>
+<sub>🖥️ képernyőn: (n² + 5)/(n + 1) = ((n + 1)(n − 1) + 6)/(n + 1)   | tagonként osztunk | = n − 1 + (6)/(n + 1)</sub>
 
 ▸ A 6 osztói: plusz-mínusz 1, plusz-mínusz 2, plusz-mínusz 3 és plusz-mínusz 6. Ez nyolc eset.
 <sub>🖥️ képernyőn: n + 1 ∈ {±1; ±2; ±3; ±6}</sub>
@@ -176,18 +188,18 @@ Nézzük meg táblázatban mind a négy esetet!
 
 ---
 
-## 08. dia – Az x + 1/x trükk
+## 09. dia – Az x + 1/x trükk
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
 
 Tudjuk, hogy x plusz 1 per x egyenlő 3. Mennyi az x négyzet plusz 1 per x négyzet? Az x-et ki sem kell számolni!
 <sub>🖥️ képernyőn: x + (1)/(x) = 3   ⟶   x2 + (1)/(x2) = ?</sub>
 
-▸ Emeljük négyzetre mindkét oldalt! A középső tag kétszer x szorozva 1 per x-szel, az éppen 2.
-<sub>🖥️ képernyőn: (x + (1)/(x))2 = x2 + 2 · x · (1)/(x) + (1)/(x2) = x2 + 2 + (1)/(x2)</sub>
+▸ Emeljük négyzetre mindkét oldalt! A jobb oldalon 3 a négyzeten, az 9. A bal oldalon a középső tag kétszer x szorozva 1 per x-szel, az éppen 2.
+<sub>🖥️ képernyőn: x + (1)/(x) = 3   | ( )² | x² + 2 · x · (1)/(x) + (1)/(x²) = 9   | x · (1)/(x) = 1</sub>
 
-▸ A bal oldal 3 a négyzeten, az 9. Tehát x négyzet plusz 1 per x négyzet egyenlő 9 mínusz 2, az 7.
-<sub>🖥️ képernyőn: 9 = x2 + 2 + (1)/(x2)   ⟶   x2 + (1)/(x2) = 7</sub>
+▸ Tehát x négyzet plusz 2 plusz 1 per x négyzet egyenlő 9. Mindkét oldalból kivonunk 2-t: x négyzet plusz 1 per x négyzet egyenlő 7.
+<sub>🖥️ képernyőn: x² + 2 + (1)/(x²) = 9   | − 2 | x² + (1)/(x²) = 7</sub>
 
 ▸ Általában: ha x plusz 1 per x egyenlő k, akkor a négyzetek összege k négyzet mínusz 2.
 <sub>🖥️ képernyőn: Reciprokos azonosság: x2 + (1)/(x2) = (x + (1)/(x))2 − 2</sub>
@@ -197,9 +209,9 @@ Tudjuk, hogy x plusz 1 per x egyenlő 3. Mennyi az x négyzet plusz 1 per x nég
 
 ---
 
-## 09. dia – Paraméteres tört
+## 10. dia – Paraméteres tört
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **10**
 
 Most a számlálóban egy paraméter van, az a. Mikor értelmezhető, és mikor nulla az x mínusz a, per x négyzet mínusz 4?
 <sub>🖥️ képernyőn: (x − a)/(x2 − 4):   mikor értelmezhető?  mikor 0?</sub>
@@ -218,20 +230,20 @@ Most a számlálóban egy paraméter van, az a. Mikor értelmezhető, és mikor 
 
 ---
 
-## 10. dia – Most te jössz!
+## 11. dia – Most te jössz!
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **11**
 
-Most te jössz! Egyszerűsítsd az x a köbön mínusz 1, per x négyzet mínusz 1 törtet! Segít a köbök különbségének azonossága. Állítsd meg a videót, és próbáld meg!
+Most te jössz! Egyszerűsítsd az x a köbön mínusz 1, per x négyzet mínusz 1 törtet! Segít a köbök különbségének azonossága. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Egyszerűsítse az alábbi törtet! Adja meg a kikötést is!
 (x3 − 1)/(x2 − 1) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ---
 
-## 11. dia – Most te jössz! – megoldás
+## 12. dia – Most te jössz! – megoldás
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **12**
 
 Kikötés: x négyzet mínusz 1 nem lehet nulla, tehát x nem lehet 1 és mínusz 1.
 <sub>🖥️ képernyőn: Kikötés:  x2 − 1 ≠ 0   ⟶   x ≠ 1,   x ≠ −1</sub>
@@ -239,17 +251,17 @@ Kikötés: x négyzet mínusz 1 nem lehet nulla, tehát x nem lehet 1 és mínus
 ▸ A számláló két köb különbsége: a köb mínusz b köb egyenlő a mínusz b, szorozva a négyzet plusz ab plusz b négyzettel.
 <sub>🖥️ képernyőn: x3 − 1 = (x − 1)(x2 + x + 1)</sub>
 
-▸ Egyszerűsítünk az x mínusz 1-gyel. Marad x négyzet plusz x plusz 1, per x plusz 1.
-<sub>🖥️ képernyőn: ((x − 1)(x2 + x + 1))/((x − 1)(x + 1)) = (x2 + x + 1)/(x + 1)</sub>
+▸ A nevező pedig x mínusz 1-szer x plusz 1. Egyszerűsítünk az x mínusz 1-gyel. Marad x négyzet plusz x plusz 1, per x plusz 1.
+<sub>🖥️ képernyőn: (x³ − 1)/(x² − 1) = ((x − 1)(x² + x + 1))/((x − 1)(x + 1))   | egyszerűsítés | = (x² + x + 1)/(x + 1)</sub>
 
 ▸ Az x négyzet plusz x plusz 1 tovább nem bontható, mert sosem nulla. Kész. Próba: x egyenlő 2-nél 7 per 3 mindkét alakban.
 <sub>🖥️ képernyőn: ✓ (x2 + x + 1)/(x + 1),   ha  x ≠ ±1 | Próba: x = 2 → régi alak: (7)/(3), új alak: (7)/(3) ✓</sub>
 
 ---
 
-## 12. dia – Mit vigyél magaddal?
+## 13. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **13**
 
 Foglaljuk össze! Emeletes törtnél bővíts a belső nevezők közös többszörösével. A kikötés: a belső nevezők és a főnevező sem lehet nulla.
 <sub>🖥️ képernyőn: emeletes tört: bővíts;   kikötés: belső nevezők + főnevező</sub>
@@ -268,4 +280,4 @@ Foglaljuk össze! Emeletes törtnél bővíts a belső nevezők közös többsz�
 
 ---
 
-*Becsült hossz: kb. 7 perc.*
+*Becsült hossz: kb. 8 perc.*

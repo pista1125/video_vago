@@ -1,7 +1,7 @@
 // Érettségi · 16. Valószínűség · 16.2 Események, feltételes valószínűség · EMELT FELADATMEGOLDÁS
 // Hivatalos (OH): 2022. máj. 4. b), 2024. máj. 3. c), 2022. okt. 3. c), 2021. okt. 8. b), 2020. okt. 8. b), 2022. okt. 9. b), 2026. okt. 5. c), 2023. okt. 8. a) és c).
 // Párja: ../emelt_tananyag, a példáit nem ismétli. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 22.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, pontok, alatt, V, telj, S, KARTYA, TR, SZ, M, SZIN, OSSZ, KEDV, MODELL, P, ELL, OTLET, MIT, KEZD } = require('../../kozos16');
+const { sor, lev, kiemelt, jegyzet, eredmeny, valasz, pontok, alatt, V, telj, S, KARTYA, TR, SZ, M, SZIN, OSSZ, KEDV, MODELL, P, ELL, OTLET, MIT, KEZD } = require('../../kozos16');
 const { tartomany } = require('../abrak162');
 
 const URNA = V.urna({ golyok: [{ szin: 'red', db: 3, betu: 'P' }, { szin: 'blue', db: 7, betu: 'K' }] });
@@ -54,9 +54,9 @@ module.exports = {
     ] },
     // 5
     { kicker: '2. feladat', title: '2. megoldás: egyenlet az ellentettel', steps: [
-      S('Ismerjük a legalább egy esélyét, tehát az egyik sem esélyét is: egy mínusz 0,64, vagyis 0,36.', sor('blue', '1', 'P(egyik sem 6-os) = 1 − 0,64 = 0,36')),
-      S('Betűvel felírva: egy mínusz p, a négyzeten.', sor('purple', '2', '(1 − p)<sup>2</sup> = 0,36')),
-      S('Mivel p legfeljebb 1, az egy mínusz p nem negatív. Tehát egy mínusz p egyenlő 0,6, és p egyenlő 0,4.', valasz('1 − p = 0,6   ⟶   p = <b>0,4</b>')),
+      S('A legalább egy ellentettje az egyik sem. Egy dobás egy mínusz p eséllyel nem hatos, kettő tehát egy mínusz p a négyzeten eséllyel.', sor('blue', 'E', 'egyik sem 6-os:   (1 − p)<sup>2</sup>')),
+      S('Ezt levonjuk 1-ből, és ez 0,64. Hozzáadjuk mindkét oldalhoz az egy mínusz p négyzetét, aztán kivonunk 0,64-ot: 0,36 egyenlő egy mínusz p a négyzeten.', lev('1 − (1 − p)<sup>2</sup>', '0,64', '+ (1 − p)<sup>2</sup>'), lev('1', '0,64 + (1 − p)<sup>2</sup>', '− 0,64'), lev('0,36', '(1 − p)<sup>2</sup>', '√   (1 − p ≥ 0)')),
+      S('Gyököt vonunk. Mivel p legfeljebb 1, az egy mínusz p nem negatív, tehát 0,6 egyenlő egy mínusz p. Hozzáadunk p-t, kivonunk 0,6-ot: p egyenlő 0,4.', lev('0,6', '1 − p', '+ p'), lev('0,6 + p', '1', '− 0,6'), lev('p', '<b>0,4</b>')),
       S('Ellenőrzés: 0,6-szor 0,6 az 0,36, a kiegészítője tényleg 0,64.', ELL('1 − 0,6 · 0,6 = 0,64')),
       S('A másik gyök az 1,6 lenne: ezt indokolva ki kell zárni! Minden lépés 1 pont.', pontok('(1 − p)<sup>2</sup>: 1 + 0,36: 1 + 0,6 indokolva: 1 + p = 0,4: 1'), jegyzet('p = 1,6? Valószínűség nem lehet 1-nél nagyobb!')),
     ] },
@@ -68,9 +68,9 @@ module.exports = {
     // 7
     { kicker: '3. feladat', title: '3. megoldás: gyökvonás', steps: [
       S('Legyen p a keresett valószínűség: egy töltő legalább 55 hónapig működik. Akkor egy mínusz p eséllyel ennél kevesebb ideig.', sor('blue', '1', 'p: legalább 55 hónap      1 − p: kevesebb')),
-      S('Mind az öt kevesebb ideig bírja: ez egy mínusz p az ötödiken, és ez 0,75.', sor('purple', '2', '(1 − p)<sup>5</sup> = 0,75')),
-      S('Ötödik gyököt vonunk: egy mínusz p körülbelül 0,944.', sor('green', '3', '1 − p = <sup>5</sup>√0,75 ≈ 0,944')),
-      S('Tehát p körülbelül 0,056.', valasz('p ≈ <b>0,056</b>')),
+      S('Mind az öt kevesebb ideig bírja: ez egy mínusz p az ötödiken, és ez 0,75.', lev('(1 − p)<sup>5</sup>', '0,75', '<sup>5</sup>√')),
+      S('Mindkét oldalból ötödik gyököt vonunk: egy mínusz p körülbelül 0,944.', lev('1 − p', '<sup>5</sup>√0,75'), lev('1 − p', '0,944', '+ p', { jel: '≈' })),
+      S('Hozzáadunk p-t, majd kivonunk 0,944-et: p körülbelül 0,056.', lev('1', '0,944 + p', '− 0,944', { jel: '≈' }), lev('0,056', 'p', null, { jel: '≈' }), valasz('p ≈ <b>0,056</b>')),
       S('Tipikus hiba: egy mínusz p helyett p-vel írják fel az egyenletet, és 0,944-et válaszolnak. Olvasd el újra, melyik eseményt kérdezik!', pontok('egyenlet: 1 + 0,944: 1 + 0,056: 1'), jegyzet('Mit jelöl a p? Írd le szavakkal is!')),
     ] },
     // 8
@@ -147,17 +147,17 @@ module.exports = {
     ] },
     // 19
     { kicker: '8. feladat', title: '8. megoldás: E₀ és E₁', steps: [
-      S('a) A-ból akkor nem jutsz sehová, ha mindkét átjárója csukva van. A harmadik átjáró, a B és C közötti, itt nem számít.', TR('j', E1, 'E1 két esete: az egyik átjáró nyitva, a másik kettő csukva', 790), sor('blue', 'a', 'P(E<sub>0</sub>) = (1 − p)<sup>2</sup> = 1 − 2p + p<sup>2</sup>')),
+      S('a) A-ból akkor nem jutsz sehová, ha mindkét átjárója csukva van. A harmadik átjáró, a B és C közötti, itt nem számít. Ez egy mínusz p a négyzeten, kibontva egy mínusz 2p plusz p négyzet.', TR('j', E1, 'E1 két esete: az egyik átjáró nyitva, a másik kettő csukva', 790), sor('blue', 'a', 'P(E<sub>0</sub>) = (1 − p)<sup>2</sup> = 1 − 2p + p<sup>2</sup>')),
       S('c) Pontosan egy helyre jutsz: az egyik átjáród nyitva, a másik csukva. De a B és C közöttinek is csukva kell lennie, különben kerülővel a másikba is eljutnál!', sor('red', '!', 'B és C között is csukva!')),
-      S('Az ábrán a zöld átjáró nyitva, a pirosak csukva. Két ilyen eset van: kétszer p, szorozva egy mínusz p négyzetével.', sor('purple', 'c', '2 · p · (1 − p)<sup>2</sup>')),
-      S('Kibontva: 2p mínusz 4 p négyzet plusz 2 p köb. Megvan.', telj(valasz('P(E<sub>1</sub>) = 2p(1 − 2p + p<sup>2</sup>) = <b>2p − 4p<sup>2</sup> + 2p<sup>3</sup></b>'))),
+      S('Az ábrán a zöld átjáró nyitva, a pirosak csukva. Két ilyen eset van: kétszer p, szorozva egy mínusz p négyzetével.', telj(lev('P(E<sub>1</sub>)', '2 · p · (1 − p)<sup>2</sup>', 'négyzetre emelés'))),
+      S('A négyzetet kibontjuk, aztán minden tagot szorzunk 2p-vel: 2p mínusz 4 p négyzet plusz 2 p köb. Megvan.', telj(lev('', '2p · (1 − 2p + p<sup>2</sup>)', 'zárójelbontás')), telj(lev('', '<b>2p − 4p<sup>2</sup> + 2p<sup>3</sup></b>'))),
       S('Tipikus hiba: a harmadik átjáróról megfeledkeznek. A zárójeles megjegyzés, hogy nem feltétlenül közvetlenül, pont erre figyelmeztet.', telj(jegyzet('„nem feltétlenül közvetlenül” ⟶ a kerülőút is számít!'))),
     ] },
     // 20
     { kicker: '8. feladat', title: '8. megoldás: E₂ kétféleképpen', steps: [
       S('Mindkét helyre akkor jutsz el, ha a három átjáróból legalább kettő nyitva van. Bármelyik kettő elég!', OTLET('E<sub>2</sub>: a 3 átjáróból legalább 2 nyitva')),
-      S('Mindhárom nyitva: p a köbön. Pontosan kettő: háromszor p négyzet, szorozva egy mínusz p-vel, mert 3-féle lehet a csukott.', sor('purple', '1', 'p<sup>3</sup> + 3p<sup>2</sup>(1 − p)')),
-      S('Kibontva: 3 p négyzet mínusz 2 p köb.', valasz('P(E<sub>2</sub>) = p<sup>3</sup> + 3p<sup>2</sup> − 3p<sup>3</sup> = <b>3p<sup>2</sup> − 2p<sup>3</sup></b>')),
+      S('Mindhárom nyitva: p a köbön. Pontosan kettő: háromszor p négyzet, szorozva egy mínusz p-vel, mert 3-féle lehet a csukott.', lev('P(E<sub>2</sub>)', 'p<sup>3</sup> + 3p<sup>2</sup> · (1 − p)', 'zárójelbontás')),
+      S('Kibontva p köb plusz 3 p négyzet mínusz 3 p köb. Összevonjuk: 3 p négyzet mínusz 2 p köb.', lev('', 'p<sup>3</sup> + 3p<sup>2</sup> − 3p<sup>3</sup>', 'összevonás'), lev('', '<b>3p<sup>2</sup> − 2p<sup>3</sup></b>')),
       S('Van rövidebb út is: a három esemény teljes eseményrendszer, tehát az esélyeik összege 1. Ez ellenőrzésnek is remek.', ELL('(1 − 2p + p<sup>2</sup>) + (2p − 4p<sup>2</sup> + 2p<sup>3</sup>) + (3p<sup>2</sup> − 2p<sup>3</sup>) = 1')),
       S('Az a) rész 3, a c) rész 5 pont. A feladat b) és d) részét másik videókban oldjuk meg: egyenlőtlenség és szélsőérték.', pontok('a): 3 + E<sub>1</sub>: 3 + E<sub>2</sub>: 2'), jegyzet('b): 6.4 emelt videó;   d): 10.3 emelt videó')),
     ] },

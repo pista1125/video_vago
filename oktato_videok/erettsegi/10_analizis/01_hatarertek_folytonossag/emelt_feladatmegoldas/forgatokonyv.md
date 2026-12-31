@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 50 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–20. dia)
+3. **A lecke** (02–25. dia)
 
 ---
 
@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Most nyolc emelt szintű gyakorló felad
 
 🎙️ Hangfájl: **02**
 
-Ehhez a témához az utóbbi években nem volt hivatalos érettségi feladat, ezért érettségi szintű gyakorló feladatokat hoztam. Az első: számítsd ki a két határértéket! a) x négyzet plusz x mínusz 6, per x négyzet plusz 3x, ha x tart a mínusz 3-hoz. b) x köb mínusz 1, per x négyzet mínusz 1, ha x tart az 1-hez. Állítsd meg a videót, és próbáld meg!
+Ehhez a témához az utóbbi években nem volt hivatalos érettségi feladat, ezért érettségi szintű gyakorló feladatokat hoztam. Az első: számítsd ki a két határértéket! a) x négyzet plusz x mínusz 6, per x négyzet plusz 3x, ha x tart a mínusz 3-hoz. b) x köb mínusz 1, per x négyzet mínusz 1, ha x tart az 1-hez. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (Gyakorló feladat): Számítsd ki a határértékeket!
 a)  limx→−3 (x2 + x − 6)/(x2 + 3x)            b)  limx→1 (x3 − 1)/(x2 − 1) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -64,32 +64,38 @@ a)  limx→−3 (x2 + x − 6)/(x2 + 3x)            b)  limx→1 (x3 − 1)/(x2 
 
 ---
 
-## 03. dia – 1. megoldás
+## 03. dia – 1. megoldás: az a) rész
 
 🎙️ Hangfájl: **03**
 
-a) A számláló gyökei mínusz 3 és 2, tehát x plusz 3, szorozva x mínusz 2-vel. A nevezőből x-et emelünk ki. Egyszerűsítünk az x plusz 3-mal.
-<sub>🖥️ képernyőn: ((x + 3)(x − 2))/(x(x + 3)) = (x − 2)/(x)   ⟶   (−3 − 2)/(−3) = (5)/(3)</sub>
+a) A számláló gyökei mínusz 3 és 2, tehát x plusz 3, szorozva x mínusz 2-vel. A nevezőből x-et emelünk ki. Egyszerűsítünk az x plusz 3-mal. Behelyettesítve mínusz 5 per mínusz 3, vagyis öt harmad.
+<sub>🖥️ képernyőn: a)   (x² + x − 6)/(x² + 3x) = ((x + 3)(x − 2))/(x(x + 3))   | szorzattá alakítás | = (x − 2)/(x)   | egyszerűsítés (x ≠ −3) | → (−3 − 2)/(−3) = (5)/(3)   | x → −3</sub>
 
-▸ b) A számláló két köb különbsége: x mínusz 1, szorozva x négyzet plusz x plusz 1-gyel. A nevező két négyzet különbsége. Egyszerűsítés után 3 per 2.
-<sub>🖥️ képernyőn: ((x − 1)(x2 + x + 1))/((x − 1)(x + 1)) = (x2 + x + 1)/(x + 1)   ⟶   (3)/(2)</sub>
+▸ Ellenőrzés: a mínusz 2,999-ben a tört 1,6669. Ez közel van az öt harmadhoz.
+<sub>🖥️ képernyőn: ✓ a)  (5)/(3) | Ellenőrzés: x = −2,999:   ≈ 1,6669 ≈ (5)/(3) ✓</sub>
 
-▸ Az eredmények: öt harmad és három ketted.
-<sub>🖥️ képernyőn: ✓ a)  (5)/(3)        b)  (3)/(2)</sub>
+---
 
-▸ Ellenőrzés: a mínusz 2,999-ben az első tört 1,6669, az 1,001-ben a második 1,5008.
-<sub>🖥️ képernyőn: Ellenőrzés: a) x = −2,999:  ≈ 1,6669 ≈ (5)/(3);    b) x = 1,001:  ≈ 1,5008 ≈ (3)/(2) ✓</sub>
+## 04. dia – 1. megoldás: a b) rész
+
+🎙️ Hangfájl: **04**
+
+b) A számláló két köb különbsége: x mínusz 1, szorozva x négyzet plusz x plusz 1-gyel. A nevező két négyzet különbsége. Egyszerűsítünk az x mínusz 1-gyel. Behelyettesítve 3 per 2.
+<sub>🖥️ képernyőn: b)   (x³ − 1)/(x² − 1) = ((x − 1)(x² + x + 1))/((x − 1)(x + 1))   | szorzattá alakítás | = (x² + x + 1)/(x + 1)   | egyszerűsítés (x ≠ 1) | → (1 + 1 + 1)/(1 + 1) = (3)/(2)   | x → 1</sub>
+
+▸ A b) eredménye tehát három ketted. Ellenőrzés: az 1,001-ben a tört 1,5008.
+<sub>🖥️ képernyőn: ✓ b)  (3)/(2) | Ellenőrzés: x = 1,001:   ≈ 1,5008 ≈ (3)/(2) ✓</sub>
 
 ▸ A tipikus hiba: az x köb mínusz 1-et x mínusz 1 a köbönnek írják. A helyes azonosság: a köb mínusz b köb egyenlő a mínusz b, szorozva a négyzet plusz ab plusz b négyzettel.
 <sub>🖥️ képernyőn: Tipikus hiba: x3 − 1 ≠ (x − 1)3;   helyesen: (x − 1)(x2 + x + 1)</sub>
 
 ---
 
-## 04. dia – Határérték a végtelenben
+## 05. dia – Határérték a végtelenben
 
-🎙️ Hangfájl: **04**
+🎙️ Hangfájl: **05**
 
-A második: határérték a végtelenben. a) 3x négyzet mínusz 5x plusz 1, per 2x négyzet plusz 7, ha x tart a plusz végtelenbe. b) 5x plusz 2, per x négyzet plusz 1, ha x tart a mínusz végtelenbe. c) x köb mínusz 2x, per x négyzet plusz 1, ha x tart a plusz végtelenbe. Van-e vízszintes aszimptota? Állítsd meg a videót, és próbáld meg!
+A második: határérték a végtelenben. a) 3x négyzet mínusz 5x plusz 1, per 2x négyzet plusz 7, ha x tart a plusz végtelenbe. b) 5x plusz 2, per x négyzet plusz 1, ha x tart a mínusz végtelenbe. c) x köb mínusz 2x, per x négyzet plusz 1, ha x tart a plusz végtelenbe. Van-e vízszintes aszimptota? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (Gyakorló feladat): Számítsd ki a határértékeket! Melyik függvénynek van vízszintes aszimptotája?
 a)  limx→+∞ (3x2 − 5x + 1)/(2x2 + 7)       b)  limx→−∞ (5x + 2)/(x2 + 1)       c)  limx→+∞ (x3 − 2x)/(x2 + 1) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -99,21 +105,30 @@ a)  limx→+∞ (3x2 − 5x + 1)/(2x2 + 7)       b)  limx→−∞ (5x + 2)/(x2 
 
 ---
 
-## 05. dia – 2. megoldás
+## 06. dia – 2. megoldás: az a) és a b) rész
 
-🎙️ Hangfájl: **05**
+🎙️ Hangfájl: **06**
 
 a) Az osztás után 3 mínusz 5 per x plusz 1 per x négyzet, per 2 plusz 7 per x négyzet. A törtek nullához tartanak: három ketted.
-<sub>🖥️ képernyőn: (3 − 5)/(x) + (1)/(x2)—2 + (7)/(x2)   ⟶   (3)/(2)   ⟶   aszimptota:  y = (3)/(2)</sub>
+<sub>🖥️ képernyőn: a)   (3x² − 5x + 1)/(2x² + 7) = (3 − 5)/(x) + (1)/(x²)—2 + (7)/(x²)   | osztás x²-tel | → (3)/(2)   | x → +∞</sub>
 
 ▸ b) Itt a nevező foka nagyobb. Osztás után 5 per x plusz 2 per x négyzet, per 1 plusz 1 per x négyzet. Ez 0 per 1, vagyis 0. A mínusz végtelenben is 0, mert az 5 per x is nullához tart.
-<sub>🖥️ képernyőn: (5)/(x) + (2)/(x2)—1 + (1)/(x2)   ⟶   (0)/(1) = 0   ⟶   aszimptota:  y = 0</sub>
+<sub>🖥️ képernyőn: b)   (5x + 2)/(x² + 1) = (5)/(x) + (2)/(x²)—1 + (1)/(x²)   | osztás x²-tel | → (0)/(1) = 0   | x → −∞</sub>
 
-▸ c) A számláló foka nagyobb. Osztás után x mínusz 2 per x, per 1 plusz 1 per x négyzet. A számláló végtelenbe tart, a nevező 1-hez: plusz végtelen. Itt nincs vízszintes aszimptota.
-<sub>🖥️ képernyőn: (x − 2)/(x)—1 + (1)/(x2)   ⟶   +∞   ⟶   nincs vízszintes aszimptota</sub>
+▸ A véges határérték vízszintes aszimptotát ad: az a)-nál y egyenlő három ketted, a b)-nél y egyenlő 0.
+<sub>🖥️ képernyőn: ✓ a)  (3)/(2),  aszimptota: y = (3)/(2)         b)  0,  aszimptota: y = 0</sub>
 
-▸ Az eredmények: három ketted, 0, és plusz végtelen.
-<sub>🖥️ képernyőn: ✓ a)  (3)/(2)      b)  0      c)  +∞</sub>
+---
+
+## 07. dia – 2. megoldás: a c) rész
+
+🎙️ Hangfájl: **07**
+
+c) A számláló foka nagyobb. Osztás után x mínusz 2 per x, per 1 plusz 1 per x négyzet. A számláló végtelenbe tart, a nevező 1-hez: plusz végtelen.
+<sub>🖥️ képernyőn: c)   (x³ − 2x)/(x² + 1) = (x − 2)/(x)—1 + (1)/(x²)   | osztás x²-tel | → +∞   | x → +∞</sub>
+
+▸ Itt a határérték nem véges, ezért a c)-nél nincs vízszintes aszimptota.
+<sub>🖥️ képernyőn: ✓ c)  +∞,  nincs vízszintes aszimptota</sub>
 
 ▸ Ellenőrzés: az 1000-ben az első tört 1,4975, a mínusz 1000-ben a második mínusz 0,005, a harmadik 1000-ben körülbelül 1000.
 <sub>🖥️ képernyőn: Ellenőrzés: a) 1,4975;   b) −0,005;   c) ≈ 999,997 ✓</sub>
@@ -123,11 +138,11 @@ a) Az osztás után 3 mínusz 5 per x plusz 1 per x négyzet, per 2 plusz 7 per 
 
 ---
 
-## 06. dia – Gyöktelenítés
+## 08. dia – Gyöktelenítés
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **08**
 
-A harmadik: két gyökös határérték. a) Gyök alatt x plusz 9, mínusz 3, per x, ha x tart a 0-hoz. b) Gyök alatt x négyzet mínusz 6x plusz 2, mínusz x, ha x tart a plusz végtelenbe. Állítsd meg a videót, és próbáld meg!
+A harmadik: két gyökös határérték. a) Gyök alatt x plusz 9, mínusz 3, per x, ha x tart a 0-hoz. b) Gyök alatt x négyzet mínusz 6x plusz 2, mínusz x, ha x tart a plusz végtelenbe. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (Gyakorló feladat): Számítsd ki a határértékeket!
 a)  limx→0 (√(x + 9) − 3)/(x)            b)  limx→+∞ (√(x2 − 6x + 2) − x) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -137,35 +152,41 @@ a)  limx→0 (√(x + 9) − 3)/(x)            b)  limx→+∞ (√(x2 − 6x + 
 
 ---
 
-## 07. dia – 3. megoldás
+## 09. dia – 3. megoldás: az a) rész
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **09**
 
 a) Bővítünk a gyök x plusz 9, plusz 3-mal. A számláló x plusz 9 mínusz 9, vagyis x. Egyszerűsítünk x-szel, és marad 1 per gyök x plusz 9, plusz 3. A 0-ban ez egy hatod.
-<sub>🖥️ képernyőn: ((x + 9) − 9)/(x(√(x + 9) + 3)) = (1)/(√(x + 9) + 3)   ⟶   (1)/(3 + 3) = (1)/(6)</sub>
+<sub>🖥️ képernyőn: a)   (√(x + 9) − 3)/(x) = ((x + 9) − 9)/(x(√(x + 9) + 3))   | bővítés a konjugálttal | = (1)/(√(x + 9) + 3)   | egyszerűsítés x-szel | → (1)/(3 + 3) = (1)/(6)   | x → 0</sub>
 
-▸ b) A konjugált gyök alatt x négyzet mínusz 6x plusz 2, plusz x. A számlálóban az x négyzetek kiesnek, marad mínusz 6x plusz 2.
-<sub>🖥️ képernyőn: ((x2 − 6x + 2) − x2)/(√(x2 − 6x + 2) + x) = (−6x + 2)/(√(x2 − 6x + 2) + x)</sub>
+▸ Ellenőrzés: a 0,01-ben a tört 0,16662. Ez közel van az egy hatodhoz.
+<sub>🖥️ képernyőn: ✓ a)  (1)/(6) | Ellenőrzés: (√9,01 − 3)/(0,01) ≈ 0,1666 ≈ (1)/(6) ✓</sub>
+
+---
+
+## 10. dia – 3. megoldás: a b) rész
+
+🎙️ Hangfájl: **10**
+
+b) A konjugált gyök alatt x négyzet mínusz 6x plusz 2, plusz x. A számlálóban az x négyzetek kiesnek, marad mínusz 6x plusz 2.
+<sub>🖥️ képernyőn: b)   √(x² − 6x + 2) − x = ((x² − 6x + 2) − x²)/(√(x² − 6x + 2) + x)   | bővítés a konjugálttal | = (−6x + 2)/(√(x² − 6x + 2) + x)   | összevonás</sub>
 
 ▸ Osszunk x-szel! Pozitív x-nél a gyök x négyzet az x. A számláló mínusz 6-hoz, a nevező 1 plusz 1-hez tart. Az eredmény mínusz 3.
-<sub>🖥️ képernyőn: (−6 + 2)/(x)—√(1 − (6)/(x) + (2)/(x2)) + 1   ⟶   (-6)/(1 + 1) = −3</sub>
+<sub>🖥️ képernyőn: = (−6 + 2)/(x)—√(1 − (6)/(x) + (2)/(x²)) + 1   | osztás x-szel (x &gt; 0) | → (−6)/(1 + 1) = −3   | x → +∞</sub>
 
-▸ Az eredmények: egy hatod és mínusz 3.
-<sub>🖥️ képernyőn: ✓ a)  (1)/(6)        b)  −3</sub>
-
-▸ Ellenőrzés: a 0,01-ben az első 0,16662, az egymillióban a második mínusz 3,0000035.
-<sub>🖥️ képernyőn: Ellenőrzés: a) (√9,01 − 3)/(0,01) ≈ 0,1666;    b) x = 10⁶:  ≈ −3,0000 ✓</sub>
+▸ A b) eredménye tehát mínusz 3. Ellenőrzés: az egymillióban a különbség mínusz 3,0000035.
+<sub>🖥️ képernyőn: ✓ b)  −3 | Ellenőrzés: x = 10⁶:   ≈ −3,0000 ✓</sub>
 
 ▸ A tipikus hiba: a b)-nél a konjugált nélkül azt mondják, a gyök alatt x négyzet mínusz 6x körülbelül x, tehát 0. A különbség nem 0, hanem mínusz 3!
 <sub>🖥️ képernyőn: Tipikus hiba: ∞ − ∞ = 0?   Nem: itt −3.</sub>
 
 ---
 
-## 08. dia – Egyoldali határérték
+## 11. dia – Egyoldali határérték
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **11**
 
-A negyedik: egyoldali határértékek. a) Létezik-e az x mínusz 2 abszolút értéke, per x négyzet mínusz 4 határértéke a 2-ben? b) Mi történik az x plusz 1 per x mínusz 1 törttel, ha x balról, illetve jobbról tart az 1-hez? Állítsd meg a videót, és próbáld meg!
+A negyedik: egyoldali határértékek. a) Létezik-e az x mínusz 2 abszolút értéke, per x négyzet mínusz 4 határértéke a 2-ben? b) Mi történik az x plusz 1 per x mínusz 1 törttel, ha x balról, illetve jobbról tart az 1-hez? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): a)  Létezik-e a   limx→2 (|x − 2|)/(x2 − 4)   határérték?
 b)  Határozd meg:   limx→1⁻ (x + 1)/(x − 1)   és   limx→1⁺ (x + 1)/(x − 1).   Létezik-e a határérték az 1-ben? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -175,35 +196,50 @@ b)  Határozd meg:   limx→1⁻ (x + 1)/(x − 1)   és   limx→1⁺ (x + 1)/(
 
 ---
 
-## 09. dia – 4. megoldás
+## 12. dia – 4. megoldás: az a) rész
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **12**
 
-a) Jobbról: x mínusz 2, per x mínusz 2, szorozva x plusz 2-vel. Egyszerűsítve 1 per x plusz 2, ez egy negyed.
-<sub>🖥️ képernyőn: limx→2⁺ (x − 2)/((x − 2)(x + 2)) = limx→2⁺ (1)/(x + 2) = (1)/(4)</sub>
+a) Jobbról: x mínusz 2, per x mínusz 2, szorozva x plusz 2-vel. Egyszerűsítve 1 per x plusz 2, ez egy negyedhez tart.
+<sub>🖥️ képernyőn: a)  jobbról:   (|x − 2|)/(x² − 4) = (x − 2)/((x − 2)(x + 2))   | x &gt; 2:  |x − 2| = x − 2 | = (1)/(x + 2)   | egyszerűsítés | → (1)/(4)   | x → 2⁺</sub>
 
-▸ Balról: mínusz x mínusz 2, per ugyanez. Egyszerűsítve mínusz 1 per x plusz 2, ez mínusz egy negyed.
-<sub>🖥️ képernyőn: limx→2⁻ (−(x − 2))/((x − 2)(x + 2)) = limx→2⁻ (-1)/(x + 2) = −(1)/(4)</sub>
+▸ Balról: mínusz x mínusz 2, per ugyanez. Egyszerűsítve mínusz 1 per x plusz 2, ez mínusz egy negyedhez tart.
+<sub>🖥️ képernyőn: balról:   (|x − 2|)/(x² − 4) = (−(x − 2))/((x − 2)(x + 2))   | x &lt; 2:  |x − 2| = −(x − 2) | = (−1)/(x + 2)   | egyszerűsítés | → −(1)/(4)   | x → 2⁻</sub>
 
 ▸ A két oldal különbözik, ezért a határérték a 2-ben nem létezik.
 <sub>🖥️ képernyőn: ✓ a)  balról −(1)/(4), jobbról (1)/(4)   ⟶   nem létezik</sub>
 
-▸ b) Az 1-ben a számláló 2, a nevező 0. Jobbról, például 1,001-ben, a nevező kicsi pozitív: plusz végtelen. Balról, 0,999-ben, kicsi negatív: mínusz végtelen. A határérték nem létezik, az x egyenlő 1 függőleges aszimptota.
-<sub>🖥️ képernyőn: limx→1⁺ (x + 1)/(x − 1) = +∞,      limx→1⁻ (x + 1)/(x − 1) = −∞   ⟶   nem létezik;  x = 1 aszimptota</sub>
+▸ Ellenőrzés: a 2,01-ben a tört 0,2494, az 1,99-ben mínusz 0,2506.
+<sub>🖥️ képernyőn: Ellenőrzés: x = 2,01:  0,2494;     x = 1,99:  −0,2506 ✓</sub>
 
-▸ Ellenőrzés: a 2,01-ben az a) törtje 0,2494, az 1,99-ben mínusz 0,2506. A b) törtje az 1,001-ben 2001, a 0,999-ben mínusz 1999.
-<sub>🖥️ képernyőn: Ellenőrzés: a) 0,2494 / −0,2506;    b) 2001 / −1999 ✓</sub>
+---
+
+## 13. dia – 4. megoldás: a b) rész
+
+🎙️ Hangfájl: **13**
+
+b) Az 1-ben a számláló 2, a nevező 0. Jobbról, például 1,001-ben, a nevező kicsi pozitív: a tört plusz végtelenbe tart.
+<sub>🖥️ képernyőn: limx→1⁺ (x + 1)/(x − 1):     (2)/(+0)   ⟶   +∞</sub>
+
+▸ Balról, 0,999-ben, a nevező kicsi negatív: a tört mínusz végtelenbe tart.
+<sub>🖥️ képernyőn: limx→1⁻ (x + 1)/(x − 1):     (2)/(−0)   ⟶   −∞</sub>
+
+▸ A határérték tehát nem létezik, az x egyenlő 1 függőleges aszimptota.
+<sub>🖥️ képernyőn: ✓ b)  nem létezik;   x = 1 függőleges aszimptota</sub>
+
+▸ Ellenőrzés: a tört az 1,001-ben 2001, a 0,999-ben mínusz 1999.
+<sub>🖥️ képernyőn: Ellenőrzés: x = 1,001:  2001;     x = 0,999:  −1999 ✓</sub>
 
 ▸ A tipikus hiba: a b)-nél 2 per 0-t írnak, és azt mondják, plusz végtelen. Előjelvizsgálat nélkül ez nem igaz!
 <sub>🖥️ képernyőn: Tipikus hiba: (2)/(0) = +∞?   Előjelvizsgálat nélkül ez hiba!</sub>
 
 ---
 
-## 10. dia – Szakadási helyek és aszimptoták
+## 14. dia – Szakadási helyek és aszimptoták
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **14**
 
-Az ötödik: legyen f x egyenlő x négyzet mínusz x mínusz 6, per x négyzet mínusz 9. a) Add meg az értelmezési tartományt! b) Milyen szakadása van a függvénynek a kimaradó helyeken? c) Add meg az aszimptotákat! Állítsd meg a videót, és próbáld meg!
+Az ötödik: legyen f x egyenlő x négyzet mínusz x mínusz 6, per x négyzet mínusz 9. a) Add meg az értelmezési tartományt! b) Milyen szakadása van a függvénynek a kimaradó helyeken? c) Add meg az aszimptotákat! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): f(x) = (x2 − x − 6)/(x2 − 9)
 a)  Add meg az f értelmezési tartományát!
 b)  Számítsd ki a határértékeket (vagy egyoldali határértékeket) a kimaradó helyeken, és nevezd meg a szakadás típusát!
@@ -215,12 +251,12 @@ c)  Add meg a grafikon függőleges és vízszintes aszimptotáját! | [⏸ Áll
 
 ---
 
-## 11. dia – 5. megoldás: a 3 és a mínusz 3
+## 15. dia – 5. megoldás: a 3 és a mínusz 3
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **15**
 
 A számláló gyökei 3 és mínusz 2, a nevező két négyzet különbsége. Az x mínusz 3 kiesik, marad x plusz 2 per x plusz 3.
-<sub>🖥️ képernyőn: [ábra: törtfüggvény a 3-nál lyukkal, a mínusz 3-nál aszimptotával] | f(x) = ((x − 3)(x + 2))/((x − 3)(x + 3)) = (x + 2)/(x + 3)   (x ≠ 3)</sub>
+<sub>🖥️ képernyőn: [ábra: törtfüggvény a 3-nál lyukkal, a mínusz 3-nál aszimptotával] | f(x) = ((x − 3)(x + 2))/((x − 3)(x + 3))   | szorzattá alakítás | = (x + 2)/(x + 3)   | egyszerűsítés (x ≠ 3)</sub>
 
 ▸ A 3-ban a határérték 5 per 6. Véges, tehát itt megszüntethető szakadás, egy lyuk van.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | limx→3 f(x) = (5)/(6)   ⟶   lyuk (megszüntethető)</sub>
@@ -239,11 +275,11 @@ A számláló gyökei 3 és mínusz 2, a nevező két négyzet különbsége. Az
 
 ---
 
-## 12. dia – Folytonossá tétel két paraméterrel
+## 16. dia – Folytonossá tétel két paraméterrel
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **16**
 
-A hatodik, nehezebb feladat. A függvény 1-nél kisebb x-re x négyzet plusz 3x mínusz 4, per x mínusz 1. Az 1 és a 4 között, a végpontokat is beleértve, ax plusz b. A 4-nél nagyobb x-re 2x mínusz 8, per gyök x mínusz 2. Milyen a-ra és b-re folytonos a függvény mindenhol? Állítsd meg a videót, és próbáld meg!
+A hatodik, nehezebb feladat. A függvény 1-nél kisebb x-re x négyzet plusz 3x mínusz 4, per x mínusz 1. Az 1 és a 4 között, a végpontokat is beleértve, ax plusz b. A 4-nél nagyobb x-re 2x mínusz 8, per gyök x mínusz 2. Milyen a-ra és b-re folytonos a függvény mindenhol? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): Mely a és b valós számok esetén folytonos a teljes ℝ-en az alábbi függvény?
 f(x) = (x2 + 3x − 4)/(x − 1),  ha x &lt; 1;         f(x) = ax + b,  ha 1 ≤ x ≤ 4;         f(x) = (2x − 8)/(√x − 2),  ha x &gt; 4 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -253,32 +289,53 @@ f(x) = (x2 + 3x − 4)/(x − 1),  ha x &lt; 1;         f(x) = ax + b,  ha 1 ≤
 
 ---
 
-## 13. dia – 6. megoldás
+## 17. dia – 6. megoldás
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **17**
 
-Az 1-ben balról: a számláló x mínusz 1, szorozva x plusz 4-gyel. Egyszerűsítve x plusz 4, ez 5-höz tart. A középső darab az 1-ben a plusz b. Tehát a plusz b egyenlő 5.
-<sub>🖥️ képernyőn: [ábra: három darabból összerakott folytonos függvény] | [ábra: új rész megjelenik] | ((x − 1)(x + 4))/(x − 1) = x + 4 → 5   ⟶   a + b = 5</sub>
+Az 1-ben balról: a számláló x mínusz 1, szorozva x plusz 4-gyel. Egyszerűsítve x plusz 4, ez 5-höz tart.
+<sub>🖥️ képernyőn: [ábra: három darabból összerakott folytonos függvény] | [ábra: új rész megjelenik] | (x² + 3x − 4)/(x − 1) = ((x − 1)(x + 4))/(x − 1)   | szorzattá | = x + 4   | egyszerűsítés | → 5   | x → 1⁻</sub>
 
-▸ A 4-ben jobbról: a számláló 2-szer x mínusz 4. Az x mínusz 4 két négyzet különbsége: gyök x mínusz 2, szorozva gyök x plusz 2-vel. Egyszerűsítve 2-szer gyök x plusz 2, ez a 4-ben 8. A középső darab a 4-ben 4a plusz b.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (2(√x − 2)(√x + 2))/(√x − 2) = 2(√x + 2) → 8   ⟶   4a + b = 8</sub>
+▸ A középső darab az 1-ben a plusz b. A kettőnek egyenlőnek kell lennie, tehát a plusz b egyenlő 5.
+<sub>🖥️ képernyőn: a · 1 + b = 5   | folytonos az 1-ben</sub>
 
-▸ A két egyenletet kivonva 3a egyenlő 3, a egyenlő 1, és b egyenlő 4. A középső darab az x plusz 4: éppen a bal darab folytatása.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ 3a = 3   ⟶   a = 1,   b = 4</sub>
+▸ A 4-ben jobbról: a számláló 2-szer x mínusz 4. Az x mínusz 4 két négyzet különbsége: gyök x mínusz 2, szorozva gyök x plusz 2-vel. Egyszerűsítve 2-szer gyök x plusz 2, ez a 4-ben 8.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (2x − 8)/(√x − 2) = (2(√x − 2)(√x + 2))/(√x − 2)   | szorzattá | = 2(√x + 2)   | egyszerűsítés | → 8   | x → 4⁺</sub>
 
-▸ Ellenőrzés: a középső darab az 1-ben 5, a 4-ben 8. A 4,01-ben a jobb darab 8,005, a 0,99-ben a bal darab 4,99.
-<sub>🖥️ képernyőn: Ellenőrzés: f(1) = 5,  f(4) = 8;    f(4,01) ≈ 8,005;    f(0,99) = 4,99 ✓</sub>
+▸ A középső darab a 4-ben 4a plusz b. Ennek is egyenlőnek kell lennie a jobb oldali határértékkel: 4a plusz b egyenlő 8.
+<sub>🖥️ képernyőn: a · 4 + b = 8   | folytonos a 4-ben</sub>
 
 ▸ A tipikus hiba: a jobb darabba egyszerűen behelyettesítik a 4-et, és 0 per 0 miatt feladják. Itt a gyök x mínusz 2-vel kell egyszerűsíteni.
 <sub>🖥️ képernyőn: Tipikus hiba: x − 4 = (√x − 2)(√x + 2): ez a kulcs a 0/0-hoz.</sub>
 
 ---
 
-## 14. dia – Gyök a Bolzano-tétellel
+## 18. dia – 6. megoldás: az egyenletrendszer
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **18**
 
-A hetedik: igazold, hogy az x köb plusz x mínusz 5 egyenlő 0 egyenletnek pontosan egy valós gyöke van, és ez 1 és 2 közé esik! Add meg a gyököt egy tizedesjegyre, felezéssel! Állítsd meg a videót, és próbáld meg!
+Van tehát két egyenletünk: a plusz b egyenlő 5, és 4a plusz b egyenlő 8.
+<sub>🖥️ képernyőn: [ábra: három darabból összerakott folytonos függvény] | [ábra: új rész megjelenik] | I.   a + b = 5 | II.   4a + b = 8</sub>
+
+▸ A másodikból kivonjuk az elsőt: a b kiesik, 3a egyenlő 3. Osztunk 3-mal: a egyenlő 1.
+<sub>🖥️ képernyőn: 3a = 3   | : 3     (II. − I.) | a = 1</sub>
+
+▸ Ezt beírjuk az első egyenletbe: 1 plusz b egyenlő 5. Kivonunk 1-et: b egyenlő 4.
+<sub>🖥️ képernyőn: 1 + b = 5   | − 1     (I.-be írva) | b = 4</sub>
+
+▸ A középső darab az x plusz 4: éppen a bal darab folytatása.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ a = 1,   b = 4</sub>
+
+▸ Ellenőrzés: a középső darab az 1-ben 5, a 4-ben 8. A 4,01-ben a jobb darab 8,005, a 0,99-ben a bal darab 4,99.
+<sub>🖥️ képernyőn: Ellenőrzés: f(1) = 5,  f(4) = 8;    f(4,01) ≈ 8,005;    f(0,99) = 4,99 ✓</sub>
+
+---
+
+## 19. dia – Gyök a Bolzano-tétellel
+
+🎙️ Hangfájl: **19**
+
+A hetedik: igazold, hogy az x köb plusz x mínusz 5 egyenlő 0 egyenletnek pontosan egy valós gyöke van, és ez 1 és 2 közé esik! Add meg a gyököt egy tizedesjegyre, felezéssel! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (Gyakorló feladat): Igazold, hogy az   x3 + x − 5 = 0   egyenletnek pontosan egy valós megoldása van, és ez az ]1; 2[ intervallumba esik!
 Add meg a megoldást egy tizedesjegyre kerekítve (az intervallum felezésével)! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -288,9 +345,9 @@ Add meg a megoldást egy tizedesjegyre kerekítve (az intervallum felezésével)
 
 ---
 
-## 15. dia – 7. megoldás
+## 20. dia – 7. megoldás
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **20**
 
 Legyen f x egyenlő x köb plusz x mínusz 5. Ez polinom, tehát folytonos. Az 1-ben mínusz 3, a 2-ben 5. Az előjel vált, tehát a Bolzano-tétel szerint van gyök az 1 és a 2 között.
 <sub>🖥️ képernyőn: f folytonos;   f(1) = −3 &lt; 0,   f(2) = 5 &gt; 0   ⟶   van gyök ]1; 2[-ben</sub>
@@ -312,11 +369,11 @@ Legyen f x egyenlő x köb plusz x mínusz 5. Ez polinom, tehát folytonos. Az 1
 
 ---
 
-## 16. dia – A koszinusz és az egyenes
+## 21. dia – A koszinusz és az egyenes
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **21**
 
-A nyolcadik, a legnehezebb. Igazold, hogy a koszinusz x egyenlő x egyenletnek pontosan egy megoldása van a 0 és a pi per 2 között! Állítsd meg a videót, és próbáld meg!
+A nyolcadik, a legnehezebb. Igazold, hogy a koszinusz x egyenlő x egyenletnek pontosan egy megoldása van a 0 és a pi per 2 között! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Igazold, hogy a   cos x = x   egyenletnek pontosan egy megoldása van a   ]0; π/2[   intervallumon! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
@@ -325,9 +382,9 @@ A nyolcadik, a legnehezebb. Igazold, hogy a koszinusz x egyenlő x egyenletnek p
 
 ---
 
-## 17. dia – 8. megoldás
+## 22. dia – 8. megoldás
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **22**
 
 A g két folytonos függvény különbsége, tehát folytonos. A 0-ban 1, a pi per 2-ben mínusz pi per 2. Az előjel vált, tehát van gyök.
 <sub>🖥️ képernyőn: [ábra: a koszinuszgörbe és az y egyenlő x egyenes egyszer metszik egymást] | [ábra: új rész megjelenik] | g(0) = 1 &gt; 0,    g((π)/(2)) = −(π)/(2) &lt; 0   ⟶   van gyök</sub>
@@ -346,9 +403,9 @@ A g két folytonos függvény különbsége, tehát folytonos. A 0-ban 1, a pi p
 
 ---
 
-## 18. dia – A videó eleji fejtörő: a hegymászó
+## 23. dia – A videó eleji fejtörő: a hegymászó
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **23**
 
 És itt a videó eleji kérdés! Rajzoljuk fel, hol jár a hegymászó az idő függvényében! Az első nap felfelé megy, a második nap lefelé.
 <sub>🖥️ képernyőn: [ábra: két görbe: a felfelé és a lefelé út, egy közös ponttal] | [ábra: új rész megjelenik] | ugyanott, ugyanabban az órában?</sub>
@@ -364,9 +421,9 @@ A g két folytonos függvény különbsége, tehát folytonos. A 0-ban 1, a pi p
 
 ---
 
-## 19. dia – Mire figyelj?
+## 24. dia – Mire figyelj?
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **24**
 
 Nézzük, mit tanultunk! Mindig helyettesíts be először. 0 per 0-nál keresd a közös tényezőt, gyöknél a konjugáltat.
 <sub>🖥️ képernyőn: behelyettesítés ⟶ 0/0: szorzattá alakítás vagy konjugált</sub>
@@ -382,9 +439,9 @@ Nézzük, mit tanultunk! Mindig helyettesíts be először. 0 per 0-nál keresd 
 
 ---
 
-## 20. dia – Összegzés és házi kihívás
+## 25. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **20**
+🎙️ Hangfájl: **25**
 
 Ügyes voltál: nyolc emelt szintű gyakorló feladat! Jöjjön a házi kihívás. A függvény a 0-n kívül szinusz ax per x, a 0-ban pedig 3. Milyen a-ra folytonos? És mennyi az 1 plusz 2 per x, az x-ediken határértéke a végtelenben?
 <sub>🖥️ képernyőn: Feladat ★★★ (Gyakorló feladat): a)  Mely a valós számra folytonos a 0-ban:   f(x) = (sin ax)/(x),  ha x ≠ 0;    f(0) = 3?
@@ -398,4 +455,4 @@ b)  limx→+∞ (1 + (2)/(x))x = ?</sub>
 
 ---
 
-*Becsült hossz: kb. 14 perc.*
+*Becsült hossz: kb. 15 perc.*

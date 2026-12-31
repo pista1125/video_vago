@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 35 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–17. dia)
+3. **A lecke** (02–21. dia)
 
 ---
 
@@ -103,10 +103,10 @@ Nézzük az y egyenlő x négyzet parabolát és rajta a P 1; 1 pontot! Milyen m
 <sub>🖥️ képernyőn: A derivált (differenciálhányados): f′(x₀) = limh → 0 (f(x₀ + h) − f(x₀))/(h)</sub>
 
 ▸ Számoljuk ki az x négyzetre! A számláló x nulla plusz h a négyzeten, mínusz x nulla négyzet. Kibontva 2 x nulla h plusz h négyzet.
-<sub>🖥️ képernyőn: ((x₀ + h)2 − x₀2)/(h) = (2x₀h + h2)/(h)</sub>
+<sub>🖥️ képernyőn: (f(x₀ + h) − f(x₀))/(h) = ((x₀ + h)² − x₀²)/(h)   | f(x) = x² | = (2x₀h + h²)/(h)   | zárójelbontás, összevonás</sub>
 
 ▸ Itt a trükk: h-t nem írhatjuk be nullának, mert nulla per nulla lenne. Előbb egyszerűsítünk h-val: marad 2 x nulla plusz h. Most már tarthat h a nullához: 2 x nulla.
-<sub>🖥️ képernyőn: = 2x₀ + h   ⟶   2x₀   (h → 0)</sub>
+<sub>🖥️ képernyőn: = 2x₀ + h   | egyszerűsítés h-val (h ≠ 0) | → 2x₀   | h → 0</sub>
 
 ▸ Tehát az x négyzet deriváltja 2x. Az 1-ben ez 2, pont amit a szelőkkel láttunk.
 <sub>🖥️ képernyőn: ✓ (x2)′ = 2x | Ellenőrzés: f′(1) = 2 · 1 = 2, mint a szelőknél ✓</sub>
@@ -123,8 +123,8 @@ Nézzük az y egyenlő x négyzet parabolát és rajta a P 1; 1 pontot! Milyen m
 ▸ Szűkítsük az időt! 0,1 másodperc alatt az átlag 20,5, 0,01 alatt 20,05, 0,001 alatt 20,005. Egyre közelebb a 20-hoz.
 <sub>🖥️ képernyőn: Δt = 0,1:  20,5     Δt = 0,01:  20,05     Δt = 0,001:  20,005 m/s</sub>
 
-▸ Pontosan: a differenciahányados 20 plusz 5h, a határértéke 20. A kő a 2. másodperc végén pontosan 20 méter per szekundummal esik. Ez a piros érintő meredeksége.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ (5(2 + h)² − 20)/(h) = 20 + 5h   ⟶   v(2) = s′(2) = 20 m/s</sub>
+▸ Pontosan: a differenciahányados számlálója 5-ször 2 plusz h a négyzeten, mínusz 20. Kibontva 20h plusz 5h négyzet. Egyszerűsítünk h-val: 20 plusz 5h, a határértéke 20. A kő a 2. másodperc végén pontosan 20 méter per szekundummal esik. Ez a piros érintő meredeksége.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (5(2 + h)² − 20)/(h) = (20h + 5h²)/(h)   | zárójelbontás | = 20 + 5h   | egyszerűsítés h-val | → 20   | h → 0 | ✓ v(2) = s′(2) = 20 m/s</sub>
 
 ▸ Általában is: a pillanatnyi sebesség az út deriváltja. Itt v t egyenlő 10t. A gyorsulás a sebesség deriváltja, vagyis az út második deriváltja: 10 méter per szekundum a négyzeten. Ez a nehézségi gyorsulás kerekítve!
 <sub>🖥️ képernyőn: Fizikai jelentés: v(t) = s′(t) = 10t,      a(t) = v′(t) = s″(t) = 10 m/s²   (≈ g)</sub>
@@ -181,13 +181,13 @@ Minden derivált kiszámolható a definícióval, de ez lassú. Ezért megtanulj
 <sub>🖥️ képernyőn: Összeg és konstansszoros: (f ± g)′ = f′ ± g′        (c · f)′ = c · f′</sub>
 
 ▸ Deriváljuk a 4x a köbön mínusz 6 gyök x plusz 5 per x négyzet mínusz 7 függvényt! Először mindent hatványalakba írunk.
-<sub>🖥️ képernyőn: f(x) = 4x3 − 6√x + (5)/(x2) − 7 = 4x3 − 6x1/2 + 5x−2 − 7</sub>
+<sub>🖥️ képernyőn: f(x) = 4x³ − 6√x + (5)/(x²) − 7 | = 4x³ − 6x^(1/2) + 5x⁻² − 7   | hatványalak</sub>
 
-▸ Most tagonként: 4-szer 3x négyzet, az 12x négyzet. Mínusz 6-szor egy ketted x a mínusz egy kettediken, az mínusz 3 per gyök x. 5-ször mínusz 2 x a mínusz harmadikon, az mínusz 10 per x a köbön. A 7 deriváltja 0.
-<sub>🖥️ képernyőn: f′(x) = 12x2 − 3x−1/2 − 10x−3 − 0</sub>
+▸ Most tagonként: 4-szer 3x négyzet, az 12x négyzet. Mínusz 6-szor egy ketted x a mínusz egy kettediken, az mínusz 3x a mínusz egy kettediken. 5-ször mínusz 2 x a mínusz harmadikon, az mínusz 10x a mínusz harmadikon. A 7 deriváltja 0.
+<sub>🖥️ képernyőn: f′(x) = 12x² − 3x^(−1/2) − 10x⁻³   | deriválás tagonként</sub>
 
 ▸ Visszaírva törtbe és gyökbe: 12x négyzet mínusz 3 per gyök x, mínusz 10 per x a köbön.
-<sub>🖥️ képernyőn: ✓ f′(x) = 12x2 − (3)/(√x) − (10)/(x3)</sub>
+<sub>🖥️ képernyőn: = 12x² − (3)/(√x) − (10)/(x³)   | visszaírva törtbe, gyökbe</sub>
 
 ▸ A tipikus hiba: a negatív kitevőnél rossz irányba lépsz. A mínusz 2-ből mínusz 3 lesz, nem mínusz 1!
 <sub>🖥️ képernyőn: (x−2)′ = −2x−3,   nem −2x−1!</sub>
@@ -205,7 +205,7 @@ Szorzat deriváltja: az első deriváltja szorozva a másodikkal, plusz az első
 <sub>🖥️ képernyőn: f = x2,  f′ = 2x;      g = ex,  g′ = ex</sub>
 
 ▸ Beírjuk: 2x-szer e az x-ediken, plusz x négyzet-szer e az x-ediken. Kiemelve: e az x-ediken szorozva x négyzet plusz 2x-szel.
-<sub>🖥️ képernyőn: ✓ (x2 · ex)′ = 2x · ex + x2 · ex = ex(x2 + 2x)</sub>
+<sub>🖥️ képernyőn: (x² · eˣ)′ = 2x · eˣ + x² · eˣ   | f′ · g + f · g′ | = eˣ(x² + 2x)   | eˣ kiemelése</sub>
 
 ▸ Ellenőrzés egy ismert esettel: x-szer x az x négyzet. A szabállyal 1-szer x plusz x-szer 1, az 2x. Pont az x négyzet deriváltja!
 <sub>🖥️ képernyőn: Ellenőrzés: (x · x)′ = 1 · x + x · 1 = 2x = (x²)′ ✓</sub>
@@ -226,10 +226,10 @@ Hányados deriváltja: a számláló deriváltja szorozva a nevezővel, mínusz 
 <sub>🖥️ képernyőn: f = 2x − 1,  f′ = 2;      g = x2 + 1,  g′ = 2x</sub>
 
 ▸ Beírjuk: 2-szer x négyzet plusz 1, mínusz 2x mínusz 1 szorozva 2x-szel, per x négyzet plusz 1 a négyzeten.
-<sub>🖥️ képernyőn: f′(x) = (2(x2 + 1) − (2x − 1) · 2x)/((x2 + 1)2)</sub>
+<sub>🖥️ képernyőn: f′(x) = (2(x² + 1) − (2x − 1) · 2x)/((x² + 1)²)   | hányadosszabály</sub>
 
-▸ A számlálót összevonjuk: 2x négyzet plusz 2, mínusz 4x négyzet plusz 2x. Ez mínusz 2x négyzet plusz 2x plusz 2. A nevezőt nem bontjuk ki!
-<sub>🖥️ képernyőn: ✓ f′(x) = (−2x2 + 2x + 2)/((x2 + 1)2)</sub>
+▸ A számlálóban felbontjuk a zárójeleket: 2x négyzet plusz 2, mínusz 4x négyzet plusz 2x. Összevonva mínusz 2x négyzet plusz 2x plusz 2. A nevezőt nem bontjuk ki!
+<sub>🖥️ képernyőn: = (2x² + 2 − 4x² + 2x)/((x² + 1)²)   | zárójelbontás | = (−2x² + 2x + 2)/((x² + 1)²)   | összevonás</sub>
 
 ▸ Ellenőrzés a nullában: a számláló 2, a nevező 1, tehát a derivált 2. Számológéppel a 0,001-es differenciahányados is körülbelül 2.
 <sub>🖥️ képernyőn: Ellenőrzés: f′(0) = (2)/(1) = 2;    (f(0,001) − f(0))/(0,001) ≈ 2,00 ✓</sub>
@@ -247,16 +247,16 @@ Hányados deriváltja: a számláló deriváltja szorozva a nevezővel, mínusz 
 <sub>🖥️ képernyőn: Láncszabály: ( f(g(x)) )′ = f′(g(x)) · g′(x)      külső derivált · belső derivált</sub>
 
 ▸ Első példa: 3x mínusz 1 az ötödiken. A külső az ötödik hatvány, a deriváltja 5-ször a negyediken. A belső 3x mínusz 1, a deriváltja 3. Összesen 15-ször 3x mínusz 1 a negyediken.
-<sub>🖥️ képernyőn: ((3x − 1)5)′ = 5(3x − 1)4 · 3 = 15(3x − 1)4</sub>
+<sub>🖥️ képernyőn: ((3x − 1)⁵)′ = 5(3x − 1)⁴ · 3   | külső · belső | = 15(3x − 1)⁴   | összevonás</sub>
 
 ▸ Második: e az x négyzeten. A külső e a valamiediken, a deriváltja önmaga. A belső x négyzet, a deriváltja 2x.
-<sub>🖥️ képernyőn: (ex²)′ = ex² · 2x</sub>
+<sub>🖥️ képernyőn: (e^(x²))′ = e^(x²) · 2x   | külső · belső</sub>
 
 ▸ Harmadik: gyök alatt x négyzet plusz 9. A külső a gyök: 1 per 2 gyök. A belső deriváltja 2x. A 2-es egyszerűsödik: x per gyök x négyzet plusz 9.
-<sub>🖥️ képernyőn: (√(x2 + 9))′ = (1)/(2√(x2 + 9)) · 2x = (x)/(√(x2 + 9))</sub>
+<sub>🖥️ képernyőn: (√(x² + 9))′ = (1)/(2√(x² + 9)) · 2x   | külső · belső | = (x)/(√(x² + 9))   | egyszerűsítés 2-vel</sub>
 
 ▸ Negyedik: szinusz 2x. A külső deriváltja koszinusz, a belsőé 2. Tehát 2 koszinusz 2x.
-<sub>🖥️ képernyőn: (sin 2x)′ = cos 2x · 2 = 2 cos 2x</sub>
+<sub>🖥️ képernyőn: (sin 2x)′ = cos 2x · 2   | külső · belső | = 2 cos 2x   | átrendezés</sub>
 
 ▸ Ellenőrzés: a harmadikban x egyenlő 4-nél 4 per 5, az 0,8. A számológépes differenciahányados is 0,8.
 <sub>🖥️ képernyőn: Ellenőrzés: x = 4:   (4)/(√25) = 0,8;   a differenciahányados is ≈ 0,8 ✓</sub>
@@ -271,19 +271,19 @@ Az érintő egy egyenes, ami átmegy a P x nulla; f x nulla ponton, és a merede
 <sub>🖥️ képernyőn: [ábra: az x³ − 4x + 1 grafikonja, a 2-nél az érintő és a normális] | Az érintő egyenlete: y − f(x₀) = f′(x₀) · (x − x₀)</sub>
 
 ▸ Példa: f x egyenlő x a köbön mínusz 4x plusz 1, x nulla egyenlő 2. Az érintési pont: f 2 egyenlő 8 mínusz 8 plusz 1, az 1. A P pont 2; 1.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | f(2) = 8 − 8 + 1 = 1   ⟶   P(2; 1)</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | f(2) = 8 − 8 + 1 = 1   | P(2; 1)</sub>
 
 ▸ A meredekség: f vessző x egyenlő 3x négyzet mínusz 4, f vessző 2 egyenlő 12 mínusz 4, az 8.
-<sub>🖥️ képernyőn: f′(x) = 3x2 − 4   ⟶   m = f′(2) = 8</sub>
+<sub>🖥️ képernyőn: f′(x) = 3x² − 4   | deriválás | m = f′(2) = 12 − 4 = 8   | x = 2</sub>
 
-▸ Az érintő: y mínusz 1 egyenlő 8-szor x mínusz 2, vagyis y egyenlő 8x mínusz 15.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ y − 1 = 8(x − 2)   ⟶   y = 8x − 15</sub>
+▸ Az érintő: y mínusz 1 egyenlő 8-szor x mínusz 2. Felbontjuk a zárójelet: 8x mínusz 16. Hozzáadunk 1-et: y egyenlő 8x mínusz 15.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | y − 1 = 8(x − 2)   | zárójelbontás | y − 1 = 8x − 16   | + 1 | y = 8x − 15</sub>
 
 ▸ Ellenőrzés: x egyenlő 2-nél 16 mínusz 15, az 1. Átmegy a P ponton.
 <sub>🖥️ képernyőn: Ellenőrzés: 8 · 2 − 15 = 1 ✓</sub>
 
-▸ Az érintőre a P pontban merőleges egyenes a normális. A meredeksége a mínusz reciprok, mínusz egy nyolcad. Az egyenlete y egyenlő mínusz egy nyolcad x plusz öt negyed.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | normális:  m = −(1)/(8)   ⟶   y = −(1)/(8)x + (5)/(4)</sub>
+▸ Az érintőre a P pontban merőleges egyenes a normális. A meredeksége a mínusz reciprok, mínusz egy nyolcad. Ugyanúgy írjuk fel: y mínusz 1 egyenlő mínusz egy nyolcadszor x mínusz 2. Rendezve y egyenlő mínusz egy nyolcad x plusz öt negyed.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | normális:   y − 1 = −(1)/(8)(x − 2)   | + 1 | y = −(1)/(8)x + (5)/(4)</sub>
 
 ---
 
@@ -294,14 +294,29 @@ Az érintő egy egyenes, ami átmegy a P x nulla; f x nulla ponton, és a merede
 Fordított feladat: az x a köbön mínusz 3x grafikonjának mely érintői párhuzamosak az y egyenlő 9x egyenessel? Párhuzamos egyeneseknek ugyanaz a meredeksége, tehát ott keresünk, ahol a derivált 9.
 <sub>🖥️ képernyőn: [ábra: az x³ − 3x grafikonja és a két 9 meredekségű érintő] | [ábra: új rész megjelenik] | párhuzamos  ⟶  ugyanaz a meredekség:   f′(x₀) = 9</sub>
 
-▸ f vessző x egyenlő 3x négyzet mínusz 3. Ez egyenlő 9-cel: 3x négyzet egyenlő 12, x négyzet 4, x egyenlő 2 vagy mínusz 2. Két érintési pont van!
-<sub>🖥️ képernyőn: 3x₀2 − 3 = 9   ⟶   x₀2 = 4   ⟶   x₀ = 2  vagy  x₀ = −2</sub>
+▸ f vessző x egyenlő 3x négyzet mínusz 3. Ez egyenlő 9-cel. Hozzáadunk 3-at: 3x négyzet egyenlő 12.
+<sub>🖥️ képernyőn: 3x₀² − 3 = 9   | + 3 | 3x₀² = 12   | : 3</sub>
 
-▸ A pontok: f 2 egyenlő 8 mínusz 6, az 2. f mínusz 2 egyenlő mínusz 2.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | f(2) = 2   ⟶  (2; 2);      f(−2) = −2   ⟶  (−2; −2)</sub>
+▸ Osztunk 3-mal: x négyzet egyenlő 4. Gyököt vonunk: x egyenlő 2 vagy mínusz 2. Két érintési pont van!
+<sub>🖥️ képernyőn: x₀² = 4   | √ | x₀ = 2  vagy  −2</sub>
 
-▸ Az érintők: y mínusz 2 egyenlő 9-szer x mínusz 2, ebből y egyenlő 9x mínusz 16. És y plusz 2 egyenlő 9-szer x plusz 2, ebből y egyenlő 9x plusz 16.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ y = 9x − 16     és     y = 9x + 16</sub>
+▸ A pontok: f 2 egyenlő 8 mínusz 6, az 2. f mínusz 2 egyenlő mínusz 8 plusz 6, az mínusz 2.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | f(2) = 8 − 6 = 2   | P(2; 2) | f(−2) = −8 + 6 = −2   | Q(−2; −2)</sub>
+
+---
+
+## 14. dia – Adott meredekségű érintő: a két egyenlet
+
+🎙️ Hangfájl: **14**
+
+Megvan a két érintési pont, és mindkettőben 9 a meredekség. Írjuk fel az érintőket!
+<sub>🖥️ képernyőn: [ábra: az x³ − 3x grafikonja és a két 9 meredekségű érintő] | [ábra: új rész megjelenik] | (2; 2)  és  (−2; −2),     m = 9</sub>
+
+▸ Az első érintő: y mínusz 2 egyenlő 9-szer x mínusz 2. Felbontjuk a zárójelet, és hozzáadunk 2-t: y egyenlő 9x mínusz 16.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | y − 2 = 9(x − 2)   | zárójelbontás, + 2 | y = 9x − 16</sub>
+
+▸ A második: y plusz 2 egyenlő 9-szer x plusz 2. Felbontjuk a zárójelet, és kivonunk 2-t: y egyenlő 9x plusz 16.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | y + 2 = 9(x + 2)   | zárójelbontás, − 2 | y = 9x + 16</sub>
 
 ▸ Ellenőrzés: 9-szer 2 mínusz 16, az 2. Mínusz 18 plusz 16, az mínusz 2. Mindkettő átmegy a saját pontján.
 <sub>🖥️ képernyőn: Ellenőrzés: 9 · 2 − 16 = 2 ✓      9 · (−2) + 16 = −2 ✓</sub>
@@ -311,20 +326,32 @@ Fordított feladat: az x a köbön mínusz 3x grafikonjának mely érintői pár
 
 ---
 
-## 14. dia – Érintő külső pontból
+## 15. dia – Érintő külső pontból
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
 
 Most egy külső pontból húzunk érintőt. Az A 1; mínusz 3 pont nincs rajta az y egyenlő x négyzet parabolán. Melyik érintők mennek át rajta? Az érintési pontot nem ismerjük, legyen az a; a négyzet.
 <sub>🖥️ képernyőn: [ábra: az y = x² parabola, az A(1; −3) pont és a két érintő] | érintési pont: (a; a2),   m = 2a</sub>
 
-▸ Az érintő egyenlete: y mínusz a négyzet egyenlő 2a-szor x mínusz a. Rendezve: y egyenlő 2ax mínusz a négyzet.
-<sub>🖥️ képernyőn: y − a2 = 2a(x − a)   ⟶   y = 2ax − a2</sub>
+▸ Az érintő egyenlete: y mínusz a négyzet egyenlő 2a-szor x mínusz a. Felbontjuk a zárójelet: 2ax mínusz 2a négyzet. Hozzáadunk a négyzetet: y egyenlő 2ax mínusz a négyzet.
+<sub>🖥️ képernyőn: y − a² = 2a(x − a)   | zárójelbontás | y − a² = 2ax − 2a²   | + a² | y = 2ax − a²</sub>
 
-▸ Az A pont rajta van, ezért beírjuk: mínusz 3 egyenlő 2a mínusz a négyzet. Rendezve: a négyzet mínusz 2a mínusz 3 egyenlő 0, a gyökök 3 és mínusz 1.
-<sub>🖥️ képernyőn: −3 = 2a − a2   ⟶   a2 − 2a − 3 = 0   ⟶   a = 3  vagy  a = −1</sub>
+---
 
-▸ Két érintő van: a 3-nál y egyenlő 6x mínusz 9, a mínusz 1-nél y egyenlő mínusz 2x mínusz 1.
+## 16. dia – Érintő külső pontból: az érintési pontok
+
+🎙️ Hangfájl: **16**
+
+Megvan az érintő egyenlete, benne az ismeretlen a-val. Most használjuk ki, hogy átmegy az A 1; mínusz 3 ponton!
+<sub>🖥️ képernyőn: [ábra: az y = x² parabola, az A(1; −3) pont és a két érintő] | érintő:  y = 2ax − a2,     rajta van:  A(1; −3)</sub>
+
+▸ Az A pont rajta van, ezért beírjuk: mínusz 3 egyenlő 2a mínusz a négyzet. Nullára rendezünk: a négyzet mínusz 2a mínusz 3 egyenlő 0.
+<sub>🖥️ képernyőn: −3 = 2a − a²   | + a² − 2a | a² − 2a − 3 = 0   | megoldóképlet</sub>
+
+▸ A megoldóképlettel: 2 plusz-mínusz gyök alatt 4 plusz 12, per 2. A gyök 16 az 4. Az egyik megoldás 6 per 2, vagyis 3, a másik mínusz 2 per 2, vagyis mínusz 1.
+<sub>🖥️ képernyőn: a = (2 ± √(4 + 12))/(2) | a1 = (2 + 4)/(2) = 3 | a2 = (2 − 4)/(2) = −1</sub>
+
+▸ Két érintő van. A 3-at beírva y egyenlő 6x mínusz 9, a mínusz 1-et beírva y egyenlő mínusz 2x mínusz 1.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ (3; 9):  y = 6x − 9       (−1; 1):  y = −2x − 1</sub>
 
 ▸ Ellenőrzés az A pontban: 6 mínusz 9, az mínusz 3. Mínusz 2 mínusz 1, az is mínusz 3.
@@ -335,9 +362,9 @@ Most egy külső pontból húzunk érintőt. Az A 1; mínusz 3 pont nincs rajta 
 
 ---
 
-## 15. dia – Az öt leggyakoribb hiba
+## 17. dia – Az öt leggyakoribb hiba
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **17**
 
 Az első: a szorzatot tényezőnként deriválják. Az x négyzet szorozva e az x-ediken deriváltja nem 2x-szer e az x-ediken!
 <sub>🖥️ képernyőn: (x2 · ex)′ ≠ 2x · ex      helyesen:  ex(x2 + 2x)</sub>
@@ -356,33 +383,51 @@ Az első: a szorzatot tényezőnként deriválják. Az x négyzet szorozva e az 
 
 ---
 
-## 16. dia – Most te jössz!
+## 18. dia – Most te jössz!
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **18**
 
-Most te jössz! a) Számold ki a definícióval az x négyzet mínusz 3x deriváltját a 2-ben! b) Deriváld az x négyzet ln x függvényt! c) Írd fel a gyök alatt 2x plusz 1 grafikonjának érintőjét a 4-ben! Állítsd meg a videót, és próbáld meg!
+Most te jössz! a) Számold ki a definícióval az x négyzet mínusz 3x deriváltját a 2-ben! b) Deriváld az x négyzet ln x függvényt! c) Írd fel a gyök alatt 2x plusz 1 grafikonjának érintőjét a 4-ben! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  Számold ki a definícióval: f(x) = x2 − 3x,   f′(2) = ?
 b)  Deriváld:  g(x) = x2 · ln x   (x &gt; 0)
 c)  Írd fel a h(x) = √(2x + 1) grafikonjának érintőjét az x₀ = 4 pontban! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a): f 2 plusz h, mínusz f 2, az h négyzet plusz h. Osztva h-val h plusz 1, ennek a határértéke 1.
-<sub>🖥️ képernyőn: ((2 + h)2 − 3(2 + h) − (−2))/(h) = (h2 + h)/(h) = h + 1   ⟶   f′(2) = 1</sub>
+---
+
+## 19. dia – Most te jössz! – az a) és a b) megoldása
+
+🎙️ Hangfájl: **19**
+
+Az a): f 2 plusz h, mínusz f 2, per h. Kibontva a számláló h négyzet plusz h. Osztva h-val h plusz 1, ennek a határértéke 1.
+<sub>🖥️ képernyőn: a)   (f(2 + h) − f(2))/(h) = ((2 + h)² − 3(2 + h) − (−2))/(h) | = (h² + h)/(h)   | zárójelbontás, összevonás | = h + 1   | egyszerűsítés h-val | → 1   | h → 0 | ✓ a)  f′(2) = 1</sub>
 
 ▸ A b): szorzatszabály. 2x-szer ln x, plusz x négyzet-szer 1 per x. Ez 2x ln x plusz x.
-<sub>🖥️ képernyőn: g′(x) = 2x · ln x + x2 · (1)/(x) = 2x ln x + x</sub>
+<sub>🖥️ képernyőn: b)   g′(x) = 2x · ln x + x² · (1)/(x)   | szorzatszabály | = 2x ln x + x   | egyszerűsítés</sub>
 
-▸ A c): h 4 egyenlő gyök 9, az 3. A derivált a láncszabállyal 1 per gyök alatt 2x plusz 1, a 4-ben egyharmad. Az érintő y egyenlő egyharmad x plusz öt harmad.
-<sub>🖥️ képernyőn: h(4) = 3,   h′(x) = (2)/(2√(2x + 1)) = (1)/(√(2x + 1)),   h′(4) = (1)/(3)   ⟶   y = (1)/(3)x + (5)/(3)</sub>
+---
+
+## 20. dia – Most te jössz! – a c) megoldása
+
+🎙️ Hangfájl: **20**
+
+A c): az érintési pont. h 4 egyenlő gyök 9, az 3.
+<sub>🖥️ képernyőn: h(4) = √(2 · 4 + 1) = 3   | érintési pont: (4; 3)</sub>
+
+▸ A derivált a láncszabállyal: 1 per 2 gyök alatt 2x plusz 1, szorozva 2-vel. Egyszerűsítve 1 per gyök alatt 2x plusz 1. A 4-ben ez egyharmad.
+<sub>🖥️ képernyőn: h′(x) = (1)/(2√(2x + 1)) · 2   | láncszabály | = (1)/(√(2x + 1))   | egyszerűsítés 2-vel | m = h′(4) = (1)/(3)   | x = 4</sub>
+
+▸ Az érintő: y mínusz 3 egyenlő egyharmadszor x mínusz 4. Felbontjuk a zárójelet, és hozzáadunk 3-at: y egyenlő egyharmad x plusz öt harmad.
+<sub>🖥️ képernyőn: y − 3 = (1)/(3)(x − 4)   | zárójelbontás | y − 3 = (1)/(3)x − (4)/(3)   | + 3 | y = (1)/(3)x + (5)/(3)</sub>
 
 ▸ Ellenőrzés: a c)-ben x egyenlő 4-nél négy harmad plusz öt harmad, az 3. Stimmel.
 <sub>🖥️ képernyőn: Ellenőrzés: (4)/(3) + (5)/(3) = 3 = h(4) ✓</sub>
 
 ---
 
-## 17. dia – Mit vigyél magaddal?
+## 21. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **21**
 
 Foglaljuk össze! A derivált a differenciahányados határértéke: az érintő meredeksége, és a pillanatnyi sebesség.
 <sub>🖥️ képernyőn: f′(x₀) = limh → 0 (f(x₀ + h) − f(x₀))/(h)  = az érintő meredeksége;   v = s′</sub>
@@ -401,4 +446,4 @@ Foglaljuk össze! A derivált a differenciahányados határértéke: az érintő
 
 ---
 
-*Becsült hossz: kb. 13 perc.*
+*Becsült hossz: kb. 15 perc.*

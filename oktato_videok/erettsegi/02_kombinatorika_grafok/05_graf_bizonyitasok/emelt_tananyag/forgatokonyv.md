@@ -229,8 +229,11 @@ Használjuk a tételt! Egy 12 pontú gráfban nincs kör, és 9 éle van. Hány 
 ▸ Minden fának eggyel kevesebb éle van, mint pontja. Darabonként egy él hiányzik.
 <sub>🖥️ képernyőn: darabonként:   élek = pontok − 1</sub>
 
-▸ Ha c darab van, akkor az élek száma 12 mínusz c. Ez 9, tehát c egyenlő 3.
-<sub>🖥️ képernyőn: ✓ 12 − c = 9   ⟶   3 darab</sub>
+▸ Ha c darab van, akkor az élek száma 12 mínusz c. Ez egyenlő 9-cel. Hozzáadunk c-t, és elveszünk 9-et: 3 egyenlő c.
+<sub>🖥️ képernyőn: 12 − c = 9   | + c,   − 9 | 3 = c</sub>
+
+▸ A gráf tehát 3 darabból áll.
+<sub>🖥️ képernyőn: ✓ 3 darab</sub>
 
 ▸ Általában: egy n pontú, körmentes gráfnak pontosan n mínusz c éle van, ha c darabból áll.
 <sub>🖥️ képernyőn: Körmentes gráf: élek = pontok − darabok</sub>

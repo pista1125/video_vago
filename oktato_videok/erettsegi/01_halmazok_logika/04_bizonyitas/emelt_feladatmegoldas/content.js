@@ -1,7 +1,7 @@
 // Érettségi · 1. Halmazok és logika · 1.4 Tételek és bizonyítások · EMELT SZINTŰ FELADATMEGOLDÁS
 // Az 1–4. feladat saját, érettségi szintű; az 5. a 2023. októberi emelt sor 9. b), c) feladata (OH), a pontozás a hivatalos útmutatóból.
 // Párja: ../emelt_tananyag. Hangfájlok: 02 … 14.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, tort, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, tort, SZUNET, lev } = require('../../../../engine/elemek');
 
 // 2 egység oldalú négyzet négy kis négyzetre osztva, benne öt pont
 const PONT = [[90, 80], [300, 60], [345, 130], [110, 310], [290, 300]];
@@ -75,11 +75,12 @@ module.exports = {
     { kicker: 'Teljes indukció', title: '3. feladat: A páratlan számok összege', steps: [
       { say: 'Jöjjön a teljes indukció! Nézd csak: 1. 1 meg 3 az 4. 1 meg 3 meg 5 az 9. Négyzetszámok! Bizonyítsd be, hogy ez mindig így van: az első n páratlan szám összege n négyzete!',
         show: { t: 'feladat', n: 3, szint: 2, forras: SAJAT, html: 'Bizonyítsd be, hogy minden pozitív egész n-re:\n1 + 3 + 5 + … + (2n − 1) = n<sup>2</sup>' } },
-      SZUNET(),
+      { ...SZUNET(), show: { ...SZUNET().show, eltunik: true } },
       { say: 'Kezdőlépés: n egyenlő 1. A bal oldal 1, a jobb oldal 1 négyzete, az is 1.', show: sor('green', '1', 'n = 1:      1 = 1<sup>2</sup> ✓') },
       { say: 'Feltevés: k-ra igaz, tehát az első k páratlan szám összege k négyzete.', show: sor('amber', '2', 'Tegyük fel:      1 + 3 + … + (2k − 1) = k<sup>2</sup>') },
-      { say: 'Lépés: hozzáadjuk a következő páratlan számot, ez a 2k plusz 1. Tehát k négyzet plusz 2k plusz 1, és ez pont k plusz 1 a négyzeten!',
-        show: sor('purple', '3', '1 + 3 + … + (2k − 1) + (2k + 1) = k<sup>2</sup> + 2k + 1 = (k + 1)<sup>2</sup> ✓') },
+      { say: 'Lépés: hozzáadjuk a következő páratlan számot, ez a 2k plusz 1. Az eddigiek összege a feltevés szerint k négyzet.',
+        show: lev('1 + … + (2k − 1) + (2k + 1)', 'k<sup>2</sup> + 2k + 1', 'nevezetes azonosság') },
+      { say: 'A k négyzet plusz 2k plusz 1 pedig pont k plusz 1 a négyzeten!', show: lev('', '(k + 1)<sup>2</sup>') },
       { say: 'Ezt kellett megkapni k plusz 1-re. Az állítás tehát minden pozitív egész n-re igaz.', show: valasz('Az állítás minden pozitív egész n-re <b>igaz</b>. ✓') },
     ] },
     // 7
@@ -93,9 +94,9 @@ module.exports = {
     { kicker: 'Teljes indukció', title: '4. megoldás', steps: [
       { say: 'Kezdőlépés: 4 mínusz 1, az 3. Osztható 3-mal.', show: sor('green', '1', 'n = 1:      4 − 1 = 3 ✓') },
       { say: 'Feltevés: 4 a k-adikon mínusz 1 osztható 3-mal.', show: sor('amber', '2', 'Tegyük fel:   3 osztója (4<sup>k</sup> − 1)-nek') },
-      { say: 'Lépés: 4 a k plusz 1-ediken mínusz 1, az 4-szer 4 a k-adikon, mínusz 1.', show: sor('purple', '3', '4<sup>k+1</sup> − 1 = 4 · 4<sup>k</sup> − 1') },
-      { say: 'Most jön a trükk! Vonjunk le 4-et, és adjunk is hozzá 4-et. A 4-et kiemelve megjelenik a feltevésünk, és marad még plusz 3.',
-        show: sor('purple', '4', '= 4 · 4<sup>k</sup> − 4 + 3 = 4 · (4<sup>k</sup> − 1) + 3') },
+      { say: 'Lépés: 4 a k plusz 1-ediken mínusz 1, az 4-szer 4 a k-adikon, mínusz 1.', show: lev('4<sup>k+1</sup> − 1', '4 · 4<sup>k</sup> − 1', '−1 = −4 + 3') },
+      { say: 'Most jön a trükk! A mínusz 1 helyett mínusz 4 plusz 3-at írunk. A 4-et kiemelve megjelenik a feltevésünk, és marad még plusz 3.',
+        show: [lev('', '4 · 4<sup>k</sup> − 4 + 3', 'a 4 kiemelése'), lev('', '4 · (4<sup>k</sup> − 1) + 3')] },
       { say: 'Az első tag a feltevés miatt osztható 3-mal, a második maga a 3. Tehát az összegük is osztható. Kész!',
         show: valasz('mindkét tag osztható 3-mal   ⟹   az összegük is ✓') },
       { say: 'Ha megvan az indukció, gondolkozz el egy másik úton is: a 4 a 3-nál eggyel nagyobb, a hatványai ezért mindig 1 maradékot adnak 3-mal osztva.',
@@ -116,14 +117,15 @@ module.exports = {
       { say: 'Az újak azok, amelyekben szerepel a k plusz 1: 1-szer k plusz 1, 2-szer k plusz 1, egészen k-szor k plusz 1-ig.',
         show: sor('indigo', '2', 'újak:   1·(k + 1) + 2·(k + 1) + … + k·(k + 1)') },
       { say: 'Emeld ki a k plusz 1-et! A zárójelben 1 meg 2 meg 3, egészen k-ig. Ennek a képletét az előző videóban bizonyítottuk.',
-        show: sor('indigo', '3', `= (1 + 2 + … + k)(k + 1) = ${tort('k(k + 1)', '2')} · (k + 1)`) },
+        show: [lev('az újak összege', '(1 + 2 + … + k)(k + 1)', 'összegképlet'), lev('', `${tort('k(k + 1)', '2')} · (k + 1)`)] },
       { say: 'Összeszorozva pont azt kapjuk, amit igazolni kellett.', show: valasz(`${S('k+1')} = ${S('k')} + ${tort('k(k + 1)<sup>2</sup>', '2')} ✓`) },
       { say: 'Ez 4 pont. Kettő jár azért, hogy felírod, milyen új szorzatok jönnek be.', show: pontok('az új szorzatok felírása 2 + kiemelés 1 + összegképlet 1') },
     ] },
     // 11
     { kicker: 'Érettségi feladat', title: '5. c) megoldás: kezdőlépés és feltevés', steps: [
-      { say: 'A c) részt teljes indukcióval bizonyítjuk. Állítsd meg a videót, ha előbb egyedül próbálnád! Vigyázz, itt n 1-nél nagyobb, tehát a kezdőlépés n egyenlő 2!',
+      { say: 'A c) részt teljes indukcióval bizonyítjuk. Vigyázz, itt n 1-nél nagyobb, tehát a kezdőlépés n egyenlő 2!',
         show: jegyzet('n &gt; 1   ⟶   a kezdőlépés <b>n = 2</b>') },
+      { ...SZUNET(), show: { ...SZUNET().show, eltunik: true } },
       { say: 'S 2 egyetlen szorzat: 1-szer 2, az 2. A képlet: 1-szer 2-szer 3-szor 8 per 24, az 48 per 24, szintén 2. Stimmel.',
         show: sor('green', '1', `n = 2:      ${S('2')} = 1 · 2 = 2      ${tort('1 · 2 · 3 · 8', '24')} = ${tort('48', '24')} = 2 ✓`) },
       { say: 'Feltevés: valamilyen k-ra igaz a képlet.', show: sor('amber', '2', `Tegyük fel:      ${S('k')} = ${tort('(k − 1)k(k + 1)(3k + 2)', '24')}`) },
@@ -133,13 +135,13 @@ module.exports = {
     // 12
     { kicker: 'Érettségi feladat', title: '5. c) megoldás: az indukciós lépés', steps: [
       { say: 'A b) rész adja a hidat! S k plusz 1 egyenlő S k meg a b) részben kapott tag. S k helyére beírjuk a feltevést.',
-        show: sor('indigo', '1', `${S('k+1')} = ${tort('(k − 1)k(k + 1)(3k + 2)', '24')} + ${tort('k(k + 1)<sup>2</sup>', '2')}`) },
+        show: lev(S('k+1'), `<span style="white-space:nowrap;font-size:.9em">${tort('(k − 1)k(k + 1)(3k + 2)', '24')} + ${tort('k(k + 1)<sup>2</sup>', '2')}</span>`, 'k(k + 1) kiemelése') },
       { say: 'Ne szorozz szét mindent! Emeld ki a közös tényezőt, a k-szor k plusz 1-et! A második törtet 12-vel bővítjük.',
-        show: sor('indigo', '2', `= k(k + 1) · ${tort('(k − 1)(3k + 2) + 12(k + 1)', '24')}`) },
+        show: lev('', `<span style="white-space:nowrap;font-size:.9em">k(k + 1) · ${tort('(k − 1)(3k + 2) + 12(k + 1)', '24')}</span>`, 'összevonás') },
       { say: 'A számláló: 3k négyzet mínusz k mínusz 2, plusz 12k plusz 12. Ez 3k négyzet plusz 11k plusz 10.',
-        show: sor('indigo', '3', `= k(k + 1) · ${tort('3k<sup>2</sup> + 11k + 10', '24')}`) },
+        show: lev('', `k(k + 1) · ${tort('3k<sup>2</sup> + 11k + 10', '24')}`, 'szorzattá alakítás') },
       { say: 'A cél alapján már sejtjük a szorzatalakot: k plusz 2-ször 3k plusz 5. Szorozd vissza, és tényleg kijön!',
-        show: sor('green', '4', '(k + 2)(3k + 5) = 3k<sup>2</sup> + 5k + 6k + 10 = 3k<sup>2</sup> + 11k + 10 ✓') },
+        show: sor('green', '✓', '(k + 2)(3k + 5) = 3k<sup>2</sup> + 5k + 6k + 10 = 3k<sup>2</sup> + 11k + 10') },
       { say: 'Megkaptuk a célt, tehát az állítás minden 1-nél nagyobb egész n-re igaz.', show: valasz(`${S('k+1')} = ${tort('k(k + 1)(k + 2)(3k + 5)', '24')} ✓`) },
     ] },
     // 13

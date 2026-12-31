@@ -109,7 +109,7 @@ Az első irány: legyen P a felezőmerőlegesen. Ha P éppen F, kész vagyunk. K
 <sub>🖥️ képernyőn: három oldal egyezik ⟶ PFA∠ = PFB∠, és összegük 180° ⟶ mindkettő 90° ⟶ P ∈ f</sub>
 
 ▸ Egy bónusz: ha egy Q pont nincs a felezőmerőlegesen, akkor a hozzá közelebbi pont felé esik. Ha QB kisebb, mint QA, akkor Q a B-t tartalmazó félsíkban van.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | QA < QB ⟺ Q az A felőli nyílt félsíkban van (f a határ).</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | QB < QA ⟺ Q a B felőli nyílt félsíkban van (f a határ).</sub>
 
 ---
 
@@ -302,8 +302,11 @@ A bizonyítás rövid: a C pont a körön van, ezért BC 5. A párhuzamoson van,
 ▸ A négy pontból hány háromszög? A C három és a C négy a C egy és a C kettő tükörképe az AB egyenesre, így egybevágó háromszöget adnak. Marad kettő.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | C₃, C₄: tükörképek ⟶ egybevágók.   Két megoldás: ABC₁ és ABC₂</sub>
 
-▸ A két háromszög nem egybevágó: az AC oldal az egyiknél gyök 97, körülbelül 9,85 centi, a másiknál 5 centi.
-<sub>🖥️ képernyőn: AC₁ = √(9² + 4²) = √97 ≈ 9,85 cm;      AC₂ = √(3² + 4²) = 5 cm</sub>
+▸ A két háromszög nem egybevágó, mert az AC oldaluk más. A C egynél a vízszintes távolság A-tól 9, a magasság 4. Pitagorasz-tétellel AC egy négyzet egyenlő 81 plusz 16, az 97, tehát AC egy gyök 97, körülbelül 9,85 centi.
+<sub>🖥️ képernyőn: AC₁² = 9² + 4²   | Pitagorasz-tétel | AC₁² = 97   | √ | AC₁ = √97   | ≈ 9,85 cm</sub>
+
+▸ A C kettőnél a vízszintes távolság csak 3: AC kettő négyzet egyenlő 9 plusz 16, az 25, tehát AC kettő 5 centi.
+<sub>🖥️ képernyőn: AC₂² = 3² + 4²   | Pitagorasz-tétel | AC₂² = 25   | √ | AC₂ = 5   | cm</sub>
 
 ▸ A diszkusszió: ha a nagyobb, mint a magasság, két megoldás. Ha a egyenlő a magassággal, a kör érinti a párhuzamost, egy megoldás: a B-nél derékszög van. Ha a kisebb, nincs megoldás.
 <sub>🖥️ képernyőn: ✓ a > mc: 2      a = mc: 1 (derékszög B-nél)      a c: 0</sub>

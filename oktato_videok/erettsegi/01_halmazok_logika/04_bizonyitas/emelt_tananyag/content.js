@@ -1,7 +1,7 @@
 // Érettségi · 1. Halmazok és logika · 1.4 Tételek és bizonyítások · EMELT SZINTŰ TANANYAG
 // Forrás: skillup-academy …/01-halmazok-logika/04-bizonyitas (theory.tsx, EMELT részek).
 // A középszintű tananyagvideóra épül (../tananyag), párja: ../emelt_feladatmegoldas. Hangfájlok: 02 … 17.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, tort, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, tort, SZUNET, lev } = require('../../../../engine/elemek');
 
 module.exports = {
   id: 'erettsegi_1_4_emelt_bizonyitas',
@@ -50,13 +50,14 @@ module.exports = {
         show: kiemelt('blue', 'Tétel', 'A √2 irracionális szám.') },
       { say: 'Tegyük fel az ellenkezőjét! Legyen gyök 2 egyenlő p per q, ahol a tört már nem egyszerűsíthető. Ezt jegyezd meg, ez lesz a kulcs!',
         show: sor('red', '1', `Tegyük fel:   √2 = ${tort('p', 'q')}      p, q pozitív egész, a tört <b>nem egyszerűsíthető</b>`) },
-      { say: 'Emeljük négyzetre, és szorozzunk q négyzettel! 2q négyzet egyenlő p négyzet.', show: sor('indigo', '2', `2 = ${tort('p<sup>2</sup>', 'q<sup>2</sup>')}      ⟹      2q<sup>2</sup> = p<sup>2</sup>`) },
-      { say: 'A bal oldal páros, tehát p négyzete is páros. Az előbb láttuk, hogy akkor p is páros.', show: sor('indigo', '3', 'p<sup>2</sup> páros      ⟹      p páros:   p = 2k') },
+      { say: 'Emeljük négyzetre mindkét oldalt: 2 egyenlő p négyzet per q négyzet.', show: [lev('√2', tort('p', 'q'), 'négyzetre emelés'), lev('2', tort('p<sup>2</sup>', 'q<sup>2</sup>'), '· q<sup>2</sup>')] },
+      { say: 'Szorozzunk q négyzettel! 2q négyzet egyenlő p négyzet.', show: lev('2q<sup>2</sup>', 'p<sup>2</sup>') },
+      { say: 'A bal oldal páros, tehát p négyzete is páros. Az előbb láttuk, hogy akkor p is páros.', show: sor('indigo', '2', 'p<sup>2</sup> páros      ⟹      p páros:   p = 2k') },
     ] },
     // 5
     { kicker: 'Indirekt', title: 'A √2 irracionális – 2. rész', steps: [
-      { say: 'Ott tartunk, hogy p egyenlő 2k. Írjuk be az egyenletbe! 2q négyzet egyenlő 4k négyzet.', show: sor('indigo', '4', 'p = 2k   ⟹   2q<sup>2</sup> = (2k)<sup>2</sup> = 4k<sup>2</sup>') },
-      { say: 'Osszuk el 2-vel: q négyzet egyenlő 2k négyzet. Tehát q négyzete is páros, vagyis q is páros.', show: sor('indigo', '5', 'q<sup>2</sup> = 2k<sup>2</sup>      ⟹      q is páros') },
+      { say: 'Ott tartunk, hogy p egyenlő 2k. Írjuk be az egyenletbe p helyére! 2q négyzet egyenlő 2k a négyzeten, vagyis 4k négyzet.', show: [lev('2q<sup>2</sup>', 'p<sup>2</sup>', 'p = 2k'), lev('2q<sup>2</sup>', '(2k)<sup>2</sup>', 'zárójelbontás'), lev('2q<sup>2</sup>', '4k<sup>2</sup>', ': 2')] },
+      { say: 'Osszuk el mindkét oldalt 2-vel: q négyzet egyenlő 2k négyzet. Tehát q négyzete is páros, vagyis q is páros.', show: [lev('q<sup>2</sup>', '2k<sup>2</sup>'), sor('indigo', '3', 'q<sup>2</sup> páros      ⟹      q is páros')] },
       { say: 'De ha p is páros és q is páros, akkor a tört egyszerűsíthető 2-vel! Pedig azt mondtuk, hogy nem egyszerűsíthető.',
         show: sor('red', '⚡', 'p és q is páros   ⟹   a tört egyszerűsíthető 2-vel.   Ellentmondás!') },
       { say: 'A feltevésünk hibás volt, tehát a gyök 2 irracionális. Kész!', show: valasz('A √2 <b>irracionális</b>. ✓') },
@@ -113,8 +114,9 @@ module.exports = {
         show: kiemelt('blue', 'Állítás', `1 + 2 + 3 + … + n = ${tort('n(n + 1)', '2')}      minden pozitív egész n-re`) },
       { say: 'Kezdőlépés: n egyenlő 1. A bal oldal 1, a jobb oldal 1-szer 2 per 2, az is 1. Stimmel.', show: sor('green', '1', `n = 1:      1 = ${tort('1 · 2', '2')} ✓`) },
       { say: 'Indukciós feltevés: tegyük fel, hogy k-ra igaz.', show: sor('amber', '2', `Tegyük fel, hogy k-ra igaz:      1 + 2 + … + k = ${tort('k(k + 1)', '2')}`) },
-      { say: 'Most jön az indukciós lépés: nézzük a k plusz 1-et! Az összeg az előző összeg, plusz az új tag, a k plusz 1.', show: sor('purple', '3', `1 + 2 + … + k + (k + 1) = ${tort('k(k + 1)', '2')} + (k + 1)`) },
-      { say: 'Emeljük ki a k plusz 1-et! Marad k meg 2 per 2. Ez pont a képlet, k helyén k plusz 1-gyel. Készen vagyunk!', show: valasz(`= ${tort('(k + 1)(k + 2)', '2')} ✓`) },
+      { say: 'Most jön az indukciós lépés: nézzük a k plusz 1-et! Az első k tag összegét a feltevésből tudjuk, ehhez jön az új tag, a k plusz 1.', show: lev('1 + … + k + (k + 1)', `${tort('k(k + 1)', '2')} + (k + 1)`, 'közös nevező') },
+      { say: 'Közös nevezőre hozzuk: k-szor k plusz 1, plusz 2-szer k plusz 1, per 2.', show: lev('', tort('k(k + 1) + 2(k + 1)', '2'), '(k + 1) kiemelése') },
+      { say: 'Emeljük ki a k plusz 1-et! Marad mellette a k plusz 2. Ez pont a képlet, k helyén k plusz 1-gyel. Készen vagyunk!', show: valasz(`= ${tort('(k + 1)(k + 2)', '2')} ✓`) },
     ] },
     // 12
     { kicker: 'Teljes indukció', title: 'A recept', steps: [
@@ -139,11 +141,13 @@ module.exports = {
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
       { say: 'Most te jössz! Bizonyítsd be teljes indukcióval, hogy 2 az n-ediken nagyobb, mint n, minden pozitív egész n-re!',
         show: { t: 'feladat', n: 0, szint: 2, html: 'Bizonyítsd be teljes indukcióval, hogy minden pozitív egész n-re:\n2<sup>n</sup> &gt; n' } },
-      SZUNET(),
+      { ...SZUNET(), show: { ...SZUNET().show, eltunik: true } },
       { say: 'Kezdőlépés: 2 az elsőn az 2, ez nagyobb, mint 1.', show: sor('green', '1', 'n = 1:      2<sup>1</sup> = 2 &gt; 1 ✓') },
       { say: 'Feltevés: 2 a k-adikon nagyobb, mint k.', show: sor('amber', '2', 'Tegyük fel:      2<sup>k</sup> &gt; k') },
-      { say: 'Lépés: 2 a k plusz 1-ediken kétszer 2 a k-adikon. A feltevés szerint ez nagyobb, mint 2k, vagyis k meg k. És mivel k legalább 1, ez legalább k meg 1.',
-        show: sor('purple', '3', '2<sup>k+1</sup> = 2 · 2<sup>k</sup> &gt; 2k = k + k ≥ k + 1 ✓') },
+      { say: 'Lépés: 2 a k plusz 1-ediken kétszer 2 a k-adikon. A feltevés szerint ez nagyobb, mint 2k.',
+        show: [lev('2<sup>k+1</sup>', '2 · 2<sup>k</sup>', 'feltevés: 2<sup>k</sup> &gt; k'), lev('', '2k', null, { jel: '&gt;' })] },
+      { say: 'A 2k az k meg k. És mivel k legalább 1, ez legalább k meg 1.',
+        show: [lev('', 'k + k', 'k ≥ 1'), lev('', 'k + 1', null, { jel: '≥' })] },
       { say: 'Tehát 2 a k plusz 1-ediken nagyobb, mint k plusz 1. Az állítás minden pozitív egész n-re igaz.', show: valasz('2<sup>n</sup> &gt; n   minden pozitív egész n-re. ✓') },
     ] },
     // 15

@@ -137,8 +137,11 @@ Relatív gyakoriságoknál az oszlopok területe együtt pontosan 1. Ebből jön
 ▸ Az ismert területek: 5-ször 0,04 az 0,2, 10-szer 0,05 az 0,5, és 20-szor 0,01 az 0,2. Együtt 0,9.
 <sub>🖥️ képernyőn: 0,2 + 0,5 + 0,2 = 0,9</sub>
 
-▸ A hiányzó oszlop területe 0,1. A szélessége 5, tehát a magassága 0,02.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 0,1 : 5 = 0,02</sub>
+▸ Legyen a hiányzó oszlop magassága m. A szélessége 5, tehát a területe 5m. Az összes terület 1, vagyis 5m meg 0,9 egyenlő 1.
+<sub>🖥️ képernyőn: 5m + 0,9 = 1   | − 0,9</sub>
+
+▸ Mindkét oldalból kivonunk 0,9-et: 5m egyenlő 0,1. Osztunk 5-tel: a magasság 0,02.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 5m = 0,1   | : 5 | m = 0,02</sub>
 
 ▸ Legalább 10 percet 0,5 meg 0,2, vagyis 70 százalék várt. A 300-nak ez 210 ember.
 <sub>🖥️ képernyőn: ✓ a) 0,02      b) 0,7 · 300 = 210 fő</sub>
@@ -253,11 +256,14 @@ b) A felmérésben 48 embert kérdeztek meg. Hányan tartoznak az egyes körcikk
 Legyen a legkisebb szög a, a legnagyobb 3a. Mi az a feltétel, amit a feladat nem mond ki? A négy szög összege 360 fok!
 <sub>🖥️ képernyőn: [ábra: kördiagram: 45°, 75°, 105°, 135°] | a négy szög összege 360°</sub>
 
-▸ A számtani sorozat összegképletével: a meg 3a, szorozva 4-gyel, osztva 2-vel. Ez 8a.
-<sub>🖥️ képernyőn: ((a + 3a) · 4)/(2) = 8a = 360°</sub>
+▸ A számtani sorozat összegképletével: az első meg az utolsó tag, vagyis a meg 3a, szorozva 4-gyel, osztva 2-vel. Ez 360 fok.
+<sub>🖥️ képernyőn: ((a + 3a) · 4)/(2) = 360°   | összevonás</sub>
 
-▸ Ebből a egyenlő 45 fok, a legnagyobb 135. A kettő között három lépés van: a különbség 30 fok.
-<sub>🖥️ képernyőn: a = 45°,   3a = 135°,   d = 90° : 3 = 30°</sub>
+▸ A meg 3a az 4a, a négyszerese 16a, a fele 8a. Tehát 8a egyenlő 360 fok. Osztunk 8-cal: a egyenlő 45 fok. A legnagyobb szög a háromszorosa, 135 fok.
+<sub>🖥️ képernyőn: 8a = 360°   | : 8 | a = 45° | 3a = 135°</sub>
+
+▸ A legkisebbtől a legnagyobbig három lépés van, ezért 45 fok meg 3d egyenlő 135 fok. Kivonunk 45 fokot: 3d egyenlő 90 fok. Osztunk 3-mal: a különbség 30 fok.
+<sub>🖥️ képernyőn: 45° + 3d = 135°   | − 45° | 3d = 90°   | : 3 | d = 30°</sub>
 
 ▸ A szögek: 45, 75, 105 és 135 fok.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | Ellenőrzés: 45° + 75° + 105° + 135° = 360°</sub>
@@ -338,4 +344,4 @@ Foglaljuk össze! Hisztogramnál nézd meg a tengely feliratát és az osztályo
 
 ---
 
-*Becsült hossz: kb. 9 perc.*
+*Becsült hossz: kb. 10 perc.*

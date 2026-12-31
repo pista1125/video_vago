@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–23. dia)
+3. **A lecke** (02–25. dia)
 
 ---
 
@@ -68,8 +68,11 @@ Töltse ki a táblázat üres mezőit, majd számítsa ki egy darab sorsjegy nye
 Legyen az 50 000 forintos nyeremény valószínűsége p. Akkor a 2500-asé 24-szer p.
 <sub>🖥️ képernyőn: [ábra: a kitöltött táblázat: 0,95; 0,048; 0,002] | 50 000 Ft: p,      2500 Ft: 24p</sub>
 
-▸ A kettő együtt 5 százalék: 25-ször p egyenlő 0,05. Tehát p 0,002, a másik pedig 0,048.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 25p = 0,05   ⟶   p = 0,002,   24p = 0,048</sub>
+▸ A kettő együtt 5 százalék: p meg 24p egyenlő 0,05. Összevonjuk: 25p egyenlő 0,05.
+<sub>🖥️ képernyőn: p + 24p = 0,05   | összevonás | 25p = 0,05   | : 25</sub>
+
+▸ Osztunk 25-tel: p egyenlő 0,002. A 24-szerese pedig 0,048.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | p = 0,002 | 24p = 0,048</sub>
 
 ▸ A várható érték: 0,048-szor 2500 az 120, 0,002-szer 50 000 az 100. Összesen 220 forint.
 <sub>🖥️ képernyőn: ✓ 0,048 · 2500 + 0,002 · 50 000 = 220 Ft</sub>
@@ -167,11 +170,26 @@ Nézzük Andi szemével! Háromhatod eséllyel veszít n forintot.
 ▸ Egyhatod eséllyel nyer n mínusz 80-at, kéthatod eséllyel a kétszeresét.
 <sub>🖥️ képernyőn: (1)/(6):   n − 80      (2)/(6):   2(n − 80)</sub>
 
-▸ A várható érték legyen 0. Szorozzunk 6-tal, hogy eltűnjenek a törtek!
-<sub>🖥️ képernyőn: −3n + (n − 80) + 2 · 2(n − 80) = 0</sub>
+▸ A várható értékhez minden összeget szorzunk a valószínűségével, és összeadjuk őket.
+<sub>🖥️ képernyőn: E = (3)/(6) · (−n) + (1)/(6) · (n − 80) + (2)/(6) · 2(n − 80)</sub>
 
-▸ Összevonva: 2n mínusz 400 egyenlő 0. Tehát n egyenlő 200.
-<sub>🖥️ képernyőn: 2n − 400 = 0      n = 200</sub>
+▸ A játék akkor igazságos, ha ez éppen 0. Megvan az egyenlet!
+<sub>🖥️ képernyőn: Igazságos játék: E = 0</sub>
+
+---
+
+## 10. dia – 4. megoldás: az egyenlet
+
+🎙️ Hangfájl: **10**
+
+A várható érték 0. Mindkét oldalt megszorozzuk 6-tal, így eltűnnek a törtek: mínusz 3n, meg n mínusz 80, meg 4-szer n mínusz 80 egyenlő 0.
+<sub>🖥️ képernyőn: −3n + n − 80 + 4(n − 80) = 0   | zárójelbontás</sub>
+
+▸ Felbontjuk a zárójeleket, és összevonunk: mínusz 3n, meg n, meg 4n, az 2n. Mínusz 80 mínusz 320, az mínusz 400.
+<sub>🖥️ képernyőn: −3n + n − 80 + 4n − 320 = 0   | összevonás | 2n − 400 = 0   | + 400</sub>
+
+▸ Hozzáadunk 400-at: 2n egyenlő 400. Osztunk 2-vel: n egyenlő 200.
+<sub>🖥️ képernyőn: 2n = 400   | : 2 | n = 200</sub>
 
 ▸ A kérdés azonban az 1-es dobás: 200 mínusz 80, az 120 forint.
 <sub>🖥️ képernyőn: ✓ n − 80 = 120 Ft</sub>
@@ -181,9 +199,9 @@ Nézzük Andi szemével! Háromhatod eséllyel veszít n forintot.
 
 ---
 
-## 10. dia – A videó eleji fejtörő: belemennél?
+## 11. dia – A videó eleji fejtörő: belemennél?
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **11**
 
 Itt a videó eleji kérdés! Hatosnál kapsz 500 forintot, különben fizetsz 100-at.
 <sub>🖥️ képernyőn: [ábra: a dobókocka hat lapja] | hatos: +500 Ft,   más: −100 Ft</sub>
@@ -199,9 +217,9 @@ Itt a videó eleji kérdés! Hatosnál kapsz 500 forintot, különben fizetsz 10
 
 ---
 
-## 11. dia – Szerencsekerék három forgatással
+## 12. dia – Szerencsekerék három forgatással
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **12**
 
 Az ötödik a 2026-os májusi érettségiről való. Egy szerencsekeréken 1000, 2000, 3000 vagy 4000 forintot lehet nyerni, a valószínűségek 0,4, 0,1, 0,3 és 0,2. b) Mennyi a nyeremény várható értéke egy forgatásnál? c) Mennyi a valószínűsége, hogy három forgatással pontosan 6000 forintot nyer a játékos? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: szerencsekerék: 1000: 0,4; 2000: 0,1; 3000: 0,3; 4000: 0,2] | 5. feladat ★★ (2026. május · emelt, II. rész, 8. b), c), 8 pont): Az ábrán látható szerencsekerék egyszeri megforgatásával 1000, 2000, 3000 vagy 4000 Ft-ot lehet nyerni, rendre 0,4; 0,1; 0,3; 0,2 valószínűséggel.
@@ -211,9 +229,9 @@ c)  Mennyi a valószínűsége annak, hogy három forgatással pontosan 6000 Ft-
 
 ---
 
-## 12. dia – 5. megoldás: 2300 Ft és három eset
+## 13. dia – 5. megoldás: 2300 Ft és három eset
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **13**
 
 A b rész bemelegítés: 400 meg 200 meg 900 meg 800, az 2300 forint.
 <sub>🖥️ képernyőn: ✓ b) 1000·0,4 + 2000·0,1 + 3000·0,3 + 4000·0,2 = 2300 Ft</sub>
@@ -235,9 +253,9 @@ A b rész bemelegítés: 400 meg 200 meg 900 meg 800, az 2300 forint.
 
 ---
 
-## 13. dia – Legyen igazságos a kerék!
+## 14. dia – Legyen igazságos a kerék!
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **14**
 
 A hatodik ugyanaz a kerék. Egy forgatás 2500 forint. A játék igazságos, ha a befizetett összeg megegyezik a nyeremény várható értékével. Hogyan kell módosítani az 1000 és a 2000 forintos nyeremény valószínűségét, hogy igazságos legyen? A másik kettő ne változzon! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: szerencsekerék: 1000: 0,4; 2000: 0,1; 3000: 0,3; 4000: 0,2] | 6. feladat ★★★ (2026. május · emelt, II. rész, 8. d), 5 pont): Az ábrán látható szerencsekerék egyszeri megforgatásával 1000, 2000, 3000 vagy 4000 Ft-ot lehet nyerni, rendre 0,4; 0,1; 0,3; 0,2 valószínűséggel.
@@ -247,9 +265,9 @@ d)  Hogyan kell módosítani az 1000 és a 2000 Ft-os nyereményösszegekhez tar
 
 ---
 
-## 14. dia – 6. megoldás: egy ismeretlen elég
+## 15. dia – 6. megoldás: egy ismeretlen elég
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
 
 A 3000 és a 4000 forint valószínűsége együtt 0,5, ez marad. A másik kettőre tehát 0,5 jut összesen.
 <sub>🖥️ képernyőn: 1 − 0,3 − 0,2 = 0,5 marad a két kisebb nyereményre</sub>
@@ -257,11 +275,26 @@ A 3000 és a 4000 forint valószínűsége együtt 0,5, ez marad. A másik kett�
 ▸ Legyen az 1000 forint új valószínűsége p. Akkor a 2000-é 0,5 mínusz p.
 <sub>🖥️ képernyőn: 1000 Ft: p,      2000 Ft: 0,5 − p</sub>
 
-▸ A várható érték legyen 2500. Az ismert két tag 900 és 800.
-<sub>🖥️ képernyőn: 1000p + 2000(0,5 − p) + 900 + 800 = 2500</sub>
+▸ Írjuk fel a várható értéket! 1000p, meg 2000-szer 0,5 mínusz p, meg az ismert két tag: 0,3-szer 3000 az 900, és 0,2-szer 4000 az 800.
+<sub>🖥️ képernyőn: E = 1000p + 2000(0,5 − p) + 900 + 800</sub>
 
-▸ Összevonva: 2700 mínusz 1000p egyenlő 2500. Tehát p 0,2.
-<sub>🖥️ képernyőn: 2700 − 1000p = 2500      p = 0,2</sub>
+▸ A játék akkor igazságos, ha ez éppen a befizetett 2500 forint.
+<sub>🖥️ képernyőn: Igazságos játék: E = 2500 Ft</sub>
+
+---
+
+## 16. dia – 6. megoldás: az egyenlet
+
+🎙️ Hangfájl: **16**
+
+A várható érték legyen 2500. Az ismert két tag együtt 1700, ezt mindkét oldalból kivonjuk: a jobb oldalon 800 marad. Aztán felbontjuk a zárójelet: 2000-szer 0,5 az 1000, és mínusz 2000p.
+<sub>🖥️ képernyőn: 1000p + 2000(0,5 − p) = 2500 − 1700   | zárójelbontás | 1000p + 1000 − 2000p = 800   | összevonás</sub>
+
+▸ Összevonva: 1000 mínusz 1000p egyenlő 800. Hozzáadunk 1000p-t, és kivonunk 800-at: 200 egyenlő 1000p.
+<sub>🖥️ képernyőn: 1000 − 1000p = 800   | + 1000p | 1000 = 800 + 1000p   | − 800 | 200 = 1000p   | : 1000</sub>
+
+▸ Osztunk 1000-rel: p egyenlő 0,2.
+<sub>🖥️ képernyőn: 0,2 = p</sub>
 
 ▸ Az 1000 forint valószínűsége 0,2, a 2000 forinté 0,3 legyen.
 <sub>🖥️ képernyőn: ✓ 1000 Ft: 0,2      2000 Ft: 0,3</sub>
@@ -271,9 +304,9 @@ A 3000 és a 4000 forint valószínűsége együtt 0,5, ez marad. A másik kett�
 
 ---
 
-## 15. dia – Meddig húzunk?
+## 17. dia – Meddig húzunk?
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **17**
 
 A hetedik a legnehezebb hivatalos feladat. Egy dobozban 3 zöld és 3 piros golyó van. Visszatevés nélkül addig húzunk, amíg vagy a zöldek, vagy a pirosak közül mind a hármat kihúztuk. Mennyi a szükséges húzások számának várható értéke? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: doboz 3 zöld és 3 piros golyóval] | 7. feladat ★★★ (2025. május · emelt, II. rész, 8. c), 7 pont): Egy dobozban 3 zöld és 3 piros golyó van. A dobozból csukott szemmel, visszatevés nélkül addig húzunk egymás után golyókat, amíg vagy a zöld vagy a piros golyók közül kihúzzuk mind a hármat.
@@ -282,9 +315,9 @@ Határozza meg a szükséges húzások számának várható értékét! | [⏸ �
 
 ---
 
-## 16. dia – 7. megoldás: hány húzás lehet?
+## 18. dia – 7. megoldás: hány húzás lehet?
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **18**
 
 Legalább 3 húzás kell. És 5 húzás biztosan elég, mert 5 golyó között valamelyik színből már ott a három. X tehát 3, 4 vagy 5.
 <sub>🖥️ képernyőn: [ábra: doboz 3 zöld és 3 piros golyóval] | X lehet 3, 4 vagy 5</sub>
@@ -303,9 +336,9 @@ Legalább 3 húzás kell. És 5 húzás biztosan elég, mert 5 golyó között v
 
 ---
 
-## 17. dia – 7. megoldás: a várható érték
+## 19. dia – 7. megoldás: a várható érték
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **19**
 
 Megvan az eloszlás: egytized, háromtized, háromötöd.
 <sub>🖥️ képernyőn: [ábra: a húzások számának eloszlása: 3: 1/10, 4: 3/10, 5: 3/5; várható érték 4,5] | [ábra: új rész megjelenik] | P(3) = 0,1      P(4) = 0,3      P(5) = 0,6</sub>
@@ -324,9 +357,9 @@ Megvan az eloszlás: egytized, háromtized, háromötöd.
 
 ---
 
-## 18. dia – Érme a négyzetrácson
+## 20. dia – Érme a négyzetrácson
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **20**
 
 Most geometriai valószínűség! Egy 5 centiméter oldalú négyzetekből álló rácsra véletlenszerűen ledobunk egy 1 centiméter sugarú érmét. Mennyi a valószínűsége, hogy az érme egyetlen rácsvonalhoz sem ér hozzá? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★ (Gyakorló feladat): Egy nagy lapot 5 cm oldalú négyzetekből álló rács borít. Véletlenszerűen ledobunk rá egy 1 cm sugarú érmét.
@@ -335,9 +368,9 @@ Mennyi a valószínűsége, hogy az érme egyetlen rácsvonalhoz sem ér hozzá?
 
 ---
 
-## 19. dia – 8. megoldás: figyeld a középpontot!
+## 21. dia – 8. megoldás: figyeld a középpontot!
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **21**
 
 Az érme egész kör, de elég egyetlen pontját figyelni: a középpontját. Ez valamelyik 5-ször 5-ös négyzetbe esik.
 <sub>🖥️ képernyőn: [ábra: 5 cm oldalú négyzet, benne egy 3 cm oldalú négyzet] | az érme helyett figyeld a középpontját!</sub>
@@ -356,9 +389,9 @@ Az érme egész kör, de elég egyetlen pontját figyelni: a középpontját. Ez
 
 ---
 
-## 20. dia – Az eltört pálca
+## 22. dia – Az eltört pálca
 
-🎙️ Hangfájl: **20**
+🎙️ Hangfájl: **22**
 
 A kilencedik egy igazi klasszikus. Egy 1 méter hosszú pálcát két véletlenszerűen választott pontban eltörünk. Mennyi a valószínűsége, hogy a három darabból háromszöget lehet összerakni? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 9. feladat ★★★ (Gyakorló feladat): Egy 1 méter hosszú pálcát két, egymástól függetlenül és véletlenszerűen választott pontban eltörünk.
@@ -367,9 +400,9 @@ Mennyi a valószínűsége, hogy a kapott három darabból háromszöget lehet �
 
 ---
 
-## 21. dia – 9. megoldás: egy pont a négyzetben
+## 23. dia – 9. megoldás: egy pont a négyzetben
 
-🎙️ Hangfájl: **21**
+🎙️ Hangfájl: **23**
 
 Két véletlen szám, x és y 0 és 1 között: egy pont az egységnégyzetben.
 <sub>🖥️ képernyőn: [ábra: egységnégyzet, benne két háromszög] | összes eset: 1 · 1 = 1</sub>
@@ -388,9 +421,9 @@ Két véletlen szám, x és y 0 és 1 között: egy pont az egységnégyzetben.
 
 ---
 
-## 22. dia – Házi kihívás 🏠
+## 24. dia – Házi kihívás 🏠
 
-🎙️ Hangfájl: **22**
+🎙️ Hangfájl: **24**
 
 A házi kihívás! a) Két érmével dobsz. Két fejnél 800, egy fejnél 200 forintot kapsz, két írásnál te fizetsz x forintot. Mennyi x, ha a játék igazságos? b) Ketten 17 és 18 óra között érkeznek véletlenszerűen. Az egyik 10, a másik 20 percet vár. Mennyi a találkozás esélye?
 <sub>🖥️ képernyőn: Feladat ★★★: a)  Két érmével dobsz. Két fejnél 800 Ft-ot, egy fejnél 200 Ft-ot kapsz, két írásnál te fizetsz x forintot. Mennyi x, ha a játék igazságos?
@@ -404,9 +437,9 @@ b)  Anna és Bence 17 és 18 óra között véletlenszerű időpontban érkezik 
 
 ---
 
-## 23. dia – Mit vigyél magaddal?
+## 25. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **23**
+🎙️ Hangfájl: **25**
 
 Foglaljuk össze! Várható értéknél először a teljes eloszlás kell, és a valószínűségek összege legyen 1.
 <sub>🖥️ képernyőn: előbb az eloszlás, összeg = 1, utána E</sub>
@@ -425,4 +458,4 @@ Foglaljuk össze! Várható értéknél először a teljes eloszlás kell, és a
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 13 perc.*

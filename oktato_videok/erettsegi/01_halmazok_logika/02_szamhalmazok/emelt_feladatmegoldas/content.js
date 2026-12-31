@@ -1,8 +1,8 @@
 // Érettségi · 1. Halmazok és logika · 1.2 Számhalmazok · EMELT SZINTŰ FELADATMEGOLDÁS
 // Hivatalos (OH) emelt szintű feladatok (3 feladat, 11 pont; korábban az emelt tananyag végén voltak), a pontozás a javítási-értékelési útmutatókból,
 // és négy saját, emelt szintű gyakorló feladat + gyakorló házi kihívás (a feladattérképben nincs több ide tartozó emelt feladat).
-// Párja: ../emelt_tananyag. Hangfájlok: 02 … 11.
-const { sor, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, tort, SZUNET } = require('../../../../engine/elemek');
+// Párja: ../emelt_tananyag. Hangfájlok: 02 … 12.
+const { sor, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const GY = 'Gyakorló feladat';
 
 module.exports = {
@@ -64,13 +64,18 @@ module.exports = {
       { say: 'A negyedik ugyanennek a feladatnak a b) része. Egy ötpontú gráf pontjaihoz öt számot írtak. Két pontot akkor kötünk össze, ha a két szám összege racionális. Hány éle van a gráfnak?',
         show: feladat(4, 3, '2022. október · II. rész, 7. b)', 5, `Egy ötpontú egyszerű gráf A, B, C, D, E pontjaihoz rendre a 3<sup>−2</sup>, 3<sup>−7</sup>, 3<sup>−12</sup>, 1 − √2 és ${tort('1', '√2 − 1')} számokat írtuk. Két pont akkor és csak akkor van összekötve, ha a számok <b>összege racionális</b>. Hány éle van a gráfnak?`) },
       SZUNET(),
-      { say: 'Az első három szám racionális. Két racionális szám összege is racionális, tehát A, B és C között megvan mind a 3 él.', show: sor('green', '1', 'A, B, C racionális   ⟹   3 él') },
-      { say: 'D és E irracionális. Gyöktelenítsük E-t! Gyök 2 plusz 1 lesz belőle. D és E összege 1 mínusz gyök 2 plusz gyök 2 plusz 1, az 2. Racionális! Ez még egy él.',
-        show: sor('purple', '2', 'E = √2 + 1   ⟹   D + E = (1 − √2) + (√2 + 1) = 2   ⟹   1 él') },
+    ] },
+    // 6
+    { kicker: 'II. rész', title: '4. megoldás: racionális vagy sem?', steps: [
+      { say: 'Az első három szám racionális. Két racionális szám összege is racionális, tehát A, B és C között megvan mind a 3 él.', show: sor('green', '•', 'A, B, C racionális   ⟹   3 él') },
+      { say: 'D és E irracionális. Gyöktelenítsük E-t! Bővítünk gyök 2 plusz 1-gyel. A nevező 2 mínusz 1, vagyis 1 lesz, tehát E egyenlő gyök 2 plusz 1.',
+        show: [lev('E', tort('√2 + 1', '(√2 − 1)(√2 + 1)'), 'a nevező: 2 − 1 = 1'), lev('', '√2 + 1')] },
+      { say: 'D és E összege 1 mínusz gyök 2 plusz gyök 2 plusz 1, az 2. Racionális! Ez még egy él.',
+        show: [lev('D + E', '(1 − √2) + (√2 + 1)', null, { uj: true }), lev('', '2', 'racionális: 1 él')] },
       { say: 'Racionális és irracionális összege mindig irracionális, tehát több él nincs. Összesen 4.', show: valasz('rac. + irrac. = irrac.   ⟹   összesen <b>4 él</b>') },
       { say: 'Indoklás nélkül, csak a helyes gráfért 2 pont jár az 5-ből. Mindhárom esetet indokold: racionális plusz racionális, a D, E pár, és a vegyes párok!', show: pontok('A–B–C élek 1 + a DE él 2 + több él nincs 1 + válasz 1;   indoklás nélkül 2 pont') },
     ] },
-    // 6
+    // 7
     { kicker: 'Racionális, irracionális', title: '5. feladat: Igaz vagy hamis?', steps: [
       { say: 'Az ötödik gyakorló feladat, és itt jön a videó eleji fejtörő is. Döntsd el mindhárom állításról, hogy igaz vagy hamis, és indokold!',
         show: feladat(5, 2, GY, null, 'Igaz vagy hamis? Válaszodat indokold!\na)  Két irracionális szám összege mindig irracionális.\nb)  Egy racionális és egy irracionális szám összege mindig irracionális.\nc)  Két irracionális szám szorzata lehet racionális.') },
@@ -82,7 +87,7 @@ module.exports = {
       { say: 'A c) is igaz: elég egy példa. Gyök 2-ször gyök 8 az gyök 16, vagyis 4.', show: igaz('c)  Példa:   √2 · √8 = √16 = 4') },
       { say: 'Figyeld meg: a „mindig” állítást egy ellenpélda megdönti, a „lehet” állítást egy példa igazolja. A b)-hez viszont bizonyítás kellett!', show: jegyzet('„mindig” ⟶ cáfolat egy ellenpéldával vagy bizonyítás;   „lehet” ⟶ elég egy példa') },
     ] },
-    // 7
+    // 8
     { kicker: 'Számosság', title: '6. feladat: Párba állítás', steps: [
       { say: 'A hatodik gyakorló feladat a számosságról szól. Mutasd meg, hogy az egész számok és a 3-mal osztható egész számok halmaza ugyanolyan számosságú! És azt is, hogy a 0, 1 nyílt intervallum és a 2, 7 nyílt intervallum is!',
         show: feladat(6, 2, GY, null, 'Mutasd meg párba állítással, hogy egyenlő számosságúak!\na)  ℤ   és   a 3-mal osztható egész számok halmaza\nb)  ]0; 1[   és   ]2; 7[') },
@@ -94,32 +99,36 @@ module.exports = {
       { say: 'Visszafelé is megy: az y-hoz az y mínusz 2, osztva 5-tel tartozik. Ezért ez valóban kölcsönösen egyértelmű párba állítás.', show: valasz(`visszafelé:   y ⟷ ${tort('y − 2', '5')}   ⟹   <b>egyenlő számosság</b> ✓`) },
       { say: 'A tipikus hiba, hogy csak az egyik irányt nézik. Két dolgot kell megmutatni: senki sem kap két párt, és senki sem marad pár nélkül.', show: jegyzet('Párba állítás: <b>senki sem kap két párt</b>, és <b>senki sem marad ki</b>.') },
     ] },
-    // 8
+    // 9
     { kicker: 'Bizonyítás', title: '7. feladat: Két racionális szám között', steps: [
       { say: 'Az utolsó gyakorló feladat a legnehezebb. Bizonyítsd be, hogy bármely két különböző racionális szám között van irracionális szám!',
         show: feladat(7, 3, GY, null, 'Bizonyítsd be, hogy bármely két különböző racionális szám, a &lt; b között <b>van irracionális szám</b>!') },
       { say: 'Segítségül: indulj el a-tól, és lépj előre a b mínusz a távolság egy irracionális töredékével! Gyök 2 per 2 kisebb 1-nél.', show: jegyzet(`Ötlet:   a + (b − a) · ${tort('√2', '2')}`) },
       SZUNET(),
     ] },
-    // 9
+    // 10
     { kicker: 'Bizonyítás', title: '7. megoldás', steps: [
       { say: 'Legyen c egyenlő a plusz b mínusz a, szorozva gyök 2 per 2-vel. Ez a és b között van, mert gyök 2 per 2 nagyjából 0,707, tehát 0 és 1 közé esik.',
         show: sor('blue', '1', `c = a + (b − a) · ${tort('√2', '2')}      0 &lt; ${tort('√2', '2')} &lt; 1   ⟹   a &lt; c &lt; b`) },
-      { say: 'Miért irracionális? Tegyük fel, hogy c racionális! Akkor rendezzük át: gyök 2 egyenlő 2-szer c mínusz a, osztva b mínusz a-val.',
-        show: sor('indigo', '2', `ha c racionális lenne:   √2 = ${tort('2(c − a)', 'b − a')}`) },
-      { say: 'A jobb oldalon racionális számok összege, különbsége és hányadosa áll, és b mínusz a nem nulla. Ez racionális, a gyök 2 pedig nem az. Ellentmondás!',
-        show: sor('red', '⚡', 'a jobb oldal racionális, a √2 irracionális   ⟹   ellentmondás') },
+      { say: 'Miért irracionális? Tegyük fel, hogy c racionális, és fejezzük ki belőle a gyök 2-t!',
+        show: sor('indigo', '2', 'indirekt feltevés:   c racionális') },
+      { say: 'Mindkét oldalból elveszünk a-t: c mínusz a egyenlő b mínusz a, szorozva gyök 2 per 2-vel.',
+        show: [lev('c', `a + (b − a) · ${tort('√2', '2')}`, '− a'), lev('c − a', `(b − a) · ${tort('√2', '2')}`, '· 2,   : (b − a)')] },
+      { say: 'Szorzunk 2-vel, és osztunk b mínusz a-val: 2-szer c mínusz a, osztva b mínusz a-val, egyenlő gyök 2.',
+        show: lev(tort('2(c − a)', 'b − a'), '√2') },
+      { say: 'A bal oldalon racionális számok különbsége, szorzata és hányadosa áll, és b mínusz a nem nulla. Ez racionális, a gyök 2 pedig nem az. Ellentmondás!',
+        show: sor('red', '⚡', 'a bal oldal racionális, a √2 irracionális   ⟹   ellentmondás') },
       { say: 'Tehát c irracionális, és a és b között van. Kész a bizonyítás!', show: valasz('c irracionális, és a &lt; c &lt; b   ✓') },
       { say: 'A gondolatmenet a b mínusz a nem nulla feltételre épül: ezért kell, hogy a két szám különböző legyen. Mindig mondd ki, miért szabad osztani!', show: jegyzet('Osztás előtt: b − a ≠ 0, mert a ≠ b.') },
     ] },
-    // 10
+    // 11
     { kicker: 'Vizsgatipp', title: 'Mire figyelj?', steps: [
       { say: 'Nézzük, mit tanultunk! Részhalmazoknál minden elemről külön döntesz: ami eldőlt, az kiesik a számolásból.', show: sor('blue', '1', 'részhalmazok: elemenként döntés;   ami eldőlt, kiesik') },
       { say: 'Legalább típusú kérdésnél az összesből vond ki, ami nem kell.', show: sor('indigo', '2', '„legalább” ⟶ összes − ami nem kell') },
       { say: 'Racionális plusz irracionális mindig irracionális, két irracionális összege bármi lehet.', show: sor('purple', '3', 'rac. + irrac. = irrac.      irrac. + irrac. = <b>bármi</b>') },
       { say: 'És írd le a számolást is, mert indoklás nélkül csak a pontok egy része jár.', show: sor('green', '4', 'indoklás nélkül csak részpontszám jár') },
     ] },
-    // 11
+    // 12
     { kicker: 'Zárás', title: 'Összegzés és házi kihívás', steps: [
       { say: 'Ügyes voltál, három érettségi feladat, 11 pont, és négy gyakorló feladat! Jöjjön a házi kihívás: az 1-től 10-ig terjedő számok halmazának hány olyan részhalmaza van, amelyben az elemek összege páros?',
         show: { ...feladat(0, 3, GY, null, 'H = {1; 2; 3; …; 10}.   Hány olyan részhalmaza van H-nak, amelyben az elemek <b>összege páros</b>? (Az üres halmaz elemeinek összege 0.)'), cim: '🏠 Házi kihívás' } },

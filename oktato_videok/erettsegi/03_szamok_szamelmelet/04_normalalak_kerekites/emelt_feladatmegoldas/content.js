@@ -2,7 +2,7 @@
 // Hivatalos (OH) emelt szintű érettségi feladatok (az emelt tananyagból áthelyezve): 2024. okt. 8. a), 2026. okt. 2. b), 2023. máj. 2. a), 2024. máj. 7. a) – 15 pont,
 // a pontozás a javítási-értékelési útmutatókból; mellettük saját, emelt szintű gyakorló feladatok. Párja: ../emelt_tananyag.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 15.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, tort, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, tort, SZUNET, lev } = require('../../../../engine/elemek');
 
 const telj = (e) => ({ ...e, teljes: true });
 const T = (k) => `10<sup>${k}</sup>`;
@@ -10,8 +10,8 @@ const GY = 'Gyakorló feladat';
 const BECSLES = (html) => sor('cyan', '≈', '<b>Becslés:</b> ' + html);
 // egy feladat két dián: az elsőn a kártya és a megállás, a másodikon a megoldás
 const ket = (d) => [{ ...d, steps: [d.steps[0]] }, { kicker: d.kicker, title: d.title + ' – megoldás', steps: d.steps.slice(1) }];
-const KARTYA = (say, n, szint, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
-  show: [telj(feladat(n, szint, GY, null, html)), telj(SZUNET().show)] });
+const KARTYA = (say, n, szint, html, eltunik) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
+  show: [telj(feladat(n, szint, GY, null, html)), telj({ ...SZUNET().show, eltunik })] });
 
 module.exports = {
   id: 'erettsegi_3_4_emelt_normalalak_feladatmegoldas',
@@ -72,20 +72,22 @@ module.exports = {
         show: [telj(feladat(4, 2, '2023. május · emelt, 2. a)', 4, 'Az Egyesült Államokban a 2020-ban gyártott autók átlagfogyasztása <b>25,4 mérföld/gallon</b> volt (azaz 1 gallon üzemanyaggal átlagosan 25,4 mérföldet tudunk megtenni). Fejezze ki ezt a fogyasztást <b>liter/100 km</b>-ben! Válaszát <b>1 tizedesjegyre</b> kerekítve adja meg! (1 gallon ≈ 3,79 liter, és 1 mérföld ≈ 1,61 km.)')), telj(SZUNET().show)] },
       { say: 'Figyeld, hogy itt fordított a mennyiség: a mérföld per gallon azt mondja, mennyi utat teszel meg, a liter per 100 kilométer azt, hogy mennyi üzemanyag fogy. Ezért nem elég átváltani, meg is kell fordítani.', show: kiemelt('purple', 'Vigyázz!', 'mérföld/gallon: út egy egységnyi üzemanyaggal   ⟷   liter/100 km: üzemanyag egységnyi útra') },
       { say: 'Egy gallonnal 25,4 mérföldet, vagyis 25,4-szer 1,61, kb. 40,89 kilométert tesz meg.', show: sor('indigo', '1', '25,4 · 1,61 ≈ 40,89 km / gallon') },
-      { say: '100 kilométerhez 100 osztva 40,89, kb. 2,45 gallon kell. Ez 2,45-ször 3,79, kb. 9,29 liter.', show: sor('indigo', '2', '100 : 40,89 ≈ 2,45 gallon   ⟶   2,45 · 3,79 ≈ 9,29 liter') },
+      { say: '100 kilométerhez 100 osztva 40,89, kb. 2,45 gallon kell.', show: sor('indigo', '2', '100 : 40,89 ≈ 2,45 gallon') },
+      { say: 'Ez 2,45-ször 3,79, kb. 9,29 liter.', show: sor('indigo', '3', '2,45 · 3,79 ≈ 9,29 liter') },
       { say: 'Egy tizedesjegyre: 9,3 liter per 100 kilométer. Reális, egy átlagos autó ennyit fogyaszt.', show: valasz('≈ <b>9,3 liter / 100 km</b>') },
       { say: 'Mind a négy lépés egy-egy pont.', show: pontok('40,89 km: 1 + 2,45 gallon: 1 + 9,29 liter: 1 + 9,3 l/100 km: 1') },
     ] }),
     // 9
     { kicker: '5. feladat', title: 'Hány csepp víz van a Balatonban?', steps: [
       KARTYA('Egy vízcsepp térfogata kb. 0,05 milliliter. A Balaton víztérfogata kb. 1,9 köbkilométer. Kb. hány csepp víz van a Balatonban? Normálalakban add meg!', 5, 2,
-        'Egy vízcsepp térfogata kb. <b>0,05 ml</b>. A Balaton víztérfogata kb. <b>1,9 km³</b>. Körülbelül hány csepp víz van a Balatonban? Válaszát <b>normálalakban</b> adja meg!'),
+        'Egy vízcsepp térfogata kb. <b>0,05 ml</b>. A Balaton víztérfogata kb. <b>1,9 km³</b>. Körülbelül hány csepp víz van a Balatonban? Válaszát <b>normálalakban</b> adja meg!', true),
       { say: 'Egy köbkilométer egy kocka, amelynek az éle 1000 méter. Tehát 1000 a köbön, vagyis 10 a kilencediken köbméter.',
         show: sor('indigo', '1', `1 km³ = (${T(3)} m)³ = ${T(9)} m³   ⟶   1,9 km³ = 1,9 · ${T(9)} m³`) },
       { say: 'Egy köbméter 1000 liter, egy liter 1000 milliliter. Tehát egy köbméter 10 a hatodikon milliliter.',
         show: sor('indigo', '2', `1 m³ = ${T(3)} l = ${T(6)} ml   ⟶   1,9 · ${T(15)} ml`) },
-      { say: 'Osztva 0,05-tel, vagyis szorozva 20-szal: 38-szor 10 a tizenötödiken, normálalakban 3,8-szor 10 a tizenhatodikon.',
-        show: valasz(`1,9 · ${T(15)} : 0,05 = 38 · ${T(15)} = <b>3,8 · ${T(16)}</b> csepp`) },
+      { say: 'Osztunk 0,05-tel, ez ugyanaz, mint 20-szal szorozni: 38-szor 10 a tizenötödiken.',
+        show: [lev(`1,9 · ${T(15)} : 0,05`, `1,9 · ${T(15)} · 20`), lev('', `38 · ${T(15)}`, '38 = 3,8 · 10')] },
+      { say: 'Normálalakban 3,8-szer 10 a tizenhatodikon csepp.', show: valasz(`≈ <b>3,8 · ${T(16)}</b> csepp`) },
       { say: 'A tipikus hiba: a köbkilométert úgy váltani, mintha hosszúság lenne, ezerrel szorozva. A köbös egységnél a váltószám is köbre emelkedik!',
         show: jegyzet(`km → m: ${T(3)},   km² → m²: ${T(6)},   km³ → m³: ${T(9)}`) },
     ] },
@@ -108,8 +110,9 @@ module.exports = {
     ...ket({ kicker: '7. feladat', title: 'A videó eleji fejtörő: homokszemek', steps: [
       { say: 'És most a videó eleji kérdés, ahogy az érettségin szerepelt! A homokszemek 0,1 milliméter sugarú gömbök. A 2 decis pohárban a homok a térfogat 60 százalékát tölti ki. Hány homokszem van a pohárban, millióra kerekítve? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
         show: [telj(feladat(7, 3, '2024. május · emelt, 7. a)', 5, 'A finom homokban az egyes gömb alakú homokszemek sugarát egységesen <b>0,1 mm</b>-nek tekinthetjük. Egy <b>2 dl</b>-es poharat teletöltünk finom homokkal. A homok (mivel a gömb alakú homokszemek nem töltik ki teljesen a teret) a pohár űrtartalmának <b>60%</b>-át tölti ki. Határozza meg, hány homokszem található a 2 dl-es pohárban! Válaszát <b>millióra kerekítve</b> adja meg!')), telj(SZUNET().show)] },
-      { say: 'Egy homokszem térfogata: négyharmad pí r köb, kb. 0,00419 köbmilliméter.', show: sor('indigo', '1', `V<sub>szem</sub> = ${tort('4 · 0,1³ · π', '3')} ≈ 0,00419 mm³`) },
-      { say: 'A homok 2 deciliter 60 százaléka, 1,2 deciliter, vagyis 0,12 köbdeciméter. Köbmilliméterben? Egy deciméter 100 milliméter, így egy köbdeciméter 10 a hatodikon köbmilliméter. Ez 120 ezer köbmilliméter.', show: sor('indigo', '2', `0,6 · 2 dl = 0,12 dm³ = 0,12 · ${T(6)} mm³ = 120 000 mm³`) },
+      { say: 'Egy homokszem térfogata: négyharmad pí r köb, kb. 0,00419 köbmilliméter.', show: sor('indigo', '•', `V<sub>szem</sub> = ${tort('4 · 0,1³ · π', '3')} ≈ 0,00419 mm³`) },
+      { say: 'A homok 2 deciliter 60 százaléka, 1,2 deciliter, vagyis 0,12 köbdeciméter.', show: lev('0,6 · 2 dl', '1,2 dl = 0,12 dm³', `1 dm³ = ${T(6)} mm³`) },
+      { say: 'Köbmilliméterben? Egy deciméter 100 milliméter, így egy köbdeciméter 10 a hatodikon köbmilliméter. Ez 120 ezer köbmilliméter.', show: [lev('', `0,12 · ${T(6)} mm³`), lev('', '120 000 mm³')] },
       { say: 'Becslés: 120 ezer osztva kb. 0,004-del, az 3-szor 10 a hetediken, vagyis kb. 30 millió.', show: BECSLES(`1,2 · ${T(5)} : (4 · ${T('−3')}) = 3 · ${T(7)}`) },
       { say: '120 ezer osztva 0,00419-cel, kb. 28,64 millió. Millióra kerekítve: kb. 29 millió homokszem! Ha a gépben hagyod a pontos térfogatot, 28,65 millió jön ki, a kerekített válasz ugyanaz.', show: valasz(`${tort('120 000', '0,00419')} ≈ 28 639 618   ⟶   ≈ <b>29 millió</b> homokszem`) },
       { say: 'A térfogatért 1, az átváltásért 2, az osztásért 1, és a jó kerekítésért 1 pont.', show: pontok('V<sub>szem</sub>: 1 + 120 000 mm³: 2 + osztás: 1 + 29 millió: 1 (csak jó kerekítéssel)') },

@@ -1,7 +1,7 @@
 // Érettségi · 15. Statisztika · 15.1 Adatok rendezése és ábrázolása · EMELT FELADATMEGOLDÁS
 // Hét saját, emelt szintű gyakorló feladat és házi kihívás (nincs szabad hivatalos feladat; 2026. okt. emelt 4. a): 7.2 emelt feladatmegoldás).
 // Párja: ../emelt_tananyag, a példáit nem ismétli. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 18. Minden adat kitalált.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, igaz, hamis, tort, cs, D, telj, S, KARTYA, GY, TR, SZ, M, ELL, OTLET, MIT, KEZD } = require('../../kozos15');
+const { sor, lev, kiemelt, jegyzet, eredmeny, valasz, igaz, hamis, tort, cs, D, telj, S, KARTYA, GY, TR, SZ, M, ELL, OTLET, MIT, KEZD } = require('../../kozos15');
 const { halmoz } = require('../abrak151');
 
 const F1 = (r, W) => D.hiszt({ hatarok: [30, 40, 50, 60, 80], magas: [0.6, 2.4, 1.5, 0.25], max: 3, lepes: 0.5, y: 'autó / (km/h)', x: 'km/h', felirat: ['6', '24', '15', '5'], W, r });
@@ -58,7 +58,8 @@ module.exports = {
     { kicker: '3. feladat', title: '3. megoldás: a teljes terület 1', steps: [
       S('Relatív gyakoriságoknál az oszlopok területe együtt pontosan 1. Ebből jön ki a hiányzó!', TR('h', F3(['h1', 'e'], 620), 'relatív gyakorisági hisztogram'), OTLET('a területek összege 1')),
       S('Az ismert területek: 5-ször 0,04 az 0,2, 10-szer 0,05 az 0,5, és 20-szor 0,01 az 0,2. Együtt 0,9.', sor('blue', '1', '0,2 + 0,5 + 0,2 = 0,9')),
-      S('A hiányzó oszlop területe 0,1. A szélessége 5, tehát a magassága 0,02.', M('h', 'h1'), sor('purple', '2', '0,1 : 5 = 0,02')),
+      S('Legyen a hiányzó oszlop magassága m. A szélessége 5, tehát a területe 5m. Az összes terület 1, vagyis 5m meg 0,9 egyenlő 1.', lev('5m + 0,9', '1', '− 0,9')),
+      S('Mindkét oldalból kivonunk 0,9-et: 5m egyenlő 0,1. Osztunk 5-tel: a magasság 0,02.', M('h', 'h1'), lev('5m', '0,1', ': 5'), lev('m', '0,02')),
       S('Legalább 10 percet 0,5 meg 0,2, vagyis 70 százalék várt. A 300-nak ez 210 ember.', valasz('a) <b>0,02</b>      b) 0,7 · 300 = <b>210 fő</b>')),
       S('Ellenőrzés: a négy osztályban 60, 30, 150 és 60 ember van, ez összesen 300. Tipikus hiba: a 0,1-et írják magasságnak, mert elfelejtenek osztani a szélességgel.', M('h', 'e0+e1+e2+e3'), telj(ELL('60 + 30 + 150 + 60 = 300'))),
     ] },
@@ -96,8 +97,9 @@ module.exports = {
     ] },
     { kicker: '6. feladat', title: '6. megoldás: az összeg 360 fok', steps: [
       S('Legyen a legkisebb szög a, a legnagyobb 3a. Mi az a feltétel, amit a feladat nem mond ki? A négy szög összege 360 fok!', TR('k', F6, 'kördiagram: 45°, 75°, 105°, 135°'), OTLET('a négy szög összege 360°')),
-      S('A számtani sorozat összegképletével: a meg 3a, szorozva 4-gyel, osztva 2-vel. Ez 8a.', sor('blue', '1', `${tort('(a + 3a) · 4', 2)} = 8a = 360°`)),
-      S('Ebből a egyenlő 45 fok, a legnagyobb 135. A kettő között három lépés van: a különbség 30 fok.', sor('purple', '2', 'a = 45°,   3a = 135°,   d = 90° : 3 = 30°')),
+      S('A számtani sorozat összegképletével: az első meg az utolsó tag, vagyis a meg 3a, szorozva 4-gyel, osztva 2-vel. Ez 360 fok.', lev(tort('(a + 3a) · 4', 2), '360°', 'összevonás')),
+      S('A meg 3a az 4a, a négyszerese 16a, a fele 8a. Tehát 8a egyenlő 360 fok. Osztunk 8-cal: a egyenlő 45 fok. A legnagyobb szög a háromszorosa, 135 fok.', lev('8a', '360°', ': 8'), lev('a', '45°'), lev('3a', '135°')),
+      S('A legkisebbtől a legnagyobbig három lépés van, ezért 45 fok meg 3d egyenlő 135 fok. Kivonunk 45 fokot: 3d egyenlő 90 fok. Osztunk 3-mal: a különbség 30 fok.', lev('45° + 3d', '135°', '− 45°', { uj: true }), lev('3d', '90°', ': 3'), lev('d', '30°')),
       S('A szögek: 45, 75, 105 és 135 fok.', M('k', 'b0', 'b1', 'b2', 'b3'), ELL('45° + 75° + 105° + 135° = 360°')),
       S('b) Egy emberre 360 osztva 48-cal, vagyis 7,5 fok jut. A létszámok: 6, 10, 14 és 18. Ez is számtani sorozat, és az összege 48.', telj(valasz('a) <b>45°, 75°, 105°, 135°</b>      b) <b>6, 10, 14, 18 fő</b>'))),
     ] },

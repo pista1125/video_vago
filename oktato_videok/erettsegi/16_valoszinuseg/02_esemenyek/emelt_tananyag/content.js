@@ -2,7 +2,7 @@
 // Eseményalgebra, általános összeadási tétel, feltételes valószínűség, függetlenség, kapcsolások, teljes valószínűség, Bayes-tétel (1000 fős minta).
 // A hivatalos (OH) feladatok a párjában vannak: ../emelt_feladatmegoldas. Az alapok: ../tananyag. Minden adat kitalált.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 21. Ábrák: ../../valszin.js, ../abrak162.js.
-const { sor, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, V, telj, S, SZUNET, TR, SZ, M, SZIN, OSSZ, KEDV, MODELL, P, ELL, OTLET, MIT, KEZD } = require('../../kozos16');
+const { sor, lev, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, V, telj, S, SZUNET, TR, SZ, M, SZIN, OSSZ, KEDV, MODELL, P, ELL, OTLET, MIT, KEZD } = require('../../kozos16');
 const { venn2, kapcs } = require('../abrak162');
 const NEM = (s) => `<span class="kom">${s}</span>`;
 
@@ -64,7 +64,8 @@ module.exports = {
     { kicker: 'Összeadási tétel', title: 'Az általános összeadási tétel', steps: [
       S('Egy cégnél a dolgozók 60 százaléka beszél angolul, 45 százaléka németül, és 80 százalékuk legalább az egyiken. Mekkora eséllyel beszéli valaki mindkettőt?', TR('v', venn2({ A: 'angol', B: 'német', t: { a: '0,35', ab: '0,25', b: '0,2', ki: '0,2' }, r: ['ta', 'tab', 'tb', 'tki'] }), 'angol 0,6, német 0,45, unió 0,8', 600), sor('blue', '?', 'P(A) = 0,6;   P(N) = 0,45;   P(A ∪ N) = 0,8')),
       S('Ha összeadod a két esélyt, a metszetet kétszer veszed. Ezért egyszer le kell vonni.', kiemelt('purple', 'Összeadási tétel', 'P(A ∪ B) = P(A) + P(B) − P(A ∩ B)')),
-      S('Rendezd a metszetre! 0,6 meg 0,45 mínusz 0,8, az 0,25.', M('v', 'tab'), SZIN('v', [['ab', 'sarga']]), sor('green', '1', '0,6 + 0,45 − 0,8 = 0,25')),
+      S('Írd be a számokat: 0,8 egyenlő 0,6 meg 0,45 mínusz a metszet esélye, jelölje ezt m. Hozzáadunk m-et, és összevonunk: 0,8 meg m egyenlő 1,05.', lev('0,8', '0,6 + 0,45 − m', '+ m'), lev('0,8 + m', '1,05', '− 0,8')),
+      S('Kivonunk 0,8-et: a metszet esélye 0,25.', M('v', 'tab'), SZIN('v', [['ab', 'sarga']]), lev('m', '0,25')),
       S('Innen minden rész megvan: csak angolul 0,35, csak németül 0,2, egyiken sem 0,2.', M('v', 'ta', 'tb', 'tki'), telj(ELL('0,35 + 0,25 + 0,2 + 0,2 = 1'))),
       S('És pontosan az egyiken? 0,35 meg 0,2, az 0,55.', telj(valasz('mindkettő: <b>0,25</b>      pontosan az egyik: <b>0,55</b>'))),
     ] },

@@ -2,18 +2,23 @@
 // Hivatalos (OH) emelt szintű feladatok (7 feladatrész, 36 pont): 2026. okt. 4. a), 2026. okt. 5. b), 2021. máj. 9. b), 2020. okt. 7. a),
 // 2022. okt. 6. a), 2020. máj. 9. a) és b); a pontozás a javítási-értékelési útmutatókból. Egy saját gyakorló feladat (árazás) és a házi kihívás.
 // Már más videóban: 2022. máj. 3. a) (1.1 E), 2020. máj. 8. a) és 2025. máj. 1. a) (6.2 E), 2025. máj. 5. a) (6.3 E): csak visszautalás.
-// Az emelt tananyag példáit nem ismétli. Visszatérő elem: a szorzó-doboz. Párja: ../emelt_tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 21. (A hosszabb feladatok két diára bontva: kártya + ötlet, majd a megoldás.)
-const { sor, jegyzet, eredmeny, valasz, feladat, pontok, cs, tort, SZUNET } = require('../../../../engine/elemek');
+// Az emelt tananyag példáit nem ismétli. Visszatérő elem: a szorzó-doboz. Párja: ../emelt_tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 22. (A hosszabb feladatok két diára bontva: kártya + ötlet, majd a megoldás.)
+const { sor, jegyzet, eredmeny, valasz, feladat, pontok, cs, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const telj = (e) => ({ ...e, teljes: true });
+// levezetés rögzített szélességű hasábokkal (így a hosszú soroknál is egymás alatt maradnak az egyenlőségjelek)
+const HAS = (w, html) => `<span style="display:inline-block;min-width:${w}px;white-space:nowrap">${html}</span>`;
+const LEGL = (b, j, muv, o) => lev(b, j, muv, { jel: '≥', ...o });
+const AT = (b, j, muv, o) => lev(HAS(110, b), HAS(610, j), muv, o);
+const FV = (b, j, muv, o) => lev(HAS(200, b), HAS(900, j), muv, o);
 const T = tort;
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const N2 = (x) => `${x}<sup>2</sup>`;
 // egy feladat két diára: az első k lépés (kártya + ötlet) az első dián, a többi (megoldás) a másodikon
 const BONT = (s, k, cim2) => [{ kicker: s.kicker, title: s.title, steps: s.steps.slice(0, k) }, { kicker: s.kicker, title: cim2, steps: s.steps.slice(k) }];
-const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
-  show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
+const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
+  show: [telj(feladat(n, szint, forras, pont, html)), telj({ ...SZUNET().show, eltunik: true })] });
 
 // ---- Szorzó-doboz (a 7.2 mindhárom videójában ugyanez) ----
 //   szorzo(['régi', 'új'], ['1,2'], o): dobozok balról jobbra, köztük nyíl a szorzóval. Kulcsok: b0 (látszik), n1, b1, n2, b2 … (rejtve),
@@ -124,7 +129,7 @@ module.exports = {
         'Ádám hétvégi házának felülnézete egy <b>7 m × 4 m</b>-es téglalap. A tetőre lehulló csapadékot az ereszcsatornák négy nagy, kezdetben üres (fedett) hordóba vezetik. A hordók forgáshenger alakúak, belső átmérőjük <b>40 cm</b>, magasságuk <b>90 cm</b>. Egy zivatar alkalmával <b>15 mm</b> csapadék hullott (minden vízszintes felületen 15 mm magasan állna az esővíz). A zivatar közben a tetőre lehullott csapadék <b>95%</b>-a összegyűlt a hordókban.\na) A zivatar után mindegyik hordóban ugyanolyan magasan állt a víz. Mekkora ez a magasság?'),
       { say: 'A csapadéknál a ház felülnézete számít: 7-szer 4, az 28 négyzetméter. 15 milliméter az 0,015 méter, így 28-szor 0,015, az 0,42 köbméter víz esett a tetőre.', show: sor('blue', '1', '28 m² · 0,015 m = 0,42 m³') },
       { say: 'Ennek 95 százaléka jutott a hordókba: 0,42-szer 0,95, az 0,399 köbméter. Egy hordóba ennek a negyede, kb. 0,1 köbméter.', show: [SZD('e', ['0,42 m³', '0,399 m³'], ['0,95'], { cim: ['a tetőre esett', 'a hordókban'], latszik: true }), sor('purple', '2', '0,399 : 4 ≈ 0,1 m³ hordónként')] },
-      { say: 'Egy hordó alapterülete 0,2 a négyzeten szorozva pivel, kb. 0,126 négyzetméter. A vízmagasság a térfogat osztva az alapterülettel: kb. 0,79 méter.', show: sor('green', '3', `T = ${N2('0,2')} · π ≈ 0,126 m²      h = ${T('0,1', '0,126')} ≈ <b>0,79 m</b>`) },
+      { say: 'Egy hordó alapterülete 0,2 a négyzeten szorozva pivel, kb. 0,126 négyzetméter. A térfogat az alapterület szorozva a magassággal: 0,126-szer h egyenlő 0,1. Osztunk 0,126-tal: h kb. 0,79 méter.', show: [sor('green', '3', `a hordó alapterülete:   ${N2('0,2')} · π ≈ 0,126 m²`), lev('0,126 · h', '0,1', ': 0,126'), lev('h', '<b>0,79</b>', 'méter', { jel: '≈' })] },
       { say: 'Ellenőrzés: 79 centi kevesebb, mint a hordó 90 centis magassága, tehát nem folyt túl.', show: ELL('79 cm &lt; 90 cm: a víz elfér a hordóban ✓') },
       { say: 'A víz kb. 79 centi magasan áll. Ez 5 pont.', show: [valasz('kb. <b>79 cm</b> magasan'), pontok('28 m²: 1 pont + 0,42 m³: 1 pont + 0,399 m³ (0,1 m³ hordónként): 1 pont + 0,126 m²: 1 pont + 79 cm: 1 pont')] },
     ] }, 2, '4. megoldás: 95 százalék a hordókban'),
@@ -132,16 +137,17 @@ module.exports = {
       KARTYA('Az ötödik egy gyakorló feladat. Egy kereskedő nettó 12 ezer forintért szerez be egy terméket, amelyre 27 százalék áfa jön. Később 20 százalékos akciót tervez, és azt szeretné, hogy az akció alatt is legalább 25 százalékos legyen a haszonkulcsa. Legalább mekkora bruttó listaárat adjon meg, egész forintra?', 5, 2, 'Gyakorló feladat', null,
         'Egy kereskedő egy terméket nettó <b>12 000 Ft</b>-ért szerez be; a termékre <b>27%</b> áfa vonatkozik. Később <b>20%</b>-os akciót tervez, és azt szeretné, hogy a haszonkulcsa az akció alatt is legalább <b>25%</b> legyen.\nLegalább mekkora bruttó listaárat adjon meg (egész forintra)? Hány százalékos ekkor az árrés az akció alatt?'),
       { say: 'A hasznot nettóban számoljuk. Az akciós nettó árnak legalább 12 ezerszer 1,25-nek, vagyis 15 ezer forintnak kell lennie.', show: sor('blue', '1', 'akciós nettó ár ≥ 12 000 · 1,25 = 15 000 Ft') },
-      { say: 'Most visszafelé lépkedünk a szorzóláncon. Az akció előtti nettó ár: 15 ezer osztva 0,8-del, az 18 750 forint. A bruttó listaár: 18 750-szer 1,27, az 23 812,5 forint.',
-        show: [SZD('a', ['18 750', '15 000'], ['0,8'], { cim: ['nettó listaár', 'akciós nettó'], latszik: true }), sor('purple', '2', '15 000 : 0,8 = 18 750 Ft (nettó)      18 750 · 1,27 = 23 812,5 Ft (bruttó)')] },
-      { say: 'Itt a kerekítés iránya számít! Ha lefelé kerekítenénk, a haszonkulcs egy hajszállal 25 százalék alá esne. Ezért felfelé kerekítünk: 23 813 forint.', show: sor('green', '3', 'legalább 23 812,5 Ft   ⟶   felfelé: <b>23 813 Ft</b>') },
-      { say: 'Az árrés az akció alatt: a haszon 3000 forint, az akciós nettó ár 15 ezer. 3000 osztva 15 ezerrel, az 20 százalék.', show: [sor('blue', '4', `árrés: ${T('3000', '15 000')} = <b>20%</b>`), ELL('23 813 : 1,27 · 0,8 ≈ 15 000,3 ≥ 15 000 ✓')] },
+      { say: 'Most visszafelé lépkedünk a szorzóláncon. Az akció előtti nettó listaár legyen x. x-szer 0,8 legalább 15 ezer. Osztunk 0,8-del: x legalább 18 750 forint.',
+        show: [SZD('a', ['x', 'x · 0,8'], ['0,8'], { cim: ['nettó listaár', 'akciós nettó'], latszik: true }), LEGL('x · 0,8', '15 000', ': 0,8'), LEGL('x', '18 750', '· 1,27   (áfa)')] },
+      { say: 'Jön rá az áfa: mindkét oldalt szorozzuk 1,27-tel. A bruttó listaár legalább 23 812,5 forint.', show: LEGL('1,27x', '23 812,5', 'Ft bruttó') },
+      { say: 'Itt a kerekítés iránya számít! Ha lefelé kerekítenénk, a haszonkulcs egy hajszállal 25 százalék alá esne. Ezért felfelé kerekítünk: 23 813 forint.', show: sor('green', '2', 'legalább 23 812,5 Ft   ⟶   felfelé: <b>23 813 Ft</b>') },
+      { say: 'Az árrés az akció alatt: a haszon 3000 forint, az akciós nettó ár 15 ezer. 3000 osztva 15 ezerrel, az 20 százalék.', show: [sor('blue', '3', `árrés: ${T('3000', '15 000')} = <b>20%</b>`), ELL('23 813 : 1,27 · 0,8 ≈ 15 000,3 ≥ 15 000 ✓')] },
       { say: 'A bruttó listaár legalább 23 813 forint, az árrés 20 százalék.', show: valasz('legalább <b>23 813 Ft</b>;   az árrés <b>20%</b>') },
     ] }, 2, '5. megoldás: visszafelé a láncon'),
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő', steps: [
       { say: 'És itt a videó eleji kérdés! 25 százalékos haszonkulcs vagy 25 százalékos árrés: melyik a drágább? Legyen a beszerzési ár most is 12 ezer forint.', show: sor('blue', '❓', '25% haszonkulcs   vs.   25% árrés   (B = 12 000 Ft)') },
       { say: 'Haszonkulccsal az alap a beszerzési ár: 12 ezerszer 1,25, az 15 ezer forint.', show: sor('purple', '1', 'haszonkulcs: E = 12 000 · 1,25 = 15 000 Ft') },
-      { say: 'Árréssel az alap az eladási ár: a beszerzési ár az eladási ár 75 százaléka. Tehát az eladási ár 12 ezer osztva 0,75-tel, az 16 ezer forint.', show: sor('green', '2', 'árrés: B = 0,75 · E   ⟶   E = 12 000 : 0,75 = 16 000 Ft') },
+      { say: 'Árréssel az alap az eladási ár: a beszerzési ár az eladási ár 75 százaléka. Tehát 0,75-ször E egyenlő 12 ezer. Osztunk 0,75-tel: az eladási ár 16 ezer forint.', show: [sor('green', '2', 'árrés: a beszerzési ár az eladási ár 75%-a'), lev('0,75 · E', '12 000', ': 0,75'), lev('E', '16 000', 'Ft')] },
       { say: 'A 25 százalékos árrés a drágább! Az ugyanis 33,3 százalékos haszonkulcsnak felel meg.', show: valasz('a <b>25%-os árrés</b> a drágább (= 33,3% haszonkulcs)') },
     ] },
     ...BONT({ kicker: '6. feladat', title: 'A legelő valódi területe', steps: [
@@ -150,8 +156,9 @@ module.exports = {
       { say: 'Az ötlet: az AC átló két háromszögre bontja a négyszöget. Az ABC háromszögben két oldal és a közbezárt szög adott, az ACD háromszög pedig derékszögű. A végén a valódi területet a meghirdetetthez viszonyítjuk.', show: sor('blue', '💡', 'AC átló ⟶ ABC (két oldal + szög) és ACD (derékszögű)      alap: a meghirdetett 0,9 ha') },
       { say: 'Az AC átló két háromszögre bontja a négyszöget. Az ABC háromszögben két oldal és a közbezárt szög adott: a terület 126-szor 65-ször szinusz 122,5 fok, per 2. Kb. 3454 négyzetméter.',
         show: [{ ...A.abra('g', LEGELO, 'a legelő vázlata, AC átlóval'), bal: true, w: 520 }, cs('g', { mutat: ['atlo'], szin: [['t1', 'kek']] }), sor('blue', '1', `T<sub>ABC</sub> = ${T('126 · 65 · sin 122,5°', '2')} ≈ 3454 m²`)] },
-      { say: 'Az AC átló a koszinusztételből: 126 a négyzeten plusz 65 a négyzeten mínusz 2-szer 126-szor 65-ször koszinusz 122,5 fok. Ebből AC kb. 170 méter.', show: sor('purple', '2', `AC = √(${N2('126')} + ${N2('65')} − 2 · 126 · 65 · cos 122,5°) ≈ 170 m`) },
-      { say: 'Az ACD háromszög derékszögű, D-nél. Pitagorasz-tétellel AD egyenlő gyök alatt 170 a négyzeten mínusz 80 a négyzeten, az 150 méter. A terület 150-szer 80 per 2, az 6000 négyzetméter.', show: [cs('g', { szin: [['t2', 'zold']] }), sor('green', '3', `AD = √(${N2('170')} − ${N2('80')}) = 150 m      T<sub>ACD</sub> = ${T('150 · 80', '2')} = 6000 m²`)] },
+      { say: 'Az AC átló a koszinusztételből: AC a négyzeten egyenlő 126 a négyzeten plusz 65 a négyzeten mínusz 2-szer 126-szor 65-ször koszinusz 122,5 fok. Ez kb. 28 902. Gyököt vonunk: AC kb. 170 méter.', show: [AT('AC²', `${N2('126')} + ${N2('65')} − 2 · 126 · 65 · cos 122,5°`), AT('AC²', '28 902', '√', { jel: '≈' }), AT('AC', '170', 'm', { jel: '≈' })] },
+      { say: 'Az ACD háromszög derékszögű, D-nél. Pitagorasz-tétellel AD a négyzeten egyenlő 170 a négyzeten mínusz 80 a négyzeten, az 22 500. Gyököt vonunk: AD egyenlő 150 méter.', show: [cs('g', { szin: [['t2', 'zold']] }), AT('AD²', `${N2('170')} − ${N2('80')}`, null, { uj: true }), AT('AD²', '22 500', '√'), AT('AD', '150', 'm')] },
+      { say: 'Az ACD háromszög területe 150-szer 80 per 2, az 6000 négyzetméter.', show: sor('green', '2', `T<sub>ACD</sub> = ${T('150 · 80', '2')} = 6000 m²`) },
     ] }, 2, '6. megoldás: két háromszög'),
     { kicker: '6. feladat', title: '6. megoldás: a százalék', steps: [
       { say: 'A legelő területe 3454 plusz 6000, az 9454 négyzetméter, vagyis 0,9454 hektár.', show: sor('blue', '1', '3454 + 6000 = 9454 m² = 0,9454 ha') },
@@ -170,17 +177,21 @@ module.exports = {
       { say: 'A napi bevétel 25,2 millió tallér lenne. Ez 4 pont.', show: [valasz('<b>25 200 000</b> tallér'), pontok('90 000 utazás: 1 pont + 18 000 bliccelés: 1 pont + 72 000 fizető: 1 pont + 25 200 000 tallér: 1 pont')] },
     ] }, 2, '7. a) megoldás: 350 talléros jegy'),
     { kicker: '7. feladat', title: 'Melyik jegyárnál maximális a bevétel?', steps: [
-      { say: 'A b) kérdés 12 pontért: hány talléros jegyárnál lenne maximális a napi bevétel? Állítsd meg a videót, és próbáld meg!', pause: 5,
-        show: [telj(feladat(7, 3, '2020. május · emelt, II. rész, 9. b)', 12, 'b) Hány talléros vonaljegy esetén lenne maximális a napi bevétel?')), telj(SZUNET().show)] },
+      { say: 'A b) kérdés 12 pontért: hány talléros jegyárnál lenne maximális a napi bevétel? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
+        show: [telj(feladat(7, 3, '2020. május · emelt, II. rész, 9. b)', 12, 'b) Hány talléros vonaljegy esetén lenne maximális a napi bevétel?')), telj({ ...SZUNET().show, eltunik: true })] },
       { say: 'Legyen x az 5 talléros változások száma. A jegyár 300 plusz 5x, az utazások száma 100 ezer mínusz 1000x. A modell miatt x egész, és mínusz 11-nél nagyobb, 31-nél kisebb.', show: sor('blue', '1', 'jegyár: 300 + 5x      utazás: 100 000 − 1000x      (−11 &lt; x &lt; 31, x egész)') },
-      { say: 'A bliccelők aránya 10 plusz x százalék, tehát a fizetők aránya 90 mínusz x százalék. A fizetők száma 1000 mínusz 10x, szorozva 90 mínusz x-szel, kibontva 10x négyzet mínusz 1900x plusz 90 ezer.', show: sor('purple', '2', `fizetők: (100 000 − 1000x) · ${T('90 − x', '100')} = 10${N2('x')} − 1900x + 90 000`) },
-      { say: 'A bevétel a fizetők száma szorozva a jegyárral. Kibontva: 50 x a köbön, mínusz 6500 x négyzet, mínusz 120 ezer x, plusz 27 millió.', show: sor('purple', '3', `f(x) = (10${N2('x')} − 1900x + 90 000)(300 + 5x) = 50x<sup>3</sup> − 6500${N2('x')} − 120 000x + 27 000 000`) },
-      { say: 'Ez egy harmadfokú függvény: a maximumát deriválással keressük. A derivált 50-szer 3x négyzet mínusz 260x mínusz 2400.', show: sor('green', '4', `f′(x) = 50(3${N2('x')} − 260x − 2400)`) },
+      { say: 'A bliccelők aránya 10 plusz x százalék, tehát a fizetők aránya 90 mínusz x százalék. A fizetők száma 1000 mínusz 10x, szorozva 90 mínusz x-szel, kibontva 10x négyzet mínusz 1900x plusz 90 ezer.', show: [FV('fizetők', `(100 000 − 1000x) · ${T('90 − x', '100')}`, 'egyszerűsítés 100-zal'), FV('', '(1000 − 10x)(90 − x)', 'zárójelbontás'), FV('', `10${N2('x')} − 1900x + 90 000`)] },
+      { say: 'A bevétel a fizetők száma szorozva a jegyárral. Kibontva: 50 x a köbön, mínusz 6500 x négyzet, mínusz 120 ezer x, plusz 27 millió.', show: [FV('f(x)', `(10${N2('x')} − 1900x + 90 000)(300 + 5x)`, 'zárójelbontás', { uj: true }), FV('', `50x<sup>3</sup> − 6500${N2('x')} − 120 000x + 27 000 000`)] },
+    ] },
+    { kicker: '7. feladat', title: '7. b) megoldás: a derivált zérushelyei', steps: [
+      { say: 'Ez egy harmadfokú függvény: a maximumát deriválással keressük. A derivált 150 x négyzet mínusz 13 ezer x mínusz 120 ezer. Kiemelünk 50-et: 50-szer 3x négyzet mínusz 260x mínusz 2400.', show: [FV('f(x)', `50x<sup>3</sup> − 6500${N2('x')} − 120 000x + 27 000 000`, 'deriválás'), FV('f′(x)', `150${N2('x')} − 13 000x − 120 000`, '50 kiemelése'), FV('', `50(3${N2('x')} − 260x − 2400)`)] },
+      { say: 'Hol nulla a derivált? Az 50-nel oszthatunk: 3x négyzet mínusz 260x mínusz 2400 egyenlő nulla. Jöhet a megoldóképlet.', show: [lev(`50(3${N2('x')} − 260x − 2400)`, '0', ': 50', { uj: true }), lev(`3${N2('x')} − 260x − 2400`, '0', 'megoldóképlet')] },
+      { say: 'x egyenlő 260 plusz-mínusz gyök alatt 260 a négyzeten plusz 4-szer 3-szor 2400, osztva 6-tal. A gyök alatt 96 400 áll.', show: [lev('x<sub>1,2</sub>', T(`260 ± √(${N2('260')} + 4 · 3 · 2400)`, '2 · 3')), lev('x<sub>1,2</sub>', T('260 ± √96 400', '6'))] },
+      { say: 'A két zérushely: x kb. mínusz 8,41 és kb. 95,08. Az utóbbi kívül esik a megengedett tartományon, mert x kisebb 31-nél.', show: [lev('x<sub>1</sub>', '−8,41', null, { jel: '≈' }), lev('x<sub>2</sub>', '95,08', 'nem lehet, mert x &lt; 31', { jel: '≈' })] },
     ] },
     { kicker: '7. feladat', title: '7. b) megoldás: a maximum', steps: [
-      { say: 'A derivált zérushelyei: x kb. mínusz 8,41 és kb. 95,08. Az utóbbi kívül esik a megengedett tartományon.', show: sor('blue', '1', 'f′(x) = 0:   x ≈ −8,41   vagy   x ≈ 95,08 (nem lehet, mert x &lt; 31)') },
-      { say: 'Mínusz 8,41-nél a derivált pozitívból negatívba vált, ezért ott a függvénynek maximuma van.', show: sor('purple', '2', 'f′: + ⟶ −   ⟹   x ≈ −8,41-nél maximum') },
-      { say: 'De x csak egész lehet! Ezért meg kell nézni a két szomszédos egészet: f mínusz 8 az 27 518 400, f mínusz 9 az 27 517 050. A mínusz 8 a jobb.', show: sor('green', '3', 'f(−8) = 27 518 400   &gt;   f(−9) = 27 517 050') },
+      { say: 'Mínusz 8,41-nél a derivált pozitívból negatívba vált, ezért ott a függvénynek maximuma van.', show: sor('purple', '1', 'f′: + ⟶ −   ⟹   x ≈ −8,41-nél maximum') },
+      { say: 'De x csak egész lehet! Ezért meg kell nézni a két szomszédos egészet: f mínusz 8 az 27 518 400, f mínusz 9 az 27 517 050. A mínusz 8 a jobb.', show: sor('green', '2', 'f(−8) = 27 518 400   &gt;   f(−9) = 27 517 050') },
       { say: 'x egyenlő mínusz 8: a jegyár 300 mínusz 40, vagyis 260 tallér. Ellenőrzés: ekkor 108 ezer utazás van, a bliccelés 2 százalék, a fizetők 105 840-en vannak, és 105 840-szer 260 valóban 27 518 400.', show: ELL('108 000 · 0,98 = 105 840 fizető;   105 840 · 260 = 27 518 400 ✓') },
       { say: 'A napi bevétel 260 talléros jegyárnál lenne maximális. Vagyis olcsóbb jeggyel több a bevétel! Ez 12 pont.', show: [valasz('<b>260 tallér</b>os jegyárnál'), telj(pontok('a bevételfüggvény felírása 7 pont + derivált és zérushely 2 pont + a maximum indoklása 1 pont + az egész helyek (−8, −9) vizsgálata és a válasz 2 pont'))] },
       { say: 'A tipikus hiba: a mínusz 8,41-et kerekíteni, és a két szomszédos egész helyet nem összehasonlítani. Itt szerencsére a kerekítés is mínusz 8-at adna, de az indoklásért pont jár.', show: jegyzet('Egész változónál: a két szomszédos egész helyen is számold ki az értéket!') },

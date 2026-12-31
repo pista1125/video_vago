@@ -1,8 +1,8 @@
 // Érettségi · 15. Statisztika · 15.2 Középértékek és szóródás · EMELT TANANYAG
 // Kvartilisek, dobozdiagram készítése, kiugró érték, a mutatók változása eltoláskor és szorzáskor, a szórásnégyzet gyorsított képlete,
 // összevont átlag és szórás, osztályközepek, hiányzó adatok a szórásból. Hivatalos feladat nincs benne (azok: ../emelt_feladatmegoldas).
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 19. Ábrák: ../abrak152.js és ../../diagram.js. Minden adat kitalált.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, igaz, hamis, tort, cs, SZUNET, D, telj, S, TR, SZ, M, ELL, OTLET, MIT } = require('../../kozos15');
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 20. Ábrák: ../abrak152.js és ../../diagram.js. Minden adat kitalált.
+const { sor, lev, kiemelt, jegyzet, eredmeny, valasz, igaz, hamis, tort, cs, SZUNET, D, telj, S, TR, SZ, M, ELL, OTLET, MIT } = require('../../kozos15');
 const { sorK, transzf } = require('../abrak152');
 
 const F3a = D.adatsor([3, 5, 6, 8, 9, 11, 14], { rendezve: true }), F3b = D.adatsor([2, 4, 5, 7, 9, 10, 12, 15], { rendezve: true });
@@ -101,17 +101,17 @@ module.exports = {
     ] },
     // 10
     { kicker: 'Gyorsított képlet', title: 'A szórásnégyzet másképp', steps: [
-      S('Három adattal vezetjük le, de bármennyivel ugyanígy megy. Az adatok a, b, c, az átlaguk m. A szórásnégyzet az eltérések négyzetének átlaga.', sor('blue', '1', `σ² = ${tort('(a − m)² + (b − m)² + (c − m)²', 3)}`)),
-      S('Bontsuk fel a négyzeteket! Lesz a négyzet, b négyzet, c négyzet, aztán mínusz 2m-szer a összeg, és 3-szor m négyzet.', sor('purple', '2', `σ² = ${tort('a² + b² + c² − 2m(a + b + c) + 3m²', 3)}`)),
-      S('Az a meg b meg c pont 3m, mert m az átlag. A középső tag így mínusz 6 m négyzet.', sor('amber', '3', 'a + b + c = 3m   ⟶   −2m · 3m = −6m²')),
-      S('Mínusz 6 meg 3, az mínusz 3 m négyzet. Osztva 3-mal: mínusz m négyzet.', sor('green', '4', `σ² = ${tort('a² + b² + c²', 3)} − m²`)),
+      S('Három adattal vezetjük le, de bármennyivel ugyanígy megy. Az adatok a, b, c, az átlaguk m. A szórásnégyzet az eltérések négyzetének átlaga. Ezeket a négyzeteket fogjuk felbontani.', lev('σ²', tort('(a − m)² + (b − m)² + (c − m)²', 3), 'zárójelbontás')),
+      S('Lesz a négyzet, b négyzet, c négyzet, aztán mínusz 2m-szer az összeg, és 3-szor m négyzet. Az összeg viszont, a meg b meg c, pont 3m, mert m az átlag.', lev('', tort('a² + b² + c² − 2m(a + b + c) + 3m²', 3), 'a + b + c = 3m')),
+      S('Az összeg helyére 3m-et írunk: mínusz 2m-szer 3m, az mínusz 6 m négyzet.', lev('', tort('a² + b² + c² − 6m² + 3m²', 3), 'összevonás')),
+      S('Mínusz 6 meg 3, az mínusz 3 m négyzet. Osztva 3-mal: mínusz m négyzet.', lev('', `${tort('a² + b² + c²', 3)} − m²`)),
       S('Szavakkal: a négyzetek átlaga mínusz az átlag négyzete. Ezt jegyezd meg, mert rengeteget spórol!', kiemelt('blue', 'Gyorsított képlet', 'σ² = (a négyzetek átlaga) − (az átlag négyzete)')),
     ] },
     // 11
     { kicker: 'Gyorsított képlet', title: 'Próbáljuk ki!', steps: [
       S('Öt adat: 2, 3, 5, 6, 9. Írjuk mellé a négyzetüket: 4, 9, 25, 36, 81.', TR('t', F11, 'az adatok és a négyzetük: 4, 9, 25, 36, 81'), M('t', 'c1_1', 'c2_1', 'c3_1', 'c4_1', 'c5_1'), sor('blue', '1', '4, 9, 25, 36, 81')),
       S('Az adatok összege 25, a négyzeteké 155.', M('t', 'c6_0', 'c6_1'), sor('purple', '2', 'átlag: 25 : 5 = 5,      négyzetek átlaga: 155 : 5 = 31')),
-      S('31 mínusz 5 a négyzeten, az 6. A szórás gyök 6, körülbelül 2,45.', valasz('σ² = 31 − 25 = 6   ⟶   σ = √6 ≈ <b>2,45</b>')),
+      S('A szórásnégyzet 31 mínusz 5 a négyzeten, az 6. Gyököt vonunk: a szórás gyök 6, körülbelül 2,45.', lev('σ²', '31 − 5²'), lev('', '6', '√'), lev('σ', '√6 ≈ 2,45')),
       S('Ellenőrizzük a régi módon! Az eltérések mínusz 3, mínusz 2, 0, 1 és 4. A négyzetösszeg 30, osztva 5-tel 6. Stimmel!', ELL('(9 + 4 + 0 + 1 + 16) : 5 = 6')),
       S('Akkor a legjobb, ha az átlag nem egész szám. Tipikus hiba: az összeget emelik négyzetre a négyzetek összege helyett.', telj(jegyzet('155 : 5 = 31 a jó, nem 25² : 5!      Az eredmény sosem negatív.'))),
     ] },
@@ -128,7 +128,7 @@ module.exports = {
       S('Az A csoport szórása 6, a B-é 4. A közös szórás talán 5? Vagy a súlyozott átlaguk?', SZ('t', F13, 'két csoport: 12 fő, átlag 70, szórás 6; 18 fő, átlag 60, szórás 4')),
       S('A szórásokat nem szabad átlagolni. A gyorsított képletet fordítjuk meg: a négyzetek átlaga a szórásnégyzet meg az átlag négyzete. Az A-ban 36 meg 4900, a B-ben 16 meg 3600.', M('t', 'c1_4', 'c2_4'), sor('purple', '1', '6² + 70² = 4936,      4² + 60² = 3616')),
       S('A négyzetek átlagát már lehet súlyozni. 12-szer 4936 meg 18-szor 3616, osztva 30-cal, az 4144.', sor('blue', '2', `${tort('12 · 4936 + 18 · 3616', 30)} = 4144`)),
-      S('Ebből levonjuk a közös átlag, a 64 négyzetét. Marad 48, a gyöke körülbelül 6,93.', valasz('4144 − 64² = 48   ⟶   σ ≈ <b>6,93</b>')),
+      S('Ebből levonjuk a közös átlag, a 64 négyzetét. Marad 48, ez a szórásnégyzet. Gyököt vonunk: a közös szórás körülbelül 6,93.', lev('σ²', '4144 − 64²'), lev('', '48', '√'), lev('σ', '√48 ≈ <b>6,93</b>')),
       S('Nézd csak: nagyobb, mint mindkét csoporté! Mert a két csoport átlaga is távol van egymástól, és ez is szóródás.', jegyzet('6,93 > 6 > 4: a két átlag távolsága is növeli a szórást!')),
     ] },
     // 14
@@ -136,18 +136,26 @@ module.exports = {
       S('Ha csak osztályokat ismersz, a pontos adatok elvesztek. Ilyenkor mindenkit az osztály közepével helyettesítünk: 10, 30, 50, 70, 90.', TR('t', F14, 'osztályok 20 pontonként: 4, 8, 14, 10, 4 fő'), M('t', 'c1_2', 'c2_2', 'c3_2', 'c4_2', 'c5_2'), OTLET('osztályközép = a két határ átlaga')),
       S('Az átlag: 4-szer 10, 8-szor 30, 14-szer 50, 10-szer 70 és 4-szer 90. Összesen 2040, osztva 40-nel 51.', sor('blue', '1', '2040 : 40 = 51')),
       S('A négyzetek összege: 4-szer 100, 8-szor 900, 14-szer 2500, 10-szer 4900 és 4-szer 8100. Ez 124 ezer, osztva 40-nel 3100.', sor('purple', '2', '124 000 : 40 = 3100')),
-      S('3100 mínusz 51 a négyzeten, az 499. A szórás körülbelül 22,3 pont.', valasz('√(3100 − 51²) = √499 ≈ <b>22,3</b>')),
+      S('A szórásnégyzet 3100 mínusz 51 a négyzeten, az 499. Gyököt vonunk: a szórás körülbelül 22,3 pont.', lev('σ²', '3100 − 51²'), lev('', '499', '√'), lev('σ', '√499 ≈ <b>22,3</b>')),
       S('Ez csak becslés, hiszen a valódi adatokat nem ismerjük. A gyakoriságokkal szorozni ne felejts el!', telj(jegyzet('Becsült érték! Minden közepet a gyakorisággal szorozz!'))),
     ] },
     // 15
     { kicker: 'Hiányzó adat', title: 'Két ismeretlen, két mutató', steps: [
       S('Öt adatból hármat ismersz: 3, 6 és 7. Az átlag 6, a szórás 2. Mi a másik kettő?', sor('blue', '?', '3,  6,  7,  x,  y      átlag: 6,   szórás: 2')),
-      S('Az átlagból jön az összeg: 5-ször 6, az 30. Ebből 16 megvan, tehát x meg y 14.', sor('purple', '1', 'x + y = 30 − 16 = 14')),
-      S('A szórásból jön a négyzetösszeg. A négyzetek átlaga 4 meg 36, vagyis 40, az összegük 200. Az ismerteké 9 meg 36 meg 49, az 94. Marad 106.', sor('purple', '2', 'x² + y² = 5 · (2² + 6²) − 94 = 106')),
-      S('Behelyettesítve y helyére 14 mínusz x-et: x négyzet mínusz 14x plusz 45 egyenlő 0. A gyökök 5 és 9.', sor('amber', '3', 'x² + (14 − x)² = 106   ⟶   x² − 14x + 45 = 0')),
-      S('A két hiányzó adat 5 és 9. Ellenőrzés: az eltérések négyzete 9, 0, 1, 1 és 9, ez összesen 20, osztva 5-tel 4, és a gyöke 2.', valasz('a hiányzó adatok: <b>5 és 9</b>'), ELL('(9 + 0 + 1 + 1 + 9) : 5 = 4 = 2²')),
+      S('Az első egyenletet az átlag adja: az öt adat összege osztva 5-tel, az 6. Szorzunk 5-tel: az összeg 30.', lev(tort('3 + 6 + 7 + x + y', 5), '6', '· 5'), lev('16 + x + y', '30', '− 16')),
+      S('Kivonjuk az ismertek összegét, a 16-ot: x meg y egyenlő 14.', lev('x + y', '14')),
+      S('A második egyenletet a szórás adja, a gyorsított képlettel: a négyzetek átlaga mínusz 6 a négyzeten, az 2 a négyzeten. Az ismertek négyzete 9, 36 és 49, az összegük 94. Hozzáadunk 36-ot: a négyzetek átlaga 40.', lev(`${tort('94 + x² + y²', 5)} − 6²`, '2²', '+ 36', { uj: true }), lev(tort('94 + x² + y²', 5), '40', '· 5')),
+      S('Szorzunk 5-tel: a négyzetösszeg 200. Kivonunk 94-et: x négyzet meg y négyzet egyenlő 106.', lev('94 + x² + y²', '200', '− 94'), lev('x² + y²', '106')),
     ] },
     // 16
+    { kicker: 'Hiányzó adat', title: 'Az egyenletrendszer megoldása', steps: [
+      S('Két egyenletünk van: x meg y egyenlő 14, és x négyzet meg y négyzet egyenlő 106. Az elsőből y egyenlő 14 mínusz x.', lev('x + y', '14', '− x'), lev('y', '14 − x')),
+      S('Ezt beírjuk a másodikba y helyére, és felbontjuk a zárójelet: 196 mínusz 28x meg x négyzet.', lev('x² + (14 − x)²', '106', 'zárójelbontás', { uj: true }), lev('x² + 196 − 28x + x²', '106', '− 106')),
+      S('Kivonunk 106-ot, és összevonunk: 2 x négyzet mínusz 28x meg 90 egyenlő 0. Osztunk 2-vel: x négyzet mínusz 14x meg 45 egyenlő 0.', lev('2x² − 28x + 90', '0', ': 2'), lev('x² − 14x + 45', '0')),
+      S('Jöhet a megoldóképlet! A gyök alatt 196 mínusz 180, az 16, a gyöke 4. 14 meg 4 fele 9, 14 mínusz 4 fele 5.', lev('x<sub>1,2</sub>', `${tort('14 ± √(14² − 4 · 45)', 2)} = ${tort('14 ± 4', 2)}`), lev('x<sub>1</sub>', '9,      x<sub>2</sub> = 5')),
+      S('Ha x egyenlő 9, akkor y 5, és fordítva. A két hiányzó adat tehát 5 és 9. Ellenőrzés: az eltérések négyzete 9, 0, 1, 1 és 9, ez összesen 20, osztva 5-tel 4, és a gyöke 2.', valasz('a hiányzó adatok: <b>5 és 9</b>'), ELL('(9 + 0 + 1 + 1 + 9) : 5 = 4 = 2²')),
+    ] },
+    // 17
     { kicker: 'Döntsd el!', title: 'Négy állítás a mutatókról', steps: [
       S('Négy állítás jön, dönts te is! Az első: ha minden adatot megszorzunk mínusz 3-mal, a szórás mínusz 3-szoros lesz. A szórás sosem negatív: 3-szoros lesz. Hamis.', hamis('minden adat · (−3)   ⟶   a szórás is · (−3)')),
       S('A második: ha a szórás 0, akkor minden adat egyenlő. Nemnegatív négyzetek összege csak úgy lehet 0, ha mindegyik 0. Igaz.', igaz('a szórás 0   ⟶   minden adat egyenlő')),
@@ -155,20 +163,20 @@ module.exports = {
       S('A negyedik: ha hozzáveszünk egy, az átlaggal egyenlő adatot, az átlag nem változik, a szórás pedig nem nőhet. A négyzetösszeg ugyanannyi, de eggyel többel osztunk. Igaz.', igaz('az átlaggal egyenlő új adat: az átlag marad, a szórás nem nő')),
       S('A harmadikat jegyezd meg! A vizsgán szívesen kérdezik, mi olvasható le a dobozdiagramról és mi nem.', jegyzet('Dobozdiagram: minimum, Q₁, medián, Q₃, maximum. Átlag nincs rajta!')),
     ] },
-    // 17
+    // 18
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
       { say: 'Most te jössz! Hat adat: 2, 4, 4, 5, 7, 14. a) Add meg a mediánt és a kvartiliseket! b) Kiugró érték-e a 14? c) Számítsd ki az átlagot és a szórást a gyorsított képlettel! d) Mennyi lesz az átlag és a szórás, ha minden adatot megszorzunk 2-vel, és hozzáadunk 1-et? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'Hat adat:  2, 4, 4, 5, 7, 14.\na)  Add meg a mediánt és a kvartiliseket!\nb)  Kiugró érték-e a 14 (az 1,5-szeres szabály szerint)?\nc)  Számítsd ki az átlagot és a szórást a gyorsított képlettel!\nd)  Mennyi lesz az átlag és a szórás, ha minden x adat helyett 2x + 1 áll?' }), telj(SZUNET().show)], pause: 5 },
     ] },
-    // 18
+    // 19
     { kicker: 'Gyakorlás', title: 'Megoldás: hat adat', steps: [
       S('Nézzük! a) A medián a 4 és az 5 átlaga, 4,5. Az alsó fél 2, 4, 4: Q1 4. A felső fél 5, 7, 14: Q3 7.', TR('d', F18, 'dobozdiagram: 2; 4; 4,5; 7, kiugró érték: 14'), sor('red', 'a', 'medián: 4,5,   Q₁ = 4,   Q₃ = 7')),
       S('b) A doboz hossza 3, a másfélszerese 4,5. A határ 7 meg 4,5, vagyis 11,5. A 14 kiugró.', M('d', 'd0_k'), sor('amber', 'b', '7 + 1,5 · 3 = 11,5 < 14   ⟶   kiugró')),
-      S('c) Az átlag 36 osztva 6-tal, 6. A négyzetek összege 306, az átlaguk 51. 51 mínusz 36, az 15, a szórás körülbelül 3,87.', sor('purple', 'c', 'átlag: 6,   σ = √(51 − 36) = √15 ≈ 3,87')),
+      S('c) Az átlag 36 osztva 6-tal, 6. A négyzetek összege 306, az átlaguk 51. A szórásnégyzet 51 mínusz 36, az 15. Gyököt vonunk: a szórás körülbelül 3,87.', sor('purple', 'c', 'átlag: 36 : 6 = 6'), lev('σ²', '51 − 6²'), lev('', '15', '√'), lev('σ', '√15 ≈ 3,87')),
       S('d) Nem kell újraszámolni! Az átlag 2-ször 6 meg 1, az 13. A szórás kétszeres, körülbelül 7,75.', sor('green', 'd', '2 · 6 + 1 = 13,      2 · √15 ≈ 7,75')),
       S('Ha d)-ben 8,75-öt kaptál, a szóráshoz is hozzáadtál 1-et. Az eltolás a szórást nem változtatja!', telj(valasz('a) <b>4;  4,5;  7</b>    b) <b>igen</b>    c) <b>6;  ≈ 3,87</b>    d) <b>13;  ≈ 7,75</b>')), telj(jegyzet('A +1 nem változtat a szóráson!'))),
     ] },
-    // 19
+    // 20
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       S('Foglaljuk össze! A kvartilisek a két fél mediánjai, páratlan elemszámnál a középső kimarad.', sor('blue', '1', 'Q₁, Q₃: az alsó és a felső fél mediánja')),
       S('Eltoláskor a szórás nem változik, szorzáskor a szorzó abszolút értékével szorzódik.', sor('green', '2', 'ax + b:   a szórás |a|-szoros')),

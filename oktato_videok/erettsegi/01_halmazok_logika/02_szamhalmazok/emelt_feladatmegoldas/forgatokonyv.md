@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–11. dia)
+3. **A lecke** (02–12. dia)
 
 ---
 
@@ -139,11 +139,20 @@ A negyedik ugyanennek a feladatnak a b) része. Egy ötpontú gráf pontjaihoz �
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az első három szám racionális. Két racionális szám összege is racionális, tehát A, B és C között megvan mind a 3 él.
+---
+
+## 06. dia – 4. megoldás: racionális vagy sem?
+
+🎙️ Hangfájl: **06**
+
+Az első három szám racionális. Két racionális szám összege is racionális, tehát A, B és C között megvan mind a 3 él.
 <sub>🖥️ képernyőn: A, B, C racionális   ⟹   3 él</sub>
 
-▸ D és E irracionális. Gyöktelenítsük E-t! Gyök 2 plusz 1 lesz belőle. D és E összege 1 mínusz gyök 2 plusz gyök 2 plusz 1, az 2. Racionális! Ez még egy él.
-<sub>🖥️ képernyőn: E = √2 + 1   ⟹   D + E = (1 − √2) + (√2 + 1) = 2   ⟹   1 él</sub>
+▸ D és E irracionális. Gyöktelenítsük E-t! Bővítünk gyök 2 plusz 1-gyel. A nevező 2 mínusz 1, vagyis 1 lesz, tehát E egyenlő gyök 2 plusz 1.
+<sub>🖥️ képernyőn: E = (√2 + 1)/((√2 − 1)(√2 + 1))   | a nevező: 2 − 1 = 1 | = √2 + 1</sub>
+
+▸ D és E összege 1 mínusz gyök 2 plusz gyök 2 plusz 1, az 2. Racionális! Ez még egy él.
+<sub>🖥️ képernyőn: D + E = (1 − √2) + (√2 + 1) | = 2   | racionális: 1 él</sub>
 
 ▸ Racionális és irracionális összege mindig irracionális, tehát több él nincs. Összesen 4.
 <sub>🖥️ képernyőn: ✓ rac. + irrac. = irrac.   ⟹   összesen 4 él</sub>
@@ -153,9 +162,9 @@ A negyedik ugyanennek a feladatnak a b) része. Egy ötpontú gráf pontjaihoz �
 
 ---
 
-## 06. dia – 5. feladat: Igaz vagy hamis?
+## 07. dia – 5. feladat: Igaz vagy hamis?
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **07**
 
 Az ötödik gyakorló feladat, és itt jön a videó eleji fejtörő is. Döntsd el mindhárom állításról, hogy igaz vagy hamis, és indokold!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Igaz vagy hamis? Válaszodat indokold!
@@ -181,9 +190,9 @@ c)  Két irracionális szám szorzata lehet racionális.</sub>
 
 ---
 
-## 07. dia – 6. feladat: Párba állítás
+## 08. dia – 6. feladat: Párba állítás
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **08**
 
 A hatodik gyakorló feladat a számosságról szól. Mutasd meg, hogy az egész számok és a 3-mal osztható egész számok halmaza ugyanolyan számosságú! És azt is, hogy a 0, 1 nyílt intervallum és a 2, 7 nyílt intervallum is!
 <sub>🖥️ képernyőn: 6. feladat ★★ (Gyakorló feladat): Mutasd meg párba állítással, hogy egyenlő számosságúak!
@@ -208,9 +217,9 @@ b)  ]0; 1[   és   ]2; 7[</sub>
 
 ---
 
-## 08. dia – 7. feladat: Két racionális szám között
+## 09. dia – 7. feladat: Két racionális szám között
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
 
 Az utolsó gyakorló feladat a legnehezebb. Bizonyítsd be, hogy bármely két különböző racionális szám között van irracionális szám!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Bizonyítsd be, hogy bármely két különböző racionális szám, a &lt; b között van irracionális szám!</sub>
@@ -224,18 +233,24 @@ Az utolsó gyakorló feladat a legnehezebb. Bizonyítsd be, hogy bármely két k
 
 ---
 
-## 09. dia – 7. megoldás
+## 10. dia – 7. megoldás
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **10**
 
 Legyen c egyenlő a plusz b mínusz a, szorozva gyök 2 per 2-vel. Ez a és b között van, mert gyök 2 per 2 nagyjából 0,707, tehát 0 és 1 közé esik.
 <sub>🖥️ képernyőn: c = a + (b − a) · (√2)/(2)      0 &lt; (√2)/(2) &lt; 1   ⟹   a &lt; c &lt; b</sub>
 
-▸ Miért irracionális? Tegyük fel, hogy c racionális! Akkor rendezzük át: gyök 2 egyenlő 2-szer c mínusz a, osztva b mínusz a-val.
-<sub>🖥️ képernyőn: ha c racionális lenne:   √2 = (2(c − a))/(b − a)</sub>
+▸ Miért irracionális? Tegyük fel, hogy c racionális, és fejezzük ki belőle a gyök 2-t!
+<sub>🖥️ képernyőn: indirekt feltevés:   c racionális</sub>
 
-▸ A jobb oldalon racionális számok összege, különbsége és hányadosa áll, és b mínusz a nem nulla. Ez racionális, a gyök 2 pedig nem az. Ellentmondás!
-<sub>🖥️ képernyőn: a jobb oldal racionális, a √2 irracionális   ⟹   ellentmondás</sub>
+▸ Mindkét oldalból elveszünk a-t: c mínusz a egyenlő b mínusz a, szorozva gyök 2 per 2-vel.
+<sub>🖥️ képernyőn: c = a + (b − a) · (√2)/(2)   | − a | c − a = (b − a) · (√2)/(2)   | · 2,   : (b − a)</sub>
+
+▸ Szorzunk 2-vel, és osztunk b mínusz a-val: 2-szer c mínusz a, osztva b mínusz a-val, egyenlő gyök 2.
+<sub>🖥️ képernyőn: (2(c − a))/(b − a) = √2</sub>
+
+▸ A bal oldalon racionális számok különbsége, szorzata és hányadosa áll, és b mínusz a nem nulla. Ez racionális, a gyök 2 pedig nem az. Ellentmondás!
+<sub>🖥️ képernyőn: a bal oldal racionális, a √2 irracionális   ⟹   ellentmondás</sub>
 
 ▸ Tehát c irracionális, és a és b között van. Kész a bizonyítás!
 <sub>🖥️ képernyőn: ✓ c irracionális, és a &lt; c &lt; b   ✓</sub>
@@ -245,9 +260,9 @@ Legyen c egyenlő a plusz b mínusz a, szorozva gyök 2 per 2-vel. Ez a és b k�
 
 ---
 
-## 10. dia – Mire figyelj?
+## 11. dia – Mire figyelj?
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **11**
 
 Nézzük, mit tanultunk! Részhalmazoknál minden elemről külön döntesz: ami eldőlt, az kiesik a számolásból.
 <sub>🖥️ képernyőn: részhalmazok: elemenként döntés;   ami eldőlt, kiesik</sub>
@@ -263,9 +278,9 @@ Nézzük, mit tanultunk! Részhalmazoknál minden elemről külön döntesz: ami
 
 ---
 
-## 11. dia – Összegzés és házi kihívás
+## 12. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **12**
 
 Ügyes voltál, három érettségi feladat, 11 pont, és négy gyakorló feladat! Jöjjön a házi kihívás: az 1-től 10-ig terjedő számok halmazának hány olyan részhalmaza van, amelyben az elemek összege páros?
 <sub>🖥️ képernyőn: Feladat ★★★ (Gyakorló feladat): H = {1; 2; 3; …; 10}.   Hány olyan részhalmaza van H-nak, amelyben az elemek összege páros? (Az üres halmaz elemeinek összege 0.)</sub>
@@ -278,4 +293,4 @@ Nézzük, mit tanultunk! Részhalmazoknál minden elemről külön döntesz: ami
 
 ---
 
-*Becsült hossz: kb. 8 perc.*
+*Becsült hossz: kb. 9 perc.*

@@ -2,7 +2,7 @@
 // Forrás: skillup-academy/src/components/math/graduation/topics/11-sikgeometria/05-egybevagosag (theory.tsx, az EMELT blokkok); weboldal-kulcs: e-egybevagosag.
 // Transzformációk egymás után, irányítástartás, egybevágóság bizonyításokban. A középszintű anyagra épül: ../tananyag; a feladatok: ../emelt_feladatmegoldas.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17. Ábrák: ../abrak115.js (GR, mozdul).
-const { sor, kiemelt, jegyzet, eredmeny, valasz, fej, tabla, cs, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, fej, tabla, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const T = require('../abrak115');
 
 const { GR, U } = T;
@@ -179,8 +179,10 @@ module.exports = {
       { say: 'Vegyünk egyetlen P pontot, a t 1-től x távolságra. Az első tükrözés után a másik oldalon van, szintén x távolságra.',
         show: [KETD, cs('k', { mutat: ['a'] }), sor('amber', '1', 'P-től P′-ig:   2x')] },
       { say: 'P vessző a t 2-től d mínusz x távolságra van. A második tükrözés ezt duplázza meg.', show: [cs('k', { mutat: ['d', 'b'] }), sor('green', '2', 'P′-től P″-ig:   2(d − x)')] },
-      { say: 'Összeadva: 2x meg 2d mínusz 2x, vagyis 2d. Az x kiesett, tehát minden pont ugyanannyit mozdul. Ez az eltolás.',
-        show: [sor('purple', '3', 'PP″ = 2x + 2(d − x) = <b>2d</b>'), jegyzet('Más helyzetű P-nél előjeles távolsággal ugyanez a számolás.')] },
+      { say: 'Adjuk össze a kettőt! PP két vessző egyenlő 2x meg 2-ször d mínusz x. Felbontom a zárójelet: 2x meg 2d mínusz 2x.',
+        show: [lev('PP″', '2x + 2(d − x)', 'zárójelbontás'), lev('PP″', '2x + 2d − 2x', 'összevonás')] },
+      { say: 'Az x kiesett, marad 2d. Tehát minden pont ugyanannyit mozdul: ez az eltolás.',
+        show: [lev('PP″', '<b>2d</b>'), jegyzet('Más helyzetű P-nél előjeles távolsággal ugyanez a számolás.')] },
       { say: 'És ha előbb a t 2-re tükrözöl? Akkor az eltolás az ellenkező irányba mutat. A sorrend tehát számít!', show: sor('red', '!', 'fordított sorrend ⟶ eltolás az <b>ellenkező</b> irányba') },
     ] },
     // 6
@@ -196,8 +198,9 @@ module.exports = {
     { kicker: 'Két tükrözés', title: 'Miért éppen 2φ?', steps: [
       { say: 'Megint egy pont elég. Az OP félegyenes és a t 1 szöge legyen alfa. A tükrözés után a másik oldalon is alfa.', show: [KETF, cs('f', { mutat: ['a'] }), sor('amber', '1', 'P-től P′-ig:   2α')] },
       { say: 'P vessző és a t 2 szöge legyen béta. A második tükrözés ezt is megduplázza.', show: [cs('f', { mutat: ['b'] }), sor('green', '2', 'P′-től P″-ig:   2β')] },
+      { say: 'Az egész elfordulás 2 alfa meg 2 béta. Kiemelem a 2-t: 2-ször alfa meg béta.', show: lev('∠POP″', '2α + 2β', 'kiemelés') },
       { say: 'Alfa meg béta éppen a két tengely szöge, fí. Az elfordulás tehát 2 fí, és az O-tól mért távolság végig ugyanaz.',
-        show: sor('purple', '3', '2α + 2β = 2(α + β) = <b>2φ</b>,   OP = OP′ = OP″') },
+        show: [lev('∠POP″', '2(α + β)', 'α + β = φ'), lev('∠POP″', '<b>2φ</b>'), sor('purple', '✓', 'OP = OP′ = OP″')] },
       { say: 'Különleges eset: ha a két tengely merőleges, akkor 2-szer 90, vagyis 180 fokos forgatást kapunk. Ez a középpontos tükrözés az O-ra.',
         show: eredmeny('t₁ ⊥ t₂ ⟶ 180° = középpontos tükrözés O-ra') },
       { say: 'Ezért igaz, hogy ha egy alakzatnak két merőleges szimmetriatengelye van, akkor középpontosan is szimmetrikus.', show: jegyzet('Két merőleges szimmetriatengely ⟶ szimmetriaközéppont is van.') },
@@ -278,10 +281,10 @@ module.exports = {
     // 15
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
       { say: 'Most te jössz! a) Két párhuzamos egyenes távolsága 3,5 centi. Milyen transzformáció a két tükrözés egymás után? b) Két egyenes 25 fokos szöget zár be. Mi lesz a két tükrözésből? c) Mekkora szöget zárjon be a két tengely, ha 120 fokos forgatást szeretnél? d) Lehet-e három tengelyes tükrözés eredménye eltolás? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
-        show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a) Két párhuzamos tengely távolsága 3,5 cm. Mi a két tükrözés eredménye?\nb) Két tengely szöge 25°. Mi a két tükrözés eredménye?\nc) Mekkora szögű tengelyek adnak 120°-os forgatást?\nd) Lehet-e három tengelyes tükrözés eredménye eltolás?' }), telj(SZUNET().show)], pause: 5 },
+        show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a) Két párhuzamos tengely távolsága 3,5 cm. Mi a két tükrözés eredménye?\nb) Két tengely szöge 25°. Mi a két tükrözés eredménye?\nc) Mekkora szögű tengelyek adnak 120°-os forgatást?\nd) Lehet-e három tengelyes tükrözés eredménye eltolás?' }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
       { say: 'Az a): eltolás, a tengelyekre merőlegesen, kétszer 3,5, vagyis 7 centivel.', show: sor('blue', 'a', 'eltolás a tengelyekre merőlegesen, 2 · 3,5 = <b>7 cm</b>-rel') },
       { say: 'A b): elforgatás a metszéspont körül 50 fokkal.', show: sor('green', 'b', 'elforgatás a metszéspont körül 2 · 25° = <b>50°</b>-kal') },
-      { say: 'A c): visszafelé a szög fele kell, 60 fok.', show: sor('amber', 'c', '120° : 2 = <b>60°</b>') },
+      { say: 'A c): a forgatás szöge 2 fí, és ez legyen 120 fok. Osztok 2-vel: fí egyenlő 60 fok.', show: [sor('amber', 'c', 'keressük a tengelyek szögét:'), lev('2φ', '120°', ': 2'), lev('φ', '<b>60°</b>')] },
       { say: 'A d): nem lehet. Három tükrözés irányításváltó, az eltolás pedig irányítástartó.', show: sor('purple', 'd', '<b>nem</b>: 3 tükrözés irányításváltó, az eltolás tartó') },
     ] },
     // 16

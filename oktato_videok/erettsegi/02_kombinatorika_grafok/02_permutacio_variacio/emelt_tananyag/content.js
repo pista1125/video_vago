@@ -1,7 +1,7 @@
 // Érettségi · 2. Kombinatorika és gráfok · 2.2 Permutáció és variáció · EMELT SZINTŰ KIEGÉSZÍTŐ (tananyag + feladatok)
 // Forrás: skillup-academy …/graduation/topics/02-kombinatorika-grafok/02-permutacio-variacio (emelt rész).
 // Az érettségi feladatok a ../emelt_feladatmegoldas videóban vannak. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 12.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const { piros: P, kek: K, zold: Z, sarga: S, lila: L } = A.C;
@@ -92,7 +92,8 @@ module.exports = {
     { kicker: 'Faktoriális', title: 'Faktoriálisos törtek', steps: [
       { say: 'Emelten a faktoriális algebrai kifejezésekben is megjelenik. A kulcs: a nagyobbik faktoriálist addig írd ki, amíg a kisebbik meg nem jelenik benne.', show: sor('blue', '1', `${tort('10!', '8!')} = ${tort('10 · 9 · 8!', '8!')} = 10 · 9 = 90`) },
       { say: 'Betűkkel ugyanígy. N plusz 1 faktoriális per n mínusz 1 faktoriális: kiírom az n plusz 1-et és az n-et, utána jön az n mínusz 1 faktoriális, azzal egyszerűsítek.', show: sor('purple', '2', `${tort('(n + 1)!', '(n − 1)!')} = ${tort('(n + 1) · n · (n − 1)!', '(n − 1)!')} = (n + 1) · n`) },
-      { say: 'Most már egyenletet is meg tudsz oldani. Mennyi n, ha ez a tört 30? N plusz 1-szer n egyenlő 30, és két szomszédos egész szám szorzata 30: 6-szor 5.', show: sor('green', '3', `${tort('(n + 1)!', '(n − 1)!')} = 30   ⟶   (n + 1) · n = 30   ⟶   n = 5`) },
+      { say: 'Most már egyenletet is meg tudsz oldani. Mennyi n, ha ez a tört 30? Az előbb láttuk, hogy a tört n plusz 1-szer n.', show: [lev(tort('(n + 1)!', '(n − 1)!'), '30', 'egyszerűsítés'), lev('(n + 1) · n', '30', '30 = 6 · 5')] },
+      { say: 'Két szomszédos egész szám szorzata 30: 6-szor 5. Tehát n egyenlő 5.', show: lev('n', '5') },
       { say: 'A másodfokú egyenletnek van egy negatív gyöke is, a mínusz 6. De a faktoriális csak nemnegatív egészre értelmes, ezért kiesik.', show: valasz('<b>n = 5</b>      (a −6 kiesik: n nemnegatív egész)') },
       { say: 'Mindig ellenőrizd a végén, hogy a gyök természetes szám-e!', show: jegyzet('A faktoriális csak nemnegatív egészre értelmes: ellenőrizd a gyököt!') },
     ] },

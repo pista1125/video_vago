@@ -2,42 +2,43 @@
 // Forrás: skillup-academy …/graduation/topics/12-trigonometria/02-egysegkor (theory.tsx, examples.tsx, emelt részek); weboldal-kulcs: e-egysegkor.
 // Épít a középszintű tananyagra (../tananyag): egységkör, előjelek, 180° − α, radián, sin²α + cos²α = 1. A feladatok: ../emelt_feladatmegoldas.
 // A grafikonok és az egyenletek a 12.4-ben, az addíciós tételek a 12.5-ben.
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17. Ábrák: ../abrak122.js (a cos a vízszintes kék, a sin a függőleges piros vetület).
-const { sor, kiemelt, jegyzet, eredmeny, valasz, fej, tabla, tort, cs, SZUNET } = require('../../../../engine/elemek');
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 18. Ábrák: ../abrak122.js (a cos a vízszintes kék, a sin a függőleges piros vetület).
+const { lev, indok, sor, kiemelt, jegyzet, eredmeny, valasz, fej, tabla, tort, cs, SZUNET } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const V = require('../abrak122');
 
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
+const NW = (x) => `<span style="display:inline-block;width:0;white-space:nowrap">${x}</span>`;   // a jobb oldal ne törjön két sorba
 const S2 = 'sin<sup>2</sup> α', C2 = 'cos<sup>2</sup> α', T2 = 'tg<sup>2</sup> α';
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const GR = (id, svg, leiras, w) => ({ ...A.abra(id, svg, leiras), bal: true, w: w || 640 });
 const g = V.ek(), gk = V.ek({ W: 600, H: 490, R: 182 });
 
-// ---- 3. dia: 765° ----
+// ---- 765° ----
 const a3 = g.forgas('a', 0, 765, 17);
 const SPIRAL = g.svg([a3.html, g.felirat('f', 765, { a: '765°', af: 100, p: 'P', c: '√2/2', s: '√2/2', m: 28, sh: 0.3 })]);
-// ---- 4. dia: −1200° ≡ 240°, 23π/6 ≡ −30° ----
+// ---- −1200° ≡ 240°, 23π/6 ≡ −30° ----
 const NAGY = g.svg([g.allas('p1', 240, { nev: '240°', szin: 'blue' }), g.allas('p2', -30, { nev: '−π/6', szin: 'purple' })]);
-// ---- 5. dia: α és −α ----
+// ---- α és −α ----
 const PAR = g.svg([g.allas('p', 50, { lathato: true, nev: 'P(cos α; sin α)', dn: [-12, -36], pa: 'middle', m: 28, iv: true }), g.tx('p', 0.33, 0.13, 'α', { szin: 'amber', lathato: true }), 
   g.allas('q', -50, { nev: 'P′(cos α; −sin α)', szin: 'purple', dn: [-12, 38], pa: 'middle', m: 28, iv: true, ivszin: 'purple' }), g.tx('q', 0.35, -0.14, '−α', { szin: 'purple' })]);
-// ---- 6. dia: téglalap ----
+// ---- téglalap ----
 const TEGL = gk.svg([gk.allas('p1', 35, { lathato: true, nev: 'α' }), gk.allas('p2', 145, { nev: '180° − α', szin: 'blue', m: 30 }), gk.allas('p3', 215, { nev: '180° + α', szin: 'purple', m: 30 }), gk.allas('p4', 325, { nev: '360° − α', szin: 'green', m: 30 })]);
-// ---- 7. dia: negyedfordulat ----
+// ---- negyedfordulat ----
 const F7 = 32, c7 = Math.cos(F7 * V.RAD), s7 = Math.sin(F7 * V.RAD);
 const NEGYED = gk.svg([gk.tolt('p', [[0, 0], [c7, 0], [c7, s7]], 'sarga', { lathato: true }), gk.allas('p', F7, { lathato: true, nev: 'P' }), gk.felirat('p0', F7, { c: 'cos α', lathato: true }), gk.tx('p0', 1.0, s7 * 0.4, 'sin α', { lathato: true, szin: 'red', a: 'start', d: [6, 0] }),
   gk.tolt('q', [[0, 0], [0, c7], [-s7, c7]], 'sarga'), gk.szak('q', [0, 0], [-s7, c7], { szin: 'purple', w: 6 }), gk.szak('q', [0, 0], [0, c7], { szin: 'blue', w: 10 }), gk.szak('q', [0, c7], [-s7, c7], { szin: 'red', w: 10 }), gk.pont('q', 90 + F7, 'P′', { szin: 'purple' }),
   gk.tx('q2', 0, c7 * 0.58, 'cos α', { szin: 'blue', a: 'start', d: [14, 0] }), gk.tx('q2', -s7 / 2, c7, 'sin α', { szin: 'red', d: [-2, 26], m: 28 }), gk.szak('der', [0.15 * c7, 0.15 * s7], [0.15 * (c7 - s7), 0.15 * (s7 + c7)], { szin: 'amber', w: 5 }), gk.szak('der', [0.15 * (c7 - s7), 0.15 * (s7 + c7)], [-0.15 * s7, 0.15 * c7], { szin: 'amber', w: 5 })], { xy: false });
-// ---- 9. dia: tangens az érintőn ----
+// ---- tangens az érintőn ----
 const t9 = Math.tan(42 * V.RAD), gt = V.ek({ W: 600, H: 520, R: 178, cx: 250 });
 const ERINTO = gt.svg([gt.szak('e', [1, -1.35], [1, 1.35], { szin: 'szurke', w: 5, lathato: true }), gt.allas('p', 42, { lathato: true, vet: false, iv: true }), gt.tx('p', 0.36, 0.14, 'α', { szin: 'amber', lathato: true }),
   gt.szak('t', [Math.cos(42 * V.RAD), Math.sin(42 * V.RAD)], [1, t9], { szagg: true, w: 5 }), gt.szak('t', [1, 0], [1, t9], { szin: 'purple', w: 12 }), gt.tx('t', 1, t9 / 2, 'tg α', { szin: 'purple', a: 'start', d: [18, 0] }), gt.tx('t', 1, t9, 'T(1; tg α)', { a: 'start', d: [18, -10], m: 32 }),
   gt.pont('q', 222, '180° + α', { szin: 'blue', dn: [30, 20], m: 30 }), gt.szak('n', [0, 0], [0, 1], { szin: 'red', w: 6 }), gt.tx('n', 0, 1, '90°: nincs metszéspont', { szin: 'red', d: [-16, -26], m: 28, a: 'end' })], { egy: false, xy: false });
-// ---- 11. dia: tg α = −3 ----
+// ---- tg α = −3 ----
 const f11 = 180 - Math.atan(3) / V.RAD, a11 = gk.forgas('a', 0, f11, 9);
 const HAROM = gk.svg([a11.html, gk.felirat('f0', f11, { a: 'α', p: 'P' }), gk.felirat('f', f11, { c: '−0,32', s: '0,95', m: 32 })]);
-// ---- 14. dia: a fejtörő ----
+// ---- a fejtörő ----
 const PAROK = g.svg([g.allas('p', 40, { lathato: true, nev: 'k°' }), g.allas('q', 140, { nev: '180° − k°', szin: 'purple', m: 28 })]);
 
 const O5 = '1fr 1fr 1fr 1fr';
@@ -139,35 +140,35 @@ module.exports = {
     ] },
     // 10
     { kicker: 'Azonosságok', title: 'Az alapösszefüggés két testvére', steps: [
-      { say: 'Indulj ki abból, hogy szinusz négyzet plusz koszinusz négyzet egyenlő 1! Ez minden valós szögre igaz.', show: sor('blue', '1', `${S2} + ${C2} = 1`) },
-      { say: 'Oszd el mindkét oldalt koszinusz négyzettel, ha az nem nulla! Tangens négyzet plusz 1 egyenlő 1 per koszinusz négyzet.', show: sor('purple', '2', `: ${C2}      ⟶      ${T2} + 1 = <b>${tort(1, C2)}</b>      (cos α ≠ 0)`) },
-      { say: 'Ugyanígy szinusz négyzettel osztva: 1 plusz kotangens négyzet egyenlő 1 per szinusz négyzet.', show: sor('green', '3', `: ${S2}      ⟶      1 + ctg<sup>2</sup> α = <b>${tort(1, S2)}</b>      (sin α ≠ 0)`) },
-      { say: 'Az elsőből rögtön megkapod a koszinusz négyzetét a tangensből. Ezt mindjárt használjuk.', show: eredmeny(`${C2} = ${tort(1, `1 + ${T2}`)}`) },
+      { say: 'Indulj ki abból, hogy szinusz négyzet plusz koszinusz négyzet egyenlő 1! Ez minden valós szögre igaz.', show: lev(`${S2} + ${C2}`, '1', `: ${C2}   (cos α ≠ 0)`) },
+      { say: 'Oszd el mindkét oldalt koszinusz négyzettel, ha az nem nulla! Tangens négyzet plusz 1 egyenlő 1 per koszinusz négyzet.', show: [lev(`${tort(S2, C2)} + 1`, tort(1, C2)), lev(`${T2} + 1`, `<b>${tort(1, C2)}</b>`)] },
+      { say: 'Ugyanígy szinusz négyzettel osztva: 1 plusz kotangens négyzet egyenlő 1 per szinusz négyzet.', show: [lev(`${S2} + ${C2}`, '1', `: ${S2}   (sin α ≠ 0)`, { uj: true }), lev('1 + ctg<sup>2</sup> α', `<b>${tort(1, S2)}</b>`)] },
+      { say: 'Az elsőben vedd mindkét oldal reciprokát! Rögtön megkapod a koszinusz négyzetét a tangensből. Ezt mindjárt használjuk.', show: eredmeny(`${C2} = ${tort(1, `1 + ${T2}`)}`) },
       { say: 'Ellenőrzés 60 fokra: a tangens négyzete 3, a koszinusz négyzete 1 per 4. Stimmel!', show: ELL(`α = 60°:   ${T2} = 3,   ${tort(1, '1 + 3')} = ${tort(1, 4)} = (${tort(1, 2)})<sup>2</sup> ✓`) },
     ] },
     // 11
     { kicker: 'Azonosságok', title: 'Tangensből szinusz és koszinusz', steps: [
       { say: 'Tudjuk, hogy a tangens alfa mínusz 3, és alfa pí ketted és pí között van. Mennyi a pontos koszinusz és szinusz?',
-        show: [GR('h', HAROM, 'egységkör, a sugár a második negyedben', 600), cs('h', { mutat: [...a11.keys, 'f0'], leir: 'a sugár a második negyedbe fordul' }), sor('blue', '1', `tg α = −3,   ${tort('π', 2)} &lt; α &lt; π`)] },
-      { say: 'A koszinusz négyzete 1 per 1 plusz 9, vagyis egy tized.', show: sor('purple', '2', `${C2} = ${tort(1, '1 + 9')} = ${tort(1, 10)}`) },
-      { say: 'A második negyedben a koszinusz negatív: mínusz 1 per gyök 10, gyöktelenítve mínusz gyök 10 per 10.', show: sor('blue', '3', `cos α = −${tort(1, '√10')} = <b>−${tort('√10', 10)}</b>`) },
-      { say: 'A szinusz a tangens szorozva a koszinusszal: mínusz 3-szor mínusz gyök 10 per 10, az 3 gyök 10 per 10. Pozitív, ahogy kell.', show: [cs('h', { mutat: ['f'] }), sor('red', '4', `sin α = tg α · cos α = <b>${tort('3√10', 10)}</b>`)] },
+        show: [GR('h', HAROM, 'egységkör, a sugár a második negyedben', 600), cs('h', { mutat: [...a11.keys, 'f0'], leir: 'a sugár a második negyedbe fordul' }), sor('blue', '•', `tg α = −3,   ${tort('π', 2)} &lt; α &lt; π`)] },
+      { say: 'A koszinusz négyzete 1 per 1 plusz tangens négyzet. Behelyettesítve 1 per 1 plusz 9, vagyis egy tized.', show: [lev(C2, tort(1, `1 + ${T2}`)), lev(C2, NW(`${tort(1, '1 + 9')} = ${tort(1, 10)}`), '√   (cos α &lt; 0)')] },
+      { say: 'Gyököt vonunk. A második negyedben a koszinusz negatív: mínusz 1 per gyök 10, gyöktelenítve mínusz gyök 10 per 10.', show: lev('cos α', NW(`−${tort(1, '√10')} = <b>−${tort('√10', 10)}</b>`)) },
+      { say: 'A szinusz a tangens szorozva a koszinusszal: mínusz 3-szor mínusz gyök 10 per 10, az 3 gyök 10 per 10. Pozitív, ahogy kell.', show: [cs('h', { mutat: ['f'] }), lev('sin α', 'tg α · cos α', null, { uj: true }), lev('sin α', NW(`−3 · (−${tort('√10', 10)}) = <b>${tort('3√10', 10)}</b>`))] },
       { say: 'Ellenőrzés: a négyzetek összege egy tized plusz kilenc tized, az 1.', show: telj(ELL(`${tort(1, 10)} + ${tort(9, 10)} = 1 ✓      (sin α-hoz ne vonj újra gyököt!)`)) },
     ] },
     // 12
     { kicker: 'Azonosságok', title: 'Kifejezés értéke a tangensből', steps: [
-      { say: 'Tangens alfa egyenlő 2. Mennyi a 3 szinusz plusz koszinusz per szinusz mínusz 4 koszinusz? Alfát nem is kell kiszámolni!', show: sor('blue', '1', `tg α = 2:      ${tort('3 sin α + cos α', 'sin α − 4 cos α')} = ?`) },
-      { say: 'Oszd el a számlálót és a nevezőt is koszinusz alfával! Ez nem nulla, mert létezik a tangens.', show: sor('purple', '2', `: cos α ≠ 0      ⟶      ${tort('3 tg α + 1', 'tg α − 4')} = ${tort('6 + 1', '2 − 4')} = <b>−3,5</b>`) },
-      { say: 'Ha négyzetes tagok vannak, és nincs nevező, akkor oszd el 1-gyel, vagyis szinusz négyzet plusz koszinusz négyzettel!', show: sor('blue', '3', `${S2} + sin α · cos α = ${tort(`${S2} + sin α · cos α`, `${S2} + ${C2}`)}`) },
-      { say: 'Most oszthatunk koszinusz négyzettel: tangens négyzet plusz tangens, per tangens négyzet plusz 1. Ez 6 ötöd, vagyis 1,2.', show: sor('purple', '4', `: ${C2}      ⟶      ${tort(`${T2} + tg α`, `${T2} + 1`)} = ${tort('4 + 2', '4 + 1')} = <b>1,2</b>`) },
+      { say: 'Tangens alfa egyenlő 2. Mennyi a 3 szinusz plusz koszinusz per szinusz mínusz 4 koszinusz? Alfát nem is kell kiszámolni!', show: [sor('blue', '❓', 'tg α = 2,      A = ?'), lev('A', tort('3 sin α + cos α', 'sin α − 4 cos α'), 'tagonként : cos α ≠ 0')] },
+      { say: 'Oszd el a számlálót és a nevezőt is koszinusz alfával! Ez nem nulla, mert létezik a tangens. Mindenhol tangens lesz, a helyére 2-t írunk: 7 per mínusz 2, vagyis mínusz 3,5.', show: [lev('', tort('3 tg α + 1', 'tg α − 4')), lev('', `${tort('6 + 1', '2 − 4')} = <b>−3,5</b>`)] },
+      { say: 'Nézzünk egy másikat: szinusz négyzet plusz szinusz szorozva koszinusszal. Négyzetes tagok vannak, és nincs nevező. Oszd el 1-gyel, vagyis szinusz négyzet plusz koszinusz négyzettel!', show: [lev('B', `${S2} + sin α · cos α`, ': 1', { uj: true }), lev('', tort(`${S2} + sin α · cos α`, `${S2} + ${C2}`), `tagonként : ${C2}`)] },
+      { say: 'Most oszthatunk koszinusz négyzettel: tangens négyzet plusz tangens, per tangens négyzet plusz 1. Ez 6 ötöd, vagyis 1,2.', show: [lev('', tort(`${T2} + tg α`, `${T2} + 1`)), lev('', `${tort('4 + 2', '4 + 1')} = <b>1,2</b>`)] },
       { say: 'Ez csak akkor működik, ha minden tag ugyanannyiadfokú. Ezt hívjuk homogén kifejezésnek.', show: jegyzet('Feltétel: minden tag <b>azonos fokú</b> (homogén kifejezés).') },
     ] },
     // 13
     { kicker: 'Azonosságok', title: 'Összegből szorzat', steps: [
-      { say: 'Tudjuk, hogy szinusz alfa plusz koszinusz alfa egyenlő 1,2. Mennyi a szorzatuk? Emeld négyzetre az összeget!', show: sor('blue', '1', `sin α + cos α = 1,2      ⟶      ${N('(sin α + cos α)')} = 1,44`) },
-      { say: 'A bal oldalon a két négyzet összege 1, és marad a kétszeres szorzat. Tehát 1 plusz 2-szer a szorzat egyenlő 1,44.', show: sor('purple', '2', `${S2} + ${C2} + 2 sin α · cos α = 1 + 2 sin α · cos α = 1,44`) },
-      { say: 'A szorzat tehát 0,22.', show: valasz('sin α · cos α = <b>0,22</b>') },
-      { say: 'És a köbök összege? Szorzattá alakítjuk: az összeg szorozva 1 mínusz a szorzattal. 1,2-szer 0,78, az 0,936.', show: sor('green', '3', `sin<sup>3</sup> α + cos<sup>3</sup> α = (sin α + cos α)(1 − sin α · cos α) = 1,2 · 0,78 = <b>0,936</b>`) },
+      { say: 'Tudjuk, hogy szinusz alfa plusz koszinusz alfa egyenlő 1,2. Mennyi a szorzatuk? Emeld négyzetre az összeget!', show: [lev('1,2', 'sin α + cos α', '( … )<sup>2</sup>'), lev('1,44', N('(sin α + cos α)'), 'kifejtés')] },
+      { say: 'A jobb oldalon a két négyzet összege 1, és marad a kétszeres szorzat. Tehát 1 plusz 2-szer a szorzat egyenlő 1,44.', show: [lev('1,44', NW(`${S2} + ${C2} + 2 sin α cos α`), `${S2} + ${C2} = 1`), lev('1,44', '1 + 2 sin α · cos α', '− 1')] },
+      { say: 'Kivonunk 1-et, és osztunk 2-vel: a szorzat tehát 0,22.', show: [lev('0,44', '2 sin α · cos α', ': 2'), valasz('sin α · cos α = <b>0,22</b>')] },
+      { say: 'És a köbök összege? Szorzattá alakítjuk: az összeg szorozva 1 mínusz a szorzattal. 1,2-szer 0,78, az 0,936.', show: [lev('sin<sup>3</sup> α + cos<sup>3</sup> α', NW('(sin α + cos α)(1 − sin α · cos α)')), lev('', '1,2 · (1 − 0,22) = <b>0,936</b>')] },
       { say: 'Lehet egyáltalán 1,2 az összeg? Igen, mert a legnagyobb értéke gyök 2, körülbelül 1,41, ezt 45 foknál veszi fel. Ha 1,5-öt adnának meg, nem létezne ilyen szög.', show: jegyzet('−√2 ≤ sin α + cos α ≤ √2   (bizonyítás: 12.5)') },
     ] },
     // 14
@@ -182,20 +183,25 @@ module.exports = {
     { kicker: 'Átalakítás', title: 'Kifejezés egyszerűsítése', steps: [
       { say: 'Egyszerűsítsük! A számlálóban 1 mínusz koszinusz négyzet pí plusz alfa. A nevezőben szinusz mínusz alfa, szorozva koszinusz pí ketted mínusz alfával.',
         show: sor('blue', '❓', `E = ${tort('1 − cos<sup>2</sup>(π + α)', `sin(−α) · cos(${'π/2'} − α)`)}`) },
-      { say: 'A számlálóban a koszinusz pí plusz alfa mínusz koszinusz alfa. Négyzetre emelve a mínusz eltűnik. Marad 1 mínusz koszinusz négyzet, vagyis szinusz négyzet alfa.', show: sor('purple', '1', `számláló:   1 − ${N('(−cos α)')} = 1 − ${C2} = ${S2}`) },
-      { say: 'A nevezőben a szinusz páratlan: mínusz szinusz alfa. A pótszög miatt a másik tényező szinusz alfa.', show: sor('purple', '2', `nevező:   (−sin α) · sin α = −${S2}`) },
-      { say: 'A hányados mínusz 1. De ez csak akkor igaz, ha a nevező nem nulla: szinusz alfa nem nulla, vagyis alfa nem k pí.', show: valasz(`E = <b>−1</b>,   ha α ≠ k · π   (k ∈ ℤ)`) },
+      { say: 'A számlálóban a koszinusz pí plusz alfa mínusz koszinusz alfa. Négyzetre emelve a mínusz eltűnik. Marad 1 mínusz koszinusz négyzet, vagyis szinusz négyzet alfa.', show: [lev('1 − cos<sup>2</sup>(π + α)', `1 − ${N('(−cos α)')}`, 'számláló'), lev('', `1 − ${C2} = ${S2}`)] },
+      { say: 'A nevezőben a szinusz páratlan: mínusz szinusz alfa. A pótszög miatt a másik tényező szinusz alfa. A szorzat mínusz szinusz négyzet alfa.', show: [lev('sin(−α) · cos(π/2 − α)', '(−sin α) · sin α', 'nevező', { uj: true }), lev('', `−${S2}`)] },
+      { say: 'A hányados mínusz 1. De ez csak akkor igaz, ha a nevező nem nulla: szinusz alfa nem nulla, vagyis alfa nem k pí.', show: [lev('E', `${tort(S2, `−${S2}`)} = −1`, 'sin α ≠ 0', { uj: true }), valasz(`E = <b>−1</b>,   ha α ≠ k · π   (k ∈ ℤ)`)] },
       { say: 'Az értelmezési tartományt az eredeti kifejezésből olvasd le, még az egyszerűsítés előtt! A mínusz 1-ből már nem látszik.', show: jegyzet('Értelmezési tartomány: az <b>eredeti</b> alakból, egyszerűsítés előtt!') },
     ] },
     // 16
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
       { say: 'Most te jössz! Az a) részben mennyi a szinusz mínusz 870 fok? A b) részben a koszinusz alfa mínusz kétharmad, alfa pí és 3 pí ketted között van: mennyi a szinusza és a tangense? A c) részben egyszerűsítsd: koszinusz 270 fok plusz alfa, per szinusz 180 fok mínusz alfa! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a) sin(−870°) = ?            c) cos(270° + α) : sin(180° − α) = ?\nb) cos α = −2/3,   π &lt; α &lt; 3π/2:   sin α = ?   tg α = ?' }), telj(SZUNET().show)], pause: 5 },
-      { say: 'A b) részben a szinusz négyzete öt kilenced. A harmadik negyedben a szinusz mínusz gyök 5 per 3, a tangens plusz gyök 5 per 2.', show: sor('red', 'b', `${S2} = ${tort(5, 9)},  III. negyed:   sin α = <b>−${tort('√5', 3)}</b>,   tg α = <b>${tort('√5', 2)}</b>`) },
-      { say: 'A c) részben 270-nél a név cserél, a negyedik negyedben a koszinusz pozitív: szinusz alfa. A másik is szinusz alfa. A hányados 1, ha szinusz alfa nem nulla. Az a) részben pedig adj hozzá 3-szor 360 fokot: 210 fok, a szinusza mínusz egy ketted.',
-        show: sor('green', '✓', `a) sin 210° = <b>−${tort(1, 2)}</b>            c) ${tort('sin α', 'sin α')} = <b>1</b>   (α ≠ k · 180°)`) },
     ] },
     // 17
+    { kicker: 'Gyakorlás', title: 'Megoldás: három rövid feladat', steps: [
+      { say: 'Az a) részben adj hozzá 3-szor 360 fokot: 210 fok, a szinusza mínusz egy ketted.', show: [lev('sin(−870°)', 'sin(−870° + 3 · 360°)', 'a)'), lev('', `sin 210° = <b>−${tort(1, 2)}</b>`)] },
+      { say: 'A b) részben a szinusz négyzete 1 mínusz négy kilenced, vagyis öt kilenced. A harmadik negyedben a szinusz negatív: mínusz gyök 5 per 3.', show: [lev(S2, `1 − ${tort(4, 9)} = ${tort(5, 9)}`, '√   (sin α &lt; 0)', { uj: true }), lev('sin α', `<b>−${tort('√5', 3)}</b>`)] },
+      { say: 'A tangens a kettő hányadosa: mínusz gyök 5 harmad osztva mínusz kétharmaddal, az plusz gyök 5 per 2.', show: lev('tg α', NW(`(−${tort('√5', 3)}) : (−${tort(2, 3)}) = <b>${tort('√5', 2)}</b>`)) },
+      { say: 'A c) részben 270-nél a név cserél, a negyedik negyedben a koszinusz pozitív: szinusz alfa. A másik is szinusz alfa. A hányados 1, ha szinusz alfa nem nulla.',
+        show: lev(tort('cos(270° + α)', 'sin(180° − α)'), `${tort('sin α', 'sin α')} = <b>1</b>`, 'α ≠ k · 180°', { uj: true }) },
+    ] },
+    // 18
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! A szinusz és a koszinusz periódusa 2 pí, a tangensé pí. A k egész számot mindig írd oda!', show: sor('blue', '1', 'periódus: sin, cos: 2π;   tg, ctg: π   (k ∈ ℤ)') },
       { say: 'A koszinusz páros, a szinusz és a tangens páratlan.', show: sor('red', '2', 'cos(−α) = cos α,   sin(−α) = −sin α,   tg(−α) = −tg α') },

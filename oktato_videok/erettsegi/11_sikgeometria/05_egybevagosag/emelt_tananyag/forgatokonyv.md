@@ -114,8 +114,11 @@ Vegyünk egyetlen P pontot, a t 1-től x távolságra. Az első tükrözés utá
 ▸ P vessző a t 2-től d mínusz x távolságra van. A második tükrözés ezt duplázza meg.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | P′-től P″-ig:   2(d − x)</sub>
 
-▸ Összeadva: 2x meg 2d mínusz 2x, vagyis 2d. Az x kiesett, tehát minden pont ugyanannyit mozdul. Ez az eltolás.
-<sub>🖥️ képernyőn: PP″ = 2x + 2(d − x) = 2d | Más helyzetű P-nél előjeles távolsággal ugyanez a számolás.</sub>
+▸ Adjuk össze a kettőt! PP két vessző egyenlő 2x meg 2-ször d mínusz x. Felbontom a zárójelet: 2x meg 2d mínusz 2x.
+<sub>🖥️ képernyőn: PP″ = 2x + 2(d − x)   | zárójelbontás | PP″ = 2x + 2d − 2x   | összevonás</sub>
+
+▸ Az x kiesett, marad 2d. Tehát minden pont ugyanannyit mozdul: ez az eltolás.
+<sub>🖥️ képernyőn: PP″ = 2d | Más helyzetű P-nél előjeles távolsággal ugyanez a számolás.</sub>
 
 ▸ És ha előbb a t 2-re tükrözöl? Akkor az eltolás az ellenkező irányba mutat. A sorrend tehát számít!
 <sub>🖥️ képernyőn: fordított sorrend ⟶ eltolás az ellenkező irányba</sub>
@@ -150,8 +153,11 @@ Megint egy pont elég. Az OP félegyenes és a t 1 szöge legyen alfa. A tükrö
 ▸ P vessző és a t 2 szöge legyen béta. A második tükrözés ezt is megduplázza.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | P′-től P″-ig:   2β</sub>
 
+▸ Az egész elfordulás 2 alfa meg 2 béta. Kiemelem a 2-t: 2-ször alfa meg béta.
+<sub>🖥️ képernyőn: ∠POP″ = 2α + 2β   | kiemelés</sub>
+
 ▸ Alfa meg béta éppen a két tengely szöge, fí. Az elfordulás tehát 2 fí, és az O-tól mért távolság végig ugyanaz.
-<sub>🖥️ képernyőn: 2α + 2β = 2(α + β) = 2φ,   OP = OP′ = OP″</sub>
+<sub>🖥️ képernyőn: ∠POP″ = 2(α + β)   | α + β = φ | ∠POP″ = 2φ | OP = OP′ = OP″</sub>
 
 ▸ Különleges eset: ha a két tengely merőleges, akkor 2-szer 90, vagyis 180 fokos forgatást kapunk. Ez a középpontos tükrözés az O-ra.
 <sub>🖥️ képernyőn: t₁ ⊥ t₂ ⟶ 180° = középpontos tükrözés O-ra</sub>
@@ -316,8 +322,8 @@ d) Lehet-e három tengelyes tükrözés eredménye eltolás? | [⏸ Állítsd me
 ▸ A b): elforgatás a metszéspont körül 50 fokkal.
 <sub>🖥️ képernyőn: elforgatás a metszéspont körül 2 · 25° = 50°-kal</sub>
 
-▸ A c): visszafelé a szög fele kell, 60 fok.
-<sub>🖥️ képernyőn: 120° : 2 = 60°</sub>
+▸ A c): a forgatás szöge 2 fí, és ez legyen 120 fok. Osztok 2-vel: fí egyenlő 60 fok.
+<sub>🖥️ képernyőn: keressük a tengelyek szögét: | 2φ = 120°   | : 2 | φ = 60°</sub>
 
 ▸ A d): nem lehet. Három tükrözés irányításváltó, az eltolás pedig irányítástartó.
 <sub>🖥️ képernyőn: nem: 3 tükrözés irányításváltó, az eltolás tartó</sub>

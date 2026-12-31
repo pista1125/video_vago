@@ -1,17 +1,18 @@
 // Érettségi · 8. Függvények · 8.2 Alapfüggvények és grafikonjuk · EMELT SZINTŰ TANANYAG
 // Forrás: skillup-academy/src/components/math/graduation/topics/08-fuggvenyek/02-alapfuggvenyek (theory.tsx, examples.tsx, emelt rész)
-// Csak elmélet és kidolgozott minták; a feladatok a párjában: ../emelt_feladatmegoldas. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 14.
+// Csak elmélet és kidolgozott minták; a feladatok a párjában: ../emelt_feladatmegoldas. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 16.
 // A középszintű videó hét alapfüggvényére épül. A transzformációk (f(cx), −f(x), |f(x)| …) a 8.3, az inverz függvény általában a 8.5,
 // a trigonometrikus függvények a trigonometria témakörének videói. A grafikonok: ../../grafikon (G.koord) és ../abrak82.js.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, tort, cs, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, tort, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const R = require('../abrak82');
 
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
+const XI = (i) => `x<sub>${i}</sub>`;
 const K = (x, k) => `${x}<sup>${k}</sup>`;
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
-const NJ = (nev, D, Rf, z) => kiemelt('purple', `Névjegy: ${nev}`, `D<sub>f</sub> = ${D}      R<sub>f</sub> = ${Rf}      zérushely: ${z}`);
+const NJ = (nev, D, Rf, z) => kiemelt('purple', `Névjegy: <span style="text-transform:none">${nev}</span>`, `D<sub>f</sub> = ${D}      R<sub>f</sub> = ${Rf}      zérushely: ${z}`);
 const BAL = (id, svg, leiras, w) => ({ ...A.abra(id, svg, leiras), bal: true, w: w || 640 });
 const fx = (m) => A.fel('x', m);
 
@@ -138,28 +139,30 @@ module.exports = {
     ] },
     // 6
     { kicker: 'Törtlineáris függvény', title: 'Törtlineáris függvény és aszimptotái', steps: [
-      { say: 'A törtlineáris függvényben a számláló és a nevező is lineáris. Példa: 2x mínusz 1 per x plusz 1.',
-        show: [BAL('t', TORT, 'koordináta-rendszer: az f(x) = (2x − 1)/(x + 1) grafikonja és az aszimptoták'), sor('blue', '?', `f(x) = ${tort('2x − 1', 'x + 1')}`)] },
-      { say: 'A trükk: írjuk a számlálót a nevező segítségével! 2x mínusz 1 egyenlő 2-szer x plusz 1, mínusz 3. Így f x egyenlő 2 mínusz 3 per x plusz 1.',
-        show: sor('blue', '1', `${tort('2x − 1', 'x + 1')} = ${tort('2(x + 1) − 3', 'x + 1')} = 2 − ${tort('3', 'x + 1')}`) },
+      { say: 'A törtlineáris függvényben a számláló és a nevező is lineáris. Példa: 2x mínusz 1 per x plusz 1.', show: [BAL('t', TORT, 'koordináta-rendszer: az f(x) = (2x − 1)/(x + 1) grafikonja és az aszimptoták'), lev('f(x)', tort('2x − 1', 'x + 1'), '2x − 1 = 2(x + 1) − 3')] },
+      { say: 'A trükk: írjuk a számlálót a nevező segítségével! 2x mínusz 1 egyenlő 2-szer x plusz 1, mínusz 3. Két törtre bontom: az első 2, a második 3 per x plusz 1. Így f x egyenlő 2 mínusz 3 per x plusz 1.', show: [lev('', tort('2(x + 1) − 3', 'x + 1'), 'két törtre bontás'), lev('', `2 − ${tort('3', 'x + 1')}`)] },
       { say: 'A nevező nem lehet 0, ezért x nem lehet mínusz 1. Itt függőleges aszimptota van. A tört soha nem 0, ezért az érték soha nem 2: itt vízszintes aszimptota van.',
-        show: [cs('t', { mutat: ['af', 'av'] }), sor('red', '2', 'aszimptoták:   x = −1   és   y = 2')] },
-      { say: 'Ez egy eltolt hiperbola: a középpontja a mínusz 1; 2 pont, a két ága az aszimptoták között fut.', show: [cs('t', { mutat: ['K', 'f'] }), sor('green', '3', 'eltolt hiperbola, középpont: K(−1; 2)')] },
-      { say: 'A zérushely ott van, ahol a számláló 0: 2x mínusz 1 egyenlő 0, x egyenlő 0,5. A tengelymetszet: f 0-ban mínusz 1.', show: [cs('t', { mutat: ['z', 'y0'] }), sor('green', '4', 'zérushely: x = 0,5      f(0) = −1')] },
-      { say: 'A névjegy: a mínusz 1 kimarad az értelmezési tartományból, a 2 kimarad az értékkészletből.', show: NJ('(2x − 1) / (x + 1)', 'ℝ \\ {−1}', 'ℝ \\ {2}', 'x = 0,5') },
+        show: [cs('t', { mutat: ['af', 'av'] }), sor('red', '•', 'aszimptoták:   x = −1   és   y = 2')] },
+      { say: 'Ez egy eltolt hiperbola: a középpontja a mínusz 1; 2 pont, a két ága az aszimptoták között fut.', show: [cs('t', { mutat: ['K', 'f'] }), sor('green', '•', 'eltolt hiperbola, középpont: K(−1; 2)')] },
     ] },
     // 7
+    { kicker: 'Törtlineáris függvény', title: 'A zérushely és a névjegy', steps: [
+      { say: 'A zérushely ott van, ahol a számláló 0: 2x mínusz 1 egyenlő 0. Hozzáadok 1-et: 2x egyenlő 1. Osztok 2-vel: x egyenlő 0,5. Itt a nevező nem nulla, tehát ez jó.', show: [BAL('t2', TORT, 'koordináta-rendszer: az f(x) = (2x − 1)/(x + 1) grafikonja'), cs('t2', { mutat: ['af', 'av', 'K', 'f', 'z'] }), lev('2x − 1', '0', '+ 1'), lev('2x', '1', ': 2'), lev('x', '0,5')] },
+      { say: 'A tengelymetszet: x helyére 0-t írok. Mínusz 1 per 1, az mínusz 1.', show: [cs('t2', { mutat: ['y0'] }), lev('f(0)', `${tort('−1', '1')} = −1`, 'tengelymetszet', { uj: true })] },
+      { say: 'A névjegy: a mínusz 1 kimarad az értelmezési tartományból, a 2 kimarad az értékkészletből.', show: NJ('(2x − 1) / (x + 1)', 'ℝ \\ {−1}', 'ℝ \\ {2}', 'x = 0,5') },
+    ] },
+    // 8
     { kicker: 'Egyenlőtlenség', title: 'Egyenlőtlenség grafikusan: melyik van feljebb?', steps: [
       { say: 'Oldjuk meg grafikusan: 4 per x nagyobb, mint x! Az egyenlőtlenség ott igaz, ahol a hiperbola az egyenes fölött halad.',
         show: [BAL('h', EGYL1, 'koordináta-rendszer: az y = 4/x hiperbola és az y = x egyenes'), cs('h', { mutat: ['f', 'g'] }), sor('blue', '1', '4 / x &gt; x   ⟶   hol van a hiperbola az egyenes <b>fölött</b>?')] },
-      { say: 'Először a határpontok: 4 per x egyenlő x, vagyis x négyzet egyenlő 4. A metszéspontok: x egyenlő 2 és x egyenlő mínusz 2. És van egy szakadás is: a 0.',
-        show: [cs('h', { mutat: ['M1+M2'] }), sor('blue', '2', `határpontok:   ${N('x')} = 4  ⟶  x = ±2,      szakadás: x = 0`)] },
+      { say: 'Először a határpontok: 4 per x egyenlő x. Szorzok x-szel, ami nem nulla: 4 egyenlő x négyzet. Gyököt vonok, két előjellel: x egyenlő 2 vagy mínusz 2.', show: [lev(tort('4', 'x'), 'x', '· x      (x ≠ 0)'), lev('4', N('x'), '√   (két előjel: ±)'), lev('±2', 'x'), cs('h', { mutat: ['M1+M2'] })] },
+      { say: 'Ezek a metszéspontok. És van egy szakadás is: a 0.', show: sor('blue', '2', 'határpontok: −2 és 2,      szakadás: 0') },
       { say: 'A jobb oldali ágon 0 és 2 között a hiperbola van feljebb. Például x egyenlő 1-nél 4 nagyobb, mint 1.', show: [cs('h', { mutat: ['s2'] }), sor('green', '3', '0 &lt; x &lt; 2:   pl. x = 1 → 4 &gt; 1 ✓')] },
       { say: 'És a bal oldali ág! Mínusz 2 előtt a hiperbola van feljebb. Például x egyenlő mínusz 4-nél mínusz 1 nagyobb, mint mínusz 4.', show: [cs('h', { mutat: ['s1'] }), sor('green', '4', 'x &lt; −2:   pl. x = −4 → −1 &gt; −4 ✓')] },
       { say: 'A megoldás tehát két intervallum. A végpontok nem tartoznak bele: a mínusz 2-ben és a 2-ben egyenlőség van, a 0-ban pedig nincs is értelmezve.', show: valasz('x ∈ (−∞; −2) ∪ (0; 2)') },
       { say: 'A tipikus hiba: x-szel átszorozni. Ha x negatív, a reláció megfordul! A grafikon ezt a csapdát magától elkerüli.', show: jegyzet('x-szel szorozni csak előjel szerint szétválasztva szabad: negatív x-nél megfordul a reláció!') },
     ] },
-    // 8
+    // 9
     { kicker: 'Egyenlőtlenség', title: 'Ha nincs képlet: monotonitás', steps: [
       { say: 'Oldjuk meg: log 3 alapú x nagyobb vagy egyenlő, mint 4 mínusz x. Ezt algebrai úton nem tudjuk rendezni.',
         show: [BAL('m', EGYL2, 'koordináta-rendszer: az y = log₃ x és az y = 4 − x grafikonja'), sor('blue', '?', 'log₃ x ≥ 4 − x')] },
@@ -170,7 +173,7 @@ module.exports = {
         show: [cs('m', { mutat: ['s'] }), sor('green', '2', 'növő ≥ csökkenő:   a metszésponttól jobbra igaz')] },
       { say: 'A megoldás: x nagyobb vagy egyenlő 3. A 3 benne van, mert az egyenlőség is megengedett.', show: valasz('x ∈ [3; ∞)') },
     ] },
-    // 9
+    // 10
     { kicker: 'Paraméter', title: 'Hány megoldás? Az egyenes forog', steps: [
       { say: 'Most egy paraméteres kérdés: hány megoldása van az x abszolútértéke egyenlő mx plusz 1 egyenletnek, az m értékétől függően?',
         show: [BAL('p', FORG, 'koordináta-rendszer: az y = |x| és az y = mx + 1 egyenesek'), cs('p', { mutat: ['v', 'P'] }), sor('blue', '?', '|x| = mx + 1:   hány megoldás?')] },
@@ -184,7 +187,7 @@ module.exports = {
         show: [cs('p', { mutat: ['e2', 'c1'] }), sor('red', '4', 'm = 2:   egy metszéspont      (negatív m: tükörben ugyanez)')] },
       { say: 'Összefoglalva: ha m abszolútértéke 1-nél kisebb, két megoldás van, különben egy.', show: valasz('|m| &lt; 1: <b>két</b> megoldás      |m| ≥ 1: <b>egy</b> megoldás') },
     ] },
-    // 10
+    // 11
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: 2ˣ = x²', steps: [
       { say: 'És itt a videó eleji kérdés! Hány megoldása van a 2 az x-ediken egyenlő x négyzet egyenletnek? Rajzoljuk meg mindkét oldalt!',
         show: [BAL('f', FEJ, 'koordináta-rendszer: az y = 2^x és az y = x² grafikonja'), cs('f', { mutat: ['e+en', 'p+pn'] }), sor('blue', '?', `${K('2', 'x')} = ${N('x')}`)] },
@@ -195,21 +198,26 @@ module.exports = {
         show: [cs('f', { mutat: ['M1'] }), sor('green', '2', 'harmadik megoldás:   x ≈ −0,77')] },
       { say: 'Négy nincs: a 4 után az exponenciális végleg elhúz, ahogy a középszintű videó fejtörőjében is láttad. A válasz: három megoldás.', show: valasz(`${K('2', 'x')} = ${N('x')}:   <b>három</b> valós megoldás   (−0,77…, 2, 4)`) },
     ] },
-    // 11
-    { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Oldd meg grafikusan: 2 per x kisebb vagy egyenlő, mint x plusz 1. Állítsd meg a videót, és próbáld meg!',
-        show: [telj(feladat(0, 2, null, null, `Oldd meg grafikusan a valós számok halmazán!\n${tort('2', 'x')} ≤ x + 1`)), telj(SZUNET().show)], pause: 5 },
-    ] },
     // 12
+    { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
+      { say: 'Most te jössz! Oldd meg grafikusan: 2 per x kisebb vagy egyenlő, mint x plusz 1. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
+        show: [telj(feladat(0, 2, null, null, `Oldd meg grafikusan a valós számok halmazán!\n${tort('2', 'x')} ≤ x + 1`)), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
+    ] },
+    // 13
     { kicker: 'Gyakorlás', title: 'Most te jössz! – megoldás', steps: [
-      { say: 'A metszéspontok: 2 per x egyenlő x plusz 1, vagyis x négyzet plusz x mínusz 2 egyenlő 0. A gyökök: 1 és mínusz 2.',
-        show: [BAL('g', GYAK, 'koordináta-rendszer: az y = 2/x és az y = x + 1 grafikonja'), cs('g', { mutat: ['f', 'g', 'M1+M2'] }), sor('blue', '1', `${N('x')} + x − 2 = 0   ⟶   x = 1,   x = −2`)] },
+      { say: 'Először a metszéspontok: 2 per x egyenlő x plusz 1. Szorzok x-szel, ami nem nulla: 2 egyenlő x négyzet plusz x. Kivonok 2-t: nulla egyenlő x négyzet plusz x mínusz 2.', show: [lev(tort('2', 'x'), 'x + 1', '· x          (x ≠ 0)'), lev('2', `${N('x')} + x`, '− 2'), lev('0', `${N('x')} + x − 2`)] },
+      { say: 'Megoldóképlet: mínusz 1 plusz-mínusz gyök alatt 1 plusz 8, per 2. A gyök alatt 9, a gyöke 3.', show: [lev('x<sub>1,2</sub>', tort('−1 ± √(1 + 8)', '2'), null, { uj: true }), lev('x<sub>1,2</sub>', tort('−1 ± 3', '2'))] },
+      { say: 'A plusz ággal 2 per 2, az 1. A mínusz ággal mínusz 4 per 2, az mínusz 2.', show: [lev(XI(1), '1'), lev(XI(2), '−2')] },
+    ] },
+    // 14
+    { kicker: 'Gyakorlás', title: 'Melyik van lejjebb?', steps: [
+      { say: 'Rajzoljuk meg a két grafikont! Az 1-nél és a mínusz 2-nél metszik egymást.', show: [BAL('g', GYAK, 'koordináta-rendszer: az y = 2/x és az y = x + 1 grafikonja'), cs('g', { mutat: ['f', 'g', 'M1+M2'] }), sor('blue', '1', 'metszéspontok: x = 1,   x = −2')] },
       { say: 'Hol van a hiperbola az egyenes alatt? A jobb oldali ágon 1-től kezdve.', show: [cs('g', { mutat: ['s2'] }), sor('green', '2', 'jobb ág:   x ≥ 1')] },
       { say: 'A bal oldali ágon mínusz 2 és 0 között. Mínusz 2 előtt a hiperbola van feljebb.', show: [cs('g', { mutat: ['s1'] }), sor('green', '3', 'bal ág:   −2 ≤ x &lt; 0')] },
       { say: 'A metszéspontok benne vannak, mert egyenlőség is megengedett, a 0 viszont nincs. Ellenőrzés x egyenlő mínusz 1-gyel: mínusz 2 kisebb, mint 0. Igaz.',
         show: [ELL('x = −1 → −2 ≤ 0 ✓      x = 0,5 → 4 ≤ 1,5 ✗ (nincs benne, jó)'), valasz('x ∈ [−2; 0) ∪ [1; ∞)')] },
     ] },
-    // 13
+    // 15
     { kicker: 'Csapdák', title: 'Tipikus hibák', steps: [
       { say: 'Négy hiba, amit kerülj el! Az első: az alapok sorrendjét mindenhol ugyanannak hiszed. Az exponenciálisnál a 0-nál, a logaritmusnál az 1-nél fordul.',
         show: sor('red', '1', `${K('2', 'x')} &lt; ${K('3', 'x')} csak x &gt; 0-ra;      log₂ x &gt; log₃ x csak x &gt; 1-re`) },
@@ -218,7 +226,7 @@ module.exports = {
       { say: 'A negyedik: a grafikonról leolvasott értéket nem ellenőrzöd. A rajz csak vázlat: a metszéspontot behelyettesítéssel igazold, a darabszámot monotonitással vagy előjelváltással.',
         show: sor('red', '4', 'a rajz vázlat: metszéspont ⟶ behelyettesítés, darabszám ⟶ monotonitás, előjelváltás') },
     ] },
-    // 14
+    // 16
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! Az exponenciális és a logaritmus egymás tükörképe az y egyenlő x egyenesre: az értelmezési tartomány és az értékkészlet helyet cserél.', show: sor('blue', '1', `${K('a', 'x')} ↔ log<sub>a</sub> x:   tükrözés az y = x-re, D és R csere`) },
       { say: 'A köbfüggvény szigorúan nő, páratlan. A törtlineáris függvényt átalakítással eltolt hiperbolává írod, és leolvasod az aszimptotákat.', show: sor('green', '2', `${K('x', 3)}: nő, páratlan      ${tort('ax + b', 'cx + d')} = v + ${tort('k', 'x − u')}:   aszimptoták x = u, y = v`) },

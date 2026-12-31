@@ -4,8 +4,8 @@
 // ferdén levágott henger) és házi kihívás. Az emelt tananyag példáit nem ismétli.
 // Már más videóban szerepel (csak visszautalás): 2025. máj. 7. a) – 6.1 E (a terv leltárában még „feldolgozható”), 7. b) – 10.3 E; 2022. okt. 8. b) – 10.3 E;
 // 2023. okt. 2. a) – 12.1 E, 2. c) – 11.6 E; 2026. máj. 9. a) – 11.4 E; 2020. okt. 7. a), 2021. máj. 9. b) – 7.2 E; 2021. okt. 9. a) – 6.8 E; 2022. okt. 6. c) – 11.6 E.
-// Párja: ../emelt_tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 21. Ábrák: ../abrak142.js és a közös ../../ter.js.
-const { sor, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, SZUNET } = require('../../../../engine/elemek');
+// Párja: ../emelt_tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 23. Ábrák: ../abrak142.js és a közös ../../ter.js.
+const { sor, jegyzet, eredmeny, valasz, feladat, pontok, tort, lev, cs, SZUNET } = require('../../../../engine/elemek');
 const T = require('../../ter');
 const { egyben, fekvo, ferde, ivelt, ferdeHenger, kv } = require('../abrak142');
 
@@ -78,8 +78,8 @@ module.exports = {
     // 3
     { kicker: '1. feladat', title: '1. megoldás: a hiányzó él', steps: [
       { say: 'A felszínhez mindhárom él kell. A harmadikat a térfogatból kapod meg.', show: [TR('t', F1, 'a téglatest két ismert éllel', 400), cs('t', { mutat: ['al'] }), OTLET('térfogat ⟶ harmadik él ⟶ felszín')] },
-      { say: 'Az alaplap területe 8 négyzetdeciméter. 72 osztva 8-cal, a harmadik él 9 deciméter.', show: [cs('t', { mutat: ['m'] }), sor('red', '1', `c = ${tort(72, '4 · 2')} = 9 dm`)] },
-      { say: 'A felszín kétszer 8 plusz 36 plusz 18, vagyis kétszer 62.', show: sor('blue', '2', 'A = 2 · (4 · 2 + 4 · 9 + 2 · 9) = 2 · 62') },
+      { say: 'Legyen a harmadik él c. A térfogat 4-szer 2-ször c, vagyis 8c egyenlő 72. Osztunk 8-cal: a harmadik él 9 deciméter.', show: [cs('t', { mutat: ['m'] }), lev('4 · 2 · c', '72', ': 8'), lev('c', '9 dm')] },
+      { say: 'A felszín kétszer a három különböző lap területe: 8 plusz 36 plusz 18. Ez kétszer 62.', show: [lev('A', '2 · (4·2 + 4·9 + 2·9)', '', { uj: true }), lev('', '2 · (8 + 36 + 18)'), lev('', '2 · 62')] },
       { say: 'Ez 124 négyzetdeciméter. Az él 1 pont, a felszín 1 pont.', show: [valasz('A = <b>124 dm²</b>'), pontok('harmadik él: 1 + felszín: 1')] },
       { say: 'A folytatásban, a b) részben ugyanekkora térfogathoz a legkisebb felszínt keresték. Ezt a 10.3-as emelt feladatvideóban oldottuk meg: ott 108 négyzetdeciméter jött ki, tehát ez a 124 nem a legjobb.', show: telj(jegyzet('Folytatás: 8. b), a legkisebb felszín (108 dm²) – a 10.3-as emelt feladatvideóban')) },
     ] },
@@ -91,8 +91,8 @@ module.exports = {
     // 5
     { kicker: '2. feladat', title: '2. megoldás: minden méterben', steps: [
       { say: 'Két csapda van egyetlen adatban! A 10 centi átmérő, nem sugár, és centiben van, miközben a térfogat köbméterben.', show: [TR('k', F2, 'a kút (nem méretarányos)', 420), MERT('r = 5 cm = 0,05 m')] },
-      { say: 'A henger térfogata: 0,1 egyenlő 0,05 a négyzeten, szorozva pivel és h-val.', show: sor('blue', '1', '0,1 = 0,05² · π · h') },
-      { say: 'A mélység 0,1 osztva 0,0025 pi-vel.', show: sor('purple', '2', `h = ${tort('0,1', '0,0025π')}`) },
+      { say: 'A henger térfogata r négyzet pi-szer h. Beírva: 0,05 a négyzeten, szorozva pivel és h-val, egyenlő 0,1.', show: lev('0,05² · π · h', '0,1', 'r²π · h = V') },
+      { say: 'A 0,05 négyzete 0,0025. Osztunk 0,0025 pi-vel: a mélység 0,1 osztva 0,0025 pi-vel.', show: [lev('0,0025π · h', '0,1', ': 0,0025π'), lev('h', tort('0,1', '0,0025π'))] },
       { say: 'Ez körülbelül 12,7 méter. Egy fúrt kútnál ez teljesen reális mélység.', show: [valasz('h ≈ <b>12,7 m</b>'), pontok('sugár méterben: 1 + egyenlet: 1 + mélység: 1')] },
       { say: 'Ha 3,2 méter jött ki, akkor az átmérővel számoltál. A kert kerületéről és területéről szóló a) részt pedig a 11.3-as emelt feladatvideóban találod.', show: telj(jegyzet('3,2 m? Átmérővel számoltál sugár helyett!')) },
     ] },
@@ -103,11 +103,11 @@ module.exports = {
     ] },
     // 7
     { kicker: '3. feladat', title: '3. megoldás: téglatest és fekvő hasáb', steps: [
-      { say: 'Két test, külön számoljuk. A földszint téglatest: 8-szor 8,5-szer 3,2, az körülbelül 218 köbméter.', show: [TR('h', F3, 'a ház és a tetőtér háromszöge', 500), sor('blue', '1', '8 · 8,5 · 3,2 = 217,6 m³')] },
-      { say: 'A tetőtér fekvő hasáb, az alaplapja az oromfal háromszöge. Ennek a magasságát nem ismered. A magasság felezi a 8 métert, így tangens 42 fokkal kijön: 4-szer tangens 42, körülbelül 3,6 méter.',
-        show: sor('red', '2', 'm = 4 · tg 42° ≈ 3,60 m') },
-      { say: 'A háromszög területe 8-szor 3,6 per 2, szorozva a ház hosszával, 8,5-del. Ez körülbelül 122 köbméter.', show: sor('purple', '3', `${tort('8 · 3,60', 2)} · 8,5 ≈ 122,5 m³`) },
-      { say: 'A kettő összege körülbelül 340 köbméter. Négy lépés, négy pont.', show: [valasz('V ≈ 217,6 + 122,5 ≈ <b>340 m³</b>'), pontok('földszint, magasság, tetőtér, összeg: 1–1')] },
+      { say: 'Két test, külön számoljuk. A földszint téglatest: 8-szor 8,5-szer 3,2, az körülbelül 218 köbméter.', show: [TR('h', F3, 'a ház és a tetőtér háromszöge', 500), lev('földszint', '8 · 8,5 · 3,2'), lev('', '217,6 m³')] },
+      { say: 'A tetőtér fekvő hasáb, az alaplapja az oromfal háromszöge. Ennek a magasságát nem ismered, legyen m. A magasság felezi a 8 métert, így tangens 42 fok egyenlő m per 4. Szorzunk 4-gyel: az m 4-szer tangens 42, körülbelül 3,6 méter.',
+        show: [lev('tg 42°', tort('m', 4), '· 4', { uj: true }), lev('4 · tg 42°', 'm'), lev('3,60 m', 'm', '', { jel: '≈' })] },
+      { say: 'A háromszög területe 8-szor 3,6 per 2, szorozva a ház hosszával, 8,5-del. Ez körülbelül 122 köbméter.', show: [lev('tetőtér', `${tort('8 · 3,60', 2)} · 8,5`, 'háromszög · hossz', { uj: true }), lev('', '122,5 m³', '', { jel: '≈' })] },
+      { say: 'A kettő összege körülbelül 340 köbméter. Négy lépés, négy pont.', show: [lev('V', '217,6 + 122,5', '', { jel: '≈', uj: true }), valasz('V ≈ <b>340 m³</b>'), pontok('földszint, magasság, tetőtér, összeg: 1–1')] },
       { say: 'Tipikus hiba: a tetőnél lemarad az osztás kettővel, vagy a tető ferde élével, az 5,4 méterrel számolnak a magasság helyett. Az a) rész tetőfelülete a 12.1-es, a c) rész lakóterülete a 11.6-os emelt feladatvideóban van.',
         show: telj(jegyzet('A tető ferde éle (≈ 5,4 m) csak a felszínhez kell, a térfogathoz a magasság!')) },
     ] },
@@ -119,79 +119,94 @@ module.exports = {
     // 9
     { kicker: '4. feladat', title: '4. megoldás: a célfüggvény', steps: [
       { say: 'Szélsőérték-feladat, a menet ugyanaz, mint a 10.3-as emelt videóban. Az alapélek legyenek a és b.', show: [TR('d', F4, 'felül nyitott téglatest, magassága 35 cm', 520), OTLET('egy változó ⟶ célfüggvény ⟶ derivált')] },
-      { say: 'A térfogatból a-szor b-szer 35 egyenlő 126 ezer, tehát ab egyenlő 3600. Ebből b egyenlő 3600 per a.', show: sor('blue', '1', `ab = 3600   ⟶   b = ${tort(3600, 'a')}`) },
-      { say: 'A felszín: egyetlen alaplap, mert felül nyitott, plusz a négy oldallap. Kétszer 35a és kétszer 35b.', show: [cs('d', { mutat: ['al'] }), sor('amber', '2', 'A = ab + 2 · 35a + 2 · 35b')] },
-      { say: 'Vedd észre: az alaplap területe állandó, mindig 3600! Csak az oldallapokon múlik a dolog.', show: sor('purple', '3', `f(a) = 3600 + 70a + ${tort('252 000', 'a')},   a &gt; 0`) },
+      { say: 'A térfogatból a-szor b-szer 35 egyenlő 126 ezer. Osztunk 35-tel: ab egyenlő 3600. Osztunk a-val is: b egyenlő 3600 per a.', show: [lev('a · b · 35', '126 000', ': 35'), lev('ab', '3600', ': a'), lev('b', tort(3600, 'a'))] },
+      { say: 'A felszín: egyetlen alaplap, mert felül nyitott, plusz a négy oldallap. Kétszer 35a és kétszer 35b.', show: [cs('d', { mutat: ['al'] }), lev('A', 'ab + 2 · 35a + 2 · 35b', '', { uj: true })] },
+      { say: 'Vedd észre: az alaplap területe állandó, mindig 3600! A b helyére 3600 per a-t írunk, és 70-szer 3600 az 252 ezer. Csak az oldallapokon múlik a dolog.', show: [lev('f(a)', `3600 + 70a + 70 · ${tort(3600, 'a')}`), lev('', `3600 + 70a + ${tort('252 000', 'a')}`, 'a &gt; 0')] },
       { say: 'Ez a célfüggvény, a pozitív számokon értelmezve. Eddig 4 pont a 8-ból!', show: telj(pontok('jelölés: 1 + térfogat: 1 + b kifejezve: 1 + felszín egy változóval: 1')) },
     ] },
     // 10
-    { kicker: '4. feladat', title: '4. megoldás: kétféle befejezés', steps: [
-      { say: 'Az egyik út a derivált: 70 mínusz 252 ezer per a négyzet. Ez akkor nulla, ha a négyzet egyenlő 3600, vagyis a egyenlő 60.', show: sor('blue', '1', `f′(a) = 70 − ${tort('252 000', 'a²')} = 0   ⟶   a² = 3600   ⟶   a = 60`) },
-      { say: '60 előtt a derivált negatív, 60 után pozitív. A függvény csökken, aztán nő, tehát itt valóban minimuma van. Ezt a mondatot mindig írd le!', show: sor('green', '2', '0 &lt; a &lt; 60: f′ &lt; 0;      a &gt; 60: f′ &gt; 0      ⟶   minimum') },
-      { say: 'A másik út derivált nélkül: a számtani és a mértani közép közti egyenlőtlenség. A 70-szer a plusz 3600 per a legalább 70-szer 2-szer 60, vagyis 8400.', show: sor('purple', '✦', `70 · (a + ${tort(3600, 'a')}) ≥ 70 · 2 · √3600 = 8400,   egyenlőség: a = 60`) },
-      { say: 'Mindkét úton a egyenlő 60, és b is 3600 per 60, azaz 60 centi. Az alaplap négyzet.', show: valasz('a = b = <b>60 cm</b>') },
-      { say: 'A legkisebb felszín 12 ezer négyzetcentiméter. Ellenőrizd egy másik alappal: 50-szer 72-vel 12 140 jönne ki, az több. Az indoklás nélküli 60 nem ér teljes pontot!',
-        show: [ELL('A(60; 60) = 12 000 cm²,      A(50; 72) = 12 140 cm²'), pontok('derivált: 1 + a = 60: 1 + a minimum igazolása: 1 + b = 60: 1')] },
+    { kicker: '4. feladat', title: '4. megoldás: a derivált', steps: [
+      { say: 'Deriválunk. A 3600 állandó, a deriváltja nulla. Marad 70 mínusz 252 ezer per a négyzet.', show: [lev('f(a)', `3600 + 70a + ${tort('252 000', 'a')}`, 'deriválunk'), lev('f′(a)', `70 − ${tort('252 000', 'a²')}`)] },
+      { say: 'Hol nulla a derivált? Szorzunk a négyzettel: 70a négyzet mínusz 252 ezer egyenlő nulla. Hozzáadunk 252 ezret, és osztunk 70-nel: a négyzet egyenlő 3600. Gyököt vonunk. Az a pozitív, tehát 60.',
+        show: [lev(`70 − ${tort('252 000', 'a²')}`, '0', '· a²', { uj: true }), lev('70a² − 252 000', '0', '+ 252 000,   : 70'), lev('a²', '3600', '√   (a &gt; 0)'), lev('a', '60')] },
+      { say: '60 előtt a derivált negatív, 60 után pozitív. A függvény csökken, aztán nő, tehát itt valóban minimuma van. Ezt a mondatot mindig írd le!', show: sor('green', '•', '0 &lt; a &lt; 60: f′ &lt; 0;      a &gt; 60: f′ &gt; 0      ⟶   minimum') },
+      { say: 'A másik él 3600 per 60, az is 60 centi. Az alaplap tehát négyzet.', show: [lev('b', `${tort(3600, 60)} = 60`), valasz('a = b = <b>60 cm</b>')] },
     ] },
     // 11
+    { kicker: '4. feladat', title: '4. megoldás: ugyanez derivált nélkül', steps: [
+      { say: 'A másik út a számtani és a mértani közép közti egyenlőtlenség. A négy oldallapból kiemelünk 70-et: 70-szer a plusz 3600 per a.', show: lev(`70a + ${tort('252 000', 'a')}`, `70 · (a + ${tort(3600, 'a')})`, 'kiemelés') },
+      { say: 'Két pozitív szám összege legalább a mértani közepük kétszerese. A szorzatukból kiesik az a, a gyök 3600 pedig 60. Így 70-szer 2-ször 60, vagyis 8400 a legkisebb érték.', show: [lev('', `70 · 2 · √(a · ${tort(3600, 'a')})`, 'számtani ≥ mértani közép', { jel: '≥' }), lev('', '70 · 2 · 60 = 8400')] },
+      { say: 'Egyenlőség akkor van, ha a két szám egyenlő: a egyenlő 3600 per a. Szorzunk a-val: a négyzet egyenlő 3600, tehát az a megint 60.', show: [lev('a', tort(3600, 'a'), '· a,   egyenlőség esete', { uj: true }), lev('a²', '3600', '√   (a &gt; 0)'), lev('a', '60')] },
+      { say: 'A legkisebb felszín 3600 plusz 8400, vagyis 12 ezer négyzetcentiméter. Ellenőrizd egy másik alappal: 50-szer 72-vel 12 140 jönne ki, az több. Az indoklás nélküli 60 nem ér teljes pontot!',
+        show: [ELL('A(60; 60) = 12 000 cm²,      A(50; 72) = 12 140 cm²'), pontok('derivált: 1 + a = 60: 1 + a minimum igazolása: 1 + b = 60: 1')] },
+    ] },
+    // 12
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: az inda', steps: [
       { say: 'És itt a videó eleji kérdés! A fa henger, a kerülete 3, a magassága 20 láb. Az inda hétszer tekeredik körbe. Hogyan méred meg?',
         show: [TR('f', F0, 'a fa az indával, alatta a kiterített palást', 480), OTLET('terítsd ki a palástot!')] },
       { say: 'Képzeld el, hogy a fát végiggördíted a földön! Hét fordulat alatt 7-szer 3, vagyis 21 láb széles csíkot hagy, ami 20 láb magas.', show: [cs('f', { mutat: ['p'] }), sor('amber', '1', '7 kerület egymás mellett: 21 láb')] },
       { say: 'Az inda ezen egy egyenes: a téglalap átlója. A síkban ez a legrövidebb út.', show: [cs('f', { mutat: ['at'] }), sor('green', '2', 'az inda a téglalap átlója')] },
-      { say: 'Pitagorasz-tétellel 441 plusz 400 az 841, a gyöke pontosan 29.', show: sor('purple', '3', '√(21² + 20²) = √841 = 29') },
+      { say: 'Pitagorasz-tétellel az inda hosszának négyzete 21 a négyzeten plusz 20 a négyzeten, vagyis 441 plusz 400, az 841. A gyöke pontosan 29.', show: [lev('x²', '21² + 20²'), lev('', '441 + 400 = 841', '√'), lev('x', '29')] },
       { say: 'Az inda 29 láb hosszú. Ez a feladat a Matematika kilenc fejezetben című kínai könyvben szerepel, körülbelül kétezer éves!', show: [valasz('az inda <b>29 láb</b> hosszú'), telj(jegyzet('Legrövidebb út a paláston: terítsd ki, és húzz egyenest!'))] },
     ] },
-    // 12
+    // 13
     { kicker: '5. feladat', title: 'Ferde hasáb, egyik csúcsa középen', steps: [
       KARTYA('Az ötödik gyakorló feladat. Az ABCDEFGH ferde hasáb alapja 6 gyök 2 centi oldalú négyzet, az oldalélei 10 centisek. Az E csúcs merőleges vetülete az ABCD négyzet O középpontja. a) Mekkora a hasáb térfogata? b) Mekkora szöget zár be az oldalél az alapsíkkal? c) Mekkora a felszíne?',
         5, 3, GY, undefined, 'Az ABCDEFGH ferde hasáb ABCD alaplapja 6√2 cm oldalú négyzet, oldalélei (AE, BF, CG, DH) 10 cm hosszúak. Az E csúcs merőleges vetülete az ABCD négyzet O középpontja.\na) Mekkora a hasáb térfogata?\nb) Mekkora szöget zár be az oldalél az alapsíkkal?\nc) Mekkora a hasáb felszíne?'),
     ] },
-    // 13
+    // 14
     { kicker: '5. feladat', title: '5. megoldás: a) és b) rész', steps: [
       { say: 'Az EO szakasz merőleges az alapsíkra, ez a magasság. Az AOE háromszög tehát derékszögű: ezt rajzold ki külön!', show: [TR('f', F5, 'a ferde hasáb és a derékszögű háromszögei', 520), cs('f', { mutat: ['h'] }), OTLET('derékszögű háromszög: A, O, E')] },
-      { say: 'Az AO a négyzet átlójának a fele. Az átló 6 gyök 2-ször gyök 2, az 12, a fele 6.', show: sor('blue', '1', 'AC = 6√2 · √2 = 12   ⟶   AO = 6') },
-      { say: 'Az átfogó 10, tehát a magasság 8. A térfogat 72-szer 8, az 576 köbcentiméter.', show: sor('red', 'a', 'm = √(10² − 6²) = 8\nV = (6√2)² · 8 = 72 · 8 = 576 cm³') },
-      { say: 'b) Az oldalél vetülete az AO, ezért a keresett szög az EAO szög. A koszinusza 0,6, a szög körülbelül 53,1 fok.', show: sor('purple', 'b', 'cos α = 6 : 10 = 0,6   ⟶   α ≈ 53,1°') },
+      { say: 'Az AO a négyzet átlójának a fele. Az átló 6 gyök 2-ször gyök 2, az 12. Osztunk 2-vel: az AO 6.', show: [lev('AC', '6√2 · √2 = 12', ': 2'), lev('AO', '6 cm')] },
+      { say: 'Pitagorasz-tétellel m négyzet plusz 6 a négyzeten egyenlő 10 a négyzeten. Kivonunk 36-ot: m négyzet egyenlő 64, tehát a magasság 8.', show: [lev('m² + 6²', '10²', '− 36', { uj: true }), lev('m²', '64', '√'), lev('m', '8 cm')] },
+      { say: 'A térfogat alapterület szorozva a magassággal. A 6 gyök 2 négyzete 72, a 72-szer 8 pedig 576 köbcentiméter.', show: [lev('a)   V', '(6√2)² · 8'), lev('', '72 · 8 = 576 cm³')] },
+      { say: 'b) Az oldalél vetülete az AO, ezért a keresett szög az EAO szög. A koszinusza AO per AE, vagyis 6 per 10, az 0,6. A szög körülbelül 53,1 fok.', show: [lev('b)   cos α', `${tort('AO', 'AE')} = ${tort(6, 10)}`, '', { uj: true }), lev('α', '53,1°', '', { jel: '≈' })] },
       { say: 'Az első két válasz: 576 köbcentiméter és 53,1 fok.', show: telj(valasz('a) <b>576 cm³</b>      b) ≈ <b>53,1°</b>')) },
     ] },
-    // 14
+    // 15
     { kicker: '5. feladat', title: '5. megoldás: c) rész, a felszín', steps: [
       { say: 'c) Az oldallapok paralelogrammák. Az ABFE lap területe AB szorozva az E csúcs és az AB egyenes távolságával.', show: [TR('f', F5, 'a ferde hasáb és a derékszögű háromszögei', 520), cs('f', { mutat: ['l'] }), OTLET('kell: az E távolsága az AB-től')] },
-      { say: 'Az O pont 3 gyök 2 távolságra van az AB oldaltól, az E pedig 8 centivel az O fölött van. Újabb derékszögű háromszög! 18 plusz 64 az 82, tehát ez a távolság gyök 82.', show: sor('purple', '1', '√((3√2)² + 8²) = √82 ≈ 9,06 cm') },
-      { say: 'Az O mind a négy oldaltól egyforma messze van, ezért a négy oldallap területe egyenlő.', show: sor('blue', '2', 'egy oldallap: 6√2 · √82 ≈ 76,8 cm²') },
-      { say: 'A felszín kétszer 72 plusz négyszer 76,8, körülbelül 451,3 négyzetcentiméter.', show: valasz('A = 144 + 24√164 ≈ <b>451,3 cm²</b>') },
+      { say: 'Az O pont 3 gyök 2 távolságra van az AB oldaltól, az E pedig 8 centivel az O fölött van. Újabb derékszögű háromszög! A keresett távolság d: a négyzete 18 plusz 64, az 82. A d tehát gyök 82.', show: [lev('d²', '(3√2)² + 8²'), lev('', '18 + 64 = 82', '√'), lev('d', '√82 ≈ 9,06 cm')] },
+      { say: 'Az O mind a négy oldaltól egyforma messze van, ezért a négy oldallap területe egyenlő. Egy oldallap 6 gyök 2-ször gyök 82, körülbelül 76,8 négyzetcentiméter.', show: [lev('egy oldallap', '6√2 · √82', 'AB · d', { uj: true }), lev('', '76,8 cm²', '', { jel: '≈' })] },
+      { say: 'A felszín kétszer 72 plusz négyszer 6 gyök 2-ször gyök 82, körülbelül 451,3 négyzetcentiméter.', show: [lev('négy oldallap', '24√2 · √82 ≈ 307,3'), lev('A', '2 · 72 + 307,3', '', { uj: true, jel: '≈' }), valasz('c) A ≈ <b>451,3 cm²</b>')] },
       { say: 'Tipikus hiba: az oldallapokat 6 gyök 2-ször 10-es téglalapnak nézik. A paralelogramma magassága gyök 82, nem 10.', show: telj(jegyzet('Az oldallap paralelogramma: a magassága √82, nem 10!')) },
     ] },
-    // 15
+    // 16
     { kicker: '6. feladat', title: 'A fóliasátor', steps: [
       KARTYA('A hatodik is gyakorló feladat. Egy 6 méter széles, 20 méter hosszú fóliasátor két oldalfala 1 méter magas, függőleges, fölötte félhenger alakú a teteje. a) Hány köbméter a légtere? b) Hány négyzetméter fólia borítja, ha a két vége is fóliából van? c) Milyen széles sávban legalább 2,8 méter a belmagasság?',
         6, 3, GY, undefined, 'Egy 6 m széles és 20 m hosszú fóliasátor oldalfalai 1 m magasak és függőlegesek, fölöttük félhenger alakú a tető.\na) Hány m³ a sátor légtere?\nb) Hány m² fólia borítja, ha az elejét és a hátulját is fólia zárja?\nc) Milyen széles az a sáv, ahol a belmagasság legalább 2,8 m?'),
     ] },
-    // 16
+    // 17
     { kicker: '6. feladat', title: '6. megoldás: téglatest és félhenger', steps: [
       { say: 'a) Az alja 6-szor 20-szor 1-es téglatest, 120 köbméter. A teteje 3 méter sugarú félhenger, a térfogata 90 pi. Együtt körülbelül 402,7 köbméter.',
-        show: [TR('s', F6, 'a fóliasátor és a keresztmetszete', 520), sor('blue', 'a', `6 · 20 · 1 + ${tort('3²π · 20', 2)}\n= 120 + 90π ≈ 402,7 m³`)] },
-      { say: 'b) Mi van fóliából? Két hosszú oldalfal, 40. Elöl és hátul egy téglalap és egy félkör: két téglalap 12, a két félkör egy teljes kör, 9 pi.', show: sor('green', 'b', 'falak: 2 · 20 · 1 + 2 · 6 · 1 = 52\nkét félkör: 9π') },
-      { say: 'A boltív a henger palástjának a fele: 3 pi-szer 20, az 60 pi. Összesen 52 plusz 69 pi, körülbelül 268,8 négyzetméter.', show: sor('green', 'b', 'boltív: 3π · 20 = 60π\n52 + 69π ≈ 268,8 m²') },
-      { say: 'c) A 2,8 méterből 1 méter a fal, tehát a félkör középpontja fölött 1,8 méterrel járunk. A sugár 3, a fél sáv gyök alatt 9 mínusz 3,24, az 2,4 méter.', show: [cs('s', { mutat: ['c'] }), sor('amber', 'c', '2 · √(3² − 1,8²) = 2 · 2,4 = 4,8 m')] },
-      { say: 'A tipikus hiba a b) részben: hozzáveszik a talajt vagy a téglatest fedőlapját. A c) részben pedig 2,8-del számolnak 1,8 helyett.', show: telj(valasz('a) ≈ <b>402,7 m³</b>      b) ≈ <b>268,8 m²</b>      c) <b>4,8 m</b>')) },
+        show: [TR('s', F6, 'a fóliasátor és a keresztmetszete', 520), lev('a)   V', `120 + ${tort('3²π · 20', 2)}`, 'téglatest: 6 · 20 · 1 = 120'), lev('', '120 + 90π'), lev('', '402,7 m³', '', { jel: '≈' })] },
+      { say: 'b) Mi van fóliából? Két hosszú oldalfal, 40. Elöl és hátul egy téglalap és egy félkör: két téglalap 12, a két félkör egy teljes kör, 9 pi.', show: [lev('b)   falak', '40 + 12 = 52', '', { uj: true }), lev('két félkör', '3²π = 9π')] },
+      { say: 'A boltív a henger palástjának a fele: 3 pi-szer 20, az 60 pi. Összesen 52 plusz 9 pi plusz 60 pi, vagyis 52 plusz 69 pi, körülbelül 268,8 négyzetméter.', show: [lev('boltív', '3π · 20 = 60π'), lev('A', '52 + 9π + 60π', '', { uj: true }), lev('', '52 + 69π'), lev('', '268,8 m²', '', { jel: '≈' })] },
+      { say: 'A tipikus hiba a b) részben: hozzáveszik a talajt vagy a téglatest fedőlapját.', show: telj(jegyzet('A talaj és a téglatest fedőlapja nincs fóliából!')) },
     ] },
-    // 17
+    // 18
+    { kicker: '6. feladat', title: '6. megoldás: c) rész, a belmagasság', steps: [
+      { say: 'c) A 2,8 méterből 1 méter a fal, tehát a félkör középpontja fölött 1,8 méterrel járunk.', show: [TR('s', F6, 'a fóliasátor és a keresztmetszete', 520), cs('s', { mutat: ['c'] }), lev('2,8 − 1', '1,8 m', 'a középpont fölött')] },
+      { say: 'Legyen a fél sáv x. A sugár 3, tehát x négyzet plusz 1,8 a négyzeten egyenlő 3 a négyzeten. Kivonunk 3,24-ot: x négyzet egyenlő 5,76. Gyököt vonunk: az x 2,4 méter.', show: [lev('x² + 1,8²', '3²', '− 3,24', { uj: true }), lev('x²', '5,76', '√'), lev('x', '2,4 m', '· 2')] },
+      { say: 'A teljes sáv ennek a kétszerese, 4,8 méter széles.', show: lev('2x', '4,8 m') },
+      { say: 'A tipikus hiba: 2,8-del számolnak 1,8 helyett. Megvan mind a három válasz!', show: telj(valasz('a) ≈ <b>402,7 m³</b>      b) ≈ <b>268,8 m²</b>      c) <b>4,8 m</b>')) },
+    ] },
+    // 19
     { kicker: '7. feladat', title: 'A ferdén levágott henger', steps: [
       KARTYA('A hetedik gyakorló feladat. Egy 10 centi átmérőjű hengert egy ferde síkkal levágtunk. A megmaradt test legrövidebb alkotója 8, a leghosszabb 14 centi. a) Mekkora a térfogata? b) Mekkora a palástja? c) Mekkora szöget zár be a metsző sík az alapsíkkal?',
         7, 3, GY, undefined, 'Egy 10 cm átmérőjű egyenes körhengert egy ferde síkkal levágunk. A megmaradt test legrövidebb alkotója 8 cm, a leghosszabb 14 cm.\na) Mekkora a test térfogata?\nb) Mekkora a palástjának a területe?\nc) Mekkora szöget zár be a metsző sík az alapsíkkal?'),
     ] },
-    // 18
+    // 20
     { kicker: '7. feladat', title: '7. megoldás: még egy ugyanilyen', steps: [
       { say: 'Erre a testre nincs képlet a függvénytáblában. De van egy trükk: végy még egy ugyanilyet, fordítsd fejjel lefelé, és illeszd rá!', show: [TR('c', F7, 'a ferdén levágott henger, rajta a megfordított párja', 460), cs('c', { mutat: ['m'] }), OTLET('két egyforma test = egy teljes henger')] },
-      { say: 'Ahol az egyik 8 centis, ott a másik 14. Mindenhol 22 centi, tehát egy teljes hengert kaptál, a mienk ennek a fele.', show: sor('amber', '1', 'a teljes henger magassága: 8 + 14 = 22') },
-      { say: 'a) A térfogat 25 pi-szer 11, 275 pi, körülbelül 863,9 köbcentiméter. b) A palást is fele: 10 pi-szer 11, 110 pi, körülbelül 345,6 négyzetcentiméter.', show: [sor('blue', 'a', 'V = 5²π · 22 : 2 = 275π ≈ 863,9 cm³'), sor('green', 'b', 'P = 10π · 22 : 2 = 110π ≈ 345,6 cm²')] },
-      { say: 'c) A tengelymetszeten 10 centin 6 centit emelkedik a sík. A tangens 0,6, a szög körülbelül 31 fok.', show: sor('purple', 'c', `tg φ = ${tort('14 − 8', 10)} = 0,6   ⟶   φ ≈ 31,0°`) },
+      { say: 'Ahol az egyik 8 centis, ott a másik 14. Mindenhol 22 centi, tehát egy teljes hengert kaptál, a mienk ennek a fele.', show: sor('amber', '•', 'a teljes henger magassága: 8 + 14 = 22') },
+      { say: 'a) A térfogat 5 a négyzeten pi-szer 22, és ennek a fele. Ez 25 pi-szer 11, vagyis 275 pi, körülbelül 863,9 köbcentiméter.', show: [lev('a)   V', tort('5²π · 22', 2)), lev('', '275π ≈ 863,9 cm³')] },
+      { say: 'b) A palást is fele a teljes hengerének: 10 pi-szer 22 per 2, az 110 pi, körülbelül 345,6 négyzetcentiméter.', show: [lev('b)   P', tort('10π · 22', 2), '', { uj: true }), lev('', '110π ≈ 345,6 cm²')] },
+      { say: 'c) A tengelymetszeten 10 centin 6 centit emelkedik a sík. A tangens 6 per 10, vagyis 0,6, a szög körülbelül 31 fok.', show: [lev('c)   tg φ', `${tort('14 − 8', 10)} = 0,6`, '', { uj: true }), lev('φ', '31,0°', '', { jel: '≈' })] },
       { say: 'Tehát a legrövidebb és a leghosszabb alkotó átlagával számolhatsz, mintha egyenes henger lenne. Ez ugyanaz a szimmetria, mint a megdöntött pohárnál a tananyagvideóban.',
         show: telj(valasz('a) ≈ <b>863,9 cm³</b>      b) ≈ <b>345,6 cm²</b>      c) ≈ <b>31°</b>')) },
     ] },
-    // 19
+    // 21
     { kicker: 'Vizsgatipp', title: 'Mire figyelj?', steps: [
       { say: 'Mit tanultunk? Minden térbeli feladatban keresd meg azt a derékszögű háromszöget, amiben a hiányzó adat van, és rajzold le külön.', show: sor('blue', '1', 'rajzold ki külön a derékszögű háromszöget!') },
       { say: 'Összetett testnél térfogatot részenként számolsz. Felszínnél sorold fel, mi van ténylegesen a határon.', show: sor('green', '2', 'térfogat részenként;   felszín: ami tényleg a határon van') },
@@ -199,7 +214,7 @@ module.exports = {
       { say: 'Paláston futó legrövidebb útnál teríts ki. Ferde vágásnál keress szimmetriát.', show: sor('amber', '4', 'legrövidebb út: kiterítés;   ferde vágás: szimmetria') },
       { say: 'És itt is: sugár vagy átmérő, centi vagy méter? Emelt szinten is ezen megy el a legtöbb könnyű pont.', show: MERT('sugár vagy átmérő? cm vagy m? nyitott vagy zárt?') },
     ] },
-    // 20
+    // 22
     { kicker: 'Gyakorlás', title: 'További gyakorlásra', steps: [
       { say: 'Ebben a témában sok a hivatalos feladat, a legtöbbet más videóban már megoldottuk. A nyitott tárolódobozt, 2025 májusából, két helyen találod: az a) rész a 6.1-es, a maximális térfogat a 10.3-as emelt feladatvideóban van.',
         show: sor('blue', '1', '2025. május, 7. a) (6.1-es) és 7. b) (10.3-as emelt feladatvideó) – tárolódoboz') },
@@ -208,7 +223,7 @@ module.exports = {
       { say: 'Az összeöntött gyertyák a 6.8-asban, a legkisebb felszínű téglatest a 10.3-asban.', show: sor('purple', '4', '2021. október, 9. a) (6.8-as) – gyertyák;   2022. október, 8. b) (10.3-as) – téglatest') },
       { say: 'Ezek mind emelt szintű feladatvideók. Oldd meg őket újra, most már a térgeometria szemével!', show: eredmeny('Oldd meg újra: test ⟶ metszet ⟶ háromszög') },
     ] },
-    // 21
+    // 23
     { kicker: 'Zárás', title: 'Összegzés és házi kihívás', steps: [
       { say: 'Ügyes voltál! Jöjjön a házi kihívás. Egy acél csavaranya szabályos hatszög alapú hasáb: az alapéle 10 milliméter, a magassága 8 milliméter, és a közepén 10 milliméter átmérőjű, henger alakú furat van. Az acél sűrűsége 7,8 gramm per köbcentiméter. Hány gramm egy anya, és hány darab van egy 1 kilós dobozban?',
         show: { t: 'feladat', cim: '🏠 Házi kihívás', n: 0, szint: 2, forras: GY, html: 'Egy acél csavaranya szabályos hatszög alapú egyenes hasáb: alapéle 10 mm, magassága 8 mm, a közepén 10 mm átmérőjű, henger alakú furattal. Az acél sűrűsége 7,8 g/cm³.\nHány gramm egy csavaranya? Hány darab van egy 1 kg-os dobozban?' } },

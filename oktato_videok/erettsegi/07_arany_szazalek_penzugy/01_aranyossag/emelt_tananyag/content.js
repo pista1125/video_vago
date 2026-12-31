@@ -3,7 +3,7 @@
 // Csak elmélet és kidolgozott minták; a hivatalos és a gyakorló feladatok a párjában vannak: ../emelt_feladatmegoldas.
 // Az átlagsebesség (harmonikus közép) az 5.1 E és a 6.1 E videóban már szerepelt, ezért itt nincs.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 14.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, fej, tabla, tort, cs, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, fej, tabla, tort, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const T = tort;
@@ -67,7 +67,8 @@ module.exports = {
     { kicker: 'Láncba kapcsolás', title: 'Alkalmazás: színes golyók', steps: [
       { say: 'Egy dobozban 155 golyó van. A pirosak és a kékek aránya 3 a 4-hez, a kékek és a zöldek aránya 6 az 5-höz. Hány golyó van az egyes színekből?', show: sor('blue', '❓', 'piros : kék = 3 : 4,      kék : zöld = 6 : 5,      összesen 155') },
       { say: 'A közös tag a kék: egyszer 4, egyszer 6. A legkisebb közös többszörös 12.', show: sor('purple', '1', 'lkkt(4; 6) = 12:      3 : 4 = 9 : 12,      6 : 5 = 12 : 10') },
-      { say: 'A közös arány: 9 a 12-höz a 10-hez. Innen ez már egy egyszerű arányos osztás: 31 rész, egy rész 5 golyó.', show: sor('blue', '2', 'piros : kék : zöld = 9 : 12 : 10   ⟶   31 rész = 155   ⟶   1 rész = 5') },
+      { say: 'A közös arány: 9 a 12-höz a 10-hez. Innen ez már egy egyszerű arányos osztás. Egy rész legyen x: 9x plusz 12x plusz 10x egyenlő 155.', show: [sor('blue', '2', 'piros : kék : zöld = 9 : 12 : 10'), lev('9x + 12x + 10x', '155', 'összevonás')] },
+      { say: 'Vagyis 31x egyenlő 155. Osztunk 31-gyel: egy rész 5 golyó.', show: [lev('31x', '155', ': 31'), lev('x', '5')] },
       { say: '45 piros, 60 kék és 50 zöld golyó van.', show: valasz('<b>45</b> piros,   <b>60</b> kék,   <b>50</b> zöld') },
       { say: 'Ellenőrzés: összesen 155, 45 a 60-hoz 3 a 4-hez, 60 az 50-hez 6 az 5-höz.', show: ELL('45 + 60 + 50 = 155,   45 : 60 = 3 : 4,   60 : 50 = 6 : 5 ✓') },
       { say: 'Három aránynál ugyanígy, lépésenként: előbb kettőt kapcsolsz össze, aztán a harmadikat.', show: jegyzet('Három arány: előbb a : b : c, utána ehhez kapcsolod a c : d-t.') },
@@ -76,8 +77,9 @@ module.exports = {
     { kicker: 'Arányos osztás', title: 'Arányos osztás feltétellel', steps: [
       { say: 'Három testvér egy összeget 2 a 3-hoz a 4-hez arányban oszt el. Ha a legidősebb 6000 forintot átadna a legfiatalabbnak, mindhárman ugyanannyit kapnának. Mekkora volt az összeg?', show: sor('blue', '❓', '2 : 3 : 4 arányban;   ha a legidősebb 6000 Ft-ot átad a legfiatalabbnak, egyenlő részek') },
       { say: 'Itt az összeg ismeretlen, de van egy feltétel. Legyen egy rész x. A részek: 2x, 3x és 4x.', show: sor('blue', '1', 'részek:   2x,   3x,   4x') },
-      { say: 'Az átadás után a legidősebbnek 4x mínusz 6000, a legfiatalabbnak 2x plusz 6000 jut, és ez a kettő egyenlő.', show: sor('purple', '2', '4x − 6000 = 2x + 6000   ⟶   2x = 12 000   ⟶   x = 6000') },
-      { say: 'Egy rész 6000 forint, kilenc rész 54 ezer.', show: sor('green', '3', 'összeg:   9 · 6000 = 54 000 Ft') },
+      { say: 'Az átadás után a legidősebbnek 4x mínusz 6000, a legfiatalabbnak 2x plusz 6000 jut, és ez a kettő egyenlő. Kivonunk mindkét oldalból 2x-et.', show: [lev('4x − 6000', '2x + 6000', '− 2x'), lev('2x − 6000', '6000', '+ 6000')] },
+      { say: 'Hozzáadunk 6000-et: 2x egyenlő 12 ezer. Osztunk 2-vel: x egyenlő 6000.', show: [lev('2x', '12 000', ': 2'), lev('x', '6000')] },
+      { say: 'Egy rész 6000 forint, kilenc rész 54 ezer.', show: sor('green', '2', 'összeg:   2x + 3x + 4x = 9x = 9 · 6000 = 54 000 Ft') },
       { say: 'Ellenőrzés: a részek 12, 18 és 24 ezer. Az átadás után 18, 18 és 18 ezer. Valóban mindenki ugyanannyit kap.', show: ELL('12 000 + 6000 = 18 000 = 3x,   24 000 − 6000 = 18 000 ✓') },
       { say: 'Az összeg 54 ezer forint. A módszer: egy rész legyen x, és a feltételből írd fel az egyenletet.', show: valasz('az összeg <b>54 000 Ft</b>') },
     ] },
@@ -86,7 +88,8 @@ module.exports = {
       { say: 'Egy versenyen 180 ezer forint jutalmat a futásidővel fordítottan arányosan osztanak el: aki gyorsabb, többet kap. Az idők 3, 4 és 6 perc.', show: sor('blue', '❓', '180 000 Ft,   az idők: 3, 4, 6 perc,   fordítottan arányosan') },
       { say: 'Fordítottan arányos osztásnál a részek a reciprokokkal arányosak: egyharmad az egynegyedhez az egyhatodhoz.', show: kiemelt('purple', 'Fordítottan arányos osztás', `a, b, c-vel fordítottan arányosan  =  ${T('1', 'a')} : ${T('1', 'b')} : ${T('1', 'c')}  arányban`) },
       { say: 'Szorozzunk a nevezők legkisebb közös többszörösével, 12-vel: 4 a 3-hoz a 2-höz.', show: sor('blue', '1', `${T('1', '3')} : ${T('1', '4')} : ${T('1', '6')}   (· 12)   =   4 : 3 : 2`) },
-      { say: 'Most ez egy egyenes arányos osztás: 9 rész, egy rész 20 ezer. A jutalmak 80, 60 és 40 ezer forint.', show: sor('green', '2', '9 rész = 180 000   ⟶   1 rész = 20 000   ⟶   80 000,   60 000,   40 000 Ft') },
+      { say: 'Most ez egy egyenes arányos osztás. Egy rész legyen x: 4x plusz 3x plusz 2x, vagyis 9x egyenlő 180 ezer. Osztunk 9-cel: x egyenlő 20 ezer.', show: [lev('4x + 3x + 2x', '180 000', 'összevonás'), lev('9x', '180 000', ': 9'), lev('x', '20 000')] },
+      { say: 'A jutalmak: 4-szer, 3-szor és 2-szer 20 ezer, vagyis 80, 60 és 40 ezer forint.', show: sor('green', '2', '4x = 80 000 Ft,   3x = 60 000 Ft,   2x = 40 000 Ft') },
       { say: 'Ellenőrzés: fordított arányosságnál a szorzat állandó. 80 ezerszer 3, 60 ezerszer 4, 40 ezerszer 6: mindegyik 240 ezer.', show: ELL('80 000 · 3 = 60 000 · 4 = 40 000 · 6 = 240 000 ✓') },
       { say: 'A tipikus hiba: 3 a 4-hez a 6-hoz arányban osztani, és a végén fordítva kiosztani. Az a 13 részből jönne, és rossz eredményt ad!', show: jegyzet('Rossz: 3 : 4 : 6 arányban osztani, és „megfordítani” a sorrendet. Jó: a reciprokok aránya!') },
     ] },
@@ -102,7 +105,7 @@ module.exports = {
     // 8
     { kicker: 'Összetett arányosság', title: 'Melyik irányba hat?', steps: [
       { say: 'Ugyanez a gyár: hány gép kell, hogy napi 12 órában 3 nap alatt 5400 alkatrész készüljön?', show: sor('blue', '❓', '? gép · 12 óra/nap · 3 nap → 5400 db') },
-      { say: 'A képletből: a gépek száma egyenlő 5400 osztva 12-szer 3-szor 15-tel. Ez 10 gép.', show: sor('purple', '1', `G = ${T('5400', '12 · 3 · 15')} = ${T('5400', '540')} = 10 gép`) },
+      { say: 'Legyen a gépek száma G. Egy gép egy óra alatt 15 darabot gyárt, ezért G-szer 12-szer 3-szor 15 egyenlő 5400. Vagyis 540-szer G egyenlő 5400. Osztunk 540-nel: G egyenlő 10. Tehát 10 gép kell.', show: [lev('G · 12 · 3 · 15', '5400', 'összeszorzás'), lev('540 · G', '5400', ': 540'), lev('G', '10')] },
       { say: 'Ellenőrzés: 10-szer 12-szer 3-szor 15, az 5400.', show: ELL('10 · 12 · 3 · 15 = 5400 ✓') },
       { say: 'Gondold végig az irányokat! Több alkatrészhez több gép kell: ez egyenes arányosság.', show: sor('blue', '2', 'darab ↑ ⟶ gép ↑:   egyenes') },
       { say: 'Több órához vagy több naphoz kevesebb gép elég: ez fordított arányosság. Ezért kerülnek az órák és a napok a nevezőbe.', show: sor('purple', '3', 'óra ↑ vagy nap ↑ ⟶ gép ↓:   fordított (a nevezőben)') },
@@ -138,15 +141,16 @@ module.exports = {
     { kicker: 'Modellezés', title: 'Ötvözetek keverése arányokkal', steps: [
       { say: 'Az egyik ötvözetben a réz és a cink aránya 2 a 3-hoz, a másikban 3 az 1-hez. Milyen arányban keverjük össze őket, hogy a keverékben ugyanannyi réz legyen, mint cink?', show: sor('blue', '❓', 'I.: réz : cink = 2 : 3,      II.: réz : cink = 3 : 1,      keverék: 1 : 1') },
       { say: 'Az arányból kiszámolom a részeket. Az elsőben a réz kétötöd, a cink háromötöd. A másodikban a réz háromnegyed, a cink egynegyed.', show: sor('blue', '1', `I.: réz ${T('2', '5')}, cink ${T('3', '5')}          II.: réz ${T('3', '4')}, cink ${T('1', '4')}`) },
-      { say: 'Legyen x kiló az elsőből, y kiló a másodikból. A réz és a cink mennyisége egyenlő legyen.', show: sor('purple', '2', `${T('2', '5')}x + ${T('3', '4')}y = ${T('3', '5')}x + ${T('1', '4')}y`) },
-      { say: 'Rendezve: egyketted y egyenlő egyötöd x. Innen x az y-hoz úgy aránylik, mint 5 a 2-höz.', show: sor('green', '3', `${T('1', '2')}y = ${T('1', '5')}x   ⟶   x : y = 5 : 2`) },
+      { say: 'Legyen x kiló az elsőből, y kiló a másodikból. A réz és a cink mennyisége egyenlő legyen.', show: lev(`${T('2', '5')}x + ${T('3', '4')}y`, `${T('3', '5')}x + ${T('1', '4')}y`, `− ${T('1', '4')}y`) },
+      { say: 'Az x-es tagokat jobbra, az y-osakat balra rendezzük. Mindkét oldalból kivonunk egynegyed y-t: így egyketted y marad a bal oldalon. Aztán kivonunk kétötöd x-et: a jobb oldalon egyötöd x marad.', show: [lev(`${T('2', '5')}x + ${T('1', '2')}y`, `${T('3', '5')}x`, `− ${T('2', '5')}x`), lev(`${T('1', '2')}y`, `${T('1', '5')}x`, '· 10')] },
+      { say: 'Szorzunk 10-zel: 5y egyenlő 2x. Ez akkor teljesül, ha x az 5 rész, y pedig 2 rész: x az y-hoz úgy aránylik, mint 5 a 2-höz.', show: [lev('5y', '2x', ': 2y'), lev(T('5', '2'), T('x', 'y'), 'vagyis x : y = 5 : 2')] },
       { say: 'Ellenőrzés: 5 kiló az elsőből és 2 a másodikból. Réz: 2 plusz 1,5, az 3,5. Cink: 3 plusz 0,5, az is 3,5.', show: ELL('réz: 2 + 1,5 = 3,5 kg,   cink: 3 + 0,5 = 3,5 kg ✓') },
       { say: 'Az első és a második ötvözetet 5 a 2-höz arányban kell összekeverni.', show: valasz('I. : II. = <b>5 : 2</b>') },
     ] },
     // 13
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! a) Ha a az b-hez 2 az 5-höz, b a c-hez 3 a 4-hez, mi a három szám közös aránya? b) Egy 1 a 40 ezerhez térképen egy erdő 15 négyzetcenti. Hány négyzetkilométer? c) Ossz el 160-at 2-vel, 5-tel és 10-zel fordítottan arányosan! Állítsd meg a videót!',
-        show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  a : b = 2 : 5,  b : c = 3 : 4.   a : b : c = ?\nb)  Egy 1 : 40 000 méretarányú térképen egy erdő területe 15 cm². Hány km² a valóságban?\nc)  Oszd fel a 160-at a 2, 5 és 10 számokkal fordítottan arányosan!' }), telj(SZUNET().show)], pause: 5 },
+      { say: 'Most te jössz! a) Ha a az b-hez 2 az 5-höz, b a c-hez 3 a 4-hez, mi a három szám közös aránya? b) Egy 1 a 40 ezerhez térképen egy erdő 15 négyzetcenti. Hány négyzetkilométer? c) Ossz el 160-at 2-vel, 5-tel és 10-zel fordítottan arányosan! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
+        show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  a : b = 2 : 5,  b : c = 3 : 4.   a : b : c = ?\nb)  Egy 1 : 40 000 méretarányú térképen egy erdő területe 15 cm². Hány km² a valóságban?\nc)  Oszd fel a 160-at a 2, 5 és 10 számokkal fordítottan arányosan!' }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
       { say: 'Az a) részben a b értékei 5 és 3, a legkisebb közös többszörös 15: 6 a 15-höz a 20-hoz.', show: sor('blue', 'a', '2 : 5 = 6 : 15,   3 : 4 = 15 : 20   ⟶   a : b : c = 6 : 15 : 20') },
       { say: 'A b) részben 1 centi 400 méter, vagyis 0,4 kilométer. 1 négyzetcenti 0,16 négyzetkilométer, 15 négyzetcenti 2,4.', show: sor('purple', 'b', `1 cm ↔ 0,4 km   ⟶   1 cm${'<sup>2</sup>'} ↔ 0,16 km${'<sup>2</sup>'}   ⟶   15 · 0,16 = 2,4 km${'<sup>2</sup>'}`) },
       { say: 'A c) részben a reciprokok aránya, 10-zel szorozva, 5 a 2-höz az 1-hez. 8 rész, egy rész 20: a részek 100, 40 és 20.', show: [sor('green', 'c', `${T('1', '2')} : ${T('1', '5')} : ${T('1', '10')} = 5 : 2 : 1   ⟶   100,   40,   20`), ELL('100 · 2 = 40 · 5 = 20 · 10 = 200 ✓')] },

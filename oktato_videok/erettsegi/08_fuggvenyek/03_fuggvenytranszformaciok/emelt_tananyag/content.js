@@ -1,14 +1,16 @@
 // Érettségi · 8. Függvények · 8.3 Függvénytranszformációk · EMELT SZINTŰ TANANYAG
 // Forrás: skillup-academy/src/components/math/graduation/topics/08-fuggvenyek/03-fuggvenytranszformaciok (theory.tsx, examples.tsx – emelt részek)
 // Párja: ../emelt_feladatmegoldas. A középszintű alapok (f(x) + c, f(x − u), c · f(x), csúcspontos alak) a ../tananyag videóban.
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 18.
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 20.
 // Grafikonok: ../../grafikon.js (G.koord) + ../abrak83.js (elmozdulás-nyíl). Az eredeti grafikon szürkén, szaggatottan, az új rajzolódik.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, SZUNET, lev, indok, ALAPOK, tort } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const T = require('../abrak83');
 
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
+const XI = (i) => `x<sub>${i}</sub>`;
+const rel = (bal, jel, jobb, muv, o) => lev(bal, jobb, muv, { jel, ...o });   // levezetéssor más relációval: ≥, ≤, &lt;, &gt;, ≠
 const H = (a, k) => `${a}<sup>${k}</sup>`;
 const SZ = '#8a94ad';
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
@@ -162,11 +164,11 @@ module.exports = {
     // 6
     { kicker: 'Belső szorzás', title: 'Vízszintes nyújtás: f(c · x)', steps: [
       { say: 'Jöjjön a belső szorzás! Legyen f x egyenlő x négyzet mínusz 4, a zérushelyei a mínusz 2 és a 2. Mit csinál vele az f 2x?',
-        show: [CX, sor('indigo', '1', `f(x) = ${N('x')} − 4,   zérushelyek: ±2`)] },
-      { say: 'Az f 2x egyenlő 4x négyzet mínusz 4. Ez ott nulla, ahol 2x egyenlő plusz-mínusz 2, vagyis x egyenlő plusz-mínusz 1. A zérushelyek a felükre kerültek!',
-        show: [cs('cx', { mutat: ['g', 'n1+n2+u1+u2'] }), sor('blue', '2', `f(2x) = 4${N('x')} − 4:   2x = ±2  ⟶  x = ±1`)] },
-      { say: 'Az f 2x tehát vízszintesen a felére nyomja össze a grafikont. Fordítva hat: kétszeres szorzó, fél szélesség.', show: sor('blue', '3', 'f(2x): összenyomás a <b>felére</b> (nem nyújtás 2-szeresére!)') },
-      { say: 'Az f 0,5x pedig 2-szeresére nyújtja: a zérushelyek a mínusz 4-be és a 4-be kerülnek.', show: [cs('cx', { mutat: ['h', 'n3+n4+w1+w2'] }), sor('green', '4', 'f(0,5x):   0,5x = ±2  ⟶  x = ±4,   nyújtás 2-szeresére')] },
+        show: [CX, sor('indigo', '•', `f(x) = ${N('x')} − 4,   zérushelyek: ±2`)] },
+      { say: 'Az f 2x képletében x helyére 2x kerül: 2x a négyzeten, mínusz 4, vagyis 4x négyzet mínusz 4. Hol nulla? 4x négyzet mínusz 4 egyenlő 0. Hozzáadok 4-et, osztok 4-gyel: x négyzet egyenlő 1.', show: [lev(`4${N('x')} − 4`, '0', '+ 4,  : 4      f(2x)'), lev(N('x'), '1', '√   (két előjel: ±)')] },
+      { say: 'Gyököt vonok: x egyenlő plusz-mínusz 1. A zérushelyek a felükre kerültek!', show: [cs('cx', { mutat: ['g', 'n1+n2+u1+u2'] }), lev('x', '±1')] },
+      { say: 'Az f 2x tehát vízszintesen a felére nyomja össze a grafikont. Fordítva hat: kétszeres szorzó, fél szélesség.', show: sor('blue', '•', 'f(2x): összenyomás a <b>felére</b> (nem nyújtás 2-szeresére!)') },
+      { say: 'Az f 0,5x ott nulla, ahol 0,5x egyenlő plusz-mínusz 2. Szorzok 2-vel: x egyenlő plusz-mínusz 4. Ez 2-szeresére nyújtás.', show: [lev('0,5x', '±2', '· 2      f(0,5x)'), lev('x', '±4', 'nyújtás 2-szeresére'), cs('cx', { mutat: ['h', 'n3+n4+w1+w2'] })] },
       { say: 'Az y tengelyen lévő pont, a 0; mínusz 4, helyben marad, és az értékkészlet nem változik.', show: [cs('cx', { mutat: ['m'] }), kiemelt('purple', 'f(c · x)   (c &gt; 0)', '(x; y) ⟶ (x / c; y):   c &gt; 1 összenyomás,   0 &lt; c &lt; 1 nyújtás')] },
       { say: 'Ezért lesz a szinusz 2x periódusa pi: kétszer sűrűbb hullám. Ezt a trigonometriánál részletesen látod.', show: jegyzet('Periódus: f(cx) periódusa T / |c|, pl. sin(2x): π') },
     ] },
@@ -175,20 +177,18 @@ module.exports = {
       { say: 'Hol kezdődik a gyök alatt 2x plusz 4 görbéje? Sokan rávágják: a mínusz 4-nél, mert ott plusz 4 áll. Ez hibás!',
         show: [KIEM, cs('kiem', { mutat: ['r'] }), sor('red', '✗', '√(2x + 4):   „balra 4-gyel”?   Nem!')] },
       { say: 'Emeld ki az x együtthatóját: 2x plusz 4 egyenlő 2-szer x plusz 2. Most már látszik: összenyomás a felére, és eltolás balra 2-vel.',
-        show: sor('blue', '1', '√(2x + 4) = √(2(x + 2)):   összenyomás felére, aztán balra 2-vel') },
-      { say: 'A kezdőpont tehát a mínusz 2; 0. Ugyanezt adja a kérdés: mitől lesz nulla a gyök alatt? 2x plusz 4 egyenlő 0, x egyenlő mínusz 2.',
-        show: [cs('kiem', { mutat: ['g', 'n+k'] }), sor('blue', '2', '2x + 4 = 0  ⟶  x = −2:   kezdőpont (−2; 0)')] },
+        show: sor('blue', '•', '√(2x + 4) = √(2(x + 2)):   összenyomás felére, aztán balra 2-vel') },
+      { say: 'Ugyanezt adja a kérdés: mitől lesz nulla a gyök alatt? 2x plusz 4 egyenlő 0. Kivonok 4-et: 2x egyenlő mínusz 4. Osztok 2-vel: x egyenlő mínusz 2. A kezdőpont tehát a mínusz 2; 0.', show: [lev('2x + 4', '0', '− 4'), lev('2x', '−4', ': 2'), lev('x', '−2', 'kezdőpont: (−2; 0)'), cs('kiem', { mutat: ['g', 'n+k'] })] },
       { say: 'Ellenőrzés egy másik ponttal: x egyenlő 0-nál gyök 4, az 2. A görbe átmegy a 0; 2 ponton.', show: [cs('kiem', { mutat: ['p'] }), ELL('√(2 · 0 + 4) = √4 = 2 ✓')] },
       { say: 'A szabály: f c-szer x plusz d-nél mindig emeld ki a c-t. Az eltolás d per c, nem d!', show: valasz('f(cx + d) = f(c(x + d/c)):   eltolás d/c-vel') },
     ] },
     // 8
     { kicker: 'Abszolútérték', title: 'A külső abszolútérték: |f(x)|', steps: [
-      { say: 'A 2024-es vizsgaleírás kiemelt eleme: az abszolútérték f x. Vegyük az x négyzet mínusz 2x mínusz 3 parabolát. Csúcspontos alakban x mínusz 1 a négyzeten mínusz 4: a csúcs az 1; mínusz 4.',
-        show: [ABS, sor('indigo', '1', `f(x) = ${N('x')} − 2x − 3 = ${N('(x − 1)')} − 4`)] },
-      { say: 'Az abszolútérték a nemnegatív értékeket változatlanul hagyja. Ahol a grafikon az x tengely felett van, ott marad.', show: sor('blue', '2', 'ahol f(x) ≥ 0:   marad') },
+      { say: 'A 2024-es vizsgaleírás kiemelt eleme: az abszolútérték f x. Vegyük az x négyzet mínusz 2x mínusz 3 parabolát! Teljes négyzetté alakítom: x mínusz 1 a négyzeten, mínusz 1, mínusz 3, vagyis x mínusz 1 a négyzeten mínusz 4. A csúcs az 1; mínusz 4.', show: [ABS, lev('f(x)', `${N('x')} − 2x − 3`, 'teljes négyzet'), lev('', `${N('(x − 1)')} − 1 − 3`, 'összevonás'), lev('', `${N('(x − 1)')} − 4`, 'csúcs: (1; −4)')] },
+      { say: 'Az abszolútérték a nemnegatív értékeket változatlanul hagyja. Ahol a grafikon az x tengely felett van, ott marad.', show: sor('blue', '•', 'ahol f(x) ≥ 0:   marad') },
       { say: 'Ahol negatív, ott az ellentettjét veszi: az x tengely alatti részt felhajtjuk. A csúcsból, az 1; mínusz 4-ből, 1; 4 lesz.',
-        show: [cs('abs', { mutat: ['g', 'n+c1'] }), sor('blue', '3', 'ahol f(x) &lt; 0:   felhajtjuk,   (1; −4) ⟶ (1; 4)')] },
-      { say: 'A zérushelyeknél, a mínusz 1-nél és a 3-nál, töréspont keletkezik. A régi minimumból helyi maximum lett.', show: [cs('abs', { mutat: ['t1+t2'] }), sor('purple', '4', 'töréspontok: −1 és 3;   (1; 4): helyi maximum')] },
+        show: [cs('abs', { mutat: ['g', 'n+c1'] }), sor('blue', '•', 'ahol f(x) &lt; 0:   felhajtjuk,   (1; −4) ⟶ (1; 4)')] },
+      { say: 'A zérushelyeknél, a mínusz 1-nél és a 3-nál, töréspont keletkezik. A régi minimumból helyi maximum lett.', show: [cs('abs', { mutat: ['t1+t2'] }), sor('purple', '•', 'töréspontok: −1 és 3;   (1; 4): helyi maximum')] },
       { say: 'Az értékkészlet: a 0-tól végtelenig. Abszolútértéknél az értékkészlet mindig nemnegatív.', show: valasz('|f| értékkészlete:   [0; ∞[') },
     ] },
     // 9
@@ -197,13 +197,17 @@ module.exports = {
         show: [PAR, sor('indigo', '❓', '|x² − 2x − 3| = k:   hány közös pontja van az y = k egyenessel?')] },
       { say: 'Ha k negatív, nincs közös pont, nincs megoldás. Ha k egyenlő 0, két megoldás van: a mínusz 1 és a 3.', show: [cs('par', { mutat: ['k0', 'a1+a2'] }), sor('red', '1', 'k &lt; 0: 0 megoldás;      k = 0: 2 megoldás')] },
       { say: 'Ha k 0 és 4 között van, például 2, az egyenes négy pontban metszi: 4 megoldás.', show: [cs('par', { mutat: ['k2', 'b0+b1+b2+b3'] }), sor('green', '2', '0 &lt; k &lt; 4: 4 megoldás')] },
-      { say: 'Ha k egyenlő 4, az egyenes a felhajtott csúcsot érinti: 3 megoldás! Ez a válasz a fejtörőre: nem kettő, hanem három.',
-        show: [cs('par', { mutat: ['k4', 'c0+c1+c2'] }), sor('red', '3', 'k = 4: <b>3 megoldás</b>:   x = 1   és   x = 1 ± 2√2')] },
-      { say: 'Ellenőrzés: az x egyenlő 1-nél 1 mínusz 2 mínusz 3, az mínusz 4, abszolútértéke 4. A másik kettő az x négyzet mínusz 2x mínusz 7 egyenlő 0 egyenletből jön.',
-        show: ELL(`|1 − 2 − 3| = 4 ✓      ${N('x')} − 2x − 3 = 4  ⟶  x = 1 ± 2√2`) },
-      { say: 'Ha k nagyobb 4-nél, megint 2 megoldás van.', show: [cs('par', { mutat: ['k6', 'd0+d1'] }), valasz('k &lt; 0: 0   k = 0: 2   0 &lt; k &lt; 4: 4   k = 4: 3   k &gt; 4: 2')] },
+      { say: 'Ha k egyenlő 4, az egyenes a felhajtott csúcsot érinti: 3 megoldás! Ez a válasz a fejtörőre: nem kettő, hanem három.', show: [cs('par', { mutat: ['k4', 'c0+c1+c2'] }), sor('red', '3', 'k = 4: <b>3 megoldás</b>')] },
+      { say: 'Ha k nagyobb 4-nél, megint 2 megoldás van.', show: [cs('par', { mutat: ['k6', 'd0+d1'] }), valasz('k &lt; 0: 0   k = 0: 2   0 &lt; k &lt; 4: 4<br>k = 4: <b>3</b>   k &gt; 4: 2')] },
     ] },
     // 10
+    { kicker: 'A fejtörő', title: 'A k = 4 eset számolással', steps: [
+      { say: 'Számoljuk ki a k egyenlő 4 három megoldását! Az abszolútérték akkor 4, ha belül mínusz 4 vagy 4 áll. Az első eset: x négyzet mínusz 2x mínusz 3 egyenlő mínusz 4. Hozzáadok 4-et: x négyzet mínusz 2x plusz 1 egyenlő 0. Ez teljes négyzet: x mínusz 1 a négyzeten egyenlő 0, tehát x egyenlő 1.', show: [lev(`${N('x')} − 2x − 3`, '−4', '+ 4'), lev(`${N('x')} − 2x + 1`, '0', 'teljes négyzet'), lev(N('(x − 1)'), '0', `${XI(1)} = 1`)] },
+      { say: 'A második eset: x négyzet mínusz 2x mínusz 3 egyenlő 4. Kivonok 4-et: x négyzet mínusz 2x mínusz 7 egyenlő 0.', show: [lev(`${N('x')} − 2x − 3`, '4', '− 4', { uj: true, tone: 'purple' }), lev(`${N('x')} − 2x − 7`, '0', null, { tone: 'purple' })] },
+      { say: 'Megoldóképlet: 2 plusz-mínusz gyök alatt 4 plusz 28, per 2. Gyök 32 az 4 gyök 2, ezért x egyenlő 1 plusz-mínusz 2 gyök 2.', show: [lev('x<sub>2,3</sub>', tort('2 ± √(4 + 28)', '2'), '√32 = 4√2', { tone: 'purple' }), lev('x<sub>2,3</sub>', '1 ± 2√2', null, { tone: 'purple' })] },
+      { say: 'Három különböző megoldás, ahogy a grafikonon is láttuk: 1, és 1 plusz-mínusz 2 gyök 2.', show: valasz('k = 4:   x = 1,   x = 1 + 2√2,   x = 1 − 2√2') },
+    ] },
+    // 11
     { kicker: 'Abszolútérték', title: 'A belső abszolútérték: f(|x|)', steps: [
       { say: 'Most az abszolútérték belül van: f abszolútérték x. Legyen f x egyenlő x négyzet mínusz 4x. Az f abszolútérték x egyenlő x négyzet mínusz 4-szer abszolútérték x.',
         show: [FABS, sor('indigo', '1', `f(x) = ${N('x')} − 4x   ⟶   f(|x|) = ${N('x')} − 4|x|`)] },
@@ -214,7 +218,7 @@ module.exports = {
       { say: 'Ne keverd össze a kettőt! Az abszolútérték f x-nél az x tengely alatti részt hajtjuk fel. Az f abszolútérték x-nél a jobb oldalt tükrözzük balra.',
         show: telj(kiemelt('amber', 'A különbség', '|f(x)|:  az x tengely <b>alatti</b> rész felhajlik          f(|x|):  a <b>jobb oldal</b> tükröződik balra')) },
     ] },
-    // 11
+    // 12
     { kicker: 'A sorrend', title: 'A külső műveletek sorrendje', steps: [
       { say: 'A sorrend is számít! Nézzük a 2 az x-ediken függvényt. Először tükrözzük az x tengelyre, aztán toljuk fel 3-mal: mínusz 2 az x-ediken plusz 3.',
         show: [SORR, cs('sorr', { mutat: ['g', 'a3', 'p1'] }), sor('blue', '1', `tükrözés, aztán fel 3:   −${H(2, 'x')} + 3,   aszimptota y = 3`)] },
@@ -225,7 +229,7 @@ module.exports = {
         show: sor('indigo', '4', '|f(x)| − 2:  felhajt, le 2      |f(x) − 2|:  le 2, felhajt') },
       { say: 'Ellenőrzés a 0-nál: mínusz 1 plusz 3, az 2. És mínusz 1 mínusz 3, az mínusz 4. A két görbe tényleg különbözik.', show: ELL(`x = 0:   −1 + 3 = 2,      −1 − 3 = −4`) },
     ] },
-    // 12
+    // 13
     { kicker: 'A sorrend', title: 'A biztos recept', steps: [
       { say: 'Ha egy képletben sok transzformáció van, ebben a sorrendben haladj: először a belsők, aztán a külsők.',
         show: telj(kiemelt('purple', 'Recept:   a · f(b(x − u)) + v', 'belülről kifelé: <b>1.</b> belső nyújtás, tükrözés  <b>2.</b> belső eltolás  <b>3.</b> külső nyújtás, tükrözés  <b>4.</b> külső eltolás')) },
@@ -235,18 +239,22 @@ module.exports = {
       { say: 'Végül a külső eltolás, a v.', show: sor('purple', '4', '⟶ a · f(b(x − u)) + v:   eltolás v-vel függőlegesen') },
       { say: 'A belső és a külső lépések függetlenek egymástól, így a pontok útja mindig követhető.', show: jegyzet('Bizonytalan vagy? Kövess egyetlen pontot!') },
     ] },
-    // 13
+    // 14
     { kicker: 'Példa', title: 'Egy lánc lépésről lépésre', steps: [
       { say: 'Nézzük a k x egyenlő mínusz gyök alatt 2x plusz 4, plusz 3 függvényt! A gyök alatt 2x plusz 4 grafikonját már ismerjük: a mínusz 2; 0-ból indul.',
         show: [LANC, sor('indigo', '1', 'k(x) = −√(2x + 4) + 3,   alap: √(2x + 4),   kezdőpont (−2; 0)')] },
       { say: 'A külső mínusz az x tengelyre tükröz, a plusz 3 feltol. A kezdőpont a mínusz 2; 3 pontba kerül, és a görbe lefelé indul.',
         show: [cs('lanc', { mutat: ['g', 'n+k'] }), sor('blue', '2', 'tükrözés az x tengelyre, fel 3-mal:   (−2; 0) ⟶ (−2; 3)')] },
-      { say: 'Az értelmezési tartomány: 2x plusz 4 legalább 0, vagyis x legalább mínusz 2. Az értékkészlet: a gyök legalább 0, a mínusz gyök legfeljebb 0, plusz 3: legfeljebb 3.',
-        show: sor('purple', '3', 'értelmezési tartomány: [−2; ∞[      értékkészlet: ]−∞; 3]') },
-      { say: 'A zérushely: gyök alatt 2x plusz 4 egyenlő 3, 2x plusz 4 egyenlő 9, x egyenlő 2,5.', show: [cs('lanc', { mutat: ['z'] }), sor('green', '4', '√(2x + 4) = 3  ⟶  2x + 4 = 9  ⟶  x = 2,5')] },
+    ] },
+    // 15
+    { kicker: 'Példa', title: 'A lánc tartományai és zérushelye', steps: [
+      { say: 'Az értelmezési tartomány: 2x plusz 4 legalább 0. Kivonok 4-et: 2x legalább mínusz 4. Osztok 2-vel: x legalább mínusz 2.', show: [LANC, cs('lanc', { mutat: ['g', 'k'] }), rel('2x + 4', '≥', '0', '− 4'), rel('2x', '≥', '−4', ': 2'), rel('x', '≥', '−2', 'ért. tart.: [−2; ∞[')] },
+      { say: 'Az értékkészlet: a mínusz gyök legfeljebb 0. Hozzáadok 3-at: a függvényérték legfeljebb 3.', show: [rel('−√(2x + 4)', '≤', '0', '+ 3', { uj: true }), rel('k(x)', '≤', '3', 'értékkészlet: ]−∞; 3]')] },
+      { say: 'A zérushely: mínusz gyök alatt 2x plusz 4, plusz 3 egyenlő 0. Hozzáadom a gyököt: 3 egyenlő gyök alatt 2x plusz 4. Mindkét oldal nemnegatív, négyzetre emelek: 9 egyenlő 2x plusz 4.', show: [lev('−√(2x + 4) + 3', '0', '+ √(2x + 4)', { uj: true }), lev('3', '√(2x + 4)', 'négyzetre emelés'), lev('9', '2x + 4', '− 4')] },
+      { say: 'Kivonok 4-et: 5 egyenlő 2x. Osztok 2-vel: 2,5 egyenlő x.', show: [lev('5', '2x', ': 2'), lev('2,5', 'x'), cs('lanc', { mutat: ['z'] })] },
       { say: 'Ellenőrzés: k 2,5 egyenlő mínusz gyök 9, plusz 3, az 0.', show: ELL('k(2,5) = −√9 + 3 = 0 ✓') },
     ] },
-    // 14
+    // 16
     { kicker: 'Tartományok', title: 'Értelmezési tartomány és értékkészlet', steps: [
       { say: 'Gyakori kérdés: az f értelmezési tartománya a mínusz 2-től 6-ig, értékkészlete a mínusz 3-tól 5-ig tart. Mi lesz a transzformált függvényeké?',
         show: telj(kiemelt('purple', 'Adott', 'f értelmezési tartománya: [−2; 6],      értékkészlete: [−3; 5]')) },
@@ -257,25 +265,26 @@ module.exports = {
       { say: 'Az abszolútérték f x: mivel az f felveszi a 0-t, a legkisebb érték 0, a legnagyobb az 5 és a mínusz 3 abszolútértéke közül a nagyobb, az 5.', show: sor('green', '4', '|f(x)|:   értékkészlet: <b>[0; 5]</b>') },
       { say: 'Röviden: a külső számok az értékkészletet, a belsők az értelmezési tartományt változtatják.', show: jegyzet('külső ⟶ értékkészlet;   belső ⟶ értelmezési tartomány') },
     ] },
-    // 15
+    // 17
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! a) Legyen f x egyenlő x négyzet mínusz 2x. Írd fel az f mínusz x és a mínusz f x képletét! b) Hány megoldása van az abszolútérték 2 az x-ediken mínusz 4 egyenlő k egyenletnek, k-tól függően? Állítsd meg a videót, és próbáld meg!',
-        show: [telj({ t: 'feladat', n: 0, szint: 2, html: `a)  f(x) = ${N('x')} − 2x.   Írd fel f(−x) és −f(x) képletét!\nb)  Hány megoldása van a |${H(2, 'x')} − 4| = k egyenletnek a k valós paraméter függvényében?` }), telj(SZUNET().show)], pause: 5 },
-      { say: 'Az a) részben x helyére mínusz x-et írunk: mínusz x a négyzeten az x négyzet, mínusz 2-szer mínusz x az plusz 2x.', show: sor('blue', 'a', `f(−x) = ${N('(−x)')} − 2 · (−x) = ${N('x')} + 2x`) },
-      { say: 'A mínusz f x-nél az egészet szorozzuk mínusz 1-gyel: mínusz x négyzet plusz 2x.', show: sor('blue', '', `−f(x) = −(${N('x')} − 2x) = −${N('x')} + 2x`) },
+      { say: 'Most te jössz! a) Legyen f x egyenlő x négyzet mínusz 2x. Írd fel az f mínusz x és a mínusz f x képletét! b) Hány megoldása van az abszolútérték 2 az x-ediken mínusz 4 egyenlő k egyenletnek, k-tól függően? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
+        show: [telj({ t: 'feladat', n: 0, szint: 2, html: `a)  f(x) = ${N('x')} − 2x.   Írd fel f(−x) és −f(x) képletét!\nb)  Hány megoldása van a |${H(2, 'x')} − 4| = k egyenletnek a k valós paraméter függvényében?` }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
+      { say: 'Az a) részben x helyére mínusz x-et írunk: mínusz x a négyzeten, mínusz 2-szer mínusz x. A mínusz x négyzete x négyzet, a mínusz 2-szer mínusz x pedig plusz 2x.', show: [lev('f(−x)', `${N('(−x)')} − 2 · (−x)`), lev('', `${N('x')} + 2x`)] },
+      { say: 'A mínusz f x-nél az egészet szorozzuk mínusz 1-gyel, ezért zárójel kell. Mindkét tag előjelet vált: mínusz x négyzet plusz 2x.', show: [lev('−f(x)', `−(${N('x')} − 2x)`, 'zárójelbontás', { uj: true }), lev('', `−${N('x')} + 2x`)] },
       { say: 'Ellenőrzés x egyenlő 1-gyel: f mínusz 1 egyenlő 1 plusz 2, az 3, és tényleg 1 plusz 2. Mínusz f 1 egyenlő mínusz, mínusz 1, az 1, és mínusz 1 plusz 2 is 1.', show: ELL('f(−1) = 1 + 2 = 3 ✓      −f(1) = −(1 − 2) = 1 ✓') },
     ] },
-    // 16
+    // 18
     { kicker: 'Gyakorlás', title: 'A b) rész megoldása', steps: [
       { say: 'A b) részhez rajzoljuk meg a grafikont! A 2 az x-ediken mínusz 4 aszimptotája az y egyenlő mínusz 4, zérushelye a 2. Az x tengely alatti részt felhajtjuk: a bal oldali ág a 4-hez simul.',
         show: [EXPABS, cs('expabs', { mutat: ['g', 't', 'a4'] }), sor('indigo', '1', `|${H(2, 'x')} − 4|:   töréspont (2; 0),   balra az y = 4-hez simul`)] },
       { say: 'Ha k negatív, nincs megoldás. Ha k egyenlő 0, egy: az x egyenlő 2.', show: sor('red', '2', 'k &lt; 0: 0 megoldás;      k = 0: 1 megoldás') },
       { say: 'Ha k 0 és 4 között van, például 2, két megoldás van: egy a bal, egy a jobb ágon.', show: [cs('expabs', { mutat: ['k2', 'b1+b2'] }), sor('green', '3', '0 &lt; k &lt; 4: 2 megoldás')] },
-      { say: 'Ha k legalább 4, csak a jobb ág metszi, mert a bal ág a 4-et soha nem éri el. Például k egyenlő 4-nél 2 az x-ediken egyenlő 8, x egyenlő 3.',
-        show: [cs('expabs', { mutat: ['c'] }), sor('purple', '4', `k ≥ 4: 1 megoldás   (k = 4:  ${H(2, 'x')} = 8,  x = 3)`)] },
-      { say: 'Összefoglalva: k negatív: 0, k egyenlő 0: 1, k 0 és 4 között: 2, k legalább 4: 1 megoldás.', show: valasz('k &lt; 0: 0      k = 0: 1      0 &lt; k &lt; 4: 2      k ≥ 4: 1') },
+      { say: 'Ha k legalább 4, csak a jobb ág metszi, mert a bal ág a 4-et soha nem éri el: 1 megoldás.', show: sor('purple', '4', 'k ≥ 4: 1 megoldás') },
+      { say: 'Például k egyenlő 4-nél: 2 az x-ediken mínusz 4 egyenlő 4. Hozzáadok 4-et: 2 az x-ediken egyenlő 8, az pedig 2 a harmadikon.', show: [lev(`${H(2, 'x')} − 4`, '4', '+ 4      (k = 4)'), lev(H(2, 'x'), '8', `8 = ${H(2, 3)}`), lev(H(2, 'x'), H(2, 3))] },
+      { say: 'A hatványalapok megegyeznek, és az exponenciális függvény kölcsönösen egyértelmű, ezért a kitevőknek is meg kell egyezniük: x egyenlő 3.', show: [indok(ALAPOK), lev('x', '3'), cs('expabs', { mutat: ['c'] })] },
+      { say: 'Összefoglalva: k negatív: 0, k egyenlő 0: 1, k 0 és 4 között: 2, k legalább 4: 1 megoldás.', show: telj(valasz('k &lt; 0: 0      k = 0: 1      0 &lt; k &lt; 4: 2      k ≥ 4: 1')) },
     ] },
-    // 17
+    // 19
     { kicker: 'Csapdák', title: 'Tipikus hibák', steps: [
       { say: 'Négy hiba, amit kerülj el! Az első: az f 2x-et 2-szeres nyújtásnak gondolják. Pedig összenyomás a felére.', show: sor('red', '1', 'f(2x): összenyomás a <b>felére</b>, nem nyújtás') },
       { say: 'A második: felcserélik a két tükrözést. A külső mínusz az x tengelyre, a belső az y tengelyre tükröz.', show: sor('red', '2', '−f(x): x tengelyre      f(−x): y tengelyre') },
@@ -283,7 +292,7 @@ module.exports = {
       { say: 'A negyedik: elfelejtik a kiemelést. Az f 2x mínusz 6 3-mal tol jobbra, nem 6-tal.', show: sor('red', '4', 'f(2x − 6) = f(2(x − 3)):   jobbra <b>3</b>-mal, nem 6-tal') },
       { say: 'Mindegyiket elkapja egy pont behelyettesítése.', show: jegyzet('Egy pont behelyettesítése mindegyiket kiszűri!') },
     ] },
-    // 18
+    // 20
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! A külső mínusz az x tengelyre, a belső az y tengelyre tükröz, a kettő együtt az origóra.', show: sor('blue', '1', '−f(x): x tengely      f(−x): y tengely      −f(−x): origó') },
       { say: 'Az f c-szer x fordítva hat: c nagyobb 1-nél összenyom. Kiemelés nélkül ne olvass le eltolást!', show: sor('purple', '2', 'f(cx): x ⟶ x / c;      f(cx + d) = f(c(x + d/c))') },

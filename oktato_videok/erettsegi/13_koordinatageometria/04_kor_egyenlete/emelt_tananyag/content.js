@@ -2,8 +2,8 @@
 // Forrás: skillup-academy/src/components/math/graduation/topics/13-koordinatageometria-vektorok/04-kor-egyenlete (theory.tsx, examples.tsx, emelt blokkok); weboldal-kulcs: e-kor-egyenlete.
 // Épít a középszintű tananyagra (../tananyag) és a pont–egyenes távolságra (13.2 emelt tananyag). A hivatalos feladatok: ../emelt_feladatmegoldas.
 // Két kör helyzetének felsorolása és a közös érintőszakasz a 11.4 emelt tananyagában szerepelt: itt csak a koordinátás alkalmazás van.
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17. Ábrák: ../abrak134.js és a közös ../../koordgeo.js.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 26. Ábrák: ../abrak134.js és a közös ../../koordgeo.js.
+const { sor, lev, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
 const { koord, GR, kor, korR, pont, pontN, uton, sugar, erinto, KE, E, N, kk, pt, V } = require('../abrak134');
 
 const telj = (e) => ({ ...e, teljes: true });
@@ -66,6 +66,12 @@ const F16 = koord({ x: [-8, 7], y: [-5, 9], W: 580, kihagyY: [2, 4] }, [
   kor([-1, 2], 5), { t: 'vektor', k: 'n', r: true, a: [-1, 2], b: [2, 6], nev: 'n', szin: 'green' }, erinto([-1, 2], [2, 6], { k: 'n', nev: 'e', nx: 5.6, nd: [10, -26] }), { t: 'szak', k: 'f', r: true, a: [-1, 2], b: [-4, -2], szin: 'szurke', szagg: '12 9' },
   erinto([-1, 2], [-4, -2], { k: 'f', nev: 'f', nx: -7, nd: [10, -26], szin: 'amber' }), pont([-1, 2], 'K', 'j', { m: 30 }), pont([2, 6], 'P', 'fj', { m: 30 }), pont([-4, -2], 'P′', 'lb', { k: 'f', m: 28, szin: 'amber' })]);
 
+const bh = (s) => `<span style="white-space:nowrap;margin-left:-400px">${s}</span>`;   // hosszú bal, illetve jobb oldal egy sorban
+const jh = (s) => `<span style="white-space:nowrap;margin-right:-400px">${s}</span>`;
+
+// levezetéssor rögzített (px) szélességű bal oldallal: a hosszú bal oldal is elfér, és az egyenlőségjelek egymás alatt maradnak
+const szl = (w) => (b, j, muv, o) => lev(`<span style="display:inline-block;min-width:${w}px;text-align:right;white-space:nowrap">${b}</span>`, j, muv, o);
+
 module.exports = {
   id: 'erettsegi_13_4_emelt_kor_egyenlete',
   course: 'Érettségi · Emelt szint · 13. Vektorok és koordinátageometria',
@@ -113,9 +119,9 @@ module.exports = {
         show: [GR('e', F4, 'a K(2; −3) középpontú, 5 sugarú kör és a P(5; 1) pont', 540), sor('blue', '1', `${pt('P', 5, 1)}:   ${N('3')} + ${N('4')} = 25,   a körön van`)] },
       { say: 'Az érintő merőleges az érintési pontba húzott sugárra. Ezért a KP vektor az érintő normálvektora: 3; 4.',
         show: [cs('e', { mutat: ['n'] }), sor('green', '2', `${V('n')} = KP vektor = ${kk('5 − 2', '1 − (−3)')} = ${kk(3, 4)}`)] },
-      { say: 'Normálvektor és pont megvan, jöhet az egyenes: 3x plusz 4y egyenlő 3-szor 5 plusz 4-szer 1, vagyis 19.',
-        show: [cs('e', { mutat: ['e'] }), valasz(`e:   ${E('3x + 4y = 19')}`)] },
-      { say: 'Ellenőrzés: a középpont távolsága az egyenestől 6 mínusz 12 mínusz 19, abszolút értékben 25, osztva 5-tel, az 5. Ez a sugár.', show: ELL(`${tort('|3 · 2 + 4 · (−3) − 19|', 5)} = 5 = r ✓`) },
+      { say: 'Normálvektor és pont megvan, jöhet az egyenes: 3x plusz 4y egyenlő 3-szor 5 plusz 4-szer 1. A jobb oldal 19.',
+        show: [lev('3x + 4y', '3 · 5 + 4 · 1', 'a P pont'), cs('e', { mutat: ['e'] }), lev('3x + 4y', '19')] },
+      { say: 'Ez az érintő egyenlete. Ellenőrzés: a középpont távolsága az egyenestől 6 mínusz 12 mínusz 19, abszolút értékben 25, osztva 5-tel, az 5. Ez a sugár.', show: ELL(`${tort('|3 · 2 + 4 · (−3) − 19|', 5)} = 5 = r ✓`) },
       { say: 'Ez csak akkor működik, ha a P a körön van. Ha a pont kívül van, a KP nem normálvektora semelyik érintőnek!', show: telj(jegyzet('Először mindig ellenőrizd: <b>rajta van-e</b> a pont a körön?')) },
     ] },
     // 5
@@ -123,127 +129,204 @@ module.exports = {
       { say: 'Most az irány adott. Az x mínusz 1 a négyzeten plusz y mínusz 2 a négyzeten egyenlő 20 körhöz keressük azokat az érintőket, amelyek párhuzamosak az y egyenlő 2x egyenessel.',
         show: [GR('i', F5, 'a K(1; 2) középpontú kör és a szaggatott y = 2x egyenes', 560), sor('blue', '❓', `${KE(1, 2, 20)}\nérintő ∥ ${E('y = 2x')}`)] },
       { say: 'A meredekség 2, csak a b hiányzik: y egyenlő 2x plusz b. Rendezve: 2x mínusz y plusz b egyenlő 0.', show: sor('blue', '1', `${E('y = 2x + b')}   ⟶   ${E('2x − y + b = 0')}`) },
-      { say: 'A középpont távolsága legyen a sugár, vagyis gyök 20. A 2 mínusz 2 kiesik, marad b abszolút értéke per gyök 5 egyenlő gyök 20.',
-        show: sor('purple', '2', `${tort('|2 · 1 − 2 + b|', '√5')} = √20   ⟶   |b| = √100 = 10`) },
-      { say: 'A b tehát 10 vagy mínusz 10. Két érintő van, a kör két átellenes pontjában.', show: [cs('i', { mutat: ['e'] }), valasz(`${E('y = 2x − 10')},   ${E('y = 2x + 10')}`)] },
+      { say: 'A középpont távolsága legyen a sugár, vagyis gyök 20. A 2 mínusz 2 kiesik, marad b abszolút értéke per gyök 5 egyenlő gyök 20. Szorzok gyök 5-tel: b abszolút értéke gyök 100, vagyis 10.',
+        show: [lev(tort('|2 · 1 − 2 + b|', '√5'), '√20', '· √5'), lev('|b|', '√100 = 10', '2 eset')] },
+      { say: 'Az egyik eset: b egyenlő 10, a másik: b egyenlő mínusz 10. Két érintő van, a kör két átellenes pontjában.', show: [cs('i', { mutat: ['e'] }), valasz(`${E('y = 2x − 10')},   ${E('y = 2x + 10')}`)] },
       { say: 'Mindig kettő van! Ha csak egyet kapsz, elfelejtetted az abszolút értéket.', show: jegyzet('Adott irányhoz mindig <b>két</b> érintő tartozik!') },
     ] },
     // 6
-    { kicker: 'Érintő', title: 'Érintők külső pontból', steps: [
+    { kicker: 'Érintő', title: 'Érintők külső pontból: az egyenlet', steps: [
       { say: 'A kör x négyzet plusz y négyzet egyenlő 10, a pont Q 5; 5. Beírva 50 jön ki, ez nagyobb 10-nél, tehát a Q külső pont. Két érintőt várunk.',
         show: [GR('q', F6, 'az origó középpontú, √10 sugarú kör és a Q(5; 5) pont', 560), sor('blue', '1', `${N('5')} + ${N('5')} = 50 &gt; 10   ⟶   Q kívül van`)] },
       { say: 'A Q-n átmenő, m meredekségű egyenes: y mínusz 5 egyenlő m-szer x mínusz 5. Rendezve: mx mínusz y plusz 5 mínusz 5m egyenlő 0.',
         show: sor('blue', '2', `${E('y − 5 = m(x − 5)')}\n⟶   ${E('mx − y + 5 − 5m = 0')}`) },
-      { say: 'Az origó távolsága ettől gyök 10. Négyzetre emelve és rendezve: 3m négyzet mínusz 10m plusz 3 egyenlő 0.',
-        show: sor('purple', '3', `${tort('|5 − 5m|', '√(m² + 1)')} = √10   ⟶   ${E(`3${N('m')} − 10m + 3 = 0`)}`) },
-      { say: 'A két meredekség 3 és egyharmad. Az érintők: y egyenlő 3x mínusz 10, és x mínusz 3y egyenlő mínusz 10.',
+      { say: 'Az origó távolsága ettől gyök 10 kell legyen. Szorzok a nevezővel, és mindkét oldalt négyzetre emelem. Egyik oldal sem negatív, ezért ez szabad.',
+        show: [lev(tort('|5 − 5m|', '√(m² + 1)'), '√10', '· √(m² + 1),  ( )²'), lev(N('(5 − 5m)'), jh(E(`10(${N('m')} + 1)`)))] },
+    ] },
+    // 7
+    { kicker: 'Érintő', title: 'Érintők külső pontból: a két meredekség', steps: [
+      { say: 'Felbontom a zárójeleket. Kivonok 10m négyzetet és 10-et: 15m négyzet mínusz 50m plusz 15 egyenlő 0.',
+        show: [GR('q', F6, 'az origó középpontú, √10 sugarú kör és a Q(5; 5) pont', 520), lev(bh(E(`25 − 50m + 25${N('m')}`)), E(`10${N('m')} + 10`), E(`− 10${N('m')},  − 10`)), lev(bh(E(`15${N('m')} − 50m + 15`)), '0', ': 5')] },
+      { say: 'Osztok 5-tel: 3m négyzet mínusz 10m plusz 3 egyenlő 0. A megoldóképletben a gyökjel alatt 100 mínusz 36, vagyis 64 áll, a gyöke 8.',
+        show: [lev(E(`3${N('m')} − 10m + 3`), '0', 'megoldóképlet'), lev('m<sub>1,2</sub>', jh(`${tort('10 ± √(100 − 36)', 6)} = ${tort('10 ± 8', 6)}`))] },
+      { say: 'Az egyik meredekség 18 hatod, vagyis 3. A másik 2 hatod, vagyis egyharmad.',
+        show: [lev('m<sub>1</sub>', `${tort(18, 6)} = 3`, null, { uj: true, tone: 'purple' }), lev('m<sub>2</sub>', `${tort(2, 6)} = ${tort(1, 3)}`, null, { tone: 'purple' })] },
+      { say: 'Visszaírom az egyenes egyenletébe. A két érintő: y egyenlő 3x mínusz 10, és x mínusz 3y egyenlő mínusz 10.',
         show: [cs('q', { mutat: ['e'] }), valasz(`m = 3:   ${E('3x − y = 10')}\nm = ${tort(1, 3)}:   ${E('x − 3y = −10')}`)] },
       { say: 'Az ábra szimmetrikus az y egyenlő x egyenesre, és a két meredekség egymás reciproka. Ez jó jel.', show: telj(sor('green', '✓', `Ellenőrzés: szimmetria az y = x egyenesre: 3 és ${tort(1, 3)} egymás reciproka ✓`)) },
     ] },
-    // 7
-    { kicker: 'Érintő', title: 'Külső pont: Thalész és az érintőszakasz', steps: [
+    // 8
+    { kicker: 'Érintő', title: 'Külső pont: Thalész-kör', steps: [
       { say: 'Ha az érintési pontok is kellenek, van egy szebb út. A sugár merőleges az érintőre, ezért az érintési pontokból a KQ szakasz derékszögben látszik.',
         show: [GR('t', F7, 'a kör, a Q(5; 5) pont és a két érintőszakasz', 560), cs('t', { mutat: ['s'] }), sor('blue', '1', 'KE₁Q és KE₂Q szög = 90°')] },
       { say: 'Tehát rajta vannak a KQ átmérőjű Thalész-körön! A középpontja 2,5; 2,5, a sugár négyzete 12,5. Kibontva: x négyzet plusz y négyzet mínusz 5x mínusz 5y egyenlő 0.',
         show: [cs('t', { mutat: ['t'] }), sor('green', '2', `Thalész-kör:\n${E(`${N('x')} + ${N('y')} − 5x − 5y = 0`)}`)] },
-      { say: 'Az eredeti körön x négyzet plusz y négyzet egyenlő 10. Ezt beírva: 5x plusz 5y egyenlő 10, vagyis x plusz y egyenlő 2.',
-        show: sor('purple', '3', `${E(`${N('x')} + ${N('y')} = 10`)}   ⟶   ${E('x + y = 2')}`) },
-      { say: 'Ezt visszaírva a körbe: x négyzet mínusz 2x mínusz 3 egyenlő 0, az x 3 vagy mínusz 1. Az érintési pontok 3; mínusz 1 és mínusz 1; 3.',
+      { say: 'Az eredeti körön x négyzet plusz y négyzet egyenlő 10. Ezt beírva: 10 mínusz 5x mínusz 5y egyenlő 0. Hozzáadok 5x-et és 5y-t, aztán osztok 5-tel: x plusz y egyenlő 2.',
+        show: [lev('10 − 5x − 5y', '0', '+ 5x,  + 5y'), lev('10', '5x + 5y', ': 5'), lev('2', 'x + y')] },
+    ] },
+    // 9
+    { kicker: 'Érintő', title: 'Érintési pontok és az érintőszakasz', steps: [
+      { say: 'Kivonok x-et: y egyenlő 2 mínusz x. Ezt visszaírom az eredeti körbe, felbontom a zárójelet, és összevonok.',
+        show: [GR('t', F7, 'a kör, a Q(5; 5) pont és a két érintőszakasz', 500), cs('t', { mutat: ['s', 't'] }), lev(E(`${N('x')} + ${N('(2 − x)')}`), '10', 'zárójelbontás'), lev(E(`2${N('x')} − 4x + 4`), '10', '− 10')] },
+      { say: 'Kivonok 10-et, és osztok 2-vel: x négyzet mínusz 2x mínusz 3 egyenlő 0.',
+        show: [lev(E(`2${N('x')} − 4x − 6`), '0', ': 2'), lev(E(`${N('x')} − 2x − 3`), '0', 'megoldóképlet')] },
+      { say: 'A gyökjel alatt 4 plusz 12, vagyis 16 áll. Az egyik gyök 6 fele, az 3, a másik mínusz 2 fele, az mínusz 1.',
+        show: [lev('x<sub>1,2</sub>', jh(`${tort('2 ± √(4 + 12)', 2)} = ${tort('2 ± 4', 2)}`)), lev('x<sub>1</sub>', '3', 'y = 2 − 3 = −1', { uj: true, tone: 'purple' }), lev('x<sub>2</sub>', '−1', 'y = 2 + 1 = 3', { tone: 'purple' })] },
+      { say: 'Az érintési pontok 3; mínusz 1 és mínusz 1; 3.',
         show: [cs('t', { mutat: ['p'] }), valasz(`${pt('E₁', 3, -1)},   ${pt('E₂', -1, 3)}`)] },
       { say: 'Az érintőszakasz hosszához még ez sem kell, csak Pitagorasz: KQ négyzet mínusz r négyzet, 50 mínusz 10, a gyöke körülbelül 6,32.',
         show: telj(kiemelt('green', 'Az érintőszakasz hossza', `QE = √(${N('KQ')} − ${N('r')}) = √(50 − 10) = √40 ≈ 6,32`)) },
     ] },
-    // 8
+    // 10
     { kicker: 'Csapda', title: 'Az eltűnő érintő', steps: [
       { say: 'Egy csapda! A kör középpontja 1; 2, a sugara 2, a külső pont Q 3; 6. Ugyanúgy indulunk, m meredekséggel.',
         show: [GR('f', F8, 'a K(1; 2) középpontú, 2 sugarú kör és a Q(3; 6) pont', 540), sor('blue', '1', E('mx − y + 6 − 3m = 0'))] },
-      { say: 'A távolság: 4 mínusz 2m abszolút értéke per gyök m négyzet plusz 1 egyenlő 2. Osztás és négyzetre emelés után mindkét oldalon m négyzet van, és kiesik!',
-        show: sor('purple', '2', `|4 − 2m| = 2√(m² + 1)\n${E(`4 − 4m + ${N('m')} = ${N('m')} + 1`)}`) },
-      { say: 'Csak egy megoldás marad: m egyenlő háromnegyed.', show: [cs('f', { mutat: ['e'] }), sor('purple', '3', `m = ${tort(3, 4)}   ⟶   ${E('3x − 4y = −15')}`)] },
+      { say: 'A középpont távolsága az egyenestől legyen 2. Szorzok a nevezővel, és négyzetre emelek.',
+        show: [lev(tort('|4 − 2m|', '√(m² + 1)'), '2', '· √(m² + 1),  ( )²'), lev(N('(4 − 2m)'), E(`4(${N('m')} + 1)`), 'zárójelbontás')] },
+      { say: 'Felbontom a zárójeleket, és osztok 4-gyel. Mindkét oldalon m négyzet van, és kiesik!',
+        show: [lev(bh(E(`16 − 16m + 4${N('m')}`)), E(`4${N('m')} + 4`), ': 4'), lev(E(`4 − 4m + ${N('m')}`), E(`${N('m')} + 1`), E(`− ${N('m')},  − 4`))] },
+      { say: 'Kivonok 4-et is: mínusz 4m egyenlő mínusz 3. Osztok mínusz 4-gyel. Csak egy megoldás marad: m egyenlő háromnegyed.',
+        show: [lev('−4m', '−3', ': (−4)'), cs('f', { mutat: ['e'] }), lev('m', tort(3, 4))] },
+    ] },
+    // 11
+    { kicker: 'Csapda', title: 'Hol van a másik érintő?', steps: [
+      { say: 'A háromnegyed meredekségű érintő egyenlete rendezve 3x mínusz 4y egyenlő mínusz 15.',
+        show: [GR('f', F8, 'a K(1; 2) középpontú, 2 sugarú kör és a Q(3; 6) pont', 540), cs('f', { mutat: ['e'] }), sor('purple', '1', `m = ${tort(3, 4)}:   ${E('3x − 4y = −15')}`)] },
       { say: 'De külső pontból két érintő van. Hol a másik? A függőleges egyenesnek nincs meredeksége, ezért az m-es egyenlet nem találja meg! Ez az x egyenlő 3.',
         show: [cs('f', { mutat: ['f'] }), sor('green', '!', 'a függőleges érintő: x = 3')] },
       { say: 'Ellenőrzés: az x egyenlő 3 egyenes a középponttól 3 mínusz 1, vagyis 2 egységre van, ez a sugár.', show: [valasz(`${E('3x − 4y = −15')}   és   ${E('x = 3')}`), telj(eredmeny('Ha csak egy m jön ki: a másik érintő függőleges!'))] },
     ] },
-    // 9
+    // 12
     { kicker: 'Két kör', title: 'Mikor érinti egymást két kör?', steps: [
       { say: 'Két kör helyzetét a középpontok távolsága dönti el, ezt a 11.4-es emelt videóban láttad. Az egyik kör középpontja 1; 2, a sugara 4. A másiké 9; 8. Mekkora sugárral érinti az elsőt?',
         show: [GR('k', F9, 'az O₁(1; 2) középpontú, 4 sugarú kör és az O₂(9; 8) pont', 560), sor('blue', '❓', `r₁ = 4,   ${pt('O₁', 1, 2)},   ${pt('O₂', 9, 8)}`)] },
       { say: 'A középpontok távolsága gyök 64 plusz 36, vagyis 10.', show: sor('blue', '1', 'd = √(8² + 6²) = 10') },
-      { say: 'Kívülről érintik egymást, ha a sugarak összege 10. A másik sugár 6.', show: [cs('k', { mutat: ['a'] }), sor('green', '2', 'kívülről:   4 + r₂ = 10   ⟶   r₂ = 6')] },
-      { say: 'Belülről érintik egymást, ha a sugarak különbsége 10. Ekkor a másik sugár 14, a nagy kör magába zárja a kicsit.',
-        show: [cs('k', { mutat: ['b'] }), sor('red', '3', 'belülről:   r₂ − 4 = 10   ⟶   r₂ = 14')] },
+      { say: 'Kívülről érintik egymást, ha a sugarak összege 10. Tehát 4 plusz r 2 egyenlő 10. Kivonok 4-et: a másik sugár 6.',
+        show: [cs('k', { mutat: ['a'] }), lev('4 + r₂', '10', '− 4,  kívülről', { tone: 'green' }), lev('r₂', '6', null, { tone: 'green' })] },
+      { say: 'Belülről érintik egymást, ha a sugarak különbsége 10. Tehát r 2 mínusz 4 egyenlő 10. Hozzáadok 4-et: a másik sugár 14, a nagy kör magába zárja a kicsit.',
+        show: [cs('k', { mutat: ['b'] }), lev('r₂ − 4', '10', '+ 4,  belülről', { uj: true, tone: 'red' }), lev('r₂', '14', null, { tone: 'red' })] },
       { say: 'Ha a feladat csak annyit mond, hogy érintik egymást, mindkét esetet vizsgálni kell!', show: [valasz('r₂ = <b>6</b>   vagy   r₂ = <b>14</b>'), jegyzet('„Érintik egymást” = kívülről <b>vagy</b> belülről!')] },
     ] },
-    // 10
-    { kicker: 'Két kör', title: 'Metszéspontok és a közös húr', steps: [
+    // 13
+    { kicker: 'Két kör', title: 'Két kör közös húrja', steps: [
       { say: 'Hol metszi egymást ez a két kör? Az egyik x négyzet plusz y négyzet egyenlő 25, a másik x mínusz 7 a négyzeten plusz y mínusz 1 a négyzeten egyenlő 25.',
         show: [GR('h', F10, 'két egymást metsző, 5 sugarú kör', 640), sor('blue', '❓', `${E(`${N('x')} + ${N('y')} = 25`)}\n${KE(7, 1, 25)}`)] },
-      { say: 'Bontsd ki a másodikat, és vond ki az elsőből! A négyzetes tagok kiesnek, és egy egyenes marad: 7x plusz y egyenlő 25.',
-        show: [cs('h', { mutat: ['h'] }), sor('purple', '1', `kivonva: ${E('14x + 2y − 50 = 0')}\n⟶   h:   ${E('7x + y = 25')}`)] },
-      { say: 'Mindkét közös pont teljesíti ezt az egyenletet, tehát ez a közös húr egyenese. Írd vissza az első körbe: y egyenlő 25 mínusz 7x.',
-        show: sor('purple', '2', E(`${N('x')} + ${N('(25 − 7x)')} = 25`)) },
-      { say: 'Rendezve és 50-nel osztva: x négyzet mínusz 7x plusz 12 egyenlő 0. Az x 3 vagy 4, a pontok 3; 4 és 4; mínusz 3.',
-        show: [cs('h', { mutat: ['m'] }), sor('purple', '3', E(`${N('x')} − 7x + 12 = 0`)), valasz(`${pt('A', 3, 4)},   ${pt('B', 4, -3)}`)] },
+      { say: 'Kibontom a másodikat: x négyzet plusz y négyzet mínusz 14x mínusz 2y plusz 50 egyenlő 25.',
+        show: sor('blue', '•', `kibontva a második:\n${E(`${N('x')} + ${N('y')} − 14x − 2y + 50 = 25`)}`) },
+      { say: 'Kivonom az első egyenletből. A négyzetes tagok kiesnek, és marad 14x plusz 2y mínusz 50 egyenlő 0. Hozzáadok 50-et.',
+        show: [lev('14x + 2y − 50', '0', '+ 50'), lev('14x + 2y', '50', ': 2')] },
+      { say: 'Osztok 2-vel: 7x plusz y egyenlő 25. Mindkét közös pont teljesíti ezt az egyenletet, tehát ez a közös húr egyenese.',
+        show: [lev('7x + y', '25'), cs('h', { mutat: ['h'] })] },
+    ] },
+    // 14
+    { kicker: 'Két kör', title: 'Két kör metszéspontjai', steps: [
+      { say: 'Az egyenes egyenletéből y egyenlő 25 mínusz 7x. Ezt írd vissza az első körbe! Felbontom a zárójelet, és összevonok.',
+        show: [GR('h', F10, 'két egymást metsző, 5 sugarú kör', 580), cs('h', { mutat: ['h'] }), lev(bh(E(`${N('x')} + ${N('(25 − 7x)')}`)), '25', 'zárójelbontás'), lev(bh(E(`50${N('x')} − 350x + 625`)), '25', '− 25')] },
+      { say: 'Kivonok 25-öt, és osztok 50-nel: x négyzet mínusz 7x plusz 12 egyenlő 0.',
+        show: [lev(bh(E(`50${N('x')} − 350x + 600`)), '0', ': 50'), lev(E(`${N('x')} − 7x + 12`), '0', 'megoldóképlet')] },
+      { say: 'A gyökjel alatt 49 mínusz 48, vagyis 1 áll. A gyökök 3 és 4. Az y pedig 25 mínusz 21, az 4, illetve 25 mínusz 28, az mínusz 3.',
+        show: [lev('x<sub>1,2</sub>', jh(`${tort('7 ± √(49 − 48)', 2)} = ${tort('7 ± 1', 2)}`)), lev('x<sub>1</sub>', '3', 'y = 25 − 21 = 4', { uj: true, tone: 'purple' }), lev('x<sub>2</sub>', '4', 'y = 25 − 28 = −3', { tone: 'purple' }), cs('h', { mutat: ['m'] }), valasz(`${pt('A', 3, 4)},   ${pt('B', 4, -3)}`)] },
       { say: 'Az egyenes normálvektora 7; 1, ez éppen a két középpontot összekötő vektor. A közös húr mindig merőleges a középpontok egyenesére.',
         show: [cs('h', { mutat: ['c'] }), telj(eredmeny('Két kör: vond ki egymásból az egyenleteket!'))] },
     ] },
-    // 11
+    // 15
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: hol volt a földrengés?', steps: [
       { say: 'És itt a videó eleji kérdés! Az állomások: A az origó, B 11; mínusz 2, C mínusz 3; 12, egy egység 10 kilométer. A távolságok 5, 10 és 10 egység: mindegyik állomás egy kört ad.',
         show: [GR('g', F11, 'a három mérőállomás: A(0; 0), B(11; −2), C(−3; 12)', 580), cs('g', { mutat: ['k'] }), sor('blue', '1', `${E(`${N('x')} + ${N('y')} = 25`)}\n${KE(11, -2, 100)}\n${KE(-3, 12, 100)}`)] },
-      { say: 'Vond ki az elsőből a másodikat, aztán az elsőből a harmadikat! Két egyenes jön ki: 11x mínusz 2y egyenlő 25, és mínusz x plusz 4y egyenlő 13.',
-        show: [cs('g', { mutat: ['h'] }), sor('purple', '2', `${E('11x − 2y = 25')}\n${E('−x + 4y = 13')}`)] },
-      { say: 'A két egyenes metszéspontja: x egyenlő 3, y egyenlő 4. Itt volt a földrengés!', show: [cs('g', { mutat: ['e'] }), valasz(`${pt('E', 3, 4)}:   30 km keletre,\n40 km északra az A-tól`)] },
+      { say: 'Kibontom a zárójeleket, és kivonom az elsőből a másodikat. A négyzetes tagok kiesnek, marad 22x mínusz 4y mínusz 125 egyenlő mínusz 75. Hozzáadok 125-öt: 22x mínusz 4y egyenlő 50.',
+        show: [szl(360)('22x − 4y − 125', '25 − 100', '+ 125'), szl(360)('22x − 4y', '50')] },
+      { say: 'Most az elsőből a harmadikat vonom ki: mínusz 6x plusz 24y mínusz 153 egyenlő mínusz 75. Hozzáadok 153-at, és osztok 6-tal: mínusz x plusz 4y egyenlő 13. Megvan a két egyenes!',
+        show: [szl(360)('−6x + 24y − 153', '25 − 100', '+ 153', { uj: true, tone: 'purple' }), szl(360)('−6x + 24y', '78', ': 6', { tone: 'purple' }), cs('g', { mutat: ['h'] }), szl(360)('−x + 4y', '13', null, { tone: 'purple' })] },
+    ] },
+    // 16
+    { kicker: 'A fejtörő', title: 'A földrengés helye: a két egyenes', steps: [
+      { say: 'Megoldom az egyenletrendszert. Az y-os tagok egymás ellentettjei, ezért összeadom a két egyenletet: 21x egyenlő 63.',
+        show: [GR('g', F11, 'a három mérőállomás: A(0; 0), B(11; −2), C(−3; 12)', 580), cs('g', { mutat: ['k', 'h'] }), lev('22x − 4y', '50'), lev('−x + 4y', '13', 'összeadás'), lev('21x', '63', ': 21', { uj: true, tone: 'purple' })] },
+      { say: 'Az x egyenlő 3. Beírom a másodikba: mínusz 3 plusz 4y egyenlő 13. Hozzáadok 3-at, osztok 4-gyel: y egyenlő 4.',
+        show: [lev('x', '3', null, { tone: 'purple' }), lev('−3 + 4y', '13', '+ 3', { uj: true }), lev('4y', '16', ': 4'), lev('y', '4')] },
+      { say: 'Itt volt a földrengés: 30 kilométerre keletre és 40 kilométerre északra az A állomástól!',
+        show: [cs('g', { mutat: ['e'] }), valasz(`${pt('E', 3, 4)}:   30 km keletre,\n40 km északra az A-tól`)] },
       { say: 'Két kör két helyet adna, ezért kell a harmadik állomás. Nagyon hasonlóan, csak gömbökkel dolgozik a GPS is.', show: jegyzet('Két kör: 2 lehetséges hely.   Három kör: 1.') },
       { say: 'Ellenőrzés: a B-től a különbség 8 és 6, a távolság 10. A C-től 6 és 8, ez is 10.', show: telj(ELL('EA = 5,   EB = √(8² + 6²) = 10,   EC = √(6² + 8²) = 10 ✓')) },
     ] },
-    // 12
+    // 17
     { kicker: 'Paraméter', title: 'Hány közös pont van az m értékétől függően?', steps: [
       { say: 'Hány közös pontja van az x négyzet plusz y négyzet egyenlő 20 körnek és az y egyenlő mx plusz 10 egyenesnek? Az egyenes mindig átmegy a 0; 10 ponton, csak a meredeksége változik.',
         show: [GR('m', F12, 'az origó középpontú, √20 sugarú kör és a T(0; 10) pont', 520), sor('blue', '❓', `${E(`${N('x')} + ${N('y')} = 20`)},   ${E('y = mx + 10')}`)] },
-      { say: 'Az origó távolsága az egyenestől 10 per gyök m négyzet plusz 1. Érintőnél ez gyök 20.', show: sor('blue', '1', `d = ${tort(10, '√(m² + 1)')} = √20   ⟶   ${E(`${N('m')} + 1 = 5`)}`) },
-      { say: 'Az m négyzet 4, tehát m egyenlő 2 vagy mínusz 2. Ez a két érintő.', show: [cs('m', { mutat: ['e'] }), sor('red', '2', 'm = 2   vagy   m = −2:   érintő (1 pont)')] },
-      { say: 'Ha az egyenes meredekebb ennél, például m egyenlő 4, akkor belevág a körbe. Két közös pont van.', show: [cs('m', { mutat: ['s'] }), sor('green', '3', 'm &lt; −2   vagy   m &gt; 2:   szelő (2 pont)')] },
-      { say: 'Ha laposabb, például m egyenlő 1, elmegy a kör fölött. Nincs közös pont.', show: [cs('m', { mutat: ['k'] }), sor('amber', '4', '−2 &lt; m &lt; 2:   nincs közös pont')] },
+      { say: 'Az origó távolsága az egyenestől 10 per gyök m négyzet plusz 1. Érintőnél ez a sugár, gyök 20. Négyzetre emelek, és szorzok a nevezővel.',
+        show: [lev(tort(10, '√(m² + 1)'), '√20', '( )²'), lev(tort(100, 'm² + 1'), '20', E(`· (${N('m')} + 1)`)), lev('100', E(`20(${N('m')} + 1)`), ': 20')] },
+      { say: 'Osztok 20-szal, kivonok 1-et: m négyzet egyenlő 4. Két eset van, m egyenlő 2 vagy mínusz 2. Ez a két érintő.',
+        show: [lev('5', E(`${N('m')} + 1`), '− 1'), lev('4', N('m'), '√,  2 eset'), cs('m', { mutat: ['e'] }), sor('red', '•', 'm = 2   vagy   m = −2:   érintő (1 pont)')] },
+    ] },
+    // 18
+    { kicker: 'Paraméter', title: 'Szelő, vagy nincs közös pont', steps: [
+      { say: 'Ha az egyenes meredekebb ennél, például m egyenlő 4, akkor belevág a körbe. Két közös pont van.', show: [GR('m', F12, 'az origó középpontú, √20 sugarú kör és a T(0; 10) pont', 520), cs('m', { mutat: ['e', 's'] }), sor('red', '1', 'm = 2   vagy   m = −2:   érintő (1 pont)'), sor('green', '2', 'm &lt; −2   vagy   m &gt; 2:   szelő (2 pont)')] },
+      { say: 'Ha laposabb, például m egyenlő 1, elmegy a kör fölött. Nincs közös pont.', show: [cs('m', { mutat: ['k'] }), sor('amber', '3', '−2 &lt; m &lt; 2:   nincs közös pont')] },
       { say: 'Paraméteres feladatnál először a határesetet, az érintést keresd meg, aztán nézd meg, mi van a két oldalán!', show: telj(eredmeny('Először az érintés, aztán a két oldala')) },
     ] },
-    // 13
-    { kicker: 'Kör feltételekből', title: 'Kör három ponton át', steps: [
+    // 19
+    { kicker: 'Kör feltételekből', title: 'Kör három ponton át: két egyenlő távolság', steps: [
       { say: 'Írjuk fel az A 5; 7, B mínusz 2; 6 és C 2; mínusz 2 ponton átmenő kör egyenletét!',
         show: [GR('p', F13, 'az ABC háromszög', 540), sor('blue', '❓', `${pt('A', 5, 7)},   ${pt('B', -2, 6)},   ${pt('C', 2, -2)}`)] },
-      { say: 'A középpont egyenlő messze van mindhárom ponttól. Az A-tól és B-től egyenlő távolság: a négyzetek kiesnek, marad 7u plusz v egyenlő 17. Ez az AB felezőmerőlegese.',
-        show: [cs('p', { mutat: ['f'] }), sor('purple', '1', `KA = KB:   ${E(`${N('(5 − u)')} + ${N('(7 − v)')} =`)}\n${E(`= ${N('(−2 − u)')} + ${N('(6 − v)')}`)}   ⟶   ${E('7u + v = 17')}`)] },
-      { say: 'Ugyanígy a B és a C pontra: u mínusz 2v egyenlő mínusz 4.', show: sor('purple', '2', `KB = KC   ⟶   ${E('u − 2v = −4')}`) },
-      { say: 'Az egyenletrendszer megoldása u egyenlő 2, v egyenlő 3. A középpont 2; 3, a sugár négyzete a KA-ból 9 plusz 16, 25.',
-        show: [cs('p', { mutat: ['k', 'kor'] }), sor('purple', '3', `${pt('K', 2, 3)},   ${N('r')} = ${N('3')} + ${N('4')} = 25`), valasz(KE(2, 3, 25))] },
+      { say: 'A K u; v középpont egyenlő messze van mindhárom ponttól. Felírom az A-tól és a B-től mért távolság négyzetét. Kibontva az u négyzet és a v négyzet kiesik.',
+        show: [sor('purple', '1', `KA = KB:   ${E(`${N('(5 − u)')} + ${N('(7 − v)')} =`)}\n${E(`= ${N('(−2 − u)')} + ${N('(6 − v)')}`)}`), lev(bh('74 − 10u − 14v'), jh('40 + 4u − 12v'))] },
+      { say: 'Egy oldalra rendezem az ismeretleneket: mínusz 14u mínusz 2v egyenlő mínusz 34. Osztok mínusz 2-vel: 7u plusz v egyenlő 17. Ez az AB felezőmerőlegese.',
+        show: [lev('−14u − 2v', '−34', ': (−2)'), cs('p', { mutat: ['f'] }), lev('7u + v', '17')] },
+      { say: 'Ugyanígy a B és a C pontra: 40 plusz 4u mínusz 12v egyenlő 8 mínusz 4u plusz 4v. Rendezve 8u mínusz 16v egyenlő mínusz 32, 8-cal osztva u mínusz 2v egyenlő mínusz 4.',
+        show: [lev(bh('40 + 4u − 12v'), jh('8 − 4u + 4v'), null, { uj: true, tone: 'purple' }), lev('8u − 16v', '−32', ': 8', { tone: 'purple' }), lev('u − 2v', '−4', null, { tone: 'purple' })] },
+    ] },
+    // 20
+    { kicker: 'Kör feltételekből', title: 'Kör három ponton át: a középpont', steps: [
+      { say: 'Jöhet az egyenletrendszer. Az elsőből v egyenlő 17 mínusz 7u. Ezt írom be a másodikba a v helyére.',
+        show: [GR('p', F13, 'az ABC háromszög', 540), cs('p', { mutat: ['f'] }), lev('v', '17 − 7u', '1. egyenlet'), lev('u − 2(17 − 7u)', '−4', 'zárójelbontás', { uj: true, tone: 'purple' })] },
+      { say: 'Felbontva és összevonva 15u mínusz 34 egyenlő mínusz 4. Hozzáadok 34-et: 15u egyenlő 30, tehát u egyenlő 2.',
+        show: [lev('15u − 34', '−4', '+ 34', { tone: 'purple' }), lev('15u', '30', ': 15', { tone: 'purple' }), lev('u', '2', null, { tone: 'purple' })] },
+      { say: 'Az v pedig 17 mínusz 14, az 3. A középpont 2; 3, a sugár négyzete a KA-ból 9 plusz 16, 25.',
+        show: [lev('v', '17 − 7 · 2 = 3', null, { uj: true }), cs('p', { mutat: ['k', 'kor'] }), sor('purple', '•', `${pt('K', 2, 3)},   ${N('r')} = ${N('3')} + ${N('4')} = 25`), valasz(KE(2, 3, 25))] },
       { say: 'Mielőtt nekiállsz: nézd meg, nincs-e derékszög a háromszögben! Ha van, Thalész miatt az átfogó felezőpontja a középpont, és két sorban kész vagy.',
         show: telj(jegyzet('Derékszögű háromszögnél gyorsabb: a középpont az átfogó felezőpontja!')) },
     ] },
-    // 14
+    // 21
     { kicker: 'Ponthalmaz', title: 'Ha a feltételből kör születik', steps: [
       { say: 'Mely P pontok vannak kétszer olyan messze az A pontból, mint a B-ből? Az A az origó, a B a 6; 0.',
         show: [GR('a', F14, 'az A(0; 0) és a B(6; 0) pont', 620), cs('a', { mutat: ['p'] }), sor('blue', '❓', 'PA = 2 · PB')] },
-      { say: 'Legyen P x; y. Írd fel a távolságok négyzetét! A kettes is négyzetre emelődik, abból 4 lesz.', show: sor('blue', '1', E(`${N('x')} + ${N('y')} = <b>4</b> · (${N('(x − 6)')} + ${N('y')})`)) },
-      { say: 'Kibontva és 3-mal osztva: x négyzet plusz y négyzet mínusz 16x plusz 48 egyenlő 0.', show: sor('purple', '2', E(`${N('x')} + ${N('y')} − 16x + 48 = 0`)) },
-      { say: 'Teljes négyzettel: x mínusz 8 a négyzeten plusz y négyzet egyenlő 16. Ez egy kör!', show: [cs('a', { mutat: ['kor'] }), valasz(KE(8, 0, 16))] },
+      { say: 'Legyen P x; y. A gyökök miatt a távolságok négyzetével számolok, ezért mindkét oldalt négyzetre emelem. A kettes is négyzetre emelődik, abból 4 lesz!',
+        show: [lev('PA', '2 · PB', '( )²'), lev(N('PA'), `<b>4</b> · ${N('PB')}`)] },
+    ] },
+    // 22
+    { kicker: 'Ponthalmaz', title: 'A feltétel egyenlete', steps: [
+      { say: 'Beírom a koordinátákat: x négyzet plusz y négyzet egyenlő 4-szer, zárójelben x mínusz 6 a négyzeten plusz y négyzet.',
+        show: lev(E(`${N('x')} + ${N('y')}`), E(`4 · (${N('(x − 6)')} + ${N('y')})`), 'zárójelbontás') },
+      { say: 'Felbontom a zárójelet: a jobb oldal 4x négyzet mínusz 48x plusz 144 plusz 4y négyzet. Kivonok x négyzetet és y négyzetet.',
+        show: [lev(E(`${N('x')} + ${N('y')}`), jh(E(`4${N('x')} − 48x + 144 + 4${N('y')}`)), E(`− ${N('x')},  − ${N('y')}`)), lev('0', jh(E(`3${N('x')} − 48x + 144 + 3${N('y')}`)), ': 3')] },
+      { say: 'Osztok 3-mal, aztán kivonok 48-at. A teljes négyzethez a 16 felének a négyzete kell, vagyis 64: ezt mindkét oldalhoz hozzáadom.',
+        show: [lev('0', E(`${N('x')} − 16x + 48 + ${N('y')}`), '− 48'), lev('−48', E(`${N('x')} − 16x + ${N('y')}`), '+ 64')] },
+      { say: 'Mínusz 48 plusz 64 az 16. A jobb oldalon összeállt a teljes négyzet: x mínusz 8 a négyzeten plusz y négyzet.',
+        show: lev('16', E(`${N('(x − 8)')} + ${N('y')}`)) },
+    ] },
+    // 23
+    { kicker: 'Ponthalmaz', title: 'A ponthalmaz egy kör', steps: [
+      { say: 'Nézd meg, mit kaptunk: x mínusz 8 a négyzeten plusz y négyzet egyenlő 16. Ez egy kör!', show: [GR('a', F14, 'az A(0; 0) és a B(6; 0) pont', 620), cs('a', { mutat: ['p', 'kor'] }), valasz(KE(8, 0, 16))] },
       { say: 'Ellenőrzés: a 12; 0 pont az A-tól 12, a B-től 6 egységre van. A tipikus hiba, hogy a 2-es nem emelődik négyzetre, akkor egészen más jön ki.',
         show: [telj(ELL(`${kk(12, 0)}:   PA = 12 = 2 · 6 = 2 · PB ✓`)), telj(jegyzet(`PA = 2PB   ⟶   ${N('PA')} = <b>4</b>${N('PB')}`))] },
     ] },
-    // 15
+    // 24
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! A kör egyenlete: x plusz 1 a négyzeten plusz y mínusz 2 a négyzeten egyenlő 25. a) Igazold, hogy a P 2; 6 pont a körön van, és írd fel a P-beli érintő egyenletét! b) Írd fel a vele párhuzamos másik érintő egyenletét is! Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! A kör egyenlete: x plusz 1 a négyzeten plusz y mínusz 2 a négyzeten egyenlő 25. a) Igazold, hogy a P 2; 6 pont a körön van, és írd fel a P-beli érintő egyenletét! b) Írd fel a vele párhuzamos másik érintő egyenletét is! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 3, html: `A kör egyenlete:   ${KE(-1, 2, 25)}.\na)  Igazold, hogy a ${pt('P', 2, 6)} pont a körön van, és írd fel a P-beli érintő egyenletét!\nb)  Írd fel a vele párhuzamos másik érintő egyenletét is!` }), telj(SZUNET().show)], pause: 5 },
     ] },
-    // 16
+    // 25
     { kicker: 'Gyakorlás', title: 'Megoldás: két párhuzamos érintő', steps: [
       { say: 'A P-t beírva: 2 plusz 1 a négyzeten 9, 6 mínusz 2 a négyzeten 16, összesen 25. Rajta van.',
         show: [GR('s', F16, 'a K(−1; 2) középpontú, 5 sugarú kör és a P(2; 6) pont', 580), sor('blue', 'a', `${N('3')} + ${N('4')} = 25   ⟶   a körön van`)] },
-      { say: 'A normálvektor a KP: 3; 4. Az érintő: 3x plusz 4y egyenlő 6 plusz 24, vagyis 30.', show: [cs('s', { mutat: ['n'] }), sor('red', 'a', `${V('n')} = ${kk(3, 4)}   ⟶   ${E('3x + 4y = 30')}`)] },
+      { say: 'A normálvektor a KP: 3; 4. Az érintő: 3x plusz 4y egyenlő 3-szor 2 plusz 4-szer 6, vagyis 30.',
+        show: [cs('s', { mutat: ['n'] }), lev('3x + 4y', '3 · 2 + 4 · 6', `${V('n')} = ${kk(3, 4)}`, { tone: 'red' }), lev('3x + 4y', '30', null, { tone: 'red' })] },
       { say: 'A másik érintő a P átellenes pontjában van. A P-t tükrözöd a középpontra: mínusz 4; mínusz 2.', show: [cs('s', { mutat: ['f'] }), sor('amber', 'b', `P′ = ${kk('2 · (−1) − 2', '2 · 2 − 6')} = ${kk(-4, -2)}`)] },
-      { say: 'Ugyanaz a normálvektor, csak más pont: 3x plusz 4y egyenlő mínusz 12 mínusz 8, vagyis mínusz 20.', show: valasz(`${E('3x + 4y = 30')},   ${E('3x + 4y = −20')}`) },
+      { say: 'Ugyanaz a normálvektor, csak más pont: 3x plusz 4y egyenlő mínusz 12 mínusz 8, vagyis mínusz 20.',
+        show: [lev('3x + 4y', '3 · (−4) + 4 · (−2)', null, { tone: 'amber' }), lev('3x + 4y', '−20', null, { tone: 'amber' }), telj(valasz(`${E('3x + 4y = 30')},   ${E('3x + 4y = −20')}`))] },
       { say: 'Ellenőrzés: a két párhuzamos érintő távolsága 50 osztva 5-tel, az 10. Ez pont az átmérő.', show: telj(ELL(`${tort('|30 − (−20)|', 5)} = 10 = 2r ✓`)) },
     ] },
-    // 17
+    // 26
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! Érintő a kör egy pontjában: a sugár a normálvektor. De előbb ellenőrizd, hogy a pont a körön van!', show: sor('blue', '1', `érintő a P pontban: ${V('n')} = KP vektor   (P legyen a körön!)`) },
       { say: 'Adott irányból vagy külső pontból: a középpont távolsága az egyenestől a sugár. Ha csak egy meredekség jön ki, a másik érintő függőleges.', show: sor('purple', '2', 'adott irány, külső pont: d = r;      egyetlen m   ⟶   a másik függőleges') },

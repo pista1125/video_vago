@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 50 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–22. dia)
+3. **A lecke** (02–24. dia)
 
 ---
 
@@ -54,7 +54,7 @@ Szia! István vagyok. Az előző videóban az emelt szintű függvényfogalommal
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2026 októberéből, 2 pontért. A síugrósánc pályáját egy harmadfokú függvény írja le, egy egység 10 méter. Milyen magasan van a sánc legfelső pontja? Állítsd meg a videót, és próbáld meg!
+Az első feladat 2026 októberéből, 2 pontért. A síugrósánc pályáját egy harmadfokú függvény írja le, egy egység 10 méter. Milyen magasan van a sánc legfelső pontja? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2026. október · emelt, II. rész, 9. a), 2 pont): A síugrósánc oldalnézetét elhelyeztük egy derékszögű koordináta-rendszerben, ahol egy egység a valóságban 10 méternek felel meg. Ebben a koordináta-rendszerben az x tengely a talaj szintje, a sánc legfelső pontja pedig az y tengelyre illeszkedik. Az f függvény grafikonja a síelők pályáját szemlélteti a sáncon.
 f: [0; 6] → ℝ,   f(x) = 0,01x3 − 0,8x + 3,5
 a) A talajtól számítva hány méter magasan van a sánc legfelső pontja, ahonnan a síelők indulnak? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -69,8 +69,8 @@ a) A talajtól számítva hány méter magasan van a sánc legfelső pontja, aho
 Az ötlet: a legfelső pont az y tengelyen van, vagyis ott, ahol x egyenlő 0. Tehát az f 0 kell.
 <sub>🖥️ képernyőn: Ötlet: az y tengelyen x = 0   ⟶   f(0) kell</sub>
 
-▸ f 0: az első két tag nulla, marad 3,5.
-<sub>🖥️ képernyőn: f(0) = 0,01 · 03 − 0,8 · 0 + 3,5 = 3,5</sub>
+▸ Az x helyére 0-t írok: 0,01-szer 0 a köbön, mínusz 0,8-szer 0, plusz 3,5. Az első két tag nulla, marad 3,5.
+<sub>🖥️ képernyőn: f(0) = 0,01 · 0³ − 0,8 · 0 + 3,5 | = 3,5</sub>
 
 ▸ Egy egység 10 méter, tehát 3,5 egység 35 méter.
 <sub>🖥️ képernyőn: 3,5 egység · 10 m = 35 m</sub>
@@ -90,7 +90,7 @@ Az ötlet: a legfelső pont az y tengelyen van, vagyis ott, ahol x egyenlő 0. T
 
 🎙️ Hangfájl: **04**
 
-A második 2023 októberéből, 2 pontért. Egy fenyőfa várható magasságát egy képlet adja meg. Hány méter magas volt a fa a megfigyelés kezdetekor? Állítsd meg a videót, és próbáld meg!
+A második 2023 októberéből, 2 pontért. Egy fenyőfa várható magasságát egy képlet adja meg. Hány méter magas volt a fa a megfigyelés kezdetekor? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★ (2023. október · emelt, II. rész, 7. a), 2 pont): Egy bizonyos fenyőfa (méterben mért) várható magasságának becslésére az alábbi képletet használják:
 h(t) = (30)/(1 + 59 · 0,905t),   ahol t a megfigyelés kezdetétől eltelt idő években számítva.
 a) Hány méter magas volt a fa a megfigyelés kezdetekor? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -102,11 +102,11 @@ a) Hány méter magas volt a fa a megfigyelés kezdetekor? | [⏸ Állítsd meg 
 
 🎙️ Hangfájl: **05**
 
-A megfigyelés kezdetén t egyenlő 0. Bármely nem nulla szám nulladik hatványa 1, tehát a nevező 1 plusz 59, vagyis 60.
-<sub>🖥️ képernyőn: h(0) = (30)/(1 + 59 · 0,9050) = (30)/(1 + 59) = (30)/(60)</sub>
+A megfigyelés kezdetén t egyenlő 0. Bármely nem nulla szám nulladik hatványa 1, tehát a nevező 1 plusz 59-szer 1.
+<sub>🖥️ képernyőn: h(0) = (30)/(1 + 59 · 0,905⁰)   | 0,905⁰ = 1 | = (30)/(1 + 59)   | összevonás</sub>
 
-▸ 30 per 60 az 0,5.
-<sub>🖥️ képernyőn: h(0) = 0,5</sub>
+▸ A nevező 60. 30 per 60 az 0,5.
+<sub>🖥️ képernyőn: = (30)/(60) | = 0,5</sub>
 
 ▸ A fa a megfigyelés kezdetén fél méter magas volt.
 <sub>🖥️ képernyőn: ✓ A fa kezdetben 0,5 m magas volt.</sub>
@@ -123,7 +123,7 @@ A megfigyelés kezdetén t egyenlő 0. Bármely nem nulla szám nulladik hatván
 
 🎙️ Hangfájl: **06**
 
-A harmadik 2021 májusából, 2 pontért. Adott egy görbe az egyenletével. Igazold, hogy az origó és az 5; 0 pont is rajta van! Állítsd meg a videót, és próbáld meg!
+A harmadik 2021 májusából, 2 pontért. Adott egy görbe az egyenletével. Igazold, hogy az origó és az 5; 0 pont is rajta van! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★ (2021. május · emelt, I. rész, 4. a), 2 pont): Adott az  y = 0,25x(x − 5)2  (0 ≤ x ≤ 5) egyenletű görbe.
 a) Igazolja, hogy az origó és az (5; 0) pont is rajta van a görbén! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -155,7 +155,7 @@ Az ötlet: egy pont akkor van rajta a görbén, ha a koordinátái igazzá teszi
 
 🎙️ Hangfájl: **08**
 
-A negyedik 2022 októberéből, 3 pontért. f x egyenlő szinusz x, g x egyenlő 2x per pí a négyzeten. Igazold, hogy mindkét grafikon átmegy az origón és a pí per 2; 1 ponton! Állítsd meg a videót, és próbáld meg!
+A negyedik 2022 októberéből, 3 pontért. f x egyenlő szinusz x, g x egyenlő 2x per pí a négyzeten. Igazold, hogy mindkét grafikon átmegy az origón és a pí per 2; 1 ponton! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2022. október · emelt, I. rész, 4. a), 3 pont): Adott az  f(x) = sin x  és a  g(x) = ((2x)/(π))2  függvény (x ∈ ℝ).
 a) Igazolja, hogy mindkét függvény grafikonja áthalad az origón és a (π/2; 1) ponton! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -190,7 +190,7 @@ Négy behelyettesítés kell: mindkét függvénybe a 0 és a pí per 2.
 
 🎙️ Hangfájl: **10**
 
-Az ötödik 2020 októberéből, 3 pontért. f x egyenlő 900 mínusz 0,25-ször x mínusz 60 a négyzeten, g x egyenlő 6,4x. Mennyi az f 20 mínusz g 20? Állítsd meg a videót, és próbáld meg!
+Az ötödik 2020 októberéből, 3 pontért. f x egyenlő 900 mínusz 0,25-ször x mínusz 60 a négyzeten, g x egyenlő 6,4x. Mennyi az f 20 mínusz g 20? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (2020. október · emelt szint, I. rész, 1. b), 3 pont): Adott két függvény:
 f: ]0; 130[ → ℝ;  f(x) = 900 − 0,25(x − 60)2,   illetve   g: ]0; 130[ → ℝ;  g(x) = 6,4x.
 b) Számítsa ki az f(20) − g(20) különbség értékét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -205,14 +205,17 @@ b) Számítsa ki az f(20) − g(20) különbség értékét! | [⏸ Állítsd me
 Először nézzük meg: a 20 benne van a 0-tól 130-ig tartó nyílt intervallumban, tehát mindkét függvény értelmezett ott.
 <sub>🖥️ képernyőn: 20 ∈ ]0; 130[   ✓</sub>
 
-▸ f 20: 20 mínusz 60 az mínusz 40, a négyzete 1600, negyede 400. 900 mínusz 400 az 500.
-<sub>🖥️ képernyőn: f(20) = 900 − 0,25 · (−40)2 = 900 − 400 = 500</sub>
+▸ f 20: az x helyére 20-at írok. 20 mínusz 60 az mínusz 40, a négyzete 1600.
+<sub>🖥️ képernyőn: f(20) = 900 − 0,25 · (20 − 60)²   | zárójel | = 900 − 0,25 · (−40)²   | négyzetre emelés | = 900 − 0,25 · 1600   | szorzás</sub>
+
+▸ Az 1600 negyede 400. 900 mínusz 400 az 500.
+<sub>🖥️ képernyőn: = 900 − 400 = 500</sub>
 
 ▸ g 20: 6,4-szer 20, az 128.
 <sub>🖥️ képernyőn: g(20) = 6,4 · 20 = 128</sub>
 
 ▸ A különbség 500 mínusz 128, vagyis 372.
-<sub>🖥️ képernyőn: ✓ f(20) − g(20) = 500 − 128 = 372</sub>
+<sub>🖥️ képernyőn: f(20) − g(20) = 500 − 128 | ✓ f(20) − g(20) = 372</sub>
 
 ▸ A pontozás: 1-1 pont a két függvényérték, és 1 pont a különbség. A c) részt, a különbségfüggvény szélsőértékét, az 5.2-es emelt videóban oldottuk meg.
 <sub>🖥️ képernyőn: Pontozás: f(20) = 500: 1;   g(20) = 128: 1;   372: 1 pont</sub>
@@ -226,7 +229,7 @@ Először nézzük meg: a 20 benne van a 0-tól 130-ig tartó nyílt intervallum
 
 🎙️ Hangfájl: **12**
 
-A hatodik 2024 októberéből, 3 pontért. Ha a gépbe k kilogramm zabot teszünk, k négyzet per 40, plusz 90 perc alatt végez. Jancsi az 1000 kilót 8 egyenlő részre osztja. Hány óra alatt végez? Állítsd meg a videót, és próbáld meg!
+A hatodik 2024 októberéből, 3 pontért. Ha a gépbe k kilogramm zabot teszünk, k négyzet per 40, plusz 90 perc alatt végez. Jancsi az 1000 kilót 8 egyenlő részre osztja. Hány óra alatt végez? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★ (2024. október · emelt, II. rész, 8. b), 3 pont): Jancsi nyári diákmunkaként zabhegyezést vállalt Kukutyinban. Tudja, hogy ha a zabhegyező gépbe k kg zabot helyez, akkor a gép  (k2)/(40) + 90  perc alatt végez a zabhegyezéssel. Jancsinak összesen 1000 kg zabot kell kihegyeznie a gép segítségével. Elhatározza, hogy a zabot egyenlő részekre osztva fogja kihegyezni.
 b) Hány óra alatt végez Jancsi a zabhegyezéssel, ha 8 egyenlő részre osztja az 1000 kg zabot? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -240,11 +243,11 @@ b) Hány óra alatt végez Jancsi a zabhegyezéssel, ha 8 egyenlő részre osztj
 A hozzárendelés: k kilogrammhoz k négyzet per 40 plusz 90 percet rendel. Egy rész 1000 per 8, vagyis 125 kilogramm.
 <sub>🖥️ képernyőn: t(k) = (k2)/(40) + 90 (perc);      egy rész: 1000 : 8 = 125 kg</sub>
 
-▸ Egy rész ideje: 125 a négyzeten 15 625, per 40 az 390,625, plusz 90, az 480,625 perc.
-<sub>🖥️ képernyőn: t(125) = (15 625)/(40) + 90 = 390,625 + 90 = 480,625 perc</sub>
+▸ Egy rész ideje: a k helyére 125-öt írok. 125 a négyzeten 15 625, ezt osztom 40-nel, az 390,625. Plusz 90, az 480,625 perc.
+<sub>🖥️ képernyőn: t(125) = (125²)/(40) + 90   | 125² = 15 625 | = 390,625 + 90   | összeadás | = 480,625 perc</sub>
 
-▸ Nyolc rész: 8-szor 480,625, az 3845 perc. Ez osztva 60-nal körülbelül 64 óra.
-<sub>🖥️ képernyőn: 8 · 480,625 = 3845 perc ≈ 64,08 óra</sub>
+▸ Nyolc rész: 8-szor 480,625, az 3845 perc. Ezt osztom 60-nal: körülbelül 64 óra.
+<sub>🖥️ képernyőn: 8 · t(125) = 8 · 480,625 = 3845 perc   | : 60 | ≈ 64,08 óra</sub>
 
 ▸ Jancsi körülbelül 64 óra alatt végez.
 <sub>🖥️ képernyőn: ✓ kb. 64 óra alatt végez</sub>
@@ -261,7 +264,7 @@ A hozzárendelés: k kilogrammhoz k négyzet per 40 plusz 90 percet rendel. Egy 
 
 🎙️ Hangfájl: **14**
 
-A hetedik egy gyakorló feladat. Add meg az x alapú logaritmus 6 mínusz x mínusz x négyzet függvény legbővebb értelmezési tartományát! Állítsd meg a videót, és próbáld meg!
+A hetedik egy gyakorló feladat. Add meg az x alapú logaritmus 6 mínusz x mínusz x négyzet függvény legbővebb értelmezési tartományát! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Határozd meg az alábbi függvény legbővebb értelmezési tartományát!
 f(x) = logx(6 − x − x2) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -273,13 +276,31 @@ f(x) = logx(6 − x − x2) | [⏸ Állítsd meg a videót! – 5 mp-es visszasz
 🎙️ Hangfájl: **15**
 
 Három kikötés: az alap pozitív, az alap nem 1, és az argumentum pozitív.
-<sub>🖥️ képernyőn: alap &gt; 0,   alap ≠ 1,   argumentum &gt; 0 | [számegyenes -4-tól 3-ig]</sub>
+<sub>🖥️ képernyőn: alap &gt; 0,   alap ≠ 1,   argumentum &gt; 0</sub>
 
 ▸ Az alap: x pozitív, és x nem 1.
-<sub>🖥️ képernyőn: Kikötés:  x &gt; 0,   x ≠ 1 | [ábra: ]</sub>
+<sub>🖥️ képernyőn: Kikötés:  x &gt; 0,   x ≠ 1</sub>
 
-▸ Az argumentum: 6 mínusz x mínusz x négyzet pozitív. Mínusz 1-gyel szorozva: x négyzet plusz x mínusz 6 negatív. A gyökök mínusz 3 és 2, a parabola felfelé nyílik, tehát a gyökök között negatív.
-<sub>🖥️ képernyőn: Kikötés:  6 − x − x2 &gt; 0  ⟺  x2 + x − 6 &lt; 0  ⟺  (x + 3)(x − 2) &lt; 0  ⟶  −3 &lt; x &lt; 2 | [ábra: ]</sub>
+▸ Az argumentum: 6 mínusz x mínusz x négyzet pozitív. Szorzok mínusz 1-gyel, ezért a jel megfordul: x négyzet plusz x mínusz 6 negatív.
+<sub>🖥️ képernyőn: 6 − x − x² &gt; 0   | · (−1),  a jel megfordul | x² + x − 6 &lt; 0   | zérushelyek?</sub>
+
+▸ Ehhez a zérushelyek kellenek. x négyzet plusz x mínusz 6 egyenlő nulla. Megoldóképlet: mínusz 1 plusz-mínusz gyök alatt 1 plusz 24, per 2. A gyök alatt 25, a gyöke 5.
+<sub>🖥️ képernyőn: x² + x − 6 = 0 | x1,2 = (−1 ± √(1 + 24))/(2) | x1,2 = (−1 ± 5)/(2)</sub>
+
+▸ A gyökök 2 és mínusz 3. A parabola felfelé nyílik, tehát a gyökök között negatív: x mínusz 3 és 2 között van.
+<sub>🖥️ képernyőn: x1 = 2 | x2 = −3 | felfelé nyíló parabola, a gyökök között negatív:   −3 &lt; x &lt; 2</sub>
+
+---
+
+## 16. dia – 7. megoldás: a közös rész
+
+🎙️ Hangfájl: **16**
+
+Jöjjön a közös számegyenes! Az alap miatt x pozitív, és x nem 1.
+<sub>🖥️ képernyőn: x &gt; 0,      x ≠ 1,      −3 &lt; x &lt; 2 | [számegyenes -4-tól 3-ig] | [ábra: ]</sub>
+
+▸ Az argumentum miatt x mínusz 3 és 2 között van.
+<sub>🖥️ képernyőn: [ábra: ]</sub>
 
 ▸ A közös rész: 0-tól 2-ig, és az 1-et ki kell venni.
 <sub>🖥️ képernyőn: [ábra: ] | ✓ Df = ]0; 1[ ∪ ]1; 2[</sub>
@@ -292,17 +313,20 @@ Három kikötés: az alap pozitív, az alap nem 1, és az argumentum pozitív.
 
 ---
 
-## 16. dia – A videó eleji fejtörő
+## 17. dia – A videó eleji fejtörő
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
 És itt a videó eleji kérdés! Gyök alatt x mínusz 2, plusz gyök alatt 2 mínusz x. Mi az értelmezési tartománya?
 <sub>🖥️ képernyőn: f(x) = √(x − 2) + √(2 − x)</sub>
 
-▸ Az első gyök miatt x legalább 2, a második miatt x legfeljebb 2. Mindkettő egyszerre csak egyetlen számra teljesül: a 2-re.
-<sub>🖥️ képernyőn: x − 2 ≥ 0  ⟶  x ≥ 2;      2 − x ≥ 0  ⟶  x ≤ 2   ⟶   x = 2</sub>
+▸ Az első gyök miatt x mínusz 2 legalább 0. Hozzáadok 2-t: x legalább 2.
+<sub>🖥️ képernyőn: x − 2 ≥ 0   | + 2 | x ≥ 2</sub>
 
-▸ Az értelmezési tartomány egyetlen szám, a 2. Az értékkészlet is egyetlen szám: f 2 egyenlő 0.
+▸ A második gyök miatt 2 mínusz x legalább 0. Hozzáadok x-et: 2 legalább x, vagyis x legfeljebb 2. Mindkettő egyszerre csak egyetlen számra teljesül: a 2-re.
+<sub>🖥️ képernyőn: 2 − x ≥ 0   | + x | 2 ≥ x   | közös rész:  x = 2</sub>
+
+▸ Az értelmezési tartomány egyetlen szám, a 2. Az értékkészlet is egyetlen szám: f 2 egyenlő gyök 0 plusz gyök 0, vagyis 0.
 <sub>🖥️ képernyőn: ✓ Df = {2},      Rf = {0}</sub>
 
 ▸ Ez is függvény: egy elemhez egy értéket rendel. Az értelmezési tartomány akár egyetlen pontból is állhat, a grafikonja pedig egyetlen pont.
@@ -310,20 +334,20 @@ Három kikötés: az alap pozitív, az alap nem 1, és az argumentum pozitív.
 
 ---
 
-## 17. dia – Paraméter: logaritmus minden valós számra
+## 18. dia – Paraméter: logaritmus minden valós számra
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **18**
 
-A nyolcadik egy gyakorló feladat. Mely a valós számokra értelmezett az lg ax négyzet plusz 4x plusz a függvény minden valós x-re? Állítsd meg a videót, és próbáld meg!
+A nyolcadik egy gyakorló feladat. Mely a valós számokra értelmezett az lg ax négyzet plusz 4x plusz a függvény minden valós x-re? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Mely a valós paraméterek esetén értelmezett az alábbi függvény minden valós számra?
 f(x) = lg(ax2 + 4x + a) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ---
 
-## 18. dia – 8. megoldás
+## 19. dia – 8. megoldás
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **19**
 
 A logaritmus miatt a zárójelben minden x-re pozitív szám kell. Először nézzük az a egyenlő 0 esetet: akkor lg 4x marad, ez negatív x-re nem értelmes. Az a egyenlő 0 nem jó.
 <sub>🖥️ képernyőn: a = 0:  lg(4x)  ⟶  x ≤ 0-ra nem értelmes   ✗</sub>
@@ -331,8 +355,11 @@ A logaritmus miatt a zárójelben minden x-re pozitív szám kell. Először né
 ▸ Ha a nem 0, a kifejezés másodfokú. Akkor mindenhol pozitív, ha a parabola felfelé nyílik, és nincs zérushelye.
 <sub>🖥️ képernyőn: ax2 + 4x + a &gt; 0  minden x-re   ⟺   a &gt; 0   és   D &lt; 0</sub>
 
-▸ A diszkrimináns: 16 mínusz 4a négyzet. Ez negatív, ha a négyzet nagyobb 4-nél, vagyis a nagyobb 2-nél vagy kisebb mínusz 2-nél.
-<sub>🖥️ képernyőn: D = 16 − 4a2 &lt; 0   ⟶   a2 &gt; 4   ⟶   a &gt; 2  vagy  a &lt; −2</sub>
+▸ A diszkrimináns: 4 a négyzeten mínusz 4-szer a-szor a, vagyis 16 mínusz 4a négyzet. Ez legyen negatív!
+<sub>🖥️ képernyőn: D = 4² − 4 · a · a | = 16 − 4a² | 16 − 4a² &lt; 0   | + 4a²</sub>
+
+▸ Hozzáadok 4a négyzetet, és osztok 4-gyel: 4 kisebb, mint a négyzet. Tehát a nagyobb 2-nél, vagy a kisebb mínusz 2-nél.
+<sub>🖥️ képernyőn: 16 &lt; 4a²   | : 4 | 4 &lt; a²   | a &gt; 2   vagy   a &lt; −2</sub>
 
 ▸ Az a pozitív feltétellel együtt: a nagyobb 2-nél.
 <sub>🖥️ képernyőn: ✓ a &gt; 2</sub>
@@ -345,29 +372,41 @@ A logaritmus miatt a zárójelben minden x-re pozitív szám kell. Először né
 
 ---
 
-## 19. dia – Értékkészlet algebrai úton
+## 20. dia – Értékkészlet algebrai úton
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **20**
 
-A kilencedik egy gyakorló feladat. Határozd meg a 4x per x négyzet plusz 1 függvény értékkészletét! Állítsd meg a videót, és próbáld meg!
+A kilencedik egy gyakorló feladat. Határozd meg a 4x per x négyzet plusz 1 függvény értékkészletét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 9. feladat ★★★ (Gyakorló feladat): Határozd meg az alábbi, a valós számok halmazán értelmezett függvény értékkészletét!
 f(x) = (4x)/(x2 + 1) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ---
 
-## 20. dia – 9. megoldás
+## 21. dia – 9. megoldás
 
-🎙️ Hangfájl: **20**
+🎙️ Hangfájl: **21**
 
-Az ötlet: az y akkor van az értékkészletben, ha az f x egyenlő y egyenletnek van megoldása. Szorozzunk a nevezővel, az sosem nulla.
-<sub>🖥️ képernyőn: Ötlet: y ∈ Rf  ⟺  f(x) = y megoldható | y(x2 + 1) = 4x   ⟶   yx2 − 4x + y = 0</sub>
+Az ötlet: az y akkor van az értékkészletben, ha az f x egyenlő y egyenletnek van megoldása. 4x per x négyzet plusz 1 egyenlő y. Szorzunk a nevezővel, az sosem nulla.
+<sub>🖥️ képernyőn: Ötlet: y ∈ Rf  ⟺  f(x) = y megoldható | (4x)/(x² + 1) = y   | · (x² + 1) | 4x = y(x² + 1)   | zárójelbontás,  − 4x</sub>
 
-▸ Ha y egyenlő 0, akkor mínusz 4x egyenlő 0, x egyenlő 0. Van megoldás, a 0 benne van.
-<sub>🖥️ képernyőn: y = 0:  −4x = 0  ⟶  x = 0   ✓</sub>
+▸ Felbontom a zárójelet, és kivonok 4x-et: nulla egyenlő yx négyzet mínusz 4x plusz y. Ez x-ben egy másodfokú egyenlet, ha y nem nulla.
+<sub>🖥️ képernyőn: 0 = yx² − 4x + y</sub>
 
-▸ Ha y nem 0, ez egy másodfokú egyenlet. Akkor van megoldása, ha a diszkrimináns legalább 0: 16 mínusz 4y négyzet legalább 0, vagyis y négyzet legfeljebb 4.
-<sub>🖥️ képernyőn: y ≠ 0:  D = 16 − 4y2 ≥ 0   ⟶   y2 ≤ 4   ⟶   −2 ≤ y ≤ 2</sub>
+▸ Először az y egyenlő 0 eset: nulla egyenlő mínusz 4x marad. Osztok mínusz 4-gyel: x egyenlő 0. Van megoldás, a 0 benne van az értékkészletben.
+<sub>🖥️ képernyőn: 0 = −4x   | : (−4)          (y = 0 eset) | 0 = x   | 0 ∈ Rf</sub>
+
+---
+
+## 22. dia – 9. megoldás: a diszkrimináns
+
+🎙️ Hangfájl: **22**
+
+Ha y nem 0, ez egy másodfokú egyenlet: yx négyzet mínusz 4x plusz y egyenlő nulla. Akkor van megoldása, ha a diszkrimináns legalább 0. A diszkrimináns mínusz 4 a négyzeten, mínusz 4-szer y-szor y, vagyis 16 mínusz 4y négyzet.
+<sub>🖥️ képernyőn: yx² − 4x + y = 0   | y ≠ 0 eset | D = (−4)² − 4 · y · y | = 16 − 4y²</sub>
+
+▸ Ez legyen legalább 0! Hozzáadok 4y négyzetet: 16 legalább 4y négyzet. Osztok 4-gyel: 4 legalább y négyzet. Tehát y mínusz 2 és 2 között van, a végpontokkal együtt.
+<sub>🖥️ képernyőn: 16 − 4y² ≥ 0   | + 4y² | 16 ≥ 4y²   | : 4 | 4 ≥ y²   | −2 ≤ y ≤ 2</sub>
 
 ▸ Az értékkészlet mínusz 2-től 2-ig.
 <sub>🖥️ képernyőn: ✓ Rf = [−2; 2]</sub>
@@ -380,9 +419,9 @@ Az ötlet: az y akkor van az értékkészletben, ha az f x egyenlő y egyenletne
 
 ---
 
-## 21. dia – Mire figyelj?
+## 23. dia – Mire figyelj?
 
-🎙️ Hangfájl: **21**
+🎙️ Hangfájl: **23**
 
 Nézzük, mit tanultunk! Szöveges modellnél figyelj a mértékegységre és a változó jelentésére: egy egység 10 méter, t egyenlő 0 a kezdet.
 <sub>🖥️ képernyőn: modell: mértékegység, a változó jelentése (t = 0 a kezdet)</sub>
@@ -398,9 +437,9 @@ Nézzük, mit tanultunk! Szöveges modellnél figyelj a mértékegységre és a 
 
 ---
 
-## 22. dia – Összegzés és házi kihívás
+## 24. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **22**
+🎙️ Hangfájl: **24**
 
 Ügyes voltál: hat emelt érettségi feladatrész, 15 pont, és három nehéz gyakorló feladat! Jöjjön a házi kihívás: egyenlő-e az lg x mínusz 1 szorozva x mínusz 3 függvény és az lg x mínusz 1 plusz lg x mínusz 3 függvény?
 <sub>🖥️ képernyőn: Feladat ★★★ (Gyakorló feladat): Egyenlő-e a két függvény a legbővebb értelmezési tartományán?
@@ -415,4 +454,4 @@ Válaszodat indokold!</sub>
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 13 perc.*

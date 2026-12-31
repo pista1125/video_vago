@@ -2,8 +2,8 @@
 // Nyolc hivatalos (OH) emelt szintű feladat, 45 pont: 2021. máj. 7. a), 2022. máj. 4. a), 2022. okt. 3. a), 2021. okt. 4. c), 2023. máj. 5. d),
 // 2023. okt. 3. a)–c), 2025. máj. 5. c), 2026. okt. 4. b) – a pontozás a javítási-értékelési útmutatókból; házi kihívás és két feladat további gyakorlásra.
 // Már más videóban szerepel (csak visszautalás): 2020. okt. 2. a) – 6.2 emelt, 2026. máj. 5. a) – 9.2 emelt, 2026. okt. 4. a) – 7.2 emelt.
-// Párja: ../emelt_tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 22. Ábrák: ../abrak152.js és ../../diagram.js.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, pontok, feladat, tort, cs, D, telj, S, KARTYA, TR, SZ, M, ELL, OTLET, MIT, KEZD } = require('../../kozos15');
+// Párja: ../emelt_tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 23. Ábrák: ../abrak152.js és ../../diagram.js.
+const { sor, lev, kiemelt, jegyzet, eredmeny, valasz, pontok, feladat, tort, cs, D, telj, S, KARTYA, TR, SZ, M, ELL, OTLET, MIT, KEZD } = require('../../kozos15');
 const { szorT, sorK } = require('../abrak152');
 
 const A1 = [6, 3, 7, 6, 4, 7, 8, 7], F1 = D.adatsor(A1);
@@ -44,8 +44,8 @@ module.exports = {
     { kicker: '1. feladat', title: '1. megoldás: a három mutató', steps: [
       S('Az összeg 48, osztva 8-cal, az átlag 6.', SZ('a', F1, 'nyolc szám kártyákon: 6, 3, 7, 6, 4, 7, 8, 7'), sor('blue', '1', 'átlag: 48 : 8 = 6')),
       S('A mediánhoz rendezni kell! A negyedik és az ötödik adat 6 és 7, az átlaguk 6,5.', cs('a', { mozgat: D.rendez(A1) }), M('a', 'med'), sor('red', '2', 'medián: (6 + 7) : 2 = 6,5')),
-      S('Az eltérések: mínusz 3, mínusz 2, két nulla, három 1-es és egy 2-es. A négyzetösszeg 9 meg 4 meg 3 meg 4, az 20.', sor('purple', '3', 'σ² = (9 + 4 + 3 · 1 + 4) : 8 = 20 : 8 = 2,5')),
-      S('A szórás gyök 2,5, körülbelül 1,58.', valasz('átlag: <b>6</b>      medián: <b>6,5</b>      szórás: <b>≈ 1,58</b>')),
+      S('Az eltérések: mínusz 3, mínusz 2, két nulla, három 1-es és egy 2-es. A négyzetösszeg 9 meg 4 meg 3 meg 4, az 20. Osztunk 8-cal: a szórásnégyzet 2,5.', lev('σ²', tort('9 + 4 + 3 · 1 + 4', 8)), lev('', `${tort(20, 8)} = 2,5`, '√')),
+      S('Gyököt vonunk: a szórás gyök 2,5, körülbelül 1,58.', lev('σ', '√2,5 ≈ 1,58'), valasz('átlag: <b>6</b>      medián: <b>6,5</b>      szórás: <b>≈ 1,58</b>')),
       S('A szórást számológéppel is kiszámolhatod, a teljes pont jár érte. Tipikus hiba: a mediánt rendezés nélkül olvassák le, és a 6 meg a 4 átlaga, vagyis 5 jön ki.', pontok('átlag: 1 + medián: 1 + szórás: 2')),
     ] },
     // 4–5
@@ -57,7 +57,7 @@ module.exports = {
       S('Az első kettő gyors. Minden tömeg 160 és 170 között van, a terjedelem 166 mínusz 163, vagyis 3. Ez még éppen jó.', TR('t', T2, 'szórástáblázat: 163, 164, 165, 166 gramm; 5, 1, 1, 2 darab'), sor('green', '✓', 'tömegek rendben,   terjedelem: 3 ≤ 3')),
       S('Az átlag 1476 osztva 9-cel, az 164 gramm. Kisebb számokkal is mehet: a 160 fölötti részek összege 36, osztva 9-cel 4.', sor('blue', '1', '1476 : 9 = 164      (160 + 36 : 9)')),
       S('Az eltérések mínusz 1, 0, 1 és 2. Négyzetre emeljük, és szorzunk a darabszámmal: 5, 0, 1 és 8.', M('t', sorK(2, 0, 4), sorK(3, 0, 4), sorK(4, 0, 4)), sor('purple', '2', '5 + 0 + 1 + 8 = 14')),
-      S('14 kilenced gyöke körülbelül 1,25. Ez több, mint 1.', sor('red', '3', `σ = √${tort(14, 9)} ≈ 1,25 > 1`)),
+      S('Osztunk a 9 golyóval: a szórásnégyzet 14 kilenced. Gyököt vonunk: a szórás körülbelül 1,25. Ez több, mint 1.', lev('σ²', tort(14, 9), '√'), lev('σ', '√1,556 ≈ 1,25'), sor('red', '✗', '1,25 > 1')),
       S('A készlet nem hitelesíthető. A végén mindig írd le a választ, mert azért külön pont jár! És figyelj: ha 9-cel osztasz, de nem szorzol a darabszámokkal, 0,82 jön ki, és pont fordítva döntesz.', telj(valasz('<b>nem hitelesíthető</b>, mert a szórás nagyobb 1 grammnál')), telj(pontok('első két feltétel: 1 + átlag: 1 + szórás: 2 + döntés: 1'))),
     ] },
     // 6–7
@@ -70,7 +70,7 @@ module.exports = {
       S('Az élettartamok nagyság szerint 49-től 54-ig. A darabszámok: 30 fok az 2, 60 az 4, 105 az 7, 60 az 4, 75 az 5, és 30 az 2.', M('t', sorK(0, 1, 6), 'c1_0', 'c1_1', 'c1_2', 'c1_3', 'c1_4', 'c1_5', 'c1_6'), ELL('2 + 4 + 7 + 4 + 5 + 2 = 24')),
       S('Az átlag: 2-ször 49, 4-szer 50, és így tovább. Az összeg 1236, osztva 24-gyel 51,5 hónap.', sor('blue', '2', '1236 : 24 = 51,5 hónap')),
       S('Az eltérések 2,5, 1,5 és 0,5. A 2,5-ös négyszer, az 1,5-ös kilencszer, a 0,5-ös tizenegyszer fordul elő. A négyzetösszeg 48.', sor('purple', '3', '4 · 2,5² + 9 · 1,5² + 11 · 0,5² = 48')),
-      S('48 osztva 24-gyel 2, a szórás gyök 2, körülbelül 1,41 hónap.', telj(valasz('átlag: <b>51,5 hónap</b>      szórás: √2 ≈ <b>1,41 hónap</b>')), telj(pontok('15°: 1 + táblázat: 1 + átlag: 1 + szórás: 2'))),
+      S('A szórásnégyzet 48 osztva 24-gyel, az 2. Gyököt vonunk: a szórás gyök 2, körülbelül 1,41 hónap.', lev('σ²', '48 : 24 = 2', '√'), lev('σ', '√2 ≈ 1,41'), telj(valasz('átlag: <b>51,5 hónap</b>      szórás: √2 ≈ <b>1,41 hónap</b>')), telj(pontok('15°: 1 + táblázat: 1 + átlag: 1 + szórás: 2'))),
     ] },
     // 8–9
     { kicker: '4. feladat', title: 'Matematikuskonferencia', steps: [
@@ -81,8 +81,8 @@ module.exports = {
       S('Átlagokat nem adunk össze, összegeket igen. Csináljunk táblázatot!', TR('t', T4, 'csoportok létszáma, átlaga és összege'), OTLET('összeg = létszám · átlag')),
       S('Az angolok életkorának összege 3080, a németeké 6240 év. A magyaroké 200x.', M('t', 'c2_3', 'c3_3', 'c1_3'), sor('blue', '1', '70 · 44 = 3080,   130 · 48 = 6240')),
       S('Mind a 400 emberé együtt 400-szor 45,7, vagyis 18 280.', M('t', 'c4_3'), sor('purple', '2', '400 · 45,7 = 18 280')),
-      S('Az egyenlet: 200x plusz 9320 egyenlő 18 280. Ebből 200x egyenlő 8960.', sor('green', '3', '200x + 9320 = 18 280')),
-      S('Az x 44,8, tehát a magyarok átlaga 44,8 év. Ha a három átlagot egyszerűen átlagolod, 45,1 jön ki. Az rossz, mert a csoportok nem egyforma nagyok!', telj(valasz('x = <b>44,8 év</b>')), telj(pontok('az egyenlet felírása: 2 + rendezés: 1 + eredmény: 1'))),
+      S('A három csoport összege együtt kiadja a 18 280-at. A két ismert összeg 3080 meg 6240, az 9320. Kivonjuk mindkét oldalból: 200x egyenlő 8960.', lev('200x + 3080 + 6240', '18 280', 'összevonás'), lev('200x + 9320', '18 280', '− 9320'), lev('200x', '8960', ': 200')),
+      S('Osztunk 200-zal: x egyenlő 44,8, tehát a magyarok átlaga 44,8 év. Ha a három átlagot egyszerűen átlagolod, 45,1 jön ki. Az rossz, mert a csoportok nem egyforma nagyok!', lev('x', '44,8'), telj(valasz('a magyarok átlagéletkora: <b>44,8 év</b>')), telj(pontok('az egyenlet felírása: 2 + rendezés: 1 + eredmény: 1'))),
     ] },
     // 10–11
     { kicker: '5. feladat', title: 'A megosztó film', steps: [
@@ -94,7 +94,7 @@ module.exports = {
       S('37 ember legfeljebb 370 pontot adhat, ha mindenki 10-est ad. Nekünk 369 kell, eggyel kevesebb! Ez csak egyféleképpen lehet: 36 tízes és egy 9-es.', OTLET('37 · 10 = 370   ⟶   36 db 10-es és 1 db 9-es')),
       S('Most már minden adat megvan. Az eltérések mínusz 4, 4 és 5.', M('t', sorK(2, 0, 3), sorK(3, 0, 3)), sor('purple', '2', 'eltérések: −4, 4, 5')),
       S('46-szor 16, meg 16, meg 36-szor 25, az 1652.', M('t', sorK(4, 0, 3)), sor('purple', '3', '736 + 16 + 900 = 1652')),
-      S('1652 osztva 83-mal, és gyököt vonunk: körülbelül 4,46. Ez óriási szórás, hiszen a skála csak 9 egység széles. Tényleg megosztó film!', telj(valasz(`σ = √${tort(1652, 83)} ≈ <b>4,46</b>`)), telj(pontok('összeg: 1 + maradék: 1 + 36 tízes, 1 kilences: 1 + szórás: 2'))),
+      S('A szórásnégyzet 1652 osztva 83-mal, körülbelül 19,9. Gyököt vonunk: a szórás körülbelül 4,46. Ez óriási, hiszen a skála csak 9 egység széles. Tényleg megosztó film!', lev('σ²', `${tort(1652, 83)} ≈ 19,9`, '√'), lev('σ', '4,46', null, { jel: '≈' }), telj(valasz('szórás: <b>≈ 4,46</b>')), telj(pontok('összeg: 1 + maradék: 1 + 36 tízes, 1 kilences: 1 + szórás: 2'))),
     ] },
     // 12
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: 90% az átlag fölött', steps: [
@@ -104,17 +104,22 @@ module.exports = {
       S('Az átlagot egyetlen kiugró adat is lehúzhatja. A mediánnál ez nem fordulhat elő: a medián fölött legfeljebb az adatok fele lehet.', sor('green', '2', 'medián: 5,   fölötte senki sincs')),
       S('És mindenki lehet jobb az átlagnál? Nem, mert akkor az összeg is nagyobb lenne az átlag tízszeresénél.', telj(jegyzet('100% nem lehet: valakinek az átlagon vagy alatta kell lennie.'))),
     ] },
-    // 13–15
+    // 13–16
     { kicker: '6. feladat', title: 'Tomi értékelései', steps: [
       KARTYA('A hatodik 2023 októberéből, 3 plusz 7 plusz 3 pont. Tomi az első hét mérkőzésen 6, 8, 6, 2, 8, 8 és 6 értékelést kapott, 1-től 10-ig. a) Mennyi az átlag és a szórás? b) Három mérkőzéssel később az átlag 6,3, a terjedelem 8, és egyetlen módusz van. Mi volt a három új értékelés? c) A 11. értékelés után az átlag az új értékelés tizedével csökkent. Hányas volt?',
         6, 3, '2023. október · emelt, 3. a), b), c)', '3 + 7 + 3', 'Tomi edzője minden meccs után az 1-10-es skálán, egész számmal értékel. Tomi első hét értékelése: 6, 8, 6, 2, 8, 8, 6.\na) Számítsa ki az első hét értékelés átlagát és szórását!\nb) Három mérkőzéssel később a tíz értékelés átlaga 6,3, terjedelme 8, és egyetlen módusza van. Hányas értékeléseket kapott ezen a három mérkőzésen?\nc) A 11. értékelés után az átlaga a kapott értékelés tizedével csökkent a 6,3-hez képest. Hányas volt ez?'),
     ] },
-    { kicker: '6. feladat', title: '6. megoldás: a) és c) rész', steps: [
+    { kicker: '6. feladat', title: '6. megoldás: a) rész', steps: [
       S('a) Az összeg 44, az átlag 44 heted, körülbelül 6,29.', TR('a', F6, 'hét értékelés: 6, 8, 6, 2, 8, 8, 6'), sor('blue', 'a', `átlag: ${tort(44, 7)} ≈ 6,29`)),
-      S('A szóráshoz jól jön a gyorsított képlet, mert az átlag nem egész. A négyzetek összege 304. Osztva 7-tel, mínusz az átlag négyzete, majd gyök: körülbelül 1,98.', sor('purple', 'a', `σ = √(${tort(304, 7)} − (${tort(44, 7)})²) ≈ 1,98`)),
-      S('c) Ugorjunk előre, mert ez független a b)-től! Tíz értékelés összege 63. A tizenegyedik legyen x. Az új átlag 6,3 mínusz x tized.', sor('green', 'c', `${tort('63 + x', 11)} = 6,3 − ${tort('x', 10)}`)),
-      S('Szorozzunk 110-zel! 630 plusz 10x egyenlő 693 mínusz 11x, tehát 21x egyenlő 63, és x egyenlő 3.', telj(valasz('a) <b>≈ 6,29;  ≈ 1,98</b>      c) <b>3</b>'))),
-      S('Ellenőrzés: 66 osztva 11-gyel 6, és 6,3 mínusz 0,3 is 6.', telj(ELL('66 : 11 = 6 = 6,3 − 0,3')), telj(pontok('a) átlag: 1, szórás: 2      c) egyenlet: 1, rendezés: 1, x = 3: 1'))),
+      S('A szóráshoz jól jön a gyorsított képlet, mert az átlag nem egész. A négyzetek összege 304. Osztva 7-tel, mínusz az átlag négyzete: ez a szórásnégyzet, körülbelül 3,92.', lev('σ²', `${tort(304, 7)} − (${tort(44, 7)})²`), lev('', '3,92', '√', { jel: '≈' })),
+      S('Gyököt vonunk: a szórás körülbelül 1,98. A törtekkel számolj végig, csak a végén kerekíts!', lev('σ', '1,98', null, { jel: '≈' }), telj(valasz('a) átlag: <b>≈ 6,29</b>      szórás: <b>≈ 1,98</b>')), telj(pontok('átlag: 1 + szórás: 2'))),
+    ] },
+    { kicker: '6. feladat', title: '6. megoldás: c) rész, egyenlettel', steps: [
+      S('c) Ugorjunk előre, mert ez független a b)-től! Tíz értékelés összege 63. A tizenegyedik legyen x. Az új átlag 6,3 mínusz x tized. Szorozzunk 110-zel, a két nevező szorzatával!', lev(tort('63 + x', 11), `6,3 − ${tort('x', 10)}`, '· 110')),
+      S('A bal oldalon 10-szer 63 meg x marad, a jobb oldalon 693 mínusz 11x. Felbontjuk a zárójelet: 630 meg 10x.', lev('10 · (63 + x)', '693 − 11x', 'zárójelbontás'), lev('630 + 10x', '693 − 11x', '+ 11x')),
+      S('Hozzáadunk 11x-et, majd kivonunk 630-at: 21x egyenlő 63.', lev('630 + 21x', '693', '− 630'), lev('21x', '63', ': 21')),
+      S('Osztunk 21-gyel: x egyenlő 3. A tizenegyedik értékelés 3-as volt.', lev('x', '3'), valasz('c) a 11. értékelés: <b>3</b>')),
+      S('Ellenőrzés: 66 osztva 11-gyel 6, és 6,3 mínusz 0,3 is 6.', ELL('66 : 11 = 6 = 6,3 − 0,3'), pontok('egyenlet: 1 + rendezés: 1 + x = 3: 1')),
     ] },
     { kicker: '6. feladat', title: '6. megoldás: b) rész, esetekre bontva', steps: [
       S('b) Tíz értékelés összege 63, az első hété 44. A három új összege tehát 19.', sor('blue', '1', '10 · 6,3 − 44 = 19')),
@@ -123,7 +128,7 @@ module.exports = {
       S('Második eset: van 10-es, és 1-es nincs. A másik kettő összege 9. A 2 meg 7 és a 4 meg 5 mellett megint két módusz lenne. A 3 meg 6 viszont jó: így a 6 négyszer szerepel.', sor('green', '✓', '10 + 3 + 6 = 19:   a 6 négyszer   ⟶   egy módusz'), sor('green', '✓', 'rendezve:   2, 3, 6, 6, 6, 6, 8, 8, 8, 10')),
       S('Az új értékelések tehát 3, 6 és 10, valamilyen sorrendben. Az 1 meg 8 azért nem kell, mert 1-esnél a terjedelem már 9 lenne. Itt a teljes esetvizsgálat ér 7 pontot, a jó tipp önmagában nem!', valasz('<b>3, 6, 10</b>'), pontok('összeg: 2 + terjedelem: 1 + első eset: 2 + második eset: 2')),
     ] },
-    // 16–17
+    // 17–18
     { kicker: '7. feladat', title: 'Túl sok adat', steps: [
       KARTYA('A hetedik 2025 májusából, 3 pontért. Egy iskola 510 tanulójának év végi átlagairól ezt tudjuk: vannak köztük kitűnők, 5,0 átlaggal. A terjedelem 2,4, a módusz 3,8, a medián 4,0, az átlag 4,2, a szórás 0,9, az alsó kvartilis 3,3, a felső 4,6. Készíts sodrófadiagramot!',
         7, 2, '2025. május · emelt, II. rész, 5. c)', 3, 'Egy iskolának 510 tanulója van, közülük 33 kitűnő (5,0 átlagú). Az 510 tanuló év végi tanulmányi átlagairól még a következőket tudjuk: az év végi átlagok terjedelme 2,4; módusza 3,8; mediánja 4,0; átlaga 4,2; szórása 0,9; alsó kvartilise 3,3; felső kvartilise 4,6.\nc) Készítsen a tanulók év végi tanulmányi átlagairól sodrófadiagramot!'),
@@ -135,7 +140,7 @@ module.exports = {
       S('A minimum a terjedelemből jön: 5 mínusz 2,4, az 2,6.', M('d', 'd0_b+d0_f0+d0_f4'), sor('green', '3', 'minimum = 5 − 2,4 = 2,6')),
       S('A két szélső érték 1 pont, a jó rajz 2 pont. Számegyenes nélkül ne add be, mert akkor az ábra nem mond semmit!', telj(valasz('<b>2,6    3,3    4,0    4,6    5,0</b>')), telj(pontok('minimum és maximum: 1 + helyes diagram: 2'))),
     ] },
-    // 18–20
+    // 19–21
     { kicker: '8. feladat', title: 'Hatvan tojás', steps: [
       KARTYA('A nyolcadik 2026 októberéből, 6 pontért. 60 tojás tömegét látod grammban, növekvő sorrendben, oszloponként lefelé olvasva. Add meg a minimumot, a kvartiliseket, a mediánt és a maximumot, és ábrázold dobozdiagramon! A rajzhoz kerekíthetsz egész grammra.',
         8, 3, '2026. október · emelt, 4. b)', 6, 'A táblázat 60 tojás tömegét tartalmazza, grammban mérve, monoton növekedő sorrendben.\nb) Adja meg a minimumot, az alsó kvartilist, a mediánt, a felső kvartilist és a maximumot, és ábrázolja a tojások tömegének eloszlását dobozdiagramon! (A pontos értékeket írja, de az ábrázolás során az adatokat kerekítheti egész grammra.)', TR('t', T8, 'hatvan tojás tömege tíz sorban és hat oszlopban')),
@@ -154,7 +159,7 @@ module.exports = {
       S('Mit látsz rajta? A tojások középső fele 59 és 64 gramm közötti, vagyis 5 grammon belül van.', MIT('a tojások kb. fele 59 és 64 g között van')),
       S('Mind az öt érték kiszámítása és a rajz együtt 6 pont.', telj(pontok('szélső értékek: 1 + Q₁: 1 + medián: 1 + Q₃: 1 + diagram: 2'))),
     ] },
-    // 21
+    // 22
     { kicker: 'Házi kihívás', title: 'Házi kihívás 🏠', steps: [
       S('A házi kihívás! Tíz adat átlaga 8, szórása 3. Hozzáveszünk egy tizenegyediket, a 19-et. a) Mennyi az új átlag? b) Mennyi az új szórás?',
         telj({ t: 'feladat', n: 0, szint: 3, html: 'Tíz adat átlaga 8, szórása 3. Hozzáveszünk egy tizenegyedik adatot, a 19-et.\na)  Mennyi az új átlag?\nb)  Mennyi az új szórás?' })),
@@ -162,7 +167,7 @@ module.exports = {
       S('Az eredmény itt van, hogy ellenőrizd magad.', telj(jegyzet('Eredmény: a) 9      b) √(1091 : 11 − 81) ≈ 4,26'))),
       S('És két hivatalos feladat, ha még gyakorolnál: 2021 októberéből az 5. a), és 2024 októberéből az 5. a).', telj(sor('blue', '📚', 'További gyakorlásra:\n2021. október 5. a)  ⟶  7;  ≈ 5,02          2024. október 5. a)  ⟶  2,33;  0,745'))),
     ] },
-    // 21
+    // 23
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       S('Foglaljuk össze! Átlagból mindig összeget csinálj, azzal lehet számolni.', sor('blue', '1', 'átlag ⟶ összeg = darabszám · átlag')),
       S('Szórásnál ne felejtsd el a gyakoriságokat!', sor('purple', '2', 'szórás: minden négyzetet a gyakorisággal szorozz')),

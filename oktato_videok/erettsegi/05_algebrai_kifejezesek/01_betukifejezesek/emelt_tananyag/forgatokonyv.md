@@ -78,11 +78,11 @@ Emelten a betűs számolás alapfeltétel: hibátlanul és gyorsan kell mennie. 
 Kezdjük a videó eleji kérdéssel! Nézzük a 123123-at. Két egyforma háromjegyű blokkból áll.
 <sub>🖥️ képernyőn: [ábra: 123123 két blokkra bontva]</sub>
 
-▸ Az első blokk ezerszer annyit ér, mint amit mutat: 123-szor 1000. A második csak 123.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik, kiszíneződik] | 123123 = 123 · 1000 + 123 = 123 · 1001</sub>
+▸ Az első blokk ezerszer annyit ér, mint amit mutat: 123-szor 1000. A második csak 123. Kiemeljük a 123-at: ez 123-szor 1001.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik, kiszíneződik] | 123123 = 123 · 1000 + 123   | kiemelés | = 123 · 1001</sub>
 
 ▸ Ez minden számra így van! Ha a háromjegyű szám x, akkor a kétszer leírt szám ezerszer x plusz x, vagyis 1001-szer x.
-<sub>🖥️ képernyőn: x = abc:     abcabc = 1000x + x = 1001 · x</sub>
+<sub>🖥️ képernyőn: abcabc = 1000x + x   | x = abc | = 1001 · x</sub>
 
 ▸ Az 1001 pedig 7-szer 11-szer 13. Ezért a szám mindig osztható mind a hárommal.
 <sub>🖥️ képernyőn: ✓ 1001 = 7 · 11 · 13   ⟶   abcabc osztható 7-tel, 11-gyel és 13-mal</sub>
@@ -106,7 +106,7 @@ Két polinom akkor egyenlő minden x-re, ha az együtthatóik páronként egyenl
 <sub>🖥️ képernyőn: [ábra: kiszíneződik] | x2 + (a + b)x + ab</sub>
 
 ▸ Most párosítunk: az x-es tagok együtthatója a plusz b egyenlő 5, a konstans tagoké a-szor b egyenlő 6.
-<sub>🖥️ képernyőn: a + b = 5,      ab = 6</sub>
+<sub>🖥️ képernyőn: a + b = 5   | az x-es tagokból | ab = 6   | a konstansokból</sub>
 
 ▸ Két szám, összegük 5, szorzatuk 6: a 2 és a 3.
 <sub>🖥️ képernyőn: ✓ a = 2, b = 3   (vagy fordítva)</sub>
@@ -141,14 +141,14 @@ Hányadfokú ez a polinom: a mínusz 2, szorozva x a köbön, plusz 4x mínusz 1
 Igazoljuk, hogy ennek a kifejezésnek az értéke nem függ a-tól: a plusz 1 a négyzeten, mínusz a mínusz 1 a négyzeten, mínusz 4a.
 <sub>🖥️ képernyőn: Igazold!: (a + 1)2 − (a − 1)2 − 4a   értéke nem függ a-tól.</sub>
 
-▸ A négyzet szorzat: a plusz 1-szer a plusz 1. Kiszorozva: a négyzet plusz 2a plusz 1. Ugyanígy a másik: a négyzet mínusz 2a plusz 1.
-<sub>🖥️ képernyőn: (a + 1)2 = a2 + 2a + 1,      (a − 1)2 = a2 − 2a + 1</sub>
+▸ A négyzet szorzat: a plusz 1-szer a plusz 1. Kiszorozva: a négyzet plusz 2a plusz 1. Ugyanígy a másik: a négyzet mínusz 2a plusz 1. Ezt zárójelben vonjuk ki.
+<sub>🖥️ képernyőn: (a + 1)² − (a − 1)² − 4a   | szorzás | = (a² + 2a + 1) − (a² − 2a + 1) − 4a   | zárójelbontás</sub>
 
-▸ A kivonásnál a második zárójel minden előjele fordul!
-<sub>🖥️ képernyőn: a2 + 2a + 1 − a2 + 2a − 1 − 4a</sub>
+▸ Felbontjuk a zárójeleket. A kivonásnál a második zárójel minden előjele fordul!
+<sub>🖥️ képernyőn: = a² + 2a + 1 − a² + 2a − 1 − 4a   | összevonás</sub>
 
 ▸ Összevonva: az a négyzetek kiesnek, 2a plusz 2a mínusz 4a az nulla, 1 mínusz 1 is nulla. Az érték mindig 0.
-<sub>🖥️ képernyőn: ✓ = 0   minden a-ra, tehát nem függ a-tól</sub>
+<sub>🖥️ képernyőn: = 0 | ✓ az érték 0 minden a-ra, tehát nem függ a-tól</sub>
 
 ▸ Bizonyításnál nem elég néhány számot kipróbálni! A próba csak ellenőrzés, a bizonyítás az átalakítás.
 <sub>🖥️ képernyőn: Pár szám kipróbálása nem bizonyítás, csak ellenőrzés.</sub>
@@ -162,10 +162,13 @@ Igazoljuk, hogy ennek a kifejezésnek az értéke nem függ a-tól: a plusz 1 a 
 A lencsetörvény: egy per f egyenlő egy per t plusz egy per k. Fejezzük ki a t-t!
 <sub>🖥️ képernyőn: Lencsetörvény: (1)/(f) = (1)/(t) + (1)/(k)     ⟶     t = ?</sub>
 
-▸ Először az egy per t maradjon egyedül: kivonjuk az egy per k-t, és közös nevezőre hozunk.
-<sub>🖥️ képernyőn: (1)/(t) = (1)/(f) − (1)/(k) = (k − f)/(f · k)</sub>
+▸ Először az egy per t maradjon egyedül: mindkét oldalból kivonjuk az egy per k-t.
+<sub>🖥️ képernyőn: (1)/(f) = (1)/(t) + (1)/(k)   | − (1)/(k) | (1)/(f) − (1)/(k) = (1)/(t)   | közös nevező: f · k</sub>
 
-▸ Most mindkét oldalon egy-egy tört áll: vehetjük a reciprokot.
+▸ A bal oldalt közös nevezőre hozzuk: k mínusz f, per f-szer k.
+<sub>🖥️ képernyőn: (k − f)/(f · k) = (1)/(t)   | reciprok</sub>
+
+▸ Most mindkét oldalon egy-egy tört áll: vehetjük a reciprokot. t egyenlő f-szer k, per k mínusz f.
 <sub>🖥️ képernyőn: ✓ t = (f · k)/(k − f),     ha k ≠ f</sub>
 
 ▸ Próba: legyen f egyenlő 12, k egyenlő 30. Ekkor t egyenlő 360 per 18, az 20. Visszahelyettesítve: egy huszad plusz egy harmincad az egy tizenketted. Stimmel!
@@ -178,10 +181,10 @@ A lencsetörvény: egy per f egyenlő egy per t plusz egy per k. Fejezzük ki a 
 🎙️ Hangfájl: **08**
 
 Az átlagsebesség az összes út osztva az összes idővel. Ha két szakasz van, az idő mindkettőnél út per sebesség.
-<sub>🖥️ képernyőn: v = (s1 + s2)/(s1—v1) + (s2)/(v2)</sub>
+<sub>🖥️ képernyőn: v = (s1 + s2)/(s1—v1) + (s2)/(v2)   | s1 = s2 = s</sub>
 
-▸ Ha oda és vissza ugyanakkora az út, s1 egyenlő s2 egyenlő s. Az s mindenhonnan kiemelhető, és kiesik.
-<sub>🖥️ képernyőn: v = (2s)/(s · (1—v1) + (1)/(v2)) = (2)/(1—v1) + (1)/(v2)</sub>
+▸ Ha oda és vissza ugyanakkora az út, s1 egyenlő s2 egyenlő s. A számlálóban 2s áll, a nevezőben az s kiemelhető, és kiesik.
+<sub>🖥️ képernyőn: v = (2s)/(s · (1—v1) + (1)/(v2))   | egyszerűsítés s-sel | v = (2)/(1—v1) + (1)/(v2)   | bővítés v1v2-vel</sub>
 
 ▸ Az emeletes törtet bővítjük v1-szer v2-vel. Ez a két sebesség harmonikus közepe.
 <sub>🖥️ képernyőn: ✓ v = (2 v1 v2)/(v1 + v2)</sub>
@@ -199,9 +202,9 @@ Alakítsd szorzattá: a x mínusz 2a plusz 3x mínusz 6. Két betű is van benne
 <sub>🖥️ képernyőn: Feladat: ax − 2a + 3x − 6   szorzattá alakítva?</sub>
 
 ▸ Az első két tagból a-t emelünk ki, a másik kettőből 3-at.
-<sub>🖥️ képernyőn: a(x − 2) + 3(x − 2)</sub>
+<sub>🖥️ képernyőn: ax − 2a + 3x − 6 = a(x − 2) + 3(x − 2)   | (x − 2) kiemelése</sub>
 
-▸ Most mindkét tagban ott az x mínusz 2. Ezt is kiemeljük!
+▸ Most mindkét tagban ott az x mínusz 2. Ezt is kiemeljük! Az eredmény: a plusz 3, szorozva x mínusz 2-vel.
 <sub>🖥️ képernyőn: ✓ ax − 2a + 3x − 6 = (a + 3)(x − 2)</sub>
 
 ▸ Miért jó ez? Ha például az a x mínusz 2a plusz 3x mínusz 6 egyenlő nulla egyenletet kell megoldani, a szorzat alakból rögtön látszik: x egyenlő 2, vagy a egyenlő mínusz 3.
@@ -240,13 +243,13 @@ n(n + 1)(n + 2) + (n + 1) = (n + 1)3</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ Ötlet: mindkét tagban ott az n plusz 1. Emeljük ki!
-<sub>🖥️ képernyőn: (n + 1) · [n(n + 2) + 1]</sub>
+<sub>🖥️ képernyőn: n(n + 1)(n + 2) + (n + 1)   | kiemelés | = (n + 1) · [n(n + 2) + 1]   | zárójelbontás</sub>
 
 ▸ A szögletes zárójelben n négyzet plusz 2n plusz 1, ez pedig n plusz 1, szorozva n plusz 1.
-<sub>🖥️ képernyőn: n(n + 2) + 1 = n2 + 2n + 1 = (n + 1)(n + 1)</sub>
+<sub>🖥️ képernyőn: = (n + 1) · (n² + 2n + 1)   | szorzattá alakítás | = (n + 1) · (n + 1)(n + 1)</sub>
 
 ▸ Tehát n plusz 1 háromszor szorozva önmagával, vagyis n plusz 1 a köbön. Ezzel bizonyítottunk!
-<sub>🖥️ képernyőn: ✓ (n + 1) · (n + 1)(n + 1) = (n + 1)3   ✓</sub>
+<sub>🖥️ képernyőn: ✓ n(n + 1)(n + 2) + (n + 1) = (n + 1)3   ✓</sub>
 
 ▸ Próba n egyenlő 2-vel: 2-szer 3-szor 4 az 24, plusz 3 az 27. És 3 a köbön is 27.
 <sub>🖥️ képernyőn: Próba: n = 2 → régi alak: 24 + 3 = 27, új alak: 3³ = 27 ✓</sub>
@@ -274,4 +277,4 @@ Foglaljuk össze! Számjegyekből álló szám: helyiértékek szerint írd fel 
 
 ---
 
-*Becsült hossz: kb. 6 perc.*
+*Becsült hossz: kb. 7 perc.*

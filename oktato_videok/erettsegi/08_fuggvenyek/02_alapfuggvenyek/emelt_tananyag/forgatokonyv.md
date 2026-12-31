@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–14. dia)
+3. **A lecke** (02–16. dia)
 
 ---
 
@@ -136,10 +136,10 @@ Most egy új függvény: x a köbön. Pontok: mínusz 2-höz mínusz 8, mínusz 
 🎙️ Hangfájl: **06**
 
 A törtlineáris függvényben a számláló és a nevező is lineáris. Példa: 2x mínusz 1 per x plusz 1.
-<sub>🖥️ képernyőn: [ábra: koordináta-rendszer: az f(x) = (2x − 1)/(x + 1) grafikonja és az aszimptoták] | f(x) = (2x − 1)/(x + 1)</sub>
+<sub>🖥️ képernyőn: [ábra: koordináta-rendszer: az f(x) = (2x − 1)/(x + 1) grafikonja és az aszimptoták] | f(x) = (2x − 1)/(x + 1)   | 2x − 1 = 2(x + 1) − 3</sub>
 
-▸ A trükk: írjuk a számlálót a nevező segítségével! 2x mínusz 1 egyenlő 2-szer x plusz 1, mínusz 3. Így f x egyenlő 2 mínusz 3 per x plusz 1.
-<sub>🖥️ képernyőn: (2x − 1)/(x + 1) = (2(x + 1) − 3)/(x + 1) = 2 − (3)/(x + 1)</sub>
+▸ A trükk: írjuk a számlálót a nevező segítségével! 2x mínusz 1 egyenlő 2-szer x plusz 1, mínusz 3. Két törtre bontom: az első 2, a második 3 per x plusz 1. Így f x egyenlő 2 mínusz 3 per x plusz 1.
+<sub>🖥️ képernyőn: = (2(x + 1) − 3)/(x + 1)   | két törtre bontás | = 2 − (3)/(x + 1)</sub>
 
 ▸ A nevező nem lehet 0, ezért x nem lehet mínusz 1. Itt függőleges aszimptota van. A tört soha nem 0, ezért az érték soha nem 2: itt vízszintes aszimptota van.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | aszimptoták:   x = −1   és   y = 2</sub>
@@ -147,23 +147,35 @@ A törtlineáris függvényben a számláló és a nevező is lineáris. Példa:
 ▸ Ez egy eltolt hiperbola: a középpontja a mínusz 1; 2 pont, a két ága az aszimptoták között fut.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | eltolt hiperbola, középpont: K(−1; 2)</sub>
 
-▸ A zérushely ott van, ahol a számláló 0: 2x mínusz 1 egyenlő 0, x egyenlő 0,5. A tengelymetszet: f 0-ban mínusz 1.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | zérushely: x = 0,5      f(0) = −1</sub>
+---
+
+## 07. dia – A zérushely és a névjegy
+
+🎙️ Hangfájl: **07**
+
+A zérushely ott van, ahol a számláló 0: 2x mínusz 1 egyenlő 0. Hozzáadok 1-et: 2x egyenlő 1. Osztok 2-vel: x egyenlő 0,5. Itt a nevező nem nulla, tehát ez jó.
+<sub>🖥️ képernyőn: [ábra: koordináta-rendszer: az f(x) = (2x − 1)/(x + 1) grafikonja] | [ábra: új rész megjelenik] | 2x − 1 = 0   | + 1 | 2x = 1   | : 2 | x = 0,5</sub>
+
+▸ A tengelymetszet: x helyére 0-t írok. Mínusz 1 per 1, az mínusz 1.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | f(0) = (−1)/(1) = −1   | tengelymetszet</sub>
 
 ▸ A névjegy: a mínusz 1 kimarad az értelmezési tartományból, a 2 kimarad az értékkészletből.
 <sub>🖥️ képernyőn: Névjegy: (2x − 1) / (x + 1): Df = ℝ \ {−1}      Rf = ℝ \ {2}      zérushely: x = 0,5</sub>
 
 ---
 
-## 07. dia – Egyenlőtlenség grafikusan: melyik van feljebb?
+## 08. dia – Egyenlőtlenség grafikusan: melyik van feljebb?
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **08**
 
 Oldjuk meg grafikusan: 4 per x nagyobb, mint x! Az egyenlőtlenség ott igaz, ahol a hiperbola az egyenes fölött halad.
 <sub>🖥️ képernyőn: [ábra: koordináta-rendszer: az y = 4/x hiperbola és az y = x egyenes] | [ábra: új rész megjelenik] | 4 / x &gt; x   ⟶   hol van a hiperbola az egyenes fölött?</sub>
 
-▸ Először a határpontok: 4 per x egyenlő x, vagyis x négyzet egyenlő 4. A metszéspontok: x egyenlő 2 és x egyenlő mínusz 2. És van egy szakadás is: a 0.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | határpontok:   x2 = 4  ⟶  x = ±2,      szakadás: x = 0</sub>
+▸ Először a határpontok: 4 per x egyenlő x. Szorzok x-szel, ami nem nulla: 4 egyenlő x négyzet. Gyököt vonok, két előjellel: x egyenlő 2 vagy mínusz 2.
+<sub>🖥️ képernyőn: (4)/(x) = x   | · x      (x ≠ 0) | 4 = x²   | √   (két előjel: ±) | ±2 = x | [ábra: új rész megjelenik]</sub>
+
+▸ Ezek a metszéspontok. És van egy szakadás is: a 0.
+<sub>🖥️ képernyőn: határpontok: −2 és 2,      szakadás: 0</sub>
 
 ▸ A jobb oldali ágon 0 és 2 között a hiperbola van feljebb. Például x egyenlő 1-nél 4 nagyobb, mint 1.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 0 &lt; x &lt; 2:   pl. x = 1 → 4 &gt; 1 ✓</sub>
@@ -179,9 +191,9 @@ Oldjuk meg grafikusan: 4 per x nagyobb, mint x! Az egyenlőtlenség ott igaz, ah
 
 ---
 
-## 08. dia – Ha nincs képlet: monotonitás
+## 09. dia – Ha nincs képlet: monotonitás
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
 
 Oldjuk meg: log 3 alapú x nagyobb vagy egyenlő, mint 4 mínusz x. Ezt algebrai úton nem tudjuk rendezni.
 <sub>🖥️ képernyőn: [ábra: koordináta-rendszer: az y = log₃ x és az y = 4 − x grafikonja] | log₃ x ≥ 4 − x</sub>
@@ -200,9 +212,9 @@ Oldjuk meg: log 3 alapú x nagyobb vagy egyenlő, mint 4 mínusz x. Ezt algebrai
 
 ---
 
-## 09. dia – Hány megoldás? Az egyenes forog
+## 10. dia – Hány megoldás? Az egyenes forog
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **10**
 
 Most egy paraméteres kérdés: hány megoldása van az x abszolútértéke egyenlő mx plusz 1 egyenletnek, az m értékétől függően?
 <sub>🖥️ képernyőn: [ábra: koordináta-rendszer: az y = |x| és az y = mx + 1 egyenesek] | [ábra: új rész megjelenik] | |x| = mx + 1:   hány megoldás?</sub>
@@ -224,9 +236,9 @@ Most egy paraméteres kérdés: hány megoldása van az x abszolútértéke egye
 
 ---
 
-## 10. dia – A videó eleji fejtörő: 2ˣ = x²
+## 11. dia – A videó eleji fejtörő: 2ˣ = x²
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **11**
 
 És itt a videó eleji kérdés! Hány megoldása van a 2 az x-ediken egyenlő x négyzet egyenletnek? Rajzoljuk meg mindkét oldalt!
 <sub>🖥️ képernyőn: [ábra: koordináta-rendszer: az y = 2^x és az y = x² grafikonja] | [ábra: új rész megjelenik] | 2x = x2</sub>
@@ -245,23 +257,38 @@ Most egy paraméteres kérdés: hány megoldása van az x abszolútértéke egye
 
 ---
 
-## 11. dia – Most te jössz!
+## 12. dia – Most te jössz!
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **12**
 
-Most te jössz! Oldd meg grafikusan: 2 per x kisebb vagy egyenlő, mint x plusz 1. Állítsd meg a videót, és próbáld meg!
+Most te jössz! Oldd meg grafikusan: 2 per x kisebb vagy egyenlő, mint x plusz 1. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Oldd meg grafikusan a valós számok halmazán!
 (2)/(x) ≤ x + 1 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ---
 
-## 12. dia – Most te jössz! – megoldás
+## 13. dia – Most te jössz! – megoldás
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **13**
 
-A metszéspontok: 2 per x egyenlő x plusz 1, vagyis x négyzet plusz x mínusz 2 egyenlő 0. A gyökök: 1 és mínusz 2.
-<sub>🖥️ képernyőn: [ábra: koordináta-rendszer: az y = 2/x és az y = x + 1 grafikonja] | [ábra: új rész megjelenik] | x2 + x − 2 = 0   ⟶   x = 1,   x = −2</sub>
+Először a metszéspontok: 2 per x egyenlő x plusz 1. Szorzok x-szel, ami nem nulla: 2 egyenlő x négyzet plusz x. Kivonok 2-t: nulla egyenlő x négyzet plusz x mínusz 2.
+<sub>🖥️ képernyőn: (2)/(x) = x + 1   | · x          (x ≠ 0) | 2 = x² + x   | − 2 | 0 = x² + x − 2</sub>
+
+▸ Megoldóképlet: mínusz 1 plusz-mínusz gyök alatt 1 plusz 8, per 2. A gyök alatt 9, a gyöke 3.
+<sub>🖥️ képernyőn: x1,2 = (−1 ± √(1 + 8))/(2) | x1,2 = (−1 ± 3)/(2)</sub>
+
+▸ A plusz ággal 2 per 2, az 1. A mínusz ággal mínusz 4 per 2, az mínusz 2.
+<sub>🖥️ képernyőn: x1 = 1 | x2 = −2</sub>
+
+---
+
+## 14. dia – Melyik van lejjebb?
+
+🎙️ Hangfájl: **14**
+
+Rajzoljuk meg a két grafikont! Az 1-nél és a mínusz 2-nél metszik egymást.
+<sub>🖥️ képernyőn: [ábra: koordináta-rendszer: az y = 2/x és az y = x + 1 grafikonja] | [ábra: új rész megjelenik] | metszéspontok: x = 1,   x = −2</sub>
 
 ▸ Hol van a hiperbola az egyenes alatt? A jobb oldali ágon 1-től kezdve.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | jobb ág:   x ≥ 1</sub>
@@ -274,9 +301,9 @@ A metszéspontok: 2 per x egyenlő x plusz 1, vagyis x négyzet plusz x mínusz 
 
 ---
 
-## 13. dia – Tipikus hibák
+## 15. dia – Tipikus hibák
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **15**
 
 Négy hiba, amit kerülj el! Az első: az alapok sorrendjét mindenhol ugyanannak hiszed. Az exponenciálisnál a 0-nál, a logaritmusnál az 1-nél fordul.
 <sub>🖥️ képernyőn: 2x &lt; 3x csak x &gt; 0-ra;      log₂ x &gt; log₃ x csak x &gt; 1-re</sub>
@@ -292,9 +319,9 @@ Négy hiba, amit kerülj el! Az első: az alapok sorrendjét mindenhol ugyananna
 
 ---
 
-## 14. dia – Mit vigyél magaddal?
+## 16. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **16**
 
 Foglaljuk össze! Az exponenciális és a logaritmus egymás tükörképe az y egyenlő x egyenesre: az értelmezési tartomány és az értékkészlet helyet cserél.
 <sub>🖥️ képernyőn: ax ↔ loga x:   tükrözés az y = x-re, D és R csere</sub>
@@ -310,4 +337,4 @@ Foglaljuk össze! Az exponenciális és a logaritmus egymás tükörképe az y e
 
 ---
 
-*Becsült hossz: kb. 9 perc.*
+*Becsült hossz: kb. 10 perc.*

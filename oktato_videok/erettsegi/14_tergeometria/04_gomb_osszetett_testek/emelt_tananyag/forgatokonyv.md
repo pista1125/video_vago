@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–18. dia)
+3. **A lecke** (02–22. dia)
 
 ---
 
@@ -81,8 +81,8 @@ Egy test köré írt gömbje minden csúcson átmegy. Itt egy 2-szer 3-szor 6 ce
 ▸ A téglatest középpontja minden csúcstól ugyanolyan messze van, tehát ez a gömb középpontja. Az átmérő a testátló.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2R = testátló</sub>
 
-▸ A testátló gyök 36 plusz 9 plusz 4, vagyis gyök 49, az 7. A sugár tehát 3,5 centi.
-<sub>🖥️ képernyőn: 2R = √(62 + 32 + 22) = 7   ⟶   R = 3,5 cm</sub>
+▸ A testátló négyzete 36 plusz 9 plusz 4, vagyis 49. Gyököt vonunk: a testátló 7. Ez 2R, a fele tehát a sugár: 3,5 centi.
+<sub>🖥️ képernyőn: (2R)² = 6² + 3² + 2² = 49   | √ | 2R = 7 cm   | : 2 | R = 3,5 cm</sub>
 
 ▸ Az a élű kocka testátlója a gyök 3, a sugár ennek a fele.
 <sub>🖥️ képernyőn: A köré írt gömb sugara: téglatest: R = (√(a2 + b2 + c2))/(2)          kocka: R = (a√3)/(2)</sub>
@@ -99,11 +99,11 @@ Egy test köré írt gömbje minden csúcson átmegy. Itt egy 2-szer 3-szor 6 ce
 Most egy henger: a sugara 6, a magassága 16 centi. Vágd el egy olyan síkkal, amely átmegy a tengelyén! A gömbből főkör, a hengerből téglalap lesz.
 <sub>🖥️ képernyőn: [ábra: a tengelymetszet: kör, benne 12 × 16-os téglalap] | tengelymetszet: 12 × 16-os téglalap a körben</sub>
 
-▸ A középpont a tengely felénél van, 8 centire az alaplaptól. Kész a derékszögű háromszög.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | R2 = r2 + ((m)/(2))2</sub>
+▸ A középpont a tengely felénél van, 8 centire az alaplaptól. Kész a derékszögű háromszög: R négyzet egyenlő r négyzet plusz m fele a négyzeten.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | R² = r² + ((m)/(2))²</sub>
 
-▸ R egyenlő gyök 36 plusz 64, az 10 centi.
-<sub>🖥️ képernyőn: ✓ R = √(62 + 82) = 10 cm</sub>
+▸ Beírva: 36 plusz 64, az 100. Gyököt vonunk, az R 10 centi.
+<sub>🖥️ képernyőn: = 6² + 8² = 100   | √ | ✓ R = 10 cm</sub>
 
 ▸ Ellenőrzés: a 12-szer 16-os téglalap átlója 20, ez valóban az átmérő.
 <sub>🖥️ képernyőn: Ellenőrzés: √(122 + 162) = 20 = 2R</sub>
@@ -121,25 +121,40 @@ Egy kúp alapkörének sugara 12, a magassága 18 centi. A tengelymetszet egy eg
 <sub>🖥️ képernyőn: [ábra: a kúp tengelymetszete a köré írt körben] | r = 12,   m = 18,   R = ?</sub>
 
 ▸ A középpont a tengelyen van. A csúcstól R-re, tehát az alaplaptól 18 mínusz R-re. Pitagorasz-tétel!
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 122 + (18 − R)2 = R2</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 12² + (18 − R)² = R²   | Pitagorasz-tétel</sub>
 
-▸ Kibontva az R négyzet kiesik: 144 plusz 324 egyenlő 36 R. Ebből R egyenlő 13.
-<sub>🖥️ képernyőn: 144 + 324 = 36R   ⟶   R = 13 cm</sub>
+▸ Felbontjuk a zárójelet: 144 plusz 324 mínusz 36R plusz R négyzet. Mindkét oldalból kivonunk R négyzetet, így az R négyzet kiesik.
+<sub>🖥️ képernyőn: 144 + 324 − 36R + R² = R²   | − R² | 468 − 36R = 0   | + 36R</sub>
 
-▸ És ha a kúp lapos? Sugár 12, magasság 8. Most a középpont a kúpon kívül van, a távolság R mínusz 8. A négyzete ugyanaz, ezért ugyanaz az egyenlet jó.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 122 + (8 − R)2 = R2   ⟶   R = 13 cm</sub>
+▸ Hozzáadunk 36R-t: 468 egyenlő 36R. Osztunk 36-tal, az R 13 centi.
+<sub>🖥️ képernyőn: 468 = 36R   | : 36 | ✓ R = 13 cm</sub>
+
+---
+
+## 06. dia – Lapos kúp, és az általános képlet
+
+🎙️ Hangfájl: **06**
+
+És ha a kúp lapos? Sugár 12, magasság 8. Most a középpont a kúpon kívül van, a távolság R mínusz 8. A négyzete ugyanaz, mint a 8 mínusz R-é, ezért ugyanaz az egyenlet jó.
+<sub>🖥️ képernyőn: [ábra: a kúp tengelymetszete a köré írt körben] | [ábra: új rész megjelenik] | 12² + (8 − R)² = R²</sub>
+
+▸ Felbontva az R négyzet megint kiesik: 208 mínusz 16R egyenlő nulla. Hozzáadunk 16R-t, osztunk 16-tal: az R megint 13 centi.
+<sub>🖥️ képernyőn: 144 + 64 − 16R = 0   | + 16R,   : 16 | 13 cm = R</sub>
 
 ▸ Ugyanaz a gömb! A két kúp együtt kiadja az átmérőt: 18 plusz 8 az 26.
 <sub>🖥️ képernyőn: Ellenőrzés: 18 + 8 = 26 = 2R</sub>
 
-▸ Általánosan: R egyenlő r négyzet plusz m négyzet per 2m, vagyis az alkotó négyzete osztva a magasság kétszeresével.
-<sub>🖥️ képernyőn: Kúp köré írt gömb: r2 + (m − R)2 = R2   ⟶   R = (r2 + m2)/(2m) = (a2)/(2m)</sub>
+▸ Általánosan is így megy. Ha az R négyzet kiesett, ez marad: r négyzet plusz m négyzet egyenlő 2mR. Osztunk 2m-mel.
+<sub>🖥️ képernyőn: r² + m² − 2mR = 0   | + 2mR,   : 2m | (r² + m²)/(2m) = R</sub>
+
+▸ A számláló éppen az alkotó négyzete, tehát R egyenlő az alkotó négyzete osztva a magasság kétszeresével.
+<sub>🖥️ képernyőn: Kúp köré írt gömb: R = (r2 + m2)/(2m) = (a2)/(2m)</sub>
 
 ---
 
-## 06. dia – Szabályos gúla a gömbben
+## 07. dia – Szabályos gúla a gömbben
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **07**
 
 Egy szabályos négyoldalú gúla alapéle 8, a magassága is 8 centi. Mekkora a köré írt gömb sugara? Melyik síkmetszet kell?
 <sub>🖥️ képernyőn: [ábra: négyzet alapú gúla a köré írt gömbben] | a = 8,   m = 8,   R = ?</sub>
@@ -148,10 +163,10 @@ Egy szabályos négyoldalú gúla alapéle 8, a magassága is 8 centi. Mekkora a
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | sík: oldalél + magasság</sub>
 
 ▸ Az alap középpontja és egy csúcs távolsága a négyzet átlójának a fele: 4 gyök 2. A négyzete 32.
-<sub>🖥️ képernyőn: r₀ = (8√2)/(2) = 4√2,   r₀2 = 32</sub>
+<sub>🖥️ képernyőn: r₀ = (8√2)/(2) = 4√2   | ( )² | r₀² = 32</sub>
 
-▸ Innen ugyanaz, mint a kúpnál: 32 plusz 64 osztva 16-tal, az 6. A sugár 6 centi.
-<sub>🖥️ képernyőn: ✓ R = (32 + 64)/(16) = 6 cm</sub>
+▸ Innen ugyanaz, mint a kúpnál: 32 plusz 8 mínusz R a négyzeten egyenlő R négyzettel. Az R négyzet kiesik: 32 plusz 64 mínusz 16R egyenlő nulla. Hozzáadunk 16R-t, osztunk 16-tal: a sugár 6 centi.
+<sub>🖥️ képernyőn: 32 + (8 − R)² = R²   | felbontás | 32 + 64 − 16R = 0   | + 16R,   : 16 | ✓ R = 6 cm</sub>
 
 ▸ Ellenőrzés: a középpont 2 centire van az alaptól. 32 plusz 4 az 36, ez tényleg 6 a négyzeten.
 <sub>🖥️ képernyőn: Ellenőrzés: r₀2 + (8 − 6)2 = 32 + 4 = 62</sub>
@@ -161,9 +176,9 @@ Egy szabályos négyoldalú gúla alapéle 8, a magassága is 8 centi. Mekkora a
 
 ---
 
-## 07. dia – A legerősebb eszköz: V = A · ρ / 3
+## 08. dia – A legerősebb eszköz: V = A · ρ / 3
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **08**
 
 A beírt gömb belülről minden lapot érint. Tehát a középpontja minden laptól ugyanolyan messze van, éppen a sugárnyira. A sugarat róval jelöljük.
 <sub>🖥️ képernyőn: [ábra: gúla a beírt gömbjével] | O minden laptól ρ távolságra van</sub>
@@ -174,41 +189,56 @@ A beírt gömb belülről minden lapot érint. Tehát a középpontja minden lap
 ▸ Mindegyiknek ró a magassága. A térfogatuk tehát egyharmadszor a lap területe szor ró.
 <sub>🖥️ képernyőn: egy gúla: (1)/(3) · Tlap · ρ</sub>
 
-▸ Add össze az összeset! A lapok területének összege a felszín. Megvan a képlet.
-<sub>🖥️ képernyőn: Beírt gömb sugara: V = (1)/(3) · A · ρ          ⟶          ρ = (3V)/(A)</sub>
-
-▸ Példa: az alapél 6, a magasság 4, ekkor az oldallap magassága 5. A térfogat 48, a felszín 36 plusz 60, az 96. Ró egyenlő 144 osztva 96-tal, az 1,5 centi.
-<sub>🖥️ képernyőn: a = 6, m = 4:   V = 48,   A = 36 + 4 · (6 · 5)/(2) = 96   ⟶   ρ = (144)/(96) = 1,5 cm</sub>
+▸ Add össze az összeset! A lapok területének összege a felszín: V egyenlő egyharmad A-szor ró. Szorzunk 3-mal, osztunk A-val, és megvan a ró.
+<sub>🖥️ képernyőn: V = (1)/(3) · A · ρ   | · 3,   : A | (3V)/(A) = ρ</sub>
 
 ▸ Csak olyan testre jó, amelybe tényleg írható minden lapot érintő gömb! Egy lapos téglatestnél például nincs ilyen.
 <sub>🖥️ képernyőn: Csak akkor használd, ha van beírt gömb! Szabályos gúlába és kúpba mindig írható.</sub>
 
 ---
 
-## 08. dia – Gömb a kúpban: két út
+## 09. dia – Példa: gömb a szabályos gúlában
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
 
-Egy kúp sugara 8, magassága 15 centi. Az alkotója gyök 64 plusz 225, az 17. Mekkora gömb fér bele?
-<sub>🖥️ képernyőn: [ábra: a kúp tengelymetszete a beírt körrel] | r = 8,   m = 15,   a = 17</sub>
+Példa: egy szabályos négyoldalú gúla alapéle 6, a magassága 4 centi. A térfogata 36-szor 4 per 3, az 48.
+<sub>🖥️ képernyőn: [ábra: gúla a beírt gömbjével] | a = 6,   m = 4,   ρ = ? | V = (6² · 4)/(3) = 48 cm³</sub>
 
-▸ Az első út hasonlósággal megy. Az érintési ponthoz húzott sugár merőleges az alkotóra. A kis háromszög hasonló a nagyhoz, mert a csúcsnál közös a szögük.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (ρ)/(15 − ρ) = (8)/(17)</sub>
+▸ A felszínhez az oldallap magassága kell. A négyzete 3 a négyzeten plusz 4 a négyzeten, az 25, tehát a magasság 5.
+<sub>🖥️ képernyőn: mo² = 3² + 4² = 25   | √ | mo = 5 cm</sub>
 
-▸ Átszorozva 17 ró egyenlő 120 mínusz 8 ró, ebből 25 ró egyenlő 120. Ró egyenlő 4,8 centi.
-<sub>🖥️ képernyőn: 17ρ = 120 − 8ρ   ⟶   ρ = 4,8 cm</sub>
+▸ A felszín 36 plusz négyszer 6-szor 5 per 2, vagyis 36 plusz 60, az 96.
+<sub>🖥️ képernyőn: A = 6² + 4 · (6 · 5)/(2) | = 36 + 60 = 96 cm²</sub>
 
-▸ A második út a képlet. A kúpra is igaz! A térfogat 320 pi, a felszín 8 pi szor 8 plusz 17, az 200 pi. 960 osztva 200-zal szintén 4,8.
-<sub>🖥️ képernyőn: ρ = (3V)/(A) = (960π)/(200π) = 4,8 cm</sub>
-
-▸ Kúpnál tehát ró egyenlő r-szer m per r plusz a. Ha a vizsgán használod, írd le, honnan jön!
-<sub>🖥️ képernyőn: Kúpba írt gömb: ρ = (r · m)/(r + a) = (8 · 15)/(8 + 17) = 4,8 cm</sub>
+▸ Ró egyenlő 3V per A, vagyis 144 osztva 96-tal, az 1,5 centi.
+<sub>🖥️ képernyőn: ρ = (3 · 48)/(96) = (144)/(96)   | (3V)/(A) | ✓ ρ = 1,5 cm</sub>
 
 ---
 
-## 09. dia – A szabályos tetraéder két gömbje
+## 10. dia – Gömb a kúpban: két út
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **10**
+
+Egy kúp sugara 8, magassága 15 centi. Az alkotó négyzete 64 plusz 225, az 289, tehát az alkotó 17. Mekkora gömb fér bele?
+<sub>🖥️ képernyőn: [ábra: a kúp tengelymetszete a beírt körrel] | a = √(8² + 15²) = 17 cm   | alkotó</sub>
+
+▸ Az első út hasonlósággal megy. Az érintési ponthoz húzott sugár merőleges az alkotóra. A kis háromszög hasonló a nagyhoz, mert a csúcsnál közös a szögük.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (ρ)/(15 − ρ) = (8)/(17)   | · 17(15 − ρ)</sub>
+
+▸ Átszorozva 17 ró egyenlő 120 mínusz 8 ró. Hozzáadunk 8 rót: 25 ró egyenlő 120. Osztunk 25-tel, a ró 4,8 centi.
+<sub>🖥️ képernyőn: 17ρ = 120 − 8ρ   | + 8ρ | 25ρ = 120   | : 25 | ρ = 4,8 cm</sub>
+
+▸ A második út a képlet. A kúpra is igaz! A térfogat 64 pi-szer 15 per 3, az 320 pi. A felszín 8 pi szor 8 plusz 17, az 200 pi. A 3V per A 960 pi osztva 200 pi-vel, ez szintén 4,8.
+<sub>🖥️ képernyőn: V = (8²π · 15)/(3) = 320π | A = 8π · (8 + 17) = 200π | ρ = (960π)/(200π) = 4,8 cm   | (3V)/(A)</sub>
+
+▸ Kúpnál tehát ró egyenlő r-szer m per r plusz a. Ha a vizsgán használod, írd le, honnan jön!
+<sub>🖥️ képernyőn: ✓ kúpba írt gömb:   ρ = (r · m)/(r + a) = (8 · 15)/(8 + 17) = 4,8 cm</sub>
+
+---
+
+## 11. dia – A szabályos tetraéder két gömbje
+
+🎙️ Hangfájl: **11**
 
 A szabályos tetraédernél a köré írt és a beírt gömb középpontja ugyanaz a pont. Miért? Mert mind a négy lapja és csúcsa egyforma szerepű.
 <sub>🖥️ képernyőn: [ábra: szabályos tetraéder a magasságával és a középpontjával] | közös középpont</sub>
@@ -217,44 +247,43 @@ A szabályos tetraédernél a köré írt és a beírt gömb középpontja ugyan
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ρ = (m)/(4)</sub>
 
 ▸ A középponttól a csúcsig a maradék háromnegyed van. A köré írt gömb sugara tehát háromszorosa a beírténak.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | R = (3m)/(4) = 3ρ</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | R = m − (m)/(4) = (3m)/(4) | = 3ρ</sub>
 
-▸ A testmagasság a gyök 6 per 3. Ha az él 12, ez 4 gyök 6. A beírt gömb sugara gyök 6, körülbelül 2,45, a köré írté 3 gyök 6, körülbelül 7,35 centi.
-<sub>🖥️ képernyőn: a = 12:   m = 4√6,   ρ = √6 ≈ 2,45,
-R = 3√6 ≈ 7,35 cm</sub>
+▸ A testmagasság a gyök 6 per 3. Ha az él 12, ez 4 gyök 6. A beírt gömb sugara ennek a negyede: gyök 6, körülbelül 2,45. A köré írté 3 gyök 6, körülbelül 7,35 centi.
+<sub>🖥️ képernyőn: m = (12√6)/(3) = 4√6   | a = 12 cm | ρ = √6 ≈ 2,45 cm | R = 3√6 ≈ 7,35 cm</sub>
 
 ▸ Egy vizsgán nem kell kívülről tudnod a két képletet. Elég, ha emlékszel: negyed és háromnegyed.
 <sub>🖥️ képernyőn: Szabályos tetraéder: m = (a√6)/(3)          ρ = (m)/(4)          R = (3m)/(4)</sub>
 
 ---
 
-## 10. dia – Derékszögű háromszög az átfogó körül
+## 12. dia – Derékszögű háromszög az átfogó körül
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **12**
 
 Forgatásnál az első lépés: tükrözd az idomot a tengelyre! Így azonnal látod a test tengelymetszetét. Itt egy 7, 24, 25 oldalú derékszögű háromszög, a tengely az átfogó.
 <sub>🖥️ képernyőn: [ábra: 7, 24, 25 oldalú háromszög, a tengely a 25-ös oldal] | [ábra: új rész megjelenik] | két kúp, közös alapkörrel</sub>
 
-▸ A közös sugár az átfogóhoz tartozó magasság. A területből: 7-szer 24 osztva 25-tel, az 6,72.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | r = (7 · 24)/(25) = 6,72 cm</sub>
+▸ A közös sugár az átfogóhoz tartozó magasság. A terület kétszerese kétféleképpen: 25-ször r egyenlő 7-szer 24, vagyis 168. Osztunk 25-tel: az r 6,72 centi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 25 · r = 7 · 24 = 168   | : 25 | r = 6,72 cm</sub>
 
-▸ A két kúp magassága együtt éppen az átfogó. Ezért nem kell külön kiszámolnod őket!
-<sub>🖥️ képernyőn: V = (1)/(3)r2π(m₁ + m₂) = (1)/(3)r2π · 25</sub>
+▸ A két kúp térfogatát összeadjuk, és kiemelünk. A két magasság együtt éppen az átfogó, 25 centi. Ezért nem kell külön kiszámolnod őket!
+<sub>🖥️ képernyőn: V = (1)/(3)r²π(m₁ + m₂)   | két kúp | = (1)/(3) · 6,72²π · 25</sub>
 
 ▸ A térfogat körülbelül 1182 köbcentiméter.
 <sub>🖥️ képernyőn: ✓ V ≈ 1182 cm³</sub>
 
-▸ A felszín a két palást: r pi szor 7 plusz 24. Körülbelül 654,5 négyzetcentiméter. A közös körlap belül van, nem számít.
-<sub>🖥️ képernyőn: A = rπ(7 + 24) ≈ 654,5 cm²</sub>
+▸ A felszín a két palást: r pi szor 7, meg r pi szor 24, vagyis 6,72 pi-szer 31. Körülbelül 654,5 négyzetcentiméter. A közös körlap belül van, nem számít.
+<sub>🖥️ képernyőn: A = rπ · 7 + rπ · 24   | két palást | = 6,72π · 31 | ≈ 654,5 cm²</sub>
 
 ▸ Ez a trükk bármilyen háromszögre jó, ha a leghosszabb oldala körül forgatod: egyharmad, a magasság négyzete, pi, és az oldal.
 <sub>🖥️ képernyőn: A leghosszabb oldal körül forgatva:   V = (1)/(3) · (magasság)2 · π · oldal</sub>
 
 ---
 
-## 11. dia – Amikor a forgatás kivájást ad
+## 13. dia – Amikor a forgatás kivájást ad
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **13**
 
 Egy háromszög oldalai 7, 15 és 20 centi. Forgasd meg a 7-es oldala körül! Itt a harmadik csúcs a tengelydarabon túlra esik, mert tompaszögű.
 <sub>🖥️ képernyőn: [ábra: tompaszögű háromszög a 7-es oldala mint tengely körül] | a C csúcs a 7-es szakaszon túl van</sub>
@@ -262,44 +291,44 @@ Egy háromszög oldalai 7, 15 és 20 centi. Forgasd meg a 7-es oldala körül! I
 ▸ A C csúcs távolsága a tengelytől 12, és a talppont 9-re van a B-től. Ellenőrizd: 9, 12, 15, és 16, 12, 20.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 92 + 122 = 152,   162 + 122 = 202</sub>
 
-▸ A test egy 16 magas kúp, amelyből ki van vájva egy 9 magas kúp. Az alapkörük közös.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | V = (1)/(3) · 144π · (16 − 9)</sub>
+▸ A test egy 16 magas kúp, amelyből ki van vájva egy 9 magas kúp. Az alapkörük közös. A két térfogatot kivonjuk: egyharmad 144 pi-szer 16 mínusz 9.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | V = (1)/(3) · 12²π · (16 − 9)   | különbség | = 48π · 7 = 336π</sub>
 
 ▸ A térfogat 336 pi, körülbelül 1055,6 köbcentiméter.
-<sub>🖥️ képernyőn: ✓ V = 336π ≈ 1055,6 cm³</sub>
+<sub>🖥️ képernyőn: ✓ V ≈ 1055,6 cm³</sub>
 
 ▸ A felszínnél viszont összeadsz! Kívül a nagy kúp palástja, belül a kicsié. 12 pi szor 20 plusz 15, az 420 pi, körülbelül 1319,5 négyzetcentiméter.
-<sub>🖥️ képernyőn: A = 12π · 20 + 12π · 15 = 420π ≈ 1319,5 cm²</sub>
+<sub>🖥️ képernyőn: A = 12π · 20 + 12π · 15   | összeg | = 420π ≈ 1319,5 cm²</sub>
 
 ▸ Körlap itt sincs: a nyílás szélén csak egy körvonal van.
 <sub>🖥️ képernyőn: Kivájásnál: térfogat különbség, felszín összeg. Körlap nincs!</sub>
 
 ---
 
-## 12. dia – Honnan jön a gömb térfogata?
+## 14. dia – Honnan jön a gömb térfogata?
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **14**
 
 A Cavalieri-elv azt mondja: ha két testet minden magasságban egyforma területű síkmetszetekre vágsz, a térfogatuk is egyenlő. A 14.2-es emelt videóban találkozhattál vele.
 <sub>🖥️ képernyőn: [ábra: balra félgömb, jobbra henger, amelyből kúp van kivágva] | félgömb, mellette egy r sugarú, r magas henger, kúp kivágva</sub>
 
 ▸ Vágd el mindkettőt h magasságban! A félgömb metszete kör, a sugarának négyzete r négyzet mínusz h négyzet.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | félgömb:  (r2 − h2)π</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | félgömb = (r² − h²)π</sub>
 
 ▸ A másik testé körgyűrű. A külső sugár r, a belső h, mert a kúp 45 fokos. A területe r négyzet pi mínusz h négyzet pi. Ugyanannyi!
-<sub>🖥️ képernyőn: körgyűrű:  r2π − h2π</sub>
+<sub>🖥️ képernyőn: körgyűrű = r²π − h²π | = (r² − h²)π   | egyenlők!</sub>
 
 ▸ Tehát a félgömb térfogata a henger mínusz a kúp: r köb pi mínusz egyharmad r köb pi. Ez kétharmad r köb pi.
-<sub>🖥️ képernyőn: ✓ Vfélgömb = r3π − (1)/(3)r3π = (2)/(3)r3π</sub>
+<sub>🖥️ képernyőn: Vfélgömb = r³π − (1)/(3)r³π   | henger − kúp | ✓ Vfélgömb = (2)/(3)r3π</sub>
 
 ▸ Az egész gömb ennek a kétszerese: négyharmad r köb pi. Ez Arkhimédész kedvenc felfedezése volt.
 <sub>🖥️ képernyőn: Arkhimédész a sírkövére is ezt kérte: egy gömböt a hengerében.</sub>
 
 ---
 
-## 13. dia – Gömbszelet és gömbsüveg
+## 15. dia – Gömbszelet és gömbsüveg
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **15**
 
 Ha a gömbből egy síkkal levágsz egy darabot, gömbszeletet kapsz. A magassága m.
 <sub>🖥️ képernyőn: [ábra: R sugarú gömb, a tetején m magas gömbszelet] | gömbszelet: a levágott rész, magassága m</sub>
@@ -307,71 +336,89 @@ Ha a gömbből egy síkkal levágsz egy darabot, gömbszeletet kapsz. A magassá
 ▸ A képletei a függvénytáblázatban vannak. A térfogatban figyelj: a zárójelben 3R mínusz m áll, ahol nagy R a gömb sugara, nem a metszetköré.
 <sub>🖥️ képernyőn: Gömbszelet, gömbsüveg: V = (πm2)/(3)(3R − m)          Asüveg = 2Rπm</sub>
 
-▸ Legyen a gömb sugara 10, a szelet magassága 4 centi. A térfogat pi szor 16 harmadszor 26, körülbelül 435,6 köbcentiméter.
-<sub>🖥️ képernyőn: V = (16π)/(3) · 26 ≈ 435,6 cm³</sub>
-
-▸ A süveg, vagyis a görbe felület 2-szer 10-szer pi szer 4, az 80 pi, körülbelül 251,3 négyzetcentiméter.
-<sub>🖥️ képernyőn: Asüveg = 80π ≈ 251,3 cm²</sub>
-
-▸ A metszetkör sugara a szokásos háromszögből: gyök 100 mínusz 36, az 8 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | r = √(102 − 62) = 8 cm</sub>
-
 ▸ Próba: ha m egyenlő R, félgömböt kapsz. Pi R négyzet harmadszor 2R, az tényleg kétharmad R köb pi.
 <sub>🖥️ képernyőn: Ellenőrzés: m = R:   (πR2)/(3) · 2R = (2)/(3)R3π   (félgömb)</sub>
 
 ---
 
-## 14. dia – A videó eleji fejtörő: a kifúrt golyó
+## 16. dia – Példa: egy 4 cm magas gömbszelet
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **16**
 
-És itt a videó eleji kérdés! A golyót a közepén átfúrtuk, a maradék gyűrű 6 centi magas. A gömb sugarát nem tudjuk, legyen nagy R. A furaté legyen kis f.
-<sub>🖥️ képernyőn: [ábra: a kifúrt golyó metszete, a gyűrű 6 cm magas] | [ábra: új rész megjelenik] | R2 = f2 + 32</sub>
+Legyen a gömb sugara 10, a szelet magassága 4 centi. A térfogat pi szor 16 harmadszor 30 mínusz 4, vagyis 26. Ez körülbelül 435,6 köbcentiméter.
+<sub>🖥️ képernyőn: [ábra: R sugarú gömb, a tetején m magas gömbszelet] | R = 10 cm,   m = 4 cm | V = (π · 4²)/(3) · (30 − 4) | = (16π)/(3) · 26   | ≈ 435,6 cm³</sub>
+
+▸ A süveg, vagyis a görbe felület 2-szer 10-szer pi szer 4, az 80 pi, körülbelül 251,3 négyzetcentiméter.
+<sub>🖥️ képernyőn: Asüveg = 2 · 10 · π · 4 | = 80π ≈ 251,3 cm²</sub>
+
+▸ A metszetkör sugara a szokásos háromszögből: r négyzet plusz 6 a négyzeten egyenlő 10 a négyzeten. Kivonunk 36-ot: r négyzet egyenlő 64, az r tehát 8 centi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | r² + 6² = 10²   | − 36 | r² = 64   | √ | r = 8 cm</sub>
+
+---
+
+## 17. dia – A videó eleji fejtörő: a kifúrt golyó
+
+🎙️ Hangfájl: **17**
+
+És itt a videó eleji kérdés! A golyót a közepén átfúrtuk, a maradék gyűrű 6 centi magas. A gömb sugarát nem tudjuk, legyen nagy R. A furaté legyen kis f. A derékszögű háromszögből R négyzet egyenlő f négyzet plusz 9. Kivonunk f négyzetet.
+<sub>🖥️ képernyőn: [ábra: a kifúrt golyó metszete, a gyűrű 6 cm magas] | [ábra: új rész megjelenik] | R² = f² + 3²   | − f² | R² − f² = 9</sub>
 
 ▸ Vágd el a gyűrűt a közepétől h magasságban! Körgyűrűt kapsz: a külső sugár négyzete R négyzet mínusz h négyzet, a belsőé f négyzet.
-<sub>🖥️ képernyőn: körgyűrű: (R2 − h2 − f2)π</sub>
+<sub>🖥️ képernyőn: körgyűrű = (R² − h²)π − f²π | = (R² − f² − h²)π</sub>
 
 ▸ De R négyzet mínusz f négyzet pontosan 9! Marad 9 mínusz h négyzet szer pi. Sem R, sem f nincs benne.
-<sub>🖥️ képernyőn: = (9 − h2)π</sub>
+<sub>🖥️ képernyőn: = (9 − h²)π   | R² − f² = 9</sub>
 
 ▸ Ez éppen egy 3 centi sugarú gömb metszete h magasságban. A Cavalieri-elv miatt a térfogatuk is egyenlő.
 <sub>🖥️ képernyőn: mint egy 3 cm sugarú gömbé!</sub>
 
 ▸ A térfogat tehát 36 pi, körülbelül 113,1 köbcentiméter, akármekkora volt a golyó. Akár a Földet is átfúrhatnád!
-<sub>🖥️ képernyőn: ✓ V = (4)/(3) · 33 · π = 36π ≈ 113,1 cm³</sub>
+<sub>🖥️ képernyőn: V = (4)/(3) · 3³π = 36π | ✓ V ≈ 113,1 cm³</sub>
 
 ▸ Ha nagyobb a golyó, a furat is nagyobb, a gyűrű pedig vékonyabb. A kettő pontosan kiegyenlíti egymást.
 <sub>🖥️ képernyőn: Nagyobb golyó ⟶ nagyobb furat ⟶ vékonyabb gyűrű: ugyanannyi fa.</sub>
 
 ---
 
-## 15. dia – A legnagyobb kúp a gömbben
+## 18. dia – A legnagyobb kúp a gömbben
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **18**
 
 Egy 6 centi sugarú gömbbe kúpot írunk. Mikor a legnagyobb a térfogata? A módszer a 10.3-ból ismerős: egy változó, derivált, igazolás.
 <sub>🖥️ képernyőn: [ábra: a gömb és a beírt kúp tengelymetszete] | változó: m,   0 &lt; m &lt; 12</sub>
 
-▸ A derékszögű háromszögből r négyzet egyenlő 36 mínusz m mínusz 6 a négyzeten, vagyis 12m mínusz m négyzet.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | r2 = 36 − (m − 6)2 = 12m − m2</sub>
+▸ A derékszögű háromszögből r négyzet plusz m mínusz 6 a négyzeten egyenlő 36. Kivonjuk a négyzetes tagot, és felbontjuk: 36 mínusz m négyzet plusz 12m mínusz 36. Az r négyzet tehát 12m mínusz m négyzet.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | r² + (m − 6)² = 36   | − (m − 6)² | r² = 36 − (m − 6)²   | felbontás | = 12m − m²</sub>
 
-▸ A térfogat egyharmad r négyzet pi m, vagyis pi harmadszor 12 m négyzet mínusz m köb.
-<sub>🖥️ képernyőn: V(m) = (π)/(3)(12m2 − m3)</sub>
+▸ A térfogat egyharmad r négyzet pi m. Az r négyzet helyére beírjuk, amit kaptunk: pi harmadszor 12 m négyzet mínusz m köb.
+<sub>🖥️ képernyőn: V = (1)/(3)r²π · m | V(m) = (π)/(3)(12m² − m³)</sub>
 
-▸ A derivált pi harmadszor 24m mínusz 3 m négyzet, szorzattá alakítva pi m szer 8 mínusz m. Nulla, ha m egyenlő 8.
-<sub>🖥️ képernyőn: V′(m) = (π)/(3)(24m − 3m2) = πm(8 − m)</sub>
+---
 
-▸ Nyolc előtt a derivált pozitív, utána negatív, tehát itt maximum van. Ekkor r négyzet 32, a térfogat 256 pi harmad, körülbelül 268,1 köbcentiméter.
-<sub>🖥️ képernyőn: ✓ m = 8 cm,   Vmax = (32π · 8)/(3) ≈ 268,1 cm³</sub>
+## 19. dia – A legnagyobb kúp a gömbben – a derivált
+
+🎙️ Hangfájl: **19**
+
+A derivált pi harmadszor 24m mínusz 3 m négyzet, szorzattá alakítva pi m szer 8 mínusz m.
+<sub>🖥️ képernyőn: [ábra: a gömb és a beírt kúp tengelymetszete] | V′(m) = (π)/(3)(24m − 3m²)   | kiemelés | = πm(8 − m)</sub>
+
+▸ Hol nulla a derivált? Az m pozitív, tehát oszthatunk pi m-mel: 8 mínusz m egyenlő nulla, az m tehát 8.
+<sub>🖥️ képernyőn: πm(8 − m) = 0   | : πm   (m &gt; 0) | 8 − m = 0   | + m | 8 = m</sub>
+
+▸ Nyolc előtt a derivált pozitív, utána negatív, tehát itt maximum van.
+<sub>🖥️ képernyőn: V′ előjele m = 8-nál: + ⟶ −, ez maximum</sub>
+
+▸ Ekkor r négyzet 12-szer 8 mínusz 64, az 32. A térfogat 32 pi-szer 8 per 3, vagyis 256 pi harmad, körülbelül 268,1 köbcentiméter.
+<sub>🖥️ képernyőn: r² = 12 · 8 − 8² = 32 | V = (32π · 8)/(3) = (256π)/(3) | ✓ m = 8 cm,   Vmax ≈ 268,1 cm³</sub>
 
 ▸ Három dolog hozza a pontot: az értelmezési tartomány, a derivált nullahelye, és a maximum igazolása. Egyiket se hagyd ki!
 <sub>🖥️ képernyőn: Kötelező: 0 &lt; m &lt; 2R   ·   V′ = 0   ·   előjelváltás + ⟶ −</sub>
 
 ---
 
-## 16. dia – Most te jössz!
+## 20. dia – Most te jössz!
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **20**
 
 Most te jössz! Egy kockába beírsz egy gömböt, és köré is írsz egyet. a) Hányszorosa a nagy gömb térfogata a kicsiének? b) A kocka hány százalékát tölti ki a beírt gömb? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: Egy kocka beírt gömbje érinti a lapokat, a köré írt gömbje átmegy a csúcsokon.
@@ -381,30 +428,30 @@ b) A kocka térfogatának hány százalékát tölti ki a beírt gömb? | [⏸ �
 
 ---
 
-## 17. dia – Megoldás: kocka két gömbbel
+## 21. dia – Megoldás: kocka két gömbbel
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **21**
 
 Legyen a kocka éle a. A beírt gömb átmérője az él, tehát ró egyenlő a per 2.
-<sub>🖥️ képernyőn: [ábra: kocka] | [ábra: új rész megjelenik] | ρ = (a)/(2)</sub>
+<sub>🖥️ képernyőn: [ábra: kocka] | [ábra: új rész megjelenik] | ρ = (a)/(2)   | átmérő: a</sub>
 
 ▸ A köré írt gömb átmérője a testátló: R egyenlő a gyök 3 per 2.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | R = (a√3)/(2)</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | R = (a√3)/(2)   | átmérő: a√3</sub>
 
 ▸ A két gömb hasonló, az arány gyök 3. A térfogatok aránya gyök 3 a köbön, az 3 gyök 3, körülbelül 5,2.
-<sub>🖥️ képernyőn: ✓ a) (√3)3 = 3√3 ≈ 5,2-szerese</sub>
+<sub>🖥️ képernyőn: R : ρ = √3   | ( )³ | térfogatarány = (√3)³ = 3√3 | ✓ a) ≈ 5,2-szerese</sub>
 
 ▸ b) A beírt gömb térfogata négyharmad pi szer a köb per 8, vagyis pi hatodszor a köb. Ez a kocka 52,4 százaléka.
-<sub>🖥️ képernyőn: ✓ b) (π)/(6) ≈ 0,524   ⟶   52,4%</sub>
+<sub>🖥️ képernyőn: Vbeírt = (4)/(3)π · (a³)/(8) | = (π)/(6)a³ ≈ 0,524a³ | ✓ b) 52,4%</sub>
 
 ▸ Ha neked 3 jött ki az a) részben, a felszínek arányát számoltad. A térfogathoz köb kell.
 <sub>🖥️ képernyőn: 3? Az a felszínek aránya. A térfogatokhoz a köb kell!</sub>
 
 ---
 
-## 18. dia – Mit vigyél magaddal?
+## 22. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **22**
 
 Foglaljuk össze! Köré írt gömb: a csúcsokon átmenő síkmetszet, és egy derékszögű háromszög, amelynek az átfogója R.
 <sub>🖥️ képernyőn: köré írt gömb:  r₀2 + (m − R)2 = R2;   téglatestnél a testátló fele</sub>
@@ -423,4 +470,4 @@ Foglaljuk össze! Köré írt gömb: a csúcsokon átmenő síkmetszet, és egy 
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 14 perc.*

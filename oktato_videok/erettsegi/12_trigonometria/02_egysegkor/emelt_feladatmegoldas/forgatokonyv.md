@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–21. dia)
+3. **A lecke** (02–24. dia)
 
 ---
 
@@ -66,10 +66,10 @@ a) Ha x = 1, akkor (x + 8)/58 helyettesítési értéke 9/58. Adja meg a 9/58 ra
 🎙️ Hangfájl: **03**
 
 A hosszú szövegből most egyetlen adat kell, ez egy sima átváltás. Mit jelent 9 ötvennyolcad radián? Egy 58 egység sugarú körben a 9 egység hosszú ívhez tartozó szöget. Kicsi szög lesz.
-<sub>🖥️ képernyőn: [ábra: 58 sugarú kör íve, rajta 9 egység hosszú rész] | [ábra: új rész megjelenik] | α = (i)/(r) = (9)/(58) rad</sub>
+<sub>🖥️ képernyőn: [ábra: 58 sugarú kör íve, rajta 9 egység hosszú rész] | [ábra: új rész megjelenik] | α = (i)/(r) = (9)/(58) rad   | · (180°)/(π)</sub>
 
 ▸ Szorozd meg 180 per pível: 9 ötvennyolcad szorozva 180 per pí.
-<sub>🖥️ képernyőn: (9)/(58) · (180°)/(π)</sub>
+<sub>🖥️ képernyőn: α = (9)/(58) · (180°)/(π)</sub>
 
 ▸ Ez körülbelül 8,89 fok.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ ≈ 8,89°</sub>
@@ -104,13 +104,13 @@ sin (17π)/(6) · cos(−(11π)/(3)) · tg(−(9π)/(4)) | [⏸ Állítsd meg a 
 🎙️ Hangfájl: **05**
 
 A 17 pí hatodból vonj le 12 pí hatodot, vagyis 2 pít! Marad 5 pí hatod, 150 fok. A szinusza egy ketted.
-<sub>🖥️ képernyőn: [ábra: egységkör, a sugár 510 fokot fordul] | [ábra: a sugár 510 fokot fordul] | (17π)/(6) − 2π = (5π)/(6)   ⟶   sin = (1)/(2)</sub>
+<sub>🖥️ képernyőn: [ábra: egységkör, a sugár 510 fokot fordul] | [ábra: a sugár 510 fokot fordul] | sin (17π)/(6) = sin((17π)/(6) − 2π) | = sin (5π)/(6) = (1)/(2)</sub>
 
 ▸ A mínusz 11 pí harmadhoz adj 12 pí harmadot, vagyis 4 pít! Marad pí harmad, a koszinusza egy ketted.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | −(11π)/(3) + 4π = (π)/(3)   ⟶   cos = (1)/(2)</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | cos(−(11π)/(3)) = cos(−(11π)/(3) + 4π) | = cos (π)/(3) = (1)/(2)</sub>
 
 ▸ A mínusz 9 pí negyedhez adj 2 pít! Marad mínusz pí negyed, a tangense mínusz 1.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | −(9π)/(4) + 2π = −(π)/(4)   ⟶   tg = −1</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | tg(−(9π)/(4)) = tg(−(9π)/(4) + 2π) | = tg(−(π)/(4)) = −1</sub>
 
 ▸ A szorzat: egy ketted, szorozva egy ketted, szorozva mínusz 1, az mínusz egy negyed.
 <sub>🖥️ képernyőn: ✓ (1)/(2) · (1)/(2) · (−1) = −(1)/(4)</sub>
@@ -168,8 +168,8 @@ Szinusz 270 mínusz alfa: a név cserél, a harmadik negyedben a szinusz negatí
 ▸ Koszinusz 90 plusz alfa: a név cserél, a második negyedben a koszinusz negatív. Mínusz szinusz alfa.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | cos(90° + α) = −sin α</sub>
 
-▸ A koszinusz szorozva tangens az szinusz. Tehát az első tört mínusz szinusz per mínusz szinusz, az 1. A második tört is 1. Az összeg 2.
-<sub>🖥️ képernyőn: (−cos α · tg α)/(−sin α) + (−sin α)/(−sin α) = (−sin α)/(−sin α) + 1 = 1 + 1 = 2</sub>
+▸ Írd be ezeket! A koszinusz szorozva tangens az szinusz. Tehát az első tört mínusz szinusz per mínusz szinusz, az 1. A második tört is 1. Az összeg 2.
+<sub>🖥️ képernyőn: E = (−cos α · tg α)/(−sin α) + (−sin α)/(−sin α)   | cos α · tg α = sin α | = (−sin α)/(−sin α) + 1 = 1 + 1 = 2</sub>
 
 ---
 
@@ -216,23 +216,32 @@ b) Add meg α értékét radiánban, három tizedesjegyre kerekítve! | [⏸ Ál
 A sugár a negyedik negyedbe fordul: jobbra és lent vagyunk.
 <sub>🖥️ képernyőn: [ábra: egységkör, a sugár a negyedik negyedben] | [ábra: a sugár a negyedik negyedbe fordul] | IV. negyed: cos α &gt; 0,   sin α &lt; 0</sub>
 
-▸ A koszinusz négyzete 1 per 1 plusz 144 huszonötöd, az 25 per 169. A koszinusz 5 tizenharmad.
-<sub>🖥️ képernyőn: cos2 α = (25)/(169)   ⟶   cos α = (5)/(13)</sub>
+▸ A koszinusz négyzete 1 per 1 plusz 144 huszonötöd. A nevező 169 huszonötöd, tehát a koszinusz négyzete 25 per 169. Gyököt vonunk: a koszinusz 5 tizenharmad.
+<sub>🖥️ képernyőn: cos² α = 1 : (1 + (144)/(25)) | cos² α = 1 : (169)/(25) = (25)/(169)   | √   (cos α &gt; 0) | cos α = (5)/(13)</sub>
 
 ▸ A szinusz a tangens szorozva a koszinusszal: mínusz 12 tizenharmad.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | sin α = −(12)/(5) · (5)/(13) = −(12)/(13)</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | sin α = tg α · cos α | sin α = −(12)/(5) · (5)/(13) = −(12)/(13)</sub>
 
-▸ A gép a tangens mínusz 2,4-ből mínusz 1,176-ot ad vissza. Ez jó irány, de nincs a megadott tartományban. Adj hozzá 2 pít: 5,107.
-<sub>🖥️ képernyőn: tg⁻¹(−2,4) ≈ −1,176;   + 2π ⟶ 5,107</sub>
+---
+
+## 12. dia – 4. megoldás: a szög radiánban
+
+🎙️ Hangfájl: **12**
+
+A gép a tangens mínusz 2,4-ből mínusz 1,176-ot ad vissza. Ez jó irány, de nincs a megadott tartományban.
+<sub>🖥️ képernyőn: [ábra: egységkör, a sugár a negyedik negyedben] | [ábra: új rész megjelenik] | tg α = −2,4   | visszakeresés | α′ ≈ −1,176   | + 2π</sub>
+
+▸ Adj hozzá 2 pít: 5,107. Ez már 3 pí ketted és 2 pí között van.
+<sub>🖥️ képernyőn: α ≈ −1,176 + 6,283 | α ≈ 5,107</sub>
 
 ▸ Tehát alfa körülbelül 5,107 radián. Ez 292,6 fok, tényleg a negyedik negyed.
 <sub>🖥️ képernyőn: ✓ cos α = (5)/(13),   sin α = −(12)/(13),   α ≈ 5,107 rad  (≈ 292,6°)</sub>
 
 ---
 
-## 12. dia – Azonosság és alkalmazása
+## 13. dia – Azonosság és alkalmazása
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **13**
 
 Az ötödik feladat. Az a) részben igazold, hogy ha alfa hegyesszög, akkor tangens alfa plusz kotangens alfa egyenlő 1 per szinusz alfa szorozva koszinusz alfa! A b) részben tudjuk, hogy ez az összeg 4. Mennyi szinusz a negyediken plusz koszinusz a negyediken? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Legyen α hegyesszög.
@@ -245,36 +254,36 @@ b) Tudjuk, hogy tg α + ctg α = 4. Mennyi  sin4 α + cos4 α  értéke? | [⏸ 
 
 ---
 
-## 13. dia – 5. megoldás: a) bizonyítás
+## 14. dia – 5. megoldás: a) bizonyítás
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **14**
 
 Írd át mindkettőt, és hozz közös nevezőre! A számlálóban szinusz négyzet plusz koszinusz négyzet lesz, az 1. Készen is vagyunk, mert hegyesszögnél egyik nevező sem nulla.
-<sub>🖥️ képernyőn: [ábra: egységkör, a P pontbeli érintő a tengelyek között] | (sin α)/(cos α) + (cos α)/(sin α) = (sin2 α + cos2 α)/(sin α · cos α) = (1)/(sin α · cos α)</sub>
+<sub>🖥️ képernyőn: [ábra: egységkör, a P pontbeli érintő a tengelyek között] | tg α + ctg α = (sin α)/(cos α) + (cos α)/(sin α)   | közös nevező | = (sin² α + cos² α)/(sin α · cos α) | = (1)/(sin α · cos α)</sub>
 
 ▸ De ez az ábrán is látszik! A P pontbeli érintőnek a tengelyek közé eső darabja két részből áll: tangens alfa és kotangens alfa.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | az érintő két darabja: tg α és ctg α</sub>
 
 ▸ A nagy derékszögű háromszög befogói 1 per koszinusz és 1 per szinusz. Számold ki a területét kétféleképpen: az átfogóhoz tartozó magasság a sugár, vagyis 1.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2T = (tg α + ctg α) · 1 = (1)/(cos α) · (1)/(sin α)</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2T = (tg α + ctg α) · 1   | átfogó · magasság | 2T = (1)/(cos α) · (1)/(sin α)   | befogó · befogó</sub>
 
-▸ Ugyanazt kaptuk. Vizsgán elég az első sor, de így már nem csak betűk vannak előtted.
-<sub>🖥️ képernyőn: Vizsgán az 1. sor elég – az ábra a megértésért van.</sub>
+▸ Ugyanazt kaptuk. Vizsgán elég az első átalakítás, de így már nem csak betűk vannak előtted.
+<sub>🖥️ képernyőn: Vizsgán az első átalakítás elég – az ábra a megértésért van.</sub>
 
 ---
 
-## 14. dia – 5. megoldás: b) a negyedik hatványok
+## 15. dia – 5. megoldás: b) a negyedik hatványok
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
 
-Az a) rész miatt a szinusz és a koszinusz szorzata egy negyed.
-<sub>🖥️ képernyőn: (1)/(sin α · cos α) = 4      ⟶      sin α · cos α = (1)/(4)</sub>
+Az a) rész miatt 1 per a szinusz és a koszinusz szorzata egyenlő 4. Vegyük mindkét oldal reciprokát: a szorzat egy negyed.
+<sub>🖥️ képernyőn: (1)/(sin α · cos α) = 4   | reciprok | sin α · cos α = (1)/(4)</sub>
 
-▸ Emeld négyzetre az alapösszefüggést! 1 egyenlő szinusz a negyediken, plusz koszinusz a negyediken, plusz 2-szer szinusz négyzet koszinusz négyzet.
-<sub>🖥️ képernyőn: 1 = (sin2 α + cos2 α)2 = sin4 α + cos4 α + 2 sin2 α · cos2 α</sub>
+▸ Emeld négyzetre az alapösszefüggést! Szinusz a negyediken, plusz 2-szer szinusz négyzet koszinusz négyzet, plusz koszinusz a negyediken egyenlő 1.
+<sub>🖥️ képernyőn: 1 = (sin² α + cos² α)²   | kifejtés | 1 = sin⁴ α + 2 sin² α · cos² α + cos⁴ α   | − 2 sin² α · cos² α</sub>
 
-▸ A szorzat négyzete egy tizenhatod, a kétszerese egy nyolcad. Ezt vonjuk le 1-ből.
-<sub>🖥️ képernyőn: sin4 α + cos4 α = 1 − 2 · ((1)/(4))2 = 1 − (1)/(8)</sub>
+▸ A kétszeres szorzatot kivonjuk. A szinusz szorozva koszinusz négyzete egy tizenhatod, a kétszerese egy nyolcad. Ezt vonjuk le 1-ből.
+<sub>🖥️ képernyőn: sin⁴ α + cos⁴ α = 1 − 2 · (sin α · cos α)² | = 1 − 2 · (1)/(16) = 1 − (1)/(8)</sub>
 
 ▸ Az eredmény 7 nyolcad.
 <sub>🖥️ képernyőn: ✓ sin4 α + cos4 α = (7)/(8)</sub>
@@ -284,9 +293,9 @@ Az a) rész miatt a szinusz és a koszinusz szorzata egy negyed.
 
 ---
 
-## 15. dia – A legnagyobb körcikk
+## 16. dia – A legnagyobb körcikk
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **16**
 
 A hatodik feladat. Egy 20 centis drótból körcikk alakú keretet hajlítunk: két sugár és egy körív. Mekkora középponti szögnél lesz a körcikk területe a legnagyobb, és mekkora ez a terület? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): Egy 20 cm hosszú drótból körcikk alakú keretet hajlítunk (két sugár és egy körív).
@@ -298,21 +307,30 @@ Hány radián legyen a középponti szög, hogy a körcikk területe a lehető l
 
 ---
 
-## 16. dia – 6. megoldás: másodfokú kifejezés
+## 17. dia – 6. megoldás: másodfokú kifejezés
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
-A drót hossza: két sugár plusz az ív, összesen 20. Az ív tehát 20 mínusz 2r.
-<sub>🖥️ képernyőn: [ábra: körcikk, két sugár és egy ív] | 2r + i = 20   ⟶   i = 20 − 2r</sub>
+A drót hossza: két sugár plusz az ív, összesen 20. Kivonunk 2r-et: az ív 20 mínusz 2r.
+<sub>🖥️ képernyőn: [ábra: körcikk, két sugár és egy ív] | 2r + i = 20   | − 2r | i = 20 − 2r</sub>
 
-▸ A terület r-szer i per 2, vagyis r-szer 10 mínusz r. Ez 10r mínusz r négyzet.
-<sub>🖥️ képernyőn: T = (r(20 − 2r))/(2) = 10r − r2</sub>
+▸ A terület r-szer i per 2. Az i helyére 20 mínusz 2r-et írunk, és egyszerűsítünk 2-vel: 10r mínusz r négyzet.
+<sub>🖥️ képernyőn: T = (r · i)/(2)   | i = 20 − 2r | T = (r(20 − 2r))/(2) | T = 10r − r²</sub>
 
-▸ Teljes négyzetté alakítva: 25 mínusz r mínusz 5 a négyzeten. A legnagyobb érték 25, ha r egyenlő 5.
-<sub>🖥️ képernyőn: T = 25 − (r − 5)2 ≤ 25,   ha r = 5</sub>
+---
 
-▸ Ekkor az ív 10 centi, a szög 10 per 5, vagyis pontosan 2 radián!
-<sub>🖥️ képernyőn: i = 10   ⟶   α = (10)/(5) = 2 rad</sub>
+## 18. dia – 6. megoldás: a legnagyobb terület
+
+🎙️ Hangfájl: **18**
+
+Teljes négyzetté alakítjuk: kiemelünk mínusz 1-et, a zárójelben r mínusz 5 a négyzeten mínusz 25 lesz. Tehát a terület 25 mínusz r mínusz 5 a négyzeten.
+<sub>🖥️ képernyőn: T = −(r² − 10r)   | teljes négyzet | T = −((r − 5)² − 25) | T = 25 − (r − 5)²</sub>
+
+▸ Egy négyzetet vonunk le 25-ből, ezért a legnagyobb érték 25, ha r egyenlő 5.
+<sub>🖥️ képernyőn: T ≤ 25   | egyenlő, ha r = 5</sub>
+
+▸ Ekkor az ív 20 mínusz 10, vagyis 10 centi. A szög az ív per sugár, 10 per 5, vagyis pontosan 2 radián!
+<sub>🖥️ képernyőn: i = 20 − 2 · 5 = 10 | α = (i)/(r) = (10)/(5) = 2 rad</sub>
 
 ▸ Tehát 2 radiánnál, körülbelül 114,6 foknál a legnagyobb a terület: 25 négyzetcenti. A 2 kisebb 2 pínél, ezért ilyen körcikk létezik.
 <sub>🖥️ képernyőn: ✓ α = 2 rad (≈ 114,6°),   Tmax = 25 cm²</sub>
@@ -322,9 +340,9 @@ A drót hossza: két sugár plusz az ív, összesen 20. Az ív tehát 20 mínusz
 
 ---
 
-## 17. dia – Egy 90 tagú összeg
+## 19. dia – Egy 90 tagú összeg
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **19**
 
 A hetedik feladat. Mennyi a pontos értéke ennek az összegnek: szinusz négyzet 1 fok, plusz szinusz négyzet 2 fok, és így tovább, plusz szinusz négyzet 90 fok? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Mennyi a pontos értéke?
@@ -336,9 +354,9 @@ sin2 1° + sin2 2° + sin2 3° + … + sin2 89° + sin2 90° | [⏸ Állítsd me
 
 ---
 
-## 18. dia – 7. megoldás: pótszögek párban
+## 20. dia – 7. megoldás: pótszögek párban
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **20**
 
 Tükrözd a k fokos pontot a 45 fokos egyenesre! A 90 mínusz k fokos pontot kapod, a piros és a kék szakasz helyet cserél.
 <sub>🖥️ képernyőn: [ábra: egységkör, a k fokos és a 90 mínusz k fokos pont] | [ábra: új rész megjelenik] | sin(90° − k°) = cos k°</sub>
@@ -360,9 +378,9 @@ Tükrözd a k fokos pontot a 45 fokos egyenesre! A 90 mínusz k fokos pontot kap
 
 ---
 
-## 19. dia – Van-e ilyen szög?
+## 21. dia – Van-e ilyen szög?
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **21**
 
 A nyolcadik feladat. Mely p valós számokra létezik olyan alfa szög, amelyre szinusz alfa egyenlő p ötöd, és koszinusz alfa egyenlő p plusz 1 ötöd? Add meg a hozzájuk tartozó szögeket is 0 és 360 fok között, tized fokra kerekítve! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 8. feladat ★★★ (Gyakorló feladat): Mely p valós számokra létezik olyan α szög, amelyre
@@ -375,18 +393,30 @@ Add meg a hozzájuk tartozó α szögeket is a [0°; 360°[ intervallumon, tized
 
 ---
 
-## 20. dia – 8. megoldás: rajta van-e a körön?
+## 22. dia – 8. megoldás: rajta van-e a körön?
 
-🎙️ Hangfájl: **20**
+🎙️ Hangfájl: **22**
 
 Írd be az alapösszefüggésbe, és szorozz 25-tel: p négyzet plusz p plusz 1 a négyzeten, egyenlő 25.
-<sub>🖥️ képernyőn: [ábra: egységkör a két megfelelő ponttal] | p2 + (p + 1)2 = 25</sub>
+<sub>🖥️ képernyőn: ((p)/(5))² + ((p + 1)/(5))² = 1   | · 25 | p² + (p + 1)² = 25   | zárójelbontás,  − 25</sub>
 
-▸ Rendezve p négyzet plusz p mínusz 12 egyenlő 0. A gyökök 3 és mínusz 4.
-<sub>🖥️ képernyőn: p2 + p − 12 = 0   ⟶   p = 3,  p = −4</sub>
+▸ Felbontjuk a zárójelet, és kivonunk 25-öt: 2 p négyzet plusz 2p mínusz 24 egyenlő 0. Osztunk 2-vel: p négyzet plusz p mínusz 12 egyenlő 0.
+<sub>🖥️ képernyőn: 2p² + 2p − 24 = 0   | : 2 | p² + p − 12 = 0   | megoldóképlet</sub>
 
-▸ Ha p egyenlő 3: a szinusz 0,6, a koszinusz 0,8. Első negyed, alfa körülbelül 36,9 fok.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | p = 3:   (0,8; 0,6),   α ≈ 36,9°</sub>
+▸ A megoldóképlettel: mínusz 1 plusz-mínusz gyök 1 plusz 48, per 2. A gyök 49 az 7.
+<sub>🖥️ képernyőn: p1,2 = (−1 ± √(1 + 48))/(2) = (−1 ± 7)/(2)</sub>
+
+▸ Az egyik gyök 3, a másik mínusz 4.
+<sub>🖥️ képernyőn: p1 = 3 | p2 = −4</sub>
+
+---
+
+## 23. dia – 8. megoldás: a két szög
+
+🎙️ Hangfájl: **23**
+
+Ha p egyenlő 3: a szinusz 0,6, a koszinusz 0,8. Első negyed, alfa körülbelül 36,9 fok.
+<sub>🖥️ képernyőn: [ábra: egységkör a két megfelelő ponttal] | [ábra: új rész megjelenik] | p = 3:   (0,8; 0,6),   α ≈ 36,9°</sub>
 
 ▸ Ha p egyenlő mínusz 4: a szinusz mínusz 0,8, a koszinusz mínusz 0,6. Harmadik negyed, alfa körülbelül 233,1 fok.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | p = −4:   (−0,6; −0,8),   α ≈ 233,1°</sub>
@@ -399,9 +429,9 @@ Add meg a hozzájuk tartozó α szögeket is a [0°; 360°[ intervallumon, tized
 
 ---
 
-## 21. dia – Összegzés és házi kihívás
+## 24. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **21**
+🎙️ Hangfájl: **24**
 
 Ügyes voltál, nyolc feladat! Teljes fordulatok le, negyed, előjel, és a kikötés az eredeti alakból: ez a négy lépés vitt végig.
 <sub>🖥️ képernyőn: fordulatok le ⟶ negyed ⟶ előjel ⟶ kikötés az eredeti alakból</sub>
@@ -420,4 +450,4 @@ Add meg a hozzájuk tartozó α szögeket is a [0°; 360°[ intervallumon, tized
 
 ---
 
-*Becsült hossz: kb. 13 perc.*
+*Becsült hossz: kb. 14 perc.*

@@ -97,14 +97,14 @@ c) Számítsa ki p értékét! | [⏸ Állítsd meg a videót! – 5 mp-es vissz
 
 🎙️ Hangfájl: **05**
 
-Ismerjük a legalább egy esélyét, tehát az egyik sem esélyét is: egy mínusz 0,64, vagyis 0,36.
-<sub>🖥️ képernyőn: P(egyik sem 6-os) = 1 − 0,64 = 0,36</sub>
+A legalább egy ellentettje az egyik sem. Egy dobás egy mínusz p eséllyel nem hatos, kettő tehát egy mínusz p a négyzeten eséllyel.
+<sub>🖥️ képernyőn: egyik sem 6-os:   (1 − p)2</sub>
 
-▸ Betűvel felírva: egy mínusz p, a négyzeten.
-<sub>🖥️ képernyőn: (1 − p)2 = 0,36</sub>
+▸ Ezt levonjuk 1-ből, és ez 0,64. Hozzáadjuk mindkét oldalhoz az egy mínusz p négyzetét, aztán kivonunk 0,64-ot: 0,36 egyenlő egy mínusz p a négyzeten.
+<sub>🖥️ képernyőn: 1 − (1 − p)² = 0,64   | + (1 − p)² | 1 = 0,64 + (1 − p)²   | − 0,64 | 0,36 = (1 − p)²   | √   (1 − p ≥ 0)</sub>
 
-▸ Mivel p legfeljebb 1, az egy mínusz p nem negatív. Tehát egy mínusz p egyenlő 0,6, és p egyenlő 0,4.
-<sub>🖥️ képernyőn: ✓ 1 − p = 0,6   ⟶   p = 0,4</sub>
+▸ Gyököt vonunk. Mivel p legfeljebb 1, az egy mínusz p nem negatív, tehát 0,6 egyenlő egy mínusz p. Hozzáadunk p-t, kivonunk 0,6-ot: p egyenlő 0,4.
+<sub>🖥️ képernyőn: 0,6 = 1 − p   | + p | 0,6 + p = 1   | − 0,6 | p = 0,4</sub>
 
 ▸ Ellenőrzés: 0,6-szor 0,6 az 0,36, a kiegészítője tényleg 0,64.
 <sub>🖥️ képernyőn: Ellenőrzés: 1 − 0,6 · 0,6 = 0,64</sub>
@@ -133,13 +133,13 @@ Legyen p a keresett valószínűség: egy töltő legalább 55 hónapig működi
 <sub>🖥️ képernyőn: p: legalább 55 hónap      1 − p: kevesebb</sub>
 
 ▸ Mind az öt kevesebb ideig bírja: ez egy mínusz p az ötödiken, és ez 0,75.
-<sub>🖥️ képernyőn: (1 − p)5 = 0,75</sub>
+<sub>🖥️ képernyőn: (1 − p)⁵ = 0,75   | ⁵√</sub>
 
-▸ Ötödik gyököt vonunk: egy mínusz p körülbelül 0,944.
-<sub>🖥️ képernyőn: 1 − p = 5√0,75 ≈ 0,944</sub>
+▸ Mindkét oldalból ötödik gyököt vonunk: egy mínusz p körülbelül 0,944.
+<sub>🖥️ képernyőn: 1 − p = ⁵√0,75 | 1 − p ≈ 0,944   | + p</sub>
 
-▸ Tehát p körülbelül 0,056.
-<sub>🖥️ képernyőn: ✓ p ≈ 0,056</sub>
+▸ Hozzáadunk p-t, majd kivonunk 0,944-et: p körülbelül 0,056.
+<sub>🖥️ képernyőn: 1 ≈ 0,944 + p   | − 0,944 | 0,056 ≈ p | ✓ p ≈ 0,056</sub>
 
 ▸ Tipikus hiba: egy mínusz p helyett p-vel írják fel az egyenletet, és 0,944-et válaszolnak. Olvasd el újra, melyik eseményt kérdezik!
 <sub>🖥️ képernyőn: Pontozás: egyenlet: 1 + 0,944: 1 + 0,056: 1 | Mit jelöl a p? Írd le szavakkal is!</sub>
@@ -329,17 +329,17 @@ c) Igazolja, hogy P(E1) = 2p − 4p2 + 2p3 és P(E2) = 3p2 − 2p3. | [⏸ Áll�
 
 🎙️ Hangfájl: **19**
 
-a) A-ból akkor nem jutsz sehová, ha mindkét átjárója csukva van. A harmadik átjáró, a B és C közötti, itt nem számít.
+a) A-ból akkor nem jutsz sehová, ha mindkét átjárója csukva van. A harmadik átjáró, a B és C közötti, itt nem számít. Ez egy mínusz p a négyzeten, kibontva egy mínusz 2p plusz p négyzet.
 <sub>🖥️ képernyőn: [ábra: E1 két esete: az egyik átjáró nyitva, a másik kettő csukva] | P(E0) = (1 − p)2 = 1 − 2p + p2</sub>
 
 ▸ c) Pontosan egy helyre jutsz: az egyik átjáród nyitva, a másik csukva. De a B és C közöttinek is csukva kell lennie, különben kerülővel a másikba is eljutnál!
 <sub>🖥️ képernyőn: B és C között is csukva!</sub>
 
 ▸ Az ábrán a zöld átjáró nyitva, a pirosak csukva. Két ilyen eset van: kétszer p, szorozva egy mínusz p négyzetével.
-<sub>🖥️ képernyőn: 2 · p · (1 − p)2</sub>
+<sub>🖥️ képernyőn: P(E1) = 2 · p · (1 − p)²   | négyzetre emelés</sub>
 
-▸ Kibontva: 2p mínusz 4 p négyzet plusz 2 p köb. Megvan.
-<sub>🖥️ képernyőn: ✓ P(E1) = 2p(1 − 2p + p2) = 2p − 4p2 + 2p3</sub>
+▸ A négyzetet kibontjuk, aztán minden tagot szorzunk 2p-vel: 2p mínusz 4 p négyzet plusz 2 p köb. Megvan.
+<sub>🖥️ képernyőn: = 2p · (1 − 2p + p²)   | zárójelbontás | = 2p − 4p² + 2p³</sub>
 
 ▸ Tipikus hiba: a harmadik átjáróról megfeledkeznek. A zárójeles megjegyzés, hogy nem feltétlenül közvetlenül, pont erre figyelmeztet.
 <sub>🖥️ képernyőn: „nem feltétlenül közvetlenül” ⟶ a kerülőút is számít!</sub>
@@ -354,10 +354,10 @@ Mindkét helyre akkor jutsz el, ha a három átjáróból legalább kettő nyitv
 <sub>🖥️ képernyőn: E2: a 3 átjáróból legalább 2 nyitva</sub>
 
 ▸ Mindhárom nyitva: p a köbön. Pontosan kettő: háromszor p négyzet, szorozva egy mínusz p-vel, mert 3-féle lehet a csukott.
-<sub>🖥️ képernyőn: p3 + 3p2(1 − p)</sub>
+<sub>🖥️ képernyőn: P(E2) = p³ + 3p² · (1 − p)   | zárójelbontás</sub>
 
-▸ Kibontva: 3 p négyzet mínusz 2 p köb.
-<sub>🖥️ képernyőn: ✓ P(E2) = p3 + 3p2 − 3p3 = 3p2 − 2p3</sub>
+▸ Kibontva p köb plusz 3 p négyzet mínusz 3 p köb. Összevonjuk: 3 p négyzet mínusz 2 p köb.
+<sub>🖥️ képernyőn: = p³ + 3p² − 3p³   | összevonás | = 3p² − 2p³</sub>
 
 ▸ Van rövidebb út is: a három esemény teljes eseményrendszer, tehát az esélyeik összege 1. Ez ellenőrzésnek is remek.
 <sub>🖥️ képernyőn: Ellenőrzés: (1 − 2p + p2) + (2p − 4p2 + 2p3) + (3p2 − 2p3) = 1</sub>
@@ -406,4 +406,4 @@ Foglaljuk össze! A legalább egy álruhában is jön: lesz köztük, teljes les
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

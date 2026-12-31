@@ -1,8 +1,8 @@
 // Érettségi · 3. Számok és számelmélet · 3.3 Racionális és irracionális számok · EMELT SZINTŰ TANANYAG
 // Forrás: skillup-academy/src/components/math/graduation/topics/03-szamok-szamelmelet/03-valos-szamok (theory.tsx, emelt rész)
 // Az egyetlen emelt szintű érettségi feladatot (2022. okt. 7. a), b)) az 1.2 E videó dolgozta fel, itt csak visszautalás.
-// Fő cél: a szóbeli tétel (√2 irracionális). Gyakorló feladatok: ../emelt_feladatmegoldas. Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 14.
-const { sor, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, cs, tort } = require('../../../../engine/elemek');
+// Fő cél: a szóbeli tétel (√2 irracionális). Gyakorló feladatok: ../emelt_feladatmegoldas. Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 13.
+const { sor, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, cs, tort, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const SZ = (s) => `<span class="szak">${s}</span>`;
@@ -49,12 +49,12 @@ module.exports = {
     // 3
     { kicker: 'Szakaszos tört', title: 'Tiszta szakaszos tört átírása', steps: [
       { say: 'Írjuk fel törtként a 0,36 szakaszost! A szakasz a 36, és rögtön a vessző után kezdődik. Legyen ez a szám x.',
-        show: sor('blue', '1', `x = 0,${SZ('36')} = 0,363636…`) },
-      { say: 'A szakasz 2 jegyű, ezért szorozzuk meg 100-zal! Ettől a vessző két hellyel jobbra ugrik, és a farok ugyanaz marad.',
-        show: sor('blue', '2', `100x = 36,${SZ('36')} = 36,363636…`) },
-      { say: 'Most vonjuk ki a kettőt egymásból! A végtelen farok kiesik, mert pontosan ugyanaz.',
-        show: sor('purple', '3', '100x − x = 36,3636… − 0,3636…   ⟶   99x = 36') },
-      { say: 'Tehát x egyenlő 36 per 99, és ez egyszerűsítve négy tizenegyed.',
+        show: lev('x', `0,${SZ('36')} = 0,3636…`, '· 100') },
+      { say: 'A szakasz 2 jegyű, ezért szorozzuk meg mindkét oldalt 100-zal! Ettől a vessző két hellyel jobbra ugrik, és a farok ugyanaz marad.',
+        show: lev('100x', `36,${SZ('36')} = 36,3636…`, '− x') },
+      { say: 'Most vonjuk ki a kettőt egymásból! A végtelen farok kiesik, mert pontosan ugyanaz. Marad 99x egyenlő 36.',
+        show: [lev('100x − x', '36,3636… − 0,3636…', 'összevonás', { uj: true }), lev('99x', '36', ': 99')] },
+      { say: 'Osztunk 99-cel: x egyenlő 36 per 99, és ez egyszerűsítve négy tizenegyed.',
         show: valasz(`x = ${tort('36', '99')} = <b>${tort('4', '11')}</b>`) },
       { say: 'Ebből egy gyors szabály is jön: a tiszta szakaszos tört a szakasz per annyi kilences, ahány jegyű a szakasz.',
         show: jegyzet(`0,${SZ('36')} = ${tort('36', '99')}      0,${SZ('123')} = ${tort('123', '999')}`) },
@@ -62,21 +62,22 @@ module.exports = {
     // 4
     { kicker: 'Szakaszos tört', title: 'Vegyes szakaszos tört', steps: [
       { say: 'És ha a szakasz nem rögtön a vessző után kezdődik? Írjuk át a 0,1 hat szakaszost! Az 1 nem ismétlődik, csak a 6-os.',
-        show: sor('blue', '1', `x = 0,1${SZ('6')} = 0,16666…`) },
+        show: lev('x', `0,1${SZ('6')} = 0,1666…`, '· 10,   illetve · 100') },
       { say: 'Két szorzást csinálunk. Tízzel: így a vessző a szakasz elé kerül. Százzal: így egy teljes szakasszal tovább.',
-        show: sor('blue', '2', `10x = 1,${SZ('6')}      100x = 16,${SZ('6')}`) },
-      { say: 'A kettő farka ugyanaz, tehát a különbségükből kiesik.',
-        show: sor('purple', '3', '100x − 10x = 16,666… − 1,666…   ⟶   90x = 15') },
-      { say: 'x egyenlő 15 per 90, vagyis egyhatod.',
+        show: [lev('10x', `1,${SZ('6')} = 1,666…`), lev('100x', `16,${SZ('6')} = 16,666…`, '− 10x')] },
+      { say: 'A kettő farka ugyanaz, tehát a különbségükből kiesik. Marad 90x egyenlő 15.',
+        show: [lev('100x − 10x', '16,666… − 1,666…', 'összevonás', { uj: true }), lev('90x', '15', ': 90')] },
+      { say: 'Osztunk 90-nel: x egyenlő 15 per 90, vagyis egyhatod.',
         show: valasz(`x = ${tort('15', '90')} = <b>${tort('1', '6')}</b>`) },
       { say: 'A lényeg: úgy szorozz, hogy a két szám farka pontosan megegyezzen!', show: jegyzet('Úgy szorozz, hogy a két farok <b>ugyanaz</b> legyen!') },
     ] },
     // 5
     { kicker: 'Szakaszos tört', title: '0,999… = 1 most már pontosan', steps: [
       { say: 'A középszintű videóban az egyharmaddal láttuk, hogy a 0,999 és így tovább egyenlő 1-gyel. Most ugyanezt a módszerrel is megmutatom.',
-        show: sor('blue', '1', `x = 0,${SZ('9')} = 0,999…`) },
-      { say: 'Tízzel szorzunk: 9,999 és így tovább.', show: sor('blue', '2', `10x = 9,${SZ('9')}`) },
-      { say: 'Kivonjuk: 9x egyenlő 9, vagyis x egyenlő 1.', show: sor('purple', '3', '10x − x = 9   ⟶   9x = 9') },
+        show: lev('x', `0,${SZ('9')} = 0,999…`, '· 10') },
+      { say: 'Tízzel szorzunk: 10x egyenlő 9,999 és így tovább.', show: lev('10x', `9,${SZ('9')} = 9,999…`, '− x') },
+      { say: 'Kivonjuk belőle az x-et: a farok kiesik, marad 9x egyenlő 9.', show: [lev('10x − x', '9,999… − 0,999…', 'összevonás', { uj: true }), lev('9x', '9', ': 9')] },
+      { say: 'Osztunk 9-cel: x egyenlő 1.', show: lev('x', '1') },
       { say: 'Most már bizonyítottuk is: 0,999 és így tovább pontosan 1.', show: valasz(`0,${SZ('9')} = <b>1</b>`) },
     ] },
     // 6
@@ -86,19 +87,19 @@ module.exports = {
       { say: 'Tegyük fel az ellenkezőjét: a gyök 2 mégis felírható p per q alakban. Mindjárt egyszerűsítsük is, ameddig lehet! Tehát p és q relatív prímek.',
         show: sor('red', '1', `indirekt feltevés:   √2 = ${tort('p', 'q')},   p, q pozitív egészek, <b>tovább nem egyszerűsíthető</b>`) },
       { say: 'Emeljük négyzetre mindkét oldalt! 2 egyenlő p négyzet per q négyzet.',
-        show: sor('blue', '2', `2 = ${tort('p<sup>2</sup>', 'q<sup>2</sup>')}`) },
-      { say: 'Szorozzunk q négyzettel: p négyzet egyenlő 2 q négyzet. Ez a kulcs!',
-        show: eredmeny('p<sup>2</sup> = 2q<sup>2</sup>') },
-      { say: 'Ebből látszik, hogy a p négyzet páros, hiszen 2-szer valami.', show: sor('blue', '3', 'p<sup>2</sup> páros') },
+        show: [lev('√2', tort('p', 'q'), 'négyzetre emelés'), lev('2', tort('p<sup>2</sup>', 'q<sup>2</sup>'), '· q<sup>2</sup>')] },
+      { say: 'Szorozzunk q négyzettel: 2 q négyzet egyenlő p négyzet. Ez a kulcs!',
+        show: lev('2q<sup>2</sup>', 'p<sup>2</sup>') },
+      { say: 'Ebből látszik, hogy a p négyzet páros, hiszen 2-szer valami.', show: sor('blue', '2', 'p<sup>2</sup> = 2q<sup>2</sup>   ⟹   p<sup>2</sup> páros') },
     ] },
     // 7
     { kicker: 'Szóbeli tétel', title: 'A √2 irracionális – 2. rész', steps: [
       { say: 'Ha p négyzet páros, akkor p is páros. Miért? Mert egy páratlan szám négyzete páratlan lenne.',
-        show: sor('blue', '4', 'p<sup>2</sup> páros   ⟹   p páros   (páratlan szám négyzete páratlan)') },
-      { say: 'Tehát p felírható 2k alakban. Írjuk vissza!',
-        show: sor('blue', '5', 'p = 2k   ⟹   (2k)<sup>2</sup> = 2q<sup>2</sup>   ⟹   4k<sup>2</sup> = 2q<sup>2</sup>') },
-      { say: 'Egyszerűsítve kettővel: q négyzet egyenlő 2 k négyzet. Pont ugyanaz a helyzet, mint az előbb: tehát q is páros!',
-        show: sor('blue', '6', 'q<sup>2</sup> = 2k<sup>2</sup>   ⟹   q<sup>2</sup> páros   ⟹   q páros') },
+        show: sor('blue', '3', 'p<sup>2</sup> páros   ⟹   p páros   (páratlan szám négyzete páratlan)') },
+      { say: 'Tehát p felírható 2k alakban. Írjuk be p helyére! 2 q négyzet egyenlő 2k a négyzeten, vagyis 4 k négyzet.',
+        show: [lev('2q<sup>2</sup>', 'p<sup>2</sup>', 'p = 2k'), lev('2q<sup>2</sup>', '(2k)<sup>2</sup>', 'zárójelbontás'), lev('2q<sup>2</sup>', '4k<sup>2</sup>', ': 2')] },
+      { say: 'Osztunk kettővel: q négyzet egyenlő 2 k négyzet. Pont ugyanaz a helyzet, mint az előbb: tehát q is páros!',
+        show: [lev('q<sup>2</sup>', '2k<sup>2</sup>'), sor('blue', '4', 'q<sup>2</sup> páros   ⟹   q páros')] },
       { say: 'De akkor p és q is páros, tehát a tört egyszerűsíthető kettővel. Pedig azt mondtuk, hogy tovább nem egyszerűsíthető! Ez ellentmondás.',
         show: sor('red', '!', 'p és q is páros ⟶ egyszerűsíthető 2-vel   –   <b>ellentmondás!</b>') },
       { say: 'Az indirekt feltevés tehát hamis volt. A gyök 2 nem írható fel törtként: irracionális.',
@@ -123,10 +124,10 @@ module.exports = {
         show: kiemelt('purple', 'Általánosítás', 'n pozitív egész, <b>nem négyzetszám</b>   ⟹   √n irracionális') },
       { say: 'A gyök 3-ra ugyanígy megy: p négyzet egyenlő 3 q négyzet. A 3 prím, ezért ha osztja a p négyzetet, akkor a p-t is. Ugyanúgy ellentmondás jön ki.',
         show: sor('green', '1', 'p<sup>2</sup> = 3q<sup>2</sup>   ⟹   3 | p   ⟹   3 | q   ⟶   ellentmondás') },
-      { say: 'És a gyök 4-re? A szóbelin gyakran megkérdezik: hol akad el a bizonyítás? p négyzet egyenlő 4 q négyzet, tehát p páros, p egyenlő 2k.',
-        show: sor('blue', '2', 'p<sup>2</sup> = 4q<sup>2</sup>   ⟹   p = 2k   ⟹   4k<sup>2</sup> = 4q<sup>2</sup>') },
-      { say: 'Ebből k négyzet egyenlő q négyzet. Ebből semmi nem következik a q-ra, nem kell párosnak lennie. Nincs ellentmondás, és rendben is van: a gyök 4 az 2.',
-        show: sor('red', '3', 'k<sup>2</sup> = q<sup>2</sup>   ⟶   q bármi lehet, <b>nincs ellentmondás</b>   (√4 = 2)') },
+      { say: 'És a gyök 4-re? A szóbelin gyakran megkérdezik: hol akad el a bizonyítás? p négyzet egyenlő 4 q négyzet, tehát p páros, p egyenlő 2k. Beírjuk: 4 k négyzet egyenlő 4 q négyzet.',
+        show: [lev('p<sup>2</sup>', '4q<sup>2</sup>', 'p páros:  p = 2k'), lev('4k<sup>2</sup>', '4q<sup>2</sup>', ': 4')] },
+      { say: 'Osztunk 4-gyel: k négyzet egyenlő q négyzet. Ebből semmi nem következik a q-ra, nem kell párosnak lennie. Nincs ellentmondás, és rendben is van: a gyök 4 az 2.',
+        show: [lev('k<sup>2</sup>', 'q<sup>2</sup>'), sor('red', '2', 'q bármi lehet, <b>nincs ellentmondás</b>   (√4 = 2)')] },
     ] },
     // 10
     { kicker: 'Műveletek', title: 'Racionális és irracionális együtt', steps: [
@@ -150,9 +151,11 @@ module.exports = {
           { t: 'szamegyenes', id: 'v', from: -2, to: 8, h: 300, axisY: 210, koz: 80, big: [1, 5] }] },
       { say: 'Ha x az 1 és az 5 között van, a két távolság összege mindig 4, a két pont távolsága. Ez kevés.',
         show: [{ t: 'do', id: 'v', szakasz: [{ a: 1, b: 5, za: true, zb: true, tone: 'purple', szint: 1 }], tags: [{ x: 3, text: 'összeg: 4', szint: 1, tone: 'purple' }] }, sor('purple', '2', '1 ≤ x ≤ 5:   az összeg 4 ≠ 6')] },
-      { say: 'Ha kilépek a szakaszon kívül, a többlet kétszer számít, mert mindkét távolság nő vele. Kell még 2, tehát 1 egységet lépek ki mindkét oldalon.',
+      { say: 'Ha d egységgel kilépek a szakaszból, a többlet kétszer számít, mert mindkét távolság nő vele. Az összeg 4 plusz 2d, ennek kell 6-nak lennie.',
+        show: [lev('4 + 2d', '6', '− 4'), lev('2d', '2', ': 2')] },
+      { say: 'Tehát d egyenlő 1: 1 egységet lépek ki, mindkét oldalon.',
         show: [{ t: 'do', id: 'v', szakasz: [{ a: 0, b: 1, za: true, zb: false, tone: 'green', szint: 1 }, { a: 5, b: 6, za: false, zb: true, tone: 'green', szint: 1 }], tags: [{ x: 0.5, text: '1', szint: 1, tone: 'green' }, { x: 5.5, text: '1', szint: 1, tone: 'green' }] },
-          sor('green', '3', 'kívül: 4 + 2 · (kilépés) = 6   ⟶   kilépés = 1')] },
+          lev('d', '1', 'ennyit lépek ki')] },
       { say: 'A megoldás a 0 és a 6. Ellenőrzés: 1 meg 5, illetve 5 meg 1, mindkettő 6.',
         show: valasz('x = <b>0</b>   vagy   x = <b>6</b>      |0 − 1| + |0 − 5| = 6 ✓   |6 − 1| + |6 − 5| = 6 ✓') },
       { say: 'Algebrával is megy: az 1 és az 5 három részre osztja a számegyenest, és mindegyik részen leveszed az abszolútértéket. Hosszabb, de mindig működik.',

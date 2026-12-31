@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–17. dia)
+3. **A lecke** (02–18. dia)
 
 ---
 
@@ -121,7 +121,7 @@ A pontos definíció sorozatokkal szól. Vegyünk bármilyen sorozatot, amely a 
 <sub>🖥️ képernyőn: x = 1,1:  2,1    1,01:  2,01    0,99:  1,99    0,9:  1,9</sub>
 
 ▸ Alakítsuk szorzattá a számlálót: x mínusz 1, szorozva x plusz 1-gyel. Mivel x nem egyenlő 1-gyel, az x mínusz 1-gyel szabad egyszerűsíteni. Marad x plusz 1.
-<sub>🖥️ képernyőn: ((x − 1)(x + 1))/(x − 1) = x + 1   (x ≠ 1)</sub>
+<sub>🖥️ képernyőn: (x² − 1)/(x − 1) = ((x − 1)(x + 1))/(x − 1)   | szorzattá alakítás | = x + 1   | egyszerűsítés (x ≠ 1)</sub>
 
 ▸ A grafikon tehát az x plusz 1 egyenes, csak az 1-nél egy lyuk van benne. A lyuk magassága 2.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ limx→1 (x2 − 1)/(x − 1) = 1 + 1 = 2</sub>
@@ -160,10 +160,13 @@ Számítsuk ki az x négyzet mínusz 4, per x négyzet mínusz x mínusz 2 hatá
 <sub>🖥️ képernyőn: limx→2 (x2 − 4)/(x2 − x − 2):   (4 − 4)/(4 − 2 − 2) = (0)/(0)</sub>
 
 ▸ Ha a 2-ben a számláló és a nevező is nulla, akkor mindkettőben benne van az x mínusz 2 gyöktényező. A számláló két négyzet különbsége, a nevező gyökei 2 és mínusz 1.
-<sub>🖥️ képernyőn: ((x − 2)(x + 2))/((x − 2)(x + 1))</sub>
+<sub>🖥️ képernyőn: (x² − 4)/(x² − x − 2) = ((x − 2)(x + 2))/((x − 2)(x + 1))   | szorzattá alakítás</sub>
 
-▸ Mivel x nem egyenlő 2-vel, egyszerűsíthetünk. Most már behelyettesíthetünk: 4 per 3.
-<sub>🖥️ képernyőn: ✓ limx→2 (x + 2)/(x + 1) = (4)/(3)</sub>
+▸ Mivel x nem egyenlő 2-vel, egyszerűsíthetünk az x mínusz 2-vel. Marad x plusz 2 per x plusz 1.
+<sub>🖥️ képernyőn: = (x + 2)/(x + 1)   | egyszerűsítés (x ≠ 2)</sub>
+
+▸ Most már behelyettesíthetünk: ha x a 2-höz tart, a számláló 4, a nevező 3. A határérték 4 per 3.
+<sub>🖥️ képernyőn: → (2 + 2)/(2 + 1)   | x → 2 | ✓ limx→2 (x2 − 4)/(x2 − x − 2) = (4)/(3)</sub>
 
 ▸ Ellenőrzés: a 2,001-ben a tört 1,33322. Ez tényleg közel van a négyharmadhoz.
 <sub>🖥️ képernyőn: Ellenőrzés: x = 2,001:   (4,001)/(3,001) ≈ 1,3332 ≈ (4)/(3) ✓</sub>
@@ -181,10 +184,10 @@ Ha gyök van a törtben, a szorzattá alakítás nem megy olyan könnyen. Mennyi
 <sub>🖥️ képernyőn: limx→4 (√x − 2)/(x − 4):   (2 − 2)/(4 − 4) = (0)/(0)</sub>
 
 ▸ Bővítsük a törtet a gyök x plusz 2-vel, a konjugálttal! A számlálóban az a mínusz b, szorozva a plusz b-vel, az a négyzet mínusz b négyzet: x mínusz 4.
-<sub>🖥️ képernyőn: ((√x − 2)(√x + 2))/((x − 4)(√x + 2)) = (x − 4)/((x − 4)(√x + 2))</sub>
+<sub>🖥️ képernyőn: (√x − 2)/(x − 4) = ((√x − 2)(√x + 2))/((x − 4)(√x + 2))   | bővítés: √x + 2 | = (x − 4)/((x − 4)(√x + 2))   | (a − b)(a + b) = a² − b²</sub>
 
-▸ Most egyszerűsíthetünk az x mínusz 4-gyel. Marad 1 per gyök x plusz 2, és ez a 4-ben egy negyed.
-<sub>🖥️ képernyőn: ✓ limx→4 (1)/(√x + 2) = (1)/(2 + 2) = (1)/(4)</sub>
+▸ Most egyszerűsíthetünk az x mínusz 4-gyel. Marad 1 per gyök x plusz 2, és ez a 4-ben 1 per 2 plusz 2, vagyis egy negyed.
+<sub>🖥️ képernyőn: = (1)/(√x + 2)   | egyszerűsítés (x ≠ 4) | → (1)/(2 + 2)   | x → 4 | ✓ limx→4 (√x − 2)/(x − 4) = (1)/(4)</sub>
 
 ▸ Ellenőrzés: a 4,01-ben a tört 0,24984. Ez közel van a 0,25-höz.
 <sub>🖥️ képernyőn: Ellenőrzés: x = 4,01:   (√4,01 − 2)/(0,01) ≈ 0,2498 ≈ 0,25 ✓</sub>
@@ -222,8 +225,8 @@ Nézzük a 2x plusz 1, per x mínusz 1 függvényt! Az 1-ben a számláló 3, a 
 ▸ Az x egyenlő 1 egyenes függőleges aszimptota: a grafikon hozzásimul, de sosem éri el. Előjel-próba: az 1,001-ben a nevező pozitív, a 0,999-ben negatív.
 <sub>🖥️ képernyőn: függőleges aszimptota:  x = 1      (próba: 1,001 − 1 &gt; 0;  0,999 − 1 &lt; 0)</sub>
 
-▸ És mi történik, ha x a végtelenbe tart? Osszuk el a számlálót és a nevezőt is x-szel! 2 plusz 1 per x, per 1 mínusz 1 per x. Ez a 2-höz tart.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | limx→±∞ (2x + 1)/(x − 1) = limx→±∞ (2 + 1)/(x)—1 − (1)/(x) = 2   ⟶   vízszintes aszimptota:  y = 2</sub>
+▸ És mi történik, ha x a végtelenbe tart? Osszuk el a számlálót és a nevezőt is x-szel! 2 plusz 1 per x, per 1 mínusz 1 per x. Az 1 per x nullához tart, ezért a tört a 2-höz. Az y egyenlő 2 egyenes a vízszintes aszimptota.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (2x + 1)/(x − 1) = (2 + 1)/(x)—1 − (1)/(x)   | osztás x-szel | → (2)/(1) = 2   | x → ±∞ | vízszintes aszimptota:  y = 2</sub>
 
 ▸ Ellenőrzés: az 1000-ben a tört 2001 per 999, ez 2,003.
 <sub>🖥️ képernyőn: Ellenőrzés: f(1000) = (2001)/(999) ≈ 2,003 ≈ 2 ✓</sub>
@@ -241,10 +244,10 @@ Mennyi a gyök alatt x négyzet plusz 6x, mínusz x határértéke, ha x a plusz
 <sub>🖥️ képernyőn: [ábra: a gyökös különbség grafikonja, amely a 3-as vonalhoz simul] | limx→+∞ (√(x2 + 6x) − x):   ∞ − ∞</sub>
 
 ▸ Bővítsünk a konjugálttal, mintha 1 lenne a nevező! A számláló x négyzet plusz 6x mínusz x négyzet, vagyis 6x.
-<sub>🖥️ képernyőn: ((x2 + 6x) − x2)/(√(x2 + 6x) + x) = (6x)/(√(x2 + 6x) + x)</sub>
+<sub>🖥️ képernyőn: √(x² + 6x) − x = ((x² + 6x) − x²)/(√(x² + 6x) + x)   | bővítés a konjugálttal | = (6x)/(√(x² + 6x) + x)   | összevonás</sub>
 
 ▸ Most osszunk x-szel. Pozitív x-nél a gyök x négyzet az x. A nevező gyök alatt 1 plusz 6 per x, plusz 1, ez a 2-höz tart. Az eredmény 6 per 2, vagyis 3.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ (6)/(√(1 + 6—x)) + 1   ⟶   (6)/(1 + 1) = 3</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | = (6)/(√(1 + 6—x)) + 1   | osztás x-szel (x &gt; 0) | → (6)/(1 + 1) = 3   | x → +∞ | ✓ a határérték:  3</sub>
 
 ▸ Ellenőrzés: a 100-ban a különbség 2,956, az egymillióban 2,999995.
 <sub>🖥️ képernyőn: Ellenőrzés: x = 100:  2,956;    x = 10⁶:  2,999995 ≈ 3 ✓</sub>
@@ -264,8 +267,8 @@ Egy nevezetes határérték, amit fejből érdemes tudni: a szinusz x per x a 0-
 ▸ Ellenőrzés számológéppel, radiánban: a 0,1-ben 0,9983, a 0,01-ben 0,99998.
 <sub>🖥️ képernyőn: Ellenőrzés: (sin 0,1)/(0,1) ≈ 0,9983;    (sin 0,01)/(0,01) ≈ 0,99998 ✓</sub>
 
-▸ Mennyi a szinusz 3x per x? A szinusz belsejéhez ne nyúlj! A nevezőben hozz létre 3x-et: bővíts 3-mal. 3-szor szinusz 3x per 3x, ez 3-szor 1, vagyis 3.
-<sub>🖥️ képernyőn: (sin 3x)/(x) = 3 · (sin 3x)/(3x)   ⟶   3 · 1 = 3</sub>
+▸ Mennyi a szinusz 3x per x? A szinusz belsejéhez ne nyúlj! A nevezőben hozz létre 3x-et: bővíts 3-mal. 3-szor szinusz 3x per 3x. A tört 1-hez tart, így az egész 3-szor 1, vagyis 3.
+<sub>🖥️ képernyőn: (sin 3x)/(x) = 3 · (sin 3x)/(3x)   | bővítés 3-mal | → 3 · 1 = 3   | x → 0</sub>
 
 ▸ Ellenőrzés: a 0,01-ben a tört 2,9996.
 <sub>🖥️ képernyőn: Ellenőrzés: (sin 0,03)/(0,01) ≈ 2,9996 ≈ 3 ✓</sub>
@@ -309,8 +312,8 @@ A függvény 2-ig, a 2-t is beleértve, x négyzet mínusz a, utána 3x mínusz 
 ▸ Balról és a 2-ben: 4 mínusz a. Jobbról: 3-szor 2 mínusz 1, az 5.
 <sub>🖥️ képernyőn: bal és f(2):  4 − a;      jobb:  limx→2⁺ (3x − 1) = 5</sub>
 
-▸ A kettő egyenlő: 4 mínusz a egyenlő 5, ebből a egyenlő mínusz 1. A bal darab így x négyzet plusz 1, és a grafikon összefügg.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ 4 − a = 5   ⟶   a = −1</sub>
+▸ A kettő egyenlő: 4 mínusz a egyenlő 5. Mindkét oldalból kivonunk 4-et: mínusz a egyenlő 1. Szorzunk mínusz 1-gyel: a egyenlő mínusz 1. A bal darab így x négyzet plusz 1, és a grafikon összefügg.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 4 − a = 5   | − 4 | −a = 1   | · (−1) | a = −1</sub>
 
 ▸ Ellenőrzés: 2 négyzet plusz 1 az 5, és 3-szor 2 mínusz 1 is 5. A tipikus hiba: csak az egyik oldalt nézik meg.
 <sub>🖥️ képernyőn: Ellenőrzés: 22 + 1 = 5 = 3 · 2 − 1 ✓ | Mindig mindhárom értéket írd fel: bal, f(x₀), jobb!</sub>
@@ -342,26 +345,32 @@ Ha egy függvény folytonos egy zárt intervallumon, és a két végpontban elle
 
 🎙️ Hangfájl: **16**
 
-Most te jössz! a) Mennyi az x négyzet mínusz 9, per x négyzet mínusz 5x plusz 6 határértéke a 3-ban? b) És a 4x köb mínusz 2x plusz 5, per 2x köb plusz 7x négyzet határértéke a végtelenben? c) Milyen a-ra folytonos a függvény, ha 1-ig 2x plusz a, utána x négyzet plusz 3? Állítsd meg a videót, és próbáld meg!
+Most te jössz! a) Mennyi az x négyzet mínusz 9, per x négyzet mínusz 5x plusz 6 határértéke a 3-ban? b) És a 4x köb mínusz 2x plusz 5, per 2x köb plusz 7x négyzet határértéke a végtelenben? c) Milyen a-ra folytonos a függvény, ha 1-ig 2x plusz a, utána x négyzet plusz 3? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  limx→3 (x2 − 9)/(x2 − 5x + 6) = ?
 b)  limx→+∞ (4x3 − 2x + 5)/(2x3 + 7x2) = ?
 c)  Mely a-ra folytonos:   f(x) = 2x + a, ha x ≤ 1;   f(x) = x2 + 3, ha x &gt; 1? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ a) Behelyettesítve 0 per 0. Szorzattá alakítva x mínusz 3, szorozva x plusz 3-mal, per x mínusz 3, szorozva x mínusz 2-vel. Egyszerűsítés után 6 per 1, vagyis 6.
-<sub>🖥️ képernyőn: ((x − 3)(x + 3))/((x − 3)(x − 2)) = (x + 3)/(x − 2)   ⟶   (6)/(1) = 6</sub>
+---
+
+## 17. dia – Most te jössz! – megoldás
+
+🎙️ Hangfájl: **17**
+
+a) Behelyettesítve 0 per 0. Szorzattá alakítva x mínusz 3, szorozva x plusz 3-mal, per x mínusz 3, szorozva x mínusz 2-vel. Egyszerűsítünk az x mínusz 3-mal. A 3-ban 6 per 1, vagyis 6.
+<sub>🖥️ képernyőn: a)   (x² − 9)/(x² − 5x + 6) = ((x − 3)(x + 3))/((x − 3)(x − 2))   | szorzattá alakítás | = (x + 3)/(x − 2)   | egyszerűsítés (x ≠ 3) | → (6)/(1) = 6   | x → 3</sub>
 
 ▸ b) A fokszámok egyenlők, mindkettő 3. A határérték a főegyütthatók hányadosa: 4 per 2, vagyis 2.
-<sub>🖥️ képernyőn: azonos fok:   (4)/(2) = 2</sub>
+<sub>🖥️ képernyőn: azonos fok, a főegyütthatók hányadosa:   (4)/(2) = 2</sub>
 
-▸ c) Balról és az 1-ben 2 plusz a, jobbról 1 plusz 3, vagyis 4. Tehát a egyenlő 2.
-<sub>🖥️ képernyőn: 2 + a = 4   ⟶   a = 2</sub>
+▸ c) Balról és az 1-ben 2 plusz a, jobbról 1 plusz 3, vagyis 4. A kettő egyenlő. Kivonunk 2-t: a egyenlő 2.
+<sub>🖥️ képernyőn: c)   2 + a = 4   | − 2 | a = 2</sub>
 
 ---
 
-## 17. dia – Mit vigyél magaddal?
+## 18. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **18**
 
 Foglaljuk össze! A határérték azt mutatja, hova tart a függvény az x nulla körül, és nem függ az x nulla beli értéktől. Mindig helyettesíts be először!
 <sub>🖥️ képernyőn: első lépés: behelyettesítés  ⟶  szám, c/0 vagy határozatlan alak</sub>

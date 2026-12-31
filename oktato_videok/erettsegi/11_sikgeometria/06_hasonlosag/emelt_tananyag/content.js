@@ -2,8 +2,8 @@
 // Forrás: skillup-academy/src/components/math/graduation/topics/11-sikgeometria/06-hasonlosag (theory.tsx, examples.tsx emelt részei); weboldal-kulcs: e-hasonlosag.
 // Csak elmélet, bizonyítások és kidolgozott minták; a hivatalos feladatok a párjában vannak: ../emelt_feladatmegoldas.
 // Visszautalás: középszintű tananyag (11.6), szögfelezőtétel és Pitagorasz-tétel átdarabolással – 11.2 E, méretarány λ, λ², λ³ – 7.1 E, Thalész – 11.4.
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17. Ábrák: ../abrak116.js (magassag, harom, trapez, rajz).
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 21. Ábrák: ../abrak116.js (magassag, harom, trapez, rajz).
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const H = require('../abrak116');
 
@@ -189,8 +189,10 @@ module.exports = {
         show: [KULSO, sor('blue', '❓', 'K az egyenesen, a szakaszon <b>kívül</b>:   KA : KB = 3 : 5')] },
       { say: 'Ez a külső osztópont, K. Az A-hoz van közelebb, ezért az A-n túl fekszik. A KB szakasz 24-gyel hosszabb, mint a KA.',
         show: [cs('q', { mutat: ['k'] }), sor('purple', '1', 'KB = KA + 24')] },
-      { say: 'Az aránypár: KA per KA plusz 24 egyenlő háromötöd. Ebből 5-ször KA egyenlő 3-szor KA plusz 72, és KA egyenlő 36 centi.',
-        show: sor('green', '2', `${tort('KA', 'KA + 24')} = ${tort(3, 5)}   ⟶   5·KA = 3·KA + 72   ⟶   KA = <b>36 cm</b>`) },
+      { say: 'Az aránypár: KA per KA plusz 24 egyenlő háromötöd. Szorzok mindkét nevezővel: 5-ször KA egyenlő 3-szor KA plusz 24.',
+        show: [lev(tort('KA', 'KA + 24'), tort(3, 5), '· 5(KA + 24)'), lev('5 · KA', '3 · (KA + 24)', 'zárójelbontás')] },
+      { say: 'Felbontom a zárójelet: 5-ször KA egyenlő 3-szor KA plusz 72. Kivonok 3-szor KA-t: 2-ször KA egyenlő 72. Osztok 2-vel: KA egyenlő 36 centi.',
+        show: [lev('5 · KA', '3 · KA + 72', '− 3 · KA'), lev('2 · KA', '72', ': 2'), lev('KA', '<b>36</b>')] },
       { say: 'Ellenőrzés: KB 60 centi, és 36 a 60-hoz tényleg 3 az 5-höz. A szögfelezőtételnél, a 11.2-es emelt videóban, a belső osztópontot használtuk.',
         show: [sor('green', '✓', 'Ellenőrzés: 36 : 60 = 3 : 5 ✓'), telj(jegyzet('„Az AB <b>szakasz</b> pontja”: 1 megoldás.   „Az AB <b>egyenes</b> pontja”: 2 megoldás (ha az arány nem 1 : 1)!'))] },
     ] },
@@ -202,97 +204,125 @@ module.exports = {
         show: [cs('m', { mutat: ['sz2'] }), sor('purple', '2', '∠ACD = 90° − α = β,      ∠DCB = 90° − β = α')] },
       { say: 'Az ACD és a CBD háromszögnek tehát ugyanazok a szögei: hasonlók. Írjuk fel az alfával szemközti és az alfa melletti befogó arányát mindkettőben!',
         show: [cs('m', { mutat: ['kis', 'mn'] }), sor('green', '3', 'ACD ~ CBD   (két-két szögük egyenlő)')] },
-      { say: 'A bal oldali háromszögben ez m per q, a jobb oldaliban p per m. Keresztbe szorozva: m négyzet egyenlő p-szer q. Kész!',
-        show: [sor('green', '4', `${tort('α-val szemközti', 'α melletti')}:   ${tort('m', 'q')} = ${tort('p', 'm')}`), eredmeny(`${N('m')} = p · q   ∎`)] },
+      { say: 'A bal oldali háromszögben ez m per q, a jobb oldaliban p per m. A kettő egyenlő.',
+        show: [sor('green', '4', 'az α-val szemközti és az α melletti befogó aránya:'), lev(tort('m', 'q'), tort('p', 'm'), '· m · q')] },
+      { say: 'Szorzok m-mel és q-val: a bal oldalon m négyzet, a jobb oldalon p-szer q marad. Kész!', show: [lev(N('m'), 'p · q'), eredmeny(`${N('m')} = p · q   ∎`)] },
     ] },
     // 8
     { kicker: 'Bizonyítás', title: 'A befogótétel: tedd egymás mellé a háromszögeket!', steps: [
       { say: 'A befogótételhez a nagy háromszög is kell. Segít, ha a három háromszöget kirajzolod egymás mellé, ugyanabban az állásban, és ráírod az oldalakat.',
         show: [HAROM, cs('h', { mutat: ['n1', 'n2', 'n3'] })] },
-      { say: 'ABC hasonló CBD-hez. Az alfával szemközti befogó és az átfogó aránya: a per c, illetve p per a. Ebből a négyzet egyenlő c-szer p.',
-        show: sor('amber', '1', `ABC ~ CBD:   ${tort('a', 'c')} = ${tort('p', 'a')}   ⟶   <b>${N('a')} = c · p</b>`) },
-      { say: 'ABC hasonló ACD-hez. Az alfa melletti befogó és az átfogó aránya: b per c, illetve q per b. Ebből b négyzet egyenlő c-szer q.',
-        show: sor('green', '2', `ABC ~ ACD:   ${tort('b', 'c')} = ${tort('q', 'b')}   ⟶   <b>${N('b')} = c · q</b>`) },
-      { say: 'Ha elosztod a kettőt egymással, egy hasznos következmény jön ki: a vetületek aránya a befogók arányának négyzete.',
-        show: sor('purple', '3', `${tort('p', 'q')} = ${tort(N('a'), N('b'))}      pl. a : b = 2 : 3   ⟶   p : q = 4 : 9`) },
-      { say: 'Szóbelin mondd is ki, melyik két szög egyenlő és miért! E nélkül a hasonlóság csak állítás, nem bizonyítás.', show: jegyzet('A bizonyítás lelke az indoklás: melyik két szög egyenlő, és <b>miért</b>?') },
+      { say: 'ABC hasonló CBD-hez. Az alfával szemközti befogó és az átfogó aránya: a per c, illetve p per a. Szorzok a-val és c-vel: a négyzet egyenlő c-szer p.',
+        show: [sor('amber', '1', 'ABC ~ CBD:   α-val szemközti befogó és átfogó aránya'), lev(tort('a', 'c'), tort('p', 'a'), '· a · c'), lev(`<b>${N('a')}</b>`, '<b>c · p</b>')] },
     ] },
     // 9
+    { kicker: 'Bizonyítás', title: 'A befogótétel a másik befogóra', steps: [
+      { say: 'ABC hasonló ACD-hez. Az alfa melletti befogó és az átfogó aránya: b per c, illetve q per b. Szorzok b-vel és c-vel: b négyzet egyenlő c-szer q.',
+        show: [{ ...HAROM, id: 'h3' }, cs('h3', { mutat: ['n1', 'n2', 'n3'] }), sor('green', '•', 'ABC ~ ACD:   α melletti befogó és átfogó aránya'), lev(tort('b', 'c'), tort('q', 'b'), '· b · c'), lev(`<b>${N('b')}</b>`, '<b>c · q</b>')] },
+      { say: 'Szóbelin mondd is ki, melyik két szög egyenlő és miért! E nélkül a hasonlóság csak állítás, nem bizonyítás.', show: jegyzet('A bizonyítás lelke az indoklás: melyik két szög egyenlő, és <b>miért</b>?') },
+    ] },
+    // 10
+    { kicker: 'Következmény', title: 'A vetületek aránya', steps: [
+      { say: 'Oszd el egymással a két befogótételt! a négyzet per b négyzet egyenlő c-szer p per c-szer q. A c-vel egyszerűsítek: p per q marad.',
+        show: [{ ...HAROM, id: 'h2' }, cs('h2', { mutat: ['n1', 'n2', 'n3'] }), lev(tort(N('a'), N('b')), tort('c · p', 'c · q'), 'egyszerűsítés c-vel'), lev(tort(N('a'), N('b')), tort('p', 'q'))] },
+      { say: 'Hasznos következmény: a vetületek aránya a befogók arányának négyzete. Például ha a befogók aránya 2 a 3-hoz, a vetületeké 4 a 9-hez.', show: sor('purple', '✓', 'pl. a : b = 2 : 3   ⟶   p : q = 4 : 9') },
+    ] },
+    // 11
     { kicker: 'Bizonyítás', title: 'Pitagorasz-tétel a befogótételből', steps: [
       { say: 'A Pitagorasz-tételt a 11.2-es emelt videóban átdarabolással bizonyítottuk. Most két sorban kijön a befogótételből!',
         show: [PITA, sor('blue', '1', `${N('a')} = c · p      és      ${N('b')} = c · q`)] },
-      { say: 'Add össze a két egyenletet! a négyzet plusz b négyzet egyenlő c-szer p plusz c-szer q. Emeld ki a c-t! p plusz q éppen az átfogó.',
-        show: sor('green', '2', `${N('a')} + ${N('b')} = c·p + c·q = c·(p + q) = c · c`) },
+      { say: 'Add össze a két egyenletet! a négyzet plusz b négyzet egyenlő c-szer p plusz c-szer q. Emeld ki a c-t: c-szer p plusz q.',
+        show: [lev(`${N('a')} + ${N('b')}`, 'c · p + c · q', 'kiemelés'), lev(`${N('a')} + ${N('b')}`, 'c · (p + q)', 'p + q = c')] },
+      { say: 'De p plusz q éppen az átfogó, a c. Így c-szer c áll a jobb oldalon.', show: lev(`${N('a')} + ${N('b')}`, 'c · c') },
       { say: 'Tehát a négyzet plusz b négyzet egyenlő c négyzet.', show: eredmeny(`${N('a')} + ${N('b')} = ${N('c')}   ∎`) },
       { say: 'És nézd meg az ábrán! Rajzolj négyzetet az átfogóra, és hosszabbítsd meg a magasságot! A négyzet két téglalapra esik szét: az egyik területe c-szer q, vagyis b négyzet, a másiké c-szer p, vagyis a négyzet.',
-        show: [cs('p', { mutat: ['n', 'q', 'pp'] }), sor('purple', '3', 'c oldalú négyzet = (c · q) + (c · p) téglalap')] },
+        show: [cs('p', { mutat: ['n', 'q', 'pp'] }), sor('purple', '2', 'c oldalú négyzet = (c · q) + (c · p) téglalap')] },
       { say: 'Szóbelin ez a három tétel együtt egy kerek felelet: szögek, három hasonló háromszög, két tétel, majd az összeadás.', show: jegyzet('Szóbeli lánc: szögek ⟶ hasonlóság ⟶ m² = pq ⟶ a² = cp, b² = cq ⟶ Pitagorasz') },
     ] },
-    // 10
+    // 12
     { kicker: 'Alkalmazás', title: 'Mértani közép szerkesztése', steps: [
       { say: 'Hogyan szerkesztenél pontosan gyök 10 hosszú szakaszt? A 10 az 5-ször 2. Mérj fel egymás mellé egy 5 és egy 2 egységes szakaszt!',
         show: [KOZEP, sor('blue', '❓', '√10 = √(5 · 2):   AD = 5,   DB = 2')] },
       { say: 'Rajzolj félkört az AB fölé! A Thalész-tétel miatt a félkör minden pontjából derékszögben látszik az AB.',
         show: [cs('g', { mutat: ['kor'] }), sor('purple', '1', 'Thalész-félkör az AB = 7 átmérő fölött')] },
-      { say: 'A D-ben állíts merőlegest! Ahol a félkört metszi, ott a C pont. Az ABC háromszög derékszögű, tehát a CD magasságra igaz a magasságtétel: a hossza gyök 10.',
-        show: [cs('g', { mutat: ['m', 'h'] }), sor('green', '2', 'CD = √(5 · 2) = √10 ≈ <b>3,16</b>')] },
+      { say: 'A D-ben állíts merőlegest! Ahol a félkört metszi, ott a C pont. Az ABC háromszög derékszögű, tehát a CD magasságra igaz a magasságtétel: CD négyzet egyenlő 5-ször 2, az 10.',
+        show: [cs('g', { mutat: ['m', 'h'] }), lev(N('CD'), '5 · 2'), lev(N('CD'), '10', '√   (CD &gt; 0)')] },
+      { say: 'Gyököt vonok: CD egyenlő gyök 10. Ezt kerestük! Körülbelül 3,16.', show: [lev('CD', '√10'), sor('green', '✓', 'CD = √10 ≈ <b>3,16</b>')] },
       { say: 'És egy szép ráadás: a CD sosem hosszabb a sugárnál. A sugár a két szakasz számtani közepe, a CD a mértani közepe. Tehát a mértani közép legfeljebb akkora, mint a számtani.',
         show: [cs('g', { mutat: ['r'] }), eredmeny(`√(p · q) ≤ ${tort('p + q', 2)}`)] },
       { say: 'Egyenlőség csak akkor van, ha D a kör középpontja, vagyis ha p egyenlő q-val.', show: telj(sor('amber', '=', 'egyenlőség pontosan akkor, ha p = q   (itt: 3,16 &lt; 3,5)')) },
     ] },
-    // 11
+    // 13
     { kicker: 'Alkalmazás', title: 'A trapéz négy háromszöge', steps: [
       { say: 'Egy trapéz alapjai 18 és 12, a magassága 10 centi. Az átlók négy háromszögre bontják. Mekkora a területük?',
         show: [TRAP, sor('blue', '❓', 'AB = 18,   CD = 12,   m = 10 cm')] },
       { say: 'Az alapokon lévő két háromszög hasonló, az arány 3 a 2-höz. A magasságuk 6 és 4, a területük 54 és 24 négyzetcenti. Az arányuk 9 a 4-hez, ahogy vártuk.',
         show: [cs('x', { mutat: ['t1', 't2', 'mag', 'tt'] }), sor('green', '1', `λ = ${tort(3, 2)}:   ${tort('18 · 6', 2)} = <b>54</b>,   ${tort('12 · 4', 2)} = <b>24 ${CM2}</b>`)] },
-      { say: 'A két oldalsó háromszög területe egyenlő! Az ABC és az ABD háromszög ugyanis egyforma területű, és mindkettőből ugyanazt az ABM-et vesszük el. 90 mínusz 54 az 36.',
-        show: [cs('x', { mutat: ['t3', 'to'] }), sor('purple', '2', `T(ABC) = T(ABD) = 90   ⟶   T(BCM) = T(ADM) = 90 − 54 = <b>36 ${CM2}</b>`)] },
+      { say: 'A két oldalsó háromszög területe egyenlő! Az ABC és az ABD háromszög ugyanis egyforma területű, 18-szor 10 per 2, vagyis 90, és mindkettőből ugyanazt az ABM-et vesszük el.',
+        show: [cs('x', { mutat: ['t3'] }), sor('purple', '2', `T(ABC) = T(ABD) = ${tort('18 · 10', 2)} = 90`)] },
+      { say: 'A BCM területe tehát 90 mínusz 54, az 36 négyzetcenti, és az ADM is ugyanennyi.', show: [cs('x', { mutat: ['to'] }), lev('T(BCM)', 'T(ABC) − T(ABM)'), lev('T(BCM)', '90 − 54'), lev('T(BCM)', '36')] },
       { say: 'És a 36 éppen az 54 és a 24 mértani közepe! Ez minden trapézra igaz.', show: eredmeny('T<sub>oldalsó</sub> = √(T₁ · T₂) = √(54 · 24) = 36') },
-      { say: 'Ha a szárakat meghosszabbítod az E pontig, egy A-alakot kapsz. Az E távolsága a CD-től legyen h: h per h plusz 10 egyenlő 12 per 18, ebből h egyenlő 20 centi.',
-        show: [cs('x', { mutat: ['E'] }), sor('red', '3', `${tort('h', 'h + 10')} = ${tort(12, 18)} = ${tort(2, 3)}   ⟶   3h = 2h + 20   ⟶   h = <b>20 cm</b>`)] },
     ] },
-    // 12
+    // 14
+    { kicker: 'Alkalmazás', title: 'A trapéz szárainak metszéspontja', steps: [
+      { say: 'Ha a szárakat meghosszabbítod az E pontig, egy A-alakot kapsz. Az E távolsága a CD-től legyen h. A kis háromszög magassága h, a nagyé h plusz 10.',
+        show: [{ ...TRAP, id: 'x2' }, cs('x2', { mutat: ['E'] }), sor('red', '1', 'ECD ~ EBA:   magasságok h és h + 10')] },
+      { say: 'A magasságok aránya az alapok aránya: h per h plusz 10 egyenlő 12 per 18, egyszerűsítve kétharmad.', show: [lev(tort('h', 'h + 10'), tort(12, 18), 'egyszerűsítés 6-tal'), lev(tort('h', 'h + 10'), tort(2, 3), '· 3(h + 10)')] },
+      { say: 'Szorzok a nevezőkkel: 3h egyenlő 2-szer h plusz 10. Felbontom a zárójelet: 3h egyenlő 2h plusz 20. Kivonok 2h-t: h egyenlő 20.',
+        show: [lev('3h', '2(h + 10)', 'zárójelbontás'), lev('3h', '2h + 20', '− 2h'), lev('h', '20')] },
+      { say: 'Az E pont tehát 20 centire van a rövidebb alaptól.', show: valasz('h = <b>20 cm</b>') },
+    ] },
+    // 15
     { kicker: 'Alkalmazás', title: 'Háromszögbe írt négyzet', steps: [
       { say: 'Egy hegyesszögű háromszög alapja 12, a magassága 8 centi. Írj bele négyzetet úgy, hogy az egyik oldala az alapon legyen! Mekkora a négyzet oldala?',
         show: [NEGYZET, sor('blue', '❓', 'c = 12 cm,   m = 8 cm,   x = ?')] },
       { say: 'Az S, R oldal párhuzamos az alappal. A felső kis háromszög tehát hasonló az egészhez. Az alapja x, a magassága 8 mínusz x.',
         show: [cs('n', { mutat: ['kis'] }), sor('green', '1', 'SR ∥ AB   ⟶   SRC ~ ABC;   a kicsi magassága 8 − x')] },
-      { say: 'Az alapok aránya egyenlő a magasságok arányával: x per 12 egyenlő 8 mínusz x per 8. Ebből 20x egyenlő 96, és x egyenlő 4,8 centi.',
-        show: [sor('purple', '2', `${tort('x', 12)} = ${tort('8 − x', 8)}   ⟶   8x = 96 − 12x   ⟶   20x = 96`), valasz('x = <b>4,8 cm</b>')] },
+      { say: 'Az alapok aránya egyenlő a magasságok arányával: x per 12 egyenlő 8 mínusz x per 8. Szorzok 12-vel és 8-cal: 8x egyenlő 12-ször 8 mínusz x.',
+        show: [lev(tort('x', 12), tort('8 − x', 8), '· 12 · 8'), lev('8x', '12(8 − x)', 'zárójelbontás')] },
+      { say: 'Felbontom a zárójelet: 8x egyenlő 96 mínusz 12x. Hozzáadok 12x-et: 20x egyenlő 96. Osztok 20-szal: x egyenlő 4,8 centi.',
+        show: [lev('8x', '96 − 12x', '+ 12x'), lev('20x', '96', ': 20'), lev('x', '4,8'), valasz('x = <b>4,8 cm</b>')] },
       { say: 'Betűkkel ugyanígy: x egyenlő c-szer m per c plusz m. Téglalapnál is ez a módszer: a felső háromszög hasonlósága adja az összefüggést a két oldal között.',
         show: telj(eredmeny(`x = ${tort('c · m', 'c + m')}      (${tort('12 · 8', 20)} = 4,8 ✓)`)) },
     ] },
-    // 13
+    // 16
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: félbevágni a tortát', steps: [
       { say: 'És itt a videó eleji kérdés! Hol vágd el a háromszög alakú tortát az alapjával párhuzamosan, hogy két egyforma rész legyen? Ha a magasság felénél vágsz, a felső rész csak negyed akkora: egyketted a négyzeten.',
         show: [TORTA, cs('d', { mutat: ['fele'] }), sor('red', '✗', `a felénél:   (${tort(1, 2)})<sup>2</sup> = ${tort(1, 4)} – a csúcs csak a negyede`)] },
       { say: 'Legyen a vágás a csúcstól d távolságra, az egész magasság m! A levágott háromszög hasonló az egészhez, az arány d per m. A területarány ennek a négyzete, és ez legyen egyketted.',
-        show: [cs('d', { rejt: ['fele'], mutat: ['jo'] }), sor('purple', '1', `λ = ${tort('d', 'm')},      ${N('λ')} = ${tort(1, 2)}`)] },
-      { say: 'Tehát d per m egyenlő 1 per gyök 2, körülbelül 0,707. A csúcstól a magasság 70,7 százalékánál kell vágni!',
-        show: valasz(`d = ${tort('m', '√2')} ≈ <b>0,707 · m</b>`) },
+        show: [cs('d', { rejt: ['fele'], mutat: ['jo'] }), sor('purple', '1', `λ = ${tort('d', 'm')},   területarány: ${N('λ')}`), lev(N(`(${tort('d', 'm')})`), tort(1, 2), '√')] },
+      { say: 'Gyököt vonok: d per m egyenlő 1 per gyök 2. Szorzok m-mel: d egyenlő m per gyök 2.', show: [lev(tort('d', 'm'), tort(1, '√2'), '· m'), lev('d', tort('m', '√2'))] },
+      { say: 'Az 1 per gyök 2 körülbelül 0,707. A csúcstól a magasság 70,7 százalékánál kell vágni!', show: valasz('d ≈ <b>0,707 · m</b>') },
       { say: 'Ha a torta magassága 20 centi, a csúcstól 14,1 centire vágj!', show: sor('green', '✓', 'm = 20 cm:   d = 20 : √2 ≈ 14,1 cm') },
     ] },
-    // 14
+    // 17
     { kicker: 'Terület és térfogat', title: 'A harmadik hatvány: hasonló testek', steps: [
       { say: 'A hosszak lambdaszorosak, a területek lambda négyzetszeresek, a térfogatok pedig lambda köbszörösek. Egy 12 centi magas, 540 köbcentis kúpot a csúcstól 8 centire elvágunk az alappal párhuzamosan.',
         show: [KUP, eredmeny(`hossz: λ      terület, felszín: ${N('λ')}      térfogat: λ<sup>3</sup>`)] },
       { say: 'A levágott kis kúp hasonló az egészhez, az arány 8 a 12-höz, vagyis kétharmad.', show: sor('green', '1', `λ = ${tort(8, 12)} = ${tort(2, 3)}`) },
-      { say: 'A térfogata a kétharmad köbe, vagyis 8 huszonheted: 540-nek a 8 huszonhetede 160 köbcenti.', show: sor('green', '2', `V<sub>kis</sub> = (${tort(2, 3)})<sup>3</sup> · 540 = ${tort(8, 27)} · 540 = <b>160 ${CM3}</b>`) },
-      { say: 'A csonkakúp a maradék: 540 mínusz 160, az 380 köbcenti.', show: sor('blue', '3', `V<sub>csonka</sub> = 540 − 160 = <b>380 ${CM3}</b>`) },
+      { say: 'A térfogata a kétharmad köbe, vagyis 8 huszonheted: 540-nek a 8 huszonhetede 160 köbcenti.',
+        show: [lev('V<sub>kis</sub>', `(${tort(2, 3)})<sup>3</sup> · 540`), lev('V<sub>kis</sub>', `${tort(8, 27)} · 540`), lev('V<sub>kis</sub>', '<b>160</b>')] },
+      { say: 'A csonkakúp a maradék: 540 mínusz 160, az 380 köbcenti.', show: sor('blue', '✓', `V<sub>csonka</sub> = 540 − 160 = <b>380 ${CM3}</b>`) },
       { say: 'A csonkakúp nem hasonló a kúphoz, ezért rá nem írhatsz lambdát! Mindig a levágott részt számold ki, és vond ki az egészből.', show: telj(jegyzet('A csonka test <b>nem hasonló</b> az egészhez: kivonással számold!')) },
     ] },
-    // 15
+    // 18
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
       { say: 'Most te jössz! Az a) részben egy trapéz alapjai 15 és 6 centi, a területe 98 négyzetcenti. Mekkora a négy háromszög, amelyre az átlók bontják? A b) részben bizonyítsd be, hogy a derékszögű háromszögben 1 per m négyzet egyenlő 1 per a négyzet plusz 1 per b négyzet! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
-        show: [telj({ t: 'feladat', n: 0, szint: 3, html: `a)  Egy trapéz alapjai 15 cm és 6 cm, területe 98 cm². Mekkora a négy háromszög területe, amelyekre az átlók bontják?\nb)  Bizonyítsd be: ha a derékszögű háromszög befogói a és b, az átfogóhoz tartozó magassága m, akkor ${tort(1, N('m'))} = ${tort(1, N('a'))} + ${tort(1, N('b'))}.` }), telj(SZUNET().show)], pause: 5 },
+        show: [telj({ t: 'feladat', n: 0, szint: 3, html: `a)  Egy trapéz alapjai 15 cm és 6 cm, területe 98 cm². Mekkora a négy háromszög területe, amelyekre az átlók bontják?\nb)  Bizonyítsd be: ha a derékszögű háromszög befogói a és b, az átfogóhoz tartozó magassága m, akkor ${tort(1, N('m'))} = ${tort(1, N('a'))} + ${tort(1, N('b'))}.` }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
       { say: 'Az a) részben a lambda 5 a 2-höz, a két alapon lévő háromszög területe 25 rész és 4 rész. Az oldalsóak a mértani közép: 25-ször 4 gyöke, 10-10 rész.',
         show: sor('blue', 'a', `λ = ${tort(15, 6)} = ${tort(5, 2)}:   területek 25, 4, 10, 10 rész   (√(25 · 4) = 10)`) },
-      { say: 'Az összesen 49 rész. Egy rész 98 per 49, az 2 négyzetcenti. A területek: 50, 8, 20 és 20 négyzetcenti.', show: sor('green', '→', `1 rész = 98 : 49 = 2   ⟶   <b>50, 8, 20, 20 ${CM2}</b>`) },
-      { say: 'A b) részben írd be a jobb oldalba a befogótételt: 1 per c p plusz 1 per c q. Közös nevezőn: q plusz p per c-szer p-szer q.', show: sor('purple', 'b', `${tort(1, N('a'))} + ${tort(1, N('b'))} = ${tort(1, 'c·p')} + ${tort(1, 'c·q')} = ${tort('q + p', 'c·p·q')} = ${tort('c', 'c·p·q')}`) },
-      { say: 'p plusz q az c, egyszerűsítünk: 1 per p q marad, és a magasságtétel szerint p-szer q éppen m négyzet. Kész! Például a 6, 8, 10-es háromszögnél m 4,8.', show: sor('green', '→', `= ${tort(1, 'p·q')} = ${tort(1, N('m'))}   ∎      (6, 8, 10: ${tort(1, 36)} + ${tort(1, 64)} = ${tort(1, '4,8²')} ✓)`) },
+      { say: 'Az összesen 49 rész, és ez 98 négyzetcenti. Osztok 49-cel: egy rész 2 négyzetcenti.', show: [lev('49 rész', '98', ': 49'), lev('1 rész', '2')] },
+      { say: 'A területek tehát: 50, 8, 20 és 20 négyzetcenti.', show: valasz(`a) <b>50, 8, 20, 20 ${CM2}</b>`) },
     ] },
-    // 16
+    // 19
+    { kicker: 'Gyakorlás', title: 'Most te jössz! – b) a bizonyítás', steps: [
+      { say: 'A b) részben a jobb oldalból indulunk ki. A befogótétel szerint a négyzet c-szer p, b négyzet c-szer q. Írd be ezeket!',
+        show: [sor('purple', 'b', `bizonyítandó: ${tort(1, N('a'))} + ${tort(1, N('b'))} = ${tort(1, N('m'))}`), lev(`${tort(1, N('a'))} + ${tort(1, N('b'))}`, `${tort(1, 'c · p')} + ${tort(1, 'c · q')}`, 'közös nevező')] },
+      { say: 'Közös nevezőre hozok: a számláló q plusz p, a nevező c-szer p-szer q. De p plusz q az c.', show: [lev('', tort('q + p', 'c · p · q'), 'p + q = c'), lev('', tort('c', 'c · p · q'), 'egyszerűsítés c-vel')] },
+      { say: 'Egyszerűsítek c-vel: 1 per p-szer q marad. A magasságtétel szerint p-szer q éppen m négyzet. Kész!', show: [lev('', tort(1, 'p · q'), `p · q = ${N('m')}`), lev('', tort(1, N('m')))] },
+      { say: 'Például a 6, 8, 10-es háromszögnél m 4,8, és 1 per 36 plusz 1 per 64 tényleg 1 per 4,8 a négyzeten.', show: sor('green', '✓', `6, 8, 10:   ${tort(1, 36)} + ${tort(1, 64)} = ${tort(1, '4,8²')} ✓`) },
+    ] },
+    // 20
     { kicker: 'Csapdák', title: 'Tipikus hibák', steps: [
       { say: 'Öt hiba, amiért pontot vonnak le! Az első: a hasonlóságot kijelented, de nem indoklod. Mindig írd oda, melyik két szög egyenlő!', show: sor('red', '1', 'indoklás nélkül nincs pont: melyik két szög, és miért?') },
       { say: 'A második: rossz a csúcsok sorrendje. ACD hasonló CBD-hez: az A párja C, a C párja B. A sorrendből olvasd ki a megfelelő oldalakat!', show: sor('red', '2', 'ACD ~ CBD:   A ↔ C,   C ↔ B,   D ↔ D   ⟶   AC ↔ CB, CD ↔ BD, AD ↔ CD') },
@@ -300,7 +330,7 @@ module.exports = {
       { say: 'A negyedik: a területarányból nem vonsz gyököt. Ha a terület a harmada, a hossz nem a harmada, hanem 1 per gyök 3-szorosa.', show: sor('red', '4', `T′ = ${tort('T', 3)}   ⟶   λ = ${tort(1, '√3')} ≈ 0,577,   nem ${tort(1, 3)}`) },
       { say: 'Az ötödik: igazolásnál közelítő értékkel számolsz. Gyökökkel számolj végig, a kerekítés nem bizonyít!', show: sor('red', '5', '„Igazolja!” ⟶ pontos értékek, gyökök, nem tizedestörtek') },
     ] },
-    // 17
+    // 21
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! Minden hasonlóság egy középpontos hasonlóság és egy egybevágóság egymásutánja. A szögek és az arányok megmaradnak.', show: sor('blue', '1', 'hasonlóság = középpontos hasonlóság + egybevágóság;   A′B′ = λ · AB') },
       { say: 'A párhuzamos szelők tételét területekkel bizonyítottuk. Ezzel osztasz fel egy szakaszt is adott arányban: m plusz n egyenlő rész, majd párhuzamos.', show: sor('green', '2', 'm : n arányú osztás: m + n egyenlő rész, majd párhuzamos') },

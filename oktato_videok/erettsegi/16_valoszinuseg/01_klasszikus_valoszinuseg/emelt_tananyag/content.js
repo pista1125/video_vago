@@ -2,7 +2,7 @@
 // A valószínűség axiómái és következményeik, sorrendes és sorrend nélküli modell, összetett kombinatorikai modellek, szimmetria-érvelés, szitaformula.
 // Hivatalos feladat nincs benne. Párja: ../emelt_feladatmegoldas. Feltételes valószínűség, függetlenség: 16.2; binomiális eloszlás: 16.3.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 20. Ábrák: ../abrak161e.js és ../../valszin.js.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, igaz, hamis, tort, alatt, cs, SZUNET, V, telj, S, TR, SZ, M, SZIN, OSSZ, KEDV, MODELL, ELL, OTLET, MIT } = require('../../kozos16');
+const { sor, lev, kiemelt, jegyzet, eredmeny, valasz, igaz, hamis, tort, alatt, cs, SZUNET, V, telj, S, TR, SZ, M, SZIN, OSSZ, KEDV, MODELL, ELL, OTLET, MIT } = require('../../kozos16');
 const X = require('../abrak161e');
 
 const K = () => V.kockak({ mezo: 'osszeg', sor: 'kék', oszlop: 'piros' });
@@ -62,16 +62,16 @@ module.exports = {
     // 5
     { kicker: 'Axiómák', title: 'Ami ebből következik', steps: [
       S('Ebből a három szabályból minden más levezethető. Nézzük az ellentett eseményt! A és a komplementere kizárja egymást, és együtt kiadják az egészet.', sor('blue', '1', 'A ∩ <span class="kom">A</span> = ∅,      A ∪ <span class="kom">A</span> = Ω')),
-      S('Tehát a valószínűségük összege 1. Ebből a komplementer valószínűsége 1 mínusz P A.', sor('purple', '2', 'P(A) + P(<span class="kom">A</span>) = 1   ⟹   P(<span class="kom">A</span>) = 1 − P(A)')),
-      S('A lehetetlen esemény a biztos ellentettje: a valószínűsége 0.', sor('green', '3', 'P(∅) = 1 − P(Ω) = 0')),
-      S('Ha A része B-nek, akkor B az A-ból és még valamiből áll. A még valami nem lehet negatív, ezért P A legfeljebb akkora, mint P B.', sor('amber', '4', 'A ⊂ B   ⟹   P(A) ≤ P(B)')),
+      S('Tehát a valószínűségük összege 1. Mindkét oldalból kivonjuk P A-t: a komplementer valószínűsége 1 mínusz P A.', lev('P(A) + P(<span class="kom">A</span>)', '1', '− P(A)'), lev('P(<span class="kom">A</span>)', '1 − P(A)')),
+      S('A lehetetlen esemény a biztos ellentettje: a valószínűsége 0.', sor('green', '2', 'P(∅) = 1 − P(Ω) = 0')),
+      S('Ha A része B-nek, akkor B az A-ból és még valamiből áll. A még valami nem lehet negatív, ezért P A legfeljebb akkora, mint P B.', sor('amber', '3', 'A ⊂ B   ⟹   P(A) ≤ P(B)')),
       S('És mivel minden esemény része omegának, egyik valószínűség sem lehet nagyobb 1-nél. Ha neked 1,2 jött ki, biztosan hibáztál!', eredmeny('0 ≤ P(A) ≤ 1, mindig!')),
     ] },
     // 6
     { kicker: 'Nem egyenlő esélyek', title: 'A cinkelt kocka', steps: [
       S('Az axiómák akkor is igazak, ha a kimenetelek nem egyenlő esélyűek. Egy cinkelt kockánál minden szám esélye arányos magával a számmal: a kettes kétszer olyan gyakori, mint az egyes, és így tovább.', TR('e', F6, 'az eloszlás: x, 2x, 3x, 4x, 5x, 6x'), sor('blue', '?', 'mennyi a hatos esélye?')),
       S('Legyen az egyes valószínűsége x. Akkor a többi 2x, 3x, egészen 6x-ig.', OTLET('P(k) = k · x')),
-      S('A hat kimenetel kizárja egymást, és együtt a biztos eseményt adja. Az összegük tehát 1: 21x egyenlő 1.', sor('purple', '1', `x + 2x + … + 6x = 21x = 1   ⟹   x = ${tort(1, 21)}`)),
+      S('A hat kimenetel kizárja egymást, és együtt a biztos eseményt adja. A valószínűségek összege tehát 1. A bal oldalt összevonjuk: 1 meg 2, egészen 6-ig, az 21, vagyis 21x egyenlő 1. Osztunk 21-gyel.', lev('x + 2x + … + 6x', '1', 'összevonás'), lev('21x', '1', ': 21'), lev('x', tort(1, 21))),
       S('A hatos esélye 6 huszonegyed, vagyis 2 heted, körülbelül 0,286.', valasz(`P(6) = ${tort(6, 21)} = ${tort(2, 7)} ≈ <b>0,286</b>`)),
       S('És a páros szám esélye? Itt tilos azt mondani, hogy 3 a 6-ból! 2 meg 4 meg 6, az 12 huszonegyed, vagyis 4 heted.', telj(jegyzet(`P(páros) = ${tort('2 + 4 + 6', 21)} = ${tort(4, 7)},   nem ${tort(3, 6)}!   Kedvező / összes csak egyenlő esélyeknél jó.`))),
     ] },

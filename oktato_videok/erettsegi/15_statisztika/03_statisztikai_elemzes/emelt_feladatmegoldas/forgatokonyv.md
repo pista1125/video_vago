@@ -144,8 +144,8 @@ a) Az 1000 milliliter 5-tel van az átlag alatt, ez két szórás.
 ▸ b) 8000-nek a 2,5 százaléka 200 doboz.
 <sub>🖥️ képernyőn: 8000 · 0,025 = 200 doboz</sub>
 
-▸ c) Három szóráson kívül 0,3 százalék van, alul a fele: 0,15. Az átlagnak tehát három szórással kell 1000 fölött lennie.
-<sub>🖥️ képernyőn: 1000 + 3 · 2,5 = 1007,5 ml</sub>
+▸ c) Három szóráson kívül 0,3 százalék van, alul a fele: 0,15. Tehát az 1000 milliliter három szórással legyen az új átlag, az m alatt. Mindkét oldalhoz hozzáadunk 7,5-öt: m egyenlő 1007,5 milliliter.
+<sub>🖥️ képernyőn: c)   m − 3 · 2,5 = 1000   | + 7,5 | m = 1007,5</sub>
 
 ▸ Tipikus hiba: az a) részre 95 százalékot írnak. De az átlagnál több tej nem baj, csak az alsó szél számít!
 <sub>🖥️ képernyőn: ✓ a) 97,5%    b) 200 doboz    c) 1007,5 ml | 95%? Akkor a túl sok tejet is hibának vetted!</sub>
@@ -178,8 +178,8 @@ a) Magyarból 12 ponttal van az átlag fölött. Ez másfél szórás.
 ▸ b) Két szórással az átlag fölött már csak a legjobb 2,5 százalék van.
 <sub>🖥️ képernyőn: (100% − 95%) : 2 = 2,5%</sub>
 
-▸ c) Magyarból is két szórás kellene: 60 meg 2-ször 8, az 76 pont.
-<sub>🖥️ képernyőn: 60 + 2 · 8 = 76 pont</sub>
+▸ c) Magyarból is két szórás kellene. Legyen a pontszám x: x mínusz 60, osztva 8-cal, az 2. Szorzunk 8-cal: x mínusz 60 egyenlő 16. Hozzáadunk 60-at: x egyenlő 76 pont.
+<sub>🖥️ képernyőn: c)   (x − 60)/(8) = 2   | · 8 | x − 60 = 16   | + 60 | x = 76</sub>
 
 ▸ A nyers pontszám önmagában semmit sem mond. Csak az átlaggal és a szórással együtt van jelentése.
 <sub>🖥️ képernyőn: ✓ a) matematikából    b) kb. 2,5%    c) 76 pont</sub>
@@ -263,8 +263,11 @@ a) Az elnök a darabot nézi: évente plusz 50 fő. Ez valóban egyenletes.
 ▸ A pénztáros a százalékot nézi: 50 a 100-hoz, 50 a 150-hez, 50 a 200-hoz. 50, 33,3 és 25 százalék. Ez valóban csökken.
 <sub>🖥️ képernyőn: pénztáros: 50%,   33,3%,   25%</sub>
 
-▸ b) Ha 2020 után k évvel a létszám 100 meg 50k, akkor a következő évi növekedés 50 osztva ezzel. Legyen kisebb, mint 0,1!
-<sub>🖥️ képernyőn: (50)/(100 + 50k)  400   ⟶   k > 8</sub>
+▸ b) 2020 után k évvel a létszám 100 meg 50k, a következő évi növekedés tehát 50 osztva ezzel. Legyen kisebb, mint 0,1! A nevező pozitív, ezért szorzunk vele, és a jel marad: 50 kisebb, mint 10 meg 5k.
+<sub>🖥️ képernyőn: b)   (50)/(100 + 50k) &lt; 0,1   | · (100 + 50k) | 50 &lt; 10 + 5k   | − 10</sub>
+
+▸ Kivonunk 10-et: 40 kisebb, mint 5k. Osztunk 5-tel: 8 kisebb, mint k.
+<sub>🖥️ képernyőn: 40 &lt; 5k   | : 5 | 8 &lt; k</sub>
 
 ▸ A legkisebb jó k a 9: 2029 végén 550 tag van, 2030-ban lesz belőle 600. Ez 9,1 százalék.
 <sub>🖥️ képernyőn: Ellenőrzés: 2030:   (50)/(550) ≈ 9,1%</sub>

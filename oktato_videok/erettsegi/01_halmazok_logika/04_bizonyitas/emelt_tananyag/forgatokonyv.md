@@ -99,8 +99,11 @@ Jöjjön a leghíresebb indirekt bizonyítás: a gyök 2 irracionális. Vagyis n
 ▸ Tegyük fel az ellenkezőjét! Legyen gyök 2 egyenlő p per q, ahol a tört már nem egyszerűsíthető. Ezt jegyezd meg, ez lesz a kulcs!
 <sub>🖥️ képernyőn: Tegyük fel:   √2 = (p)/(q)      p, q pozitív egész, a tört nem egyszerűsíthető</sub>
 
-▸ Emeljük négyzetre, és szorozzunk q négyzettel! 2q négyzet egyenlő p négyzet.
-<sub>🖥️ képernyőn: 2 = (p2)/(q2)      ⟹      2q2 = p2</sub>
+▸ Emeljük négyzetre mindkét oldalt: 2 egyenlő p négyzet per q négyzet.
+<sub>🖥️ képernyőn: √2 = (p)/(q)   | négyzetre emelés | 2 = (p²)/(q²)   | · q²</sub>
+
+▸ Szorozzunk q négyzettel! 2q négyzet egyenlő p négyzet.
+<sub>🖥️ képernyőn: 2q² = p²</sub>
 
 ▸ A bal oldal páros, tehát p négyzete is páros. Az előbb láttuk, hogy akkor p is páros.
 <sub>🖥️ képernyőn: p2 páros      ⟹      p páros:   p = 2k</sub>
@@ -111,11 +114,11 @@ Jöjjön a leghíresebb indirekt bizonyítás: a gyök 2 irracionális. Vagyis n
 
 🎙️ Hangfájl: **05**
 
-Ott tartunk, hogy p egyenlő 2k. Írjuk be az egyenletbe! 2q négyzet egyenlő 4k négyzet.
-<sub>🖥️ képernyőn: p = 2k   ⟹   2q2 = (2k)2 = 4k2</sub>
+Ott tartunk, hogy p egyenlő 2k. Írjuk be az egyenletbe p helyére! 2q négyzet egyenlő 2k a négyzeten, vagyis 4k négyzet.
+<sub>🖥️ képernyőn: 2q² = p²   | p = 2k | 2q² = (2k)²   | zárójelbontás | 2q² = 4k²   | : 2</sub>
 
-▸ Osszuk el 2-vel: q négyzet egyenlő 2k négyzet. Tehát q négyzete is páros, vagyis q is páros.
-<sub>🖥️ képernyőn: q2 = 2k2      ⟹      q is páros</sub>
+▸ Osszuk el mindkét oldalt 2-vel: q négyzet egyenlő 2k négyzet. Tehát q négyzete is páros, vagyis q is páros.
+<sub>🖥️ képernyőn: q² = 2k² | q2 páros      ⟹      q is páros</sub>
 
 ▸ De ha p is páros és q is páros, akkor a tört egyszerűsíthető 2-vel! Pedig azt mondtuk, hogy nem egyszerűsíthető.
 <sub>🖥️ képernyőn: p és q is páros   ⟹   a tört egyszerűsíthető 2-vel.   Ellentmondás!</sub>
@@ -246,10 +249,13 @@ Próbáljuk ki! Bizonyítsuk be, hogy 1 meg 2 meg 3, egészen n-ig, egyenlő n-s
 ▸ Indukciós feltevés: tegyük fel, hogy k-ra igaz.
 <sub>🖥️ képernyőn: Tegyük fel, hogy k-ra igaz:      1 + 2 + … + k = (k(k + 1))/(2)</sub>
 
-▸ Most jön az indukciós lépés: nézzük a k plusz 1-et! Az összeg az előző összeg, plusz az új tag, a k plusz 1.
-<sub>🖥️ képernyőn: 1 + 2 + … + k + (k + 1) = (k(k + 1))/(2) + (k + 1)</sub>
+▸ Most jön az indukciós lépés: nézzük a k plusz 1-et! Az első k tag összegét a feltevésből tudjuk, ehhez jön az új tag, a k plusz 1.
+<sub>🖥️ képernyőn: 1 + … + k + (k + 1) = (k(k + 1))/(2) + (k + 1)   | közös nevező</sub>
 
-▸ Emeljük ki a k plusz 1-et! Marad k meg 2 per 2. Ez pont a képlet, k helyén k plusz 1-gyel. Készen vagyunk!
+▸ Közös nevezőre hozzuk: k-szor k plusz 1, plusz 2-szer k plusz 1, per 2.
+<sub>🖥️ képernyőn: = (k(k + 1) + 2(k + 1))/(2)   | (k + 1) kiemelése</sub>
+
+▸ Emeljük ki a k plusz 1-et! Marad mellette a k plusz 2. Ez pont a képlet, k helyén k plusz 1-gyel. Készen vagyunk!
 <sub>🖥️ képernyőn: ✓ = ((k + 1)(k + 2))/(2) ✓</sub>
 
 ---
@@ -314,8 +320,11 @@ Most te jössz! Bizonyítsd be teljes indukcióval, hogy 2 az n-ediken nagyobb, 
 ▸ Feltevés: 2 a k-adikon nagyobb, mint k.
 <sub>🖥️ képernyőn: Tegyük fel:      2k &gt; k</sub>
 
-▸ Lépés: 2 a k plusz 1-ediken kétszer 2 a k-adikon. A feltevés szerint ez nagyobb, mint 2k, vagyis k meg k. És mivel k legalább 1, ez legalább k meg 1.
-<sub>🖥️ képernyőn: 2k+1 = 2 · 2k &gt; 2k = k + k ≥ k + 1 ✓</sub>
+▸ Lépés: 2 a k plusz 1-ediken kétszer 2 a k-adikon. A feltevés szerint ez nagyobb, mint 2k.
+<sub>🖥️ képernyőn: 2^(k+1) = 2 · 2^(k)   | feltevés: 2^(k) &gt; k | &gt; 2k</sub>
+
+▸ A 2k az k meg k. És mivel k legalább 1, ez legalább k meg 1.
+<sub>🖥️ képernyőn: = k + k   | k ≥ 1 | ≥ k + 1</sub>
 
 ▸ Tehát 2 a k plusz 1-ediken nagyobb, mint k plusz 1. Az állítás minden pozitív egész n-re igaz.
 <sub>🖥️ képernyőn: ✓ 2n &gt; n   minden pozitív egész n-re. ✓</sub>
@@ -386,4 +395,4 @@ Foglaljuk össze! Indirekt: feltesszük az ellenkezőjét, és ellentmondást ke
 
 ---
 
-*Becsült hossz: kb. 9 perc.*
+*Becsült hossz: kb. 10 perc.*

@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–17. dia)
+3. **A lecke** (02–21. dia)
 
 ---
 
@@ -141,8 +141,11 @@ Az AB szakasz 24 centi. A T belső pont 3 az 5-höz osztja. De van az AB egyenes
 ▸ Ez a külső osztópont, K. Az A-hoz van közelebb, ezért az A-n túl fekszik. A KB szakasz 24-gyel hosszabb, mint a KA.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | KB = KA + 24</sub>
 
-▸ Az aránypár: KA per KA plusz 24 egyenlő háromötöd. Ebből 5-ször KA egyenlő 3-szor KA plusz 72, és KA egyenlő 36 centi.
-<sub>🖥️ képernyőn: (KA)/(KA + 24) = (3)/(5)   ⟶   5·KA = 3·KA + 72   ⟶   KA = 36 cm</sub>
+▸ Az aránypár: KA per KA plusz 24 egyenlő háromötöd. Szorzok mindkét nevezővel: 5-ször KA egyenlő 3-szor KA plusz 24.
+<sub>🖥️ képernyőn: (KA)/(KA + 24) = (3)/(5)   | · 5(KA + 24) | 5 · KA = 3 · (KA + 24)   | zárójelbontás</sub>
+
+▸ Felbontom a zárójelet: 5-ször KA egyenlő 3-szor KA plusz 72. Kivonok 3-szor KA-t: 2-ször KA egyenlő 72. Osztok 2-vel: KA egyenlő 36 centi.
+<sub>🖥️ képernyőn: 5 · KA = 3 · KA + 72   | − 3 · KA | 2 · KA = 72   | : 2 | KA = 36</sub>
 
 ▸ Ellenőrzés: KB 60 centi, és 36 a 60-hoz tényleg 3 az 5-höz. A szögfelezőtételnél, a 11.2-es emelt videóban, a belső osztópontot használtuk.
 <sub>🖥️ képernyőn: Ellenőrzés: 36 : 60 = 3 : 5 ✓ | „Az AB szakasz pontja”: 1 megoldás.   „Az AB egyenes pontja”: 2 megoldás (ha az arány nem 1 : 1)!</sub>
@@ -162,8 +165,11 @@ Jöjjön a szóbeli egyik kedvence! Az ABC háromszög a C-nél derékszögű, a
 ▸ Az ACD és a CBD háromszögnek tehát ugyanazok a szögei: hasonlók. Írjuk fel az alfával szemközti és az alfa melletti befogó arányát mindkettőben!
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ACD ~ CBD   (két-két szögük egyenlő)</sub>
 
-▸ A bal oldali háromszögben ez m per q, a jobb oldaliban p per m. Keresztbe szorozva: m négyzet egyenlő p-szer q. Kész!
-<sub>🖥️ képernyőn: (α-val szemközti)/(α melletti):   (m)/(q) = (p)/(m) | m2 = p · q   ∎</sub>
+▸ A bal oldali háromszögben ez m per q, a jobb oldaliban p per m. A kettő egyenlő.
+<sub>🖥️ képernyőn: az α-val szemközti és az α melletti befogó aránya: | (m)/(q) = (p)/(m)   | · m · q</sub>
+
+▸ Szorzok m-mel és q-val: a bal oldalon m négyzet, a jobb oldalon p-szer q marad. Kész!
+<sub>🖥️ képernyőn: m² = p · q | m2 = p · q   ∎</sub>
 
 ---
 
@@ -174,29 +180,47 @@ Jöjjön a szóbeli egyik kedvence! Az ABC háromszög a C-nél derékszögű, a
 A befogótételhez a nagy háromszög is kell. Segít, ha a három háromszöget kirajzolod egymás mellé, ugyanabban az állásban, és ráírod az oldalakat.
 <sub>🖥️ képernyőn: [ábra: a három hasonló derékszögű háromszög egymás mellett, azonos állásban] | [ábra: új rész megjelenik]</sub>
 
-▸ ABC hasonló CBD-hez. Az alfával szemközti befogó és az átfogó aránya: a per c, illetve p per a. Ebből a négyzet egyenlő c-szer p.
-<sub>🖥️ képernyőn: ABC ~ CBD:   (a)/(c) = (p)/(a)   ⟶   a2 = c · p</sub>
+▸ ABC hasonló CBD-hez. Az alfával szemközti befogó és az átfogó aránya: a per c, illetve p per a. Szorzok a-val és c-vel: a négyzet egyenlő c-szer p.
+<sub>🖥️ képernyőn: ABC ~ CBD:   α-val szemközti befogó és átfogó aránya | (a)/(c) = (p)/(a)   | · a · c | a² = c · p</sub>
 
-▸ ABC hasonló ACD-hez. Az alfa melletti befogó és az átfogó aránya: b per c, illetve q per b. Ebből b négyzet egyenlő c-szer q.
-<sub>🖥️ képernyőn: ABC ~ ACD:   (b)/(c) = (q)/(b)   ⟶   b2 = c · q</sub>
+---
 
-▸ Ha elosztod a kettőt egymással, egy hasznos következmény jön ki: a vetületek aránya a befogók arányának négyzete.
-<sub>🖥️ képernyőn: (p)/(q) = (a2)/(b2)      pl. a : b = 2 : 3   ⟶   p : q = 4 : 9</sub>
+## 09. dia – A befogótétel a másik befogóra
+
+🎙️ Hangfájl: **09**
+
+ABC hasonló ACD-hez. Az alfa melletti befogó és az átfogó aránya: b per c, illetve q per b. Szorzok b-vel és c-vel: b négyzet egyenlő c-szer q.
+<sub>🖥️ képernyőn: [ábra: a három hasonló derékszögű háromszög egymás mellett, azonos állásban] | [ábra: új rész megjelenik] | ABC ~ ACD:   α melletti befogó és átfogó aránya | (b)/(c) = (q)/(b)   | · b · c | b² = c · q</sub>
 
 ▸ Szóbelin mondd is ki, melyik két szög egyenlő és miért! E nélkül a hasonlóság csak állítás, nem bizonyítás.
 <sub>🖥️ képernyőn: A bizonyítás lelke az indoklás: melyik két szög egyenlő, és miért?</sub>
 
 ---
 
-## 09. dia – Pitagorasz-tétel a befogótételből
+## 10. dia – A vetületek aránya
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **10**
+
+Oszd el egymással a két befogótételt! a négyzet per b négyzet egyenlő c-szer p per c-szer q. A c-vel egyszerűsítek: p per q marad.
+<sub>🖥️ képernyőn: [ábra: a három hasonló derékszögű háromszög egymás mellett, azonos állásban] | [ábra: új rész megjelenik] | (a²)/(b²) = (c · p)/(c · q)   | egyszerűsítés c-vel | (a²)/(b²) = (p)/(q)</sub>
+
+▸ Hasznos következmény: a vetületek aránya a befogók arányának négyzete. Például ha a befogók aránya 2 a 3-hoz, a vetületeké 4 a 9-hez.
+<sub>🖥️ képernyőn: pl. a : b = 2 : 3   ⟶   p : q = 4 : 9</sub>
+
+---
+
+## 11. dia – Pitagorasz-tétel a befogótételből
+
+🎙️ Hangfájl: **11**
 
 A Pitagorasz-tételt a 11.2-es emelt videóban átdarabolással bizonyítottuk. Most két sorban kijön a befogótételből!
 <sub>🖥️ képernyőn: [ábra: az átfogóra rajzolt négyzet, amelyet a magasság egyenese két téglalapra bont] | a2 = c · p      és      b2 = c · q</sub>
 
-▸ Add össze a két egyenletet! a négyzet plusz b négyzet egyenlő c-szer p plusz c-szer q. Emeld ki a c-t! p plusz q éppen az átfogó.
-<sub>🖥️ képernyőn: a2 + b2 = c·p + c·q = c·(p + q) = c · c</sub>
+▸ Add össze a két egyenletet! a négyzet plusz b négyzet egyenlő c-szer p plusz c-szer q. Emeld ki a c-t: c-szer p plusz q.
+<sub>🖥️ képernyőn: a² + b² = c · p + c · q   | kiemelés | a² + b² = c · (p + q)   | p + q = c</sub>
+
+▸ De p plusz q éppen az átfogó, a c. Így c-szer c áll a jobb oldalon.
+<sub>🖥️ képernyőn: a² + b² = c · c</sub>
 
 ▸ Tehát a négyzet plusz b négyzet egyenlő c négyzet.
 <sub>🖥️ képernyőn: a2 + b2 = c2   ∎</sub>
@@ -209,9 +233,9 @@ A Pitagorasz-tételt a 11.2-es emelt videóban átdarabolással bizonyítottuk. 
 
 ---
 
-## 10. dia – Mértani közép szerkesztése
+## 12. dia – Mértani közép szerkesztése
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **12**
 
 Hogyan szerkesztenél pontosan gyök 10 hosszú szakaszt? A 10 az 5-ször 2. Mérj fel egymás mellé egy 5 és egy 2 egységes szakaszt!
 <sub>🖥️ képernyőn: [ábra: félkör az 5 + 2 egység hosszú átmérő fölött, a D-ben állított merőleges hossza √10] | √10 = √(5 · 2):   AD = 5,   DB = 2</sub>
@@ -219,8 +243,11 @@ Hogyan szerkesztenél pontosan gyök 10 hosszú szakaszt? A 10 az 5-ször 2. Mé
 ▸ Rajzolj félkört az AB fölé! A Thalész-tétel miatt a félkör minden pontjából derékszögben látszik az AB.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | Thalész-félkör az AB = 7 átmérő fölött</sub>
 
-▸ A D-ben állíts merőlegest! Ahol a félkört metszi, ott a C pont. Az ABC háromszög derékszögű, tehát a CD magasságra igaz a magasságtétel: a hossza gyök 10.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | CD = √(5 · 2) = √10 ≈ 3,16</sub>
+▸ A D-ben állíts merőlegest! Ahol a félkört metszi, ott a C pont. Az ABC háromszög derékszögű, tehát a CD magasságra igaz a magasságtétel: CD négyzet egyenlő 5-ször 2, az 10.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | CD² = 5 · 2 | CD² = 10   | √   (CD &gt; 0)</sub>
+
+▸ Gyököt vonok: CD egyenlő gyök 10. Ezt kerestük! Körülbelül 3,16.
+<sub>🖥️ képernyőn: CD = √10 | CD = √10 ≈ 3,16</sub>
 
 ▸ És egy szép ráadás: a CD sosem hosszabb a sugárnál. A sugár a két szakasz számtani közepe, a CD a mértani közepe. Tehát a mértani közép legfeljebb akkora, mint a számtani.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | √(p · q) ≤ (p + q)/(2)</sub>
@@ -230,9 +257,9 @@ Hogyan szerkesztenél pontosan gyök 10 hosszú szakaszt? A 10 az 5-ször 2. Mé
 
 ---
 
-## 11. dia – A trapéz négy háromszöge
+## 13. dia – A trapéz négy háromszöge
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **13**
 
 Egy trapéz alapjai 18 és 12, a magassága 10 centi. Az átlók négy háromszögre bontják. Mekkora a területük?
 <sub>🖥️ képernyőn: [ábra: trapéz az átlókkal, a szárak meghosszabbítása az E pontban] | AB = 18,   CD = 12,   m = 10 cm</sub>
@@ -240,20 +267,38 @@ Egy trapéz alapjai 18 és 12, a magassága 10 centi. Az átlók négy háromsz�
 ▸ Az alapokon lévő két háromszög hasonló, az arány 3 a 2-höz. A magasságuk 6 és 4, a területük 54 és 24 négyzetcenti. Az arányuk 9 a 4-hez, ahogy vártuk.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | λ = (3)/(2):   (18 · 6)/(2) = 54,   (12 · 4)/(2) = 24 cm2</sub>
 
-▸ A két oldalsó háromszög területe egyenlő! Az ABC és az ABD háromszög ugyanis egyforma területű, és mindkettőből ugyanazt az ABM-et vesszük el. 90 mínusz 54 az 36.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T(ABC) = T(ABD) = 90   ⟶   T(BCM) = T(ADM) = 90 − 54 = 36 cm2</sub>
+▸ A két oldalsó háromszög területe egyenlő! Az ABC és az ABD háromszög ugyanis egyforma területű, 18-szor 10 per 2, vagyis 90, és mindkettőből ugyanazt az ABM-et vesszük el.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T(ABC) = T(ABD) = (18 · 10)/(2) = 90</sub>
+
+▸ A BCM területe tehát 90 mínusz 54, az 36 négyzetcenti, és az ADM is ugyanennyi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T(BCM) = T(ABC) − T(ABM) | T(BCM) = 90 − 54 | T(BCM) = 36</sub>
 
 ▸ És a 36 éppen az 54 és a 24 mértani közepe! Ez minden trapézra igaz.
 <sub>🖥️ képernyőn: Toldalsó = √(T₁ · T₂) = √(54 · 24) = 36</sub>
 
-▸ Ha a szárakat meghosszabbítod az E pontig, egy A-alakot kapsz. Az E távolsága a CD-től legyen h: h per h plusz 10 egyenlő 12 per 18, ebből h egyenlő 20 centi.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (h)/(h + 10) = (12)/(18) = (2)/(3)   ⟶   3h = 2h + 20   ⟶   h = 20 cm</sub>
+---
+
+## 14. dia – A trapéz szárainak metszéspontja
+
+🎙️ Hangfájl: **14**
+
+Ha a szárakat meghosszabbítod az E pontig, egy A-alakot kapsz. Az E távolsága a CD-től legyen h. A kis háromszög magassága h, a nagyé h plusz 10.
+<sub>🖥️ képernyőn: [ábra: trapéz az átlókkal, a szárak meghosszabbítása az E pontban] | [ábra: új rész megjelenik] | ECD ~ EBA:   magasságok h és h + 10</sub>
+
+▸ A magasságok aránya az alapok aránya: h per h plusz 10 egyenlő 12 per 18, egyszerűsítve kétharmad.
+<sub>🖥️ képernyőn: (h)/(h + 10) = (12)/(18)   | egyszerűsítés 6-tal | (h)/(h + 10) = (2)/(3)   | · 3(h + 10)</sub>
+
+▸ Szorzok a nevezőkkel: 3h egyenlő 2-szer h plusz 10. Felbontom a zárójelet: 3h egyenlő 2h plusz 20. Kivonok 2h-t: h egyenlő 20.
+<sub>🖥️ képernyőn: 3h = 2(h + 10)   | zárójelbontás | 3h = 2h + 20   | − 2h | h = 20</sub>
+
+▸ Az E pont tehát 20 centire van a rövidebb alaptól.
+<sub>🖥️ képernyőn: ✓ h = 20 cm</sub>
 
 ---
 
-## 12. dia – Háromszögbe írt négyzet
+## 15. dia – Háromszögbe írt négyzet
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **15**
 
 Egy hegyesszögű háromszög alapja 12, a magassága 8 centi. Írj bele négyzetet úgy, hogy az egyik oldala az alapon legyen! Mekkora a négyzet oldala?
 <sub>🖥️ képernyőn: [ábra: hegyesszögű háromszögbe írt négyzet, egyik oldala az AB alapon] | c = 12 cm,   m = 8 cm,   x = ?</sub>
@@ -261,35 +306,41 @@ Egy hegyesszögű háromszög alapja 12, a magassága 8 centi. Írj bele négyze
 ▸ Az S, R oldal párhuzamos az alappal. A felső kis háromszög tehát hasonló az egészhez. Az alapja x, a magassága 8 mínusz x.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | SR ∥ AB   ⟶   SRC ~ ABC;   a kicsi magassága 8 − x</sub>
 
-▸ Az alapok aránya egyenlő a magasságok arányával: x per 12 egyenlő 8 mínusz x per 8. Ebből 20x egyenlő 96, és x egyenlő 4,8 centi.
-<sub>🖥️ képernyőn: (x)/(12) = (8 − x)/(8)   ⟶   8x = 96 − 12x   ⟶   20x = 96 | ✓ x = 4,8 cm</sub>
+▸ Az alapok aránya egyenlő a magasságok arányával: x per 12 egyenlő 8 mínusz x per 8. Szorzok 12-vel és 8-cal: 8x egyenlő 12-ször 8 mínusz x.
+<sub>🖥️ képernyőn: (x)/(12) = (8 − x)/(8)   | · 12 · 8 | 8x = 12(8 − x)   | zárójelbontás</sub>
+
+▸ Felbontom a zárójelet: 8x egyenlő 96 mínusz 12x. Hozzáadok 12x-et: 20x egyenlő 96. Osztok 20-szal: x egyenlő 4,8 centi.
+<sub>🖥️ képernyőn: 8x = 96 − 12x   | + 12x | 20x = 96   | : 20 | x = 4,8 | ✓ x = 4,8 cm</sub>
 
 ▸ Betűkkel ugyanígy: x egyenlő c-szer m per c plusz m. Téglalapnál is ez a módszer: a felső háromszög hasonlósága adja az összefüggést a két oldal között.
 <sub>🖥️ képernyőn: x = (c · m)/(c + m)      ((12 · 8)/(20) = 4,8 ✓)</sub>
 
 ---
 
-## 13. dia – A videó eleji fejtörő: félbevágni a tortát
+## 16. dia – A videó eleji fejtörő: félbevágni a tortát
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **16**
 
 És itt a videó eleji kérdés! Hol vágd el a háromszög alakú tortát az alapjával párhuzamosan, hogy két egyforma rész legyen? Ha a magasság felénél vágsz, a felső rész csak negyed akkora: egyketted a négyzeten.
 <sub>🖥️ képernyőn: [ábra: háromszög alakú torta, a felénél és a 70,7 százalékánál húzott vágással] | [ábra: új rész megjelenik] | a felénél:   ((1)/(2))2 = (1)/(4) – a csúcs csak a negyede</sub>
 
 ▸ Legyen a vágás a csúcstól d távolságra, az egész magasság m! A levágott háromszög hasonló az egészhez, az arány d per m. A területarány ennek a négyzete, és ez legyen egyketted.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | λ = (d)/(m),      λ2 = (1)/(2)</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | λ = (d)/(m),   területarány: λ2 | ((d)/(m))² = (1)/(2)   | √</sub>
 
-▸ Tehát d per m egyenlő 1 per gyök 2, körülbelül 0,707. A csúcstól a magasság 70,7 százalékánál kell vágni!
-<sub>🖥️ képernyőn: ✓ d = (m)/(√2) ≈ 0,707 · m</sub>
+▸ Gyököt vonok: d per m egyenlő 1 per gyök 2. Szorzok m-mel: d egyenlő m per gyök 2.
+<sub>🖥️ képernyőn: (d)/(m) = (1)/(√2)   | · m | d = (m)/(√2)</sub>
+
+▸ Az 1 per gyök 2 körülbelül 0,707. A csúcstól a magasság 70,7 százalékánál kell vágni!
+<sub>🖥️ képernyőn: ✓ d ≈ 0,707 · m</sub>
 
 ▸ Ha a torta magassága 20 centi, a csúcstól 14,1 centire vágj!
 <sub>🖥️ képernyőn: m = 20 cm:   d = 20 : √2 ≈ 14,1 cm</sub>
 
 ---
 
-## 14. dia – A harmadik hatvány: hasonló testek
+## 17. dia – A harmadik hatvány: hasonló testek
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **17**
 
 A hosszak lambdaszorosak, a területek lambda négyzetszeresek, a térfogatok pedig lambda köbszörösek. Egy 12 centi magas, 540 köbcentis kúpot a csúcstól 8 centire elvágunk az alappal párhuzamosan.
 <sub>🖥️ képernyőn: [ábra: kúp, a csúcstól 8 centire az alaplappal párhuzamos síkkal elvágva] | hossz: λ      terület, felszín: λ2      térfogat: λ3</sub>
@@ -298,7 +349,7 @@ A hosszak lambdaszorosak, a területek lambda négyzetszeresek, a térfogatok pe
 <sub>🖥️ képernyőn: λ = (8)/(12) = (2)/(3)</sub>
 
 ▸ A térfogata a kétharmad köbe, vagyis 8 huszonheted: 540-nek a 8 huszonhetede 160 köbcenti.
-<sub>🖥️ képernyőn: Vkis = ((2)/(3))3 · 540 = (8)/(27) · 540 = 160 cm3</sub>
+<sub>🖥️ képernyőn: Vkis = ((2)/(3))³ · 540 | Vkis = (8)/(27) · 540 | Vkis = 160</sub>
 
 ▸ A csonkakúp a maradék: 540 mínusz 160, az 380 köbcenti.
 <sub>🖥️ képernyőn: Vcsonka = 540 − 160 = 380 cm3</sub>
@@ -308,9 +359,9 @@ A hosszak lambdaszorosak, a területek lambda négyzetszeresek, a térfogatok pe
 
 ---
 
-## 15. dia – Most te jössz!
+## 18. dia – Most te jössz!
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **18**
 
 Most te jössz! Az a) részben egy trapéz alapjai 15 és 6 centi, a területe 98 négyzetcenti. Mekkora a négy háromszög, amelyre az átlók bontják? A b) részben bizonyítsd be, hogy a derékszögű háromszögben 1 per m négyzet egyenlő 1 per a négyzet plusz 1 per b négyzet! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★★: a)  Egy trapéz alapjai 15 cm és 6 cm, területe 98 cm². Mekkora a négy háromszög területe, amelyekre az átlók bontják?
@@ -320,20 +371,35 @@ b)  Bizonyítsd be: ha a derékszögű háromszög befogói a és b, az átfogó
 ▸ Az a) részben a lambda 5 a 2-höz, a két alapon lévő háromszög területe 25 rész és 4 rész. Az oldalsóak a mértani közép: 25-ször 4 gyöke, 10-10 rész.
 <sub>🖥️ képernyőn: λ = (15)/(6) = (5)/(2):   területek 25, 4, 10, 10 rész   (√(25 · 4) = 10)</sub>
 
-▸ Az összesen 49 rész. Egy rész 98 per 49, az 2 négyzetcenti. A területek: 50, 8, 20 és 20 négyzetcenti.
-<sub>🖥️ képernyőn: 1 rész = 98 : 49 = 2   ⟶   50, 8, 20, 20 cm2</sub>
+▸ Az összesen 49 rész, és ez 98 négyzetcenti. Osztok 49-cel: egy rész 2 négyzetcenti.
+<sub>🖥️ képernyőn: 49 rész = 98   | : 49 | 1 rész = 2</sub>
 
-▸ A b) részben írd be a jobb oldalba a befogótételt: 1 per c p plusz 1 per c q. Közös nevezőn: q plusz p per c-szer p-szer q.
-<sub>🖥️ képernyőn: (1)/(a2) + (1)/(b2) = (1)/(c·p) + (1)/(c·q) = (q + p)/(c·p·q) = (c)/(c·p·q)</sub>
-
-▸ p plusz q az c, egyszerűsítünk: 1 per p q marad, és a magasságtétel szerint p-szer q éppen m négyzet. Kész! Például a 6, 8, 10-es háromszögnél m 4,8.
-<sub>🖥️ képernyőn: = (1)/(p·q) = (1)/(m2)   ∎      (6, 8, 10: (1)/(36) + (1)/(64) = (1)/(4,8²) ✓)</sub>
+▸ A területek tehát: 50, 8, 20 és 20 négyzetcenti.
+<sub>🖥️ képernyőn: ✓ a) 50, 8, 20, 20 cm2</sub>
 
 ---
 
-## 16. dia – Tipikus hibák
+## 19. dia – Most te jössz! – b) a bizonyítás
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **19**
+
+A b) részben a jobb oldalból indulunk ki. A befogótétel szerint a négyzet c-szer p, b négyzet c-szer q. Írd be ezeket!
+<sub>🖥️ képernyőn: bizonyítandó: (1)/(a2) + (1)/(b2) = (1)/(m2) | (1)/(a²) + (1)/(b²) = (1)/(c · p) + (1)/(c · q)   | közös nevező</sub>
+
+▸ Közös nevezőre hozok: a számláló q plusz p, a nevező c-szer p-szer q. De p plusz q az c.
+<sub>🖥️ képernyőn: = (q + p)/(c · p · q)   | p + q = c | = (c)/(c · p · q)   | egyszerűsítés c-vel</sub>
+
+▸ Egyszerűsítek c-vel: 1 per p-szer q marad. A magasságtétel szerint p-szer q éppen m négyzet. Kész!
+<sub>🖥️ képernyőn: = (1)/(p · q)   | p · q = m² | = (1)/(m²)</sub>
+
+▸ Például a 6, 8, 10-es háromszögnél m 4,8, és 1 per 36 plusz 1 per 64 tényleg 1 per 4,8 a négyzeten.
+<sub>🖥️ képernyőn: 6, 8, 10:   (1)/(36) + (1)/(64) = (1)/(4,8²) ✓</sub>
+
+---
+
+## 20. dia – Tipikus hibák
+
+🎙️ Hangfájl: **20**
 
 Öt hiba, amiért pontot vonnak le! Az első: a hasonlóságot kijelented, de nem indoklod. Mindig írd oda, melyik két szög egyenlő!
 <sub>🖥️ képernyőn: indoklás nélkül nincs pont: melyik két szög, és miért?</sub>
@@ -352,9 +418,9 @@ b)  Bizonyítsd be: ha a derékszögű háromszög befogói a és b, az átfogó
 
 ---
 
-## 17. dia – Mit vigyél magaddal?
+## 21. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **21**
 
 Foglaljuk össze! Minden hasonlóság egy középpontos hasonlóság és egy egybevágóság egymásutánja. A szögek és az arányok megmaradnak.
 <sub>🖥️ képernyőn: hasonlóság = középpontos hasonlóság + egybevágóság;   A′B′ = λ · AB</sub>
@@ -373,4 +439,4 @@ Foglaljuk össze! Minden hasonlóság egy középpontos hasonlóság és egy egy
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 14 perc.*

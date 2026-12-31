@@ -123,8 +123,11 @@ Egy cégnél a dolgozók 60 százaléka beszél angolul, 45 százaléka németü
 ▸ Ha összeadod a két esélyt, a metszetet kétszer veszed. Ezért egyszer le kell vonni.
 <sub>🖥️ képernyőn: Összeadási tétel: P(A ∪ B) = P(A) + P(B) − P(A ∩ B)</sub>
 
-▸ Rendezd a metszetre! 0,6 meg 0,45 mínusz 0,8, az 0,25.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | [ábra: kiszíneződik] | 0,6 + 0,45 − 0,8 = 0,25</sub>
+▸ Írd be a számokat: 0,8 egyenlő 0,6 meg 0,45 mínusz a metszet esélye, jelölje ezt m. Hozzáadunk m-et, és összevonunk: 0,8 meg m egyenlő 1,05.
+<sub>🖥️ képernyőn: 0,8 = 0,6 + 0,45 − m   | + m | 0,8 + m = 1,05   | − 0,8</sub>
+
+▸ Kivonunk 0,8-et: a metszet esélye 0,25.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | [ábra: kiszíneződik] | m = 0,25</sub>
 
 ▸ Innen minden rész megvan: csak angolul 0,35, csak németül 0,2, egyiken sem 0,2.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | Ellenőrzés: 0,35 + 0,25 + 0,2 + 0,2 = 1</sub>

@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–18. dia)
+3. **A lecke** (02–20. dia)
 
 ---
 
@@ -81,14 +81,17 @@ Egy hegyesszög tangense három negyed. Mennyi a szinusza és a koszinusza, szá
 ▸ A tangens csak arány, tehát választhatod a szemközti befogót 3-nak, a mellettit 4-nek.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | szemközti: 3,   melletti: 4</sub>
 
-▸ Az átfogó Pitagorasszal 5.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | átfogó: √(32 + 42) = 5</sub>
+▸ Az átfogó Pitagorasszal jön: c négyzet egyenlő 3 négyzet plusz 4 négyzet, ez 25. Gyököt vonunk: az átfogó 5.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | c² = 3² + 4² = 25   | √   (c &gt; 0) | c = 5</sub>
 
 ▸ Leolvasod: a szinusz három ötöd, a koszinusz négy ötöd. Pontosan, kerekítés nélkül.
 <sub>🖥️ képernyőn: ✓ sin α = (3)/(5),   cos α = (4)/(5)</sub>
 
-▸ Ugyanez képlettel: az a négyzet plusz b négyzet egyenlő c négyzetet oszd el c négyzettel! Így a szinusz és a koszinusz négyzetének összege 1.
-<sub>🖥️ képernyőn: a2 + b2 = c2   ⟶   sin2α + cos2α = 1</sub>
+▸ Ugyanez képlettel: az a négyzet plusz b négyzet egyenlő c négyzet egyenletet oszd el c négyzettel!
+<sub>🖥️ képernyőn: a² + b² = c²   | : c² | (a²)/(c²) + (b²)/(c²) = 1</sub>
+
+▸ Az a per c a szinusz, a b per c a koszinusz. Így a szinusz és a koszinusz négyzetének összege 1.
+<sub>🖥️ képernyőn: sin²α + cos²α = 1</sub>
 
 ---
 
@@ -106,10 +109,13 @@ A 30, 60, 90 fokos háromszögből a 15 fok is kijön! Itt van az ismert hároms
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | külső szög: 30° = 15° + 15°</sub>
 
 ▸ A nagy derékszögű háromszögben a 15 fokkal szemben 1 van, mellette 2 plusz gyök 3.
-<sub>🖥️ képernyőn: tg 15° = (1)/(2 + √3)</sub>
+<sub>🖥️ képernyőn: tg 15° = (1)/(2 + √3)   | bővítünk (2 − √3)-mal</sub>
 
 ▸ Gyöktelenítsd a nevezőt: bővíts 2 mínusz gyök 3-mal! A nevező 4 mínusz 3, vagyis 1.
-<sub>🖥️ képernyőn: ✓ tg 15° = (2 − √3)/((2 + √3)(2 − √3)) = 2 − √3 ≈ 0,268</sub>
+<sub>🖥️ képernyőn: = (2 − √3)/((2 + √3)(2 − √3)) = (2 − √3)/(4 − 3)</sub>
+
+▸ Marad 2 mínusz gyök 3, körülbelül 0,268.
+<sub>🖥️ képernyőn: ✓ tg 15° = 2 − √3 ≈ 0,268</sub>
 
 ▸ Ez egy hasznos fogás: egyenlő szárú háromszöggel meg tudsz felezni egy szöget.
 <sub>🖥️ képernyőn: Szögfelezés: hosszabbítsd meg a befogót az átfogóval!</sub>
@@ -138,9 +144,12 @@ A 45 fokos háromszög átfogója gyök 2. Ennyivel hosszabbítjuk meg a befogó
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | D-nél: 45° : 2 = 22,5°</sub>
 
 ▸ A tangens 1 per 1 plusz gyök 2.
-<sub>🖥️ képernyőn: tg 22,5° = (1)/(1 + √2)</sub>
+<sub>🖥️ képernyőn: tg 22,5° = (1)/(√2 + 1)   | bővítünk (√2 − 1)-gyel</sub>
 
-▸ Gyöktelenítve gyök 2 mínusz 1, körülbelül 0,414.
+▸ Bővítünk gyök 2 mínusz 1-gyel: a nevező 2 mínusz 1, vagyis 1.
+<sub>🖥️ képernyőn: = (√2 − 1)/((√2 + 1)(√2 − 1)) = (√2 − 1)/(2 − 1)</sub>
+
+▸ A tangens gyök 2 mínusz 1, körülbelül 0,414.
 <sub>🖥️ képernyőn: ✓ tg 22,5° = √2 − 1 ≈ 0,414</sub>
 
 ▸ Ha 0,5-öt írtál, a 45 fok tangensét felezted. A szög fele nem jelenti a tangens felét!
@@ -155,16 +164,16 @@ A 45 fokos háromszög átfogója gyök 2. Ennyivel hosszabbítjuk meg a befogó
 Hogyan mérsz meg egy hegyet, ha nem tudod, milyen messze van alattad a talppontja? Mérj két helyről!
 <sub>🖥️ képernyőn: [ábra: torony két mérőpontból, az emelkedési szögek α és β]</sub>
 
-▸ A közelebbi B pontból béta szögben látod a csúcsot. A talppont távolsága ismeretlen, legyen x.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | BTC∆:   x = (h)/(tg β)</sub>
+▸ A közelebbi B pontból béta szögben látod a csúcsot. A talppont távolsága ismeretlen, legyen x. A tangens béta h per x. Szorzunk x-szel, osztunk tangens bétával: x egyenlő h per tangens béta.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | tg β = (h)/(x)   | · x,  : tg β | x = (h)/(tg β)</sub>
 
-▸ A távolabbi A pontból alfa szögben látod. Itt a melletti befogó d plusz x.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ATC∆:   d + x = (h)/(tg α)</sub>
+▸ A távolabbi A pontból alfa szögben látod. Itt a melletti befogó d plusz x. Ugyanígy rendezve d plusz x egyenlő h per tangens alfa.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | tg α = (h)/(d + x)   | · (d + x),  : tg α | d + x = (h)/(tg α)</sub>
 
-▸ Vond ki az elsőt a másodikból: az x kiesik!
-<sub>🖥️ képernyőn: d = (h)/(tg α) − (h)/(tg β)</sub>
+▸ Vond ki az elsőt a másodikból: az x kiesik! A jobb oldalon mindkét tagban ott a h, kiemeljük.
+<sub>🖥️ képernyőn: d = (h)/(tg α) − (h)/(tg β)   | kiemelés | d = h · ((1)/(tg α) − (1)/(tg β))   | : ( … )</sub>
 
-▸ Kiemeled a h-t, és osztasz a zárójellel. Ezt a képletet nem kell megtanulnod, a menetet viszont igen: két tangens, egy közös magasság.
+▸ Végül osztasz a zárójellel. Ezt a képletet nem kell megtanulnod, a menetet viszont igen: két tangens, egy közös magasság.
 <sub>🖥️ képernyőn: h = (d)/(1—tg α) − (1)/(tg β)</sub>
 
 ---
@@ -176,14 +185,14 @@ Hogyan mérsz meg egy hegyet, ha nem tudod, milyen messze van alattad a talppont
 Egy torony csúcsát az A pontból 26 fokos, a 60 méterrel közelebbi B pontból 41 fokos emelkedési szögben látjuk. Milyen magas?
 <sub>🖥️ képernyőn: [ábra: torony, A-ból 26 fok, B-ből 41 fok, AB = 60 m] | [ábra: új rész megjelenik]</sub>
 
-▸ Felírjuk a két tangenst, és kivonjuk őket.
-<sub>🖥️ képernyőn: 60 = h · ((1)/(tg 26°) − (1)/(tg 41°))</sub>
+▸ Felírjuk a két tangenst, és kivonjuk őket. A zárójel értéke körülbelül 0,8999.
+<sub>🖥️ képernyőn: 60 = h · ((1)/(tg 26°) − (1)/(tg 41°)) | 60 ≈ h · 0,8999   | : 0,8999</sub>
 
-▸ A zárójel értéke körülbelül 0,8999, a magasság 66,7 méter.
-<sub>🖥️ képernyőn: h ≈ 60 : 0,8999 ≈ 66,7 m</sub>
+▸ Osztunk vele: a magasság 66,7 méter.
+<sub>🖥️ képernyőn: 66,7 m ≈ h</sub>
 
-▸ A B pont távolsága h per tangens 41 fok, 76,7 méter.
-<sub>🖥️ képernyőn: x = (h)/(tg 41°) ≈ 76,7 m</sub>
+▸ A B pont távolsága h per tangens 41 fok, vagyis 66,67 osztva 0,8693-mal. Ez 76,7 méter.
+<sub>🖥️ képernyőn: x = (h)/(tg 41°) ≈ (66,67)/(0,8693) | x ≈ 76,7 m</sub>
 
 ▸ Ellenőrzés az A pontból: 66,7 per 136,7, ennek a szöge 26 fok. Stimmel!
 <sub>🖥️ képernyőn: Ellenőrzés: tg α = (66,67)/(60 + 76,70) ≈ 0,4877   ⟶   α ≈ 26° ✓</sub>
@@ -204,13 +213,13 @@ Milyen széles a folyó? Az egyik parton kijelölsz két pontot, 80 méterre egy
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | h: C távolsága az AB partvonaltól</sub>
 
 ▸ Itt a T talppont a két mérőpont között van, ezért a két távolság összege a 80.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AT + TB = 80 (most összeadunk!)</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 80 = AT + TB   | most összeadunk!</sub>
 
-▸ A két befogó: h per tangens 52, és h per tangens 67.
-<sub>🖥️ képernyőn: h · ((1)/(tg 52°) + (1)/(tg 67°)) = 80</sub>
+▸ A két befogó: h per tangens 52, és h per tangens 67. A h-t kiemeljük.
+<sub>🖥️ képernyőn: 80 = (h)/(tg 52°) + (h)/(tg 67°)   | kiemelés | 80 = h · ((1)/(tg 52°) + (1)/(tg 67°))</sub>
 
-▸ A zárójel 1,2058, a folyó tehát körülbelül 66,3 méter széles.
-<sub>🖥️ képernyőn: ✓ h ≈ 66,3 m</sub>
+▸ A zárójel 1,2058. Osztunk vele: a folyó körülbelül 66,3 méter széles.
+<sub>🖥️ képernyőn: 80 ≈ h · 1,2058   | : 1,2058 | ✓ h ≈ 66,3 m</sub>
 
 ▸ Nem képletet választasz, hanem ábrát nézel: a talppont kívül van, akkor kivonás, belül van, akkor összeadás.
 <sub>🖥️ képernyőn: T kívül: kivonás      T a két pont között: összeadás</sub>
@@ -232,26 +241,35 @@ Mennyi a torony magasságának pontos értéke? | [⏸ Állítsd meg a videót! 
 
 🎙️ Hangfájl: **11**
 
-A 45 fok miatt a BTC háromszög egyenlő szárú: BT is h.
-<sub>🖥️ képernyőn: [ábra: torony, A-ból 30 fok, B-ből 45 fok, AB = 20 m] | [ábra: új rész megjelenik] | tg 45° = 1   ⟶   x = h</sub>
+A 45 fok tangense 1, ezért h per x egyenlő 1. Szorzunk x-szel: x egyenlő h. A BTC háromszög tehát egyenlő szárú.
+<sub>🖥️ képernyőn: [ábra: torony, A-ból 30 fok, B-ből 45 fok, AB = 20 m] | [ábra: új rész megjelenik] | tg 45° = (h)/(x) = 1   | · x | h = x</sub>
 
-▸ A 30 fok tangense 1 per gyök 3, ezért AT egyenlő h-szor gyök 3.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | tg 30° = (1)/(√3)   ⟶   AT = h√3</sub>
+▸ A 30 fok tangense 1 per gyök 3, ez egyenlő h per AT-vel. Szorzunk AT-vel és gyök 3-mal: AT egyenlő h-szor gyök 3.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | tg 30° = (h)/(AT) = (1)/(√3)   | · AT,  · √3 | h√3 = AT</sub>
 
-▸ A kettő különbsége 20: h-szor gyök 3 mínusz 1 egyenlő 20.
-<sub>🖥️ képernyőn: h√3 − h = h(√3 − 1) = 20</sub>
+---
 
-▸ Osztunk, majd gyöktelenítünk: a nevező 3 mínusz 1, az 2. A magasság 10-szer gyök 3 plusz 1, körülbelül 27,3 méter.
-<sub>🖥️ képernyőn: ✓ h = (20)/(√3 − 1) = 10(√3 + 1) ≈ 27,3 m</sub>
+## 12. dia – Megoldás: a magasság pontos értéke
+
+🎙️ Hangfájl: **12**
+
+AT és x különbsége 20. Beírjuk a két kifejezést, és kiemeljük a h-t: h-szor gyök 3 mínusz 1 egyenlő 20.
+<sub>🖥️ képernyőn: [ábra: torony, A-ból 30 fok, B-ből 45 fok, AB = 20 m] | [ábra: új rész megjelenik] | AT − x = 20 | h√3 − h = 20   | kiemelés | h(√3 − 1) = 20   | : (√3 − 1)</sub>
+
+▸ Osztunk gyök 3 mínusz 1-gyel, majd gyöktelenítünk: gyök 3 plusz 1-gyel bővítünk. A nevező 3 mínusz 1, az 2.
+<sub>🖥️ képernyőn: h = (20)/(√3 − 1)   | bővítés (√3 + 1)-gyel | h = (20(√3 + 1))/(3 − 1)</sub>
+
+▸ A magasság 10-szer gyök 3 plusz 1, körülbelül 27,3 méter.
+<sub>🖥️ képernyőn: ✓ h = 10(√3 + 1) ≈ 27,3 m</sub>
 
 ▸ Pontos érték kérésénél a 27,3 önmagában kevés: a gyökös alak a válasz.
 <sub>🖥️ képernyőn: „Pontos érték” ⟶ gyökös alak a válasz!</sub>
 
 ---
 
-## 12. dia – A videó eleji fejtörő: mekkora a Föld?
+## 13. dia – A videó eleji fejtörő: mekkora a Föld?
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **13**
 
 És itt a videó eleji kérdés! A h magas hegy tetején, az M pontban állsz. A rajz nem méretarányos.
 <sub>🖥️ képernyőn: [ábra: a Föld metszete, rajta egy hegy M csúccsal (nem méretarányos)]</sub>
@@ -265,17 +283,29 @@ A 45 fok miatt a BTC háromszög egyenlő szárú: BT is h.
 ▸ A melletti befogó R, az átfogó R plusz h: ez a koszinusz.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | cos θ = (R)/(R + h)</sub>
 
-▸ Rendezd R-re!
-<sub>🖥️ képernyőn: R = (h · cos θ)/(1 − cos θ)</sub>
+---
+
+## 14. dia – A Föld sugara: rendezés R-re
+
+🎙️ Hangfájl: **14**
+
+Rendezd R-re! Szorzunk R plusz h-val, és felbontjuk a zárójelet.
+<sub>🖥️ képernyőn: [ábra: a Föld metszete, rajta egy hegy M csúccsal (nem méretarányos)] | [ábra: új rész megjelenik] | (R)/(R + h) = cos θ   | · (R + h) | R = (R + h) · cos θ   | zárójelbontás</sub>
+
+▸ Az R-es tagokat egy oldalra gyűjtjük: kivonunk R-szer koszinusz thétát, majd kiemeljük az R-et.
+<sub>🖥️ képernyőn: R = R · cos θ + h · cos θ   | − R · cos θ | R − R · cos θ = h · cos θ   | kiemelés</sub>
+
+▸ Végül osztunk 1 mínusz koszinusz thétával.
+<sub>🖥️ képernyőn: R · (1 − cos θ) = h · cos θ   | : (1 − cos θ) | R = (h · cos θ)/(1 − cos θ)</sub>
 
 ▸ Mai számokkal: 320 méter magas hegy, 0,57 fokos szög. Körülbelül 6470 kilométer jön ki. A valódi érték 6371 kilométer. Egyetlen szögből!
 <sub>🖥️ képernyőn: ✓ h = 320 m,  θ = 0,57°:   R ≈ 6470 km   (valójában 6371 km)</sub>
 
 ---
 
-## 13. dia – Szabályos sokszög a körben
+## 15. dia – Szabályos sokszög a körben
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **15**
 
 Egy R sugarú körbe szabályos tizenkétszöget írunk. Mekkora az oldala?
 <sub>🖥️ képernyőn: [ábra: körbe írt szabályos tizenkétszög]</sub>
@@ -283,23 +313,23 @@ Egy R sugarú körbe szabályos tizenkétszöget írunk. Mekkora az oldala?
 ▸ A középpontból tizenkét egyenlő szárú háromszögre bontható. Egy középponti szög 30 fok, a fele 15.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 360° : 12 = 30°,   a fele 15°</sub>
 
-▸ A fél oldal R-szer szinusz 15 fok, az oldal ennek a kétszerese.
-<sub>🖥️ képernyőn: a = 2R · sin 15° ≈ 0,518 R</sub>
+▸ A 15 fok szinusza a fél oldal per R. Szorzunk 2R-rel: az oldal 2R-szer szinusz 15 fok, körülbelül 0,518 R.
+<sub>🖥️ képernyőn: sin 15° = (a : 2)/(R)   | · 2R | 2R · sin 15° = a ≈ 0,518 R</sub>
 
 ▸ Általánosan: az oldal 2R-szer szinusz 180 fok per n.
 <sub>🖥️ képernyőn: a = 2R · sin (180°)/(n)</sub>
 
-▸ A kerület n-szer ennyi. Oszd el az átmérővel: n-szer szinusz 180 per n.
-<sub>🖥️ képernyőn: (K)/(2R) = n · sin (180°)/(n)</sub>
+▸ A kerület n-szer ennyi. Oszd el az átmérővel, 2R-rel: n-szer szinusz 180 per n marad.
+<sub>🖥️ képernyőn: K = n · 2R · sin (180°)/(n)   | : 2R | (K)/(2R) = n · sin (180°)/(n)</sub>
 
 ▸ Ez egyre közelebb kerül a pihez! Tizenkét oldalnál 3,106, kilencvenhat oldalnál 3,141. Arkhimédész is a 96-szögig jutott.
 <sub>🖥️ képernyőn: ✓ n = 12: 3,106      n = 96: 3,1410      π ≈ 3,1416</sub>
 
 ---
 
-## 14. dia – Kör egy külső pontból nézve
+## 16. dia – Kör egy külső pontból nézve
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **16**
 
 Egy 12 centi sugarú kört a P pontból 50 fokos szögben látsz, vagyis a két érintő szöge 50 fok. Milyen messze van a középpont?
 <sub>🖥️ képernyőn: [ábra: 12 cm sugarú kör és a P pontból húzott két érintő, szögük 50 fok]</sub>
@@ -307,20 +337,20 @@ Egy 12 centi sugarú kört a P pontból 50 fokos szögben látsz, vagyis a két 
 ▸ A PO egyenes felezi az érintők szögét, és az érintési sugár merőleges az érintőre.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | OE ⊥ PE,   OPE∢ = 50° : 2 = 25°</sub>
 
-▸ A 12 a szemközti befogó, a PO az átfogó: szinusz.
-<sub>🖥️ képernyőn: sin 25° = (12)/(PO)</sub>
+▸ A 12 a szemközti befogó, a PO az átfogó: szinusz. Szorzunk PO-val, osztunk szinusz 25 fokkal. PO körülbelül 28,4 centi.
+<sub>🖥️ képernyőn: sin 25° = (12)/(PO)   | · PO,  : sin 25° | PO = (12)/(sin 25°) ≈ 28,4</sub>
 
-▸ PO körülbelül 28,4 centi. Az érintőszakasz 12 per tangens 25 fok, 25,7 centi.
-<sub>🖥️ képernyőn: ✓ PO ≈ 28,4 cm | PE = (12)/(tg 25°) ≈ 25,7 cm</sub>
+▸ Az érintőszakasz a melletti befogó, ide tangens kell. Ugyanígy rendezve 12 per tangens 25 fok, 25,7 centi.
+<sub>🖥️ képernyőn: tg 25° = (12)/(PE)   | · PE,  : tg 25° | PE = (12)/(tg 25°) ≈ 25,7 | ✓ PO ≈ 28,4 cm,   PE ≈ 25,7 cm</sub>
 
 ▸ Tipikus hiba, hogy az 50 fokkal számolsz a derékszögű háromszögben. Ott csak a fele van!
 <sub>🖥️ képernyőn: A derékszögű háromszögben a fél látószög van: 25°, nem 50°!</sub>
 
 ---
 
-## 15. dia – Egyenes és sík hajlásszöge
+## 17. dia – Egyenes és sík hajlásszöge
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **17**
 
 Egy téglatest élei 6, 8 és 12 centi. Mekkora szöget zár be a testátló az alaplappal?
 <sub>🖥️ képernyőn: [ábra: téglatest, élei 6, 8 és 12 cm]</sub>
@@ -328,32 +358,32 @@ Egy téglatest élei 6, 8 és 12 centi. Mekkora szöget zár be a testátló az 
 ▸ Egyenes és sík hajlásszögéhez vetítsd le az egyenest merőlegesen a síkra! A testátló vetülete az alaplap átlója.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | hajlásszög = AG és a vetülete, AC szöge</sub>
 
-▸ A vetület Pitagorasszal gyök 36 plusz 64, vagyis 10.
-<sub>🖥️ képernyőn: AC = √(62 + 82) = 10 cm</sub>
+▸ A vetület Pitagorasszal: AC négyzet egyenlő 36 plusz 64, vagyis 100. Gyököt vonunk: AC 10 centi.
+<sub>🖥️ képernyőn: AC² = 6² + 8² = 100   | √   (AC &gt; 0) | AC = 10 cm</sub>
 
 ▸ Az ACG háromszög derékszögű, mert a CG él merőleges az alaplapra.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | CG ⊥ alaplap   ⟶   ACG∢ = 90°</sub>
 
-▸ A tangens 12 per 10, a szög körülbelül 50,2 fok.
-<sub>🖥️ képernyőn: tg γ = (12)/(10) = 1,2 | ✓ γ ≈ 50,2°</sub>
+▸ A tangens 12 per 10, vagyis 1,2. A szöget visszakeressük: körülbelül 50,2 fok.
+<sub>🖥️ képernyőn: tg γ = (12)/(10) = 1,2   | visszakeresés | ✓ γ ≈ 50,2°</sub>
 
 ▸ A térbeli rajzon a derékszög nem látszik derékszögnek. Rajzold ki a háromszöget külön, síkban!
 <sub>🖥️ képernyőn: Rajzold ki külön, síkban a derékszögű háromszöget!</sub>
 
 ---
 
-## 16. dia – Oldalél vagy oldallap?
+## 18. dia – Oldalél vagy oldallap?
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **18**
 
 Egy szabályos négyoldalú gúla alapéle 12, a magassága 10 centi. Két különböző hajlásszöge van, ezeket sokan összekeverik.
 <sub>🖥️ képernyőn: [ábra: szabályos négyoldalú gúla, alapéle 12, magassága 10] | [ábra: új rész megjelenik]</sub>
 
-▸ Az oldalél az alap csúcsába fut. Itt a melletti befogó a félátló: 6 gyök 2.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | oldalél:   tg α = (10)/(6√2)   ⟶   α ≈ 49,7°</sub>
+▸ Az oldalél az alap csúcsába fut. Itt a melletti befogó a félátló: 6 gyök 2. A tangens 1,1785, a szög 49,7 fok.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | tg α = (10)/(6√2) ≈ 1,1785   | oldalél | α ≈ 49,7°</sub>
 
-▸ Az oldallap hajlásszögét az alapél felezőpontjánál mérjük. A melletti befogó az alapél fele: 6.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | oldallap:   tg β = (10)/(6)   ⟶   β ≈ 59,0°</sub>
+▸ Az oldallap hajlásszögét az alapél felezőpontjánál mérjük. A melletti befogó az alapél fele: 6. A tangens 1,6667, a szög 59 fok.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | tg β = (10)/(6) ≈ 1,6667   | oldallap | β ≈ 59,0°</sub>
 
 ▸ A lap mindig meredekebb, mint az él, mert a félátló hosszabb a fél alapélnél.
 <sub>🖥️ képernyőn: félátló &gt; fél alapél   ⟶   α &lt; β</sub>
@@ -363,9 +393,9 @@ Egy szabályos négyoldalú gúla alapéle 12, a magassága 10 centi. Két kül�
 
 ---
 
-## 17. dia – Tipikus hibák
+## 19. dia – Tipikus hibák
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **19**
 
 Négy emelt szintű csapda! Az első: a két ismeretlenes toronyfeladatban közben kerekítesz.
 <sub>🖥️ képernyőn: köztes kerekítés: a különbségben felnagyul a hiba</sub>
@@ -384,9 +414,9 @@ Négy emelt szintű csapda! Az első: a két ismeretlenes toronyfeladatban közb
 
 ---
 
-## 18. dia – Mit vigyél magaddal?
+## 20. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **20**
 
 Foglaljuk össze! Egy szögfüggvényből a többi: rajzolj egy háromszöget az arányból.
 <sub>🖥️ képernyőn: tg α = (3)/(4)   ⟶   3, 4, 5   ⟶   sin α = (3)/(5)</sub>
@@ -405,4 +435,4 @@ Foglaljuk össze! Egy szögfüggvényből a többi: rajzolj egy háromszöget az
 
 ---
 
-*Becsült hossz: kb. 9 perc.*
+*Becsült hossz: kb. 11 perc.*

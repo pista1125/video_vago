@@ -1,6 +1,6 @@
 # Érettségi videók: szép, soronkénti egyenletmegoldások – javítási terv
 
-Állapot (2026-12-28): **a középszint (tananyag, feladatmegoldás) mind a 16 témakörben kész**; a már felvett 2. témakörben nem volt javítandó. **Emelt szinten** a 4., 6. és 9. témakör kész, a többi átírása a tanár kérésére szünetel. Sok videó diaszáma nőtt, ezért a 7. pont listája a régi számozást mutatja: mindig a mostani forgatókönyv érvényes.
+Állapot (2027-01-01): **kész mind a 16 témakörben, közép- és emelt szinten is.** Sok videó diaszáma nőtt, ezért a 7. pont listája a régi számozást mutatja: mindig a mostani forgatókönyv érvényes.
 
 ## 1. Mi a gond?
 Sok egyenlet lépései egy sorban, nyilakkal állnak egymás mellett, például `2x + 7 = 5x − 8 ⟶ 15 = 3x ⟶ x = 5`. Máshol az egyenlet el is tűnik, és csak részszámítások látszanak. A 4.1 feladatmegoldó 3. feladatában csak `2⁸ : 2³ = 2⁵` áll, aztán rögtön `n = 5`.

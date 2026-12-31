@@ -1,7 +1,7 @@
 // Érettségi · 1. Halmazok és logika · 1.3 Matematikai logika · EMELT SZINTŰ FELADATMEGOLDÁS
 // Hivatalos (OH) emelt szintű feladatok, a pontozás a javítási-értékelési útmutatókból (7 feladat, 27 pont; a 4., 5. és 7. korábban az emelt tananyag végén volt),
-// egy saját gyakorló feladat (6.) és egy gyakorló házi kihívás. Párja: ../emelt_tananyag. Hangfájlok: 02 … 14.
-const { sor, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, fej, tabla, tort, SZUNET } = require('../../../../engine/elemek');
+// egy saját gyakorló feladat (6.) és egy gyakorló házi kihívás. Párja: ../emelt_tananyag. Hangfájlok: 02 … 15.
+const { sor, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, fej, tabla, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const K = (x) => `<span class="kom">${x}</span>`;
 const GY = 'Gyakorló feladat';
 const O5 = '.8fr .8fr .8fr 1.3fr 1.6fr';
@@ -103,21 +103,28 @@ module.exports = {
       { say: 'A hetedik feladat 2021 októberéből való, 7 pontért. Legyen f x egyenlő x négyzet mínusz 9x plusz 14. Az állítás: ha x nagyobb, mint 7, akkor f x pozitív. Igaz-e? Mi a megfordítása, és az igaz-e?',
         show: feladat(7, 3, '2021. október · I. rész, 1. b), c)', 7, 'f(x) = x<sup>2</sup> − 9x + 14.   „Ha x &gt; 7, akkor f(x) &gt; 0.”\nb)  Igaz vagy hamis? Válaszát indokolja!\nc)  Fogalmazza meg az állítás megfordítását! Igaz-e? Válaszát indokolja!') },
       SZUNET(),
-      { say: 'A zérushelyek: 2 és 7. A parabola felfelé nyitott, tehát a két gyökön kívül pozitív. Ha x nagyobb, mint 7, akkor f x tényleg pozitív. Az állítás igaz.',
+    ] },
+    // 11
+    { kicker: 'I. rész', title: '7. megoldás: hol pozitív a függvény?', steps: [
+      { say: 'A b) részhez keressük meg a zérushelyeket! Megoldjuk az x négyzet mínusz 9x plusz 14 egyenlő 0 egyenletet. A megoldóképletbe írva: 9 plusz-mínusz gyök alatt 81 mínusz 56, osztva 2-vel.',
+        show: [lev('x<sup>2</sup> − 9x + 14', '0', 'megoldóképlet'), lev('x', tort('9 ± √(81 − 56)', '2'))] },
+      { say: 'A gyök alatt 25 van, a gyöke 5. Az egyik zérushely 9 mínusz 5 per 2, vagyis 2, a másik 9 plusz 5 per 2, vagyis 7.',
+        show: [lev('', tort('9 ± 5', '2')), lev('x<sub>1</sub>', '2'), lev('x<sub>2</sub>', '7')] },
+      { say: 'A parabola felfelé nyitott, tehát a két gyökön kívül pozitív. Ha x nagyobb, mint 7, akkor f x tényleg pozitív. Az állítás igaz.',
         show: igaz('<b>b)</b> zérushelyek: 2 és 7, felfelé nyitott parabola') },
       { say: 'A megfordítás: ha f x pozitív, akkor x nagyobb, mint 7. Ez hamis! Mert 2-től balra is pozitív a függvény. Például f 0 egyenlő 14.',
         show: hamis('<b>c)</b> Ha f(x) &gt; 0, akkor x &gt; 7.      Ellenpélda: x = 0, f(0) = 14 &gt; 0') },
       { say: 'A b) rész 4 pontot ér, abból 3 az indoklás! A c) részben 1 pont jár a megfordításért, 1 a döntésért és 1 az ellenpéldáért.',
         show: pontok('b) 1 + indoklás 3      c) megfordítás 1 + döntés 1 + ellenpélda 1') },
     ] },
-    // 11
+    // 12
     { kicker: 'II. rész', title: '8. feladat: Logika és valószínűség', steps: [
       { say: 'Az utolsó feladat 2021 májusából való, és két témát köt össze. Az A, B, C kijelentések mindegyike 0,6 valószínűséggel igaz és 0,4 valószínűséggel hamis. Mennyi a valószínűsége, hogy az A és B, vagy C kijelentés igaz?',
         show: feladat(8, 3, '2021. május · II. rész, 5. c)', 5, 'Tudjuk, hogy az A, B, C kijelentések mindegyike 0,6 valószínűséggel igaz és 0,4 valószínűséggel hamis. Ebben az esetben mennyi annak a valószínűsége, hogy az <b>(A ∧ B) ∨ C</b> kijelentés igaz?') },
       { say: 'Segítségül: a „vagy” igaz eseteiből sok van. Mikor hamis?', show: jegyzet('Ötlet: számold ki, mikor <b>hamis</b> a kijelentés!') },
       SZUNET(),
     ] },
-    // 12
+    // 13
     { kicker: 'II. rész', title: '8. megoldás: a komplementer', steps: [
       { say: 'A „vagy” csak akkor hamis, ha mindkét oldala hamis: A és B hamis, és C is hamis.', show: sor('blue', '1', '(A ∧ B) ∨ C hamis   ⟺   A ∧ B hamis   <b>és</b>   C hamis') },
       { say: 'Az A és B akkor igaz, ha mindkettő igaz: 0,6-szor 0,6, az 0,36. Tehát 0,64 valószínűséggel hamis.', show: sor('indigo', '2', 'P(A ∧ B igaz) = 0,6 · 0,6 = 0,36   ⟹   P(A ∧ B hamis) = 0,64') },
@@ -126,14 +133,14 @@ module.exports = {
       { say: 'Az útmutató szerint a gondolat, hogy mikor hamis, 1 pont, a 0,64 két pont, a 0,256 és a végeredmény 1–1 pont. Szita is jó: 0,36 meg 0,6 mínusz 0,216. A feladat hallgatólagosan feltételezi, hogy a kijelentések függetlenek, ezt nyugodtan írd le!',
         show: pontok('mikor hamis 1 + 0,64: 2 + 0,256: 1 + 0,744: 1.   Másképp: 0,36 + 0,6 − 0,216 = 0,744') },
     ] },
-    // 13
+    // 14
     { kicker: 'Vizsgatipp', title: 'Mire figyelj?', steps: [
       { say: 'Nézzük, mit tanultunk! A „minden” vagy „bármely” tagadása: „van olyan”, és nem „egyik sem”.', show: sor('blue', '1', '„bármely, minden” ⟶ „van olyan …, amely nem”') },
       { say: 'Megfordításnál három pont jár: a megfogalmazás, a döntés és az ellenpélda vagy az indoklás.', show: sor('purple', '2', 'megfordítás: megfogalmazás + döntés + ellenpélda') },
       { say: 'A „ha, akkor” tagadása „és”: A igaz, és mégsem B.', show: sor('red', '3', '¬(A ⟹ B) = A ∧ ¬B') },
       { say: 'Ha nehéz egy „ha, akkor” bizonyítása, próbáld a kontrapozícióval!', show: sor('green', '4', 'nehéz bizonyítás ⟶ kontrapozíció:   ¬B ⟹ ¬A') },
     ] },
-    // 14
+    // 15
     { kicker: 'Zárás', title: 'Összegzés és házi kihívás', steps: [
       { say: 'Ügyes voltál, hét emelt szintű érettségi feladat, 27 pont! Jöjjön a házi kihívás: mikor hamis az a kijelentés, hogy ha A, akkor B, vagy ha B, akkor A?',
         show: { ...feladat(0, 3, GY, null, 'Készíts igazságtáblázatot! Mikor <b>hamis</b> az   <b>(A ⟹ B) ∨ (B ⟹ A)</b>   kijelentés?'), cim: '🏠 Házi kihívás' } },

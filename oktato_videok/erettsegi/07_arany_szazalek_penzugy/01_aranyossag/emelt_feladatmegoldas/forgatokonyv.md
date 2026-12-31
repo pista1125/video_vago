@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Az emelt szintű tananyag után most hé
 
 🎙️ Hangfájl: **02**
 
-Az első 2021 októberéből. A fedélzeti számítógép az átlagfogyasztásból számolja ki, hány kilométerre elég még a benzin. Tankolás után 45 liter volt a tartályban, 200 kilométert mentek a városban, 10 literes átlagfogyasztással. Mennyi a hátralévő távolság? Állítsd meg a videót, és próbáld meg!
+Az első 2021 októberéből. A fedélzeti számítógép az átlagfogyasztásból számolja ki, hány kilométerre elég még a benzin. Tankolás után 45 liter volt a tartályban, 200 kilométert mentek a városban, 10 literes átlagfogyasztással. Mennyi a hátralévő távolság? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2021. október · emelt szint, I. rész, 2. a), 3 pont): Margiték autójában a fedélzeti számítógép kiszámítja, hogy az autó üzemanyagtartályában lévő benzin még hány kilométer megtételéhez elegendő. Nevezzük ezt hátralévő távolságnak. A számításhoz a gép a legutolsó tankolás óta mért átlagos fogyasztást veszi alapul, és úgy számol, hogy az autó a jövőben is ezzel az átlagfogyasztással fog haladni. A legutóbbi tankolás alkalmával teletöltötték az autó üzemanyagtartályát, így 45 liter benzin volt benne. A tankolás óta éppen 200 kilométert tettek meg a városban, ekkor az autó átlagfogyasztása 10 liter volt 100 kilométerenként.
 a) Számítsa ki a városi autózás után a hátralévő távolságot! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -89,7 +89,7 @@ A fogyasztás egyenesen arányos az úttal. 100 kilométeren 10 liter, tehát 20
 
 🎙️ Hangfájl: **04**
 
-A második egy gyakorló feladat. Egy iskolában a 9.-esek és a 10.-esek létszámának aránya 7 a 6-hoz, a 10.-esek és a 11.-esek aránya 4 az 5-höz. A 11.-esek 12-vel többen vannak, mint a 9.-esek. Hány tanuló jár a három évfolyamra összesen? Állítsd meg a videót, és próbáld meg!
+A második egy gyakorló feladat. Egy iskolában a 9.-esek és a 10.-esek létszámának aránya 7 a 6-hoz, a 10.-esek és a 11.-esek aránya 4 az 5-höz. A 11.-esek 12-vel többen vannak, mint a 9.-esek. Hány tanuló jár a három évfolyamra összesen? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★ (Gyakorló feladat): Egy iskolában a 9. és a 10. évfolyam létszámának aránya 7 : 6, a 10. és a 11. évfolyamé 4 : 5. A 11. évfolyamra 12-vel több tanuló jár, mint a 9.-re.
 Hány tanuló jár a három évfolyamra összesen? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -106,11 +106,11 @@ Először láncba kapcsoljuk az arányokat. A közös tag a 10. évfolyam: egysz
 ▸ A közös arány: 14 a 12-höz a 15-höz.
 <sub>🖥️ képernyőn: 9. : 10. : 11. = 14 : 12 : 15</sub>
 
-▸ Most a különbség adott: a 11.-esek 15 része mínusz a 9.-esek 14 része, vagyis 1 rész, az 12 tanuló.
-<sub>🖥️ képernyőn: 15x − 14x = 12   ⟶   x = 12</sub>
+▸ Most a különbség adott. Egy rész legyen x: a 11.-esek 15x-en, a 9.-esek 14x-en vannak, és a különbség 12. Tehát 15x mínusz 14x egyenlő 12, vagyis x egyenlő 12.
+<sub>🖥️ képernyőn: 15x − 14x = 12   | összevonás | x = 12</sub>
 
 ▸ Az évfolyamok: 168, 144 és 180 tanuló, összesen 41 rész, 492 tanuló.
-<sub>🖥️ képernyőn: 14 · 12 = 168,   12 · 12 = 144,   15 · 12 = 180   ⟶   41 · 12 = 492</sub>
+<sub>🖥️ képernyőn: 14 · 12 = 168,   12 · 12 = 144,   15 · 12 = 180 | összesen:   41x = 41 · 12 = 492</sub>
 
 ▸ Ellenőrzés: 168 a 144-hez 7 a 6-hoz, 144 a 180-hoz 4 az 5-höz, és 180 mínusz 168 az 12.
 <sub>🖥️ képernyőn: Ellenőrzés: 168 : 144 = 7 : 6,   144 : 180 = 4 : 5,   180 − 168 = 12 ✓</sub>
@@ -124,7 +124,7 @@ Először láncba kapcsoljuk az arányokat. A közös tag a 10. évfolyam: egysz
 
 🎙️ Hangfájl: **06**
 
-A harmadik egy gyakorló feladat. Egy nyomda 3 egyforma gépe napi 6 órás munkával 4 nap alatt 36 ezer szórólapot nyomtat. a) Hány gép kell, hogy napi 8 órában 3 nap alatt 60 ezer szórólap készüljön? b) Ha csak 4 gép van, napi hány órát kell dolgozniuk ugyanehhez? Állítsd meg a videót, és próbáld meg!
+A harmadik egy gyakorló feladat. Egy nyomda 3 egyforma gépe napi 6 órás munkával 4 nap alatt 36 ezer szórólapot nyomtat. a) Hány gép kell, hogy napi 8 órában 3 nap alatt 60 ezer szórólap készüljön? b) Ha csak 4 gép van, napi hány órát kell dolgozniuk ugyanehhez? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (Gyakorló feladat): Egy nyomda 3 egyforma gépe napi 6 órás munkával 4 nap alatt 36 000 szórólapot nyomtat.
 a) Hány ilyen gép kell ahhoz, hogy napi 8 órás munkával 3 nap alatt 60 000 szórólap készüljön?
 b) Ha csak 4 gép áll rendelkezésre, napi hány órát kell dolgozniuk, hogy 3 nap alatt elkészüljön a 60 000 szórólap? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -139,11 +139,11 @@ b) Ha csak 4 gép áll rendelkezésre, napi hány órát kell dolgozniuk, hogy 3
 Egységre hozunk: 3 gép, 6 óra, 4 nap, az 72 gépóra. 36 ezer osztva 72-vel: egy gép egy óra alatt 500 szórólapot nyomtat.
 <sub>🖥️ képernyőn: 3 · 6 · 4 = 72 gépóra   ⟶   (36 000)/(72) = 500 lap/gépóra</sub>
 
-▸ Az a) részben 60 ezer lapot kell 8 órás napokkal 3 nap alatt: 60 ezer osztva 8-szor 3-szor 500-zal. Ez 5 gép.
-<sub>🖥️ képernyőn: G = (60 000)/(8 · 3 · 500) = (60 000)/(12 000) = 5 gép</sub>
+▸ Az a) részben legyen a gépek száma G. G gép napi 8 órában, 3 nap alatt, gépóránként 500 lappal 60 ezer lapot nyomtat. Vagyis 12 ezerszer G egyenlő 60 ezer. Osztunk 12 ezerrel: G egyenlő 5.
+<sub>🖥️ képernyőn: G · 8 · 3 · 500 = 60 000   | összeszorzás | 12 000 · G = 60 000   | : 12 000 | G = 5</sub>
 
-▸ A b) részben a gépek száma adott, 4, és a napi órák számát keressük: 60 ezer osztva 4-szer 3-szor 500-zal, az 10 óra.
-<sub>🖥️ képernyőn: H = (60 000)/(4 · 3 · 500) = (60 000)/(6000) = 10 óra</sub>
+▸ A b) részben a gépek száma adott, 4, és a napi órák számát keressük, legyen ez H. 4-szer H-szor 3-szor 500 egyenlő 60 ezer, vagyis 6000-szer H egyenlő 60 ezer. Osztunk 6000-rel: H egyenlő 10.
+<sub>🖥️ képernyőn: 4 · H · 3 · 500 = 60 000   | összeszorzás | 6000 · H = 60 000   | : 6000 | H = 10</sub>
 
 ▸ Ellenőrzés: 5-ször 8-szor 3-szor 500, és 4-szer 10-szer 3-szor 500: mindkettő 60 ezer.
 <sub>🖥️ képernyőn: Ellenőrzés: 5 · 8 · 3 · 500 = 4 · 10 · 3 · 500 = 60 000 ✓</sub>
@@ -160,7 +160,7 @@ Egységre hozunk: 3 gép, 6 óra, 4 nap, az 72 gépóra. 36 ezer osztva 72-vel: 
 
 🎙️ Hangfájl: **08**
 
-A negyedik egy gyakorló feladat. Egy lakás alaprajza 1 a 200-hoz méretarányú, rajta a nappali 7,5 négyzetcenti. Hány négyzetméter a nappali? És hány négyzetcenti lesz egy 600 négyzetméteres telek egy 1 az 500-hoz méretarányú helyszínrajzon? Állítsd meg a videót, és próbáld meg!
+A negyedik egy gyakorló feladat. Egy lakás alaprajza 1 a 200-hoz méretarányú, rajta a nappali 7,5 négyzetcenti. Hány négyzetméter a nappali? És hány négyzetcenti lesz egy 600 négyzetméteres telek egy 1 az 500-hoz méretarányú helyszínrajzon? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): a) Egy lakás 1 : 200 méretarányú alaprajzán a nappali területe 7,5 cm2. Hány m2 a nappali valódi alapterülete?
 b) Egy 600 m2 területű telket 1 : 500 méretarányú helyszínrajzon ábrázolnak. Hány cm2 a telek területe a rajzon? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -195,7 +195,7 @@ Az a) részben 1 centi a rajzon 200 centi, vagyis 2 méter a valóságban. Ezér
 
 🎙️ Hangfájl: **10**
 
-Az ötödik egy gyakorló feladat. Egy futóversenyen 360 ezer forint jutalmat a három legjobb futó idejével fordítottan arányosan osztanak el. Az idők 40, 48 és 60 perc. Mennyit kap egyenként? Állítsd meg a videót, és próbáld meg!
+Az ötödik egy gyakorló feladat. Egy futóversenyen 360 ezer forint jutalmat a három legjobb futó idejével fordítottan arányosan osztanak el. Az idők 40, 48 és 60 perc. Mennyit kap egyenként? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Egy futóversenyen 360 000 Ft jutalmat a három legjobb versenyző futásidejével fordítottan arányosan osztanak szét. Az idők: 40 perc, 48 perc és 60 perc.
 Mennyi jutalmat kap az egyes versenyző? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -212,8 +212,11 @@ Fordítottan arányos osztás: a reciprokok arányában osztunk. Egy negyvened, 
 ▸ A 40, 48 és 60 legkisebb közös többszöröse 240. Ezzel szorozva: 6 az 5-höz a 4-hez.
 <sub>🖥️ képernyőn: lkkt(40; 48; 60) = 240   ⟶   (240)/(40) : (240)/(48) : (240)/(60) = 6 : 5 : 4</sub>
 
-▸ 15 rész, egy rész 24 ezer forint. A jutalmak: 144 ezer, 120 ezer és 96 ezer forint.
-<sub>🖥️ képernyőn: 15 rész = 360 000   ⟶   1 rész = 24 000   ⟶   144 000,   120 000,   96 000 Ft</sub>
+▸ Egy rész legyen x: 6x plusz 5x plusz 4x, vagyis 15x egyenlő 360 ezer. Osztunk 15-tel: x egyenlő 24 ezer.
+<sub>🖥️ képernyőn: 6x + 5x + 4x = 360 000   | összevonás | 15x = 360 000   | : 15 | x = 24 000</sub>
+
+▸ A jutalmak: 6-szor, 5-ször és 4-szer 24 ezer, vagyis 144 ezer, 120 ezer és 96 ezer forint.
+<sub>🖥️ képernyőn: 6x = 144 000 Ft,   5x = 120 000 Ft,   4x = 96 000 Ft</sub>
 
 ▸ Ellenőrzés: a jutalom és az idő szorzata mindegyiknél 5 millió 760 ezer, és a jutalmak összege 360 ezer.
 <sub>🖥️ képernyőn: Ellenőrzés: 144 000 · 40 = 120 000 · 48 = 96 000 · 60 = 5 760 000;   összeg 360 000 ✓</sub>
@@ -230,7 +233,7 @@ Fordítottan arányos osztás: a reciprokok arányában osztunk. Egy negyvened, 
 
 🎙️ Hangfájl: **12**
 
-A hatodik egy gyakorló feladat. Egy víztoronyról 1 a 20-hoz méretarányú makett készül. A makett tartálya 3,5 liter vizet tart. Hány köbméteres a valódi tartály? A makett lefestéséhez 0,15 liter festék kellett. Mennyi kell a valódi toronyhoz? Állítsd meg a videót, és próbáld meg!
+A hatodik egy gyakorló feladat. Egy víztoronyról 1 a 20-hoz méretarányú makett készül. A makett tartálya 3,5 liter vizet tart. Hány köbméteres a valódi tartály? A makett lefestéséhez 0,15 liter festék kellett. Mennyi kell a valódi toronyhoz? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): Egy víztoronyról 1 : 20 méretarányú, hű makett készül.
 a) A makett tartálya 3,5 liter vizet tart. Hány m3 a valódi tartály térfogata?
 b) A makett külső felületének lefestéséhez 0,15 liter festék kellett. Hány liter festék kell a valódi torony ugyanilyen vastag festéséhez? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -266,7 +269,7 @@ Az a) részben térfogatról van szó: a szorzó 20 a köbön, az 8000. 3,5-szö
 
 🎙️ Hangfájl: **14**
 
-A hetedik egy gyakorló feladat. Egy 600 négyzetméteres, téglalap alakú telek tervezésénél a szélesség és a hosszúság szorzata állandó. a) Ha a szélességet 20 százalékkal növelik, hány százalékkal csökken a hosszúság? b) Hány százalékkal kell növelni a szélességet, hogy a hosszúság 25 százalékkal csökkenjen? Állítsd meg a videót, és próbáld meg!
+A hetedik egy gyakorló feladat. Egy 600 négyzetméteres, téglalap alakú telek tervezésénél a szélesség és a hosszúság szorzata állandó. a) Ha a szélességet 20 százalékkal növelik, hány százalékkal csökken a hosszúság? b) Hány százalékkal kell növelni a szélességet, hogy a hosszúság 25 százalékkal csökkenjen? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Egy téglalap alakú telek területe a tervezés során végig 600 m2, így szélessége és hosszúsága fordítottan arányos.
 a) Ha a szélességet 20%-kal növelik, hány százalékkal csökken a hosszúság?
 b) Hány százalékkal kell növelni a szélességet ahhoz, hogy a hosszúság 25%-kal csökkenjen? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -278,19 +281,16 @@ b) Hány százalékkal kell növelni a szélességet ahhoz, hogy a hosszúság 2
 
 🎙️ Hangfájl: **15**
 
-Legyen a szélesség x, a hosszúság y, x-szer y egyenlő 600. 20 százalékos növelés: az új szélesség 1,2x. Az új hosszúság 600 osztva 1,2x-szel.
-<sub>🖥️ képernyőn: x · y = 600,   új szélesség 1,2x   ⟶   új hossz: (600)/(1,2x) = (y)/(1,2)</sub>
+Legyen a szélesség x, a hosszúság y, x-szer y egyenlő 600. 20 százalékos növelés: az új szélesség 1,2x. Az új hosszúság legyen z. A terület nem változik, ezért 1,2x-szer z egyenlő x-szer y.
+<sub>🖥️ képernyőn: új szélesség: 1,2x,   új hosszúság: z,   a terület nem változik | 1,2x · z = x · y   | : (1,2x)</sub>
 
-▸ Egy osztva 1,2-vel, az körülbelül 0,833. A hosszúság a 83,3 százalékára csökken, tehát kb. 16,7 százalékkal.
-<sub>🖥️ képernyőn: (1)/(1,2) = (5)/(6) ≈ 0,833   ⟶   kb. 16,7%-kal csökken</sub>
+▸ Elosztjuk mindkét oldalt 1,2x-szel: z egyenlő y osztva 1,2-vel, az körülbelül 0,833y. A hosszúság a 83,3 százalékára csökken, tehát kb. 16,7 százalékkal. Fontos: nem 20 százalékkal csökken! Fordított arányosságnál a szorzó reciproka jön, nem az ellentett százalék.
+<sub>🖥️ képernyőn: z = (y)/(1,2) | z ≈ 0,833y   | 16,7%-kal csökken (nem 20%-kal!)</sub>
 
-▸ Fontos: nem 20 százalékkal csökken! Fordított arányosságnál a szorzó reciproka jön, nem az ellentett százalék.
-<sub>🖥️ képernyőn: 20%-os növelés ⟶ nem 20%-os csökkenés: a szorzó reciproka!</sub>
+▸ A b) részben az új hosszúság 0,75y, az új szélesség legyen v. Most v-szer 0,75y egyenlő x-szer y. Osztunk 0,75y-nal: v egyenlő x osztva 0,75-tel, az kb. 1,333x. Ez kb. 33,3 százalékos növelés.
+<sub>🖥️ képernyőn: v · 0,75y = x · y   | : (0,75y) | v = (x)/(0,75) | v ≈ 1,333x   | 33,3%-kal nő</sub>
 
-▸ A b) részben az új hosszúság 0,75y. Akkor az új szélesség 1 osztva 0,75-tel, vagyis négyharmad x: kb. 33,3 százalékos növelés.
-<sub>🖥️ képernyőn: 0,75y   ⟶   szélesség: (1)/(0,75) = (4)/(3) ≈ 1,333   ⟶   kb. 33,3%-kal nő</sub>
-
-▸ Ellenőrzés: 1,2-szer ötöd hat az 1, és négyharmad szer 0,75 is 1. A szorzat, vagyis a terület, nem változik.
+▸ Ellenőrzés: 1,2-szer öthatod az 1, és négyharmadszor 0,75 is 1. A szorzat, vagyis a terület, nem változik.
 <sub>🖥️ képernyőn: Ellenőrzés: 1,2 · (5)/(6) = 1,   (4)/(3) · 0,75 = 1 ✓</sub>
 
 ▸ A hosszúság kb. 16,7 százalékkal csökken, illetve a szélességet kb. 33,3 százalékkal kell növelni.
@@ -332,4 +332,4 @@ Add meg az a : b : c : d arányt a legkisebb egész számokkal!</sub>
 
 ---
 
-*Becsült hossz: kb. 10 perc.*
+*Becsült hossz: kb. 11 perc.*

@@ -136,8 +136,11 @@ Jöjjön a teljes indukció! Nézd csak: 1. 1 meg 3 az 4. 1 meg 3 meg 5 az 9. N�
 ▸ Feltevés: k-ra igaz, tehát az első k páratlan szám összege k négyzete.
 <sub>🖥️ képernyőn: Tegyük fel:      1 + 3 + … + (2k − 1) = k2</sub>
 
-▸ Lépés: hozzáadjuk a következő páratlan számot, ez a 2k plusz 1. Tehát k négyzet plusz 2k plusz 1, és ez pont k plusz 1 a négyzeten!
-<sub>🖥️ képernyőn: 1 + 3 + … + (2k − 1) + (2k + 1) = k2 + 2k + 1 = (k + 1)2 ✓</sub>
+▸ Lépés: hozzáadjuk a következő páratlan számot, ez a 2k plusz 1. Az eddigiek összege a feltevés szerint k négyzet.
+<sub>🖥️ képernyőn: 1 + … + (2k − 1) + (2k + 1) = k² + 2k + 1   | nevezetes azonosság</sub>
+
+▸ A k négyzet plusz 2k plusz 1 pedig pont k plusz 1 a négyzeten!
+<sub>🖥️ képernyőn: = (k + 1)²</sub>
 
 ▸ Ezt kellett megkapni k plusz 1-re. Az állítás tehát minden pozitív egész n-re igaz.
 <sub>🖥️ képernyőn: ✓ Az állítás minden pozitív egész n-re igaz. ✓</sub>
@@ -171,10 +174,10 @@ Kezdőlépés: 4 mínusz 1, az 3. Osztható 3-mal.
 <sub>🖥️ képernyőn: Tegyük fel:   3 osztója (4k − 1)-nek</sub>
 
 ▸ Lépés: 4 a k plusz 1-ediken mínusz 1, az 4-szer 4 a k-adikon, mínusz 1.
-<sub>🖥️ képernyőn: 4k+1 − 1 = 4 · 4k − 1</sub>
+<sub>🖥️ képernyőn: 4^(k+1) − 1 = 4 · 4^(k) − 1   | −1 = −4 + 3</sub>
 
-▸ Most jön a trükk! Vonjunk le 4-et, és adjunk is hozzá 4-et. A 4-et kiemelve megjelenik a feltevésünk, és marad még plusz 3.
-<sub>🖥️ képernyőn: = 4 · 4k − 4 + 3 = 4 · (4k − 1) + 3</sub>
+▸ Most jön a trükk! A mínusz 1 helyett mínusz 4 plusz 3-at írunk. A 4-et kiemelve megjelenik a feltevésünk, és marad még plusz 3.
+<sub>🖥️ képernyőn: = 4 · 4^(k) − 4 + 3   | a 4 kiemelése | = 4 · (4^(k) − 1) + 3</sub>
 
 ▸ Az első tag a feltevés miatt osztható 3-mal, a második maga a 3. Tehát az összegük is osztható. Kész!
 <sub>🖥️ képernyőn: ✓ mindkét tag osztható 3-mal   ⟹   az összegük is ✓</sub>
@@ -213,7 +216,7 @@ A b) részben azt kell megnézni, mi változik, ha k után a k plusz 1-et is bev
 <sub>🖥️ képernyőn: újak:   1·(k + 1) + 2·(k + 1) + … + k·(k + 1)</sub>
 
 ▸ Emeld ki a k plusz 1-et! A zárójelben 1 meg 2 meg 3, egészen k-ig. Ennek a képletét az előző videóban bizonyítottuk.
-<sub>🖥️ képernyőn: = (1 + 2 + … + k)(k + 1) = (k(k + 1))/(2) · (k + 1)</sub>
+<sub>🖥️ képernyőn: az újak összege = (1 + 2 + … + k)(k + 1)   | összegképlet | = (k(k + 1))/(2) · (k + 1)</sub>
 
 ▸ Összeszorozva pont azt kapjuk, amit igazolni kellett.
 <sub>🖥️ képernyőn: ✓ Sk+1 = Sk + (k(k + 1)2)/(2) ✓</sub>
@@ -227,8 +230,12 @@ A b) részben azt kell megnézni, mi változik, ha k után a k plusz 1-et is bev
 
 🎙️ Hangfájl: **11**
 
-A c) részt teljes indukcióval bizonyítjuk. Állítsd meg a videót, ha előbb egyedül próbálnád! Vigyázz, itt n 1-nél nagyobb, tehát a kezdőlépés n egyenlő 2!
+A c) részt teljes indukcióval bizonyítjuk. Vigyázz, itt n 1-nél nagyobb, tehát a kezdőlépés n egyenlő 2!
 <sub>🖥️ képernyőn: n &gt; 1   ⟶   a kezdőlépés n = 2</sub>
+
+▸ Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
+<sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
+<sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ S 2 egyetlen szorzat: 1-szer 2, az 2. A képlet: 1-szer 2-szer 3-szor 8 per 24, az 48 per 24, szintén 2. Stimmel.
 <sub>🖥️ képernyőn: n = 2:      S2 = 1 · 2 = 2      (1 · 2 · 3 · 8)/(24) = (48)/(24) = 2 ✓</sub>
@@ -246,16 +253,16 @@ A c) részt teljes indukcióval bizonyítjuk. Állítsd meg a videót, ha előbb
 🎙️ Hangfájl: **12**
 
 A b) rész adja a hidat! S k plusz 1 egyenlő S k meg a b) részben kapott tag. S k helyére beírjuk a feltevést.
-<sub>🖥️ képernyőn: Sk+1 = ((k − 1)k(k + 1)(3k + 2))/(24) + (k(k + 1)2)/(2)</sub>
+<sub>🖥️ képernyőn: Sk+1 = ((k − 1)k(k + 1)(3k + 2))/(24) + (k(k + 1)²)/(2)   | k(k + 1) kiemelése</sub>
 
 ▸ Ne szorozz szét mindent! Emeld ki a közös tényezőt, a k-szor k plusz 1-et! A második törtet 12-vel bővítjük.
-<sub>🖥️ képernyőn: = k(k + 1) · ((k − 1)(3k + 2) + 12(k + 1))/(24)</sub>
+<sub>🖥️ képernyőn: = k(k + 1) · ((k − 1)(3k + 2) + 12(k + 1))/(24)   | összevonás</sub>
 
 ▸ A számláló: 3k négyzet mínusz k mínusz 2, plusz 12k plusz 12. Ez 3k négyzet plusz 11k plusz 10.
-<sub>🖥️ képernyőn: = k(k + 1) · (3k2 + 11k + 10)/(24)</sub>
+<sub>🖥️ képernyőn: = k(k + 1) · (3k² + 11k + 10)/(24)   | szorzattá alakítás</sub>
 
 ▸ A cél alapján már sejtjük a szorzatalakot: k plusz 2-ször 3k plusz 5. Szorozd vissza, és tényleg kijön!
-<sub>🖥️ képernyőn: (k + 2)(3k + 5) = 3k2 + 5k + 6k + 10 = 3k2 + 11k + 10 ✓</sub>
+<sub>🖥️ képernyőn: (k + 2)(3k + 5) = 3k2 + 5k + 6k + 10 = 3k2 + 11k + 10</sub>
 
 ▸ Megkaptuk a célt, tehát az állítás minden 1-nél nagyobb egész n-re igaz.
 <sub>🖥️ képernyőn: ✓ Sk+1 = (k(k + 1)(k + 2)(3k + 5))/(24) ✓</sub>

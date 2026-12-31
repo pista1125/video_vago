@@ -2,7 +2,7 @@
 // Hivatalos (OH) emelt szintű feladatok, a pontozás a javítási-értékelési útmutatókból (5 feladat, 27 pont),
 // két saját gyakorló feladat és egy gyakorló házi kihívás. Az 1., 3. és 7. feladat korábban az emelt tananyag végén volt.
 // Párja: ../emelt_tananyag. Hangfájlok: 02 … 16.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, SZUNET, lev } = require('../../../../engine/elemek');
 const { harom } = require('../../../../engine/halmazabra');
 const K = (x) => `<span class="kom">${x}</span>`;
 const GY = 'Gyakorló feladat';
@@ -141,10 +141,11 @@ module.exports = {
     ] },
     // 14
     { kicker: 'II. rész', title: '7. megoldás: egyenletrendszer', steps: [
-      { say: 'Írjuk fel a három kört! T: x meg y meg 2y, az 35.', show: sor('blue', 'T', 'x + 3y = 35') },
-      { say: 'H: x meg y meg z, az 40. E: x meg 2y meg z, az 45.', show: [sor('green', 'H', 'x + y + z = 40'), sor('purple', 'E', 'x + 2y + z = 45')] },
-      { say: 'Vond ki a harmadikból a másodikat! Majdnem minden kiesik, marad y egyenlő 5. Ebből x egyenlő 20, z pedig 15.',
-        show: sor('indigo', '→', 'E − H:   y = 5   ⟹   x = 20   ⟹   z = 15') },
+      { say: 'Írjuk fel a három kört! T: x meg y meg 2y, vagyis x meg 3y egyenlő 35.', show: lev('x + 3y', '35', 'T kör') },
+      { say: 'H: x meg y meg z, az 40. E: x meg 2y meg z, az 45.', show: [lev('x + y + z', '40', 'H kör'), lev('x + 2y + z', '45', 'E kör')] },
+      { say: 'Vond ki a harmadikból a másodikat! Majdnem minden kiesik, marad y egyenlő 5.', show: lev('y', '5', 'E − H', { uj: true }) },
+      { say: 'Ezt beírjuk az első egyenletbe: x meg 15 egyenlő 35. Elveszünk 15-öt: x egyenlő 20.', show: [lev('x + 3 · 5', '35', '− 15', { uj: true }), lev('x', '20')] },
+      { say: 'Végül a második egyenletből: 20 meg 5 meg z egyenlő 40. Elveszünk 25-öt: z egyenlő 15.', show: [lev('20 + 5 + z', '40', '− 25', { uj: true }), lev('z', '15')] },
       { say: 'Az összes termék: háromszor x, meg y, meg 2y, meg z. 60 meg 15 meg 15, az 90.', show: valasz('3x + 3y + z = 60 + 15 + 15 = <b>90</b> termék') },
       { say: 'Ne állj meg az ismeretleneknél! A kérdés az összes termék száma volt. Az utolsó összeadás is pontot ér.', show: jegyzet('A végén mindig <b>arra</b> válaszolj, amit kérdeztek!') },
     ] },

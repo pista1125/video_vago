@@ -115,17 +115,17 @@ Adott egy sík, benne egy e egyenes, és a síkon kívül egy P pont. Hogyan ál
 
 🎙️ Hangfájl: **05**
 
-Egy téglatest élei: AB 15, BC 20, CG 9 centiméter. Milyen messze van az E csúcs az alaplap BD átlójától?
-<sub>🖥️ képernyőn: [ábra: az ABCDEFGH téglatest, a BD alapátló kiemelve] | BD = √(15² + 20²) = 25 cm</sub>
+Egy téglatest élei: AB 15, BC 20, CG 9 centiméter. Milyen messze van az E csúcs az alaplap BD átlójától? Az átló négyzete 15 a négyzeten plusz 20 a négyzeten, az 625. Gyököt vonunk: a BD 25 centi.
+<sub>🖥️ képernyőn: [ábra: az ABCDEFGH téglatest, a BD alapátló kiemelve] | BD² = 15² + 20² = 625   | √ | BD = 25 cm</sub>
 
-▸ Az E vetülete az alaplapon az A. Az A-ból állíts merőlegest a BD-re! Az ABD derékszögű háromszögben ez az átfogóhoz tartozó magasság: 15-ször 20 osztva 25-tel, az 12.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AQ = (15 · 20)/(25) = 12 cm</sub>
+▸ Az E vetülete az alaplapon az A. Az A-ból állíts merőlegest a BD-re! Az ABD derékszögű háromszög területének kétszeresét kétféleképpen írom fel: 25-ször AQ egyenlő 15-ször 20, vagyis 300. Osztunk 25-tel: az AQ 12 centi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 25 · AQ = 15 · 20 = 300   | : 25 | AQ = 12 cm</sub>
 
 ▸ A három merőleges tétele miatt az EQ merőleges a BD-re, tehát ez a távolság.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | EA ⊥ alaplap, AQ ⊥ BD ⟶ EQ ⊥ BD</sub>
 
-▸ Az EAQ derékszögű háromszögből: gyök 9 a négyzeten plusz 12 a négyzeten, az 15 centiméter.
-<sub>🖥️ képernyőn: ✓ EQ = √(9² + 12²) = 15 cm</sub>
+▸ Az EAQ derékszögű háromszögből: az EQ négyzete 9 a négyzeten plusz 12 a négyzeten, az 225. Ennek a gyöke 15 centiméter.
+<sub>🖥️ képernyőn: EQ² = 9² + 12² = 225   | √ | ✓ EQ = 15 cm</sub>
 
 ▸ A tipikus hiba: a BD felezőpontjával kötik össze az E-t. A talppont itt nem a felezőpont! Csak négyzet alapnál esik egybe a kettő.
 <sub>🖥️ képernyőn: A Q nem a BD felezőpontja, hanem a merőleges talppontja!</sub>
@@ -164,8 +164,8 @@ Vissza a 15-ször 20-szor 9-es téglatesthez! Vágd el az E, a B és a D csúcso
 ▸ A két merőleges már készen van! Az alaplapon az AQ, az EBD síkban az EQ merőleges a BD-re.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AQ ⊥ BD és EQ ⊥ BD</sub>
 
-▸ A szög tehát az EQA. A tangense 9 per 12, a szög 36,9 fok.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | tg φ = (EA)/(AQ) = (9)/(12) = 0,75 | ✓ φ ≈ 36,9°</sub>
+▸ A szög tehát az EQA. A tangense EA per AQ, vagyis 9 per 12, az 0,75. A szög 36,9 fok.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | tg φ = (EA)/(AQ) | = (9)/(12) = 0,75 | ✓ φ ≈ 36,9°</sub>
 
 ▸ Hasonlítsd össze: az EB él az alaplappal 31 fokot zár be, mert a tangense 9 per 15. A síkban a metszésvonalra merőleges egyenes a legmeredekebb. Lefelé is arra gurulna el egy golyó.
 <sub>🖥️ képernyőn: A lejtő legmeredekebb iránya ⊥ a metszésvonalra</sub>
@@ -179,11 +179,11 @@ Vissza a 15-ször 20-szor 9-es téglatesthez! Vágd el az E, a B és a D csúcso
 Egy szabályos négyoldalú gúla alapéle 10, magassága 12 centi. Mekkora szöget zár be az oldallap az alaplappal?
 <sub>🖥️ képernyőn: [ábra: szabályos négyoldalú gúla, alapél 10, magasság 12] | metszésvonal: az AB alapél</sub>
 
-▸ Az F az AB felezőpontja. Az OF merőleges az AB-re, tehát a három merőleges tétele miatt az SF is az. A tangens 12 per 5, a szög 67,4 fok.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | OF = 5:   tg β = (12)/(5)   ⟶   β ≈ 67,4°</sub>
+▸ Az F az AB felezőpontja. Az OF merőleges az AB-re, tehát a három merőleges tétele miatt az SF is az. Az OF a fél alapél, 5 centi. A tangens SO per OF, vagyis 12 per 5, a szög 67,4 fok.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | tg β = (SO)/(OF) = (12)/(5)   | OF = 5 | β ≈ 67,4°</sub>
 
-▸ Az SA oldalélnél más a háromszög: az OA a fél átló, 5 gyök 2. A tangens 12 per 7,07, a szög 59,5 fok.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | OA = 5√2:   tg α = (12)/(5√2)   ⟶   α ≈ 59,5°</sub>
+▸ Az SA oldalélnél más a háromszög: az OA a fél átló, 5 gyök 2. A tangens SO per OA, vagyis 12 per 5 gyök 2, a szög 59,5 fok.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | tg α = (SO)/(OA) = (12)/(5√2)   | OA = 5√2 | α ≈ 59,5°</sub>
 
 ▸ Az oldallap mindig meredekebb, mint az oldalél, mert a fél alapél rövidebb, mint a fél átló.
 <sub>🖥️ képernyőn: OF &lt; OA   ⟶   β &gt; α</sub>
@@ -197,17 +197,17 @@ Egy szabályos négyoldalú gúla alapéle 10, magassága 12 centi. Mekkora szö
 
 🎙️ Hangfájl: **09**
 
-Ugyanebben a gúlában mekkora szöget zár be az ABS és a BCS oldallap? A metszésvonal most az SB oldalél. A hossza gyök 144 plusz 50, tehát gyök 194.
-<sub>🖥️ képernyőn: [ábra: szabályos négyoldalú gúla, az SB oldalél kiemelve] | [ábra: új rész megjelenik] | metszésvonal: SB = √(12² + 50) = √194</sub>
+Ugyanebben a gúlában mekkora szöget zár be az ABS és a BCS oldallap? A metszésvonal most az SB oldalél. A négyzete 12 a négyzeten plusz 5 gyök 2 a négyzeten, vagyis 144 plusz 50, az 194. Az SB tehát gyök 194.
+<sub>🖥️ képernyőn: [ábra: szabályos négyoldalú gúla, az SB oldalél kiemelve] | [ábra: új rész megjelenik] | SB² = 12² + (5√2)² = 194   | √ | SB = √194   | a metszésvonal</sub>
 
 ▸ Az A-ból és a C-ből merőlegest állítasz az SB-re. A szimmetria miatt ugyanabba a K pontba érkeznek. A keresett szög az AKC.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AK ⊥ SB és CK ⊥ SB:   δ = AKC szög</sub>
 
-▸ Az AK-t területből kapod. Az oldallap magassága 13, a területe kétszeresen 10-szer 13, vagyis 130. Ez egyenlő SB-szer AK, így AK körülbelül 9,33.
-<sub>🖥️ képernyőn: 10 · 13 = √194 · AK   ⟶   AK ≈ 9,33</sub>
+▸ Az AK-t területből kapod. Az oldallap magassága 13, a területe kétszeresen SB-szer AK, de 10-szer 13 is, vagyis 130. Osztunk gyök 194-gyel: az AK körülbelül 9,33.
+<sub>🖥️ képernyőn: √194 · AK = 10 · 13 = 130   | : √194 | AK ≈ 9,33 cm</sub>
 
-▸ Az AKC háromszög egyenlő szárú, az alapja 10 gyök 2. A fél szög szinusza 5 gyök 2 osztva 9,33-mal, a fél szög 49,25 fok.
-<sub>🖥️ képernyőn: sin (δ)/(2) = (5√2)/(9,33) ≈ 0,7576   ⟶   δ ≈ 98,5°</sub>
+▸ Az AKC háromszög egyenlő szárú, az alapja 10 gyök 2. A fél szög szinusza 5 gyök 2 osztva 9,33-mal, az 0,7576. A fél szög 49,25 fok, ezt még megkétszerezzük.
+<sub>🖥️ képernyőn: sin (δ)/(2) = (5√2)/(9,33) ≈ 0,7576 | (δ)/(2) ≈ 49,25°   | · 2</sub>
 
 ▸ A lapszög 98,5 fok, tompaszög. A szabályos négyoldalú gúlánál ez mindig így van: minél magasabb a gúla, annál közelebb jut a 90 fokhoz, mint egy toronynál.
 <sub>🖥️ képernyőn: ✓ δ ≈ 98,5° | Itt az oldallapnak az oldalélhez tartozó magassága kell, nem a 13!</sub>
@@ -248,8 +248,8 @@ Hogyan mérsz szöget, ha a két egyenes nem is találkozik? Nézzük a kocka AG
 ▸ A keresett szög tehát a BAG. Az AB merőleges a jobb oldali lapra, ezért az ABG háromszögben a B-nél derékszög van.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AB ⊥ BCGF ⟶ AB ⊥ BG</sub>
 
-▸ A tangens BG per AB, vagyis a gyök 2 per a, az gyök 2. A szög 54,7 fok.
-<sub>🖥️ képernyőn: tg φ = (a√2)/(a) = √2 | ✓ φ ≈ 54,7°</sub>
+▸ A tangens BG per AB, vagyis a gyök 2 per a. Egyszerűsítünk a-val: gyök 2. A szög 54,7 fok.
+<sub>🖥️ képernyőn: tg φ = (BG)/(AB) = (a√2)/(a)   | egyszerűsítés a-val | = √2 | ✓ φ ≈ 54,7°</sub>
 
 ▸ A kitérő egyenesek is lehetnek merőlegesek: a harmadik diánkon az AG és a BD szöge 90 fok volt.
 <sub>🖥️ képernyőn: Kitérő egyenesek szöge: párhuzamos eltolással metszővé tett egyenesek szöge, legfeljebb 90°</sub>
@@ -290,8 +290,8 @@ AE és BD: (a√2)/(2) ≈ 0,71a</sub>
 ▸ Két össze nem érő gyufa, például az AC és az FH, két szemközti lapon van. A távolságuk tehát a kocka éle!
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AC és FH távolsága: a kocka éle</sub>
 
-▸ Ha a gyufa hossza g, az a kocka lapátlója, így a kocka éle g osztva gyök 2-vel. Egy 5 centis gyufánál ez 3,54 centi.
-<sub>🖥️ képernyőn: ✓ (g)/(√2) ≈ 0,71g,   5 cm-nél 3,54 cm</sub>
+▸ Legyen a kocka éle a, a gyufa hossza g. A gyufa a kocka lapátlója, tehát a-szor gyök 2 egyenlő g. Osztunk gyök 2-vel: a kocka éle g per gyök 2. Egy 5 centis gyufánál ez 3,54 centi.
+<sub>🖥️ képernyőn: a√2 = g   | : √2 | a = (g)/(√2) ≈ 0,71g | ✓ 5 cm-es gyufánál 3,54 cm</sub>
 
 ▸ Ráadásul a szemközti élek merőlegesek, mert egy négyzet két átlójának irányába mutatnak.
 <sub>🖥️ képernyőn: A szabályos tetraéder szemközti élei merőlegesek</sub>
@@ -306,10 +306,10 @@ Mekkora szöget zár be a tetraéder két lapja? A lapok szabályos háromszöge
 <sub>🖥️ képernyőn: [ábra: az ABCS szabályos tetraéder] | metszésvonal: AB,   SF = CF = h</sub>
 
 ▸ Az S vetülete az alaplap középpontja, az O. Ez egyben a súlypont, ezért az FO a CF harmada.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | FO = (1)/(3)CF = (h)/(3)</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | FO = (1)/(3) CF = (h)/(3)   | súlypont</sub>
 
-▸ Az SOF derékszögű háromszögben a koszinusz FO per SF, tehát egyharmad. Az élhossz kiesett!
-<sub>🖥️ képernyőn: cos φ = (FO)/(SF) = (h : 3)/(h) = (1)/(3)</sub>
+▸ Az SOF derékszögű háromszögben a koszinusz FO per SF, vagyis h harmad osztva h-val. Egyszerűsítünk h-val: egyharmad. Az élhossz kiesett!
+<sub>🖥️ képernyőn: cos φ = (FO)/(SF) = (h : 3)/(h)   | egyszerűsítés h-val | = (1)/(3)</sub>
 
 ▸ A lapszög 70,5 fok, minden szabályos tetraéderben.
 <sub>🖥️ képernyőn: ✓ φ ≈ 70,5°</sub>
@@ -335,14 +335,14 @@ b) Mekkora szöget zár be a BDM sík az alaplappal? | [⏸ Állítsd meg a vide
 
 🎙️ Hangfájl: **16**
 
-Az M vetülete az alaplapon a C. A C-ből a BD-re a merőleges a négyzet átlója mentén fut, a talppont a négyzet középpontja, az O.
-<sub>🖥️ képernyőn: [ábra: a 6 cm élű kocka, M a CG felezőpontja, a BDM háromszög] | [ábra: új rész megjelenik] | CO ⊥ BD,   CO = (6√2)/(2) = 3√2</sub>
+Az M vetülete az alaplapon a C. A C-ből a BD-re a merőleges a négyzet átlója mentén fut, a talppont a négyzet középpontja, az O. A CO a fél átló: 6 gyök 2 per 2, az 3 gyök 2.
+<sub>🖥️ képernyőn: [ábra: a 6 cm élű kocka, M a CG felezőpontja, a BDM háromszög] | [ábra: új rész megjelenik] | CO = (6√2)/(2) = 3√2   | CO ⊥ BD</sub>
 
-▸ A három merőleges tétele miatt az MO is merőleges a BD-re. a) A távolság gyök 18 plusz 9, az gyök 27, körülbelül 5,20 centi.
-<sub>🖥️ képernyőn: MC ⊥ alaplap, CO ⊥ BD ⟶ MO ⊥ BD | ✓ a) MO = √(18 + 9) = √27 ≈ 5,20 cm</sub>
+▸ A három merőleges tétele miatt az MO is merőleges a BD-re. a) Az MO négyzete 3 gyök 2 a négyzeten plusz 3 a négyzeten, vagyis 18 plusz 9, az 27. A távolság gyök 27, körülbelül 5,20 centi.
+<sub>🖥️ képernyőn: MC ⊥ alaplap, CO ⊥ BD ⟶ MO ⊥ BD | MO² = 18 + 9 = 27   | √ | ✓ a) MO = √27 ≈ 5,20 cm</sub>
 
-▸ b) A hajlásszög az MOC szög. A szinusza 3 per gyök 27, az 1 per gyök 3, tehát 35,3 fok.
-<sub>🖥️ képernyőn: ✓ b) sin φ = (3)/(√27)   ⟶   φ ≈ 35,3°</sub>
+▸ b) A hajlásszög az MOC szög. A szinusza MC per MO, vagyis 3 per gyök 27, az 1 per gyök 3. A szög tehát 35,3 fok.
+<sub>🖥️ képernyőn: sin φ = (3)/(√27) = (1)/(√3)   | MC : MO | ✓ b) φ ≈ 35,3°</sub>
 
 ▸ Ellenőrzés: a BM hossza gyök 36 plusz 9, vagyis gyök 45, az OB fele az átlónak, gyök 18. 45 mínusz 18 az 27. Stimmel.
 <sub>🖥️ képernyőn: Ellenőrzés: MO² = BM² − OB² = 45 − 18 = 27</sub>
@@ -373,4 +373,4 @@ Foglaljuk össze! A három merőleges tétele: előbb merőleges a síkra, aztá
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

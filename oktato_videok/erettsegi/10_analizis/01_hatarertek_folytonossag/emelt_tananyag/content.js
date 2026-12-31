@@ -3,8 +3,8 @@
 // Csak elmélet és kidolgozott minták. Hivatalos érettségi feladat ehhez az altémához 2020–2026 között nem volt (0/13),
 // a párja (../emelt_feladatmegoldas) saját, érettségi szintű gyakorló feladatokból áll.
 // Visszautalás: sorozat határértéke, ε és küszöbindex, ∞/∞ és konjugált – 9.5 E (09_sorozatok/05_vegtelen_mertani_sor).
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17. Ábrák: ../../../08_fuggvenyek/grafikon.js és ../abrak101.js.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, tort, cs, SZUNET } = require('../../../../engine/elemek');
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 18. Ábrák: ../../../08_fuggvenyek/grafikon.js és ../abrak101.js.
+const { lev, sor, kiemelt, jegyzet, eredmeny, valasz, tort, cs, SZUNET } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const G = require('../../../08_fuggvenyek/grafikon');
 const H = require('../abrak101');
@@ -16,7 +16,7 @@ const LIM = (a, e) => `lim<sub>x→${a}</sub> ${e}`;
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const GR = (id, svg, leiras, w) => ({ ...A.abra(id, svg, leiras), bal: true, w: w || 600 });
 
-// ---- 3–4. dia: f(x) = x²/2 + 1, ha x ≠ 2; f(2) = 1 ----
+// ---- f(x) = x²/2 + 1, ha x ≠ 2; f(2) = 1 ----
 const O3 = { from: -1, to: 3.6, lo: -1, hi: 8, sz: 600 };
 const LYUK = H.bovit(G.koord({ ...O3,
   gorbek: [{ k: 'f', f: (x) => x * x / 2 + 1, szin: 'lila', nev: 'f', nevX: 3.1 }],
@@ -24,37 +24,37 @@ const LYUK = H.bovit(G.koord({ ...O3,
   sav: [{ k: 'xs', x1: 1.7, x2: 2.3, szin: '#cfe0ff' }] }),
 H.reteg(O3, [{ k: 'ys', hsav: [2.5, 3.5] }, { k: 'nb', nyil: [0.6, -0.55, 1.8, -0.55], szin: 'kek' }, { k: 'nj', nyil: [3.4, -0.55, 2.2, -0.55], szin: 'kek' }]));
 
-// ---- 5. dia: a fejtörő, (x² − 1)/(x − 1) ----
+// ---- a fejtörő, (x² − 1)/(x − 1) ----
 const O5 = { from: -2, to: 4, lo: -2, hi: 5, sz: 600 };
 const FEJ = G.koord({ ...O5,
   gorbek: [{ k: 'f', f: (x) => (x * x - 1) / (x - 1), szin: 'lila', nev: 'y = x + 1', nevX: 2.2 }],
   pontok: [{ k: 'ly', x: 1, y: 2, szin: 'lila', ures: true, cimke: '(1; 2)', bal: true }] });
 
-// ---- 9. dia: ugrás ----
+// ---- ugrás ----
 const O9 = { from: -1, to: 5, lo: -2, hi: 6, sz: 600 };
 const UGRAS = G.koord({ ...O9,
   gorbek: [{ k: 'b', f: (x) => x - 1, to: 2, szin: 'kek', nev: 'x − 1', nevX: 0.3 }, { k: 'j', f: (x) => 6 - x, from: 2, szin: 'lila', nev: '6 − x', nevX: 3.6 }],
   pontok: [{ k: 'pb', x: 2, y: 1, szin: 'kek', ures: true, cimke: '1', fent: false }, { k: 'pj', x: 2, y: 4, szin: 'lila', cimke: '4' }] });
 
-// ---- 10. dia: (2x + 1)/(x − 1), két aszimptota ----
+// ---- (2x + 1)/(x − 1), két aszimptota ----
 const O10 = { from: -5, to: 7, lo: -6, hi: 10, lepes: 2, sz: 600 };
 const ASZ = G.koord({ ...O10,
   gorbek: [{ k: 'f', f: (x) => (2 * x + 1) / (x - 1), szin: 'lila', nev: 'f', nevX: 5.6 }],
   vonalak: [{ k: 'fu', x1: 1, y1: -6, x2: 1, y2: 10, szin: 'piros' }, { k: 'vi', x1: -5, y1: 2, x2: 7, y2: 2, szin: 'zold' }] });
 
-// ---- 11. dia: √(x² + 6x) − x → 3 ----
+// ---- √(x² + 6x) − x → 3 ----
 const O11 = { from: 0, to: 20, lo: 0, hi: 4, lepesX: 5, lepesY: 1, sz: 600 };
 const GYOK = G.koord({ ...O11,
   gorbek: [{ k: 'f', f: (x) => Math.sqrt(x * x + 6 * x) - x, szin: 'lila', nev: '√(x² + 6x) − x', nevX: 7 }],
   vonalak: [{ k: 'y3', x1: 0, y1: 3, x2: 20, y2: 3, szin: 'zold' }] });
 
-// ---- 12. dia: sin x / x ----
+// ---- sin x / x ----
 const O12 = { from: -10, to: 10, lo: -0.6, hi: 1.4, lepesX: 2, lepesY: 0.5, sz: 600 };
 const SINX = G.koord({ ...O12,
   gorbek: [{ k: 'f', f: (x) => Math.sin(x) / x, szin: 'lila', nev: 'sin x / x', nevX: 4.6 }],
   pontok: [{ k: 'ly', x: 0, y: 1, szin: 'lila', ures: true, cimke: '(0; 1)' }] });
 
-// ---- 13. dia: négy kis grafikon: folytonos, lyuk, ugrás, végtelen szakadás ----
+// ---- négy kis grafikon: folytonos, lyuk, ugrás, végtelen szakadás ----
 const OP = { from: -1, to: 4, lo: -1, hi: 5 };
 const NEGY = H.panelek([
   { cim: 'folytonos', szin: 'zold', o: { ...OP, gorbek: [{ k: 'f', f: (x) => 1 + x * x / 4, szin: 'zold', latszik: true }], pontok: [{ k: 'p', x: 2, y: 2, szin: 'zold', latszik: true }] } },
@@ -66,7 +66,7 @@ const NEGY = H.panelek([
     vonalak: [{ k: 'a', x1: 2, y1: -1, x2: 2, y2: 5, szin: 'piros', latszik: true }] } },
 ]);
 
-// ---- 14. dia: folytonossá tétel paraméterrel ----
+// ---- folytonossá tétel paraméterrel ----
 const O14 = { from: -1, to: 4, lo: -3, hi: 12, lepesY: 2, sz: 600 };
 const PARAM = G.koord({ ...O14,
   gorbek: [{ k: 'r', f: (x) => x * x - 2, to: 2, szin: 'piros', szag: true, nev: 'a = 2', nevX: -0.9 },
@@ -74,7 +74,7 @@ const PARAM = G.koord({ ...O14,
   pontok: [{ k: 'pr', x: 2, y: 2, szin: 'piros', cimke: '(2; 2)', fent: false }, { k: 'pu', x: 2, y: 5, szin: 'lila', ures: true, cimke: '(2; 5)', bal: true },
     { k: 'pk', x: 2, y: 5, szin: 'kek', cimke: '(2; 5)', bal: true }] });
 
-// ---- 15. dia: Bolzano-tétel, x³ + 2x − 5 ----
+// ---- Bolzano-tétel, x³ + 2x − 5 ----
 const O15 = { from: -0.5, to: 2.5, lo: -6, hi: 10, lepesY: 2, sz: 600 };
 const BOLZ = G.koord({ ...O15,
   gorbek: [{ k: 'f', f: (x) => x ** 3 + 2 * x - 5, szin: 'lila', nev: 'f', nevX: 2.05 }],
@@ -138,7 +138,7 @@ module.exports = {
         show: [GR('h', FEJ, 'az x + 1 egyenes, az 1-nél lyukkal'), sor('blue', '❓', `${LIM(1, tort(`${N('x')} − 1`, 'x − 1'))} = ?     (x = 1:  ${tort(0, 0)})`)] },
       { say: 'Számoljunk! Az 1,1-ben 2,1, az 1,01-ben 2,01. A 0,9-ben 1,9, a 0,99-ben 1,99. Úgy tűnik, a 2-höz közelít.', show: sor('purple', '1', 'x = 1,1:  2,1    1,01:  2,01    0,99:  1,99    0,9:  1,9') },
       { say: 'Alakítsuk szorzattá a számlálót: x mínusz 1, szorozva x plusz 1-gyel. Mivel x nem egyenlő 1-gyel, az x mínusz 1-gyel szabad egyszerűsíteni. Marad x plusz 1.',
-        show: sor('purple', '2', `${tort('(x − 1)(x + 1)', 'x − 1')} = x + 1   (x ≠ 1)`) },
+        show: [lev(tort(`${N('x')} − 1`, 'x − 1'), tort('(x − 1)(x + 1)', 'x − 1'), 'szorzattá alakítás'), lev('', 'x + 1', 'egyszerűsítés (x ≠ 1)')] },
       { say: 'A grafikon tehát az x plusz 1 egyenes, csak az 1-nél egy lyuk van benne. A lyuk magassága 2.', show: [cs('h', { mutat: ['f', 'ly'] }), valasz(`${LIM(1, tort(`${N('x')} − 1`, 'x − 1'))} = 1 + 1 = <b>2</b>`)] },
       { say: 'Ellenőrzés: az 1,001-ben a tört 2,001. Tényleg a 2-höz tart.', show: ELL(`x = 1,001:   ${tort('1,002001 − 1', '0,001')} = 2,001 ≈ 2 ✓`) },
     ] },
@@ -159,8 +159,10 @@ module.exports = {
       { say: 'Számítsuk ki az x négyzet mínusz 4, per x négyzet mínusz x mínusz 2 határértékét a 2-ben! Behelyettesítve 0 per 0.',
         show: sor('blue', '❓', `${LIM(2, tort(`${N('x')} − 4`, `${N('x')} − x − 2`))}:   ${tort('4 − 4', '4 − 2 − 2')} = ${tort(0, 0)}`) },
       { say: 'Ha a 2-ben a számláló és a nevező is nulla, akkor mindkettőben benne van az x mínusz 2 gyöktényező. A számláló két négyzet különbsége, a nevező gyökei 2 és mínusz 1.',
-        show: sor('purple', '1', `${tort('(x − 2)(x + 2)', '(x − 2)(x + 1)')}`) },
-      { say: 'Mivel x nem egyenlő 2-vel, egyszerűsíthetünk. Most már behelyettesíthetünk: 4 per 3.', show: valasz(`${LIM(2, tort('x + 2', 'x + 1'))} = <b>${tort(4, 3)}</b>`) },
+        show: lev(tort(`${N('x')} − 4`, `${N('x')} − x − 2`), tort('(x − 2)(x + 2)', '(x − 2)(x + 1)'), 'szorzattá alakítás') },
+      { say: 'Mivel x nem egyenlő 2-vel, egyszerűsíthetünk az x mínusz 2-vel. Marad x plusz 2 per x plusz 1.', show: lev('', tort('x + 2', 'x + 1'), 'egyszerűsítés (x ≠ 2)') },
+      { say: 'Most már behelyettesíthetünk: ha x a 2-höz tart, a számláló 4, a nevező 3. A határérték 4 per 3.',
+        show: [lev('', tort('2 + 2', '2 + 1'), 'x → 2', { jel: '→' }), valasz(`${LIM(2, tort(`${N('x')} − 4`, `${N('x')} − x − 2`))} = <b>${tort(4, 3)}</b>`)] },
       { say: 'Ellenőrzés: a 2,001-ben a tört 1,33322. Ez tényleg közel van a négyharmadhoz.', show: ELL(`x = 2,001:   ${tort('4,001', '3,001')} ≈ 1,3332 ≈ ${tort(4, 3)} ✓`) },
       { say: 'Beépített ellenőrzés: ha 0 per 0 jött ki, az x mínusz 2-nek a számlálóban és a nevezőben is meg kell jelennie. Ha nem jelenik meg, elszámoltál valamit. Harmadfokúnál jól jön az a köb mínusz b köb azonosság.',
         show: jegyzet(`0/0 ⟶ az (x − x₀) tényező <b>mindkét helyen</b> ott van!    ${K('a', 3)} − ${K('b', 3)} = (a − b)(${N('a')} + ab + ${N('b')})`) },
@@ -170,8 +172,9 @@ module.exports = {
       { say: 'Ha gyök van a törtben, a szorzattá alakítás nem megy olyan könnyen. Mennyi a gyök x mínusz 2, per x mínusz 4 határértéke a 4-ben? Behelyettesítve 0 per 0.',
         show: sor('blue', '❓', `${LIM(4, tort('√x − 2', 'x − 4'))}:   ${tort('2 − 2', '4 − 4')} = ${tort(0, 0)}`) },
       { say: 'Bővítsük a törtet a gyök x plusz 2-vel, a konjugálttal! A számlálóban az a mínusz b, szorozva a plusz b-vel, az a négyzet mínusz b négyzet: x mínusz 4.',
-        show: sor('purple', '1', `${tort('(√x − 2)(√x + 2)', '(x − 4)(√x + 2)')} = ${tort('x − 4', '(x − 4)(√x + 2)')}`) },
-      { say: 'Most egyszerűsíthetünk az x mínusz 4-gyel. Marad 1 per gyök x plusz 2, és ez a 4-ben egy negyed.', show: valasz(`${LIM(4, tort(1, '√x + 2'))} = ${tort(1, '2 + 2')} = <b>${tort(1, 4)}</b>`) },
+        show: [lev(tort('√x − 2', 'x − 4'), tort('(√x − 2)(√x + 2)', '(x − 4)(√x + 2)'), 'bővítés: √x + 2'), lev('', tort('x − 4', '(x − 4)(√x + 2)'), '(a − b)(a + b) = a² − b²')] },
+      { say: 'Most egyszerűsíthetünk az x mínusz 4-gyel. Marad 1 per gyök x plusz 2, és ez a 4-ben 1 per 2 plusz 2, vagyis egy negyed.',
+        show: [lev('', tort(1, '√x + 2'), 'egyszerűsítés (x ≠ 4)'), lev('', tort(1, '2 + 2'), 'x → 4', { jel: '→' }), valasz(`${LIM(4, tort('√x − 2', 'x − 4'))} = <b>${tort(1, 4)}</b>`)] },
       { say: 'Ellenőrzés: a 4,01-ben a tört 0,24984. Ez közel van a 0,25-höz.', show: ELL(`x = 4,01:   ${tort('√4,01 − 2', '0,01')} ≈ 0,2498 ≈ 0,25 ✓`) },
       { say: 'Ugyanezt a trükköt a 9.5-ös videóban sorozatoknál is láttad. Mindig a gyökös tag előjelét fordítsd meg a konjugáltban!', show: jegyzet('konjugált: √x − 2 ⟶ √x + 2;    (a − b)(a + b) = a² − b²') },
     ] },
@@ -192,8 +195,9 @@ module.exports = {
           sor('red', '1', `x → 1⁺:  ${tort('3', '+0')} → +∞;    x → 1⁻:  ${tort('3', '−0')} → −∞`)] },
       { say: 'Az x egyenlő 1 egyenes függőleges aszimptota: a grafikon hozzásimul, de sosem éri el. Előjel-próba: az 1,001-ben a nevező pozitív, a 0,999-ben negatív.',
         show: sor('red', '2', 'függőleges aszimptota:  <b>x = 1</b>      (próba: 1,001 − 1 &gt; 0;  0,999 − 1 &lt; 0)') },
-      { say: 'És mi történik, ha x a végtelenbe tart? Osszuk el a számlálót és a nevezőt is x-szel! 2 plusz 1 per x, per 1 mínusz 1 per x. Ez a 2-höz tart.',
-        show: [cs('a', { mutat: ['vi'] }), sor('green', '3', `${LIM('±∞', tort('2x + 1', 'x − 1'))} = ${LIM('±∞', tort(`2 + ${tort(1, 'x')}`, `1 − ${tort(1, 'x')}`))} = 2   ⟶   vízszintes aszimptota:  <b>y = 2</b>`)] },
+      { say: 'És mi történik, ha x a végtelenbe tart? Osszuk el a számlálót és a nevezőt is x-szel! 2 plusz 1 per x, per 1 mínusz 1 per x. Az 1 per x nullához tart, ezért a tört a 2-höz. Az y egyenlő 2 egyenes a vízszintes aszimptota.',
+        show: [cs('a', { mutat: ['vi'] }), lev(tort('2x + 1', 'x − 1'), tort(`2 + ${tort(1, 'x')}`, `1 − ${tort(1, 'x')}`), 'osztás x-szel'), lev('', `${tort(2, 1)} = 2`, 'x → ±∞', { jel: '→' }),
+          sor('green', '3', 'vízszintes aszimptota:  <b>y = 2</b>')] },
       { say: 'Ellenőrzés: az 1000-ben a tört 2001 per 999, ez 2,003.', show: ELL(`f(1000) = ${tort(2001, 999)} ≈ 2,003 ≈ 2 ✓`) },
       { say: 'A szabály, mint a sorozatoknál: ha a fokszámok egyenlők, a főegyütthatók hányadosa a határérték. Ha a nevezőé nagyobb, 0. Ha a számlálóé, plusz vagy mínusz végtelen. És vigyázz: 1 per x mínusz 2 a négyzeten mindkét oldalról plusz végtelen, mert a négyzet sosem negatív.',
         show: jegyzet(`azonos fok: főegyütthatók hányadosa · nagyobb nevező: 0 · nagyobb számláló: ±∞.     ${tort(1, N('(x − 2)'))} → +∞ mindkét oldalról`) },
@@ -203,9 +207,9 @@ module.exports = {
       { say: 'Mennyi a gyök alatt x négyzet plusz 6x, mínusz x határértéke, ha x a plusz végtelenbe tart? Mindkét tag végtelenbe tart: végtelen mínusz végtelen. Ez határozatlan!',
         show: [GR('v', GYOK, 'a gyökös különbség grafikonja, amely a 3-as vonalhoz simul'), sor('blue', '❓', `${LIM('+∞', `(√(${N('x')} + 6x) − x)`)}:   ∞ − ∞`)] },
       { say: 'Bővítsünk a konjugálttal, mintha 1 lenne a nevező! A számláló x négyzet plusz 6x mínusz x négyzet, vagyis 6x.',
-        show: sor('purple', '1', `${tort(`(${N('x')} + 6x) − ${N('x')}`, `√(${N('x')} + 6x) + x`)} = ${tort('6x', `√(${N('x')} + 6x) + x`)}`) },
+        show: [lev(`√(${N('x')} + 6x) − x`, tort(`(${N('x')} + 6x) − ${N('x')}`, `√(${N('x')} + 6x) + x`), 'bővítés a konjugálttal'), lev('', tort('6x', `√(${N('x')} + 6x) + x`), 'összevonás')] },
       { say: 'Most osszunk x-szel. Pozitív x-nél a gyök x négyzet az x. A nevező gyök alatt 1 plusz 6 per x, plusz 1, ez a 2-höz tart. Az eredmény 6 per 2, vagyis 3.',
-        show: [cs('v', { mutat: ['f', 'y3'] }), valasz(`${tort(6, `√(1 + ${tort(6, 'x')}) + 1`)}   ⟶   ${tort(6, '1 + 1')} = <b>3</b>`)] },
+        show: [cs('v', { mutat: ['f', 'y3'] }), lev('', tort(6, `√(1 + ${tort(6, 'x')}) + 1`), 'osztás x-szel (x &gt; 0)'), lev('', `${tort(6, '1 + 1')} = 3`, 'x → +∞', { jel: '→' }), valasz('a határérték:  <b>3</b>')] },
       { say: 'Ellenőrzés: a 100-ban a különbség 2,956, az egymillióban 2,999995.', show: ELL('x = 100:  2,956;    x = 10⁶:  2,999995 ≈ 3 ✓') },
       { say: 'Két hiba is jön itt. Az egyik: végtelen mínusz végtelen egyenlő 0. A másik: mínusz végtelenben a gyök x négyzet nem x, hanem mínusz x, mert a gyök x négyzet az abszolút x!',
         show: jegyzet('∞ − ∞ ≠ 0!      √x² = |x|:   x → −∞ esetén √x² = <b>−x</b>') },
@@ -215,8 +219,8 @@ module.exports = {
       { say: 'Egy nevezetes határérték, amit fejből érdemes tudni: a szinusz x per x a 0-ban 1, ha x radiánban van. A grafikonon a 0-nál egy lyuk van, a magassága 1.',
         show: [GR('s', SINX, 'a sin x per x hullámzó grafikonja, a 0-nál lyukkal'), cs('s', { mutat: ['f', 'ly'] }), kiemelt('purple', 'Nevezetes határérték', `${LIM(0, tort('sin x', 'x'))} = 1     (x radiánban!)`)] },
       { say: 'Ellenőrzés számológéppel, radiánban: a 0,1-ben 0,9983, a 0,01-ben 0,99998.', show: ELL(`${tort('sin 0,1', '0,1')} ≈ 0,9983;    ${tort('sin 0,01', '0,01')} ≈ 0,99998 ✓`) },
-      { say: 'Mennyi a szinusz 3x per x? A szinusz belsejéhez ne nyúlj! A nevezőben hozz létre 3x-et: bővíts 3-mal. 3-szor szinusz 3x per 3x, ez 3-szor 1, vagyis 3.',
-        show: sor('blue', '1', `${tort('sin 3x', 'x')} = 3 · ${tort('sin 3x', '3x')}   ⟶   3 · 1 = <b>3</b>`) },
+      { say: 'Mennyi a szinusz 3x per x? A szinusz belsejéhez ne nyúlj! A nevezőben hozz létre 3x-et: bővíts 3-mal. 3-szor szinusz 3x per 3x. A tört 1-hez tart, így az egész 3-szor 1, vagyis 3.',
+        show: [lev(tort('sin 3x', 'x'), `3 · ${tort('sin 3x', '3x')}`, 'bővítés 3-mal'), lev('', '3 · 1 = <b>3</b>', 'x → 0', { jel: '→' })] },
       { say: 'Ellenőrzés: a 0,01-ben a tört 2,9996.', show: ELL(`${tort('sin 0,03', '0,01')} ≈ 2,9996 ≈ 3 ✓`) },
       { say: 'Egy másik nevezetes határérték: az 1 plusz 1 per x, az x-ediken, a végtelenben az e számhoz tart, ami körülbelül 2,718. Ezt elég ismerni.',
         show: jegyzet(`${K(`(1 + ${tort(1, 'x')})`, 'x')} → e ≈ 2,718   (x → ∞).    Tipikus hiba: ${tort('sin 3x', 'x')} → 1 (helyesen 3)`) },
@@ -241,8 +245,8 @@ module.exports = {
       { say: 'A csatlakozási pontban három dolognak kell egyenlőnek lennie: a bal oldali határértéknek, a függvényértéknek és a jobb oldali határértéknek.',
         show: kiemelt('purple', 'Folytonosság a csatlakozásnál', `${LIM('2⁻', 'f(x)')} = f(2) = ${LIM('2⁺', 'f(x)')}`) },
       { say: 'Balról és a 2-ben: 4 mínusz a. Jobbról: 3-szor 2 mínusz 1, az 5.', show: sor('purple', '1', `bal és f(2):  4 − a;      jobb:  ${LIM('2⁺', '(3x − 1)')} = 5`) },
-      { say: 'A kettő egyenlő: 4 mínusz a egyenlő 5, ebből a egyenlő mínusz 1. A bal darab így x négyzet plusz 1, és a grafikon összefügg.',
-        show: [cs('p', { rejt: ['r', 'pr', 'pu'], mutat: ['b', 'pk'] }), valasz('4 − a = 5   ⟶   a = <b>−1</b>')] },
+      { say: 'A kettő egyenlő: 4 mínusz a egyenlő 5. Mindkét oldalból kivonunk 4-et: mínusz a egyenlő 1. Szorzunk mínusz 1-gyel: a egyenlő mínusz 1. A bal darab így x négyzet plusz 1, és a grafikon összefügg.',
+        show: [cs('p', { rejt: ['r', 'pr', 'pu'], mutat: ['b', 'pk'] }), lev('4 − a', '5', '− 4'), lev('−a', '1', '· (−1)'), lev('a', '<b>−1</b>')] },
       { say: 'Ellenőrzés: 2 négyzet plusz 1 az 5, és 3-szor 2 mínusz 1 is 5. A tipikus hiba: csak az egyik oldalt nézik meg.', show: [ELL(`${N(2)} + 1 = 5 = 3 · 2 − 1 ✓`), jegyzet('Mindig mindhárom értéket írd fel: bal, f(x₀), jobb!')] },
     ] },
     // 15
@@ -259,14 +263,17 @@ module.exports = {
     ] },
     // 16
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! a) Mennyi az x négyzet mínusz 9, per x négyzet mínusz 5x plusz 6 határértéke a 3-ban? b) És a 4x köb mínusz 2x plusz 5, per 2x köb plusz 7x négyzet határértéke a végtelenben? c) Milyen a-ra folytonos a függvény, ha 1-ig 2x plusz a, utána x négyzet plusz 3? Állítsd meg a videót, és próbáld meg!',
-        show: [telj({ t: 'feladat', n: 0, szint: 2, html: `a)  ${LIM(3, tort(`${N('x')} − 9`, `${N('x')} − 5x + 6`))} = ?\nb)  ${LIM('+∞', tort(`4${K('x', 3)} − 2x + 5`, `2${K('x', 3)} + 7${N('x')}`))} = ?\nc)  Mely a-ra folytonos:   f(x) = 2x + a, ha x ≤ 1;   f(x) = ${N('x')} + 3, ha x &gt; 1?` }), telj(SZUNET().show)], pause: 5 },
-      { say: 'a) Behelyettesítve 0 per 0. Szorzattá alakítva x mínusz 3, szorozva x plusz 3-mal, per x mínusz 3, szorozva x mínusz 2-vel. Egyszerűsítés után 6 per 1, vagyis 6.',
-        show: sor('blue', 'a', `${tort('(x − 3)(x + 3)', '(x − 3)(x − 2)')} = ${tort('x + 3', 'x − 2')}   ⟶   ${tort(6, 1)} = <b>6</b>`) },
-      { say: 'b) A fokszámok egyenlők, mindkettő 3. A határérték a főegyütthatók hányadosa: 4 per 2, vagyis 2.', show: sor('purple', 'b', `azonos fok:   ${tort(4, 2)} = <b>2</b>`) },
-      { say: 'c) Balról és az 1-ben 2 plusz a, jobbról 1 plusz 3, vagyis 4. Tehát a egyenlő 2.', show: sor('green', 'c', '2 + a = 4   ⟶   a = <b>2</b>') },
+      { say: 'Most te jössz! a) Mennyi az x négyzet mínusz 9, per x négyzet mínusz 5x plusz 6 határértéke a 3-ban? b) És a 4x köb mínusz 2x plusz 5, per 2x köb plusz 7x négyzet határértéke a végtelenben? c) Milyen a-ra folytonos a függvény, ha 1-ig 2x plusz a, utána x négyzet plusz 3? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
+        show: [telj({ t: 'feladat', n: 0, szint: 2, html: `a)  ${LIM(3, tort(`${N('x')} − 9`, `${N('x')} − 5x + 6`))} = ?\nb)  ${LIM('+∞', tort(`4${K('x', 3)} − 2x + 5`, `2${K('x', 3)} + 7${N('x')}`))} = ?\nc)  Mely a-ra folytonos:   f(x) = 2x + a, ha x ≤ 1;   f(x) = ${N('x')} + 3, ha x &gt; 1?` }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
     ] },
     // 17
+    { kicker: 'Gyakorlás', title: 'Most te jössz! – megoldás', steps: [
+      { say: 'a) Behelyettesítve 0 per 0. Szorzattá alakítva x mínusz 3, szorozva x plusz 3-mal, per x mínusz 3, szorozva x mínusz 2-vel. Egyszerűsítünk az x mínusz 3-mal. A 3-ban 6 per 1, vagyis 6.',
+        show: [lev(`a)   ${tort(`${N('x')} − 9`, `${N('x')} − 5x + 6`)}`, tort('(x − 3)(x + 3)', '(x − 3)(x − 2)'), 'szorzattá alakítás'), lev('', tort('x + 3', 'x − 2'), 'egyszerűsítés (x ≠ 3)'), lev('', `${tort(6, 1)} = <b>6</b>`, 'x → 3', { jel: '→' })] },
+      { say: 'b) A fokszámok egyenlők, mindkettő 3. A határérték a főegyütthatók hányadosa: 4 per 2, vagyis 2.', show: sor('purple', 'b', `azonos fok, a főegyütthatók hányadosa:   ${tort(4, 2)} = <b>2</b>`) },
+      { say: 'c) Balról és az 1-ben 2 plusz a, jobbról 1 plusz 3, vagyis 4. A kettő egyenlő. Kivonunk 2-t: a egyenlő 2.', show: [lev('c)   2 + a', '4', '− 2'), lev('a', '<b>2</b>')] },
+    ] },
+    // 18
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! A határérték azt mutatja, hova tart a függvény az x nulla körül, és nem függ az x nulla beli értéktől. Mindig helyettesíts be először!', show: sor('blue', '1', 'első lépés: behelyettesítés  ⟶  szám, c/0 vagy határozatlan alak') },
       { say: 'A 0 per 0-nál szorzattá alakítunk és egyszerűsítünk, gyöknél konjugálttal bővítünk. A végtelenben a legnagyobb hatvánnyal osztunk.', show: sor('purple', '2', '0/0: szorzattá alakítás, konjugált;   ∞/∞: osztás;   ∞ − ∞: konjugált') },

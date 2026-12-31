@@ -3,11 +3,13 @@
 // 2022. máj. 3. b) (8 p), 2024. okt. 6. a) (8 p), 2026. okt. 5. a) (10 p) – összesen 48 pont, a pontozás a javítási-értékelési útmutatókból. A házi kihívás saját feladat.
 // Csak visszautalás: 2021. okt. 6. a) – 6.4 E; 2023. máj. 3. a), 2026. okt. 3. b) – 11.3 E; 2026. máj. 8. a), 9. a) – 11.4 E.
 // Más témakörnek hagyva: 2021. okt. 4. b), 2026. máj. 4. b) – 12 (szinusz-, koszinusztétel); 2020. okt. 4. c), 7. b) – 14 (térgeometria).
-// Párja: ../emelt_tananyag (annak példáit nem ismétli). Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 22. Ábrák: ../abrak117.js (gr).
-const { sor, jegyzet, eredmeny, valasz, pontok, tort, cs } = require('../../../../engine/elemek');
+// Párja: ../emelt_tananyag (annak példáit nem ismétli). Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 26. Ábrák: ../abrak117.js (gr).
+const { sor, jegyzet, eredmeny, valasz, pontok, tort, cs, lev } = require('../../../../engine/elemek');
 const T = require('../abrak117');
 const { gr, telj, N, CM2, M2, GYF, ELL, KARTYA, ivp, keret, oszt } = T;
 
+// széles levezetés: a bal és a jobb hasáb minden sorban ugyanakkora, így egyik sor sem törik meg, és az egyenlőségjelek egymás alatt maradnak
+const SZL = (w, wj) => (b, j, muv, o) => lev(`<span style="display:inline-block;min-width:${w}px;white-space:nowrap">${b}</span>`, `<span style="display:inline-block;min-width:${wj}px;white-space:nowrap">${j}</span>`, muv, o);
 const O = [0, 0], S3 = Math.sqrt(3), RAD = T.RAD;
 const nevek = (L) => L.map(([p, d, o]) => ({ t: 'pont', p, nev: p, d, ...o }));
 
@@ -163,84 +165,100 @@ module.exports = {
       { say: 'Az ötlet: a leghosszabb oldal a c. Ebből megvan mind a három oldal, és három oldalból Hérón-képlet.', show: sor('blue', '💡', 'c = a + 8 a leghosszabb ⟶ mindhárom oldal ⟶ <b>Hérón</b>') },
     ] },
     // 7
-    { kicker: '3. feladat', title: '3. megoldás: Hérón-képlet', steps: [
-      { say: 'a plusz 8 egyenlő 24, tehát a egyenlő 16, b egyenlő 20.', show: [F3, cs('b', { mutat: ['o'] }), sor('blue', '1', 'a + 8 = 24   ⟶   a = <b>16</b>,   b = <b>20</b>,   c = 24')] },
-      { say: 'A félkerület 60 fele, 30.', show: sor('purple', '2', `s = ${tort('16 + 20 + 24', 2)} = <b>30</b>`) },
-      { say: 'A gyök alatt 30-szor 14-szer 10-szer 6, az 25 ezer 200. A gyöke 60 gyök 7, körülbelül 158,7 négyzetcenti.',
-        show: [sor('green', '3', 'T = √(30 · 14 · 10 · 6) = √25 200 = 60√7'), valasz(`T ≈ <b>158,7 ${CM2}</b>`)] },
+    { kicker: '3. feladat', title: '3. megoldás: az oldalak', steps: [
+      { say: 'A leghosszabb oldal a plusz 8, és ez 24. Kivonok 8-at: a egyenlő 16.', show: [F3, cs('b', { mutat: ['o'] }), lev('a + 8', '24', '− 8'), lev('a', '16')] },
+      { say: 'A középső oldal a plusz 4, vagyis 16 meg 4, az 20.', show: [lev('b', '16 + 4', null, { uj: true }), lev('b', '20')] },
+      { say: 'A három oldal: 16, 20 és 24 centi. A félkerület 60 fele, 30.', show: [sor('blue', '1', 'a = <b>16</b>,   b = <b>20</b>,   c = <b>24</b>'), sor('purple', '2', `s = ${tort('16 + 20 + 24', 2)} = <b>30</b>`)] },
+    ] },
+    // 8
+    { kicker: '3. feladat', title: '3. megoldás: a Hérón-képlet', steps: [
+      { say: 'Behelyettesítek a Hérón-képletbe: gyök alatt 30-szor 30 mínusz 16, szorozva 30 mínusz 20-szal és 30 mínusz 24-gyel. Ez 30-szor 14-szer 10-szer 6.',
+        show: [{ ...F3, id: 'b2' }, cs('b2', { mutat: ['o'] }), SZL(40, 610)('T', '√(30 · (30 − 16)(30 − 20)(30 − 24))'), SZL(40, 610)('T', '√(30 · 14 · 10 · 6)')] },
+      { say: 'A szorzat 25 ezer 200. Ez 3600-szor 7, ezért a gyöke 60 gyök 7, körülbelül 158,7 négyzetcenti.', show: [SZL(40, 610)('T', '√25 200', '25 200 = 3600 · 7'), SZL(40, 610)('T', '60√7'), valasz(`T ≈ <b>158,7 ${CM2}</b>`)] },
       { say: 'Ellenőrizzük a magassággal! Két Pitagorasz-tételből a talppont 15 centire van az A csúcstól, a magasság gyök 175, körülbelül 13,23. 24-szer 13,23 per 2, az 158,7. Stimmel!',
-        show: [cs('b', { mutat: ['m'] }), ELL(`m = √(${N(20)} − ${N(15)}) = √175 ≈ 13,23;   ${tort('24 · 13,23', 2)} ≈ 158,7 ✓`)] },
+        show: [cs('b2', { mutat: ['m'] }), ELL(`m = √(${N(20)} − ${N(15)}) = √175 ≈ 13,23;   ${tort('24 · 13,23', 2)} ≈ 158,7 ✓`)] },
       { say: 'A pontozás: a két oldal 1, a félkerület 1, a képlet behelyettesítve 2, az eredmény 1 pont.', show: telj(pontok('16 és 20: 1 + s = 30: 1 + behelyettesítés: 2 + ≈ 158,7: 1')) },
       { say: 'Ennek a feladatnak az a) részét a másodfokú egyenletnél, a c) részét a 11.2-es emelt videóban találod.', show: telj(jegyzet('Az a) rész: 6.3 emelt,   a c) rész: 11.2 emelt feladatmegoldó')) },
     ] },
-    // 8
+    // 9
     { kicker: '4. feladat', title: 'Az ötszög területe', steps: [
       KARTYA('A negyedik 2023 októberéből, 8 pontért. Az A, B, C, D, E konvex ötszögben A, B és A, E 20 centi, és B, C, C, D és D, E egyenlő. A B, C, D, E négyszög húrtrapéz, a B-nél fekvő belső szöge 40 fokos. Az A csúcs és az E, B átló távolsága 10 centi. Mekkora az ötszög területe?',
         4, 2, '2023. október · emelt, II. rész, 5. b)', 8, 'Az ABCDE konvex ötszögben AB = AE = 20 cm és BC = CD = DE. A BCDE négyszög egy húrtrapéz, amelynek a B-nél fekvő belső szöge 40°-os. Az A csúcs és az EB átló távolsága 10 cm.\nb) Mekkora az ötszög területe?'),
       { say: 'Az ötlet: az E, B átló két ismerős síkidomra bont, egy egyenlő szárú háromszögre és egy húrtrapézra. A kettő közös oldala, E, B köti össze őket.', show: sor('blue', '💡', 'az EB átló: <b>háromszög + húrtrapéz</b>;   a híd az EB hossza') },
     ] },
-    // 9
+    // 10
     { kicker: '4. feladat', title: '4. megoldás: a háromszög', steps: [
       { say: 'Az A, B, E háromszög egyenlő szárú, a magassága 10 centi. A magasság felezi az E, B alapot.',
         show: [otszog('o'), cs('o', { mutat: ['abe', 'af'] }), sor('blue', '1', 'AB = 20,   AF = 10,   F az EB felezőpontja')] },
-      { say: 'Pitagorasz-tétellel az alap fele 300 gyöke, 10 gyök 3. Az E, B tehát 20 gyök 3, körülbelül 34,64 centi.',
-        show: sor('purple', '2', `EB = 2 · √(${N(20)} − ${N(10)}) = 20√3 ≈ <b>34,64 cm</b>`) },
+      { say: 'Az A, F, B háromszögben a Pitagorasz-tétel: FB négyzet egyenlő 20 négyzet mínusz 10 négyzet, az 300. Gyököt vonok: FB egyenlő 10 gyök 3.',
+        show: [lev(N('FB'), `${N(20)} − ${N(10)}`), lev(N('FB'), '300', '√   (FB &gt; 0)'), lev('FB', '10√3')] },
+      { say: 'Az E, B ennek a kétszerese: 20 gyök 3, körülbelül 34,64 centi.', show: sor('purple', '2', 'EB = 2 · 10√3 = 20√3 ≈ <b>34,64 cm</b>') },
       { say: 'A háromszög területe 20 gyök 3-szor 10 per 2, az 100 gyök 3, körülbelül 173,2 négyzetcenti.', show: sor('amber', '3', `T<sub>ABE</sub> = ${tort('20√3 · 10', 2)} = 100√3 ≈ <b>173,2 ${CM2}</b>`) },
       { say: 'Ez a rész 2 pontot ér. Az ötszög szögeit, az a) részt, a 11.3-as emelt feladatmegoldóban számoltuk ki.', show: jegyzet('Az a) rész (a szögek): 11.3 emelt feladatmegoldó') },
     ] },
-    // 10
-    { kicker: '4. feladat', title: '4. megoldás: a húrtrapéz', steps: [
-      { say: 'A trapéz három egyenlő oldala legyen x. Húzd be a két magasságot! A levágott kis háromszögek vízszintes befogója x-szer koszinusz 40 fok.',
-        show: [otszog('o2'), cs('o2', { mutat: ['trap', 'x', 'm'] }), sor('blue', '1', 'EB = x + 2 · x · cos 40° = x(1 + 2 cos 40°)')] },
-      { say: 'Ez egyenlő 34,64-gyel. Osztunk 2,532-vel: x körülbelül 13,68 centi.', show: sor('purple', '2', `x = ${tort('34,64', '1 + 2 cos 40°')} ≈ <b>13,68 cm</b>`) },
-      { say: 'A magasság x-szer szinusz 40 fok, körülbelül 8,79 centi.', show: sor('red', '3', 'm = x · sin 40° ≈ <b>8,79 cm</b>') },
-      { say: 'A trapéz területe körülbelül 212,4 négyzetcenti.', show: sor('green', '4', `T = ${tort('34,64 + 13,68', 2)} · 8,79 ≈ <b>212,4 ${CM2}</b>`) },
+    // 11
+    { kicker: '4. feladat', title: '4. megoldás: a húrtrapéz oldala', steps: [
+      { say: 'A trapéz három egyenlő oldala legyen x. Húzd be a két magasságot! A levágott kis háromszögek vízszintes befogója x-szer koszinusz 40 fok. Az E, B tehát x plusz kétszer ennyi.',
+        show: [otszog('o2'), cs('o2', { mutat: ['trap', 'x', 'm'] }), SZL(90, 330)('EB', 'x + 2 · x · cos 40°', 'kiemelés')] },
+      { say: 'Kiemelem az x-et. Az E, B 34,64, a zárójel értéke pedig körülbelül 2,532.', show: [SZL(90, 330)('34,64', 'x · (1 + 2 cos 40°)', '1 + 2 cos 40° ≈ 2,532'), SZL(90, 330)('34,64', '2,532 · x', ': 2,532', { jel: '≈' })] },
+      { say: 'Osztok 2,532-vel: x körülbelül 13,68 centi.', show: [SZL(90, 330)('13,68', 'x', null, { jel: '≈' }), valasz('x ≈ <b>13,68 cm</b>')] },
+    ] },
+    // 12
+    { kicker: '4. feladat', title: '4. megoldás: a trapéz és az ötszög területe', steps: [
+      { say: 'Az x tehát 13,68 centi. A magasság x-szer szinusz 40 fok, körülbelül 8,79 centi.', show: [otszog('o3'), cs('o3', { mutat: ['trap', 'x', 'm'] }), sor('red', '1', 'm = 13,68 · sin 40° ≈ <b>8,79 cm</b>')] },
+      { say: 'A trapéz területe a két alap számtani közepe, szorozva a magassággal: körülbelül 212,4 négyzetcenti.', show: sor('green', '2', `T<sub>trapéz</sub> = ${tort('34,64 + 13,68', 2)} · 8,79 ≈ <b>212,4 ${CM2}</b>`) },
       { say: 'Az ötszögé 173,2 plusz 212,4, vagyis 385,6 négyzetcenti.', show: valasz(`T ≈ 173,2 + 212,4 = <b>385,6 ${CM2}</b>`) },
       { say: 'A pontozás: az E, B és a háromszög 1-1, az E, B x-szel felírva 1, az egyenlet 1, az x 1, a magasság 1, a trapéz 1, az összeg 1 pont.', show: telj(pontok('EB: 1 + háromszög: 1 + EB x-szel: 1 + egyenlet: 1 + x: 1 + m: 1 + trapéz: 1 + összeg: 1')) },
     ] },
-    // 11
+    // 13
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: igazságos kerítés', steps: [
       { say: 'És itt a videó eleji kérdés! A telek az A, B, C háromszög, a kút a P pont, és A, P a P, B-hez úgy aránylik, mint 1 a 3-hoz. Hova fusson a kerítés, hogy felezze a telket?',
         show: [FJ, sor('blue', '❓', `AP : PB = 1 : 3   ⟶   BP = ${tort(3, 4)} AB`)] },
       { say: 'Ha a C csúcsba húznád, a jobb oldali rész a telek háromnegyede lenne. Az túl sok, tehát a kerítés a B, C oldalon ér véget, egy Q pontban.',
         show: [cs('f', { mutat: ['pc'] }), sor('purple', '1', `T<sub>PBC</sub> = ${tort(3, 4)} T > ${tort(1, 2)} T   ⟶   Q a BC oldalon`)] },
       { say: 'A P, B, Q háromszögnek és a teleknek közös a B-nél lévő szöge. A területarány a két oldalarány szorzata, és ennek egy félnek kell lennie.',
-        show: [cs('f', { rejt: ['pc'], mutat: ['q', 'jobb', 'bal'] }), sor('green', '2', `${tort(3, 4)} · ${tort('BQ', 'BC')} = ${tort(1, 2)}   ⟶   ${tort('BQ', 'BC')} = ${tort(2, 3)}`)] },
+        show: [cs('f', { rejt: ['pc'], mutat: ['q', 'jobb', 'bal'] }), sor('green', '2', 'közös szög a B-nél:   T<sub>PBQ</sub> a telek fele'), lev(`${tort('BP', 'AB')} · ${tort('BQ', 'BC')}`, tort(1, 2)), lev(`${tort(3, 4)} · ${tort('BQ', 'BC')}`, tort(1, 2), `· ${tort(4, 3)}`)] },
+      { say: 'Szorzok négyharmaddal: BQ a BC oldal kétharmada.', show: lev(tort('BQ', 'BC'), tort(2, 3)) },
       { say: 'Tehát a kerítés a B, C oldal C-hez közelebbi harmadolópontjában ér véget.', show: valasz('Q a BC oldal <b>C-hez közelebbi harmadolópontja</b>') },
       { say: 'Figyeld meg: a telek alakja nem is számított, csak az arányok!', show: jegyzet('Bármilyen háromszögnél ugyanez a válasz: csak az <b>arány</b> számít.') },
     ] },
-    // 12
+    // 14
     { kicker: '5. feladat', title: 'Az öntözött kert', steps: [
       KARTYA('Az ötödik 2022 májusából, 8 pontért. Egy kert 15 méter hosszú, 10 méter széles téglalap, az egyik átlója mentén ketté van osztva: az egyik fele füves, a másik virágágyás. A füves rész derékszögű csúcsában egy öntöző 10 méter sugarú negyedkört locsol a kertben. Mekkora az a füves terület, amelyet nem ér el az öntöző?',
         5, 3, '2022. május · emelt, I. rész, 3. b)', 8, 'A társasház kertje egy 15 méter hosszú, 10 méter széles téglalap alakú földterület, amely az egyik átlója mentén ketté van osztva: az egyik fele füvesítve van, a másik felén virágágyás található. A füvesített rész derékszögű csúcsában van egy öntöző, amely egy 10 méter sugarú negyedkör alakú területet locsol a kertben.\nb) Mekkora az a füvesített terület, amelyet nem ér el az öntöző?'),
       { say: 'Az ötlet: rajzolj pontosan! A kör átmegy az A csúcson, és az átlót még egy M pontban metszi. A száraz rész a C csúcsnál van: egy háromszög mínusz egy körcikk.', show: sor('blue', '💡', 'száraz rész = <b>CDM háromszög − körcikk</b>') },
     ] },
-    // 13
-    { kicker: '5. feladat', title: '5. megoldás: ábra és szögek', steps: [
+    // 15
+    { kicker: '5. feladat', title: '5. megoldás: az ábra és az első szög', steps: [
       { say: 'D az öntöző. Az A csúcs éppen 10 méterre van, tehát rajta van a körön. A másik metszéspont az átlón M.',
         show: [kert('g'), cs('g', { mutat: ['dm'] }), sor('blue', '1', 'DA = DM = 10 m (sugár),   DC = 15 m')] },
-      { say: 'Az A-nál lévő szög tangense 15 per 10, a szög körülbelül 56,3 fok.', show: [cs('g', { mutat: ['al'] }), sor('purple', '2', `tg α = ${tort(15, 10)}   ⟶   α ≈ <b>56,3°</b>`)] },
-      { say: 'A D, A, M háromszög egyenlő szárú, mert két oldala sugár. A D-nél lévő szöge 180 mínusz kétszer alfa, 67,4 fok.', show: [cs('g', { mutat: ['be'] }), sor('purple', '3', 'β = 180° − 2α ≈ <b>67,4°</b>')] },
-      { say: 'A D-nél derékszög van, így gammára 22,6 fok marad.', show: [cs('g', { mutat: ['ga'] }), sor('red', '4', 'γ = 90° − β ≈ <b>22,6°</b>')] },
+      { say: 'Az A-nál lévő szög tangense a szemközti és a melletti befogó hányadosa: 15 per 10, az 1,5. A szög körülbelül 56,3 fok.',
+        show: [cs('g', { mutat: ['al'] }), lev('tg α', tort(15, 10)), lev('tg α', '1,5'), lev('α', '<b>56,3°</b>', null, { jel: '≈' })] },
+    ] },
+    // 16
+    { kicker: '5. feladat', title: '5. megoldás: a másik két szög', steps: [
+      { say: 'A D, A, M háromszög egyenlő szárú, mert két oldala sugár. A szögeinek összege 180 fok: béta plusz kétszer alfa. Kivonok kétszer 56,3 fokot: béta 67,4 fok.',
+        show: [kert('g3'), cs('g3', { mutat: ['dm', 'al', 'be'] }), sor('purple', '2', 'DAM egyenlő szárú: két α és egy β szög'), lev('β + 2α', '180°', '− 2 · 56,3°'), lev('β', '<b>67,4°</b>', null, { jel: '≈' })] },
+      { say: 'A D-nél derékszög van: béta és gamma összege 90 fok. Kivonok 67,4 fokot: gamma 22,6 fok.', show: [cs('g3', { mutat: ['ga'] }), sor('red', '3', 'a D csúcsnál derékszög van'), lev('γ + β', '90°', '− 67,4°'), lev('γ', '<b>22,6°</b>', null, { jel: '≈' })] },
       { say: 'Eddig ez 4 pont: az ábra és a három szög. A kulcs az egyenlő szárú háromszög volt: ha két sugár van az ábrán, mindig keresd!', show: jegyzet('Két sugár az ábrán = <b>egyenlő szárú</b> háromszög!') },
     ] },
-    // 14
+    // 17
     { kicker: '5. feladat', title: '5. megoldás: háromszög mínusz körcikk', steps: [
       { say: 'A C, D, M háromszög alapja 15, a magassága 10-szer szinusz gamma, körülbelül 3,85 méter. A területe körülbelül 28,8 négyzetméter.',
-        show: [kert('g2'), cs('g2', { rejt: ['viz'], mutat: ['dm', 'ga', 'cdm'] }), sor('amber', '5', `T<sub>CDM</sub> = ${tort('15 · 10 · sin 22,6°', 2)} ≈ <b>28,8 ${M2}</b>`)] },
-      { say: 'A gamma középponti szögű körcikk területe körülbelül 19,7 négyzetméter.', show: [cs('g2', { mutat: ['cikk'] }), sor('blue', '6', `T<sub>cikk</sub> = ${tort('22,6', 360)} · ${N(10)}π ≈ <b>19,7 ${M2}</b>`)] },
+        show: [kert('g2'), cs('g2', { rejt: ['viz'], mutat: ['dm', 'ga', 'cdm'] }), sor('amber', '4', `T<sub>CDM</sub> = ${tort('15 · 10 · sin 22,6°', 2)} ≈ <b>28,8 ${M2}</b>`)] },
+      { say: 'A gamma középponti szögű körcikk területe körülbelül 19,7 négyzetméter.', show: [cs('g2', { mutat: ['cikk'] }), sor('blue', '5', `T<sub>cikk</sub> = ${tort('22,6', 360)} · ${N(10)}π ≈ <b>19,7 ${M2}</b>`)] },
       { say: 'A kettő különbsége a száraz füves rész: 9,1 négyzetméter.', show: [cs('g2', { mutat: ['mar'] }), valasz(`28,8 − 19,7 = <b>9,1 ${M2}</b>`)] },
       { say: 'Ellenőrzés a másik úton: az egész füves háromszög 75. Ebből öntözött a D, A, M háromszög, ami 46,2, és a körcikk, 19,7. Marad 9,1. Stimmel!', show: ELL('75 − (46,2 + 19,7) = 9,1 ✓') },
       { say: 'A pontozás: ábra 1, a tangens és alfa 2, béta 1, a háromszög, a körcikk, a D, M adatok és a különbség 4 pont. A tipikus hiba: 75-ből a teljes negyedkört vonják ki. Az 78,5, több, mint a füves rész! A negyedkör egy darabja a virágágyásra lóg.',
         show: [telj(pontok('ábra: 1 + α: 2 + β: 1 + DM = 10, DC = 15, γ: 1 + háromszög: 1 + körcikk: 1 + 9,1: 1')), telj(jegyzet(`75 − 25π < 0!  A negyedkör egy része a <b>virágágyásra</b> esik.`))] },
     ] },
-    // 15
+    // 18
     { kicker: '6. feladat', title: 'Háromszög és körív', steps: [
       KARTYA('A hatodik 2024 októberéből, 8 pontért. Az O, A, B egyenlő szárú háromszög O, A és O, B szára 12 centi, az O-nál lévő szög 75 fok. Az O, A szakasz C pontját és az O, B szakasz D pontját egy O középpontú, 8 centi sugarú körív köti össze. Határozd meg a szürke tartomány területét és kerületét! A szürke tartomány az A, B szakasz és a körív között van.',
         6, 3, '2024. október · emelt, II. rész, 6. a)', 8, 'Az OAB egyenlőszárú háromszög OA és OB szárai 12 cm hosszúak, AOB szöge 75°. Az OA szakasz C pontját és az OB szakasz D pontját egy O középpontú, 8 cm sugarú körív köti össze.\na) Határozza meg a szürkére színezett tartomány területét és kerületét! (A szürke tartományt az AB szakasz, a körív, valamint a CA és a DB szakasz határolja.)'),
       { say: 'Az ötlet: a terület háromszög mínusz körcikk. A kerülethez járd körbe: két rövid szakasz, egy hosszú és egy ív.', show: sor('blue', '💡', 'T = háromszög − körcikk;   K = CA + AB + BD + ív') },
     ] },
-    // 16
+    // 19
     { kicker: '6. feladat', title: '6. megoldás: a terület', steps: [
       { say: 'Az O, A, B háromszög területe két oldalból és a közbezárt szögből: 12-szer 12-szer szinusz 75 fok, per 2, körülbelül 69,55 négyzetcenti.',
         show: [iv6('i'), cs('i', { mutat: ['har'] }), sor('blue', '1', `T<sub>OAB</sub> = ${tort(`${N(12)} · sin 75°`, 2)} ≈ <b>69,55 ${CM2}</b>`)] },
@@ -251,47 +269,52 @@ module.exports = {
         show: jegyzet('Az útmutató: 69,5 − 41,9 = 27,6 – ugyanaz, korábban kerekítve.') },
       { say: 'Ez a rész 3 pont: a háromszög, a körcikk és a különbség.', show: telj(pontok('háromszög: 1 + körcikk: 1 + különbség: 1')) },
     ] },
-    // 17
-    { kicker: '6. feladat', title: '6. megoldás: a kerület', steps: [
+    // 20
+    { kicker: '6. feladat', title: '6. megoldás: az AB oldal', steps: [
       { say: 'Az A, B oldal hiányzik. Húzd be az O-ból a magasságot! Felezi a 75 fokos szöget is, és az alapot is.',
         show: [iv6('i2'), cs('i2', { mutat: ['of'] }), sor('purple', '1', 'OF ⊥ AB:   ∠AOF = 37,5°,   AF = FB')] },
-      { say: 'A derékszögű háromszögből A, F egyenlő 12-szer szinusz 37,5 fok. Az A, B ennek a kétszerese, körülbelül 14,61 centi. Koszinusztétellel is ennyi, az útmutató azzal számol.',
-        show: sor('purple', '2', 'AB = 2 · 12 · sin 37,5° ≈ <b>14,61 cm</b>') },
+      { say: 'A derékszögű háromszögben szinusz 37,5 fok egyenlő A, F per 12. Szorzok 12-vel: A, F egyenlő 12-szer szinusz 37,5 fok, körülbelül 7,305.',
+        show: [lev('sin 37,5°', tort('AF', 12), '· 12'), lev('12 · sin 37,5°', 'AF'), lev('7,305', 'AF', null, { jel: '≈' })] },
+      { say: 'Az A, B ennek a kétszerese, körülbelül 14,61 centi. Koszinusztétellel is ennyi, az útmutató azzal számol.', show: sor('purple', '2', 'AB = 2 · AF ≈ <b>14,61 cm</b>') },
+    ] },
+    // 21
+    { kicker: '6. feladat', title: '6. megoldás: az ív és a kerület', steps: [
       { say: 'Az ív hossza 16 pí 75 per 360-ad része, körülbelül 10,47 centi. A két rövid szakasz 12 mínusz 8, vagyis 4-4 centi.',
-        show: sor('red', '3', `i = ${tort(75, 360)} · 2 · 8π ≈ <b>10,47 cm</b>,   CA = DB = 12 − 8 = <b>4 cm</b>`) },
-      { say: 'Járd körbe! 14,61 plusz 10,47 plusz 4 plusz 4, körülbelül 33,1 centi.', show: [cs('i2', { rejt: ['of'], mutat: ['ker'] }), valasz('K ≈ 14,61 + 10,47 + 4 + 4 ≈ <b>33,1 cm</b>')] },
+        show: [iv6('i3'), sor('red', '3', `ív: ${tort(75, 360)} · 2 · 8π ≈ <b>10,47 cm</b>`), sor('red', '4', 'CA = DB = 12 − 8 = <b>4 cm</b>')] },
+      { say: 'Járd körbe! 14,61 plusz 10,47 plusz 4 plusz 4, körülbelül 33,1 centi.', show: [cs('i3', { mutat: ['ker'] }), valasz('K ≈ 14,61 + 10,47 + 4 + 4 ≈ <b>33,1 cm</b>')] },
       { say: 'A pontozás: az A, B 2, az ív 1, a két szakasz 1, a kerület 1 pont. A tipikus hiba: a körív helyett a 8 centis sugarakat adják hozzá. Azok nem határolják a szürke részt!',
         show: [telj(pontok('AB: 2 + ív: 1 + CA = DB = 4: 1 + kerület: 1')), telj(jegyzet('OC és OD <b>nem</b> a határvonal része!'))] },
     ] },
-    // 18
+    // 22
     { kicker: '7. feladat', title: 'A Hősök tere', steps: [
       KARTYA('Az utolsó 2026 októberéből, 10 pontért. A Hősök tere központi részét egy téglalapnak és a téglalap egyik oldalához illesztett körszeletnek tekintjük. A körszelet egy 52 méter sugarú körből származik. A síkidom szélessége 96, a teljes hosszúsága 140 méter. Számítsd ki a területét!',
         7, 3, '2026. október · emelt, II. rész, 5. a)', 10, 'A budapesti Hősök tere központi részét tekinthetjük egy olyan síkidomnak, amely egy téglalapból és a téglalap egyik oldalához illesztett körszeletből áll. A körszelet egy 52 méter sugarú körből származik. A síkidom szélessége 96 méter, teljes hosszúsága 140 méter.\na) Számítsa ki a síkidom területét!'),
       { say: 'Az ötlet: a 140 méter a téglalap és a körszelet együttes magassága. Előbb a körszelet magassága kell, ahhoz pedig a kör középpontja.', show: sor('blue', '💡', '140 = téglalap + körszelet magassága ⟶ előbb a <b>kör középpontja</b>') },
     ] },
-    // 19
+    // 23
     { kicker: '7. feladat', title: '7. megoldás: a téglalap', steps: [
       { say: 'Rajzold be a kör K középpontját, és bocsáss belőle merőlegest a húrra! A húr 96 méter, a fele, A, M 48. A sugár 52.',
         show: [hosok('t'), cs('t', { mutat: ['kor', 'akm'] }), sor('blue', '1', 'AM = 96 : 2 = <b>48 m</b>,   AK = 52 m')] },
-      { say: 'Pitagorasz-tétellel K, M: 2704 mínusz 2304, az 400, a gyöke 20 méter.', show: sor('red', '2', `KM = √(${N(52)} − ${N(48)}) = √400 = <b>20 m</b>`) },
+      { say: 'Az A, K, M háromszögben a Pitagorasz-tétel: K, M négyzet egyenlő 52 négyzet mínusz 48 négyzet. Ez 2704 mínusz 2304, vagyis 400. A gyöke 20 méter.',
+        show: [lev(N('KM'), `${N(52)} − ${N(48)}`), lev(N('KM'), '400', '√   (KM &gt; 0)'), lev('KM', '20')] },
       { say: 'A körszelet magassága a sugár maradéka: 52 mínusz 20, az 32 méter. A téglalap másik oldala 140 mínusz 32, vagyis 108.',
-        show: [cs('t', { mutat: ['mn'] }), sor('green', '3', 'MN = 52 − 20 = <b>32 m</b>   ⟶   140 − 32 = <b>108 m</b>')] },
+        show: [cs('t', { mutat: ['mn'] }), sor('green', '2', 'körszelet magassága: MN = 52 − 20 = <b>32 m</b>'), sor('green', '3', 'téglalap oldala: 140 − 32 = <b>108 m</b>')] },
       { say: 'A téglalap területe 96-szor 108, az 10 ezer 368 négyzetméter.', show: sor('blue', '4', `T<sub>téglalap</sub> = 96 · 108 = <b>10 368 ${M2}</b>`) },
       { say: 'Ez már 6 pont a tízből! A csapda: a 140 nem a téglalap oldala, abból le kell vonni a 32 métert.', show: jegyzet('A 140 m a <b>teljes</b> hossz – a körszelet magassága is benne van!') },
     ] },
-    // 20
+    // 24
     { kicker: '7. feladat', title: '7. megoldás: a körszelet', steps: [
       { say: 'Az A, K, M szög szinusza 48 per 52, a szög körülbelül 67,4 fok. A körcikk középponti szöge ennek a kétszerese, 134,8.',
-        show: [hosok('t2'), cs('t2', { mutat: ['kor', 'akm'] }), sor('purple', '5', `sin α = ${tort(48, 52)}   ⟶   α ≈ 67,4°,   2α ≈ <b>134,8°</b>`)] },
+        show: [hosok('t2'), cs('t2', { mutat: ['kor', 'akm'] }), lev('sin α', tort(48, 52)), lev('α', '67,4°', null, { jel: '≈' }), lev('2α', '<b>134,8°</b>', null, { jel: '≈' })] },
       { say: 'A körcikk területe körülbelül 3181 négyzetméter, az A, D, K háromszögé 96-szor 20 per 2, az 960.',
-        show: [cs('t2', { mutat: ['cikk'] }), sor('purple', '6', `körcikk: ${tort('134,8', 360)} · ${N(52)}π ≈ <b>3181</b>,   háromszög: ${tort('96 · 20', 2)} = <b>960</b>`)] },
+        show: [cs('t2', { mutat: ['cikk'] }), sor('purple', '5', `körcikk: ${tort('134,8', 360)} · ${N(52)}π ≈ <b>3181 ${M2}</b>`), sor('purple', '6', `háromszög: ${tort('96 · 20', 2)} = <b>960 ${M2}</b>`)] },
       { say: 'A körszelet a különbségük, 2221 négyzetméter.', show: sor('amber', '7', `T<sub>szelet</sub> ≈ 3181 − 960 = <b>2221 ${M2}</b>`) },
       { say: 'A tér területe 10 ezer 368 plusz 2221, vagyis körülbelül 12 ezer 589 négyzetméter.', show: valasz(`T ≈ 10 368 + 2221 = <b>12 589 ${M2}</b>`) },
       { say: 'Becslésnek: az egész egy 96-szor 140-es téglalapban van, az 13 ezer 440. A mi eredményünk ennél kicsit kevesebb, reális. Pontosabb szöggel egyébként 12 ezer 588 jön ki, az is jó.',
         show: telj(ELL(`96 · 140 = 13 440 > 12 589 ✓      (kerekítés nélküli szöggel ≈ 12 588)`)) },
       { say: 'A pontozás: a téglalapig 6 pont, a körszelet 3, az összeg 1 pont.', show: telj(pontok('ábra és AM: 2 + KM: 1 + MN: 1 + 108: 1 + téglalap: 1 + körszelet: 3 + összeg: 1')) },
     ] },
-    // 21
+    // 25
     { kicker: 'Vizsgatipp', title: 'Mire figyelj?', steps: [
       { say: 'Nézzük, mit tanultunk! Körös tartománynál rajzold be a középpontot és a sugarakat: egyenlő szárú és derékszögű háromszögek jelennek meg.', show: sor('blue', '1', 'középpont + sugarak ⟶ egyenlő szárú és <b>derékszögű</b> háromszögek') },
       { say: 'Területaránynál ne számolj hosszakat, keress közös magasságot vagy közös szöget.', show: sor('purple', '2', 'arány: közös magasság vagy közös szög') },
@@ -300,7 +323,7 @@ module.exports = {
       { say: 'További gyakorlásra ajánlom a 2020 májusi 3. feladat a) részét: egy kereszt alakú lemezből kivágott gúlaháló hulladékát kell becsülni. Más területes feladatokat korábbi videókban oldottunk meg, a szinusz- és koszinusztételesek pedig a 12. témakörben jönnek.',
         show: telj(jegyzet('Gyakorlásra: 2020. máj. 3. a) · Már volt: 2021. okt. 6. a) (6.4 E), 2023. máj. 3. a), 2026. okt. 3. b) (11.3 E), 2026. máj. 8. a), 9. a) (11.4 E)')) },
     ] },
-    // 22
+    // 26
     { kicker: 'Zárás', title: 'Összegzés és házi kihívás', steps: [
       { say: 'Ügyes voltál: hét emelt szintű érettségi feladat, 48 pont! Jöjjön a házi kihívás: egy háromszög oldalai 26, 28 és 30 centisek. Mekkora a területe, a beírt és a köré írt körének sugara?',
         show: { t: 'feladat', cim: '🏠 Házi kihívás', n: 0, szint: 3, forras: GYF, html: 'Egy háromszög oldalai 26 cm, 28 cm és 30 cm.\na) Mekkora a területe?   b) Mekkora a beírt körének sugara?   c) Mekkora a köré írt körének sugara?' } },

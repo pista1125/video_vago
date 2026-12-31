@@ -184,7 +184,10 @@ Emelten az átváltás gyakran összetett egységgel jön: kilométer per óra, 
 <sub>🖥️ képernyőn: km/h ⟶ m/s:  : 3,6        m/s ⟶ km/h:  · 3,6</sub>
 
 ▸ Most a sűrűség: a vas 7,8 gramm per köbcentiméter. Mennyi ez kilogramm per köbméterben? A gramm ezred kilogramm, a köbcentiméter pedig milliomod köbméter.
-<sub>🖥️ képernyőn: 7,8 g/cm³ = (7,8 · 10−3 kg)/(10−6 m³) = 7,8 · 103 kg/m³ = 7800 kg/m³</sub>
+<sub>🖥️ képernyőn: 7,8 g/cm³ = (7,8 · 10⁻³ kg)/(10⁻⁶ m³)   | −3 − (−6) = 3</sub>
+
+▸ Osztásnál a kitevőket kivonjuk: mínusz 3 mínusz mínusz 6, az 3. Tehát 7,8-szer 10 a harmadikon.
+<sub>🖥️ képernyőn: = 7,8 · 10³ kg/m³</sub>
 
 ▸ Gyors ellenőrzés: egy köbméter víz egy tonna, ezer kilogramm. A vas ennél nehezebb, tehát a 7800 reális.
 <sub>🖥️ képernyőn: ✓ 7,8 g/cm³ = 7800 kg/m³   (víz: 1000 kg/m³)</sub>

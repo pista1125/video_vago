@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–22. dia)
+3. **A lecke** (02–23. dia)
 
 ---
 
@@ -71,11 +71,11 @@ Az összeg 48, osztva 8-cal, az átlag 6.
 ▸ A mediánhoz rendezni kell! A negyedik és az ötödik adat 6 és 7, az átlaguk 6,5.
 <sub>🖥️ képernyőn: [ábra: elmozdulás] | [ábra: új rész megjelenik] | medián: (6 + 7) : 2 = 6,5</sub>
 
-▸ Az eltérések: mínusz 3, mínusz 2, két nulla, három 1-es és egy 2-es. A négyzetösszeg 9 meg 4 meg 3 meg 4, az 20.
-<sub>🖥️ képernyőn: σ² = (9 + 4 + 3 · 1 + 4) : 8 = 20 : 8 = 2,5</sub>
+▸ Az eltérések: mínusz 3, mínusz 2, két nulla, három 1-es és egy 2-es. A négyzetösszeg 9 meg 4 meg 3 meg 4, az 20. Osztunk 8-cal: a szórásnégyzet 2,5.
+<sub>🖥️ képernyőn: σ² = (9 + 4 + 3 · 1 + 4)/(8) | = (20)/(8) = 2,5   | √</sub>
 
-▸ A szórás gyök 2,5, körülbelül 1,58.
-<sub>🖥️ képernyőn: ✓ átlag: 6      medián: 6,5      szórás: ≈ 1,58</sub>
+▸ Gyököt vonunk: a szórás gyök 2,5, körülbelül 1,58.
+<sub>🖥️ képernyőn: σ = √2,5 ≈ 1,58 | ✓ átlag: 6      medián: 6,5      szórás: ≈ 1,58</sub>
 
 ▸ A szórást számológéppel is kiszámolhatod, a teljes pont jár érte. Tipikus hiba: a mediánt rendezés nélkül olvassák le, és a 6 meg a 4 átlaga, vagyis 5 jön ki.
 <sub>🖥️ képernyőn: Pontozás: átlag: 1 + medián: 1 + szórás: 2</sub>
@@ -109,8 +109,8 @@ Az első kettő gyors. Minden tömeg 160 és 170 között van, a terjedelem 166 
 ▸ Az eltérések mínusz 1, 0, 1 és 2. Négyzetre emeljük, és szorzunk a darabszámmal: 5, 0, 1 és 8.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 5 + 0 + 1 + 8 = 14</sub>
 
-▸ 14 kilenced gyöke körülbelül 1,25. Ez több, mint 1.
-<sub>🖥️ képernyőn: σ = √(14)/(9) ≈ 1,25 > 1</sub>
+▸ Osztunk a 9 golyóval: a szórásnégyzet 14 kilenced. Gyököt vonunk: a szórás körülbelül 1,25. Ez több, mint 1.
+<sub>🖥️ képernyőn: σ² = (14)/(9)   | √ | σ = √1,556 ≈ 1,25 | 1,25 > 1</sub>
 
 ▸ A készlet nem hitelesíthető. A végén mindig írd le a választ, mert azért külön pont jár! És figyelj: ha 9-cel osztasz, de nem szorzol a darabszámokkal, 0,82 jön ki, és pont fordítva döntesz.
 <sub>🖥️ képernyőn: ✓ nem hitelesíthető, mert a szórás nagyobb 1 grammnál | Pontozás: első két feltétel: 1 + átlag: 1 + szórás: 2 + döntés: 1</sub>
@@ -144,8 +144,8 @@ Egy töltőre 360 osztva 24-gyel, vagyis 15 fok jut.
 ▸ Az eltérések 2,5, 1,5 és 0,5. A 2,5-ös négyszer, az 1,5-ös kilencszer, a 0,5-ös tizenegyszer fordul elő. A négyzetösszeg 48.
 <sub>🖥️ képernyőn: 4 · 2,5² + 9 · 1,5² + 11 · 0,5² = 48</sub>
 
-▸ 48 osztva 24-gyel 2, a szórás gyök 2, körülbelül 1,41 hónap.
-<sub>🖥️ képernyőn: ✓ átlag: 51,5 hónap      szórás: √2 ≈ 1,41 hónap | Pontozás: 15°: 1 + táblázat: 1 + átlag: 1 + szórás: 2</sub>
+▸ A szórásnégyzet 48 osztva 24-gyel, az 2. Gyököt vonunk: a szórás gyök 2, körülbelül 1,41 hónap.
+<sub>🖥️ képernyőn: σ² = 48 : 24 = 2   | √ | σ = √2 ≈ 1,41 | ✓ átlag: 51,5 hónap      szórás: √2 ≈ 1,41 hónap | Pontozás: 15°: 1 + táblázat: 1 + átlag: 1 + szórás: 2</sub>
 
 ---
 
@@ -173,11 +173,11 @@ c) Mennyi a magyar résztvevők életkorának átlaga? | [⏸ Állítsd meg a vi
 ▸ Mind a 400 emberé együtt 400-szor 45,7, vagyis 18 280.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 400 · 45,7 = 18 280</sub>
 
-▸ Az egyenlet: 200x plusz 9320 egyenlő 18 280. Ebből 200x egyenlő 8960.
-<sub>🖥️ képernyőn: 200x + 9320 = 18 280</sub>
+▸ A három csoport összege együtt kiadja a 18 280-at. A két ismert összeg 3080 meg 6240, az 9320. Kivonjuk mindkét oldalból: 200x egyenlő 8960.
+<sub>🖥️ képernyőn: 200x + 3080 + 6240 = 18 280   | összevonás | 200x + 9320 = 18 280   | − 9320 | 200x = 8960   | : 200</sub>
 
-▸ Az x 44,8, tehát a magyarok átlaga 44,8 év. Ha a három átlagot egyszerűen átlagolod, 45,1 jön ki. Az rossz, mert a csoportok nem egyforma nagyok!
-<sub>🖥️ képernyőn: ✓ x = 44,8 év | Pontozás: az egyenlet felírása: 2 + rendezés: 1 + eredmény: 1</sub>
+▸ Osztunk 200-zal: x egyenlő 44,8, tehát a magyarok átlaga 44,8 év. Ha a három átlagot egyszerűen átlagolod, 45,1 jön ki. Az rossz, mert a csoportok nem egyforma nagyok!
+<sub>🖥️ képernyőn: x = 44,8 | ✓ a magyarok átlagéletkora: 44,8 év | Pontozás: az egyenlet felírása: 2 + rendezés: 1 + eredmény: 1</sub>
 
 ---
 
@@ -208,8 +208,8 @@ Elsőre úgy tűnik, hiányzik 37 adat. De nézzük az összeget: 83-szor 5, az 
 ▸ 46-szor 16, meg 16, meg 36-szor 25, az 1652.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 736 + 16 + 900 = 1652</sub>
 
-▸ 1652 osztva 83-mal, és gyököt vonunk: körülbelül 4,46. Ez óriási szórás, hiszen a skála csak 9 egység széles. Tényleg megosztó film!
-<sub>🖥️ képernyőn: ✓ σ = √(1652)/(83) ≈ 4,46 | Pontozás: összeg: 1 + maradék: 1 + 36 tízes, 1 kilences: 1 + szórás: 2</sub>
+▸ A szórásnégyzet 1652 osztva 83-mal, körülbelül 19,9. Gyököt vonunk: a szórás körülbelül 4,46. Ez óriási, hiszen a skála csak 9 egység széles. Tényleg megosztó film!
+<sub>🖥️ képernyőn: σ² = (1652)/(83) ≈ 19,9   | √ | σ ≈ 4,46 | ✓ szórás: ≈ 4,46 | Pontozás: összeg: 1 + maradék: 1 + 36 tízes, 1 kilences: 1 + szórás: 2</sub>
 
 ---
 
@@ -247,30 +247,45 @@ c) A 11. értékelés után az átlaga a kapott értékelés tizedével csökken
 
 ---
 
-## 14. dia – 6. megoldás: a) és c) rész
+## 14. dia – 6. megoldás: a) rész
 
 🎙️ Hangfájl: **14**
 
 a) Az összeg 44, az átlag 44 heted, körülbelül 6,29.
 <sub>🖥️ képernyőn: [ábra: hét értékelés: 6, 8, 6, 2, 8, 8, 6] | átlag: (44)/(7) ≈ 6,29</sub>
 
-▸ A szóráshoz jól jön a gyorsított képlet, mert az átlag nem egész. A négyzetek összege 304. Osztva 7-tel, mínusz az átlag négyzete, majd gyök: körülbelül 1,98.
-<sub>🖥️ képernyőn: σ = √((304)/(7) − ((44)/(7))²) ≈ 1,98</sub>
+▸ A szóráshoz jól jön a gyorsított képlet, mert az átlag nem egész. A négyzetek összege 304. Osztva 7-tel, mínusz az átlag négyzete: ez a szórásnégyzet, körülbelül 3,92.
+<sub>🖥️ képernyőn: σ² = (304)/(7) − ((44)/(7))² | ≈ 3,92   | √</sub>
 
-▸ c) Ugorjunk előre, mert ez független a b)-től! Tíz értékelés összege 63. A tizenegyedik legyen x. Az új átlag 6,3 mínusz x tized.
-<sub>🖥️ képernyőn: (63 + x)/(11) = 6,3 − (x)/(10)</sub>
-
-▸ Szorozzunk 110-zel! 630 plusz 10x egyenlő 693 mínusz 11x, tehát 21x egyenlő 63, és x egyenlő 3.
-<sub>🖥️ képernyőn: ✓ a) ≈ 6,29;  ≈ 1,98      c) 3</sub>
-
-▸ Ellenőrzés: 66 osztva 11-gyel 6, és 6,3 mínusz 0,3 is 6.
-<sub>🖥️ képernyőn: Ellenőrzés: 66 : 11 = 6 = 6,3 − 0,3 | Pontozás: a) átlag: 1, szórás: 2      c) egyenlet: 1, rendezés: 1, x = 3: 1</sub>
+▸ Gyököt vonunk: a szórás körülbelül 1,98. A törtekkel számolj végig, csak a végén kerekíts!
+<sub>🖥️ képernyőn: σ ≈ 1,98 | ✓ a) átlag: ≈ 6,29      szórás: ≈ 1,98 | Pontozás: átlag: 1 + szórás: 2</sub>
 
 ---
 
-## 15. dia – 6. megoldás: b) rész, esetekre bontva
+## 15. dia – 6. megoldás: c) rész, egyenlettel
 
 🎙️ Hangfájl: **15**
+
+c) Ugorjunk előre, mert ez független a b)-től! Tíz értékelés összege 63. A tizenegyedik legyen x. Az új átlag 6,3 mínusz x tized. Szorozzunk 110-zel, a két nevező szorzatával!
+<sub>🖥️ képernyőn: (63 + x)/(11) = 6,3 − (x)/(10)   | · 110</sub>
+
+▸ A bal oldalon 10-szer 63 meg x marad, a jobb oldalon 693 mínusz 11x. Felbontjuk a zárójelet: 630 meg 10x.
+<sub>🖥️ képernyőn: 10 · (63 + x) = 693 − 11x   | zárójelbontás | 630 + 10x = 693 − 11x   | + 11x</sub>
+
+▸ Hozzáadunk 11x-et, majd kivonunk 630-at: 21x egyenlő 63.
+<sub>🖥️ képernyőn: 630 + 21x = 693   | − 630 | 21x = 63   | : 21</sub>
+
+▸ Osztunk 21-gyel: x egyenlő 3. A tizenegyedik értékelés 3-as volt.
+<sub>🖥️ képernyőn: x = 3 | ✓ c) a 11. értékelés: 3</sub>
+
+▸ Ellenőrzés: 66 osztva 11-gyel 6, és 6,3 mínusz 0,3 is 6.
+<sub>🖥️ képernyőn: Ellenőrzés: 66 : 11 = 6 = 6,3 − 0,3 | Pontozás: egyenlet: 1 + rendezés: 1 + x = 3: 1</sub>
+
+---
+
+## 16. dia – 6. megoldás: b) rész, esetekre bontva
+
+🎙️ Hangfájl: **16**
 
 b) Tíz értékelés összege 63, az első hété 44. A három új összege tehát 19.
 <sub>🖥️ képernyőn: 10 · 6,3 − 44 = 19</sub>
@@ -289,9 +304,9 @@ b) Tíz értékelés összege 63, az első hété 44. A három új összege teh�
 
 ---
 
-## 16. dia – Túl sok adat
+## 17. dia – Túl sok adat
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
 A hetedik 2025 májusából, 3 pontért. Egy iskola 510 tanulójának év végi átlagairól ezt tudjuk: vannak köztük kitűnők, 5,0 átlaggal. A terjedelem 2,4, a módusz 3,8, a medián 4,0, az átlag 4,2, a szórás 0,9, az alsó kvartilis 3,3, a felső 4,6. Készíts sodrófadiagramot! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★ (2025. május · emelt, II. rész, 5. c), 3 pont): Egy iskolának 510 tanulója van, közülük 33 kitűnő (5,0 átlagú). Az 510 tanuló év végi tanulmányi átlagairól még a következőket tudjuk: az év végi átlagok terjedelme 2,4; módusza 3,8; mediánja 4,0; átlaga 4,2; szórása 0,9; alsó kvartilise 3,3; felső kvartilise 4,6.
@@ -300,9 +315,9 @@ c) Készítsen a tanulók év végi tanulmányi átlagairól sodrófadiagramot! 
 
 ---
 
-## 17. dia – 7. megoldás: melyik öt szám kell?
+## 18. dia – 7. megoldás: melyik öt szám kell?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **18**
 
 A sodrófadiagramhoz öt szám kell: minimum, alsó kvartilis, medián, felső kvartilis, maximum. A módusz, az átlag és a szórás itt csak elterelés!
 <sub>🖥️ képernyőn: [ábra: dobozdiagram: 2,6; 3,3; 4; 4,6; 5] | nem kell: módusz, átlag, szórás</sub>
@@ -321,9 +336,9 @@ A sodrófadiagramhoz öt szám kell: minimum, alsó kvartilis, medián, felső k
 
 ---
 
-## 18. dia – Hatvan tojás
+## 19. dia – Hatvan tojás
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **19**
 
 A nyolcadik 2026 októberéből, 6 pontért. 60 tojás tömegét látod grammban, növekvő sorrendben, oszloponként lefelé olvasva. Add meg a minimumot, a kvartiliseket, a mediánt és a maximumot, és ábrázold dobozdiagramon! A rajzhoz kerekíthetsz egész grammra. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [ábra: hatvan tojás tömege tíz sorban és hat oszlopban] | 8. feladat ★★★ (2026. október · emelt, 4. b), 6 pont): A táblázat 60 tojás tömegét tartalmazza, grammban mérve, monoton növekedő sorrendben.
@@ -332,9 +347,9 @@ b) Adja meg a minimumot, az alsó kvartilist, a mediánt, a felső kvartilist é
 
 ---
 
-## 19. dia – 8. megoldás: hányadik adat kell?
+## 20. dia – 8. megoldás: hányadik adat kell?
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **20**
 
 Minden oszlopban 10 adat van. A minimum az első, a maximum az utolsó.
 <sub>🖥️ képernyőn: [ábra: hatvan tojás tömege] | [ábra: kiszíneződik] | minimum: 55,29,   maximum: 69,59</sub>
@@ -353,9 +368,9 @@ Minden oszlopban 10 adat van. A minimum az első, a maximum az utolsó.
 
 ---
 
-## 20. dia – 8. megoldás: a dobozdiagram
+## 21. dia – 8. megoldás: a dobozdiagram
 
-🎙️ Hangfájl: **20**
+🎙️ Hangfájl: **21**
 
 Kerekítve: 55, 59, 61, 64 és 70 gramm. Ezt szabad a rajzhoz, de a táblázatba a pontos értékek kellenek.
 <sub>🖥️ képernyőn: [ábra: dobozdiagram: 55; 59; 61; 64; 70 gramm] | 55,   59,   61,   64,   70</sub>
@@ -374,9 +389,9 @@ Kerekítve: 55, 59, 61, 64 és 70 gramm. Ezt szabad a rajzhoz, de a táblázatba
 
 ---
 
-## 21. dia – Házi kihívás 🏠
+## 22. dia – Házi kihívás 🏠
 
-🎙️ Hangfájl: **21**
+🎙️ Hangfájl: **22**
 
 A házi kihívás! Tíz adat átlaga 8, szórása 3. Hozzáveszünk egy tizenegyediket, a 19-et. a) Mennyi az új átlag? b) Mennyi az új szórás?
 <sub>🖥️ képernyőn: Feladat ★★★: Tíz adat átlaga 8, szórása 3. Hozzáveszünk egy tizenegyedik adatot, a 19-et.
@@ -395,9 +410,9 @@ b)  Mennyi az új szórás?</sub>
 
 ---
 
-## 22. dia – Mit vigyél magaddal?
+## 23. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **22**
+🎙️ Hangfájl: **23**
 
 Foglaljuk össze! Átlagból mindig összeget csinálj, azzal lehet számolni.
 <sub>🖥️ képernyőn: átlag ⟶ összeg = darabszám · átlag</sub>
@@ -416,4 +431,4 @@ Foglaljuk össze! Átlagból mindig összeget csinálj, azzal lehet számolni.
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 13 perc.*

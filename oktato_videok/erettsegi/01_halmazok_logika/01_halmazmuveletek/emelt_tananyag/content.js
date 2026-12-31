@@ -1,7 +1,7 @@
 // Érettségi · 1. Halmazok és logika · 1.1 Halmazműveletek · EMELT SZINTŰ KIEGÉSZÍTŐ
 // Forrás: skillup-academy …/01-halmazok-logika/01-halmazmuveletek (theory.tsx, EMELT részek) + emelt szintű OH-feladatok.
 // A középszintű tananyagvideóra épül (../tananyag). Az érettségi feladatok a ../emelt_feladatmegoldas videóban vannak. Hangfájlok: 02 … 12.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, SZUNET, lev } = require('../../../../engine/elemek');
 const { ket, harom } = require('../../../../engine/halmazabra');
 const K = (x) => `<span class="kom">${x}</span>`;
 
@@ -116,10 +116,12 @@ module.exports = {
     { kicker: 'Három halmaz', title: 'Kidolgozott minta: ismeretlenek három halmaznál', steps: [
       { say: 'Végül egy kidolgozott minta, mert az emelt szinten a három halmaznál sokszor hiányzik a középső adat. Egy 40 fős osztályban mindenki tanul legalább egy nyelvet az angol, a német és a francia közül. Angolt 30-an, németet 18-an, franciát 12-en tanulnak, pontosan két nyelvet 10-en. Hányan tanulják mindhármat?',
         show: kiemelt('blue', 'Minta', '40 fő, mindenki tanul legalább egy nyelvet.   Angol 30, német 18, francia 12.   Pontosan két nyelvet 10-en tanulnak.   <b>Hányan tanulják mindhármat?</b>') },
-      { say: 'Két ismeretlen kell: x-en tanulnak pontosan egy nyelvet, y-an mindhármat.', show: sor('indigo', '1', 'pontosan egy nyelv: x      pontosan kettő: 10      mindhárom: y') },
-      { say: 'Fejenként számolva mindenki egyszer szerepel: x meg 10 meg y, az 40.', show: sor('indigo', '2', 'fejenként:   x + 10 + y = 40') },
-      { say: 'A három létszám összegében viszont aki két nyelvet tanul, kétszer szerepel, aki hármat, háromszor. Ez 30 meg 18 meg 12, vagyis 60.', show: sor('purple', '3', 'nyelvenként:   x + 2 · 10 + 3y = 30 + 18 + 12 = 60') },
-      { say: 'Vond ki az elsőt a másodikból: 10 meg 2y egyenlő 20, tehát y egyenlő 5, és x egyenlő 25.', show: valasz('10 + 2y = 20   ⟹   y = <b>5</b> fő tanulja mindhármat      (x = 25)') },
+      { say: 'Két ismeretlen kell: x-en tanulnak pontosan egy nyelvet, y-an mindhármat.', show: sor('indigo', '•', 'pontosan egy nyelv: x      pontosan kettő: 10      mindhárom: y') },
+      { say: 'Fejenként számolva mindenki egyszer szerepel: x meg 10 meg y, az 40.', show: lev('x + 10 + y', '40', 'fejenként számolva') },
+      { say: 'A három létszám összegében viszont aki két nyelvet tanul, kétszer szerepel, aki hármat, háromszor. Ez 30 meg 18 meg 12, vagyis 60.', show: lev('x + 2 · 10 + 3y', '60', '30 + 18 + 12 = 60') },
+      { say: 'Vond ki az első egyenletet a másodikból! Az x kiesik, marad 10 meg 2y egyenlő 20.', show: lev('10 + 2y', '20', '− 10', { uj: true }) },
+      { say: 'Elveszünk mindkét oldalból 10-et: 2y egyenlő 10. Osztunk 2-vel: y egyenlő 5.', show: [lev('2y', '10', ': 2'), lev('y', '5')] },
+      { say: 'Tehát 5-en tanulják mindhármat. És pontosan egy nyelvet 40 mínusz 10 mínusz 5, vagyis 25-en.', show: valasz('<b>5</b> fő tanulja mindhármat      (x = 40 − 10 − 5 = 25)') },
       { say: 'Ez a súlyozott számolás: mindenkit annyiszor számolunk, ahány halmazban benne van. A feladatmegoldó videóban egy érettségi feladatban is ilyen egyenletrendszer lesz.', show: jegyzet('Súlyozott számolás: mindenki annyiszor számít, ahány halmazban benne van.') },
     ] },
     // 12

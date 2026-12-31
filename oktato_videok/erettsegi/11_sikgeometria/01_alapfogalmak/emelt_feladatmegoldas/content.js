@@ -2,10 +2,12 @@
 // A feladattérkép szerint 2020–2026 között emelt szinten sem volt ide tartozó hivatalos feladat (0/13), ezért mind a hét
 // saját, érettségi szintű GYAKORLÓ feladat: merőleges szárú szögek, óramutatók egyenlettel, két egyenest érintő körök,
 // összetett ponthalmazok paraméteres diszkusszióval, szerkesztési feladat elemzése, szögfelezőpár és kör.
-// Az emelt tananyag példáit nem ismétli. Párja: ../emelt_tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 19. Ábrák: ../abrak111.js.
-const { sor, jegyzet, eredmeny, valasz, feladat, cs, SZUNET } = require('../../../../engine/elemek');
+// Az emelt tananyag példáit nem ismétli. Párja: ../emelt_tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 20. Ábrák: ../abrak111.js.
+const { sor, jegyzet, eredmeny, valasz, feladat, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const G = require('../abrak111');
+// széles levezetés: a bal (és ha kell, a jobb) hasáb minden sorban ugyanakkora, így az egyenlőségjelek egymás alatt maradnak
+const SZ = (w, wj) => (b, j, muv, o) => lev(`<span style="display:inline-block;min-width:${w}px;white-space:nowrap">${b}</span>`, wj ? `<span style="display:inline-block;min-width:${wj}px;white-space:nowrap">${j}</span>` : j, muv, o);
 
 const GY = 'Gyakorló feladat';
 const telj = (e) => ({ ...e, teljes: true });
@@ -50,9 +52,10 @@ module.exports = {
     ] },
     // 3
     { kicker: '1. feladat', title: '1. megoldás: két eset', steps: [
-      { say: 'Az első eset: a két szög egyenlő. Akkor alfa egyenlő 3 alfa, ebből alfa nulla fok jönne. Ez nem lehet, hiszen akkor nincs is szög: ez az eset kiesik.',
-        show: [GR('m', MER, 'két merőleges szárú szög, egy hegyes és egy tompa', 520), sor('red', '1', 'β = α és β = 3α   ⟶   α = 0°:   <b>nem lehet</b>')] },
-      { say: 'A második eset: az összegük 180 fok. Alfa plusz 3 alfa egyenlő 180, alfa 45 fok, a másik 135 fok.', show: [cs('m', { mutat: ['g', 'd'] }), sor('blue', '2', 'α + 3α = 180°   ⟶   α = 45°,   β = 135°')] },
+      { say: 'Az első eset: a két szög egyenlő. A másik szög a háromszorosa, tehát alfa egyenlő 3 alfa. Kivonok alfát: nulla egyenlő 2 alfa, ebből alfa nulla fok. Ez nem lehet, hiszen akkor nincs is szög: ez az eset kiesik.',
+        show: [GR('m', MER, 'két merőleges szárú szög, egy hegyes és egy tompa', 520), lev('α', '3α', '− α', { tone: 'red' }), lev('0°', '2α', ': 2', { tone: 'red' }), lev('0°', 'α', 'nem lehet ✗', { tone: 'red' })] },
+      { say: 'A második eset: az összegük 180 fok. Alfa plusz 3 alfa egyenlő 180. Összevonok: 4 alfa egyenlő 180. Osztok 4-gyel: alfa 45 fok.', show: [cs('m', { mutat: ['g', 'd'] }), lev('α + 3α', '180°', 'összevonás', { uj: true }), lev('4α', '180°', ': 4'), lev('α', '45°')] },
+      { say: 'A másik szög ennek a háromszorosa, 135 fok.', show: lev('β', '3 · 45° = 135°') },
       { say: 'Az ábrán a szárak egy négyszöget fognak közre, két derékszöggel. Ezért a két szög összege valóban 180 fok.', show: [cs('m', { mutat: ['n'] }), sor('green', '✓', '45° + 90° + 135° + 90° = 360° ✓')] },
       { say: 'A válasz: 45 és 135 fok. Az emelt érettségin a pont azért is jár, hogy az egyenlő esetet megvizsgálod és kizárod.', show: valasz('a szögek: <b>45°</b> és <b>135°</b> (az egyenlő eset nem lehetséges)') },
     ] },
@@ -66,11 +69,12 @@ module.exports = {
     { kicker: '2. feladat', title: '2. megoldás: egyenlet a szögekre', steps: [
       { say: '2 órakor a kismutató 60 foknál áll. t perc múlva a kismutató 60 plusz fél t foknál, a nagymutató 6t foknál jár.',
         show: [GR('o', ORA, 'óralap 2 óra 27 perc körül, a mutatók merőlegesek', 460), cs('o', { mutat: ['kis0', 'kis', 'nagy'] }), sor('blue', '1', 'kismutató: 60° + 0,5t;   nagymutató: 6t')] },
-      { say: 'Először akkor merőlegesek, amikor a nagymutató 90 fokkal a kismutató előtt jár: 6t mínusz 60 mínusz fél t egyenlő 90. Ebből 5,5t egyenlő 150.',
-        show: [cs('o', { mutat: ['iv'] }), sor('purple', '2', '6t − (60 + 0,5t) = 90   ⟶   5,5t = 150   ⟶   t = 300/11 ≈ 27,27 perc')] },
-      { say: 'Ez 27 egész 3 tizenegyed perc. A törtrész 3 tizenegyed perc, szorozva 60-nal, az körülbelül 16,4 másodperc.', show: sor('purple', '3', '3/11 perc = 180/11 mp ≈ 16,36 mp ≈ 16 mp') },
+      { say: 'Először akkor merőlegesek, amikor a nagymutató 90 fokkal a kismutató előtt jár: 6t mínusz zárójelben 60 plusz fél t egyenlő 90. Felbontom a zárójelet, és összevonok: 5,5t mínusz 60 egyenlő 90.',
+        show: [cs('o', { mutat: ['iv'] }), SZ(330)('6t − (60 + 0,5t)', '90', 'zárójelbontás'), SZ(330)('6t − 60 − 0,5t', '90', 'összevonás'), SZ(330)('5,5t − 60', '90', '+ 60')] },
+      { say: 'Hozzáadok 60-at: 5,5t egyenlő 150. Osztok 5,5-del: t egyenlő 300 tizenegyed, körülbelül 27,27 perc.', show: [SZ(330)('5,5t', '150', ': 5,5'), SZ(330)('t', '300/11', '≈ 27,27 perc')] },
+      { say: 'Ez 27 egész 3 tizenegyed perc. A törtrész 3 tizenegyed perc, szorozva 60-nal, az körülbelül 16,4 másodperc.', show: sor('purple', '•', '27 3/11 perc:   3/11 perc = 180/11 mp ≈ 16,36 mp ≈ 16 mp') },
       { say: 'Miért ez az első? Ha a nagymutató lenne 90 fokkal lemaradva, az 2 óra előtt történt. Ellenőrzésül: a második merőleges helyzet 3 órakor van, akkor 270 fok a különbség.',
-        show: [valasz('először <b>2 óra 27 perc 16 másodperckor</b>'), jegyzet('Ellenőrzés: 3:00-kor 180° − 90° = 90° (a következő merőleges helyzet).')] },
+        show: [valasz('először <b>2 óra 27 perc 16 másodperckor</b>'), jegyzet('Ellenőrzés: 3:00-kor 360° − 90° = 270°, ez a következő merőleges helyzet.')] },
     ] },
     // 6
     { kicker: '3. feladat', title: 'Két egyenest érintő körök', steps: [
@@ -84,8 +88,10 @@ module.exports = {
         show: [GR('e', ERINTO, 'két metsző egyenes, a két szögfelező és a négy érintő kör', 620), cs('e', { mutat: ['s', 'k1', 'k2', 'k3', 'k4'] }), sor('blue', 'a', 'két szögfelező × két irány ⟶ <b>4</b> kör')] },
       { say: 'Az egyik szögfelező 30 fokot zár be az e-vel. A középpontból e-re bocsátott merőleges 3, és ez egy 30 fokos derékszögű háromszögben a 30 fokkal szemközti befogó. Ez a háromszög egy szabályos háromszög fele, ezért az átfogó a befogó kétszerese: 6 centi.',
         show: [cs('e', { mutat: ['r'] }), sor('purple', 'b', '30°–60°–90° háromszög: átfogó = 2 · 3 = <b>6 cm</b>   (zöld körök)')] },
-      { say: 'A másik szögfelező 60 fokot zár be az e-vel. Itt a 3 centi a 60 fokkal szemközti befogó, a rövidebb befogó x, az átfogó 2x. Pitagorasz-tétellel 4x négyzet egyenlő x négyzet plusz 9, x egyenlő gyök 3, az átfogó 2 gyök 3, körülbelül 3,46 centi.',
-        show: sor('purple', 'b', '(2x)² = x² + 3²   ⟶   x = √3   ⟶   átfogó = 2√3 ≈ <b>3,46 cm</b>   (sárga körök)') },
+      { say: 'A másik szögfelező 60 fokot zár be az e-vel. Itt a 3 centi a 60 fokkal szemközti befogó, a rövidebb befogó x, az átfogó 2x. Pitagorasz-tétel: x négyzet plusz 3 négyzet egyenlő 2x a négyzeten.',
+        show: [lev('x² + 3²', '(2x)²', 'négyzetre emelés'), lev('x² + 9', '4x²', '− x²')] },
+      { say: 'Kivonok x négyzetet: 9 egyenlő 3x négyzet. Osztok 3-mal: 3 egyenlő x négyzet. Gyököt vonok: x egyenlő gyök 3. Az átfogó 2 gyök 3, körülbelül 3,46 centi.',
+        show: [lev('9', '3x²', ': 3'), lev('3', 'x²', '√   (x > 0)'), lev('√3', 'x', 'átfogó: 2√3 ≈ 3,46')] },
       { say: 'Tehát négy kör van: kettőnek a középpontja 6 centire, kettőnek 2 gyök 3 centire van O-tól.', show: valasz('<b>4</b> kör; középpontjuk O-tól <b>6 cm</b> (2 kör) és <b>2√3 ≈ 3,46 cm</b> (2 kör)') },
     ] },
     // 8
@@ -109,9 +115,10 @@ module.exports = {
         show: [GR('f', FKOR, 'az AB szakasz, a felezőmerőleges, az O pont és a 13 cm sugarú kör', 500), cs('f', { mutat: ['O'] }), sor('blue', 'a', 'd(O; f) = OT = 5 cm')] },
       { say: 'Ha r kisebb, mint 5, a kör nem éri el az egyenest: nincs megoldás. Ha r egyenlő 5, a kör érinti: egy megoldás. Ha r nagyobb, mint 5, két pontban metszi: két megoldás.',
         show: sor('purple', 'a', '0 < r < 5: <b>0</b>      r = 5: <b>1</b>      r > 5: <b>2</b>') },
-      { say: 'A b) részben r egyenlő 13. A T talppontnál derékszög van, OT 5, OP 13. TP egyenlő gyök alatt 169 mínusz 25, gyök 144, az 12.',
-        show: [cs('f', { mutat: ['kor', 'P'] }), sor('green', 'b', 'TP₁ = √(13² − 5²) = √144 = 12 cm')] },
-      { say: 'A két pont T két oldalán van, egymástól 24 centire.', show: valasz('a) r < 5: 0,  r = 5: 1,  r > 5: 2 pont;    b) P₁P₂ = <b>24 cm</b>') },
+      { say: 'A b) részben r egyenlő 13. A T talppontnál derékszög van, OT 5, OP 13. Pitagorasz-tétel: TP négyzet plusz 5 négyzet egyenlő 13 négyzet.',
+        show: [cs('f', { mutat: ['kor', 'P'] }), lev('TP₁² + 5²', '13²', '− 25')] },
+      { say: 'Kivonok 25-öt: TP négyzet egyenlő 144. Gyököt vonok: TP egyenlő 12 centi.', show: [lev('TP₁²', '144', '√'), lev('TP₁', '12')] },
+      { say: 'A két pont T két oldalán van, egymástól 24 centire.', show: valasz('a) r < 5: 0,  r = 5: 1,  r > 5: 2 pont;    b) P₁P₂ = <b>24&nbsp;cm</b>') },
       { say: 'Figyeld meg: az AB 12 centis hossza itt nem kellett! A felezőmerőleges helye és az O távolsága elég.', show: jegyzet('Az AB hossza fölösleges adat: csak d(O; f) és r számít.') },
     ] },
     // 11
@@ -128,8 +135,9 @@ module.exports = {
         show: sor('red', '2', 'alsó: 4 + r > r   ⟶   sosem metszi a kört') },
       { say: 'A felső egyenes A-tól 4 mínusz r abszolút értékre van. Ez akkor legfeljebb r, ha r legalább 2. Ha r kisebb, mint 2, nincs megoldás, ha r egyenlő 2, a kör érinti: egy pont, ha r nagyobb, két pont.',
         show: sor('purple', '3', '|4 − r| ≤ r ⟺ r ≥ 2:    r < 2: <b>0</b>      r = 2: <b>1</b>      r > 2: <b>2</b>') },
-      { say: 'A b) részben r egyenlő 5. A P pont 5 magasan van, és A-tól 5-re. A vízszintes eltérés x: x négyzet plusz 1 négyzet egyenlő 25, x egyenlő gyök 24, az 2 gyök 6.',
-        show: [cs('p', { mutat: ['P', 'd'] }), sor('green', 'b', 'x² + (5 − 4)² = 5²   ⟶   x = √24 = 2√6')] },
+      { say: 'A b) részben r egyenlő 5. A P pont 5 magasan van, és A-tól 5-re. A vízszintes eltérés x. Pitagorasz-tétel: x négyzet plusz 5 mínusz 4 a négyzeten egyenlő 5 négyzet, vagyis x négyzet plusz 1 egyenlő 25.',
+        show: [cs('p', { mutat: ['P', 'd'] }), lev('x² + (5 − 4)²', '5²', 'négyzetre emelés'), lev('x² + 1', '25', '− 1')] },
+      { say: 'Kivonok 1-et: x négyzet egyenlő 24. Gyököt vonok: x egyenlő gyök 24, az 2 gyök 6.', show: [lev('x²', '24', '√'), lev('x', '√24'), lev('x', '2√6')] },
       { say: 'A két pont távolsága kétszer x, 4 gyök 6, körülbelül 9,80 centi.', show: valasz('a) r < 2: 0,  r = 2: 1,  r > 2: 2;    b) <b>4√6 ≈ 9,80 cm</b>') },
     ] },
     // 13
@@ -143,13 +151,21 @@ module.exports = {
       { say: 'Az elemzés: C az F körüli 5 centis körön, és az AB-vel párhuzamos két egyenes valamelyikén van, 4 centire. A kör mindkét egyenest két pontban metszi: négy lehetséges C.',
         show: [GR('s', SZSC, 'az AB szakasz, a felezőpont körüli kör, a két párhuzamos és a négy C pont', 540), cs('s', { mutat: ['kor', 'par', 'C'] }), sor('blue', 'a', 'k(F; 5) ∩ párhuzamos egyenespár:   C₁, C₂, C₃, C₄')] },
       { say: 'A négy pont egymás tükörképe: az AB egyenesre és az AB felezőmerőlegesére. A tükrözés egybevágó háromszöget ad, ezért mind a négy háromszög egybevágó. Egy megoldás van.',
-        show: sor('purple', 'a', 'tükrözés AB-re és a felezőmerőlegesre ⟶ mind egybevágó:   <b>1</b> háromszög') },
-      { say: 'A b) részben: F-től a C vízszintesen 3 centire van, mert 3, 4, 5 egy derékszögű háromszög. Legyen C egy 7 és 4 koordinátájú pont, A az origó, B a 8.',
-        show: [cs('s', { mutat: ['t'] }), sor('green', 'b', 'C₁ vetülete F-től √(5² − 4²) = 3-ra:   A(0; 0), B(8; 0), C₁(7; 4)')] },
-      { say: 'Pitagorasz-tétellel BC egyenlő gyök alatt 1 plusz 16, gyök 17, körülbelül 4,12 centi. AC egyenlő gyök alatt 49 plusz 16, gyök 65, körülbelül 8,06 centi.',
-        show: [sor('green', 'b', 'BC = √(1² + 4²) = √17 ≈ 4,12 cm;      AC = √(7² + 4²) = √65 ≈ 8,06 cm'), valasz('1 háromszög;   a = <b>√17 ≈ 4,12 cm</b>,   b = <b>√65 ≈ 8,06 cm</b>')] },
+        show: sor('purple', 'a', 'tükörképek ⟶ mind egybevágó:   <b>1</b> háromszög') },
+      { say: 'A b) részben legyen x a C vetületének távolsága F-től. Pitagorasz-tétel: x négyzet plusz 4 négyzet egyenlő 5 négyzet, ebből x négyzet egyenlő 9, x egyenlő 3.',
+        show: [cs('s', { mutat: ['t'] }), lev('x² + 4²', '5²', '− 16'), lev('x²', '9', '√'), lev('x', '3')] },
     ] },
     // 15
+    { kicker: '6. feladat', title: '6. megoldás: b) a hiányzó oldalak', steps: [
+      { say: 'Jöhetnek az oldalak! Az x egyenlő 3, és F az A-tól 4 centire van. A vetület így A-tól 4 plusz 3, vagyis 7 centire, B-től pedig 8 mínusz 7, vagyis 1 centire esik.',
+        show: [GR('s', SZSC, 'az AB szakasz, a felezőpont körüli kör és az ABC háromszög', 540), cs('s', { mutat: ['kor', 'par', 'C', 't'] }), sor('blue', 'b', 'a vetület A-tól 4 + 3 = 7 cm-re, B-től 8 − 7 = 1 cm-re van')] },
+      { say: 'Újra Pitagorasz-tétel. BC négyzet egyenlő 1 négyzet plusz 4 négyzet, az 17, tehát BC gyök 17, körülbelül 4,12 centi.',
+        show: [lev('BC²', '1² + 4²', 'összevonás', { tone: 'green' }), lev('BC²', '17', '√', { tone: 'green' }), lev('BC', '√17', '≈ 4,12 cm', { tone: 'green' })] },
+      { say: 'AC négyzet egyenlő 7 négyzet plusz 4 négyzet, az 65, tehát AC gyök 65, körülbelül 8,06 centi.',
+        show: [lev('AC²', '7² + 4²', 'összevonás', { uj: true, tone: 'green' }), lev('AC²', '65', '√', { tone: 'green' }), lev('AC', '√65', '≈ 8,06 cm', { tone: 'green' })] },
+      { say: 'Tehát egy háromszög van, és a másik két oldala gyök 17 és gyök 65 centi.', show: valasz('1 háromszög;   a = <b>√17 ≈ 4,12</b>,   b = <b>√65 ≈ 8,06</b>  (cm)') },
+    ] },
+    // 16
     { kicker: '6. feladat', title: '6. megoldás: c) a diszkusszió', steps: [
       { say: 'A c) részben: a kör sugara a súlyvonal, a párhuzamosok távolsága a magasság. Ha a súlyvonal nagyobb a magasságnál, a kör metszi a párhuzamosokat: négy pont, de egy háromszög.',
         show: sor('blue', '1', 's<sub>c</sub> > m<sub>c</sub>:   4 metszéspont, egybevágók ⟶ <b>1</b> háromszög') },
@@ -160,23 +176,24 @@ module.exports = {
       { say: 'Az AB hossza itt nem számít, bármekkora lehet. A válasz tehát: ha a súlyvonal legalább a magasság, egy háromszög van, különben nincs.',
         show: valasz('s<sub>c</sub> ≥ m<sub>c</sub>: <b>1</b> háromszög;   s<sub>c</sub> < m<sub>c</sub>: <b>nincs</b>') },
     ] },
-    // 16
+    // 17
     { kicker: '7. feladat', title: 'Szögfelezőpár és kör', steps: [
       KARTYA('Az utolsó, legnehezebb feladat. Az e és az f egyenes az O pontban 60 fokos szöget zár be. Az e-n van az A pont, OA egyenlő 12 centi. Az a) részben add meg az e-től és f-től egyenlő távolságra lévő pontok H halmazát! A b) részben számítsd ki A távolságát H mindkét egyenesétől! A c) részben: az r pozitív paraméter függvényében hány olyan P pont van H-ban, amelyre AP egyenlő r? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         7, 3, 'Az e és f egyenesek az O pontban 60°-os szöget zárnak be. Az e egyenesen van az A pont, OA = 12 cm.\na)  Add meg az e-től és f-től egyenlő távolságra lévő pontok H halmazát!\nb)  Számítsd ki az A pont távolságát H mindkét egyenesétől!\nc)  Az r > 0 paraméter függvényében hány olyan P ∈ H pont van, amelyre AP = r?'),
       { say: 'Az ötlet: H két egyenes, és egy kör mindkettővel külön-külön lehet 0, 1 vagy 2 közös pontban. Vigyázz a két egyenes közös pontjára, az O-ra!', show: sor('amber', '💡', 'H = s₁ ∪ s₂;   a körnek s₁-gyel és s₂-vel külön 0, 1, 2 közös pontja – és O mindkettőn rajta van!') },
     ] },
-    // 17
+    // 18
     { kicker: '7. feladat', title: '7. megoldás: a) és b)', steps: [
       { say: 'Az a) részben H a két szögfelező egyenes: s egy a 60 fokos szögeket, s kettő a 120 fokosakat felezi. Egymásra merőlegesek, mert 30 plusz 60 az 90.',
         show: [GR('h', SZPK, 'a két egyenes, a két szögfelező, az A pont és a merőlegesek', 620), cs('h', { mutat: ['s'] }), sor('blue', 'a', 'H = s₁ ∪ s₂;   30° + 60° = 90° ⟶ s₁ ⊥ s₂')] },
       { say: 'A b) részben az A-ból s egyre bocsátott merőleges egy 30 fokos derékszögű háromszöget ad, az átfogó OA, 12 centi. A 30 fokkal szemközti befogó az átfogó fele: 6 centi.',
         show: [cs('h', { mutat: ['d1'] }), sor('purple', 'b', 'd(A; s₁) = 12 : 2 = <b>6 cm</b>   (30°–60°–90° háromszög)')] },
-      { say: 'Az s kettőre bocsátott merőlegesnél a 60 fokkal szemközti befogó kell. Az átfogó 12, a rövidebb befogó 6, Pitagorasz-tétellel gyök alatt 144 mínusz 36, gyök 108, az 6 gyök 3, körülbelül 10,39 centi.',
-        show: [cs('h', { mutat: ['d2'] }), sor('purple', 'b', 'd(A; s₂) = √(12² − 6²) = √108 = 6√3 ≈ <b>10,39 cm</b>')] },
+      { say: 'Az s kettőre bocsátott merőlegesnél a 60 fokkal szemközti befogó kell, legyen ez x. Az átfogó 12, a rövidebb befogó 6. Pitagorasz-tétel: x négyzet plusz 6 négyzet egyenlő 12 négyzet.',
+        show: [cs('h', { mutat: ['d2'] }), lev('x² + 6²', '12²', '− 36')] },
+      { say: 'Kivonok 36-ot: x négyzet egyenlő 108. Gyököt vonok: x egyenlő gyök 108, az 6 gyök 3, körülbelül 10,39 centi.', show: [lev('x²', '108', '√'), lev('x', '√108'), lev('x', '6√3', '≈ 10,39 cm')] },
       { say: 'Ennyi az a) és a b) rész. Most jöhet a diszkusszió, ott ezt a két számot és az OA hosszát kell összevetni a sugárral.', show: valasz('H = s₁ ∪ s₂;   d(A; s₁) = <b>6 cm</b>,   d(A; s₂) = <b>6√3 ≈ 10,39 cm</b>') },
     ] },
-    // 18
+    // 19
     { kicker: '7. feladat', title: '7. megoldás: c) hét eset', steps: [
       { say: 'Az s eggyel a kör r kisebb, mint 6 esetén 0, r egyenlő 6 esetén 1, nagyobb r-re 2 pontban találkozik. Az s kettővel ugyanígy, csak a határ 6 gyök 3.',
         show: [GR('h', SZPK, 'a két szögfelező és egy 11 cm sugarú kör négy metszésponttal', 620), cs('h', { mutat: ['s', 'd1', 'd2', 'kor', 'P'] }), sor('blue', '1', 's₁: határ 6;   s₂: határ 6√3 ≈ 10,39;   a két darabszám összeadódik')] },
@@ -187,7 +204,7 @@ module.exports = {
       { say: 'A válasz hét esetből áll. A 12-es esetre figyelj a legjobban: aki nem veszi észre az O pontot, itt veszít pontot.',
         show: [valasz('0 · 1 · 2 · 3 · 4 · <b>3</b> · 4   (r = 6, 6√3, 12 a határok)'), jegyzet('Ha a két ponthalmaznak van közös pontja (itt O), azt csak egyszer számold!')] },
     ] },
-    // 19
+    // 20
     { kicker: 'Zárás', title: 'Vizsgatipp és házi kihívás', steps: [
       { say: 'Ügyes voltál, hét emelt szintű feladat! A tanulság: minden feltételhez egy ponthalmaz, a megoldás a metszetük, és a diszkusszióban a különleges esetek a legfontosabbak: érintés, párhuzamosság, közös pont.',
         show: sor('blue', '💡', 'feltétel ⟶ ponthalmaz ⟶ metszet ⟶ diszkusszió (érintés, párhuzamos, közös pont)') },

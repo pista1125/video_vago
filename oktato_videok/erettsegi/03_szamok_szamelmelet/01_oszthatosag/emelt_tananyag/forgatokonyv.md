@@ -99,8 +99,11 @@ Egy klasszikus bizonyítás: mutasd meg, hogy n a köbön mínusz n minden egés
 ▸ Próbáld ki: n egyenlő 2-nél 6 jön ki, 3-nál 24, 4-nél 60. Mindegyik osztható 6-tal. De néhány példa még nem bizonyítás!
 <sub>🖥️ képernyőn: n = 2:  6       n = 3:  24       n = 4:  60        …de a példa nem bizonyítás!</sub>
 
-▸ Alakítsuk szorzattá! Az n-t kiemeljük, és az n négyzet mínusz 1 nevezetes azonosság.
-<sub>🖥️ képernyőn: n3 − n = n(n2 − 1) = (n − 1) · n · (n + 1)</sub>
+▸ Alakítsuk szorzattá! Először az n-t kiemeljük: marad n négyzet mínusz 1.
+<sub>🖥️ képernyőn: n³ − n = n(n² − 1)   | nevezetes azonosság</sub>
+
+▸ Az n négyzet mínusz 1 nevezetes azonosság: n mínusz 1-szer n plusz 1. Növekvő sorrendben írjuk le a három tényezőt.
+<sub>🖥️ képernyőn: = (n − 1) · n · (n + 1)</sub>
 
 ▸ Ez három egymást követő egész szám szorzata. Köztük mindig van páros, és mindig van 3-mal osztható.
 <sub>🖥️ képernyőn: három szomszédos egész:   van köztük páros, és van 3-mal osztható</sub>
@@ -423,4 +426,4 @@ Foglaljuk össze! Oszthatóságot szorzattá alakítással vagy maradékosztály
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

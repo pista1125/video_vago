@@ -2,7 +2,7 @@
 // 4 hivatalos (OH) emelt szintű feladat (19 pont, a pontozás a javítási-értékelési útmutatókból) és 3 saját gyakorló feladat; a házi kihívás is gyakorló feladat.
 // Párja: ../emelt_tananyag. A 2.4 (gráfok) emelt feladatai: ../../04_grafok/emelt_feladatmegoldas.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 16.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, cs, tort, alatt, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, cs, tort, alatt, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const telj = (e) => ({ ...e, teljes: true });
@@ -100,10 +100,11 @@ module.exports = {
     { kicker: '5. feladat', title: 'Hány levele van a fának?', steps: [
       { say: 'Gyakorló feladat jön. Egy fának van legalább 3 fokú pontja. Bizonyítsd be, hogy legalább 3 levele van!',
         show: feladat(5, 2, GY, null, 'Egy fagráfnak van olyan pontja, amelynek a fokszáma <b>legalább 3</b>. Bizonyítsa be, hogy a fának legalább <b>3 levele</b> (1 fokú pontja) van!') },
-      SZUNET('Segítség: mennyi egy n pontú fa fokszámainak összege? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'),
-      { say: 'Legyen n pont és L levél. Az n pontú fának n mínusz 1 éle van, ezért a fokszámok összege 2n mínusz 2.', show: sor('blue', '1', 'n pont, n − 1 él   ⟶   fokszámösszeg = 2n − 2') },
-      { say: 'Becsüljük alulról! A levelek 1-et adnak, a nagy pont legalább 3-at, a többi n mínusz L mínusz 1 pont legalább 2-t, hiszen nem levél.', show: sor('purple', '2', 'fokszámösszeg ≥ L · 1 + 3 + 2 · (n − L − 1) = 2n + 1 − L') },
-      { say: 'Tehát 2n plusz 1 mínusz L legfeljebb 2n mínusz 2. Rendezve: L legalább 3.', show: telj(valasz('2n + 1 − L ≤ 2n − 2   ⟶   <b>L ≥ 3</b> ∎')) },
+      { ...SZUNET('Segítség: mennyi egy n pontú fa fokszámainak összege? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!'), show: { ...SZUNET().show, eltunik: true } },
+      { say: 'Legyen n pont és L levél. Az n pontú fának n mínusz 1 éle van, ezért a fokszámok összege 2n mínusz 2.', show: sor('blue', '•', 'n pont, n − 1 él   ⟶   fokszámösszeg = 2n − 2') },
+      { say: 'Becsüljük alulról! A levelek 1-et adnak, a nagy pont legalább 3-at, a többi n mínusz L mínusz 1 pont legalább 2-t, hiszen nem levél. Összevonva: 2n plusz 1 mínusz L.', show: [lev('fokszámösszeg', 'L · 1 + 3 + 2 · (n − L − 1)', 'összevonás', { jel: '≥' }), lev('', '2n + 1 − L')] },
+      { say: 'Az összeg 2n mínusz 2, ez tehát legalább 2n plusz 1 mínusz L. Elveszünk mindkét oldalból 2n-et, aztán hozzáadunk L-et és 2-t.', show: [lev('2n − 2', '2n + 1 − L', '− 2n', { jel: '≥', uj: true }), lev('−2', '1 − L', '+ L,   + 2', { jel: '≥' })] },
+      { say: 'Azt kaptuk, hogy L legalább 3. Vagyis a fának legalább 3 levele van.', show: [lev('L', '3', null, { jel: '≥' }), telj(valasz('a fának <b>legalább 3 levele</b> van ∎'))] },
       { say: 'A becslésnél ne felejtsd el kimondani: aki nem levél, annak a foka legalább 2. Fában nincs 0 fokú pont, ha legalább két pontja van.', show: telj(jegyzet('Kulcs: aki nem levél, annak a foka legalább 2')) },
     ] },
     // 11

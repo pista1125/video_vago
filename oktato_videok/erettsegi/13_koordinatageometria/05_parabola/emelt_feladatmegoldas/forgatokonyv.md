@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–22. dia)
+3. **A lecke** (02–29. dia)
 
 ---
 
@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Most parabolás feladatok jönnek emelt 
 
 🎙️ Hangfájl: **02**
 
-Az első 2025 májusából való, 4 pontért. Adott az A 5; 14 és a B 7; 6 pont. Az y egyenlő 1 per 2p-szer x mínusz u a négyzeten, plusz v egyenletű parabola tengelypontja a B pont, és a parabola illeszkedik az A pontra. Határozd meg a p paraméter értékét! Állítsd meg a videót, és próbáld meg!
+Az első 2025 májusából való, 4 pontért. Adott az A 5; 14 és a B 7; 6 pont. Az y egyenlő 1 per 2p-szer x mínusz u a négyzeten, plusz v egyenletű parabola tengelypontja a B pont, és a parabola illeszkedik az A pontra. Határozd meg a p paraméter értékét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2025. május · emelt, I. rész, 4. b), 4 pont): Adott az A(5; 14) és a B(7; 6) pont a koordináta-rendszerben.
 b) Az y = (1)/(2p)(x − u)2 + v egyenletű parabola tengelypontja a B pont, és a parabola illeszkedik az A pontra. Határozza meg a parabola p paraméterének értékét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -71,11 +71,11 @@ b) Az y = (1)/(2p)(x − u)2 + v egyenletű parabola tengelypontja a B pont, és
 A tengelypont koordinátái az u és a v. Tehát u egyenlő 7, v egyenlő 6.
 <sub>🖥️ képernyőn: [ábra: az A(5; 14) és a B(7; 6) pont] | u = 7,   v = 6:     y = (1)/(2p)(x − 7)2 + 6</sub>
 
-▸ Az A rajta van a parabolán, ezért beírhatod: 14 egyenlő 1 per 2p-szer 5 mínusz 7 a négyzeten, plusz 6. Az 5 mínusz 7 négyzete 4, tehát 8 egyenlő 4 per 2p.
-<sub>🖥️ képernyőn: 14 = (1)/(2p)(5 − 7)2 + 6   ⟶   8 = (4)/(2p)</sub>
+▸ Az A rajta van a parabolán, ezért beírhatod: 14 egyenlő 1 per 2p-szer 5 mínusz 7 a négyzeten, plusz 6. Az 5 mínusz 7 négyzete 4. Kivonok 6-ot: 8 egyenlő 4 per 2p.
+<sub>🖥️ képernyőn: 14 = (1)/(2p) · (5 − 7)² + 6   | − 6 | 8 = (4)/(2p)   | egyszerűsítés</sub>
 
-▸ Ebből p egyenlő egynegyed.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ p = (1)/(4) = 0,25</sub>
+▸ Egyszerűsítek: 8 egyenlő 2 per p. Szorzok p-vel: 8p egyenlő 2. Osztok 8-cal: p egyenlő egynegyed.
+<sub>🖥️ képernyőn: 8 = (2)/(p)   | · p | 8p = 2   | : 8 | [ábra: új rész megjelenik] | ✓ p = (1)/(4) = 0,25</sub>
 
 ▸ Ellenőrzés: a parabola y egyenlő 2-szer x mínusz 7 a négyzeten plusz 6. Az 5 helyen 8 plusz 6, az 14.
 <sub>🖥️ képernyőn: Ellenőrzés: 2 · 4 + 6 = 14 ✓</sub>
@@ -89,7 +89,7 @@ A tengelypont koordinátái az u és a v. Tehát u egyenlő 7, v egyenlő 6.
 
 🎙️ Hangfájl: **04**
 
-A második 2022 májusából való, 4 pontért. Adott az x négyzet plusz 2y egyenlő 16 egyenletű parabola és az x négyzet plusz y mínusz 3 a négyzeten egyenlő 9 egyenletű kör. Határozd meg a parabola fókuszpontjának és a kör középpontjának a koordinátáit! Állítsd meg a videót, és próbáld meg!
+A második 2022 májusából való, 4 pontért. Adott az x négyzet plusz 2y egyenlő 16 egyenletű parabola és az x négyzet plusz y mínusz 3 a négyzeten egyenlő 9 egyenletű kör. Határozd meg a parabola fókuszpontjának és a kör középpontjának a koordinátáit! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★ (2022. május · emelt, II. rész, 9. a), 4 pont): Adott az x2 + 2y = 16 egyenletű parabola és az x2 + (y − 3)2 = 9 egyenletű kör.
 a) Határozza meg a parabola fókuszpontjának és a kör középpontjának a koordinátáit! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -103,8 +103,8 @@ a) Határozza meg a parabola fókuszpontjának és a kör középpontjának a ko
 
 🎙️ Hangfájl: **05**
 
-Rendezd át: x négyzet egyenlő mínusz 2y plusz 16, vagyis mínusz 2-szer y mínusz 8.
-<sub>🖥️ képernyőn: [ábra: a parabola és a kör] | x2 = −2y + 16 = −2(y − 8)</sub>
+Rendezzük át! Kivonok 2y-t: x négyzet egyenlő mínusz 2y plusz 16. A jobb oldalon kiemelek mínusz 2-t: mínusz 2-szer, zárójel, y mínusz 8.
+<sub>🖥️ képernyőn: [ábra: a parabola és a kör] | x² + 2y = 16   | − 2y | x² = −2y + 16   | kiemelés | x² = −2(y − 8)</sub>
 
 ▸ A tengelypont 0; 8, és a mínusz jel miatt lefelé nyílik.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T(0; 8),   lefelé nyílik</sub>
@@ -127,7 +127,7 @@ Rendezd át: x négyzet egyenlő mínusz 2y plusz 16, vagyis mínusz 2-szer y m�
 
 🎙️ Hangfájl: **06**
 
-A harmadik ugyanennek a feladatnak a b) része, 7 pontért. Igazold, hogy a Q 2 gyök 2; 4 pont a parabolának és a körnek is pontja, és a kör Q-ban húzott érintője érinti a parabolát is! Állítsd meg a videót, és próbáld meg!
+A harmadik ugyanennek a feladatnak a b) része, 7 pontért. Igazold, hogy a Q 2 gyök 2; 4 pont a parabolának és a körnek is pontja, és a kör Q-ban húzott érintője érinti a parabolát is! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (2022. május · emelt, II. rész, 9. b), 7 pont): Adott az x2 + 2y = 16 egyenletű parabola és az x2 + (y − 3)2 = 9 egyenletű kör.
 b) Igazolja, hogy a Q(2√2; 4) pont a parabolának és a körnek is pontja, és a kör Q-ban húzott érintője érinti a parabolát is! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -137,7 +137,7 @@ b) Igazolja, hogy a Q(2√2; 4) pont a parabolának és a körnek is pontja, é
 
 ---
 
-## 07. dia – 3. megoldás: a kör érintője és a parabola
+## 07. dia – 3. megoldás: a kör érintője
 
 🎙️ Hangfájl: **07**
 
@@ -148,21 +148,38 @@ Először a két behelyettesítés. A 2 gyök 2 négyzete 8. A parabolánál 8 p
 ▸ A kör érintője merőleges a sugárra, ezért a CQ vektor a normálvektora: 2 gyök 2; 1.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | n = CQ⟶ = (2√2; 1)</sub>
 
-▸ Az érintő egyenlete: 2 gyök 2 x plusz y egyenlő 8 plusz 4, vagyis 12.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2√2 · x + y = 12</sub>
+▸ Az érintő egyenletének a bal oldala 2 gyök 2 x plusz y. A jobb oldalra a Q koordinátáit írom: 2 gyök 2-ször 2 gyök 2, plusz 4.
+<sub>🖥️ képernyőn: 2√2 · x + y = 2√2 · 2√2 + 4   | a Q pont</sub>
 
-▸ Fejezd ki az y-t, és írd be a parabolába: x négyzet plusz 24 mínusz 4 gyök 2 x egyenlő 16. Rendezve x négyzet mínusz 4 gyök 2 x plusz 8 egyenlő 0. Ez teljes négyzet: egyetlen megoldás van, a 2 gyök 2, tehát egyetlen közös pont a Q.
-<sub>🖥️ képernyőn: y = 12 − 2√2 · x   ⟶   x2 − 4√2 · x + 8 = 0
-(x − 2√2)2 = 0   ⟶   csak x = 2√2</sub>
+▸ A 2 gyök 2 négyzete 8, így a jobb oldal 8 plusz 4, vagyis 12.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2√2 · x + y = 12</sub>
+
+---
+
+## 08. dia – 3. megoldás: hány közös pontja van a parabolával?
+
+🎙️ Hangfájl: **08**
+
+Fejezd ki az érintő egyenletéből az y-t! Kivonok 2 gyök 2 x-et: y egyenlő 12 mínusz 2 gyök 2 x.
+<sub>🖥️ képernyőn: [ábra: a parabola, a kör és a Q-beli érintő] | [ábra: új rész megjelenik] | 2√2 · x + y = 12   | − 2√2 · x | y = 12 − 2√2 · x</sub>
+
+▸ Beírom a parabola egyenletébe: x négyzet plusz 2-szer, zárójel, 12 mínusz 2 gyök 2 x, egyenlő 16. Felbontom a zárójelet: x négyzet plusz 24 mínusz 4 gyök 2 x egyenlő 16.
+<sub>🖥️ képernyőn: x² + 2(12 − 2√2 · x) = 16   | zárójelbontás | x² + 24 − 4√2 · x = 16   | − 16</sub>
+
+▸ Kivonok 16-ot: x négyzet mínusz 4 gyök 2 x plusz 8 egyenlő 0. Ez teljes négyzet: x mínusz 2 gyök 2 a négyzeten egyenlő 0.
+<sub>🖥️ képernyőn: x² − 4√2 · x + 8 = 0   | teljes négyzet | (x − 2√2)² = 0   | √</sub>
+
+▸ Egyetlen megoldás van, a 2 gyök 2, tehát az egyetlen közös pont a Q.
+<sub>🖥️ képernyőn: x = 2√2</sub>
 
 ▸ És ne feledd kiírni: az egyenes nem párhuzamos az y tengellyel, ezért ez valóban érintő. Ezzel kész a bizonyítás.
 <sub>🖥️ képernyőn: ✓ egy közös pont, és nem párhuzamos az y tengellyel   ⟶   érinti ✓</sub>
 
 ---
 
-## 08. dia – 3. megoldás, második út: egyenlő meredekségek
+## 09. dia – 3. megoldás, második út: egyenlő meredekségek
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
 
 A másik út a derivált. A Q illeszkedését itt is igazolni kell. Aztán a kör érintőjéből: y egyenlő mínusz 2 gyök 2 x plusz 12, a meredeksége mínusz 2 gyök 2.
 <sub>🖥️ képernyőn: [ábra: a parabola, a kör és a Q-beli érintő] | [ábra: új rész megjelenik] | a körhöz:
@@ -184,11 +201,11 @@ m = y′(2√2) = −2√2</sub>
 
 ---
 
-## 09. dia – Parabola alakú alagút
+## 10. dia – Parabola alakú alagút
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **10**
 
-A negyedik gyakorló feladat. Egy alagút keresztmetszete parabolaív, a talajszinten 10 méter széles, középen 5 méter magas. a) Írd fel a parabola egyenletét alkalmas koordináta-rendszerben! b) A lámpákat a parabola fókuszába szerelik. Milyen magasan vannak? c) Egy teherautó 2,4 méter széles és 3,8 méter magas. Átfér-e a saját sávjában, ha a felezővonaltól 20 centire halad? És ha középen megy? Állítsd meg a videót, és próbáld meg!
+A negyedik gyakorló feladat. Egy alagút keresztmetszete parabolaív, a talajszinten 10 méter széles, középen 5 méter magas. a) Írd fel a parabola egyenletét alkalmas koordináta-rendszerben! b) A lámpákat a parabola fókuszába szerelik. Milyen magasan vannak? c) Egy teherautó 2,4 méter széles és 3,8 méter magas. Átfér-e a saját sávjában, ha a felezővonaltól 20 centire halad? És ha középen megy? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): Egy alagút keresztmetszete parabolaív: a talajszinten 10 m széles, középen 5 m magas.
 a)  Írd fel a parabola egyenletét alkalmas koordináta-rendszerben!
 b)  A lámpákat a parabola fókuszába szerelik. Milyen magasan vannak?
@@ -197,9 +214,9 @@ c)  Egy teherautó 2,4 m széles és 3,8 m magas. Átfér-e a saját sávjában,
 
 ---
 
-## 10. dia – 4. megoldás: egyenlet és fókusz
+## 11. dia – 4. megoldás: a parabola egyenlete
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **11**
 
 Az origó legyen az út közepe. Ekkor a tengelypont 0; 5, a két szél pedig mínusz 5 és 5.
 <sub>🖥️ képernyőn: [ábra: az alagút keresztmetszete, az origó az út közepe] | T(0; 5),   szélek: (−5; 0), (5; 0)</sub>
@@ -207,23 +224,32 @@ Az origó legyen az út közepe. Ekkor a tengelypont 0; 5, a két szél pedig m�
 ▸ Lefelé nyílik: x négyzet egyenlő mínusz 2p-szer y mínusz 5.
 <sub>🖥️ képernyőn: x2 = −2p(y − 5)</sub>
 
-▸ Írd be az 5; 0 pontot: 25 egyenlő 10p, tehát p egyenlő 2,5.
-<sub>🖥️ képernyőn: 25 = −2p · (−5) = 10p   ⟶   p = 2,5</sub>
+▸ Írd be az 5; 0 pontot: 25 egyenlő mínusz 2p-szer mínusz 5, vagyis 25 egyenlő 10p. Osztok 10-zel: p egyenlő 2,5.
+<sub>🖥️ képernyőn: 5² = −2p · (0 − 5)   | az (5; 0) pont | 25 = 10p   | : 10 | 2,5 = p</sub>
 
-▸ Az egyenlet: x négyzet egyenlő mínusz 5-ször y mínusz 5, más alakban y egyenlő 5 mínusz x négyzet per 5.
-<sub>🖥️ képernyőn: ✓ a)  y = 5 − (x2)/(5)</sub>
+▸ Az egyenlet tehát x négyzet egyenlő mínusz 5-ször y mínusz 5. Osztok mínusz 5-tel, és hozzáadok 5-öt: y egyenlő 5 mínusz x négyzet per 5.
+<sub>🖥️ képernyőn: x² = −5(y − 5)   | : (−5),  + 5 | 5 − (x²)/(5) = y | ✓ a)  y = 5 − (x2)/(5)</sub>
 
-▸ b) A fókusz p felével, vagyis 1,25-dal van a tető alatt: 3,75 méter magasan.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ b)  5 − 1,25 = 3,75 m</sub>
+---
+
+## 12. dia – 4. megoldás: a lámpák magassága
+
+🎙️ Hangfájl: **12**
+
+b) A p egyenlő 2,5, a fele 1,25. A parabola lefelé nyílik, ezért a fókusz ennyivel van a tengelypont, vagyis a tető alatt.
+<sub>🖥️ képernyőn: [ábra: az alagút keresztmetszete, az origó az út közepe] | [ábra: új rész megjelenik] | T(0; 5),   (p)/(2) = (2,5)/(2) = 1,25</sub>
+
+▸ 5 mínusz 1,25 az 3,75. A lámpák 3,75 méter magasan vannak.
+<sub>🖥️ képernyőn: ✓ b)  5 − 1,25 = 3,75 m</sub>
 
 ▸ Jól választott origóval csak egyetlen ismeretlen maradt, a p. Ezért érdemes a szimmetriatengelyre tenni az y tengelyt!
 <sub>🖥️ képernyőn: Szimmetrikus ábra: az y tengely legyen a szimmetriatengely!</sub>
 
 ---
 
-## 11. dia – 4. megoldás: átfér-e a teherautó?
+## 13. dia – 4. megoldás: átfér-e a teherautó?
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **13**
 
 A teherautó felső sarka a kritikus, amelyik a legtávolabb van az út közepétől. Ott kell az alagút magassága.
 <sub>🖥️ képernyőn: [ábra: az alagút és a teherautó két helyzete] | a legkülső felső sarok dönt</sub>
@@ -243,11 +269,11 @@ y = 5 − (6,76)/(5) ≈ 3,65</sub>
 
 ---
 
-## 12. dia – Golyó a tálban
+## 14. dia – Golyó a tálban
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **14**
 
-Az ötödik gyakorló feladat. Egy mély tál tengelymetszete az x négyzet egyenlő 12y parabola, az egység 1 centi. a) Legfeljebb mekkora sugarú golyó ér le a tál legmélyebb pontjáig? b) Egy 12 centi sugarú golyót teszünk a tálba. Milyen magasan van a golyó legalsó pontja a tál alja fölött? Állítsd meg a videót, és próbáld meg!
+Az ötödik gyakorló feladat. Egy mély tál tengelymetszete az x négyzet egyenlő 12y parabola, az egység 1 centi. a) Legfeljebb mekkora sugarú golyó ér le a tál legmélyebb pontjáig? b) Egy 12 centi sugarú golyót teszünk a tálba. Milyen magasan van a golyó legalsó pontja a tál alja fölött? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★★ (Gyakorló feladat): Egy mély tál tengelymetszete az x2 = 12y egyenletű parabola (az egység 1 cm).
 a)  Legfeljebb mekkora sugarú golyó ér le a tál legmélyebb pontjáig?
 b)  A tálba egy 12 cm sugarú golyót teszünk. Milyen magasan van a golyó legalsó pontja a tál legmélyebb pontja fölött? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -258,22 +284,33 @@ b)  A tálba egy 12 cm sugarú golyót teszünk. Milyen magasan van a golyó leg
 
 ---
 
-## 13. dia – 5. megoldás: mikor ér le az aljáig?
+## 15. dia – 5. megoldás: mikor ér le az aljáig?
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **15**
 
 Ha a golyó leér az origóig, a középpontja 0; r. A kör egyenlete x négyzet plusz y mínusz r a négyzeten egyenlő r négyzet.
 <sub>🖥️ képernyőn: [ábra: a tál tengelymetszete, az x² = 12y parabola] | x2 + (y − r)2 = r2</sub>
 
-▸ Akkor fér el, ha a parabola minden pontja legalább r távolságra van a középponttól. Az x négyzet helyére 12y-t írunk.
-<sub>🖥️ képernyőn: minden y ≥ 0-ra:
-12y + (y − r)2 ≥ r2</sub>
+▸ Akkor fér el, ha a parabola minden pontja legalább r távolságra van a középponttól. Az x négyzet helyére 12y-t írunk: 12y plusz y mínusz r a négyzeten legalább r négyzet.
+<sub>🖥️ képernyőn: minden y ≥ 0-ra teljesüljön: | 12y + (y − r)² ≥ r²   | zárójelbontás</sub>
 
-▸ Kibontva és kiemelve: y-szor y plusz 12 mínusz 2r legalább 0.
-<sub>🖥️ képernyőn: y · (y + 12 − 2r) ≥ 0</sub>
+▸ Felbontom a zárójelet: 12y plusz y négyzet mínusz 2ry plusz r négyzet legalább r négyzet. Kivonok r négyzetet, az mindkét oldalról eltűnik.
+<sub>🖥️ képernyőn: 12y + y² − 2ry + r² ≥ r²   | − r² | y² + 12y − 2ry ≥ 0   | kiemelés</sub>
 
-▸ Ez pontosan akkor igaz minden nemnegatív y-ra, ha 12 mínusz 2r nem negatív, vagyis r legfeljebb 6.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ a)  r ≤ 6:   legfeljebb 6 cm</sub>
+▸ Kiemelek y-t: y-szor, zárójel, y plusz 12 mínusz 2r, legalább 0.
+<sub>🖥️ képernyőn: y · (y + 12 − 2r) ≥ 0</sub>
+
+---
+
+## 16. dia – 5. megoldás: a legnagyobb leérő golyó
+
+🎙️ Hangfájl: **16**
+
+Ez pontosan akkor igaz minden nemnegatív y-ra, ha 12 mínusz 2r nem negatív. Ha ugyanis negatív volna, akkor a kis pozitív y-okra a szorzat is negatív lenne.
+<sub>🖥️ képernyőn: [ábra: a tál tengelymetszete, az x² = 12y parabola] | y · (y + 12 − 2r) ≥ 0 | 12 − 2r ≥ 0   | + 2r</sub>
+
+▸ Hozzáadok 2r-et: 12 legalább 2r. Osztok 2-vel: 6 legalább r, vagyis r legfeljebb 6.
+<sub>🖥️ képernyőn: 12 ≥ 2r   | : 2 | 6 ≥ r | [ábra: új rész megjelenik] | ✓ a)  r ≤ 6:   legfeljebb 6 cm</sub>
 
 ▸ Érdekes: a 2p itt 12, tehát a p éppen 6. A legnagyobb ilyen golyó sugara pontosan a parabola paramétere!
 <sub>🖥️ képernyőn: A legnagyobb leérő golyó sugara: r = p</sub>
@@ -283,36 +320,62 @@ Ha a golyó leér az origóig, a középpontja 0; r. A kör egyenlete x négyzet
 
 ---
 
-## 14. dia – 5. megoldás: a 12 cm-es golyó
+## 17. dia – 5. megoldás: a 12 cm-es golyó egyenlete
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **17**
 
-b) A 12 nagyobb 6-nál, ez a golyó fennakad. A középpontja legyen 0; k. Az x négyzet helyére megint 12y kerül.
-<sub>🖥️ képernyőn: [ábra: a tál tengelymetszete] | 12y + (y − k)2 = 144</sub>
+b) A 12 nagyobb 6-nál, ez a golyó fennakad. A középpontja legyen 0; k, a sugara 12.
+<sub>🖥️ képernyőn: [ábra: a tál tengelymetszete] | x2 + (y − k)2 = 122</sub>
 
-▸ Rendezve: y négyzet plusz 12 mínusz 2k-szor y, plusz k négyzet mínusz 144 egyenlő 0.
-<sub>🖥️ képernyőn: y2 + (12 − 2k)y + k2 − 144 = 0</sub>
+▸ Az x négyzet helyére megint 12y kerül: 12y plusz y mínusz k a négyzeten egyenlő 144. Felbontom a zárójelet.
+<sub>🖥️ képernyőn: 12y + (y − k)² = 144   | zárójelbontás | 12y + y² − 2ky + k² = 144   | − 144</sub>
+
+▸ Kivonok 144-et, és az y-os tagokból kiemelek y-t: y négyzet, plusz 12 mínusz 2k-szor y, plusz k négyzet mínusz 144 egyenlő 0.
+<sub>🖥️ képernyőn: y² + (12 − 2k)y + k² − 144 = 0</sub>
 
 ▸ A golyó két oldalt, ugyanolyan magasan érinti a falat, ezért egyetlen y jó: a diszkrimináns nulla.
-<sub>🖥️ képernyőn: (12 − 2k)2 − 4(k2 − 144) = 0
-720 − 48k = 0   ⟶   k = 15</sub>
+<sub>🖥️ képernyőn: egyetlen y   ⟶   D = 0</sub>
 
-▸ k egyenlő 15, és y egyenlő k mínusz 6, vagyis 9. Ez pozitív, tehát tényleg vannak érintési pontok.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | y = 9 &gt; 0,   x2 = 108 ✓</sub>
+---
+
+## 18. dia – 5. megoldás: a diszkrimináns nulla
+
+🎙️ Hangfájl: **18**
+
+A diszkrimináns: 12 mínusz 2k a négyzeten, mínusz 4-szer k négyzet mínusz 144, egyenlő 0.
+<sub>🖥️ képernyőn: [ábra: a tál tengelymetszete] | (12 − 2k)² − 4(k² − 144) = 0   | zárójelbontás</sub>
+
+▸ Felbontom a zárójeleket: 144 mínusz 48k plusz 4k négyzet, mínusz 4k négyzet plusz 576. A k négyzetes tagok kiesnek, marad 720 mínusz 48k egyenlő 0.
+<sub>🖥️ képernyőn: 144 − 48k + 4k² − 4k² + 576 = 0   | összevonás | 720 − 48k = 0   | + 48k</sub>
+
+▸ Hozzáadok 48k-t: 720 egyenlő 48k. Osztok 48-cal: k egyenlő 15.
+<sub>🖥️ képernyőn: 720 = 48k   | : 48 | [ábra: új rész megjelenik] | 15 = k</sub>
+
+---
+
+## 19. dia – 5. megoldás: az érintési pont és a magasság
+
+🎙️ Hangfájl: **19**
+
+A k egyenlő 15-öt visszaírom a másodfokú egyenletbe: 12 mínusz 30 az mínusz 18, 225 mínusz 144 az 81. Tehát y négyzet mínusz 18y plusz 81 egyenlő 0.
+<sub>🖥️ képernyőn: [ábra: a tál tengelymetszete] | [ábra: új rész megjelenik] | y² − 18y + 81 = 0   | teljes négyzet</sub>
+
+▸ Ez y mínusz 9 a négyzeten egyenlő 0, vagyis y egyenlő 9. Ez pozitív, tehát tényleg vannak érintési pontok.
+<sub>🖥️ képernyőn: (y − 9)² = 0   | √ | [ábra: új rész megjelenik] | y = 9   | 9 &gt; 0 ✓</sub>
 
 ▸ A golyó legalsó pontja 15 mínusz 12, vagyis 3 centire van a tál aljától.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ b)  15 − 12 = 3 cm</sub>
 
-▸ Ellenőrzés: az érintési pont és a középpont távolsága gyök 108 plusz 36, az 12. A tipikus hiba: nem nézik meg, hogy a kapott y pozitív-e.
-<sub>🖥️ képernyőn: Ellenőrzés: √(108 + (15 − 9)2) = √144 = 12 ✓ | D = 0 után nézd meg: a kapott y tényleg y ≥ 0?</sub>
+▸ Ellenőrzés: az érintési pontban x négyzet egyenlő 12-szer 9, vagyis 108. A távolsága a középponttól gyök 108 plusz 36, az 12. A tipikus hiba: nem nézik meg, hogy a kapott y pozitív-e.
+<sub>🖥️ képernyőn: Ellenőrzés: x2 = 12 · 9 = 108,   √(108 + (15 − 9)2) = √144 = 12 ✓ | D = 0 után nézd meg: a kapott y tényleg y ≥ 0?</sub>
 
 ---
 
-## 15. dia – Érintők a vezéregyenes egy pontjából
+## 20. dia – Érintők a vezéregyenes egy pontjából
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **20**
 
-A hatodik feladat bizonyítással végződik. Adott az x négyzet egyenlő 8y parabola és a Q mínusz 3; mínusz 2 pont. a) Igazold, hogy a Q a vezéregyenesen van, és írd fel a Q-n átmenő érintők egyenletét! b) Igazold, hogy a két érintési pontot összekötő szakasz átmegy a fókuszon! c) Bizonyítsd be, hogy bármelyik x négyzet egyenlő 2py parabolához a vezéregyenes bármely pontjából húzott két érintő merőleges egymásra! Állítsd meg a videót, és próbáld meg!
+A hatodik feladat bizonyítással végződik. Adott az x négyzet egyenlő 8y parabola és a Q mínusz 3; mínusz 2 pont. a) Igazold, hogy a Q a vezéregyenesen van, és írd fel a Q-n átmenő érintők egyenletét! b) Igazold, hogy a két érintési pontot összekötő szakasz átmegy a fókuszon! c) Bizonyítsd be, hogy bármelyik x négyzet egyenlő 2py parabolához a vezéregyenes bármely pontjából húzott két érintő merőleges egymásra! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): Adott az x2 = 8y egyenletű parabola és a Q(−3; −2) pont.
 a)  Igazold, hogy Q a vezéregyenesen van, és írd fel a Q-n átmenő érintők egyenletét!
 b)  Igazold, hogy az érintési pontokat összekötő szakasz átmegy a fókuszon!
@@ -321,32 +384,48 @@ c)  Bizonyítsd be: az x2 = 2py parabolához a vezéregyenes bármely pontjáb
 
 ---
 
-## 16. dia – 6. megoldás: a két érintő
+## 21. dia – 6. megoldás: egyenes a Q ponton át
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **21**
 
 2p egyenlő 8, p egyenlő 4, a fele 2. A fókusz 0; 2, a vezéregyenes y egyenlő mínusz 2, tehát a Q rajta van.
 <sub>🖥️ képernyőn: [ábra: az x² = 8y parabola, a vezéregyenes és a Q(−3; −2) pont] | p = 4:   F(0; 2),   d: y = −2 ✓</sub>
 
-▸ A Q-n átmenő egyenes: y egyenlő m-szer x plusz 3, mínusz 2. A függőleges nem érintő. Behelyettesítve x négyzet mínusz 8mx mínusz 24m plusz 16 egyenlő 0.
-<sub>🖥️ képernyőn: y = m(x + 3) − 2   ⟶
-x2 − 8mx − 24m + 16 = 0</sub>
+▸ A Q-n átmenő egyenes: y egyenlő m-szer x plusz 3, mínusz 2. A függőleges nem érintő.
+<sub>🖥️ képernyőn: y = m(x + 3) − 2</sub>
 
-▸ A diszkrimináns nulla: 64m négyzet plusz 96m mínusz 64 egyenlő 0. 32-vel osztva 2m négyzet plusz 3m mínusz 2, a gyökök mínusz 2 és egyketted.
-<sub>🖥️ képernyőn: D = 0:   2m2 + 3m − 2 = 0
-m = −2   vagy   m = (1)/(2)</sub>
+▸ Ezt az y helyére írom az x négyzet egyenlő 8y egyenletbe, és felbontom a zárójeleket: x négyzet egyenlő 8mx plusz 24m mínusz 16.
+<sub>🖥️ képernyőn: x² = 8 · (m(x + 3) − 2) | x² = 8mx + 24m − 16</sub>
+
+▸ Mindent átviszek a bal oldalra: x négyzet mínusz 8mx mínusz 24m plusz 16 egyenlő 0. Érintőnél a diszkrimináns nulla.
+<sub>🖥️ képernyőn: x² − 8mx − 24m + 16 = 0   | D = 0</sub>
+
+---
+
+## 22. dia – 6. megoldás: a két érintő
+
+🎙️ Hangfájl: **22**
+
+A diszkrimináns: 8m a négyzeten, mínusz 4-szer mínusz 24m plusz 16, egyenlő 0. Felbontva 64m négyzet plusz 96m mínusz 64 egyenlő 0.
+<sub>🖥️ képernyőn: [ábra: az x² = 8y parabola, a vezéregyenes és a Q(−3; −2) pont] | (8m)² − 4(−24m + 16) = 0   | zárójelbontás | 64m² + 96m − 64 = 0   | : 32</sub>
+
+▸ Osztok 32-vel: 2m négyzet plusz 3m mínusz 2 egyenlő 0. A megoldóképletben a gyökjel alatt 9 plusz 16, vagyis 25 áll.
+<sub>🖥️ képernyőn: 2m² + 3m − 2 = 0   | megoldóképlet | m1,2 = (−3 ± √(9 + 16))/(4) = (−3 ± 5)/(4)</sub>
+
+▸ Az egyik gyök mínusz 8 negyed, vagyis mínusz 2, a másik 2 negyed, vagyis egyketted.
+<sub>🖥️ képernyőn: m1 = −2 | m2 = (1)/(2)</sub>
 
 ▸ A két érintő: y egyenlő mínusz 2x mínusz 8, és y egyenlő egyketted x mínusz egyketted.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ a)  y = −2x − 8,   y = (1)/(2)x − (1)/(2)</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ a)  y = −2x − 8,      y = (1)/(2)x − (1)/(2)</sub>
 
 ▸ Ellenőrzés: mindkét egyenes átmegy a Q-n. 6 mínusz 8, az mínusz 2. Mínusz 1,5 mínusz 0,5, az is mínusz 2.
 <sub>🖥️ képernyőn: Ellenőrzés: −2 · (−3) − 8 = −2 ✓      0,5 · (−3) − 0,5 = −2 ✓</sub>
 
 ---
 
-## 17. dia – 6. megoldás: az összekötő szakasz és a fókusz
+## 23. dia – 6. megoldás: az összekötő szakasz és a fókusz
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **23**
 
 b) Az érintési pontnál a másodfokú egyenlet kettős gyöke x egyenlő 4m. Ez mínusz 8 és 2. A két pont: mínusz 8; 8 és 2; 0,5.
 <sub>🖥️ képernyőn: [ábra: az x² = 8y parabola a két érintővel] | [ábra: új rész megjelenik] | x = 4m:
@@ -355,8 +434,8 @@ E₁(−8; 8),   E₂(2; 0,5)</sub>
 ▸ Az E 1 E 2 egyenes meredeksége: 0,5 mínusz 8, osztva 2 plusz 8-cal, az mínusz háromnegyed.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | m = (0,5 − 8)/(2 + 8) = −(3)/(4)</sub>
 
-▸ Az egyenlete az E 1 pontból: y egyenlő mínusz háromnegyed x plusz 2.
-<sub>🖥️ képernyőn: y = −(3)/(4)(x + 8) + 8 = −(3)/(4)x + 2</sub>
+▸ Az egyenlete az E 1 pontból: y egyenlő mínusz háromnegyedszer x plusz 8, plusz 8. Felbontom a zárójelet: mínusz háromnegyed x mínusz 6 plusz 8, vagyis y egyenlő mínusz háromnegyed x plusz 2.
+<sub>🖥️ képernyőn: y = −(3)/(4)(x + 8) + 8   | zárójelbontás | y = −(3)/(4)x + 2</sub>
 
 ▸ Az x egyenlő 0 helyen y egyenlő 2, és ez éppen a fókusz.
 <sub>🖥️ képernyőn: ✓ b)  átmegy az F(0; 2) ponton ✓</sub>
@@ -366,19 +445,30 @@ E₁(−8; 8),   E₂(2; 0,5)</sub>
 
 ---
 
-## 18. dia – 6. megoldás: bizonyítás betűkkel
+## 24. dia – 6. megoldás: bizonyítás betűkkel
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **24**
 
 c) Az a) részben a két meredekség szorzata mínusz 2-ször egyketted, vagyis mínusz 1. Lássuk be általában is! Legyen Q q; mínusz p per 2.
 <sub>🖥️ képernyőn: [ábra: a két érintő merőleges a Q pontban] | [ábra: új rész megjelenik] | Q(q; −(p)/(2)):   y = m(x − q) − (p)/(2)</sub>
 
-▸ Írd be az x négyzet egyenlő 2py-ba! x négyzet mínusz 2pmx plusz 2pmq plusz p négyzet egyenlő 0.
-<sub>🖥️ képernyőn: x2 − 2pmx + 2pmq + p2 = 0</sub>
+▸ Írd be az x négyzet egyenlő 2py egyenletbe az y helyére! Felbontva: x négyzet egyenlő 2pmx mínusz 2pmq mínusz p négyzet.
+<sub>🖥️ képernyőn: x² = 2p · (m(x − q) − (p)/(2)) | x² = 2pmx − 2pmq − p²</sub>
 
-▸ Érintő, ha a diszkrimináns nulla. 4p-vel osztva: p-szer m négyzet mínusz 2qm mínusz p egyenlő 0.
-<sub>🖥️ képernyőn: D = 0:   4p2m2 − 8pmq − 4p2 = 0
-pm2 − 2qm − p = 0</sub>
+▸ Mindent a bal oldalra viszek: x négyzet mínusz 2pmx plusz 2pmq plusz p négyzet egyenlő 0.
+<sub>🖥️ képernyőn: x² − 2pmx + 2pmq + p² = 0</sub>
+
+---
+
+## 25. dia – 6. megoldás: a meredekségek szorzata
+
+🎙️ Hangfájl: **25**
+
+Érintő, ha a diszkrimináns nulla: 2pm a négyzeten, mínusz 4-szer 2pmq plusz p négyzet, egyenlő 0. Felbontom a zárójeleket.
+<sub>🖥️ képernyőn: [ábra: a két érintő merőleges a Q pontban] | [ábra: új rész megjelenik] | (2pm)² − 4(2pmq + p²) = 0   | D = 0 | 4p²m² − 8pmq − 4p² = 0   | : 4p</sub>
+
+▸ Osztok 4p-vel, ez szabad, mert p pozitív: p-szer m négyzet mínusz 2qm mínusz p egyenlő 0.
+<sub>🖥️ képernyőn: pm² − 2qm − p = 0</sub>
 
 ▸ Ez másodfokú egyenlet m-re. A diszkriminánsa pozitív, tehát mindig két érintő van.
 <sub>🖥️ képernyőn: 4q2 + 4p2 &gt; 0   ⟶   két érintő</sub>
@@ -391,9 +481,9 @@ pm2 − 2qm − p = 0</sub>
 
 ---
 
-## 19. dia – A videó eleji fejtörő: hajtogatott görbe
+## 26. dia – A videó eleji fejtörő: hajtogatott görbe
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **26**
 
 És itt a videó eleji kérdés! Az F a pontod, és az alsó szél Q pontját hajtod rá. A hajtásvonal az FQ szakasz felezőmerőlegese.
 <sub>🖥️ képernyőn: [ábra: papírlap, az alsó széle fölött az F pont] | [ábra: új rész megjelenik] | hajtásvonal: az FQ felezőmerőlegese</sub>
@@ -412,11 +502,11 @@ pm2 − 2qm − p = 0</sub>
 
 ---
 
-## 20. dia – Hol lehet a kör középpontja?
+## 27. dia – Hol lehet a kör középpontja?
 
-🎙️ Hangfájl: **20**
+🎙️ Hangfájl: **27**
 
-A hetedik gyakorló feladat. A k kör középpontja K 0; 3, a sugara 1. Hol van azoknak a köröknek a középpontja, amelyek felülről érintik az x tengelyt, és kívülről érintik a k kört? Add meg a ponthalmaz egyenletét! Állítsd meg a videót, és próbáld meg!
+A hetedik gyakorló feladat. A k kör középpontja K 0; 3, a sugara 1. Hol van azoknak a köröknek a középpontja, amelyek felülről érintik az x tengelyt, és kívülről érintik a k kört? Add meg a ponthalmaz egyenletét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): A k kör középpontja K(0; 3), a sugara 1. Tekintsük azokat a köröket, amelyek felülről érintik az x tengelyt, és kívülről érintik a k kört.
 Milyen görbén vannak ezeknek a köröknek a középpontjai? Írd fel az egyenletét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -426,9 +516,9 @@ Milyen görbén vannak ezeknek a köröknek a középpontjai? Írd fel az egyenl
 
 ---
 
-## 21. dia – 7. megoldás: rejtett vezéregyenes
+## 28. dia – 7. megoldás: rejtett vezéregyenes
 
-🎙️ Hangfájl: **21**
+🎙️ Hangfájl: **28**
 
 A kör felülről érinti az x tengelyt, ezért a sugara éppen y, és y pozitív.
 <sub>🖥️ képernyőn: [ábra: a K(0; 3) középpontú, egységnyi sugarú kör] | [ábra: új rész megjelenik] | a sugár: r = y &gt; 0</sub>
@@ -450,9 +540,9 @@ A kör felülről érinti az x tengelyt, ezért a sugara éppen y, és y pozití
 
 ---
 
-## 22. dia – Összegzés és házi kihívás
+## 29. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **22**
+🎙️ Hangfájl: **29**
 
 Mit vigyél magaddal? Hozd a parabolát tengelyponti alakra. Az érintőt diszkriminánssal vagy deriválttal igazold. És ha két távolság egyenlő, gondolj a definícióra!
 <sub>🖥️ képernyőn: A három fő eszköz: tengelyponti alak: T, p fele, irány   ·   érintő: D = 0 vagy derivált
@@ -468,4 +558,4 @@ b)  A parabola 5 abszcisszájú pontjában érintőt húzunk. Mekkora területű
 
 ---
 
-*Becsült hossz: kb. 15 perc.*
+*Becsült hossz: kb. 18 perc.*

@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–18. dia)
+3. **A lecke** (02–20. dia)
 
 ---
 
@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Az előző videóban levezettük a hitel
 
 🎙️ Hangfájl: **02**
 
-6 millió forint lakáshitel 15 évre, évi 7 százalékra, év végi egyenlő részletekkel. Mennyi a részlet? Mennyi a tartozás az 5. részlet után? Mennyi kamatot fizetsz összesen? Állítsd meg a videót, és próbáld meg!
+6 millió forint lakáshitel 15 évre, évi 7 százalékra, év végi egyenlő részletekkel. Mennyi a részlet? Mennyi a tartozás az 5. részlet után? Mennyi kamatot fizetsz összesen? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (Gyakorló feladat): 6 000 000 Ft hitel, 15 év, évi 7%, év végi egyenlő részletek.
 a) Mekkora az éves részlet? (Forintra.)
 b) Mennyi a tartozás közvetlenül az 5. részlet után?
@@ -91,7 +91,7 @@ A b) rész a tartozás képletével: 6 millió szorozva 1,07 az ötödiken, mín
 
 🎙️ Hangfájl: **04**
 
-Egy pár havi nettó jövedelme 450 ezer forint. A bank szerint a havi részlet legfeljebb a jövedelem 40 százaléka lehet. 20 éves hitel, évi 6 százalékos névleges kamat, havi törlesztés. Legfeljebb mekkora hitelt vehetnek fel? Mennyi kamatot fizetnek összesen? Állítsd meg a videót, és próbáld meg!
+Egy pár havi nettó jövedelme 450 ezer forint. A bank szerint a havi részlet legfeljebb a jövedelem 40 százaléka lehet. 20 éves hitel, évi 6 százalékos névleges kamat, havi törlesztés. Legfeljebb mekkora hitelt vehetnek fel? Mennyi kamatot fizetnek összesen? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★ (Gyakorló feladat): Egy pár havi nettó jövedelme 450 000 Ft. A havi részlet legfeljebb a jövedelem 40%-a lehet. A hitel futamideje 20 év, a névleges kamatláb évi 6% (havi 0,5%), a törlesztés havonta, a hónap végén történik.
 a) Legfeljebb mekkora hitelt vehetnek fel? (Ezer forintra lefelé kerekítve.)
 b) Mennyi kamatot fizetnek összesen a legnagyobb részlettel? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -127,7 +127,7 @@ A hitelösszeg képlete: H egyenlő T szorozva 1 mínusz q a mínusz n-ediken, o
 
 🎙️ Hangfájl: **06**
 
-2 millió forint hitel, havi 1 százalék kamat, havonta 50 ezer forint részlet. Hány hónap alatt fizeted vissza, és mennyi az utolsó, kisebb részlet? És mi lenne havi 20 ezer forinttal? Állítsd meg a videót, és próbáld meg!
+2 millió forint hitel, havi 1 százalék kamat, havonta 50 ezer forint részlet. Hány hónap alatt fizeted vissza, és mennyi az utolsó, kisebb részlet? És mi lenne havi 20 ezer forinttal? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (Gyakorló feladat): 2 000 000 Ft hitel, havi 1% kamat, minden hónap végén 50 000 Ft törlesztés (az utolsó részlet kisebb lehet).
 a) Hány hónap alatt fizeti vissza a hitelt, és mekkora az utolsó részlet? (Forintra.)
 b) Mi történne, ha havonta csak 20 000 Ft-ot fizetne? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -142,11 +142,26 @@ b) Mi történne, ha havonta csak 20 000 Ft-ot fizetne? | [⏸ Állítsd meg a v
 
 🎙️ Hangfájl: **07**
 
-q az n-ediken egyenlő 50 ezer osztva 50 ezer mínusz 20 ezer, vagyis öt harmad. n egyenlő lg öt harmad osztva lg 1,01, körülbelül 51,34.
-<sub>🖥️ képernyőn: 1,01n = (50 000)/(50 000 − 20 000) = (5)/(3)      ⟶      n = (lg (5/3))/(lg 1,01) ≈ 51,34</sub>
+A futamidő képletéből q az n-ediken egyenlő 50 ezer osztva 50 ezer mínusz 20 ezer, vagyis öt harmad. Mindkét oldal logaritmusát vesszük.
+<sub>🖥️ képernyőn: 1,01ⁿ = (50 000)/(50 000 − 20 000) | 1,01ⁿ = (5)/(3)   | mindkét oldal lg-ja</sub>
 
-▸ Tehát 51 teljes részlet és egy kisebb 52. Az 51. részlet után 16 766 forint marad. Egy hónap kamattal ez 16 933 forint: ez az utolsó részlet.
-<sub>🖥️ képernyőn: H51 = 2 000 000 · 1,0151 − 50 000 · (1,0151 − 1)/(0,01) ≈ 16 765,6   ⟶   16 765,6 · 1,01 ≈ 16 933 Ft</sub>
+▸ A kitevő előre kerül: n-szer lg 1,01 egyenlő lg öt harmad. Osztunk lg 1,01-gyel: n körülbelül 51,34.
+<sub>🖥️ képernyőn: n · lg 1,01 = lg (5)/(3)   | : lg 1,01 | n = (lg (5 : 3))/(lg 1,01) ≈ 51,34</sub>
+
+▸ Tehát 51 teljes részlet és egy kisebb 52.
+<sub>🖥️ képernyőn: n ≈ 51,34   ⟶   51 teljes részlet + egy kisebb 52. részlet</sub>
+
+---
+
+## 08. dia – 3. megoldás: az utolsó részlet
+
+🎙️ Hangfájl: **08**
+
+Az 51. részlet után a tartozás képletével 16 765,6, vagyis kb. 16 766 forint marad.
+<sub>🖥️ képernyőn: H51 = 2 000 000 · 1,01⁵¹ − 50 000 · (1,01⁵¹ − 1)/(0,01) | H51 ≈ 16 765,6   | Ft</sub>
+
+▸ Egy hónap kamattal ez 16 933 forint: ez az utolsó részlet.
+<sub>🖥️ képernyőn: az utolsó részlet:   16 765,6 · 1,01 ≈ 16 933 Ft</sub>
 
 ▸ A b) rész: havi 20 ezer pontosan a kamat. A tartozás minden hónapban 2 millió marad, soha nem fogy el.
 <sub>🖥️ képernyőn: 20 000 = H(q − 1): a részlet csak a kamatot fedezi ⟶ a tartozás örökre 2 000 000 Ft</sub>
@@ -159,29 +174,29 @@ q az n-ediken egyenlő 50 ezer osztva 50 ezer mínusz 20 ezer, vagyis öt harmad
 
 ---
 
-## 08. dia – A videó eleji fejtörő
+## 09. dia – A videó eleji fejtörő
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
 
 És itt a videó eleji kérdés! Egymillió forint, évi 10 százalék. 150 ezres vagy 300 ezres részlettel hány év?
 <sub>🖥️ képernyőn: H = 1 000 000 Ft,   q = 1,1:      T = 150 000   vagy   T = 300 000?</sub>
 
-▸ Az első évi kamat 100 ezer. 150 ezres részletnél q az n-ediken egyenlő 150 osztva 50, vagyis 3. n körülbelül 11,53: 12 év.
-<sub>🖥️ képernyőn: T = 150 000:   1,1n = (150 000)/(50 000) = 3   ⟶   n ≈ 11,53   ⟶   12 év</sub>
+▸ Az első évi kamat 100 ezer. 150 ezres részletnél q az n-ediken egyenlő 150 osztva 50, vagyis 3. Logaritmussal n egyenlő lg 3 per lg 1,1, körülbelül 11,53: 12 év.
+<sub>🖥️ képernyőn: T = 150 000 Ft:   T − H(q − 1) = 50 000 Ft | 1,1ⁿ = (150 000)/(50 000) = 3   | mindkét oldal lg-ja,   : lg 1,1 | n = (lg 3)/(lg 1,1) ≈ 11,53   | 12 év</sub>
 
-▸ 300 ezres részletnél q az n-ediken egyenlő 300 osztva 200, vagyis 1,5. n körülbelül 4,25: 5 év.
-<sub>🖥️ képernyőn: T = 300 000:   1,1n = (300 000)/(200 000) = 1,5   ⟶   n ≈ 4,25   ⟶   5 év</sub>
+▸ 300 ezres részletnél q az n-ediken egyenlő 300 osztva 200, vagyis 1,5. n egyenlő lg 1,5 per lg 1,1, körülbelül 4,25: 5 év.
+<sub>🖥️ képernyőn: T = 300 000 Ft:   T − H(q − 1) = 200 000 Ft | 1,1ⁿ = (300 000)/(200 000) = 1,5   | mindkét oldal lg-ja,   : lg 1,1 | n = (lg 1,5)/(lg 1,1) ≈ 4,25   | 5 év</sub>
 
 ▸ Kétszeres részlettel nem a felére, hanem kevesebb mint a felére csökken az idő! Mert a részletből a kamat levonása után 50 ezer helyett 200 ezer, négyszer annyi jut a tőkére.
 <sub>🖥️ képernyőn: ✓ dupla részlet ⟶ kevesebb mint fele annyi idő   (11,53 ⟶ 4,25 év)</sub>
 
 ---
 
-## 09. dia – Előtörlesztés díjjal
+## 10. dia – Előtörlesztés díjjal
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **10**
 
-8 millió forint hitel 10 évre, évi 6 százalékra, év végi egyenlő részletekkel. A 3. részlet után egymillió forintot előtörlesztesz, a bank ezért 2 százalék díjat kér. A futamidő marad. Mennyi az új részlet, és mennyit spórolsz összesen? Állítsd meg a videót, és próbáld meg!
+8 millió forint hitel 10 évre, évi 6 százalékra, év végi egyenlő részletekkel. A 3. részlet után egymillió forintot előtörlesztesz, a bank ezért 2 százalék díjat kér. A futamidő marad. Mennyi az új részlet, és mennyit spórolsz összesen? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (Gyakorló feladat): 8 000 000 Ft hitel, 10 év, évi 6%, év végi egyenlő részletek. A 3. részlet után 1 000 000 Ft-ot előtörleszt; az előtörlesztési díj ennek 2%-a (külön fizeti). A futamidő nem változik.
 a) Mennyi a tartozás az előtörlesztés után, és mennyi az új részlet?
 b) Mennyit takarít meg összesen a díjjal együtt? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -192,12 +207,12 @@ b) Mennyit takarít meg összesen a díjjal együtt? | [⏸ Állítsd meg a vide
 
 ---
 
-## 10. dia – 4. megoldás: az új részlet
+## 11. dia – 4. megoldás: az új részlet
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **11**
 
 A tartozás a 3. részlet után: 8 millió szorozva 1,06 a harmadikon, mínusz 1 086 944 szorozva a törttel. Ez 6 067 733 forint. Előtörlesztés után 5 067 733 marad.
-<sub>🖥️ képernyőn: H3 = 8 000 000 · 1,063 − 1 086 944 · (1,063 − 1)/(0,06) ≈ 6 067 733   ⟶   5 067 733 Ft</sub>
+<sub>🖥️ képernyőn: H3 = 8 000 000 · 1,063 − 1 086 944 · (1,063 − 1)/(0,06) ≈ 6 067 733 Ft | előtörlesztés után:   6 067 733 − 1 000 000 = 5 067 733 Ft</sub>
 
 ▸ A hátralévő 7 évre az új részlet 907 808 forint.
 <sub>🖥️ képernyőn: T' = 5 067 733 · 1,067 · (0,06)/(1,067 − 1) ≈ 907 808 Ft</sub>
@@ -213,11 +228,11 @@ A tartozás a 3. részlet után: 8 millió szorozva 1,06 a harmadikon, mínusz 1
 
 ---
 
-## 11. dia – Két személyi kölcsön
+## 12. dia – Két személyi kölcsön
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **12**
 
-3 millió forint személyi kölcsön 3 évre, havi részletekkel. Az A bank: évi 7,2 százalék, 1 százalék folyósítási díj és havi 2000 forint kezelési költség. A B bank: évi 9 százalék, díj nélkül. Melyik olcsóbb összesen? Állítsd meg a videót, és próbáld meg!
+3 millió forint személyi kölcsön 3 évre, havi részletekkel. Az A bank: évi 7,2 százalék, 1 százalék folyósítási díj és havi 2000 forint kezelési költség. A B bank: évi 9 százalék, díj nélkül. Melyik olcsóbb összesen? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★★ (Gyakorló feladat): 3 000 000 Ft személyi kölcsön, 36 hónap, havi egyenlő részletek (hónap végén).
 A bank: évi 7,2% (havi 0,6%), 1% folyósítási díj (egyszer, külön fizetve) és havi 2000 Ft kezelési költség.
 B bank: évi 9% (havi 0,75%), semmilyen díj.
@@ -229,18 +244,18 @@ Melyik ajánlat esetén fizet ki kevesebbet összesen, és mennyivel? | [⏸ Ál
 
 ---
 
-## 12. dia – 5. megoldás: díjakkal együtt
+## 13. dia – 5. megoldás: díjakkal együtt
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **13**
 
 A B bank havi részlete ugyanígy 95 399 forint.
 <sub>🖥️ képernyőn: TB = 3 000 000 · 1,007536 · (0,0075)/(1,007536 − 1) ≈ 95 399 Ft</sub>
 
 ▸ Az A banknál összesen: 36-szor 92 906, plusz 36-szor 2000 forint kezelési költség, plusz 30 ezer forint folyósítási díj. Ez 3 446 616 forint.
-<sub>🖥️ képernyőn: 36 · 92 906 + 36 · 2000 + 30 000 = 3 344 616 + 72 000 + 30 000 = 3 446 616 Ft</sub>
+<sub>🖥️ képernyőn: A összesen = 36 · 92 906 + 36 · 2000 + 30 000   | szorzás | = 3 344 616 + 72 000 + 30 000   | összeadás | = 3 446 616   | Ft</sub>
 
 ▸ A B banknál összesen 36-szor 95 399, az 3 434 364 forint.
-<sub>🖥️ képernyőn: 36 · 95 399 = 3 434 364 Ft</sub>
+<sub>🖥️ képernyőn: B összesen = 36 · 95 399   | szorzás | = 3 434 364   | Ft</sub>
 
 ▸ A B bank olcsóbb, 12 252 forinttal, pedig a kamata 1,8 százalékponttal nagyobb.
 <sub>🖥️ képernyőn: ✓ a B olcsóbb, 12 252 Ft-tal</sub>
@@ -250,11 +265,11 @@ A B bank havi részlete ugyanígy 95 399 forint.
 
 ---
 
-## 13. dia – Gyűjtés, aztán járadék
+## 14. dia – Gyűjtés, aztán járadék
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **14**
 
-Valaki 25 éven át minden év elején ugyanannyit tesz félre évi 5 százalékra. Utána 15 éven át minden év végén 1,2 millió forintot szeretne felvenni, és a végére fogyjon el a pénz. A kamat végig 5 százalék. Mennyit kell évente befizetnie? Állítsd meg a videót, és próbáld meg!
+Valaki 25 éven át minden év elején ugyanannyit tesz félre évi 5 százalékra. Utána 15 éven át minden év végén 1,2 millió forintot szeretne felvenni, és a végére fogyjon el a pénz. A kamat végig 5 százalék. Mennyit kell évente befizetnie? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): Valaki 25 éven át minden év elején ugyanakkora összeget fizet be egy évi 5%-os kamatos kamatot fizető számlára. A 25. év végétől kezdve 15 éven át minden év végén 1 200 000 Ft-ot szeretne felvenni, úgy, hogy az utolsó felvétellel elfogyjon a pénz. A kamatláb végig évi 5%.
 Legalább mekkora összeget kell évente befizetnie? (Forintra.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -264,15 +279,18 @@ Legalább mekkora összeget kell évente befizetnie? (Forintra.) | [⏸ Állíts
 
 ---
 
-## 14. dia – 6. megoldás: két szakasz
+## 15. dia – 6. megoldás: két szakasz
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
 
 A hitelösszeg képletével: 1,2 millió szorozva 1 mínusz 1,05 a mínusz tizenötödiken, osztva 0,05. Ez 12 455 590 forint.
 <sub>🖥️ képernyőn: R = 1 200 000 · (1 − 1,05−15)/(0,05) ≈ 12 455 589,6 Ft</sub>
 
-▸ Ennyinek kell összegyűlnie 25 év alatt, év eleji befizetéssel. x szorozva 1,05, szorozva a törttel, az 50,1135-szöröse x-nek.
-<sub>🖥️ képernyőn: x · 1,05 · (1,0525 − 1)/(0,05) = x · 50,1135… ≥ 12 455 589,6      ⟶      x ≥ 248 547,8</sub>
+▸ Ennyinek kell összegyűlnie 25 év alatt, év eleji befizetéssel. x szorozva 1,05, szorozva a törttel legalább 12 455 589,6. Az x szorzója 50,1135.
+<sub>🖥️ képernyőn: x · 1,05 · (1,05²⁵ − 1)/(0,05) ≥ 12 455 589,6   | a szorzó kiszámítása | x · 50,1135… ≥ 12 455 589,6   | : 50,1135…</sub>
+
+▸ Osztunk 50,1135-tel, ez pozitív: x legalább 248 547,8.
+<sub>🖥️ képernyőn: x ≥ 248 547,8</sub>
 
 ▸ Felfelé kerekítve évente 248 548 forint. Összesen kb. 6,2 millió forintot fizet be, és 18 millió forintot vesz fel.
 <sub>🖥️ képernyőn: ✓ évente legalább 248 548 Ft   (befizet ≈ 6,21 millió, felvesz 18 millió)</sub>
@@ -285,11 +303,11 @@ A hitelösszeg képletével: 1,2 millió szorozva 1 mínusz 1,05 a mínusz tizen
 
 ---
 
-## 15. dia – Bizonyítás: a tőkerészek
+## 16. dia – Bizonyítás: a tőkerészek
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **16**
 
-Bizonyítsd be, hogy egyenlő részletű hitelnél a részletek tőkerészei mértani sorozatot alkotnak, és a hányadosuk q! Mutasd meg azt is, hogy a tőkerészek összege a hitel! Állítsd meg a videót, és próbáld meg!
+Bizonyítsd be, hogy egyenlő részletű hitelnél a részletek tőkerészei mértani sorozatot alkotnak, és a hányadosuk q! Mutasd meg azt is, hogy a tőkerészek összege a hitel! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Egy H összegű hitelt n év alatt, év végi T részletekkel fizetnek vissza (q = 1 + p/100). A k-adik részlet tőkerésze Ak = T − Kk, ahol Kk a k-adik év kamata.
 a) Bizonyítsd be, hogy Ak+1 = q · Ak!
 b) Bizonyítsd be, hogy A1 + A2 + … + An = H! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -300,30 +318,42 @@ b) Bizonyítsd be, hogy A1 + A2 + … + An = H! | [⏸ Állítsd meg a videót! 
 
 ---
 
-## 16. dia – 7. megoldás: a bizonyítás
+## 17. dia – 7. megoldás: a bizonyítás
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
 A k plusz egyedik tőkerész: T mínusz a kamat. A kamatba beírjuk, hogy H k egyenlő H k mínusz 1 mínusz A k.
-<sub>🖥️ képernyőn: Ak+1 = T − (q − 1)Hk = T − (q − 1)(Hk−1 − Ak)</sub>
+<sub>🖥️ képernyőn: Ak+1 = T − (q − 1) · Hk   | Hk = Hk−1 − Ak | Ak+1 = T − (q − 1)(Hk−1 − Ak)   | zárójelbontás</sub>
 
-▸ Szétbontjuk: T mínusz q mínusz 1-szer H k mínusz 1, az éppen A k. Plusz q mínusz 1-szer A k.
-<sub>🖥️ képernyőn: = [T − (q − 1)Hk−1] + (q − 1)Ak = Ak + (q − 1)Ak = q · Ak</sub>
+▸ Szétbontjuk: T mínusz q mínusz 1-szer H k mínusz 1, az éppen A k. Plusz q mínusz 1-szer A k. Összesen q-szor A k.
+<sub>🖥️ képernyőn: Ak+1 = [T − (q − 1) · Hk−1] + (q − 1) · Ak   | a zárójel: Ak | Ak+1 = Ak + (q − 1) · Ak   | összevonás | Ak+1 = q · Ak</sub>
 
 ▸ Ezzel az a) rész kész: minden tőkerész az előző q-szorosa, a tőkerészek mértani sorozatot alkotnak.
 <sub>🖥️ képernyőn: Ak+1 = q · Ak   ⟶   mértani sorozat, hányadosa q  ∎</sub>
 
-▸ A b) rész: minden részlet tőkerésze pontosan ennyivel csökkenti a tartozást. A tartozás H-ról indul, és n részlet után nulla. Tehát a csökkenések összege, vagyis a tőkerészek összege H.
-<sub>🖥️ képernyőn: A1 + … + An = (H0 − H1) + (H1 − H2) + … + (Hn−1 − Hn) = H0 − Hn = H − 0 = H  ∎</sub>
+---
 
-▸ Ellenőrzés a mértani sorozat összegképletével: A egy szorozva q az n-ediken mínusz 1, osztva q mínusz 1. Az A egy T mínusz H szorozva q mínusz 1. Beírva és az egyensúlyt használva ez is H.
-<sub>🖥️ képernyőn: Ellenőrzés: (T − H(q − 1)) · (qn − 1)/(q − 1) = T · (qn − 1)/(q − 1) − H(qn − 1) = Hqn − Hqn + H = H ✓</sub>
+## 18. dia – 7. megoldás: a tőkerészek összege
+
+🎙️ Hangfájl: **18**
+
+A b) rész: minden részlet tőkerésze pontosan ennyivel csökkenti a tartozást. Ezért a tőkerészek összegét a tartozások különbségeiként írjuk fel.
+<sub>🖥️ képernyőn: A1 + … + An = (H0 − H1) + (H1 − H2) + … + (Hn−1 − Hn)   | összevonás</sub>
+
+▸ A szomszédos tagok kiejtik egymást, csak az első és az utolsó marad. A tartozás H-ról indul, és n részlet után nulla. Tehát a tőkerészek összege H.
+<sub>🖥️ képernyőn: = H0 − Hn   | H0 = H,  Hn = 0 | = H − 0 | = H  ∎</sub>
+
+▸ Ellenőrzés a mértani sorozat összegképletével: A egy szorozva q az n-ediken mínusz 1, osztva q mínusz 1. Az A egy T mínusz H szorozva q mínusz 1. A zárójelet felbontjuk.
+<sub>🖥️ képernyőn: A1 · (qⁿ − 1)/(q − 1) = (T − H(q − 1)) · (qⁿ − 1)/(q − 1)   | zárójelbontás | = T · (qⁿ − 1)/(q − 1) − H(qⁿ − 1)   | egyensúly</sub>
+
+▸ Az egyensúly szerint az első tag H szorozva q az n-ediken. Ebből kivonunk H q az n-edikent, és hozzáadunk H-t: ez is H.
+<sub>🖥️ képernyőn: = Hqⁿ − Hqⁿ + H | = H   ✓</sub>
 
 ---
 
-## 17. dia – Mire figyelj?
+## 19. dia – Mire figyelj?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **19**
 
 Nézzük, mit tanultunk! Futamidőnél először nézd meg, fedezi-e a részlet a kamatot.
 <sub>🖥️ képernyőn: futamidő: először T > H(q − 1)?</sub>
@@ -339,9 +369,9 @@ Nézzük, mit tanultunk! Futamidőnél először nézd meg, fedezi-e a részlet 
 
 ---
 
-## 18. dia – Összegzés és házi kihívás
+## 20. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **20**
 
 Ügyes voltál: hét emelt szintű feladat! A házi kihívás: az első feladat hitelénél hányadik részletben lesz először a tőkerész nagyobb a kamatrésznél?
 <sub>🖥️ képernyőn: Feladat ★★★ (Gyakorló feladat): Az 1. feladat hitelénél (6 000 000 Ft, 15 év, évi 7%, T ≈ 658 768 Ft) hányadik részletben lesz először a tőkerész nagyobb, mint a kamatrész?</sub>
@@ -354,4 +384,4 @@ Nézzük, mit tanultunk! Futamidőnél először nézd meg, fedezi-e a részlet 
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

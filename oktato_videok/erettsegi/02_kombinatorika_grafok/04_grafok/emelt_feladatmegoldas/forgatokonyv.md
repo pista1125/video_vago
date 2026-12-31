@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 35 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–18. dia)
+3. **A lecke** (02–19. dia)
 
 ---
 
@@ -60,11 +60,26 @@ Egy k pontú és egy 2k pontú teljes gráfnak összesen 697 éle van. Mennyi a 
 <sub>🖥️ képernyőn: [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Felírjuk a két élszámot, és összeadjuk.
-<sub>🖥️ képernyőn: (k(k − 1))/(2) + (2k(2k − 1))/(2) = 697</sub>
+---
 
-▸ Kettővel szorzunk és rendezünk: 5k négyzet mínusz 3k mínusz 1394 egyenlő nulla.
-<sub>🖥️ képernyőn: 5k2 − 3k − 1394 = 0      ⟶      k = 17   vagy   k = −16,4</sub>
+## 03. dia – 1. megoldás: másodfokú egyenlet
+
+🎙️ Hangfájl: **03**
+
+Az n pontú teljes gráfnak n-szer n mínusz 1 per 2 éle van. Felírjuk a két élszámot, az összegük 697.
+<sub>🖥️ képernyőn: (k(k − 1))/(2) + (2k(2k − 1))/(2) = 697   | · 2</sub>
+
+▸ Kettővel szorzunk, aztán kibontjuk a zárójeleket: k négyzet mínusz k, plusz 4k négyzet mínusz 2k egyenlő 1394.
+<sub>🖥️ képernyőn: k(k − 1) + 2k(2k − 1) = 1394   | zárójelbontás | k² − k + 4k² − 2k = 1394   | összevonás,   − 1394</sub>
+
+▸ Összevonunk, és elveszünk 1394-et: 5k négyzet mínusz 3k mínusz 1394 egyenlő nulla.
+<sub>🖥️ képernyőn: 5k² − 3k − 1394 = 0   | megoldóképlet</sub>
+
+▸ A megoldóképletbe írva a gyök alatt 9 meg 27 880, vagyis 27 889 áll. Ennek a gyöke 167.
+<sub>🖥️ képernyőn: k = (3 ± √(9 + 27 880))/(10) | = (3 ± 167)/(10)</sub>
+
+▸ Az egyik gyök 170 per 10, vagyis 17, a másik mínusz 164 per 10, vagyis mínusz 16,4.
+<sub>🖥️ képernyőn: k1 = 17 | k2 = −16,4   | nem pozitív egész</sub>
 
 ▸ A k pozitív egész, tehát 17. Ellenőrzés: 136 meg 561, az 697.
 <sub>🖥️ képernyőn: ✓ k = 17      (136 + 561 = 697 ✓)</sub>
@@ -74,9 +89,9 @@ Egy k pontú és egy 2k pontú teljes gráfnak összesen 697 éle van. Mennyi a 
 
 ---
 
-## 03. dia – Él köti össze a két csúcsot?
+## 04. dia – Él köti össze a két csúcsot?
 
-🎙️ Hangfájl: **03**
+🎙️ Hangfájl: **04**
 
 Ebben a nyolcpontú gráfban véletlenszerűen kiválasztunk két csúcsot. Mennyi a valószínűsége, hogy a két csúcsot él köti össze? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [gráf: 8 pont, 12 él] | 2. feladat ★ (2020. május · 3. b), 4 pont): Tekintsük az ábrán látható nyolcpontú gráfot. A gráfban véletlenszerűen kiválasztunk két csúcsot. Mennyi a valószínűsége annak, hogy a két csúcsot él köti össze a gráfban? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -96,9 +111,9 @@ Ebben a nyolcpontú gráfban véletlenszerűen kiválasztunk két csúcsot. Menn
 
 ---
 
-## 04. dia – Racionális összegek gráfja
+## 05. dia – Racionális összegek gráfja
 
-🎙️ Hangfájl: **04**
+🎙️ Hangfájl: **05**
 
 Egy ötpontú gráf pontjaihoz öt számot írtunk. Két pont akkor van összekötve, ha a két szám összege racionális. Hány éle van a gráfnak?
 <sub>🖥️ képernyőn: 3. feladat ★★ (2022. október · 7. b), 5 pont): Egy ötpontú egyszerű gráf A, B, C, D, E pontjaihoz rendre a 3−2, 3−7, 3−12, 1 − √2 és (1)/(√2 − 1) számokat írtuk. A gráfban két pont akkor és csak akkor van éllel összekötve, ha a két ponthoz írt számok összege racionális szám. Hány éle van ennek az ötpontú gráfnak?</sub>
@@ -109,18 +124,18 @@ Egy ötpontú gráf pontjaihoz öt számot írtunk. Két pont akkor van összek�
 
 ---
 
-## 05. dia – 3. megoldás: racionális vagy sem?
+## 06. dia – 3. megoldás: racionális vagy sem?
 
-🎙️ Hangfájl: **05**
+🎙️ Hangfájl: **06**
 
 Az A, B és C számok racionálisak: 1 per 3 a négyzeten, és így tovább. Két racionális szám összege racionális, tehát az A, B, C háromszög mindhárom éle megvan.
 <sub>🖥️ képernyőn: [gráf: 5 pont] | [ábra: az ABC háromszög élei] | A, B, C:   (1)/(32),  (1)/(37),  (1)/(312)   racionális   ⟶   3 él</sub>
 
-▸ D és E irracionális. Gyöktelenítsük E-t! Bővítünk gyök 2 plusz 1-gyel, és gyök 2 plusz 1 jön ki.
-<sub>🖥️ képernyőn: E = (1)/(√2 − 1) · (√2 + 1)/(√2 + 1) = √2 + 1</sub>
+▸ D és E irracionális. Gyöktelenítsük E-t! Bővítünk gyök 2 plusz 1-gyel. A nevező 2 mínusz 1, vagyis 1 lesz, tehát E egyenlő gyök 2 plusz 1.
+<sub>🖥️ képernyőn: E = (√2 + 1)/((√2 − 1)(√2 + 1))   | nevező: 2 − 1 = 1 | = √2 + 1</sub>
 
 ▸ D plusz E: 1 mínusz gyök 2, plusz gyök 2 plusz 1, az 2. Racionális! Tehát a DE él is megvan.
-<sub>🖥️ képernyőn: [ábra: a DE él] | D + E = 1 − √2 + √2 + 1 = 2   ⟶   DE él</sub>
+<sub>🖥️ képernyőn: [ábra: a DE él] | D + E = 1 − √2 + √2 + 1 | = 2   | racionális: DE él</sub>
 
 ▸ Egy racionális és egy irracionális szám összege mindig irracionális, ezért több él nincs.
 <sub>🖥️ képernyőn: racionális + irracionális = irracionális   ⟶   több él nincs</sub>
@@ -130,9 +145,9 @@ Az A, B és C számok racionálisak: 1 per 3 a négyzeten, és így tovább. Ké
 
 ---
 
-## 06. dia – A videó eleji fejtörő: bejárás
+## 07. dia – A videó eleji fejtörő: bejárás
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **07**
 
 És itt a videó eleji ábra, ahogy az érettségin szerepelt! Hányféleképpen járható be ez a gráf, ha minden élén pontosan egyszer kell végigmenni? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: [gráf: 5 pont, 6 él] | 4. feladat ★★ (2023. október · 5. c), 4 pont): Hányféleképpen járható be az ábrán látható ABCDE ötpontú gráf, ha mindegyik élén pontosan egyszer kell végighaladnunk? (A bejárás kezdőpontja a gráf egyik csúcsa.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -146,9 +161,9 @@ Az A, B és C számok racionálisak: 1 per 3 a négyzeten, és így tovább. Ké
 
 ---
 
-## 07. dia – 4. megoldás: számoljuk meg!
+## 08. dia – 4. megoldás: számoljuk meg!
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **08**
 
 Induljunk B-ből! Háromféleképpen juthatok E-be: a C és D felé, az átlón, vagy az A ponton át.
 <sub>🖥️ képernyőn: [gráf: 5 pont, 6 él] | B-ből E-be 3 ág:   C–D,   átló,   A</sub>
@@ -167,9 +182,9 @@ Induljunk B-ből! Háromféleképpen juthatok E-be: a C és D felé, az átlón,
 
 ---
 
-## 08. dia – Függvények fagráfja
+## 09. dia – Függvények fagráfja
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
 
 Négy függvény egy gráf négy pontja. Kettőt akkor kötünk össze, ha van közös zérushelyük. A p elsőfokú, x meg c. Hányféleképpen választható a c úgy, hogy a gráf fa legyen?
 <sub>🖥️ képernyőn: 5. feladat ★★ (2020. október · 5. c), 5 pont): Egy négypontú gráf csúcsai a k, m, n, p függvények; két csúcsot pontosan akkor kötünk össze, ha a két függvénynek van közös zérushelye. k zérushelyei −5 és 3, m zérushelyei 3 és −3, n zérushelyei 5 és −5, a p elsőfokú függvény hozzárendelési szabálya p(x) = x + c. Hányféleképpen választható meg c értéke úgy, hogy a gráf fagráf legyen?</sub>
@@ -180,9 +195,9 @@ Négy függvény egy gráf négy pontja. Kettőt akkor kötünk össze, ha van k
 
 ---
 
-## 09. dia – 5. megoldás: hová kapcsolódhat a p?
+## 10. dia – 5. megoldás: hová kapcsolódhat a p?
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **10**
 
 K és m közös zérushelye a 3, k és n közös zérushelye a mínusz 5. M és n között nincs közös.
 <sub>🖥️ képernyőn: [gráf: 4 pont] | [ábra: 2 él berajzolása] | k–m: a 3 miatt,      k–n: a −5 miatt</sub>
@@ -201,9 +216,9 @@ K és m közös zérushelye a 3, k és n közös zérushelye a mínusz 5. M és 
 
 ---
 
-## 10. dia – Lehetséges-e 23 mérkőzés után?
+## 11. dia – Lehetséges-e 23 mérkőzés után?
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **11**
 
 Kilenc versenyző körmérkőzést játszik. Eddig 23 mérkőzés volt. Lehetséges-e, hogy Balázs és Attila még csak egymás ellen játszott?
 <sub>🖥️ képernyőn: 6. feladat ★★ (2026. május · 6. c), 4 pont): Egy tollaslabda-bajnokságban 9 versenyző indult, köztük Balázs és Attila. Bármely két versenyző pontosan egyszer játszik egymás ellen. Január végéig 23 mérkőzésre került sor. Lehetséges-e, hogy Balázs és Attila január végéig még csak az egymás elleni mérkőzésüket játszották le?</sub>
@@ -223,9 +238,9 @@ Kilenc versenyző körmérkőzést játszik. Eddig 23 mérkőzés volt. Lehetsé
 
 ---
 
-## 11. dia – Ugyanez a komplementerrel
+## 12. dia – Ugyanez a komplementerrel
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **12**
 
 Nézzük a hátralévő mérkőzések gráfját, vagyis a komplementert!
 <sub>🖥️ képernyőn: Másik megoldás: nézzük a hátralévő mérkőzéseket</sub>
@@ -241,9 +256,9 @@ Nézzük a hátralévő mérkőzések gráfját, vagyis a komplementert!
 
 ---
 
-## 12. dia – Játszott-e Dóra Fanni ellen?
+## 13. dia – Játszott-e Dóra Fanni ellen?
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **13**
 
 Hat barát pingpongbajnokságot játszik, mindenki mindenkivel egyszer. 9 mérkőzés után mindenki páratlan számú mérkőzésen van túl. András csak Bori ellen játszott, Csaba még nem játszott Ervin ellen. Játszott-e már Dóra Fanni ellen?
 <sub>🖥️ képernyőn: 7. feladat ★★★ (2022. május · 8. b), 7 pont): András, Bori, Csaba, Dóra, Ervin és Fanni bajnokságán mindenki mindenki ellen egy mérkőzést játszik. 9 mérkőzés után mindegyikük páratlan számú mérkőzésen van túl. András az eddigi egyetlen meccsét Bori ellen játszotta, Csaba még nem játszott Ervin ellen. Játszott-e már Dóra Fanni ellen?</sub>
@@ -254,9 +269,9 @@ Hat barát pingpongbajnokságot játszik, mindenki mindenkivel egyszer. 9 mérk�
 
 ---
 
-## 13. dia – 7. megoldás: a fokszámok
+## 14. dia – 7. megoldás: a fokszámok
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **14**
 
 9 él van, tehát a fokszámok összege 18. Andrásé 1, a másik ötnek összesen 17 jut.
 <sub>🖥️ képernyőn: [gráf: 6 pont] | [ábra: 1 él berajzolása] | 2 · 9 = 18,      B + C + D + E + F = 17</sub>
@@ -272,9 +287,9 @@ Hat barát pingpongbajnokságot játszik, mindenki mindenkivel egyszer. 9 mérk�
 
 ---
 
-## 14. dia – 7. megoldás: a hiányzó él
+## 15. dia – 7. megoldás: a hiányzó él
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
 
 Itt tartunk. Csaba nem játszott Ervinnel és Andrással. A 3 mérkőzése tehát Bori, Dóra és Fanni ellen volt.
 <sub>🖥️ képernyőn: [gráf: 6 pont, 5 él] | [ábra: 2 él berajzolása] | Csaba:   B, D, F</sub>
@@ -293,9 +308,9 @@ Itt tartunk. Csaba nem játszott Ervinnel és Andrással. A 3 mérkőzése tehá
 
 ---
 
-## 15. dia – Hányat játszott Boróka?
+## 16. dia – Hányat játszott Boróka?
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **16**
 
 Három kétfős csapat van: Attila és Boróka, Csaba és Dóra, Emil és Fanni. Mindenki a másik két csapat mindkét tagjával játszik egyszer. Egy adott pillanatban a többi öt játékos mind különböző számú mérkőzést játszott. Hányat játszott Boróka?
 <sub>🖥️ képernyőn: 8. feladat ★★★ (2023. október · 6. c), 7 pont): A csapatok: Attila–Boróka, Csaba–Dóra, Emil–Fanni. Mindhárom csapat mindkét tagja egyszer játszik a másik két csapat mindkét tagjával (az egy csapatba tartozók nem játszanak egymás ellen). Az egyik mérkőzés után Attila megfigyelte, hogy a többi öt játékos mind különböző számú mérkőzést játszott eddig. Hány mérkőzést játszott eddig Boróka?</sub>
@@ -306,9 +321,9 @@ Három kétfős csapat van: Attila és Boróka, Csaba és Dóra, Emil és Fanni.
 
 ---
 
-## 16. dia – 8. megoldás: ki a 4-es és ki a 0-s?
+## 17. dia – 8. megoldás: ki a 4-es és ki a 0-s?
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **17**
 
 Mindenkinek legfeljebb 4 ellenfele van. Öt ember, öt különböző szám: 0, 1, 2, 3 és 4, mindegyik pontosan egyszer.
 <sub>🖥️ képernyőn: [gráf: A–B, C–D, E–F csapattársak egymás alatt] | legfeljebb 4 meccs   ⟶   0, 1, 2, 3, 4 mind egyszer</sub>
@@ -324,9 +339,9 @@ Mindenkinek legfeljebb 4 ellenfele van. Öt ember, öt különböző szám: 0, 1
 
 ---
 
-## 17. dia – 8. megoldás: 1, 2 vagy 3?
+## 18. dia – 8. megoldás: 1, 2 vagy 3?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **18**
 
 Mindhármuk játszott már Csabával, tehát egy mérkőzésük van. Ha Borókának 3 lenne, akkor Emillel és Fannival is játszott volna. Így mindkettőnek legalább 2 lenne, és senkié sem lenne 1.
 <sub>🖥️ képernyőn: [gráf: 6 pont, 4 él] | Boróka 3:   Emil és Fanni is legalább 2   ⟶   nincs 1-es</sub>
@@ -342,9 +357,9 @@ Mindhármuk játszott már Csabával, tehát egy mérkőzésük van. Ha Boróká
 
 ---
 
-## 18. dia – Összegzés és házi kihívás
+## 19. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **19**
 
 Ügyes voltál, ez 41 pontnyi emelt szintű gráfos feladat volt! A közös recept: fokszámösszeg, a legnagyobb fokszám, és ha kell, a komplementer.
 <sub>🖥️ képernyőn: recept:   fokszámösszeg ⟶ legnagyobb fokszám ⟶ komplementer</sub>
@@ -360,4 +375,4 @@ Mindhármuk játszott már Csabával, tehát egy mérkőzésük van. Ha Boróká
 
 ---
 
-*Becsült hossz: kb. 10 perc.*
+*Becsült hossz: kb. 11 perc.*

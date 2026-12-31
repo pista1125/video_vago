@@ -73,15 +73,15 @@ Emelt szinten ritkán van erről külön feladat, de a gondolatok sok helyen kel
 🎙️ Hangfájl: **03**
 
 Írjuk fel törtként a 0,36 szakaszost! A szakasz a 36, és rögtön a vessző után kezdődik. Legyen ez a szám x.
-<sub>🖥️ képernyőn: x = 0,3̇6̇ = 0,363636…</sub>
+<sub>🖥️ képernyőn: x = 0,3̇6̇ = 0,3636…   | · 100</sub>
 
-▸ A szakasz 2 jegyű, ezért szorozzuk meg 100-zal! Ettől a vessző két hellyel jobbra ugrik, és a farok ugyanaz marad.
-<sub>🖥️ képernyőn: 100x = 36,3̇6̇ = 36,363636…</sub>
+▸ A szakasz 2 jegyű, ezért szorozzuk meg mindkét oldalt 100-zal! Ettől a vessző két hellyel jobbra ugrik, és a farok ugyanaz marad.
+<sub>🖥️ képernyőn: 100x = 36,3̇6̇ = 36,3636…   | − x</sub>
 
-▸ Most vonjuk ki a kettőt egymásból! A végtelen farok kiesik, mert pontosan ugyanaz.
-<sub>🖥️ képernyőn: 100x − x = 36,3636… − 0,3636…   ⟶   99x = 36</sub>
+▸ Most vonjuk ki a kettőt egymásból! A végtelen farok kiesik, mert pontosan ugyanaz. Marad 99x egyenlő 36.
+<sub>🖥️ képernyőn: 100x − x = 36,3636… − 0,3636…   | összevonás | 99x = 36   | : 99</sub>
 
-▸ Tehát x egyenlő 36 per 99, és ez egyszerűsítve négy tizenegyed.
+▸ Osztunk 99-cel: x egyenlő 36 per 99, és ez egyszerűsítve négy tizenegyed.
 <sub>🖥️ képernyőn: ✓ x = (36)/(99) = (4)/(11)</sub>
 
 ▸ Ebből egy gyors szabály is jön: a tiszta szakaszos tört a szakasz per annyi kilences, ahány jegyű a szakasz.
@@ -94,15 +94,15 @@ Emelt szinten ritkán van erről külön feladat, de a gondolatok sok helyen kel
 🎙️ Hangfájl: **04**
 
 És ha a szakasz nem rögtön a vessző után kezdődik? Írjuk át a 0,1 hat szakaszost! Az 1 nem ismétlődik, csak a 6-os.
-<sub>🖥️ képernyőn: x = 0,16̇ = 0,16666…</sub>
+<sub>🖥️ képernyőn: x = 0,16̇ = 0,1666…   | · 10,   illetve · 100</sub>
 
 ▸ Két szorzást csinálunk. Tízzel: így a vessző a szakasz elé kerül. Százzal: így egy teljes szakasszal tovább.
-<sub>🖥️ képernyőn: 10x = 1,6̇      100x = 16,6̇</sub>
+<sub>🖥️ képernyőn: 10x = 1,6̇ = 1,666… | 100x = 16,6̇ = 16,666…   | − 10x</sub>
 
-▸ A kettő farka ugyanaz, tehát a különbségükből kiesik.
-<sub>🖥️ képernyőn: 100x − 10x = 16,666… − 1,666…   ⟶   90x = 15</sub>
+▸ A kettő farka ugyanaz, tehát a különbségükből kiesik. Marad 90x egyenlő 15.
+<sub>🖥️ képernyőn: 100x − 10x = 16,666… − 1,666…   | összevonás | 90x = 15   | : 90</sub>
 
-▸ x egyenlő 15 per 90, vagyis egyhatod.
+▸ Osztunk 90-nel: x egyenlő 15 per 90, vagyis egyhatod.
 <sub>🖥️ képernyőn: ✓ x = (15)/(90) = (1)/(6)</sub>
 
 ▸ A lényeg: úgy szorozz, hogy a két szám farka pontosan megegyezzen!
@@ -115,13 +115,16 @@ Emelt szinten ritkán van erről külön feladat, de a gondolatok sok helyen kel
 🎙️ Hangfájl: **05**
 
 A középszintű videóban az egyharmaddal láttuk, hogy a 0,999 és így tovább egyenlő 1-gyel. Most ugyanezt a módszerrel is megmutatom.
-<sub>🖥️ képernyőn: x = 0,9̇ = 0,999…</sub>
+<sub>🖥️ képernyőn: x = 0,9̇ = 0,999…   | · 10</sub>
 
-▸ Tízzel szorzunk: 9,999 és így tovább.
-<sub>🖥️ képernyőn: 10x = 9,9̇</sub>
+▸ Tízzel szorzunk: 10x egyenlő 9,999 és így tovább.
+<sub>🖥️ képernyőn: 10x = 9,9̇ = 9,999…   | − x</sub>
 
-▸ Kivonjuk: 9x egyenlő 9, vagyis x egyenlő 1.
-<sub>🖥️ képernyőn: 10x − x = 9   ⟶   9x = 9</sub>
+▸ Kivonjuk belőle az x-et: a farok kiesik, marad 9x egyenlő 9.
+<sub>🖥️ képernyőn: 10x − x = 9,999… − 0,999…   | összevonás | 9x = 9   | : 9</sub>
+
+▸ Osztunk 9-cel: x egyenlő 1.
+<sub>🖥️ képernyőn: x = 1</sub>
 
 ▸ Most már bizonyítottuk is: 0,999 és így tovább pontosan 1.
 <sub>🖥️ képernyőn: ✓ 0,9 = 1</sub>
@@ -139,13 +142,13 @@ Most jön a szóbeli tétel! Állítás: a gyök 2 irracionális. Hogyan bizony�
 <sub>🖥️ képernyőn: indirekt feltevés:   √2 = (p)/(q),   p, q pozitív egészek, tovább nem egyszerűsíthető</sub>
 
 ▸ Emeljük négyzetre mindkét oldalt! 2 egyenlő p négyzet per q négyzet.
-<sub>🖥️ képernyőn: 2 = (p2)/(q2)</sub>
+<sub>🖥️ képernyőn: √2 = (p)/(q)   | négyzetre emelés | 2 = (p²)/(q²)   | · q²</sub>
 
-▸ Szorozzunk q négyzettel: p négyzet egyenlő 2 q négyzet. Ez a kulcs!
-<sub>🖥️ képernyőn: p2 = 2q2</sub>
+▸ Szorozzunk q négyzettel: 2 q négyzet egyenlő p négyzet. Ez a kulcs!
+<sub>🖥️ képernyőn: 2q² = p²</sub>
 
 ▸ Ebből látszik, hogy a p négyzet páros, hiszen 2-szer valami.
-<sub>🖥️ képernyőn: p2 páros</sub>
+<sub>🖥️ képernyőn: p2 = 2q2   ⟹   p2 páros</sub>
 
 ---
 
@@ -156,11 +159,11 @@ Most jön a szóbeli tétel! Állítás: a gyök 2 irracionális. Hogyan bizony�
 Ha p négyzet páros, akkor p is páros. Miért? Mert egy páratlan szám négyzete páratlan lenne.
 <sub>🖥️ képernyőn: p2 páros   ⟹   p páros   (páratlan szám négyzete páratlan)</sub>
 
-▸ Tehát p felírható 2k alakban. Írjuk vissza!
-<sub>🖥️ képernyőn: p = 2k   ⟹   (2k)2 = 2q2   ⟹   4k2 = 2q2</sub>
+▸ Tehát p felírható 2k alakban. Írjuk be p helyére! 2 q négyzet egyenlő 2k a négyzeten, vagyis 4 k négyzet.
+<sub>🖥️ képernyőn: 2q² = p²   | p = 2k | 2q² = (2k)²   | zárójelbontás | 2q² = 4k²   | : 2</sub>
 
-▸ Egyszerűsítve kettővel: q négyzet egyenlő 2 k négyzet. Pont ugyanaz a helyzet, mint az előbb: tehát q is páros!
-<sub>🖥️ képernyőn: q2 = 2k2   ⟹   q2 páros   ⟹   q páros</sub>
+▸ Osztunk kettővel: q négyzet egyenlő 2 k négyzet. Pont ugyanaz a helyzet, mint az előbb: tehát q is páros!
+<sub>🖥️ képernyőn: q² = 2k² | q2 páros   ⟹   q páros</sub>
 
 ▸ De akkor p és q is páros, tehát a tört egyszerűsíthető kettővel. Pedig azt mondtuk, hogy tovább nem egyszerűsíthető! Ez ellentmondás.
 <sub>🖥️ képernyőn: p és q is páros ⟶ egyszerűsíthető 2-vel   –   ellentmondás!</sub>
@@ -201,11 +204,11 @@ Ha p négyzet páros, akkor p is páros. Miért? Mert egy páratlan szám négyz
 ▸ A gyök 3-ra ugyanígy megy: p négyzet egyenlő 3 q négyzet. A 3 prím, ezért ha osztja a p négyzetet, akkor a p-t is. Ugyanúgy ellentmondás jön ki.
 <sub>🖥️ képernyőn: p2 = 3q2   ⟹   3 | p   ⟹   3 | q   ⟶   ellentmondás</sub>
 
-▸ És a gyök 4-re? A szóbelin gyakran megkérdezik: hol akad el a bizonyítás? p négyzet egyenlő 4 q négyzet, tehát p páros, p egyenlő 2k.
-<sub>🖥️ képernyőn: p2 = 4q2   ⟹   p = 2k   ⟹   4k2 = 4q2</sub>
+▸ És a gyök 4-re? A szóbelin gyakran megkérdezik: hol akad el a bizonyítás? p négyzet egyenlő 4 q négyzet, tehát p páros, p egyenlő 2k. Beírjuk: 4 k négyzet egyenlő 4 q négyzet.
+<sub>🖥️ képernyőn: p² = 4q²   | p páros:  p = 2k | 4k² = 4q²   | : 4</sub>
 
-▸ Ebből k négyzet egyenlő q négyzet. Ebből semmi nem következik a q-ra, nem kell párosnak lennie. Nincs ellentmondás, és rendben is van: a gyök 4 az 2.
-<sub>🖥️ képernyőn: k2 = q2   ⟶   q bármi lehet, nincs ellentmondás   (√4 = 2)</sub>
+▸ Osztunk 4-gyel: k négyzet egyenlő q négyzet. Ebből semmi nem következik a q-ra, nem kell párosnak lennie. Nincs ellentmondás, és rendben is van: a gyök 4 az 2.
+<sub>🖥️ képernyőn: k² = q² | q bármi lehet, nincs ellentmondás   (√4 = 2)</sub>
 
 ---
 
@@ -243,8 +246,11 @@ Végül egy szép feladat! Oldjuk meg: x mínusz 1 abszolútértéke plusz x mí
 ▸ Ha x az 1 és az 5 között van, a két távolság összege mindig 4, a két pont távolsága. Ez kevés.
 <sub>🖥️ képernyőn: [ábra: „összeg: 4”] | 1 ≤ x ≤ 5:   az összeg 4 ≠ 6</sub>
 
-▸ Ha kilépek a szakaszon kívül, a többlet kétszer számít, mert mindkét távolság nő vele. Kell még 2, tehát 1 egységet lépek ki mindkét oldalon.
-<sub>🖥️ képernyőn: [ábra: „1”, „1”] | kívül: 4 + 2 · (kilépés) = 6   ⟶   kilépés = 1</sub>
+▸ Ha d egységgel kilépek a szakaszból, a többlet kétszer számít, mert mindkét távolság nő vele. Az összeg 4 plusz 2d, ennek kell 6-nak lennie.
+<sub>🖥️ képernyőn: 4 + 2d = 6   | − 4 | 2d = 2   | : 2</sub>
+
+▸ Tehát d egyenlő 1: 1 egységet lépek ki, mindkét oldalon.
+<sub>🖥️ képernyőn: [ábra: „1”, „1”] | d = 1   | ennyit lépek ki</sub>
 
 ▸ A megoldás a 0 és a 6. Ellenőrzés: 1 meg 5, illetve 5 meg 1, mindkettő 6.
 <sub>🖥️ képernyőn: ✓ x = 0   vagy   x = 6      |0 − 1| + |0 − 5| = 6 ✓   |6 − 1| + |6 − 5| = 6 ✓</sub>
@@ -296,4 +302,4 @@ Foglaljuk össze! Szakaszos tört átírásakor úgy szorozz 10 hatványaival, h
 
 ---
 
-*Becsült hossz: kb. 7 perc.*
+*Becsült hossz: kb. 8 perc.*

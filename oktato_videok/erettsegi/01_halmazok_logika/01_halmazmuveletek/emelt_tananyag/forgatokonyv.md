@@ -227,13 +227,19 @@ Végül egy kidolgozott minta, mert az emelt szinten a három halmaznál sokszor
 <sub>🖥️ képernyőn: pontosan egy nyelv: x      pontosan kettő: 10      mindhárom: y</sub>
 
 ▸ Fejenként számolva mindenki egyszer szerepel: x meg 10 meg y, az 40.
-<sub>🖥️ képernyőn: fejenként:   x + 10 + y = 40</sub>
+<sub>🖥️ képernyőn: x + 10 + y = 40   | fejenként számolva</sub>
 
 ▸ A három létszám összegében viszont aki két nyelvet tanul, kétszer szerepel, aki hármat, háromszor. Ez 30 meg 18 meg 12, vagyis 60.
-<sub>🖥️ képernyőn: nyelvenként:   x + 2 · 10 + 3y = 30 + 18 + 12 = 60</sub>
+<sub>🖥️ képernyőn: x + 2 · 10 + 3y = 60   | 30 + 18 + 12 = 60</sub>
 
-▸ Vond ki az elsőt a másodikból: 10 meg 2y egyenlő 20, tehát y egyenlő 5, és x egyenlő 25.
-<sub>🖥️ képernyőn: ✓ 10 + 2y = 20   ⟹   y = 5 fő tanulja mindhármat      (x = 25)</sub>
+▸ Vond ki az első egyenletet a másodikból! Az x kiesik, marad 10 meg 2y egyenlő 20.
+<sub>🖥️ képernyőn: 10 + 2y = 20   | − 10</sub>
+
+▸ Elveszünk mindkét oldalból 10-et: 2y egyenlő 10. Osztunk 2-vel: y egyenlő 5.
+<sub>🖥️ képernyőn: 2y = 10   | : 2 | y = 5</sub>
+
+▸ Tehát 5-en tanulják mindhármat. És pontosan egy nyelvet 40 mínusz 10 mínusz 5, vagyis 25-en.
+<sub>🖥️ képernyőn: ✓ 5 fő tanulja mindhármat      (x = 40 − 10 − 5 = 25)</sub>
 
 ▸ Ez a súlyozott számolás: mindenkit annyiszor számolunk, ahány halmazban benne van. A feladatmegoldó videóban egy érettségi feladatban is ilyen egyenletrendszer lesz.
 <sub>🖥️ képernyőn: Súlyozott számolás: mindenki annyiszor számít, ahány halmazban benne van.</sub>
@@ -261,4 +267,4 @@ Foglaljuk össze! De Morgan: a felülvonást kettévágod, és a jel megfordul.
 
 ---
 
-*Becsült hossz: kb. 6 perc.*
+*Becsült hossz: kb. 7 perc.*

@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–17. dia)
+3. **A lecke** (02–24. dia)
 
 ---
 
@@ -105,11 +105,11 @@ Képzelj el két gépet egymás után! A g gép a beérkező számhoz 3-at ad, a
 Most képlettel! Legyen f x egyenlő x négyzet plusz 1, és g x egyenlő 3x mínusz 2.
 <sub>🖥️ képernyőn: f(x) = x2 + 1,      g(x) = 3x − 2</sub>
 
-▸ f g x: az f képletében az x helyére zárójelben beírjuk a teljes g x-et. 3x mínusz 2 a négyzeten, plusz 1. Kibontva: 9x négyzet mínusz 12x plusz 5.
-<sub>🖥️ képernyőn: f(g(x)) = (3x − 2)2 + 1 = 9x2 − 12x + 5</sub>
+▸ f g x: az f képletében az x helyére zárójelben beírjuk a teljes g x-et: 3x mínusz 2 a négyzeten, plusz 1. Kibontom a négyzetet: 9x négyzet mínusz 12x plusz 4, plusz 1. Összevonva: 9x négyzet mínusz 12x plusz 5.
+<sub>🖥️ képernyőn: f(g(x)) = (3x − 2)² + 1   | négyzetre emelés | = 9x² − 12x + 4 + 1   | összevonás | = 9x² − 12x + 5</sub>
 
-▸ g f x: most a g képletébe írjuk az f x-et. 3-szor x négyzet plusz 1, mínusz 2. Ez 3x négyzet plusz 1.
-<sub>🖥️ képernyőn: g(f(x)) = 3(x2 + 1) − 2 = 3x2 + 1</sub>
+▸ g f x: most a g képletébe írjuk az f x-et: 3-szor x négyzet plusz 1, mínusz 2. Felbontom a zárójelet: 3x négyzet plusz 3, mínusz 2. Összevonva: 3x négyzet plusz 1.
+<sub>🖥️ képernyőn: g(f(x)) = 3(x² + 1) − 2   | zárójelbontás | = 3x² + 3 − 2   | összevonás | = 3x² + 1</sub>
 
 ▸ A két képlet különböző: a sorrend általában nem cserélhető fel.
 <sub>🖥️ képernyőn: ✓ f(g(x)) ≠ g(f(x))</sub>
@@ -132,11 +132,20 @@ Mikor értelmes az f g x? Két feltétel kell. Először a g x-nek léteznie kel
 ▸ Másodszor a köztes eredmény, a g x, jó bemenet legyen az f-nek.
 <sub>🖥️ képernyőn: külső:  g(x) ∈ Df      (az f elfogadja)</sub>
 
-▸ Példa: f x egyenlő gyök x, g x egyenlő 4 mínusz x négyzet. f g x egyenlő gyök alatt 4 mínusz x négyzet. Ehhez 4 mínusz x négyzet legalább 0: x mínusz 2 és 2 között van.
-<sub>🖥️ képernyőn: f(x) = √x,  g(x) = 4 − x2:      f(g(x)) = √(4 − x2),   4 − x2 ≥ 0  ⟶  D = [−2; 2]</sub>
+---
 
-▸ És a fordított sorrend: g f x egyenlő 4 mínusz gyök x a négyzeten, ami egyszerűsítve 4 mínusz x. Ez minden valós számra értelmesnek látszik!
-<sub>🖥️ képernyőn: g(f(x)) = 4 − (√x)2 = 4 − x      D = ℝ ?</sub>
+## 06. dia – Példa: két sorrend, két tartomány
+
+🎙️ Hangfájl: **06**
+
+Példa: f x egyenlő gyök x, g x egyenlő 4 mínusz x négyzet. f g x egyenlő gyök alatt 4 mínusz x négyzet.
+<sub>🖥️ képernyőn: f(x) = √x,   g(x) = 4 − x2:      f(g(x)) = √(4 − x2)</sub>
+
+▸ A gyök alatt nem állhat negatív szám: 4 mínusz x négyzet legalább 0. Hozzáadok x négyzetet: 4 legalább x négyzet. Gyököt vonok: 2 legalább x abszolút értéke. Vagyis x mínusz 2 és 2 között van.
+<sub>🖥️ képernyőn: 4 − x² ≥ 0   | + x² | 4 ≥ x²   | √ | 2 ≥ |x|   | −2 ≤ x ≤ 2,   Df∘g = [−2; 2]</sub>
+
+▸ És a fordított sorrend: g f x egyenlő 4 mínusz gyök x a négyzeten. Ez egyszerűsítve 4 mínusz x. Ez minden valós számra értelmesnek látszik!
+<sub>🖥️ képernyőn: g(f(x)) = 4 − (√x)² | = 4 − x   | D = ℝ ?</sub>
 
 ▸ De nem az! A belső függvény, a gyök x, csak nemnegatív x-re létezik. Az értelmezési tartomány a 0-tól végtelenig tart.
 <sub>🖥️ képernyőn: ✓ Dg∘f = [0; ∞[,   nem ℝ!</sub>
@@ -146,20 +155,29 @@ Mikor értelmes az f g x? Két feltétel kell. Először a g x-nek léteznie kel
 
 ---
 
-## 06. dia – Példa: gyök a nevezőben
+## 07. dia – Példa: gyök a nevezőben
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **07**
 
 Egy nehezebb példa: f x egyenlő 1 per x mínusz 2, g x egyenlő gyök alatt x plusz 1. Az f g x egyenlő 1 per gyök alatt x plusz 1, mínusz 2.
-<sub>🖥️ képernyőn: f(x) = (1)/(x − 2),   g(x) = √(x + 1)   ⟶   f(g(x)) = (1)/(√(x + 1) − 2) | [számegyenes -2-tól 5-ig]</sub>
+<sub>🖥️ képernyőn: f(x) = (1)/(x − 2),   g(x) = √(x + 1)   ⟶   f(g(x)) = (1)/(√(x + 1) − 2)</sub>
 
-▸ A belső kikötés: a gyök miatt x plusz 1 legalább 0, vagyis x legalább mínusz 1.
-<sub>🖥️ képernyőn: Kikötés:  x + 1 ≥ 0  ⟶  x ≥ −1 | [ábra: ]</sub>
+▸ A belső kikötés: a gyök miatt x plusz 1 legalább 0. Kivonok 1-et: x legalább mínusz 1.
+<sub>🖥️ képernyőn: x + 1 ≥ 0   | − 1      (belső kikötés) | x ≥ −1</sub>
 
-▸ A külső kikötés: az f-be nem mehet be a 2. Tehát a gyök alatt x plusz 1 nem lehet 2, vagyis x plusz 1 nem lehet 4: x nem 3.
-<sub>🖥️ képernyőn: Kikötés:  g(x) ≠ 2  ⟶  √(x + 1) ≠ 2  ⟶  x + 1 ≠ 4  ⟶  x ≠ 3</sub>
+▸ A külső kikötés: az f-be nem mehet be a 2. Tehát a gyök alatt x plusz 1 nem lehet 2. Négyzetre emelek: x plusz 1 nem lehet 4. Kivonok 1-et: x nem lehet 3.
+<sub>🖥️ képernyőn: √(x + 1) ≠ 2   | négyzetre emelés      (külső kikötés) | x + 1 ≠ 4   | − 1 | x ≠ 3</sub>
 
-▸ Az értelmezési tartomány: mínusz 1-től végtelenig, a 3 nélkül.
+---
+
+## 08. dia – Példa: gyök a nevezőben – a közös rész
+
+🎙️ Hangfájl: **08**
+
+Ábrázoljuk számegyenesen! A belső kikötés miatt x legalább mínusz 1: a mínusz 1 benne van, teli karika.
+<sub>🖥️ képernyőn: x ≥ −1      és      x ≠ 3 | [számegyenes -2-tól 5-ig] | [ábra: ]</sub>
+
+▸ A külső kikötés miatt a 3-at kivesszük. Az értelmezési tartomány: mínusz 1-től végtelenig, a 3 nélkül.
 <sub>🖥️ képernyőn: [ábra: ] | ✓ Df∘g = [−1; 3[ ∪ ]3; ∞[</sub>
 
 ▸ Ellenőrzés: x egyenlő 3-nál a nevező gyök 4 mínusz 2, az 0: tényleg nincs értelme. x egyenlő 0-nál 1 per mínusz 1, az értelmes.
@@ -167,9 +185,9 @@ Egy nehezebb példa: f x egyenlő 1 per x mínusz 2, g x egyenlő gyök alatt x 
 
 ---
 
-## 07. dia – Kölcsönösen egyértelmű függvény
+## 09. dia – Kölcsönösen egyértelmű függvény
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **09**
 
 Most jön az inverz! Visszafelé csak akkor tudunk egyértelműen lépni, ha különböző x-ekhez különböző értékek tartoznak. Az ilyen függvény kölcsönösen egyértelmű.
 <sub>🖥️ képernyőn: [ábra: az x négyzet parabola és az y = 4 egyenes] | Kölcsönösen egyértelmű: x1 ≠ x2  ⟹  f(x1) ≠ f(x2)</sub>
@@ -188,9 +206,9 @@ Most jön az inverz! Visszafelé csak akkor tudunk egyértelműen lépni, ha kü
 
 ---
 
-## 08. dia – Az inverz függvény
+## 10. dia – Az inverz függvény
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **10**
 
 Az inverz függvény megfordítja a nyilakat. A titkosírás függvénye az 1-hez 4-et, a 2-höz 7-et rendel.
 <sub>🖥️ képernyőn: [ábra: nyíldiagram: a betű sorszámához a kód, és visszafelé] | [ábra: új rész megjelenik]</sub>
@@ -209,9 +227,9 @@ Az inverz függvény megfordítja a nyilakat. A titkosírás függvénye az 1-he
 
 ---
 
-## 09. dia – A videó eleji fejtörő: visszafejtés
+## 11. dia – A videó eleji fejtörő: visszafejtés
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **11**
 
 És itt a videó eleji kérdés! A kódolás két lépés: először szorzunk 3-mal, aztán hozzáadunk 1-et.
 <sub>🖥️ képernyőn: oda:   sorszám   ⟶  · 3  ⟶  + 1   ⟶   kód</sub>
@@ -222,7 +240,16 @@ Az inverz függvény megfordítja a nyilakat. A titkosírás függvénye az 1-he
 ▸ 22 mínusz 1 az 21, osztva 3-mal 7. Az ábécé hetedik betűje a G.
 <sub>🖥️ képernyőn: ✓ (22 − 1) : 3 = 7   ⟶   G</sub>
 
-▸ Képlettel: f x egyenlő 3x plusz 1, az inverze x mínusz 1, per 3. Ellenőrzés: a G sorszáma 7, 3-szor 7 plusz 1 az 22.
+---
+
+## 12. dia – A titkosírás képlettel
+
+🎙️ Hangfájl: **12**
+
+Képlettel: y egyenlő 3x plusz 1. Kivonok 1-et: y mínusz 1 egyenlő 3x. Osztok 3-mal: x egyenlő y mínusz 1, per 3.
+<sub>🖥️ képernyőn: y = 3x + 1   | − 1 | y − 1 = 3x   | : 3 | (y − 1)/(3) = x</sub>
+
+▸ Megcserélem a két betűt: az inverz x mínusz 1, per 3. Ellenőrzés: a G sorszáma 7, 3-szor 7 plusz 1 az 22.
 <sub>🖥️ képernyőn: f(x) = 3x + 1   ⟶   f−1(x) = (x − 1)/(3) | Ellenőrzés: 3 · 7 + 1 = 22 ✓</sub>
 
 ▸ Ez a zokni–cipő szabály: amit utoljára vettél fel, azt veszed le először. Összetett függvény inverzénél is fordított a sorrend: az f kör g inverze a g inverz kör f inverz.
@@ -233,33 +260,42 @@ Az inverz függvény megfordítja a nyilakat. A titkosírás függvénye az 1-he
 
 ---
 
-## 10. dia – Az inverz képlete négy lépésben
+## 13. dia – Az inverz képlete négy lépésben
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **13**
 
 Az inverz képletének receptje: ellenőrizd, hogy invertálható, és add meg az értékkészletet. Fejezd ki x-et y-nal. Cseréld fel a két betűt. Végül add meg az értelmezési tartományt, és ellenőrizz!
 <sub>🖥️ képernyőn: Recept: 1. invertálható? Rf   2. y = f(x)-ből x = …   3. x ⟷ y csere   4. Df−1 = Rf, ellenőrzés</sub>
 
-▸ Példa: f x egyenlő 3x mínusz 1, per x plusz 2, ahol x nem mínusz 2. Szorzok a nevezővel: y-szor x plusz 2 egyenlő 3x mínusz 1.
-<sub>🖥️ képernyőn: y = (3x − 1)/(x + 2)   ⟶   xy + 2y = 3x − 1</sub>
+▸ Példa: f x egyenlő 3x mínusz 1, per x plusz 2, ahol x nem mínusz 2. Szorzok a nevezővel, és felbontom a zárójelet: xy plusz 2y egyenlő 3x mínusz 1.
+<sub>🖥️ képernyőn: y = (3x − 1)/(x + 2)   | · (x + 2)      (x ≠ −2) | y(x + 2) = 3x − 1   | zárójelbontás | xy + 2y = 3x − 1   | − 3x,  − 2y</sub>
 
-▸ Az x-es tagokat egy oldalra viszem, és kiemelem az x-et: x-szer y mínusz 3 egyenlő mínusz 2y mínusz 1. Innen x egyenlő 2y plusz 1, per 3 mínusz y.
-<sub>🖥️ képernyőn: x(y − 3) = −2y − 1   ⟶   x = (2y + 1)/(3 − y)   (y ≠ 3)</sub>
+▸ Az x-es tagokat egy oldalra viszem: xy mínusz 3x egyenlő mínusz 2y mínusz 1. Kiemelem az x-et: x-szer y mínusz 3 egyenlő mínusz 2y mínusz 1.
+<sub>🖥️ képernyőn: xy − 3x = −2y − 1   | x kiemelése | x(y − 3) = −2y − 1   | : (y − 3)      (y ≠ 3)</sub>
 
-▸ Minden y-hoz legfeljebb egy x jött ki: a függvény kölcsönösen egyértelmű. A 3-hoz nincs x: az értékkészlet a valós számok, a 3 nélkül.
-<sub>🖥️ képernyőn: Rf = ℝ \ {3}   (y = 3:  0 = −7, nincs megoldás)</sub>
+▸ Osztok y mínusz 3-mal, ha az nem nulla. A számlálót és a nevezőt is megszorzom mínusz 1-gyel: x egyenlő 2y plusz 1, per 3 mínusz y.
+<sub>🖥️ képernyőn: x = (−2y − 1)/(y − 3)   | bővítés (−1)-gyel | x = (2y + 1)/(3 − y)</sub>
+
+---
+
+## 14. dia – Betűcsere, tartományok, ellenőrzés
+
+🎙️ Hangfájl: **14**
+
+Minden y-hoz legfeljebb egy x jött ki: a függvény kölcsönösen egyértelmű. Ha y egyenlő 3, akkor 0 egyenlő mínusz 7 jön ki, ez lehetetlen. A 3-hoz tehát nincs x: az értékkészlet a valós számok, a 3 nélkül.
+<sub>🖥️ képernyőn: x(y − 3) = −2y − 1   | ha y = 3 | 0 = −7   | ellentmondás | Rf = ℝ \ {3}</sub>
 
 ▸ Betűcsere után: az inverz 2x plusz 1, per 3 mínusz x. Értelmezési tartománya a valós számok a 3 nélkül, értékkészlete a valós számok a mínusz 2 nélkül.
-<sub>🖥️ képernyőn: ✓ f−1(x) = (2x + 1)/(3 − x),   D = ℝ \ {3},   R = ℝ \ {−2}</sub>
+<sub>🖥️ képernyőn: x = (2y + 1)/(3 − y)   ⟶   y = (2x + 1)/(3 − x) | ✓ f−1(x) = (2x + 1)/(3 − x),   D = ℝ \ {3},   R = ℝ \ {−2}</sub>
 
 ▸ Ellenőrzés: az inverz az 1-hez 3 per 2-t rendel. Az f 3 per 2-ben: 3,5 per 3,5, az 1. Visszakaptuk!
 <sub>🖥️ képernyőn: Ellenőrzés: f−1(1) = (3)/(2),   f(1,5) = (4,5 − 1)/(1,5 + 2) = 1 ✓</sub>
 
 ---
 
-## 11. dia – Tükrözés az y = x egyenesre
+## 15. dia – Tükrözés az y = x egyenesre
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **15**
 
 Hogyan néz ki az inverz grafikonja? Legyen f x egyenlő 2x plusz 1. Az inverze x mínusz 1, per 2.
 <sub>🖥️ képernyőn: [ábra: a 2x + 1 egyenes, a tükörtengely és az inverz] | [ábra: új rész megjelenik] | f(x) = 2x + 1,      f−1(x) = (x − 1)/(2)</sub>
@@ -273,17 +309,17 @@ Hogyan néz ki az inverz grafikonja? Legyen f x egyenlő 2x plusz 1. Az inverze 
 ▸ A mínusz 2; mínusz 3 pontból mínusz 3; mínusz 2. A tükörképek egy egyenesen vannak: ez az inverz grafikonja.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | [ábra: elmozdulás] | [ábra: új rész megjelenik] | ✓ f és f−1 grafikonja tükrös az y = x egyenesre</sub>
 
-▸ Hol metszi egymást a két grafikon? Növekvő függvénynél a tükörtengelyen: 2x plusz 1 egyenlő x, vagyis x egyenlő mínusz 1. A metszéspont a mínusz 1; mínusz 1.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | f(x) = x  ⟶  2x + 1 = x  ⟶  x = −1:   (−1; −1)</sub>
+▸ Hol metszi egymást a két grafikon? Növekvő függvénynél a tükörtengelyen: 2x plusz 1 egyenlő x. Kivonok x-et és 1-et: x egyenlő mínusz 1. A metszéspont a mínusz 1; mínusz 1.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2x + 1 = x   | − x,  − 1 | x = −1   | metszéspont: (−1; −1)</sub>
 
 ▸ Az exponenciális és a logaritmus is egymás tükörképe: ezt a 8.2-es emelt videóban láttad.
 <sub>🖥️ képernyőn: 2x és log2 x: egymás inverzei – lásd a 8.2 E videót.</sub>
 
 ---
 
-## 12. dia – Az x² inverze: szűkítés
+## 16. dia – Az x² inverze: szűkítés
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **16**
 
 Az x négyzet a valós számokon nem invertálható. Szűkítsük a 0-tól jobbra eső ágra! Ott szigorúan nő.
 <sub>🖥️ képernyőn: [ábra: az x négyzet jobb ága, az y = x egyenes és a gyök x] | [ábra: új rész megjelenik] | f(x) = x2,   x ≥ 0</sub>
@@ -302,18 +338,18 @@ Az x négyzet a valós számokon nem invertálható. Szűkítsük a 0-tól jobbr
 
 ---
 
-## 13. dia – Példa: szűkített parabola inverze
+## 17. dia – Példa: szűkített parabola inverze
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **17**
 
 Példa: f x egyenlő x mínusz 1 a négyzeten, plusz 2, ahol x legalább 1. Ez a csúcstól jobbra eső ág, itt a függvény szigorúan nő. Az értékkészlet 2-től végtelenig.
 <sub>🖥️ képernyőn: f(x) = (x − 1)2 + 2,   x ≥ 1      Rf = [2; ∞[</sub>
 
-▸ Kifejezzük x-et: y mínusz 2 egyenlő x mínusz 1 a négyzeten. Gyököt vonunk: x mínusz 1 abszolút értéke gyök alatt y mínusz 2.
-<sub>🖥️ képernyőn: y − 2 = (x − 1)2   ⟶   |x − 1| = √(y − 2)</sub>
+▸ Kifejezzük x-et. y egyenlő x mínusz 1 a négyzeten, plusz 2. Kivonok 2-t: y mínusz 2 egyenlő x mínusz 1 a négyzeten. Gyököt vonunk: gyök alatt y mínusz 2 egyenlő x mínusz 1 abszolút értéke.
+<sub>🖥️ képernyőn: y = (x − 1)² + 2   | − 2 | y − 2 = (x − 1)²   | √ | √(y − 2) = |x − 1|   | x ≥ 1, ezért |x − 1| = x − 1</sub>
 
-▸ Mivel x legalább 1, az x mínusz 1 nemnegatív, az abszolút érték elhagyható: x egyenlő 1 plusz gyök alatt y mínusz 2.
-<sub>🖥️ képernyőn: x ≥ 1  ⟶  x − 1 = √(y − 2)  ⟶  x = 1 + √(y − 2)</sub>
+▸ Mivel x legalább 1, az x mínusz 1 nemnegatív, az abszolút érték elhagyható. Hozzáadok 1-et: x egyenlő 1 plusz gyök alatt y mínusz 2.
+<sub>🖥️ képernyőn: √(y − 2) = x − 1   | + 1 | 1 + √(y − 2) = x</sub>
 
 ▸ Betűcsere: az inverz 1 plusz gyök alatt x mínusz 2, ahol x legalább 2. Az értékkészlete 1-től végtelenig.
 <sub>🖥️ képernyőn: ✓ f−1(x) = 1 + √(x − 2),   D = [2; ∞[,   R = [1; ∞[</sub>
@@ -323,53 +359,80 @@ Példa: f x egyenlő x mínusz 1 a négyzeten, plusz 2, ahol x legalább 1. Ez a
 
 ---
 
-## 14. dia – Az f(x) = f⁻¹(x) egyenlet
+## 18. dia – Az f(x) = f⁻¹(x) egyenlet
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **18**
 
 Kedvelt érettségi kérdés: hol metszi egymást f és az inverze? Ha f szigorúan növekvő, minden metszéspont az y egyenlő x egyenesen van. Ilyenkor elég az f x egyenlő x egyenletet megoldani.
 <sub>🖥️ képernyőn: Szigorúan növekvő f: f(x) = f−1(x)   ⟺   f(x) = x</sub>
 
-▸ Példa: f x egyenlő x négyzet mínusz 2, ahol x legalább 0. Ez szigorúan nő. Az f x egyenlő x egyenlet: x négyzet mínusz x mínusz 2 egyenlő 0.
-<sub>🖥️ képernyőn: f(x) = x2 − 2  (x ≥ 0):      x2 − 2 = x   ⟶   x2 − x − 2 = 0</sub>
+▸ Példa: f x egyenlő x négyzet mínusz 2, ahol x legalább 0. Ez szigorúan nő. Az f x egyenlő x egyenlet: x négyzet mínusz 2 egyenlő x. Kivonok x-et: x négyzet mínusz x mínusz 2 egyenlő 0.
+<sub>🖥️ képernyőn: f(x) = x2 − 2,   x ≥ 0 | x² − 2 = x   | − x | x² − x − 2 = 0</sub>
 
-▸ A gyökök 2 és mínusz 1. A mínusz 1 nincs benne az értelmezési tartományban, kiesik.
-<sub>🖥️ képernyőn: x = 2   vagy   x = −1 ✗  (x ≥ 0 kell)</sub>
+---
+
+## 19. dia – A közös pont kiszámítása
+
+🎙️ Hangfájl: **19**
+
+Oldjuk meg az x négyzet mínusz x mínusz 2 egyenlő 0 egyenletet! Megoldóképlet: 1 plusz-mínusz gyök alatt 1 plusz 8, per 2. A gyök alatt 9, a gyöke 3. Az egyik megoldás 2, a másik mínusz 1. A mínusz 1 nincs benne az értelmezési tartományban, kiesik.
+<sub>🖥️ képernyőn: x² − x − 2 = 0   | megoldóképlet      (x ≥ 0) | x1,2 = (1 ± √(1 + 8))/(2) | x1,2 = (1 ± 3)/(2) | x1 = 2 | x2 = −1   | kiesik, mert x ≥ 0 kell</sub>
 
 ▸ A metszéspont a 2; 2. Ellenőrzés: az inverz gyök alatt x plusz 2, és gyök 4 az 2.
 <sub>🖥️ képernyőn: ✓ metszéspont: (2; 2) | Ellenőrzés: f−1(x) = √(x + 2):   f−1(2) = √4 = 2 = f(2) ✓</sub>
 
-▸ Csökkenő függvénynél vigyázz! Az f x egyenlő 4 per x önmaga inverze: a két grafikon mindenhol egybeesik, nem csak a tükörtengelyen.
-<sub>🖥️ képernyőn: f(x) = (4)/(x):   f−1(x) = (4)/(x)   ⟶   minden x ≠ 0 megoldás</sub>
+---
+
+## 20. dia – Ha a függvény csökkenő
+
+🎙️ Hangfájl: **20**
+
+Csökkenő függvénynél vigyázz! Nézzük az f x egyenlő 4 per x függvényt, pozitív x-ekre! Kifejezem x-et. Szorzok x-szel: xy egyenlő 4. Osztok y-nal: x egyenlő 4 per y.
+<sub>🖥️ képernyőn: y = (4)/(x)   | · x      (x &gt; 0) | xy = 4   | : y | x = (4)/(y)   | x ⟷ y csere</sub>
+
+▸ Betűcsere után ugyanaz a képlet jön ki: ez a függvény önmaga inverze. A két grafikon mindenhol egybeesik, nem csak a tükörtengelyen.
+<sub>🖥️ képernyőn: f−1(x) = (4)/(x) = f(x)   ⟶   minden x &gt; 0 megoldás | Az f(x) = x egyenlet itt csak az x = 2-t adná: csökkenő függvénynél ez kevés!</sub>
 
 ---
 
-## 15. dia – Most te jössz!
+## 21. dia – Most te jössz!
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **21**
 
-Most te jössz! Két feladat. Állítsd meg a videót, és próbáld meg!
+Most te jössz! Két feladat. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★★: a)  f(x) = √(x − 1),  g(x) = x2 + 1.  Add meg f(g(x)) és g(f(x)) képletét és legbővebb értelmezési tartományát!
 b)  Add meg az  f(x) = (x + 5)/(x − 1)  (x ≠ 1) függvény inverzét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ Az a) részben f g x egyenlő gyök alatt x négyzet, ami x abszolút értéke. Az x négyzet plusz 1 mindig legalább 1, tehát minden valós x jó.
-<sub>🖥️ képernyőn: f(g(x)) = √(x2 + 1 − 1) = √x2 = |x|,      D = ℝ</sub>
+<sub>🖥️ képernyőn: f(g(x)) = √(x² + 1 − 1)   | összevonás | = √x² | = |x|   | D = ℝ</sub>
 
-▸ A g f x egyenlő gyök x mínusz 1 a négyzeten, plusz 1, vagyis x. De csak ott, ahol a gyök létezik: x legalább 1.
-<sub>🖥️ képernyőn: g(f(x)) = (√(x − 1))2 + 1 = x,      D = [1; ∞[</sub>
+▸ A g f x egyenlő gyök x mínusz 1 a négyzeten, plusz 1. Ez x mínusz 1, plusz 1, vagyis x. De csak ott, ahol a gyök létezik: x legalább 1.
+<sub>🖥️ képernyőn: g(f(x)) = (√(x − 1))² + 1   | x ≥ 1 kell a gyök miatt! | = x − 1 + 1   | összevonás | = x   | D = [1; ∞[</sub>
 
-▸ A b) részben: y-szor x mínusz 1 egyenlő x plusz 5, x-szer y mínusz 1 egyenlő y plusz 5. Az inverz x plusz 5 per x mínusz 1: ugyanaz, mint f! Ez a függvény önmaga inverze.
-<sub>🖥️ képernyőn: x(y − 1) = y + 5   ⟶   f−1(x) = (x + 5)/(x − 1) = f(x)</sub>
+---
+
+## 22. dia – Most te jössz! – a b) megoldása
+
+🎙️ Hangfájl: **22**
+
+A b) részben kifejezem x-et. Szorzok a nevezővel, és felbontom a zárójelet: xy mínusz y egyenlő x plusz 5.
+<sub>🖥️ képernyőn: y = (x + 5)/(x − 1)   | · (x − 1)      (x ≠ 1) | y(x − 1) = x + 5   | zárójelbontás | xy − y = x + 5   | − x,  + y</sub>
+
+▸ Az x-es tagokat egy oldalra viszem, és kiemelem az x-et: x-szer y mínusz 1 egyenlő y plusz 5. Osztok y mínusz 1-gyel, ha az nem nulla.
+<sub>🖥️ képernyőn: xy − x = y + 5   | x kiemelése | x(y − 1) = y + 5   | : (y − 1)      (y ≠ 1) | x = (y + 5)/(y − 1)   | x ⟷ y csere</sub>
+
+▸ Betűcsere után az inverz x plusz 5 per x mínusz 1: ugyanaz, mint f! Ez a függvény önmaga inverze.
+<sub>🖥️ képernyőn: ✓ f−1(x) = (x + 5)/(x − 1) = f(x),      x ≠ 1</sub>
 
 ▸ Ha az a) részben g f x-re a valós számokat írtad, az egyszerűsítés csapdájába estél.
 <sub>🖥️ képernyőn: g(f(x)) = x, de csak x ≥ 1-re: a belső √(x − 1) miatt!</sub>
 
 ---
 
-## 16. dia – Tipikus hibák
+## 23. dia – Tipikus hibák
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **23**
 
 Az első tipikus hiba: az f inverzet 1 per f-nek venni.
 <sub>🖥️ képernyőn: f−1(x) ≠ 1 / f(x)</sub>
@@ -388,9 +451,9 @@ Az első tipikus hiba: az f inverzet 1 per f-nek venni.
 
 ---
 
-## 17. dia – Mit vigyél magaddal?
+## 24. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **24**
 
 Foglaljuk össze! Az f g x-ben előbb a g hat, aztán az f. A sorrend általában nem cserélhető fel.
 <sub>🖥️ képernyőn: (f ∘ g)(x) = f(g(x)),   f ∘ g ≠ g ∘ f</sub>
@@ -409,4 +472,4 @@ Foglaljuk össze! Az f g x-ben előbb a g hat, aztán az f. A sorrend általába
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 14 perc.*

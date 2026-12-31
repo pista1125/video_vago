@@ -3,8 +3,8 @@
 // Csak elmélet és kidolgozott minták; a hivatalos érettségi feladatok (2023. máj. 3. a), 2023. okt. 5. a), 2026. okt. 3. b), 2026. máj. 4. c), d))
 // a párjában vannak: ../emelt_feladatmegoldas. A középszintű alapok (családfa, szögösszeg, átlók): ../tananyag.
 // Visszautalás: kerületi és középponti szögek tétele – 11.4; érintőszakaszok – 11.4 E; T = r · s háromszögre – 11.7 E.
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17. Ábrák: ../abrak113.js (rajz, metsz, oszt, erintoNegyszog, szabalyos).
-const { sor, kiemelt, jegyzet, eredmeny, valasz, igaz, hamis, tort, cs, SZUNET } = require('../../../../engine/elemek');
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 18. Ábrák: ../abrak113.js (rajz, metsz, oszt, erintoNegyszog, szabalyos).
+const { sor, kiemelt, jegyzet, eredmeny, valasz, igaz, hamis, tort, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const G = require('../abrak113');
 
@@ -144,8 +144,8 @@ module.exports = {
         show: [cs('h', { mutat: ['k1'] }), sor('red', '2', 'α a BCD ívhez tartozó kerületi szög  ⟶  középponti szög: 2α')] },
       { say: 'A gamma a másik íven, a BAD íven nyugszik. Ahhoz a középponti szög 2 gamma, ez a 180 foknál nagyobb, homorú szög.',
         show: [cs('h', { mutat: ['k2'] }), sor('green', '3', 'γ a BAD ívhez tartozó kerületi szög  ⟶  középponti szög: 2γ')] },
-      { say: 'A két középponti szög együtt teljes szög: 2 alfa plusz 2 gamma egyenlő 360 fok. Kettővel osztva: alfa plusz gamma egyenlő 180 fok.',
-        show: eredmeny('2α + 2γ = 360°   ⟶   α + γ = 180° ∎') },
+      { say: 'A két középponti szög együtt teljes szög: 2 alfa plusz 2 gamma egyenlő 360 fok. Kettővel osztva: alfa plusz gamma egyenlő 180 fok. Ezt kellett bizonyítani.',
+        show: [lev('2α + 2γ', '360°', ': 2'), lev('α + γ', '180°')] },
       { say: 'A kerületi szögek tétele a kör témakörében, a 11.4-es videóban szerepel.', show: jegyzet('Kerületi és középponti szög: a 11.4-es videó') },
     ] },
     // 5
@@ -163,10 +163,11 @@ module.exports = {
     { kicker: 'Húrnégyszög', title: 'Számolás a húrnégyszög tételével', steps: [
       { say: 'Példa: egy ABCD húrnégyszögben az alfa, béta, gamma szögek aránya 2 az 5-höz a 7-hez. Mekkorák a szögek?',
         show: sor('blue', '❓', 'húrnégyszög:  α : β : γ = 2 : 5 : 7') },
-      { say: 'Legyen alfa 2x, béta 5x, gamma 7x. Alfa és gamma szemközti, így 9x egyenlő 180 fok, x egyenlő 20 fok.',
-        show: sor('purple', '1', 'α + γ = 2x + 7x = 9x = 180°   ⟶   x = 20°') },
+      { say: 'Legyen alfa 2x, béta 5x, gamma 7x. Alfa és gamma szemközti, az összegük 180 fok: 2x plusz 7x egyenlő 180 fok.',
+        show: [lev('α + γ', '180°', 'α = 2x,  γ = 7x'), lev('2x + 7x', '180°', 'összevonás')] },
+      { say: 'Összevonok: 9x egyenlő 180 fok. Osztok 9-cel: x egyenlő 20 fok.', show: [lev('9x', '180°', ': 9'), lev('x', '20°')] },
       { say: 'Alfa 40, béta 100, gamma 140 fok. A delta a béta kiegészítője: 180 mínusz 100, az 80 fok.',
-        show: [sor('green', '2', 'α = 40°,  β = 100°,  γ = 140°,  δ = 180° − 100° = 80°'), sor('green', '✓', 'Ellenőrzés: 40° + 100° + 140° + 80° = 360° ✓')] },
+        show: [sor('green', '•', 'α = 40°,  β = 100°,  γ = 140°,  δ = 180° − 100° = 80°'), sor('green', '✓', 'Ellenőrzés: 40° + 100° + 140° + 80° = 360° ✓')] },
       { say: 'Vigyázz: a 360-at nem oszthatod el 2 plusz 5 plusz 7-tel, mert a delta nincs benne az arányban! Először keresd meg a szemközti párt.',
         show: jegyzet('Hibás: 360° : 14 · 2 … – a δ nincs az arányban! Előbb a szemközti pár: α + γ = 180°.') },
     ] },
@@ -189,9 +190,10 @@ module.exports = {
         show: sor('blue', '1', `T = ${tort('a · r', '2')} + ${tort('b · r', '2')} + ${tort('c · r', '2')} + ${tort('d · r', '2')} = r · ${tort('a + b + c + d', '2')}`) },
       { say: 'Így a terület r-szer s, ahol s a félkerület. Ugyanúgy, mint a háromszögnél! Érintőnégyszögben a félkerület a plusz c.',
         show: eredmeny('T = r · s,   ahol s = a + c = b + d') },
-      { say: 'Példa: egy érintőnégyszög három egymást követő oldala 9, 12 és 15 centi, a beírt kör sugara 4 centi. A negyedik oldal: 9 plusz 15 mínusz 12, az 12 centi.',
-        show: sor('purple', '2', 'a = 9, b = 12, c = 15:   d = a + c − b = 9 + 15 − 12 = 12 cm') },
-      { say: 'A félkerület 9 plusz 15, az 24. A terület 4-szer 24, vagyis 96 négyzetcenti.', show: [sor('green', '3', 's = 9 + 15 = 24 cm   ⟶   T = 4 · 24 = 96 cm²'), valasz('d = <b>12 cm</b>,   T = <b>96 cm²</b>')] },
+      { say: 'Példa: egy érintőnégyszög három egymást követő oldala 9, 12 és 15 centi, a beírt kör sugara 4 centi. Mekkora a negyedik oldal? A szemközti oldalak összege egyenlő: 9 plusz 15 egyenlő 12 plusz d. A bal oldal 24.',
+        show: [lev('9 + 15', '12 + d', 'a + c = b + d'), lev('24', '12 + d', '− 12')] },
+      { say: 'Kivonok 12-t: d egyenlő 12 centi.', show: lev('12', 'd') },
+      { say: 'A félkerület 9 plusz 15, az 24. A terület 4-szer 24, vagyis 96 négyzetcenti.', show: [sor('green', '•', 's = 9 + 15 = 24 cm   ⟶   T = 4 · 24 = 96 cm²'), valasz('d = <b>12 cm</b>,   T = <b>96 cm²</b>')] },
       { say: 'Ha r a kérdés, fordítsd meg: számold ki a területet másképp, és oszd el a félkerülettel. Ez a kettős területszámítás.', show: jegyzet('r keresése: T kétféleképpen ⟶ r = T : s') },
     ] },
     // 9
@@ -211,25 +213,32 @@ module.exports = {
     { kicker: 'Érintő húrtrapéz', title: 'Az érintő húrtrapéz', steps: [
       { say: 'Az emelt feladatok kedvence az érintő húrtrapéz. Legyenek az alapjai 18 és 8 centi. Mekkora a szára, a beírt kör sugara és a területe?',
         show: [AB('t', ETRAP, 'érintő húrtrapéz a beírt körrel: alapjai 18 és 8', 620), sor('blue', '❓', 'húrtrapéz + érintőnégyszög:  a = 18,  c = 8')] },
-      { say: 'Érintőnégyszög, ezért a plusz c egyenlő 2b. A szár az alapok átlaga, a középvonal: 13 centi.',
-        show: [cs('t', { mutat: ['b'] }), sor('purple', '1', `a + c = 2b   ⟶   b = ${tort('18 + 8', '2')} = 13 cm`)] },
-      { say: 'A levágott derékszögű háromszögben a vízszintes befogó 18 mínusz 8, osztva 2-vel, az 5. A magasság: 169 mínusz 25, az 144, a gyöke 12.',
-        show: [cs('t', { mutat: ['h', 'm'] }), sor('amber', '2', `m = ${GY(`${N(13)} − ${N(5)}`)} = 12 cm`)] },
+      { say: 'Érintőnégyszög, ezért a két alap összege a két szár összege: 18 plusz 8 egyenlő 2b. Osztok 2-vel: a szár 13 centi. Ez éppen az alapok átlaga, a középvonal.',
+        show: [cs('t', { mutat: ['b'] }), lev('18 + 8', '2b', ': 2'), lev('13', 'b')] },
+      { say: 'A levágott derékszögű háromszögben a vízszintes befogó 18 mínusz 8, osztva 2-vel, az 5. Pitagorasz-tétel: m négyzet plusz 5 négyzet egyenlő 13 négyzet. Kivonok 25-öt: m négyzet egyenlő 144. Gyököt vonok: m egyenlő 12.',
+        show: [cs('t', { mutat: ['h', 'm'] }), lev(`${N('m')} + ${N(5)}`, N(13), '− 25', { uj: true }), lev(N('m'), '144', '√'), lev('m', '12')] },
       { say: 'A beírt kör az alapokat érinti, ezért az átmérője a magasság: r egyenlő 6. A terület: 13-szor 12, az 156 négyzetcenti.',
-        show: [cs('t', { mutat: ['r'] }), sor('green', '3', 'r = m : 2 = 6 cm      T = 13 · 12 = 156 cm²   (= r · s = 6 · 26 ✓)')] },
+        show: [cs('t', { mutat: ['r'] }), sor('green', '•', 'r = m : 2 = 6 cm      T = 13 · 12 = 156 cm²   (= r · s = 6 · 26 ✓)')] },
       { say: 'Általánosan is igaz: érintő húrtrapézban a szár az alapok számtani, a magasság a mértani közepe. Itt gyök alatt 18-szor 8, az gyök 144, vagyis 12.',
         show: eredmeny(`érintő húrtrapéz:  b = ${tort('a + c', '2')},   m = 2r = ${GY('ac')}`) },
     ] },
     // 11
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 1.', steps: [
       { say: 'Most te jössz! Az a) részben egy érintőnégyszög három egymást követő oldala 5, 8 és 11 centi. Mekkora a negyedik? A b) részben egy húrnégyszög két szomszédos szöge 64 és 117 fok. Mekkora a másik kettő? A c) részben egy érintő húrtrapéz alapjai 25 és 4 centi. Mekkora a szára, a magassága és a területe? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
-        show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  Érintőnégyszög: a = 5 cm, b = 8 cm, c = 11 cm.   d = ?\nb)  Húrnégyszög: α = 64°, β = 117°.   γ = ?   δ = ?\nc)  Érintő húrtrapéz: a = 25 cm, c = 4 cm.   b = ?   m = ?   T = ?' }), telj(SZUNET().show)], pause: 5 },
-      { say: 'Az a) részben 5 plusz 11 egyenlő 8 plusz d, tehát d egyenlő 8 centi.', show: sor('blue', 'a', '5 + 11 = 8 + d   ⟶   d = 8 cm') },
+        show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  Érintőnégyszög: a = 5 cm, b = 8 cm, c = 11 cm.   d = ?\nb)  Húrnégyszög: α = 64°, β = 117°.   γ = ?   δ = ?\nc)  Érintő húrtrapéz: a = 25 cm, c = 4 cm.   b = ?   m = ?   T = ?' }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
+      { say: 'Az a) részben a szemközti oldalak összege egyenlő: 5 plusz 11 egyenlő 8 plusz d, vagyis 16 egyenlő 8 plusz d. Kivonok 8-at: d egyenlő 8 centi.',
+        show: [sor('blue', 'a', 'érintőnégyszög:   a + c = b + d'), lev('5 + 11', '8 + d', 'összevonás'), lev('16', '8 + d', '− 8'), lev('8', 'd')] },
       { say: 'A b) részben a gamma az alfával szemközti: 180 mínusz 64, az 116 fok. A delta a béta mellé: 180 mínusz 117, az 63 fok.', show: sor('purple', 'b', 'γ = 180° − 64° = 116°,   δ = 180° − 117° = 63°') },
-      { say: 'A c) részben a szár 25 plusz 4 per 2, az 14,5 centi. A magasság gyök 25-ször 4, az gyök 100, vagyis 10 centi. A terület 14,5-ször 10, az 145 négyzetcenti.',
-        show: [sor('green', 'c', `b = ${tort('25 + 4', '2')} = 14,5 cm,   m = ${GY('25 · 4')} = 10 cm,   T = 14,5 · 10 = 145 cm²`), sor('green', '✓', `Ellenőrzés: ${N(10)} + ${N('10,5')} = 210,25 = ${N('14,5')} ✓`)] },
     ] },
     // 12
+    { kicker: 'Gyakorlás', title: 'Most te jössz! – 1., a c) rész megoldása', steps: [
+      { say: 'A c) részben az érintő húrtrapéz alapjai 25 és 4 centi. A két szár összege az alapok összege: 2b egyenlő 25 plusz 4, az 29. Osztok 2-vel: b egyenlő 14,5 centi.',
+        show: [sor('green', 'c', 'érintő húrtrapéz:   a = 25,   c = 4'), lev('2b', '25 + 4', 'összevonás'), lev('2b', '29', ': 2'), lev('b', '14,5')] },
+      { say: 'A magasság az alapok mértani közepe: m négyzet egyenlő 25-ször 4, az 100. Gyököt vonok: m egyenlő 10 centi.', show: [lev(N('m'), '25 · 4', 'mértani közép', { uj: true }), lev(N('m'), '100', '√'), lev('m', '10')] },
+      { say: 'A terület a középvonalszor magasság: 14,5-ször 10, az 145 négyzetcenti. Ellenőrzés Pitagorasz-tétellel: a levágott befogó 10,5, és 100 plusz 110,25 az 210,25, ez éppen 14,5 négyzete.',
+        show: [sor('green', '✓', `Ellenőrzés: ${N(10)} + ${N('10,5')} = 210,25 = ${N('14,5')} ✓`), valasz('b = <b>14,5 cm</b>,   m = <b>10 cm</b>,   T = 14,5 · 10 = <b>145 cm²</b>')] },
+    ] },
+    // 13
     { kicker: 'Sokszögek', title: 'Négyszög a szabályos 12-szög csúcsaiból', steps: [
       { say: 'Egy szabályos tizenkétszög csúcsai közül kiválasztjuk az A1, A3, A7, A10 pontokat. Mekkorák a négyszög szögei?',
         show: [AB('d', TIZENKET, 'szabályos tizenkétszög, benne az A1 A3 A7 A10 négyszög', 560), sor('blue', '💡', 'a szabályos sokszög csúcsai egy körön vannak: a négyszög húrnégyszög')] },
@@ -242,7 +251,7 @@ module.exports = {
       { say: 'Ellenőrzés: 105 plusz 75 az 180, és 90 plusz 90 is 180. A szemközti szögek összege 180, ahogy húrnégyszögben kell.',
         show: [sor('green', '✓', 'Ellenőrzés: 105° + 75° = 90° + 90° = 180° ✓'), valasz('a szögek: <b>105°, 90°, 75°, 90°</b>')] },
     ] },
-    // 13
+    // 14
     { kicker: 'Sokszögek', title: 'Bizonyítás: legfeljebb három hegyesszög', steps: [
       { say: 'Egy tipikus bizonyítási feladat: igazold, hogy egy konvex sokszögnek legfeljebb három hegyesszöge lehet!',
         show: sor('blue', '❓', 'Állítás: egy konvex sokszögnek legfeljebb 3 hegyesszöge van.') },
@@ -254,7 +263,7 @@ module.exports = {
         show: eredmeny('a külső szögek összege = 360°  ⟹  legfeljebb 3 hegyesszög ∎') },
       { say: 'Három lehet, például egy hegyesszögű háromszögben. Ilyenkor a megengedett maximumot egy példával is érdemes megmutatni.', show: jegyzet('Példa a 3-ra: hegyesszögű háromszög – a „legfeljebb” határa elérhető.') },
     ] },
-    // 14
+    // 15
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: az ötágú csillag', steps: [
       { say: 'És itt a videó eleji kérdés! Mennyi egy ötágú csillag öt csúcsszögének összege? Nézzünk egy ferde csillagot!',
         show: [AB('c', CSILLAG, 'egy nem szabályos ötágú csillag', 560), sor('blue', '❓', 'A + B + C + D + E = ?  (a csúcsoknál lévő szögek)')] },
@@ -266,7 +275,7 @@ module.exports = {
       { say: 'Tehát bármilyen ötágú csillag csúcsszögeinek összege 180 fok. A szabályos csillagnál ez ötször 36 fok.',
         show: valasz('A csúcsszögek összege mindig <b>180°</b>   (szabályos csillagnál 5 · 36°)') },
     ] },
-    // 15
+    // 16
     { kicker: 'Csapdák', title: 'Tipikus hibák', steps: [
       { say: 'Öt hiba, amit kerülj el! Az első: összekevered a két tételt. Húrnégyszögnél a szögekről, érintőnégyszögnél az oldalakról szól.',
         show: sor('red', '1', 'húrnégyszög: <b>szögek</b> (α + γ = 180°)      érintőnégyszög: <b>oldalak</b> (a + c = b + d)') },
@@ -275,16 +284,16 @@ module.exports = {
       { say: 'A negyedik: azt hiszed, minden paralelogramma érintőnégyszög. Csak a rombusz!', show: sor('red', '4', 'paralelogramma: húrnégyszög csak téglalapként, érintőnégyszög csak rombuszként') },
       { say: 'Az ötödik: a beírt kör sugarát az átló felével azonosítod. Az érintő húrtrapézban a magasság fele a sugár!', show: sor('red', '5', 'érintő húrtrapéz: r = m : 2,  nem az átló fele') },
     ] },
-    // 16
+    // 17
     { kicker: 'Gyakorlás', title: 'Most te jössz! – 2.', steps: [
       { say: 'Most te jössz! Az a) részben egy szabályos tízszög csúcsai közül kiválasztjuk az A1, A4 és A8 pontokat. Mekkorák a háromszög szögei? A b) részben: lehet-e egy konvex hatszögnek négy hegyesszöge? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
-        show: [telj({ t: 'feladat', n: 0, szint: 3, html: 'a)  Az A₁A₂…A₁₀ szabályos tízszög csúcsai közül kiválasztjuk az A₁, A₄, A₈ pontokat. Mekkorák az A₁A₄A₈ háromszög szögei?\nb)  Lehet-e egy konvex hatszögnek négy hegyesszöge?' }), telj(SZUNET().show)], pause: 5 },
+        show: [telj({ t: 'feladat', n: 0, szint: 3, html: 'a)  Az A₁A₂…A₁₀ szabályos tízszög csúcsai közül kiválasztjuk az A₁, A₄, A₈ pontokat. Mekkorák az A₁A₄A₈ háromszög szögei?\nb)  Lehet-e egy konvex hatszögnek négy hegyesszöge?' }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
       { say: 'Az a) részben egy ív 36 fok. Az A1-nél az A4-től A8-ig tartó ív 4 ív, 144 fok: a szög 72 fok.', show: sor('blue', 'a', 'egy ív: 36°;   A₁-nél: A₄A₈ ív = 4 · 36° = 144°   ⟶   72°') },
       { say: 'Az A4-nél az A8-tól A1-ig 3 ív, 108 fok: 54 fok. Az A8-nál az A1-től A4-ig szintén 3 ív: 54 fok. Ellenőrzés: 72 plusz 54 plusz 54, az 180.',
         show: [sor('blue', '→', 'A₄-nél: 3 ív ⟶ 54°;   A₈-nál: 3 ív ⟶ 54°'), sor('green', '✓', 'Ellenőrzés: 72° + 54° + 54° = 180° ✓')] },
       { say: 'A b) részben nem lehet: négy hegyesszögnél négy külső szög már több lenne 360 foknál. Ez a most bizonyított tétel.', show: sor('purple', 'b', 'nem: 4 hegyesszög ⟹ 4 külső szög &gt; 360° – ellentmondás') },
     ] },
-    // 17
+    // 18
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! Húrnégyszög: a szemközti szögek összege 180 fok, oda-vissza. Bizonyítás: középponti szögekkel, a megfordítás indirekt.',
         show: sor('blue', '1', 'húrnégyszög ⟺ α + γ = 180°;   bizonyítás: 2α + 2γ = 360°, megfordítás: indirekt, külső szög') },

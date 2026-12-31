@@ -1,7 +1,7 @@
 // Érettségi · 2. Kombinatorika és gráfok · 2.5 Gráfelméleti bizonyítások · EMELT SZINTŰ TANANYAG
 // Forrás: skillup-academy …/graduation/topics/02-kombinatorika-grafok/05-graf-bizonyitasok (theory.tsx)
 // Párja: ../emelt_feladatmegoldas. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 16.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, cs, tort, alatt, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, cs, tort, alatt, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const G = (id, pontok, o) => ({ t: 'graf', id, w: 560, h: 400, bal: true, r: 30, pontok, ...o });
@@ -98,8 +98,9 @@ module.exports = {
       { say: 'Használjuk a tételt! Egy 12 pontú gráfban nincs kör, és 9 éle van. Hány összefüggő darabból áll?', show: kiemelt('blue', 'Kérdés', '12 pont, 9 él, <b>nincs kör</b>. Hány összefüggő darabból áll a gráf?') },
       { say: 'Minden darab összefüggő és körmentes, vagyis fa. Itt egy ilyen gráf.',
         show: G('e', { A: [60, 70], B: [190, 70], C: [125, 180], D: [125, 300], E: [300, 60], F: [300, 180], H: [240, 300], I: [360, 300], J: [400, 90], K: [510, 70], L: [510, 190], M: [510, 310] }, { elek: ['AC', 'BC', 'CD', 'EF', 'FH', 'FI', 'FJ', 'KL', 'LM'], r: 26, h: 380 }) },
-      { say: 'Minden fának eggyel kevesebb éle van, mint pontja. Darabonként egy él hiányzik.', show: sor('purple', '1', 'darabonként:   élek = pontok − 1') },
-      { say: 'Ha c darab van, akkor az élek száma 12 mínusz c. Ez 9, tehát c egyenlő 3.', show: valasz('12 − c = 9   ⟶   <b>3 darab</b>') },
+      { say: 'Minden fának eggyel kevesebb éle van, mint pontja. Darabonként egy él hiányzik.', show: sor('purple', '•', 'darabonként:   élek = pontok − 1') },
+      { say: 'Ha c darab van, akkor az élek száma 12 mínusz c. Ez egyenlő 9-cel. Hozzáadunk c-t, és elveszünk 9-et: 3 egyenlő c.', show: [lev('12 − c', '9', '+ c,   − 9'), lev('3', 'c')] },
+      { say: 'A gráf tehát 3 darabból áll.', show: valasz('<b>3 darab</b>') },
       { say: 'Általában: egy n pontú, körmentes gráfnak pontosan n mínusz c éle van, ha c darabból áll.', show: jegyzet('Körmentes gráf: élek = pontok − darabok') },
     ] },
     // 11

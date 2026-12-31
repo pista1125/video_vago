@@ -67,8 +67,11 @@ Az első feladat 2023 októberéből való, 4 pontért. Oldd meg az x per 8 egye
 
 🎙️ Hangfájl: **03**
 
-Szorozzunk keresztbe: x-szer y egyenlő 8-szor 1,5, vagyis 12.
-<sub>🖥️ képernyőn: x · y = 8 · 1,5 = 12</sub>
+Szorozzuk meg mindkét oldalt 8-cal és y-nal, vagyis szorozzunk keresztbe! x-szer y egyenlő 8-szor 1,5.
+<sub>🖥️ képernyőn: (x)/(8) = (1,5)/(y)   | · 8,   · y | x · y = 8 · 1,5</sub>
+
+▸ 8-szor 1,5 az 12. Tehát x-szer y egyenlő 12.
+<sub>🖥️ képernyőn: x · y = 12</sub>
 
 ▸ Két pozitív egész szorzata 12. Ezek a 12 osztópárjai: 1-szer 12, 2-szer 6, 3-szor 4.
 <sub>🖥️ képernyőn: 12 = 1 · 12 = 2 · 6 = 3 · 4</sub>
@@ -325,8 +328,8 @@ Az utolsó feladat 2026 októberéből való, két részből, összesen 8 ponté
 
 🎙️ Hangfájl: **18**
 
-Két szám mértani közepe a szorzatuk négyzetgyöke. Ha ez gyök 392, akkor c-szer d egyenlő 392.
-<sub>🖥️ képernyőn: [ábra: a 392 prímtényezős felbontása létrával] | √(c · d) = √392   ⟶   c · d = 392</sub>
+Két szám mértani közepe a szorzatuk négyzetgyöke. Ez most gyök 392. Négyzetre emelünk: c-szer d egyenlő 392.
+<sub>🖥️ képernyőn: [ábra: a 392 prímtényezős felbontása létrával] | √(c · d) = √392   | négyzetre emelés | c · d = 392</sub>
 
 ▸ Prímtényezőkre bontva: 392 egyenlő 2 a harmadikon szorozva 7 a négyzeten. Az osztók száma 4-szer 3, vagyis 12.
 <sub>🖥️ képernyőn: [ábra: kiszíneződik] | 392 = 23 · 72   ⟶   (3 + 1)(2 + 1) = 12 osztó</sub>
@@ -352,8 +355,11 @@ Most n és 12 mértani közepe, gyök 12n legyen egész. Ez akkor teljesül, ha 
 ▸ A 12 egyenlő 2 a négyzeten szorozva 3-mal. A 3 kitevője páratlan, ezért n-nek egy 3-ast kell adnia, és ezen felül csak egy négyzetszámmal szorozhat. Ugyanez volt a tananyagvideóban a 360-nál!
 <sub>🖥️ képernyőn: 12 = 22 · 3   ⟶   n = 3 · a2</sub>
 
-▸ 3-szor a négyzet kisebb 100-nál, tehát a négyzet kisebb 33,3-nál. Az a értéke 1, 2, 3, 4 vagy 5.
-<sub>🖥️ képernyőn: 3a2 &lt; 100   ⟶   a2 &lt; 33,3   ⟶   a = 1, 2, 3, 4, 5</sub>
+▸ 3-szor a négyzet kisebb 100-nál. Osztunk 3-mal: az a négyzet kisebb 33,3-nál.
+<sub>🖥️ képernyőn: 3a² &lt; 100   | : 3 | a² &lt; 33,3</sub>
+
+▸ Az a értéke tehát 1, 2, 3, 4 vagy 5, mert 6 négyzete már 36.
+<sub>🖥️ képernyőn: a = 1, 2, 3, 4, 5      (62 = 36 már sok)</sub>
 
 ▸ A számok: 3, 12, 27, 48 és 75. Összesen 5.
 <sub>🖥️ képernyőn: ✓ 3,  12,  27,  48,  75   ⟶   5 szám</sub>

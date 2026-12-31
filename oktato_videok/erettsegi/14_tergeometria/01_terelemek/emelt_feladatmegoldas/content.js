@@ -3,14 +3,16 @@
 // javítási-értékelési útmutatókból; négy saját, emelt szintű gyakorló feladat (testátló három lapszöge, háromoldalú gúla, kitérő lapátlók, tetraéder merőleges élei),
 // fejtörő (két lapátló szöge) és házi kihívás. Az emelt tananyag példáit nem ismétli.
 // Csak visszautalás: 2020. okt. 7. a) – 7.2 E; 2021. okt. 8. c) – 11.2 E; 2022. okt. 8. c) – 2.3 E. A 2026. okt. 3. a) a 14.3-ban.
-// Párja: ../emelt_tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 20. Ábrák: ../abrak141.js és a közös ../../ter.js.
-const { sor, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, SZUNET } = require('../../../../engine/elemek');
+// Párja: ../emelt_tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 21. Ábrák: ../abrak141.js és a közös ../../ter.js.
+const { sor, jegyzet, eredmeny, valasz, feladat, pontok, tort, lev, cs, SZUNET } = require('../../../../engine/elemek');
 const { T, test, SZ, LAP, SZOG, DER, OLD, PT } = require('../abrak141');
 
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
 const nt = (x) => `<span style="white-space:nowrap">${x}</span>`;
 const GY = 'Gyakorló feladat';
+// levezetéssor széles bal oldallal (a kártya minden sora ugyanazzal a szélességgel, hogy az egyenlőségjelek egymás alatt maradjanak)
+const szl = (w) => (b, j, muv, o) => lev(`<span style="display:inline-block;min-width:${w}px;text-align:right;white-space:nowrap">${b}</span>`, j, muv, o);
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const OTLET = (html) => sor('amber', '💡', html);
 const TR = (id, svg, leiras, w = 540) => T.TR(id, svg, leiras, w);
@@ -105,8 +107,8 @@ module.exports = {
     ] },
     // 3
     { kicker: '1. feladat', title: '1. megoldás: a testátló', steps: [
-      { say: 'A téglatestben a leghosszabb szakasz a testátló. Ezt a mondatot írd le, mert pont jár érte!', show: [TR('t', F1, 'a szekrény téglatestként: 20 × 30 × 35 cm', 440), cs('t', { mutat: ['t'] }), sor('purple', '1', 'a leghosszabb pálca a testátló')] },
-      { say: 'Gyök 20 a négyzeten plusz 30 a négyzeten plusz 35 a négyzeten, ez gyök 2525.', show: [cs('t', { mutat: ['h'] }), sor('blue', '2', nt('√(20² + 30² + 35²) = √2525 ≈ 50,2'))] },
+      { say: 'A téglatestben a leghosszabb szakasz a testátló. Ezt a mondatot írd le, mert pont jár érte!', show: [TR('t', F1, 'a szekrény téglatestként: 20 × 30 × 35 cm', 440), cs('t', { mutat: ['t'] }), sor('purple', '•', 'a leghosszabb pálca a testátló')] },
+      { say: 'A testátló négyzete 20 a négyzeten plusz 30 a négyzeten plusz 35 a négyzeten, ez 2525. Gyököt vonunk: körülbelül 50,2 centi.', show: [cs('t', { mutat: ['h'] }), lev(N('d'), '20² + 30² + 35²'), lev('', '2525', '√'), lev('d', '√2525 ≈ 50,2 cm')] },
       { say: 'A leghosszabb pálca tehát körülbelül 50 centis.', show: valasz('kb. <b>50 cm</b>') },
       { say: 'Ellenőrzés: a testátló legyen hosszabb minden élnél, de rövidebb a három él összegénél. Az 50 a 35 és a 85 között van, rendben.', show: ELL('35 &lt; 50 &lt; 20 + 30 + 35') },
       { say: 'Az emelt szinten az ilyen 3 pontos rész ajándék. Ne add oda egy kapkodással, például a 35-ös lapátlóval!', show: telj(jegyzet('Csak a legnagyobb lapátló: √(30² + 35²) ≈ 46 cm. A testátló hosszabb!')) },
@@ -120,9 +122,9 @@ module.exports = {
     { kicker: '2. feladat', title: '2. megoldás: kétféle testátló', steps: [
       { say: 'Hány testátló van? Az alaplap minden csúcsából egy, tehát négy. De a doboz szimmetrikus a 6 centis élek felezőpontjain átmenő síkra, ezért csak kétféle hosszúság van.',
         show: [TR('d', F2, 'a doboz: az alap 8 × 6, a magassága 2, illetve 5 cm', 580), OTLET('szimmetria ⟶ csak kétféle hossz')] },
-      { say: 'Az alaplap átlója mindkettőnél 10 centi, a 6, 8, 10-es háromszögből.', show: sor('green', '1', 'az alaplap átlója: √(8² + 6²) = 10 cm') },
-      { say: 'A rövidebb a 2 centis oldalhoz fut fel: gyök 100 plusz 4, körülbelül 10,2 centi.', show: [cs('d', { mutat: ['r'] }), sor('red', '2', nt('BH = √(10² + 2²) = √104 ≈ 10,2 cm'))] },
-      { say: 'A hosszabb az 5 centis oldalhoz: gyök 100 plusz 25, körülbelül 11,2 centi.', show: [cs('d', { rejt: ['r'], mutat: ['h'] }), sor('purple', '3', nt('AG = √(10² + 5²) = √125 ≈ 11,2 cm'))] },
+      { say: 'Az alaplap átlója mindkettőnél ugyanaz: a négyzete 8 a négyzeten plusz 6 a négyzeten, vagyis 100. Az átló 10 centi.', show: [lev(N('BD'), '8² + 6² = 100', '√'), lev('BD', '10 cm', 'AC is ennyi')] },
+      { say: 'A rövidebb testátló a 2 centis oldalhoz fut fel. A négyzete 10 a négyzeten plusz 2 a négyzeten, az 104. A hossza körülbelül 10,2 centi.', show: [cs('d', { mutat: ['r'] }), lev(N('BH'), '10² + 2² = 104', '√', { uj: true }), lev('BH', '√104 ≈ 10,2 cm')] },
+      { say: 'A hosszabb az 5 centis oldalhoz fut. A négyzete 100 plusz 25, az 125, a hossza körülbelül 11,2 centi.', show: [cs('d', { rejt: ['r'], mutat: ['h'] }), lev(N('AG'), '10² + 5² = 125', '√', { uj: true }), lev('AG', '√125 ≈ 11,2 cm')] },
       { say: 'Ez a két hossz a válasz, mindegyikből két darab van. A szimmetria 1 pont, a két hossz 1-1 pont. A tipikus hiba: csak az egyiket számolják ki.',
         show: [telj(valasz('<b>10,2 cm</b> és <b>11,2 cm</b>')), telj(pontok('csak kétféle hossz: 1 + rövidebb: 1 + hosszabb: 1'))] },
     ] },
@@ -145,30 +147,30 @@ module.exports = {
       { say: 'Így néz ki a tető. A 30 fok két sík hajlásszöge, ezért a metszésvonalra, a 7 méteres ereszre merőlegesen kell vágni.',
         show: [TR('t', F3, 'a tető: 7 × 4 méteres alap, 3 méteres gerinc', 620), OTLET('két sík szöge ⟶\nmetszet az ereszre merőlegesen')] },
       { say: 'Az A csúcson át, függőlegesen elvágva az ABC egyenlő szárú háromszöget kapod. Az alapja 4 méter, az alapon fekvő szögei 30 fokosak.',
-        show: [cs('t', { mutat: ['m'] }), sor('amber', '1', 'ABC: BC = 4 m, a szögek 30°')] },
-      { say: 'A szár a trapéz magassága. 2 osztva koszinusz 30 fokkal, ez 4 per gyök 3, körülbelül 2,31 méter.',
-        show: sor('purple', '2', nt(`AB = ${tort(2, 'cos 30°')} = ${tort(4, '√3')} ≈ 2,31 m`)) },
-      { say: 'Egy trapéz területe: 7 plusz 3 osztva 2-vel, szorozva ezzel a magassággal. Ez 20 per gyök 3, körülbelül 11,55 négyzetméter.',
-        show: sor('blue', '3', nt(`T₁ = ${tort('7 + 3', 2)} · ${tort(4, '√3')} = ${tort(20, '√3')} ≈ 11,55 m²`)) },
+        show: [cs('t', { mutat: ['m'] }), sor('amber', '•', 'ABC: BC = 4 m, a szögek 30°')] },
+      { say: 'A szár a trapéz magassága. A BC felezőpontjáig 2 méter a vízszintes befogó, ezért koszinusz 30 fok egyenlő 2 per AB. Szorzunk AB-vel, és osztunk koszinusz 30 fokkal: az AB 4 per gyök 3, körülbelül 2,31 méter.',
+        show: [lev('cos 30°', tort(2, 'AB'), '· AB,  : cos 30°'), lev('AB', `${tort(2, 'cos 30°')} = ${tort(4, '√3')} ≈ 2,31 m`)] },
+      { say: 'Egy trapéz területe: 7 plusz 3 osztva 2-vel, szorozva ezzel a magassággal. Ez 5-ször 4 per gyök 3, vagyis 20 per gyök 3, körülbelül 11,55 négyzetméter.',
+        show: [lev('T₁', `${tort('7 + 3', 2)} · ${tort(4, '√3')}`, 'trapéz', { uj: true }), lev('', `${tort(20, '√3')} ≈ 11,55 m²`)] },
       { say: 'A pontos értékeket tartsd meg, a gyök 3 még jól jön! Eddig 4 pont.', show: [telj(pontok('síkmetszet: 2 + AB: 1 + trapéz területe: 1')), telj(jegyzet('A 2,31 m a tetősíkban fekvő <b>ferde</b> szakasz, nem a padlás magassága!'))] },
     ] },
     // 9
     { kicker: '3. feladat', title: '3. megoldás: a háromszög alakú lapok', steps: [
       { say: 'A háromszög alapja 4 méter, a szára a trapéz szára: ez az AD. Az ABD derékszögű háromszögben a BD 7 mínusz 3 fele, tehát 2 méter.',
-        show: [TR('t', F3, 'a tető az ABD derékszögű háromszöggel', 620), cs('t', { mutat: ['d'] }), sor('green', '4', nt(`BD = ${tort('7 − 3', 2)} = 2 m`))] },
-      { say: 'Pitagorasz-tétellel: AD négyzet egyenlő 4 plusz 16 harmad, az 28 harmad. Az AD körülbelül 3,06 méter.',
-        show: sor('red', '5', nt(`AD = √(2² + ${tort(16, 3)}) = √${tort(28, 3)} ≈ 3,06 m`)) },
-      { say: 'A háromszög magassága, az AE: 28 harmad mínusz 4, az 16 harmad. A gyöke megint 4 per gyök 3, ugyanannyi, mint a trapézé!',
-        show: [cs('t', { rejt: ['d'], mutat: ['e'] }), sor('blue', '6', nt(`AE = √(${tort(28, 3)} − 2²) = ${tort(4, '√3')} ≈ 2,31 m`))] },
+        show: [TR('t', F3, 'a tető az ABD derékszögű háromszöggel', 620), cs('t', { mutat: ['d'] }), lev('BD', `${tort('7 − 3', 2)} = 2 m`)] },
+      { say: 'Pitagorasz-tétellel: AD négyzet egyenlő 2 a négyzeten plusz 4 per gyök 3 a négyzeten, vagyis 4 plusz 16 harmad, az 28 harmad. Gyököt vonunk: az AD körülbelül 3,06 méter.',
+        show: [lev(N('AD'), `4 + ${tort(16, 3)} = ${tort(28, 3)}`, '√', { uj: true }), lev('AD', '3,06 m', '', { jel: '≈' })] },
+      { say: 'A háromszög magassága az AE. A négyzete 28 harmad mínusz 2 a négyzeten, az 16 harmad. A gyöke megint 4 per gyök 3, ugyanannyi, mint a trapézé!',
+        show: [cs('t', { rejt: ['d'], mutat: ['e'] }), lev(N('AE'), `${tort(28, 3)} − 2² = ${tort(16, 3)}`, '√', { uj: true }), lev('AE', `${tort(4, '√3')} ≈ 2,31 m`)] },
       { say: 'A háromszög területe 4-szer 4 per gyök 3 osztva 2-vel, az 8 per gyök 3, körülbelül 4,62 négyzetméter.',
-        show: sor('purple', '7', nt(`T₂ = ${tort(1, 2)} · 4 · ${tort(4, '√3')} = ${tort(8, '√3')} ≈ 4,62 m²`)) },
+        show: [lev('T₂', `${tort(1, 2)} · 4 · ${tort(4, '√3')}`, 'háromszög', { uj: true }), lev('', `${tort(8, '√3')} ≈ 4,62 m²`)] },
       { say: 'Az egyenlő magasság nem véletlen: a csúcs mindhárom eresztől 2 méterre van felülnézetben, ezért ez a sík is 30 fokos.', show: telj(ELL('az A vetülete mindhárom eresztől 2 m-re van ⟶ egyenlő magasságok')) },
     ] },
     // 10
     { kicker: '3. feladat', title: '3. megoldás: a cserepek száma', steps: [
-      { say: 'A teljes felület két trapéz és két háromszög: kétszer 28 per gyök 3, az 56 per gyök 3, körülbelül 32,33 négyzetméter.', show: sor('blue', '8', nt(`2(T₁ + T₂) = ${tort(56, '√3')} ≈ 32,33 m²`)) },
-      { say: 'Erre 32,33-szor 30, körülbelül 970 cserép kerül.', show: sor('green', '9', '32,33 · 30 ≈ 970 cserép kerül a tetőre') },
-      { say: 'És most a csapda! A 8 százalék a megvásárolt mennyiségre vonatkozik. A 970 tehát a vásárolt cserép 92 százaléka: 970-et 0,92-vel osztani kell.', show: sor('amber', '10', nt(`a vásárolt 92%-a = 970   ⟶   ${tort(970, '0,92')} ≈ 1054,3`)) },
+      { say: 'A teljes felület két trapéz és két háromszög: kétszer 20 plusz 8 per gyök 3, vagyis kétszer 28 per gyök 3. Ez 56 per gyök 3, körülbelül 32,33 négyzetméter.', show: [lev('2(T₁ + T₂)', `2 · (${tort(20, '√3')} + ${tort(8, '√3')})`), lev('', `${tort(56, '√3')} ≈ 32,33 m²`)] },
+      { say: 'Erre 32,33-szor 30, körülbelül 970 cserép kerül.', show: lev('a tetőre kerül', '32,33 · 30 ≈ 970 db', '30 db / m²', { uj: true }) },
+      { say: 'És most a csapda! A 8 százalék a megvásárolt mennyiségre vonatkozik. Legyen a vásárolt cserép x darab. Ennek a 92 százaléka kerül a tetőre: 0,92x egyenlő 970. Osztunk 0,92-vel: az x körülbelül 1054,3.', show: [lev('0,92x', '970', ': 0,92', { uj: true }), lev('x', '1054,3', 'a vásárolt cserép', { jel: '≈' })] },
       { say: 'Fölfelé kerekítünk, mert 1054 már kevés: 1055 darab cserepet kell venni.', show: valasz('<b>1055</b> darab cserép') },
       { say: 'Ha 1048 jött ki, akkor 1,08-dal szoroztál. Az a 970-nek a 8 százaléka, nem a vásárolt mennyiségnek!', show: [jegyzet('970 · 1,08 ≈ 1048 <b>hibás</b>: a 8% a megvásárolt mennyiségé!'), pontok('T₁-ig: 4 + AD: 2 + AE: 1 + T₂: 1 + felület: 1 + 970: 1 + 1055: 1 = 11 pont')] },
       { say: 'A feladat a) részét, a csapadékot a hordókban, a 7.2-es emelt feladatvideóban oldottuk meg.', show: sor('indigo', '↺', 'a) rész, az esővíz: a 7.2-es emelt feladatvideóban') },
@@ -181,38 +183,45 @@ module.exports = {
     // 12
     { kicker: '4. feladat', title: '4. megoldás: egy átfogó, három befogó', steps: [
       { say: 'Mindhárom lapnál derékszögű háromszöget kapsz, és mindig a d testátló az átfogó. Az alaplapnál a szöggel szemben a c él van.',
-        show: [TR('t', F4, 'az a, b, c élű téglatest az AG testátlóval', 560), cs('t', { mutat: ['a'] }), sor('amber', '1', nt(`alaplap:   sin α = ${tort('c', 'd')}`))] },
-      { say: 'Az elülső lapnál a b, a bal oldalinál az a él.', show: [cs('t', { rejt: ['a'], mutat: ['b', 'c'] }), sor('green', '2', nt(`elülső lap: sin β = ${tort('b', 'd')},   bal lap: sin γ = ${tort('a', 'd')}`))] },
-      { say: 'a) A négyzetösszeg a négyzet plusz b négyzet plusz c négyzet osztva d négyzettel. A számláló éppen d négyzet, tehát az összeg 1.',
-        show: sor('purple', 'a', nt(`${tort('a² + b² + c²', 'd²')} = ${tort('d²', 'd²')} = 1`)) },
-      { say: 'b) 45 foknál a négyzet egy ketted, 60 foknál háromnegyed. Ez együtt már 1,25, több, mint 1. Nem lehet!',
-        show: valasz(nt(`b) ${tort(1, 2)} + ${tort(3, 4)} &gt; 1,   <b>nem lehet</b>`)) },
-      { say: 'c) Egy ketted plusz egy negyed az háromnegyed, a harmadikra egy negyed marad. A szinusz egy ketted, a szög 30 fok.',
-        show: [valasz(nt(`c) sin²γ = 1 − ${tort(1, 2)} − ${tort(1, 4)} = ${tort(1, 4)},   γ = <b>30°</b>`)), telj(jegyzet('Tipikus hiba: 180°-ra vagy 90°-ra kiegészíteni. Ez nem egy háromszög három szöge!'))] },
+        show: [TR('t', F4, 'az a, b, c élű téglatest az AG testátlóval', 560), cs('t', { mutat: ['a'] }), szl(390)('sin α', tort('c', 'd'), 'alaplap')] },
+      { say: 'Az elülső lapnál a b, a bal oldalinál az a él.', show: [cs('t', { rejt: ['a'], mutat: ['b', 'c'] }), szl(390)('sin β', tort('b', 'd'), 'elülső lap'), szl(390)('sin γ', tort('a', 'd'), 'bal oldali lap')] },
+      { say: 'a) Emeld négyzetre és add össze mindhármat! Az összeg c négyzet plusz b négyzet plusz a négyzet osztva d négyzettel. A számláló éppen d négyzet, tehát az összeg 1.',
+        show: [szl(390)('sin²α + sin²β + sin²γ', tort('c² + b² + a²', 'd²'), '', { uj: true }), szl(390)('', `${tort('d²', 'd²')} = 1`, 'a² + b² + c² = d²')] },
+      { say: 'Ezt az összefüggést használjuk a következő két kérdésnél is.', show: telj(valasz(nt('a) sin²α + sin²β + sin²γ = <b>1</b>'))) },
     ] },
     // 13
+    { kicker: '4. feladat', title: '4. megoldás: lehet-e, és mennyi a harmadik?', steps: [
+      { say: 'b) A 45 fok szinuszának a négyzete egy ketted, a 60 foké háromnegyed. Ez együtt már 1,25, több, mint 1. Nem lehet!',
+        show: [TR('t', F4, 'az a, b, c élű téglatest az AG testátlóval', 560), szl(330)('sin²45° + sin²60°', `${tort(1, 2)} + ${tort(3, 4)}`), szl(330)('', '1,25', '&gt; 1'), valasz('b) <b>nem lehet</b>')] },
+      { say: 'c) A 45 foknál egy ketted, a 30 foknál egy negyed a négyzet. Egy ketted plusz egy negyed plusz szinusz négyzet gamma egyenlő 1. Kivonunk háromnegyedet: a szinusz négyzet gamma egy negyed.',
+        show: [szl(330)(`${tort(1, 2)} + ${tort(1, 4)} + sin²γ`, '1', `− ${tort(3, 4)}`), szl(330)('sin²γ', tort(1, 4), '√   (sin γ &gt; 0)')] },
+      { say: 'Gyököt vonunk. A gamma hegyesszög, tehát a szinusza pozitív: egy ketted. A szög 30 fok.',
+        show: [szl(330)('sin γ', tort(1, 2)), valasz('c) γ = <b>30°</b>')] },
+      { say: 'A tipikus hiba: 180 vagy 90 fokra egészítik ki a két szöget. Ez nem egy háromszög három szöge!', show: telj(jegyzet('Tipikus hiba: 180°-ra vagy 90°-ra kiegészíteni. Ez nem egy háromszög három szöge!')) },
+    ] },
+    // 14
     { kicker: '5. feladat', title: 'Háromoldalú gúla', steps: [
       KARTYA('Az ötödik gyakorló feladat. Egy szabályos háromoldalú gúla alapéle 12 centi, az oldalélei 45 fokos szöget zárnak be az alaplappal. a) Milyen magas a gúla? b) Mekkora az oldallapok és az alaplap hajlásszöge?',
         5, 2, GY, undefined, 'Egy szabályos háromoldalú gúla alapéle 12 cm, az oldalélei 45°-os szöget zárnak be az alaplappal.\na) Milyen magas a gúla?\nb) Mekkora az oldallapok és az alaplap hajlásszöge?'),
     ] },
-    // 14
+    // 15
     { kicker: '5. feladat', title: '5. megoldás: súlypont és harmadolás', steps: [
       { say: 'Az S vetülete az alap középpontja, az O. Szabályos háromszögben ez a súlypont is. Az alap magassága 6 gyök 3, ennek a kétharmada az OC: 4 gyök 3.',
-        show: [TR('g', F5, 'szabályos háromoldalú gúla, alapél 12', 560), sor('green', '1', nt(`OC = ${tort(2, 3)} · 6√3 = 4√3 ≈ 6,93 cm`))] },
-      { say: 'a) A COS háromszögben 45 fok van, tehát egyenlő szárú: a magasság is 4 gyök 3, körülbelül 6,93 centi.',
-        show: [cs('g', { mutat: ['a'] }), valasz(nt('a) SO = OC = 4√3 ≈ <b>6,93 cm</b>'))] },
-      { say: 'b) Az oldallaphoz az AB él F felezőpontja kell. Az OF az alap magasságának harmada, 2 gyök 3.',
-        show: [cs('g', { rejt: ['a'], mutat: ['b'] }), sor('red', '2', nt(`OF = ${tort(1, 3)} · 6√3 = 2√3,   SF ⊥ AB`))] },
-      { say: 'A tangens 4 gyök 3 per 2 gyök 3, pontosan 2. A szög 63,4 fok.', show: valasz(nt(`b) tg β = ${tort('4√3', '2√3')} = 2   ⟶   β ≈ <b>63,4°</b>`)) },
+        show: [TR('g', F5, 'szabályos háromoldalú gúla, alapél 12', 560), lev('OC', `${tort(2, 3)} · 6√3`, 'súlypont'), lev('', '4√3 ≈ 6,93 cm')] },
+      { say: 'a) A COS háromszögben a tangens 45 fok SO per OC, és ez 1. Szorzunk OC-vel: a magasság egyenlő az OC-vel, tehát ez is 4 gyök 3, körülbelül 6,93 centi.',
+        show: [cs('g', { mutat: ['a'] }), lev(tort('SO', 'OC'), 'tg 45° = 1', '· OC', { uj: true }), lev('SO', 'OC = 4√3'), valasz(nt('a) SO ≈ <b>6,93 cm</b>'))] },
+      { say: 'b) Az oldallaphoz az AB él F felezőpontja kell, mert az SF merőleges az AB-re. Az OF az alap magasságának harmada, 2 gyök 3.',
+        show: [cs('g', { rejt: ['a'], mutat: ['b'] }), lev('OF', `${tort(1, 3)} · 6√3 = 2√3`, 'SF ⊥ AB')] },
+      { say: 'A tangens SO per OF, vagyis 4 gyök 3 per 2 gyök 3, pontosan 2. A szög 63,4 fok.', show: [lev('tg β', `${tort('SO', 'OF')} = ${tort('4√3', '2√3')}`), lev('', '2'), valasz('b) β ≈ <b>63,4°</b>')] },
       { say: 'Az alapél ki is esik: a b) válasz minden ilyen gúlában 63,4 fok. A tipikus hiba a kétharmad és az egyharmad felcserélése.',
         show: telj(jegyzet('Csúcshoz ⅔, élhez ⅓: a súlypont a csúcstól van messzebb!')) },
     ] },
-    // 15
+    // 16
     { kicker: '6. feladat', title: 'Két kitérő lapátló', steps: [
       KARTYA('A hatodik nehezebb. Az a élű ABCDEFGH kockában az AF és a BG lapátló kitérő. a) Mekkora a hajlásszögük? b) Milyen messze vannak egymástól? A b)-nél segítség: az EC testátló merőleges az AFH és a BDG síkra is.',
         6, 3, GY, undefined, 'Az a élű ABCDEFGH kockában az AF és a BG lapátló kitérő.\na) Mekkora a hajlásszögük?\nb) Milyen messze vannak egymástól?\nSegítség: az EC testátló merőleges az AFH és a BDG síkra is.'),
     ] },
-    // 16
+    // 17
     { kicker: '6. feladat', title: '6. megoldás: eltolás, párhuzamos síkok', steps: [
       { say: 'a) Told el a BG-t az A pontba! Az ABGH téglalap, tehát a BG párhuzamos az AH-val.', show: [TR('k', F6, 'a élű kocka, az AF és a BG lapátló kiemelve', 500), sor('red', '1', 'BG ∥ AH')] },
       { say: 'Az AF és az AH szögét már ismered a fejtörőből: 60 fok.', show: [cs('k', { mutat: ['e'] }), valasz('a) az AFH szabályos ⟶ <b>60°</b>')] },
@@ -222,36 +231,37 @@ module.exports = {
         show: sor('green', '3', 'EC ⊥ BD és EC ⊥ BG ⟶ EC ⊥ BDG') },
       { say: 'A keresett távolság tehát az a darab, amit a két sík az EC testátlóból kivág.', show: telj(eredmeny('távolság = a testátló két sík közti darabja')) },
     ] },
-    // 17
+    // 18
     { kicker: '6. feladat', title: '6. megoldás: az átlós síkmetszet', steps: [
       { say: 'Rajzold ki síkban az ACGE téglalapot! Az AFH síkból az AK szakasz látszik, ahol a K a felső lap középpontja, a BDG síkból pedig a GO.',
-        show: [TR('m', F6B, 'az ACGE téglalap, benne az EC átló, az AK és a GO szakasz', 580), sor('blue', '4', nt('AE = a,   AC = a√2'))] },
-      { say: 'Az AXC és a KXE háromszög hasonló, az AC kétszerese az EK-nak. Ezért az X az EC-t 1 a 2-höz osztja: EX a testátló harmada.',
-        show: [cs('m', { mutat: ['x'] }), sor('purple', '5', nt(`EK : AC = 1 : 2   ⟶   EX = ${tort(1, 3)}EC`))] },
-      { say: 'A másik végén ugyanez igaz: a CY is harmad. Középen is egyharmad marad.', show: [cs('m', { mutat: ['d'] }), sor('red', '6', nt(`CY = ${tort(1, 3)}EC   ⟶   XY = ${tort(1, 3)}EC`))] },
-      { say: 'A testátló a gyök 3, a harmada a per gyök 3, körülbelül 0,58a.', show: valasz(nt(`b) ${tort('a√3', 3)} = ${tort('a', '√3')} ≈ <b>0,58a</b>`)) },
+        show: [TR('m', F6B, 'az ACGE téglalap, benne az EC átló, az AK és a GO szakasz', 580), sor('blue', '•', nt('AE = a,   AC = a√2'))] },
+      { say: 'Az AXC és a KXE háromszög hasonló, az AC kétszerese az EK-nak. Ezért az EX is úgy aránylik az XC-hez, mint 1 a 2-höz: az EX a testátló harmada.',
+        show: [cs('m', { mutat: ['x'] }), lev('EX : XC', '1 : 2', 'EK : AC = 1 : 2'), lev('EX', `${tort(1, 3)} EC`)] },
+      { say: 'A másik végén ugyanez igaz: a CY is harmad. Az XY az, ami az EC-ből megmarad: a középső harmad.', show: [cs('m', { mutat: ['d'] }), lev('CY', `${tort(1, 3)} EC`, 'ugyanígy'), lev('XY', 'EC − EX − CY', '', { uj: true }), lev('', `${tort(1, 3)} EC`)] },
+      { say: 'A testátló a gyök 3, a harmada a per gyök 3, körülbelül 0,58a.', show: [lev('', `${tort('a√3', 3)} = ${tort('a', '√3')}`, 'EC = a√3'), valasz(nt('b) XY ≈ <b>0,58a</b>'))] },
       { say: 'Ellenőrzés: a távolságnak kisebbnek kell lennie, mint a B pont és az AF egyenes távolsága, ami 0,71a. 0,58 kisebb, mint 0,71. A tipikus hiba: ezt a 0,71a-t adják meg válasznak.',
         show: [telj(ELL('0,58a &lt; 0,71a (a B pont és az AF távolsága)')), telj(jegyzet('Egy pont távolsága az egyenestől még nem a két kitérő egyenes távolsága!'))] },
     ] },
-    // 18
+    // 19
     { kicker: '7. feladat', title: 'Bizonyítás: merőleges szemközti élek', steps: [
       KARTYA('A hetedik egy bizonyítás. Az ABCD tetraéderben az AD él merőleges a BC-re, a BD él pedig az AC-re. a) Igazold, hogy a CD él is merőleges az AB-re! b) Igazold, hogy a D-ből induló testmagasság talppontja az ABC háromszög magasságpontja!',
         7, 3, GY, undefined, 'Az ABCD tetraéderben AD ⊥ BC és BD ⊥ AC.\na) Igazold, hogy CD ⊥ AB is teljesül!\nb) Igazold, hogy a D csúcsból induló testmagasság talppontja az ABC háromszög magasságpontja!'),
     ] },
-    // 19
+    // 20
     { kicker: '7. feladat', title: '7. megoldás: vektorok és egy jó sík', steps: [
       { say: 'a) Mutasson a D-ből az A-ba, a B-be és a C-be az a, b és c vektor. A két feltétel: a-szor c mínusz b nulla, és b-szer c mínusz a is nulla.',
-        show: [TR('t', F7, 'az ABCD tetraéder', 520), cs('t', { mutat: ['v'] }), sor('blue', '1', '<b>a</b>(<b>c</b> − <b>b</b>) = 0   és   <b>b</b>(<b>c</b> − <b>a</b>) = 0')] },
-      { say: 'Felbontva: ac egyenlő ab, és bc is egyenlő ab. Tehát ac egyenlő bc, vagyis c-szer b mínusz a nulla. Ez éppen azt jelenti, hogy a CD merőleges az AB-re.',
-        show: sor('purple', 'a', '<b>ac</b> = <b>ab</b> = <b>bc</b>\n⟶ <b>c</b>(<b>b</b> − <b>a</b>) = 0 ⟶ CD ⊥ AB') },
+        show: [TR('t', F7, 'az ABCD tetraéder', 520), cs('t', { mutat: ['v'] }), lev('<b>a</b>(<b>c</b> − <b>b</b>)', '0', 'AD ⊥ BC'), lev('<b>b</b>(<b>c</b> − <b>a</b>)', '0', 'BD ⊥ AC')] },
+      { say: 'Bontsd fel a zárójeleket! Az elsőből ac egyenlő ab, a másodikból bc egyenlő ab.', show: [lev('<b>ac</b>', '<b>ab</b>', 'az elsőből', { uj: true }), lev('<b>bc</b>', '<b>ab</b>', 'a másodikból')] },
+      { say: 'A két jobb oldal ugyanaz, tehát bc egyenlő ac. Kivonjuk az ac-t, és kiemeljük a c-t: c-szer b mínusz a egyenlő nulla. Ez éppen azt jelenti, hogy a CD merőleges az AB-re.',
+        show: [lev('<b>bc</b>', '<b>ac</b>', '− <b>ac</b>', { uj: true }), lev('<b>c</b>(<b>b</b> − <b>a</b>)', '0', 'a) CD ⊥ AB')] },
       { say: 'b) Legyen a talppont M. A DM merőleges az alaplapra, így a BC-re is. A BC az AD-re is merőleges, a feltétel szerint.',
-        show: [cs('t', { rejt: ['v'], mutat: ['m'] }), sor('green', '2', 'BC ⊥ DM és BC ⊥ AD\n⟶ BC ⊥ ADM sík')] },
+        show: [cs('t', { rejt: ['v'], mutat: ['m'] }), sor('green', '•', 'BC ⊥ DM és BC ⊥ AD\n⟶ BC ⊥ ADM sík')] },
       { say: 'A BC tehát merőleges az ADM síkra, és így az AM-re is. Az M rajta van az A-ból induló magasságvonalon. Ugyanígy a B-ből indulón is, tehát M a magasságpont.',
         show: sor('green', 'b', 'BC ⊥ AM, ugyanígy AC ⊥ BM\n⟶ M a magasságpont') },
       { say: 'A b) rész lényege a három merőleges tételének megfordítása. A tipikus hiba, hogy szabályos tetraédert rajzolnak, és abból olvassák le a választ. Az állítás minden ilyen tetraéderre szól!',
         show: telj(jegyzet('Ne feltételezd, hogy szabályos: csak a megadott merőlegességeket használd!')) },
     ] },
-    // 20
+    // 21
     { kicker: 'Zárás', title: 'Összegzés és házi kihívás', steps: [
       { say: 'Mit vigyél magaddal? A síkok szögénél a metszésvonalra merőlegesen vágj, a kitérő egyeneseket pedig tedd párhuzamos síkokba.', show: [TR('g', F8, 'négyzet alapú gúla, minden éle egyenlő', 420), sor('blue', '1', 'két sík szöge: vágj merőlegesen a metszésvonalra'), sor('purple', '2', 'kitérő egyenesek: párhuzamos síkok')] },
       { say: 'Volt még két ilyen részfeladat az érettségin. A kocka ABG háromszögének beírt körét a 11.2-es, a téglatest csúcshármasait a 2.3-as emelt feladatvideóban találod.',

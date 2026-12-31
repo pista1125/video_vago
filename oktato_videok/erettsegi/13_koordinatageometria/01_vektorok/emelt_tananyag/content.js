@@ -2,8 +2,8 @@
 // Forrás: skillup-academy/src/components/math/graduation/topics/13-koordinatageometria-vektorok/01-vektorok (theory.tsx, examples.tsx); weboldal-kulcs: e-vektorok.
 // Csak elmélet és kidolgozott minták; a hivatalos érettségi feladat (2020. máj. 7. b)) és a gyakorló feladatok a párjában vannak: ../emelt_feladatmegoldas.
 // Visszautalás: alapműveletek – 13.1 közép; a koszinusztétel vektoros bizonyítása – 12.3 E; a magasságpont elemi bizonyítása – 11.2 E.
-// Az osztópont és a súlypont koordinátái a 13.2-ben. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17. Ábrák: ../abrak131.js és ../../koordgeo.js.
-const { sor, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
+// Az osztópont és a súlypont koordinátái a 13.2-ben. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 19. Ábrák: ../abrak131.js és ../../koordgeo.js.
+const { sor, lev, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
 const G = require('../../koordgeo');
 const { sik, ter, kocka, testElek, vet, AV, V, kk, pt } = require('../abrak131');
 
@@ -71,6 +71,8 @@ const F13 = ter({ x: [-0.9, 15], y: [-1.1, 5.5], W: 700, P: TT(12, 4, 3) }, [
 // 14. kocka: két testátló és a BD lapátló
 const F14 = kocka([{ t: 'vektor', k: 'bd', r: true, a: 'B', b: 'D', szin: 'green' }, { t: 'vektor', a: 'A', b: 'G', szin: 'purple', w: 8 }, { t: 'vektor', k: 'bh', r: true, a: 'B', b: 'H', szin: 'red', w: 8 }], 4, 520);
 
+const jh = (s) => `<span style="white-space:nowrap;margin-right:-400px">${s}</span>`;
+
 module.exports = {
   id: 'erettsegi_13_1_emelt_vektorok',
   course: 'Érettségi · Emelt szint · 13. Vektorok és koordinátageometria',
@@ -112,9 +114,15 @@ module.exports = {
     // 4
     { kicker: 'Felbontás', title: 'Felbontás koordinátákkal', steps: [
       { say: 'Koordinátákkal ez egy egyenletrendszer. Bontsd fel a v 1; 8 vektort az a 2; 1 és a b mínusz 1; 2 irányára!',
-        show: [GR('k', F4, 'az a(2; 1), a b(−1; 2) és a v(1; 8) vektor', 450), sor('blue', '1', `λ · ${kk(2, 1)} + μ · ${kk(-1, 2)} = ${kk(1, 8)}`)] },
-      { say: 'Az első koordinátákból 2 lambda mínusz mű egyenlő 1, a másodikakból lambda plusz 2 mű egyenlő 8.', show: sor('blue', '2', '2λ − μ = 1   és   λ + 2μ = 8') },
-      { say: 'Az elsőből mű egyenlő 2 lambda mínusz 1. Behelyettesítve 5 lambda mínusz 2 egyenlő 8, tehát lambda 2, mű pedig 3.', show: sor('purple', '3', 'μ = 2λ − 1   ⟶   5λ − 2 = 8<br>λ = 2,   μ = 3') },
+        show: [GR('k', F4, 'az a(2; 1), a b(−1; 2) és a v(1; 8) vektor', 450), sor('blue', '•', `λ · ${kk(2, 1)} + μ · ${kk(-1, 2)} = ${kk(1, 8)}`)] },
+      { say: 'Az első koordinátákból 2 lambda mínusz mű egyenlő 1, a másodikakból lambda plusz 2 mű egyenlő 8.',
+        show: [lev('2λ − μ', '1'), lev('λ + 2μ', '8')] },
+      { say: 'Az elsőt rendezem mű-re: hozzáadok mű-t, és kivonok 1-et. 2 lambda mínusz 1 egyenlő mű.',
+        show: [lev('2λ − μ', '1', '+ μ,  − 1', { uj: true }), lev('2λ − 1', 'μ')] },
+      { say: 'Ezt beírom a másodikba, zárójelben: lambda plusz 2-szer 2 lambda mínusz 1 egyenlő 8. Összevonva 5 lambda mínusz 2 egyenlő 8.',
+        show: [lev('λ + 2(2λ − 1)', '8', 'zárójelbontás', { uj: true, tone: 'purple' }), lev('5λ − 2', '8', '+ 2', { tone: 'purple' })] },
+      { say: '5 lambda egyenlő 10, tehát lambda egyenlő 2. A mű pedig 2-ször 2 mínusz 1, az 3.',
+        show: [lev('5λ', '10', ': 5', { tone: 'purple' }), lev('λ', '2', null, { tone: 'purple' }), lev('μ', '2 · 2 − 1 = 3', null, { tone: 'purple' })] },
       { say: 'Vagyis v egyenlő 2a plusz 3b. Az ábrán: két a lépés, aztán három b lépés, és ott vagy a v végén.', show: [cs('k', { mutat: ['r'] }), valasz(`${V('v')} = <b>2a + 3b</b>`)] },
       { say: 'Ellenőrzés: 4 mínusz 3 az 1, 2 plusz 6 az 8.', show: ELL(`${kk(4, 2)} + ${kk(-3, 6)} = ${kk(1, 8)}`) },
     ] },
@@ -124,11 +132,21 @@ module.exports = {
         show: kiemelt('purple', 'Együtthatók összehasonlítása', `λ₁${V('a')} + μ₁${V('b')} = λ₂${V('a')} + μ₂${V('b')}   ⟺   λ₁ = λ₂  és  μ₁ = μ₂   (${V('a')} ∦ ${V('b')})`) },
       { say: 'Miért igaz? Rendezz át: a lambdák különbsége szorozva a-val egyenlő a műk különbsége szorozva b-vel.', show: sor('blue', '1', `(λ₁ − λ₂)${V('a')} = (μ₂ − μ₁)${V('b')}`) },
       { say: 'A bal oldal a-val, a jobb oldal b-vel párhuzamos. Az a és a b nem párhuzamos, ezért ez csak úgy lehet, ha mindkét oldal nullvektor.', show: sor('blue', '2', `bal: ∥ ${V('a')},   jobb: ∥ ${V('b')}   ⟶   mindkettő ${V('0')},   az együtthatók is 0`) },
-      { say: 'Egy vektoregyenletből így két számegyenlet lesz. Például ha x plusz y-szor a plusz 7b egyenlő 5a plusz 3x mínusz 2y-szor b, akkor x plusz y egyenlő 5, és 3x mínusz 2y egyenlő 7.',
-        show: sor('purple', '3', `(x + y)${V('a')} + 7${V('b')} = 5${V('a')} + (3x − 2y)${V('b')}   ⟶   x + y = 5,   3x − 2y = 7`) },
-      { say: 'Ennek a megoldása 3,4 és 1,6. Ez lesz a bizonyítások egyik fő eszköze.', show: valasz('x = <b>3,4</b>,   y = <b>1,6</b>') },
     ] },
     // 6
+    { kicker: 'Felbontás', title: 'Együtthatók összehasonlítása: egy példa', steps: [
+      { say: 'Egy vektoregyenletből így két számegyenlet lesz. Nézd ezt a példát!',
+        show: sor('purple', '•', `(x + y)${V('a')} + 7${V('b')} = 5${V('a')} + (3x − 2y)${V('b')}`) },
+      { say: 'Az a együtthatói: x plusz y egyenlő 5. A b együtthatói: 3x mínusz 2y egyenlő 7.',
+        show: [lev('x + y', '5', `az ${V('a')} együtthatói`), lev('3x − 2y', '7', `a ${V('b')} együtthatói`)] },
+      { say: 'Az elsőből y egyenlő 5 mínusz x. Beírom a másodikba: 3x mínusz 2-ször, zárójel, 5 mínusz x, egyenlő 7.',
+        show: [lev('y', '5 − x', null, { uj: true }), lev('3x − 2(5 − x)', '7', 'zárójelbontás')] },
+      { say: 'Összevonva 5x mínusz 10 egyenlő 7. Hozzáadok 10-et: 5x egyenlő 17, x egyenlő 3,4.',
+        show: [lev('5x − 10', '7', '+ 10'), lev('5x', '17', ': 5'), lev('x', '3,4')] },
+      { say: 'Az y pedig 5 mínusz 3,4, az 1,6. Az együtthatók összehasonlítása lesz a bizonyítások egyik fő eszköze.',
+        show: valasz('x = <b>3,4</b>,   y = 5 − 3,4 = <b>1,6</b>') },
+    ] },
+    // 7
     { kicker: 'Szakaszarány', title: 'Kétféle út ugyanahhoz a ponthoz', steps: [
       { say: 'Az ABCD paralelogrammában F a BC oldal felezőpontja. Az AF szakasz a BD átlót a P pontban metszi. Milyen arányban osztják egymást?',
         show: [GR('p', F6, 'az ABCD paralelogramma, F a BC felezőpontja, P az AF és a BD metszéspontja', 640), sor('blue', '1', `${AV('AB')} = ${V('a')},   ${AV('AD')} = ${V('b')}`)] },
@@ -139,15 +157,19 @@ module.exports = {
       { say: 'Rendezve az együtthatók szerint: 1 mínusz mű-ször a plusz mű-ször b.', show: sor('green', '4', `${AV('AP')} = (1 − μ)${V('a')} + μ${V('b')}`) },
       { say: 'Ugyanaz a vektor, kétféle felírás. Jöhet az együtthatók összehasonlítása!', show: telj(jegyzet(`Ugyanaz az ${AV('AP')} ⟶ az ${V('a')}-k és a ${V('b')}-k együtthatója is egyenlő!`)) },
     ] },
-    // 7
+    // 8
     { kicker: 'Szakaszarány', title: 'Az arány kiszámítása', steps: [
-      { say: 'Az a együtthatói: lambda egyenlő 1 mínusz mű. A b együtthatói: lambda per 2 egyenlő mű.', show: [GR('p', F6, 'az ABCD paralelogramma a P ponttal', 640), cs('p', { mutat: ['ap', 'bp'] }), sor('blue', '1', `λ = 1 − μ   és   ${tort('λ', 2)} = μ`)] },
-      { say: 'Ebből lambda egyenlő 1 mínusz lambda per 2, tehát lambda kétharmad, mű pedig egyharmad.', show: sor('purple', '2', `λ = ${tort(2, 3)},   μ = ${tort(1, 3)}`) },
+      { say: 'Az a együtthatói: lambda egyenlő 1 mínusz mű. A b együtthatói: lambda per 2 egyenlő mű.',
+        show: [GR('p', F6, 'az ABCD paralelogramma a P ponttal', 640), cs('p', { mutat: ['ap', 'bp'] }), lev('λ', '1 − μ'), lev(tort('λ', 2), 'μ')] },
+      { say: 'A mű helyére lambda per 2-t írok az elsőbe: lambda egyenlő 1 mínusz lambda per 2. Szorzok 2-vel: 2 lambda egyenlő 2 mínusz lambda.',
+        show: [lev('λ', `1 − ${tort('λ', 2)}`, '· 2', { uj: true, tone: 'purple' }), lev('2λ', '2 − λ', '+ λ', { tone: 'purple' })] },
+      { say: 'Hozzáadok lambdát: 3 lambda egyenlő 2, vagyis lambda egyenlő kétharmad. A mű ennek a fele, egyharmad.',
+        show: [lev('3λ', '2', ': 3', { tone: 'purple' }), lev('λ', tort(2, 3), null, { tone: 'purple' }), lev('μ', tort(1, 3), null, { tone: 'purple' })] },
       { say: 'AP az AF kétharmada, így AP úgy aránylik PF-hez, mint 2 az 1-hez. BP a BD egyharmada, tehát BP és PD aránya 1 a 2-höz.',
         show: [valasz('AP : PF = <b>2 : 1</b>'), valasz('BP : PD = <b>1 : 2</b>')] },
       { say: 'A recept mindig ugyanaz: két alapvektor, két út, ismeretlen arányszámok, együtthatók összehasonlítása.', show: telj(eredmeny('2 alapvektor ⟶ 2 út ⟶ együtthatók egyenlők')) },
     ] },
-    // 8
+    // 9
     { kicker: 'Skaláris szorzat', title: 'Melyik szabály marad érvényben?', steps: [
       { say: 'A skaláris szorzatra nem minden szorzási szabály vihető át. Nézzünk négy állítást, te is dönts! Az első: a tényezők felcserélhetők. A két hossz és a szög ugyanaz marad, tehát ez igaz.',
         show: igaz(`${V('a')} · ${V('b')} = ${V('b')} · ${V('a')}`) },
@@ -157,17 +179,17 @@ module.exports = {
       { say: 'A negyedik: ha a szorzat nulla, akkor az egyik tényező nullvektor. Gondolj két merőleges vektorra! A szorzatuk nulla, pedig egyik sem nullvektor. Hamis.', show: hamis(`${V('a')} · ${V('b')} = 0   ⟶   ${V('a')} = ${V('0')} vagy ${V('b')} = ${V('0')}`) },
       { say: 'A legfontosabb új eszköz: ha egy vektort önmagával szorzol, a szög nulla fok, ezért a hossz négyzetét kapod.', show: kiemelt('purple', 'Skaláris négyzet', `${N(V('a'))} = ${V('a')} · ${V('a')} = ${N(H('a'))}      ⟶      ${N(`|${V('a')} + ${V('b')}|`)} = ${N(H('a'))} + 2${V('a')} · ${V('b')} + ${N(H('b'))}`) },
     ] },
-    // 9
+    // 10
     { kicker: 'Skaláris szorzat', title: 'Hossz koordináták nélkül', steps: [
       { say: 'Az a hossza 3, a b hossza 2, a szögük 120 fok. Milyen hosszú a 2a plusz 3b vektor? Koordináták nincsenek!',
         show: [GR('h', F9, 'az a és a b vektor, hajlásszögük 120 fok', 560), cs('h', { mutat: ['sz'] }), sor('blue', '1', `${H('a')} = 3,   ${H('b')} = 2,   γ = 120°`)] },
       { say: 'Először a skaláris szorzat: 3-szor 2-ször mínusz egy ketted, az mínusz 3.', show: sor('blue', '2', `${V('a')} · ${V('b')} = 3 · 2 · (−${tort(1, 2)}) = −3`) },
-      { say: 'A trükk: a hossz négyzetét számold! 4-szer a négyzet, plusz 12-szer a szorzat, plusz 9-szer b négyzet.', show: [cs('h', { mutat: ['n', 'o'] }), sor('purple', '3', `(2${V('a')} + 3${V('b')})<sup>2</sup> = 4${N(V('a'))} + 12${V('a')} · ${V('b')} + 9${N(V('b'))}`)] },
-      { say: 'Behelyettesítve 36 mínusz 36 plusz 36, az 36. A hossz tehát 6.', show: [sor('purple', '4', '= 4 · 9 + 12 · (−3) + 9 · 4 = 36'), valasz(`|2${V('a')} + 3${V('b')}| = <b>6</b>`)] },
+      { say: 'A trükk: a hossz négyzetét számold! 4-szer a négyzet, plusz 12-szer a szorzat, plusz 9-szer b négyzet.', show: [cs('h', { mutat: ['n', 'o'] }), lev(`(2${V('a')} + 3${V('b')})<sup>2</sup>`, jh(`4${N(V('a'))} + 12${V('a')}${V('b')} + 9${N(V('b'))}`))] },
+      { say: 'Behelyettesítve 36 mínusz 36 plusz 36, az 36. A hossz tehát 6.', show: [lev('', jh('4 · 9 + 12 · (−3) + 9 · 4')), lev('', '36', '√'), valasz(`|2${V('a')} + 3${V('b')}| = <b>6</b>`)] },
       { say: 'Az ábrán is stimmel: a 2a és a 3b is 6 hosszú, 120 fokos szöggel, így az összegük két szabályos háromszögből álló rombusz átlója. A tipikus hiba: egyszerűen összeadják a hosszakat, és 12-t írnak.',
         show: telj(jegyzet('Vektorösszeg hossza: emeld <b>négyzetre</b>, a végén gyök!   Nem 6 + 6 = 12.')) },
     ] },
-    // 10
+    // 11
     { kicker: 'Bizonyítás', title: 'Thalész tétele két sorban', steps: [
       { say: 'Bizonyítsuk be Thalész tételét vektorokkal! Az O a kör középpontja, AB az átmérő, P a körvonal egy másik pontja. Az O-ból B-be mutasson az r, a P-be a p vektor.',
         show: [GR('t', F10, 'kör O középponttal, AB átmérővel és a P kerületi ponttal', 520), sor('blue', '1', `${AV('OB')} = ${V('r')},   ${AV('OP')} = ${V('p')},   ${H('r')} = ${H('p')}`)] },
@@ -178,7 +200,7 @@ module.exports = {
       { say: 'Ugyanez az azonosság bizonyítja, hogy a rombusz átlói merőlegesek: a két átló a plusz b és a mínusz b, és az oldalak egyenlők.',
         show: telj(eredmeny(`Rombusz: (${V('a')} + ${V('b')}) · (${V('a')} − ${V('b')}) = ${N(H('a'))} − ${N(H('b'))} = 0`)) },
     ] },
-    // 11
+    // 12
     { kicker: 'Bizonyítás', title: 'A magasságvonalak egy pontban metszik egymást', steps: [
       { say: 'Legyen M az A-ból és a B-ből induló magasságvonal metszéspontja. Azt kell belátni, hogy a harmadik is átmegy rajta. A jó ötlet: minden vektor az M-ből induljon!',
         show: [GR('m', F11, 'az ABC háromszög, két magasságvonala és a metszéspontjuk, M', 580), cs('m', { mutat: ['mc'] }), sor('blue', '1', `${AV('MA')} = ${V('a')},   ${AV('MB')} = ${V('b')},   ${AV('MC')} = ${V('c')}`)] },
@@ -188,7 +210,7 @@ module.exports = {
       { say: 'A b mínusz a éppen az AB vektor. Az MC tehát merőleges az AB-re, vagyis a harmadik magasságvonal is átmegy az M-en. Ezt akartuk belátni.', show: [cs('m', { mutat: ['c'] }), valasz(`${AV('MC')} ⊥ ${AV('AB')}`)] },
       { say: 'Ha derékszögű a háromszög, az M egy csúcsba esik. Ilyenkor az állítás magától értetődő.', show: telj(jegyzet('Derékszögű háromszögben M a derékszögű csúcs: ott egy vektor nullvektor.')) },
     ] },
-    // 12
+    // 13
     { kicker: 'Vektorok a térben', title: 'Három koordináta, ugyanazok a képletek', steps: [
       { say: 'A térben három koordináta van: x, y és z. Egy vektor egy téglatest testátlója: ennyit mész jobbra, hátra és fölfelé.',
         show: [GR('v', F12, 'térbeli koordináta-rendszer és egy téglatest', 520), cs('v', { mutat: ['v'] }), sor('blue', '1', `${V('v')}${kk('v₁', 'v₂', 'v₃')}`)] },
@@ -198,17 +220,18 @@ module.exports = {
         show: telj(sor('blue', '4', `${pt('A', 1, -2, 3)},  ${pt('B', 3, 1, -3)}:   ${AV('AB')} = ${kk(2, 3, -6)},   |${AV('AB')}| = √(4 + 9 + 36) = 7`)) },
       { say: 'Végpont mínusz kezdőpont, mint mindig.', show: telj(eredmeny('Ugyanaz, mint a síkban, csak eggyel több tag!')) },
     ] },
-    // 13
+    // 14
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: a drón', steps: [
       { say: 'És itt a videó eleji kérdés! Tedd a raktárat koordináta-rendszerbe: az A sarok legyen az origó. A szemközti felső sarok ekkor G 12; 4; 3.',
         show: [GR('d', F13, 'a 12 × 4 × 3 méteres raktár', 700), cs('d', { mutat: ['v'] }), sor('blue', '1', `${AV('AG')} = ${kk(12, 4, 3)}`)] },
       { say: 'A hossza gyök 144 plusz 16 plusz 9, vagyis gyök 169, az 13 méter.', show: sor('purple', '2', '√(144 + 16 + 9) = √169 = 13') },
       { say: 'Az emelkedés szöge az AG és a padlón lévő vetülete, az AC közti szög. Az AC vektor 12; 4; 0.', show: [cs('d', { mutat: ['c', 'sz'] }), sor('amber', '3', `${AV('AC')} = ${kk(12, 4, 0)},   hossza √160`)] },
-      { say: 'A skaláris szorzat 144 plusz 16, az 160. A koszinusz 160 per 13-szor gyök 160, körülbelül 0,973. A szög 13,3 fok.', show: telj(sor('purple', '4', `cos φ = ${tort('144 + 16 + 0', '13 · √160')} ≈ 0,9730   ⟶   φ ≈ 13,3°`)) },
+      { say: 'A skaláris szorzat 144 plusz 16, az 160. A koszinusz 160 per 13-szor gyök 160, körülbelül 0,973. A szög 13,3 fok.',
+        show: [telj(lev('cos φ', tort('144 + 16 + 0', '13 · √160'))), telj(lev('cos φ', '0,9730', 'cos⁻¹', { jel: '≈' })), telj(lev('φ', '13,3°', null, { jel: '≈' }))] },
       { say: 'Tehát 13 métert repül, 13,3 fokos szögben. Ellenőrzés: a 3 méter magasság osztva 13-mal a szög szinusza, ebből is 13,3 fok jön ki.',
-        show: [telj(valasz('<b>13 m</b>,   φ ≈ <b>13,3°</b>')), telj(ELL(`sin φ = ${tort(3, 13)}   ⟶   φ ≈ 13,3°`))] },
+        show: [telj(valasz('<b>13 m</b>,   φ ≈ <b>13,3°</b>')), telj(ELL(`sin φ = ${tort(3, 13)} ≈ 0,2308,   φ ≈ 13,3°`))] },
     ] },
-    // 14
+    // 15
     { kicker: 'Vektorok a térben', title: 'Kocka: szögek ránézés nélkül', steps: [
       { say: 'Legyen a kocka éle 1, az A az origó. Ekkor B 1; 0; 0, D 0; 1; 0, G 1; 1; 1, H 0; 1; 1. A szög nem függ az él hosszától, ezért vehetjük 1-nek.',
         show: [GR('k', F14, 'az ABCDEFGH kocka az AG testátlóval', 520), sor('blue', '1', `${AV('AG')} = ${kk(1, 1, 1)},   hossza √3`)] },
@@ -219,22 +242,29 @@ module.exports = {
       { say: 'A koszinusz egyharmad, a szög körülbelül 70,5 fok.', show: [sor('purple', '4', `cos φ = ${tort(1, '√3 · √3')} = ${tort(1, 3)}`), valasz('φ ≈ <b>70,5°</b>')] },
       { say: 'Vigyázz: két egyenes szöge legfeljebb 90 fok. Ha a vektorokra tompaszög jön ki, egyeneseknél vond ki 180-ból!', show: telj(jegyzet('Egyenesek szöge ≤ 90°: tompaszögnél 180° − φ a válasz.')) },
     ] },
-    // 15
+    // 16
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Az első: adott a térben három pont, A 1; 2; 0, B 3; 5; 6 és C 4; 0; 0. Igazold, hogy a háromszög derékszögű, és számítsd ki a területét! A második: a p hossza 5, a q hossza 4, a p plusz q hossza 7. Mekkora a p és a q szöge? Állítsd meg a videót, és próbáld meg!',
+      { say: 'Most te jössz! Az első: adott a térben három pont, A 1; 2; 0, B 3; 5; 6 és C 4; 0; 0. Igazold, hogy a háromszög derékszögű, és számítsd ki a területét! A második: a p hossza 5, a q hossza 4, a p plusz q hossza 7. Mekkora a p és a q szöge? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [{ t: 'feladat', n: 0, szint: 2, html: `a)  ${pt('A', 1, 2, 0)},   ${pt('B', 3, 5, 6)},   ${pt('C', 4, 0, 0)}.\nIgazold, hogy az ABC háromszög derékszögű! Mekkora a területe?\nb)  ${H('p')} = 5,   ${H('q')} = 4,   |${V('p')} + ${V('q')}| = 7.   Mekkora szöget zár be ${V('p')} és ${V('q')}?` }, SZUNET().show], pause: 5 },
     ] },
-    // 16
-    { kicker: 'Gyakorlás', title: 'Megoldás: derékszög a térben, szög a hosszakból', steps: [
+    // 17
+    { kicker: 'Gyakorlás', title: 'Megoldás: derékszög a térben', steps: [
       { say: 'a) AB egyenlő 2; 3; 6, a hossza gyök 49, vagyis 7. AC egyenlő 3; mínusz 2; 0, a hossza gyök 13.', show: sor('blue', 'a', `${AV('AB')} = ${kk(2, 3, 6)},   hossza 7;      ${AV('AC')} = ${kk(3, -2, 0)},   hossza √13`) },
       { say: 'A skaláris szorzat 6 mínusz 6 plusz 0, az nulla, tehát az A csúcsnál derékszög van. A terület 7-szer gyök 13 per 2, körülbelül 12,6.',
         show: sor('purple', 'a', `2 · 3 + 3 · (−2) + 6 · 0 = 0   ⟶   derékszög A-nál,   T = ${tort('7 · √13', 2)} ≈ 12,6`) },
-      { say: 'b) Emeld négyzetre a p plusz q hosszát! 49 egyenlő 25 plusz kétszer a skaláris szorzat plusz 16. Ebből a skaláris szorzat 4.', show: sor('blue', 'b', `49 = 25 + 2${V('p')} · ${V('q')} + 16   ⟶   ${V('p')} · ${V('q')} = 4`) },
-      { say: 'A koszinusz 4 per 5-ször 4, vagyis 0,2. A szög körülbelül 78,5 fok.', show: sor('purple', 'b', `cos γ = ${tort(4, '5 · 4')} = 0,2   ⟶   γ ≈ 78,5°`) },
+    ] },
+    // 18
+    { kicker: 'Gyakorlás', title: 'Megoldás: szög a hosszakból', steps: [
+      { say: 'b) Emeld négyzetre a p plusz q hosszát! p négyzet, plusz kétszer a skaláris szorzat, plusz q négyzet egyenlő 49. Beírva a hosszakat: 25 plusz 2pq plusz 16 egyenlő 49.',
+        show: [lev(`${N(V('p'))} + 2${V('p')}${V('q')} + ${N(V('q'))}`, N('7')), lev(`25 + 2${V('p')}${V('q')} + 16`, '49', '− 41')] },
+      { say: 'Kivonok 41-et: 2pq egyenlő 8. Osztok 2-vel: a skaláris szorzat 4.',
+        show: [lev(`2${V('p')}${V('q')}`, '8', ': 2'), lev(`${V('p')}${V('q')}`, '4')] },
+      { say: 'A koszinusz 4 per 5-ször 4, vagyis 0,2. A szög körülbelül 78,5 fok.',
+        show: [lev('cos γ', `${tort(4, '5 · 4')} = 0,2`, 'cos⁻¹', { uj: true }), lev('γ', '78,5°', null, { jel: '≈' })] },
       { say: 'Ha a b)-ben 101,5 fok jött ki, a koszinusztételt használtad, és a háromszög szögét kaptad meg. A két vektor szöge annak a kiegészítő szöge.',
         show: [valasz('a) T ≈ <b>12,6</b>      b) γ ≈ <b>78,5°</b>'), jegyzet('101,5°? Az a háromszög szöge, nem a két vektoré!')] },
     ] },
-    // 17
+    // 19
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! Két nem párhuzamos vektorral a sík minden vektora egyértelműen felírható. Szakaszaránynál írd fel ugyanazt a vektort kétféle úton!',
         show: sor('blue', '1', `${V('v')} = λ${V('a')} + μ${V('b')} egyértelmű   ⟶   két út, együtthatók egyenlők`) },

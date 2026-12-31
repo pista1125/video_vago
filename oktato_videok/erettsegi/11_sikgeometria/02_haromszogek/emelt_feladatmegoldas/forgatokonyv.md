@@ -71,8 +71,11 @@ c) Igazolja, hogy minden ilyen tulajdonságú háromszög kerülete nagyobb, min
 A leghosszabb oldal a c, az a plusz 8. A háromszög pontosan akkor létezik, ha a két rövidebb oldal összege nagyobb nála.
 <sub>🖥️ képernyőn: [ábra: az a, a + 4, a + 8 oldalú háromszög és a = 4 esetén a lelapuló szakaszok] | c = a + 8 a leghosszabb   ⟶   kell: a + b &gt; c</sub>
 
-▸ a plusz a plusz 4 nagyobb, mint a plusz 8. Ebből a nagyobb 4.
-<sub>🖥️ képernyőn: a + (a + 4) &gt; a + 8   ⟶   a &gt; 4</sub>
+▸ a plusz a plusz 4 nagyobb, mint a plusz 8. Összevonok: 2a plusz 4 nagyobb, mint a plusz 8.
+<sub>🖥️ képernyőn: a + (a + 4) &gt; a + 8   | összevonás | 2a + 4 &gt; a + 8   | − a</sub>
+
+▸ Kivonok a-t: a plusz 4 nagyobb, mint 8. Kivonok 4-et: a nagyobb, mint 4.
+<sub>🖥️ képernyőn: a + 4 &gt; 8   | − 4 | a &gt; 4</sub>
 
 ▸ Ha a pont 4 lenne, a 4 és a 8 centis oldal együtt éppen 12, a háromszög lelapulna.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | a = 4:   4 + 8 = 12 ⟶ nem háromszög</sub>
@@ -107,11 +110,11 @@ b) Igazolja, hogy az FPQ háromszögben FP = 4√5 és QF = 6√10. | [⏸ Áll�
 Az átló 12 egyenlő részre oszlik: 4 rész az AP, 9 rész az AQ. Ezért P és Q vetülete az AB-n 24-nek a 4 tizenketted, illetve a 9 tizenketted része: AT egyenlő 8, AU egyenlő 18.
 <sub>🖥️ képernyőn: [ábra: a 24 oldalú négyzet az AC átlóval, a P, Q, F pontokkal és a merőlegesekkel] | AT = 24 · (4)/(12) = 8,   AU = 24 · (9)/(12) = 18</sub>
 
-▸ Az APT háromszög egyenlő szárú derékszögű, ezért TP is 8. A TF szakasz 12 mínusz 8, az 4. A Pitagorasz-tétellel FP egyenlő gyök 64 plusz 16, vagyis gyök 80, ami 4 gyök 5.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | TP = 8,  TF = 4:   FP = √(82 + 42) = √80 = 4√5</sub>
+▸ Az APT háromszög egyenlő szárú derékszögű, ezért TP is 8. A TF szakasz 12 mínusz 8, az 4. A Pitagorasz-tétel a PTF háromszögben: FP négyzet egyenlő 8 négyzet plusz 4 négyzet, az 80. Gyököt vonok: FP egyenlő gyök 80, ami 4 gyök 5.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | FP² = 8² + 4²   | TP = 8,  TF = 4 | FP² = 80   | √ | FP = √80 = 4√5</sub>
 
-▸ Ugyanígy az AQU háromszögben UQ egyenlő 18, az FU egyenlő 18 mínusz 12, vagyis 6. QF egyenlő gyök 324 plusz 36, vagyis gyök 360, ami 6 gyök 10.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | UQ = 18,  FU = 6:   QF = √(182 + 62) = √360 = 6√10</sub>
+▸ Ugyanígy az AQU háromszögben UQ egyenlő 18, az FU egyenlő 18 mínusz 12, vagyis 6. QF négyzet egyenlő 18 négyzet plusz 6 négyzet, vagyis 324 plusz 36, az 360. Gyököt vonok: QF egyenlő gyök 360, ami 6 gyök 10.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | QF² = 18² + 6²   | UQ = 18,  FU = 6 | QF² = 360   | √ | QF = √360 = 6√10</sub>
 
 ▸ Mindkét állítás igaz. Ez 6 pont: a merőlegesek és a 8, 18 kettő, FP kettő, QF kettő pont.
 <sub>🖥️ képernyőn: ✓ FP = √80 = 4√5,   QF = √360 = 6√10 ✓ | Pontozás: AT = TP = 8, AU = UQ = 18: 2 + FP: 2 + QF: 2</sub>
@@ -139,14 +142,17 @@ Számítsd ki a CD és az AD szakasz hosszát! | [⏸ Állítsd meg a videót! �
 
 🎙️ Hangfájl: **07**
 
-Az átfogó gyök 36 plusz 64, vagyis 10. A szögfelező a BC oldalt a szomszédos oldalak, AC és AB arányában osztja: CD per DB egyenlő 6 per 10, vagyis 3 per 5.
-<sub>🖥️ képernyőn: [ábra: derékszögű háromszög 6 és 8 befogóval, az A-ból húzott szögfelezővel] | [ábra: új rész megjelenik] | AB = 10,   CD : DB = AC : AB = 6 : 10 = 3 : 5</sub>
+Először az átfogó. AB négyzet egyenlő 6 négyzet plusz 8 négyzet, az 100, tehát AB egyenlő 10.
+<sub>🖥️ képernyőn: [ábra: derékszögű háromszög 6 és 8 befogóval, az A-ból húzott szögfelezővel] | [ábra: új rész megjelenik] | AB² = 6² + 8²   | Pitagorasz-tétel | AB² = 100   | √ | AB = 10</sub>
 
-▸ A 8 centis befogó 8 részre oszlik: CD egyenlő 3, DB egyenlő 5.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | CD = 8 · (3)/(8) = 3,   DB = 5</sub>
+▸ A szögfelező a BC oldalt a szomszédos oldalak, AC és AB arányában osztja: CD per DB egyenlő 6 per 10, vagyis 3 per 5.
+<sub>🖥️ képernyőn: CD : DB = AC : AB = 6 : 10 = 3 : 5   (8 rész)</sub>
 
-▸ Az ACD háromszög derékszögű a C-nél, a befogói 6 és 3. Az AD egyenlő gyök 36 plusz 9, vagyis gyök 45, ami 3 gyök 5, körülbelül 6,71 centiméter.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AD = √(62 + 32) = √45 = 3√5 ≈ 6,71</sub>
+▸ A 8 centis befogó 8 részre oszlik: CD ebből 3 rész, az 3 centi, DB pedig 5 rész, az 5 centi.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | CD = 8 · (3)/(8) = 3   | DB = 5</sub>
+
+▸ Az ACD háromszög derékszögű a C-nél, a befogói 6 és 3. AD négyzet egyenlő 6 négyzet plusz 3 négyzet, az 45. Gyököt vonok: AD egyenlő gyök 45, ami 3 gyök 5, körülbelül 6,71 centiméter.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AD² = 6² + 3²   | Pitagorasz-tétel | AD² = 45   | √ | AD = √45 = 3√5   | ≈ 6,71</sub>
 
 ▸ A válasz: CD egyenlő 3 centi, AD egyenlő 3 gyök 5, körülbelül 6,71 centiméter.
 <sub>🖥️ képernyőn: ✓ CD = 3 cm,   AD = 3√5 ≈ 6,71 cm</sub>
@@ -177,8 +183,8 @@ c) Számítsa ki az ABG háromszög beírt körének sugarát! | [⏸ Állítsd 
 Az ABG háromszög oldalai: AB egy él, 10. BG a jobb oldali lap átlója, 10 gyök 2. AG a test átlója.
 <sub>🖥️ képernyőn: [ábra: az ABCDEFGH kocka a kiemelt ABG háromszöggel] | [ábra: új rész megjelenik] | AB = 10,   BG = 10√2   (lapátló)</sub>
 
-▸ A testátló a térbeli Pitagorasz-tétellel gyök 100 plusz 100 plusz 100, vagyis 10 gyök 3.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AG = √(102 + 102 + 102) = 10√3</sub>
+▸ A testátló a térbeli Pitagorasz-tétellel: AG négyzet egyenlő 100 plusz 100 plusz 100, az 300. Gyököt vonok: AG egyenlő gyök 300, vagyis 10 gyök 3.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AG² = 10² + 10² + 10²   | testátló | AG² = 300   | √ | AG = √300 = 10√3</sub>
 
 ▸ És a lényeg: az AB él merőleges a BCGF lapra, ezért annak minden egyenesére, így a BG-re is. Az ABG háromszög a B-nél derékszögű.
 <sub>🖥️ képernyőn: AB ⊥ BCGF lap   ⟶   AB ⊥ BG   ⟶   ABG∠ = 90°</sub>
@@ -195,11 +201,11 @@ Az ABG háromszög oldalai: AB egy él, 10. BG a jobb oldali lap átlója, 10 gy
 Most rajzold le az ABG háromszöget síkban! A beírt kör az oldalakat érinti, és a derékszögnél egy r oldalú négyzetet vág ki.
 <sub>🖥️ képernyőn: [ábra: az ABG derékszögű háromszög a beírt körrel] | [ábra: új rész megjelenik] | a derékszögnél: r oldalú négyzet</sub>
 
-▸ A csúcsokból húzott érintőszakaszok egyenlők: A-ból 10 mínusz r, G-ből 10 gyök 2 mínusz r. Az átfogó a kettő összege.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 10√3 = (10 − r) + (10√2 − r)</sub>
+▸ A csúcsokból húzott érintőszakaszok egyenlők: A-ból 10 mínusz r, G-ből 10 gyök 2 mínusz r. Az átfogó a kettő összege. Összevonok: 10 gyök 3 egyenlő 10 plusz 10 gyök 2 mínusz 2r.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 10√3 = (10 − r) + (10√2 − r)   | összevonás | 10√3 = 10 + 10√2 − 2r   | + 2r − 10√3</sub>
 
-▸ Ebből 2r egyenlő 10 plusz 10 gyök 2 mínusz 10 gyök 3. Az r egyenlő 5-ször 1 plusz gyök 2 mínusz gyök 3, körülbelül 3,41.
-<sub>🖥️ képernyőn: r = (10 + 10√2 − 10√3)/(2) = 5(1 + √2 − √3) ≈ 3,41</sub>
+▸ Hozzáadok 2r-et, és kivonok 10 gyök 3-at: 2r egyenlő 10 plusz 10 gyök 2 mínusz 10 gyök 3. Osztok 2-vel: r egyenlő 5-ször 1 plusz gyök 2 mínusz gyök 3, körülbelül 3,41.
+<sub>🖥️ képernyőn: 2r = 10 + 10√2 − 10√3   | : 2 | r = 5(1 + √2 − √3)   | ≈ 3,41</sub>
 
 ▸ A beírt kör sugara körülbelül 3,41 egység. Ellenőrzés a T per s képlettel: a terület 50 gyök 2, a félkerület 5 plusz 5 gyök 2 plusz 5 gyök 3, a hányados megint 3,41.
 <sub>🖥️ képernyőn: ✓ r = 5(1 + √2 − √3) ≈ 3,41 egység | Ellenőrzés: (50√2)/(5 + 5√2 + 5√3) ≈ 3,41 ✓</sub>
@@ -234,10 +240,13 @@ Az alsó sorban 240 per 24, vagyis 10 kör fér el. A következő sor a körök 
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | középpontok: 24 oldalú szabályos háromszög,   m = 12√3 ≈ 20,78 cm</sub>
 
 ▸ Ha k sor van, a rakomány magassága k mínusz 1-szer 12 gyök 3, plusz alul és felül egy-egy sugár, vagyis 24 centi. Ez legfeljebb 200 lehet.
-<sub>🖥️ képernyőn: (k − 1) · 12√3 + 2 · 12 ≤ 200</sub>
+<sub>🖥️ képernyőn: (k − 1) · 12√3 + 24 ≤ 200   | − 24</sub>
 
-▸ Ebből k mínusz 1 legfeljebb 176 per 12 gyök 3, vagyis k legfeljebb 9,47. Legfeljebb 9 sor fér el.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | k ≤ (176)/(12√3) + 1 ≈ 9,47   ⟶   legfeljebb 9 sor</sub>
+▸ Kivonok 24-et: k mínusz 1-szer 12 gyök 3 legfeljebb 176. Osztok 12 gyök 3-mal, ez pozitív, a jel nem fordul: k mínusz 1 legfeljebb körülbelül 8,47.
+<sub>🖥️ képernyőn: (k − 1) · 12√3 ≤ 176   | : 12√3 | k − 1 ≤ 8,47   | + 1</sub>
+
+▸ Hozzáadok 1-et: k legfeljebb 9,47. A k egész szám, ezért legfeljebb 9 sor fér el.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | k ≤ 9,47   | k egész | legfeljebb 9 sor fér el</sub>
 
 ---
 
@@ -283,17 +292,20 @@ Bizonyítsd be, hogy a² + b² = 5c²! | [⏸ Állítsd meg a videót! – 5 mp-
 Legyen S F a egyenlő x, akkor AS egyenlő 2x. Legyen S F b egyenlő y, akkor BS egyenlő 2y. Az S-nél derékszög van.
 <sub>🖥️ képernyőn: [ábra: az ABC háromszög két merőleges súlyvonallal, a súlypontnál 2x, x, 2y, y darabokkal] | AS = 2x,  SFa = x,  BS = 2y,  SFb = y,   S-nél 90°</sub>
 
-▸ Az ABS háromszögben: c négyzet egyenlő 4x négyzet plusz 4y négyzet.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ABS:   c2 = 4x2 + 4y2</sub>
+▸ Az ABS háromszögben: c négyzet egyenlő 2x a négyzeten plusz 2y a négyzeten, vagyis 4x négyzet plusz 4y négyzet.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | c² = 4x² + 4y²   | ABS háromszög</sub>
 
 ▸ Az AS F b háromszögben az átfogó a b oldal fele: b per 2 a négyzeten egyenlő 4x négyzet plusz y négyzet.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ASFb:   (b/2)2 = 4x2 + y2</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (b/2)² = 4x² + y²   | ASFb háromszög</sub>
 
 ▸ A BS F a háromszögben: a per 2 a négyzeten egyenlő x négyzet plusz 4y négyzet.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | BSFa:   (a/2)2 = x2 + 4y2</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (a/2)² = x² + 4y²   | BSFa háromszög</sub>
 
-▸ Add össze az utolsó kettőt: a négyzet plusz b négyzet per 4 egyenlő 5x négyzet plusz 5y négyzet. Ez éppen 5-ször c négyzet per 4. Szorozz 4-gyel, és kész!
-<sub>🖥️ képernyőn: (a2 + b2)/(4) = 5(x2 + y2) = (5c2)/(4) | a2 + b2 = 5c2  ■</sub>
+▸ Add össze az utolsó kettőt! A bal oldal a négyzet plusz b négyzet, osztva 4-gyel, a jobb oldal 5x négyzet plusz 5y négyzet.
+<sub>🖥️ képernyőn: (a² + b²)/(4) = 5x² + 5y²   | · 4</sub>
+
+▸ Szorozz 4-gyel: a négyzet plusz b négyzet egyenlő 5-ször 4x négyzet plusz 4y négyzet. A zárójelben éppen c négyzet áll, tehát a négyzet plusz b négyzet egyenlő 5c négyzet. Kész!
+<sub>🖥️ képernyőn: a² + b² = 5 · (4x² + 4y²)   | 4x² + 4y² = c² | a² + b² = 5c²   | ■</sub>
 
 ---
 
@@ -325,8 +337,8 @@ Próbáld ki egy konkrét háromszögön! A rajzon x egyenlő 1,5 és y egyenlő
 ▸ Kösd össze P-t a csúcsokkal! Három háromszög keletkezik, mindegyik alapja a, a magasságuk d 1, d 2 és d 3.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | T = (a · d1)/(2) + (a · d2)/(2) + (a · d3)/(2)</sub>
 
-▸ A nagy háromszög területe másképp a-szor m per 2. A kettőt egyenlővé téve az a per 2 kiesik.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (a)/(2) (d1 + d2 + d3) = (a · m)/(2)</sub>
+▸ A nagy háromszög területe másképp a-szor m per 2. A kettő egyenlő. Szorzok 2-vel, aztán osztok a-val: d 1 plusz d 2 plusz d 3 egyenlő m.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | (a · d1)/(2) + (a · d2)/(2) + (a · d3)/(2) = (a · m)/(2)   | · 2 | a · d1 + a · d2 + a · d3 = a · m   | : a | d1 + d2 + d3 = m</sub>
 
 ▸ Tehát a három távolság összege mindig a háromszög magassága, bárhol állsz. Egy 10 méteres oldalú teremben ez 5 gyök 3, körülbelül 8,66 méter.
 <sub>🖥️ képernyőn: ✓ d1 + d2 + d3 = m   (a = 10 m: 5√3 ≈ 8,66 m)</sub>
@@ -370,4 +382,4 @@ Mekkora a beírt körének és a köré írt körének sugara?</sub>
 
 ---
 
-*Becsült hossz: kb. 12 perc.*
+*Becsült hossz: kb. 13 perc.*

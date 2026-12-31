@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–18. dia)
+3. **A lecke** (02–20. dia)
 
 ---
 
@@ -138,14 +138,17 @@ Most a belső mínusz: f mínusz x. Ez az x-et cseréli az ellentettjére, ezér
 Jöjjön a belső szorzás! Legyen f x egyenlő x négyzet mínusz 4, a zérushelyei a mínusz 2 és a 2. Mit csinál vele az f 2x?
 <sub>🖥️ képernyőn: [ábra: az x négyzet mínusz 4 parabola szaggatottan, és az f(2x), a vízszintesen összenyomott parabola] | f(x) = x2 − 4,   zérushelyek: ±2</sub>
 
-▸ Az f 2x egyenlő 4x négyzet mínusz 4. Ez ott nulla, ahol 2x egyenlő plusz-mínusz 2, vagyis x egyenlő plusz-mínusz 1. A zérushelyek a felükre kerültek!
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | f(2x) = 4x2 − 4:   2x = ±2  ⟶  x = ±1</sub>
+▸ Az f 2x képletében x helyére 2x kerül: 2x a négyzeten, mínusz 4, vagyis 4x négyzet mínusz 4. Hol nulla? 4x négyzet mínusz 4 egyenlő 0. Hozzáadok 4-et, osztok 4-gyel: x négyzet egyenlő 1.
+<sub>🖥️ képernyőn: 4x² − 4 = 0   | + 4,  : 4      f(2x) | x² = 1   | √   (két előjel: ±)</sub>
+
+▸ Gyököt vonok: x egyenlő plusz-mínusz 1. A zérushelyek a felükre kerültek!
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | x = ±1</sub>
 
 ▸ Az f 2x tehát vízszintesen a felére nyomja össze a grafikont. Fordítva hat: kétszeres szorzó, fél szélesség.
 <sub>🖥️ képernyőn: f(2x): összenyomás a felére (nem nyújtás 2-szeresére!)</sub>
 
-▸ Az f 0,5x pedig 2-szeresére nyújtja: a zérushelyek a mínusz 4-be és a 4-be kerülnek.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | f(0,5x):   0,5x = ±2  ⟶  x = ±4,   nyújtás 2-szeresére</sub>
+▸ Az f 0,5x ott nulla, ahol 0,5x egyenlő plusz-mínusz 2. Szorzok 2-vel: x egyenlő plusz-mínusz 4. Ez 2-szeresére nyújtás.
+<sub>🖥️ képernyőn: 0,5x = ±2   | · 2      f(0,5x) | x = ±4   | nyújtás 2-szeresére | [ábra: új rész megjelenik]</sub>
 
 ▸ Az y tengelyen lévő pont, a 0; mínusz 4, helyben marad, és az értékkészlet nem változik.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | f(c · x)   (c &gt; 0): (x; y) ⟶ (x / c; y):   c &gt; 1 összenyomás,   0 &lt; c &lt; 1 nyújtás</sub>
@@ -165,8 +168,8 @@ Hol kezdődik a gyök alatt 2x plusz 4 görbéje? Sokan rávágják: a mínusz 4
 ▸ Emeld ki az x együtthatóját: 2x plusz 4 egyenlő 2-szer x plusz 2. Most már látszik: összenyomás a felére, és eltolás balra 2-vel.
 <sub>🖥️ képernyőn: √(2x + 4) = √(2(x + 2)):   összenyomás felére, aztán balra 2-vel</sub>
 
-▸ A kezdőpont tehát a mínusz 2; 0. Ugyanezt adja a kérdés: mitől lesz nulla a gyök alatt? 2x plusz 4 egyenlő 0, x egyenlő mínusz 2.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 2x + 4 = 0  ⟶  x = −2:   kezdőpont (−2; 0)</sub>
+▸ Ugyanezt adja a kérdés: mitől lesz nulla a gyök alatt? 2x plusz 4 egyenlő 0. Kivonok 4-et: 2x egyenlő mínusz 4. Osztok 2-vel: x egyenlő mínusz 2. A kezdőpont tehát a mínusz 2; 0.
+<sub>🖥️ képernyőn: 2x + 4 = 0   | − 4 | 2x = −4   | : 2 | x = −2   | kezdőpont: (−2; 0) | [ábra: új rész megjelenik]</sub>
 
 ▸ Ellenőrzés egy másik ponttal: x egyenlő 0-nál gyök 4, az 2. A görbe átmegy a 0; 2 ponton.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | Ellenőrzés: √(2 · 0 + 4) = √4 = 2 ✓</sub>
@@ -180,8 +183,8 @@ Hol kezdődik a gyök alatt 2x plusz 4 görbéje? Sokan rávágják: a mínusz 4
 
 🎙️ Hangfájl: **08**
 
-A 2024-es vizsgaleírás kiemelt eleme: az abszolútérték f x. Vegyük az x négyzet mínusz 2x mínusz 3 parabolát. Csúcspontos alakban x mínusz 1 a négyzeten mínusz 4: a csúcs az 1; mínusz 4.
-<sub>🖥️ képernyőn: [ábra: az x négyzet mínusz 2x mínusz 3 parabola szaggatottan, és az abszolútértéke: az x tengely alatti ív felhajtva] | f(x) = x2 − 2x − 3 = (x − 1)2 − 4</sub>
+A 2024-es vizsgaleírás kiemelt eleme: az abszolútérték f x. Vegyük az x négyzet mínusz 2x mínusz 3 parabolát! Teljes négyzetté alakítom: x mínusz 1 a négyzeten, mínusz 1, mínusz 3, vagyis x mínusz 1 a négyzeten mínusz 4. A csúcs az 1; mínusz 4.
+<sub>🖥️ képernyőn: [ábra: az x négyzet mínusz 2x mínusz 3 parabola szaggatottan, és az abszolútértéke: az x tengely alatti ív felhajtva] | f(x) = x² − 2x − 3   | teljes négyzet | = (x − 1)² − 1 − 3   | összevonás | = (x − 1)² − 4   | csúcs: (1; −4)</sub>
 
 ▸ Az abszolútérték a nemnegatív értékeket változatlanul hagyja. Ahol a grafikon az x tengely felett van, ott marad.
 <sub>🖥️ képernyőn: ahol f(x) ≥ 0:   marad</sub>
@@ -211,19 +214,34 @@ A 2024-es vizsgaleírás kiemelt eleme: az abszolútérték f x. Vegyük az x n�
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 0 &lt; k &lt; 4: 4 megoldás</sub>
 
 ▸ Ha k egyenlő 4, az egyenes a felhajtott csúcsot érinti: 3 megoldás! Ez a válasz a fejtörőre: nem kettő, hanem három.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | k = 4: 3 megoldás:   x = 1   és   x = 1 ± 2√2</sub>
-
-▸ Ellenőrzés: az x egyenlő 1-nél 1 mínusz 2 mínusz 3, az mínusz 4, abszolútértéke 4. A másik kettő az x négyzet mínusz 2x mínusz 7 egyenlő 0 egyenletből jön.
-<sub>🖥️ képernyőn: Ellenőrzés: |1 − 2 − 3| = 4 ✓      x2 − 2x − 3 = 4  ⟶  x = 1 ± 2√2</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | k = 4: 3 megoldás</sub>
 
 ▸ Ha k nagyobb 4-nél, megint 2 megoldás van.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ k &lt; 0: 0   k = 0: 2   0 &lt; k &lt; 4: 4   k = 4: 3   k &gt; 4: 2</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ k &lt; 0: 0   k = 0: 2   0 &lt; k &lt; 4: 4 / k = 4: 3   k &gt; 4: 2</sub>
 
 ---
 
-## 10. dia – A belső abszolútérték: f(|x|)
+## 10. dia – A k = 4 eset számolással
 
 🎙️ Hangfájl: **10**
+
+Számoljuk ki a k egyenlő 4 három megoldását! Az abszolútérték akkor 4, ha belül mínusz 4 vagy 4 áll. Az első eset: x négyzet mínusz 2x mínusz 3 egyenlő mínusz 4. Hozzáadok 4-et: x négyzet mínusz 2x plusz 1 egyenlő 0. Ez teljes négyzet: x mínusz 1 a négyzeten egyenlő 0, tehát x egyenlő 1.
+<sub>🖥️ képernyőn: x² − 2x − 3 = −4   | + 4 | x² − 2x + 1 = 0   | teljes négyzet | (x − 1)² = 0   | x1 = 1</sub>
+
+▸ A második eset: x négyzet mínusz 2x mínusz 3 egyenlő 4. Kivonok 4-et: x négyzet mínusz 2x mínusz 7 egyenlő 0.
+<sub>🖥️ képernyőn: x² − 2x − 3 = 4   | − 4 | x² − 2x − 7 = 0</sub>
+
+▸ Megoldóképlet: 2 plusz-mínusz gyök alatt 4 plusz 28, per 2. Gyök 32 az 4 gyök 2, ezért x egyenlő 1 plusz-mínusz 2 gyök 2.
+<sub>🖥️ képernyőn: x2,3 = (2 ± √(4 + 28))/(2)   | √32 = 4√2 | x2,3 = 1 ± 2√2</sub>
+
+▸ Három különböző megoldás, ahogy a grafikonon is láttuk: 1, és 1 plusz-mínusz 2 gyök 2.
+<sub>🖥️ képernyőn: ✓ k = 4:   x = 1,   x = 1 + 2√2,   x = 1 − 2√2</sub>
+
+---
+
+## 11. dia – A belső abszolútérték: f(|x|)
+
+🎙️ Hangfájl: **11**
 
 Most az abszolútérték belül van: f abszolútérték x. Legyen f x egyenlő x négyzet mínusz 4x. Az f abszolútérték x egyenlő x négyzet mínusz 4-szer abszolútérték x.
 <sub>🖥️ képernyőn: [ábra: az x négyzet mínusz 4x parabola szaggatottan, és az f(|x|): a jobb oldali rész tükrözve az y tengelyre] | f(x) = x2 − 4x   ⟶   f(|x|) = x2 − 4|x|</sub>
@@ -242,9 +260,9 @@ Most az abszolútérték belül van: f abszolútérték x. Legyen f x egyenlő x
 
 ---
 
-## 11. dia – A külső műveletek sorrendje
+## 12. dia – A külső műveletek sorrendje
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **12**
 
 A sorrend is számít! Nézzük a 2 az x-ediken függvényt. Először tükrözzük az x tengelyre, aztán toljuk fel 3-mal: mínusz 2 az x-ediken plusz 3.
 <sub>🖥️ képernyőn: [ábra: a 2 az x-ediken görbéje szaggatottan, a mínusz 2 az x-ediken plusz 3 és a mínusz 2 az x-ediken mínusz 3 görbe] | [ábra: új rész megjelenik] | tükrözés, aztán fel 3:   −2x + 3,   aszimptota y = 3</sub>
@@ -263,9 +281,9 @@ A sorrend is számít! Nézzük a 2 az x-ediken függvényt. Először tükrözz
 
 ---
 
-## 12. dia – A biztos recept
+## 13. dia – A biztos recept
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **13**
 
 Ha egy képletben sok transzformáció van, ebben a sorrendben haladj: először a belsők, aztán a külsők.
 <sub>🖥️ képernyőn: Recept:   a · f(b(x − u)) + v: belülről kifelé: 1. belső nyújtás, tükrözés  2. belső eltolás  3. külső nyújtás, tükrözés  4. külső eltolás</sub>
@@ -287,9 +305,9 @@ Ha egy képletben sok transzformáció van, ebben a sorrendben haladj: először
 
 ---
 
-## 13. dia – Egy lánc lépésről lépésre
+## 14. dia – Egy lánc lépésről lépésre
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **14**
 
 Nézzük a k x egyenlő mínusz gyök alatt 2x plusz 4, plusz 3 függvényt! A gyök alatt 2x plusz 4 grafikonját már ismerjük: a mínusz 2; 0-ból indul.
 <sub>🖥️ képernyőn: [ábra: a gyök alatt 2x plusz 4 görbe szaggatottan, és a mínusz gyök alatt 2x plusz 4, plusz 3 görbe] | k(x) = −√(2x + 4) + 3,   alap: √(2x + 4),   kezdőpont (−2; 0)</sub>
@@ -297,20 +315,32 @@ Nézzük a k x egyenlő mínusz gyök alatt 2x plusz 4, plusz 3 függvényt! A g
 ▸ A külső mínusz az x tengelyre tükröz, a plusz 3 feltol. A kezdőpont a mínusz 2; 3 pontba kerül, és a görbe lefelé indul.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | tükrözés az x tengelyre, fel 3-mal:   (−2; 0) ⟶ (−2; 3)</sub>
 
-▸ Az értelmezési tartomány: 2x plusz 4 legalább 0, vagyis x legalább mínusz 2. Az értékkészlet: a gyök legalább 0, a mínusz gyök legfeljebb 0, plusz 3: legfeljebb 3.
-<sub>🖥️ képernyőn: értelmezési tartomány: [−2; ∞[      értékkészlet: ]−∞; 3]</sub>
+---
 
-▸ A zérushely: gyök alatt 2x plusz 4 egyenlő 3, 2x plusz 4 egyenlő 9, x egyenlő 2,5.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | √(2x + 4) = 3  ⟶  2x + 4 = 9  ⟶  x = 2,5</sub>
+## 15. dia – A lánc tartományai és zérushelye
+
+🎙️ Hangfájl: **15**
+
+Az értelmezési tartomány: 2x plusz 4 legalább 0. Kivonok 4-et: 2x legalább mínusz 4. Osztok 2-vel: x legalább mínusz 2.
+<sub>🖥️ képernyőn: [ábra: a gyök alatt 2x plusz 4 görbe szaggatottan, és a mínusz gyök alatt 2x plusz 4, plusz 3 görbe] | [ábra: új rész megjelenik] | 2x + 4 ≥ 0   | − 4 | 2x ≥ −4   | : 2 | x ≥ −2   | ért. tart.: [−2; ∞[</sub>
+
+▸ Az értékkészlet: a mínusz gyök legfeljebb 0. Hozzáadok 3-at: a függvényérték legfeljebb 3.
+<sub>🖥️ képernyőn: −√(2x + 4) ≤ 0   | + 3 | k(x) ≤ 3   | értékkészlet: ]−∞; 3]</sub>
+
+▸ A zérushely: mínusz gyök alatt 2x plusz 4, plusz 3 egyenlő 0. Hozzáadom a gyököt: 3 egyenlő gyök alatt 2x plusz 4. Mindkét oldal nemnegatív, négyzetre emelek: 9 egyenlő 2x plusz 4.
+<sub>🖥️ képernyőn: −√(2x + 4) + 3 = 0   | + √(2x + 4) | 3 = √(2x + 4)   | négyzetre emelés | 9 = 2x + 4   | − 4</sub>
+
+▸ Kivonok 4-et: 5 egyenlő 2x. Osztok 2-vel: 2,5 egyenlő x.
+<sub>🖥️ képernyőn: 5 = 2x   | : 2 | 2,5 = x | [ábra: új rész megjelenik]</sub>
 
 ▸ Ellenőrzés: k 2,5 egyenlő mínusz gyök 9, plusz 3, az 0.
 <sub>🖥️ képernyőn: Ellenőrzés: k(2,5) = −√9 + 3 = 0 ✓</sub>
 
 ---
 
-## 14. dia – Értelmezési tartomány és értékkészlet
+## 16. dia – Értelmezési tartomány és értékkészlet
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **16**
 
 Gyakori kérdés: az f értelmezési tartománya a mínusz 2-től 6-ig, értékkészlete a mínusz 3-tól 5-ig tart. Mi lesz a transzformált függvényeké?
 <sub>🖥️ képernyőn: Adott: f értelmezési tartománya: [−2; 6],      értékkészlete: [−3; 5]</sub>
@@ -332,29 +362,29 @@ Gyakori kérdés: az f értelmezési tartománya a mínusz 2-től 6-ig, értékk
 
 ---
 
-## 15. dia – Most te jössz!
+## 17. dia – Most te jössz!
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **17**
 
-Most te jössz! a) Legyen f x egyenlő x négyzet mínusz 2x. Írd fel az f mínusz x és a mínusz f x képletét! b) Hány megoldása van az abszolútérték 2 az x-ediken mínusz 4 egyenlő k egyenletnek, k-tól függően? Állítsd meg a videót, és próbáld meg!
+Most te jössz! a) Legyen f x egyenlő x négyzet mínusz 2x. Írd fel az f mínusz x és a mínusz f x képletét! b) Hány megoldása van az abszolútérték 2 az x-ediken mínusz 4 egyenlő k egyenletnek, k-tól függően? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  f(x) = x2 − 2x.   Írd fel f(−x) és −f(x) képletét!
 b)  Hány megoldása van a |2x − 4| = k egyenletnek a k valós paraméter függvényében? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben x helyére mínusz x-et írunk: mínusz x a négyzeten az x négyzet, mínusz 2-szer mínusz x az plusz 2x.
-<sub>🖥️ képernyőn: f(−x) = (−x)2 − 2 · (−x) = x2 + 2x</sub>
+▸ Az a) részben x helyére mínusz x-et írunk: mínusz x a négyzeten, mínusz 2-szer mínusz x. A mínusz x négyzete x négyzet, a mínusz 2-szer mínusz x pedig plusz 2x.
+<sub>🖥️ képernyőn: f(−x) = (−x)² − 2 · (−x) | = x² + 2x</sub>
 
-▸ A mínusz f x-nél az egészet szorozzuk mínusz 1-gyel: mínusz x négyzet plusz 2x.
-<sub>🖥️ képernyőn: −f(x) = −(x2 − 2x) = −x2 + 2x</sub>
+▸ A mínusz f x-nél az egészet szorozzuk mínusz 1-gyel, ezért zárójel kell. Mindkét tag előjelet vált: mínusz x négyzet plusz 2x.
+<sub>🖥️ képernyőn: −f(x) = −(x² − 2x)   | zárójelbontás | = −x² + 2x</sub>
 
 ▸ Ellenőrzés x egyenlő 1-gyel: f mínusz 1 egyenlő 1 plusz 2, az 3, és tényleg 1 plusz 2. Mínusz f 1 egyenlő mínusz, mínusz 1, az 1, és mínusz 1 plusz 2 is 1.
 <sub>🖥️ képernyőn: Ellenőrzés: f(−1) = 1 + 2 = 3 ✓      −f(1) = −(1 − 2) = 1 ✓</sub>
 
 ---
 
-## 16. dia – A b) rész megoldása
+## 18. dia – A b) rész megoldása
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **18**
 
 A b) részhez rajzoljuk meg a grafikont! A 2 az x-ediken mínusz 4 aszimptotája az y egyenlő mínusz 4, zérushelye a 2. Az x tengely alatti részt felhajtjuk: a bal oldali ág a 4-hez simul.
 <sub>🖥️ képernyőn: [ábra: a 2 az x-ediken mínusz 4 görbe szaggatottan, és az abszolútértéke] | [ábra: új rész megjelenik] | |2x − 4|:   töréspont (2; 0),   balra az y = 4-hez simul</sub>
@@ -365,17 +395,23 @@ A b) részhez rajzoljuk meg a grafikont! A 2 az x-ediken mínusz 4 aszimptotája
 ▸ Ha k 0 és 4 között van, például 2, két megoldás van: egy a bal, egy a jobb ágon.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 0 &lt; k &lt; 4: 2 megoldás</sub>
 
-▸ Ha k legalább 4, csak a jobb ág metszi, mert a bal ág a 4-et soha nem éri el. Például k egyenlő 4-nél 2 az x-ediken egyenlő 8, x egyenlő 3.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | k ≥ 4: 1 megoldás   (k = 4:  2x = 8,  x = 3)</sub>
+▸ Ha k legalább 4, csak a jobb ág metszi, mert a bal ág a 4-et soha nem éri el: 1 megoldás.
+<sub>🖥️ képernyőn: k ≥ 4: 1 megoldás</sub>
+
+▸ Például k egyenlő 4-nél: 2 az x-ediken mínusz 4 egyenlő 4. Hozzáadok 4-et: 2 az x-ediken egyenlő 8, az pedig 2 a harmadikon.
+<sub>🖥️ képernyőn: 2ˣ − 4 = 4   | + 4      (k = 4) | 2ˣ = 8   | 8 = 2³ | 2ˣ = 2³</sub>
+
+▸ A hatványalapok megegyeznek, és az exponenciális függvény kölcsönösen egyértelmű, ezért a kitevőknek is meg kell egyezniük: x egyenlő 3.
+<sub>🖥️ képernyőn: A hatványalapok megegyeznek, ezért a kitevők is megegyeznek: | x = 3 | [ábra: új rész megjelenik]</sub>
 
 ▸ Összefoglalva: k negatív: 0, k egyenlő 0: 1, k 0 és 4 között: 2, k legalább 4: 1 megoldás.
 <sub>🖥️ képernyőn: ✓ k &lt; 0: 0      k = 0: 1      0 &lt; k &lt; 4: 2      k ≥ 4: 1</sub>
 
 ---
 
-## 17. dia – Tipikus hibák
+## 19. dia – Tipikus hibák
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **19**
 
 Négy hiba, amit kerülj el! Az első: az f 2x-et 2-szeres nyújtásnak gondolják. Pedig összenyomás a felére.
 <sub>🖥️ képernyőn: f(2x): összenyomás a felére, nem nyújtás</sub>
@@ -394,9 +430,9 @@ Négy hiba, amit kerülj el! Az első: az f 2x-et 2-szeres nyújtásnak gondolj�
 
 ---
 
-## 18. dia – Mit vigyél magaddal?
+## 20. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **20**
 
 Foglaljuk össze! A külső mínusz az x tengelyre, a belső az y tengelyre tükröz, a kettő együtt az origóra.
 <sub>🖥️ képernyőn: −f(x): x tengely      f(−x): y tengely      −f(−x): origó</sub>
@@ -415,4 +451,4 @@ Foglaljuk össze! A külső mínusz az x tengelyre, a belső az y tengelyre tük
 
 ---
 
-*Becsült hossz: kb. 13 perc.*
+*Becsült hossz: kb. 14 perc.*

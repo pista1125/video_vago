@@ -3,7 +3,7 @@
 // Csak elmélet és kidolgozott minták; a hivatalos érettségi feladatok (2020. okt. 7. b), 2023. máj. 6. a), 2024. okt. 7. b)) a párjában vannak: ../emelt_feladatmegoldas.
 // Visszautalás: hajlásszög, testátló – 14.1 közép; a kocka testátlóinak szöge (70,5°) – 13.1 E; oldalél vagy oldallap – 12.1 E.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17. Ábrák: ../abrak141.js és a közös ../../ter.js.
-const { sor, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
+const { sor, igaz, hamis, kiemelt, jegyzet, eredmeny, valasz, cs, tort, lev, SZUNET } = require('../../../../engine/elemek');
 const { T, test, SZ, LAP, SZOG, DER, OLD, PT, siklap } = require('../abrak141');
 
 const telj = (e) => ({ ...e, teljes: true });
@@ -121,12 +121,12 @@ module.exports = {
     ] },
     // 5
     { kicker: 'Távolság', title: 'Pont és egyenes távolsága', steps: [
-      { say: 'Egy téglatest élei: AB 15, BC 20, CG 9 centiméter. Milyen messze van az E csúcs az alaplap BD átlójától?',
-        show: [TR('t', F5, 'az ABCDEFGH téglatest, a BD alapátló kiemelve', 580), sor('blue', '1', nt('BD = √(15² + 20²) = 25 cm'))] },
-      { say: 'Az E vetülete az alaplapon az A. Az A-ból állíts merőlegest a BD-re! Az ABD derékszögű háromszögben ez az átfogóhoz tartozó magasság: 15-ször 20 osztva 25-tel, az 12.',
-        show: [cs('t', { mutat: ['aq'] }), sor('green', '2', nt(`AQ = ${tort('15 · 20', 25)} = 12 cm`))] },
-      { say: 'A három merőleges tétele miatt az EQ merőleges a BD-re, tehát ez a távolság.', show: [cs('t', { mutat: ['eq'] }), sor('purple', '3', 'EA ⊥ alaplap, AQ ⊥ BD ⟶ EQ ⊥ BD')] },
-      { say: 'Az EAQ derékszögű háromszögből: gyök 9 a négyzeten plusz 12 a négyzeten, az 15 centiméter.', show: valasz(nt('EQ = √(9² + 12²) = <b>15 cm</b>')) },
+      { say: 'Egy téglatest élei: AB 15, BC 20, CG 9 centiméter. Milyen messze van az E csúcs az alaplap BD átlójától? Az átló négyzete 15 a négyzeten plusz 20 a négyzeten, az 625. Gyököt vonunk: a BD 25 centi.',
+        show: [TR('t', F5, 'az ABCDEFGH téglatest, a BD alapátló kiemelve', 580), lev(N('BD'), '15² + 20² = 625', '√'), lev('BD', '25 cm')] },
+      { say: 'Az E vetülete az alaplapon az A. Az A-ból állíts merőlegest a BD-re! Az ABD derékszögű háromszög területének kétszeresét kétféleképpen írom fel: 25-ször AQ egyenlő 15-ször 20, vagyis 300. Osztunk 25-tel: az AQ 12 centi.',
+        show: [cs('t', { mutat: ['aq'] }), lev('25 · AQ', '15 · 20 = 300', ': 25', { uj: true }), lev('AQ', '12 cm')] },
+      { say: 'A három merőleges tétele miatt az EQ merőleges a BD-re, tehát ez a távolság.', show: [cs('t', { mutat: ['eq'] }), sor('purple', '•', 'EA ⊥ alaplap, AQ ⊥ BD ⟶ EQ ⊥ BD')] },
+      { say: 'Az EAQ derékszögű háromszögből: az EQ négyzete 9 a négyzeten plusz 12 a négyzeten, az 225. Ennek a gyöke 15 centiméter.', show: [lev(N('EQ'), '9² + 12² = 225', '√'), valasz('EQ = <b>15 cm</b>')] },
       { say: 'A tipikus hiba: a BD felezőpontjával kötik össze az E-t. A talppont itt nem a felezőpont! Csak négyzet alapnál esik egybe a kettő.',
         show: telj(jegyzet('A Q nem a BD felezőpontja, hanem a merőleges talppontja!')) },
     ] },
@@ -145,32 +145,32 @@ module.exports = {
       { say: 'Vissza a 15-ször 20-szor 9-es téglatesthez! Vágd el az E, a B és a D csúcson át. Mekkora szöget zár be ez a sík az alaplappal?',
         show: [TR('t', F5, 'az ABCDEFGH téglatest a BD alapátlóval', 580), cs('t', { mutat: ['s'] }), sor('blue', '1', 'metszésvonal: BD')] },
       { say: 'A két merőleges már készen van! Az alaplapon az AQ, az EBD síkban az EQ merőleges a BD-re.', show: [cs('t', { mutat: ['aq', 'eq'] }), sor('green', '2', 'AQ ⊥ BD és EQ ⊥ BD')] },
-      { say: 'A szög tehát az EQA. A tangense 9 per 12, a szög 36,9 fok.', show: [cs('t', { rejt: ['s'], mutat: ['f'] }), sor('amber', '3', nt(`tg φ = ${tort('EA', 'AQ')} = ${tort(9, 12)} = 0,75`)), valasz('φ ≈ <b>36,9°</b>')] },
+      { say: 'A szög tehát az EQA. A tangense EA per AQ, vagyis 9 per 12, az 0,75. A szög 36,9 fok.', show: [cs('t', { rejt: ['s'], mutat: ['f'] }), lev('tg φ', tort('EA', 'AQ')), lev('', `${tort(9, 12)} = 0,75`), valasz('φ ≈ <b>36,9°</b>')] },
       { say: 'Hasonlítsd össze: az EB él az alaplappal 31 fokot zár be, mert a tangense 9 per 15. A síkban a metszésvonalra merőleges egyenes a legmeredekebb. Lefelé is arra gurulna el egy golyó.',
         show: telj(eredmeny('A lejtő legmeredekebb iránya ⊥ a metszésvonalra')) },
     ] },
     // 8
     { kicker: 'Gúla', title: 'Oldallap és oldalél hajlásszöge', steps: [
       { say: 'Egy szabályos négyoldalú gúla alapéle 10, magassága 12 centi. Mekkora szöget zár be az oldallap az alaplappal?',
-        show: [TR('g', F8, 'szabályos négyoldalú gúla, alapél 10, magasság 12', 480), sor('blue', '1', 'metszésvonal: az AB alapél')] },
-      { say: 'Az F az AB felezőpontja. Az OF merőleges az AB-re, tehát a három merőleges tétele miatt az SF is az. A tangens 12 per 5, a szög 67,4 fok.',
-        show: [cs('g', { mutat: ['l'] }), sor('amber', '2', nt(`OF = 5:   tg β = ${tort(12, 5)}   ⟶   β ≈ 67,4°`))] },
-      { say: 'Az SA oldalélnél más a háromszög: az OA a fél átló, 5 gyök 2. A tangens 12 per 7,07, a szög 59,5 fok.',
-        show: [cs('g', { rejt: ['l'], mutat: ['e'] }), sor('red', '3', nt(`OA = 5√2:   tg α = ${tort(12, '5√2')}   ⟶   α ≈ 59,5°`))] },
-      { say: 'Az oldallap mindig meredekebb, mint az oldalél, mert a fél alapél rövidebb, mint a fél átló.', show: sor('green', '4', 'OF &lt; OA   ⟶   β &gt; α') },
+        show: [TR('g', F8, 'szabályos négyoldalú gúla, alapél 10, magasság 12', 480), sor('blue', '•', 'metszésvonal: az AB alapél')] },
+      { say: 'Az F az AB felezőpontja. Az OF merőleges az AB-re, tehát a három merőleges tétele miatt az SF is az. Az OF a fél alapél, 5 centi. A tangens SO per OF, vagyis 12 per 5, a szög 67,4 fok.',
+        show: [cs('g', { mutat: ['l'] }), lev('tg β', `${tort('SO', 'OF')} = ${tort(12, 5)}`, 'OF = 5'), lev('β', '67,4°', '', { jel: '≈' })] },
+      { say: 'Az SA oldalélnél más a háromszög: az OA a fél átló, 5 gyök 2. A tangens SO per OA, vagyis 12 per 5 gyök 2, a szög 59,5 fok.',
+        show: [cs('g', { rejt: ['l'], mutat: ['e'] }), lev('tg α', `${tort('SO', 'OA')} = ${tort(12, '5√2')}`, 'OA = 5√2', { uj: true }), lev('α', '59,5°', '', { jel: '≈' })] },
+      { say: 'Az oldallap mindig meredekebb, mint az oldalél, mert a fél alapél rövidebb, mint a fél átló.', show: sor('green', '•', 'OF &lt; OA   ⟶   β &gt; α') },
       { say: 'Melyik háromszög kell? Ha a kérdés oldallap, az élfelező pontba menj, ha oldalél, akkor a csúcsba.',
         show: telj(eredmeny('oldallap: élfelező pont      oldalél: csúcs')) },
     ] },
     // 9
     { kicker: 'Gúla', title: 'Két szomszédos oldallap szöge', steps: [
-      { say: 'Ugyanebben a gúlában mekkora szöget zár be az ABS és a BCS oldallap? A metszésvonal most az SB oldalél. A hossza gyök 144 plusz 50, tehát gyök 194.',
-        show: [TR('g', F9, 'szabályos négyoldalú gúla, az SB oldalél kiemelve', 480), cs('g', { mutat: ['m'] }), sor('red', '1', nt('metszésvonal: SB = √(12² + 50) = √194'))] },
+      { say: 'Ugyanebben a gúlában mekkora szöget zár be az ABS és a BCS oldallap? A metszésvonal most az SB oldalél. A négyzete 12 a négyzeten plusz 5 gyök 2 a négyzeten, vagyis 144 plusz 50, az 194. Az SB tehát gyök 194.',
+        show: [TR('g', F9, 'szabályos négyoldalú gúla, az SB oldalél kiemelve', 480), cs('g', { mutat: ['m'] }), lev(N('SB'), '12² + (5√2)² = 194', '√'), lev('SB', '√194', 'a metszésvonal')] },
       { say: 'Az A-ból és a C-ből merőlegest állítasz az SB-re. A szimmetria miatt ugyanabba a K pontba érkeznek. A keresett szög az AKC.',
-        show: [cs('g', { mutat: ['h', 'd'] }), sor('purple', '2', 'AK ⊥ SB és CK ⊥ SB:   δ = AKC szög')] },
-      { say: 'Az AK-t területből kapod. Az oldallap magassága 13, a területe kétszeresen 10-szer 13, vagyis 130. Ez egyenlő SB-szer AK, így AK körülbelül 9,33.',
-        show: sor('blue', '3', nt(`10 · 13 = √194 · AK   ⟶   AK ≈ 9,33`)) },
-      { say: 'Az AKC háromszög egyenlő szárú, az alapja 10 gyök 2. A fél szög szinusza 5 gyök 2 osztva 9,33-mal, a fél szög 49,25 fok.',
-        show: sor('amber', '4', nt(`sin ${tort('δ', 2)} = ${tort('5√2', '9,33')} ≈ 0,7576   ⟶   δ ≈ 98,5°`)) },
+        show: [cs('g', { mutat: ['h', 'd'] }), sor('purple', '•', 'AK ⊥ SB és CK ⊥ SB:   δ = AKC szög')] },
+      { say: 'Az AK-t területből kapod. Az oldallap magassága 13, a területe kétszeresen SB-szer AK, de 10-szer 13 is, vagyis 130. Osztunk gyök 194-gyel: az AK körülbelül 9,33.',
+        show: [lev('√194 · AK', '10 · 13 = 130', ': √194'), lev('AK', '9,33 cm', '', { jel: '≈' })] },
+      { say: 'Az AKC háromszög egyenlő szárú, az alapja 10 gyök 2. A fél szög szinusza 5 gyök 2 osztva 9,33-mal, az 0,7576. A fél szög 49,25 fok, ezt még megkétszerezzük.',
+        show: [lev(`sin ${tort('δ', 2)}`, `${tort('5√2', '9,33')} ≈ 0,7576`, '', { uj: true }), lev(tort('δ', 2), '49,25°', '· 2', { jel: '≈' })] },
       { say: 'A lapszög 98,5 fok, tompaszög. A szabályos négyoldalú gúlánál ez mindig így van: minél magasabb a gúla, annál közelebb jut a 90 fokhoz, mint egy toronynál.',
         show: [telj(valasz('δ ≈ <b>98,5°</b>')), telj(jegyzet('Itt az oldallapnak az <b>oldalélhez</b> tartozó magassága kell, nem a 13!'))] },
     ] },
@@ -194,7 +194,7 @@ module.exports = {
         show: [cs('k', { mutat: ['e'] }), sor('red', '2', 'eltolás: CD ∥ AB')] },
       { say: 'A keresett szög tehát a BAG. Az AB merőleges a jobb oldali lapra, ezért az ABG háromszögben a B-nél derékszög van.',
         show: [cs('k', { mutat: ['h'] }), sor('green', '3', 'AB ⊥ BCGF ⟶ AB ⊥ BG')] },
-      { say: 'A tangens BG per AB, vagyis a gyök 2 per a, az gyök 2. A szög 54,7 fok.', show: [sor('amber', '4', nt(`tg φ = ${tort('a√2', 'a')} = √2`)), valasz('φ ≈ <b>54,7°</b>')] },
+      { say: 'A tangens BG per AB, vagyis a gyök 2 per a. Egyszerűsítünk a-val: gyök 2. A szög 54,7 fok.', show: [lev('tg φ', `${tort('BG', 'AB')} = ${tort('a√2', 'a')}`, 'egyszerűsítés a-val'), lev('', '√2'), valasz('φ ≈ <b>54,7°</b>')] },
       { say: 'A kitérő egyenesek is lehetnek merőlegesek: a harmadik diánkon az AG és a BD szöge 90 fok volt.', show: telj(kiemelt('purple', 'Kitérő egyenesek szöge', 'párhuzamos eltolással metszővé tett egyenesek szöge, legfeljebb 90°')) },
     ] },
     // 12
@@ -215,16 +215,16 @@ module.exports = {
         show: [cs('t', { mutat: ['t'] }), sor('amber', '1', 'ACFH: minden éle a kocka lapátlója')] },
       { say: 'Két össze nem érő gyufa, például az AC és az FH, két szemközti lapon van. A távolságuk tehát a kocka éle!',
         show: [cs('t', { mutat: ['d'] }), sor('green', '2', 'AC és FH távolsága: a kocka éle')] },
-      { say: 'Ha a gyufa hossza g, az a kocka lapátlója, így a kocka éle g osztva gyök 2-vel. Egy 5 centis gyufánál ez 3,54 centi.', show: valasz(nt(`${tort('g', '√2')} ≈ 0,71g,   5 cm-nél <b>3,54 cm</b>`)) },
+      { say: 'Legyen a kocka éle a, a gyufa hossza g. A gyufa a kocka lapátlója, tehát a-szor gyök 2 egyenlő g. Osztunk gyök 2-vel: a kocka éle g per gyök 2. Egy 5 centis gyufánál ez 3,54 centi.', show: [lev('a√2', 'g', ': √2'), lev('a', `${tort('g', '√2')} ≈ 0,71g`), valasz(nt('5 cm-es gyufánál <b>3,54 cm</b>'))] },
       { say: 'Ráadásul a szemközti élek merőlegesek, mert egy négyzet két átlójának irányába mutatnak.', show: telj(eredmeny('A szabályos tetraéder szemközti élei merőlegesek')) },
     ] },
     // 14
     { kicker: 'Tetraéder', title: 'A szabályos tetraéder lapszöge', steps: [
       { say: 'Mekkora szöget zár be a tetraéder két lapja? A lapok szabályos háromszögek, a magasságuk legyen h. Az F az AB él felezőpontja.',
-        show: [TR('t', F14, 'az ABCS szabályos tetraéder', 480), sor('blue', '1', 'metszésvonal: AB,   SF = CF = h')] },
+        show: [TR('t', F14, 'az ABCS szabályos tetraéder', 480), sor('blue', '•', 'metszésvonal: AB,   SF = CF = h')] },
       { say: 'Az S vetülete az alaplap középpontja, az O. Ez egyben a súlypont, ezért az FO a CF harmada.',
-        show: [cs('t', { mutat: ['h'] }), sor('green', '2', nt(`FO = ${tort(1, 3)}CF = ${tort('h', 3)}`))] },
-      { say: 'Az SOF derékszögű háromszögben a koszinusz FO per SF, tehát egyharmad. Az élhossz kiesett!', show: sor('amber', '3', nt(`cos φ = ${tort('FO', 'SF')} = ${tort('h : 3', 'h')} = ${tort(1, 3)}`)) },
+        show: [cs('t', { mutat: ['h'] }), lev('FO', `${tort(1, 3)} CF = ${tort('h', 3)}`, 'súlypont')] },
+      { say: 'Az SOF derékszögű háromszögben a koszinusz FO per SF, vagyis h harmad osztva h-val. Egyszerűsítünk h-val: egyharmad. Az élhossz kiesett!', show: [lev('cos φ', `${tort('FO', 'SF')} = ${tort('h : 3', 'h')}`, 'egyszerűsítés h-val', { uj: true }), lev('', tort(1, 3))] },
       { say: 'A lapszög 70,5 fok, minden szabályos tetraéderben.', show: valasz('φ ≈ <b>70,5°</b>') },
       { say: 'Ismerős szám? A 13.1-es emelt videóban a kocka két testátlójának a szöge volt ugyanennyi. Nem véletlen: a tetraéder lapjai merőlegesek a kocka testátlóira.',
         show: telj(sor('indigo', '↺', 'ugyanez a kocka két testátlójának szöge (13.1-es emelt videó)')) },
@@ -236,11 +236,11 @@ module.exports = {
     ] },
     // 16
     { kicker: 'Gyakorlás', title: 'Megoldás: egy vetület, két válasz', steps: [
-      { say: 'Az M vetülete az alaplapon a C. A C-ből a BD-re a merőleges a négyzet átlója mentén fut, a talppont a négyzet középpontja, az O.',
-        show: [TR('m', F16, 'a 6 cm élű kocka, M a CG felezőpontja, a BDM háromszög', 500), cs('m', { mutat: ['h'] }), sor('green', '1', nt(`CO ⊥ BD,   CO = ${tort('6√2', 2)} = 3√2`))] },
-      { say: 'A három merőleges tétele miatt az MO is merőleges a BD-re. a) A távolság gyök 18 plusz 9, az gyök 27, körülbelül 5,20 centi.',
-        show: [sor('purple', '2', 'MC ⊥ alaplap, CO ⊥ BD ⟶ MO ⊥ BD'), valasz(nt('a) MO = √(18 + 9) = √27 ≈ <b>5,20 cm</b>'))] },
-      { say: 'b) A hajlásszög az MOC szög. A szinusza 3 per gyök 27, az 1 per gyök 3, tehát 35,3 fok.', show: valasz(nt(`b) sin φ = ${tort(3, '√27')}   ⟶   φ ≈ <b>35,3°</b>`)) },
+      { say: 'Az M vetülete az alaplapon a C. A C-ből a BD-re a merőleges a négyzet átlója mentén fut, a talppont a négyzet középpontja, az O. A CO a fél átló: 6 gyök 2 per 2, az 3 gyök 2.',
+        show: [TR('m', F16, 'a 6 cm élű kocka, M a CG felezőpontja, a BDM háromszög', 500), cs('m', { mutat: ['h'] }), lev('CO', `${tort('6√2', 2)} = 3√2`, 'CO ⊥ BD')] },
+      { say: 'A három merőleges tétele miatt az MO is merőleges a BD-re. a) Az MO négyzete 3 gyök 2 a négyzeten plusz 3 a négyzeten, vagyis 18 plusz 9, az 27. A távolság gyök 27, körülbelül 5,20 centi.',
+        show: [sor('purple', '•', 'MC ⊥ alaplap, CO ⊥ BD ⟶ MO ⊥ BD'), lev(N('MO'), '18 + 9 = 27', '√'), valasz(nt('a) MO = √27 ≈ <b>5,20 cm</b>'))] },
+      { say: 'b) A hajlásszög az MOC szög. A szinusza MC per MO, vagyis 3 per gyök 27, az 1 per gyök 3. A szög tehát 35,3 fok.', show: [lev('sin φ', `${tort(3, '√27')} = ${tort(1, '√3')}`, 'MC : MO'), valasz('b) φ ≈ <b>35,3°</b>')] },
       { say: 'Ellenőrzés: a BM hossza gyök 36 plusz 9, vagyis gyök 45, az OB fele az átlónak, gyök 18. 45 mínusz 18 az 27. Stimmel.', show: ELL(nt('MO² = BM² − OB² = 45 − 18 = 27')) },
       { say: 'Ha 26,6 fok jött ki, a BC élt vetted a CO helyett. Az nem merőleges a metszésvonalra!', show: telj(jegyzet(nt(`26,6°? Az a BM <b>egyenes</b> és az alaplap szöge, nem a síké!`))) },
     ] },

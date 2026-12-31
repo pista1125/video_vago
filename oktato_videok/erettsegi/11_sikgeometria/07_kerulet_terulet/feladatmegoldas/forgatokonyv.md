@@ -344,7 +344,7 @@ b) Kétszer festik át, 1 liter festék 6 m2-re elég. Hány 5 literes vödör k
 
 🎙️ Hangfájl: **18**
 
-Az oromzat magassága Pitagorasz-tétellel: m négyzet plusz 4 négyzet egyenlő 5 négyzet. Kivonunk 16-ot: m négyzet egyenlő 9. Gyököt vonunk: a magasság 3 méter.
+A homlokzat magassága Pitagorasz-tétellel: m négyzet plusz 4 négyzet egyenlő 5 négyzet. Kivonunk 16-ot: m négyzet egyenlő 9. Gyököt vonunk: a magasság 3 méter.
 <sub>🖥️ képernyőn: [ábra: házfal: téglalap és fölötte egyenlő szárú háromszög, két ablak és egy félköríves ajtó] | m² + 4² = 5²   | − 16 | m² = 9   | √ | m = 3 | [ábra: új rész megjelenik]</sub>
 
 ▸ A teljes homlokzat 8-szor 5, plusz 8-szor 3 per 2, az 52 négyzetméter.

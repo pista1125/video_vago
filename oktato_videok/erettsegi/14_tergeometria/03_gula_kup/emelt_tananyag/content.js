@@ -2,8 +2,8 @@
 // Forrás: skillup-academy/src/components/math/graduation/topics/14-tergeometria/03-gula-kup (theory.tsx, examples.tsx, emelt részek); weboldal-kulcs: e-gula-kup.
 // Csak elmélet és kidolgozott minták; a hivatalos emelt szintű feladatok a párjában vannak: ../emelt_feladatmegoldas. A középszintű tananyagra (../tananyag) épül.
 // A 12.1 emelt tananyag gúlája (12-es alapél, 10-es magasság) és a 11.6 emelt kúpja (540 cm³) itt nem szerepel; a beírt és köré írt gömb a 14.4-é.
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 19. Ábrák: ../abrak143.js és a közös ../../ter.js.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 21. Ábrák: ../abrak143.js és a közös ../../ter.js.
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, lev, SZUNET } = require('../../../../engine/elemek');
 const T = require('../../ter');
 const { alatta, gula4, haromszog, koz } = require('../abrak143');
 
@@ -12,6 +12,9 @@ const N = (x) => `${x}<sup>2</sup>`, K3 = (x) => `${x}<sup>3</sup>`;
 const mo = 'm<sub>o</sub>', G3 = (x) => `<sup>3</sup>√${x}`;
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const TR = (id, svg, leiras, w) => T.TR(id, svg, leiras, w);
+
+// levezetéssor széles bal oldallal (a kártya minden sora ugyanazzal a szélességgel, hogy az egyenlőségjelek egymás alatt maradjanak)
+const szl = (w) => (b, j, muv, o) => lev(`<span style="display:inline-block;min-width:${w}px;text-align:right;white-space:nowrap">${b}</span>`, j, muv, o);
 
 // 3–4. a csonka kúp kiegészítése: tengelymetszet, R = 6, r = 2,4, m = 6 → a teljes magasság 10
 const P3 = { A: [-6, 0], B: [6, 0], C: [2.4, 6], D: [-2.4, 6], S: [0, 10], O: [0, 0], Q: [0, 6] };
@@ -101,73 +104,81 @@ module.exports = alatta({
     // 3
     { kicker: 'Levezetés', title: 'A csonka kúp: egészítsd ki!', steps: [
       { say: 'A csonka kúp egy kúp, amelynek hiányzik a teteje. Rajzold vissza! Ez a tengelymetszet, a hiányzó kis kúp magassága legyen h.',
-        show: [TR('m', F3, 'a csonka kúp tengelymetszete: húrtrapéz', 500), cs('m', { mutat: ['kis'] }), sor('blue', '1', 'visszarajzoljuk a levágott csúcsot')] },
+        show: [TR('m', F3, 'a csonka kúp tengelymetszete: húrtrapéz', 500), cs('m', { mutat: ['kis'] }), sor('blue', '•', 'visszarajzoljuk a levágott csúcsot')] },
       { say: 'A kis kúp hasonló a nagyhoz, mert a vágás párhuzamos az alappal. A magasságok aránya egyenlő a sugarak arányával: h per m plusz h egyenlő r per R.',
-        show: sor('green', '2', `${tort('h', 'm + h')} = ${tort('r', 'R')}`) },
-      { say: 'Szorozz keresztbe: hR egyenlő mr plusz hr. Ebből h egyenlő mr per R mínusz r.', show: sor('green', '3', `hR = mr + hr   ⟶   h = ${tort('mr', 'R − r')}`) },
-      { say: 'Az egész kúp magassága m plusz h, közös nevezőre hozva mR per R mínusz r.', show: sor('purple', '4', `m + h = ${tort('mR', 'R − r')}`) },
+        show: lev(tort('h', 'm + h'), tort('r', 'R'), '· R(m + h)') },
+      { say: 'Szorozz keresztbe: hR egyenlő mr plusz hr. Vonj ki hr-t, és emelj ki h-t: h-szor R mínusz r egyenlő mr.', show: [lev('hR', 'mr + hr', '− hr'), lev('h(R − r)', 'mr', ': (R − r)')] },
+      { say: 'Osztunk R mínusz r-rel: a h egyenlő mr per R mínusz r.', show: lev('h', tort('mr', 'R − r')) },
+      { say: 'Az egész kúp magassága m plusz h. Közös nevezőre hozva a számlálóban mR mínusz mr plusz mr áll, tehát az összeg mR per R mínusz r.', show: [lev('m + h', `m + ${tort('mr', 'R − r')}`, 'közös nevező', { uj: true }), lev('', tort('mR', 'R − r'))] },
       { say: 'Ez a két képlet számolásra is jó: így kapod meg, hol volt az eredeti csúcs.', show: telj(jegyzet('Az eredeti csúcs helyét is megadja, nem csak a bizonyításhoz kell!')) },
     ] },
     // 4
     { kicker: 'Levezetés', title: 'A csonka kúp térfogata', steps: [
-      { say: 'A csonka kúp térfogata: nagy kúp mínusz kis kúp.', show: [TR('k', F4, 'csonka kúp, fölötte a levágott kis kúp', 440), sor('blue', '1', `V = ${tort(`${N('R')}π(m + h)`, 3)} − ${tort(`${N('r')}πh`, 3)}`)] },
-      { say: 'Írd be a két magasságot! Pí m per 3 kiemelhető, és marad R köb mínusz r köb per R mínusz r.', show: sor('green', '2', `V = ${tort('πm', 3)} · ${tort(`${K3('R')} − ${K3('r')}`, 'R − r')}`) },
-      { say: 'Most jön a nevezetes azonosság: a köbök különbsége szorzattá alakítható.', show: sor('amber', '3', `${K3('R')} − ${K3('r')} = (R − r)(${N('R')} + Rr + ${N('r')})`) },
+      { say: 'A csonka kúp térfogata: nagy kúp mínusz kis kúp.', show: [TR('k', F4, 'csonka kúp, fölötte a levágott kis kúp', 440), lev('V', `${tort(`${N('R')}π(m + h)`, 3)} − ${tort(`${N('r')}πh`, 3)}`)] },
+      { say: 'Írd be a két magasságot, az mR per R mínusz r-t és az mr per R mínusz r-t! Pí m per 3 kiemelhető, és marad R köb mínusz r köb per R mínusz r.', show: lev('', `${tort('πm', 3)} · ${tort(`${K3('R')} − ${K3('r')}`, 'R − r')}`, 'h és m + h beírva') },
+      { say: 'Most jön a nevezetes azonosság: a köbök különbsége szorzattá alakítható.', show: lev('', `${tort('πm', 3)} · ${tort(`(R − r)(${N('R')} + Rr + ${N('r')})`, 'R − r')}`, 'azonosság') },
       { say: 'Az R mínusz r kiesik, és ott a függvénytábla képlete.', show: valasz(`V = ${tort('πm', 3)} · (${N('R')} + Rr + ${N('r')})`) },
       { say: 'Próbáld ki! R 12, r 4, m 10 esetén h 5, a teljes magasság 15. Nagy mínusz kis kúp: 720 pí mínusz 80 pí per 3. A képletből is 2080 pí per 3 jön, körülbelül 2178.',
         show: telj(ELL(`R = 12, r = 4, m = 10:   h = 5,   V = 720π − ${tort('80π', 3)} = ${tort('2080π', 3)} ≈ 2178`)) },
     ] },
     // 5
     { kicker: 'Levezetés', title: 'Ugyanez csonkagúlára', steps: [
-      { say: 'A csonkagúla két alaplapja hasonló, az arányuk legyen lambda. A területek aránya lambda négyzet, ezért a lambda a területek arányának a gyöke.',
-        show: [TR('g', F5, 'csonkagúla az eredeti csúccsal', 500), sor('green', '1', `${tort('h', 'm + h')} = λ = ${tort('√T<sub>2</sub>', '√T<sub>1</sub>')}`)] },
-      { say: 'Látod a trükköt? Ugyanaz a számolás, csak R helyén gyök T egy, r helyén gyök T kettő áll.', show: sor('amber', '2', 'R helyett √T<sub>1</sub>,   r helyett √T<sub>2</sub>') },
+      { say: 'A csonkagúla két alaplapja hasonló, az arányuk legyen lambda. A területek aránya lambda négyzet. Gyököt vonunk: a lambda a területek gyökeinek az aránya. És ugyanennyi a h aránya az m plusz h-hoz.',
+        show: [TR('g', F5, 'csonkagúla az eredeti csúccsal', 500), lev(N('λ'), tort('T<sub>2</sub>', 'T<sub>1</sub>'), '√'), lev('λ', tort('√T<sub>2</sub>', '√T<sub>1</sub>')), lev(tort('h', 'm + h'), 'λ')] },
+      { say: 'Látod a trükköt? Ugyanaz a számolás, csak R helyén gyök T egy, r helyén gyök T kettő áll.', show: sor('amber', '•', 'R helyett √T<sub>1</sub>,   r helyett √T<sub>2</sub>') },
       { say: 'A zárójelben R négyzetből T egy lesz, R r-ből a két gyök szorzata, r négyzetből T kettő.', show: valasz(`V = ${tort('m', 3)}(T<sub>1</sub> + √(T<sub>1</sub>T<sub>2</sub>) + T<sub>2</sub>)`) },
-      { say: 'Nézd meg a két szélső esetet! Ha a fedőlap ponttá zsugorodik, T kettő nulla, és a gúla képletét kapod.', show: sor('blue', '3', `T<sub>2</sub> = 0:   V = ${tort('m · T<sub>1</sub>', 3)}   (gúla)`) },
-      { say: 'Ha a két lap egyforma, háromszor T egy lesz a zárójelben, ez pedig a hasáb. A képlet mindkettőt tudja.', show: sor('blue', '4', 'T<sub>2</sub> = T<sub>1</sub>:   V = m · T<sub>1</sub>   (hasáb)') },
+      { say: 'Nézd meg a két szélső esetet! Ha a fedőlap ponttá zsugorodik, T kettő nulla, és a gúla képletét kapod.', show: sor('blue', '•', `T<sub>2</sub> = 0:   V = ${tort('m · T<sub>1</sub>', 3)}   (gúla)`) },
+      { say: 'Ha a két lap egyforma, háromszor T egy lesz a zárójelben, ez pedig a hasáb. A képlet mindkettőt tudja.', show: sor('blue', '•', 'T<sub>2</sub> = T<sub>1</sub>:   V = m · T<sub>1</sub>   (hasáb)') },
     ] },
     // 6
     { kicker: 'Levezetés', title: 'A csonka kúp palástja', steps: [
       { say: 'Terítsd ki a palástot! Egy nagy körcikkből hiányzik egy kicsi. A levágott kúp alkotója legyen x, a csonka kúpé a.',
-        show: [TR('p', F6, 'a csonka kúp palástja kiterítve: körgyűrűcikk', 500), cs('p', { mutat: ['x'] }), sor('amber', '1', 'nagy körcikk − kis körcikk')] },
-      { say: 'Az ívek az alapkörök kerületei. A palást tehát R pí-szer x plusz a, mínusz r pí-szer x.', show: [cs('p', { mutat: ['i'] }), sor('blue', '2', 'T = Rπ(x + a) − rπx')] },
-      { say: 'Bontsd fel, és emelj ki! R pí a, plusz pí x-szer R mínusz r.', show: sor('blue', '3', 'T = Rπa + πx(R − r)') },
-      { say: 'A hasonlóságból x per x plusz a egyenlő r per R, amiből x-szer R mínusz r egyenlő a-szor r.', show: sor('green', '4', `${tort('x', 'x + a')} = ${tort('r', 'R')}   ⟶   x(R − r) = ar`) },
-      { say: 'Beírva: R pí a plusz pí a r, vagyis pí-szer R plusz r, szorozva a-val.', show: valasz('T<sub>palást</sub> = π(R + r)a') },
+        show: [TR('p', F6, 'a csonka kúp palástja kiterítve: körgyűrűcikk', 500), cs('p', { mutat: ['x'] }), sor('amber', '•', 'nagy körcikk − kis körcikk')] },
+      { say: 'Az ívek az alapkörök kerületei. A palást tehát R pí-szer x plusz a, mínusz r pí-szer x.', show: [cs('p', { mutat: ['i'] }), lev('T', 'Rπ(x + a) − rπx', 'felbontás')] },
+      { say: 'Bontsd fel, és emelj ki! R pí a, plusz pí x-szer R mínusz r.', show: lev('', 'Rπa + πx(R − r)') },
+      { say: 'A hasonlóságból x per x plusz a egyenlő r per R. Keresztbe szorzunk: xR egyenlő rx plusz ar. Kivonunk rx-et, és kiemeljük az x-et: x-szer R mínusz r egyenlő ar.', show: [lev(tort('x', 'x + a'), tort('r', 'R'), '· R(x + a)', { uj: true }), lev('xR', 'rx + ar', '− rx'), lev('x(R − r)', 'ar')] },
+      { say: 'Beírva: R pí a plusz pí a r, vagyis pí-szer R plusz r, szorozva a-val.', show: [lev('T', 'Rπa + π · ar', '', { uj: true }), valasz('T<sub>palást</sub> = π(R + r)a')] },
       { say: 'Az előbbi csonka kúpnál az alkotó gyök 100 plusz 64, körülbelül 12,81, a palást 16 pí-szer gyök 164, körülbelül 643,7.', show: telj(sor('green', '✓', `R = 12, r = 4, m = 10:   a = √(${N(10)} + ${N(8)}) = √164,   T = 16π · √164 ≈ 643,7`)) },
     ] },
     // 7
     { kicker: 'Hajlásszögek', title: 'Oldallap és oldalél ugyanabban a gúlában', steps: [
       { say: 'Egy négyzet alapú szabályos gúla alapéle 8, és az oldallapjai 60 fokos szöget zárnak be az alappal. Mekkora szöget zárnak be az oldalélek?',
         show: [TR('g', F7, 'négyzet alapú szabályos gúla, alapéle 8', 540), sor('blue', '?', 'a = 8 cm,   α = 60°,   β = ?')] },
-      { say: 'Az oldallap szögét az élfelezőnél méred, a sárga háromszögben. A melletti befogó 4, a szög 60 fok, ezért a magasság 4 gyök 3, az oldallap magassága pedig 8.',
-        show: [cs('g', { mutat: ['mag', 'f', 'F', 'al'] }), sor('amber', '1', `m = 4 · tg 60° = 4√3,   ${mo} = 8`)] },
-      { say: 'Az oldalél szögét a csúcsnál méred, a zöld háromszögben. Itt a fél átló, 4 gyök 2 a befogó.', show: [cs('g', { rejt: ['f', 'al', 'F'], mutat: ['e', 'be'] }), sor('green', '2', `tg β = ${tort('4√3', '4√2')} = √1,5   ⟶   β ≈ <b>50,8°</b>`)] },
-      { say: 'Négyzetes gúlánál ez mindig így van: a két tangens aránya gyök 2, mert a fél átló gyök kétszerese a fél élnek.', show: sor('purple', '3', 'négyzet alapnál:   tg α = √2 · tg β') },
-      { say: 'A felszín 64 plusz 4-szer 32, az 192 négyzetcenti. A térfogat 64-szer 4 gyök 3 per 3, körülbelül 147,8 köbcenti.', show: telj(valasz(`A = 64 + 4 · 32 = <b>192 cm²</b>,      V = ${tort('64 · 4√3', 3)} ≈ <b>147,8 cm³</b>`)) },
+      { say: 'Az oldallap szögét az élfelezőnél méred, a sárga háromszögben. A melletti befogó 4, a szög 60 fok: tangens 60 fok egyenlő m per 4. Szorzunk 4-gyel, a magasság 4 gyök 3. Az oldallap magassága 4 osztva koszinusz 60 fokkal, az 8.',
+        show: [cs('g', { mutat: ['mag', 'f', 'F', 'al'] }), lev(tort('m', 4), 'tg 60° = √3', '· 4'), lev('m', '4√3 cm'), lev(mo, `${tort(4, 'cos 60°')} = 8 cm`)] },
+      { say: 'Az oldalél szögét a csúcsnál méred, a zöld háromszögben. Itt a fél átló, 4 gyök 2 a befogó. A tangens 4 gyök 3 per 4 gyök 2, vagyis gyök 1,5. A szög körülbelül 50,8 fok.', show: [cs('g', { rejt: ['f', 'al', 'F'], mutat: ['e', 'be'] }), lev('tg β', `${tort('4√3', '4√2')} = √1,5`, '', { uj: true }), lev('β', '<b>50,8°</b>', '', { jel: '≈' })] },
+      { say: 'Négyzetes gúlánál ez mindig így van: a két tangens aránya gyök 2, mert a fél átló gyök kétszerese a fél élnek.', show: sor('purple', '•', 'négyzet alapnál:   tg α = √2 · tg β') },
+      { say: 'A felszín 64 plusz 4-szer 32, az 192 négyzetcenti. A térfogat 64-szer 4 gyök 3 per 3, körülbelül 147,8 köbcenti.', show: [lev('A', '64 + 4 · 32 = <b>192 cm²</b>'), lev('V', `${tort('64 · 4√3', 3)} ≈ <b>147,8 cm³</b>`)] },
     ] },
     // 8
     { kicker: 'Hajlásszögek', title: 'Két szomszédos oldallap szöge', steps: [
       { say: 'Ugyanennél a gúlánál mekkora szöget zár be két szomszédos oldallap? A metszésvonaluk a közös oldalél. Erre kell merőlegest állítani mindkét lapban, ugyanabban a pontban!',
         show: [TR('g', F8, 'a gúla, kiemelve a közös oldalél', 440), cs('g', { mutat: ['el'] }), OT('az SB élre merőleges mindkét lapban')] },
-      { say: 'Legyen ez a P pont. Az AP az oldallap magassága az SB élhez. Az AP és a CP egyenlő, a szárak közti szög a kérdés.', show: [cs('g', { mutat: ['h'] }), sor('amber', '1', 'δ = az APC háromszög P-nél lévő szöge')] },
-      { say: 'Az oldalél gyök 64 plusz 16, azaz gyök 80. Az oldallap területe kétféleképpen: 8-szor 8 egyenlő gyök 80-szor AP. Az AP négyzete tehát 4096 per 80, az 51,2.',
-        show: sor('blue', '2', `8 · 8 = √80 · AP   ⟶   ${N('AP')} = ${tort(4096, 80)} = 51,2`) },
-      { say: 'Az AC az alap átlója, 8 gyök 2, a négyzete 128. Koszinusztétel: 128 egyenlő kétszer 51,2 mínusz kétszer 51,2-szer koszinusz delta.',
-        show: [TR('s', F8s, 'az APC egyenlő szárú háromszög', 440), cs('s', { mutat: ['d'] }), sor('green', '3', `cos δ = 1 − ${tort(128, '2 · 51,2')} = −0,25`)] },
-      { say: 'A delta körülbelül 104,5 fok.', show: valasz('δ ≈ <b>104,5°</b>') },
-      { say: 'A tipikus hiba, hogy 90 fokot írnak, mert az alapélek merőlegesek. A lapok szöge más: mindig a metszésvonalra merőlegesen mérd!', show: telj(jegyzet('Nem 90°! A lapszöget a <b>metszésvonalra merőlegesen</b> mérjük.')) },
+      { say: 'Legyen ez a P pont. Az AP az oldallap magassága az SB élhez. Az AP és a CP egyenlő, a szárak közti szög a kérdés.', show: [cs('g', { mutat: ['h'] }), sor('amber', '•', 'δ = az APC háromszög P-nél lévő szöge')] },
+      { say: 'Az oldalél négyzete az oldallap magasságának és a fél alapélnek a négyzetösszege: 64 plusz 16, az 80. Az oldalél tehát gyök 80.',
+        show: [lev(N('SB'), `${N(8)} + ${N(4)} = 80`, '√'), lev('SB', '√80')] },
+      { say: 'Az oldallap területének kétszerese kétféleképpen: gyök 80-szor AP egyenlő 8-szor 8, vagyis 64. Négyzetre emelünk, és osztunk 80-nal: az AP négyzete 4096 per 80, az 51,2.',
+        show: [lev('√80 · AP', '8 · 8 = 64', '( )²', { uj: true }), lev(`80 · ${N('AP')}`, '4096', ': 80'), lev(N('AP'), '51,2')] },
     ] },
     // 9
-    { kicker: 'Nevezetes gúla', title: 'A szabályos tetraéder', steps: [
-      { say: 'A szabályos tetraéder minden éle egyenlő, mind a négy lapja szabályos háromszög. Legyen az él 6. A csúcs az alap súlypontja fölött van.',
-        show: [TR('t', F9, 'szabályos tetraéder, éle 6', 500), sor('blue', '1', 'O az alap súlypontja')] },
-      { say: 'A súlypont a magasságot 2 az 1-hez osztja. Az alap magassága 3 gyök 3, a csúcstól a súlypontig 2 gyök 3, az éltől gyök 3.', show: [cs('t', { mutat: ['e'] }), sor('green', '2', `AO = ${tort(2, 3)} · 3√3 = 2√3`)] },
-      { say: 'A magasság gyök 36 mínusz 12, vagyis gyök 24, az 2 gyök 6. Általában az él gyök 6 harmada.', show: sor('purple', '3', `m = √(36 − 12) = 2√6      m = ${tort('a√6', 3)}`) },
-      { say: 'A térfogat 9 gyök 3-szor 2 gyök 6 per 3, az 18 gyök 2, körülbelül 25,5. Általában a köb gyök 2 per 12.', show: sor('purple', '4', `V = ${tort('9√3 · 2√6', 3)} = 18√2 ≈ 25,5      V = ${tort('a³√2', 12)}`) },
-      { say: 'A lapok szöge a sárga háromszögben van: a koszinusza gyök 3 per 3 gyök 3, vagyis egyharmad. Körülbelül 70,5 fok.', show: [cs('t', { rejt: ['e'], mutat: ['f'] }), valasz(`cos φ = ${tort('√3', '3√3')} = ${tort(1, 3)}   ⟶   φ ≈ <b>70,5°</b>`)] },
+    { kicker: 'Hajlásszögek', title: 'Két szomszédos oldallap szöge – koszinusztétel', steps: [
+      { say: 'Az APC háromszögben az AP és a CP négyzete is 51,2. Az AC az alap átlója, 8 gyök 2, a négyzete 128.',
+        show: [TR('s', F8s, 'az APC egyenlő szárú háromszög', 440), cs('s', { mutat: ['d'] }), szl(400)(N('AC'), '(8√2)² = 128')] },
+      { say: 'Koszinusztétel: 51,2 plusz 51,2 mínusz kétszer 51,2-szer koszinusz delta egyenlő 128. A kétszer 51,2 az 102,4. Kivonunk 102,4-et, és osztunk mínusz 102,4-del: a koszinusz delta mínusz 0,25.',
+        show: [szl(400)('102,4 − 102,4 · cos δ', '128', '− 102,4', { uj: true }), szl(400)('−102,4 · cos δ', '25,6', ': (−102,4)'), szl(400)('cos δ', '−0,25')] },
+      { say: 'A koszinusz negatív, tehát a szög tompa. A delta körülbelül 104,5 fok.', show: valasz('δ ≈ <b>104,5°</b>') },
+      { say: 'A tipikus hiba, hogy 90 fokot írnak, mert az alapélek merőlegesek. A lapok szöge más: mindig a metszésvonalra merőlegesen mérd!', show: telj(jegyzet('Nem 90°! A lapszöget a <b>metszésvonalra merőlegesen</b> mérjük.')) },
     ] },
     // 10
+    { kicker: 'Nevezetes gúla', title: 'A szabályos tetraéder', steps: [
+      { say: 'A szabályos tetraéder minden éle egyenlő, mind a négy lapja szabályos háromszög. Legyen az él 6. A csúcs az alap súlypontja fölött van.',
+        show: [TR('t', F9, 'szabályos tetraéder, éle 6', 500), sor('blue', '•', 'O az alap súlypontja')] },
+      { say: 'A súlypont a magasságot 2 az 1-hez osztja. Az alap magassága 3 gyök 3, a csúcstól a súlypontig 2 gyök 3, az éltől gyök 3.', show: [cs('t', { mutat: ['e'] }), lev('AO', `${tort(2, 3)} · 3√3 = 2√3`)] },
+      { say: 'Pitagorasz-tétellel m négyzet plusz 12 egyenlő 36. Kivonunk 12-t: m négyzet egyenlő 24. A magasság gyök 24, az 2 gyök 6. Általában az él gyök 6 harmada.', show: [lev(`${N('m')} + (2√3)²`, `${N(6)}`, '− 12', { uj: true }), lev(N('m'), '24', '√'), lev('m', '2√6', `általában ${tort('a√6', 3)}`)] },
+      { say: 'A térfogat 9 gyök 3-szor 2 gyök 6 per 3, az 18 gyök 2, körülbelül 25,5. Általában a köb gyök 2 per 12.', show: [lev('V', tort('9√3 · 2√6', 3), '', { uj: true }), lev('', '18√2 ≈ 25,5', `általában ${tort('a³√2', 12)}`)] },
+      { say: 'A lapok szöge a sárga háromszögben van: a koszinusza gyök 3 per 3 gyök 3, vagyis egyharmad. Körülbelül 70,5 fok.', show: [cs('t', { rejt: ['e'], mutat: ['f'] }), lev('cos φ', `${tort('√3', '3√3')} = ${tort(1, 3)}`, '', { uj: true }), valasz('φ ≈ <b>70,5°</b>')] },
+    ] },
+    // 11
     { kicker: 'Metszés síkkal', title: 'Hossz, terület, térfogat: három arány', steps: [
       { say: 'Vágj el egy kúpot vagy gúlát az alappal párhuzamosan! A csúcstól a vágás h távolságra van, az egész magasság M. A levágott csúcs hasonló az egészhez, az arány k egyenlő h per M.',
         show: [TR('k', F10, 'kúp, az alappal párhuzamosan elvágva', 460), cs('k', { mutat: ['h'] }), sor('amber', '1', `k = ${tort('h', 'M')}`)] },
@@ -177,33 +188,33 @@ module.exports = alatta({
       { say: 'Az alul maradó csonka test térfogata az egésznek 1 mínusz k köb része. Ez gyakran gyorsabb, mint a csonka képlet.', show: telj(eredmeny(`V<sub>csonka</sub> = (1 − ${K3('k')}) · V`)) },
       { say: 'De vigyázz: a csonka test nem hasonló az egészhez, rá nincs k köb!', show: telj(jegyzet('Hasonló: csak a <b>levágott csúcs</b> és az egész.')) },
     ] },
-    // 11
+    // 12
     { kicker: 'A fejtörő', title: 'A videó eleji fejtörő: három szelet torta', steps: [
       { say: 'És itt a videó eleji kérdés! A kúp alakú tortát három egyforma magas szeletre vágtuk. A felső szelet kis kúp, legyen a térfogata 1 egység.',
-        show: [TR('t', F11, 'kúp három egyenlő magas szeletre vágva', 440), cs('t', { mutat: ['s2'] }), sor('amber', '1', 'felső: 1 egység')] },
-      { say: 'A felső kettő együtt is kúp, kétszer olyan magas. A térfogata 2 a köbön, vagyis 8 egység. A középső szelet 8 mínusz 1, az 7.', show: [cs('t', { mutat: ['s1'] }), sor('green', '2', `felső kettő: ${K3(2)} = 8   ⟶   középső: 7`)] },
-      { say: 'Az egész háromszor olyan magas: 3 a köbön, az 27. Az alsó szelet 27 mínusz 8, az 19.', show: [cs('t', { mutat: ['s0'] }), sor('blue', '3', `az egész: ${K3(3)} = 27   ⟶   alsó: 19`)] },
+        show: [TR('t', F11, 'kúp három egyenlő magas szeletre vágva', 440), cs('t', { mutat: ['s2'] }), lev('felső', '1 egység')] },
+      { say: 'A felső kettő együtt is kúp, kétszer olyan magas. A térfogata 2 a köbön, vagyis 8 egység. A középső szelet 8 mínusz 1, az 7.', show: [cs('t', { mutat: ['s1'] }), lev('felső kettő', `${K3(2)} = 8`, 'kétszer olyan magas', { uj: true }), lev('középső', '8 − 1 = 7')] },
+      { say: 'Az egész háromszor olyan magas: 3 a köbön, az 27. Az alsó szelet 27 mínusz 8, az 19.', show: [cs('t', { mutat: ['s0'] }), lev('az egész', `${K3(3)} = 27`, 'háromszor olyan magas', { uj: true }), lev('alsó', '27 − 8 = 19')] },
       { say: 'Az alsó szelet tehát 19-szer akkora, mint a felső! A tipped közel volt?', show: valasz('<b>19-szer</b> annyi   (1 : 7 : 19)') },
       { say: 'A torta több mint kétharmada az alsó harmadban van.', show: ELL(`1 + 7 + 19 = 27,      ${tort(19, 27)} ≈ 70%`) },
     ] },
-    // 12
+    // 13
     { kicker: 'Vízszint', title: 'Pohár csúcsával lefelé: meddig töltsd?', steps: [
       { say: 'Egy kúp alakú pohár 12 centi magas, a csúcsa lent van. Milyen magasan áll benne az ital, ha pontosan félig van?', show: [TR('p', F12, 'kúp alakú pohár a csúcsával lefelé, benne ital', 440), sor('blue', '?', 'M = 12 cm,   V fele   ⟶   x = ?')] },
-      { say: 'Az ital is kúp, és hasonló a pohárhoz. Az arány x per 12, a térfogatarány ennek a köbe, és ez legyen egyketted.', show: sor('cyan', '1', `(${tort('x', 12)})<sup>3</sup> = ${tort(1, 2)}`) },
-      { say: 'Köbgyököt vonsz: x egyenlő 12 per köbgyök 2, körülbelül 9,52 centi.', show: valasz(`x = ${tort(12, G3(2))} ≈ <b>9,52 cm</b>`) },
+      { say: 'Az ital is kúp, és hasonló a pohárhoz. Az arány x per 12, a térfogatarány ennek a köbe, és ez legyen egyketted.', show: lev(`(${tort('x', 12)})<sup>3</sup>`, tort(1, 2), '<sup>3</sup>√') },
+      { say: 'Köbgyököt vonsz: x per 12 egyenlő 1 per köbgyök 2. Szorzol 12-vel: x egyenlő 12 per köbgyök 2, körülbelül 9,52 centi.', show: [lev(tort('x', 12), tort(1, G3(2)), '· 12'), lev('x', tort(12, G3(2))), valasz('x ≈ <b>9,52 cm</b>')] },
       { say: 'A pohár tehát a magasságának 79 százalékánál van félig. A sugár nem is kellett!', show: sor('green', '!', `1 : ${G3(2)} ≈ 0,794   ⟶   79%`) },
       { say: 'A tipikus hiba: négyzetgyököt vonnak köbgyök helyett. A térfogathoz a harmadik hatvány tartozik.', show: telj(jegyzet('Térfogat ⟶ köbgyök!   Négyzetgyök csak területhez való.')) },
     ] },
-    // 13
+    // 14
     { kicker: 'Vízszint', title: 'Csúcsával fölfelé: a levegőt nézd!', steps: [
       { say: 'Egy kúp alakú tartály a talpán áll, a magassága 30 centi, és 60 százalékig van tele. Milyen magas a vízszint?', show: [TR('t', F13, 'kúp alakú tartály az alapján állva, alul víz', 480), sor('blue', '?', 'M = 30 cm,   60% víz   ⟶   x = ?')] },
-      { say: 'Itt a víz csonka kúp, tehát nem hasonló a tartályhoz. A levegő viszont fölül kis kúp! Az 40 százalék.', show: [cs('t', { mutat: ['l'] }), sor('amber', '1', 'a levegő hasonló:   40%')] },
-      { say: 'A levegő magassága 30 mínusz x. Az arány köbe 0,4.', show: sor('green', '2', `(${tort('30 − x', 30)})<sup>3</sup> = 0,4`) },
-      { say: '30 mínusz x egyenlő 30-szor köbgyök 0,4, ez körülbelül 22,1 centi.', show: sor('green', '3', `30 − x = 30 · ${G3('0,4')} ≈ 22,1`) },
-      { say: 'A víz tehát csak 7,9 centi magasan áll, pedig a tartály több mint félig van.', show: valasz('x ≈ <b>7,9 cm</b>') },
+      { say: 'Itt a víz csonka kúp, tehát nem hasonló a tartályhoz. A levegő viszont fölül kis kúp! Az 40 százalék.', show: [cs('t', { mutat: ['l'] }), sor('amber', '•', 'a levegő hasonló:   40%')] },
+      { say: 'A levegő magassága 30 mínusz x. Az arány köbe 0,4.', show: lev(`(${tort('30 − x', 30)})<sup>3</sup>`, '0,4', '<sup>3</sup>√') },
+      { say: 'Köbgyököt vonunk, majd szorzunk 30-cal. 30 mínusz x egyenlő 30-szor köbgyök 0,4, ez körülbelül 22,1 centi.', show: [lev(tort('30 − x', 30), G3('0,4'), '· 30'), lev('30 − x', `30 · ${G3('0,4')} ≈ 22,1`, '+ x,   − 22,1')] },
+      { say: 'Hozzáadunk x-et, és kivonunk 22,1-et: a víz csak 7,9 centi magasan áll, pedig a tartály több mint félig van.', show: [lev('30 − 22,1', 'x', '', { jel: '≈' }), valasz('x ≈ <b>7,9 cm</b>')] },
       { say: 'Az első kérdésed mindig ez legyen: hol van a csúcs, és melyik rész a hasonló?', show: telj(jegyzet('Csúcs lent: a víz a kis kúp.      Csúcs fent: a levegő a kis kúp.')) },
     ] },
-    // 14
+    // 15
     { kicker: 'Metszés síkkal', title: 'Ferde metszet: az élarányok szorzata', steps: [
       { say: 'Mi van, ha a vágás ferde? Háromszög alapú gúlánál van egy nagyon hasznos szabály. A sík az S-ből induló éleket az A vessző, B vessző, C vessző pontban metszi.',
         show: [TR('f', F14, 'háromszög alapú gúla, három oldalélén egy-egy pont', 500), sor('blue', '1', 'metszéspontok: A’, B’, C’')] },
@@ -212,39 +223,44 @@ module.exports = alatta({
       { say: 'A térfogatarány tehát a három élarány szorzata.', show: telj(kiemelt('purple', 'Ferde síkkal levágott csúcs', `${tort('V’', 'V')} = ${tort('SA’', 'SA')} · ${tort('SB’', 'SB')} · ${tort('SC’', 'SC')}   (csak <b>háromszög</b> alapú gúlánál!)`)) },
       { say: 'Ha például az arányok egyketted, kétharmad és háromnegyed, a levágott rész az egész negyede. Négyszög alapú gúlát előbb bonts két háromszög alapúra!', show: telj(sor('blue', '✎', `${tort(1, 2)} · ${tort(2, 3)} · ${tort(3, 4)} = ${tort(1, 4)}      Négyszög alap: bontsd ketté!`)) },
     ] },
-    // 15
+    // 16
     { kicker: 'Beírt testek', title: 'Kocka a gúlában', steps: [
       { say: 'Egy négyzet alapú szabályos gúla alapéle 6, a magassága 12. Kockát írunk bele: az alja az alapon fekszik, a felső csúcsai az oldaléleken vannak. Mekkora a kocka éle?',
         show: [TR('k', F15, 'gúla, benne kocka', 380), sor('blue', '?', 'a = 6,   m = 12,   x = ?')] },
-      { say: 'A kocka fölött egy kis gúla marad. Az alapéle x, a magassága 12 mínusz x, és hasonló a nagyhoz.', show: [TR('s', F15s, 'a gúla metszete: háromszögben négyzet', 380), sor('amber', '1', 'a kocka fölött: hasonló kis gúla')] },
-      { say: 'Az arány: x per 6 egyenlő 12 mínusz x per 12.', show: sor('green', '2', `${tort('x', 6)} = ${tort('12 − x', 12)}`) },
-      { say: '12x egyenlő 72 mínusz 6x, ebből 18x egyenlő 72, x egyenlő 4.', show: valasz('12x = 72 − 6x   ⟶   x = <b>4</b>') },
-      { say: 'A kocka térfogata 64, a gúláé 144, tehát a gúla négykilencedét tölti ki. A recept beírt testnél: keresd meg a fölötte maradó hasonló testet!', show: telj(sor('purple', '3', `kocka: 64,   gúla: ${tort('36 · 12', 3)} = 144   ⟶   a kocka a gúla ${tort(4, 9)} része`)) },
-    ] },
-    // 16
-    { kicker: 'Beírt testek', title: 'A legnagyobb henger a kúpban', steps: [
-      { say: 'Egy 9 centi sugarú, 12 centi magas kúpba a lehető legnagyobb térfogatú hengert írjuk. Mekkora a sugara?', show: [TR('h', F16, 'kúp, benne henger', 440), TR('s', F16s, 'a tengelymetszet: egyenlő szárú háromszögben téglalap', 440), sor('blue', '?', 'R = 9,   M = 12,   V maximális')] },
-      { say: 'A henger fölött hasonló kis kúp van: 12 mínusz m per 12 egyenlő r per 9. Ebből m egyenlő 12 mínusz négyharmad r.', show: sor('amber', '1', `${tort('12 − m', 12)} = ${tort('r', 9)}   ⟶   m = 12 − ${tort(4, 3)}r`) },
-      { say: 'A térfogat így egyváltozós függvény: pí-szer 12 r négyzet mínusz négyharmad r köb, ahol r 0 és 9 között van.', show: sor('blue', '2', `V(r) = π(12${N('r')} − ${tort(4, 3)}${K3('r')}),   0 &lt; r &lt; 9`) },
-      { say: 'A derivált pí-szer 24r mínusz 4r négyzet, ez 4 pí r-szer 6 mínusz r. Nulla, ha r egyenlő 6. Előtte pozitív, utána negatív, tehát maximum.', show: sor('green', '3', 'V’(r) = 4πr(6 − r) = 0   ⟶   r = 6') },
-      { say: 'A magasság 4, a térfogat 144 pí köbcenti, körülbelül 452,4. Ez mindig a kúp négykilenced része, és r az R kétharmada.', show: valasz('r = <b>6 cm</b>,  V = 144π ≈ <b>452,4 cm³</b>') },
-      { say: 'A deriválás részletei a 10.3-as emelt videóban vannak. Itt a lényeg a hasonlóság: abból lesz egy változó.', show: telj(jegyzet('Hasonlóságból egy változó, aztán derivált + előjelváltás. (10.3-as videó)')) },
+      { say: 'A kocka fölött egy kis gúla marad. Az alapéle x, a magassága 12 mínusz x, és hasonló a nagyhoz.', show: [TR('s', F15s, 'a gúla metszete: háromszögben négyzet', 380), sor('amber', '•', 'a kocka fölött: hasonló kis gúla')] },
+      { say: 'Az arány: x per 6 egyenlő 12 mínusz x per 12. Szorzunk 72-vel, a két nevező szorzatával.', show: lev(tort('x', 6), tort('12 − x', 12), '· 72') },
+      { say: '12x egyenlő 6-szor 12 mínusz x, vagyis 72 mínusz 6x. Hozzáadunk 6x-et: 18x egyenlő 72. Osztunk 18-cal, az x egyenlő 4.', show: [lev('12x', '72 − 6x', '+ 6x'), lev('18x', '72', ': 18'), valasz('x = <b>4</b>')] },
+      { say: 'A kocka térfogata 64, a gúláé 144, tehát a gúla négykilencedét tölti ki. A recept beírt testnél: keresd meg a fölötte maradó hasonló testet!', show: telj(sor('purple', '•', `kocka: 64,   gúla: ${tort('36 · 12', 3)} = 144   ⟶   a kocka a gúla ${tort(4, 9)} része`)) },
     ] },
     // 17
+    { kicker: 'Beírt testek', title: 'A legnagyobb henger a kúpban', steps: [
+      { say: 'Egy 9 centi sugarú, 12 centi magas kúpba a lehető legnagyobb térfogatú hengert írjuk. Mekkora a sugara?', show: [TR('h', F16, 'kúp, benne henger', 440), TR('s', F16s, 'a tengelymetszet: egyenlő szárú háromszögben téglalap', 440), sor('blue', '?', 'R = 9,   M = 12,   V maximális')] },
+      { say: 'A henger fölött hasonló kis kúp van: 12 mínusz m per 12 egyenlő r per 9. Szorzunk 12-vel: 12 mínusz m egyenlő négyharmad r. Átrendezve az m egyenlő 12 mínusz négyharmad r.', show: [lev(tort('12 − m', 12), tort('r', 9), '· 12'), lev('12 − m', `${tort(4, 3)}r`, `+ m,   − ${tort(4, 3)}r`), lev(`12 − ${tort(4, 3)}r`, 'm')] },
+      { say: 'A henger térfogata r négyzet pí-szer m. Az m-et beírva egyváltozós függvényt kapsz: pí-szer 12 r négyzet mínusz négyharmad r köb, ahol r 0 és 9 között van.', show: [lev('V', `${N('r')}π · m`, '', { uj: true }), lev('V(r)', `π(12${N('r')} − ${tort(4, 3)}${K3('r')})`, '0 &lt; r &lt; 9')] },
+    ] },
+    // 18
+    { kicker: 'Beírt testek', title: 'A legnagyobb henger – a derivált', steps: [
+      { say: 'Deriválunk: pí-szer 24r mínusz 4r négyzet. Kiemelünk 4r-t: 4 pí r-szer 6 mínusz r.', show: [TR('s', F16s, 'a tengelymetszet: egyenlő szárú háromszögben téglalap', 440), lev('V’(r)', `π(24r − 4${N('r')})`, 'kiemelés'), lev('', '4πr(6 − r)')] },
+      { say: 'Hol nulla a derivált? Az r pozitív, tehát oszthatunk 4 pí r-rel: 6 mínusz r egyenlő nulla, az r tehát 6.', show: [lev('4πr(6 − r)', '0', ': 4πr   (r &gt; 0)', { uj: true }), lev('6 − r', '0', '+ r'), lev('6', 'r')] },
+      { say: '6 előtt a derivált pozitív, utána negatív, tehát itt maximum van.', show: sor('green', '•', 'V’ előjele r = 6-nál: + ⟶ −, ez maximum') },
+      { say: 'A magasság 12 mínusz négyharmadszor 6, az 4. A térfogat 36 pí-szer 4, vagyis 144 pí köbcenti, körülbelül 452,4. Ez mindig a kúp négykilenced része, és r az R kétharmada.', show: [lev('m', `12 − ${tort(4, 3)} · 6 = 4`), lev('V', `${N(6)}π · 4 = 144π`), valasz('r = <b>6 cm</b>,  V ≈ <b>452,4 cm³</b>')] },
+      { say: 'A deriválás részletei a 10.3-as emelt videóban vannak. Itt a lényeg a hasonlóság: abból lesz egy változó.', show: telj(jegyzet('Hasonlóságból egy változó, aztán derivált + előjelváltás. (10.3-as videó)')) },
+    ] },
+    // 19
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
       { say: 'Most te jössz! Egy szabályos háromoldalú gúla alapéle 6 centi, az oldalélei 60 fokos szöget zárnak be az alappal. a) Mekkora a térfogata? b) Mekkora szöget zárnak be az oldallapok az alappal? c) A gúlát félmagasságban, az alappal párhuzamosan elvágjuk. Mekkora a csonkagúla térfogata? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
         show: [telj({ t: 'feladat', n: 0, szint: 3, html: 'Egy szabályos háromoldalú gúla alapéle 6 cm, oldalélei 60°-os szöget zárnak be az alap síkjával.\na)  Mekkora a gúla térfogata?\nb)  Mekkora szöget zárnak be az oldallapok az alap síkjával?\nc)  A gúlát félmagasságban, az alappal párhuzamosan elvágjuk. Mekkora a keletkező csonkagúla térfogata?' }), telj(SZUNET().show)], pause: 5 },
     ] },
-    // 18
+    // 20
     { kicker: 'Gyakorlás', title: 'Megoldás: háromoldalú gúla', steps: [
-      { say: 'Az oldalélnél a csúcs és a súlypont távolsága kell: kétharmadszor 3 gyök 3, az 2 gyök 3. A magasság 2 gyök 3-szor tangens 60, vagyis 6 centi.',
-        show: [TR('g', F18, 'szabályos háromoldalú gúla, alapéle 6', 480), cs('g', { mutat: ['e'] }), sor('green', 'a', 'AO = 2√3,   m = 2√3 · tg 60° = 6 cm')] },
-      { say: 'Az alap területe 9 gyök 3. A térfogat 9 gyök 3-szor 6 per 3, az 18 gyök 3, körülbelül 31,2 köbcenti.', show: sor('purple', 'a', `V = ${tort('9√3 · 6', 3)} = 18√3 ≈ 31,2 cm³`) },
-      { say: 'Az oldallapnál az élfelező és a súlypont távolsága kell, ez gyök 3. A tangens 6 per gyök 3, a szög körülbelül 73,9 fok.', show: [cs('g', { rejt: ['e'], mutat: ['f'] }), sor('amber', 'b', `tg φ = ${tort(6, '√3')} = 2√3   ⟶   φ ≈ 73,9°`)] },
-      { say: 'Félmagasságban k egyketted, a levágott csúcs nyolcad. A csonkagúla hétnyolcad rész, körülbelül 27,3 köbcenti.', show: sor('blue', 'c', `${tort(7, 8)} · 18√3 ≈ 27,3 cm³`) },
+      { say: 'Az oldalélnél a csúcs és a súlypont távolsága kell: kétharmadszor 3 gyök 3, az 2 gyök 3. A tangens 60 fok m per 2 gyök 3. Szorzunk 2 gyök 3-mal: a magasság 6 centi.',
+        show: [TR('g', F18, 'szabályos háromoldalú gúla, alapéle 6', 480), cs('g', { mutat: ['e'] }), lev('AO', `${tort(2, 3)} · 3√3 = 2√3`), lev(tort('m', '2√3'), 'tg 60° = √3', '· 2√3'), lev('m', '6 cm')] },
+      { say: 'Az alap területe 9 gyök 3. A térfogat 9 gyök 3-szor 6 per 3, az 18 gyök 3, körülbelül 31,2 köbcenti.', show: lev('a)   V', `${tort('9√3 · 6', 3)} = 18√3`, '≈ 31,2 cm³', { uj: true }) },
+      { say: 'Az oldallapnál az élfelező és a súlypont távolsága kell, ez gyök 3. A tangens 6 per gyök 3, a szög körülbelül 73,9 fok.', show: [cs('g', { rejt: ['e'], mutat: ['f'] }), lev('b)   tg φ', `${tort(6, '√3')} = 2√3`, 'φ ≈ 73,9°', { uj: true })] },
+      { say: 'Félmagasságban k egyketted, a levágott csúcs nyolcad. A csonkagúla hétnyolcad rész, körülbelül 27,3 köbcenti.', show: lev('c)   V<sub>csonka</sub>', `(1 − ${tort(1, 8)}) · 18√3`, '≈ 27,3 cm³', { uj: true }) },
       { say: 'Ha a b) részben 60 foknál kisebb szög jött ki, a két távolságot cserélted fel. Az oldallap mindig meredekebb az oldalélnél!', show: [telj(valasz('a) <b>31,2 cm³</b>      b) <b>73,9°</b>      c) <b>27,3 cm³</b>')), telj(jegyzet('Az oldallap mindig <b>meredekebb</b>, mint az oldalél!'))] },
     ] },
-    // 19
+    // 21
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! A csonka testek képlete kiegészítéssel jön: teljes test mínusz levágott csúcs, és a köbök különbségének azonossága.', show: sor('blue', '1', `kiegészítés:   h = ${tort('mr', 'R − r')},   majd ${K3('R')} − ${K3('r')} szorzattá`) },
       { say: 'Szögeknél az oldallapot az élfelezőnél, az oldalélt a csúcsnál, két lap szögét a metszésvonalra merőlegesen méred.', show: sor('amber', '2', 'oldallap: élfelező;   oldalél: csúcs;   két lap: ⊥ a metszésvonalra') },

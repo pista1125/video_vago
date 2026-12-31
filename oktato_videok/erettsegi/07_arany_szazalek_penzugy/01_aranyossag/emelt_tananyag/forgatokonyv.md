@@ -105,8 +105,11 @@ Egy dobozban 155 golyó van. A pirosak és a kékek aránya 3 a 4-hez, a kékek 
 ▸ A közös tag a kék: egyszer 4, egyszer 6. A legkisebb közös többszörös 12.
 <sub>🖥️ képernyőn: lkkt(4; 6) = 12:      3 : 4 = 9 : 12,      6 : 5 = 12 : 10</sub>
 
-▸ A közös arány: 9 a 12-höz a 10-hez. Innen ez már egy egyszerű arányos osztás: 31 rész, egy rész 5 golyó.
-<sub>🖥️ képernyőn: piros : kék : zöld = 9 : 12 : 10   ⟶   31 rész = 155   ⟶   1 rész = 5</sub>
+▸ A közös arány: 9 a 12-höz a 10-hez. Innen ez már egy egyszerű arányos osztás. Egy rész legyen x: 9x plusz 12x plusz 10x egyenlő 155.
+<sub>🖥️ képernyőn: piros : kék : zöld = 9 : 12 : 10 | 9x + 12x + 10x = 155   | összevonás</sub>
+
+▸ Vagyis 31x egyenlő 155. Osztunk 31-gyel: egy rész 5 golyó.
+<sub>🖥️ képernyőn: 31x = 155   | : 31 | x = 5</sub>
 
 ▸ 45 piros, 60 kék és 50 zöld golyó van.
 <sub>🖥️ képernyőn: ✓ 45 piros,   60 kék,   50 zöld</sub>
@@ -129,11 +132,14 @@ Három testvér egy összeget 2 a 3-hoz a 4-hez arányban oszt el. Ha a legidős
 ▸ Itt az összeg ismeretlen, de van egy feltétel. Legyen egy rész x. A részek: 2x, 3x és 4x.
 <sub>🖥️ képernyőn: részek:   2x,   3x,   4x</sub>
 
-▸ Az átadás után a legidősebbnek 4x mínusz 6000, a legfiatalabbnak 2x plusz 6000 jut, és ez a kettő egyenlő.
-<sub>🖥️ képernyőn: 4x − 6000 = 2x + 6000   ⟶   2x = 12 000   ⟶   x = 6000</sub>
+▸ Az átadás után a legidősebbnek 4x mínusz 6000, a legfiatalabbnak 2x plusz 6000 jut, és ez a kettő egyenlő. Kivonunk mindkét oldalból 2x-et.
+<sub>🖥️ képernyőn: 4x − 6000 = 2x + 6000   | − 2x | 2x − 6000 = 6000   | + 6000</sub>
+
+▸ Hozzáadunk 6000-et: 2x egyenlő 12 ezer. Osztunk 2-vel: x egyenlő 6000.
+<sub>🖥️ képernyőn: 2x = 12 000   | : 2 | x = 6000</sub>
 
 ▸ Egy rész 6000 forint, kilenc rész 54 ezer.
-<sub>🖥️ képernyőn: összeg:   9 · 6000 = 54 000 Ft</sub>
+<sub>🖥️ képernyőn: összeg:   2x + 3x + 4x = 9x = 9 · 6000 = 54 000 Ft</sub>
 
 ▸ Ellenőrzés: a részek 12, 18 és 24 ezer. Az átadás után 18, 18 és 18 ezer. Valóban mindenki ugyanannyit kap.
 <sub>🖥️ képernyőn: Ellenőrzés: 12 000 + 6000 = 18 000 = 3x,   24 000 − 6000 = 18 000 ✓</sub>
@@ -156,8 +162,11 @@ Egy versenyen 180 ezer forint jutalmat a futásidővel fordítottan arányosan o
 ▸ Szorozzunk a nevezők legkisebb közös többszörösével, 12-vel: 4 a 3-hoz a 2-höz.
 <sub>🖥️ képernyőn: (1)/(3) : (1)/(4) : (1)/(6)   (· 12)   =   4 : 3 : 2</sub>
 
-▸ Most ez egy egyenes arányos osztás: 9 rész, egy rész 20 ezer. A jutalmak 80, 60 és 40 ezer forint.
-<sub>🖥️ képernyőn: 9 rész = 180 000   ⟶   1 rész = 20 000   ⟶   80 000,   60 000,   40 000 Ft</sub>
+▸ Most ez egy egyenes arányos osztás. Egy rész legyen x: 4x plusz 3x plusz 2x, vagyis 9x egyenlő 180 ezer. Osztunk 9-cel: x egyenlő 20 ezer.
+<sub>🖥️ képernyőn: 4x + 3x + 2x = 180 000   | összevonás | 9x = 180 000   | : 9 | x = 20 000</sub>
+
+▸ A jutalmak: 4-szer, 3-szor és 2-szer 20 ezer, vagyis 80, 60 és 40 ezer forint.
+<sub>🖥️ képernyőn: 4x = 80 000 Ft,   3x = 60 000 Ft,   2x = 40 000 Ft</sub>
 
 ▸ Ellenőrzés: fordított arányosságnál a szorzat állandó. 80 ezerszer 3, 60 ezerszer 4, 40 ezerszer 6: mindegyik 240 ezer.
 <sub>🖥️ képernyőn: Ellenőrzés: 80 000 · 3 = 60 000 · 4 = 40 000 · 6 = 240 000 ✓</sub>
@@ -198,8 +207,8 @@ Négy gép napi 8 órában 6 nap alatt 2880 alkatrészt gyárt. Hány nap alatt 
 Ugyanez a gyár: hány gép kell, hogy napi 12 órában 3 nap alatt 5400 alkatrész készüljön?
 <sub>🖥️ képernyőn: ? gép · 12 óra/nap · 3 nap → 5400 db</sub>
 
-▸ A képletből: a gépek száma egyenlő 5400 osztva 12-szer 3-szor 15-tel. Ez 10 gép.
-<sub>🖥️ képernyőn: G = (5400)/(12 · 3 · 15) = (5400)/(540) = 10 gép</sub>
+▸ Legyen a gépek száma G. Egy gép egy óra alatt 15 darabot gyárt, ezért G-szer 12-szer 3-szor 15 egyenlő 5400. Vagyis 540-szer G egyenlő 5400. Osztunk 540-nel: G egyenlő 10. Tehát 10 gép kell.
+<sub>🖥️ képernyőn: G · 12 · 3 · 15 = 5400   | összeszorzás | 540 · G = 5400   | : 540 | G = 10</sub>
 
 ▸ Ellenőrzés: 10-szer 12-szer 3-szor 15, az 5400.
 <sub>🖥️ képernyőn: Ellenőrzés: 10 · 12 · 3 · 15 = 5400 ✓</sub>
@@ -295,10 +304,13 @@ Az egyik ötvözetben a réz és a cink aránya 2 a 3-hoz, a másikban 3 az 1-he
 <sub>🖥️ képernyőn: I.: réz (2)/(5), cink (3)/(5)          II.: réz (3)/(4), cink (1)/(4)</sub>
 
 ▸ Legyen x kiló az elsőből, y kiló a másodikból. A réz és a cink mennyisége egyenlő legyen.
-<sub>🖥️ képernyőn: (2)/(5)x + (3)/(4)y = (3)/(5)x + (1)/(4)y</sub>
+<sub>🖥️ képernyőn: (2)/(5)x + (3)/(4)y = (3)/(5)x + (1)/(4)y   | − (1)/(4)y</sub>
 
-▸ Rendezve: egyketted y egyenlő egyötöd x. Innen x az y-hoz úgy aránylik, mint 5 a 2-höz.
-<sub>🖥️ képernyőn: (1)/(2)y = (1)/(5)x   ⟶   x : y = 5 : 2</sub>
+▸ Az x-es tagokat jobbra, az y-osakat balra rendezzük. Mindkét oldalból kivonunk egynegyed y-t: így egyketted y marad a bal oldalon. Aztán kivonunk kétötöd x-et: a jobb oldalon egyötöd x marad.
+<sub>🖥️ képernyőn: (2)/(5)x + (1)/(2)y = (3)/(5)x   | − (2)/(5)x | (1)/(2)y = (1)/(5)x   | · 10</sub>
+
+▸ Szorzunk 10-zel: 5y egyenlő 2x. Ez akkor teljesül, ha x az 5 rész, y pedig 2 rész: x az y-hoz úgy aránylik, mint 5 a 2-höz.
+<sub>🖥️ képernyőn: 5y = 2x   | : 2y | (5)/(2) = (x)/(y)   | vagyis x : y = 5 : 2</sub>
 
 ▸ Ellenőrzés: 5 kiló az elsőből és 2 a másodikból. Réz: 2 plusz 1,5, az 3,5. Cink: 3 plusz 0,5, az is 3,5.
 <sub>🖥️ képernyőn: Ellenőrzés: réz: 2 + 1,5 = 3,5 kg,   cink: 3 + 0,5 = 3,5 kg ✓</sub>
@@ -312,7 +324,7 @@ Az egyik ötvözetben a réz és a cink aránya 2 a 3-hoz, a másikban 3 az 1-he
 
 🎙️ Hangfájl: **13**
 
-Most te jössz! a) Ha a az b-hez 2 az 5-höz, b a c-hez 3 a 4-hez, mi a három szám közös aránya? b) Egy 1 a 40 ezerhez térképen egy erdő 15 négyzetcenti. Hány négyzetkilométer? c) Ossz el 160-at 2-vel, 5-tel és 10-zel fordítottan arányosan! Állítsd meg a videót!
+Most te jössz! a) Ha a az b-hez 2 az 5-höz, b a c-hez 3 a 4-hez, mi a három szám közös aránya? b) Egy 1 a 40 ezerhez térképen egy erdő 15 négyzetcenti. Hány négyzetkilométer? c) Ossz el 160-at 2-vel, 5-tel és 10-zel fordítottan arányosan! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  a : b = 2 : 5,  b : c = 3 : 4.   a : b : c = ?
 b)  Egy 1 : 40 000 méretarányú térképen egy erdő területe 15 cm². Hány km² a valóságban?
 c)  Oszd fel a 160-at a 2, 5 és 10 számokkal fordítottan arányosan! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>

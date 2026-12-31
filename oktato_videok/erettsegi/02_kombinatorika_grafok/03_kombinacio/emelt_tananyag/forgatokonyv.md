@@ -210,11 +210,14 @@ Tipikus kérdés: mennyi az állandó tag, vagyis az x nélküli, ebben a hatodi
 ▸ Nem bontjuk ki az egészet! Felírjuk az általános tagot.
 <sub>🖥️ képernyőn: általános tag:   (6 alatt a k) · (2x)6−k · (−(1)/(x))k</sub>
 
-▸ Az x kitevője 6 mínusz k, mínusz még k, vagyis 6 mínusz 2k. Akkor nulla, ha k egyenlő 3.
-<sub>🖥️ képernyőn: x kitevője:   6 − k − k = 6 − 2k = 0      ⟶      k = 3</sub>
+▸ Az x kitevője 6 mínusz k, mínusz még k. Az állandó tagban nincs x, tehát ennek 0-nak kell lennie.
+<sub>🖥️ képernyőn: 6 − k − k = 0   | x kitevője az állandó tagban</sub>
+
+▸ 6 mínusz 2k egyenlő 0. Hozzáadunk 2k-t, és osztunk 2-vel: k egyenlő 3.
+<sub>🖥️ képernyőn: 6 − 2k = 0   | + 2k | 6 = 2k   | : 2 | 3 = k</sub>
 
 ▸ Behelyettesítünk: 6 alatt a 3, az 20. 2 a harmadikon, az 8. Mínusz 1 a harmadikon, az mínusz 1.
-<sub>🖥️ képernyőn: (6 alatt a 3) · 23 · (−1)3 = 20 · 8 · (−1)</sub>
+<sub>🖥️ képernyőn: (6 alatt a 3) · 2³ · (−1)³ = 20 · 8 · (−1)</sub>
 
 ▸ Az állandó tag mínusz 160. Az előjelet ne felejtsd le!
 <sub>🖥️ képernyőn: ✓ az állandó tag:   −160</sub>

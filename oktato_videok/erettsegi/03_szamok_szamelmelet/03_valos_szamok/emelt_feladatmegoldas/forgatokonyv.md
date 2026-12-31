@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–13. dia)
+3. **A lecke** (02–15. dia)
 
 ---
 
@@ -59,12 +59,12 @@ Szia! István vagyok. Ez a racionális és irracionális számok emelt szintű f
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ A 2 nem ismétlődik, a 45 igen. Úgy szorzunk, hogy a vessző a szakasz elé kerüljön: tízzel. És egy szakasszal tovább: ezerrel.
-<sub>🖥️ képernyőn: x = 0,24̇5̇      10x = 2,4̇5̇      1000x = 245,4̇5̇</sub>
+<sub>🖥️ képernyőn: x = 0,24̇5̇   | · 10,   illetve · 1000 | 10x = 2,4̇5̇ | 1000x = 245,4̇5̇   | − 10x</sub>
 
-▸ A két farok ugyanaz, kivonjuk: 990x egyenlő 243.
-<sub>🖥️ képernyőn: 1000x − 10x = 245,4545… − 2,4545…   ⟶   990x = 243</sub>
+▸ A két farok ugyanaz, kivonjuk őket egymásból: 990x egyenlő 243.
+<sub>🖥️ képernyőn: 1000x − 10x = 245,4545… − 2,4545…   | összevonás | 990x = 243   | : 990</sub>
 
-▸ x egyenlő 243 per 990. Mindkettő osztható 9-cel: 27 per 110. Ez tovább nem egyszerűsíthető, mert a 27-ben csak 3-as van, a 110-ben nincs.
+▸ Osztunk 990-nel: x egyenlő 243 per 990. Mindkettő osztható 9-cel: 27 per 110. Ez tovább nem egyszerűsíthető, mert a 27-ben csak 3-as van, a 110-ben nincs.
 <sub>🖥️ képernyőn: ✓ x = (243)/(990) = (27)/(110)</sub>
 
 ▸ Ellenőrizd géppel: 27 osztva 110-zel 0,24545.
@@ -154,11 +154,23 @@ Oldd meg: a 2x mínusz 6 abszolútértéke egyenlő x plusz 3! Állítsd meg a v
 <sub>🖥️ képernyőn: 5. feladat ★★ (Gyakorló feladat): Oldja meg a valós számok halmazán:   |2x − 6| = x + 3 | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Itt esetszétválasztás kell. Ha x legalább 3, a belső rész nemnegatív: 2x mínusz 6 egyenlő x plusz 3, vagyis x egyenlő 9. Ez megfelel, mert 9 legalább 3.
-<sub>🖥️ képernyőn: x ≥ 3:   2x − 6 = x + 3   ⟶   x = 9 ✓</sub>
+---
 
-▸ Ha x kisebb 3-nál, a belső rész negatív: 6 mínusz 2x egyenlő x plusz 3, vagyis 3x egyenlő 3, x egyenlő 1. Ez is megfelel, mert 1 kisebb 3-nál.
-<sub>🖥️ képernyőn: x &lt; 3:   6 − 2x = x + 3   ⟶   x = 1 ✓</sub>
+## 07. dia – Abszolútérték mindkét oldalon x-szel – megoldás
+
+🎙️ Hangfájl: **07**
+
+Itt esetszétválasztás kell. Ha x legalább 3, a belső rész nemnegatív, az abszolútérték elhagyható: 2x mínusz 6 egyenlő x plusz 3.
+<sub>🖥️ képernyőn: ha   x ≥ 3: | 2x − 6 = x + 3   | − x</sub>
+
+▸ Elveszünk x-et, aztán hozzáadunk 6-ot: x egyenlő 9. Ez megfelel, mert 9 legalább 3.
+<sub>🖥️ képernyőn: x − 6 = 3   | + 6 | x = 9   | 9 ≥ 3 ✓</sub>
+
+▸ Ha x kisebb 3-nál, a belső rész negatív, ezért az ellentettjét vesszük: 6 mínusz 2x egyenlő x plusz 3. Hozzáadunk 2x-et.
+<sub>🖥️ képernyőn: ha   x &lt; 3: | 6 − 2x = x + 3   | + 2x | 6 = 3x + 3   | − 3</sub>
+
+▸ Elveszünk 3-at: 3 egyenlő 3x. Osztunk 3-mal: x egyenlő 1. Ez is megfelel, mert 1 kisebb 3-nál.
+<sub>🖥️ képernyőn: 3 = 3x   | : 3 | 1 = x   | 1 &lt; 3 ✓</sub>
 
 ▸ Mindkét megoldás jó. Ellenőrzés: 12 egyenlő 12, és 4 egyenlő 4.
 <sub>🖥️ képernyőn: ✓ x = 9   vagy   x = 1      |18 − 6| = 12 = 9 + 3,   |2 − 6| = 4 = 1 + 3 ✓</sub>
@@ -168,9 +180,9 @@ Oldd meg: a 2x mínusz 6 abszolútértéke egyenlő x plusz 3! Állítsd meg a v
 
 ---
 
-## 07. dia – A videó eleji fejtörő: √(9 + 4√5)
+## 08. dia – A videó eleji fejtörő: √(9 + 4√5)
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **08**
 
 És itt a videó eleji kérdés! Keresd meg azokat az a és b racionális számokat, amelyekre a plusz b gyök 5 a négyzeten egyenlő 9 plusz 4 gyök 5, és a pozitív! Ebből írd fel egyszerűbben a gyök alatt 9 plusz 4 gyök 5-öt! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): a) Határozza meg azokat az a, b racionális számokat, amelyekre (a + b√5)2 = 9 + 4√5, és a &gt; 0!
@@ -179,30 +191,45 @@ b) Írja fel egyszerűbb alakban:   √(9 + 4√5) | [⏸ Állítsd meg a videó
 
 ---
 
-## 08. dia – A videó eleji fejtörő: √(9 + 4√5) – megoldás
+## 09. dia – A videó eleji fejtörő: √(9 + 4√5) – megoldás
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
 
-Bontsuk ki a négyzetet: a négyzet meg 2ab gyök 5 meg 5 b négyzet.
-<sub>🖥️ képernyőn: (a + b√5)2 = (a2 + 5b2) + 2ab · √5 = 9 + 4√5</sub>
+Bontsuk ki a négyzetet: a négyzet meg 2ab gyök 5 meg 5 b négyzet. Külön írjuk a racionális részt és a gyök 5-ös tagot.
+<sub>🖥️ képernyőn: (a + b√5)² = 9 + 4√5   | zárójelbontás | (a² + 5b²) + 2ab · √5 = 9 + 4√5</sub>
 
 ▸ A kulcs: mivel a gyök 5 irracionális, a racionális részek és a gyök 5 együtthatói is egyeznek. Különben a gyök 5-öt ki lehetne fejezni racionális számokból.
 <sub>🖥️ képernyőn: Miért szabad?: Ha p + q√5 = r + s√5 (p, q, r, s ∈ ℚ) és q ≠ s, akkor √5 = (p − r) : (s − q) racionális lenne.   ⟶   p = r,  q = s</sub>
 
-▸ Tehát a négyzet meg 5 b négyzet egyenlő 9, és ab egyenlő 2. Próbáljuk az a egyenlő 2-t: akkor b egyenlő 1, és 4 meg 5 tényleg 9.
-<sub>🖥️ képernyőn: a2 + 5b2 = 9,   ab = 2   ⟶   a = 2,  b = 1</sub>
+▸ Tehát a négyzet meg 5 b négyzet egyenlő 9, és 2ab egyenlő 4, vagyis ab egyenlő 2.
+<sub>🖥️ képernyőn: a² + 5b² = 9   | racionális részek | 2ab = 4   | √5 együtthatói,   : 2 | ab = 2</sub>
 
-▸ Más racionális megoldás nincs: b-t kifejezve a negyedik hatványra egyenletet kapunk, amelyből a négyzet 4 vagy 5, és a gyök 5 nem racionális.
-<sub>🖥️ képernyőn: a4 − 9a2 + 20 = 0   ⟶   a2 = 4  vagy  a2 = 5</sub>
+---
+
+## 10. dia – A videó eleji fejtörő – az egyenletrendszer
+
+🎙️ Hangfájl: **10**
+
+Oldjuk meg az egyenletrendszert! A másodikból b egyenlő 2 per a. Ezt beírjuk az elsőbe: a négyzet meg 5-ször 4 per a négyzet egyenlő 9.
+<sub>🖥️ képernyőn: b = (2)/(a) | a² + 5 · (4)/(a²) = 9   | · a²</sub>
+
+▸ Szorzunk a négyzettel, és nullára rendezünk: a negyediken mínusz 9 a négyzet plusz 20 egyenlő 0. Ez a négyzetre nézve másodfokú.
+<sub>🖥️ képernyőn: a⁴ + 20 = 9a²   | − 9a² | a⁴ − 9a² + 20 = 0   | megoldóképlet a²-re</sub>
+
+▸ A gyök alatt 81 mínusz 80, vagyis 1 áll. Tehát a négyzet 9 plusz 1 per 2, vagyis 5, vagy 9 mínusz 1 per 2, vagyis 4.
+<sub>🖥️ képernyőn: a² = (9 ± √(81 − 80))/(2) = (9 ± 1)/(2)</sub>
+
+▸ Ha a négyzet 5, akkor a gyök 5, és az nem racionális. Ha a négyzet 4, akkor a egyenlő 2, mert a pozitív, és b egyenlő 1.
+<sub>🖥️ képernyőn: a² = 5   | a = √5 nem racionális | a² = 4   | a &gt; 0:   a = 2,   b = 1</sub>
 
 ▸ Tehát a gyök alatt 9 plusz 4 gyök 5 egyenlő 2 plusz gyök 5. Ez pozitív, tehát valóban a négyzetgyök.
 <sub>🖥️ képernyőn: ✓ √(9 + 4√5) = 2 + √5      ellenőrzés: (2 + √5)2 = 4 + 4√5 + 5 = 9 + 4√5 ✓</sub>
 
 ---
 
-## 09. dia – A √2 + √3 irracionális
+## 11. dia – A √2 + √3 irracionális
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **11**
 
 Bizonyítsd be, hogy a gyök 2 plusz gyök 3 irracionális! Felhasználhatod, hogy ha n pozitív egész, de nem négyzetszám, akkor a gyök n irracionális. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Bizonyítsa be, hogy √2 + √3 irracionális! (Felhasználhatja, hogy ha n pozitív egész, de nem négyzetszám, akkor √n irracionális.) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -210,18 +237,18 @@ Bizonyítsd be, hogy a gyök 2 plusz gyök 3 irracionális! Felhasználhatod, ho
 
 ---
 
-## 10. dia – A √2 + √3 irracionális – megoldás
+## 12. dia – A √2 + √3 irracionális – megoldás
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **12**
 
 Indirekt bizonyítás! Tegyük fel, hogy a gyök 2 plusz gyök 3 racionális, legyen egyenlő r-rel.
 <sub>🖥️ képernyőn: indirekt feltevés:   √2 + √3 = r,   r racionális</sub>
 
-▸ Emeljük négyzetre: 2 meg 2 gyök 6 meg 3, vagyis 5 meg 2 gyök 6 egyenlő r négyzet.
-<sub>🖥️ képernyőn: 2 + 2√6 + 3 = r2   ⟶   5 + 2√6 = r2</sub>
+▸ Emeljük négyzetre mindkét oldalt: 2 meg 2 gyök 6 meg 3, vagyis 5 meg 2 gyök 6 egyenlő r négyzet.
+<sub>🖥️ képernyőn: √2 + √3 = r   | négyzetre emelés | 2 + 2√6 + 3 = r²   | összevonás | 5 + 2√6 = r²   | − 5</sub>
 
-▸ Fejezzük ki a gyök 6-ot: r négyzet mínusz 5, osztva 2-vel. Ez racionális számokból áll, tehát racionális.
-<sub>🖥️ képernyőn: √6 = (r2 − 5)/(2)   ⟶   racionális lenne</sub>
+▸ Fejezzük ki a gyök 6-ot! Elveszünk 5-öt, aztán osztunk 2-vel: r négyzet mínusz 5, osztva 2-vel. Ez racionális számokból áll, tehát racionális.
+<sub>🖥️ képernyőn: 2√6 = r² − 5   | : 2 | √6 = (r² − 5)/(2)   | racionális lenne</sub>
 
 ▸ De a 6 nem négyzetszám, így a gyök 6 irracionális. Ellentmondás! Tehát a feltevés hamis.
 <sub>🖥️ képernyőn: ✓ √6 irracionális   ⟶   ellentmondás   ⟶   √2 + √3 irracionális   ∎</sub>
@@ -231,9 +258,9 @@ Indirekt bizonyítás! Tegyük fel, hogy a gyök 2 plusz gyök 3 racionális, le
 
 ---
 
-## 11. dia – Emlékszel még?
+## 13. dia – Emlékszel még?
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **13**
 
 Az egyetlen emelt érettségi feladat ebből a témából 2022 októberében volt: függvényértékeket kellett elhelyezni a számhalmazok ábráján, és egy gráf pontjaihoz írt számokról dönteni.
 <sub>🖥️ képernyőn: 2022. október · emelt 7. a), b): Számhalmazok (ℕ, ℤ, ℚ, ℝ \ ℚ) és egy gráf, amelynek pontjaihoz számok tartoznak.</sub>
@@ -243,9 +270,9 @@ Az egyetlen emelt érettségi feladat ebből a témából 2022 októberében vol
 
 ---
 
-## 12. dia – Mire figyelj?
+## 14. dia – Mire figyelj?
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **14**
 
 Nézzük, mit tanultunk! Szakaszos törtnél úgy szorozz, hogy a két farok egyezzen meg.
 <sub>🖥️ képernyőn: szakaszos tört: a két farok egyezzen, aztán kivonás</sub>
@@ -261,9 +288,9 @@ Nézzük, mit tanultunk! Szakaszos törtnél úgy szorozz, hogy a két farok egy
 
 ---
 
-## 13. dia – Összegzés és házi kihívás
+## 15. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **15**
 
 Ügyes voltál, hét feladat! Jöjjön a házi kihívás: van-e olyan irracionális szám, amelynek a négyzete is és a köbe is racionális?
 <sub>🖥️ képernyőn: Feladat ★★★ (Gyakorló feladat): Létezik-e olyan irracionális x szám, amelyre x2 és x3 is racionális? Válaszát indokolja!</sub>
@@ -276,4 +303,4 @@ Nézzük, mit tanultunk! Szakaszos törtnél úgy szorozz, hogy a két farok egy
 
 ---
 
-*Becsült hossz: kb. 8 perc.*
+*Becsült hossz: kb. 9 perc.*

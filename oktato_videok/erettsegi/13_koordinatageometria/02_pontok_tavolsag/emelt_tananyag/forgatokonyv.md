@@ -174,8 +174,8 @@ Milyen messze van a P pont az e egyenestől? A távolság mindig a merőleges sz
 
 🎙️ Hangfájl: **08**
 
-Példa: a P 6; 2 pont, az egyenes 3x mínusz 4y egyenlő mínusz 15. Az első lépés: rendezd nullára! 3x mínusz 4y plusz 15 egyenlő nulla.
-<sub>🖥️ képernyőn: [ábra: az e egyenes és a P(6; 2) pont] | 3x − 4y + 15 = 0</sub>
+Példa: a P 6; 2 pont, az egyenes 3x mínusz 4y egyenlő mínusz 15. Az első lépés: rendezd nullára! Hozzáadok 15-öt: 3x mínusz 4y plusz 15 egyenlő nulla.
+<sub>🖥️ képernyőn: [ábra: az e egyenes és a P(6; 2) pont] | 3x − 4y = −15   | + 15 | 3x − 4y + 15 = 0</sub>
 
 ▸ A normálvektor 3; mínusz 4, a hossza 5. Ez kerül a nevezőbe.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | n(3; −4),   |n| = √(9 + 16) = 5</sub>
@@ -220,8 +220,8 @@ Az első egyenes 4x plusz 3y egyenlő 12, a második 8x plusz 6y egyenlő mínus
 <sub>🖥️ képernyőn: [ábra: két párhuzamos egyenes] | 4x + 3y − 12 = 0,
 8x + 6y + 6 = 0</sub>
 
-▸ Oszd el a másodikat 2-vel, hogy az x és az y együtthatója megegyezzen!
-<sub>🖥️ képernyőn: 4x + 3y + 3 = 0</sub>
+▸ Oszd el a másodikat 2-vel, hogy az x és az y együtthatója megegyezzen! 4x plusz 3y plusz 3 egyenlő nulla.
+<sub>🖥️ képernyőn: 8x + 6y + 6 = 0   | : 2 | 4x + 3y + 3 = 0</sub>
 
 ▸ Most válassz egy kényelmes pontot az elsőn: a 3; 0-t. Ennek a távolsága a másodiktól 12 plusz 3, osztva 5-tel, vagyis 3.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | d = (|4 · 3 + 3 · 0 + 3|)/(5) = (15)/(5) = 3</sub>
@@ -241,8 +241,11 @@ Az első egyenes 4x plusz 3y egyenlő 12, a második 8x plusz 6y egyenlő mínus
 Az A mínusz 2; mínusz 1, B 6; 5, C mínusz 4; 5 háromszög területe a kérdés. Az AB oldal vektora 8; 6, a hossza 10.
 <sub>🖥️ képernyőn: [ábra: az A(−2; −1), B(6; 5), C(−4; 5) háromszög] | [ábra: új rész megjelenik] | AB⟶ = (8; 6),   AB = 10</sub>
 
-▸ Az AB egyenes irányvektora egyszerűsítve 4; 3, a normálvektora 3; mínusz 4. Az A pontot beírva az egyenlet 3x mínusz 4y plusz 2 egyenlő nulla.
-<sub>🖥️ képernyőn: n(3; −4)   ⟶   3x − 4y + 2 = 0</sub>
+▸ Az AB egyenes irányvektora egyszerűsítve 4; 3, a normálvektora 3; mínusz 4. Az egyenlet jobb oldalára az A pont koordinátáit írom: 3-szor mínusz 2, mínusz 4-szer mínusz 1, az mínusz 2.
+<sub>🖥️ képernyőn: n(3; −4),   az A(−2; −1) rajta van | 3x − 4y = 3 · (−2) − 4 · (−1) | 3x − 4y = −2   | + 2</sub>
+
+▸ Nullára rendezem: hozzáadok 2-t. 3x mínusz 4y plusz 2 egyenlő nulla.
+<sub>🖥️ képernyőn: 3x − 4y + 2 = 0</sub>
 
 ▸ A C távolsága ettől az egyenestől a magasság: mínusz 12 mínusz 20 plusz 2, az mínusz 30, abszolút értékben 30, osztva 5-tel 6.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | m = (|3 · (−4) − 4 · 5 + 2|)/(5) = (30)/(5) = 6</sub>
@@ -298,7 +301,7 @@ Egy kocka éle 4 egység. Az M az AB él felezőpontja. Milyen messze van a G cs
 
 🎙️ Hangfájl: **14**
 
-Most te jössz! Az ABC háromszög csúcsai A mínusz 3; mínusz 2, B 5; 4, C mínusz 2; 5. a) Hol van az AB oldalon az a H pont, amelyre AH a HB-hez úgy aránylik, mint 3 az 1-hez? b) Mekkora a C-hez tartozó magasság? c) Mekkora a háromszög területe? Állítsd meg a videót, és próbáld meg!
+Most te jössz! Az ABC háromszög csúcsai A mínusz 3; mínusz 2, B 5; 4, C mínusz 2; 5. a) Hol van az AB oldalon az a H pont, amelyre AH a HB-hez úgy aránylik, mint 3 az 1-hez? b) Mekkora a C-hez tartozó magasság? c) Mekkora a háromszög területe? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: A(−3; −2),   B(5; 4),   C(−2; 5)
 a)  H az AB oldalon van, AH : HB = 3 : 1.   H = ?
 b)  A C csúcshoz tartozó magasság:   m = ?
@@ -314,8 +317,8 @@ c)  T = ? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 Négy rész van, a H a B-hez van közelebb, tehát a B kap 3-as szorzót. Mínusz 3 plusz 15 az 12, osztva 4-gyel 3. Mínusz 2 plusz 12 az 10, osztva 4-gyel 2,5.
 <sub>🖥️ képernyőn: [ábra: az A(−3; −2), B(5; 4), C(−2; 5) háromszög] | [ábra: új rész megjelenik] | H = ((−3 + 3 · 5)/(4); (−2 + 3 · 4)/(4)) = (3; 2,5)</sub>
 
-▸ Az AB vektor 8; 6, a normálvektor 3; mínusz 4. Az egyenlet: 3x mínusz 4y plusz 1 egyenlő nulla.
-<sub>🖥️ képernyőn: AB:   3x − 4y + 1 = 0</sub>
+▸ Az AB vektor 8; 6, a normálvektor 3; mínusz 4. Az A pontot beírva: 3-szor mínusz 3, mínusz 4-szer mínusz 2, az mínusz 1. Nullára rendezve: 3x mínusz 4y plusz 1 egyenlő nulla.
+<sub>🖥️ képernyőn: 3x − 4y = 3 · (−3) − 4 · (−2) | 3x − 4y = −1   | + 1 | 3x − 4y + 1 = 0</sub>
 
 ▸ A C távolsága: mínusz 6 mínusz 20 plusz 1, az mínusz 25, abszolút értékben 25, osztva 5-tel 5.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | m = (|3 · (−2) − 4 · 5 + 1|)/(5) = 5</sub>

@@ -1,7 +1,7 @@
 // Érettségi · 2. Kombinatorika és gráfok · 2.3 Kombináció · EMELT SZINTŰ FELADATMEGOLDÁS
 // Hivatalos (OH) emelt szintű feladatok (8 feladat, 41 pont + a házi kihívás 6 pont), a pontozás a javítási-értékelési útmutatókból.
 // Párja: ../emelt_tananyag (onnan került ide a 2024. máj. 2., a 2020. okt. 2. b), a 2023. okt. 6. a), a 2026. okt. 2. c) és a 2022. máj. 8. a)).
-// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 18.
+// Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 16.
 const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, cs, tort, alatt, SZUNET } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 

@@ -3,7 +3,7 @@
 // infláció és reálbér, szorzatmennyiségek, súlyozott változás), és a terv: átlagos százalékos változás, keverés és koncentráció.
 // Csak elmélet és kidolgozott minták (saját számokkal); a hivatalos érettségi feladatok a párjában vannak: ../emelt_feladatmegoldas.
 // Visszatérő elem: a szorzó-doboz (ugyanaz, mint a középszintű videókban). Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 15.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const telj = (e) => ({ ...e, teljes: true });
@@ -102,8 +102,8 @@ module.exports = {
     // 7
     { kicker: 'Szorzat és hányados', title: 'Mikor marad változatlan?', steps: [
       { say: 'Ha egy szorzat nem változhat, a két szorzó szorzata 1. Tehát az egyik szorzó a másik reciproka.', show: sor('blue', '1', `q<sub>X</sub> · q<sub>Y</sub> = 1   ⟶   q<sub>Y</sub> = ${T('1', 'q<sub>X</sub>')}`) },
-      { say: 'Egy alapanyag ára 60 százalékkal nőtt. Ha ugyanannyit akarunk rá költeni, a vásárolt mennyiség szorzója 1 per 1,6, az 0,625. 37,5 százalékkal kevesebbet vehetünk.', show: sor('green', '2', `ár: · 1,6   ⟶   mennyiség: · ${T('1', '1,6')} = 0,625   ⟶   <b>−37,5%</b>`) },
-      { say: 'Ugyanez geometriában: ha egy téglalap hosszát 25 százalékkal növeljük, a szélességét 20 százalékkal kell csökkenteni, hogy a terület ne változzon. 1,25-ször 0,8 éppen 1.', show: sor('purple', '3', 'hossz · 1,25,   szélesség · 0,8   ⟶   1,25 · 0,8 = 1   ⟶   a terület nem változik') },
+      { say: 'Egy alapanyag ára 60 százalékkal nőtt. Ha ugyanannyit akarunk rá költeni, a két szorzó szorzata 1: 1,6-szer q egyenlő 1. Osztunk 1,6-tal: q egyenlő 0,625. 37,5 százalékkal kevesebbet vehetünk.', show: [lev('1,6 · q', '1', ': 1,6'), lev('q', '0,625', '<b>−37,5%</b>')] },
+      { say: 'Ugyanez geometriában: ha egy téglalap hosszát 25 százalékkal növeljük, a szélességét 20 százalékkal kell csökkenteni, hogy a terület ne változzon. 1,25-ször 0,8 éppen 1.', show: sor('purple', '2', 'hossz · 1,25,   szélesség · 0,8   ⟶   1,25 · 0,8 = 1   ⟶   a terület nem változik') },
       { say: 'Ez a középszintű „oda és vissza” szabály: plusz p százalékhoz mínusz p per 100 plusz p százalék tartozik.', show: eredmeny(`+p%   ⟷   −${T('p', '100 + p')} · 100%`) },
     ] },
     // 8
@@ -125,8 +125,8 @@ module.exports = {
     { kicker: 'Átlag', title: 'Átlagos százalékos változás', steps: [
       { say: 'Egy részvény árfolyama az első évben 50 százalékkal nőtt, a másodikban 20 százalékkal csökkent. Mennyi az átlagos évi változás? A számtani közép 15 százalékot adna.', show: sor('blue', '❓', '1. év: +50%,   2. év: −20%   ⟶   átlagosan évi ?%') },
       { say: 'Próbáljuk ki: ha két évig 15 százalékkal nőne, 1,15 a négyzeten, az 1,3225 lenne. A valódi szorzó viszont 1,5-ször 0,8, csak 1,2.', show: sor('red', '✗', '1,15² = 1,3225   ≠   1,5 · 0,8 = 1,2   ✗') },
-      { say: 'Az átlagos szorzó az a q, amellyel kétszer szorozva ugyanoda jutunk: q a négyzeten egyenlő 1,2. Ez a szorzók mértani közepe: négyzetgyök 1,2, kb. 1,0954.', show: sor('green', '1', 'q² = 1,2   ⟶   q = √1,2 ≈ 1,0954   ⟶   kb. <b>évi 9,5%</b>') },
-      { say: 'Három évnél köbgyököt vonunk: plusz 10, plusz 20, mínusz 10 százalék esetén 1,1-szer 1,2-szer 0,9, az 1,188. Ennek a köbgyöke kb. 1,059: átlagosan évi 5,9 százalék.', show: sor('purple', '2', '∛(1,1 · 1,2 · 0,9) = ∛1,188 ≈ 1,059   ⟶   kb. <b>évi 5,9%</b>') },
+      { say: 'Az átlagos szorzó az a q, amellyel kétszer szorozva ugyanoda jutunk: q a négyzeten egyenlő 1,5-ször 0,8, az 1,2. Gyököt vonunk: q egyenlő gyök 1,2, kb. 1,0954, vagyis átlagosan évi 9,5 százalék. Ez a szorzók mértani közepe.', show: [lev('q²', '1,5 · 0,8', 'összeszorzás'), lev('q²', '1,2', '√   (q > 0)'), lev('q', '√1,2 ≈ 1,0954', 'kb. <b>évi 9,5%</b>')] },
+      { say: 'Három évnél köbgyököt vonunk: plusz 10, plusz 20, mínusz 10 százalék esetén q a köbön egyenlő 1,1-szer 1,2-szer 0,9, az 1,188. Ennek a köbgyöke kb. 1,059: átlagosan évi 5,9 százalék.', show: [lev('q³', '1,1 · 1,2 · 0,9', 'összeszorzás', { uj: true }), lev('q³', '1,188', '∛'), lev('q', '∛1,188 ≈ 1,059', 'kb. <b>évi 5,9%</b>')] },
       { say: 'Az átlagos százalékos változás tehát a szorzók mértani közepéből jön, nem a százalékok számtani közepéből.', show: eredmeny('átlagos szorzó = a szorzók <b>mértani</b> közepe') },
     ] },
     // 11
@@ -140,17 +140,17 @@ module.exports = {
     { kicker: 'Koncentráció', title: 'Keverés és koncentráció', steps: [
       { say: 'És itt a videó eleji kérdés! 100 kiló uborka, 99 százaléka víz. Mi nem változik száradás közben? A szárazanyag! Az 1 százalék, vagyis 1 kiló.', show: sor('blue', '1', '100 kg uborka:   99 kg víz + <b>1 kg szárazanyag</b>') },
       { say: 'Száradás után 98 százalék a víz, tehát a szárazanyag 2 százalék. És ez a 2 százalék még mindig 1 kiló!', show: sor('purple', '2', 'utána: 2% szárazanyag = 1 kg') },
-      { say: 'Ha 1 kiló a 2 százalék, akkor az egész 1 osztva 0,02-dal, az 50 kiló. Az uborka a felére fogyott!', show: [sor('green', '3', '1 : 0,02 = <b>50 kg</b>'), ELL('50 kg-ból 2% = 1 kg szárazanyag, 49 kg víz = 98% ✓')] },
-      { say: 'A koncentrációs feladatok kulcsa mindig az, ami nem változik. Keverésnél az oldott anyag összeadódik: 3 liter 40 százalékos és 2 liter 15 százalékos oldatban 1,2 plusz 0,3, vagyis 1,5 liter anyag van 5 literben. Ez 30 százalék.', show: sor('blue', '4', `${T('3 · 0,4 + 2 · 0,15', '5')} = ${T('1,5', '5')} = <b>30%</b>`) },
+      { say: 'Legyen a megszáradt uborka x kiló. Ennek a 2 százaléka 1 kiló: x-szer 0,02 egyenlő 1. Osztunk 0,02-dal: x egyenlő 50 kiló. Az uborka a felére fogyott!', show: [lev('x · 0,02', '1', ': 0,02'), lev('x', '<b>50</b>', 'kg'), ELL('50 kg-ból 2% = 1 kg szárazanyag, 49 kg víz = 98% ✓')] },
+      { say: 'A koncentrációs feladatok kulcsa mindig az, ami nem változik. Keverésnél az oldott anyag összeadódik: 3 liter 40 százalékos és 2 liter 15 százalékos oldatban 1,2 plusz 0,3, vagyis 1,5 liter anyag van 5 literben. Ez 30 százalék.', show: sor('blue', '3', `${T('3 · 0,4 + 2 · 0,15', '5')} = ${T('1,5', '5')} = <b>30%</b>`) },
       { say: 'A keverék koncentrációja tehát a két koncentráció súlyozott átlaga, a mennyiségekkel súlyozva.', show: valasz('az uborka <b>50 kg</b> lett; keveréknél: súlyozott átlag') },
     ] },
     // 13
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! a) Egy termék árrése 30 százalék. Mennyi a haszonkulcs? b) A bérek 9 százalékkal nőttek, az infláció 4 százalék volt. Hány százalékkal nőtt a reálbér? c) Egy bolt 20 százalékkal csökkenti az árakat. Hány százalékkal kell nőnie az eladott mennyiségnek, hogy a bevétel ne változzon? Állítsd meg a videót, és próbáld meg!',
-        show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  Egy termék árrése 30%. Mennyi a haszonkulcs?\nb)  A bérek 9%-kal nőttek, az infláció 4% volt. Hány %-kal nőtt a reálbér?\nc)  Az árak 20%-kal csökkennek. Hány %-kal kell nőnie az eladott mennyiségnek, hogy a bevétel ne változzon?' }), telj(SZUNET().show)], pause: 5 },
+      { say: 'Most te jössz! a) Egy termék árrése 30 százalék. Mennyi a haszonkulcs? b) A bérek 9 százalékkal nőttek, az infláció 4 százalék volt. Hány százalékkal nőtt a reálbér? c) Egy bolt 20 százalékkal csökkenti az árakat. Hány százalékkal kell nőnie az eladott mennyiségnek, hogy a bevétel ne változzon? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
+        show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  Egy termék árrése 30%. Mennyi a haszonkulcs?\nb)  A bérek 9%-kal nőttek, az infláció 4% volt. Hány %-kal nőtt a reálbér?\nc)  Az árak 20%-kal csökkennek. Hány %-kal kell nőnie az eladott mennyiségnek, hogy a bevétel ne változzon?' }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
       { say: 'Az a) részben k egyenlő 0,3 per 0,7, kb. 42,9 százalék.', show: sor('blue', 'a', `k = ${T('0,3', '0,7')} ≈ <b>42,9%</b>`) },
       { say: 'A b) részben 1,09 per 1,04, kb. 1,048: a reálbér kb. 4,8 százalékkal nőtt.', show: sor('green', 'b', `${T('1,09', '1,04')} ≈ 1,048   ⟶   kb. <b>+4,8%</b>`) },
-      { say: 'A c) részben a mennyiség szorzója 1 per 0,8, az 1,25: 25 százalékkal kell nőnie, nem 20-szal. Ellenőrzés: 0,8-szor 1,25 éppen 1.', show: sor('purple', 'c', `${T('1', '0,8')} = 1,25   ⟶   <b>+25%</b>      (ellenőrzés: 0,8 · 1,25 = 1 ✓)`) },
+      { say: 'A c) részben az ár szorzója 0,8, a mennyiségé q, és a szorzatuk 1. 0,8-szer q egyenlő 1, osztunk 0,8-del: q egyenlő 1,25. Tehát 25 százalékkal kell nőnie, nem 20-szal. Ellenőrzés: 0,8-szor 1,25 éppen 1.', show: [lev('0,8 · q', '1', ': 0,8'), lev('q', '1,25', '<b>+25%</b>'), ELL('0,8 · 1,25 = 1 ✓')] },
     ] },
     // 14
     { kicker: 'Csapdák', title: 'Tipikus hibák emelt szinten', steps: [

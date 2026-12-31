@@ -304,14 +304,20 @@ Rajzoljuk fel! Középre 0 kerül, mert háromféle kódja egyik terméknek sinc
 
 🎙️ Hangfájl: **14**
 
-Írjuk fel a három kört! T: x meg y meg 2y, az 35.
-<sub>🖥️ képernyőn: x + 3y = 35</sub>
+Írjuk fel a három kört! T: x meg y meg 2y, vagyis x meg 3y egyenlő 35.
+<sub>🖥️ képernyőn: x + 3y = 35   | T kör</sub>
 
 ▸ H: x meg y meg z, az 40. E: x meg 2y meg z, az 45.
-<sub>🖥️ képernyőn: x + y + z = 40 | x + 2y + z = 45</sub>
+<sub>🖥️ képernyőn: x + y + z = 40   | H kör | x + 2y + z = 45   | E kör</sub>
 
-▸ Vond ki a harmadikból a másodikat! Majdnem minden kiesik, marad y egyenlő 5. Ebből x egyenlő 20, z pedig 15.
-<sub>🖥️ képernyőn: E − H:   y = 5   ⟹   x = 20   ⟹   z = 15</sub>
+▸ Vond ki a harmadikból a másodikat! Majdnem minden kiesik, marad y egyenlő 5.
+<sub>🖥️ képernyőn: y = 5   | E − H</sub>
+
+▸ Ezt beírjuk az első egyenletbe: x meg 15 egyenlő 35. Elveszünk 15-öt: x egyenlő 20.
+<sub>🖥️ képernyőn: x + 3 · 5 = 35   | − 15 | x = 20</sub>
+
+▸ Végül a második egyenletből: 20 meg 5 meg z egyenlő 40. Elveszünk 25-öt: z egyenlő 15.
+<sub>🖥️ képernyőn: 20 + 5 + z = 40   | − 25 | z = 15</sub>
 
 ▸ Az összes termék: háromszor x, meg y, meg 2y, meg z. 60 meg 15 meg 15, az 90.
 <sub>🖥️ képernyőn: ✓ 3x + 3y + z = 60 + 15 + 15 = 90 termék</sub>

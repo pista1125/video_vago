@@ -2,14 +2,15 @@
 // Egy hivatalos (OH) emelt szintű feladat: 2020. máj. 5. a) (2 p) – a b)–d) része a 12.4-é; mellette hét saját, érettségi szintű gyakorló feladat
 // és a házi kihívás. Más videóban már szerepel (csak visszautalás): 2021. máj. 5. b) – 8.4 emelt feladatmegoldó; 2022. okt. 4. a) – 8.1 emelt feladatmegoldó;
 // 2022. okt. 2. a), 2023. máj. 1. b) – 12.4. Az emelt tananyag példáit nem ismétli.
-// Párja: ../emelt_tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 21. Ábrák: ../abrak122.js; körcikk: 11.4 abrak114.js (rajz).
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, SZUNET } = require('../../../../engine/elemek');
+// Párja: ../emelt_tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 24. Ábrák: ../abrak122.js; körcikk: 11.4 abrak114.js (rajz).
+const { lev, indok, sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, SZUNET } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const V = require('../abrak122');
 const K = require('../../../11_sikgeometria/04_kor/abrak114');
 
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
+const NW = (x) => `<span style="display:inline-block;width:0;white-space:nowrap">${x}</span>`;   // a jobb oldal ne törjön két sorba
 const S2 = 'sin<sup>2</sup> α', C2 = 'cos<sup>2</sup> α', S4 = 'sin<sup>4</sup> α', C4 = 'cos<sup>4</sup> α';
 const GY = 'Gyakorló feladat';
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
@@ -26,7 +27,7 @@ const F1 = A.svg(600, 420, V.kartya(600, 420) + V.vonal([30, 300], [585, 300], '
 // ---- 2. feladat: 17π/6, −11π/3, −9π/4 ----
 const a2 = g.forgas('a', 0, 510, 17);
 const F2 = g.svg([a2.html, g.felirat('f', 510, { p: '150°', s: '1/2', m: 32 }), g.allas('p2', 60, { nev: '60°', szin: 'blue' }), g.allas('p3', -45, { nev: '−45°', szin: 'purple' })]);
-// ---- 3. dia után: a fejtörő: sin 1, sin 2, sin 3 ----
+// ---- a fejtörő: sin 1, sin 2, sin 3 ----
 const FJ = g.svg([1, 2, 3].map((x) => g.pont('p' + x, x / RAD, x + ' rad', { szin: ['green', 'purple', 'amber'][x - 1] }) + g.szak('p' + x, [Math.cos(x), 0], [Math.cos(x), Math.sin(x)], { szin: 'red', w: 10 }))
   .concat([g.pont('d', 90, 'π/2', { szin: 'szurke', dn: [36, 0] })]), { egy: false, xy: false });
 // ---- 4. feladat (3.): a redukált szögek α = 35°-ra ----
@@ -81,8 +82,8 @@ module.exports = {
     // 3
     { kicker: '1. feladat', title: '1. megoldás: átváltás fokba', steps: [
       { say: 'A hosszú szövegből most egyetlen adat kell, ez egy sima átváltás. Mit jelent 9 ötvennyolcad radián? Egy 58 egység sugarú körben a 9 egység hosszú ívhez tartozó szöget. Kicsi szög lesz.',
-        show: [GR('a', F1, '58 sugarú kör íve, rajta 9 egység hosszú rész', 600), cs('a', { mutat: ['a', 'iv'] }), sor('blue', '1', `α = ${tort('i', 'r')} = ${tort(9, 58)} rad`)] },
-      { say: 'Szorozd meg 180 per pível: 9 ötvennyolcad szorozva 180 per pí.', show: sor('purple', '2', `${tort(9, 58)} · ${tort('180°', 'π')}`) },
+        show: [GR('a', F1, '58 sugarú kör íve, rajta 9 egység hosszú rész', 600), cs('a', { mutat: ['a', 'iv'] }), lev('α', `${tort('i', 'r')} = ${tort(9, 58)} rad`, `· ${tort('180°', 'π')}`)] },
+      { say: 'Szorozd meg 180 per pível: 9 ötvennyolcad szorozva 180 per pí.', show: lev('α', `${tort(9, 58)} · ${tort('180°', 'π')}`) },
       { say: 'Ez körülbelül 8,89 fok.', show: [cs('a', { mutat: ['fok'] }), valasz('≈ <b>8,89°</b>')] },
       { say: 'Becsléssel ellenőrizve: 9 ötvennyolcad körülbelül 0,155, és 1 radián 57,3 fok. A szorzat 8,9 körül van.', show: ELL('0,155 · 57,3° ≈ 8,9° ✓') },
       { say: 'Ez 2 pont, fél perc alatt. A feladat többi részét, ahol a függvényt is használni kell, a 12.4-es emelt videóban oldjuk meg.', show: telj(pontok('az átváltás a helyes eredménnyel: 2 pont      (a b)–d) rész: 12.4)')) },
@@ -97,9 +98,9 @@ module.exports = {
     // 5
     { kicker: '2. feladat', title: '2. megoldás: teljes fordulatok le', steps: [
       { say: 'A 17 pí hatodból vonj le 12 pí hatodot, vagyis 2 pít! Marad 5 pí hatod, 150 fok. A szinusza egy ketted.',
-        show: [GR('a', F2, 'egységkör, a sugár 510 fokot fordul'), cs('a', { mutat: [...a2.keys, 'f'], leir: 'a sugár 510 fokot fordul' }), sor('red', '1', `${tort('17π', 6)} − 2π = ${tort('5π', 6)}   ⟶   sin = <b>${tort(1, 2)}</b>`)] },
-      { say: 'A mínusz 11 pí harmadhoz adj 12 pí harmadot, vagyis 4 pít! Marad pí harmad, a koszinusza egy ketted.', show: [cs('a', { mutat: ['p2'] }), sor('blue', '2', `−${tort('11π', 3)} + 4π = ${tort('π', 3)}   ⟶   cos = <b>${tort(1, 2)}</b>`)] },
-      { say: 'A mínusz 9 pí negyedhez adj 2 pít! Marad mínusz pí negyed, a tangense mínusz 1.', show: [cs('a', { mutat: ['p3'] }), sor('purple', '3', `−${tort('9π', 4)} + 2π = −${tort('π', 4)}   ⟶   tg = <b>−1</b>`)] },
+        show: [GR('a', F2, 'egységkör, a sugár 510 fokot fordul'), cs('a', { mutat: [...a2.keys, 'f'], leir: 'a sugár 510 fokot fordul' }), lev(`sin ${tort('17π', 6)}`, `sin(${tort('17π', 6)} − 2π)`), lev('', `sin ${tort('5π', 6)} = <b>${tort(1, 2)}</b>`)] },
+      { say: 'A mínusz 11 pí harmadhoz adj 12 pí harmadot, vagyis 4 pít! Marad pí harmad, a koszinusza egy ketted.', show: [cs('a', { mutat: ['p2'] }), lev(`cos(−${tort('11π', 3)})`, NW(`cos(−${tort('11π', 3)} + 4π)`), null, { uj: true }), lev('', `cos ${tort('π', 3)} = <b>${tort(1, 2)}</b>`)] },
+      { say: 'A mínusz 9 pí negyedhez adj 2 pít! Marad mínusz pí negyed, a tangense mínusz 1.', show: [cs('a', { mutat: ['p3'] }), lev(`tg(−${tort('9π', 4)})`, NW(`tg(−${tort('9π', 4)} + 2π)`), null, { uj: true }), lev('', `tg(−${tort('π', 4)}) = <b>−1</b>`)] },
       { say: 'A szorzat: egy ketted, szorozva egy ketted, szorozva mínusz 1, az mínusz egy negyed.', show: valasz(`${tort(1, 2)} · ${tort(1, 2)} · (−1) = <b>−${tort(1, 4)}</b>`) },
       { say: 'A tipikus hiba: 17 pí hatodból csak pít vonsz le. Az fél fordulat, és a szinusz előjelet váltana!', show: telj(jegyzet('Csak <b>páros</b> számú π vonható le (a tangensnél bármennyi).')) },
     ] },
@@ -124,7 +125,7 @@ module.exports = {
       { say: 'Tangens 180 plusz alfa: a név marad, az előjel plusz. Tangens alfa.', show: [cs('a', { mutat: ['p2'] }), sor('green', '2', 'tg(180° + α) = <b>tg α</b>')] },
       { say: 'Szinusz 360 mínusz alfa és szinusz mínusz alfa ugyanaz: mínusz szinusz alfa.', show: [cs('a', { mutat: ['p3'] }), sor('red', '3', 'sin(360° − α) = sin(−α) = <b>−sin α</b>')] },
       { say: 'Koszinusz 90 plusz alfa: a név cserél, a második negyedben a koszinusz negatív. Mínusz szinusz alfa.', show: [cs('a', { mutat: ['p4'] }), sor('purple', '4', 'cos(90° + α) = <b>−sin α</b>')] },
-      { say: 'A koszinusz szorozva tangens az szinusz. Tehát az első tört mínusz szinusz per mínusz szinusz, az 1. A második tört is 1. Az összeg 2.', show: telj(sor('green', 'E', `${tort('−cos α · tg α', '−sin α')} + ${tort('−sin α', '−sin α')} = ${tort('−sin α', '−sin α')} + 1 = 1 + 1 = <b>2</b>`)) },
+      { say: 'Írd be ezeket! A koszinusz szorozva tangens az szinusz. Tehát az első tört mínusz szinusz per mínusz szinusz, az 1. A második tört is 1. Az összeg 2.', show: [telj(lev('E', `${tort('−cos α · tg α', '−sin α')} + ${tort('−sin α', '−sin α')}`, 'cos α · tg α = sin α')), telj(lev('', `${tort('−sin α', '−sin α')} + 1 = 1 + 1 = <b>2</b>`))] },
     ] },
     // 9
     { kicker: '3. feladat', title: '3. megoldás: mikor értelmezett?', steps: [
@@ -142,56 +143,64 @@ module.exports = {
     ] },
     // 11
     { kicker: '4. feladat', title: '4. megoldás: 5, 12, 13', steps: [
-      { say: 'A sugár a negyedik negyedbe fordul: jobbra és lent vagyunk.', show: [GR('a', F4, 'egységkör, a sugár a negyedik negyedben', 600), cs('a', { mutat: [...a4.keys, 'f0'], leir: 'a sugár a negyedik negyedbe fordul' }), sor('blue', '1', 'IV. negyed: cos α &gt; 0,   sin α &lt; 0')] },
-      { say: 'A koszinusz négyzete 1 per 1 plusz 144 huszonötöd, az 25 per 169. A koszinusz 5 tizenharmad.', show: sor('blue', '2', `${C2} = ${tort(25, 169)}   ⟶   cos α = <b>${tort(5, 13)}</b>`) },
-      { say: 'A szinusz a tangens szorozva a koszinusszal: mínusz 12 tizenharmad.', show: [cs('a', { mutat: ['f'] }), sor('red', '3', `sin α = −${tort(12, 5)} · ${tort(5, 13)} = <b>−${tort(12, 13)}</b>`)] },
-      { say: 'A gép a tangens mínusz 2,4-ből mínusz 1,176-ot ad vissza. Ez jó irány, de nincs a megadott tartományban. Adj hozzá 2 pít: 5,107.', show: sor('purple', '4', 'tg⁻¹(−2,4) ≈ −1,176;   + 2π ⟶ <b>5,107</b>') },
-      { say: 'Tehát alfa körülbelül 5,107 radián. Ez 292,6 fok, tényleg a negyedik negyed.', show: telj(valasz(`cos α = ${tort(5, 13)},   sin α = −${tort(12, 13)},   α ≈ <b>5,107</b> rad  (≈ 292,6°)`)) },
+      { say: 'A sugár a negyedik negyedbe fordul: jobbra és lent vagyunk.', show: [GR('a', F4, 'egységkör, a sugár a negyedik negyedben', 600), cs('a', { mutat: [...a4.keys, 'f0'], leir: 'a sugár a negyedik negyedbe fordul' }), sor('blue', '•', 'IV. negyed: cos α &gt; 0,   sin α &lt; 0')] },
+      { say: 'A koszinusz négyzete 1 per 1 plusz 144 huszonötöd. A nevező 169 huszonötöd, tehát a koszinusz négyzete 25 per 169. Gyököt vonunk: a koszinusz 5 tizenharmad.', show: [lev(C2, `1 : (1 + ${tort(144, 25)})`), lev(C2, `1 : ${tort(169, 25)} = ${tort(25, 169)}`, '√   (cos α &gt; 0)'), lev('cos α', `<b>${tort(5, 13)}</b>`)] },
+      { say: 'A szinusz a tangens szorozva a koszinusszal: mínusz 12 tizenharmad.', show: [cs('a', { mutat: ['f'] }), lev('sin α', 'tg α · cos α', null, { uj: true }), lev('sin α', NW(`−${tort(12, 5)} · ${tort(5, 13)} = <b>−${tort(12, 13)}</b>`))] },
     ] },
     // 12
+    { kicker: '4. feladat', title: '4. megoldás: a szög radiánban', steps: [
+      { say: 'A gép a tangens mínusz 2,4-ből mínusz 1,176-ot ad vissza. Ez jó irány, de nincs a megadott tartományban.', show: [GR('a', F4, 'egységkör, a sugár a negyedik negyedben', 600), cs('a', { mutat: [...a4.keys, 'f0', 'f'] }), lev('tg α', '−2,4', 'visszakeresés'), lev('α′', '−1,176', '+ 2π', { jel: '≈' })] },
+      { say: 'Adj hozzá 2 pít: 5,107. Ez már 3 pí ketted és 2 pí között van.', show: [lev('α', NW('−1,176 + 6,283'), null, { jel: '≈' }), lev('α', '<b>5,107</b>', null, { jel: '≈' })] },
+      { say: 'Tehát alfa körülbelül 5,107 radián. Ez 292,6 fok, tényleg a negyedik negyed.', show: telj(valasz(`cos α = ${tort(5, 13)},   sin α = −${tort(12, 13)},   α ≈ <b>5,107</b> rad  (≈ 292,6°)`)) },
+    ] },
+    // 13
     { kicker: '5. feladat', title: 'Azonosság és alkalmazása', steps: [
       KARTYA('Az ötödik feladat. Az a) részben igazold, hogy ha alfa hegyesszög, akkor tangens alfa plusz kotangens alfa egyenlő 1 per szinusz alfa szorozva koszinusz alfa! A b) részben tudjuk, hogy ez az összeg 4. Mennyi szinusz a negyediken plusz koszinusz a negyediken?',
         5, 2, GY, null, `Legyen α hegyesszög.\na) Igazold, hogy  tg α + ctg α = ${tort(1, 'sin α · cos α')}!\nb) Tudjuk, hogy tg α + ctg α = 4. Mennyi  ${S4} + ${C4}  értéke?`),
       { say: 'Az ötlet: írj mindent szinuszra és koszinuszra! A b) részben a négyzetösszeg négyzetéből indulj ki.', show: sor('blue', '💡', `minden: sin és cos;      b) ${N(`(${S2} + ${C2})`)} = 1`) },
     ] },
-    // 13
+    // 14
     { kicker: '5. feladat', title: '5. megoldás: a) bizonyítás', steps: [
       { say: 'Írd át mindkettőt, és hozz közös nevezőre! A számlálóban szinusz négyzet plusz koszinusz négyzet lesz, az 1. Készen is vagyunk, mert hegyesszögnél egyik nevező sem nulla.',
-        show: [GR('a', F5, 'egységkör, a P pontbeli érintő a tengelyek között', 560), sor('blue', '1', `${tort('sin α', 'cos α')} + ${tort('cos α', 'sin α')} = ${tort(`${S2} + ${C2}`, 'sin α · cos α')} = ${tort(1, 'sin α · cos α')}`)] },
-      { say: 'De ez az ábrán is látszik! A P pontbeli érintőnek a tengelyek közé eső darabja két részből áll: tangens alfa és kotangens alfa.', show: [cs('a', { mutat: ['e'] }), sor('purple', '2', 'az érintő két darabja: <b>tg α</b> és <b>ctg α</b>')] },
-      { say: 'A nagy derékszögű háromszög befogói 1 per koszinusz és 1 per szinusz. Számold ki a területét kétféleképpen: az átfogóhoz tartozó magasság a sugár, vagyis 1.', show: [cs('a', { mutat: ['b'] }), sor('green', '3', `2T = (tg α + ctg α) · 1 = ${tort(1, 'cos α')} · ${tort(1, 'sin α')}`)] },
-      { say: 'Ugyanazt kaptuk. Vizsgán elég az első sor, de így már nem csak betűk vannak előtted.', show: jegyzet('Vizsgán az 1. sor elég – az ábra a megértésért van.') },
+        show: [GR('a', F5, 'egységkör, a P pontbeli érintő a tengelyek között', 560), lev('tg α + ctg α', `${tort('sin α', 'cos α')} + ${tort('cos α', 'sin α')}`, 'közös nevező'), lev('', tort(`${S2} + ${C2}`, 'sin α · cos α')), lev('', tort(1, 'sin α · cos α'))] },
+      { say: 'De ez az ábrán is látszik! A P pontbeli érintőnek a tengelyek közé eső darabja két részből áll: tangens alfa és kotangens alfa.', show: [cs('a', { mutat: ['e'] }), sor('purple', '•', 'az érintő két darabja: <b>tg α</b> és <b>ctg α</b>')] },
+      { say: 'A nagy derékszögű háromszög befogói 1 per koszinusz és 1 per szinusz. Számold ki a területét kétféleképpen: az átfogóhoz tartozó magasság a sugár, vagyis 1.', show: [cs('a', { mutat: ['b'] }), lev('2T', '(tg α + ctg α) · 1', 'átfogó · magasság'), lev('2T', `${tort(1, 'cos α')} · ${tort(1, 'sin α')}`, 'befogó · befogó')] },
+      { say: 'Ugyanazt kaptuk. Vizsgán elég az első átalakítás, de így már nem csak betűk vannak előtted.', show: jegyzet('Vizsgán az első átalakítás elég – az ábra a megértésért van.') },
     ] },
-    // 14
+    // 15
     { kicker: '5. feladat', title: '5. megoldás: b) a negyedik hatványok', steps: [
-      { say: 'Az a) rész miatt a szinusz és a koszinusz szorzata egy negyed.', show: sor('blue', '1', `${tort(1, 'sin α · cos α')} = 4      ⟶      sin α · cos α = ${tort(1, 4)}`) },
-      { say: 'Emeld négyzetre az alapösszefüggést! 1 egyenlő szinusz a negyediken, plusz koszinusz a negyediken, plusz 2-szer szinusz négyzet koszinusz négyzet.', show: sor('purple', '2', `1 = ${N(`(${S2} + ${C2})`)} = ${S4} + ${C4} + 2 ${S2} · ${C2}`) },
-      { say: 'A szorzat négyzete egy tizenhatod, a kétszerese egy nyolcad. Ezt vonjuk le 1-ből.', show: sor('green', '3', `${S4} + ${C4} = 1 − 2 · ${N(`(${tort(1, 4)})`)} = 1 − ${tort(1, 8)}`) },
+      { say: 'Az a) rész miatt 1 per a szinusz és a koszinusz szorzata egyenlő 4. Vegyük mindkét oldal reciprokát: a szorzat egy negyed.', show: [lev(tort(1, 'sin α · cos α'), '4', 'reciprok'), lev('sin α · cos α', tort(1, 4))] },
+      { say: 'Emeld négyzetre az alapösszefüggést! Szinusz a negyediken, plusz 2-szer szinusz négyzet koszinusz négyzet, plusz koszinusz a negyediken egyenlő 1.', show: [lev('1', N(`(${S2} + ${C2})`), 'kifejtés', { uj: true }), lev('1', NW(`${S4} + 2 ${S2} · ${C2} + ${C4}`), `− 2 ${S2} · ${C2}`)] },
+      { say: 'A kétszeres szorzatot kivonjuk. A szinusz szorozva koszinusz négyzete egy tizenhatod, a kétszerese egy nyolcad. Ezt vonjuk le 1-ből.', show: [lev(`${S4} + ${C4}`, `1 − 2 · ${N('(sin α · cos α)')}`), lev('', `1 − 2 · ${tort(1, 16)} = 1 − ${tort(1, 8)}`)] },
       { say: 'Az eredmény 7 nyolcad.', show: valasz(`${S4} + ${C4} = <b>${tort(7, 8)}</b>`) },
       { say: 'Alfát nem kellett kiszámolni. Egyébként 15 fok az egyik megoldás, azzal géppel ellenőrizheted: 0,875.', show: ELL('α = 15°:   tg α + ctg α = 4,      a negyedik hatványok összege 0,875 ✓') },
     ] },
-    // 15
+    // 16
     { kicker: '6. feladat', title: 'A legnagyobb körcikk', steps: [
       KARTYA('A hatodik feladat. Egy 20 centis drótból körcikk alakú keretet hajlítunk: két sugár és egy körív. Mekkora középponti szögnél lesz a körcikk területe a legnagyobb, és mekkora ez a terület?',
         6, 3, GY, null, 'Egy 20 cm hosszú drótból körcikk alakú keretet hajlítunk (két sugár és egy körív).\nHány radián legyen a középponti szög, hogy a körcikk területe a lehető legnagyobb legyen? Mekkora ez a legnagyobb terület?'),
       { say: 'Az ötlet: radiánban az ív r-szer alfa, a terület r négyzet alfa per 2. A kerületből fejezd ki az ívet, és a terület csak r-től függ majd!', show: sor('blue', '💡', `K = 2r + i,      T = ${tort('r · i', 2)}      (i = r · α)`) },
     ] },
-    // 16
+    // 17
     { kicker: '6. feladat', title: '6. megoldás: másodfokú kifejezés', steps: [
-      { say: 'A drót hossza: két sugár plusz az ív, összesen 20. Az ív tehát 20 mínusz 2r.', show: [GR('a', F6, 'körcikk, két sugár és egy ív', 560), sor('blue', '1', '2r + i = 20   ⟶   i = 20 − 2r')] },
-      { say: 'A terület r-szer i per 2, vagyis r-szer 10 mínusz r. Ez 10r mínusz r négyzet.', show: sor('purple', '2', `T = ${tort('r(20 − 2r)', 2)} = 10r − ${N('r')}`) },
-      { say: 'Teljes négyzetté alakítva: 25 mínusz r mínusz 5 a négyzeten. A legnagyobb érték 25, ha r egyenlő 5.', show: sor('green', '3', `T = 25 − ${N('(r − 5)')} ≤ <b>25</b>,   ha r = 5`) },
-      { say: 'Ekkor az ív 10 centi, a szög 10 per 5, vagyis pontosan 2 radián!', show: sor('amber', '4', `i = 10   ⟶   α = ${tort(10, 5)} = <b>2 rad</b>`) },
+      { say: 'A drót hossza: két sugár plusz az ív, összesen 20. Kivonunk 2r-et: az ív 20 mínusz 2r.', show: [GR('a', F6, 'körcikk, két sugár és egy ív', 560), lev('2r + i', '20', '− 2r'), lev('i', '20 − 2r')] },
+      { say: 'A terület r-szer i per 2. Az i helyére 20 mínusz 2r-et írunk, és egyszerűsítünk 2-vel: 10r mínusz r négyzet.', show: [lev('T', tort('r · i', 2), 'i = 20 − 2r', { uj: true }), lev('T', tort('r(20 − 2r)', 2)), lev('T', `10r − ${N('r')}`)] },
+    ] },
+    // 18
+    { kicker: '6. feladat', title: '6. megoldás: a legnagyobb terület', steps: [
+      { say: 'Teljes négyzetté alakítjuk: kiemelünk mínusz 1-et, a zárójelben r mínusz 5 a négyzeten mínusz 25 lesz. Tehát a terület 25 mínusz r mínusz 5 a négyzeten.', show: [lev('T', `−(${N('r')} − 10r)`, 'teljes négyzet'), lev('T', `−(${N('(r − 5)')} − 25)`), lev('T', `25 − ${N('(r − 5)')}`)] },
+      { say: 'Egy négyzetet vonunk le 25-ből, ezért a legnagyobb érték 25, ha r egyenlő 5.', show: lev('T', '<b>25</b>', 'egyenlő, ha r = 5', { jel: '≤' }) },
+      { say: 'Ekkor az ív 20 mínusz 10, vagyis 10 centi. A szög az ív per sugár, 10 per 5, vagyis pontosan 2 radián!', show: [lev('i', '20 − 2 · 5 = 10', null, { uj: true }), lev('α', `${tort('i', 'r')} = ${tort(10, 5)} = <b>2 rad</b>`)] },
       { say: 'Tehát 2 radiánnál, körülbelül 114,6 foknál a legnagyobb a terület: 25 négyzetcenti. A 2 kisebb 2 pínél, ezért ilyen körcikk létezik.', show: telj(valasz('α = <b>2 rad</b> (≈ 114,6°),   T<sub>max</sub> = <b>25 cm²</b>')) },
       { say: 'Fokban számolva csúnya törtek jönnének. Ezért szeretjük a radiánt!', show: telj(jegyzet('Radiánban nincs π és 360 a képletben – ezért ilyen rövid.')) },
     ] },
-    // 17
+    // 19
     { kicker: '7. feladat', title: 'Egy 90 tagú összeg', steps: [
       KARTYA('A hetedik feladat. Mennyi a pontos értéke ennek az összegnek: szinusz négyzet 1 fok, plusz szinusz négyzet 2 fok, és így tovább, plusz szinusz négyzet 90 fok?',
         7, 3, GY, null, 'Mennyi a pontos értéke?\nsin<sup>2</sup> 1° + sin<sup>2</sup> 2° + sin<sup>2</sup> 3° + … + sin<sup>2</sup> 89° + sin<sup>2</sup> 90°'),
       { say: 'Az ötlet: keress párokat! Most a négyzetek miatt nem az ellentettek kellenek, hanem olyan párok, amelyek összege 1.', show: sor('blue', '💡', 'párok, amelyek összege 1:   sin<sup>2</sup> + cos<sup>2</sup>') },
     ] },
-    // 18
+    // 20
     { kicker: '7. feladat', title: '7. megoldás: pótszögek párban', steps: [
       { say: 'Tükrözd a k fokos pontot a 45 fokos egyenesre! A 90 mínusz k fokos pontot kapod, a piros és a kék szakasz helyet cserél.', show: [GR('a', F7, 'egységkör, a k fokos és a 90 mínusz k fokos pont'), cs('a', { mutat: ['t', 'q'] }), sor('purple', '1', 'sin(90° − k°) = cos k°')] },
       { say: 'Ezért a szinusz négyzet k fok és a szinusz négyzet 90 mínusz k fok összege 1.', show: sor('blue', '2', 'sin<sup>2</sup> k° + sin<sup>2</sup>(90° − k°) = <b>1</b>') },
@@ -200,22 +209,27 @@ module.exports = {
       { say: 'Összesen 44 plusz egy ketted plusz 1, az 45 és fél.', show: valasz(`44 + ${tort(1, 2)} + 1 = <b>45,5</b>`) },
       { say: 'A tipikus hiba: 45 párt számolsz, vagy elfelejted a 45 fokot. Mindig nézd meg, mi marad középen és a szélén!', show: telj(jegyzet('Mi marad pár nélkül? A <b>középső</b> (45°) és a <b>szélső</b> (90°)!')) },
     ] },
-    // 19
+    // 21
     { kicker: '8. feladat', title: 'Van-e ilyen szög?', steps: [
       KARTYA('A nyolcadik feladat. Mely p valós számokra létezik olyan alfa szög, amelyre szinusz alfa egyenlő p ötöd, és koszinusz alfa egyenlő p plusz 1 ötöd? Add meg a hozzájuk tartozó szögeket is 0 és 360 fok között, tized fokra kerekítve!',
         8, 3, GY, null, `Mely p valós számokra létezik olyan α szög, amelyre\nsin α = ${tort('p', 5)}   és   cos α = ${tort('p + 1', 5)} ?\nAdd meg a hozzájuk tartozó α szögeket is a [0°; 360°[ intervallumon, tized fokra kerekítve!`),
       { say: 'Az ötlet: egy x; y számpár akkor és csak akkor koszinusz és szinusz, ha a pont rajta van az egységkörön.', show: sor('blue', '💡', `létezik α   ⟺   ${S2} + ${C2} = 1`) },
     ] },
-    // 20
+    // 22
     { kicker: '8. feladat', title: '8. megoldás: rajta van-e a körön?', steps: [
-      { say: 'Írd be az alapösszefüggésbe, és szorozz 25-tel: p négyzet plusz p plusz 1 a négyzeten, egyenlő 25.', show: [GR('a', F8, 'egységkör a két megfelelő ponttal', 600), sor('blue', '1', `${N('p')} + ${N('(p + 1)')} = 25`)] },
-      { say: 'Rendezve p négyzet plusz p mínusz 12 egyenlő 0. A gyökök 3 és mínusz 4.', show: sor('purple', '2', `${N('p')} + p − 12 = 0   ⟶   p = 3,  p = −4`)},
-      { say: 'Ha p egyenlő 3: a szinusz 0,6, a koszinusz 0,8. Első negyed, alfa körülbelül 36,9 fok.', show: [cs('a', { mutat: ['p1'] }), sor('green', '3', 'p = 3:   (0,8; 0,6),   α ≈ <b>36,9°</b>')] },
-      { say: 'Ha p egyenlő mínusz 4: a szinusz mínusz 0,8, a koszinusz mínusz 0,6. Harmadik negyed, alfa körülbelül 233,1 fok.', show: [cs('a', { mutat: ['p2'] }), sor('purple', '4', 'p = −4:   (−0,6; −0,8),   α ≈ <b>233,1°</b>')] },
+      { say: 'Írd be az alapösszefüggésbe, és szorozz 25-tel: p négyzet plusz p plusz 1 a négyzeten, egyenlő 25.', show: [lev(`${N(`(${tort('p', 5)})`)} + ${N(`(${tort('p + 1', 5)})`)}`, '1', '· 25'), lev(`${N('p')} + ${N('(p + 1)')}`, '25', 'zárójelbontás,  − 25')] },
+      { say: 'Felbontjuk a zárójelet, és kivonunk 25-öt: 2 p négyzet plusz 2p mínusz 24 egyenlő 0. Osztunk 2-vel: p négyzet plusz p mínusz 12 egyenlő 0.', show: [lev(`2${N('p')} + 2p − 24`, '0', ': 2'), lev(`${N('p')} + p − 12`, '0', 'megoldóképlet')] },
+      { say: 'A megoldóképlettel: mínusz 1 plusz-mínusz gyök 1 plusz 48, per 2. A gyök 49 az 7.', show: lev('p<sub>1,2</sub>', `${tort('−1 ± √(1 + 48)', 2)} = ${tort('−1 ± 7', 2)}`) },
+      { say: 'Az egyik gyök 3, a másik mínusz 4.', show: [lev('p<sub>1</sub>', '3'), lev('p<sub>2</sub>', '−4')] },
+    ] },
+    // 23
+    { kicker: '8. feladat', title: '8. megoldás: a két szög', steps: [
+      { say: 'Ha p egyenlő 3: a szinusz 0,6, a koszinusz 0,8. Első negyed, alfa körülbelül 36,9 fok.', show: [GR('a', F8, 'egységkör a két megfelelő ponttal', 600), cs('a', { mutat: ['p1'] }), sor('green', '1', 'p = 3:   (0,8; 0,6),   α ≈ <b>36,9°</b>')] },
+      { say: 'Ha p egyenlő mínusz 4: a szinusz mínusz 0,8, a koszinusz mínusz 0,6. Harmadik negyed, alfa körülbelül 233,1 fok.', show: [cs('a', { mutat: ['p2'] }), sor('purple', '2', 'p = −4:   (−0,6; −0,8),   α ≈ <b>233,1°</b>')] },
       { say: 'Mindkét p megfelel, és mindkettőhöz pontosan egy szög tartozik egy fordulaton belül.', show: telj(valasz('p = <b>3</b> (α ≈ 36,9°)   vagy   p = <b>−4</b> (α ≈ 233,1°)')) },
       { say: 'A tipikus hiba: csak azt nézed meg, hogy mindkettő mínusz 1 és 1 között van. Az kevés! Például p egyenlő 0-nál is teljesül, mégsincs ilyen szög.', show: telj(jegyzet(`p = 0:  sin α = 0, cos α = ${tort(1, 5)} külön-külön jó, <b>együtt</b> lehetetlen!`)) },
     ] },
-    // 21
+    // 24
     { kicker: 'Zárás', title: 'Összegzés és házi kihívás', steps: [
       { say: 'Ügyes voltál, nyolc feladat! Teljes fordulatok le, negyed, előjel, és a kikötés az eredeti alakból: ez a négy lépés vitt végig.', show: sor('blue', '✓', 'fordulatok le ⟶ negyed ⟶ előjel ⟶ kikötés az eredeti alakból') },
       { say: 'További hivatalos feladatok: a 2021 májusi ötödik b) részét a 8.4-es, a 2022 októberi negyedik a) részét a 8.1-es emelt feladatvideóban oldottuk meg. Az egyenletek a 12.4-ben jönnek.',

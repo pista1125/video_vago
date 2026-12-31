@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–11. dia)
+3. **A lecke** (02–12. dia)
 
 ---
 
@@ -222,11 +222,26 @@ Próbáljuk ki a 231-en ötös számrendszerben! Ez tízesben 50 meg 15 meg 1, v
 Melyik számrendszerben igaz, hogy 23 meg 45 az 101? Első lépés mindig a kikötés! A legnagyobb jegy az 5, tehát az alap legalább 6.
 <sub>🖥️ képernyőn: Feladat ★★: Melyik a alapú számrendszerben igaz:   23a + 45a = 101a ? | kikötés:   a &gt; 5,   a egész</sub>
 
-▸ Most mindent tízesbe írunk át, a hatványaival.
-<sub>🖥️ képernyőn: (2a + 3) + (4a + 5) = a2 + 1</sub>
+▸ Most mindent tízesbe írunk át, az alap hatványaival: 2a meg 3, meg 4a meg 5, egyenlő a négyzet meg 1.
+<sub>🖥️ képernyőn: (2a + 3) + (4a + 5) = a² + 1   | összevonás</sub>
 
-▸ Nullára rendezve: a négyzet mínusz 6a mínusz 7 egyenlő 0. Ennek a gyökei 7 és mínusz 1.
-<sub>🖥️ képernyőn: a2 − 6a − 7 = 0   ⟶   a = 7   vagy   a = −1</sub>
+▸ Összevonjuk a bal oldalt: 6a plusz 8. Aztán mindkét oldalból elveszünk 6a-t és 8-at.
+<sub>🖥️ képernyőn: 6a + 8 = a² + 1   | − 6a,   − 8</sub>
+
+▸ Nullára rendeztük: a négyzet mínusz 6a mínusz 7 egyenlő 0.
+<sub>🖥️ képernyőn: 0 = a² − 6a − 7</sub>
+
+---
+
+## 11. dia – Melyik alapban igaz? – a másodfokú egyenlet
+
+🎙️ Hangfájl: **11**
+
+Oldjuk meg a másodfokú egyenletet! A megoldóképletbe írva: 6 plusz-mínusz gyök alatt 36 plusz 28, osztva 2-vel.
+<sub>🖥️ képernyőn: a² − 6a − 7 = 0   | megoldóképlet | a = (6 ± √(36 + 28))/(2)</sub>
+
+▸ A gyök alatt 64 van, a gyöke 8. Az egyik gyök 14 per 2, vagyis 7, a másik mínusz 2 per 2, vagyis mínusz 1.
+<sub>🖥️ képernyőn: = (6 ± 8)/(2) | a1 = 7 | a2 = −1   | kikötés: a &gt; 5</sub>
 
 ▸ A mínusz 1 nem lehet alap, a kikötés kizárja. Marad a 7.
 <sub>🖥️ képernyőn: ✓ a = 7      ellenőrzés: 17 + 33 = 50 = 49 + 1 ✓</sub>
@@ -236,9 +251,9 @@ Melyik számrendszerben igaz, hogy 23 meg 45 az 101? Első lépés mindig a kik�
 
 ---
 
-## 11. dia – Mit vigyél magaddal?
+## 12. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **12**
 
 Foglaljuk össze! Egy szám n jegyű az a-as számrendszerben, ha a az n mínusz egyediken legfeljebb akkora, és a az n-ediken már nagyobb.
 <sub>🖥️ képernyőn: n jegyű:   an − 1 ≤ x &lt; an</sub>
@@ -257,4 +272,4 @@ Foglaljuk össze! Egy szám n jegyű az a-as számrendszerben, ha a az n mínusz
 
 ---
 
-*Becsült hossz: kb. 6 perc.*
+*Becsült hossz: kb. 7 perc.*

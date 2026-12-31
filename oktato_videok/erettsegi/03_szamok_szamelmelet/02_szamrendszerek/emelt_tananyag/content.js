@@ -1,8 +1,8 @@
 // Érettségi · 3. Számok és számelmélet · 3.2 Számrendszerek · EMELT SZINTŰ TANANYAG
 // Forrás: skillup-academy/src/components/math/graduation/topics/03-szamok-szamelmelet/02-szamrendszerek (theory.tsx, emelt rész)
 // Az érettségi feladat (2021. október, emelt 3. b), 7 pont) és a 2024. májusi visszautalás a ../emelt_feladatmegoldas videóba került.
-// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 11.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs } = require('../../../../engine/elemek');
+// Párja: ../tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 12.
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 const bal = (id, html, leiras, w) => ({ ...A.abra(id, html, leiras), w, bal: true });
@@ -166,15 +166,23 @@ module.exports = {
     { kicker: 'Ismeretlen alap', title: 'Melyik alapban igaz?', steps: [
       { say: 'Melyik számrendszerben igaz, hogy 23 meg 45 az 101? Első lépés mindig a kikötés! A legnagyobb jegy az 5, tehát az alap legalább 6.',
         show: [{ t: 'feladat', n: 0, szint: 2, html: 'Melyik a alapú számrendszerben igaz:   23<sub>a</sub> + 45<sub>a</sub> = 101<sub>a</sub> ?' }, sor('red', '!', 'kikötés:   a &gt; 5,   a egész')] },
-      { say: 'Most mindent tízesbe írunk át, a hatványaival.',
-        show: sor('blue', '1', '(2a + 3) + (4a + 5) = a<sup>2</sup> + 1') },
-      { say: 'Nullára rendezve: a négyzet mínusz 6a mínusz 7 egyenlő 0. Ennek a gyökei 7 és mínusz 1.',
-        show: sor('blue', '2', 'a<sup>2</sup> − 6a − 7 = 0   ⟶   a = 7   vagy   a = −1') },
+      { say: 'Most mindent tízesbe írunk át, az alap hatványaival: 2a meg 3, meg 4a meg 5, egyenlő a négyzet meg 1.',
+        show: lev('(2a + 3) + (4a + 5)', 'a<sup>2</sup> + 1', 'összevonás') },
+      { say: 'Összevonjuk a bal oldalt: 6a plusz 8. Aztán mindkét oldalból elveszünk 6a-t és 8-at.',
+        show: lev('6a + 8', 'a<sup>2</sup> + 1', '− 6a,   − 8') },
+      { say: 'Nullára rendeztük: a négyzet mínusz 6a mínusz 7 egyenlő 0.', show: lev('0', 'a<sup>2</sup> − 6a − 7') },
+    ] },
+    // 11
+    { kicker: 'Ismeretlen alap', title: 'Melyik alapban igaz? – a másodfokú egyenlet', steps: [
+      { say: 'Oldjuk meg a másodfokú egyenletet! A megoldóképletbe írva: 6 plusz-mínusz gyök alatt 36 plusz 28, osztva 2-vel.',
+        show: [lev('a<sup>2</sup> − 6a − 7', '0', 'megoldóképlet'), lev('a', tort('6 ± √(36 + 28)', '2'))] },
+      { say: 'A gyök alatt 64 van, a gyöke 8. Az egyik gyök 14 per 2, vagyis 7, a másik mínusz 2 per 2, vagyis mínusz 1.',
+        show: [lev('', tort('6 ± 8', '2')), lev('a<sub>1</sub>', '7'), lev('a<sub>2</sub>', '−1', 'kikötés: a &gt; 5')] },
       { say: 'A mínusz 1 nem lehet alap, a kikötés kizárja. Marad a 7.',
         show: valasz('a = <b>7</b>      ellenőrzés: 17 + 33 = 50 = 49 + 1 ✓') },
       { say: 'Ha a kikötést elhagyod, az az érettségin pontlevonás, akkor is, ha a végeredmény jó!', show: jegyzet('A kikötés pontot ér: mindig írd le!') },
     ] },
-    // 11
+    // 12
     { kicker: 'Összefoglalás', title: 'Mit vigyél magaddal?', steps: [
       { say: 'Foglaljuk össze! Egy szám n jegyű az a-as számrendszerben, ha a az n mínusz egyediken legfeljebb akkora, és a az n-ediken már nagyobb.',
         show: sor('blue', '1', 'n jegyű:   a<sup>n − 1</sup> ≤ x &lt; a<sup>n</sup>') },

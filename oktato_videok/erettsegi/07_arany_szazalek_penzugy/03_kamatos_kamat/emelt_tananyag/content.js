@@ -4,7 +4,7 @@
 // A középszintű alapokat (T_n = T_0 · q^n, felezési idő, logaritmusos időtartam) a ../tananyag tanítja. Az átlagos százalékos változás
 // (mértani közép) a 7.2 E és a 6.8 E videóé, a rendszeres befizetés a 7.4-é. Grafikon: ../../../08_fuggvenyek/grafikon.js.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 14.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, fej, tabla, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, fej, tabla, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const G = require('../../../08_fuggvenyek/grafikon');
 
@@ -12,6 +12,8 @@ const T = tort;
 const telj = (e) => ({ ...e, teljes: true });
 const H = (a, k) => `${a}<sup>${k}</sup>`;
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
+// egyenlőtlenség egy sora: bal oldal, jobb oldal, reláció, művelet
+const EGY = (b, j, jel, muv, o) => lev(b, j, muv, { jel, ...o });
 const O3 = '1.4fr 1.2fr 1fr';
 
 // két város lakossága (ezer fő): A = 30 · 1,03^n, B = 45 · 1,01^n; metszéspont n ≈ 20,68
@@ -90,9 +92,10 @@ module.exports = {
     { kicker: 'Két folyamat', title: 'Mikor előzi meg?', steps: [
       { say: 'Tipikus emelt feladat: két folyamat, más kezdőértékkel és más szorzóval. Az A város lakossága 30 ezer, és évente 3 százalékkal nő. A B városé 45 ezer, és évente 1 százalékkal nő. Mikor lesz több lakosa az A városnak?',
         show: sor('blue', '?', 'A: 30 000 fő, évi +3%      B: 45 000 fő, évi +1%      mikor lesz A &gt; B?') },
-      { say: 'Felírjuk: 30 ezer szorozva 1,03 az n-ediken nagyobb, mint 45 ezer szorozva 1,01 az n-ediken.', show: sor('purple', '1', `30 000 · ${H('1,03', 'n')} &gt; 45 000 · ${H('1,01', 'n')}`) },
-      { say: 'A trükk: a hatványokat az egyik oldalra, a számokat a másikra. Osztunk 30 ezerrel és 1,01 az n-edikennel. Ezek pozitívak, a reláció marad.', show: sor('purple', '2', `${H(`(${T('1,03', '1,01')})`, 'n')} &gt; ${T('45 000', '30 000')} = 1,5`) },
-      { say: 'Logaritmust veszünk; az lg függvény szigorúan nő. Az lg 1,03 per 1,01 pozitív, mert a hányados egynél nagyobb, így a reláció marad. n nagyobb, mint kb. 20,68.', show: sor('purple', '3', `n &gt; ${T('lg 1,5', 'lg (1,03 : 1,01)')} ≈ 20,68`) },
+      { say: 'Felírjuk: 30 ezer szorozva 1,03 az n-ediken nagyobb, mint 45 ezer szorozva 1,01 az n-ediken. Osztunk 30 ezerrel: a jobb oldalon 1,5-szer 1,01 az n-ediken marad.', show: [EGY(`30 000 · ${H('1,03', 'n')}`, `45 000 · ${H('1,01', 'n')}`, '&gt;', ': 30 000'), EGY(H('1,03', 'n'), `1,5 · ${H('1,01', 'n')}`, '&gt;', `: ${H('1,01', 'n')}`)] },
+      { say: 'A trükk: a hatványokat az egyik oldalra gyűjtjük. Osztunk 1,01 az n-edikennel is. Ez pozitív, a reláció marad: 1,03 per 1,01 az n-ediken nagyobb, mint 1,5.', show: EGY(H(`(${T('1,03', '1,01')})`, 'n'), '1,5', '&gt;', 'mindkét oldal lg-ja') },
+      { say: 'Logaritmust veszünk; az lg függvény szigorúan nő, ezért a reláció marad. A kitevő előre kerül: n-szer lg 1,03 per 1,01 nagyobb, mint lg 1,5.', show: EGY(`n · lg ${T('1,03', '1,01')}`, 'lg 1,5', '&gt;', `: lg ${T('1,03', '1,01')} &gt; 0`) },
+      { say: 'Az lg 1,03 per 1,01 pozitív, mert a hányados egynél nagyobb. Pozitív számmal osztunk, így a reláció marad. n nagyobb, mint kb. 20,68.', show: EGY('n', `${T('lg 1,5', 'lg (1,03 : 1,01)')} ≈ 20,68`, '&gt;') },
       { say: 'Ellenőrzés: 20 év múlva az A város kb. 54 183, a B kb. 54 909 fős: még a B nagyobb. 21 év múlva 55 809 és 55 458: már az A.', show: ELL('20 év: 54 183 &lt; 54 909      21 év: 55 809 &gt; 55 458 ✓') },
       { say: 'Tehát a 21. év végén lesz először több lakosa az A városnak.', show: valasz('A <b>21. év</b> végén.') },
     ] },
@@ -109,10 +112,10 @@ module.exports = {
     // 8
     { kicker: 'Modell két adatból', title: 'Az exponenciális modell állandói', steps: [
       { say: 'Gyakran a modell alakját tudjuk, de az állandókat nem. Egy bejegyzés megosztásainak száma t nappal a közzététel után jó közelítéssel N t egyenlő a-szor b a t-ediken.',
-        show: kiemelt('blue', 'Exponenciális modell', 'N(t) = a · b<sup>t</sup>      a: kezdőérték,  b: a napi szorzó') },
-      { say: 'Tudjuk: a második napon 1800, az ötödik napon 6075 megosztás volt. Két adat, két ismeretlen.', show: sor('blue', '1', `N(2) = a · ${H('b', 2)} = 1800      N(5) = a · ${H('b', 5)} = 6075`) },
-      { say: 'A trükk: elosztjuk a két egyenletet egymással. Az a kiesik: b a köbön egyenlő 6075 per 1800, az 3,375.', show: sor('purple', '2', `${T(`a · ${H('b', 5)}`, `a · ${H('b', 2)}`)} = ${H('b', 3)} = ${T('6075', '1800')} = 3,375      ⟶      b = 1,5`) },
-      { say: 'Visszahelyettesítve: a-szor 2,25 egyenlő 1800, tehát a egyenlő 800.', show: sor('purple', '3', `a · ${H('1,5', 2)} = 1800      ⟶      a = 800`) },
+        show: sor('blue', '📈', 'modell:   <b>N(t) = a · b<sup>t</sup></b>      a: kezdőérték,  b: a napi szorzó') },
+      { say: 'Tudjuk: a második napon 1800, az ötödik napon 6075 megosztás volt. Két adat, két ismeretlen: a-szor b az ötödiken egyenlő 6075, és a-szor b a négyzeten egyenlő 1800.', show: [lev(`a · ${H('b', 5)}`, '6075', 'N(5)'), lev(`a · ${H('b', 2)}`, '1800', 'N(2);   osztjuk a két egyenletet')] },
+      { say: 'A trükk: elosztjuk a két egyenletet egymással. Az a kiesik: b a köbön egyenlő 6075 per 1800, az 3,375. Köbgyököt vonunk: b egyenlő 1,5.', show: [lev(H('b', 3), `${T('6075', '1800')} = 3,375`, '∛'), lev('b', '1,5')] },
+      { say: 'Visszahelyettesítünk a második napra: a-szor 1,5 a négyzeten, vagyis a-szor 2,25 egyenlő 1800. Osztunk 2,25-dal: a egyenlő 800.', show: [lev(`a · ${H('1,5', 2)}`, '1800', '1,5² = 2,25', { uj: true }), lev('a · 2,25', '1800', ': 2,25'), lev('a', '800')] },
       { say: 'A modell: N t egyenlő 800-szor 1,5 a t-ediken. Naponta másfélszeresére, vagyis 50 százalékkal nő.', show: eredmeny(`N(t) = 800 · ${H('1,5', 't')}   –   naponta +50%`) },
       { say: 'Ellenőrzés: 800-szor 1,5 az ötödiken 6075. A modell szerint a nyolcadik napon kb. 20 503 megosztás lenne.', show: ELL(`800 · ${H('1,5', 5)} = 6075 ✓      előrejelzés: N(8) ≈ 20 503`) },
     ] },
@@ -121,8 +124,8 @@ module.exports = {
       { say: 'A radioaktív bomlást a felezési idővel adják meg. A szén-14 felezési ideje kb. 5730 év. Ezzel határozzák meg a régészeti leletek korát.',
         show: kiemelt('blue', 'Bomlási törvény', `N(t) = N<sub>0</sub> · ${H('0,5', 't / 5730')}      (szén-14, t években)`) },
       { say: 'Egy csontban a szén-14 eredeti mennyiségének már csak 30 százaléka van meg. Milyen régi?', show: sor('blue', '?', 'megmaradt: 30%   ⟶   t = ?') },
-      { say: 'Felírjuk: 0,5 a t per 5730-adikon egyenlő 0,3. Logaritmust veszünk.', show: sor('purple', '1', `${H('0,5', 't / 5730')} = 0,3      ⟶      ${T('t', '5730')} · lg 0,5 = lg 0,3`) },
-      { say: 'Itt osztunk lg 0,5-tel, ami negatív, de egyenletnél ez nem gond. t kb. 9953 év.', show: sor('purple', '2', `t = 5730 · ${T('lg 0,3', 'lg 0,5')} ≈ 9953 év`) },
+      { say: 'Felírjuk: 0,5 a t per 5730-adikon egyenlő 0,3. Mindkét oldal logaritmusát vesszük, a kitevő előre kerül.', show: [lev(H('0,5', 't / 5730'), '0,3', 'mindkét oldal lg-ja'), lev(`${T('t', '5730')} · lg 0,5`, 'lg 0,3', ': lg 0,5')] },
+      { say: 'Osztunk lg 0,5-tel. Ez negatív, de egyenletnél ez nem gond. Aztán szorzunk 5730-cal: t kb. 9953 év.', show: [lev(T('t', '5730'), T('lg 0,3', 'lg 0,5'), '· 5730'), lev('t', '9953', 'év', { jel: '≈' })] },
       { say: 'Ellenőrzés: két felezési idő, 11 460 év után 25 százalék maradna. A 30 százalék ennél kicsit több, tehát kicsit fiatalabb a csont. Stimmel.', show: ELL('2 felezési idő (11 460 év) ⟶ 25%;  30% &gt; 25% ⟶ fiatalabb ✓') },
       { say: 'A csont tehát kb. 10 ezer éves. Évente pedig a szén-14-nek csak kb. 0,012 százaléka bomlik el: 1 mínusz 0,5 az 1 per 5730-adikon.', show: valasz('kb. <b>9950 év</b> (≈ 10 000 év);   évi csökkenés: 1 − 0,5<sup>1/5730</sup> ≈ 0,012%') },
     ] },
@@ -152,8 +155,8 @@ module.exports = {
     ] },
     // 13
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
-      { say: 'Most te jössz! Egy betét névleges kamata évi 8 százalék, és negyedévente tőkésítenek. Mennyi az effektív kamatláb? És mennyi lesz 500 ezer forintból 3 év alatt?',
-        show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'Egy betét névleges kamata <b>évi 8%</b>, a bank <b>negyedévente</b> tőkésít.\na) Mennyi az effektív éves kamatláb?\nb) Mennyi lesz 500 000 Ft-ból 3 év alatt? (Forintra kerekíts!)' }), telj(SZUNET().show)], pause: 5 },
+      { say: 'Most te jössz! Egy betét névleges kamata évi 8 százalék, és negyedévente tőkésítenek. Mennyi az effektív kamatláb? És mennyi lesz 500 ezer forintból 3 év alatt? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
+        show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'Egy betét névleges kamata <b>évi 8%</b>, a bank <b>negyedévente</b> tőkésít.\na) Mennyi az effektív éves kamatláb?\nb) Mennyi lesz 500 000 Ft-ból 3 év alatt? (Forintra kerekíts!)' }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
       { say: 'Negyedévente 2 százalék, négyszer: 1,02 a negyediken, kb. 1,0824. Az effektív kamatláb kb. 8,24 százalék.', show: sor('blue', 'a', `${H('1,02', 4)} ≈ 1,0824   ⟶   p<sub>eff</sub> ≈ <b>8,24%</b>`) },
       { say: '3 év alatt 12 negyedév: 500 ezer szorozva 1,02 a tizenkettediken, kb. 634 121 forint.', show: sor('purple', 'b', `500 000 · ${H('1,02', 12)} ≈ <b>634 121 Ft</b>`) },
       { say: 'Ha a kitevőbe 3-at írtál 12 helyett, vagy 8 százalékkal számoltál negyedévente, akkor a tőkésítési időszakot keverted össze az évvel.', show: jegyzet(`Negyedéves tőkésítés: 2% és 12 időszak, nem 8% és 3!`) },

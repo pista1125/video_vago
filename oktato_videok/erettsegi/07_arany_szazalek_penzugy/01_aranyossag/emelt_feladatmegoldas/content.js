@@ -3,14 +3,14 @@
 // hat saját, emelt szintű gyakorló feladat (pont nélkül) és a házi kihívás. Az emelt tananyag példáit nem ismétli.
 // A többi emelt szintű arányos feladat már más videóban van: 2022. máj. 7. a) (6.1 E), 2023. máj. 2. a) és 2024. okt. 8. a) (3.4 E).
 // Párja: ../emelt_tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17.
-const { sor, jegyzet, eredmeny, valasz, feladat, pontok, tort, SZUNET } = require('../../../../engine/elemek');
+const { sor, jegyzet, eredmeny, valasz, feladat, pontok, tort, SZUNET, lev } = require('../../../../engine/elemek');
 
 const T = tort;
 const telj = (e) => ({ ...e, teljes: true });
 const ELL = (html) => sor('green', '✓', 'Ellenőrzés: ' + html);
 const GY = 'Gyakorló feladat';
-const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg!', pause: 5,
-  show: [telj(feladat(n, szint, forras, pont, html)), telj(SZUNET().show)] });
+const KARTYA = (say, n, szint, forras, pont, html) => ({ say: say + ' Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!', pause: 5,
+  show: [telj(feladat(n, szint, forras, pont, html)), telj({ ...SZUNET().show, eltunik: true })] });
 const N2 = (x) => `${x}<sup>2</sup>`, N3 = (x) => `${x}<sup>3</sup>`;
 
 module.exports = {
@@ -57,8 +57,8 @@ module.exports = {
     { kicker: '2. feladat', title: '2. megoldás', steps: [
       { say: 'Először láncba kapcsoljuk az arányokat. A közös tag a 10. évfolyam: egyszer 6, egyszer 4. A legkisebb közös többszörös 12.', show: sor('blue', '1', '7 : 6 = 14 : 12,      4 : 5 = 12 : 15') },
       { say: 'A közös arány: 14 a 12-höz a 15-höz.', show: sor('blue', '2', '9. : 10. : 11. = 14 : 12 : 15') },
-      { say: 'Most a különbség adott: a 11.-esek 15 része mínusz a 9.-esek 14 része, vagyis 1 rész, az 12 tanuló.', show: sor('purple', '3', '15x − 14x = 12   ⟶   x = 12') },
-      { say: 'Az évfolyamok: 168, 144 és 180 tanuló, összesen 41 rész, 492 tanuló.', show: sor('green', '4', '14 · 12 = 168,   12 · 12 = 144,   15 · 12 = 180   ⟶   41 · 12 = 492') },
+      { say: 'Most a különbség adott. Egy rész legyen x: a 11.-esek 15x-en, a 9.-esek 14x-en vannak, és a különbség 12. Tehát 15x mínusz 14x egyenlő 12, vagyis x egyenlő 12.', show: [lev('15x − 14x', '12', 'összevonás'), lev('x', '12')] },
+      { say: 'Az évfolyamok: 168, 144 és 180 tanuló, összesen 41 rész, 492 tanuló.', show: [sor('green', '3', '14 · 12 = 168,   12 · 12 = 144,   15 · 12 = 180'), sor('green', '4', 'összesen:   41x = 41 · 12 = 492')] },
       { say: 'Ellenőrzés: 168 a 144-hez 7 a 6-hoz, 144 a 180-hoz 4 az 5-höz, és 180 mínusz 168 az 12.', show: ELL('168 : 144 = 7 : 6,   144 : 180 = 4 : 5,   180 − 168 = 12 ✓') },
       { say: 'A három évfolyamra összesen 492 tanuló jár.', show: valasz('összesen <b>492</b> tanuló') },
     ] },
@@ -70,8 +70,8 @@ module.exports = {
     // 7
     { kicker: '3. feladat', title: '3. megoldás', steps: [
       { say: 'Egységre hozunk: 3 gép, 6 óra, 4 nap, az 72 gépóra. 36 ezer osztva 72-vel: egy gép egy óra alatt 500 szórólapot nyomtat.', show: sor('blue', '1', `3 · 6 · 4 = 72 gépóra   ⟶   ${T('36 000', '72')} = 500 lap/gépóra`) },
-      { say: 'Az a) részben 60 ezer lapot kell 8 órás napokkal 3 nap alatt: 60 ezer osztva 8-szor 3-szor 500-zal. Ez 5 gép.', show: sor('purple', 'a', `G = ${T('60 000', '8 · 3 · 500')} = ${T('60 000', '12 000')} = 5 gép`) },
-      { say: 'A b) részben a gépek száma adott, 4, és a napi órák számát keressük: 60 ezer osztva 4-szer 3-szor 500-zal, az 10 óra.', show: sor('green', 'b', `H = ${T('60 000', '4 · 3 · 500')} = ${T('60 000', '6000')} = 10 óra`) },
+      { say: 'Az a) részben legyen a gépek száma G. G gép napi 8 órában, 3 nap alatt, gépóránként 500 lappal 60 ezer lapot nyomtat. Vagyis 12 ezerszer G egyenlő 60 ezer. Osztunk 12 ezerrel: G egyenlő 5.', show: [lev('G · 8 · 3 · 500', '60 000', 'összeszorzás'), lev('12 000 · G', '60 000', ': 12 000'), lev('G', '5')] },
+      { say: 'A b) részben a gépek száma adott, 4, és a napi órák számát keressük, legyen ez H. 4-szer H-szor 3-szor 500 egyenlő 60 ezer, vagyis 6000-szer H egyenlő 60 ezer. Osztunk 6000-rel: H egyenlő 10.', show: [lev('4 · H · 3 · 500', '60 000', 'összeszorzás', { uj: true }), lev('6000 · H', '60 000', ': 6000'), lev('H', '10')] },
       { say: 'Ellenőrzés: 5-ször 8-szor 3-szor 500, és 4-szer 10-szer 3-szor 500: mindkettő 60 ezer.', show: ELL('5 · 8 · 3 · 500 = 4 · 10 · 3 · 500 = 60 000 ✓') },
       { say: 'A válasz: 5 gép kell, illetve 4 géppel napi 10 órát kell dolgozni.', show: valasz('a)  <b>5 gép</b>          b)  napi <b>10 óra</b>') },
       { say: 'Ha nem egész szám jönne ki, például 4,2 gép, akkor felfelé kerekíts: 5 gép kell, mert 4 nem elég!', show: jegyzet('Ha a gépek száma nem egész: felfelé kerekíts, mert kevesebb gép nem végez időben.') },
@@ -99,7 +99,8 @@ module.exports = {
     { kicker: '5. feladat', title: '5. megoldás', steps: [
       { say: 'Fordítottan arányos osztás: a reciprokok arányában osztunk. Egy negyvened, egy negyvennyolcad, egy hatvanad.', show: sor('blue', '1', `${T('1', '40')} : ${T('1', '48')} : ${T('1', '60')}`) },
       { say: 'A 40, 48 és 60 legkisebb közös többszöröse 240. Ezzel szorozva: 6 az 5-höz a 4-hez.', show: sor('blue', '2', `lkkt(40; 48; 60) = 240   ⟶   ${T('240', '40')} : ${T('240', '48')} : ${T('240', '60')} = 6 : 5 : 4`) },
-      { say: '15 rész, egy rész 24 ezer forint. A jutalmak: 144 ezer, 120 ezer és 96 ezer forint.', show: sor('green', '3', '15 rész = 360 000   ⟶   1 rész = 24 000   ⟶   144 000,   120 000,   96 000 Ft') },
+      { say: 'Egy rész legyen x: 6x plusz 5x plusz 4x, vagyis 15x egyenlő 360 ezer. Osztunk 15-tel: x egyenlő 24 ezer.', show: [lev('6x + 5x + 4x', '360 000', 'összevonás'), lev('15x', '360 000', ': 15'), lev('x', '24 000')] },
+      { say: 'A jutalmak: 6-szor, 5-ször és 4-szer 24 ezer, vagyis 144 ezer, 120 ezer és 96 ezer forint.', show: sor('green', '3', '6x = 144 000 Ft,   5x = 120 000 Ft,   4x = 96 000 Ft') },
       { say: 'Ellenőrzés: a jutalom és az idő szorzata mindegyiknél 5 millió 760 ezer, és a jutalmak összege 360 ezer.', show: ELL('144 000 · 40 = 120 000 · 48 = 96 000 · 60 = 5 760 000;   összeg 360 000 ✓') },
       { say: 'A leggyorsabb 144 ezret, a második 120 ezret, a harmadik 96 ezer forintot kap.', show: valasz('<b>144 000 Ft</b>,   <b>120 000 Ft</b>,   <b>96 000 Ft</b>') },
       { say: 'Ha nálad a leglassabb kapta a legtöbbet, egyenes arányban osztottál. Fordítottan arányosnál a gyorsabb kap többet!', show: jegyzet('Fordítottan arányos: a kisebb idő ⟶ nagyobb jutalom.') },
@@ -125,11 +126,10 @@ module.exports = {
     ] },
     // 15
     { kicker: '7. feladat', title: '7. megoldás', steps: [
-      { say: 'Legyen a szélesség x, a hosszúság y, x-szer y egyenlő 600. 20 százalékos növelés: az új szélesség 1,2x. Az új hosszúság 600 osztva 1,2x-szel.', show: sor('blue', '1', `x · y = 600,   új szélesség 1,2x   ⟶   új hossz: ${T('600', '1,2x')} = ${T('y', '1,2')}`) },
-      { say: 'Egy osztva 1,2-vel, az körülbelül 0,833. A hosszúság a 83,3 százalékára csökken, tehát kb. 16,7 százalékkal.', show: sor('purple', 'a', `${T('1', '1,2')} = ${T('5', '6')} ≈ 0,833   ⟶   kb. <b>16,7%</b>-kal csökken`) },
-      { say: 'Fontos: nem 20 százalékkal csökken! Fordított arányosságnál a szorzó reciproka jön, nem az ellentett százalék.', show: sor('red', '!', '20%-os növelés ⟶ nem 20%-os csökkenés: a szorzó reciproka!') },
-      { say: 'A b) részben az új hosszúság 0,75y. Akkor az új szélesség 1 osztva 0,75-tel, vagyis négyharmad x: kb. 33,3 százalékos növelés.', show: sor('green', 'b', `0,75y   ⟶   szélesség: ${T('1', '0,75')} = ${T('4', '3')} ≈ 1,333   ⟶   kb. <b>33,3%</b>-kal nő`) },
-      { say: 'Ellenőrzés: 1,2-szer ötöd hat az 1, és négyharmad szer 0,75 is 1. A szorzat, vagyis a terület, nem változik.', show: ELL(`1,2 · ${T('5', '6')} = 1,   ${T('4', '3')} · 0,75 = 1 ✓`) },
+      { say: 'Legyen a szélesség x, a hosszúság y, x-szer y egyenlő 600. 20 százalékos növelés: az új szélesség 1,2x. Az új hosszúság legyen z. A terület nem változik, ezért 1,2x-szer z egyenlő x-szer y.', show: [sor('blue', '•', 'új szélesség: 1,2x,   új hosszúság: z,   a terület nem változik'), lev('1,2x · z', 'x · y', ': (1,2x)')] },
+      { say: 'Elosztjuk mindkét oldalt 1,2x-szel: z egyenlő y osztva 1,2-vel, az körülbelül 0,833y. A hosszúság a 83,3 százalékára csökken, tehát kb. 16,7 százalékkal. Fontos: nem 20 százalékkal csökken! Fordított arányosságnál a szorzó reciproka jön, nem az ellentett százalék.', show: [lev('z', T('y', '1,2')), lev('z', '0,833y', '<b>16,7%</b>-kal csökken (nem 20%-kal!)', { jel: '≈' })] },
+      { say: 'A b) részben az új hosszúság 0,75y, az új szélesség legyen v. Most v-szer 0,75y egyenlő x-szer y. Osztunk 0,75y-nal: v egyenlő x osztva 0,75-tel, az kb. 1,333x. Ez kb. 33,3 százalékos növelés.', show: [lev('v · 0,75y', 'x · y', ': (0,75y)', { uj: true }), lev('v', T('x', '0,75')), lev('v', '1,333x', '33,3%-kal nő', { jel: '≈' })] },
+      { say: 'Ellenőrzés: 1,2-szer öthatod az 1, és négyharmadszor 0,75 is 1. A szorzat, vagyis a terület, nem változik.', show: ELL(`1,2 · ${T('5', '6')} = 1,   ${T('4', '3')} · 0,75 = 1 ✓`) },
       { say: 'A hosszúság kb. 16,7 százalékkal csökken, illetve a szélességet kb. 33,3 százalékkal kell növelni.', show: valasz('a)  ≈ <b>16,7%</b>-kal csökken          b)  ≈ <b>33,3%</b>-kal kell növelni') },
     ] },
     // 16

@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–19. dia)
+3. **A lecke** (02–23. dia)
 
 ---
 
@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Most emelt szintű vektoros feladatok j�
 
 🎙️ Hangfájl: **02**
 
-Az első 2020 májusából való, 2 pontért. Adott a P mínusz 2; 0, a Q 6; 0 és az R 0; 5 pont, a H a PQ szakasz pontja. Számítsd ki a PH és az RH vektor skaláris szorzatát, ha H a mínusz 1,8; 0 pont! Állítsd meg a videót, és próbáld meg!
+Az első 2020 májusából való, 2 pontért. Adott a P mínusz 2; 0, a Q 6; 0 és az R 0; 5 pont, a H a PQ szakasz pontja. Számítsd ki a PH és az RH vektor skaláris szorzatát, ha H a mínusz 1,8; 0 pont! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2020. május · emelt, II. rész, 7. b), 2 pont): A derékszögű koordináta-rendszerben adottak a P(−2; 0), Q(6; 0) és R(0; 5) pontok, a H pedig a PQ szakasz tetszőleges pontja.
 b) Számítsa ki a PH⟶ és az RH⟶ vektorok skaláris szorzatát, ha H(−1,8; 0). | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
@@ -89,7 +89,7 @@ PH: mínusz 1,8 mínusz mínusz 2, az 0,2. A második koordináta nulla.
 
 🎙️ Hangfájl: **04**
 
-A második gyakorló feladat. Az a és a b egységvektor, vagyis a hosszuk 1. Tudjuk, hogy az a plusz 2b vektor merőleges az 5a mínusz 4b vektorra. a) Mekkora az a és a b szöge? b) Milyen hosszú az a plusz 2b vektor? Állítsd meg a videót, és próbáld meg!
+A második gyakorló feladat. Az a és a b egységvektor, vagyis a hosszuk 1. Tudjuk, hogy az a plusz 2b vektor merőleges az 5a mínusz 4b vektorra. a) Mekkora az a és a b szöge? b) Milyen hosszú az a plusz 2b vektor? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★ (Gyakorló feladat): Az a és a b egységvektor (a hosszuk 1). Az a + 2b vektor merőleges az 5a − 4b vektorra.
 a) Mekkora szöget zár be a és b?
 b) Milyen hosszú az a + 2b vektor? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -104,37 +104,49 @@ b) Milyen hosszú az a + 2b vektor? | [⏸ Állítsd meg a videót! – 5 mp-es 
 Merőleges, tehát a skaláris szorzat nulla. Koordináták nincsenek, de a zárójelet felbonthatod.
 <sub>🖥️ képernyőn: [ábra: az a és a b egységvektor] | (a + 2b) · (5a − 4b) = 0</sub>
 
-▸ 5-ször a négyzet, mínusz 4ab, plusz 10ab, mínusz 8-szor b négyzet egyenlő nulla.
-<sub>🖥️ képernyőn: 5a2 − 4ab + 10ab − 8b2 = 0</sub>
+▸ 5-ször a négyzet, mínusz 4ab, plusz 10ab, mínusz 8-szor b négyzet egyenlő nulla. Az a négyzet és a b négyzet is 1, mert a hosszuk 1.
+<sub>🖥️ képernyőn: 5a² − 4ab + 10ab − 8b² = 0   | a² = b² = 1 | 5 + 6ab − 8 = 0   | + 3</sub>
 
-▸ Az a négyzet és a b négyzet is 1. Marad mínusz 3 plusz 6ab egyenlő nulla, tehát ab egyenlő egy ketted.
-<sub>🖥️ képernyőn: 5 + 6ab − 8 = 0   ⟶   ab = (1)/(2)</sub>
+▸ Marad 6ab mínusz 3 egyenlő nulla. Hozzáadok 3-at: 6ab egyenlő 3. Osztok 6-tal: ab egyenlő egy ketted.
+<sub>🖥️ képernyőn: 6ab = 3   | : 6 | ab = (1)/(2)</sub>
 
 ▸ Egységvektoroknál a skaláris szorzat maga a koszinusz. A koszinusz egy ketted, a szög 60 fok.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ a) cos γ = 0,5   ⟶   γ = 60°</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | ✓ a) cos γ = 0,5,   γ = 60°</sub>
 
-▸ b) A hossz négyzete: 1 plusz 4-szer egy ketted plusz 4, az 7. A hossz gyök 7, körülbelül 2,65.
-<sub>🖥️ képernyőn: ✓ b) √(1 + 4 · 0,5 + 4) = √7 ≈ 2,65</sub>
+---
+
+## 06. dia – 2. megoldás: b) a vektor hossza
+
+🎙️ Hangfájl: **06**
+
+b) A hossz négyzete: a négyzet plusz 4ab plusz 4 b négyzet.
+<sub>🖥️ képernyőn: [ábra: az a és a b egységvektor] | [ábra: új rész megjelenik] | (a + 2b)² = a² + 4ab + 4b²</sub>
+
+▸ Vagyis 1 plusz 4-szer egy ketted plusz 4, az 7.
+<sub>🖥️ képernyőn: = 1 + 4 · (1)/(2) + 4 | = 7   | √</sub>
+
+▸ A hossz gyök 7, körülbelül 2,65.
+<sub>🖥️ képernyőn: ✓ b) |a + 2b| = √7 ≈ 2,65</sub>
 
 ▸ A tipikus hiba: az a-szor a helyére a-t írnak. Az a négyzet szám: a hossz négyzete.
 <sub>🖥️ képernyőn: a · a nem vektor, hanem szám: |a|2 = 1</sub>
 
 ---
 
-## 06. dia – Szakaszok aránya a háromszögben
+## 07. dia – Szakaszok aránya a háromszögben
 
-🎙️ Hangfájl: **06**
+🎙️ Hangfájl: **07**
 
-A harmadik feladat. Az ABC háromszög AB oldalán a D pontra AD és DB aránya 1 a 2-höz. Az E az AC oldal felezőpontja. A BE és a CD szakasz metszéspontja P. Milyen arányban osztja a P a két szakaszt? Állítsd meg a videót, és próbáld meg!
+A harmadik feladat. Az ABC háromszög AB oldalán a D pontra AD és DB aránya 1 a 2-höz. Az E az AC oldal felezőpontja. A BE és a CD szakasz metszéspontja P. Milyen arányban osztja a P a két szakaszt? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (Gyakorló feladat): Az ABC háromszög AB oldalán a D pont úgy helyezkedik el, hogy AD : DB = 1 : 2. Az AC oldal felezőpontja E. A BE és a CD szakasz metszéspontja P.
 Milyen arányban osztja a P pont a BE, illetve a CD szakaszt? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ---
 
-## 07. dia – 3. megoldás: két út az A-ból a P-be
+## 08. dia – 3. megoldás: két út az A-ból a P-be
 
-🎙️ Hangfájl: **07**
+🎙️ Hangfájl: **08**
 
 Két alapvektor: AB legyen a, AC legyen b. Ekkor AD az a harmada, AE a b fele.
 <sub>🖥️ képernyőn: [ábra: az ABC háromszög, D az AB harmadolópontja, E az AC felezőpontja] | AD⟶ = (1)/(3)a,   AE⟶ = (1)/(2)b</sub>
@@ -148,19 +160,31 @@ Két alapvektor: AB legyen a, AC legyen b. Ekkor AD az a harmada, AE a b fele.
 = (t)/(3)a + (1 − t)b</sub>
 
 ▸ Az a és a b nem párhuzamos, ezért az együtthatók egyenlők: 1 mínusz s egyenlő t per 3, és s per 2 egyenlő 1 mínusz t.
-<sub>🖥️ képernyőn: 1 − s = (t)/(3)   és   (s)/(2) = 1 − t   ⟶   s = (4)/(5),   t = (3)/(5)</sub>
+<sub>🖥️ képernyőn: 1 − s = (t)/(3)   | az a együtthatói | (s)/(2) = 1 − t   | a b együtthatói</sub>
 
 ---
 
-## 08. dia – 3. megoldás: az arányok és az ellenőrzés
+## 09. dia – 3. megoldás: az egyenletrendszer
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
 
-Az egyenletrendszer: a másodikból s egyenlő 2 mínusz 2t. Az elsőbe írva 2t mínusz 1 egyenlő t per 3, ebből t egyenlő háromötöd, s pedig négyötöd.
-<sub>🖥️ képernyőn: [ábra: az ABC háromszög a P metszésponttal] | [ábra: új rész megjelenik] | s = 2 − 2t   ⟶   2t − 1 = (t)/(3) / t = (3)/(5),   s = (4)/(5)</sub>
+Oldjuk meg az egyenletrendszert! A másodikat megszorzom 2-vel: s egyenlő 2 mínusz 2t.
+<sub>🖥️ képernyőn: [ábra: az ABC háromszög a P metszésponttal] | [ábra: új rész megjelenik] | (s)/(2) = 1 − t   | · 2 | s = 2 − 2t</sub>
 
-▸ A BP a BE négyötöde, tehát BP és PE aránya 4 az 1-hez. A CP a CD háromötöde, tehát CP és PD aránya 3 a 2-höz.
-<sub>🖥️ képernyőn: ✓ BP : PE = 4 : 1 | ✓ CP : PD = 3 : 2</sub>
+▸ Beírom az elsőbe, zárójelben: 1 mínusz, zárójel, 2 mínusz 2t, egyenlő t per 3. A bal oldal 2t mínusz 1. Szorzok 3-mal: 6t mínusz 3 egyenlő t.
+<sub>🖥️ képernyőn: 1 − (2 − 2t) = (t)/(3)   | zárójelbontás | 2t − 1 = (t)/(3)   | · 3 | 6t − 3 = t   | − t,  + 3</sub>
+
+▸ Kivonok t-t, hozzáadok 3-at: 5t egyenlő 3, t egyenlő háromötöd. Az s pedig 2 mínusz hatötöd, az négyötöd.
+<sub>🖥️ képernyőn: 5t = 3   | : 5 | t = (3)/(5) | s = 2 − 2 · (3)/(5) = (4)/(5)</sub>
+
+---
+
+## 10. dia – 3. megoldás: az arányok és az ellenőrzés
+
+🎙️ Hangfájl: **10**
+
+A BP a BE négyötöde, tehát BP és PE aránya 4 az 1-hez. A CP a CD háromötöde, tehát CP és PD aránya 3 a 2-höz.
+<sub>🖥️ képernyőn: [ábra: az ABC háromszög a P metszésponttal] | [ábra: új rész megjelenik] | s = (4)/(5),   t = (3)/(5) | ✓ BP : PE = 4 : 1 | ✓ CP : PD = 3 : 2</sub>
 
 ▸ Ellenőrzés: mindkét útból ugyanaz az AP jön ki, egyötöd a plusz kétötöd b.
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | Ellenőrzés: (1 − (4)/(5))a + (2)/(5)b = (1)/(5)a + (2)/(5)b,   másik út:  (1)/(5)a + (1 − (3)/(5))b</sub>
@@ -170,9 +194,9 @@ Az egyenletrendszer: a másodikból s egyenlő 2 mínusz 2t. Az elsőbe írva 2t
 
 ---
 
-## 09. dia – A videó eleji fejtörő: öt nyíl
+## 11. dia – A videó eleji fejtörő: öt nyíl
 
-🎙️ Hangfájl: **09**
+🎙️ Hangfájl: **11**
 
 És itt a videó eleji kérdés! Jelöld az öt vektor összegét v-vel. Most forgasd el az egész ábrát 72 fokkal a középpont körül!
 <sub>🖥️ képernyőn: [ábra: szabályos ötszög, a középpontból a csúcsokba mutató öt vektorral] | [ábra: új rész megjelenik] | forgatás O körül 72°-kal</sub>
@@ -191,11 +215,11 @@ Az egyenletrendszer: a másodikból s egyenlő 2 mínusz 2t. Az elsőbe írva 2t
 
 ---
 
-## 10. dia – Kocka a térbeli koordináta-rendszerben
+## 12. dia – Kocka a térbeli koordináta-rendszerben
 
-🎙️ Hangfájl: **10**
+🎙️ Hangfájl: **12**
 
-A negyedik feladat a térben játszódik. Adott az A 2; mínusz 1; 1, a B 4; 1; 2 és a C 3; mínusz 3; 3 pont. a) Igazold, hogy az AB és az AC szakasz egy kocka két éle lehet! b) Add meg a kocka harmadik, A-ból induló élének E végpontját! Állítsd meg a videót, és próbáld meg!
+A negyedik feladat a térben játszódik. Adott az A 2; mínusz 1; 1, a B 4; 1; 2 és a C 3; mínusz 3; 3 pont. a) Igazold, hogy az AB és az AC szakasz egy kocka két éle lehet! b) Add meg a kocka harmadik, A-ból induló élének E végpontját! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★★ (Gyakorló feladat): Adott a térben az A(2; −1; 1), a B(4; 1; 2) és a C(3; −3; 3) pont.
 a) Igazold, hogy az AB és az AC szakasz egy kocka két éle lehet!
 b) Add meg a kocka harmadik, A-ból induló élének E végpontját! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -203,9 +227,9 @@ b) Add meg a kocka harmadik, A-ból induló élének E végpontját! | [⏸ Áll
 
 ---
 
-## 11. dia – 4. megoldás: egyenlő hosszú és merőleges
+## 13. dia – 4. megoldás: egyenlő hosszú és merőleges
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **13**
 
 a) Két dolgot kell igazolni: a két szakasz egyenlő hosszú, és merőleges egymásra.
 <sub>🖥️ képernyőn: [ábra: vázlat: kocka az A csúcsból induló élekkel] | egyenlő hossz + merőlegesség</sub>
@@ -224,19 +248,30 @@ a) Két dolgot kell igazolni: a két szakasz egyenlő hosszú, és merőleges eg
 
 ---
 
-## 12. dia – 4. megoldás: a harmadik él
+## 14. dia – 4. megoldás: a harmadik él
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **14**
 
-b) Legyen AE egyenlő x; y; z. Merőleges az AB-re és az AC-re is, ez két egyenlet.
-<sub>🖥️ képernyőn: [ábra: vázlat: a kocka harmadik éle, AE] | [ábra: új rész megjelenik] | 2x + 2y + z = 0
-x − 2y + 2z = 0</sub>
+b) Legyen AE egyenlő x; y; z. Merőleges az AB-re és az AC-re is: a két skaláris szorzat nulla. Ez két egyenlet.
+<sub>🖥️ képernyőn: [ábra: vázlat: a kocka harmadik éle, AE] | [ábra: új rész megjelenik] | 2x + 2y + z = 0   | AB⟶ · AE⟶ | x − 2y + 2z = 0   | összeadás</sub>
 
-▸ Add össze a kettőt! 3x plusz 3z egyenlő nulla, tehát z egyenlő mínusz x. Visszaírva y egyenlő mínusz x per 2.
-<sub>🖥️ képernyőn: 3x + 3z = 0   ⟶   z = −x,   y = −(x)/(2)</sub>
+▸ Összeadom a kettőt, az y kiesik: 3x plusz 3z egyenlő nulla. Osztok 3-mal, és kivonok x-et: z egyenlő mínusz x.
+<sub>🖥️ képernyőn: 3x + 3z = 0   | : 3,  − x | z = −x</sub>
 
-▸ A hossz 3: x négyzet plusz x négyzet per 4 plusz x négyzet egyenlő 9. Ebből x négyzet 4, tehát x plusz vagy mínusz 2.
-<sub>🖥️ képernyőn: x2 + (x2)/(4) + x2 = 9   ⟶   x = ±2</sub>
+▸ Visszaírom az elsőbe: 2x plusz 2y mínusz x egyenlő nulla. Kivonok x-et: 2y egyenlő mínusz x, tehát y egyenlő mínusz x per 2.
+<sub>🖥️ képernyőn: 2x + 2y − x = 0   | − x | 2y = −x   | : 2 | y = −(x)/(2)</sub>
+
+---
+
+## 15. dia – 4. megoldás: az él hossza és az E pont
+
+🎙️ Hangfájl: **15**
+
+Az él hossza 3, tehát a három koordináta négyzetének összege 9: x négyzet, plusz x négyzet per 4, plusz x négyzet egyenlő 9.
+<sub>🖥️ képernyőn: [ábra: vázlat: a kocka harmadik éle, AE] | [ábra: új rész megjelenik] | AE⟶ = (x; −(x)/(2); −x) | x² + (x²)/(4) + x² = 9   | · 4</sub>
+
+▸ Szorzok 4-gyel: 4 x négyzet plusz x négyzet plusz 4 x négyzet, az 9 x négyzet, egyenlő 36. Osztok 9-cel: x négyzet egyenlő 4, tehát x plusz vagy mínusz 2.
+<sub>🖥️ képernyőn: 9x² = 36   | : 9 | x² = 4   | √ | x = ±2</sub>
 
 ▸ Az AE vagy 2; mínusz 1; mínusz 2, vagy az ellentettje. Az A-hoz hozzáadva E 4; mínusz 2; mínusz 1, vagy 0; 0; 3. Két megoldás van!
 <sub>🖥️ képernyőn: ✓ E₁(4; −2; −1)      vagy      E₂(0; 0; 3)</sub>
@@ -246,11 +281,11 @@ x − 2y + 2z = 0</sub>
 
 ---
 
-## 13. dia – Csúcs és testátló távolsága
+## 16. dia – Csúcs és testátló távolsága
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **16**
 
-Az ötödik feladat. Az ABCDEFGH kocka éle 6 egység. Az A csúcsból merőlegest állítunk a BH testátlóra, a merőleges talppontja P. a) Milyen arányban osztja a P a testátlót? b) Milyen messze van az A csúcs a testátlótól? Állítsd meg a videót, és próbáld meg!
+Az ötödik feladat. Az ABCDEFGH kocka éle 6 egység. Az A csúcsból merőlegest állítunk a BH testátlóra, a merőleges talppontja P. a) Milyen arányban osztja a P a testátlót? b) Milyen messze van az A csúcs a testátlótól? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★★ (Gyakorló feladat): Az ABCDEFGH kocka éle 6 egység. Az A csúcsból merőlegest állítunk a BH testátlóra, a talppontja P.
 a) Milyen arányban osztja a P pont a BH testátlót?
 b) Milyen messze van az A csúcs a BH testátlótól? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -258,9 +293,9 @@ b) Milyen messze van az A csúcs a BH testátlótól? | [⏸ Állítsd meg a vid
 
 ---
 
-## 14. dia – 5. megoldás: egy mozgó pont a testátlón
+## 17. dia – 5. megoldás: egy mozgó pont a testátlón
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **17**
 
 Legyen A az origó, B 6; 0; 0, H 0; 6; 6. A BH vektor mínusz 6; 6; 6.
 <sub>🖥️ képernyőn: [ábra: az ABCDEFGH kocka a BH testátlóval] | B(6; 0; 0),  H(0; 6; 6)
@@ -270,8 +305,11 @@ BH⟶ = (−6; 6; 6)</sub>
 <sub>🖥️ képernyőn: [ábra: új rész megjelenik] | AP⟶ = AB⟶ + t · BH⟶
 = (6 − 6t; 6t; 6t)</sub>
 
-▸ AP merőleges a BH-ra: mínusz 36 plusz 36t plusz 36t plusz 36t egyenlő nulla. Ebből t egyharmad.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | −36 + 3 · 36t = 0   ⟶   t = (1)/(3)</sub>
+▸ AP merőleges a BH-ra, a skaláris szorzat nulla: mínusz 6-szor, zárójel, 6 mínusz 6t, plusz 6-szor 6t, plusz 6-szor 6t egyenlő nulla.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | −6(6 − 6t) + 36t + 36t = 0   | összevonás</sub>
+
+▸ Összevonva mínusz 36 plusz 108t egyenlő nulla. Hozzáadok 36-ot: 108t egyenlő 36, tehát t egyharmad.
+<sub>🖥️ képernyőn: −36 + 108t = 0   | + 36 | 108t = 36   | : 108 | t = (1)/(3)</sub>
 
 ▸ A P tehát harmadolópont: BP és PH aránya 1 a 2-höz. AP egyenlő 4; 2; 2, a hossza gyök 24, körülbelül 4,90.
 <sub>🖥️ képernyőn: ✓ a) BP : PH = 1 : 2      b) |AP⟶| = √(16 + 4 + 4) = √24 ≈ 4,90</sub>
@@ -281,46 +319,58 @@ BH⟶ = (−6; 6; 6)</sub>
 
 ---
 
-## 15. dia – Bizonyítás: merőleges átlók
+## 18. dia – Bizonyítás: merőleges átlók
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **18**
 
-A hatodik egy bizonyítás. a) Igazold, hogy az ABCD négyszög átlói pontosan akkor merőlegesek egymásra, ha AB négyzet plusz CD négyzet egyenlő BC négyzet plusz DA négyzet! b) Egy ilyen négyszögben AB 9, BC 6, CD 2 egység. Mekkora a DA oldal? Állítsd meg a videót, és próbáld meg!
+A hatodik egy bizonyítás. a) Igazold, hogy az ABCD négyszög átlói pontosan akkor merőlegesek egymásra, ha AB négyzet plusz CD négyzet egyenlő BC négyzet plusz DA négyzet! b) Egy ilyen négyszögben AB 9, BC 6, CD 2 egység. Mekkora a DA oldal? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (Gyakorló feladat): a) Igazold, hogy az ABCD négyszög átlói pontosan akkor merőlegesek egymásra, ha   AB2 + CD2 = BC2 + DA2.
 b) Egy merőleges átlójú négyszögben AB = 9, BC = 6 és CD = 2. Mekkora a DA oldal? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ---
 
-## 16. dia – 6. megoldás: minden vektor az A-ból
+## 19. dia – 6. megoldás: minden vektor az A-ból
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **19**
 
 Induljon minden vektor az A csúcsból: AB a b, AC a c, AD a d vektor. Az oldalak: BC egyenlő c mínusz b, CD egyenlő d mínusz c.
 <sub>🖥️ képernyőn: [ábra: az ABCD négyszög az A-ból induló b, c és d vektorral] | BC⟶ = c − b,   CD⟶ = d − c</sub>
 
-▸ Írd be a feltételbe! A hossz négyzete a vektor négyzete.
-<sub>🖥️ képernyőn: b2 + (d − c)2 = (c − b)2 + d2</sub>
+▸ Írd be a feltételbe! A hossz négyzete a vektor négyzete: b négyzet plusz d mínusz c a négyzeten egyenlő c mínusz b a négyzeten plusz d négyzet.
+<sub>🖥️ képernyőn: b² + (d − c)² = (c − b)² + d²   | zárójelbontás</sub>
 
-▸ Bontsd fel a zárójeleket! A b négyzet, a c négyzet és a d négyzet mindkét oldalon ott van, kiesik. Marad mínusz 2cd egyenlő mínusz 2bc.
-<sub>🖥️ képernyőn: −2cd = −2bc</sub>
+▸ Bontsd fel a zárójeleket! A b négyzet, a c négyzet és a d négyzet mindkét oldalon ott van, kivonjuk őket.
+<sub>🖥️ képernyőn: b² + d² − 2cd + c² = c² − 2bc + b² + d²   | − b² − c² − d²</sub>
 
-▸ Átrendezve c-szer d mínusz b egyenlő nulla. A c az egyik átló, a d mínusz b pedig a BD, a másik átló. Tehát merőlegesek.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | c · (d − b) = 0   ⟺   AC⟶ ⊥ BD⟶</sub>
+▸ Marad mínusz 2cd egyenlő mínusz 2bc. Osztok mínusz 2-vel, és kivonok bc-t: cd mínusz bc egyenlő nulla.
+<sub>🖥️ képernyőn: −2cd = −2bc   | : (−2),  − bc | cd − bc = 0   | kiemelés</sub>
+
+▸ Kiemelek c-t: c-szer d mínusz b egyenlő nulla. A c az egyik átló, a d mínusz b pedig a BD, a másik átló. Tehát merőlegesek.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | c · (d − b) = 0   | AC⟶ ⊥ BD⟶</sub>
 
 ▸ Minden lépés megfordítható volt, ezért az állítás mindkét irányban igaz. Ezt a „pontosan akkor” miatt ki kell mondani!
 <sub>🖥️ képernyőn: „Pontosan akkor”: írd oda, hogy a lépések megfordíthatók (ekvivalensek)!</sub>
 
-▸ b) DA négyzet egyenlő 81 plusz 4 mínusz 36, az 49. A DA oldal 7 egység.
-<sub>🖥️ képernyőn: ✓ b) DA2 = 81 + 4 − 36 = 49   ⟶   DA = 7</sub>
+---
+
+## 20. dia – 6. megoldás: b) rész
+
+🎙️ Hangfájl: **20**
+
+b) Az a) feladat egyenletébe helyettesítek: 9 a négyzeten plusz 2 a négyzeten egyenlő 6 a négyzeten plusz DA négyzet.
+<sub>🖥️ képernyőn: 9² + 2² = 6² + DA²</sub>
+
+▸ Vagyis 85 egyenlő 36 plusz DA négyzet. Kivonok 36-ot: 49 egyenlő DA négyzet, a DA oldal 7 egység.
+<sub>🖥️ képernyőn: 85 = 36 + DA²   | − 36 | 49 = DA²   | √   (DA &gt; 0) | ✓ b) DA = 7</sub>
 
 ---
 
-## 17. dia – Bizonyítás: egy híres egyenes
+## 21. dia – Bizonyítás: egy híres egyenes
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **21**
 
-A hetedik a legszebb. Az ABC háromszög köré írt körének középpontja O. Az O-ból a csúcsokba mutató vektorok a, b és c. Az M pontra OM egyenlő a plusz b plusz c. a) Igazold, hogy M a háromszög magasságpontja! b) Igazold, hogy az O, az S súlypont és az M egy egyenesen van! Állítsd meg a videót, és próbáld meg!
+A hetedik a legszebb. Az ABC háromszög köré írt körének középpontja O. Az O-ból a csúcsokba mutató vektorok a, b és c. Az M pontra OM egyenlő a plusz b plusz c. a) Igazold, hogy M a háromszög magasságpontja! b) Igazold, hogy az O, az S súlypont és az M egy egyenesen van! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (Gyakorló feladat): Az ABC háromszög köré írt körének középpontja O, továbbá OA⟶ = a, OB⟶ = b, OC⟶ = c. Az M pontra OM⟶ = a + b + c.
 a) Igazold, hogy M a háromszög magasságpontja!
 b) Igazold, hogy O, M és az S súlypont egy egyenesen van! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -328,9 +378,9 @@ b) Igazold, hogy O, M és az S súlypont egy egyenesen van! | [⏸ Állítsd meg
 
 ---
 
-## 18. dia – 7. megoldás: az Euler-egyenes
+## 22. dia – 7. megoldás: az Euler-egyenes
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **22**
 
 Mit tudunk? Az O egyenlő messze van a csúcsoktól, ezért a, b és c hossza egyaránt a sugár.
 <sub>🖥️ képernyőn: [ábra: az ABC háromszög a köré írt körével, O a középpont] | [ábra: új rész megjelenik] | |a| = |b| = |c| = r</sub>
@@ -352,9 +402,9 @@ Mit tudunk? Az O egyenlő messze van a csúcsoktól, ezért a, b és c hossza eg
 
 ---
 
-## 19. dia – Összegzés és házi kihívás
+## 23. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **23**
 
 Mit vigyél magaddal? Merőleges: a skaláris szorzat nulla. Hossz: emeld négyzetre. Arány: két út, együtthatók. Térben ugyanez három koordinátával.
 <sub>🖥️ képernyőn: A négy fő eszköz: ⊥: skaláris szorzat 0   ·   hossz: négyzetre emelés
@@ -372,4 +422,4 @@ Mekkora szöget zár be az a és a b vektor?</sub>
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*

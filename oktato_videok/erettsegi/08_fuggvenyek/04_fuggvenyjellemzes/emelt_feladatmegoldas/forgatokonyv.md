@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 45 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–23. dia)
+3. **A lecke** (02–27. dia)
 
 ---
 
@@ -54,7 +54,7 @@ Szia! István vagyok, matematikatanár. Az emelt tananyagban megismerted a parit
 
 🎙️ Hangfájl: **02**
 
-Az első feladat 2026 májusából való, 3 pontért. Öt függvény közül melyik konkáv a mínusz végtelentől 7-ig tartó intervallumon? Állítsd meg a videót, és próbáld meg!
+Az első feladat 2026 májusából való, 3 pontért. Öt függvény közül melyik konkáv a mínusz végtelentől 7-ig tartó intervallumon? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 1. feladat ★ (2026. május · emelt, II. rész, 7. a), 3 pont): Adja meg az alábbi függvények közül azoknak a betűjelét, amelyek konkávok a ]−∞; 7[ intervallumon! Válaszát itt nem kell indokolnia.
 A) ℝ → ℝ, x ↦ 7 − x2      B) ℝ → ℝ, x ↦ x3 − 7      C) ℝ → ℝ, x ↦ ((1)/(7))x
 D) ℝ → ℝ, x ↦ (x − 7)3      E) ℝ \ {7} → ℝ, x ↦ (1)/(x − 7) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -105,7 +105,7 @@ A válasz: A, D és E.
 
 🎙️ Hangfájl: **05**
 
-A második feladat 2025 májusából való, 7 pontért. M a szigorúan monoton növekvő, K a konvex, A az alulról korlátos függvények halmaza. Helyezd el a szinusz, az 1 per x, a 2 az x-ediken és a gyök x függvényt a halmazábrán! Aztán satírozd a K metszet A, különbség M halmazt, és adj meg egy ilyen függvényt! Állítsd meg a videót, és próbáld meg!
+A második feladat 2025 májusából való, 7 pontért. M a szigorúan monoton növekvő, K a konvex, A az alulról korlátos függvények halmaza. Helyezd el a szinusz, az 1 per x, a 2 az x-ediken és a gyök x függvényt a halmazábrán! Aztán satírozd a K metszet A, különbség M halmazt, és adj meg egy ilyen függvényt! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 2. feladat ★★ (2025. május · emelt, II. rész, 6. a), b), 7 pont): Legyen a H alaphalmaz az egyváltozós valós függvények halmaza, M, K és A pedig a H alábbi részhalmazai:
 M = {az értelmezési tartományukon szigorúan monoton növekedő függvények};  K = {az értelmezési tartományukon konvex függvények};  A = {alulról korlátos függvények}.
 a) Helyezze el az alábbi függvények betűjelét az ábra megfelelő részébe!   (4 pont)
@@ -149,46 +149,52 @@ A b) részben a K és az A közös részét kell satírozni, az M-en kívül. Ez
 ▸ Jó lenne az egy ketted az x-ediken is: konvex, pozitív, és csökken.
 <sub>🖥️ képernyőn: vagy:  x ↦ ((1)/(2))x   (konvex, pozitív, csökken)</sub>
 
-▸ Ez 3 pont: a satírozás 1, a megfelelő függvény 2 pont. Ha a megadott függvény csak két szempont szerint jó, 1 pont jár. A feladat c) részét a 8.3-as emelt videóban oldottuk meg.
+---
+
+## 08. dia – 2. válasz és pontozás
+
+🎙️ Hangfájl: **08**
+
+A b) rész válasza tehát például a j x egyenlő x négyzet. Ez 3 pont: a satírozás 1, a megfelelő függvény 2 pont. Ha a megadott függvény csak két szempont szerint jó, 1 pont jár. A feladat c) részét a 8.3-as emelt videóban oldottuk meg.
 <sub>🖥️ képernyőn: ✓ (K ∩ A) \ M:  pl. j(x) = x2 | Pontozás: satírozás: 1 pont + megfelelő függvény: 2 pont</sub>
 
 ---
 
-## 08. dia – Értékkészlet igazolása
+## 09. dia – Értékkészlet igazolása
 
-🎙️ Hangfájl: **08**
+🎙️ Hangfájl: **09**
 
-A harmadik feladat 2021 májusából való, 5 pontért. Mutasd meg, hogy a 3 per 1 plusz koszinusz x a négyzeten, plusz 2 függvény értékkészlete az egy kettedtől három kettedig tartó zárt intervallum! Állítsd meg a videót, és próbáld meg!
+A harmadik feladat 2021 májusából való, 5 pontért. Mutasd meg, hogy a 3 per 1 plusz koszinusz x a négyzeten, plusz 2 függvény értékkészlete az egy kettedtől három kettedig tartó zárt intervallum! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 3. feladat ★★ (2021. május · emelt, II. rész, 5. b), 5 pont): Mutassa meg, hogy az alábbi kijelentés igaz!
 Az f: ℝ → ℝ;  f(x) = (3)/((1 + cos x)2 + 2) függvény értékkészlete az [(1)/(2); (3)/(2)] intervallum. | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ---
 
-## 09. dia – 3. megoldás: egyenlőtlenséglánc
-
-🎙️ Hangfájl: **09**
-
-Belülről kifelé építkezünk. A koszinusz mínusz 1 és 1 között van. Hozzáadunk 1-et: 0 és 2 között.
-<sub>🖥️ képernyőn: −1 ≤ cos x ≤ 1   ⟶   0 ≤ 1 + cos x ≤ 2</sub>
-
-▸ Négyzetre emeljük: mivel nemnegatív, a sorrend marad, 0 és 4 között. Hozzáadunk 2-t: 2 és 6 között.
-<sub>🖥️ képernyőn: 0 ≤ (1 + cos x)2 ≤ 4   ⟶   2 ≤ (1 + cos x)2 + 2 ≤ 6</sub>
-
-▸ Most reciprokot veszünk. A pozitív számokon az 1 per x szigorúan csökken, ezért a relációjelek megfordulnak: egy ketted és egy hatod közé esik.
-<sub>🖥️ képernyőn: (1)/(2) ≥ (1)/((1 + cos x)2 + 2) ≥ (1)/(6)   (az 1/x csökken: a jelek megfordulnak!)</sub>
-
-▸ Szorzunk 3-mal: f x három ketted és egy ketted közé esik.
-<sub>🖥️ képernyőn: (3)/(2) ≥ f(x) ≥ (3)/(6) = (1)/(2)</sub>
-
----
-
-## 10. dia – 3. megoldás: minden értéket felvesz
+## 10. dia – 3. megoldás: egyenlőtlenséglánc
 
 🎙️ Hangfájl: **10**
 
+Belülről kifelé építkezünk. A koszinusz mínusz 1 és 1 között van. Hozzáadunk 1-et: 0 és 2 között.
+<sub>🖥️ képernyőn: −1 ≤ cos x ≤ 1   | + 1 | 0 ≤ 1 + cos x ≤ 2   | négyzetre emelés (nemnegatív)</sub>
+
+▸ Négyzetre emeljük: mivel nemnegatív, a sorrend marad, 0 és 4 között. Hozzáadunk 2-t: 2 és 6 között.
+<sub>🖥️ képernyőn: 0 ≤ (1 + cos x)² ≤ 4   | + 2 | 2 ≤ (1 + cos x)² + 2 ≤ 6   | reciprok:  a jelek megfordulnak</sub>
+
+▸ Most reciprokot veszünk. A pozitív számokon az 1 per x szigorúan csökken, ezért a relációjelek megfordulnak: egy ketted és egy hatod közé esik.
+<sub>🖥️ képernyőn: (1)/(2) ≥ (1)/((1 + cos x)² + 2) ≥ (1)/(6)   | · 3      (az 1/x a pozitívakon csökken)</sub>
+
+▸ Szorzunk 3-mal: f x legfeljebb három ketted, és legalább három hatod, ami egy ketted.
+<sub>🖥️ képernyőn: (3)/(2) ≥ f(x) ≥ (3)/(6)   | egyszerűsítés | (3)/(2) ≥ f(x) ≥ (1)/(2)</sub>
+
+---
+
+## 11. dia – 3. megoldás: minden értéket felvesz
+
+🎙️ Hangfájl: **11**
+
 Ez még csak annyi, hogy az értékek ebben az intervallumban vannak. Kell az is, hogy minden értéket fel is vegyen! A két végpontot felveszi: koszinusz mínusz 1-nél három kettedet, koszinusz 1-nél egy kettedet.
-<sub>🖥️ képernyőn: cos x = −1:  f = (3)/(0 + 2) = (3)/(2);      cos x = 1:  f = (3)/(4 + 2) = (1)/(2)</sub>
+<sub>🖥️ képernyőn: f(x) = (3)/(0 + 2) = (3)/(2)   | ha cos x = −1 | f(x) = (3)/(4 + 2) = (1)/(2)   | ha cos x = 1</sub>
 
 ▸ És mivel f folytonos függvény, a kettő között minden értéket felvesz.
 <sub>🖥️ képernyőn: f folytonos  ⟶  a két végpont között minden értéket felvesz</sub>
@@ -204,29 +210,29 @@ Ez még csak annyi, hogy az értékek ebben az intervallumban vannak. Kell az is
 
 ---
 
-## 11. dia – Korlát egy populációs modellben
+## 12. dia – Korlát egy populációs modellben
 
-🎙️ Hangfájl: **11**
+🎙️ Hangfájl: **12**
 
-A negyedik feladat 2025 májusából való, 4 pontért. Egy populáció egyedszáma P t egyenlő E per 1 plusz k-szor 2 a mínusz ct-ediken, ahol E, k, c pozitív állandók. Igazold, hogy P t soha nem haladhatja meg az E eltartóképességet! Állítsd meg a videót, és próbáld meg!
+A negyedik feladat 2025 májusából való, 4 pontért. Egy populáció egyedszáma P t egyenlő E per 1 plusz k-szor 2 a mínusz ct-ediken, ahol E, k, c pozitív állandók. Igazold, hogy P t soha nem haladhatja meg az E eltartóképességet! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 4. feladat ★★ (2025. május · emelt, I. rész, 2. c), 4 pont): Egy kis szigeten élő állatfajok populációinak egyedszámát egy modell szerint (jó közelítéssel) a következő képlet adja meg: P(t) = (E)/(1 + k · 2−ct). A képletben P(t) az adott faj populációjának egyedszáma a vizsgálat kezdetétől számított t év elteltével, E, k és c pedig az adott faj populációjára jellemző pozitív állandók: E a sziget eltartóképessége.
 c) Igazolja, hogy egy populáció P(t) egyedszáma a modell szerint soha nem haladhatja meg a sziget (adott populációra jellemző) eltartóképességét! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ---
 
-## 12. dia – 4. megoldás
+## 13. dia – 4. megoldás
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **13**
 
 Azt kell belátni, hogy E per 1 plusz k-szor 2 a mínusz ct-ediken kisebb, mint E.
 <sub>🖥️ képernyőn: bizonyítandó:  (E)/(1 + k · 2−ct) &lt; E</sub>
 
-▸ A nevező pozitív, mert a 2 bármely kitevős hatványa pozitív, és k is pozitív.
-<sub>🖥️ képernyőn: 2−ct &gt; 0,  k &gt; 0   ⟶   k · 2−ct &gt; 0</sub>
+▸ A 2 bármely kitevős hatványa pozitív. Szorzok a pozitív k-val: a szorzat is pozitív. Hozzáadok 1-et: a nevező nagyobb 1-nél.
+<sub>🖥️ képernyőn: 2^(−ct) &gt; 0   | · k      (k &gt; 0) | k · 2^(−ct) &gt; 0   | + 1 | 1 + k · 2^(−ct) &gt; 1   | reciprok:  a jel megfordul</sub>
 
-▸ Ezért a nevező nagyobb 1-nél. Ha egy pozitív E-t egy 1-nél nagyobb számmal osztunk, kisebb számot kapunk, mint E.
-<sub>🖥️ képernyőn: 1 + k · 2−ct &gt; 1   ⟶   (E)/(1 + k · 2−ct) &lt; E   (E &gt; 0)</sub>
+▸ Mindkét oldal pozitív, reciprokot veszek, a jel megfordul: az 1 per nevező kisebb 1-nél. Szorzok a pozitív E-vel: P t kisebb, mint E.
+<sub>🖥️ képernyőn: (1)/(1 + k · 2^(−ct)) &lt; 1   | · E      (E &gt; 0) | (E)/(1 + k · 2^(−ct)) &lt; E</sub>
 
 ▸ Tehát P t mindig kisebb, mint E: a modell szerint a populáció sosem haladja meg az eltartóképességet. Ez 4 pont, a lánc minden lépése 1 pont.
 <sub>🖥️ képernyőn: ✓ P(t) &lt; E minden t ≥ 0-ra ✓ | Pontozás: bizonyítandó állítás: 1 + nevező pozitív: 1 + átalakítás: 1 + 0 &lt; k · 2−ct: 1 pont</sub>
@@ -236,11 +242,11 @@ Azt kell belátni, hogy E per 1 plusz k-szor 2 a mínusz ct-ediken kisebb, mint 
 
 ---
 
-## 13. dia – Paritás, korlát, szélsőérték
+## 14. dia – Paritás, korlát, szélsőérték
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **14**
 
-Az ötödik egy gyakorló feladat. f x egyenlő 4x per x négyzet plusz 4. Vizsgáld meg paritás szempontjából, igazold, hogy mínusz 1 és 1 közé esik, és add meg a szélsőértékeit! Állítsd meg a videót, és próbáld meg!
+Az ötödik egy gyakorló feladat. f x egyenlő 4x per x négyzet plusz 4. Vizsgáld meg paritás szempontjából, igazold, hogy mínusz 1 és 1 közé esik, és add meg a szélsőértékeit! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 5. feladat ★★★ (Gyakorló feladat): Adott az f: ℝ → ℝ,  f(x) = (4x)/(x2 + 4) függvény.
 a) Páros, páratlan vagy egyik sem?
 b) Igazold, hogy minden valós x-re −1 ≤ f(x) ≤ 1!
@@ -248,19 +254,25 @@ c) Add meg az f szélsőértékeit (helyét és értékét) és értékkészlet�
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ▸ Az a) rész: az értelmezési tartomány a valós számok, szimmetrikus. f mínusz x egyenlő mínusz 4x per x négyzet plusz 4, ez mínusz f x: páratlan.
-<sub>🖥️ képernyőn: f(−x) = (−4x)/(x2 + 4) = −f(x)   ⟶   páratlan</sub>
-
-▸ A b) részhez a kulcs: x abszolút értéke mínusz 2, a négyzeten, sosem negatív. Kibontva: x négyzet plusz 4 legalább 4-szer x abszolút értéke.
-<sub>🖥️ képernyőn: (|x| − 2)2 ≥ 0   ⟶   x2 + 4 ≥ 4|x|</sub>
-
-▸ Elosztjuk a pozitív x négyzet plusz 4-gyel: 4-szer x abszolút értéke per nevező legfeljebb 1. Ez éppen f x abszolút értéke. Tehát f x mínusz 1 és 1 között van.
-<sub>🖥️ képernyőn: |f(x)| = (4|x|)/(x2 + 4) ≤ 1   ⟶   −1 ≤ f(x) ≤ 1</sub>
+<sub>🖥️ képernyőn: f(−x) = (4 · (−x))/((−x)² + 4) | = −(4x)/(x² + 4) | = −f(x)   | páratlan</sub>
 
 ---
 
-## 14. dia – 5. megoldás: szélsőértékek
+## 15. dia – 5. megoldás: a korlátok
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **15**
+
+A b) részhez a kulcs: x abszolút értéke mínusz 2, a négyzeten, sosem negatív. Kibontom a négyzetet, aztán hozzáadok 4-szer x abszolút értéket.
+<sub>🖥️ képernyőn: (|x| − 2)² ≥ 0   | négyzetre emelés | x² − 4|x| + 4 ≥ 0   | + 4|x| | x² + 4 ≥ 4|x|   | : (x² + 4)      (pozitív)</sub>
+
+▸ Elosztjuk a pozitív x négyzet plusz 4-gyel: 4-szer x abszolút értéke per nevező legfeljebb 1. Ez éppen f x abszolút értéke. Tehát f x mínusz 1 és 1 között van.
+<sub>🖥️ képernyőn: 1 ≥ (4|x|)/(x² + 4) | 1 ≥ |f(x)| | |f(x)| ≤ 1   ⟶   −1 ≤ f(x) ≤ 1</sub>
+
+---
+
+## 16. dia – 5. megoldás: szélsőértékek
+
+🎙️ Hangfájl: **16**
 
 Az egyenlőség akkor áll, ha x abszolút értéke 2. f 2 egyenlő 8 per 8, az 1: ez a maximum. A páratlanság miatt f mínusz 2 egyenlő mínusz 1: ez a minimum.
 <sub>🖥️ képernyőn: [ábra: a 4x / (x² + 4) függvény grafikonja] | [ábra: új rész megjelenik] | maximum: x = 2-ben 1;    minimum: x = −2-ben −1</sub>
@@ -279,9 +291,9 @@ Az egyenlőség akkor áll, ha x abszolút értéke 2. f 2 egyenlő 8 per 8, az 
 
 ---
 
-## 15. dia – A videó eleji fejtörő
+## 17. dia – A videó eleji fejtörő
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **17**
 
 És itt a videó eleji kérdés! Lehet-e egy függvény korlátos úgy, hogy se maximuma, se minimuma nincs?
 <sub>🖥️ képernyőn: korlátos, de nincs se maximum, se minimum?</sub>
@@ -297,46 +309,52 @@ Az egyenlőség akkor áll, ha x abszolút értéke 2. f 2 egyenlő 8 per 8, az 
 
 ---
 
-## 16. dia – Skaláris szorzat szélsőértéke
+## 18. dia – Skaláris szorzat szélsőértéke
 
-🎙️ Hangfájl: **16**
+🎙️ Hangfájl: **18**
 
-A hatodik feladat 2020 májusából való, 7 pontért. Adottak a P mínusz 2; 0, a Q 6; 0 és az R 0; 5 pontok, a H pedig a PQ szakasz tetszőleges pontja. Hol legyen H, hogy a PH és az RH vektor skaláris szorzata maximális, illetve minimális legyen? Állítsd meg a videót, és próbáld meg!
+A hatodik feladat 2020 májusából való, 7 pontért. Adottak a P mínusz 2; 0, a Q 6; 0 és az R 0; 5 pontok, a H pedig a PQ szakasz tetszőleges pontja. Hol legyen H, hogy a PH és az RH vektor skaláris szorzata maximális, illetve minimális legyen? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 6. feladat ★★★ (2020. május · emelt, II. rész, 7. c), 7 pont): A derékszögű koordináta-rendszerben adottak a P(–2; 0), Q(6; 0) és R(0; 5) pontok, a H pedig a PQ szakasz tetszőleges pontja.
 c) Adja meg a H pont koordinátáit úgy, hogy a PH és az RH vektorok skaláris szorzata maximális, illetve úgy is, hogy minimális legyen! | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
 ---
 
-## 17. dia – 6. megoldás: a skaláris szorzat mint függvény
+## 19. dia – 6. megoldás: a skaláris szorzat mint függvény
 
-🎙️ Hangfájl: **17**
+🎙️ Hangfájl: **19**
 
 Legyen H az x; 0 pont, ahol x mínusz 2 és 6 között van. A PH vektor x plusz 2; 0, az RH vektor x; mínusz 5.
 <sub>🖥️ képernyőn: [ábra: a P, Q, R pontok és a H pont a PQ szakaszon] | [ábra: új rész megjelenik] | H(x; 0),  −2 ≤ x ≤ 6:    PH = (x + 2; 0),   RH = (x; −5)</sub>
 
 ▸ A skaláris szorzat a megfelelő koordináták szorzatának összege: x plusz 2-szer x, plusz 0-szor mínusz 5. Ez x-szer x plusz 2.
-<sub>🖥️ képernyőn: PH · RH = (x + 2) · x + 0 · (−5) = x(x + 2)</sub>
+<sub>🖥️ képernyőn: PH · RH = (x + 2) · x + 0 · (−5) | = x(x + 2)</sub>
 
 ▸ Tehát az x-szer x plusz 2 függvény szélsőértékeit keressük a mínusz 2-től 6-ig tartó zárt intervallumon. Ez már függvényjellemzés!
 <sub>🖥️ képernyőn: Keressük: f(x) = x(x + 2) szélsőértékeit a [−2; 6] intervallumon</sub>
 
 ---
 
-## 18. dia – 6. megoldás: zárt intervallumon
+## 20. dia – 6. megoldás: zárt intervallumon
 
-🎙️ Hangfájl: **18**
+🎙️ Hangfájl: **20**
 
-Teljes négyzet: x négyzet plusz 2x egyenlő x plusz 1 a négyzeten, mínusz 1. A minimum a mínusz 1-nél van, az értéke mínusz 1. A mínusz 1 benne van az intervallumban.
-<sub>🖥️ képernyőn: [ábra: az x(x + 2) függvény a [−2; 6] intervallumon] | [ábra: új rész megjelenik] | x(x + 2) = (x + 1)2 − 1   ⟶   minimum: x = −1-nél, értéke −1</sub>
+Felbontom a zárójelet: x négyzet plusz 2x. Teljes négyzetté alakítom: x plusz 1 a négyzeten, mínusz 1. A minimum a mínusz 1-nél van, az értéke mínusz 1. A mínusz 1 benne van az intervallumban.
+<sub>🖥️ képernyőn: [ábra: az x(x + 2) függvény a [−2; 6] intervallumon] | [ábra: új rész megjelenik] | x(x + 2) = x² + 2x   | teljes négyzet | = (x + 1)² − 1   | min.: x = −1-nél  −1</sub>
 
 ▸ A maximumhoz a végpontokat nézzük: a mínusz 1-ig csökken, onnan nő. f mínusz 2 egyenlő 0, f 6 egyenlő 48. A nagyobb a 48: a maximum a 6-nál van.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | f(−2) = 0,   f(6) = 6 · 8 = 48   ⟶   maximum: x = 6-nál, értéke 48</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | f(−2) = −2 · 0 = 0 | f(6) = 6 · 8 = 48   | max.: x = 6-nál  48</sub>
 
 ▸ Ellenőrzés: H mínusz 1; 0-nál PH egyenlő 1; 0, RH egyenlő mínusz 1; mínusz 5. A szorzat mínusz 1 plusz 0, az mínusz 1.
 <sub>🖥️ képernyőn: Ellenőrzés: H(−1; 0):  PH = (1; 0),  RH = (−1; −5),  PH · RH = −1 + 0 = −1 ✓</sub>
 
-▸ A skaláris szorzat a H1 mínusz 1; 0 pontban minimális, és a H2 egyenlő Q, vagyis a 6; 0 pontban maximális.
+---
+
+## 21. dia – 6. válasz és pontozás
+
+🎙️ Hangfájl: **21**
+
+A skaláris szorzat a H1 mínusz 1; 0 pontban minimális, és a H2 egyenlő Q, vagyis a 6; 0 pontban maximális.
 <sub>🖥️ képernyőn: ✓ minimum: H₁(−1; 0)  (−1);     maximum: H₂ = Q(6; 0)  (48)</sub>
 
 ▸ Ez 7 pont: a H és a két vektor koordinátái, valamint a skaláris szorzat 3 pont, a minimum 2, a maximum 1, a két pont megadása 1 pont. A maximumnál sokan elfelejtik a végpontokat összehasonlítani!
@@ -344,11 +362,11 @@ Teljes négyzet: x négyzet plusz 2x egyenlő x plusz 1 a négyzeten, mínusz 1.
 
 ---
 
-## 19. dia – A legjobban illeszkedő egyenes
+## 22. dia – A legjobban illeszkedő egyenes
 
-🎙️ Hangfájl: **19**
+🎙️ Hangfájl: **22**
 
-Az utolsó, hetedik feladat 2021 októberéből való, 6 pontért. Egy pont függőleges távolsága egy egyenestől: az y tengellyel párhuzamos távolság. Az A 1; 3, a B 3; 5 és a C 4; 4 pontokra keressük azt az origón átmenő y egyenlő mx egyenest, amelyre a függőleges távolságok négyzetösszege a legkisebb. Állítsd meg a videót, és próbáld meg!
+Az utolsó, hetedik feladat 2021 októberéből való, 6 pontért. Egy pont függőleges távolsága egy egyenestől: az y tengellyel párhuzamos távolság. Az A 1; 3, a B 3; 5 és a C 4; 4 pontokra keressük azt az origón átmenő y egyenlő mx egyenest, amelyre a függőleges távolságok négyzetösszege a legkisebb. Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: 7. feladat ★★★ (2021. október · emelt, II. rész, 7. b), 6 pont): Egy pontnak egy egyenestől mért függőleges távolsága a ponton átmenő, az y tengellyel párhuzamos szakasz hossza a pont és az egyenes között. Tekintsük azt az egyenest a pontokra legjobban illeszkedő egyenesnek, amelyre a pontok függőleges távolságainak négyzetösszege a lehető legkisebb.
 Adott három pont a koordináta-rendszerben: A(1; 3), B(3; 5) és C(4; 4).
 b) Adja meg az m értékét úgy, hogy az y = mx egyenletű (origón átmenő) egyenes a megadott módszer szerint a legjobban illeszkedjen az A, B és C pontokra! (m ∈ ℝ) | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -356,9 +374,9 @@ b) Adja meg az m értékét úgy, hogy az y = mx egyenletű (origón átmenő) e
 
 ---
 
-## 20. dia – 7. megoldás: a négyzetösszeg
+## 23. dia – 7. megoldás: a négyzetösszeg
 
-🎙️ Hangfájl: **20**
+🎙️ Hangfájl: **23**
 
 Az A pont alatt vagy fölött az egyenes pontja az 1; m. A függőleges távolság a két második koordináta különbsége: m mínusz 3, abszolút értékben.
 <sub>🖥️ képernyőn: [ábra: az A, B, C pontok és egy origón átmenő egyenes] | [ábra: új rész megjelenik] | A(1; 3) és (1; m):   d₁ = |m − 3|</sub>
@@ -366,20 +384,32 @@ Az A pont alatt vagy fölött az egyenes pontja az 1; m. A függőleges távols�
 ▸ Ugyanígy a B-nél 3m mínusz 5, a C-nél 4m mínusz 4.
 <sub>🖥️ képernyőn: B(3; 5) és (3; 3m):  d₂ = |3m − 5|;     C(4; 4) és (4; 4m):  d₃ = |4m − 4|</sub>
 
-▸ A négyzetösszeg: m mínusz 3 a négyzeten, plusz 3m mínusz 5 a négyzeten, plusz 4m mínusz 4 a négyzeten. Kibontva és összevonva: 26m négyzet mínusz 68m plusz 50.
-<sub>🖥️ képernyőn: S(m) = (m − 3)2 + (3m − 5)2 + (4m − 4)2 = 26m2 − 68m + 50</sub>
+---
+
+## 24. dia – 7. megoldás: kibontás és összevonás
+
+🎙️ Hangfájl: **24**
+
+A négyzetösszeg: m mínusz 3 a négyzeten, plusz 3m mínusz 5 a négyzeten, plusz 4m mínusz 4 a négyzeten. Az abszolút érték a négyzet miatt elhagyható.
+<sub>🖥️ képernyőn: S(m) = (m − 3)2 + (3m − 5)2 + (4m − 4)2</sub>
+
+▸ Kibontom a három négyzetet, egymás után.
+<sub>🖥️ képernyőn: (m − 3)² = m² − 6m + 9 | (3m − 5)² = 9m² − 30m + 25 | (4m − 4)² = 16m² − 32m + 16   | a három sor összege</sub>
+
+▸ Összeadom őket. Az m négyzetek: 1 meg 9 meg 16, az 26. Az m-es tagok: mínusz 6, mínusz 30, mínusz 32, összesen mínusz 68. A számok: 9 meg 25 meg 16, az 50.
+<sub>🖥️ képernyőn: S(m) = 26m² − 68m + 50</sub>
 
 ---
 
-## 21. dia – 7. megoldás: a másodfokú függvény minimuma
+## 25. dia – 7. megoldás: a másodfokú függvény minimuma
 
-🎙️ Hangfájl: **21**
+🎙️ Hangfájl: **25**
 
-Ez egy m-ben másodfokú függvény, pozitív főegyütthatóval: minimuma van, a csúcsban. A csúcs helye mínusz b per 2a, vagyis 68 per 52, ami egyszerűsítve 17 per 13.
-<sub>🖥️ képernyőn: a = 26 &gt; 0  ⟶  minimum:   m = −(b)/(2a) = (68)/(52) = (17)/(13)</sub>
+Ez egy m-ben másodfokú függvény, pozitív főegyütthatóval: minimuma van, a csúcsban. A csúcs helye mínusz b per 2a. Behelyettesítek: 68 per 2-szer 26, vagyis 68 per 52. Egyszerűsítek 4-gyel: 17 per 13.
+<sub>🖥️ képernyőn: m = −(b)/(2a) = (68)/(2 · 26)   | a = 26 &gt; 0:  minimum | = (68)/(52)   | egyszerűsítés 4-gyel | = (17)/(13)</sub>
 
 ▸ Ugyanezt teljes négyzettel is megkapod: 26-szor m mínusz 17 per 13 a négyzeten, plusz 72 per 13.
-<sub>🖥️ képernyőn: 26m2 − 68m + 50 = 26(m − (17)/(13))2 + (72)/(13)</sub>
+<sub>🖥️ képernyőn: teljes négyzettel:   S(m) = 26(m − (17)/(13))2 + (72)/(13)</sub>
 
 ▸ Ellenőrzés: m egyenlő 17 per 13-nál a négyzetösszeg 72 per 13, kb. 5,54. Ha m egyenlő 1, akkor 4 plusz 4 plusz 0, az 8. Valóban nagyobb.
 <sub>🖥️ képernyőn: Ellenőrzés: S((17)/(13)) = (72)/(13) ≈ 5,54;    S(1) = 4 + 4 + 0 = 8 &gt; 5,54 ✓</sub>
@@ -392,9 +422,9 @@ Ez egy m-ben másodfokú függvény, pozitív főegyütthatóval: minimuma van, 
 
 ---
 
-## 22. dia – Mire figyelj?
+## 26. dia – Mire figyelj?
 
-🎙️ Hangfájl: **22**
+🎙️ Hangfájl: **26**
 
 Nézzük, mit tanultunk! Konvexitásnál az alapfüggvényből és a transzformációból döntesz, és megnézed, hol van az inflexiós pont.
 <sub>🖥️ képernyőn: konvexitás: alapfüggvény + transzformáció;  inflexiós pont helye!</sub>
@@ -410,9 +440,9 @@ Nézzük, mit tanultunk! Konvexitásnál az alapfüggvényből és a transzform�
 
 ---
 
-## 23. dia – Összegzés és házi kihívás
+## 27. dia – Összegzés és házi kihívás
 
-🎙️ Hangfájl: **23**
+🎙️ Hangfájl: **27**
 
 Ügyes voltál: hat emelt szintű érettségi feladat, 32 pont, és egy gyakorló feladat! Jöjjön a házi kihívás: igazold, hogy az x négyzet per x négyzet plusz 1 függvény korlátos, és add meg az értékkészletét! Páros vagy páratlan?
 <sub>🖥️ képernyőn: Feladat ★★★ (Gyakorló feladat): Adott az f: ℝ → ℝ,  f(x) = (x2)/(x2 + 1) függvény.
@@ -426,4 +456,4 @@ Igazold, hogy korlátos, add meg az értékkészletét és a szélsőértékeit!
 
 ---
 
-*Becsült hossz: kb. 14 perc.*
+*Becsült hossz: kb. 15 perc.*

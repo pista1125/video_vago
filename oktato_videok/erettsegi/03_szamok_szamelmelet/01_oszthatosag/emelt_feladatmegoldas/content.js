@@ -1,7 +1,7 @@
 // Érettségi · 3. Számok és számelmélet · 3.1 Oszthatóság · EMELT SZINTŰ FELADATMEGOLDÁS
 // Hivatalos (OH) emelt szintű feladatok, a szöveg a feladatlapokról, a pontozás a javítási-értékelési útmutatókból.
-// Párja: ../emelt_tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 20.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, SZUNET } = require('../../../../engine/elemek');
+// Párja: ../emelt_tananyag. Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 21.
+const { sor, kiemelt, jegyzet, eredmeny, valasz, feladat, pontok, tort, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 
 // 2024. május 8. c): az x² + y² = 53 kör és a 8 rácspontja (1 egység = 30 px)
@@ -48,8 +48,9 @@ module.exports = {
     ] },
     // 3
     { kicker: '1. feladat', title: '1. megoldás: osztópárok', steps: [
-      { say: 'Szorozzunk keresztbe: x-szer y egyenlő 8-szor 1,5, vagyis 12.', show: sor('blue', '1', 'x · y = 8 · 1,5 = <b>12</b>') },
-      { say: 'Két pozitív egész szorzata 12. Ezek a 12 osztópárjai: 1-szer 12, 2-szer 6, 3-szor 4.', show: sor('purple', '2', '12 = 1 · 12 = 2 · 6 = 3 · 4') },
+      { say: 'Szorozzuk meg mindkét oldalt 8-cal és y-nal, vagyis szorozzunk keresztbe! x-szer y egyenlő 8-szor 1,5.', show: [lev(tort('x', '8'), tort('1,5', 'y'), '· 8,   · y'), lev('x · y', '8 · 1,5')] },
+      { say: '8-szor 1,5 az 12. Tehát x-szer y egyenlő 12.', show: lev('x · y', '12') },
+      { say: 'Két pozitív egész szorzata 12. Ezek a 12 osztópárjai: 1-szer 12, 2-szer 6, 3-szor 4.', show: sor('purple', '•', '12 = 1 · 12 = 2 · 6 = 3 · 4') },
       { say: 'De x és y nem cserélhető fel, ezért mindegyik pár kétféle sorrendben is megoldás. Ez 6 számpár.', show: valasz('(1; 12), (12; 1), (2; 6), (6; 2), (3; 4), (4; 3)   ⟶   <b>6 megoldás</b>') },
       { say: 'Az xy egyenlő 12 felírása 1 pont, a hat számpár 3 pont. 4 vagy 5 jó párért 2 pont jár, 3-ért 1. És vigyázz: egy hibás párért 1 pontot levonnak!', show: pontok('xy = 12 ⟶ 1,   a hat pár ⟶ 3   (4–5 jó pár: 2,  3 jó pár: 1;  hibás párért −1)') },
       { say: 'Tipikus hiba: csak a három párt írod fel, a fordítottjukat nem. Pedig az (1; 12) és a (12; 1) két különböző megoldás.', show: jegyzet('Az (1; 12) és a (12; 1) <b>két különböző</b> megoldás!') },
@@ -154,9 +155,9 @@ module.exports = {
     ] },
     // 18
     { kicker: '7. feladat', title: '7. b) megoldás: osztópárok', steps: [
-      { say: 'Két szám mértani közepe a szorzatuk négyzetgyöke. Ha ez gyök 392, akkor c-szer d egyenlő 392.',
-        show: [{ ...A.abra('l', A.letra(L392, { lathato: true, m: 50 }), 'a 392 prímtényezős felbontása létrával'), w: 330, bal: true }, sor('blue', '1', '√(c · d) = √392   ⟶   <b>c · d = 392</b>')] },
-      { say: 'Prímtényezőkre bontva: 392 egyenlő 2 a harmadikon szorozva 7 a négyzeten. Az osztók száma 4-szer 3, vagyis 12.', show: [cs('l', { szin: [['d0+d1+d2', 'sarga'], ['d3+d4', 'zold']] }), sor('purple', '2', '392 = 2<sup>3</sup> · 7<sup>2</sup>   ⟶   (3 + 1)(2 + 1) = 12 osztó')] },
+      { say: 'Két szám mértani közepe a szorzatuk négyzetgyöke. Ez most gyök 392. Négyzetre emelünk: c-szer d egyenlő 392.',
+        show: [{ ...A.abra('l', A.letra(L392, { lathato: true, m: 50 }), 'a 392 prímtényezős felbontása létrával'), w: 330, bal: true }, lev('√(c · d)', '√392', 'négyzetre emelés'), lev('c · d', '392')] },
+      { say: 'Prímtényezőkre bontva: 392 egyenlő 2 a harmadikon szorozva 7 a négyzeten. Az osztók száma 4-szer 3, vagyis 12.', show: [cs('l', { szin: [['d0+d1+d2', 'sarga'], ['d3+d4', 'zold']] }), sor('purple', '•', '392 = 2<sup>3</sup> · 7<sup>2</sup>   ⟶   (3 + 1)(2 + 1) = 12 osztó')] },
       { say: 'A 12 osztó 6 párt alkot. A 392 nem négyzetszám, így c nem lehet egyenlő d-vel. Minden párban a kisebbik a c.', show: valasz('12 : 2 = <b>6</b> számpár') },
       { say: 'Íme a hat pár: 1 és 392, 2 és 196, 4 és 98, 7 és 56, 8 és 49, végül 14 és 28.', show: sor('green', '✓', '(1; 392), (2; 196), (4; 98), (7; 56), (8; 49), (14; 28)') },
       { say: 'A felbontás 1 pont, a 12 osztó 1 pont, a 6 pár 1 pont. Ha felsorolod mind a hat párt, az is teljes pontot ér.', show: pontok('felbontás 1  +  12 osztó 1  +  6 pár 1   (a felsorolás is jó)') },
@@ -165,7 +166,8 @@ module.exports = {
     { kicker: '7. feladat', title: '7. c) megoldás: páros kitevők', steps: [
       { say: 'Most n és 12 mértani közepe, gyök 12n legyen egész. Ez akkor teljesül, ha 12n négyzetszám, vagyis a felbontásában minden kitevő páros.', show: sor('blue', '1', '√(12 · n) egész   ⟺   12n <b>négyzetszám</b>') },
       { say: 'A 12 egyenlő 2 a négyzeten szorozva 3-mal. A 3 kitevője páratlan, ezért n-nek egy 3-ast kell adnia, és ezen felül csak egy négyzetszámmal szorozhat. Ugyanez volt a tananyagvideóban a 360-nál!', show: sor('purple', '2', '12 = 2<sup>2</sup> · 3   ⟶   n = <b>3 · a<sup>2</sup></b>') },
-      { say: '3-szor a négyzet kisebb 100-nál, tehát a négyzet kisebb 33,3-nál. Az a értéke 1, 2, 3, 4 vagy 5.', show: sor('green', '3', '3a<sup>2</sup> &lt; 100   ⟶   a<sup>2</sup> &lt; 33,3   ⟶   a = 1, 2, 3, 4, 5') },
+      { say: '3-szor a négyzet kisebb 100-nál. Osztunk 3-mal: az a négyzet kisebb 33,3-nál.', show: [lev('3a<sup>2</sup>', '100', ': 3', { jel: '&lt;' }), lev('a<sup>2</sup>', '33,3', null, { jel: '&lt;' })] },
+      { say: 'Az a értéke tehát 1, 2, 3, 4 vagy 5, mert 6 négyzete már 36.', show: sor('green', '3', 'a = 1, 2, 3, 4, 5      (6<sup>2</sup> = 36 már sok)') },
       { say: 'A számok: 3, 12, 27, 48 és 75. Összesen 5.', show: valasz('3,  12,  27,  48,  75   ⟶   <b>5</b> szám') },
       { say: 'A négyzetszám-feltétel 1 pont, az n egyenlő 3a négyzet alak 2 pont, az a négyzet kisebb 33,3-nál 1 pont, a válasz 1 pont. Csak felsorolásért, indoklás nélkül 3 pont jár.', show: pontok('12n négyzetszám 1  +  n = 3a<sup>2</sup> 2  +  a<sup>2</sup> &lt; 33,3 1  +  5 szám 1') },
       { say: 'Tipikus hiba: a 100 alatti négyzetszámokat számolod meg. De nem az n-nek kell négyzetszámnak lennie, hanem a 12n-nek! 12-szer 4 az 48, ami nem négyzetszám.', show: jegyzet('Nem az n, hanem a <b>12n</b> legyen négyzetszám!   (12 · 4 = 48 ✗)') },

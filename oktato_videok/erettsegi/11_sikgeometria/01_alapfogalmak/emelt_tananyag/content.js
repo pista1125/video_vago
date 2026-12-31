@@ -4,7 +4,7 @@
 // összetett ponthalmazok és a megoldások száma (diszkusszió), szerkesztési feladat elemzése. Feladatok: ../emelt_feladatmegoldas.
 // Visszautalás: a négy nevezetes ponthalmaz – 11.1 közép; egybevágósági alapesetek – 11.5; Pitagorasz-tétel – 11.2; „ha … akkor” és megfordítás – 1.3, 1.4.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 16. Ábrák: ../abrak111.js.
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const G = require('../abrak111');
 
@@ -75,7 +75,7 @@ module.exports = {
       { say: 'Most a PFA és a PFB háromszög három oldala egyezik: PA egyenlő PB, AF egyenlő FB, PF közös. Tehát egybevágók, és az F-nél lévő két szög egyenlő. Mivel mellékszögek, mindkettő 90 fok: P a felezőmerőlegesen van.',
         show: sor('purple', '→', 'három oldal egyezik ⟶ PFA∠ = PFB∠, és összegük 180° ⟶ mindkettő 90° ⟶ P ∈ f') },
       { say: 'Egy bónusz: ha egy Q pont nincs a felezőmerőlegesen, akkor a hozzá közelebbi pont felé esik. Ha QB kisebb, mint QA, akkor Q a B-t tartalmazó félsíkban van.',
-        show: [cs('b', { mutat: ['Q'] }), jegyzet('QA < QB ⟺ Q az A felőli nyílt félsíkban van (f a határ).')] },
+        show: [cs('b', { mutat: ['Q'] }), jegyzet('QB < QA ⟺ Q a B felőli nyílt félsíkban van (f a határ).')] },
     ] },
     // 5
     { kicker: 'Bizonyítás', title: 'A szögfelező tétele, két irányban', steps: [
@@ -173,7 +173,10 @@ module.exports = {
         show: [GR('s', SZERK, 'a két nem egybevágó megoldás', 600), cs('s', { mutat: ['par', 'kor', 'C'] }), sor('blue', '1', 'C ∈ k(B; 5) ⟶ BC = 5;   C a párhuzamoson ⟶ m<sub>c</sub> = 4 ✓')] },
       { say: 'A négy pontból hány háromszög? A C három és a C négy a C egy és a C kettő tükörképe az AB egyenesre, így egybevágó háromszöget adnak. Marad kettő.',
         show: [cs('s', { mutat: ['t1', 't2'] }), sor('purple', '2', 'C₃, C₄: tükörképek ⟶ egybevágók.   Két megoldás: ABC₁ és ABC₂')] },
-      { say: 'A két háromszög nem egybevágó: az AC oldal az egyiknél gyök 97, körülbelül 9,85 centi, a másiknál 5 centi.', show: sor('green', '3', 'AC₁ = √(9² + 4²) = √97 ≈ 9,85 cm;      AC₂ = √(3² + 4²) = 5 cm') },
+      { say: 'A két háromszög nem egybevágó, mert az AC oldaluk más. A C egynél a vízszintes távolság A-tól 9, a magasság 4. Pitagorasz-tétellel AC egy négyzet egyenlő 81 plusz 16, az 97, tehát AC egy gyök 97, körülbelül 9,85 centi.',
+        show: [lev('AC₁²', '9² + 4²', 'Pitagorasz-tétel', { tone: 'green' }), lev('AC₁²', '97', '√', { tone: 'green' }), lev('AC₁', '√97', '≈ 9,85 cm', { tone: 'green' })] },
+      { say: 'A C kettőnél a vízszintes távolság csak 3: AC kettő négyzet egyenlő 9 plusz 16, az 25, tehát AC kettő 5 centi.',
+        show: [lev('AC₂²', '3² + 4²', 'Pitagorasz-tétel', { uj: true, tone: 'green' }), lev('AC₂²', '25', '√', { tone: 'green' }), lev('AC₂', '5', 'cm', { tone: 'green' })] },
       { say: 'A diszkusszió: ha a nagyobb, mint a magasság, két megoldás. Ha a egyenlő a magassággal, a kör érinti a párhuzamost, egy megoldás: a B-nél derékszög van. Ha a kisebb, nincs megoldás.',
         show: valasz('a > m<sub>c</sub>: <b>2</b>      a = m<sub>c</sub>: <b>1</b> (derékszög B-nél)      a < m<sub>c</sub>: <b>0</b>') },
     ] },

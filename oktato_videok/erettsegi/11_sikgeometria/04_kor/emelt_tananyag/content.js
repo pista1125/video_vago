@@ -3,9 +3,11 @@
 // Csak elmélet és kidolgozott minták; a hivatalos érettségi feladatok (2022. okt. 1. c), 2026. máj. 8. a), 9. a)) a párjában vannak: ../emelt_feladatmegoldas.
 // Visszautalás: a középszintű anyag – 11.4 (tananyag); húrnégyszög és érintőnégyszög – 11.3 E; szinusztétel – 12.
 // Az 1. dia a kamerás bevezető (01.mp4), a hangfájlok: 02 … 17. Ábrák: ../abrak114.js (rajz).
-const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET } = require('../../../../engine/elemek');
+const { sor, kiemelt, jegyzet, eredmeny, valasz, cs, tort, SZUNET, lev } = require('../../../../engine/elemek');
 const A = require('../../../../engine/abrak');
 const K = require('../abrak114');
+// széles levezetés: a bal (és ha kell, a jobb) hasáb minden sorban ugyanakkora, így az egyenlőségjelek egymás alatt maradnak
+const SZ = (w, wj) => (b, j, muv, o) => lev(`<span style="display:inline-block;min-width:${w}px;white-space:nowrap">${b}</span>`, wj ? `<span style="display:inline-block;min-width:${wj}px;white-space:nowrap">${j}</span>` : j, muv, o);
 
 const telj = (e) => ({ ...e, teljes: true });
 const N = (x) => `${x}<sup>2</sup>`;
@@ -189,8 +191,8 @@ module.exports = {
         show: [E4, sor('blue', '1', 'ABCD húrnégyszög:   A és C a BD húr két oldalán')] },
       { say: 'Az A-nál lévő szög a B, D ívre néz, amelyen C van. Ehhez a középponti szög 2 alfa.',
         show: [cs('h', { mutat: ['k1'] }), sor('purple', '2', 'α-hoz: 2α középponti szög')] },
-      { say: 'A C-nél lévő szög a másik ívre néz, ehhez 2 gamma tartozik. A két középponti szög együtt kiadja a teljes kört: 2 alfa plusz 2 gamma egyenlő 360 fok.',
-        show: [cs('h', { mutat: ['k2'] }), sor('green', '3', '2α + 2γ = 360°   ⟶   α + γ = 180° ✓')] },
+      { say: 'A C-nél lévő szög a másik ívre néz, ehhez 2 gamma tartozik. A két középponti szög együtt kiadja a teljes kört: 2 alfa plusz 2 gamma egyenlő 360 fok. Osztok 2-vel: alfa plusz gamma egyenlő 180 fok.',
+        show: [cs('h', { mutat: ['k2'] }), lev('2α + 2γ', '360°', ': 2'), lev('α + γ', '180°')] },
       { say: 'Ez a húrnégyszögek tétele: a szemközti szögek összege 180 fok. Megfordítva is igaz, erről a 11.3-as emelt videóban volt szó.',
         show: eredmeny('húrnégyszög ⟺ a szemközti szögek összege 180°') },
     ] },
@@ -253,12 +255,14 @@ module.exports = {
     { kicker: 'Látószögkörív', title: 'Mekkora a látószögkörív sugara?', steps: [
       { say: 'Számoljuk ki a 12 centis szakasz 60 fokos látószögkörívének sugarát! A 60 fokos kerületi szöghöz 120 fokos középponti szög tartozik.',
         show: sor('blue', '1', 'α = 60° ⟶ ∠AO₁B = 120°;   az O₁AB háromszög egyenlő szárú, alapja 12') },
-      { say: 'A felezőmerőleges két egybevágó, 30, 60, 90 fokos háromszögre bontja. Ebben a 30 fokkal szemközti befogó, a középpont távolsága, az átfogó fele.',
-        show: sor('purple', '2', `30°–60°–90°: a fél alap 6 = ${tort('√3', 2)} R   ⟶   R = ${tort(12, '√3')} = 4√3 ≈ <b>6,93 cm</b>`) },
-      { say: 'A középpont távolsága az A, B-től a sugár fele: 2 gyök 3, körülbelül 3,46 centi.',
-        show: sor('purple', '3', `távolság: ${tort('R', 2)} = 2√3 ≈ <b>3,46 cm</b>`) },
+      { say: 'A felezőmerőleges két egybevágó, 30, 60, 90 fokos háromszögre bontja. Ebben a 60 fokkal szemközti befogó az átfogó gyök 3 per 2-szerese. Ez a befogó a szakasz fele, 6 centi: gyök 3 per 2-ször R egyenlő 6.',
+        show: lev(`${tort('√3', 2)} · R`, '6', '· 2') },
+      { say: 'Szorzok 2-vel: gyök 3-szor R egyenlő 12. Osztok gyök 3-mal: R egyenlő 12 per gyök 3, vagyis 4 gyök 3, körülbelül 6,93 centi.',
+        show: [lev('√3 · R', '12', ': √3'), lev('R', `${tort(12, '√3')} = 4√3`, '≈ 6,93 cm')] },
+      { say: 'A 30 fokkal szemközti befogó az átfogó fele. Ez a középpont távolsága az A, B-től: 2 gyök 3, körülbelül 3,46 centi.',
+        show: sor('purple', '2', `távolság: ${tort('R', 2)} = 2√3 ≈ <b>3,46 cm</b>`) },
       { say: 'Két nevezetes eset: 90 foknál a Thalész-kör, a sugár a szakasz fele. 30 foknál a középponti szög 60, a háromszög szabályos, a sugár maga a szakasz.',
-        show: [sor('green', '4', `α = 90°: R = ${tort('AB', 2)} (Thalész)      α = 30°: R = AB (szabályos háromszög)`), jegyzet('Általában: R = AB / (2 sin α) – a szinusztétel (12. témakör).')] },
+        show: [sor('green', '3', `α = 90°: R = ${tort('AB', 2)} (Thalész)      α = 30°: R = AB (szabályos háromszög)`), jegyzet('Általában: R = AB / (2 sin α) – a szinusztétel (12. témakör).')] },
     ] },
     // 13
     { kicker: 'Két kör', title: 'Két kör helyzete, közös érintő', steps: [
@@ -268,8 +272,10 @@ module.exports = {
         show: [cs('k', { mutat: ['t', 'r'] }), sor('purple', '2', 'O₁A ⊥ AB,   O₂B ⊥ AB   ⟶   derékszögű trapéz')] },
       { say: 'A trükk: húzz O 2-ből párhuzamost az érintővel! Egy derékszögű háromszög jön ki: az átfogója 13, az egyik befogója 9 mínusz 4, vagyis 5.',
         show: [cs('k', { mutat: ['seg'] }), sor('purple', '3', 'O₁O₂ = 13,   O₁H = 9 − 4 = 5,   O₂H = AB = t')] },
-      { say: 'Pitagorasz-tétellel az érintőszakasz 13 négyzet mínusz 5 négyzet gyöke, az 12 centi. Általánosan 2-szer gyök R-szer r.',
-        show: [sor('green', '4', `t = √(${N(13)} − ${N(5)}) = 12 cm`), eredmeny('t = √((R + r)² − (R − r)²) = 2√(Rr)')] },
+      { say: 'Pitagorasz-tétel: t négyzet plusz 5 négyzet egyenlő 13 négyzet. Kivonok 25-öt: t négyzet egyenlő 144. Gyököt vonok: az érintőszakasz 12 centi.',
+        show: [SZ(120, 420)(`${N('t')} + ${N(5)}`, N(13), '− 25'), SZ(120, 420)(N('t'), '144', '√'), SZ(120, 420)('t', '12', 'cm')] },
+      { say: 'Ugyanez betűkkel: t négyzet egyenlő R plusz r a négyzeten, mínusz R mínusz r a négyzeten. Kibontva 4-szer R-szer r marad. Gyököt vonok: t egyenlő 2-szer gyök R-szer r.',
+        show: [SZ(120, 420)(N('t'), `${N('(R + r)')} − ${N('(R − r)')}`, 'zárójelbontás', { uj: true }), SZ(120, 420)(N('t'), '4Rr', '√'), eredmeny('t = 2√(Rr)')] },
     ] },
     // 14
     { kicker: 'Körszelet', title: 'Körszelet radiánban', steps: [
@@ -277,23 +283,25 @@ module.exports = {
         show: [E7, sor('blue', '❓', 'r = 10 cm,   AB = 10√2 cm   ⟶   a két körszelet?')] },
       { say: 'A 10, 10, 10 gyök 2 oldalú háromszög egy egyenlő szárú derékszögű háromszög, hiszen 100 plusz 100 az 200. A középponti szög 90 fok.',
         show: [cs('s', { mutat: ['szog'] }), sor('purple', '1', `${N(10)} + ${N(10)} = 200 = ${N('(10√2)')}   ⟶   ∠AOB = 90° = ${tort('π', 2)}`)] },
-      { say: 'Radiánban a körszelet: r négyzet per 2, szorozva alfa mínusz szinusz alfa. Itt 50-szer pí per 2 mínusz 1, az 25 pí mínusz 50, körülbelül 28,54 négyzetcenti.',
-        show: [cs('s', { mutat: ['kis'] }), eredmeny(`T<sub>szelet</sub> = ${tort(N('r'), 2)} (α − sin α) = 50(${tort('π', 2)} − 1) = 25π − 50 ≈ <b>28,54 ${CM2}</b>`)] },
-      { say: 'A nagyobbik körszelet a kör maradéka: 100 pí mínusz 28,54, körülbelül 285,62 négyzetcenti.',
-        show: [cs('s', { mutat: ['nagy'] }), sor('green', '2', `T<sub>nagy</sub> = 100π − (25π − 50) = 75π + 50 ≈ <b>285,62 ${CM2}</b>`)] },
+      { say: 'Radiánban a körszelet: r négyzet per 2, szorozva alfa mínusz szinusz alfa. Beírom: 50-szer pí per 2 mínusz 1. Felbontom a zárójelet: 25 pí mínusz 50, körülbelül 28,54 négyzetcenti.',
+        show: [cs('s', { mutat: ['kis'] }), SZ(150, 370)('T<sub>szelet</sub>', `${tort(N('r'), 2)} (α − sin α)`, 'behelyettesítés'), SZ(150, 370)('T<sub>szelet</sub>', `50 · (${tort('π', 2)} − 1)`, 'zárójelbontás'), SZ(150, 370)('T<sub>szelet</sub>', '25π − 50', `≈ 28,54 ${CM2}`)] },
+      { say: 'A nagyobbik körszelet a kör maradéka: 100 pí mínusz a kisebbik, vagyis 75 pí plusz 50, körülbelül 285,62 négyzetcenti.',
+        show: [cs('s', { mutat: ['nagy'] }), SZ(150, 370)('T<sub>nagy</sub>', '100π − (25π − 50)', 'zárójelbontás', { uj: true }), SZ(150, 370)('T<sub>nagy</sub>', '75π + 50', `≈ 285,62 ${CM2}`)] },
       { say: 'Ellenőrzés fokban: a negyed kör 25 pí, a háromszög 50, a különbség ugyanaz. A radiános képletben az alfának radiánban kell lennie!',
         show: jegyzet('α − sin α: az α radiánban! (90° helyett π/2)') },
     ] },
     // 15
     { kicker: 'Gyakorlás', title: 'Most te jössz!', steps: [
       { say: 'Most te jössz! Az a) részben egy kör A pontjában húzott érintő és egy A, B húr 65 fokos hegyesszöget zár be. Mekkora a kisebbik A, B ívhez tartozó középponti szög? A b) részben mekkora a 8 centis szakasz 30 fokos látószögkörívének sugara? A c) részben két kör sugara 8 és 2 centi, és kívülről érintik egymást. Milyen hosszú a közös külső érintőszakasz? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!',
-        show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  Az A-beli érintő és az AB húr szöge 65°. A kisebbik AB ív középponti szöge = ?\nb)  AB = 8 cm, α = 30°: a látószögkörív sugara = ?\nc)  R = 8 cm, r = 2 cm, kívülről érintkeznek: a közös külső érintőszakasz = ?' }), telj(SZUNET().show)], pause: 5 },
+        show: [telj({ t: 'feladat', n: 0, szint: 2, html: 'a)  Az A-beli érintő és az AB húr szöge 65°. A kisebbik AB ív középponti szöge = ?\nb)  AB = 8 cm, α = 30°: a látószögkörív sugara = ?\nc)  R = 8 cm, r = 2 cm, kívülről érintkeznek: a közös külső érintőszakasz = ?' }), telj({ ...SZUNET().show, eltunik: true })], pause: 5 },
       { say: 'Az a) részben az érintőszárú szög a középponti szög fele, tehát a középponti szög 130 fok.',
         show: sor('blue', 'a', '∠AOB = 2 · 65° = <b>130°</b>') },
       { say: 'A b) részben a 30 fokhoz 60 fokos középponti szög tartozik, az O, A, B háromszög szabályos. A sugár 8 centi.',
         show: sor('purple', 'b', '∠AOB = 60° ⟶ OAB szabályos ⟶ R = <b>8 cm</b>') },
-      { say: 'A c) részben 2-szer gyök 16, az 8 centi. Pitagorasszal is: 10 négyzet mínusz 6 négyzet az 64, a gyöke 8.',
-        show: [sor('green', 'c', `t = 2√(8 · 2) = 8 cm;   ellenőrzés: √(${N(10)} − ${N(6)}) = √64 = <b>8 cm</b> ✓`), jegyzet('Ha az a) részben 32,5° jött ki: a középponti a nagyobb, a kétszerese!')] },
+      { say: 'A c) részben a képlettel 2-szer gyök 16, az 8 centi. Nézzük Pitagorasz-tétellel is! Az átfogó 8 plusz 2, vagyis 10, az egyik befogó 8 mínusz 2, vagyis 6: t négyzet plusz 6 négyzet egyenlő 10 négyzet.',
+        show: [sor('green', 'c', 't = 2√(8 · 2) = 2√16 = <b>8 cm</b>;   ellenőrzés Pitagorasz-tétellel:'), lev(`${N('t')} + ${N(6)}`, N(10), '− 36')] },
+      { say: 'Kivonok 36-ot: t négyzet egyenlő 64. Gyököt vonok: t egyenlő 8. Stimmel!', show: [lev(N('t'), '64', '√'), lev('t', '8', 'cm ✓')] },
+      { say: 'Ha az a) részben 32 és fél fok jött ki, feleztél kétszerezés helyett. A középponti szög a nagyobb!', show: jegyzet('Ha az a) részben 32,5° jött ki: a középponti a nagyobb, a kétszerese!') },
     ] },
     // 16
     { kicker: 'Csapdák', title: 'Tipikus hibák emelt szinten', steps: [

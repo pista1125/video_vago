@@ -159,8 +159,8 @@ Sok mennyiség két másik szorzata: a bevétel az ár szorozva az eladott menny
 Ha egy szorzat nem változhat, a két szorzó szorzata 1. Tehát az egyik szorzó a másik reciproka.
 <sub>🖥️ képernyőn: qX · qY = 1   ⟶   qY = (1)/(qX)</sub>
 
-▸ Egy alapanyag ára 60 százalékkal nőtt. Ha ugyanannyit akarunk rá költeni, a vásárolt mennyiség szorzója 1 per 1,6, az 0,625. 37,5 százalékkal kevesebbet vehetünk.
-<sub>🖥️ képernyőn: ár: · 1,6   ⟶   mennyiség: · (1)/(1,6) = 0,625   ⟶   −37,5%</sub>
+▸ Egy alapanyag ára 60 százalékkal nőtt. Ha ugyanannyit akarunk rá költeni, a két szorzó szorzata 1: 1,6-szer q egyenlő 1. Osztunk 1,6-tal: q egyenlő 0,625. 37,5 százalékkal kevesebbet vehetünk.
+<sub>🖥️ képernyőn: 1,6 · q = 1   | : 1,6 | q = 0,625   | −37,5%</sub>
 
 ▸ Ugyanez geometriában: ha egy téglalap hosszát 25 százalékkal növeljük, a szélességét 20 százalékkal kell csökkenteni, hogy a terület ne változzon. 1,25-ször 0,8 éppen 1.
 <sub>🖥️ képernyőn: hossz · 1,25,   szélesség · 0,8   ⟶   1,25 · 0,8 = 1   ⟶   a terület nem változik</sub>
@@ -219,11 +219,11 @@ Egy részvény árfolyama az első évben 50 százalékkal nőtt, a másodikban 
 ▸ Próbáljuk ki: ha két évig 15 százalékkal nőne, 1,15 a négyzeten, az 1,3225 lenne. A valódi szorzó viszont 1,5-ször 0,8, csak 1,2.
 <sub>🖥️ képernyőn: 1,15² = 1,3225   ≠   1,5 · 0,8 = 1,2   ✗</sub>
 
-▸ Az átlagos szorzó az a q, amellyel kétszer szorozva ugyanoda jutunk: q a négyzeten egyenlő 1,2. Ez a szorzók mértani közepe: négyzetgyök 1,2, kb. 1,0954.
-<sub>🖥️ képernyőn: q² = 1,2   ⟶   q = √1,2 ≈ 1,0954   ⟶   kb. évi 9,5%</sub>
+▸ Az átlagos szorzó az a q, amellyel kétszer szorozva ugyanoda jutunk: q a négyzeten egyenlő 1,5-ször 0,8, az 1,2. Gyököt vonunk: q egyenlő gyök 1,2, kb. 1,0954, vagyis átlagosan évi 9,5 százalék. Ez a szorzók mértani közepe.
+<sub>🖥️ képernyőn: q² = 1,5 · 0,8   | összeszorzás | q² = 1,2   | √   (q > 0) | q = √1,2 ≈ 1,0954   | kb. évi 9,5%</sub>
 
-▸ Három évnél köbgyököt vonunk: plusz 10, plusz 20, mínusz 10 százalék esetén 1,1-szer 1,2-szer 0,9, az 1,188. Ennek a köbgyöke kb. 1,059: átlagosan évi 5,9 százalék.
-<sub>🖥️ képernyőn: ∛(1,1 · 1,2 · 0,9) = ∛1,188 ≈ 1,059   ⟶   kb. évi 5,9%</sub>
+▸ Három évnél köbgyököt vonunk: plusz 10, plusz 20, mínusz 10 százalék esetén q a köbön egyenlő 1,1-szer 1,2-szer 0,9, az 1,188. Ennek a köbgyöke kb. 1,059: átlagosan évi 5,9 százalék.
+<sub>🖥️ képernyőn: q³ = 1,1 · 1,2 · 0,9   | összeszorzás | q³ = 1,188   | ∛ | q = ∛1,188 ≈ 1,059   | kb. évi 5,9%</sub>
 
 ▸ Az átlagos százalékos változás tehát a szorzók mértani közepéből jön, nem a százalékok számtani közepéből.
 <sub>🖥️ képernyőn: átlagos szorzó = a szorzók mértani közepe</sub>
@@ -258,8 +258,8 @@ Egy bolt bevételének 70 százaléka élelmiszerből, 30 százaléka műszaki c
 ▸ Száradás után 98 százalék a víz, tehát a szárazanyag 2 százalék. És ez a 2 százalék még mindig 1 kiló!
 <sub>🖥️ képernyőn: utána: 2% szárazanyag = 1 kg</sub>
 
-▸ Ha 1 kiló a 2 százalék, akkor az egész 1 osztva 0,02-dal, az 50 kiló. Az uborka a felére fogyott!
-<sub>🖥️ képernyőn: 1 : 0,02 = 50 kg | Ellenőrzés: 50 kg-ból 2% = 1 kg szárazanyag, 49 kg víz = 98% ✓</sub>
+▸ Legyen a megszáradt uborka x kiló. Ennek a 2 százaléka 1 kiló: x-szer 0,02 egyenlő 1. Osztunk 0,02-dal: x egyenlő 50 kiló. Az uborka a felére fogyott!
+<sub>🖥️ képernyőn: x · 0,02 = 1   | : 0,02 | x = 50   | kg | Ellenőrzés: 50 kg-ból 2% = 1 kg szárazanyag, 49 kg víz = 98% ✓</sub>
 
 ▸ A koncentrációs feladatok kulcsa mindig az, ami nem változik. Keverésnél az oldott anyag összeadódik: 3 liter 40 százalékos és 2 liter 15 százalékos oldatban 1,2 plusz 0,3, vagyis 1,5 liter anyag van 5 literben. Ez 30 százalék.
 <sub>🖥️ képernyőn: (3 · 0,4 + 2 · 0,15)/(5) = (1,5)/(5) = 30%</sub>
@@ -273,7 +273,7 @@ Egy bolt bevételének 70 százaléka élelmiszerből, 30 százaléka műszaki c
 
 🎙️ Hangfájl: **13**
 
-Most te jössz! a) Egy termék árrése 30 százalék. Mennyi a haszonkulcs? b) A bérek 9 százalékkal nőttek, az infláció 4 százalék volt. Hány százalékkal nőtt a reálbér? c) Egy bolt 20 százalékkal csökkenti az árakat. Hány százalékkal kell nőnie az eladott mennyiségnek, hogy a bevétel ne változzon? Állítsd meg a videót, és próbáld meg!
+Most te jössz! a) Egy termék árrése 30 százalék. Mennyi a haszonkulcs? b) A bérek 9 százalékkal nőttek, az infláció 4 százalék volt. Hány százalékkal nőtt a reálbér? c) Egy bolt 20 százalékkal csökkenti az árakat. Hány százalékkal kell nőnie az eladott mennyiségnek, hogy a bevétel ne változzon? Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★: a)  Egy termék árrése 30%. Mennyi a haszonkulcs?
 b)  A bérek 9%-kal nőttek, az infláció 4% volt. Hány %-kal nőtt a reálbér?
 c)  Az árak 20%-kal csökkennek. Hány %-kal kell nőnie az eladott mennyiségnek, hogy a bevétel ne változzon? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
@@ -285,8 +285,8 @@ c)  Az árak 20%-kal csökkennek. Hány %-kal kell nőnie az eladott mennyiségn
 ▸ A b) részben 1,09 per 1,04, kb. 1,048: a reálbér kb. 4,8 százalékkal nőtt.
 <sub>🖥️ képernyőn: (1,09)/(1,04) ≈ 1,048   ⟶   kb. +4,8%</sub>
 
-▸ A c) részben a mennyiség szorzója 1 per 0,8, az 1,25: 25 százalékkal kell nőnie, nem 20-szal. Ellenőrzés: 0,8-szor 1,25 éppen 1.
-<sub>🖥️ képernyőn: (1)/(0,8) = 1,25   ⟶   +25%      (ellenőrzés: 0,8 · 1,25 = 1 ✓)</sub>
+▸ A c) részben az ár szorzója 0,8, a mennyiségé q, és a szorzatuk 1. 0,8-szer q egyenlő 1, osztunk 0,8-del: q egyenlő 1,25. Tehát 25 százalékkal kell nőnie, nem 20-szal. Ellenőrzés: 0,8-szor 1,25 éppen 1.
+<sub>🖥️ képernyőn: 0,8 · q = 1   | : 0,8 | q = 1,25   | +25% | Ellenőrzés: 0,8 · 1,25 = 1 ✓</sub>
 
 ---
 

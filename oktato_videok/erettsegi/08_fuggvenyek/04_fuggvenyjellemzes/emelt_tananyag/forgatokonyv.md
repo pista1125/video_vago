@@ -13,7 +13,7 @@
 
 1. **01. dia – személyes bevezető** (kb. 40 mp, kamerába beszélsz, közben melletted feliratok és emojik jelennek meg)
 2. **DiákZóna intro** (képletzápor, kb. 9 mp)
-3. **A lecke** (02–15. dia)
+3. **A lecke** (02–17. dia)
 
 ---
 
@@ -93,11 +93,11 @@ Egy függvény páros, ha minden x-re f mínusz x egyenlő f x. A grafikonja az 
 A paritásvizsgálat három lépés. Első: szimmetrikus-e az értelmezési tartomány? Második: számold ki f mínusz x-et. Harmadik: ha egyik sem, adj ellenpéldát.
 <sub>🖥️ képernyőn: Három lépés: 1. D szimmetrikus?   2. f(−x) kiszámítása   3. ha egyik sem: ellenpélda</sub>
 
-▸ f x egyenlő x a negyediken mínusz 3x négyzet plusz 2. Mínusz x a negyediken ugyanaz, mint x a negyediken, és a négyzetnél is. Tehát f mínusz x egyenlő f x: páros.
-<sub>🖥️ képernyőn: f(−x) = (−x)4 − 3(−x)2 + 2 = x4 − 3x2 + 2 = f(x)   ⟶   páros</sub>
+▸ f x egyenlő x a negyediken mínusz 3x négyzet plusz 2. Beírom az x helyére a mínusz x-et. Mínusz x a negyediken ugyanaz, mint x a negyediken, és a négyzetnél is. Visszakaptuk f x-et: a függvény páros.
+<sub>🖥️ képernyőn: f(−x) = (−x)⁴ − 3(−x)² + 2   | páros kitevő: eltűnik a − | = x⁴ − 3x² + 2 | = f(x)   | páros</sub>
 
-▸ g x egyenlő x a köbön mínusz 9x. g mínusz x egyenlő mínusz x a köbön plusz 9x, és ez éppen mínusz g x: páratlan.
-<sub>🖥️ képernyőn: g(−x) = (−x)3 − 9 · (−x) = −x3 + 9x = −g(x)   ⟶   páratlan</sub>
+▸ g x egyenlő x a köbön mínusz 9x. g mínusz x: mínusz x a köbön, mínusz 9-szer mínusz x. Ez mínusz x a köbön plusz 9x, és ez éppen mínusz g x: páratlan.
+<sub>🖥️ képernyőn: g(−x) = (−x)³ − 9 · (−x)   | páratlan kitevő: marad a − | = −x³ + 9x | = −g(x)   | páratlan</sub>
 
 ▸ h x egyenlő x négyzet plusz x. h 1 egyenlő 2, h mínusz 1 egyenlő 0. Ez se nem egyenlő, se nem ellentett: ez az ellenpélda, a függvény se nem páros, se nem páratlan.
 <sub>🖥️ képernyőn: h(x) = x2 + x:   h(1) = 2,   h(−1) = 0   ⟶   egyik sem (ellenpélda)</sub>
@@ -114,8 +114,8 @@ A paritásvizsgálat három lépés. Első: szimmetrikus-e az értelmezési tart
 És itt a videó eleji kérdés! Lehet-e egy függvény egyszerre páros és páratlan?
 <sub>🖥️ képernyőn: f(−x) = f(x)   és   f(−x) = −f(x)   egyszerre?</sub>
 
-▸ Ha mindkettő igaz, akkor f x egyenlő mínusz f x. Átrendezve 2-szer f x egyenlő 0, vagyis f x egyenlő 0, minden x-re.
-<sub>🖥️ képernyőn: f(x) = f(−x) = −f(x)   ⟶   2f(x) = 0   ⟶   f(x) = 0</sub>
+▸ Ha mindkettő igaz, akkor f x egyenlő mínusz f x. Hozzáadok f x-et: 2-szer f x egyenlő 0. Osztok 2-vel: f x egyenlő 0, minden x-re.
+<sub>🖥️ képernyőn: f(x) = −f(x)   | + f(x) | 2f(x) = 0   | : 2 | f(x) = 0   | minden x-re</sub>
 
 ▸ Tehát van ilyen, de csak egy: az azonosan nulla függvény, szimmetrikus értelmezési tartományon.
 <sub>🖥️ képernyőn: ✓ Egyszerre páros és páratlan: csak az f(x) = 0 függvény</sub>
@@ -171,11 +171,11 @@ Egy függvény alulról korlátos, ha van olyan k szám, amelynél sosem kisebb.
 
 🎙️ Hangfájl: **08**
 
-Igazoljuk, hogy f x egyenlő 2x négyzet plusz 5, per x négyzet plusz 1 korlátos, és adjuk meg az értékkészletét! Az ötlet: a számlálóból leválasztjuk a nevező kétszeresét.
-<sub>🖥️ képernyőn: (2x2 + 5)/(x2 + 1) = (2(x2 + 1) + 3)/(x2 + 1) = 2 + (3)/(x2 + 1)</sub>
+Igazoljuk, hogy f x egyenlő 2x négyzet plusz 5, per x négyzet plusz 1 korlátos, és adjuk meg az értékkészletét! Az ötlet: a számlálóból leválasztjuk a nevező kétszeresét. 2x négyzet plusz 5 egyenlő 2-szer x négyzet plusz 1, plusz 3. A tört így 2 plusz 3 per x négyzet plusz 1.
+<sub>🖥️ képernyőn: f(x) = (2x² + 5)/(x² + 1)   | leválasztjuk a nevező 2-szeresét | = (2(x² + 1) + 3)/(x² + 1)   | két törtre bontás | = 2 + (3)/(x² + 1)</sub>
 
-▸ A nevező legalább 1, ezért a 3 per nevező legfeljebb 3, és mindig pozitív.
-<sub>🖥️ képernyőn: x2 + 1 ≥ 1   ⟶   0 &lt; (3)/(x2 + 1) ≤ 3</sub>
+▸ A nevező legalább 1. Ezért a 3 per nevező legfeljebb 3, és mindig pozitív.
+<sub>🖥️ képernyőn: x² + 1 ≥ 1   | reciprok, · 3:  a jel megfordul | 0 &lt; (3)/(x² + 1) ≤ 3   | + 2</sub>
 
 ▸ Hozzáadunk 2-t: f x nagyobb, mint 2, és legfeljebb 5. A függvény korlátos.
 <sub>🖥️ képernyőn: 2 &lt; f(x) ≤ 5</sub>
@@ -216,8 +216,8 @@ Egy függvény alulról konvex egy intervallumon, ha bármely két pontját öss
 Emelt szinten néha a definícióval kell igazolni a monotonitást: veszünk két számot, x1 kisebb, mint x2, és megmutatjuk, hogy f x2 mínusz f x1 pozitív.
 <sub>🖥️ képernyőn: Definíció szerint: x1 &lt; x2  ⟹  f(x2) − f(x1) &gt; 0   (szigorúan nő)</sub>
 
-▸ Legyen f x egyenlő x a köbön plusz x. A különbség: x2 a köbön mínusz x1 a köbön, plusz x2 mínusz x1. Kiemeljük az x2 mínusz x1-et.
-<sub>🖥️ képernyőn: f(x2) − f(x1) = (x2 − x1)(x22 + x1x2 + x12 + 1)</sub>
+▸ Legyen f x egyenlő x a köbön plusz x. A különbség: x2 a köbön plusz x2, mínusz x1 a köbön, mínusz x1. Csoportosítok: külön a köbök, külön az elsőfokú tagok különbsége. Mindkettőből kiemelhető az x2 mínusz x1.
+<sub>🖥️ képernyőn: f(x2) − f(x1) = x2³ + x2 − x1³ − x1   | csoportosítás | = (x2³ − x1³) + (x2 − x1)   | (x2 − x1) kiemelése | = (x2 − x1)(x2² + x1x2 + x1² + 1)</sub>
 
 ▸ Az első tényező pozitív, mert x2 a nagyobb. A második zárójel a köbök különbségéből jön: az első három tagja sosem negatív, ezt teljes négyzettel látod. Plusz 1-gyel tehát pozitív.
 <sub>🖥️ képernyőn: x22 + x1x2 + x12 = (x1 + x2/2)2 + ¾x22 ≥ 0   ⟶   a zárójel ≥ 1 &gt; 0</sub>
@@ -238,19 +238,28 @@ Most jellemezzük teljesen, indoklással, az f x egyenlő 8 per x négyzet plusz
 <sub>🖥️ képernyőn: [ábra: a 8 / (x² + 4) függvény grafikonja] | [ábra: új rész megjelenik] | x2 + 4 ≥ 4 &gt; 0   ⟶   Df = ℝ</sub>
 
 ▸ Paritás: az értelmezési tartomány szimmetrikus, és mínusz x a négyzeten ugyanaz, mint x négyzet. Tehát páros, a grafikon tükrös az y tengelyre.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | f(−x) = (8)/((−x)2 + 4) = f(x)   ⟶   páros</sub>
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | f(−x) = (8)/((−x)² + 4)   | (−x)² = x² | = (8)/(x² + 4) | = f(x)   | páros</sub>
 
 ▸ Zérushely: a számláló 8, sosem nulla, ezért zérushely nincs. A függvény mindig pozitív.
 <sub>🖥️ képernyőn: a számláló 8 ≠ 0   ⟶   nincs zérushely,   f(x) &gt; 0</sub>
 
-▸ Korlátosság: a nevező legalább 4, ezért a tört legfeljebb 2, és mindig pozitív. A 2-t a 0-ban felveszi, ez a maximum. A 0-t sosem éri el: minimum nincs. Az értékkészlet: 0-tól 2-ig, 0-nál nyílt, 2-nél zárt.
-<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | 0 &lt; f(x) ≤ (8)/(4) = 2;   maximum: 2 (x = 0);   Rf = ]0; 2]</sub>
+---
+
+## 12. dia – Indokolt jellemzés – korlátosság
+
+🎙️ Hangfájl: **12**
+
+Korlátosság: a nevező legalább 4, ezért reciprokot véve a jel megfordul: a 8 per nevező legfeljebb 8 per 4, vagyis 2. És mindig pozitív.
+<sub>🖥️ képernyőn: [ábra: a 8 / (x² + 4) függvény grafikonja] | [ábra: új rész megjelenik] | x² + 4 ≥ 4   | reciprok, · 8 | 0 &lt; (8)/(x² + 4) ≤ (8)/(4) | 0 &lt; f(x) ≤ 2</sub>
+
+▸ A 2-t a 0-ban felveszi, ez a maximum. A 0-t sosem éri el: minimum nincs. Az értékkészlet: 0-tól 2-ig, 0-nál nyílt, 2-nél zárt.
+<sub>🖥️ képernyőn: [ábra: új rész megjelenik] | maximum: 2 (x = 0),   minimum nincs | Rf = ]0; 2]</sub>
 
 ---
 
-## 12. dia – Indokolt jellemzés – 2.
+## 13. dia – Indokolt jellemzés – 2.
 
-🎙️ Hangfájl: **12**
+🎙️ Hangfájl: **13**
 
 Monotonitás: a nulla és a végtelen között, ha x nő, akkor x négyzet és a nevező is nő, így a tört csökken. A függvény ott szigorúan csökken.
 <sub>🖥️ képernyőn: [ábra: a 8 / (x² + 4) függvény grafikonja] | [ábra: új rész megjelenik] | [0; +∞[:  0 ≤ x1 &lt; x2 ⟶ x12 + 4 &lt; x22 + 4 ⟶ f(x1) &gt; f(x2)</sub>
@@ -269,20 +278,32 @@ Monotonitás: a nulla és a végtelen között, ha x nő, akkor x négyzet és a
 
 ---
 
-## 13. dia – Most te jössz!
+## 14. dia – Most te jössz!
 
-🎙️ Hangfájl: **13**
+🎙️ Hangfájl: **14**
 
-Most te jössz! Vizsgáld meg paritás szempontjából az x-szer x abszolút értéke és az x mínusz 1 a négyzeten függvényt! Aztán igazold, hogy az 5 mínusz 4 per x négyzet plusz 1 függvény korlátos, és add meg a szélsőértékét! Állítsd meg a videót, és próbáld meg!
+Most te jössz! Vizsgáld meg paritás szempontjából az x-szer x abszolút értéke és az x mínusz 1 a négyzeten függvényt! Aztán igazold, hogy az 5 mínusz 4 per x négyzet plusz 1 függvény korlátos, és add meg a szélsőértékét! Állítsd meg a videót, és próbáld meg egyedül! Ha megvan, indítsd újra, és nézzük meg együtt!
 <sub>🖥️ képernyőn: Feladat ★★★: a) Páros, páratlan vagy egyik sem?   f(x) = x · |x|,      g(x) = (x − 1)2   (x ∈ ℝ)
 b) Igazold, hogy a h(x) = 5 − (4)/(x2 + 1) függvény korlátos ℝ-en! Van-e minimuma, maximuma? | [⏸ Állítsd meg a videót! – 5 mp-es visszaszámláló]</sub>
 <sub>⏸ Itt 5 mp csend következik a visszaszámlálóval. Ezt a gép teszi be, neked nem kell kivárnod, csak a szokásos ▸ szünetet tartsd.</sub>
 
-▸ Az a) részben: f mínusz x egyenlő mínusz x szorozva x abszolút értékével, ez mínusz f x: páratlan. g 1 egyenlő 0, g mínusz 1 egyenlő 4: ez az ellenpélda, a g egyik sem.
-<sub>🖥️ képernyőn: f(−x) = −x · |−x| = −f(x): páratlan;    g(1) = 0, g(−1) = 4: egyik sem</sub>
+▸ Az a) részben: f mínusz x egyenlő mínusz x szorozva mínusz x abszolút értékével. A mínusz x abszolút értéke ugyanaz, mint x abszolút értéke, tehát ez mínusz f x: páratlan.
+<sub>🖥️ képernyőn: f(−x) = −x · |−x|   | |−x| = |x| | = −x · |x| | = −f(x)   | páratlan</sub>
 
-▸ A b) részben: a nevező legalább 1, ezért a 4 per nevező 0 és 4 közé esik. 5-ből kivonva: h x legalább 1, és kisebb, mint 5.
-<sub>🖥️ képernyőn: 0 &lt; (4)/(x2 + 1) ≤ 4   ⟶   1 ≤ h(x) &lt; 5</sub>
+▸ g 1 egyenlő 0, g mínusz 1 egyenlő 4: ez az ellenpélda, a g egyik sem.
+<sub>🖥️ képernyőn: g(1) = 0,   g(−1) = 4:   egyik sem (ellenpélda)</sub>
+
+---
+
+## 15. dia – Most te jössz! – a b) megoldása
+
+🎙️ Hangfájl: **15**
+
+A b) részben: a nevező legalább 1, ezért a 4 per nevező legfeljebb 4, és pozitív.
+<sub>🖥️ képernyőn: x² + 1 ≥ 1   | reciprok, · 4:  a jel megfordul | 0 &lt; (4)/(x² + 1) ≤ 4   | · (−1):  a jelek megfordulnak</sub>
+
+▸ Szorzok mínusz 1-gyel, a jelek megfordulnak. Aztán hozzáadok 5-öt: h x kisebb, mint 5, és legalább 1.
+<sub>🖥️ képernyőn: 0 &gt; −(4)/(x² + 1) ≥ −4   | + 5 | 5 &gt; h(x) ≥ 1</sub>
 
 ▸ Az 1-et felveszi a 0-ban: ez a minimum. Az 5-öt sosem éri el: maximum nincs, de korlátos.
 <sub>🖥️ képernyőn: minimum: 1 (x = 0);   maximum nincs;   Rh = [1; 5[ | Ellenőrzés: h(0) = 5 − 4 = 1 ✓</sub>
@@ -292,9 +313,9 @@ b) Igazold, hogy a h(x) = 5 − (4)/(x2 + 1) függvény korlátos ℝ-en! Van-e 
 
 ---
 
-## 14. dia – Tipikus hibák
+## 16. dia – Tipikus hibák
 
-🎙️ Hangfájl: **14**
+🎙️ Hangfájl: **16**
 
 Öt hiba, amit kerülj el! Az első: a paritásnál elfelejted megnézni, hogy szimmetrikus-e az értelmezési tartomány.
 <sub>🖥️ képernyőn: paritás előtt: D szimmetrikus?</sub>
@@ -313,9 +334,9 @@ b) Igazold, hogy a h(x) = 5 − (4)/(x2 + 1) függvény korlátos ℝ-en! Van-e 
 
 ---
 
-## 15. dia – Mit vigyél magaddal?
+## 17. dia – Mit vigyél magaddal?
 
-🎙️ Hangfájl: **15**
+🎙️ Hangfájl: **17**
 
 Foglaljuk össze! Paritás: először a szimmetrikus értelmezési tartomány, aztán f mínusz x, vagy ellenpélda.
 <sub>🖥️ képernyőn: paritás: D szimmetrikus → f(−x) → ellenpélda</sub>
@@ -334,4 +355,4 @@ Foglaljuk össze! Paritás: először a szimmetrikus értelmezési tartomány, a
 
 ---
 
-*Becsült hossz: kb. 11 perc.*
+*Becsült hossz: kb. 12 perc.*
