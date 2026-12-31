@@ -10,6 +10,6 @@ module.exports = { id: 'rovid_22_bakteriumok', cim: 'Mikor volt félig az üveg?
   A(['Indulj a végéről! A 60. percben tele van.', 'Egy perccel korábban feleannyi volt. Tehát az 59. percben volt félig!', 'Az 58. percben még csak negyedig volt.', 'Az 50. percben pedig még ezredrésznyi sem. Üresnek látnád!'], [
     fo('Visszafelé! ⏪', 250, { kezdet: true }),
     ...[[1, '60.', 0], [0.5, '59.', 1], [0.25, '58.', 2]].flatMap((q, i) => [U(q[0], 45 + i * 325, 390, { s: q[2], d: 0.6 }), fo(q[1], 830, { x: 45 + i * 325, w: 300, s: q[2], d: 0.8 })]),
-    k('50. perc: 1/1024 rész', 90, 985, { s: 3, d: 0.6, irdur: 1.4 }), valasz('Félig: az 59. percben', 1170, { x: 80, w: 840, s: 1, d: 3.2 })]),
+    k('<span style="font-size:82%">50. perc: 1/1024 rész</span>', 90, 1000, { s: 3, d: 0.6, irdur: 1.4 }), valasz('Félig: az 59. percben', 1170, { x: 80, w: 840, s: 1, d: 3.2 })]),
   T(['Ez az exponenciális növekedés: sokáig semmi, aztán hirtelen minden.', 'Te mit tippeltél? Írd meg kommentben!'], [cim('Exponenciális 📈', { kf: [{ s: 1, html: 'Te mit<br>tippeltél? 💬', pop: true }] }), markas(1)]),
 ] };
