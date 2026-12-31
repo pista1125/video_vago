@@ -5,7 +5,7 @@
 2. ✅ **Jelentkezés (2026-12-23):** a tanár megnyitja a jan. 5-i bejelentő poszt előtt.
 3. ✅ **KvízMester (2026-12-23):** ingyenes. Az AI-kvízgenerálás a tanár API-kulcsát használja, ezért arra majd egy minimális keret kerül. A posztban: „ingyenes”, az AI-generálásnál nem ígérünk korlátlan használatot.
 4. **Felvételi rész:** elég kész ahhoz, hogy jan. 14-én reklámozzuk?
-5. ✅ **Hang (2026-12-23):** a hangot a tanár veszi fel. Témát bemutató, oktató jellegű videóknál (E okos matek, érettségi tipp, eszköz- és játékbemutató) **csak a hang** kell, arc nem.
+5. ✅ **Hang (2026-12-23):** a hangot a tanár veszi fel. Témát bemutató, oktató jellegű videóknál (E okos matek, érettségi tipp, eszköz- és játékbemutató) **csak a hang** kell, arc nem. **Módosítva (2026-12-31):** a matekos rövid videókban az arc és az animáció váltakozik, lásd [06_rovid_videok.md](06_rovid_videok.md).
 6. ✅ **Arc (2026-12-23):** a reklámjellegű videókban (élő érettségi órák, bemutatkozás, „miért érdemes tanárként”) a tanár kamerával szerepel.
 7. ✅ **Demo-adatok (2026-12-23):** demo tanári fiók lesz a diakzona.hu-n, kitalált nevű demo osztállyal. Valódi diák nem szerepelhet a felvételeken.
 8. **Fizetett hirdetés:** legyen-e kis havi keret, főleg az élő órákra (pl. 10–20 ezer Ft/hó)? A Meta a 18 év alattiaknál korlátozza a célzást, ezért a 18+ végzősöket és a szülőket érdemes célozni.

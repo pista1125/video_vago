@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8"><title>Rövid álló videó</title>
+<style>
+/* Álló (1080×1920) színpad a rövid videókhoz; a rovid.js vezérli. Leírás: a rovid.js elején. */
+@font-face { font-family: 'Kezi'; src: url('fonts/Caveat.ttf') format('truetype'); font-weight: 400 700; }
+:root { --kek:#2b5ce6; --sarga:#f7b500; --lila:#7c4dff; --zold:#16935a; --piros:#d92d3a; --tinta:#1f2a44; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+#stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: 'Segoe UI', sans-serif; color: var(--tinta); font-variant-ligatures: none; }
+.resz { position: absolute; inset: 0; visibility: hidden; }
+.anim .hatter { position: absolute; inset: 0; background:
+  linear-gradient(rgba(43,92,230,.08) 2px, transparent 2px) 0 0/60px 60px,
+  linear-gradient(90deg, rgba(43,92,230,.08) 2px, transparent 2px) 0 0/60px 60px,
+  linear-gradient(165deg, #eef3ff, #fbfaff 50%, #fff8e6); }
+.tanar .hatter { position: absolute; inset: 0; background: linear-gradient(#a9cbe3, #dbe8f0); }
+.alak { position: absolute; inset: 0; transform-origin: 50% 70%; }
+.alak i { position: absolute; display: block; background: #7384a3; }
+.alak .fej { left: 365px; top: 690px; width: 350px; height: 440px; border-radius: 50%; }
+.alak .test { left: 140px; top: 1170px; width: 800px; height: 900px; border-radius: 340px 340px 0 0; background: #5b6b8c; }
+.alak b { position: absolute; left: 0; width: 1080px; top: 880px; text-align: center; font-size: 38px; color: #fff; }
+.el { position: absolute; white-space: nowrap; transform-origin: 50% 50%; opacity: 0; }
+.cim { background: #fff; border-radius: 40px; padding: 30px 40px 36px; font-size: 92px; font-weight: 800; line-height: 1.12; text-align: center; box-shadow: 0 14px 40px rgba(31,42,68,.22); white-space: normal; }
+.focim { font-size: 88px; font-weight: 800; text-align: center; }
+.kezi { font-family: 'Kezi'; font-weight: 700; font-size: 128px; line-height: 1.2; color: var(--kek); padding: 0 14px; }
+.sav { border-radius: 22px; color: #fff; font-weight: 800; font-size: 54px; display: flex; align-items: center; justify-content: center; background: var(--kek); overflow: hidden; }
+.sav.s { background: var(--sarga); color: var(--tinta); }
+.sav.szurke { background: #c9d2e6; color: var(--tinta); }
+.emoji { font-size: 200px; line-height: 1.2; text-align: center; }
+.valasz { background: #e4f7ed; border: 8px solid var(--zold); border-radius: 36px; font-size: 84px; font-weight: 800; color: #0d6b40; display: flex; align-items: center; justify-content: center; }
+.hiba { background: #fff; border: 8px solid var(--piros); border-radius: 36px; font-size: 66px; font-weight: 800; color: var(--piros); display: flex; align-items: center; justify-content: center; }
+.el sup { font-size: .62em; line-height: 0; }
+.telefon { border: 12px solid var(--tinta); border-radius: 54px; overflow: hidden; background: #fff; box-shadow: 0 20px 60px rgba(31,42,68,.3); }
+.telefon img { display: block; width: 100%; }
+/* valódi felvételnél a tanár része átlátszó: a rovid.js alá teszi a videót */
+.valodi, .valodi body { background: transparent; }
+/* egyetlen sarokpixel mindig átlátszó: így minden kocka RGBA png lesz, különben az ffmpeg a váltásnál újraindul, és a kép megfagy */
+.valodi #stage { clip-path: polygon(0 0, 1080px 0, 1080px 1919px, 1079px 1919px, 1079px 1920px, 0 1920px); }
+.valodi .tanar .hatter, .valodi .alak { display: none; }
+.keret { border: 9px dashed var(--piros); border-radius: 26px; }
+.esetsor { display: flex; gap: 16px; } .esetsor b { flex: 1; background: #fff; border: 5px solid #cdd8f5; border-radius: 22px; font-size: 37px; min-width: 0; display: flex; align-items: center; justify-content: center; }
+.kert { background: #d9f2df; border: 14px solid #8a5a2b; font-size: 76px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+.tegla { background: #c8553d; border: 6px solid #8f3726; border-radius: 12px; }
+.gerenda { background: var(--tinta); border-radius: 12px; } .talp { background: var(--tinta); clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.tort { display: inline-flex; flex-direction: column; vertical-align: middle; line-height: 1.15; text-align: center; margin: 0 .1em; } .tort i { font-style: normal; padding: 0 .12em; } .tort i + i { border-top: .06em solid currentColor; }
+.tort u { text-decoration: line-through; text-decoration-color: var(--piros); text-decoration-thickness: .1em; }
+.rajz { line-height: 1; }
+.pirula { background: var(--kek); color: #fff; border-radius: 99px; font-size: 46px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.ora svg { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); }
+.ora span { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 96px; font-weight: 800; color: var(--lila); }
+#ceruza, #felirat, #jel { z-index: 5; }
+.kisemoji { font-size: 100px; line-height: 120px; text-align: center; }
+#ceruza { position: absolute; font-size: 120px; line-height: 1; visibility: hidden; }
+#felirat { text-wrap: balance; position: absolute; left: 90px; width: 820px; top: 1390px; text-align: center; font-size: 60px; font-weight: 700; line-height: 1.55; color: #fff; }
+#felirat span { background: rgba(23,32,54,.94); border-radius: 16px; padding: 6px 22px 10px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+#jel { position: absolute; left: 0; width: 1080px; top: 176px; text-align: center; font-size: 36px; font-weight: 700; color: var(--kek); }
+</style></head><body><div id="stage"><div id="reszek"></div><div id="jel">diakzona.hu</div><div id="ceruza">✏️</div><div id="felirat"><span></span></div></div>
+<script>
+const $ = (s) => document.querySelector(s), cl = (x) => Math.max(0, Math.min(1, x));
+const ease = (x) => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const back = (x) => x >= 1 ? 1 : 1 + 2.4 * Math.pow(x - 1, 3) + 1.4 * Math.pow(x - 1, 2);
+const NUM = ['x', 'y', 'w', 'h', 'op', 'sc'];
+let D, P, E = [];
+// a szöveg magától kisebb lesz, ha nem fér a dobozába (w), illetve a képernyő szélei közé (kézírás)
+const szeles = (n) => { const g = document.createRange(); g.selectNodeContents(n); return g.getBoundingClientRect().width; };
+const meretez = (n, max) => { n.style.fontSize = ''; let f = parseFloat(getComputedStyle(n).fontSize); while (f > 24 && szeles(n) > max) n.style.fontSize = (f *= 0.96) + 'px'; };
+const igazit = (e, n) => {
+  if (e.ora || e.kep || /cim/.test(e.cls)) { if (e.cls === 'focim') meretez(n, e.w - 20); return; }
+  if (e.egyenlo) { const bal = () => n.querySelector('.bal').getBoundingClientRect().width;
+    let f = parseFloat(getComputedStyle(n).fontSize); while (f > 40 && (bal() > e.egyenlo - 64 || szeles(n) - bal() > 1050 - e.egyenlo)) n.style.fontSize = (f *= 0.97) + 'px';
+    e.x = e.egyenlo - bal() - 14; }
+  else if (e.w) meretez(n, e.w - 36); else if (e.x !== undefined) meretez(n, 1040 - e.x);
+};
+// a lépés kezdete + késés; az első rész első lépése rögtön látszik (ez lesz a borítókép is)
+const ido = (r, k) => P[r].t[k.s || 0] + (k.d || 0);
+window.setup = (d, plan, valodi) => {
+  if (valodi) document.documentElement.classList.add('valodi');
+  D = d; P = plan;
+  d.reszek.forEach((r, i) => {
+    const n = document.createElement('div'); n.className = 'resz ' + r.tipus;
+    n.innerHTML = '<div class="hatter"></div>' + (r.tipus === 'tanar' ? '<div class="alak"><i class="test"></i><i class="fej"></i><b>itt te beszélsz</b></div>' : '');
+    $('#reszek').append(n); r.n = n;
+    (r.els || []).forEach((e) => {
+      const m = document.createElement('div'); m.className = 'el ' + (e.cls || '');
+      if (e.ora) m.innerHTML = `<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="#fff" stroke="#ddd3ff" stroke-width="9"/><circle class="iv" cx="50" cy="50" r="44" fill="none" stroke="#7c4dff" stroke-width="9" stroke-linecap="round" pathLength="1" stroke-dasharray="1 2"/></svg><span></span>`;
+      else m.innerHTML = e.kep ? `<img src="${d.mappa}/${e.kep}">` : e.html;
+      n.append(m);
+      igazit(e, m);
+      E.push({ ...e, n: m, r: i, t0: e.kezdet && !e.s ? P[i].start - 1 : ido(i, e), kf: (e.kf || []).map((k) => ({ ...k, t: ido(i, k) })) });
+    });
+  });
+  return Promise.all([...document.images].map((i) => i.decode()));
+};
+window.renderAt = (t) => {
+  const r = Math.max(0, P.findIndex((p) => t < p.end)); const ri = t >= P[P.length - 1].end ? P.length - 1 : r;
+  let sig = '' + ri;
+  D.reszek.forEach((x, i) => {
+    // az animáció alulról csúszik a tanár képe elé, és a végén lefelé tűnik el
+    let y = 0, lat = i === ri;
+    if (x.tipus === 'anim') {
+      const be = ease(cl((t - P[i].start) / .35)), ki = ease(cl((t - (P[i].end - .3)) / .3));
+      y = 1920 * (1 - be + ki); x.n.style.zIndex = 2;
+    } else if ((i === ri + 1 && t > P[ri].end - .3) || (i === ri - 1 && t < P[ri].start + .35)) lat = true;
+    x.n.style.visibility = lat ? 'visible' : 'hidden';
+    x.n.style.transform = `translateY(${y.toFixed(1)}px)`;
+    if (lat) sig += '|' + y.toFixed(1);
+  });
+  const cer = $('#ceruza'); cer.style.visibility = 'hidden';
+  E.forEach((e) => {
+    // az előző rész elemei a kicsúszás alatt, a következő rész első elemei a beúszás alatt is maradnak
+    const s = { x: e.x, y: e.y, w: e.w, h: e.h, op: 1, sc: 1 }; let html = null, pop = 1;
+    e.kf.forEach((k) => { if (t < k.t) return;
+      const p = ease(cl((t - k.t) / (k.dur || .5)));
+      NUM.forEach((n) => { if (k[n] !== undefined) s[n] += (k[n] - s[n]) * p; });
+      if (k.html !== undefined) { html = k.html; }
+      if (k.pop) pop = 1 + .18 * Math.sin(Math.PI * cl((t - k.t) / .45));
+    });
+    if (e.kf.some((k) => k.html !== undefined)) { const h = html === null ? e.html : html; if (e.most !== h) { e.n.innerHTML = h; igazit(e, e.n); e.most = h; } }
+    const u = t - e.t0, st = e.n.style; let op = s.op, sc = s.sc * pop, clip = '';
+    if (u < 0) op = 0;
+    else if (e.ir) {
+      const dur = e.irdur || .9, p = cl(u / dur); clip = p < 1 ? `inset(-20% ${(100 - 100 * p).toFixed(2)}% -20% 0)` : '';
+      if (p < 1 && e.r === ri) {
+        const W = e.n.offsetWidth, H = e.n.offsetHeight; cer.style.visibility = 'visible';
+        cer.style.left = (s.x + W * p - 8) + 'px'; cer.style.top = (s.y + H * .72 - 112 + 14 * Math.sin(u * 34)) + 'px';
+      }
+    } else if (!e.kezdet) { op *= cl(u / .15); sc *= .6 + .4 * back(cl(u / .4)); }
+    st.left = s.x + 'px'; st.top = s.y + 'px'; if (s.w) st.width = s.w + 'px'; if (s.h) st.height = s.h + 'px';
+    st.opacity = op; st.transform = `scale(${sc.toFixed(4)})`; st.clipPath = clip;
+    if (e.ora && u >= 0) { const m = cl(u / e.ora);
+      e.n.querySelector('.iv').style.strokeDasharray = `${Math.max(0, 1 - m)} 2`; e.n.querySelector('span').textContent = Math.max(1, Math.ceil(e.ora - u)); sig += m.toFixed(3); }
+    if (e.r === ri || Math.abs(e.r - ri) === 1) sig += `;${s.x.toFixed(1)},${s.y.toFixed(1)},${(s.w || 0).toFixed(1)},${op.toFixed(3)},${sc.toFixed(4)},${clip}`;
+  });
+  const f = P.flatMap((p) => p.fel).find((q) => t >= q.a && t < q.b), fe = $('#felirat');
+  fe.style.visibility = f ? 'visible' : 'hidden'; if (f && fe.firstChild.textContent !== f.s) fe.firstChild.textContent = f.s;
+  return sig + (f ? f.s : '');
+};
+</script></body></html>

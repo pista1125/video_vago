@@ -7,7 +7,7 @@ A diakzona.hu sokkal több, mint egy videós oldal. Ez az, ami ma már működik
 |---|---|---|---|
 | Tananyag 1–12. osztály | elmélet + kvíz témakörönként; videó csak a 8. osztálynál, 1–2 db | diák, szülő | minden évfolyam I. témaköre ingyenes (belépve), a többi 990 Ft/hó/évfolyam, 7 nap próbaidő |
 | Érettségi felkészítő | 16 témakör, közép + emelt, feladatsorok, próbaérettségi, szóbeli tételek, eszköztár | 11–12. o. | nyitott |
-| Élő érettségi órák | 2027. jan. 12-től 16 héten át, kedd (elmélet) + csütörtök (feladatok), 17:00, 60 perc | 12. o. | 3000 Ft/alkalom, 5000 Ft/hét, 69 000 Ft a teljes kurzus |
+| Élő érettségi órák | 2027. jan. 12-től 16 héten át, kedd (elmélet) + csütörtök (feladatok), 17:00, 60 perc | 12. o. | 2990 Ft/alkalom, 4990 Ft/hét (éles oldal, 2026-12-31); a teljes kurzus ára a `schedule.ts`-ben 69 000 Ft, az élesben ellenőrizendő |
 | Felvételi felkészítő | központi írásbelire | 8. o. | nyitott |
 | Kompetencia felkészítés | próbamérések | 6–10. o. | nyitott |
 | Matek játékok | 15 játék: sakk, sudoku, torpedó, kincsvadászat, Hanoi tornya, villámszámolás, számegyenes, számkirakó, toronyépítés, memória, színsor, kígyó, logikai készlet, Venn, színező | alsó–felső tagozat | nyitott |
