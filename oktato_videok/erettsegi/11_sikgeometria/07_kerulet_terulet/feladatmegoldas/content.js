@@ -257,7 +257,7 @@ module.exports = {
     ] },
     // 18
     { kicker: '7. feladat', title: '7. megoldás: hozzáadunk és kivonunk', steps: [
-      { say: 'Az oromzat magassága Pitagorasz-tétellel: m négyzet plusz 4 négyzet egyenlő 5 négyzet. Kivonunk 16-ot: m négyzet egyenlő 9. Gyököt vonunk: a magasság 3 méter.', show: [F7, SZ(170, 360)(`${N('m')} + ${N(4)}`, N(5), '− 16'), SZ(170, 360)(N('m'), '9', '√'), SZ(170, 360)('m', '3'), cs('w', { mutat: ['m'] })] },
+      { say: 'A homlokzat magassága Pitagorasz-tétellel: m négyzet plusz 4 négyzet egyenlő 5 négyzet. Kivonunk 16-ot: m négyzet egyenlő 9. Gyököt vonunk: a magasság 3 méter.', show: [F7, SZ(170, 360)(`${N('m')} + ${N(4)}`, N(5), '− 16'), SZ(170, 360)(N('m'), '9', '√'), SZ(170, 360)('m', '3'), cs('w', { mutat: ['m'] })] },
       { say: 'A teljes homlokzat 8-szor 5, plusz 8-szor 3 per 2, az 52 négyzetméter.', show: SZ(170, 360)('T<sub>homlokzat</sub>', `8 · 5 + ${tort('8 · 3', 2)} = <b>52</b>`, null, { uj: true }) },
       { say: 'A két ablak együtt 3,6 négyzetméter.', show: SZ(170, 360)('T<sub>ablakok</sub>', '2 · 1,5 · 1,2 = <b>3,6</b>') },
       { say: 'Az ajtó 1-szer 2, plusz egy fél méter sugarú félkör, körülbelül 2,39.', show: [cs('w', { mutat: ['aj'] }), SZ(170, 360)('T<sub>ajtó</sub>', `1 · 2 + ${tort(`${N('0,5')}π`, 2)}`, '≈ <b>2,39</b>')] },
