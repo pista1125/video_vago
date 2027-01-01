@@ -9,7 +9,7 @@ const FFPROBE = path.join(FFDIR, 'ffprobe.exe');
 const CHROME = process.env.CHROME || 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 
 function silences(file, noise, minDur) {
-  const r = spawnSync(FFMPEG, ['-hide_banner', '-i', file, '-af', `highpass=f=90,silencedetect=noise=${noise}dB:d=${minDur}`, '-f', 'null', '-'], { encoding: 'utf8' });
+  const r = spawnSync(FFMPEG, ['-hide_banner', '-i', file, '-vn', '-af', `highpass=f=90,silencedetect=noise=${noise}dB:d=${minDur}`, '-f', 'null', '-'], { encoding: 'utf8' });
   const out = []; let cur = null;
   for (const line of r.stderr.split('\n')) {
     let m = line.match(/silence_start: ([\d.]+)/); if (m) cur = { start: +m[1] };
