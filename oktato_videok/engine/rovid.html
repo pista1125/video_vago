@@ -53,7 +53,18 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; 
 #felirat { text-wrap: balance; position: absolute; left: 90px; width: 820px; top: 1390px; text-align: center; font-size: 60px; font-weight: 700; line-height: 1.55; color: #fff; }
 #felirat span { background: rgba(23,32,54,.94); border-radius: 16px; padding: 6px 22px 10px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 #jel { position: absolute; left: 0; width: 1080px; top: 176px; text-align: center; font-size: 36px; font-weight: 700; color: var(--kek); }
-</style></head><body><div id="stage"><div id="reszek"></div><div id="jel">diakzona.hu</div><div id="ceruza">✏️</div><div id="felirat"><span></span></div></div>
+/* „100 nap, 100 feladat” sorozat: állandó számláló sáv (content.js: sorozat: { n, pont }) és feladatkártya */
+#sorozat { position: absolute; left: 60px; top: 236px; width: 960px; height: 84px; z-index: 5; display: none; border-radius: 42px; overflow: hidden; background: #fff; box-shadow: 0 8px 26px rgba(31,42,68,.2); font-size: 38px; font-weight: 800; align-items: center; justify-content: space-between; }
+#sorozat b { background: var(--lila); color: #fff; height: 100%; display: flex; align-items: center; padding: 0 34px 0 38px; } #sorozat u { text-decoration: none; background: var(--sarga); height: 100%; display: flex; align-items: center; padding: 0 38px 0 32px; }
+.feladat { background: #fff; border: 6px solid var(--lila); border-radius: 36px; padding: 30px 40px 38px; white-space: normal; font-size: 55px; line-height: 1.32; font-weight: 600; box-shadow: 0 14px 40px rgba(31,42,68,.14); }
+.feladat small { display: block; font-size: 38px; font-weight: 800; color: var(--lila); margin-bottom: 14px; } .feladat b { color: var(--kek); }
+.muv { font-family: 'Kezi'; font-weight: 700; font-size: 92px; line-height: 1.3; color: var(--lila); border-left: 6px solid var(--lila); padding-left: 22px; }
+/* DiákZóna-zárókép a sorozat végén */
+#zaro { position: absolute; inset: 0; z-index: 10; visibility: hidden; background: radial-gradient(circle at 50% 38%, #fff 0 42%, #e6eeff 100%); text-align: center; }
+#zaro > * { position: absolute; left: 90px; width: 900px; display: flex; align-items: center; justify-content: center; }
+#zaro img { left: 60px; width: 960px; top: 200px; } #zaro .a { top: 1020px; height: 150px; border-radius: 40px; background: var(--kek); color: #fff; font-size: 62px; font-weight: 800; }
+#zaro .h { top: 1210px; height: 110px; white-space: nowrap; font-size: 52px; font-weight: 800; }
+</style></head><body><div id="stage"><div id="reszek"></div><div id="jel">diakzona.hu</div><div id="sorozat"></div><div id="zaro"></div><div id="ceruza">✏️</div><div id="felirat"><span></span></div></div>
 <script>
 const $ = (s) => document.querySelector(s), cl = (x) => Math.max(0, Math.min(1, x));
 const ease = (x) => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
@@ -64,17 +75,23 @@ let D, P, E = [];
 const szeles = (n) => { const g = document.createRange(); g.selectNodeContents(n); return g.getBoundingClientRect().width; };
 const meretez = (n, max) => { n.style.fontSize = ''; let f = parseFloat(getComputedStyle(n).fontSize); while (f > 24 && szeles(n) > max) n.style.fontSize = (f *= 0.96) + 'px'; };
 const igazit = (e, n) => {
-  if (e.ora || e.kep || /cim/.test(e.cls)) { if (e.cls === 'focim') meretez(n, e.w - 20); return; }
+  if (e.ora || e.kep || /cim|feladat/.test(e.cls)) { if (e.cls === 'focim') meretez(n, e.w - 20); return; }
   if (e.egyenlo) { const bal = () => n.querySelector('.bal').getBoundingClientRect().width;
     let f = parseFloat(getComputedStyle(n).fontSize); while (f > 40 && (bal() > e.egyenlo - 64 || szeles(n) - bal() > 1050 - e.egyenlo)) n.style.fontSize = (f *= 0.97) + 'px';
     e.x = e.egyenlo - bal() - 14; }
   else if (e.w) meretez(n, e.w - 36); else if (e.x !== undefined) meretez(n, 1040 - e.x);
 };
 // a lépés kezdete + késés; az első rész első lépése rögtön látszik (ez lesz a borítókép is)
-const ido = (r, k) => P[r].t[k.s || 0] + (k.d || 0);
+const ido = (r, k) => {
+  const p = P[r], s = k.s || 0;
+  if (k.utana) { const kov = s + 1 < p.t.length ? p.t[s + 1] : p.end, f = p.fel.filter((q) => q.a >= p.t[s] - .01 && q.a < kov); return f[f.length - 1].b - .2 + (k.d || 0); } // utana: a lépés szövege után
+  return p.t[s] + (k.d || 0);
+};
 window.setup = (d, plan, valodi) => {
   if (valodi) document.documentElement.classList.add('valodi');
   D = d; P = plan;
+  if (d.sorozat) { const s = $('#sorozat'), m = 101 - d.sorozat.n; s.style.display = 'flex'; s.innerHTML = `<b>${d.sorozat.n}/100</b><span>még ${m} nap az érettségiig</span><u>${d.sorozat.pont} pont</u>`;
+    $('#zaro').innerHTML = `<img src="intro_assets/logo.png"><div class="a">${d.sorozat.ajanlo === 'elo' ? 'Élő óra: K, Cs 17:00 🎓' : 'Érettségi videóanyag 🎬'}</div><div class="h">${m > 1 ? 'Kövess be, holnap folytatjuk! 👋' : 'Sok sikert holnap! 🍀'}</div>`; }
   d.reszek.forEach((r, i) => {
     const n = document.createElement('div'); n.className = 'resz ' + r.tipus;
     n.innerHTML = '<div class="hatter"></div>' + (r.tipus === 'tanar' ? '<div class="alak"><i class="test"></i><i class="fej"></i><b>itt te beszélsz</b></div>' : '');
@@ -132,6 +149,10 @@ window.renderAt = (t) => {
   });
   const f = P.flatMap((p) => p.fel).find((q) => t >= q.a && t < q.b), fe = $('#felirat');
   fe.style.visibility = f ? 'visible' : 'hidden'; if (f && fe.firstChild.textContent !== f.s) fe.firstChild.textContent = f.s;
+  if (D.sorozat) { const u = t - P[P.length - 1].end, z = $('#zaro'); z.style.visibility = u >= 0 ? 'visible' : 'hidden';
+    if (u >= 0) { z.style.opacity = cl(u / .25);
+      [...z.children].forEach((n, i) => { const p = cl((u - .1 - i * .35) / .45); n.style.opacity = cl(p * 2.5); n.style.transform = `scale(${(.7 + .3 * back(p)).toFixed(4)})`; });
+      sig += 'z' + Math.min(u, 1.5).toFixed(3); fe.style.visibility = 'hidden'; } }
   return sig + (f ? f.s : '');
 };
 </script></body></html>
