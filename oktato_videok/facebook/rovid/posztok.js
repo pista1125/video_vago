@@ -32,7 +32,9 @@ const P = [
 ];
 const L = ['# Posztszövegek a rövid videókhoz', '', '*Ezt a fájlt a `posztok.js` készíti; javítani ott kell.*', '',
   'A Facebookra a hosszabb szöveg megy, a TikTokra és az Instagramra a rövid. A linkek ott nem kattinthatók, ezért a profilba ez kerüljön: `https://diakzona.hu/erettsegi`. A **komment** a videóban feltett kérdés megoldása, a következő napon érdemes betenni.', ''];
-P.forEach(([nap, m, fb, tt, h, kom]) => { if (!fs.existsSync(path.join(__dirname, m))) throw new Error('Nincs ilyen mappa: ' + m);
-  L.push(`## ${nap} – ${require(path.join(__dirname, m, 'content.js')).cim} (\`${m}\`)`, '', '**Facebook**', '```', fb, '', h, '```', '**TikTok, Instagram**', '```', tt, '', h, '```', ...(kom ? ['**Komment másnap**', '```', kom, '```'] : []), ''); });
+// a három DiákZóna-bemutató (11–13.) a rovid_bemutato mappában van
+const hely = (m) => [__dirname, path.join(__dirname, '..', 'rovid_bemutato')].map((d) => path.join(d, m)).find((d) => fs.existsSync(d));
+P.forEach(([nap, m, fb, tt, h, kom]) => { if (!hely(m)) throw new Error('Nincs ilyen mappa: ' + m);
+  L.push(`## ${nap} – ${require(path.join(hely(m), 'content.js')).cim} (\`${m}\`)`, '', '**Facebook**', '```', fb, '', h, '```', '**TikTok, Instagram**', '```', tt, '', h, '```', ...(kom ? ['**Komment másnap**', '```', kom, '```'] : []), ''); });
 fs.writeFileSync(path.join(__dirname, 'POSZTOK.md'), L.join('\n'), 'utf8');
 console.log('Kész: POSZTOK.md,', P.length, 'poszt · leghosszabb rövid szöveg:', Math.max(...P.map((x) => (x[3] + x[4]).length)), 'karakter');

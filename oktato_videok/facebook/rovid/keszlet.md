@@ -8,18 +8,18 @@ A hétfői, keddi, csütörtöki és szombati videó az élő órák heti témá
 
 | Nap | Fejtörő | Forrás | Állapot |
 |---|---|---|---|
-| jan. 4. H | **bemutatkozás (kitűzve)** | [12_bemutatkozas](12_bemutatkozas/forgatokonyv.md) | forgatókönyv kész |
-| jan. 5. K | **élő óra meghívó** | [11_elo_ora_meghivo](11_elo_ora_meghivo/forgatokonyv.md) | forgatókönyv kész |
+| jan. 4. H | **bemutatkozás (kitűzve)** | [12_bemutatkozas](../rovid_bemutato/12_bemutatkozas/forgatokonyv.md) | forgatókönyv kész |
+| jan. 5. K | **élő óra meghívó** | [11_elo_ora_meghivo](../rovid_bemutato/11_elo_ora_meghivo/forgatokonyv.md) | forgatókönyv kész |
 | jan. 6. Sze | **toll** | [01_toll](01_toll/forgatokonyv.md) | forgatókönyv kész |
 | jan. 7. Cs | **20% fel, 20% le** | [10_husz_szazalek](10_husz_szazalek/forgatokonyv.md) | forgatókönyv kész |
 | jan. 8. P | **49 · 51 fejben** | [07_fejszamolas](07_fejszamolas/forgatokonyv.md) | forgatókönyv kész |
 | jan. 9. Szo | **tégla** | [09_tegla](09_tegla/forgatokonyv.md) | forgatókönyv kész |
 | jan. 10. V | **kávé vagy tea** | [02_kave_tea](02_kave_tea/forgatokonyv.md) | forgatókönyv kész |
-| jan. 11. H | **élő óra meghívó újra: „holnap kezdünk”** | [11_elo_ora_meghivo](11_elo_ora_meghivo/forgatokonyv.md) | forgatókönyv kész |
+| jan. 11. H | **élő óra meghívó újra: „holnap kezdünk”** | [11_elo_ora_meghivo](../rovid_bemutato/11_elo_ora_meghivo/forgatokonyv.md) | forgatókönyv kész |
 | jan. 12. K | **mozi (az első élő óra napja)** | [03_mozi](03_mozi/forgatokonyv.md) | forgatókönyv kész |
 | jan. 13. Sze | **tíz ujj** | [04_tiz_ujj](04_tiz_ujj/forgatokonyv.md) | forgatókönyv kész |
 | jan. 14. Cs | **16/64** | [08_hatosok](08_hatosok/forgatokonyv.md) | forgatókönyv kész |
-| jan. 15. P | **oldalbemutató** | [13_oldalbemutato](13_oldalbemutato/forgatokonyv.md) | forgatókönyv kész |
+| jan. 15. P | **oldalbemutató** | [13_oldalbemutato](../rovid_bemutato/13_oldalbemutato/forgatokonyv.md) | forgatókönyv kész |
 | jan. 16. Szo | **kerítés** | [06_kerites](06_kerites/forgatokonyv.md) | forgatókönyv kész |
 | jan. 17. V | **2 a századikon** | [05_ketto_a_szazon](05_ketto_a_szazon/forgatokonyv.md) | forgatókönyv kész |
 | jan. 18. H | **kabócák** | [14_kabocak](14_kabocak/forgatokonyv.md) | forgatókönyv kész |

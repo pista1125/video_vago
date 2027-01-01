@@ -43,7 +43,7 @@ const vegy = (szuro) => { let i = vissza.findIndex(szuro); if (i < 0) i = 0; ret
 const NAPOK = 181; let utolso = null;
 for (let n = 0; n < NAPOK && (n < elso.length || vissza.length); n++) {
   const t = kezd + n * 864e5, d = new Date(t), nap = `${HO[d.getUTCMonth()]} ${d.getUTCDate()}. ${NAP[d.getUTCDay()]}`;
-  if (n < elso.length) { sorok.push(`| ${nap} | **${elso[n][0]}** | [${elso[n][1]}](${elso[n][1]}/forgatokonyv.md) | forgatókönyv kész |`); continue; }
+  if (n < elso.length) { sorok.push(`| ${nap} | **${elso[n][0]}** | [${elso[n][1]}](${fs.existsSync(path.join(__dirname, elso[n][1])) ? '' : '../rovid_bemutato/'}${elso[n][1]}/forgatokonyv.md) | forgatókönyv kész |`); continue; }
   const het = Math.floor((t - het1) / (7 * 864e5)), tema = HETEK[het], w = d.getUTCDay();
   let x; if (tema && [1, 2, 4, 6].includes(w) && vissza.some((q) => q.tema === tema)) x = vegy((q) => q.tema === tema && (q.emelt === (w === 6) )) ;
   else { const db = {}; vissza.forEach((q) => { if (q.tema !== tema && q.tema !== utolso) db[q.tema] = (db[q.tema] || 0) + 1 - (q.tema === 10 ? 0.5 : 0); }); const m = Object.entries(db).sort((a, b) => b[1] - a[1])[0];

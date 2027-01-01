@@ -79,7 +79,7 @@ Tartalék: +20%, majd −20% (96%); 3 ember 3 nap 3 kerítés, 6 ember 6 nap? (1
 - A fej fölött maradjon hely a feliratnak; mellkasig látszódj.
 - Egy videó = egy fájl, végigmondva. A ▸ jelnél 1 mp szünet. Ha elrontod, kezdd elölről, és csak a jó felvételt tartsd meg (egy videó 1 perc).
 - Napi videóhoz hetente 7 felvétel kell: egy hétvégi ülésben a következő heti hetet érdemes felvenni.
-- A felvétel neve: `felvetel.mp4` a videó mappájában. Az összes szöveg felvételi sorrendben: [../rovid/FELVETEL.md](../rovid/FELVETEL.md).
+- A felvétel neve: `felvetel.mp4` a videó mappájában. Az összes szöveg felvételi sorrendben: [../rovid/FELVETEL.md](../rovid/FELVETEL.md); a három DiákZóna-bemutatóé (bemutatkozás, élő óra meghívó, oldalbemutató) külön: [../rovid_bemutato/FELVETEL.md](../rovid_bemutato/FELVETEL.md).
 
 ## Mit fejleszt Claude? (1–3. kész: `engine/rovid.js`, `rovid.html`, `rovid_elemek.js`)
 1. **Álló mód a motorban** (1080×1920): nagy betű, egy hasáb, felirat középen lent. A mostani fekvő diákat nem lehet egyszerűen levágni, de az ábrák és a kézírás újra felhasználhatók.
