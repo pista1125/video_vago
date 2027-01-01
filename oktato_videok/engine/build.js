@@ -8,6 +8,8 @@
 // A lecke mappájában: content.js, hang/01.m4a, hang/02.m4a, ... (vagy közvetlenül a mappában: 01.mp3, 02.mp3, ...) (mp3/m4a/wav/ogg/webm/aac is jó, sőt mp4/mov videó is: annak a hangsávját használjuk)
 // Külön felvett dia-cím (opcionális): hang/cim/NN.* -> a motor a dia hangja elé vágja, a lépések ennyivel később jönnek.
 // Kézi időzítés-javítás (opcionális): timings.json  { "3": [0, 6.2, 11.8, ...] }  (mp-ben, a beszéd elejétől)
+//   Automatikusan, a kimondott szavakhoz: engine/atiras.py (helyi Whisper), majd engine/idozit.js.
+// Nyelvbotlások kivágása (opcionális): vagas.json  { "13": [[32.3, 33.1]] }  (mp-ben, az eredeti felvétel elejétől; a felvétel nem változik)
 // kamera: true -> ez a dia a személyes bevezető (a tanár kamerába beszél, 01.mp4; a szövege a "bevezeto" listában van).
 //   Nem kerül a leckevideóba (a bevezeto.js készíti), de megtartja a sorszámát: a lecke a 02. diával indul.
 //   A kicker-ét és a címét az intro címkártyája használja.
@@ -223,6 +225,20 @@ function findAudio(num, sub = '') {
   return null;
 }
 
+// a vagas.json részei nélküli hang (.build/vagott/NN.wav), a vágásnál 15 ms-os átúsztatással
+function vagott(num, file) {
+  const vf = path.join(LESSON, 'vagas.json');
+  const v = fs.existsSync(vf) ? JSON.parse(fs.readFileSync(vf, 'utf8'))[num] : null;
+  if (!v || !v.length) return file;
+  const out = path.join(WORK, 'vagott', String(num).padStart(2, '0') + '.wav');
+  fs.mkdirSync(path.dirname(out), { recursive: true });
+  const F = 0.015, r = [[0, v[0][0]], ...v.map(([, b], i) => [b, i + 1 < v.length ? v[i + 1][0] : duration(file)])];
+  const fc = r.map(([a, b], i) => `[0:a]atrim=start=${a}:end=${b},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=mono` +
+    `${i ? `,afade=t=in:d=${F}` : ''}${i < r.length - 1 ? `,afade=t=out:st=${(b - a - F).toFixed(3)}:d=${F}` : ''}[v${i}]`).join(';');
+  ff(['-i', file, '-filter_complex', `${fc};${r.map((_, i) => `[v${i}]`).join('')}concat=n=${r.length}:v=0:a=1[o]`, '-map', '[o]', out]);
+  return out;
+}
+
 function planTiming(preview) {
   const overrides = fs.existsSync(path.join(LESSON, 'timings.json'))
     ? JSON.parse(fs.readFileSync(path.join(LESSON, 'timings.json'), 'utf8')) : {};
@@ -232,6 +248,7 @@ function planTiming(preview) {
     let file = preview ? null : findAudio(s.num);
     let speech, rel, trimStart = 0;
     if (file) {
+      file = vagott(s.num, file);
       const dur = duration(file);
       const sil = silences(file, -38, 0.3);
       // csend levágása az elejéről és a végéről

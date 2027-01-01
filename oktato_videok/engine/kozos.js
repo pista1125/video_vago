@@ -51,4 +51,7 @@ function alignSteps(steps, speechLen, sils) {
   return [0, ...res];
 }
 
-module.exports = { FFMPEG, FFPROBE, CHROME, silences, alignSteps };
+// Az eredeti felvétel t időpontja a kivágások ([[tól, ig], …]) után.
+const vagottIdo = (t, v = []) => t - v.reduce((o, [a, b]) => o + Math.max(0, Math.min(t, b) - a), 0);
+
+module.exports = { FFMPEG, FFPROBE, CHROME, silences, alignSteps, vagottIdo };

@@ -40,6 +40,8 @@ node engine/intro.js <lecke> 3 [--osszefuz]                 -> intro
 1. Claude megírja a content.js-t (diák + `say` szöveg), és legenerálja a forgatókönyvet.
 2. A tanár diánként felveszi a hangot: `02.mp3 … NN.mp3` közvetlenül a lecke mappájába (a `hang/` almappa is jó). Videófelvétel is jó (`02.mp4 … NN.mp4`, mov): a motor a hangsávját használja. A ▸ jelnél kb. 1 mp szünetet tart. A felvételek elején lévő 2–7 mp csendet a motor levágja. Ha a dia címét külön vette fel: `hang/cim/02.wav …` (egy közös felvételből szünetek mentén vágva) – a motor a dia hangja elé fűzi, és a lépések ennyivel később jönnek.
 3. Claude renderel. Az időzítés a beszédszünetekből jön, kézzel a `timings.json` fájllal javítható.
+4. **Whisper-időzítés** (2027-01-01 óta, render előtt): `%LOCALAPPDATA%\video_vago_whisper\w312\Scripts\python.exe engine/atiras.py <lecke>` (helyi átírás), majd `node engine/idozit.js <lecke>` → `timings.json` és eltéréslista. Nyelvbotlás kivágása: `vagas.json`. Kamerás bevezető nélkül: `engine/intro.js <lecke> 3 --osszefuz` → `<id>_intro.mp4`; a bevezető később is elé fűzhető.
+5. A felvételek hibái az `erettsegi/ujra_felvenni.md` listába kerülnek; a videó addig a mostani hanggal készül. Első így készült videó: az érettségi 1.1 tananyag.
 - A preview-kat **ne futtasd párhuzamosan**, mert a Chrome összeakad. Egy teljes render kb. 12 perc.
 - Követelmények: Node, `npm install` (puppeteer-core), helyi Chrome (`CHROME` környezeti változó), ffmpeg (winget `Gyan.FFmpeg`; más helyen az `FFMPEG_DIR` környezeti változó).
 
