@@ -1,10 +1,12 @@
 // Lépések időzítése a kimondott szavakhoz a Whisper-átírásból (előbb: engine/atiras.py).
 //   node engine/idozit.js <lecke_mappa>   -> timings.json + jelentés (hol tér el a hang a forgatókönyvtől)
+//   node engine/idozit.js <lecke_mappa> 7,14   -> csak ezeket a diákat számolja újra (pl. vágás után), a többi időzítése marad
 // A lecke vagas.json fájlja (opcionális): { "13": [[27.1, 27.9]] } = kivágandó részek mp-ben, az eredeti felvétel elejétől.
 const fs = require('fs');
 const path = require('path');
 const { silences, alignSteps, vagottIdo } = require('./kozos');
 const LESSON = path.resolve(process.argv[2]);
+const CSAK = process.argv[3] ? process.argv[3].split(',').map(Number) : null;
 const data = require(path.join(LESSON, 'content.js'));
 const vf = path.join(LESSON, 'vagas.json');
 const vagas = fs.existsSync(vf) ? JSON.parse(fs.readFileSync(vf, 'utf8')) : {};
@@ -43,7 +45,7 @@ function parosit(A, B) {
 }
 const ki = {};
 data.slides.forEach((s, idx) => {
-  if (s.kamera || s.kihagy || !s.steps.length) return;
+  if (s.kamera || s.kihagy || !s.steps.length || (CSAK && !CSAK.includes(idx + 1))) return;
   const num = idx + 1, nn = String(num).padStart(2, '0'), f = keres(nn), j = path.join(LESSON, '.build/atiras', nn + '.json');
   if (!f || !fs.existsSync(j)) { console.log(`${nn}  !! nincs hang vagy átírás`); return; }
   const v = vagas[num] || [];
@@ -72,4 +74,6 @@ data.slides.forEach((s, idx) => {
   console.log(`${nn}  egyezés ${(egyezo * 100).toFixed(0)}%  szavakhoz: ${rel.join(' ')}  | csak szünetből: ${regi.map((x) => x.toFixed(1)).join(' ')}${jel.length ? '\n     ' + jel.join('; ') : ''}\n     hiányzik: ${hiany.join(' ')}\n     többlet: ${tobb.join(' ')}`);
 });
 const tf = path.join(LESSON, 'timings.json');
-fs.writeFileSync(tf, JSON.stringify(ki, null, 1).replace(/\n\s+(?=[\d.])/g, ' ').replace(/\n\s*\]/g, ']') + '\n', 'utf8');
+const mind = CSAK && fs.existsSync(tf) ? JSON.parse(fs.readFileSync(tf, 'utf8')) : {};
+if (CSAK) CSAK.forEach((n) => delete mind[n]);
+fs.writeFileSync(tf, JSON.stringify({ ...mind, ...ki }, null, 1).replace(/\n\s+(?=[\d.])/g, ' ').replace(/\n\s*\]/g, ']') + '\n', 'utf8');
