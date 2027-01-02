@@ -1,0 +1,7 @@
+crop=1664:936:0:55,scale=1920:1080:flags=lanczos,setsar=1,format=yuv444p,split=4[b][s][p][m];
+[p]crop=495:16:1425:896,avgblur=sizeX=8:sizeY=8,scale=495:180:flags=bilinear[fal];
+[m]crop=130:180:1425:900,extractplanes=y+u[my][mu];
+[my]lut=y='if(lt(val,98),255,0)'[my1];[mu]lut=y='if(gt(val,121),255,0)'[mu1];
+[my1][mu1]blend=all_mode=multiply,median=radius=9,gblur=sigma=1[a];
+[s]crop=130:180:1425:900[s1];[s1][a]alphamerge[ing];
+[b][fal]overlay=1425:900:format=yuv444[x];[x][ing]overlay=1425:900:format=yuv444,format=yuv420p
