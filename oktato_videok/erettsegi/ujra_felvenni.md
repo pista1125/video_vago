@@ -54,6 +54,20 @@ Nincs újra felveendő dia.
 
 Kivágással javítva: 5. dia („a három szám szám”).
 
+## 2. Kombinatorika és gráfok
+
+### 2.2 Permutáció és variáció – feladatmegoldás
+
+| Kész | Dia | Fájl | Hol | Ami a felvételen hallatszik | Helyesen |
+|:-:|---|---|---|---|---|
+| ☐ | 6. Két 2-es és négy 4-es | `06.mp4` | kb. 0:20 | „…két 2-es és két 4-es.” | „…két 2-es és négy 4-es.” |
+
+Kivágással javítva, nem kell újravenni: 12. dia, kétszer elmondott mondat („vagy van, tehát összeadunk”).
+
+### 2.4 Gráfok – feladatmegoldás
+
+Kivágással javítva, nem kell újravenni: 5. dia, nyelvbotlás („B nem ismer E, nem ismeri E-t”).
+
 ## 3. Számok és számelmélet
 
 ### 3.1 Oszthatóság – tananyag
@@ -107,6 +121,38 @@ Kivágással javítva: 5. dia („annyi kitevő, annyi a kitevő”).
 | Kész | Dia | Fájl | Hol | Ami a felvételen hallatszik | Helyesen |
 |:-:|---|---|---|---|---|
 | ☐ | 20. 8. megoldás: melyik melyikből jön? | `20.mp4` | a végén | lemaradt az utolsó mondat (a képernyőn ott van) | „Mindhárom adat egy-egy pont.” |
+
+## 4. Hatvány, gyök, logaritmus
+
+### 4.3 Logaritmus – feladatmegoldás
+
+| Kész | Dia | Fájl | Hol | Ami a felvételen hallatszik | Helyesen |
+|:-:|---|---|---|---|---|
+| ☐ | 4. Légnyomás a Mount Everesten | `04.mp4` | kb. 0:25 | „…a 8888 méter magas Mount Everest…” | „…a 8848 méter magas Mount Everest…” |
+
+## 9. Sorozatok
+
+### 9.1 A sorozat fogalma – feladatmegoldás
+
+Kivágással javítva, nem kell újravenni: 13. dia, kétszer elmondott rész („az a csökkenő”).
+
+### 9.2 Számtani sorozat – tananyag
+
+Kivágással javítva, nem kell újravenni: 14. dia, kétszer elmondott rész („24 sor”).
+
+### 9.3 Mértani sorozat – tananyag
+
+| Kész | Dia | Fájl | Hol | Ami a felvételen hallatszik | Helyesen |
+|:-:|---|---|---|---|---|
+| ☐ | 11. A videó eleji fejtörő: a sakktábla | `11.mp4` | kb. 0:30 | „Vagyis 2 a hatvanegyediken mínusz 1.” | „Vagyis 2 a hatvannegyediken mínusz 1.” |
+
+### 9.3 Mértani sorozat – feladatmegoldás
+
+| Kész | Dia | Fájl | Hol | Ami a felvételen hallatszik | Helyesen |
+|:-:|---|---|---|---|---|
+| ☐ | 3. Lottószámok | `03.mp4` | kb. 0:31 | „35 osztva 24-gyel az is 1,5” | „36 osztva 24-gyel az is 1,5” |
+| ☐ | 7. A második tagból indulva – folytatás | `07.mp4` | kb. 0:18 | „…59 048 per 2, az 14 768.” | „…59 048 per 2, az 14 762.” |
+| ☐ | 19. Összegzés és házi kihívás | `19.mp4` | kb. 0:14 | „Határozd meg az első tag összegét!” | „Határozd meg az első hat tag összegét!” |
 
 ## 11. Síkgeometria
 
