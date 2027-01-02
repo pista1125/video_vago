@@ -54,6 +54,59 @@ Nincs újra felveendő dia.
 
 Kivágással javítva: 5. dia („a három szám szám”).
 
+## 12. Trigonometria
+
+### 12.1 Derékszögű háromszög – tananyag
+
+| Kész | Dia | Fájl | Hol | Ami a felvételen hallatszik | Helyesen |
+|:-:|---|---|---|---|---|
+| ☐ | 10. A nevezetes szögek táblázata | `10.mp4` | kb. 0:24 | a tangens sora: „gyök 3 per 2, 1, és gyök 3” (hibás szám) | „gyök 3 per 3, 1, és gyök 3” |
+
+### 12.1 Derékszögű háromszög – feladatmegoldás
+
+| Kész | Dia | Fájl | Hol | Ami a felvételen hallatszik | Helyesen |
+|:-:|---|---|---|---|---|
+| ☐ | 3. 1. megoldás: a két befogó és a tangens | `03.mp4` | kb. 0:12 | „tangens 30 fok, 32 fok” (kijavított nyelvbotlás, tisztán nem vágható ki) | „tangens 32 fok” |
+| ☐ | 7. 3. megoldás: hol a derékszögű háromszög? | `07.mp4` | kb. 0:29 | mintha „23,7 fok” hangzana el (bizonytalan, érdemes belehallgatni) | „23,07 fok” |
+| ☐ | 18. 8. megoldás: 110° helyett 70° | `18.mp4` | kb. 0:49–0:57 | mintha „2,5” és „14,5” hangzana el (bizonytalan, érdemes belehallgatni) | „2,05” és „14,05” |
+| ☐ | 20. 9. megoldás: vágd ketté a szöget! | `20.mp4` | kb. 0:25 | mintha „14,4 fok” hangzana el (bizonytalan, érdemes belehallgatni) | „14,04 fok” |
+
+### 12.2 Egységkör – tananyag
+
+| Kész | Dia | Fájl | Hol | Ami a felvételen hallatszik | Helyesen |
+|:-:|---|---|---|---|---|
+| ☐ | 8. A nevezetes szögek táblázata | `08.mp4` | kb. 0:32 | a 135 fok koszinusza: „mínusz gyök 3 per 2” (hibás szám) | „mínusz gyök 2 per 2” |
+
+### 12.2 Egységkör – feladatmegoldás
+
+| Kész | Dia | Fájl | Hol | Ami a felvételen hallatszik | Helyesen |
+|:-:|---|---|---|---|---|
+| ☐ | 21. Összegzés és házi kihívás | `21.mp4` | kb. 0:20 | „25 meg 60 az 90” (hibás szám) | „25 meg 65 az 90” |
+
+### 12.3 Szinusz- és koszinusztétel – tananyag
+
+| Kész | Dia | Fájl | Hol | Ami a felvételen hallatszik | Helyesen |
+|:-:|---|---|---|---|---|
+| ☐ | 4. Terület két oldalból és a közbezárt szögből | `04.mp4` | kb. 0:40 | „15-ször 9-szer szinusz 40 fok” (hibás szám) | „12-ször 9-szer szinusz 40 fok” |
+
+### 12.3 Szinusz- és koszinusztétel – feladatmegoldás
+
+Nincs újra felveendő dia.
+
+Kivágással javítva: 16. dia („mert egy már van, mert egy már van”).
+
+### 12.4 Trigonometrikus függvények és egyenletek – tananyag
+
+| Kész | Dia | Fájl | Hol | Ami a felvételen hallatszik | Helyesen |
+|:-:|---|---|---|---|---|
+| ☐ | 9. Recept, és egy nem nevezetes érték | `09.mp4` | kb. 0:38 | „180 mínusz 36,86” (hibás szám) | „180 mínusz 36,87” |
+
+### 12.4 Trigonometrikus függvények és egyenletek – feladatmegoldás
+
+| Kész | Dia | Fájl | Hol | Ami a felvételen hallatszik | Helyesen |
+|:-:|---|---|---|---|---|
+| ☐ | 22. Vizsgatipp és házi kihívás | `22.mp4` | kb. 0:32 | „a 15 fokhoz, fokszor t” (kijavított nyelvbotlás, tisztán nem vágható ki) | „a 15 fokszor t” |
+
 ## 15. Statisztika
 
 ### 15.1 Adatok és diagramok – tananyag
