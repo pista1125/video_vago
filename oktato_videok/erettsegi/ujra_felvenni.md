@@ -53,3 +53,66 @@ Nincs újra felveendő dia.
 | ☐ | 6. 5. feladat: Páratlan szám négyzete | `06.mp4` | az elején | „egy páratlan szám négyzeten mindig páratlan” (apróság) | „egy páratlan szám négyzete mindig páratlan” |
 
 Kivágással javítva: 5. dia („a három szám szám”).
+
+## 15. Statisztika
+
+### 15.1 Adatok és diagramok – tananyag
+
+Nincs újra felveendő dia.
+
+### 15.1 Adatok és diagramok – feladatmegoldás
+
+Nincs újra felveendő dia.
+
+### 15.2 Középértékek, szórás – tananyag
+
+| Kész | Dia | Fájl | Hol | Ami a felvételen hallatszik | Helyesen |
+|:-:|---|---|---|---|---|
+| ☐ | 5. A medián: a sor közepén áll | `05.mp4` | kb. 0:14 | „a középső a negyedik, ez a kilencedik” | „a középső a negyedik, ez a 9” |
+
+Kivágással javítva: 4. dia („Itt minden, mintha minden jegyből”).
+
+### 15.2 Középértékek, szórás – feladatmegoldás
+
+| Kész | Dia | Fájl | Hol | Ami a felvételen hallatszik | Helyesen |
+|:-:|---|---|---|---|---|
+| ☐ | 19. Kihagyott pontszámok | `19.mp4` | kb. 0:30 | „az egyetlen módusz 84” (hibás szám) | „az egyetlen módusz 81” |
+| ☐ | 20. 8. megoldás: a) és a hiányzó számok | `20.mp4` | kb. 0:44 | „osztva 2-vel, egyenlő 77” (hibás szám) | „osztva 2-vel, egyenlő 74” |
+
+### 15.3 Statisztikai elemzés – tananyag
+
+| Kész | Dia | Fájl | Hol | Ami a felvételen hallatszik | Helyesen |
+|:-:|---|---|---|---|---|
+| ☐ | 12. Százalék és százalékpont | `12.mp4` | kb. 0:33 | „5 százalékkal nőtt, 25 százalékról 25-re” (hibás szám) | „5 százalékkal nőtt, 20-ról 25-re” |
+
+Kivágással javítva: 18. dia („és hány százalék, és hány százalék”).
+
+### 15.3 Statisztikai elemzés – feladatmegoldás
+
+Nincs újra felveendő dia.
+
+## 16. Valószínűség
+
+### 16.1 Klasszikus valószínűség – tananyag
+
+| Kész | Dia | Fájl | Hol | Ami a felvételen hallatszik | Helyesen |
+|:-:|---|---|---|---|---|
+| ☐ | 5. dia | `05.mp4` | a vége (0:33) | a felvétel véget ér, az utolsó rész hiányzik | „Ha tehát 1-nél nagyobb szám jön ki, biztosan felcserélted a számlálót és a nevezőt. És ne feledd a feltételt: egyformán esélyes esetek kellenek!” |
+| ☐ | 13. dia | `13.mp4` | kb. 0:32 | mintha „nyolc tizenegyed” hangzana el (bizonytalan, érdemes belehallgatni) | „nyolc tizennegyed” |
+
+### 16.1 Klasszikus valószínűség – feladatmegoldás
+
+| Kész | Dia | Fájl | Hol | Ami a felvételen hallatszik | Helyesen |
+|:-:|---|---|---|---|---|
+| ☐ | 5. dia | `05.mp4` | kb. 0:20 | mintha „0,355” hangzana el (bizonytalan, érdemes belehallgatni) | „0,375” |
+| ☐ | 17. dia | `17.mp4` | kb. 0:12 | „a 27-ből 357-féleképpen” (hibás szám; utána már jól: 351) | „a 27-ből 351-féleképpen” |
+
+### 16.2 Események – tananyag
+
+Nincs újra felveendő dia.
+
+### 16.2 Események – feladatmegoldás
+
+| Kész | Dia | Fájl | Hol | Ami a felvételen hallatszik | Helyesen |
+|:-:|---|---|---|---|---|
+| ☐ | 7. 3. megoldás: harmincszor egymás után | `07.mp4` | kb. 0:10 | mintha „egy mínusz 0,3” hangzana el (bizonytalan, érdemes belehallgatni) | „egy mínusz 0,03” |
